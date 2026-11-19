@@ -1,0 +1,361 @@
+{
+  "id": "aurora",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aurora",
+    "en": "Aurora"
+  },
+  "subtitle": {
+    "fr": "Un petit piment d'ornement multicolore"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Toutes les couleurs sur le même plant"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU donnés par PepperScale"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; les en-têtes de Svenskafrön.se et de Tummelsta Chili annoncent 40 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Inferno Peppers : environ 30 cm ; ChiliLovers.nu : environ 40 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, dense"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits multicolores"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → violet → orange → rouge"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 – 5,1 cm"
+      },
+      "range": [
+        2.5,
+        5.1
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 2,5-5 cm ; PepperScale : 1,5 à 2 pouces de long (3,8 à 5,1 cm) ; Inferno Peppers : 3 à 4 cm de long ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En bulbe arrondi, dressé vers le haut"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Neutre, poivré"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, vive et nette"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Décor ; salsas, flocons séchés, pickles"
+      },
+      "tags": [
+        "ornamental",
+        "fresh",
+        "flakes",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 60-85 days », Tummelsta Chili ; Inferno Peppers : 90 à 120 jours après germination)"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« pot de 3 à 5 litres » conseillé par Inferno Peppers ; aucune observation de culture en pot"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Très facile à cultiver"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Se plaît en pot"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Au moins 6 h de soleil par jour"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Arrose régulièrement, sans excès"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Protège-la du gel"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Mexique"
+    },
+    "nameOrigin": {
+      "fr": "Nom évoquant l'aurore, selon Inferno Peppers ; les aurores boréales, selon Tummelsta"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/aurora/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/aurora/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aurora/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aurora-capsicum-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-aurora",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par PepperScale, source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "inferno",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aurora Pepper (PepperScale)",
+      "url": "https://pepperscale.com/aurora-pepper/",
+      "supports": [
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aurora (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/aurora/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aurora (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/aurora/",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Achat graines piment Aurora (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-aurora",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aurora (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aurora/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aurora - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aurora-capsicum-annuum",
+      "supports": [
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "cyklon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cyklon",
+    "en": "Cyklon"
+  },
+  "subtitle": {
+    "fr": "Un piment polonais séché comme l'Espelette"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment polonais de l'industrie des épices"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 50 000 SHU annoncés (Pepperseeds.eu 1 000 – 5 000, Graines Baumaux, Sea Spring Seeds, Bjarne's frø og planter)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; de 1 000 – 5 000 (Pepperseeds.eu) et 4 000 (Graines Baumaux) à 30 000 – 50 000 (Bjarne's)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Haut, dressé, peu étalé"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 – 15 cm de long"
+      },
+      "range": [
+        8,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Graines et Bio : 8 à 10 cm ; Sea Spring Seeds et Pepperseeds.eu : environ 10 cm ; Graines Baumaux : 12 cm ; Bjarne's : 12-15 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, légèrement recourbé"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant qui ne persiste pas"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché, en poudre ou en flocons ; frais en salsa et en salade ; paprika polonais"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "flakes",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "potMinL": {
+      "value": 7.5,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« pots 7.5 litres in volume or larger » annoncé par Sea Spring Seeds ; aucune observation de culture en pot"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Précoce"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Bon rendement"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Sèche facilement"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "En pot : 7,5 litres ou plus"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tuteure-la pour qu'elle reste droite"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Repique dehors quand les gelées ne sont plus à craindre, à 50 cm"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pologne"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/cyklon/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/cyklon/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cyklon-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/169920-piment-cyklon.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-paprika-cyklon",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            4000,
+            4000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            13500,
+            13500
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cyklon chili seeds (Pepperseeds.eu)",
+      "url": "https://www.pepperseeds.eu/cyklon/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "identity"
+      ]
+    },
+    {
+      "title": "Cyklon (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/cyklon/",
+      "supports": [
+        "plant.habit",
+        "fruit",
+        "traits.potMinL",
+        "strengths",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Cyklon (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/169920-piment-cyklon.html",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "strengths",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment à paprika Cyklon (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-paprika-cyklon",
+      "supports": [
+        "fruit",
+        "taste.sensation",
+        "tips",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cyklon - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cyklon-chilli",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cyklon (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/cyklon/",
+      "supports": [
+        "taste.uses",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

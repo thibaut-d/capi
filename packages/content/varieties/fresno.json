@@ -1,0 +1,320 @@
+{
+  "id": "fresno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fresno",
+    "en": "Fresno"
+  },
+  "subtitle": {
+    "fr": "Un piment californien qu'on confond avec le jalapeño"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Créé en 1952 par Clarence Brown Hamlin, nommé d'après Fresno"
+      }
+    }
+  ],
+  "aliases": [
+    "Fresno chile",
+    "Fresno Red"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 10 000 SHU donnés par Wikipédia"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; Bjarne's annonce 10 000 – 30 000 pour sa page « Fresno Rød », non reprise"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers.nu : 60-90 cm ; Bjarne's : jusqu'à 75 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert vif → orange → rouge"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm de long"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Wikipédia : 50 mm de long ; Chilibaron et ChiliLovers.nu : 5-7 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, dressé jusqu'à maturité"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aromatique, légèrement sucré"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Plus douce que le jalapeño selon Wikipédia, un peu plus forte selon Chilibaron"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, ceviche, sauces ; pickles (vert) ; farci (rouge)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Se récolte verte ou rouge"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plant productif"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Mûrit plus vite que le jalapeño"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Cueille vert pour les sauces, chutneys et pickles"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Cueille rouge pour farcir, en salsa ou en ceviche"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Se plaît en pot ou en bac"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Californie, États-Unis"
+    },
+    "breeder": {
+      "fr": "Clarence Brown Hamlin"
+    },
+    "breederYear": 1952,
+    "nameOrigin": {
+      "fr": "Nommé en l'honneur de Fresno, en Californie"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/fresno-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/fresno-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/fresno-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/fresno-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-fresno-capsicum-annuum-l",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        10000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Wikipédia, source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            2500,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fresno chile (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Fresno_chile",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste.sensation",
+        "taste.uses",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Fresno Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/fresno-chilisamen-2/",
+      "supports": [
+        "fruit",
+        "taste.aromas",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fresno Red (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/fresno-red/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit.sizeCm",
+        "taste.aromas",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fresno Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fresno-chilli-seeds/",
+      "supports": [
+        "taste.aromas",
+        "taste.uses",
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fresno - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/fresno-c-annuum",
+      "supports": [
+        "plant.heightCm",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fresno (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/piment-fresno-capsicum-annuum-l",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

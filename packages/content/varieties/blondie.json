@@ -1,0 +1,315 @@
+{
+  "id": "blondie",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Blondie",
+    "en": "Blondie"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits crème et au goût d'agrumes"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des fruits presque blancs, très inhabituels"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, ChiliLovers.nu)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers.nu écrit « Ca 50.000-10.000 SHU » et décrit une « mycket mild hetta » (très douce) ; la borne basse 10 000 repose sur ce seul chiffre de ChiliLovers.nu, les autres vendeurs disant 30 000 – 50 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 100-120 cm ; ChiliLovers.nu : 50-70 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair → crème ivoire, souvent teinté de violet"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm de long"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 5-7 cm » annoncé par Tummelsta Chili et Fatalii Seeds ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, effilé, pendant"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes, note acidulée"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, nette et vive"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en tranches fines sur viande grillée ou poisson ; sautés asiatiques"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 70-80 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits crème, décoratifs"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Cueille-le au stade crème : c'est là qu'il a le meilleur goût"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors : un endroit ensoleillé et abrité suffit"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Se plaît en pot, même dans un petit espace"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine contestée : Örtagården (Vinslöv, Suède) selon Tummelsta ; « jamais documentée » selon Fatalii Seeds"
+    },
+    "nameOrigin": {
+      "fr": "Le nom vient de la couleur pâle des fruits"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/blondie/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/blondie/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/blondie-3/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/blondie/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/blondie-c-baccatum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            10000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Blondie (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/blondie/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Blondie (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/blondie/",
+      "supports": [
+        "subtitle",
+        "plant.habit",
+        "fruit",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Blondie (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/blondie-3/",
+      "supports": [
+        "plant",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Blondie (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/blondie/",
+      "supports": [
+        "taste.aromas",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Blondie (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/blondie-c-baccatum",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

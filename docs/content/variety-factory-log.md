@@ -473,3 +473,164 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (118 / 118) verts
 - Progression validée : priorité 1, 166 / 382 fiches (19 livrées, aji-cristal comptée à la fusion)
 - Arrêt : non ; le lot 8 est complet
+
+## Lot 9 — 2026-11-19 — priorité 1
+
+- Fiches (20) : aji-flor-morado, aji-habanero, aleppo-halaby, alma-paprika, ancho-grande, apple-crisp,
+  aurora, bleeding-jigsaw, blondie, brown-egg, candy-cane, cgn-21500, chi-chien, chinese-5-color,
+  costeno-amarillo, cyklon, datil, el-oro-de-ecuador, facing-heaven, fresno. La consigne donnait dix-neuf
+  noms plus « la ligne suivante après facing-heaven » : fresno. **aji-melocoton**, présent dans
+  `node scripts/variety-batches.mjs 22` entre aji-habanero et aleppo-halaby mais absent de la consigne,
+  n'a pas été écrit (il reste en tête du prochain lot)
+- **Non écrite : aji-cristal.** Doublon d'aji-crystal, fusion en attente (voir lot 8)
+- Méthode : chaque texte descriptif (port, forme, arômes, sensation, usages, points forts, faiblesses,
+  conseils, identité) a sa citation dans `tmp/lot9-data-*.mjs` (hors git) ; un mot sans citation a été
+  retiré. Le port (`plant.habit`) n'est écrit que si une page le dit : « compact » (aji-flor-morado, aji-habanero, alma-paprika, ancho-grande, apple-crisp, aurora, bleeding-jigsaw, brown-egg, candy-cane, chinese-5-color, facing-heaven), « buissonnant » (blondie, cgn-21500, chi-chien, costeno-amarillo, el-oro-de-ecuador, fresno), « dressé » seulement sur cyklon (Sea Spring : « tall, upright ») ; aucun port sur aleppo-halaby ni datil. Aucune taille dans `highlights`. Les plages qui combinent deux
+  sources sont estimées `derived` avec leurs chiffres (hauteurs, tailles, jours) ; jamais une longueur mêlée
+  à une largeur (brown-egg : 1,5 cm de diamètre chez Tummelsta contre 3 à 4 cm de long chez CoqHot, taille
+  laissée absente). Aucun alias qu'une page lue ne donne ; `selectedAt` recopié pour aleppo-halaby,
+  alma-paprika, costeno-amarillo et datil (terroir)
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du
+  § 3.2). À regarder en premier : les chiffres repris du relevé sans page ouverte (gorol de chi-chien,
+  30 000 – 60 000), les six forces lues sur une fourchette non mesurée (voir plus bas), les formules
+  « selon X » des origines contradictoires
+- Semenciers écartés (page ouverte, autre variété, autre forme ou autre espèce) : fatalii « Flor Morado
+  Stripey F4 » (aji-flor-morado : croisement Sugar Rush Stripey × Aji Flor Morado) ; reddragon « Bleeding
+  Jigsaw SLP » (bleeding-jigsaw : pêche, autre dossier bleeding-jigsaw-slp) ; bjarnes « Brown Egg - C.
+  pubescens » (brown-egg : espèce contraire aux quatre autres sources, page sans description). Gardés
+  mais page non lisible : gorol (brown-egg, chi-chien : HTTP 466), boutiquevegetale (fresno : 403),
+  peperhof (aji-flor-morado, bleeding-jigsaw, el-oro-de-ecuador : page sans description). Ajouté :
+  pepperjoes à alma-paprika (page ouverte, hors relevé ; rôle `reseller` du référentiel). Page non
+  reprise : bjarnes « Fresno Rød » (fresno : 10 000 – 30 000 SHU, fruits « lilla til dyb rød », autre forme)
+- Pages produit ouvertes (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - aji-flor-morado : Tummelsta, ChilliChump, Fatalii, Peperhof, Svenskafrön, HR Seeds
+  - aji-habanero : Tummelsta, Fatalii, Svenskafrön, Bjarne's, Ferme du Bois Taillis
+  - aleppo-halaby : Tummelsta, ChilliChump, Red Dragon, South Devon, Wikipédia, Slow Food, Truelove
+  - alma-paprika : Sandia, Pepper Joe's, Red Dragon, South Devon, Victoriana, Graines de Folie, Bjarne's,
+    Wikipédia « Hungarian wax pepper »
+  - ancho-grande : Tummelsta, Chilibaron, DiavoloPiccante, Graines de Folie, Svenskafrön, Hometown Seeds
+  - apple-crisp : Sea Spring, Red Dragon, South Devon, Victoriana, Ferme du Bois Taillis
+  - aurora : Tummelsta, ChiliLovers, Inferno Peppers, Svenskafrön, Bjarne's, PepperScale
+  - bleeding-jigsaw : Tummelsta, Chilibaron, Rebec Valley, Red Dragon, Peperhof, Svenskafrön
+  - blondie : Tummelsta, Fatalii, ChiliLovers, Svenskafrön, Bjarne's
+  - brown-egg : Tummelsta, CoqHot, Trade Winds, Svenskafrön, Bjarne's ; Hippy Seed (404), Gorol (466)
+  - candy-cane : Tummelsta, ChiliLovers, Inferno Peppers, Svenskafrön, Bjarne's, PanAmerican Seed
+    (« Candy Cane Chocolate Cherry F1 », lue, non reprise)
+  - cgn-21500 : Pepper Geek, Tummelsta, ChiliLovers, DiavoloPiccante, Svenskafrön, Bjarne's
+  - chi-chien : Tummelsta, Chilibaron, Trade Winds, Svenskafrön, Bjarne's ; Gorol (466)
+  - chinese-5-color : PepperScale, Tummelsta, Chilibaron, ChiliLovers, Svenskafrön, Bjarne's
+  - costeno-amarillo : Tummelsta, Chilibaron, ChiliLovers, Svenskafrön, Bjarne's
+  - cyklon : Pepperseeds.eu, Sea Spring, ChiliLovers, Graines Baumaux, Graines et Bio, Bjarne's
+  - datil : Wikipédia, Slow Food, PepperScale, Tummelsta, ChilliChump, Red Dragon, Svenskafrön, Bjarne's
+  - el-oro-de-ecuador : The Hippy Seed Company, CoqHot, Chilibaron, Red Dragon, Peperhof, Bjarne's
+  - facing-heaven : Wikipédia, Tummelsta, Red Dragon, South Devon, Svenskafrön, Bjarne's
+  - fresno : Wikipédia, Chilibaron, ChiliLovers, Red Dragon, Bjarne's (deux pages) ; Boutique Végétale (403)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` :
+  aji-flor-morado (HR Seeds : « 20,000 to 40,000 SHU » et « 3+ feet » confirmés ; les « 85–100+ jours » et
+  l'hivernage du `sources.md` ne sont pas sur la page) ; ancho-grande (Hometown : 30 à 36 pouces de haut,
+  pas 75-90 cm) ; apple-crisp (la page Sea Spring porte l'étiquette « C. baccatum » mais la description
+  « Capsicum annuum ») ; bleeding-jigsaw (Rebec Valley : « Days to Harvest 100+ » ; « plus d'1,2 m » absent
+  de la page) ; brown-egg (Hippy Seed renvoie 404) ; candy-cane (la page PanAmerican décrit un mini-poivron
+  doux, 9–10 × 6–7 cm, autre produit que le piment décoratif des vendeurs) ; cgn-21500 (Pepper Geek ne
+  donne plus de taille de fruit) ; chinese-5-color (PepperScale : 1 à 1,5 pouce de long et 18 pouces à
+  4 pieds de haut, pas 2,5–4 cm) ; el-oro-de-ecuador (Hippy Seed : aucun chiffre de SHU sur la page, les
+  « 10 000–20 000 » du `sources.md` sont introuvables) ; fresno (Wikipédia se contredit : « thinner walls »
+  puis « thick walls … do not dry well ») ; aleppo-halaby (la formule « third most used spice » du
+  `sources.md` n'est pas sur la page Wikipédia) ; alma-paprika (« alma = pomme » n'est pas sur la page
+  Wikipédia « Hungarian wax pepper »)
+- Corrections apportées au brouillon mécanique : aji-flor-morado (ChilliChump 10 000 – 30 000, pas 30 000 ;
+  Svenskafrön 10 000 – 40 000 ajouté) ; aji-habanero (Svenskafrön 5 000 – 10 000 ajouté) ; aleppo-halaby
+  (force lue sur Wikipédia, 10 000, estimée E ; ChilliChump 10 000 – 30 000 au lieu de 1 000 – 10 000 pour
+  le brouillon) ; alma-paprika (plage 0 – 10 000 avec Sandia 0-500 et Pepper Joe's 2 000-10 000) ;
+  ancho-grande (Svenskafrön, Chilibaron, Diavolo ajoutés) ; apple-crisp (400 – 1 000 chez South Devon et
+  Red Dragon, 400 chez Victoriana, pas « 1 000 – 1 000 ») ; aurora (force 30 000 – 50 000 lue sur
+  PepperScale, estimée E ; Svenskafrön et Inferno ajoutés) ; bleeding-jigsaw (Svenskafrön 800 000 –
+  1 500 000 et Chilibaron 1 500 000 – 2 000 000 ajoutés) ; blondie (ChiliLovers écrit « Ca 50.000-10.000
+  SHU », recopié [10 000, 50 000]) ; brown-egg (Svenskafrön 10 000 – 25 000 ajouté) ; candy-cane (100 – 500
+  chez Tummelsta et Svenskafrön, 5 000 – 7 000 chez ChiliLovers, 1 000 – 5 000 chez Bjarne's pour la forme
+  Chocolate : plage 100 – 7 000, force 1) ; cgn-21500 (force 100 000 lue sur Pepper Geek, estimée E ;
+  Svenskafrön ajouté ; le brouillon prenait 20 000 – 400 000) ; chi-chien (Chilibaron et Svenskafrön
+  ajoutés) ; chinese-5-color (force lue sur PepperScale, estimée E ; Chilibaron 15 000 – 30 000 et
+  Svenskafrön ajoutés) ; costeno-amarillo (aucune force au brouillon : 1 000 – 30 000 ajoutée, force 1,5) ;
+  cyklon (4 000 – 50 000, force 2) ; datil (force lue sur Wikipédia, estimée E) ; el-oro-de-ecuador (Red
+  Dragon 2 500 – 5 000 ajouté : plage 2 500 – 50 000, force 2) ; facing-heaven (Svenskafrön et Red Dragon
+  ajoutés) ; fresno (aucune force au brouillon : Wikipédia 2 500 – 10 000, estimée E). Marché `common`
+  pour les vingt (le validateur ne signale aucun écart)
+- Forces lues sur une fourchette non mesurée (`basis: "estimated"`, grade E, source qui ne vend pas la
+  graine) : aleppo-halaby, aurora, cgn-21500, chinese-5-color, datil, fresno
+- Fiches pauvres : apple-crisp et cyklon (pas de hauteur, pas de jours à maturité), el-oro-de-ecuador
+  (pas de jours, pas de conseils), aji-habanero (origine contradictoire, forme du fruit absente)
+- À relier (variante sans fiche parente) : aucune
+- Doublons possibles, non fusionnés : **cgn21500** (dossier de priorité 3 « Cgn21500 », graphie ChiliLovers
+  de cgn-21500 ; l'alias « CGN21500 » n'a pas été repris, à fusionner) ; **chi-chien / facing-heaven**
+  (Tummelsta dit que « Chi-Chien » signifie « facing heaven » ; deux dossiers de priorité 1, deux fiches
+  écrites séparément, à regrouper si la session principale le décide) ; **bleeding-jigsaw-slp** (dossier de
+  priorité 3, la forme pêche de Red Dragon)
+- Cas non tranchés : aji-flor-morado — « introduit par Christopher Phillips » (HR Seeds) contre
+  « développé par » (Tummelsta) : obtenteur non écrit ; SHU 10 000 – 40 000 (texte Tummelsta, Svenskafrön)
+  contre 25 000 (en-têtes) et 20 000 – 40 000 (HR Seeds) · aji-habanero — origine Pérou (Tummelsta,
+  Svenskafrön) contre Mexique (Ferme du Bois Taillis) ; forme « ronde » (Tummelsta) contre « conique »
+  ou « allongée, plissée » (Ferme du Bois Taillis) : forme laissée absente ; difficulté « Easy »
+  (Fatalii) contre « Medium » (Tummelsta) · aleppo-halaby — nom retenu « Aleppo » (commerce) ; SHU
+  1 000 – 5 000 (Tummelsta) contre 10 000 – 30 000 (ChilliChump) · alma-paprika — SHU de 0-500 à
+  2 000-10 000 selon les vendeurs · apple-crisp — espèce annuum (description Sea Spring, Red Dragon, South
+  Devon, Victoriana) contre baccatum (étiquette Sea Spring, Ferme du Bois Taillis) ; origine « jardin
+  ouvrier de Londres » (Sea Spring) contre « Amérique du Sud » (Ferme du Bois Taillis) ; le `selectedAt` du
+  référentiel (Sea Spring, « à confirmer ») n'est pas recopié : Sea Spring dit avoir « trouvé » le piment
+  · aurora — arôme « neutre, poivré » (PepperScale, ChiliLovers, Inferno) contre « fruité » (Tummelsta,
+  Svenskafrön) ; nom : aurores boréales (Tummelsta) contre aurore (Inferno) · bleeding-jigsaw — hauteur
+  40-60 (en-tête Tummelsta), 60-100 (texte), 80-120 (Chilibaron) ; Rebec Valley « 500,000 + » sans borne
+  haute, mis en caveat ; stabilité « inconnue » alors que Rebec Valley la dit incertaine · blondie —
+  origine Örtagården (Tummelsta) contre « jamais documentée » (Fatalii) ; fruits coniques (Tummelsta,
+  Fatalii) contre « ronds ou légèrement allongés » (ChiliLovers) · brown-egg — taille absente (voir plus
+  haut) ; hauteur 40-70 (Tummelsta) contre 100-150 (CoqHot) · candy-cane — vendeurs de 100 à 7 000 SHU ;
+  la page PanAmerican (mini-poivron doux) n'est pas reprise ; « F1 » seulement chez Tummelsta ; Inferno
+  cite le Dr Ellen Leue, repris sans le dire obtenteur ; fruits dressés (Tummelsta) contre pendants
+  (ChiliLovers) : orientation non écrite · cgn-21500 — SHU de 20 000 – 30 000 (ChiliLovers) à 400 000
+  (Diavolo) ; couleur mûre pêche (Tummelsta, Pepper Geek, Bjarne's) contre jaune-orange-rouge
+  (ChiliLovers) : pêche reprise ; stabilité « landrace » d'après « land variety » (Pepper Geek) ·
+  chi-chien — longueur 3-5 cm (Tummelsta) contre 8-12 cm (Chilibaron) ; chiffre Gorol repris du relevé,
+  page non lue · chinese-5-color — SHU 5 000 – 50 000 (Tummelsta, Svenskafrön) contre 15 000 – 30 000
+  (Chilibaron) et 30 000 – 50 000 (PepperScale, ChiliLovers) · costeno-amarillo — origine côtes d'Oaxaca et
+  de Guerrero (Tummelsta, Bjarne's) contre Pérou (ChiliLovers) ; SHU de 1 000 – 2 000 à 10 000 – 30 000 ;
+  couleur mûre orange ou jaune ; la page Bjarne's dit « Capsicum annuum » dans sa description et « C.
+  baccatum » dans son fil d'Ariane · cyklon — SHU de 4 000 à 30 000 – 50 000 ; hauteur absente (les 60-70 cm
+  du `sources.md` viennent d'une page non ouverte) · datil — origine débattue (Minorquins ou Cuba) ;
+  longueur 3-4 cm contre jusqu'à 10 cm (Slow Food) ; maturité 100-120 jours contre environ 5 mois ; Slow
+  Food dit la plante « temperamental », Tummelsta « Easy » · el-oro-de-ecuador — SHU 2 500 – 5 000 (Red
+  Dragon) contre 30 000 – 50 000 ; hauteur 70-90 à 150 cm · facing-heaven — arômes : agrumes (Tummelsta,
+  South Devon) contre fumé et fruité (Red Dragon) ; type chinois plus que variété fixée (Wikipédia : « cone
+  pepper ») · fresno — hauteur « jusqu'à 75 cm » (Bjarne's) contre 60-90 cm (ChiliLovers) ; Bjarne's place le
+  piment « au Mexique, au sud-ouest des États-Unis et aux Caraïbes », Wikipédia en Californie
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 952 avertissements), lint, typecheck,
+  564 tests, refs, jetons et build web (540 pages) verts ; E2E : première passe 115 / 118, trois scénarios
+  en échec pendant la suite complète (`a11y.spec.ts`, axe de `/fr/varietes/` : délai de 30 s dépassé ;
+  `show-more.spec.ts:35` : URL restée sans `voir=48` ; `variety.spec.ts:3` : capture instable), tous trois
+  de fichiers de tests sans lien avec le contenu des fiches ; relancés seuls une fois, les trois fichiers
+  passent (12 / 12, 4 / 4, 9 / 9) ; aucun test ni référence modifié
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 9 — 2026-11-19 — lot entier, livré
+
+- **19 FAITS NON SOURCÉS et 9 ERREURS sur 20 fiches** (lot 8 : 10 et 2 sur 19 ; lot 7 : 52 et 6) ;
+  4 fiches sans faute ; le contrôle complet reste la règle
+- Les mots ajoutés reculent (« en grappes », « cousin du jalapeño », « peau fine », « très facile »,
+  « idéal en pot », « abrité ») ; deux familles dominent désormais :
+  - **vendeur dont la page donne un SHU, oublié dans la plage** (brown-egg Gorol, el-oro Peperhof,
+    cyklon Pepperseeds, apple-crisp Sea Spring, aleppo Svenskafrön et Red Dragon, alma Victoriana) ;
+    deux notes de force baissent : cyklon 2 → 1,5 « À peine piquant », el-oro 2 → 1 « Doux » ;
+  - **contradiction entre sources tue** : origine de costeno-amarillo (Mexique / Pérou), de
+    chinese-5-color (Chine / États-Unis), du nom d'aji-habanero (goût / forme), force de fresno face
+    au jalapeño, base des jours d'aji-flor-morado
+- Pages déclarées illisibles par le rédacteur mais lisibles au contrôle : Gorol (chi-chien,
+  brown-egg) ; le caveat de chi-chien qui disait l'inverse est corrigé
+- Une page vendeur (Peperhof) contenait un texte d'instructions injecté ; le contrôleur l'a ignoré
+- Corrections appliquées d'après les citations ; apple-crisp garde `selectedAt` absent (le
+  référentiel dit « breeder Sea Spring, à confirmer », Sea Spring dit le piment trouvé dans un
+  jardin ouvrier)
+- Doublons possibles signalés, non fusionnés : cgn-21500 / cgn21500, chi-chien / facing-heaven
+  (« Chi-Chien » signifie « facing heaven » selon Tummelsta), bleeding-jigsaw / bleeding-jigsaw-slp
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web, E2E (118 / 118, trois passes) et Lighthouse verts
+- Progression validée : priorité 1, 186 / 382 fiches
+- Arrêt : non ; le lot 9 est complet

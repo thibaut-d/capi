@@ -1,0 +1,340 @@
+{
+  "id": "candy-cane",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Candy Cane",
+    "en": "Candy Cane"
+  },
+  "subtitle": {
+    "fr": "Un petit piment aux fruits striés rouge et blanc"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits striés de rouge et de blanc, feuillage panaché"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "100 – 7 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, ChiliLovers.nu, Bjarne's frø og planter)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; de 100-500 (Tummelsta Chili, Svenskafrön.se) à 5 000-7 000 (ChiliLovers.nu) ; Bjarne's annonce 1 000-5 000 pour la forme Chocolate"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        70
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 45-60 cm ; ChiliLovers.nu : 50-70 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, buissonnant"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits striés, feuillage panaché"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge strié de blanc"
+      },
+      "tags": [
+        "red",
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 10 cm de long"
+      },
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 5-7 cm ; Inferno Peppers : 7 à 10 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, sucré, légèrement fruité"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une pointe de chaleur qui s'efface vite"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade, garniture et décor ; pickles"
+      },
+      "tags": [
+        "fresh",
+        "ornamental",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        65
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 60-65 days from transplanting to harvest » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage panaché"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Mûrit même en été court"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors : plein soleil, sol qui draine"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dedans : un rebord de fenêtre lumineux"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Convient aux pots et au balcon"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Programmes de sélection de Ball Horticultural Company, stabilisée en 2017 (Inferno Peppers)"
+    },
+    "nameOrigin": {
+      "fr": "Nom tiré des rayures rouges et blanches, qui font penser aux bonbons de Noël"
+    }
+  },
+  "forms": [
+    {
+      "name": "Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "bjarnes"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/candy-cane/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/candy-cane/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/candy-cane/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/candy-cane-chocolate-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-candy-cane",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        100,
+        7000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            100,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100,
+            500
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            5000,
+            7000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Candy Cane (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/candy-cane/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Candy Cane (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/candy-cane/",
+      "supports": [
+        "plant.heightCm",
+        "taste.uses",
+        "tips",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Achat graines piment Candy Cane (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-candy-cane",
+      "supports": [
+        "fruit",
+        "taste.aromas",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Candy Cane Chocolate C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/candy-cane-chocolate-c-annuum",
+      "supports": [
+        "forms",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Candy Cane (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/candy-cane/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "datil",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Datil",
+    "en": "Datil"
+  },
+  "subtitle": {
+    "fr": "Le piment de Saint Augustine, en Floride"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Plante officielle du comté de St. Johns, en Floride"
+      }
+    }
+  ],
+  "aliases": [
+    "Datil pepper"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (Slow Food Foundation (Ark of Taste), Wikipédia) · site spécialisé (PepperScale)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "3 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 3,
+      "label": {
+        "fr": "Demande de l'attention ~"
+      },
+      "why": {
+        "fr": "3~ — Demande de l'attention · espèce chinense (3)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen ~"
+      },
+      "why": {
+        "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 3,
+      "label": {
+        "fr": "Tolère la coupe ~"
+      },
+      "why": {
+        "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 300 000 SHU donnés par Wikipédia"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; Red Dragon Seeds annonce jusqu'à 300 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        46,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 60-90 cm ; Slow Food : 1,5 à 2,5 pieds (46-76 cm) ; Wikipédia : 18 pouces (46 cm) ; fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → jaune → orange"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1,3 – 10 cm de long"
+      },
+      "range": [
+        1.3,
+        10.2
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Wikipédia et Tummelsta Chili : 3-4 cm ; Bjarne's : jusqu'à 5 cm ; Slow Food : de 1/2 à 4 pouces (1,3 à 10 cm) ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit, oblong, bout émoussé"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré, fruité, notes de fruits tropicaux et de miel"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, moins persistante que l'habanero"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, gelées et confitures, marinades ; fruits de mer"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et ChilliChump Seeds : 100-120 jours, base non dite ; Slow Food et Wikipédia : environ 5 mois (≈ 150 jours) ; fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement très élevé"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Pardonne les petites erreurs"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Pas de serre nécessaire"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Sensible au charançon et au mauvais temps"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peu tolérant au froid"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Les fruits mûrs ne se gardent pas"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors : un endroit chaud et ensoleillé"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Pour germer : sol à 24-27 °C (75-80 °F), 10 à 20 jours"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Cueille jaune : 91 % de fruits vendables contre 75 % à l'orange"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Saint Augustine, Floride ; origine débattue : colons minorquins ou Cuba"
+    },
+    "nameOrigin": {
+      "fr": "Du mot espagnol et catalan pour dattier, selon Wikipédia"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "St. Augustine, Floride"
+      },
+      "refCity": "Jacksonville",
+      "zone": 12,
+      "environment": "unknown"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/datil/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/datil/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/datil/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/datil-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/datil-yellow-chilli",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        300000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Wikipédia, source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            100000,
+            300000
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            100000,
+            300000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Datil pepper (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Datil_pepper",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Datil Pepper — Ark of Taste (Slow Food)",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/datil-pepper/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity.origin"
+      ]
+    },
+    {
+      "title": "Datil Pepper (PepperScale)",
+      "url": "https://www.pepperscale.com/datil-pepper/",
+      "supports": [
+        "aliases",
+        "taste.aromas",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Datil (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/datil/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Datil (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/datil/",
+      "supports": [
+        "fruit",
+        "traits.maturationDays",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Datil Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/datil-chilli-seeds/",
+      "supports": [
+        "chili.scovilleShu",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Datil (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/datil/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Datil Yellow - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/datil-yellow-chilli",
+      "supports": [
+        "fruit.sizeCm",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

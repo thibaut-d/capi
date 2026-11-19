@@ -1,0 +1,306 @@
+{
+  "id": "el-oro-de-ecuador",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "El Oro de Ecuador",
+    "en": "El Oro de Ecuador"
+  },
+  "subtitle": {
+    "fr": "Un baccatum équatorien aux fruits jaune d'or"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Originaire de la province d'El Oro, en Équateur"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "100 – 50 000 SHU annoncés (Peperhof, Red Dragon Seeds, CoqHot, Chilibaron)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon Seeds annonce 2 500 – 5 000, CoqHot et Chilibaron 30 000 – 50 000 ; The Hippy Seed Company annonce 10 000 – 20 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 70-90 cm ; CoqHot : jusqu'à 1,50 m (100 à 150 cm) ; The Hippy Seed Company : jusqu'à 1,5 m en pot ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → jaune d'or à jaune orangé"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 5 cm de long"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "The Hippy Seed Company et Chilibaron : 3-4 cm ; CoqHot : 3-5 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond à en goutte, légèrement ridé"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, sucré, notes d'agrumes et tropicales"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "citrus",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Croquant et juteux"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, sautés, soupes, sauces ; séché en flocons ou poudre"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "drying",
+        "flakes",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plante vigoureuse"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Parois assez épaisses, croquantes"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Province d'El Oro, sud-ouest de l'Équateur"
+    },
+    "nameOrigin": {
+      "fr": "« L'or de l'Équateur »"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/el-oro-de-ecuador/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 64
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/el-oro-de-ecuador-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-el-oro-de-ecuador/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/el-oro-de-ecuador/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/el-oro-de-ecuador-c-baccatum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        100,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            2500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            100,
+            2500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "El Oro De Ecuador Chilli (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/el-oro-de-ecuador-chilli/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "El Oro de Ecuador (CoqHot)",
+      "url": "https://www.coqhot.com/shop/el-oro-de-ecuador/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "El Oro de Ecuador Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/el-oro-de-ecuador-chilisamen-2/",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "El Oro De Ecuador Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/el-oro-de-ecuador/",
+      "supports": [
+        "plant.habit",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "El Oro De Ecuador (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-el-oro-de-ecuador/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "El Oro de Ecuador C. BACCATUM (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/el-oro-de-ecuador-c-baccatum",
+      "supports": [
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "facing-heaven",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Facing Heaven",
+    "en": "Facing Heaven"
+  },
+  "subtitle": {
+    "fr": "Le piment chinois qui pointe vers le ciel"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un pilier des cuisines du Sichuan et du Hunan"
+      }
+    }
+  ],
+  "aliases": [
+    "Chao Tian Jiao",
+    "朝天椒"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, Red Dragon Seeds, South Devon Chilli Farm)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; South Devon Chilli Farm descend à 10 000 ; les en-têtes de Svenskafrön.se annoncent 40 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 45-60 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, buissonnant"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge intense"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 6 cm de long"
+      },
+      "range": [
+        3,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 3-6 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, dressé vers le ciel"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes ; fumé, légèrement fruité selon Red Dragon"
+      },
+      "tags": [
+        "citrus",
+        "smoky",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, sans montée progressive"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché, entier ou concassé : sautés, hot pot ; huile pimentée, sauce fermentée"
+      },
+      "tags": [
+        "drying",
+        "cooked",
+        "oil",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Se sèche, s'utilise entier ou concassé"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plante décorative"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème tôt à l'intérieur pour laisser le temps de mûrir"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Un coin ensoleillé, à l'abri du vent"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Fais-les revenir à l'huile jusqu'à ce qu'ils embaument : ils libèrent leurs arômes"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Chine : province du Sichuan"
+    },
+    "nameOrigin": {
+      "fr": "« Qui pointe vers le ciel » en chinois (朝天椒)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/facing-heaven/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 25
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/facing-heaven/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/facing-heaven-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/facing-heaven",
+        "seen": "2026-09-22",
+        "bestsellerRank": 47
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/facing-heaven-c-annuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            10000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Facing heaven pepper (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Facing_heaven_pepper",
+      "supports": [
+        "aliases",
+        "fruit",
+        "identity.nameOrigin",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Facing Heaven (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/facing-heaven/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Facing Heaven Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/facing-heaven-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "plant.habit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Facing Heaven Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/facing-heaven",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Facing Heaven (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/facing-heaven/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Facing Heaven – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/facing-heaven-c-annuum",
+      "supports": [
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": "alma-paprika",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Alma Paprika",
+    "en": "Alma Paprika"
+  },
+  "subtitle": {
+    "fr": "Un paprika hongrois à sécher et moudre"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Chair épaisse, saveur douce, pour faire son paprika"
+      }
+    }
+  ],
+  "aliases": [
+    "Almapaprika"
+  ],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Pepper Joe's), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU annoncés (Sandia Seed Company 0-500, Victoriana 0, South Devon Chilli Farm 2 000-3 000, Pepper Joe's 2 000-10 000)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent de 0-500 à 2 000-10 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        46,
+        91
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Red Dragon Seeds : 18-24 pouces (46-61 cm) ; Sandia Seed Company : 24 pouces (61 cm) ; Pepper Joe's : 3 pieds (91 cm) ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc crème → orange → rouge"
+      },
+      "tags": [
+        "white",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 5 cm"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sandia Seed Company et Pepper Joe's : 2 pouces, converti en centimètres ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond, peu côtelé, à paroi épaisse"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, goût poivré léger"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un soupçon de chaleur"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en paprika ; frais, farci"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sandia Seed Company : 80 jours après repiquage ; Pepper Joe's : 70-79 jours, base non dite ; fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Convient aux grands pots"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème à l'intérieur 8 semaines avant la dernière gelée"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Pour germer : chaleur (85 °F) et lumière vive"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte quand le fruit devient rouge profond"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Hongrie"
+      },
+      "refCity": "Szeged",
+      "zone": 4,
+      "environment": "unknown"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/alma-paprika-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/alma-paprika-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/alma-paprika-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Alma-Paprika/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3691-4706-piment-alma-paprika-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperjoes",
+        "role": "reseller",
+        "url": "https://pepperjoe.com/products/alma-paprika",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            2000,
+            3000
+          ]
+        },
+        {
+          "supplierId": "pepperjoes",
+          "range": [
+            2000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Alma Paprika Pepper Seeds (Sandia Seed Company)",
+      "url": "https://www.sandiaseed.com/products/alma-paprika-pepper-seeds",
+      "supports": [
+        "highlights",
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Alma Paprika Pepper Seeds (Pepper Joe's)",
+      "url": "https://pepperjoe.com/products/alma-paprika",
+      "supports": [
+        "plant.heightCm",
+        "fruit.sizeCm",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alma Paprika Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/alma-paprika-chilli-seeds/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alma Paprika Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/alma-paprika-chilli-seeds",
+      "supports": [
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alma Paprika Sweet Pepper Seed (Victoriana Nursery)",
+      "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Alma-Paprika/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "taste",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bio Piment Alma Paprika (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3691-4706-piment-alma-paprika-bio.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.uses",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alma (Paprika) - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/alma-paprika-c-annuum",
+      "supports": [
+        "fruit.color",
+        "strengths",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

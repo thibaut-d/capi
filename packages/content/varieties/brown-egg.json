@@ -1,0 +1,303 @@
+{
+  "id": "brown-egg",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Brown Egg",
+    "en": "Brown Egg"
+  },
+  "subtitle": {
+    "fr": "Un petit piment d'ornement en forme d'œuf brun"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits en forme de petits œufs bruns"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU annoncés (Tummelsta Chili, CoqHot, Svenskafrön.se, Gorol)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; CoqHot décrit un piquant « doux à modéré selon les plants »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 40-70 cm ; CoqHot : 100 à 150 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, buissonnant"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → brun chocolat"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ovale, en forme d'œuf, peau lisse"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement terreux, presque noisette, fumé"
+      },
+      "tags": [
+        "fruity",
+        "earthy",
+        "nutty",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, sans montée lente"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade ou salsa, garniture ; rôti, pickles, sauces douces"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        71,
+        89
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 71-89 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Excellent en pot"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Variété ancienne et rustique"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors : un endroit chaud et abrité"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Plante-la après les dernières gelées, en pleine terre ou en grand pot"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Sème à 0,5-1 cm de profondeur"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Amérique latine, « vraisemblablement » selon CoqHot"
+    },
+    "nameOrigin": {
+      "fr": "Les fruits ressemblent à de petits œufs bruns"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/brown-egg/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/brown-egg/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 50
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/brown-egg/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/brown-egg",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            25000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            10000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            25000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Brown Egg (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/brown-egg/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brown Egg (CoqHot)",
+      "url": "https://www.coqhot.com/shop/brown-egg/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brown Egg Pepper Seeds (Trade Winds Fruit)",
+      "url": "https://www.tradewindsfruit.com/brown-egg-pepper-seeds",
+      "supports": [
+        "fruit.shape",
+        "taste.aromas",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Brown Egg (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/brown-egg/",
+      "supports": [
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brown Egg (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/brown-egg",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

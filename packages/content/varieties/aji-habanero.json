@@ -1,0 +1,311 @@
+{
+  "id": "aji-habanero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Habanero",
+    "en": "Aji Habanero"
+  },
+  "subtitle": {
+    "fr": "Un baccatum au goût d'habanero"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme d'habanero, piquant bien plus doux"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, Ferme du Bois Taillis)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta Chili et de Svenskafrön.se annonce 7 500"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "90 cm chez Tummelsta Chili et Svenskafrön.se ; 80 cm à 1,20 m chez la Ferme du Bois Taillis ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange à maturité"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 8 cm de long"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 5 à 7cm de long » dans la description, « 5–8 cm » dans la fiche technique ; fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, nuances tropicales, évoque l'habanero"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade, sauces, grillé ; séché et moulu"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 80-90 days », Tummelsta Chili)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût d'habanero sans la brûlure"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Excellent séché et moulu, ou en chipotle"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sous serre en climat tempéré, pour la chaleur"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sème en godets chauffés, recouvre de 0,5 cm"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Donne-lui chaleur et lumière"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou selon Tummelsta et Svenskafrön, Mexique selon la Ferme du Bois Taillis"
+    },
+    "nameOrigin": {
+      "fr": "Selon Tummelsta, le nom vient de la ressemblance de goût avec l'habanero (pas de l'espèce) ; selon la Ferme du Bois Taillis, de la forme du fruit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-habanero/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 17
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-habanero/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-habanero/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-habanero-c-baccatum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497517/piment-aji-habanero-graines",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Habanero (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-habanero/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Habanero (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/aji-habanero/",
+      "supports": [
+        "taste.uses",
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Habanero (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-habanero/",
+      "supports": [
+        "taste.sensation",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Habanero - C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-habanero-c-baccatum",
+      "supports": [
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Aji Habanero graines (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497517/piment-aji-habanero-graines",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "fruit.sizeCm",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

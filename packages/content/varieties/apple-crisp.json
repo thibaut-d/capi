@@ -1,0 +1,299 @@
+{
+  "id": "apple-crisp",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Apple Crisp",
+    "en": "Apple Crisp"
+  },
+  "subtitle": {
+    "fr": "Un piment très doux, croquant comme une pomme"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Une chair croquante, qui se croque comme une pomme"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "400 – 1 000 SHU annoncés (South Devon Chilli Farm, Red Dragon Seeds, Victoriana Nursery)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Sea Spring Seeds annonce environ 400 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact, en buisson"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert pâle → orange → rouge"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 4,5 cm de diamètre"
+      },
+      "range": [
+        4,
+        4.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds, Red Dragon Seeds et South Devon Chilli Farm : jusqu'à 4,5 cm de diamètre ; Victoriana Nursery : environ 4 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Presque rond"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chair sucrée"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chair croquante et juteuse, peau très tendre"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Croqué cru ; salsa, sauce douce"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chair épaisse et sucrée"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Peau très tendre"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tuteure la plante : elle porte beaucoup de fruits"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Ôte les graines : elles donnent un goût amer"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sème en godets chauffés, recouvre de 0,5 cm"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Trouvé dans un jardin ouvrier de Londres, selon Sea Spring Seeds"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/apple-crisp-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 33
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/apple-crisp-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/apple-crisp-chilli-seeds",
+        "seen": "2026-09-22",
+        "bestsellerRank": 46
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Apple-Crisp/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20576476/piment-apple-crisp",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        400,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            400,
+            1000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            400,
+            1000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            400,
+            400
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            400,
+            400
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Apple Crisp Chilli Seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/apple-crisp-chilli-seed/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Apple Crisp Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/apple-crisp-chilli-seeds/",
+      "supports": [
+        "plant.habit",
+        "fruit.sizeCm",
+        "strengths",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Apple Crisp Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/apple-crisp-chilli-seeds",
+      "supports": [
+        "fruit.sizeCm",
+        "strengths",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilli Pepper Seed Apple Crisp (Victoriana Nursery)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Apple-Crisp/",
+      "supports": [
+        "subtitle",
+        "fruit.sizeCm",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Apple Crisp (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20576476/piment-apple-crisp",
+      "supports": [
+        "plant.habit",
+        "taste.uses",
+        "tips",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
