@@ -64,11 +64,13 @@ test('le tri par force suit les maxima SHU observés et les filtres avancés son
     .filter((entry) => entry.kind === 'variety' && entry.heatMaxShu !== undefined)
     .sort((a, b) => b.heatMaxShu! - a.heatMaxShu! || collator.compare(a.name.fr, b.name.fr))
     .map((entry) => entry.id);
-  const actual = await page.locator(`${full}[style*="order"]`).evaluateAll((cards) => cards
+  // Lecture répétée : le tri s'applique aux cartes juste après la mise à jour de l'adresse, et une
+  // lecture immédiate rendait parfois une liste vide (CI du 2026-11-19).
+  const actual = () => page.locator(`${full}[style*="order"]`).evaluateAll((cards) => cards
     .map((card) => ({ id: (card as HTMLElement).dataset.id!, order: Number((card as HTMLElement).style.order) }))
     .sort((a, b) => a.order - b.order)
     .map((entry) => entry.id));
-  expect(actual.slice(0, expected.length)).toEqual(expected);
+  await expect.poll(async () => (await actual()).slice(0, expected.length)).toEqual(expected);
 
   const pepperX = index.find((entry) => entry.id === 'pepper-x')!;
   const reaper = index.find((entry) => entry.id === 'carolina-reaper')!;
