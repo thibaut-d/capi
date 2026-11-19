@@ -1,0 +1,333 @@
+{
+  "id": "aji-chombo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Chombo",
+    "en": "Aji Chombo"
+  },
+  "subtitle": {
+    "fr": "Le piment fort du Panama, cousin du habanero"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Base de nombreuses sauces piquantes panaméennes"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Chombo Rojo"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "150 000 – 350 000 SHU donnés par PepperScale"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette horticole non mesurée ; Chilibaron annonce 100 000 – 250 000, Baumaux 250 000, Gorol Chilli 200 000 – 300 000 (200 000 à 250 000 dans son texte) ; Bjarne's écrit seulement « Styrke 9 », sans SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 60-90 cm ; Gorol Chilli : environ 1,5 m ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante (Chilibaron) ; buisson de hauteur moyenne (Gorol Chilli)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis jaune-orangé doré, puis rouge ; vert clair à blanchâtre au départ selon Gorol Chilli"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 à 7 cm de long"
+      },
+      "range": [
+        2.5,
+        7
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "PepperScale : 1 à 2 pouces (2,5 à 5 cm) ; Gorol Chilli : 5-7 cm ; Baumaux : 6 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Type habanero, avec 3 à 4 plis (PepperScale) ; en tonneau, côtelée, peau lisse selon Gorol Chilli ; allongée et légèrement pliée selon Chilibaron"
+      },
+      "tags": [
+        "wrinkled",
+        "pod"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et sucré (PepperScale) ; tropical selon Chilibaron ; notes épicées et arôme exotique frais selon Gorol Chilli"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense et durable (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, salsas, ragoûts, marinades ; fraîche, séchée, en conserve ou fermentée"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement très élevé (Chilibaron, Gorol Chilli, Baumaux)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plante vigoureuse aux nombreux fruits rouges (Bjarne's)"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Fruits en grappes (Gorol Chilli)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Beaucoup de variétés vendues sous ce nom n'ont rien à voir avec la vraie, selon Gorol Chilli"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Difficile à trouver hors du Panama et d'Amérique centrale (PepperScale)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force très variable selon les pages : de 100 000 à 350 000 SHU"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Chaleur, soleil et terre riche en nutriments (Chilibaron)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Porte des gants pour la transformer"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "En cuisine, le habanero la remplace bien (PepperScale)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Panama : variété traditionnelle de la communauté afro-caribéenne du pays (Chilibaron) ; diffusée dans le monde par Rich Blood (Pepper Guru) selon Gorol Chilli"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-chombo-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-chombo-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-chombo-rojo",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306512-piment-aji-chombo-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        150000,
+        350000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par PepperScale, source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            250000,
+            250000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            250000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Chombo: The Fiery Panamanian Pepper (PepperScale)",
+      "url": "https://pepperscale.com/aji-chombo/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "tips",
+        "identity",
+        "weaknesses",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Chombo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-chombo-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Chombo Rojo (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-chombo-rojo",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Chombo – C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-chombo-c-chinense",
+      "supports": [
+        "subtitle",
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Aji Chombo (C. chinense) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306512-piment-aji-chombo-c-chinense.html",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

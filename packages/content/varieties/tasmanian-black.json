@@ -1,0 +1,230 @@
+{
+  "id": "tasmanian-black",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Tasmanian Black",
+    "en": "Tasmanian Black"
+  },
+  "subtitle": {
+    "fr": "Un annuum qui mûrit en noir, au goût fumé"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plusieurs couleurs de fruit à la fois sur le plant"
+      }
+    }
+  ],
+  "aliases": [
+    "Tazmanian Black"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 10 000 SHU annoncés (ChiliLovers)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit seulement « styrke 5 », sans SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis violet-noir (aubergine), puis rouge foncé ; stries noires parfois conservées"
+      },
+      "tags": [
+        "purple",
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 à 12 cm de long, parfois un peu moins"
+      },
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « ungefär 8–12 cm långa (ibland något kortare) » ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée, conique, un peu dodue ; type jalapeño selon Bjarne's"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fumé, un peu terreux, poivré ; plutôt que fruité"
+      },
+      "tags": [
+        "smoky",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur nette mais loin d'être extrême (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchée en flocons ou en poudre ; pizza, pâtes, plats de tomate ; grillades et ragoûts"
+      },
+      "tags": [
+        "drying",
+        "flakes",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Relativement facile et rapide, comparée aux chinense et pubescens (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Peau plutôt mince : un avantage pour sécher"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pousse bien en pot et en serre"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Sème à l'intérieur et donne beaucoup de lumière tôt : plants compacts et stables"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination vers 25-30 °C, terreau humide mais pas détrempé"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte au fur et à mesure : le plant refleurit et refait des fruits"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sèche les fruits : le goût fumé ressort bien"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles ; ChiliLovers la dit souvent rattachée à la Tasmanie ou à l'Australie dans les descriptions"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/tazmanian-black-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/tasmanian-black-chilli",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tazmanian Black (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/tazmanian-black-2/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Tasmanian Black - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/tasmanian-black-chilli",
+      "supports": [
+        "fruit",
+        "taste.aromas",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

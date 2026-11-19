@@ -827,3 +827,200 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (118 / 118) verts
 - Progression validée : priorité 1, 205 / 382 fiches
 - Arrêt : non ; le lot 10 est complet (19 fiches)
+
+## Lot 11 — 2026-11-19 — priorité 1
+
+- Fiches (19) : tasmanian-black, testanera, thai-dragon, tiberius-mauler, trepadeira-werner, 7-pot-lucy,
+  aconcagua, aji-angelo, aji-cereza, aji-chombo, aji-colorado, aji-peanut, aji-umba, aji-verde, ancho-101,
+  bbg7-mamp, big-jamaican, black-olive, black-panther
+- **Non écrite : acrata.** Doublon de goats-weed, fusion à faire par la session principale. Les trois pages
+  de semenciers du dossier l'identifient : Graines Baumaux (« la variété la plus aphrodisiaque appelée goat's
+  weed ou Viagra 2 », fruits dressés vert, noir puis rouge vif), Diavolo Piccante (« il nome specifico è:
+  Goat's weed », plante très velue, fruits vert, noir puis rouge) et Inferno Peppers (« Aussi connu sous le nom
+  de Goat's Weed », tiges et feuilles duveteuses, vert, noir puis rouge). La fiche goats-weed (Tummelsta,
+  ChiliLovers, Svenskafrön, Red Dragon, Bjarne's, Pepperworld) décrit le même annuum vénézuélien velu. Alias
+  « Acrata » (et « Acrata Goat Weed », déjà présent) à ajouter à goats-weed ; les chiffres d'Inferno (30 000 –
+  80 000 SHU), de Baumaux (50 000 – 100 000) et de Diavolo (30 000, « Peperoncino Messicano ») et les
+  trois semenciers (Inferno, Baumaux, Diavolo) sont à reporter dans goats-weed lors de la fusion
+- **Non écrites (consigne) : aji-cristal et macarena-penis**, en attente
+- Méthode : chaque texte descriptif (port, forme, arômes, sensation, usages, points forts, faiblesses,
+  conseils, identité) a sa citation en commentaire dans `tmp/lot11-data-*.mjs` (hors git) ; un mot sans
+  citation a été retiré. Port (`plant.habit`) écrit seulement quand une page donne un mot de la liste :
+  « buissonnant » (testanera : Tummelsta ; tiberius-mauler : Harmony Springs Farm ; 7-pot-lucy, aji-angelo,
+  aji-chombo, aji-colorado, aji-peanut, aji-verde, black-olive), « compact » (aji-cereza, aji-umba),
+  « étalé » (trepadeira-werner : Fatalii « large, rambling bush »). Aucun port sur tasmanian-black,
+  thai-dragon, aconcagua, ancho-101, bbg7-mamp, big-jamaican, black-panther. Aucune taille dans
+  `highlights`. Plages qui combinent deux sources : estimées `derived` avec les chiffres de chaque page.
+  Chaque chiffre de SHU d'une page lue est dans `vendorRanges` (semencier de `market.suppliers`) ou cité
+  au `caveat` ; la fourchette d'une source qui ne vend pas la graine est le `range` (basis `estimated`,
+  grade E) pour aji-chombo, aji-colorado et aji-umba. Les en-têtes (« 27 500 SHU », « 1 050 000 SHU ») de
+  Tummelsta et de Svenskafrön sont cités au `caveat` quand le texte donne une fourchette
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du
+  § 3.2). À regarder en premier : tasmanian-black (relevé mêlé, voir plus bas : deux semenciers gardés
+  sur cinq), testanera (obtenteur contradictoire), tiberius-mauler (origine et parents contradictoires,
+  six sources), aji-cereza (espèce et origine contradictoires), bbg7-mamp (F1 selon le blog de l'auteur,
+  en cours de stabilisation selon deux semenciers), black-olive (« jusqu'à 30 000 » sans borne basse),
+  les chiffres de hauteur attribués à Svenskafrön (reportés tels qu'écrits en en-tête de sa page, jamais
+  mêlés à une autre source dans le `why` sans la nommer)
+- Semenciers écartés (page ouverte, autre variété) : tasmanian-black — tummelsta, svenskafron et
+  boutiquevegetale (pages « Habanero Tasmanian » et « Tasmanian Red Habanero », *C. chinense*, 400 000 SHU :
+  autre variété que le Tasmanian Black *annuum* ; le relevé les avait rangées dans le même dossier) ;
+  testanera — gorol (la page est « 7 Pot Lava x Testanera Red », un hybride). URL remplacée :
+  tasmanian-black — bjarnes (le brouillon pointait « tasmanian-red-habanero ») → « tasmanian-black-chilli ».
+  Pages gardées mais non lisibles : pepperworld (thai-dragon, trepadeira-werner, aji-cereza : défi
+  Cloudflare, aussi par Chrome), Red Dragon (aconcagua, big-jamaican : pages
+  sans description), Peperhof (bbg7-mamp : tableau, 100 000 – 350 000 SHU et « Groot (+1 meter) » seulement).
+  Ajoutés (page ouverte, hors relevé, rôle du référentiel) : chileseeds à 7-pot-lucy (lue par Chrome, HTTP
+  403 en fetch) et hippyseed à aji-peanut
+- Pages ouvertes (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - tasmanian-black : ChiliLovers, Bjarne's (« Tasmanian Black »), Svenskafrön (page vide), Tummelsta (404 sur
+    « tasmanian-black »), Bjarne's « Tasmanian Red Habanero », Tummelsta et Svenskafrön « Habanero Tasmanian »
+  - testanera : Fatalii, Red Dragon, Tummelsta, Svenskafrön ; Gorol (par Chrome, autre variété)
+  - thai-dragon : Tummelsta, Svenskafrön, Bjarne's, Graines de Folie ; Pepperworld (Cloudflare)
+  - tiberius-mauler : Tummelsta, Svenskafrön, Red Dragon, South Devon, Gorol (par Chrome), Harmony Springs Farm
+  - trepadeira-werner : Fatalii, CoqHot, Chilibaron, Bjarne's, Baker Creek (rareseeds.com) ; Pepperworld
+    (Cloudflare)
+  - 7-pot-lucy : Tummelsta, ChiliLovers, Svenskafrön, Gorol (par Chrome), The Chilli Pepper Company
+    (chileseeds.co.uk, par Chrome)
+  - aconcagua : Tummelsta, Svenskafrön, Bjarne's, Red Dragon (sans description)
+  - aji-angelo : Tummelsta, ChiliLovers, Svenskafrön, Bjarne's, HR Seeds
+  - aji-cereza : Tummelsta, Svenskafrön, Bjarne's, forum Chili-Pepper.de ; Pepperworld (Cloudflare)
+  - aji-chombo : Chilibaron, Bjarne's, Gorol (par Chrome), Graines Baumaux, PepperScale
+  - aji-colorado : Tummelsta, Chilibaron, ChiliLovers, Svenskafrön, Specialty Produce (par Chrome)
+  - aji-peanut : Tummelsta, Svenskafrön, Red Dragon, Bjarne's, The Hippy Seed Company
+  - aji-umba : Tummelsta (« Red »), Svenskafrön (« Yellow »), Bjarne's, Graines Baumaux (« Yellow »),
+    Wikipédia « Adjuma »
+  - aji-verde : Tummelsta, ChiliLovers, Svenskafrön, Boutique Végétale (par Chrome), HR Seeds
+  - ancho-101 : Tummelsta, Chilibaron, Svenskafrön, Bjarne's, Wikipédia « Poblano » ; St. Clare Heirloom
+    Seeds (Cloudflare, aussi par Chrome)
+  - bbg7-mamp : Tummelsta, Svenskafrön, Peperhof, Red Dragon, The Mojo Pepper ; HR Seeds (404, aussi par
+    Chrome)
+  - big-jamaican : Tummelsta, Svenskafrön, Bjarne's, Red Dragon (sans description) ; Amazon (page de
+    contrôle anti-robot, aussi par Chrome)
+  - black-olive : ChiliLovers, Red Dragon, Bjarne's, Graines de Folie, All-America Selections
+  - black-panther : CoqHot, Chilibaron (forme Orange), Red Dragon, Diavolo Piccante, Pepper Geek
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` :
+  aji-colorado (Specialty Produce, ouverte par Chrome : 20 000 – 30 000 SHU, 12 à 15 cm, pas 30 000 –
+  50 000 ni 7-12 cm ; la page ne dit pas « var. *pendulum* ») ; ancho-101 (Wikipédia « Poblano » : 1 000 –
+  1 500 SHU, pour le poblano en général, pas 1 000 – 2 000 ; St. Clare illisible) ; aji-cereza (le forum
+  Chili-Pepper.de dit 80 à 100 cm et « ca. 80 Tage » ; « Pérou » y est la seule origine, mais les deux
+  semenciers disent États-Unis, Pepperlovers) ; aji-verde (HR Seeds : « 4 feet » et « 90 days from
+  transplant » confirmés, 1 000 – 8 000 SHU) ; bbg7-mamp (le blog The Mojo Pepper ne nomme ni Enrico Lai ni
+  l'Italie, et parle d'un F1 Bubblegum × PdN ; Tummelsta et Svenskafrön attribuent la variété au Britannique
+  Jon Harper) ; big-jamaican (Amazon illisible) ; black-olive (la page AAS ne dit plus « not edible
+  (ornamental only) » : 45–50 cm, plant bushy et upright, 2012 AAS Flower Winner) ; tiberius-mauler
+  (Harmony Springs Farm : Connecticut, 2019, 3-4 pouces, 1 000 000 SHU « easily exceeded » sans test) ;
+  7-pot-lucy (The Chilli Pepper Company : « Insane Heat 9/10 », aucun SHU pour le Lucy, 1 590 000 pour le
+  Katie) ; black-panther (Diavolo Piccante décrit un F4 instable, Pepper Geek un hybride stabilisé) ;
+  trepadeira-werner (Baker Creek : 5 000 – 15 000 SHU, 3 à 5 pieds, 100 jours ; Chilibaron : 30 000 –
+  50 000 SHU) ; aconcagua (Tummelsta : 10-15 cm, pas 25-30 cm)
+- Corrections apportées au brouillon mécanique : tasmanian-black (SHU 400 000 retirés : c'était l'*Habanero
+  Tasmanian* de Tummelsta ; 1 000 – 10 000 chez ChiliLovers, force 1,5 ; trois semenciers retirés, `market.tier`
+  `specialty` pour deux semenciers) ; testanera (Svenskafrön ajouté, 800 000 – 1 300 000 chez Tummelsta et
+  Svenskafrön, force 4,5 ; gorol retiré) ; thai-dragon (Svenskafrön ajouté, 75 000 – 150 000 chez les deux,
+  force 3,5) ; tiberius-mauler (le brouillon prenait 500 000 – 1 000 000 chez Tummelsta seul ; Svenskafrön,
+  South Devon, Gorol ajoutés, plage 500 000 – 1 500 000, force 4,5) ; trepadeira-werner (aucune force au
+  brouillon : CoqHot 5 000 – 15 000 et Chilibaron 30 000 – 50 000, plage 5 000 – 50 000, force 2) ; 7-pot-lucy
+  (plage 700 000 – 1 300 000 avec Gorol 700 000 – 900 000, ChiliLovers 900 000 – 1 300 000, Svenskafrön et
+  Tummelsta 900 000 – 1 200 000 ; force 4,5) ; aconcagua (aucune force au brouillon : 0 – 500, force 1) ;
+  aji-angelo (plage 5 000 – 40 000 avec HR Seeds 5 000 – 15 000, Svenskafrön 27 500 ajouté, force 2 ; le
+  brouillon disait 15 000 – 40 000) ; aji-cereza (Svenskafrön ajouté, 5 000, force 2) ; aji-chombo (150 000 –
+  350 000 lus sur PepperScale, estimés E, force 4 ; Chilibaron 100 000 – 250 000, Gorol 200 000 – 300 000,
+  Baumaux 250 000 ajoutés) ; aji-colorado (20 000 – 30 000 lus sur Specialty Produce, estimés E, force 2,5) ;
+  aji-peanut (Svenskafrön, Red Dragon 30 000, Hippy Seed ajoutés, force 3) ; aji-umba (100 000 – 500 000 lus
+  sur Wikipédia, estimés E, force 4 ; le brouillon prenait 200 000 chez Bjarne's seul ; chiffres de
+  Tummelsta « Red », Svenskafrön « Yellow », Bjarne's 150 000 – 200 000, Baumaux 325 000 ajoutés) ;
+  aji-verde (1 000 – 25 000 ; le brouillon disait 8 000 – 25 000 : Tummelsta et Svenskafrön annoncent
+  1 000 – 8 000, HR Seeds aussi ; force 1,5) ; ancho-101 (Svenskafrön, Chilibaron ajoutés, 1 000 – 2 000,
+  force 1,5) ; bbg7-mamp (aucune force au brouillon : 100 000 – 800 000 avec Peperhof, Tummelsta,
+  Svenskafrön, force 4) ; big-jamaican (Svenskafrön 325 000 ajouté, force 4,5) ; black-olive (30 000 – 60 000
+  : Bjarne's 60 000, ChiliLovers « jusqu'à 30 000 » sans borne basse mise au `caveat` ; force 3) ;
+  black-panther (Chilibaron ajouté pour la forme Orange, 800 000 – 1 200 000, force 4,5). Marché `common`
+  pour dix-huit fiches ; tasmanian-black `specialty` (le validateur)
+- Forces lues sur une fourchette non mesurée (`basis: "estimated"`, grade E, source qui ne vend pas la
+  graine) : aji-chombo (PepperScale), aji-colorado (Specialty Produce), aji-umba (Wikipédia)
+- Fiches pauvres : tasmanian-black (deux semenciers, aucune hauteur, aucun jour), aconcagua (aucune force
+  mesurée, deux pages de description), big-jamaican (deux pages de description, Tummelsta et Svenskafrön)
+- À relier (variante sans fiche parente) : aucune
+- Doublons possibles, non fusionnés : **acrata / goats-weed** (voir plus haut, non écrite) ; **tasmanian-black**
+  (le dossier mélange le Tasmanian Black *annuum* et l'*Habanero Tasmanian* / *Tasmanian Red Habanero*
+  *chinense*, 400 000 SHU : le relevé les avait fusionnés ; la fiche ne décrit que le Black, l'habanero n'a
+  pas de dossier à lui) ; **aji-umba / « adjuma »** (Adjuma, Adjoema et Ojemma écrits en alias ; aucun dossier
+  « adjuma ») ; **bbg7-mamp / bbg7-mamp-xxl-red-pheno** (dossier de priorité 3 voisin, non lu) ;
+  **black-panther / pink-tiger** (Pepper Geek : « Pink Tiger » est un autre phénotype du même croisement
+  Pimenta da Neyde × Bhut Jolokia ; dossier pink-tiger non lu) ; **testanera** (dossiers testanera-green-sensation
+  et testanera-magma voisins, non lus)
+- Cas non tranchés : tasmanian-black — origine non documentée (ChiliLovers : « souvent rattachée à la
+  Tasmanie/Australie ») ; « Tazmanian Black » en alias · testanera — obtenteur Drax Diego, Italie (Fatalii,
+  Red Dragon) contre Brian Seal, États-Unis, phénotype de Chocolate Nagabrains × Carolina Reaper (Tummelsta,
+  Svenskafrön) : obtenteur non écrit ; arômes fruité-floral (Fatalii) contre fumé-terreux (Tummelsta,
+  Svenskafrön) ; rendement fort (Fatalii) contre moyen (Tummelsta) · thai-dragon — hauteur 60-75 (Bjarne's)
+  contre 80-100 ; fruits de 5-6 cm (Graines de Folie) à 8-10 cm (Tummelsta) ; Pepperworld illisible ; aucun
+  bloc `evidence` : le fichier de preuves de la fenêtre ne nomme thai-dragon que dans une liste de candidats
+  · tiberius-mauler — Connecticut (Harmony) contre Virginie (Tummelsta, Svenskafrön) ; parents avec ou sans
+  Leviathan Gnarly Scorpion ; port compact (Red Dragon, Gorol) contre haut (Tummelsta) ; stable (Gorol)
+  contre pas tout à fait stable (Tummelsta, South Devon, Svenskafrön) : `stability: unknown` ; nom : hommage à un
+  ami (Harmony) contre intensité (Tummelsta, Svenskafrön) ; SHU de 500 000 à 1 500 000 · trepadeira-werner
+  — SHU 5 000 – 15 000 (CoqHot, Baker Creek) contre 30 000 – 50 000 (Chilibaron) ; port étalé (Fatalii) contre
+  compact (Bjarne's) ; hauteur 70 à 150 cm (jusqu'à 2 m chez CoqHot) ; aucun bloc `evidence` (le fichier de
+  preuves ne contient qu'un tableau d'espèces et de tailles de fruit pour cette fiche ; le goût y a des
+  entrées de forum non rouvertes) ; selectedAt recopié (Brésil, Belo Horizonte, zone 14) · 7-pot-lucy — Royaume-Uni,
+  Nick Duran (Tummelsta, Svenskafrön, The Chilli Pepper Company) contre Trinidad (Gorol) ; forme conique
+  (Tummelsta) contre tonneau sans queue (Gorol) ; SHU 700 000 à 1 300 000 ; jours comptés depuis le semis
+  (Tummelsta) · aconcagua — 10-15 cm (Tummelsta), « très longue » (Bjarne's) ; selectedAt recopié (Argentine,
+  Mendoza, zone 2) ; `bellPepper` laissé à faux malgré les « peberfrugter » de Bjarne's · aji-angelo — origine
+  Argentine (HR Seeds) contre Amérique du Sud ; SHU 5 000 – 15 000 (HR Seeds) contre 15 000 – 40 000 ;
+  jours 65-110 (HR Seeds, bases non dites) contre 90-120 · aji-cereza — espèce *baccatum* (Tummelsta,
+  Svenskafrön) contre *annuum* (Bjarne's, forum Chili-Pepper.de) : *baccatum* retenu (deux vendeurs, niveau D,
+  contre un forum, niveau E, et un titre) ; origine États-Unis contre Pérou ; sucré contre peu sucré et
+  savonneux ; taille 1-2 cm de diamètre contre « ca. 3 cm » sans dimension ; pot de 5-10 L contre 15 L ·
+  aji-chombo — pas de forme « Amarillo » écrite (seul le relevé la cite, page non lue) ; Gorol : beaucoup de
+  variétés vendues sous ce nom n'ont rien à voir avec la vraie ; peau plissée (Baumaux) contre lisse (Gorol) ·
+  aji-colorado — forme lisse (Chilibaron, ChiliLovers) contre légèrement ridée (Tummelsta) ; difficulté
+  moyenne (Tummelsta) contre « sans histoire » (Chilibaron) · aji-peanut — forme ronde de 3-4 cm (Tummelsta)
+  contre gousse de 5 × 1 cm en coque de cacahuète (Hippy Seed) ; nom : forme (Tummelsta) contre goût
+  (Svenskafrön, Hippy Seed) ; couleur mûre rouge (Tummelsta, Hippy Seed) contre orange-jaune (Red Dragon) ·
+  aji-umba — origine Suriname (Wikipédia, Baumaux), Suriname et nord du Brésil (Svenskafrön), frontière
+  Brésil-Suriname (Tummelsta) ; deux formes (Red, Yellow) écrites comme `forms` · aji-verde — fruit rouge à
+  maturité (Tummelsta, HR Seeds) contre vert à maturité (ChiliLovers) ; hauteur 50-70 contre 100-120 ;
+  `stability: landrace` d'après « classic Peruvian heirloom » (Tummelsta) · ancho-101 — « 101 » non
+  expliqué par les pages lues ; aucun port écrit (« well-branched stems », sans mot de la liste) · bbg7-mamp —
+  F1 Bubblegum × PdN (The Mojo Pepper) contre Moruga Scorpion × Yellow 7 Pot par Jon Harper (Tummelsta,
+  Svenskafrön) ; lisse (The Mojo Pepper) contre ridé (Tummelsta) ; formes Purple et Black écrites comme `forms` ·
+  big-jamaican — aucun cas contradictoire notable ; Amazon illisible · black-olive — « jusqu'à 30 000 »
+  (ChiliLovers) contre « ca 60.000 » (Bjarne's) ; arôme frais-fruité (ChiliLovers) contre fumé (Red Dragon) ;
+  aucune comestibilité écrite (la page AAS actuelle n'en parle pas) · black-panther — productivité faible
+  (Pepper Geek) contre excellente (CoqHot) ; instable F4 (Diavolo Piccante) contre stabilisé (Pepper Geek, CoqHot) ;
+  rouge (forme d'origine) ou orange selon Pepper Geek, orange violacé selon CoqHot ; hauteur de Chilibaron
+  décrite pour la forme Orange
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 141 avertissements), lint, typecheck,
+  564 tests, refs, jetons et build web (616 pages) verts ; E2E 118 / 118 (port 4321 libre avant le
+  lancement, une seule passe) ; aucun test ni référence modifié
+- Progression validée : inchangée (priorité 1, 205 / 382 fiches) tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 11 — 2026-11-19 — lot entier, livré
+
+- **8 FAITS NON SOURCÉS et 10 ERREURS sur 19 fiches** (lot 10 : 6 et 8 sur 20) ; 9 fiches sans
+  faute ; le contrôle complet reste la règle
+- Famille dominante : **une attribution fausse**. Le rédacteur écrit « Tummelsta Chili et
+  Svenskafrön.se : X » parce que les deux pages partagent souvent le même texte, sans vérifier que
+  Svenskafrön dit X : hauteur (testanera, thai-dragon, tiberius-mauler ; déjà trois fiches au lot 10),
+  sens de « BBG7 », montée de la chaleur (bbg7-mamp), Yatton (7-pot-lucy), niveau « avancé » prêté à
+  ChiliLovers, « peau lisse, fruits dressés » prêtés à Wikipédia (aji-umba). Svenskafrön donne
+  parfois la hauteur (aconcagua), parfois non : on vérifie page par page. Règle ajoutée au
+  REDACTION § 3.10
+- Mots ajoutés : « noisette » pour un goût d'arachide (aji-peanut, trois champs), « fruits verts »
+  pour « unripe », « nécessaire » pour « benefits from », « presque noir » ; contradictions encore
+  tues : précocité d'aji-umba selon la forme, pot de 2 L ou 20 L (tiberius-mauler), espèce dans le
+  résumé ChiliLovers d'aji-angelo, durée de culture d'aji-colorado
+- black-olive : la borne basse 30 000 vient d'un « jusqu'à 30 000 » de ChiliLovers ; la passer à
+  60 000 aurait reposé sur la seule page Bjarne's, non relisible au contrôle (429) : plage gardée,
+  contradiction dite au caveat
+- acrata non écrite : doublon de goats-weed (Baumaux, Diavolo et Inferno le disent) ; fusion à
+  faire. Autres doublons possibles, non fusionnés : aji-umba / adjuma, bbg7-mamp / xxl-red-pheno,
+  black-panther / pink-tiger
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (118 / 118) verts
+- Progression validée : priorité 1, 224 / 382 fiches
+- Arrêt : non ; le lot 11 est complet (19 fiches)

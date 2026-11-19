@@ -1,0 +1,329 @@
+{
+  "id": "thai-dragon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thai Dragon",
+    "en": "Thai Dragon"
+  },
+  "subtitle": {
+    "fr": "Un petit piment thaïlandais classique, aux fruits dressés"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un classique de la cuisine thaïlandaise : pad thaï, curry, tom yum"
+      }
+    }
+  ],
+  "aliases": [
+    "Thaï Dragon"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "75 000 – 150 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les en-têtes de Tummelsta Chili et de Svenskafrön.se écrivent 112 500 ; Bjarne's dit seulement environ six fois plus fort qu'un jalapeño ; Graines de Folie ne donne aucun chiffre ; page Pepperworld bloquée (Cloudflare)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Bjarne's : 60-75 cm ; Tummelsta Chili : 80-100 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits dressés rouges sur le feuillage vert (Tummelsta Chili, Graines de Folie)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge intense ; brun entre les deux selon Graines de Folie"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 10 cm de long"
+      },
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Graines de Folie : 5 à 6 cm ; Bjarne's : 7,5 cm ; Tummelsta Chili : 8-10 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée et pointue ; fruits dressés sur la plante"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et intense"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Pad thaï, pâte de curry, condiment de table ; séchée, en poudre ou en flocons ; sauce, vinaigre, huile"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce",
+        "drying",
+        "powder",
+        "flakes",
+        "pickles",
+        "oil"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (Tummelsta Chili : « maturation time of 75-90 days »)"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile selon Tummelsta Chili : bonnes récoltes même pour débuter"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive : 150 à 200 fruits par plant selon Bjarne's, des centaines par saison selon Tummelsta Chili"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Peau fine : elle sèche vite et régulièrement (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits dressés rouges, décoratifs"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème 8 à 10 semaines avant les dernières gelées, à 25-29 °C"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Plante dehors quand les nuits dépassent 10 °C de façon régulière"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Espace les plants de 50 cm (Graines de Folie)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Coupe la plante au ras du sol et suspends-la entière : les fruits sèchent dessus (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande"
+    },
+    "nameOrigin": {
+      "fr": "Le nom évoque les fruits dressés, comme des flammes de dragon (Tummelsta Chili, Svenskafrön.se)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/thai-dragon/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 2
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/thai-dragon/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/thai-dragon-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3689-4700-piment-thai-dragon-bio.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/thai-dragon-chilli",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        75000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            75000,
+            150000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            75000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Thai Dragon (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/thai-dragon/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thai Dragon (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/thai-dragon/",
+      "supports": [
+        "highlights",
+        "taste",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thai Dragon (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/thai-dragon-chilli",
+      "supports": [
+        "plant.heightCm",
+        "fruit.sizeCm",
+        "strengths",
+        "tips",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Thaï Dragon bio (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3689-4700-piment-thai-dragon-bio.html",
+      "supports": [
+        "aliases",
+        "plant.decorative",
+        "fruit",
+        "taste.uses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Thai Dragon (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/thai-dragon-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

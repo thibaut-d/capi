@@ -353,6 +353,10 @@ restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton
   recopiées telles quelles ; une autre page lue qui en donne un est citée dans le `why` ou le
   `caveat`. La plage globale et la borne basse se calculent ensuite sur tous ces chiffres : un
   vendeur oublié change parfois la note de force.
+- **Un chiffre ou un mot n'est attribué qu'aux pages qui le disent** (lots 10 et 11) : « A et B : X »
+  exige d'avoir lu X chez B. Piège connu : les pages de Svenskafrön.se reprennent souvent le texte
+  de Tummelsta Chili, mais pas toujours ses caractéristiques (hauteur, jours, difficulté) ;
+  vérifie chaque page, ne recopie jamais l'une sur l'autre.
 - **Une contradiction entre deux sources se dit dans la fiche** : origine, origine du nom, espèce,
   base des jours, force relative. « Mexique selon A, B et C ; Pérou selon D », jamais la seule
   version majoritaire. Une page que tu n'as pas pu ouvrir se dit telle ; vérifie-la avant d'écrire

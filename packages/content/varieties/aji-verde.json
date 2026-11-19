@@ -1,0 +1,377 @@
+{
+  "id": "aji-verde",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Verde",
+    "en": "Aji Verde"
+  },
+  "subtitle": {
+    "fr": "Un aji péruvien traditionnel, fruité"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Cueillie verte pour la sauce aji verde et les salsas"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 25 000 SHU annoncés (HR Seeds, Tummelsta Chili, Svenskafrön.se, ChiliLovers)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; HR Seeds, Tummelsta Chili et Svenskafrön.se annoncent 1 000 – 8 000 (en-têtes : 4 500), ChiliLovers 15 000 – 25 000 ; Boutique Végétale écrit « 8 sur l'échelle de Scoville », sans SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        122
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön.se : 50-70 cm ; Boutique Végétale : 50 à 90 cm ; ChiliLovers : 100-120 cm ; HR Seeds : jusqu'à 4 pieds (122 cm) ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Robuste et buissonnante (Tummelsta Chili) ; port compact selon Boutique Végétale"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge (Tummelsta Chili, HR Seeds) ; jaune-orangé entre les deux selon Boutique Végétale ; reste vert à maturité selon ChiliLovers"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 15 cm de long"
+      },
+      "range": [
+        7,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "HR Seeds : 3 à 4 pouces (7,6 à 10 cm) ; Tummelsta Chili : 8-10 cm ; Boutique Végétale : 7 à 15 cm, 13 à 15 cm à la cueillette ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée et pointue, pendante en grappes (Tummelsta Chili) ; un peu courbée, à paroi fine selon ChiliLovers ; légèrement fripée selon Boutique Végétale"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön.se, Boutique Végétale) ; frais et légèrement acidulé selon ChiliLovers"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et franche (Tummelsta Chili) ; plus douce quand le fruit est rouge selon Boutique Végétale"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, sauces, marinades, salades, ceviche ; au gril avec un steak ; séchée en flocons ou en poudre"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "drying",
+        "flakes",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 75-90 jours après repiquage ; HR Seeds : 90 jours après repiquage ; Boutique Végétale : 90 à 120 jours après la plantation ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « low cold tolerance » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile, sans serre en climat tempéré (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Maturité assez courte pour un baccatum (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plant vigoureux et productif (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Port compact, bon en pot (Boutique Végétale)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peu tolérante au froid (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement moyen selon Tummelsta Chili ; plusieurs dizaines de fruits par plant selon HR Seeds"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Vulnérable à l'anthracnose et au mildiou (Boutique Végétale)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant les dernières gelées"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 21-27 °C, avec un tapis chauffant ; 10 à 14 jours"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Plante après les dernières gelées, au moins 6 heures de soleil direct par jour"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Nuits froides : protège avec un voile ou une cloche (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Cueille vert pour un piquant net et croquant ; laisse mûrir pour du plus sucré et de la poudre (Boutique Végétale)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou : vallées côtières de Lambayeque et de Piura ; aussi Bolivie et Colombie selon HR Seeds"
+    },
+    "nameOrigin": {
+      "fr": "« Verde » veut dire vert : on la cueille verte selon Tummelsta Chili et Boutique Végétale ; elle reste verte à maturité selon ChiliLovers"
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-verde/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/aji-verde/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-verde/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-aji-verde-capsicum-baccatum-aji-verde",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            8000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            8000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            15000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Verde (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-verde/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Verde (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-verde/",
+      "supports": [
+        "plant.heightCm",
+        "taste.aromas",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Verde (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/aji-verde/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Aji Verde – Capsicum baccatum (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/piment-aji-verde-capsicum-baccatum-aji-verde",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Verde Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/aji-verde-pepper",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}
