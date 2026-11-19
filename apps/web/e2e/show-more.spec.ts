@@ -35,6 +35,8 @@ test('filtres et recherche portent sur tout le catalogue, puis repartent du prem
 test('revenir d’une fiche retrouve la même longueur de liste et la même position', async ({ page }) => {
   await page.goto('/fr/varietes/', { waitUntil: 'networkidle' });
   await page.getByRole('button', { name: /^Voir 24 de plus/ }).click();
+  // La longueur de liste s'inscrit dans l'adresse : partir vers la fiche avant, c'est revenir sans elle.
+  await expect(page).toHaveURL(/voir=48/);
   const card = page.locator(visibleCards).nth(30);
   await card.scrollIntoViewIfNeeded();
   const id = await card.getAttribute('data-id');

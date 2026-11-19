@@ -8,6 +8,9 @@ test("la fiche Carolina Reaper s'affiche en fr et en en", async ({ page }) => {
   await expect(page.getByRole('group', { name: /Taste/ })).toBeVisible();
   // Capture de la version française (celle du brief) : on revient sur /fr/ avant de comparer.
   await page.goto('/fr/varietes/carolina-reaper/');
+  // Le bloc « Chez toi » est une île chargée après la page : la capturer avant ou après changeait
+  // la hauteur de 269 px d'une passe à l'autre.
+  await expect(page.locator('#chez-toi')).toBeVisible();
   // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
   await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
   await expect(page).toHaveScreenshot('variety-fr.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
