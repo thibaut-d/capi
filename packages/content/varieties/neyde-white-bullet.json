@@ -1,0 +1,179 @@
+{
+  "id": "neyde-white-bullet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Neyde White Bullet",
+    "en": "Neyde White Bullet"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Pimenta de Neyde et de White Bullet"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits violets qui mûrissent en blanc"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 80 000 SHU annoncés (ChiliLovers.nu (Heat & Smoke AB))"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet → blanc"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "purple",
+        "white"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Évoque l'habanero, légèrement amer, notes florales"
+      },
+      "tags": [
+        "floral"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "annoncé après repiquage par Scoville Republic ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Non documentée : croisement de Pimenta de Neyde et de White Bullet habanero"
+    }
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-neyde-white-bullet/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/neyde-white-bullet/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/neyde-white-bullet-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/neyde-white-bullet",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            50000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Neyde White Bullet Chilli Seeds (Scoville Republic)",
+      "url": "https://scovillerepublic.com/product/neyde-white-bullet/",
+      "supports": [
+        "identity",
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "market.stability",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Neyde White Bullet (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/neyde-white-bullet/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Neyde White Bullet (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-neyde-white-bullet/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Neyde White Bullet (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/neyde-white-bullet-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Neyde White Bullet (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/neyde-white-bullet",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

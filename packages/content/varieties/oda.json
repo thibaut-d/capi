@@ -1,0 +1,268 @@
+{
+  "id": "oda",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Oda",
+    "en": "Oda"
+  },
+  "subtitle": {
+    "fr": "Un poivron violet, ancienne variété polonaise"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une ancienne variété polonaise"
+      }
+    }
+  ],
+  "aliases": [
+    "Oda Purple",
+    "Paprika Oda",
+    "Poivron violet Oda"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 40–60 cm » annoncé par Kokopelli ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Très compact"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet prune → rouge-brun"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 – 12 cm de long"
+      },
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« From 8 to 12 cm » annoncé par Kokopelli ; Sea Spring Seeds donne des cônes d'environ 6 × 8 cm ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, pointu"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Doux, chair épaisse et juteuse"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru, rôti ou frit"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        7.5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 7,5–10 L » annoncé par Sea Spring Seeds ; aucune observation de culture en pot"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Précoce"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Robuste, très compacte"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Soutiens la plante pour qu'elle reste droite"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Cultive-la en pot de 7,5 à 10 litres"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Elle tient dans une petite serre ou un tunnel"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pologne (ancienne variété polonaise, selon Kokopelli)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/oda/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/oda-sweet-pepper-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/oda/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/sweet-pepper-oda-purple",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "kweek",
+        "role": "producer",
+        "url": "https://kwekerijkweek.be/products/paprika-oda-zaden",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-violet-oda",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Heirloom Oda Peppers (Kokopelli)",
+      "url": "https://kokopelli-semences.com/en/p/oda-sweet-bell-pepper-early-pepper",
+      "supports": [
+        "identity",
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Oda — sweet pepper seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/oda-sweet-pepper-seed/",
+      "supports": [
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "tips",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "POIVRON VIOLET Oda PREMIUM (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-violet-oda",
+      "supports": [
+        "aliases",
+        "plant.habit",
+        "strengths",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Oda (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/oda/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Oda (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/oda/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Oda (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/sweet-pepper-oda-purple",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Oda (Kwekerij KWEEK)",
+      "url": "https://kwekerijkweek.be/products/paprika-oda-zaden",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

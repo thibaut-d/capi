@@ -1,0 +1,274 @@
+{
+  "id": "olho-de-peixe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Olho de Peixe",
+    "en": "Olho de Peixe"
+  },
+  "subtitle": {
+    "fr": "Un chinense amazonien, « œil de poisson »"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "À l'Arche du goût de Slow Food"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "170 à 180 fruits par récolte, trois fois par an en climat chaud"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 100 000 SHU annoncés (Fatalii Seeds, Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; la fiche Slow Food ne donne qu'un « high level of pungency »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        180,
+        180
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Slow Food : arbuste qui « can reach up to 1.80 m » ; Tummelsta Chili : « up to 180 cm » ; borne haute annoncée, pas une moyenne"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet (non mûr) ou brun-rougeâtre (mûr), puis jaune"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "purple",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1 cm"
+      },
+      "range": [
+        1,
+        1
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Sphérique"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très aromatique, fruité"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Fort niveau de piquant"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais ou séché, pour viandes et fruits de mer ; sauces, conserves"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 120 days », Tummelsta Chili ; Slow Food : production « after 120 days »)"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amazonas, Brésil : cultivé par des communautés indigènes et caboclos"
+    },
+    "nameOrigin": {
+      "fr": "« Œil de poisson » en portugais"
+    }
+  },
+  "forms": [
+    {
+      "name": "White",
+      "color": "white",
+      "suppliers": [
+        "fatalii",
+        "tummelsta",
+        "chilibaron",
+        "svenskafron",
+        "passionpiment"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/olho-de-peixe-white/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/olho-de-peixe-white/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/olho-de-peixe-white-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/olho-de-peixe-white/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/white-olho-de-peixe",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "fatalii",
+          "range": [
+            30000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fisheye chili pepper (Slow Food, Arche du goût)",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/fisheye-chili/",
+      "supports": [
+        "identity",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "taste.sensation",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Olho de Peixe White (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/olho-de-peixe-white/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit.shape",
+        "taste",
+        "traits.maturationDays",
+        "identity.nameOrigin",
+        "chili.scovilleShu",
+        "scores.heat",
+        "forms",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Olho de Peixe White (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/olho-de-peixe-white/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "forms",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Olho de Peixe (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/olho-de-peixe-white-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Olho de Peixe (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/olho-de-peixe-white/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Olho de Peixe (Passion Piment — La Maison du Piment)",
+      "url": "https://www.passionpiment.com/product-page/white-olho-de-peixe",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "achard",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Achard",
+    "en": "Achard"
+  },
+  "subtitle": {
+    "fr": "Le piment réunionnais des achards créoles"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le piment des achards créoles de La Réunion"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Achard"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 500 – 2 500 SHU annoncés (CoqHot ; Tummelsta Chili : 1 500 en en-tête)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le texte de la page Tummelsta annonce 60 000 – 100 000 SHU, en contradiction avec son en-tête"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot annonce 80 à 120 cm, Tummelsta Chili 60-90 cm en en-tête et 80-100 cm dans le texte, environ 60 cm chez La Boîte à Graines : fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 – 18 cm de long"
+      },
+      "range": [
+        7,
+        18
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot et La Boîte à Graines annoncent 10 à 18 cm de long, Tummelsta Chili 7-9 cm de long : fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, légèrement conique"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais, légèrement fruité, très aromatique"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant modéré"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Achards, rougails, carrys ; frais, grillé ou mariné"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Le plus doux des piments réunionnais"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante vigoureuse, très productive"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Se récolte à plusieurs stades"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "La Réunion"
+    },
+    "nameOrigin": {
+      "fr": "« Achard » : les légumes marinés d'origine indienne des cuisines créoles"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "La Réunion"
+      },
+      "refCity": "Saint-Denis (Réunion)",
+      "zone": 11,
+      "environment": "unknown"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/achard-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/achard/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/achard/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "laboiteagraines",
+        "role": "producer",
+        "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-achard-bio/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/169931-piment-achard-c-baccatum.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500,
+        2500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1500,
+            2500
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1500,
+            1500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Achard (CoqHot)",
+      "url": "https://www.coqhot.com/shop/achard/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Achard Bio (La Boîte à Graines)",
+      "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-achard-bio/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Achard (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/achard-2/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.sizeCm",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Achard (C. Baccatum) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/169931-piment-achard-c-baccatum.html",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Achard (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/achard/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

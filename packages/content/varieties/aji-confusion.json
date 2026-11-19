@@ -1,0 +1,210 @@
+{
+  "id": "aji-confusion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Confusion",
+    "en": "Aji Confusion"
+  },
+  "subtitle": {
+    "fr": "Un baccatum blanc crème aux fruits de forme étrange"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un baccatum d'Italie aux fruits blanc crème"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 15 000 SHU annoncés (CoqHot, Red Dragon Seeds)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 70 à 100 cm » annoncé par CoqHot ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc crème à maturité"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Formes étranges"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légère note florale en finale"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salades, salsas"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Italie"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-confusion/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 100
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-confusion/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-confusion-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/aji-confusion",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-confusion",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            10000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            10000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "AJI Confusion Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-confusion-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Confusion (CoqHot)",
+      "url": "https://www.coqhot.com/shop/aji-confusion/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Confusion (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-confusion/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Confusion (Passion Piment — La Maison du Piment)",
+      "url": "https://www.passionpiment.com/product-page/aji-confusion",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Confusion (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-confusion",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

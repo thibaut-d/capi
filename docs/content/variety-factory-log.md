@@ -354,3 +354,122 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (118 / 118) verts
 - Progression validée : priorité 1, 147 / 382 fiches
 - Arrêt levé : oui ; le lot 7 est complet
+
+## Lot 8 — 2026-11-19 — priorité 1
+
+- Fiches (19 sur les 20 de `node scripts/variety-batches.mjs 20`) : little-elf, neyde-white-bullet,
+  numex-pinata, oda, olho-de-peixe, onza, pimenta-barra-do-ribeiro, purple-death, puya, rocoto-manzano,
+  the-beast, vampire, 7-pot-barrackpore, 7-pot-katie, achard, aji-cajamarca, aji-cito, aji-confusion,
+  aji-finlandia
+- **Non écrite : aji-cristal.** Doublon d'aji-crystal, fusion à faire par la session principale. Les
+  deux dossiers décrivent le même piment : *C. baccatum* de Curicó (Chili) ; le `sources.md`
+  d'aji-crystal dit « Aussi écrit Aji Cristal » et cite la page « Aji Cristal Peppers » de Chili
+  Pepper Madness ; le dossier aji-cristal ne contient que la fiche Fatalii « Aji Cristal » (Curicó,
+  baccatum, très productive) et les avis Reddit / Hot-Pain.de d'un même piment. `aji-cristal` reste
+  dans la liste de `variety-batches` tant que la fusion n'est pas faite
+- Méthode : chaque texte descriptif (port, forme, arômes, sensation, points forts, faiblesses,
+  conseils, identité) a sa citation dans `tmp/lot8-data-*.mjs` (hors git) ; un mot sans citation a été
+  retiré. Port (`plant.habit`) écrit seulement quand une source donne un mot de la liste (« compact »
+  chez little-elf, numex-pinata, oda, onza, aji-cajamarca, vampire) ; aucun « dressé » ajouté (vampire :
+  « upright » est dans la description de la RHS). Aucune taille dans `highlights`. Plages combinées
+  marquées estimées `derived` avec leur raison (hauteurs de little-elf, onza, the-beast, achard,
+  aji-cito ; tailles de the-beast, achard, 7-pot-barrackpore ; jours de the-beast). Aucun alias qu'une
+  source ne donne ; `selectedAt` recopié pour achard, aji-cajamarca, aji-finlandia (les trois seules
+  entrées du référentiel pour ce lot)
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue
+  du § 3.2)
+- Semenciers écartés (page ouverte, autre variété) : coqhot « Neyde Rose Bullet » et seaspring
+  « Bullet » (neyde-white-bullet) ; gorol « Olho de Peixe Amarela » (olho-de-peixe, page 466, non
+  ouverte) ; gorol « Manzano Amarillo Ollantaytambo » (rocoto-manzano, non ouverte). URL fatalii de
+  purple-death remplacée par la page « Purple Death F5 » (le brouillon pointait la page « Bulk
+  Seeds ») ; hippyseed ajouté à pimenta-barra-do-ribeiro et aji-cito (pages ouvertes)
+- À relier (variante sans fiche parente) : aucune
+- Pages produit ouvertes : Tummelsta (little-elf, numex-pinata, oda, olho-de-peixe-white,
+  chile-de-onza, pimenta-barro-do-ribeiro, purple-death, puya-pulla, the-beast-red-2,
+  7-pot-barrackpore, 7-pot-katie, aji-cajamarca, aji-cito, aji-finlandia-yellow, achard-2) ; Fatalii
+  (jannen-chilipensas-little-elf, purple-death-bulk, cajamarca, aji-finlandia) ; Red Dragon
+  (jalapeno-numex-pinata, aji-confusion) ; CoqHot (achard, aji-confusion) ; La Boîte à Graines
+  (achard) ; Graines Baumaux (achard) ; Chilibaron (the-superhot-beast, cajamarca) ; Peperhof (beast) ;
+  Passion Piment (white-olho-de-peixe, the-beast) ; ChiliLovers (aji-cajamarca-2) ; Scoville Republic
+  (neyde-white-bullet) ; Sea Spring et Kokopelli (oda) ; PepperScale (little-elf, puya,
+  7-pot-barrackpore) ; RHS (vampire) ; HR Seeds (the-beast) ; KnowThePepper (7-pot-katie) ; The Hippy
+  Seed Company (aji-cito, pimenta-barra-do-ribeiro) ; NMSU circulaire 706 (numex-pinata) ; Slow Food
+  (olho-de-peixe) ; El Holandés Picante (onza). Ajoutées au sources.md : non (ce lot n'a pas touché à
+  `sources/`). Non ouvertes : Pepperfriends (HTTP 999, pimenta-barra-do-ribeiro, contenu repris du
+  `sources.md`), Gorol (466), Pepperworld (puya, page de liste archivée), Hot-Pain.de (aji-finlandia,
+  contenu repris du `sources.md`), Chapingo, Serna-Lagunes, Palombo, Sandia, Wikipédia et Bjarne's
+  (rocoto-manzano, contenu repris du `sources.md`)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` :
+  the-beast (la page HR Seeds donne l'obtenteur, le croisement, les SHU et « 1.75 inch across » ; ni
+  60–120 cm, ni 75–140 jours, ni pot de 4 L, ni « fruity peppery » : non repris) ; olho-de-peixe (Slow
+  Food : « can fruit three times per year » en climat chaud, fruit violet ou brun-rougeâtre à maturité
+  puis jaune) ; 7-pot-barrackpore (PepperScale ne donne pas les formes jaune et chocolat, seulement un
+  commentaire de lecteur ; taille « approximately 1 inch » dans la fiche, « up to three inches » dans le
+  texte) ; aji-finlandia (la page Fatalii dit « our own breeding work, named in honour of its
+  homeland » et « fresh and fruity with a crisp bite » ; le `sources.md` dit qu'elle ne dit pas la
+  Finlande) ; onza (El Holandés Picante : hauteur 90 cm, largeur 30 cm, 85 jours après germination)
+- Corrections apportées au brouillon mécanique : neyde-white-bullet (35 000 SHU de la page « Bullet »
+  retiré → 50 000 – 80 000, force 3) ; numex-pinata (force : 52 000 SHU mesurés par NMSU, grade B, au
+  lieu de la plage 5 000 – 52 000 des vendeurs) ; rocoto-manzano (force ajoutée : 30 000 – 50 000,
+  Sandia et ChiliLovers) ; achard (plage 1 500 – 100 000 → 1 500 – 2 500, voir ci-dessous) ;
+  pimenta-barra-do-ribeiro (plage 5 000 – 50 000 avec Pepperfriends) ; aji-cajamarca, aji-confusion,
+  aji-cito, aji-finlandia, vampire, the-beast, 7-pot-katie, 7-pot-barrackpore : plages recalculées sur
+  les pages lues ; marché `common` pour les dix-neuf (le validateur)
+- Cas non tranchés : achard — espèce *chinense* (CoqHot, La Boîte à Graines, qui décrivent le piment
+  de La Réunion) contre *baccatum* (Tummelsta, Baumaux) : retenu *chinense* ; la page Tummelsta est
+  incohérente avec elle-même (en-tête 1 500 SHU, texte 60 000 – 100 000, fruits de 7-9 cm) ; force
+  retenue 1 500 – 2 500 · aji-cajamarca — espèce *baccatum* (Fatalii, Chilibaron, ChiliLovers) contre
+  *chinense* (Tummelsta) : retenu *baccatum* ; couleurs violet → rouge (trois pages) contre vert → jaune
+  (ChiliLovers) ; Fatalii décrit un piquant léger (1 sur 5) contre 20 000 – 50 000 SHU ailleurs ; fiche
+  pauvre, sans taille ni forme de fruit · oda — la page Tummelsta décrit une autre plante (petits fruits
+  ronds, 0 – 500 SHU, 30-45 cm, « région d'Oda en Éthiopie ») : rien n'en est repris, le semencier
+  reste au marché ; origine polonaise de Kokopelli seul ; `bellPepper: true` (Kokopelli « sweet / bell
+  pepper ») · onza — couleur du fruit absente (rouge chez El Holandés Picante, brun foncé chez
+  Tummelsta) ; jours : Tummelsta après repiquage, El Holandés Picante après germination (non convertis) ;
+  force 1 500 – 30 000 · pimenta-barra-do-ribeiro — 50 000 SHU (Pepperfriends) contre 5 000 – 15 000
+  (vendeurs) · numex-pinata — 5 000 – 8 000 SHU (ChiliLovers) contre 52 000 (NMSU) · rocoto-manzano —
+  `reliableRangeC: [0, -2]` dans `frost-tolerance-evidence.json` est inversé (le schéma refuse min >
+  max) : la fiche écrit [−2, 0], le fichier de preuves n'est pas touché ; `frostTolerance` « light »
+  marqué estimé `derived` (le dossier gel dit −2 °C une nuit, Chapingo dit « no es tolerante a
+  heladas ») ; jours (230) mesurés sur Reynolito, repris `lineage` ; hauteur 300 cm annoncée par
+  Bjarne's et Sandia ; seule fiche du lot à porter `evidence.frostSurvival` · the-beast — HR
+  Seeds donne 1,75 pouce en largeur, jamais mêlée à la longueur de Tummelsta ; couleur de départ
+  contradictoire (vert, jaune), pas de séquence · aji-finlandia — aucune génération annoncée, donc
+  stabilité « inconnue » (le schéma exige une génération pour « selection ») ; `selectedAt`
+  recopié du référentiel (Fatalii, Helsinki, zone 8) · purple-death — difficulté 1 chez Fatalii contre
+  « Hard » chez Tummelsta : non reprise · neyde-white-bullet et vampire — origine non documentée dans
+  les sources lues · puya — alias « Puya Hot » (titre Pepperworld, page de liste archivée)
+- Fiches pauvres : neyde-white-bullet, vampire (une seule page de plante, la RHS), aji-confusion,
+  aji-cajamarca, aji-finlandia (une page semencier et un forum)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 852 avertissements), lint,
+  typecheck, 564 tests, refs, jetons et build web verts ; E2E 118 / 118 (port 4321 libre avant le
+  lancement) ; aucun test ni référence modifié
+- Progression validée : inchangée (priorité 1, 147 / 382) tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 8 — 2026-11-19 — lot entier, livré
+
+- Premier lot rédigé avec la règle « les textes descriptifs ne s'enjolivent pas » : **10 FAITS NON
+  SOURCÉS et 2 ERREURS sur 19 fiches** (lot 7 : 52 et 6 sur 20) ; 10 fiches sans faute (lot 7 : 0) ;
+  9 fiches fautives, donc le contrôle complet reste la règle (§ 3.2)
+- Fautes restantes : un mot ajouté à un usage ou un conseil (oda « en salade », cajamarca « en
+  conserve », aji-cito « un peu de », onza « sol drainant », 7-pot-katie cause ajoutée) ; une plage
+  vendeur mal recopiée (vampire, ChilliChump 15 000–30 000) ; une phrase du caveat de the-beast
+  sans page lisible ; rocoto-manzano : mesures de la sélection Reynolito généralisées à toute la
+  variété, altitudes arrondies, et un seuil de gel à −2 °C qui est la définition du niveau
+  « light » et non une observation
+- Corrections appliquées d'après les citations ; vendeurs manquants ajoutés aux `vendorRanges`
+  (hippyseed ×2, chilibaron) ; alias « Puya Hot » retiré (seul titre d'une page jamais ouverte)
+- Vampire : `identity.origin` est obligatoire ; le texte prend la formule déjà employée par
+  25 fiches, « Origine non documentée par les sources disponibles. »
+- **À reprendre ailleurs** : `docs/content/frost-tolerance-evidence.json`, entrée rocoto-manzano —
+  `reliableRangeC` inversé (`[0, -2]`) et `minObservedC: -2` qui ne vient d'aucune observation
+  (Pikantista −0,8 °C ; Hot-Pain « eine Nacht mit Frost » sans température) ; la fiche n'écrit
+  plus `minC`, son `evidence.frostSurvival` recopie encore le fichier. URL PepperScale de little-elf
+  (`/little-elf/`) différente de celle du `sources.md` (`/little-elf-pepper/`)
+- aji-cristal non écrite : doublon d'aji-crystal ; fusion du dossier de sources à faire par la
+  session qui tient `sources/`
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (118 / 118) verts
+- Progression validée : priorité 1, 166 / 382 fiches (19 livrées, aji-cristal comptée à la fusion)
+- Arrêt : non ; le lot 8 est complet

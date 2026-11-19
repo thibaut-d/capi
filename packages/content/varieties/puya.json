@@ -1,0 +1,298 @@
+{
+  "id": "puya",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Puya",
+    "en": "Puya"
+  },
+  "subtitle": {
+    "fr": "Un piment mexicain à sécher, de forme proche du guajillo"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Double en général la force du guajillo"
+      }
+    }
+  ],
+  "aliases": [
+    "Puya/Pulla",
+    "Pulla"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 8 000 SHU (PepperScale ; annoncés par Fatalii Seeds et Tummelsta Chili)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres jamais mesurés ; médiane 6 500 selon PepperScale"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 90-120 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → rouge profond"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7,5 – 10 cm"
+      },
+      "range": [
+        7.5,
+        10
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Plat, légèrement courbé"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, cerise, anis, note de réglisse"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché ; moles, soupes, ragoûts, poudre"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 80-100 days », Tummelsta Chili)"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« low cold tolerance » annoncé par Tummelsta Chili ; aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Sèche vite et sans risque de moisissure"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur fruitée, complexe"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Mexique (vallée centrale)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/puya/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/puya-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/puya-pulla/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/pulla-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/puya-chilli-seeds-hot/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        8000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "fatalii",
+          "range": [
+            5000,
+            8000
+          ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            8000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Puya Pepper Guide (PepperScale)",
+      "url": "https://pepperscale.com/puya-pepper/",
+      "supports": [
+        "identity",
+        "highlights",
+        "fruit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Puya/Pulla (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/puya-pulla/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pulla – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/pulla-c-annuum",
+      "supports": [
+        "aliases",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Puya (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/puya/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Puya (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/puya-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Puya (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/puya-pulla/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Puya (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/puya-chilli-seeds-hot/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

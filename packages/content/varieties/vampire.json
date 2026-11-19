@@ -1,0 +1,278 @@
+{
+  "id": "vampire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Vampire",
+    "en": "Vampire"
+  },
+  "subtitle": {
+    "fr": "Un piment à feuilles vert à pourpre-noir"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits qui passent du noir au rouge sang"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "14 000 – 50 000 SHU annoncés (ChilliChump Seeds, ChiliLovers.nu, Bjarne's frø og planter, Victoriana Nursery Gardens)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; la RHS dit seulement « medium spicy »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        100
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, dense, dressé"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir → rouge sang"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et fin"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant moyen"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Fructification précoce"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Prolifique"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuilles pourpre-noir, fleurs violettes"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Place-le en plein soleil"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Choisis un endroit abrité, orienté sud ou ouest"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Cultive-le sous verre, ou dehors après les gelées"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/vampire/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/vampire/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 34
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/vampire/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/vampire-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/vampire-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Vampire/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        14000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chillichump",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            14000,
+            14000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            14000,
+            14000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum annuum 'Vampire' (Royal Horticultural Society)",
+      "url": "https://www.rhs.org.uk/plants/329609/capsicum-annuum-vampire/details",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Vampire (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/vampire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Vampire (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/vampire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Vampire (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/vampire/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Vampire (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/vampire-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Vampire (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/vampire-c-annuum",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Vampire (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Vampire/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

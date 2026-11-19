@@ -1,0 +1,303 @@
+{
+  "id": "aji-cito",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Cito",
+    "en": "Aji Cito"
+  },
+  "subtitle": {
+    "fr": "Un baccatum des hauts plateaux du Pérou"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Annoncé comme le plus fort des baccatum"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 SHU annoncés (Tummelsta Chili, The Hippy Seed Company)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur, jamais mesuré ; The Hippy Seed Company l'attribue au Chile Pepper Institute de NMSU, sans qu'aucune page NMSU le confirme"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "The Hippy Seed Company annonce « plus d'un mètre en pot », Tummelsta Chili 150 cm : fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert → orange"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 5 cm de long"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "The Hippy Seed Company annonce 5 × 1 cm, Tummelsta Chili environ 5 cm de long ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Torpille, pointu"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes (citron vert, pamplemousse), haricot"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur directe, immédiate"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, salsas, marinades de poisson, poudre"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        85,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 85-100 days from transplant » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Sèche vite, parois fines"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Pas de serre obligatoire"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tuteure la plante quand les fruits mûrissent"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Donne-lui un endroit chaud et ensoleillé"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Associe basilic, ail et persil"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hauts plateaux du Pérou"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-cito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-cito-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-cito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-cito-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-cito",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "hippyseed",
+        "role": "producer",
+        "url": "https://thehippyseedcompany.com/product/aji-cito/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        100000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            100000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "hippyseed",
+          "range": [
+            100000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Cito (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/aji-cito/",
+      "supports": [
+        "subtitle",
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Cito (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-cito/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Cito (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-cito-chilisamen-2/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Cito (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-cito/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Cito (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-cito-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Cito (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-cito",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

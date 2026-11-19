@@ -1,0 +1,294 @@
+{
+  "id": "onza",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chile de Onza",
+    "en": "Chile de Onza"
+  },
+  "subtitle": {
+    "fr": "Un piment à sécher d'Oaxaca"
+  },
+  "highlights": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Peau fine, très bonne pour le séchage"
+      }
+    }
+  ],
+  "aliases": [
+    "Onza"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 500 – 30 000 SHU annoncés (Tummelsta Chili : 1 500 – 3 000 ; ChiliLovers.nu : 8 000 – 15 000 ; El Holandés Picante : 5 000 – 30 000)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres jamais mesurés ; ils divergent fortement d'une source à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili annonce 60-80 cm, El Holandés Picante « Altura de la planta : 90 centímetros » : fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "≈ 7,5 cm de long"
+      },
+      "range": [
+        7.5,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 7,5 × 2 cm » annoncé par El Holandés Picante ; Tummelsta Chili parle seulement de petits fruits"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Irrégulier, un peu bosselé"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux, notes de noisette"
+      },
+      "tags": [
+        "earthy",
+        "nutty"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché, mole noir, huiles, mélanges d'épices"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« 75-90 days to maturity after transplanting » annoncé par Tummelsta Chili ; El Holandés Picante compte 85 jours après la germination (90 jours minimum), base différente non convertie"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sème entre 18 et 32 °C"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème à 5 mm de profondeur, terreau humide sans excès"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Plante-le au soleil"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Oaxaca, Mexique"
+    },
+    "nameOrigin": {
+      "fr": "« Onza » veut dire « once » en espagnol, selon Tummelsta"
+    }
+  },
+  "forms": [
+    {
+      "name": "Amarillo",
+      "color": "yellow",
+      "suppliers": [
+        "bjarnes"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/chile-de-onza/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/chile-de-onza/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/onza-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/onza-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/chile-de-onza/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/onza-amarillo-chilli",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1500,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1500,
+            3000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            8000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cómo cultivar, plantar y cosechar el chile Onza (El Holandés Picante)",
+      "url": "https://elholandespicante.com/plantas/chiles-y-ajies/onza/",
+      "supports": [
+        "identity.origin",
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit.sizeCm",
+        "taste.uses",
+        "traits.maturationDays",
+        "tips",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chile de Onza (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/chile-de-onza/",
+      "supports": [
+        "plant",
+        "fruit.shape",
+        "taste",
+        "traits.maturationDays",
+        "tips",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de Onza (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/chile-de-onza/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de Onza (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/onza-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de Onza (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/onza-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chile de Onza (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/chile-de-onza/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chile de Onza (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/onza-amarillo-chilli",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

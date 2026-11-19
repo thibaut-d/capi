@@ -1,0 +1,325 @@
+{
+  "id": "little-elf",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Little Elf",
+    "en": "Little Elf"
+  },
+  "subtitle": {
+    "fr": "Un petit piment d'ornement hongrois"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits de plusieurs couleurs en même temps"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU (PepperScale, Tummelsta Chili) ; ChiliLovers.nu : 15 000 – 30 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres jamais mesurés ; un vendeur descend à 15 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "PepperScale : « no more than a foot tall » (environ 30 cm) ; Tummelsta Chili : 30-40 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et jaune → rouge vif"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "0,5 à 1,3 cm"
+      },
+      "range": [
+        0.5,
+        1.3
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "0,5 à 0,75 cm chez Tummelsta, environ 1,3 cm (« about a half-inch ») chez PepperScale"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux, poivré frais"
+      },
+      "tags": [
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Décor de plat, soupes, sauces, poudre"
+      },
+      "tags": [
+        "ornamental",
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90 days », Tummelsta Chili)"
+      }
+    },
+    "potMinL": {
+      "value": 2,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« around 2-3 liters is sufficient for a full-grown plant » (Tummelsta Chili) ; borne basse retenue, aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Convient aux débutants"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Tient en pot de 2 à 3 litres"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Mets-le sur un rebord de fenêtre ensoleillé"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Dehors, attends la fin des gelées"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sème à 21-27 °C"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/little-elf/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/little-elf-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/little-elf-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/little-elf/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/little-elf-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/jannen-chilipensas-little-elf/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Little Elf Pepper Guide (PepperScale)",
+      "url": "https://pepperscale.com/little-elf/",
+      "supports": [
+        "identity",
+        "plant",
+        "fruit",
+        "taste",
+        "highlights",
+        "subtitle",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Little Elf (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/little-elf/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "tips",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Little Elf (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/little-elf-chilisamen/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Little Elf (ChiliLovers.nu (Heat & Smoke AB))",
+      "url": "https://chililovers.nu/produkt/little-elf-2/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Little Elf (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/little-elf/",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Little Elf (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/little-elf-c-annuum",
+      "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Little Elf (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/jannen-chilipensas-little-elf/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}
