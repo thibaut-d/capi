@@ -348,6 +348,15 @@ restantes sont dans [variety-factory-notes.md](variety-factory-notes.md). Si ton
   mieux ». Reprends la consigne et sa raison telles qu'écrites, ou ne garde que la consigne.
 - **Vérification avant d'écrire la fiche :** pour chaque texte de la liste ci-dessus, garde la
   citation d'où il vient (dans le brouillon, pas dans le JSON). Un mot sans citation, tu l'enlèves.
+- **Chaque chiffre de SHU d'une page lue compte** (règle du 2026-11-19, contrôle du lot 9). Un
+  semencier de `market.suppliers` qui donne un chiffre a son entrée dans `vendorRanges`, bornes
+  recopiées telles quelles ; une autre page lue qui en donne un est citée dans le `why` ou le
+  `caveat`. La plage globale et la borne basse se calculent ensuite sur tous ces chiffres : un
+  vendeur oublié change parfois la note de force.
+- **Une contradiction entre deux sources se dit dans la fiche** : origine, origine du nom, espèce,
+  base des jours, force relative. « Mexique selon A, B et C ; Pérou selon D », jamais la seule
+  version majoritaire. Une page que tu n'as pas pu ouvrir se dit telle ; vérifie-la avant d'écrire
+  « illisible » : le contrôle en a rouvert plusieurs sans peine.
 
 **Les jours à maturité.** « Après repiquage » → `transplant` ; « après semis » → `sowing`, jamais
 converti à la main ; **base non dite** → `transplant`, estimé `vendor`, `why` « base non dite ; les
