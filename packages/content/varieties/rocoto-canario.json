@@ -1,0 +1,509 @@
+{
+  "id": "rocoto-canario",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Canario",
+    "en": "Rocoto Canario"
+  },
+  "subtitle": {
+    "fr": "Un rocoto des Andes aux fruits charnus"
+  },
+  "highlights": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Supporte mieux la fraîcheur que la plupart des piments"
+      }
+    }
+  ],
+  "aliases": [
+    "Rocoto manzano amarillo",
+    "Yellow Rocoto",
+    "Rocoto giallo"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum)"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 1,
+      "label": {
+        "fr": "Estimé — Très tardif"
+      },
+      "why": {
+        "fr": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "aucune source propre à cette fiche, score hérité de rocoto-manzano"
+      },
+      "estimated": true
+    },
+    "ease": {
+      "score": 1,
+      "label": {
+        "fr": "Pour experts"
+      },
+      "why": {
+        "fr": "1 — Pour experts · espèce pubescens (2) · témoignages indépendants défavorables (Hot-Pain.de (forum)) −1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (Hot-Pain.de (forum)) ; ce qui peut mal tourner : 60N (flop 2014) : Rocoto Brown — super zickige Mimose / KlausP (flop) : Rocoto (4 Sorten) — waren alle sehr spät dran / Patrick83 (flop) : Alle 4 Rocotos haben erst sehr spät angefangen Früchte anzuse"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 5,
+      "label": {
+        "fr": "Très productif"
+      },
+      "why": {
+        "fr": "5 — Très productif · ≈ 30 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits large"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "plein champ (INIA) : un plant en pot fera moins ; chiffre de l'espèce, pas du cultivar"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 1,
+      "label": {
+        "fr": "Bac ou pleine terre ~"
+      },
+      "why": {
+        "fr": "1~ — Bac ou pleine terre · estimé d'après l'espèce et la taille du fruit (pubescens, fruits large)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 1,
+      "label": {
+        "fr": "Pas fait pour ça ~"
+      },
+      "why": {
+        "fr": "1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (pubescens, fruits large)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU donnés par Pepperfriends"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "fourchette non mesurée ; Tummelsta Chili et Svenskafrön.se annoncent 10 000 – 60 000 (35 000 en moyenne), Chilibaron 80 000 – 120 000 ; Bjarne's écrit « mellemstærk til stærk » et ChiliLovers « stark », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön.se : 80 à 120 cm ; Chilibaron : environ 100 à 150 cm ; Bjarne's : 1 à 2 m en serre ; fourchette réunie, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Pepperfriends décrit un plant de 50 à 55 cm de haut (compilateur Rapace, 2013)."
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante et robuste selon Chilibaron ; compacte et peu vigoureuse selon Pepperfriends"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis jaune selon Pepperfriends, Chilibaron et Bjarne's ; orange selon Tummelsta Chili, orange-jaune selon Svenskafrön.se, orange-rouge selon ChiliLovers"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Pepperfriends : 4 × 5 cm de diamètre ; Tummelsta Chili : 4 à 5 cm ; Chilibaron : 4 à 6 cm ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronde, légèrement allongée ou aplatie selon les pages, pendante, à chair épaisse"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité : melon, figue mûre, mangue, agrumes ; moyennement sucré"
+      },
+      "tags": [
+        "fruity",
+        "melon",
+        "tropical",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur lente et croissante, piquante pendant quelques minutes (Pepperfriends)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcie (rocoto relleno), grillée ; fraîche en salsa et en ceviche ; sauces, ragoûts, pickles"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite par Tummelsta Chili (« 120 days to maturity ») ; Pepperfriends compte 60 jours après la nouaison ; les catalogues comptent d'ordinaire depuis le repiquage"
+      }
+    },
+    "coldTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « high cold tolerance », fruits noués avec des nuits de 12 à 15 °C ; aucune mesure indépendante"
+      }
+    },
+    "heatTolerance": {
+      "level": "low"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Chair épaisse, jusqu'à 5 à 6 mm"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Supporte la fraîcheur : nouaison avec des nuits de 12 à 15 °C (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme intense de melon et de figue mûre (Pepperfriends)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile et florifère selon un cultivateur de Hot-Pain.de ; fructifie tôt et mûrit assez vite selon lui"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Peu productive selon Pepperfriends, rendement « stort og stabilt » selon Bjarne's"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Ne noue pas à haute température et souffre de trop de soleil (Pepperfriends)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Saison longue : 120 jours selon Tummelsta Chili"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Une nuit de gel passe, deux ou trois tuent (cultivateur de Hot-Pain.de, rocotos en général)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant les dernières gelées"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Trempe les graines 24 h : germination lente, 14 à 21 jours"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Donne un support : la plante devient lourde"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Fertilise régulièrement"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Hiverne-la à l'abri du gel"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou et Bolivie selon Tummelsta Chili et Pepperfriends ; Pérou selon Svenskafrön.se ; régions andines d'Amérique du Sud selon Chilibaron"
+    },
+    "nameOrigin": {
+      "fr": "« Canario » : « canari » en espagnol, d'après la couleur du fruit"
+    }
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-canario/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocoto-canario-chilisamen-2/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 17
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/rocoto-canario-4/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-canario/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/rocoto-canario-c-pubescens",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette non mesurée publiée par Pepperfriends (« 30.000-50.000 SHU »), source qui ne vend pas la graine."
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            60000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            120000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Canario (Pepperfriends)",
+      "url": "https://www.pepperfriends.org/dbpf/rocoto-canario_001.asp",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.heatTolerance",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Rocoto Canario (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-pubescens/rocoto-canario/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "market.suppliers",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Rocoto Canario Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocoto-canario-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "market.suppliers",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Rocoto Canario (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/rocoto-canario-4/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Rocoto Canario (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-canario/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.scovilleShu",
+        "market.suppliers",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Rocoto Canario - C.Pubescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/rocoto-canario-c-pubescens",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "weaknesses",
+        "tips",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Entdeckung des Jahres / Flop des Jahres 2014 (Hot-Pain.de)",
+      "url": "https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2014.23127/",
+      "supports": [
+        "strengths"
+      ]
+    },
+    {
+      "title": "Rocotos / Locotos – Wieviel Kälte vertragen sie? (Hot-Pain.de)",
+      "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+      "supports": [
+        "weaknesses"
+      ]
+    }
+  ]
+}

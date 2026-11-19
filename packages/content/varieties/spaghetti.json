@@ -1,0 +1,372 @@
+{
+  "id": "spaghetti",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Spaghetti",
+    "en": "Spaghetti"
+  },
+  "subtitle": {
+    "fr": "Un piment aux fruits très longs et très fins"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits qui pendent comme des spaghettis"
+      }
+    }
+  ],
+  "aliases": [
+    "Spaghetti Pepper",
+    "Spaghetti Chilli"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés (Sea Spring Seeds, ChilliChump, Red Dragon Seeds, Bjarne's, Victoriana)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Sea Spring Seeds, Bjarne's et Victoriana annoncent environ 8 500, ChilliChump 7 000 – 10 000, Red Dragon Seeds 5 000 – 10 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Buissonnante selon Red Dragon Seeds ; plante très grande selon Sea Spring Seeds"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge ; rouge vif ou orange selon Red Dragon Seeds"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "25 à plus de 30 cm de long"
+      },
+      "range": [
+        25,
+        30
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "jusqu'à 25-30 cm selon Red Dragon Seeds ; plus de 30 cm selon Sea Spring Seeds"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très longue, fine (environ 7 mm), pointue ; très ridée selon Sea Spring Seeds, légèrement ridée à maturité selon Victoriana et Bjarne's"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Plutôt douce selon Sea Spring Seeds, un peu piquante selon ChilliChump"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchée ; en salade, sautée, grillée ; facile à couper"
+      },
+      "tags": [
+        "drying",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potMinL": {
+      "value": 7.5,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « large pots at least 7.5 litres in volume » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits très nombreux selon Sea Spring Seeds"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fleurs uniques selon ChilliChump"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Facile à sécher : chair fine"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Facile à couper et à ajouter aux plats (Victoriana)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Plutôt tardive selon Sea Spring Seeds"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Plante très grande : un support est nécessaire"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Germination irrégulière selon Sea Spring Seeds, lente selon Victoriana"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pleine terre ou pot de 7,5 L minimum"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Soutiens la plante : elle tombe, ses branches cassent"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 28-30 °C, en 3 semaines ou plus"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Variété de Sea Spring Seeds, selon sa fiche de culture"
+    },
+    "breeder": {
+      "fr": "Sea Spring Seeds"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "breeder",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/spaghetti-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 21
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/spaghetti-chilli/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 13
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/spaghetti-pepper-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/spaghetti-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Spaghetti/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            8500,
+            8500
+          ]
+        },
+        {
+          "supplierId": "chillichump",
+          "range": [
+            7000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            8500,
+            8500
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            8500,
+            8500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Spaghetti chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/spaghetti-chilli-seed/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "traits.potMinL",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Spaghetti (Sea Spring Seeds, fiche de culture)",
+      "url": "https://seaspringseeds.co.uk/growing-information/spaghetti/",
+      "supports": [
+        "fruit",
+        "weaknesses",
+        "tips",
+        "identity",
+        "market"
+      ]
+    },
+    {
+      "title": "Spaghetti Chilli (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/spaghetti-chilli/",
+      "supports": [
+        "aliases",
+        "taste.sensation",
+        "strengths",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Spaghetti Pepper Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/spaghetti-pepper-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Spaghetti - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/spaghetti-c-annuum",
+      "supports": [
+        "fruit",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilli Pepper Seed Spaghetti (Victoriana Nursery)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Spaghetti/",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -634,3 +634,196 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web, E2E (118 / 118, trois passes) et Lighthouse verts
 - Progression validée : priorité 1, 186 / 382 fiches
 - Arrêt : non ; le lot 9 est complet
+
+## Lot 10 — 2026-11-19 — priorité 1
+
+- Fiches (20) : aji-melocoton, fried-chicken, friggitello, gator-jigsaw, leviathan-gnarly-scorpion,
+  lila-luzi, macarena-penis, maya-sunrise, naga-viper, nagabrain, numex-vaquero, orion, peach-x, rb003,
+  rocoto-canario, rocoto-montufar, scotch-brain, spaghetti, taj-mahal, tangerine-tiger
+- **Non écrite : aji-cristal.** Doublon d'aji-crystal, fusion en attente (voir lot 8). `tasmanian-black`,
+  vingt-deuxième ligne de `node scripts/variety-batches.mjs 22`, reste pour le lot suivant
+- Méthode : chaque texte descriptif (port, forme, arômes, sensation, usages, points forts, faiblesses,
+  conseils, identité) a sa citation en commentaire dans `tmp/lot10-data-*.mjs` (hors git) ; un mot sans
+  citation a été retiré. Port (`plant.habit`) écrit seulement quand une page donne un mot de la liste :
+  « compact » (lila-luzi, maya-sunrise, taj-mahal), « buissonnant » (friggitello, gator-jigsaw,
+  aji-melocoton, rocoto-canario, rocoto-montufar, spaghetti) ; aucun port ailleurs. Aucune taille dans
+  `highlights`. Plages qui combinent deux sources estimées `derived` avec leurs chiffres ; aucune longueur
+  mêlée à une largeur. Chaque chiffre de SHU d'une page lue est dans `vendorRanges` (semencier de
+  `market.suppliers`) ou cité au `why` / `caveat`. Les contradictions sont dites dans la fiche (origine,
+  espèce, couleur, forme, hauteur, base des jours, force, stabilité) sous la forme « X selon A, Y selon B »
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du
+  § 3.2). À regarder en premier : macarena-penis (quatre semenciers retirés, espèce non annoncée par le
+  seul semencier gardé), nagabrain et gator-jigsaw (pages de semenciers qui décrivent des formes), les
+  quatre forces lues sur une source qui ne vend pas la graine (friggitello, naga-viper, rb003,
+  rocoto-canario), rocoto-canario (aucun bloc `evidence`, voir plus bas)
+- Semenciers écartés (page ouverte, autre variété) : macarena-penis — alsagarden, laboiteagraines,
+  grainesdefolie, grainesetbio (pages « Pénis rouge / orange / jaune » = « Peter Pepper », dossier
+  `peter-pepper`, autre lignée) ; maya-sunrise — seaspring et reddragon (page « Sunrise » : poivron doux de
+  sélection Sea Spring) ; peach-x — boistaillis (page « Peach Ghost Scorpion », 1 800 000 SHU, hybride
+  Bhut Jolokia × Scorpion de Pennsylvanie). URL remplacées par la page de la forme ouverte : nagabrain —
+  chililovers (le brouillon pointait « Nagabrain Jigsaw », autre sélection) → « Nagabrain Chocolate » ;
+  taj-mahal — peperhof (« White Minion », 850 000 – 1 250 000 SHU) → « Pink Peach ». Gardés mais page sans
+  description : reddragon (taj-mahal « Mustard Minion », tangerine-tiger, peach-x, orion), peperhof
+  (nagabrain « Mustard », peach-x, rb003), bjarnes (orion : une phrase). Pages de semenciers hors relevé lues : HR Seeds (gator-jigsaw,
+  leviathan, nagabrain, taj-mahal), ChilliChump (orion, spaghetti), Super Hot Chiles
+  (fried-chicken), Harmony Springs Farm (rb003), Trade Winds Fruit et Pépinière.ca (tangerine-tiger)
+- Pages ouvertes (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - aji-melocoton : Tummelsta, ChiliLovers, CoqHot, Svenskafrön, Gorol (par Chrome, HTTP 466 en fetch),
+    The Hippy Seed Company, The Peppers Database
+  - fried-chicken : Fatalii, Red Dragon, South Devon, CoqHot, Graines Baumaux, Super Hot Chiles
+  - friggitello : Tummelsta, Svenskafrön, Sea Spring, Red Dragon, Bjarne's, Wikipédia
+  - gator-jigsaw : Fatalii, Tummelsta, Svenskafrön, Bjarne's, Gorol (Chrome), HR Seeds
+  - leviathan-gnarly-scorpion : CoqHot, Passion Piment, Gorol (Chrome), Bjarne's, Red Dragon, HR Seeds
+  - lila-luzi : Bjarne's, La Bonne Graine, Ferme du Bois Taillis, Ferme de Sainte Marthe, Graines et Bio
+  - macarena-penis : Diavolo Piccante ; Alsagarden, La Boîte à Graines, Graines de Folie, Graines et Bio
+    (lues, non reprises)
+  - maya-sunrise : Tummelsta, CoqHot, Svenskafrön ; Sea Spring, Red Dragon (lues, non reprises)
+  - naga-viper : Wikipédia, Tummelsta, Svenskafrön, Diavolo Piccante, Bjarne's, Red Dragon
+  - nagabrain : HR Seeds, Fatalii, Peperhof, ChiliLovers (Jigsaw, Chocolate, Yellow), Diavolo Piccante,
+    Gorol (Chrome)
+  - numex-vaquero : NMSU circulaire 706, Tummelsta, Svenskafrön, Chilibaron, Bjarne's, Red Dragon
+  - orion : ChilliChump, Tummelsta, Svenskafrön, Red Dragon, Peperhof, Bjarne's
+  - peach-x : Gorol (Chrome), Graines Baumaux, Peperhof, Red Dragon, Ferme du Bois Taillis (non reprise)
+  - rb003 : Harmony Springs Farm, CoqHot, South Devon, Graines Baumaux, Peperhof, Red Dragon
+  - rocoto-canario : Pepperfriends (HTTP 999 en fetch, lue par Chrome), Tummelsta, Chilibaron, ChiliLovers,
+    Svenskafrön, Bjarne's, Hot-Pain.de (deux fils)
+  - rocoto-montufar : Tummelsta, Chilibaron, Svenskafrön, Gorol (Chrome), Red Dragon
+  - scotch-brain : CoqHot, ChiliLovers (Red, Yellow), Chilibaron, Red Dragon, Peperhof ; The Hippy Seed
+    Company (404 en fetch et par Chrome le 2026-11-19, page lue le 2026-09-22 d'après le `sources.md`)
+  - spaghetti : Sea Spring (fiche produit et fiche de culture), ChilliChump, Red Dragon, Bjarne's, Victoriana
+  - taj-mahal : HR Seeds, Tummelsta, Svenskafrön, Gorol (Chrome), Peperhof (White Minion, Pink Peach),
+    Red Dragon
+  - tangerine-tiger : Trade Winds Fruit, Pépinière.ca, Tummelsta, Svenskafrön, CoqHot, Ferme du Bois
+    Taillis, Red Dragon
+  - Non ouvertes : Gorol sans Chrome (466) et Pepperfriends sans Chrome (999), rouvertes par
+    scripts/fetch-with-chrome.mjs ; The Hippy Seed Company (scotch-brain, 404 même par Chrome)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` :
+  fried-chicken (la page Super Hot Chiles ne dit plus « ripen to a color like Fried Chicken batter »,
+  « slightly sweet but earthy » ni « close to 1,000,000 SHU » ; elle ajoute que certains vendeurs vendent
+  la variété comme la leur) ; macarena-penis (le dossier réunit la Macarena Penis F1 de Diavolo et les
+  « Pénis rouge / orange / jaune », qui sont des Peter Pepper) ; maya-sunrise (« 60–75 jours après
+  repiquage », « cônes dressés » confirmés par Tummelsta ; « fruits vert foncé teinté de rouge » chez
+  Tummelsta, jaune vif chez CoqHot) ; nagabrain (HR Seeds : « Red Naga Brain », 48 pouces, 2,5 pouces de
+  long ; la page « Nagabrain Jigsaw » de ChiliLovers est une sélection distincte) ; rb003 (Harmony :
+  « mid-2010s », « No verified lab testing ») ; rocoto-canario (Pepperfriends : 30 000 – 50 000 SHU, plante
+  « poco produttiva », plant de 50-55 cm) ; scotch-brain (Hippy Seed : page 404) ; taj-mahal (Gorol attribue
+  la découverte à Chris Fowler parmi des graines « Pink Tiger » d'Enrico Lai) ; tangerine-tiger (la page
+  Pépinière.ca ne cite pas Paula Thomas ; Tummelsta et Svenskafrön disent Susan Garza et Elena Kadomtseva,
+  2020, génération F5)
+- Corrections apportées au brouillon mécanique : aji-melocoton (plage 5 000 – 50 000 avec CoqHot et
+  Gorol ; Svenskafrön ajouté) ; fried-chicken (Baumaux ajouté, force 5) ; friggitello (force lue sur
+  Wikipédia, 100 – 500, estimée E, force 1 ; aucune force au brouillon) ; gator-jigsaw (plage
+  1 500 000 – 2 000 000 avec Svenskafrön et Gorol) ; leviathan (force 4,5, plage 500 000 – 1 000 000 avec
+  Gorol et Red Dragon ; aucune au brouillon) ; lila-luzi (force 2,5, 15 000 – 30 000 Bois Taillis) ;
+  maya-sunrise (CoqHot et Svenskafrön) ; naga-viper (le brouillon prenait 300 000 SHU chez Bjarne's :
+  c'est l'écart avec la Bhut Jolokia, le chiffre de la page est 1 382 118) ; nagabrain (plage
+  800 000 – 1 700 000 avec HR Seeds, Peperhof, ChiliLovers, Gorol, Diavolo) ; numex-vaquero (33 000 mesurés
+  par NMSU, grade B, au lieu de 30 000 – 35 000) ; orion (Svenskafrön et Peperhof ajoutés) ; peach-x
+  (plage 900 000 – 1 700 000, sans la page Peach Ghost Scorpion) ; rb003 (force lue sur Harmony, estimée
+  E) ; rocoto-canario (force lue sur Pepperfriends, estimée C, 30 000 – 50 000, au lieu de 10 000 –
+  60 000) ; rocoto-montufar (plage 30 000 – 120 000 avec cinq vendeurs) ; scotch-brain (force 4, plage
+  300 000 – 1 000 000) ; spaghetti (plage 5 000 – 10 000, ChilliChump et Red Dragon ajoutés) ; taj-mahal
+  (Gorol 900 000 – 1 200 000 ajouté) ; tangerine-tiger (Bois Taillis ajouté). Marché `common` pour dix-neuf
+  fiches ; macarena-penis `specialty` (le validateur)
+- Forces lues sur une fourchette non mesurée (`basis: "estimated"`, source qui ne vend pas la graine) :
+  friggitello (Wikipédia, E), naga-viper (Wikipédia, record Guinness, E), rb003 (Harmony Springs Farm,
+  E), rocoto-canario (Pepperfriends, C). Cas `The Peppers Database` (aji-melocoton) : fiche compilée au texte
+  générique, 30 000 – 50 000 SHU, non retenue comme source qui ne vend pas la graine : la plage est
+  l'union des vendeurs (grade D), avec la base de données citée au `caveat`
+- Fiches pauvres : macarena-penis (un seul semencier gardé, une page), peach-x (une seule page de
+  description, Gorol, plus Baumaux en une phrase)
+- À relier (variante sans fiche parente) : aucune
+- Doublons possibles, non fusionnés : **macarena-penis / peter-pepper** (les quatre pages « Pénis rouge »
+  du dossier macarena-penis décrivent le Peter Pepper, dossier de priorité 3 non écrit : à regrouper ou à
+  rattacher au bon dossier par la session qui tient `variety-ids.json`) ; **taj-mahal** (le dossier
+  réunit « Pink Peach », « White Minion » et « Mustard Minion », trois formes d'un même Taj Mahal Orange
+  Tiger d'après Tummelsta ; seule la forme Pink Peach est décrite) ; **gator-jigsaw / bleeding-jigsaw /
+  7-pot-jigsaw** (Fatalii dit que le Gator Jigsaw est une forme verte de son Gourmet Jigsaw, issu de la
+  Moruga Scorpion, et non de Rocco Maltesi) ; **nagabrain** (« Nagabrain Jigsaw » de ChiliLovers : sélection
+  distincte non reprise) ; **peach-x** (le brouillon rattachait la page « Peach Ghost Scorpion » de Bois
+  Taillis : autre variété)
+- Cas non tranchés : aji-melocoton — origine Pérou (CoqHot, Gorol, Hippy) / Pérou et Bolivie (Tummelsta,
+  Svenskafrön) / Amérique du Sud (ChiliLovers) ; couleur mûre pêche contre orange ; forme conique
+  (CoqHot) contre ronde à ovale (Tummelsta) contre goutte (ChiliLovers) ; arrivée de la chaleur
+  progressive contre rapide ; SHU de 5 000 à 50 000 · fried-chicken — origine Italie contre « bred in the
+  USA » (South Devon) ; parent « 7 Pot Bubblegum » (Fatalii, Red Dragon, South Devon) contre « BBG Mammp »
+  (Super Hot Chiles) ; stabilité (South Devon « pas fully stable », Baumaux « semences reproductibles ») ;
+  taille 5-7 cm lue sur trois pages · friggitello — origine Toscane (Tummelsta, Svenskafrön, Wikipédia)
+  contre Naples (Bjarne's) ; `selectedAt` recopié du référentiel (Campanie, Naples) malgré l'écart ;
+  « Golden Greek pepper » (Wikipédia) a son propre dossier (pepperoncini), non repris en alias ; jours
+  70-80 comptés après la germination chez Wikipédia, base non dite ailleurs · gator-jigsaw — quatre
+  des cinq pages décrivent la forme Purple (violet → rouge) ; fiche écrite sur la forme verte (HR Seeds,
+  Fatalii) avec la forme Purple en `forms` ; hauteur 122 cm (HR Seeds) contre 90-120 (Purple) ; jours à
+  maturité absents (HR Seeds « 61 à 100+ », Tummelsta Purple « 120+ ») · leviathan-gnarly-scorpion —
+  couleur mûre brun (HR Seeds), caramel (CoqHot, Gorol), rouge (Passion Piment, Bjarne's), chocolat puis
+  rouge (Red Dragon) ; origine États-Unis, Italie (Diego Drax) ou inconnue ; forme tordue (CoqHot) contre
+  droite (Passion Piment) ; « fruité » (CoqHot, Gorol) contre « non fruitée » (Passion Piment) ; SHU de
+  500 000 à 1 000 000+ · lila-luzi — espèce *annuum* (Bjarne's, Sainte Marthe, Graines et Bio) contre
+  *frutescens* (Bois Taillis) ; précoce (Bois Taillis, Sainte Marthe) contre légèrement tardive (La Bonne
+  Graine) ; forme conique contre larme ; origine non documentée (la gamme « Sativa » de Bjarne's ne dit pas
+  l'obtenteur) ; « 90 jours » sans libellé chez Sainte Marthe, non repris · macarena-penis — espèce non
+  annoncée par Diavolo : `annuum` écrit d'après les pages « Pénis rouge », qui décrivent une autre
+  lignée ; à confirmer · maya-sunrise — couleur mûre jaune (CoqHot), vert foncé teinté de rouge
+  (Tummelsta), rouge (Svenskafrön) ; chaleur immédiate contre progressive ; « All-America Selections 2018 »
+  seulement chez CoqHot · naga-viper — record Guinness 2010 (Tummelsta) contre 2011 ; qui l'a dépassé
+  (Butch T, Moruga Scorpion, Carolina Reaper) ; Wikipédia et Diavolo : hybride instable ; 1 382 118 SHU lu sur
+  Wikipédia, estimé E · nagabrain — stabilité (ChiliLovers « pas stable », Gorol « plně stabilní ») ;
+  origine États-Unis (HR Seeds) contre créateur inconnu (Gorol, ChiliLovers) ; forme du fruit · numex-vaquero
+  — Chilibaron 8 000 – 10 000 SHU et fruits « avec liège » contre NMSU 33 000 et peau lisse · orion —
+  couleur mûre rouge violacé (ChilliChump, Red Dragon), rouge-violet (Tummelsta), rouge (Peperhof) ;
+  hauteur 90 cm contre « +1 m » (Peperhof) · peach-x — hauteur 1,5 m (Gorol) contre « -1 mètre »
+  (Peperhof) ; forme lisse (Gorol) contre plissée (Baumaux) ; stabilité (Gorol « instable », Baumaux
+  « reproductibles ») · rb003 — ordre des parents (Reaper jaune × 7 Pot Brainstrain contre 7 Pot Brain ×
+  Yellow Reaper chez Baumaux) ; SHU de 1,2 à 2,4 millions · rocoto-canario — couleur mûre jaune, orange ou
+  orange-rouge ; SHU 10 000 – 60 000, 30 000 – 50 000 (Pepperfriends) et 80 000 – 120 000 (Chilibaron) ;
+  « peu productive » (Pepperfriends) contre « grand et stable » (Bjarne's) ; **aucun bloc `evidence`** :
+  l'entrée `rocoto-canario` de `docs/content/frost-tolerance-evidence.json` porte `minObservedC: -2` et
+  `reliableRangeC: [0, -2]` (inversé) qu'aucune observation ne donne, et le schéma exige `minObservedC` ;
+  le gel est dit dans une faiblesse (« une nuit passe, deux ou trois tuent », cultivateur de Hot-Pain.de,
+  rocotos en général), sans chiffre ni `frostTolerance` · rocoto-montufar — forme du fruit (allongée,
+  ovale, tonneau, pomme) ; nom : le canton ou le héros Carlos de Montúfar · scotch-brain — couleur mûre
+  (jaune, orange, rouge selon les formes) ; chaleur progressive (CoqHot) contre rapide (ChiliLovers) ;
+  300 000 – 1 000 000 SHU ; page Hippy Seed introuvable · spaghetti — longueur « over 30 cm » (Sea Spring)
+  contre 25-30 cm (Red Dragon) ; ridée à l'excès (Sea Spring) contre légèrement (Victoriana, Bjarne's) ;
+  germination erratique (Sea Spring) contre régulière (ChilliChump, d'après le `sources.md`) ; Sea Spring
+  marqué obtenteur (`market.breeder`, `proprietary: true`, rôle `breeder`) · taj-mahal — nom : les pages
+  décrivent la forme Pink Peach, la fiche porte ce nom avec l'alias « Taj Mahal » ; découverte par Enrico
+  Lai (HR Seeds, Tummelsta, Svenskafrön) contre Chris Fowler (Gorol) ; SHU de 300 000 à 1 200 000 ·
+  tangerine-tiger — obtenteur Paula Thomas (CoqHot) contre Susan Garza et Elena Kadomtseva, 2020
+  (Tummelsta, Svenskafrön) ; espèce *baccatum* (quatre pages) contre *annuum* (Bois Taillis, qui donne
+  aussi 50-70 cm) ; couleur (rayures rouges ou jaunes)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 051 avertissements), lint,
+  typecheck, 564 tests, refs, jetons et build web (580 pages) verts ; E2E : première passe 117 / 118, un
+  scénario en échec (`captures.spec.ts:12`, « Protocol error (Page.captureScreenshot) », capture
+  d'écran impossible, sans lien avec les fiches) ; relancé seul une fois, le fichier passe (3 / 3) ; aucun
+  test ni référence modifié (port 4321 libre avant le lancement)
+- Progression validée : inchangée (priorité 1, 186 / 382) tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 10 — 2026-11-19 — lot entier, livré sauf une fiche
+
+- **6 FAITS NON SOURCÉS et 8 ERREURS sur 20 fiches** (lot 9 : 19 et 9 ; lot 8 : 10 et 2 ; lot 7 :
+  52 et 6) ; 9 fiches sans faute, 11 fautives : le contrôle complet reste la règle
+- Les mots ajoutés ont presque disparu (« citron » pour « lime », « ridée, bosselée » pour
+  « rugged, gnarled », un conseil de cueillette inventé, une origine du nom tirée d'une
+  description) ; les erreurs sont des chiffres mal attribués : trois fiches (rocoto-montufar,
+  taj-mahal, tangerine-tiger) prêtaient à Svenskafrön une hauteur que ses pages ne donnent pas ;
+  vendeurs oubliés dans la plage SHU (fried-chicken South Devon, scotch-brain Chilibaron,
+  leviathan Passion Piment) ; « perennial » cité d'un texte générique d'HR Seeds (taj-mahal)
+- Contradictions désormais dites, quelques-unes encore tues et corrigées : précocité de nagabrain
+  (Fatalii / HR Seeds), force de friggitello (Tummelsta / Wikipédia), qui a battu le record de
+  naga-viper (Butch T, Moruga, Reaper selon les sources)
+- **macarena-penis non livrée** : `chili.species` est obligatoire et aucune source de la fiche ne la
+  donne (« annuum » venait de pages du Peter Pepper, autre lignée) ; fiche gardée hors dépôt dans
+  `tmp/hold/`, à reprendre si une page de la lignée Macarena donne l'espèce
+- rocoto-canario : aucun seuil de gel en °C ; pas de bloc `evidence.frostSurvival`, dont le schéma
+  exigerait le `minObservedC: -2` non observé du fichier de preuves (voir lot 8)
+- Doublons possibles signalés, non fusionnés : macarena-penis / peter-pepper, formes de taj-mahal
+  (Orange Tiger), gator-jigsaw (forme verte du Gourmet Jigsaw selon Fatalii)
+- Écarts de `sources.md` à reporter par la session qui tient `sources/` : Pépinière.ca sur
+  tangerine-tiger (SHU, obtentrice, hauteur absents de la page), URL ChilliChump de spaghetti,
+  stabilité de nagabrain chez ChiliLovers
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (118 / 118) verts
+- Progression validée : priorité 1, 205 / 382 fiches
+- Arrêt : non ; le lot 10 est complet (19 fiches)

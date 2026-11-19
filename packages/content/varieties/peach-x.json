@@ -1,0 +1,223 @@
+{
+  "id": "peach-x",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peach X",
+    "en": "Peach X"
+  },
+  "subtitle": {
+    "fr": "Un chinense pêche, trouvé parmi des Jay's Peach Ghost Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Trouvé parmi des Jay's Peach Ghost Scorpion"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 700 000 SHU annoncés (Peperhof, Gorol Chilli, Graines Baumaux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Gorol Chilli écrit « around 1 million SHU » dans son texte ; Red Dragon Seeds ne donne pas de chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : environ 1,5 m ; Peperhof écrit « Standaard (-1 meter) », moins d'un mètre ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au pêche ; saumon abricot selon Graines Baumaux et Peperhof"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": [
+        "green",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 6 cm de long"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : « délky okolo 5-6 cm » ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée, effilée vers la pointe, lisse selon Gorol Chilli ; plissée, noueuse, avec un dard pointu selon Graines Baumaux"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, notes épicées, arôme exotique"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Épice, sauces"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Découverte par l'ancien cultivateur Diego Drax parmi des Jay's Peach Ghost Scorpion, selon Gorol Chilli, qui la dit encore instable et dont le phénotype visé était différent ; « semences reproductibles » selon Graines Baumaux"
+    }
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-peach-x/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/peach-x",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306497-piment-peach-x-c-chinense.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/peach-x-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1300000,
+            1700000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peach X (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peach-x",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "market.stability",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Peach X (C. Chinense) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306497-piment-peach-x-c-chinense.html",
+      "supports": [
+        "fruit",
+        "taste.aromas",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peach X (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-peach-x/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peach X Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/peach-x-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
