@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-11-18 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-11-19 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-11-18 — ne pas éditer
 | aji-ayuyo | C | 3 | Bon | 1 (1 / 0) | — | sweet, vegetal, fruity | une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-cachucha | B | 4 | Très bon | 2 (1 / 1) | — | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-charapita | A | 5 | Exceptionnel | 5 (2 / 3) | — | apple, fruity, vegetal, citrus, floral | — | — |
-| aji-cristal | B | 2 | Correct | 2 (1 / 1) (−1) | — | fruity, sweet, tropical, citrus | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| aji-crystal | B | 2 | Correct | 2 (1 / 1) (−1) | — | fruity, sweet, tropical, citrus | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-delight | B | 2 | Correct | 2 (1 / 1) (−1) | — | sweet, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-dulce | B | 4 | Très bon | 2 (1 / 1) | — | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | aji-fantasy-stripey | B | 2 | Correct | 2 (1 / 1) (−1) | — | sweet, fruity | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche / Stripey) | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
@@ -205,7 +205,6 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-11-18 — ne pas éditer
 | cayenne | B | 3 | Bon | 2 (0 / 2) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | cayennetta-f1 | B | 3 | Bon | 2 (0 / 2) | — | — | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | cherry-bomb | B | 2 | Correct | 2 (2 / 0) (−1) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
-| chilaca | C | 3 | Bon | 1 (0 / 1) | dried | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | chilhuacle-negro | B | 3 | Bon | 2 (0 / 2) | dried | — | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | chiltepin | B | 4 | Très bon | 2 (1 / 1) | — | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | corno-di-toro | B | 2 | Correct | 2 (1 / 1) (−1) | — | sweet, vegetal | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (Giallo / jaune et rouge) | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
@@ -239,6 +238,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-11-18 — ne pas éditer
 | mulato | C | 3 | Bon | 1 (1 / 0) | — | chocolate | une seule source indépendante (Chili-Pepper.de (forum)) ; pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | naga-morich | B | 3 | Bon | 2 (1 / 1) | — | sweet, smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | numex-twilight | C | 1 | Pour le piquant | 0 (0 / 0) (−1) | — | sweet | un seul avis indépendant, négatif (Spicy Exchange) | signal O ou S |
+| pasilla-bajio | C | 3 | Bon | 1 (0 / 1) | dried | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | peperone-di-senise | C | 3 | Bon | 1 (1 / 0) | dried | sweet | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | peppadew | B | 4 | Très bon | 2 (2 / 0) | cooked | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | pimiento-de-padron | A | 4 | Très bon | 2 (1 / 1) | — | sweet | — | 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |

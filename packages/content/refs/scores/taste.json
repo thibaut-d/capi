@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-11-18",
+  "generatedOn": "2026-11-19",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -214,7 +214,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-cristal",
+      "cultivarId": "aji-crystal",
       "grade": "B",
       "score": 2,
       "label": "Correct",
@@ -1289,35 +1289,6 @@
       "missing": [
         "signal O ou S",
         "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
-      ]
-    },
-    {
-      "estimated": false,
-      "cultivarId": "chilaca",
-      "grade": "C",
-      "score": 3,
-      "label": "Bon",
-      "signals": [
-        "P"
-      ],
-      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
-      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
-      "descriptors": [],
-      "freeDescriptors": [],
-      "reputedForm": "dried",
-      "variants": [],
-      "precisePublishers": 0,
-      "vaguePublishers": 1,
-      "independentPublishers": 1,
-      "negativePublishers": 0,
-      "observations": [
-        "obs-taste-chilaca-wiki"
-      ],
-      "missing": [
-        "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
-        "descripteurs aromatiques",
-        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {
@@ -2412,6 +2383,35 @@
       ],
       "missing": [
         "signal O ou S"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "pasilla-bajio",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
+      "signals": [
+        "P"
+      ],
+      "why": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia)",
+      "caveat": "une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé séché, pas cru",
+      "descriptors": [],
+      "freeDescriptors": [],
+      "reputedForm": "dried",
+      "variants": [],
+      "precisePublishers": 0,
+      "vaguePublishers": 1,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
+      "observations": [
+        "obs-taste-chilaca-wiki"
+      ],
+      "missing": [
+        "signal O ou S",
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {

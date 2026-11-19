@@ -43,14 +43,14 @@ Drop 2~ (entre-nœuds longs observés) · Poblano 1~.
 
 <!-- pruning-scores:start -->
 
-_Généré par `scripts/build-pruning-scores.mjs` le 2026-10-06 — ne pas éditer._
+_Généré par `scripts/build-pruning-scores.mjs` le 2026-11-19 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
 | 7-pot-yellow | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-amarillo | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits large) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-charapita | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété ; hauteur observée obtenue par le pot (50 cm), pas par la taille |
-| aji-cristal | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
+| aji-crystal | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-delight | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-dulce | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-fantasy-stripey | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
