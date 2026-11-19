@@ -84,7 +84,7 @@ test('le sommaire de la fiche s’ouvre au-dessus des onglets et se referme apr�
 });
 
 test('la barre de comparaison ne passe ni sous les onglets ni sous le sommaire', async ({ page }) => {
-  await page.goto('/fr/varietes/?voir=200');
+  await page.goto('/fr/varietes/?voir=2000');
   // Attendre que la barre écoute les clics (elle pose aria-pressed sur les boutons statiques).
   await expect(page.locator('[data-id="aji-charapita"] [data-compare]')).toHaveAttribute('aria-pressed', 'false');
   for (const id of ['aji-charapita', 'quickfire']) await page.locator(`[data-id="${id}"]`).getByRole('button', { name: 'Comparer' }).click();

@@ -2,7 +2,9 @@ import { expect, test } from '@playwright/test';
 
 test('les actions du catalogue restent cliquables au-dessus du lien de la carte', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 844 });
-  await page.goto('/fr/varietes/?voir=200');
+  // voir=2000 : toutes les cartes, quel que soit le nombre de fiches. À voir=200, Rawit (230ᵉ carte
+  // à 253 fiches) était masquée ; les tests qui ciblent une carte précise utilisent tous 2000.
+  await page.goto('/fr/varietes/?voir=2000');
   const card = page.locator('[data-catalogue-source] [data-id="rawit"]');
   await card.getByRole('button', { name: 'Ça m’intéresse' }).click();
   await expect(card.getByRole('status')).toHaveText('Ajouté aux envies.');
