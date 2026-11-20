@@ -1852,3 +1852,148 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Progression validée : priorité 1, 320 / 382 fiches (19 livrées, fresno-supreme comptée à la
   fusion) ; 330 fiches publiées en tout
 - Arrêt : non ; le lot 16 est complet
+
+## Lot 17 — 2026-11-20 — priorité 1
+
+- Fiches (20) : inca-red-drop, indian-pc-1, jalaro, jamy, king-naga, komodo-dragon, lanceolatum, lucifers-dream,
+  maldivian-heart, mantis-claw, masquerade, mustard-monster, naga-smooky-rainbow, numex-april-fools, numex-bailey, ohnivec,
+  olho-de-mutum, orange-lantern, palmichal, papa-joes-scotch-bonnet
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée ; `variety-batches.mjs` la redonne en
+  tête de file, puis peachadew)
+- Méthode : les vingt fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque texte descriptif avec sa
+  citation en commentaire dans `tmp/lot17-data-g1.mjs` à `g4.mjs` (hors git) ; un mot sans citation n'est pas écrit.
+  Chaque page lue séparément, Svenskafrön lu à part de Tummelsta (tableau « Mognadstid » / « Planthöjd » repris ; aucun
+  texte copié d'une page sur l'autre). Gorol (466 en direct) lu par Chrome. Chaque chiffre de SHU d'une page lue est dans
+  `vendorRanges` (semencier de `market.suppliers`) ou cité au `why` / `caveat` (PepperScale, Hippy Seed Company, HR Seeds,
+  Rebec Valley, Tomatofifou, Cayenne Diane, Trade Winds, Chalet non), et compté dans la borne basse ; les « plus de X » et
+  « jusqu'à X » sont au caveat. Plages qui combinent plusieurs pages : estimées `derived`. Pages de forme (Lucifer's Dream
+  Yellow, Komodo Dragon Orange, Mantis Claw Yellow, Naga King Black) attribuées « forme X ». Aucune taille dans
+  `highlights`. Aucune image. Relecture de chaque fiche contre ses pages avant le gate : une correction (mantis-claw,
+  « mutation du Bhut Jolokia » retiré à HR Seeds, qui dit seulement « created by Kevin Bane »)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : indian-pc-1 (20 000 SHU selon Gorol contre
+  150 000 – 300 000 chez Red Dragon : plage 20 000 – 300 000, force 2,5 sur la borne basse ; origine Inde ; Trade Winds dit
+  le « super-hot » jamais confirmé), jamy (5 000 – 15 000 SHU selon Tummelsta et Svenskafrön, 30 000 – 50 000 selon
+  Chilibaron ; Jamaïque contre Amérique du Sud ; fruit rond de 2 à 3 cm contre long), palmichal (Tomatofifou, « Palmichal NE
+  CGN 21499 » : chinense, 15 – 20 cm, 100 – 1 000 SHU, contre annuum, 5 – 8 cm, 1 000 – 2 000 SHU chez les trois semenciers de
+  la fiche : peut-être deux accessions ; espèce annuum retenue), naga-smooky-rainbow (100 000 – 350 000 SHU contre « environ
+  800 000 » estimé par Gorol ; Drax Diego contre Diego Drag ; `stability: unstable` d'après Gorol et Hippy), mantis-claw
+  (HR Seeds 580 000 – 1 200 000, hors liste des semenciers, porte la borne basse ; South Devon « 700,000+ » au caveat ;
+  `potMinL` 3,8 L estimé sur « 1 gallon pot »), numex-bailey (97 000 SHU mesurés par HPLC dans la publication de cultivar de
+  NMSU : `basis: measured`, grade B ; Svenskafrön 80 000 – 100 000), lanceolatum (espèce sauvage : `species: other`, l'énumération
+  n'a pas de `lanceolatum`), lucifers-dream (toutes les pages lues sont celles de la forme Yellow), numex-april-fools
+  (NMSU ne donne le croisement Black Prince × NuMex Thanksgiving que pour quatre autres cultivars ; Fatalii seul le prête à
+  celui-ci ; chiffres de SHU : 1 000 – 6 000 chez Red Dragon seul, « non mesuré » chez NMSU), olho-de-mutum (`stability: stable`
+  d'après Rebec Valley seul), komodo-dragon (page Our Tesco en 503 ; 1 400 000 – 2 000 000 SHU)
+- **inca-red-drop contre inca-hot** : vérifié sur les pages lues. L'Inca Red Drop est rouge, en goutte d'environ ½ pouce,
+  5 000 – 30 000 SHU (Peperhof) ou 10 000 – 30 000 (PepperScale), « Klein (-50cm) » (Peperhof) ; l'Inca Hot de Chilibaron
+  (fiche inca-hot) est jaune, allongée, 70 000 – 100 000 SHU, 70 – 90 cm : lignées distinctes, fiche écrite. Seule inconnue :
+  l'« Inca Hot Red » de ChiliLovers (forme Red de la fiche inca-hot) pourrait être l'Inca Red Drop ; non fusionné
+- Semenciers écartés (page ouverte, autre variété ou forme) : aucun. Gardés : komodo-dragon — reddragon et bjarnes (pages de
+  la forme Red, la forme Orange lue aussi et citée en source), baumaux (forme Orange, SHU 1 400 000 – 2 000 000) ; mantis-claw —
+  reddragon (page de la forme Yellow, sans chiffre), gorol (forme Red) ; lucifers-dream — tummelsta et svenskafron (forme
+  Yellow) ; king-naga — chililovers (page de base ; page Black lue, rangée en `forms`), diavolopiccante (page de base ;
+  forme Peach lue, rangée en `forms`) ; inca-red-drop, lucifers-dream, orange-lantern — pepperworld (403 en direct, défi
+  Cloudflare par Chrome, même après 30 s : non lue, relevé du 2026-09-22 gardé, aucune valeur de la fiche n'en dépend) ;
+  maldivian-heart — reddragon (page sans description ; catégorie « Annuum » dans son fil d'Ariane, dite dans la fiche)
+- Pages ouvertes hors `market.suppliers` (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - inca-red-drop : PepperScale (lue), forum Chilivaari (lu, aucune valeur reprise)
+  - indian-pc-1 : Trade Winds Fruit (lue)
+  - king-naga : ChiliLovers « Naga King Black », DiavoloPiccante « Semi king naga peach », SeedWise « Black Naga » (lues)
+  - komodo-dragon : Cayenne Diane (lue), Red Dragon et Bjarne's, forme Orange (lues) ; Our Tesco (503 en direct, deux essais)
+  - lucifers-dream : Chili-Shop24 (404)
+  - maldivian-heart : Hippy Seed Company (404), WikiPepper « Maldivian White » (lue, autre forme, non reprise)
+  - mantis-claw : HR Seeds, Gorol forme Yellow (par Chrome), Red Dragon forme Red (lues)
+  - masquerade : Chalet Nursery (lue), brevet US7087819B2 (lu : cite « Masquerade » comme témoin commercial d'un essai
+    PanAmerican Seed de 1999, aucune valeur reprise)
+  - naga-smooky-rainbow : Hippy Seed Company (lue)
+  - numex-april-fools : NMSU Circulaire 706 (lue)
+  - numex-bailey : HortScience 27(8), 1992 (PDF lu) ; page Chile Pepper Institute non ouverte
+  - ohnivec : SEMO (lue)
+  - olho-de-mutum : Rebec Valley Farm (lue) ; guide INPA/Embrapa du `sources.md` non ouvert (non tenté)
+  - orange-lantern : Hippy Seed Company (404)
+  - palmichal : Tomatofifou (lue)
+  - aucune hors fournisseurs : jalaro, jamy, lanceolatum, mustard-monster, papa-joes-scotch-bonnet
+  - Pages Gorol : 466 en direct, lues par Chrome (indian-pc-1, lanceolatum, mantis-claw, naga-smooky-rainbow,
+    papa-joes-scotch-bonnet)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` : numex-april-fools
+  (NMSU ne rattache pas April Fools' Day au croisement de 1995) ; numex-bailey (« 1 × 2,5 cm » : Bjarne's dit moins de 2,5 cm
+  de long et 1,5 cm de diamètre ; l'article ne donne pas la taille de ce cultivar) ; mantis-claw (« 83 – 100+ jours » : HR
+  Seeds, base non dite ; South Devon dit non stabilisée) ; olho-de-mutum (Roraima absent des pages lues) ; orange-lantern
+  (« petit pois frais » et 350 000 SHU de Hippy absents : page en 404) ; palmichal (Tomatofifou : chinense, 15 – 20 cm) ;
+  masquerade (« Ball Horticultural » et « variété propriétaire » absents des pages lues ; le brevet ne parle pas de
+  l'obtenteur) ; maldivian-heart (« Hippy Seed Company » : 404 ; « 100 000 – 350 000 SHU » absent) ; king-naga (SeedWise :
+  Black Naga, 700 000 – 800 000, présenté comme version chocolat) ; lucifers-dream (Peter Pepper absent des pages lues)
+- Corrections apportées au brouillon mécanique : inca-red-drop (aucun SHU au brouillon : 5 000 – 30 000, force 2) ;
+  indian-pc-1 (aucun SHU : 20 000 – 300 000, force 2,5) ; jalaro (inchangé : 5 000 – 10 000, force 2) ; jamy (Svenskafrön et
+  Chilibaron ajoutés, plage 5 000 – 50 000, force 2 ; brouillon : Tummelsta seul) ; king-naga (Red Dragon « plus de 1 000 000 »
+  au caveat, plage 800 000 – 1 200 000, force 4,5) ; komodo-dragon (aucun SHU : 1 400 000 – 2 000 000, force 5) ;
+  lanceolatum (aucun SHU : 0 – 10 000, force 1 ; espèce `other` au lieu de chinense) ; lucifers-dream (aucun SHU :
+  20 000 – 40 000, force 2,5) ; maldivian-heart (Svenskafrön ajouté, inchangé : 200 000 – 400 000, force 4) ; mantis-claw
+  (South Devon « 700,000+ » passé au caveat, Gorol 600 000 – 900 000 ajouté, HR Seeds 580 000 – 1 200 000 : plage 580 000 –
+  1 200 000, force 4,5) ; masquerade (Svenskafrön ajouté, inchangé : 10 000 – 20 000, force 2,5) ; mustard-monster
+  (Svenskafrön 800 000 – 1 200 000 ajouté, plage 800 000 – 1 200 000, force 4,5 ; brouillon : 1 000 000 seul) ;
+  naga-smooky-rainbow (aucun SHU : 100 000 – 800 000, force 4) ; numex-april-fools (aucun SHU : 1 000 – 6 000, force 1,5) ;
+  numex-bailey (mesure NMSU 97 000, `basis: measured`, grade B, force 3,5 ; brouillon : vendeur, D) ; ohnivec (Svenskafrön
+  ajouté, inchangé : 1 000 – 1 200, force 1,5) ; olho-de-mutum (Red Dragon et Svenskafrön ajoutés, inchangé : 100 000 –
+  150 000, force 4) ; orange-lantern (inchangé : 150 000 – 250 000, force 4) ; palmichal (aucun SHU : 100 – 2 000, force 1) ;
+  papa-joes-scotch-bonnet (Svenskafrön et Gorol ajoutés, plage 100 000 – 300 000, force 4 ; brouillon : Tummelsta seul).
+  Marché `common` pour les vingt fiches. Espèces : celles du brouillon, sauf lanceolatum (`other`), palmichal (annuum
+  gardé malgré Tomatofifou), orange-lantern (chinense, malgré une mention pubescens du menu ChiliLovers)
+- Forces lues sur une fourchette non mesurée : aucune ; numex-bailey est lue sur une mesure (grade B), les dix-neuf autres sont
+  `basis: "vendor"`, grade D
+- Fiches pauvres : inca-red-drop (ni jours, ni conseils, hauteur « Klein (-50cm) » seule, Pepperworld non lue), komodo-dragon
+  (ni plante, ni jours, ni conseils, ni usages), orange-lantern (ni jours ni conseils, Hippy Seed Company en 404),
+  naga-smooky-rainbow (ni jours ni conseils), indian-pc-1 (ni faiblesses ni conseils)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune `lineage` écrite). `related` : king-naga →
+  black-naga, naga-smooky-rainbow → black-naga et pink-tiger, papa-joes-scotch-bonnet → scotch-bonnet (toutes existantes)
+- Doublons possibles, non fusionnés : **inca-red-drop / inca-hot** (voir plus haut) ; **king-naga / black-naga** (SeedWise :
+  le Black Naga est « la version chocolat du King Naga » ; dossiers distincts ; forme « Naga King Black » de ChiliLovers rangée
+  en `forms`, non reprise en alias) ; **papa-joes-scotch-bonnet / scotch-bonnet** (sélection Pepper Joe's d'un type ; non
+  fusionnée) ; **palmichal** (voir plus haut) ; **numex-april-fools / numex-april-fools-39-day** (déjà fusionnée au
+  référentiel, alias « NuMex April Fools' Day » repris) ; **jalaro / jaloro** (déjà fusionnée, alias « Jaloro » repris)
+- Cas non tranchés : indian-pc-1 — SHU 20 000 contre 150 000 – 300 000 ; espèce annuum (Gorol « sensu lato », Trade Winds : un
+  type frutescens supposé, rare) · jamy — voir plus haut · king-naga — origine Inde (ChiliLovers, DiavoloPiccante) contre
+  Bangladesh (SeedWise, à propos du Black Naga) · lanceolatum — `species: other` faute de valeur `lanceolatum` dans
+  l'énumération ; SHU 0 – 500 (Chilibaron) contre 0 – 10 000 (Gorol, « sans aucune brûlure ») · lucifers-dream — origine
+  « peu claire » (Tummelsta), forme Red non décrite · maldivian-heart — Red Dragon la range sous « Annuum » · mantis-claw —
+  hauteur « souvent 36 pouces » (HR Seeds) contre « bien plus d'un mètre » (South Devon) ; stabilité laissée à `unknown`
+  (South Devon : « not fully stabilised » ; HR Seeds : « open pollinated ») · masquerade — fruit d'abord violet (Tummelsta,
+  Svenskafrön) ou vert (Bjarne's, Chalet Nursery) ; avertissement du validateur sur « April » du nom de numex-april-fools
+  (nom du commerce, conservé) · mustard-monster — « Monster » renvoie à la chaleur (Tummelsta) ; le `sources.md` disait le
+  gabarit des fruits · naga-smooky-rainbow — voir plus haut · numex-bailey — var. aviculare (NMSU) contre var. glabriusculum
+  (Tummelsta, Svenskafrön), dit en `closing` · ohnivec — fruit de 25 – 30 cm (Tummelsta, Svenskafrön) contre 15 – 20 cm
+  (Sea Spring) ; « medium hot » (SEMO) contre 1 000 – 1 200 SHU · olho-de-mutum — fruit en goutte (Red Dragon) ou en bille
+  (Tummelsta) ; chaleur « mild » dans le texte de Rebec Valley contre 100 000 SHU · orange-lantern — hauteur 40 – 60 cm
+  (ChiliLovers) contre 90 – 100 cm (Bjarne's) · papa-joes-scotch-bonnet — 200 000 – 300 000 (Gorol) contre 150 000 – 200 000
+  (Tummelsta) ; la page Tummelsta et celle de Svenskafrön racontent l'histoire du type Scotch Bonnet, non celle de la
+  sélection : origine de la sélection dite non documentée
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 722 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (850 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 17 — 2026-11-20 — lot entier, livré (20 fiches)
+
+- **2 FAITS NON SOURCÉS et 13 ERREURS sur 20 fiches** (lot 16 : 7 et 7) ; 11 fiches sans faute de
+  fond. Un seul rédacteur, qui a relu chaque fiche
+- palmichal mêlait l'accession chinense CGN 21499 de Tomatofifou à la variété annuum (hauteur,
+  taille, jours, SHU) → valeurs de Tummelsta, Svenskafrön et Red Dragon ; borne basse 1 000, note
+  de force 1,5 ; l'accession est dite à part dans le closing
+- Contradictions entre pages ajoutées : ombre et substrat mouillé (Gorol) contre mi-ombre et terre
+  drainée (Chilibaron) pour lanceolatum ; tiges et feuillage de naga-smooky-rainbow ; en-têtes
+  SHU de Gorol (mantis-claw, naga-smooky-rainbow : fourchette 700 000 – 900 000 au lieu d'un point)
+- Attributions resserrées : « superhot » prêté à trois pages quand une seule le dit (indian-pc-1),
+  origine supposée dite comme sûre (king-naga), Amazonie prêtée à Red Dragon (olho-de-mutum), une
+  forme Red inventée (lucifers-dream)
+- Consignes génériques retirées : plein soleil de Chalet Nursery (masquerade, remplacé par le semis
+  de la page Tummelsta), germination annuum 7-14 jours (jalaro)
+- Laissé pour plus tard (dossiers sources/ de l'autre session) : PepperScale à ajouter au
+  sources.md d'inca-red-drop, sources.md de jamy (« aucune source fiable ») et de king-naga à
+  reprendre, entrée jamy de refs/variety-selected-at.json périmée
+- Le contrôle a fermé le Chrome d'un autre agent (port 9334 fixe) : fetch-with-chrome prend
+  désormais un port libre et un profil par lancement (commit a79d5397)
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression validée : priorité 1, 340 / 382 fiches ; 350 fiches publiées en tout
+- Arrêt : non ; le lot 17 est complet

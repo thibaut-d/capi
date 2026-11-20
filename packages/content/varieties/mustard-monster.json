@@ -1,0 +1,309 @@
+{
+  "id": "mustard-monster",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mustard Monster",
+    "en": "Mustard Monster"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense jaune-brun, couleur moutarde"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Couleur moutarde, rare chez les superhots (Tummelsta)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "1 000 000 SHU en moyenne, pointes à 1,2 million selon Tummelsta ; 800 000 – 1 200 000 SHU selon Svenskafrön (en-tête 1 000 000)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 80-120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert profond, puis jaune-brun, couleur moutarde (Tummelsta) ; brun et jaune (Svenskafrön) ; Red Dragon indique rouge, sans description"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (Tummelsta)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « typically measures 4-6 cm in length » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Surface bosselée et irrégulière, avec bosses et plis, peau d'épaisseur moyenne (Tummelsta)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Base fruitée, touches de fruit tropical (Tummelsta) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur sournoise, qui monte sur plusieurs secondes (Tummelsta) ; pleine force après quelques secondes (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes, séchage en poudre (Tummelsta, Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 120-150 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "minNightC": 10,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « low cold tolerance and cannot handle temperature drops below 10°C » ; chiffre de vendeur"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur fruitée complexe derrière la brûlure (Tummelsta)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un fruit relève un ragoût pour beaucoup de monde (Tummelsta)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Fruits adaptés au séchage et aux sauces (Tummelsta)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Culture avancée, difficile (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre fortement conseillée en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sensible au froid : climat stable requis (Tummelsta)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 25-30 °C en 7 à 14 jours, tapis chauffant (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Pose des tuteurs : les branches cassent sous la charge (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Éclairage d'appoint les jours courts (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles ; hybride moderne selon Tummelsta et Svenskafrön."
+    },
+    "nameOrigin": {
+      "fr": "« Monster » renvoie à la chaleur extrême et « Mustard » à la couleur jaune-brun (Tummelsta) ; le nom évoque la couleur moutarde (Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/mustard-monster/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/mustard-tiger-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/mustard-monster-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            800000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mustard Monster (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/mustard-monster/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Mustard Monster (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/mustard-tiger-2/",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Mustard Monster Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/mustard-monster-chilli-seeds/",
+      "supports": [
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

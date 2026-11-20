@@ -1,0 +1,285 @@
+{
+  "id": "king-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "King Naga",
+    "en": "King Naga"
+  },
+  "subtitle": {
+    "fr": "Un Naga superhot aux gousses noueuses"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Naga du nord-est de l'Inde (ChiliLovers) ; collines du Nagaland (DiavoloPiccante)"
+      }
+    }
+  ],
+  "aliases": [
+    "Naga King"
+  ],
+  "related": [
+    "black-naga"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 200 000 SHU selon ChiliLovers ; 800 000 SHU selon DiavoloPiccante"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon dit « often exceeding 1,000,000 », sans borne haute ; SeedWise annonce 700 000 – 800 000 pour le Black Naga, forme chocolat ; forme Naga King Black (ChiliLovers) : 900 000 – 1 200 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : jusqu'à 150 cm (forme de base) ; 100 à 140 cm sur la page de la forme Black ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge (ChiliLovers) ; vert, puis rouge profond (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Peut dépasser 10 cm de long (ChiliLovers)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « kan bli över 10 cm långa » (peut dépasser 10 cm), borne haute non donnée ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Noueuses et ridées (ChiliLovers) ; noueuses, cloquées (Red Dragon)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, un peu fumée (ChiliLovers, Red Dragon)"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur explosive (ChiliLovers, Red Dragon)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et marinades, avec parcimonie (ChiliLovers) ; sauces piquantes, défis de piment (Red Dragon)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre ou véranda très chaude (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Sol bien drainé, engrais généreux pendant la saison (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un petit morceau chauffe toute la marmite (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Nord-est de l'Inde (ChiliLovers) ; collines du Nagaland, en Inde (DiavoloPiccante) ; Bangladesh supposé par SeedWise (« We believe the origin to be Bangladesh »), page du Black Naga présenté comme la version chocolat du King Naga ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "« King » renvoie à sa taille impressionnante et à sa présence dominante (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers la dit variante géante du Naga Morich ; DiavoloPiccante vend aussi une forme pêche, trouvée par hasard parmi des King Naga classiques, et ChiliLovers une forme Black, brune à presque noire."
+  },
+  "forms": [
+    {
+      "name": "Naga King Black",
+      "color": "black",
+      "suppliers": [
+        "chililovers"
+      ]
+    },
+    {
+      "name": "Semi King Naga Peach",
+      "color": "peach",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/naga-king-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/king-naga-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/260-semi-king-naga.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            800000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            800000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naga King (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/naga-king-2/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "tips",
+        "identity",
+        "aliases",
+        "closing",
+        "related",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "King Naga Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/king-naga-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semi King Naga (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/260-semi-king-naga.html",
+      "supports": [
+        "highlights",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Naga King Black (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/naga-king-black/",
+      "supports": [
+        "forms",
+        "closing",
+        "plant.heightCm"
+      ]
+    },
+    {
+      "title": "Semi king naga peach (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1089-semi-king-naga-peach.html",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    },
+    {
+      "title": "Black Naga (SeedWise, Refining Fire Chiles)",
+      "url": "https://www.seedwise.com/listing/375/black-naga",
+      "supports": [
+        "identity",
+        "scores.heat"
+      ]
+    }
+  ]
+}

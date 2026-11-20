@@ -1,0 +1,204 @@
+{
+  "id": "komodo-dragon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Komodo Dragon",
+    "en": "Komodo Dragon"
+  },
+  "subtitle": {
+    "fr": "Un superhot britannique, vendu chez Tesco en 2015"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "La plus forte chili cultivée commercialement au Royaume-Uni à sa sortie en 2015 (Bjarne's, forme Orange)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 à 2 000 000 SHU annoncés par Baumaux (forme Orange) ; 1 400 000 SHU selon Cayenne Diane"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres jamais mesurés ; Cayenne Diane n'est pas un semencier ; Bjarne's dit « over 1.500.000 Scoville » (forme Orange) ; Red Dragon dit seulement une chaleur élevée, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Red Dragon, forme Red) ; orange (Red Dragon, forme Orange)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Cayenne Diane, Red Dragon forme Orange, Baumaux forme Orange)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Fruitée d'abord, pleine force après une dizaine de secondes (Cayenne Diane) ; chaleur lente et sournoise (Red Dragon, forme Orange) ; lente montée jusqu'à l'explosion finale (Baumaux, forme Orange)"
+      }
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni : cultivée par Salvatore Genovese à Blunham, dans le Bedfordshire (Cayenne Diane) ; sortie en 2015 (Cayenne Diane, Bjarne's forme Orange) ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Cayenne Diane la dit « la plus récente variation » des 7 pot, naga et jolokia ; Bjarne's la réserve aux cultivateurs de superhots expérimentés. Red Dragon et Bjarne's la vendent en forme Red et en forme Orange."
+  },
+  "forms": [
+    {
+      "name": "Komodo Dragon Red",
+      "color": "red",
+      "suppliers": [
+        "reddragon",
+        "bjarnes"
+      ]
+    },
+    {
+      "name": "Komodo Dragon Orange",
+      "color": "orange",
+      "suppliers": [
+        "reddragon",
+        "bjarnes",
+        "baumaux"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/komodo-dragon-red-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chili-komodo-dragon-red-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306514-piment-komodo-dragon-orange-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            1400000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Komodo Dragon (Cayenne Diane)",
+      "url": "https://www.cayennediane.com/peppers/komodo-dragon-chilli/",
+      "supports": [
+        "subtitle",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Komodo Dragon Red Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/komodo-dragon-red-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "forms",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Komodo Dragon Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/komodo-dragon-orange-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "forms",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Komodo Dragon Orange - C chinense (Bjarne's)",
+      "url": "https://www.barney.dk/products/chili-komodo-dragon-orange-c-chinense",
+      "supports": [
+        "highlights",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Komodo Dragon Orange (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306514-piment-komodo-dragon-orange-c-chinense.html",
+      "supports": [
+        "taste",
+        "forms",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Komodo Dragon (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chili-komodo-dragon-red-c-chinense",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

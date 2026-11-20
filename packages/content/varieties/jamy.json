@@ -1,0 +1,298 @@
+{
+  "id": "jamy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jamy",
+    "en": "Jamy"
+  },
+  "subtitle": {
+    "fr": "Un baccatum orange, très productif"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte exceptionnellement riche (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU selon Tummelsta et Svenskafrön (en-tête 10 000 chez les deux) ; environ 30 000 – 50 000 SHU selon Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : environ 80 à 110 cm ; Tummelsta et Svenskafrön : 120 à 150 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, vigoureux (Tummelsta)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis orange chaud (Tummelsta) ; vert clair, jaune, puis orange vif (Chilibaron)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 3 cm de diamètre (Tummelsta)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « typically 2-3 cm in diameter » ; chiffre de vendeur, aucune mesure indépendante ; Chilibaron décrit des fruits longs, sans chiffre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit et rond, peau épaisse et charnue (Tummelsta) ; long, à paroi lisse (Chilibaron)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, agrumes, fruit tropical, douceur agréable (Tummelsta) ; fruitée, sucrée, légèrement agrumes (Chilibaron) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "tropical",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et nette (Tummelsta) ; chaleur immédiate (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Fraîche ou cuite, farcie au fromage, marinades jerk, sauces, riz (Tummelsta) ; sauces fraîches, farces, marinades (Svenskafrön) ; plats frais, sauces, chutneys (Chilibaron)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 75-90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Chilibaron ne donne aucun nombre de jours"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Facile à cultiver (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Chair épaisse, bonne à farcir (Tummelsta)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Se garde jusqu'à 3 ou 4 semaines au frais (Tummelsta)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination en 8 à 15 jours à 22-28 °C (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Nourris généreusement : forte production (Tummelsta)"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Arrose régulièrement et paille le sol (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Jamaïque selon Tummelsta et Svenskafrön (Tummelsta ajoute des gènes sud-américains) ; Amérique du Sud selon Chilibaron ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Abréviation de Jamaica (Tummelsta) ; nom tiré de l'île d'origine, la Jamaïque (Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/jamy/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/jamy-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/jamy/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jamy (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/jamy/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jamy (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/jamy/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jamy Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/jamy-chilisamen-2/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

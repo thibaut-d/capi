@@ -1,0 +1,284 @@
+{
+  "id": "jalaro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jalaro",
+    "en": "Jalaro"
+  },
+  "subtitle": {
+    "fr": "Le premier jalapeño jaune"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Premier jalapeño jaune du monde, lancé en 1992 (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Jaloro"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU annoncés par Tummelsta et Svenskafrön (en-tête 7 500 SHU chez les deux)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Bjarne's ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 70-90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune clair à jaune doré, puis rouge (Tummelsta) ; jaune clair, puis rouge (Svenskafrön) ; jaune, puis rouge vif (Bjarne's)"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 à 7,5 cm de long (Tummelsta)"
+      },
+      "range": [
+        6,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « 60-75 mm » ; chiffre de vendeur, aucune mesure indépendante ; Svenskafrön dit seulement « något större » (un peu plus gros) qu'un jalapeño vert"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, charnu, peau d'épaisseur moyenne, pendant en grappes (Tummelsta)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, douceur naturelle et fraîcheur (Tummelsta) ; très fruitée et savoureuse (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, sans montée progressive (Tummelsta) ; chaleur immédiate (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Au vinaigre, farcie, fraîche en tranches, séchée en flocons jaunes (Tummelsta) ; au vinaigre, fraîche en salsas, garniture colorée (Svenskafrön)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        65,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : 65-75 jours depuis le repiquage ; Svenskafrön : 65-75 jours, base non dite ; chiffres de vendeurs"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Résistante aux virus (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Facile à cultiver (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Récolte précoce parmi les piments (Tummelsta)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Récolte au stade jaune : couleur gardée, saveur plus douce (Tummelsta)"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Arrose régulièrement sans mouiller les feuilles : moins de maladies fongiques (Tummelsta)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Mis au point en 1992 par le Texas Agriculture Extension Service (Tummelsta, Svenskafrön), au Texas, aux États-Unis (Tummelsta)"
+    },
+    "breeder": {
+      "fr": "Texas Agriculture Extension Service (Tummelsta, Svenskafrön)"
+    },
+    "breederYear": 1992,
+    "nameOrigin": {
+      "fr": "Mot composé de « jalapeño » et de la couleur jaune (Tummelsta, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/jalaro/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/jalaro/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jaloro-c-annuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jalaro (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/jalaro/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jalaro (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/jalaro/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jaloro - C. annuum (Bjarne's)",
+      "url": "https://www.barney.dk/products/jaloro-c-annuum",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "taste.aromas",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

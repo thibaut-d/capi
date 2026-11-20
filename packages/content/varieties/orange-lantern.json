@@ -1,0 +1,233 @@
+{
+  "id": "orange-lantern",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Orange Lantern",
+    "en": "Orange Lantern"
+  },
+  "subtitle": {
+    "fr": "Un chinense orange aux fruits en lanternes"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Couronne large couverte de lanternes orange (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "150 000 – 250 000 SHU annoncés par ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's ne donne aucun chiffre ; la page Pepperworld n'a pas pu être lue (403, défi Cloudflare) et la page Hippy Seed Company du sources.md répond 404"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : environ 40 à 60 cm ; Bjarne's : jusqu'à 90-100 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et buissonnante (ChiliLovers) ; couronne large (Bjarne's)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Lanternes orange sur la plante (ChiliLovers, Bjarne's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange franc à maturité (ChiliLovers) ; orange (Bjarne's)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 cm de long, 3 cm de large (ChiliLovers)"
+      },
+      "range": [
+        4,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « ca 4 cm långa och 3 cm breda » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En goutte, pendant comme des lanternes (ChiliLovers) ; petits fruits en forme de lanterne (Bjarne's)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, fraîche et tropicale (ChiliLovers) ; goût proche de l'habanero (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, chutneys tropicaux, poudre orange après séchage (ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte riche, plante vigoureuse (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Va en pot ou en serre (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Belle plante aux lanternes orange (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pays-Bas, inspirée des habaneros caribéens (ChiliLovers) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Le nom vient de la forme et de la couleur du fruit, de petites lanternes orange (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers la dit variante orange de la Habanero Lemon, un peu lente au départ."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/orange-lantern-2-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/orange-lantern-chilli",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/orange-lantern-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        150000,
+        250000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            150000,
+            250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Lantern (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/orange-lantern-2-2/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Orange Lantern - C. chinense (Bjarne's)",
+      "url": "https://www.barney.dk/products/orange-lantern-chilli",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orange Lantern (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/orange-lantern-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

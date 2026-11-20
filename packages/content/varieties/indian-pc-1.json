@@ -1,0 +1,268 @@
+{
+  "id": "indian-pc-1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Indian PC-1",
+    "en": "Indian PC-1"
+  },
+  "subtitle": {
+    "fr": "Un annuum indien, fin et effilé, de type cayenne"
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Souvent présentée comme le piment le plus fort du monde, ce que Bjarne's et Gorol disent faux ; Trade Winds : allégation jamais confirmée"
+      }
+    }
+  ],
+  "aliases": [
+    "Indian PC 1",
+    "Tezpur PC-1"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "Environ 20 000 SHU selon Gorol ; 150 000 – 300 000 SHU selon Red Dragon"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; Trade Winds Fruit dit « moderate to spicy hot » sans chiffre et voit dans un « super-hot » Indian PC-1 une allégation jamais confirmée, peut-être un Jolokia ; Bjarne's : « Meget stærk chili » et « fejlagtig omtalt som verdens stærkeste »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        122
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : 0,8 à 1,2 m ; Red Dragon : jusqu'à 3-4 pieds (91 à 122 cm) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant (Red Dragon)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Gorol, Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 12 cm de long, 1 cm de large (Gorol)"
+      },
+      "range": [
+        10,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « asi 10-12 cm dlouhé a 1 cm široké » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, étroit (Gorol) ; fin et effilé (Trade Winds) ; fin, allongé (Red Dragon)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur sucrée et très relevée, arôme poivré (Gorol)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Plats et épice en Inde (Gorol) ; currys, chutneys, pickles (Red Dragon)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Trade Winds Fruit : 80-90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Red Dragon)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plants couverts de fruits à l'automne (Gorol)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur sucrée et très relevée (Gorol)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Inde (Trade Winds, Gorol, Red Dragon) ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Nom ambigu : Gorol cite les synonymes Tezpur PC-1 et Naga Jolokia (ce dernier jugé peu juste) ; Trade Winds Fruit dit presque tous les Indian PC-1 vendus de type annuum modérément fort, et mentionne un type frutescens supposé, rare."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/indian-pc-1-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/indian-pc-1-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/indian-pc-1",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            20000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            150000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Indian PC-1 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/indian-pc-1",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "aliases",
+        "closing",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Indian PC-1 Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/indian-pc-1-chilli-seeds/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Indian PC-1 Pepper (Trade Winds Fruit)",
+      "url": "https://www.tradewindsfruit.com/content/indian-pc1-pepper.htm",
+      "supports": [
+        "highlights",
+        "fruit.shape",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Indian PC 1 - C. annuum (Bjarne's)",
+      "url": "https://www.barney.dk/products/indian-pc-1-c-annuum",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
