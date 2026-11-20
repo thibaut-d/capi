@@ -1,0 +1,211 @@
+{
+  "id": "yesil-tatli",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; Red Dragon Seeds ne donne aucune hauteur ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à rouge vif, en passant par le jaune et l'orange (Chilibaron : « hellgrün über gelb und orange zu leuchtend rot ») ; rouge à maturité (Chilibaron : « rot » ; Red Dragon Seeds : « Red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 – 15 cm de long (Chilibaron : « 10–15 cm lang »)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 10–15 cm lang » ; Red Dragon Seeds ne donne aucune taille ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, légèrement courbés (Chilibaron : « länglich, leicht gebogen »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, aromatique, sans piquant (Chilibaron : « süss, aromatisch, ohne Schärfe ») ; arôme doux-fruité et doux (Chilibaron : « süss-fruchtiges, mildes Aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcis, grillés, rôtis, marinés ou frais (Chilibaron : « Füllen, Grillen, Braten, Einlegen oder frisch geniessen ») ; en salades et dans les plats méditerranéens (Chilibaron : « Salaten oder mediterranen Speisen »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Yesil Tatli",
+    "en": "Yesil Tatli"
+  },
+  "subtitle": {
+    "fr": "Un piment turc traditionnel, doux et sans piquant"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété de piment traditionnelle de Turquie, douce, sans piquant (Chilibaron : « traditionelle, milde Chilisorte aus der Türkei »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plantes vigoureuses, très productives (Chilibaron : « kräftig », « sehr reichlich »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Sans piquant (« ohne Schärfe »), 0 – 100 SHU (Chilibaron)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Se prête à farcir, griller, rôtir et manger frais (Chilibaron)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU chez Chilibaron (« 0-100 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « 1 » sur son échelle de 1 à 10+++ ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Chilibaron : « Herkunft: Türkei »)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom signifie vert et doux (Chilibaron : « Der Name bedeutet „grün und süss“ »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds ne donne que la couleur « Red » et la catégorie Annuum ; son onglet de description ne contient qu'une photo et son onglet « Growing Guide » est vide."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/yesil-tatli-chilisamen/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 12
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/yesil-tatli-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Yesil Tatli Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/yesil-tatli-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Yesil Tatli Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/yesil-tatli-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

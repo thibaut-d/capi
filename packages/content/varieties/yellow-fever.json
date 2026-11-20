@@ -1,0 +1,244 @@
+{
+  "id": "yellow-fever",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 80–100 cm » ; Peperhof : « Groot (+1 meter) », sans borne haute, non repris ; Fatalii Seeds : « quite compact plant », sans chiffre ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Assez compact selon Fatalii Seeds (« quite compact plant ») ; grand (« Groot (+1 meter) ») selon Peperhof"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fatalii Seeds : « looks very gorgeous with the yellow wrinkly pods »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à jaune vif (Chilibaron : « hellgrün zu leuchtend gelb ») ; jaune (Peperhof : « Geel » ; Fatalii Seeds : « yellow wrinkly pods »)"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm de long (Chilibaron : « 5–7 cm lang »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 5–7 cm lang » ; Peperhof et Fatalii Seeds ne donnent aucune taille ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très ridés, pointus (Chilibaron : « stark runzelig », « spitz zulaufend ») ; ridés (Fatalii Seeds : « wrinkly »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, tropical (Chilibaron : « fruchtig, tropisch »)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense et de longue durée (Chilibaron : « intensiven, lang anhaltenden Schärfe »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes, pâtes de piment, huiles pimentées (Chilibaron : « scharfe Saucen, Chilipasten und Gewürzöle ») ; cuisine superhot (Fatalii Seeds : « superhot cooking »)"
+      },
+      "tags": [
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Yellow Fever",
+    "en": "Yellow Fever"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot aux gousses jaunes ridées"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Superhot aux gousses jaunes ridées (Chilibaron, Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif (Fatalii Seeds : « Very prolific »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme fruité malgré la chaleur extrême (Chilibaron : « bleibt das Aroma angenehm fruchtig »)"
+      }
+    },
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Belle plante aux gousses jaunes ridées (Fatalii Seeds : « looks very gorgeous »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 200 000 SHU chez Chilibaron (« ca. 1’000’000–1’200’000 Scoville ») ; 1 000 000 – 1 500 000 SHU chez Peperhof (« 1.000.000 – 1.500.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Chilibaron écrit aussi « 10+++ » sur son échelle de 1 à 10 ; Fatalii Seeds : « Heat 5 / 5 », sans chiffre de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Bangladesh selon Peperhof (« Oorsprong Bangladesh ») ; aucun pays chez Chilibaron, qui écrit « Züchterauswahl (Superhot-Hybride) »"
+    }
+  },
+  "closing": {
+    "fr": "La page du forum The Hot Pepper consacrée à la Yellow Fever n'a pas pu être ouverte (403) : rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/yellow-fever-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-yellow-fever/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            1000000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Yellow Fever Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/yellow-fever-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Yellow Fever (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/yellow-fever/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Zaden Yellow Fever (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-yellow-fever/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

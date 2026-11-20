@@ -3800,3 +3800,100 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup, 1,2 min) verts
 - Progression : 648 fiches publiées
 - Arrêt : non ; le lot 31 est complet
+
+## Lot 32 — 2026-11-20 — priorité 2 (fin)
+
+- Fiches écrites (7) : wild-olive, yala-rela, yellow-fever, yesil-tatli, zazu, zorza, sugar-rush-peach
+- **Non écrites : yellow-fish**, doublon de fish-pepper (voir plus bas) ; jays-chocolate-ghost-scorpion, goan-button et sibirischer-hauspaprika non touchées (consigne)
+- Doublons vérifiés : **yellow-fish contre fish-pepper (publiée), non écrite** : Tummelsta (« a yellow variant that may have originated as a natural mutation from the classic striped Fish
+  Pepper », « compelling variant of the historic Fish Pepper ») et Svenskafrön (« en gul variant av den historiska Fish Pepper ») ne distinguent la plante que par la couleur (jaune-orange à
+  maturité, 5 000 – 30 000 SHU, 60 – 90 cm, 80 – 100 jours) ; le feuillage panaché et le pays sont ceux du Fish Pepper ; une simple couleur est une forme (REDACTION § 3.10). À traiter par la session
+  principale : forme « Yellow Fish » de fish-pepper (Tummelsta et Svenskafrön de plus au marché). **wild-olive contre rocoto-green-olive, brazilian-red-olive et rocoto-mini-olive** : annuum, hybride
+  Mattapeno × Mutant, fruits ronds presque noirs puis rouges (Tummelsta, Svenskafrön) ; ni les pubescens ni l'annuum brésilien ne sont cités : fiche à part, aucun related. **yesil-tatli contre les
+  poivrons turcs publiés** (aci-sivri, aci-kil, sivri-biber, corbaci, tekne-dolmasi, turkish-flower) : aucune page ne la relie à l'un d'eux ; fiche à part, aucun related. **sugar-rush-peach contre
+  sugar-rush-* : aucune fiche sugar-rush n'est publiée** (sugar-rush-amarillo et sugar-rush-stripey n'ont pas de fiche) ; peppapeach (Chris Fowler aussi) n'est cité par aucune page : aucun related.
+  yala-rela : sachet de deux variétés (Yala rouge, Rela jaune), écrit comme une seule fiche, dit au closing ; aucune fiche Yala ni Rela publiée. zorza : fusion déjà faite par le référentiel avec
+  zorza-irish-grown (Sow Diverse) ; alias du référentiel non repris (nom de page)
+- **sugar-rush-peach, aucun semencier au brouillon** : les pages « Sugar Rush Peach » des semenciers sont rangées par le relevé sous la lignée sugar-rush-amarillo (forme « peach »). Ouvertes et lues
+  (nom exact « Sugar Rush Peach », même plante : baccatum pêche) : Tummelsta, Svenskafrön, CoqHot, Chilibaron, Peperhof, ChiliLovers, Red Dragon Seeds, Gorol, Passion Piment, La Boîte à Graines,
+  Graines de Folie, Ferme du Bois Taillis, plus Fatalii Seeds (« Sugar Rush, Peach », hors lignée du relevé) : treize entrées à `market.suppliers`, `market.tier` « common » (valeur du validateur) ;
+  rangs CoqHot 51 et Red Dragon Seeds 41 recopiés de seed-bestsellers.json. Écartées (autres formes) : Svenskafrön « Sugar Rush Peach Giant », Red Dragon et Bjarne's « Peach Stripey », Gorol « Peach Stripey ».
+  À décider par la session principale : ces treize pages relèvent-elles de sugar-rush-peach ou de la lignée sugar-rush-amarillo du relevé (la fiche suit les noms de pages)
+- Méthode : sept fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque fiche relue contre ses pages, mot à mot, avant le gate ; copies des pages dans tmp/lot32/pages ; extracteur des tableaux
+  de Tummelsta et de Svenskafrön (en-tête « Snabbfakta », tableau « Odlingsinformation », FAQ, texte) lu ; un script a de plus vérifié que chaque citation entre « » figure dans une des pages copiées (corrections
+  faites : « süß » et non « süss » chez Chilibaron pour sugar-rush-peach, trois « » mal placés qui entouraient une traduction) ; la répartition des citations entre les pages d'une même parenthèse « (A, B) » a été
+  relue à la main. Base des jours : « Maturity time » / « Mognadstid » sans base (wild-olive 70 – 85, yala-rela 65 – 80, zazu 70 – 85 : `transplant`, estimé `vendor`) ; « Indicative Days to maturity: 60-90
+  days » de Sow Diverse sans base (zorza) ; sugar-rush-peach 120 – 180 jours de Tummelsta et de Svenskafrön sans base, « Total: 110 Tage » de Hot-Pain.de, « ca. 2,5 bis 3 Monate » de Chili-Pepper.de et « někdy
+  až 80-90 dní » de Gorol non repris, dits au why ; yellow-fever et yesil-tatli : aucun jour. Svenskafrön ne dit la base nulle part. Consignes génériques écartées : « The heat is immediate », « Greenhouse
+  cultivation », « extremely easy-to-grow … perfect for beginners », « No greenhouse required » et les plantes compagnes de Tummelsta, les semis et la culture de Tummelsta, de Svenskafrön et de ChiliLovers (mois de
+  semis, « Så här odlar du »), le « Sowing and cultivation » de Sow Diverse, la FAQ « variétés reproductibles » de CoqHot, le champ « Port : … » et la fiche de semis de la Ferme du Bois Taillis. « up to 5 feet
+  or taller » (Pepper Geek), « well over 5ft » (Red Dragon Seeds), « plus d'1,50 m » (CoqHot), « upp till 120 cm » (ChiliLovers), « Standaard (-1 meter) » et « Groot (+1 meter) » (Peperhof) : aucune borne, dits
+  au why. Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché : specialty pour six fiches, common pour sugar-rush-peach (valeurs du validateur). **Un heredoc vide a été lancé par
+  erreur dans Bash** (`cat > fichier <<'EOF'` suivi de `EOF`, sans contenu, fichier supprimé et remplacé par un .mjs écrit avec l'outil Write) ; une commande inerte `cat > /dev/null </dev/null` ; aucun autre.
+  Aucun Chrome lancé, aucun serveur resté ouvert (port 4321 libre avant le lancement des tests E2E)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : sugar-rush-peach (treize semenciers hors brouillon ; SHU 5 000 – 150 000, du « 5 000 - 15 000 » de Passion Piment au
+  « 30,000-150,000 » de Tummelsta et de Svenskafrön, force 2 sur la borne basse ; hauteur 80 – 180 réunie de dix pages ; fruit 6 – 13 cm réuni ; days 120 – 180 ; potRecommendedL 12 – 20 de deux « ab » de
+  forums ; Fatalii « much smaller than the other versions » contre 150 – 180 cm ; origine Pays de Galles contre Pérou ; origine du croisement contée de cinq façons, au closing ; « Capsicum frutescens » de La
+  Boîte à Graines ; closing long ; notes d'axe recopiées du référentiel, taste B, ease C, productivity B), yellow-fever (1 000 000 – 1 200 000 chez Chilibaron, 1 000 000 – 1 500 000 chez Peperhof, force 5 ;
+  « Groot (+1 meter) » non repris ; origine Bangladesh selon Peperhof, « Züchterauswahl (Superhot-Hybride) » selon Chilibaron ; page The Hot Pepper en 403 dite au closing ; aucun trait ; Fatalii cité en source
+  sans entrer au marché), zazu (`bellPepper` vrai d'après « pointed pepper », parois « thick enough » et « 0 Scoville » ; Svenskafrön « 10/10 (Brutalt stark) » à l'en-tête et au tableau contre « Utan någon
+  hetta alls » au texte, dit au caveat ; « hybrid » sans F1 ni stabilité), yala-rela (`bellPepper` faux : mini-poivrons à peau fine ; même écart « 10/10 » de Svenskafrön ; « 0-500 scoville » du sources.md absent
+  de la page lue ; deux variétés dans un sachet), zorza (« Indicative Days to maturity » de Sow Diverse, champ qui change d'une page à l'autre : 90-120 pour Ajvarski, 60-90 pour Zorza et Chervena Chuska ;
+  origine Ukraine selon Sow Diverse seul ; 0 – 500 de ChiliLovers ; `bellPepper` vrai ; heirloom au closing, stabilité inconnue ; rang 23 de Sow Diverse recopié), yesil-tatli (Red Dragon : seulement « Red » et
+  la catégorie Annuum, onglets de description et de culture vides ; rang 12 de Chilibaron recopié ; `bellPepper` faux), wild-olive (20 000 SHU au titre et à l'en-tête de Tummelsta, au tableau et à la FAQ de
+  Svenskafrön, dit au caveat ; 10 000 – 30 000 au texte des deux ; couleur « olive profonde, presque noire »)
+- Semenciers écartés : aucun du brouillon mécanique. Retirés du marché : aucun. Ajoutés à market.suppliers : treize pour sugar-rush-peach (voir plus haut). Pages hors référentiel des semenciers, citées en
+  source seulement : Fatalii Seeds (yellow-fever), Pepper Geek, Hot-Pain.de (deux fils) et Chili-Pepper.de (sugar-rush-peach)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - sow diverse : une autre page de produit lue pour vérifier si les champs de culture sont communs au site (Chervena Chuska, Ajvarski) ; Ferme du Bois Taillis : page Peppapeach Stripey lue de même (fiche
+    technique : valeurs propres à chaque produit sauf le port) ; pages de sugar-rush-peach absentes du sources.md : toutes sauf Fatalii, Pepper Geek et les trois fils de forum
+  - Non lues : forum The Hot Pepper (yellow-fever : 403, dit au closing) ; page Commons de l'image de sugar-rush-peach (404, non citée)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : wild-olive (Tummelsta : 20 000 SHU au titre et à l'en-tête ; Svenskafrön : 20 000 au tableau ; 60 – 80 cm ;
+  70 – 85 jours) ; yala-rela (Tummelsta : 40 – 60 cm, 65 – 80 jours, 8 – 10 cm × 4 cm ; Svenskafrön : « 0 Scoville » au texte et « 10/10 » à l'en-tête, aucun « 0-500 » retrouvé) ; yellow-fever (le sources.md
+  prête à Peperhof « > 1 m » : « Groot (+1 meter) » ; Chilibaron : « Schärfegrad (1–10+++): 10+++ » ; The Hot Pepper : 403) ; yellow-fish (Tummelsta : 15 000 SHU à l'en-tête, 60 – 90 cm, 80 – 100 jours ;
+  Wikipédia ne parle pas de variante jaune) ; yesil-tatli (« 1 » sur l'échelle de Chilibaron ; Red Dragon : seulement « Red ») ; zazu (Tummelsta : 50 – 70 cm, 70 – 85 jours, « hybrid », pas « heirloom » ;
+  Svenskafrön : « hybrid ») ; zorza (ChiliLovers : 40 – 50 cm, 0 – 500 SHU, 100 – 130 g ; Sow Diverse : 60 – 90 jours, « heirloom ») ; sugar-rush-peach (le sources.md ne cite ni Tummelsta, ni CoqHot, ni les
+  autres semenciers ; Pepper Geek : « 10,000-20,000 SHUs » estimé par l'auteur, « long à mûrir » ; la légende Commons n'a pas pu être lue ; « 10 000 à 100 000 SHU » du sources.md : aucun chiffre lu ne donne
+  100 000 comme borne haute, les pages vont de 5 000 à 150 000)
+- Corrections apportées au brouillon mécanique : wild-olive (10 000 – 30 000 au brouillon, Svenskafrön ajouté, force 2,5 inchangée) ; yala-rela (aucun SHU : 0 de Tummelsta et de Svenskafrön, force 1) ;
+  yellow-fever (aucun SHU : 1 000 000 – 1 500 000 de Chilibaron et de Peperhof, force 5) ; yesil-tatli (aucun SHU : 0 – 100 de Chilibaron, force 1) ; zazu (aucun SHU : 0 de Tummelsta, force 1) ; zorza
+  (aucun SHU : 0 – 500 de ChiliLovers, force 1) ; sugar-rush-peach (brouillon sans marché, sans espèce et sans SHU : treize semenciers, espèce baccatum, 5 000 – 150 000, force 2 ; notes taste, ease, productivity,
+  smallContainer et pruning recopiées du brouillon) ; yellow-fish non écrite
+- Forces lues sur une fourchette non mesurée : toutes basis vendor, grade D ; wild-olive, yellow-fever (fourchettes de deux vendeurs), sugar-rush-peach (fourchettes qui se contredisent entre vendeurs, un
+  vendeur à 5 000 – 15 000 contre 30 000 – 150 000 ; Pepper Geek 10 000 – 20 000 non vendeur, estimé sans mesure, dit au caveat) ; yala-rela, zazu, yesil-tatli, zorza (0 ou presque, un ou deux vendeurs)
+- Fiches pauvres : yellow-fever (aucun jour, deux pages décrites), yesil-tatli (une seule page décrite, Red Dragon sans description), zazu (aucune taille, aucun SHU de Svenskafrön)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : aucun
+- Cas non tranchés : yellow-fish — doublon de fish-pepper, forme jaune à verser · sugar-rush-peach — treize pages du relevé rangées sous sugar-rush-amarillo, fiche à part ou forme de la lignée · zazu — `bellPepper`
+  vrai ou faux (poivron pointu sans piquant, 0 SHU) · yala-rela — `bellPepper` faux, sachet de deux variétés · zorza — « Indicative Days to maturity » de Sow Diverse (champ possiblement commun aux pages) ·
+  yellow-fever — origine Bangladesh ou « Züchterauswahl », page The Hot Pepper non lue · sugar-rush-peach — plage 5 000 – 150 000 et force 2 sur le « 5 000 - 15 000 » d'un seul vendeur
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 3 248 avertissements), lint, typecheck, 570 tests, refs, jetons et build web (1 472 pages) verts ; **E2E : 121 / 122**, l'échec est
+  search.spec.ts:58 « une recherche sans résultat sur les Variétés dit « pas encore dans le catalogue » » (capture varietes-sans-resultat.png, 41 759 pixels, ratio 0,13) ; la suite relancée une seconde fois
+  donne le même résultat à l'identique (121 / 122, mêmes 41 759 pixels) ; l'image réelle montre un masque de suggestions « Peut-être » d'une ligne là où la référence en a un plus haut : la requête « zzzzz »
+  n'a plus les mêmes voisines avec Zazu et Zorza au catalogue (hypothèse, non vérifiée) ; port 4321 libre avant le lancement ; aucun test ni aucune référence modifié, rien à corriger dans les fiches
+- Contrôle du lot 32 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 32 — 2026-11-20 — lot entier, livré (7 fiches) — fin de la priorité 2
+
+- **0 FAIT NON SOURCÉ et 5 ERREURS sur 7 fiches** (lot 31 : 12 et 11) ; premier lot sans fait non
+  sourcé. Erreurs d'attribution ou de lecture : emplacements des 20 000 SHU de wild-olive, « ne les
+  décrivent pas séparément » pour un sachet dont chaque page donne la couleur de Yala et de Rela,
+  « très » et « tous les stades » prêtés aux deux pages de zorza, hauteur de La Boîte à Graines
+  oubliée (sugar-rush-peach)
+- sugar-rush-peach n'avait aucun semencier listé : le relevé rangeait ses pages sous la lignée
+  sugar-rush-amarillo (forme peach). Douze pages de ce nom exact lues, 13 semenciers au marché ;
+  plage 5 000 – 150 000 (le « 5 000 - 15 000 » de Passion Piment est bien écrit ainsi, seul chiffre de
+  sa page), note 2. Sugar Rush Amarillo, priorité 3, reste à écrire en tenant compte de cette fiche
+- **yellow-fish non écrite** : seule différence avec fish-pepper, la couleur ; forme « Yellow Fish »
+  ajoutée à fish-pepper, dossier versé
+- « The high yield » de Tummelsta revient sur plusieurs de ses pages : retiré de wild-olive (ses
+  forces passent au closing)
+- La capture « recherche sans résultat » est régénérée : les suggestions « Peut-être » (masquées)
+  tiennent sur une ligne depuis Zazu et Zorza, la page raccourcit
+- Le rédacteur a lancé un heredoc vide, sans effet ; le correcteur aucun
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122, 1,1 min) verts
+- Progression : 655 fiches publiées ; **fin de la priorité 2** (restent jays-chocolate-ghost-scorpion,
+  goan-button et sibirischer-hauspaprika, non écrites faute d'identité ou d'espèce)
+- Arrêt : oui, en attente de la décision du propriétaire pour la priorité 3

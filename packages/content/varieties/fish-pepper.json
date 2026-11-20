@@ -184,7 +184,16 @@
     ],
     "tier": "common"
   },
-  "forms": [],
+  "forms": [
+    {
+      "name": "Yellow Fish",
+      "color": "yellow",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron"
+      ]
+    }
+  ],
   "chili": {
     "species": "annuum",
     "scovilleShu": {
@@ -347,6 +356,22 @@
       "url": "https://grainesdefolie.com/piments/3647-4522-piment-fish-pepper-bio.html",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Yellow Fish Seeds (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/yellow-fish/",
+      "supports": [
+        "forms",
+        "market"
+      ]
+    },
+    {
+      "title": "Yellow Fish chilifrön (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/yellow-fish/",
+      "supports": [
+        "forms",
+        "market"
       ]
     }
   ],

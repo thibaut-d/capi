@@ -1,0 +1,229 @@
+{
+  "id": "zorza",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « ungefär 40–50 cm hög » ; Sow Diverse : « about 40 cm high », dans la plage ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, bas et stable (ChiliLovers : « kompakt », « låg, stadig planta ») ; nain (Sow Diverse : « dwarf plants »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Crème-blanc ou jaune clair à l'état immature, puis orange-rouge, puis rouge (ChiliLovers : « krämvit/ljusgul », « orange-röd », « röd ») ; vert pâle, puis blanc, puis orange délicat, enfin rouge mat (Sow Diverse : « pale green », « beautiful white », « delicate orange », « mat red »)"
+      },
+      "tags": [
+        "white",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "white",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques à pointe émoussée, de 100 à 130 g (ChiliLovers : « koniska med trubbig spets », « 100–130 g ») ; coniques, jusqu'à 130 g, à la peau épaisse et ferme, à la chair épaisse (Sow Diverse : « conical-shaped », « thick and firm skin », « thick flesh »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, de la douceur classique d'un poivron (ChiliLovers : « klassiskt paprikasöt ») ; plus frais et plus vert au stade crème-jaune clair, plus doux et plus plein à maturité (ChiliLovers : « friskare », « grönare », « mer sötma och fyllighet ») ; chair douce (Sow Diverse : « sweet and thick flesh »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Juteux, de caractère doux et rond (ChiliLovers : « saftig », « mild, rund karaktär »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcis (« sortens paradgren »), plats au four et gratins, salades et crudités, plats poêlés, pâtes et sauces tomate, rôtis ou mixés en sauce (ChiliLovers) ; mangeable à tous les stades de maturité (Sow Diverse : « eaten at any stage of ripeness »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sow Diverse : « Indicative Days to maturity: 60-90 days », base non dite ; ChiliLovers ne donne aucun nombre de jours (« mycket tidig ») ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante ; bloc identique à la page Chervena Chuska du même site"
+      }
+    }
+  },
+  "name": {
+    "fr": "Zorza",
+    "en": "Zorza"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux précoce, crème puis rouge"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Poivron doux précoce, utilisable à plusieurs stades de maturité (ChiliLovers, Sow Diverse)"
+      }
+    }
+  ],
+  "aliases": [
+    "Zorza Sweet Pepper Heirloom Irish grown"
+  ],
+  "related": [],
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Très précoce (ChiliLovers : « mycket tidig » ; Sow Diverse : « early variety »)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Utilisable à plusieurs stades (ChiliLovers : « användbar i flera stadier » ; Sow Diverse : « at any stage of ripeness »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Bons rendements (Sow Diverse : « good yields »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU chez ChiliLovers (« normalt 0–500 SHU », « Styrkeklass : Mild »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sow Diverse ne donne aucun chiffre de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Ukraine, selon Sow Diverse seul (« said to originate from Ukraine ») ; ChiliLovers ne dit pas l'origine"
+    }
+  },
+  "closing": {
+    "fr": "Sow Diverse la vend comme « heirloom » ; ses graines sont multipliées par un amateur à Cork, en Irlande (« not certified for commercial use »). ChiliLovers écrit que le nom « förekommer i flera frölinjer/marknader »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/zorza/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/zorza-pepper-heirloom",
+        "seen": "2026-11-20",
+        "bestsellerRank": 23
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Zorza Paprika (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/zorza/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Zorza Sweet Pepper Heirloom Irish grown (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/zorza-pepper-heirloom",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

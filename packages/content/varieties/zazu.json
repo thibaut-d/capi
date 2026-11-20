@@ -1,0 +1,222 @@
+{
+  "id": "zazu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 50 – 70 cm (« Plant height », « Höjd ») ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant (Tummelsta Chili : « compact and bushy form »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à jaune soleil (Tummelsta Chili : « from green to a warm, sunny yellow ») ; jaune à maturité (Svenskafrön : « Gul »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, en cône, pointus, dressés sur la plante, à la peau d'épaisseur moyenne (Tummelsta Chili : « medium-sized and cone-shaped with an elegant point », « grow upright », « medium thickness »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et fruité (Tummelsta Chili : « purely sweet and fruity ») ; doux (Svenskafrön : « ren, söt smakupplevelse »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Équilibre entre croquant et juteux (Tummelsta Chili : « a good balance between crispness and juiciness »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades, en fines tranches avec des dips ou sur une planche d'antipasti, en lanières pour les sautés, poêlé à l'huile d'olive avec ail et herbes, en snack ou en lunchbox (Tummelsta Chili) ; frais directement de la plante, en salades, poêlé (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 85 jours (« Maturity time », « Mognadstid »), base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Zazu",
+    "en": "Zazu"
+  },
+  "subtitle": {
+    "fr": "Un hybride annuum jaune, sans piquant"
+  },
+  "highlights": [
+    {
+      "icon": "snack",
+      "text": {
+        "fr": "Hybride annuum sans piquant, jaune à maturité (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Hybride créé pour un rendement élevé (Tummelsta Chili : « bred to give high yields »)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Bonne conservation après la récolte, au frais (Tummelsta Chili : « good shelf life after harvest if stored cool »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits dressés, récolte plus facile (Tummelsta Chili : « making harvesting easier »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU : « With 0 Scoville » au texte de Tummelsta Chili ; Svenskafrön : « Utan någon hetta alls », sans chiffre de SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête « Snabbfakta » et le tableau « Odlingsinformation » de Svenskafrön disent « 10/10 (Brutalt stark) » alors que son texte dit « Utan någon hetta alls »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Aucune page ne dit le lieu d'origine ; hybride (Tummelsta Chili : « Zazu is a hybrid » ; Svenskafrön : « Capsicum annuum-hybrid ») développé pour le climat européen (Svenskafrön : « utvecklats för det europeiska klimatet »)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la disent hybride ; aucune des deux pages ne dit si les graines se reproduisent."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/zazu/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/zazu/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Zazu (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/zazu/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Zazu (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/zazu/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
