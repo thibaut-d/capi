@@ -1,0 +1,222 @@
+{
+  "id": "nadapeno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : « 50 à 60 cm » ; Chilibaron : « ca. 70–90 cm » ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Robuste et compact (CoqHot)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, parfois légèrement violacé, puis rouge vif à pleine maturité (CoqHot) ; de vert à rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 à 8 cm de long (CoqHot) ; 6 – 8 cm (Chilibaron)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : « environ 7 à 8 cm de long » ; Chilibaron : « 6–8 cm lang » ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme typique de jalapeño, peau lisse, chair épaisse et croquante (CoqHot) ; parois épaisses, lisse (Chilibaron)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur végétale, fraîche et légèrement sucrée du jalapeño, sans brûlure (CoqHot) ; fruité, arôme typique de jalapeño sans piquant (Chilibaron)"
+      },
+      "tags": [
+        "vegetal",
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, nachos, pickles, jalapeño poppers, plats farcis, frais, grillé ou sauté (CoqHot) ; farcir, griller, mariner, salsas (Chilibaron)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Nadapeno",
+    "en": "Nadapeno"
+  },
+  "subtitle": {
+    "fr": "Un jalapeño américain sans aucune chaleur"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Le goût du jalapeño sans la moindre chaleur (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "jalapeno"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez CoqHot ; 0 – 100 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (CoqHot, Chilibaron)"
+    },
+    "nameOrigin": {
+      "fr": "« Nada » veut dire « rien » en espagnol, en référence à l'absence de piquant (CoqHot, Chilibaron)"
+    },
+    "breeder": {
+      "fr": "A. P. Whaley Seed Company, Wisconsin : plusieurs générations de sélection (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili vend « Jalapeno TAM » (Texas A&M, 1 000 – 3 500 SHU) et « Jalapeno Sweet » (hybride moderne, 500 – 1 000 SHU) : aucune page lue ne les relie à cette variété, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/nadapeno/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 38
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/nadapeno-chilisamen/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Nadapeno (CoqHot)",
+      "url": "https://www.coqhot.com/shop/nadapeno/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers",
+        "related"
+      ]
+    },
+    {
+      "title": "Nadapeno Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/nadapeno-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Jalapeno TAM (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-tam/",
+      "supports": [
+        "closing"
+      ]
+    },
+    {
+      "title": "Jalapeno Sweet (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/jalapeno-sweet/",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

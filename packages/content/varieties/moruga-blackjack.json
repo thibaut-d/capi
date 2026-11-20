@@ -1,0 +1,203 @@
+{
+  "id": "moruga-blackjack",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 90–120 cm » ; chiffre de vendeur, Red Dragon Seeds ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, parfois nuancé de violet, puis brun très foncé à noir chocolat (Gorol)"
+      },
+      "tags": [
+        "chocolate",
+        "black"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm de long (Gorol)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « délky 4–6 cm » ; chiffre de vendeur, Red Dragon Seeds ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds et dodus, souvent sans queue marquée (elle peut apparaître), surface très ridée et bosselée, chair ferme et charnue (Gorol)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et floral (Red Dragon Seeds) ; saveur fruitée intense, avec des notes de chocolat, de café et de fumée terreuse (Gorol)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "chocolate",
+        "smoky",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur brutale qui recouvre aussitôt la saveur, chaude et très durable (Gorol)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Moruga Blackjack",
+    "en": "Moruga Blackjack"
+  },
+  "subtitle": {
+    "fr": "Une variante brun très foncé du Trinidad Moruga Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Variante brun très foncé à noir chocolat du Trinidad Moruga Scorpion (Gorol)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "trinidad-moruga-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU à l'en-tête de Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Gorol écrit aussi « souvent 1,1 – 1,4 million » à son texte ; Red Dragon Seeds écrit que les fruits « can reach » des SHU qui « exceed 2,000,000 », sans borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Variante du Trinidad Moruga Scorpion, dont la variété mère a été nommée officiellement en 2012 à Trinidad (Gorol) ; Red Dragon Seeds le dit descendant du Trinidad Moruga Scorpion"
+    },
+    "nameOrigin": {
+      "fr": "« Blackjack » vient de la couleur brun très foncé à noir chocolat (Gorol)"
+    },
+    "breeder": {
+      "fr": "La variante « Blackjack » vient de l'atelier de Diego Drax (Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol l'appelle aussi « Chocolate Trinidad Moruga Scorpion » et écrit que, comme le Moruga Scorpion parent, elle demande une longue saison de végétation et un milieu chaud et stable (serre). Red Dragon Seeds la range parmi les « Dark Foliage Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/moruga-blackjack-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/moruga-blackjack-iso",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Moruga Blackjack Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/moruga-blackjack-chilli-seeds/",
+      "supports": [
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Moruga Blackjack – ISO (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/moruga-blackjack-iso",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

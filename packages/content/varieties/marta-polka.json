@@ -1,0 +1,210 @@
+{
+  "id": "marta-polka",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 40 – 60 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Tummelsta Chili, Svenskafrön)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune doré (Tummelsta Chili) ; jaune, doré (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "50 – 70 mm (Tummelsta Chili)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 50-70 mm » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Carrés, à parois épaisses (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré (Tummelsta Chili) ; saveur sucrée et fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en en-cas, en salade, en garniture de sandwichs, sauté ou grillé, farci de fromage frais, de houmous ou de chèvre, en lanières pour sautés et fajitas (Tummelsta Chili) ; frais en salade, sauté, grillé ou farci (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 90 days from transplanting » ; Svenskafrön : 90 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Marta Polka",
+    "en": "Marta Polka"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux polonais aux fruits jaune doré"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Poivron polonais mis au point pour le climat nord-européen (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU au texte de Tummelsta Chili ; 50 SHU au tableau de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili notent 50 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 1/10 (Mycket mild) » et son texte « nästan ingen hetta »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pologne (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Marta » est un prénom polonais (Svenskafrön ; « traditionnel » selon Tummelsta Chili) ; « Polka » renvoie à la patrie polonaise (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/marta-polka/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/marta-polka/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            100
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50,
+            50
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Marta Polka (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/marta-polka/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Marta Polka (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/marta-polka/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

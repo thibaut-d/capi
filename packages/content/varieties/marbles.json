@@ -1,0 +1,149 @@
+{
+  "id": "marbles",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds et Bjarne's : 30 – 45 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Nain, en petit monticule compact (Fatalii Seeds)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Crème, jaune, violet, orange et rouge, tous présents en même temps sur la plante (Fatalii Seeds) ; jaune, violet, orange, puis rouge feu (Bjarne's)"
+      },
+      "tags": [
+        "yellow",
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites billes rondes, à peine 1 cm de large, dressées en grappes (Fatalii Seeds) ; fruits de la taille d'une bille, au sommet de la plante (Bjarne's)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur très légère (Fatalii Seeds) ; « hot pepper » (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Entiers en pickles ou séchés sur un fil (Fatalii Seeds) ; piment d'ornement comestible (Bjarne's)"
+      },
+      "tags": [
+        "pickles",
+        "drying",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Marbles",
+    "en": "Marbles"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement nain aux fruits multicolores, obtenu à l'Oregon State University"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Obtenu à l'Oregon State University, publié en 1988 (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Oregon State University (Fatalii Seeds, Bjarne's)"
+    },
+    "breeder": {
+      "fr": "Jim Baggett, professeur émérite d'horticulture à l'Oregon State University (Bjarne's) ; publié en 1988 (Fatalii Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : difficulté 1, « the variety we hand to beginners », aussi bien à la fenêtre que dehors. Bjarne's écrit « hot pepper » alors que Fatalii Seeds dit la chaleur très légère : aucun chiffre de SHU lu."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/marbles/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/marbles-chili",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Marbles (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/marbles/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Marbles – Capsicum annum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/marbles-chili",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

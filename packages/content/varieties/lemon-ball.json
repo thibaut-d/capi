@@ -1,0 +1,229 @@
+{
+  "id": "lemon-ball",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu (Tummelsta Chili)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune citron vif (Tummelsta Chili) ; jaune (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 – 3 cm de diamètre (Tummelsta Chili)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 2-3 cm in diameter » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds, en boule (Tummelsta Chili) ; petits fruits ronds (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Citron et citron vert, avec une note florale fraîche (Tummelsta Chili) ; tons d'agrumes frais (Svenskafrön)"
+      },
+      "tags": [
+        "citrus",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili) ; chaleur rapide et directe (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en ceviche, en salsas hachées, entiers en pickles, en sauces maison (Tummelsta Chili) ; frais en ceviche et en salades, en sauces fruitées, en conserve (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The plant has low cold tolerance » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Lemon Ball",
+    "en": "Lemon Ball"
+  },
+  "subtitle": {
+    "fr": "Un baccatum jaune aux petits fruits ronds, du Pérou et de l'Équateur"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Petits fruits ronds au goût d'agrumes (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 20 000 SHU, et la FAQ de Svenskafrön dit aussi 20 000 (l'en-tête « Snabbfakta » de Svenskafrön dit « 4/10 (Medelstark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pérou et Équateur (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Lemon » pour le goût d'agrumes, « Ball » pour la forme ronde (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/lemon-ball/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-ball/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lemon Ball (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/lemon-ball/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lemon Ball (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-ball/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

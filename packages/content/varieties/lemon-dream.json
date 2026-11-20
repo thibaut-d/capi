@@ -1,0 +1,215 @@
+{
+  "id": "lemon-dream",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 45 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, nain (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune citron clair (Tummelsta Chili) ; jaune (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 – 5 cm (Tummelsta Chili)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 3-5 cm » ; chiffre de vendeur, Svenskafrön dit seulement « små, avlånga frukter » ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et effilés, fruits dressés (Tummelsta Chili) ; petits fruits allongés (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Purement sucré, sans note tranchante ni amère (Tummelsta Chili) ; saveur sucrée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en en-cas, en salade, en fines tranches sur la pizza, entiers sur un plateau de tapas (Tummelsta Chili) ; frais en en-cas, en salade, en accompagnement de sauces à tremper (Svenskafrön)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Lemon Dream",
+    "en": "Lemon Dream"
+  },
+  "subtitle": {
+    "fr": "Un annuum jaune citron, sans chaleur notable"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Poivron-snack jaune citron, à croquer frais (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU au texte de Tummelsta Chili ; 100 SHU au tableau de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili notent 100 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 1/10 (Mycket mild) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie à la couleur jaune citron des fruits (Tummelsta Chili, Svenskafrön) ; « Dream » à une saveur « drömligt » douce (Svenskafrön) ou à l'expérience de culture (Tummelsta Chili)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que la Royal Horticultural Society a reconnu la variété pour ses qualités de culture et son aspect ; Svenskafrön n'en dit rien."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/lemon-dream/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-dream/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lemon Dream (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/lemon-dream/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lemon Dream (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-dream/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

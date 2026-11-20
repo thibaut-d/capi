@@ -1,0 +1,225 @@
+{
+  "id": "moab-mustard-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un jaune moutarde (Tummelsta Chili) ; jaune, « muskatt » (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 8 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « between 5-8 cm long » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, surface bosselée, souvent une queue pointue ; fruits pendants (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön) ; moins fruité que le Ghost rouge, plus profond et complexe (Tummelsta Chili)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte graduellement, en 30 à 60 secondes (Tummelsta Chili) ; chaleur « smygande », qui s'accumule peu à peu (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, séché et réduit en poudre (Tummelsta Chili, Svenskafrön) ; la peau relativement fine permet de les sécher (Tummelsta Chili)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        130,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 130 – 150 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "MOAB Mustard Ghost",
+    "en": "MOAB Mustard Ghost"
+  },
+  "subtitle": {
+    "fr": "Un chinense belge jaune moutarde, croisement Red Ghost × Big Mustard Mama"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Créé par le Belge Jose Antoine, dit Ambiorix (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "big-mustard-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1,4 – 1,6 million de SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 1 500 000 SHU, et Tummelsta Chili dit « an average of 1.5 million » (l'en-tête « Snabbfakta » de Svenskafrön dit « 9/10 (Extremt stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Belgique (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« MOAB » renvoie à la couleur moutarde et à la parenté Ghost (Tummelsta Chili) ; « kan tolkas på flera sätt » (Svenskafrön), qui y voit la même couleur et la même parenté"
+    },
+    "breeder": {
+      "fr": "Jose Antoine, dit Ambiorix (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Parents : Red Ghost × Big Mustard Mama (Tummelsta Chili, Svenskafrön)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/moab-mustard-ghost/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/moab-mustard-ghost/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        1600000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1400000,
+            1600000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1400000,
+            1600000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "MOAB Mustard Ghost (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/moab-mustard-ghost/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "MOAB Mustard Ghost (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/moab-mustard-ghost/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

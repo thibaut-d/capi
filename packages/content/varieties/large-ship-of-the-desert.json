@@ -1,0 +1,213 @@
+{
+  "id": "large-ship-of-the-desert",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge profond à maturité (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "25 – 35 cm de long (Tummelsta Chili) ; « jusqu'à 35 cm » (Tummelsta Chili, Svenskafrön)"
+      },
+      "range": [
+        25,
+        35
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « a length of 25-35 cm » ; Svenskafrön dit seulement « upp till 35 centimeters längd », sans borne basse ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme longue et allongée ; les fruits pendent vers le bas (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré, caractère de paprika typique, une certaine note terreuse qui se renforce à la cuisson (Tummelsta Chili) ; saveur sucrée, plus intense à la torréfaction (Svenskafrön)"
+      },
+      "tags": [
+        "sweet",
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé, fumé ou rôti, farci de fromage, de viande ou de riz, frais en salade ou en grosses pièces grillées (Tummelsta Chili) ; rôti et pelé pour le « green chile stew » et les enchiladas, haché et congelé, farci (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Large Ship Of The Desert",
+    "en": "Large Ship Of The Desert"
+  },
+  "subtitle": {
+    "fr": "Un annuum du Nouveau-Mexique aux très longs fruits"
+  },
+  "highlights": [
+    {
+      "icon": "record",
+      "text": {
+        "fr": "Ancien détenteur du record Guinness du plus grand piment (Tummelsta Chili) ; l'a détenu ou disputé (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "numex-big-jim"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 2 500 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » et la FAQ de Svenskafrön notent 1 500 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 2/10 (Mild) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : Nouveau-Mexique (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que les fruits lourds demandent un tuteurage solide ; Svenskafrön dit la variété proche du Big Jim."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/large-ship-of-the-desert/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/large-ship-of-the-desert/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        2500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            2500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            2500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Large Ship Of The Desert (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/large-ship-of-the-desert/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Large Ship Of The Desert (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/large-ship-of-the-desert/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "related",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

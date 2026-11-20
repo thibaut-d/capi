@@ -1,0 +1,132 @@
+{
+  "id": "moruglah",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à orange ou rouge à pleine maturité (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Surface bosselée, certains phénotypes portent une queue (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "name": {
+    "fr": "Moruglah",
+    "en": "Moruglah"
+  },
+  "subtitle": {
+    "fr": "Un hybride chinense très fort, croisement Moruga Scorpion et Naglah"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Croisement de Moruga Scorpion et de Naglah, créé par des passionnés de piment (South Devon Chilli Farm)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "trinidad-moruga-scorpion",
+    "naglah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 000 000 SHU chez South Devon Chilli Farm"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page de Gorol « Chocolate Moruglah SLP » (1 500 000 – 1 800 000 SHU) n'est pas reprise"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Hybride créé par des passionnés de piment, lieu non dit (South Devon Chilli Farm)"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm : génération filiale inconnue, gousses assez uniformes, mais la lignée peut ne pas être entièrement stable. Gorol vend « Chocolate Moruglah SLP » : croisement de Trinidad Scorpion Moruga Yellow et 7 Pot Douglah, 1 500 000 – 1 800 000 SHU, fruits caramel à brun clair malgré une couleur « chocolat » à l'en-tête ; on ne sait pas si c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/moruglah-chilli-seeds-copy",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Moruglah Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/moruglah-chilli-seeds-copy",
+      "supports": [
+        "highlights",
+        "fruit",
+        "related",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chocolate Moruglah SLP (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/chocolate-moruglah-slp",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

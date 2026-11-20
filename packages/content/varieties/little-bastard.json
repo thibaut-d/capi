@@ -1,0 +1,175 @@
+{
+  "id": "little-bastard",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        130
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,3 metru » ; chiffre de vendeur, DiavoloPiccante ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis orange, puis rouge (Gorol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, en forme de tonnelet, ridés (Gorol)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Plutôt épicé, avec des notes fruitées et de l'arôme (Gorol) ; arôme intense à l'ouverture du fruit (DiavoloPiccante)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur assez locale, on a l'impression que les piments corrodent un trou dans la langue (Gorol)"
+      }
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Little Bastard",
+    "en": "Little Bastard"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge aux fruits minuscules"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur assez locale : « les piments semblent corroder un trou dans la langue » (Gorol)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU à l'en-tête de Gorol ; 1 400 000 SHU chez DiavoloPiccante et « officiellement environ 1,4 million » au texte de Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Italie (Gorol) ; Gorol n'a pas trouvé d'information sur sa création ; DiavoloPiccante la dit « di casa Chili Riot » ; Gorol n'a pas retrouvé son histoire et la croit un croisement renommé"
+    }
+  },
+  "closing": {
+    "fr": "Fruits « molto piccolo » (DiavoloPiccante) ; Gorol : « 3-4 » de long (unité non écrite) et pas plus de 2 cm de large. Gorol écrit ne pas avoir retrouvé son histoire et pense à « un croisement probablement rebaptisé »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/229-little-bastard.html",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/little-bastard",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1400000,
+            1400000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Little Bastard (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/229-little-bastard.html",
+      "supports": [
+        "highlights",
+        "closing",
+        "taste.aromas",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Little Bastard (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/little-bastard",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

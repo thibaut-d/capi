@@ -1,0 +1,134 @@
+{
+  "id": "lord-voldemort-moruga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact et touffu (Bjarne's) ; touffu (Red Dragon Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun foncé, presque noir (Bjarne's) ; brun foncé ou brun rougeâtre à maturité (Red Dragon Seeds)"
+      },
+      "tags": [
+        "chocolate",
+        "black"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits noueux avec la « queue » classique (Bjarne's) ; bosselés et ridés (Red Dragon Seeds)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Intense, fumée et un peu fruitée (Bjarne's)"
+      },
+      "tags": [
+        "smoky",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "La saveur ne dure qu'un court instant avant que la chaleur n'arrive (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, salsas et plats épicés (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Lord Voldemort x Moruga Brown",
+    "en": "Lord Voldemort x Moruga Brown"
+  },
+  "subtitle": {
+    "fr": "Un hybride chinense brun foncé, croisement Lord Voldemort et Moruga Brown"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "« Deux des piments les plus méchants dans une seule plante » (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Lord Voldermort x Moruga Brown"
+  ],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Force : Bjarne's écrit « estimeret 1.500.000+ SHU » et Red Dragon Seeds « likely reaching well over 1 million » ; aucune page ne donne de borne basse, donc ni plage ni note de force. Red Dragon Seeds écrit que le croisement est « likely » entre Lord Voldemort et Moruga Scorpion Brown. Bjarne's : convient à la serre ou aux grands pots ; page indiquée en rupture de stock."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/lord-voldermort-moruga-brown-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/lord-voldemort-x-moruga-brown-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lord Voldemort x Moruga Brown – Frø (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/lord-voldemort-x-moruga-brown-c-chinense",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lord Voldermort x Moruga Brown Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/lord-voldermort-moruga-brown-chilli-seeds/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "closing",
+        "aliases",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

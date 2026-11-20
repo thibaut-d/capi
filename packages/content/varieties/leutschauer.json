@@ -1,0 +1,204 @@
+{
+  "id": "leutschauer",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe : ca. 50–70 cm » ; Red Dragon Seeds dit seulement « grows to a medium size » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Chilibaron)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif (Red Dragon Seeds) ; de vert à rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 pouces de long (Red Dragon Seeds) ; 8 – 12 cm de long (Chilibaron)"
+      },
+      "range": [
+        8,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Red Dragon Seeds : « about 4-6 inches long » (soit environ 10 – 15 cm) ; Chilibaron : « 8–12 cm lang » ; les deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fins et effilés (Red Dragon Seeds) ; étroits, en pointe (Chilibaron)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur profonde et fumée (Red Dragon Seeds) ; aromatique, fruité, à piquant léger (Chilibaron)"
+      },
+      "tags": [
+        "smoky",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en poudre de paprika, cuisine hongroise (Red Dragon Seeds) ; séché, fumé, en assaisonnement et en poudre de paprika (Chilibaron)"
+      },
+      "tags": [
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Leutschauer Paprika",
+    "en": "Leutschauer Paprika"
+  },
+  "subtitle": {
+    "fr": "Un annuum traditionnel, séché et moulu en poudre de paprika"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété traditionnelle séchée et moulue en poudre de paprika (Red Dragon Seeds, Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Leutschauer Schotenpfeffer"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 2 000 SHU chez Red Dragon Seeds ; environ 5 000 – 10 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui ne se recoupent pas : Red Dragon Seeds « around 1,000 to 2,000 Scoville », Chilibaron « ca. 5'000–10'000 Scoville » (et « mild » à sa fiche technique) ; la force se lit sur la borne basse de Red Dragon Seeds"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Leutschau, aujourd'hui en Slovaquie (Red Dragon Seeds) ; Hongrie (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds la dit variété traditionnelle (« heirloom ») de Leutschau ; Chilibaron la dit variété hongroise traditionnelle, employée depuis des siècles pour le paprika."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/leutschauer-schotenpfeffer-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/leutschauer-paprika-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Leutschauer Paprika Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/leutschauer-paprika-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Leutschauer Schotenpfeffer Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/leutschauer-schotenpfeffer-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "aliases",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

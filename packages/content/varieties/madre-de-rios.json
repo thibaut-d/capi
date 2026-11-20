@@ -1,0 +1,221 @@
+{
+  "id": "madre-de-rios",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : « ca. 100–120 cm » ; HR Seeds : « 3+ feet tall but often times … around 2 feet » et « around 29 inches tall » en pot ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu (HR Seeds) ; dense (Fatalii Seeds) ; vigoureux et ramifié (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge (Fatalii Seeds, HR Seeds) ; de vert à orange puis rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "À peine 1 cm de large (Fatalii Seeds) ; 1/4 à 1/2 pouce de long (HR Seeds) ; 1,5 – 2,5 cm de long (Chilibaron)"
+      },
+      "range": [
+        0.6,
+        2.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Fatalii Seeds : « barely a centimetre across » ; HR Seeds : « 1/4 to 1/2 inch long » ; Chilibaron : « 1.5–2.5 cm lang » ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, presque ronds, avec une petite pointe, dressés (Fatalii Seeds) ; en forme de goutte, lisses, dressés (Chilibaron) ; paroi fine (HR Seeds)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Poivré plutôt que sucré, avec une pointe de tomate séchée (Fatalii Seeds) ; fruité, frais, aromatique (Chilibaron)"
+      },
+      "tags": [
+        "tomato",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur élevée pour l'espèce et rapide (Fatalii Seeds) ; forte morsure (HR Seeds) ; persistante (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché, en flocons et en poudre (Fatalii Seeds) ; sauces et pâtes d'épices (Chilibaron)"
+      },
+      "tags": [
+        "flakes",
+        "powder",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "HR Seeds : « perennial » et « Plants can live for many years in pots », avec hivernage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Madre de Rios",
+    "en": "Madre de Rios"
+  },
+  "subtitle": {
+    "fr": "Un frutescens sauvage à petits fruits dressés, donné pour amazonien"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Type sauvage vendu comme amazonien, dont l'histoire de collecte n'a jamais été bien documentée (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 – 100 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; HR Seeds n'est pas au référentiel des semenciers et donne 80 500 – 135 000+ SHU, borne haute ouverte, non reprise ; Fatalii Seeds ne donne aucun chiffre et note « Heat 4 / 5 » : « high for the species and it arrives fast »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amazonie (HR Seeds, Chilibaron) ; Fatalii Seeds : vendu comme type sauvage amazonien, collecte jamais documentée"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : difficulté 1 (« easy to grow »), se prête à la taille en bonchi ; HR Seeds : « advanced grow », supports solides pour les plantes touffues, fruits en général dès la première année, sinon il faut hiverner la plante. HR Seeds écrit « Open pollinated »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/madre-de-rios/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 18
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/madre-de-rios-chilisamen-2/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        70000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            70000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Madre de Rios (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/madre-de-rios/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Madre de Rios Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/madre-de-rios-pepper",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.sensation",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Madre de Rios Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/madre-de-rios-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

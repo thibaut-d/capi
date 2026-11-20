@@ -1,0 +1,142 @@
+{
+  "id": "mira",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact (Sea Spring Seeds, Boutique Végétale)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune au rouge (Sea Spring Seeds) ; vert, puis jaune, enfin rouge (Boutique Végétale)"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de large et un peu plus de 10 cm de long (Sea Spring Seeds) ; 15 à 17 cm (Boutique Végétale)"
+      },
+      "range": [
+        10,
+        17
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds : « about 6cm wide and just over 10cm long » ; Boutique Végétale : « 15 à 17 cm » ; les deux chiffres de vendeurs réunis, aucune mesure indépendante ; Sea Spring dit « just over 10cm » : 10 est un plancher approché"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros cônes, fruits à peu près dressés, groupés au sommet de la plante (Sea Spring Seeds) ; coniques (Boutique Végétale)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chair très épaisse, sucrée et juteuse (Sea Spring Seeds) ; chair épaisse et sucrée (Boutique Végétale)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Mira",
+    "en": "Mira"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux très compact, jaune puis rouge"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Poivron très compact, pour les petits espaces : « ideal where space is limited » (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Poivron Mira"
+  ],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Europe de l'Est (Sea Spring Seeds : « an Eastern European immigrant ») ; Pologne (Boutique Végétale)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds : plante « extremely short – less than 30cm », pour les petites serres et tunnels, en pots d'au moins 7,5 litres et avec un soutien pour ne pas tomber. Boutique Végétale : variété précoce, « très prisée en culture industrielle »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/mira-sweet-pepper-seed/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/poivron-mira-capsicum-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Mira sweet pepper (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/mira-sweet-pepper-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Poivron Mira – Capsicum annuum (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/poivron-mira-capsicum-annuum",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "aliases",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

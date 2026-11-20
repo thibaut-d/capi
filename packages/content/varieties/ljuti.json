@@ -1,0 +1,84 @@
+{
+  "id": "ljuti",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune (Bjarne's)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "name": {
+    "fr": "Ljuti",
+    "en": "Ljuti"
+  },
+  "subtitle": {
+    "fr": "Un annuum de Serbie et de Croatie, proche du cayenne"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût et force très proches du cayenne (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Serbie et Croatie (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's : « beaucoup de fruits » ; page indiquée en rupture de stock. Une seule page lue : celle de Pepperworld n'a pas pu être ouverte (403, puis défi Cloudflare)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/ljuti-c-annuum",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/ljuti-chili-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ljuti – C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/ljuti-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

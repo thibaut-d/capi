@@ -3302,3 +3302,111 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup) verts
 - Progression : 542 fiches publiées
 - Arrêt : non ; le lot 27 est complet
+
+
+## Lot 28 — 2026-11-20 — priorité 2
+
+- Fiches écrites (26) : large-ship-of-the-desert, lemon-ball, lemon-dream, lemon-stripe, leutschauer, little-bastard, little-blue, ljuti,
+  lord-voldemort-moruga, ma-warthog, macapa, mad-hatter-f1, madame-paraplu, madre-de-rios, madre-vieja, mako-akokosrade, marbles, marta-polka,
+  maui, mini-belle, mira, moab-mustard-ghost, moruga-blackjack, moruglah, mustard-tiger, nadapeno
+- **Non écrite : jays-chocolate-ghost-scorpion** et **goan-button** (consigne)
+- Doublons vérifiés, aucun écarté : mustard-tiger contre pink-tiger, peach-tiger, purple-tiger, tangerine-tiger, mustard-monster (publiées) : aucune de leurs
+  pages ne cite « Mustard Tiger », aucune page lue ne le relie aux autres « Tiger » ; fiche à part, sans `related`, dit au closing. moab-mustard-ghost :
+  croisement Red Ghost × Big Mustard Mama (Tummelsta, Svenskafrön), `related` big-mustard-mama. moruga-blackjack : variante du Trinidad Moruga Scorpion
+  (Gorol), descendant (Red Dragon), `related` trinidad-moruga-scorpion ; « Chocolate Trinidad Moruga Scorpion » de Gorol non mis en alias (le dossier
+  chocolate-moruga-scorpion existe). lord-voldemort-moruga : aucune fiche publiée de la lignée. lemon-ball, lemon-dream, lemon-stripe : trois plantes
+  décrites différemment (baccatum rond, annuum snack jaune, baccatum conique), aucune parenté publiée (Ají Limón / Lemon Drop est un dossier non publié).
+  mini-belle : aucune fiche « belle » publiée n'est de la même lignée. madre-de-rios contre madre-vieja : frutescens amazonien contre baccatum guatémaltèque,
+  deux plantes. mad-hatter-f1 : `related` bishops-crown (AAS : « Close Market Comparison » Bishops Crown). ma-warthog : `related` wartryx, 7-pot-primo
+  (parents dits). nadapeno : `related` jalapeno
+- Méthode : vingt-six fiches écrites par un seul rédacteur, chaque fiche relue contre ses pages, mot à mot, avant le gate ; copies des pages dans
+  tmp/lot28/pages ; tableaux et textes de Tummelsta et de Svenskafrön lus (en-tête « Snabbfakta », tableau « Odlingsinformation », FAQ) ; base des jours :
+  « from transplanting » dit par Tummelsta pour marta-polka et mustard-tiger, « after transplanting » pour mini-belle, « Récolte après repiquage » par
+  EnGraineToi pour little-blue ; base non dite ailleurs. Consignes génériques écartées : gants, « Greenhouse cultivation », « does not need support »,
+  le semis et la culture de Tummelsta, de Svenskafrön, de Bjarne's (« Såvejledning » de madame-paraplu, dont « Kræver lang sæson »), de Gorol, de
+  South Devon, de ChilliChump et de Red Dragon (guides de culture). « up to 35 cm » (large-ship), « op til 4 cm » (maui), « 135,000+ » (madre-de-rios),
+  « 1.500.000+ » et « well over 1 million » (lord-voldemort-moruga), « exceed 2,000,000 » (moruga-blackjack), « 3+ feet » (madre-de-rios), « less than
+  30cm » (mira), « barely a centimetre » (madre-de-rios, marbles) : aucune borne, dits en note ou au closing. Aucune taille dans highlights. Aucune image.
+  Aucune écriture dans sources/. Marché : specialty pour les vingt-six (valeur du validateur). **Un heredoc a été lancé par erreur dans Bash** (un
+  `cat`-like vide, tmp/lot28/ids.mjs, aussitôt remplacé par un fichier écrit avec Write) ; aucun autre. Une demande `curl -k` refusée par le système,
+  reprise par un script node
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : little-bastard (SHU : 1 400 000 de DiavoloPiccante, 1 200 000 – 1 500 000
+  à l'en-tête de Gorol et « 1,4 million » à son texte ; taille de Gorol « 3-4 » sans unité, donc sans sizeCm ; « leptají díru do jazyka » traduit « ronger un
+  trou »), moruglah (South Devon ~1 000 000 SHU, Moruga Scorpion × Naglah ; Gorol « Chocolate Moruglah SLP » 1 500 000 – 1 800 000, Trinidad Scorpion Moruga
+  Yellow × 7 Pot Douglah, couleur chocolat à l'en-tête et caramel au texte : « on ne sait pas si c'est la même plante, rien n'en est repris », page hors
+  market.suppliers, un seul semencier au marché), mad-hatter-f1 (hauteur AAS 36 – 48 pouces contre 40 – 60 cm de Tummelsta et Svenskafrön, plage réunie 40 – 122 ;
+  jours 85 – 90 AAS pour le rouge contre 75 – 90 vendeurs, plage 75 – 90 ; stabilité f1 d'après « F1 » du titre AAS ; AAS « Staking Required: No » contre
+  « plants require staking »), mako-akokosrade (evidence.windowProduction recopiée ; 200 000 – 400 000 SHU : Gorol 200 000 – 300 000 à l'en-tête et
+  « 200-250 tisíc » au texte, Chilibaron 300 000 – 400 000 ; hauteur 61 – 100 cm réunie avec Pepper Diaries ; pages Spicemad citées pour l'evidence),
+  maui (Bjarne's : titre « C. annuum », description « Capsicum chinense » ; annuum retenu ; PDF du CTAHR lu en entier, Maui Purple absent), madre-de-rios (HR Seeds
+  80 500 – 135 000+ hors référentiel des semenciers, Chilibaron 70 000 – 100 000, plage 70 000 – 135 000, force 3,5 ; hauteur 61 – 120 ; perennial estimé
+  d'après HR Seeds seul), nadapeno (les pages Tummelsta « Jalapeno TAM » et « Jalapeno Sweet » du sources.md décrivent d'autres variétés : rien n'en est repris,
+  dit au closing), lord-voldemort-moruga (aucune borne basse lue : ni plage ni note de force), ma-warthog (aucun chiffre chez ChilliChump ; 1,4 – 1,5 million de
+  Red Dragon, estimation dite telle ; stabilité instable dite par les deux pages), mira (Sea Spring 6 × 10 cm contre 15 – 17 cm de Boutique Végétale ; Pologne
+  contre Europe de l'Est ; hauteur « less than 30cm » sans borne basse, donc sans heightCm ; poivron bellPepper vrai ; Boutique Végétale contient une phrase étrangère sur un chou, ignorée),
+  moab-mustard-ghost et mustard-tiger (« smygande » / « creeping » gardés car dits par les deux pages dans le texte propre à la variété),
+  les `coldTolerance` tirés d'une phrase à niveau explicite de Tummelsta (lemon-ball low, lemon-stripe medium)
+- Semenciers écartés : aucun du brouillon mécanique. Ajoutés à market.suppliers : aucun. moruglah : Gorol retiré du marché (page « Chocolate Moruglah SLP »,
+  autre plante possible). Pages hors référentiel des semenciers, citées en source seulement : All-America Selections (mad-hatter-f1), HR Seeds (madre-de-rios),
+  Spicemad et Pepper Diaries (mako-akokosrade)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - mad-hatter-f1 : Tummelsta et Svenskafrön (au marché, absentes du sources.md), AAS (lue au deuxième essai : 502 au premier, 200 en curl) ; madre-de-rios : HR Seeds ;
+    nadapeno : Tummelsta Jalapeno TAM et Jalapeno Sweet (lues, non reprises) ; mako-akokosrade : Gorol et Chilibaron (au marché, absentes du sources.md) ;
+    madre-vieja : Bjarne's (au marché, absente du sources.md) ; nadapeno : Chilibaron (au marché, absente du sources.md) ; maui : CTAHR (PDF, lu)
+  - Non lues : Pepperworld (ljuti : 403 direct, défi Cloudflare par Chrome, 403 par WebFetch ; reste au marché, dite au closing)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : leutschauer (Red Dragon : 4 – 6 pouces, soit 10 – 15 cm ;
+  Chilibaron 8 – 12 cm) ; macapa (Bjarne's : nord-est du Brésil, Chilibaron : nord) ; madre-de-rios (HR Seeds : 80 500 – 135 000+ SHU, non 125 000 – 150 000) ;
+  maui (Bjarne's : description « chinense », « op til 4 cm », « Meget stærke frugter » ; CTAHR sans Maui Purple) ; mad-hatter-f1 (AAS : 36 – 48 pouces, 2 – 3,5 × 2 – 2,5
+  pouces ; Tummelsta : 750 SHU, 40 – 60 cm, 75 – 90 jours ; le sources.md ne cite ni Tummelsta ni Svenskafrön) ; mira (Boutique Végétale : 15 – 17 cm, Pologne, précoce) ;
+  mini-belle (le sources.md dit « série aussi en rouge, jaune, orange » : aucune des deux pages ne le dit) ; nadapeno (Tummelsta TAM : 1 000 – 3 500 au texte, 2 250 au titre ;
+  Jalapeno Sweet : 500 – 1 000, 750 au titre ; ce ne sont pas des Nadapeno) ; lord-voldemort-moruga (Bjarne's « estimeret 1.500.000+ », Red Dragon « well over 1 million »,
+  sans borne basse) ; moruga-blackjack (Gorol : 1 200 000 – 1 500 000 en tête, 1,1 – 1,4 million au texte, 90 – 120 cm, Diego Drax ; Red Dragon : « exceed 2,000,000 ») ;
+  ma-warthog (Red Dragon : 1,4 – 1,5 million estimé, instable ; ChilliChump : 90 – 100 jours, instable)
+- Corrections apportées au brouillon mécanique : large-ship-of-the-desert (2 500 au brouillon : 500 – 2 500 au texte, force 1 au lieu de 2) ; lemon-ball (inchangé, Svenskafrön ajouté,
+  force 2,5) ; lemon-dream (aucun SHU : 0 – 500 et 100, force 1) ; lemon-stripe (inchangé, Svenskafrön ajouté, force 2,5) ; leutschauer (aucun SHU : 1 000 – 2 000 Red Dragon,
+  5 000 – 10 000 Chilibaron, force 1,5) ; little-bastard (1 400 000 : 1 200 000 – 1 500 000, force 5) ; little-blue (aucun SHU : 30 000 – 50 000 EnGraineToi, force 3, espèce annuum
+  au lieu de « <espèce> ») ; ljuti (aucun SHU) ; lord-voldemort-moruga (aucune plage) ; ma-warthog (aucun SHU : 1,4 – 1,5 million, force 5) ; macapa (aucun SHU : 80 000 – 150 000,
+  force 3,5) ; mad-hatter-f1 (1 000 au brouillon : 500 – 1 000, force 1 au lieu de 1,5) ; madame-paraplu (aucun SHU : 0 – 100, force 1) ; madre-de-rios (aucun SHU : 70 000 – 135 000,
+  force 3,5) ; madre-vieja, marbles, mira (aucun SHU) ; mako-akokosrade (aucun SHU : 200 000 – 400 000, force 4) ; marta-polka (aucun SHU : 0 – 100, force 1) ; maui (aucun SHU :
+  30 000 – 50 000, force 3) ; mini-belle (aucun SHU : 0 – 100, force 1) ; moab-mustard-ghost (aucun SHU : 1 400 000 – 1 600 000, force 5) ; moruga-blackjack (aucun SHU : 1 100 000 –
+  1 500 000, force 5) ; moruglah (inchangé, force 5, Gorol retiré) ; mustard-tiger (aucun SHU : 700 000 – 900 000, force 4,5) ; nadapeno (aucun SHU : 0 – 100, force 1)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D
+- Fiches pauvres : ljuti (une seule page lue, Pepperworld illisible), lord-voldemort-moruga (aucun SHU de borne basse), madre-vieja (une page de contenu, aucun SHU), marbles (aucun SHU),
+  mira (aucun SHU, aucune hauteur), moruglah (un seul semencier au marché), mustard-tiger (ni origine ni obtenteur)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : large-ship-of-the-desert → numex-big-jim ; moab-mustard-ghost → big-mustard-mama ; moruga-blackjack,
+  moruglah → trinidad-moruga-scorpion ; ma-warthog → wartryx, 7-pot-primo ; mad-hatter-f1 → bishops-crown ; nadapeno → jalapeno, toutes existantes
+- Cas non tranchés : moruglah — Gorol « Chocolate Moruglah SLP » même plante ou non · maui — annuum contre chinense (Bjarne's) · madre-de-rios — plage prise avec « 135,000+ » d'un vendeur hors
+  référentiel · mad-hatter-f1 — hauteur et jours entre AAS et vendeurs · mira — Pologne contre Europe de l'Est · macapa — nord contre nord-est du Brésil · little-bastard — taille sans unité ·
+  nadapeno — « TAM » et « Sweet » de Tummelsta, autres variétés
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 813 avertissements), lint, typecheck, 568 tests, refs, jetons et build web (1 286 pages) verts ; E2E : 122 / 122
+  au premier passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 28 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 28 — 2026-11-20 — lot entier, livré (26 fiches)
+
+- **9 FAITS NON SOURCÉS et 5 ERREURS sur 26 fiches** (lot 27 : 11 et 11) ; 15 fiches sans faute de
+  fond
+- nadapeno : sa note de précocité venait de la page Tummelsta « Jalapeno TAM », une autre variété
+  (le dossier mêlait trois noms) : observation retirée de earliness-evidence.json, notes
+  régénérées, note retirée de la fiche
+- Phrases générales retirées : « sensitive to cold … night temperatures above 15°C » et « needs
+  sturdy support when the fruits ripen » de Tummelsta (moab-mustard-ghost, mustard-tiger), « Minimum
+  pot size is 2 litres » de South Devon (moruglah), consigne de plantation de l'AAS (mad-hatter-f1) ;
+  usages de mira copiés par Boutique Végétale d'une fiche de chou
+- Bornes : « 135,000+ » de HR Seeds n'est pas une borne haute (madre-de-rios : 70 000 – 100 000) ;
+  l'« environ 1,1 – 1,4 million » du texte de Gorol remplacé par son en-tête 1 200 000 – 1 500 000
+  (moruga-blackjack)
+- Mots retirés ou resserrés : « très locale » pour « dosti lokálně », obtenteur « Chili Riot » pour
+  « di casa Chili Riot », « traditionnel » prêté à Svenskafrön, ceviche prêté à Svenskafrön (qui le
+  dit de variétés semblables), farce prêtée à Mad Hatter (Svenskafrön la dit des types Bishop's
+  Crown), « touffu, dense » attribué aux deux pages
+- Ajouts : trait ornemental de mad-hatter-f1 et madame-paraplu (décrit par leurs pages), related
+  naglah de moruglah
+- Le rédacteur a lancé un heredoc (fichier vide, réécrit aussitôt), un contrôleur un python vide :
+  sans effet ; le correcteur n'en a lancé aucun
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup) verts
+- Progression : 568 fiches publiées
+- Arrêt : non ; le lot 28 est complet

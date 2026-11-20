@@ -1,0 +1,193 @@
+{
+  "id": "macapa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe : ca. 70–100 cm » ; chiffre de vendeur, Bjarne's ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu et vigoureux (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à orange puis à un rouge intense, rouge brillant (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 5 cm (Chilibaron)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 3–5 cm gross » ; chiffre de vendeur, Bjarne's ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rondes à légèrement carrées, brillantes (Chilibaron)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement sucré, arôme frais à note exotique (Chilibaron) ; très aromatique (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, marinades, pâtes de piment et plats exotiques (Chilibaron)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Macapa Red",
+    "en": "Macapa Red"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge du Brésil, fruité et aromatique"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Piment très aromatique du Brésil, vendu sous la référence CGN 20802 (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Macapá Red CGN 20802"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 150 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Nord du Brésil, région de Macapá (Chilibaron) ; nord-est du Brésil selon Bjarne's (accession CGN 20802)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's la désigne « Macapá red CGN 20802 » ; Chilibaron l'écrit « Macapa Red » et dit ses fruits répandus dans la cuisine brésilienne."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/macapa-red-chilisamen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/macapa-red-cgn-20802-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        80000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Macapa Red Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/macapa-red-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Macapá Red CGN 20802 – C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/macapa-red-cgn-20802-c-chinense",
+      "supports": [
+        "highlights",
+        "taste.aromas",
+        "identity",
+        "closing",
+        "aliases",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

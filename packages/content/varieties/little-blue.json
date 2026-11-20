@@ -1,0 +1,181 @@
+{
+  "id": "little-blue",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        25,
+        40
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "EnGraineToi : « Hauteur des plants : 40 cm » ; Graines de Folie : « petite taille (25 à 30 cm) » ; les deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, nain (EnGraineToi : « port compact » ; Graines de Folie : « plante naine au port compact »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Peau pourpre bleuté (EnGraineToi) ; pourpre bleuté à maturité (Graines de Folie)"
+      },
+      "tags": [
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 5 cm (EnGraineToi, Graines de Folie)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "EnGraineToi et Graines de Folie : « de 3 à 5 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Cru, cuit ou mariné ; aussi plante d'ornement (EnGraineToi)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        60
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "EnGraineToi : « Récolte après repiquage : 60 jours » ; Graines de Folie n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Little Blue",
+    "en": "Little Blue"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement compact aux petits fruits pourpre bleuté"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Piment d'ornement compact, aux petits fruits à la peau pourpre bleuté (EnGraineToi, Graines de Folie)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 – 50 000 SHU chez EnGraineToi"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Graines de Folie ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Mexique (EnGraineToi)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "engrainetoi",
+        "role": "reseller",
+        "url": "https://www.engrainetoi.com/piment/1359-2213-graines-piment-little-blue-piment-fort-seeds.html",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/3271-3298-piment-little-blue.html",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "engrainetoi",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines Piment Little blue (EnGraineToi)",
+      "url": "https://www.engrainetoi.com/piment/1359-2213-graines-piment-little-blue-piment-fort-seeds.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de Piment Little Blue (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/3271-3298-piment-little-blue.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

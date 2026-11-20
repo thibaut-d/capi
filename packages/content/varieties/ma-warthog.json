@@ -1,0 +1,190 @@
+{
+  "id": "ma-warthog",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge (ChilliChump, Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Noueux et très ridés (ChilliChump) ; très ridés et tordus, forme très variable : allongée, plis, torsions, pointes (Red Dragon Seeds)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et floral (ChilliChump, Red Dragon Seeds)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur brutale et persistante (ChilliChump) ; brûlure intense et persistante qui prend le dessus après les notes fruitées et florales (Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et poudres très fortes (ChilliChump)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChilliChump : « Time to Fruit: 90–100 days (approx.) », base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "MA Warthog",
+    "en": "MA Warthog"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot instable, croisement Wartryx et 7 Pot Primo"
+  },
+  "highlights": [
+    {
+      "icon": "heart",
+      "text": {
+        "fr": "Variété à but caritatif : bénéfices reversés à des associations pour enfants à la demande de l'obtenteur (ChilliChump) ; 2 £ par sachet à Heart Heroes (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "wartryx",
+    "7-pot-primo"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1,4 – 1,5 million de SHU « often associated » avec la variété, estimation et non mesure (Red Dragon Seeds)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur, jamais mesuré ; Red Dragon Seeds écrit « Approx. 1,400,000+ SHU » à sa fiche et préfère traiter ces chiffres comme des estimations ; ChilliChump écrit seulement « Extremely hot »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (ChilliChump, Red Dragon Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom vient de l'aspect rugueux et agressif des fruits (Red Dragon Seeds)"
+    },
+    "breeder": {
+      "fr": "Matthew Arthur (ChilliChump, Red Dragon Seeds) ; parents : Wartryx × 7 Pot Primo (ChilliChump), MA Wartryx × 7 Pot Primo (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Instable selon ChilliChump et Red Dragon Seeds : variation de forme et de taille attendue ; ChilliChump compte la stabiliser dans les années à venir. Red Dragon Seeds écrit que des sélections de couleur sont apparues : jaune, orange, pêche, blanc et chocolat. ChilliChump écrit que la plante peut devenir énorme avec de la place et une longue saison chaude."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/warthog/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 7
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ma-warthog-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1400000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "MA Warthog Seeds (ChilliChump)",
+      "url": "https://chillichumpseeds.com/s/warthog/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "MA Warthog Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/ma-warthog-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "maui",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 30–50 cm Höhe » ; chiffre de vendeur, Bjarne's ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, petit et touffu (Chilibaron)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De violet à orange puis rouge (Chilibaron) ; de vert foncé à violet puis rouge (Bjarne's)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm de long, dressés (Chilibaron) ; « op til 4 cm » (Bjarne's)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 2–3 cm lang » ; Bjarne's écrit « op til 4 cm », sans borne basse ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais et légèrement fruité, moyennement piquant (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Plante d'ornement et épice, frais ou séché (Chilibaron)"
+      },
+      "tags": [
+        "ornamental",
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Maui Purple",
+    "en": "Maui Purple"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement de l'île de Maui aux feuilles violacées"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Piment d'ornement de l'île de Maui, aux feuilles violacées et aux fruits qui passent du violet au rouge (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « Meget stærke frugter » sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Hawaï, île de Maui (Chilibaron) ; Hawaï (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Espèce : annuum selon Chilibaron et selon le titre de Bjarne's, chinense selon la description de Bjarne's (« Maui Purple - Capsicum chinense »). Chilibaron : feuilles violacées ; Bjarne's : belles fleurs violettes."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/maui-purple-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/maui-purple-chili",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Maui Purple Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/maui-purple-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Maui Purple – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/maui-purple-chili",
+      "supports": [
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

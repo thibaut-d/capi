@@ -1,0 +1,183 @@
+{
+  "id": "madame-paraplu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 30 à 50 cm » ; chiffre de vendeur, Bjarne's ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (CoqHot)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "CoqHot : « effet ornemental saisissant » ; Bjarne's : « Meget dekorativ plante »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Striés vert-blanc, puis jaune et orange, enfin rouge à rayures brun-rouge (CoqHot) ; striés de jaune, vert et orange, puis rouge profond à rayures brunes (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques (CoqHot) ; petits fruits ronds à ovales (Bjarne's)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur douce et rafraîchissante, texture croquante (CoqHot) ; croquant et sucré, d'autant plus sucré qu'il est mûr (Bjarne's)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en en-cas, en apéritif, en garniture de salades composées (CoqHot) ; à manger frais directement de la plante (Bjarne's)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Madame Paraplü",
+    "en": "Madame Paraplü"
+  },
+  "subtitle": {
+    "fr": "Un poivron-snack ornemental, rayé, à feuillage panaché"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Mini-poivron doux, ornemental, développé pour la culture sur balcon (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 à 100 SHU chez CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's décrit un goût sucré sans donner de chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Autriche : sud-est du pays (CoqHot)"
+    },
+    "breeder": {
+      "fr": "Projet de coopération entre Culinaris et Philipp Lammer (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot : feuillage panaché, aux feuilles marbrées."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/madame-paraplu/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 58
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/madame-paraplu-c-annuum-snackpeber",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Poivron Madame Paraplü (CoqHot)",
+      "url": "https://www.coqhot.com/shop/madame-paraplu/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Madame Paraplü – C.annuum snackpeber (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/madame-paraplu-c-annuum-snackpeber",
+      "supports": [
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

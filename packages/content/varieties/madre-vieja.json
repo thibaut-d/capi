@@ -1,0 +1,140 @@
+{
+  "id": "madre-vieja",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact mais vigoureux (Fatalii Seeds)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert pâle à un jaune vif ou orange (Fatalii Seeds) ; jaune (Bjarne's)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 cm de long (Bjarne's)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Sætter 5 cm. lange gule frugter » ; chiffre de vendeur, Fatalii Seeds ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Parois fines, texture juteuse (Fatalii Seeds) ; proche des fruits d'aji, un peu plus pliés (Bjarne's)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais et fruité, avec des notes légères d'agrumes et de fleurs (Fatalii Seeds) ; fruité, avec des nuances d'ananas (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "floral",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur de niveau moyen, perceptible mais équilibrée (Fatalii Seeds) ; « Styrke 6 » (Bjarne's)"
+      }
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Madre Vieja",
+    "en": "Madre Vieja"
+  },
+  "subtitle": {
+    "fr": "Un baccatum guatémaltèque compact et productif"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Baccatum de la région de la rivière Madre Vieja, au sud-ouest du Guatemala (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Guatemala : sud-ouest, région de la rivière Madre Vieja (Fatalii Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : difficulté 1 (« very easy to grow ») et « Heat 3 / 5 ». Aucun chiffre de SHU lu."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/madre-vieja/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/madre-vieja-c-baccatum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Madre Vieja (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/madre-vieja/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Madre Vieja – C.baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/madre-vieja-c-baccatum",
+      "supports": [
+        "fruit",
+        "taste",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

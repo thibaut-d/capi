@@ -1,0 +1,212 @@
+{
+  "id": "mini-belle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 40 – 60 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Tummelsta Chili, Svenskafrön)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert vif à un brun chocolat profond en passant par des bruns intermédiaires (Tummelsta Chili) ; brun chocolat (Svenskafrön)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm (Tummelsta Chili)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « only 2-3 cm in size » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Carrés, anguleux, en miniature de poivron ; fruits dressés en grappes (Tummelsta Chili) ; anguleux, presque carrés (Svenskafrön)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et légèrement sucré, rappelle le poivron classique (Tummelsta Chili) ; saveur sucrée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en en-cas, en salade, farci de fromage crémeux ou de trempettes, sur un plateau d'antipasti (Tummelsta Chili) ; en en-cas, farci de fromage frais en amuse-bouche (Svenskafrön)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 75 days after transplanting » ; Svenskafrön : 75 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Mini Belle Chocolate",
+    "en": "Mini Belle Chocolate"
+  },
+  "subtitle": {
+    "fr": "Un mini-poivron brun chocolat, doux, venu de l'Ohio"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété de famille conservée par Seed Savers Exchange (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU au texte de Tummelsta Chili ; 50 SHU au tableau de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili notent 50 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 1/10 (Mycket mild) » et son texte « nästan ingen hetta »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : Ohio (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Lucina Cress, jardinière, dans les années 1980 : « developed » selon Tummelsta Chili, « upptäcktes » (découverte) selon Svenskafrön ; conservée ensuite par Seed Savers Exchange (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/mini-belle-chocolate/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/mini-belle-chocolate/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            100
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50,
+            50
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Mini Belle Chocolate (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/mini-belle-chocolate/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mini Belle Chocolate (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/mini-belle-chocolate/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

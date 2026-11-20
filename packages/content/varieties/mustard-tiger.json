@@ -1,0 +1,206 @@
+{
+  "id": "mustard-tiger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        110
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 110 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc-violet au départ, puis brun foncé à maturité (Tummelsta Chili) ; brun foncé (Svenskafrön)"
+      },
+      "tags": [
+        "white",
+        "purple",
+        "chocolate"
+      ],
+      "sequence": [
+        "white",
+        "purple",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds, de taille moyenne, fruits dressés (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön) ; une note de moutarde (Tummelsta Chili)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte graduellement et dure longtemps (Tummelsta Chili) ; chaleur « smygande » qui s'accumule et donne une chaleur durable (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes et extraits, séché et réduit en poudre (Tummelsta Chili) ; sauces très fortes et épices (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 100-120 days to maturity from transplanting » ; Svenskafrön : 100 – 120 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Mustard Tiger",
+    "en": "Mustard Tiger"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort aux fruits du blanc-violet au brun foncé"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Fruits qui passent du blanc-violet au brun foncé (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 900 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 800 000 SHU, et Tummelsta Chili dit « an average of 800,000 SHU » (l'en-tête « Snabbfakta » de Svenskafrön dit « 8/10 (Superstark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Mustard » pour une teinte moutarde (Tummelsta Chili, Svenskafrön), ou pour une note de moutarde dans le goût (Tummelsta Chili) ; « Tiger » pour l'aspect flammé et rayé que les fruits peuvent montrer (Tummelsta Chili : « can display »), « möjligen strimmiga mönster » (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Aucune page lue ne relie cette variété aux autres piments « Tiger », ni n'en donne l'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/mustard-tiger/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/mustard-tiger/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            700000,
+            900000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mustard Tiger (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/mustard-tiger/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Mustard Tiger (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/mustard-tiger/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

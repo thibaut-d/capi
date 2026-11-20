@@ -1,0 +1,220 @@
+{
+  "id": "lemon-stripe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune clair rappelant le citron (Tummelsta Chili) ; jaune (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 – 8 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 6-8 cm long » ; chiffre de vendeur, Svenskafrön ne donne pas de taille ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, effilé en pointe, peau fine, fruits pointant vers le haut (Tummelsta Chili)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme d'agrumes intense (Tummelsta Chili) ; arôme d'agrumes intense, clair et frais (Svenskafrön)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en ceviche, comme l'Ají Limón, en sauces fraîches, en vinaigrettes et marinades ; la peau fine sèche bien (Tummelsta Chili) ; en sauces claires, en plats de la mer, frais en garniture de tacos (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 100 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The variety has medium cold tolerance » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Lemon Stripe",
+    "en": "Lemon Stripe"
+  },
+  "subtitle": {
+    "fr": "Un baccatum péruvien au goût marqué de citron"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme d'agrumes intense, « presque un goût de citron avec de la chaleur » (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 22 500 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 4/10 (Medelstark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Lemon » renvoie à l'arôme d'agrumes (Tummelsta Chili, Svenskafrön) ; « Stripe » pourrait évoquer des fruits un peu rayés (Tummelsta Chili : « may hint at »)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit de la famille Lemon Drop et la connaît sous le nom d'Ají Limón en espagnol ; Svenskafrön la dit variante de l'Ají Limón (Lemon Drop)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/lemon-stripe/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-stripe/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lemon Stripe (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/lemon-stripe/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lemon Stripe (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/lemon-stripe/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
