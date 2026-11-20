@@ -2257,3 +2257,27 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Progression validée : priorité 1, 371 / 382 fiches (14 livrées) ; 380 fiches publiées en tout.
   Fin de la priorité 1 hors les deux cas ci-dessus et les fiches tenues hors dépôt
 - Arrêt : oui, fin de la priorité 1 ; la priorité 2 attend la décision du propriétaire
+
+### Doublons tranchés — 2026-11-20
+
+- **Dossiers sans fiche versés** (alias ajouté à la fiche gardée) : piquillo-de-lodosa → piquillo
+  (la DOP de Lodosa est une appellation du même type de piment) ; puerto-rican-yellow →
+  puerto-rican (les cinq sources de la fiche s'intitulent déjà « Puerto Rican Yellow ») ;
+  machu-pichu → machu-picchu (graphie) ; pretty-in → purple-prince (HR Seeds : « also known as
+  Pretty Purple or Purple Prince » ; le fruit rond de HR contre l'allongé de Tummelsta reste dit
+  dans la fiche)
+- **Fiches réunies** : aji-gusanito → aribibi-gusano (Tummelsta : « also known as Aribibi Gusano
+  or Caterpillar Pepper ») ; aji-cajamarca → condors-beak (HR Seeds : « also known as the
+  Cajamarca » ; violet puis rouge, nord du Pérou, chinense). Sous le nom « Cajamarca », ChiliLovers
+  et Chilibaron vendent deux baccatum allongés et Fatalii une plante multicolore sans espèce dite :
+  autres plantes, dites au closing, aucune valeur reprise. La preuve fenêtre « Cajamarca »
+  baccatum (Spicemad, grade D) n'est plus rattachée à condors-beak
+- Contrôle par un relecteur neuf : aribibi-gusano portait depuis son lot des fourchettes SHU mal
+  recopiées (Inferno, Baumaux) et trois vendeurs oubliés (CoqHot 300 000 – 450 000, Chilibaron,
+  Red Dragon : plage 30 000 – 450 000, note inchangée) ; condors-beak : « fruitée » ajouté, consigne
+  générique de saison retirée, page Bjarne's relue par Chrome (tout confirmé)
+- Gardés séparés : lemon-drop-aji-limon et aji-limo (baccatum jaune contre chinense rouge,
+  Wikipédia met en garde contre la confusion) ; fatalii-gourmet-jigsaw est la forme rouge dont
+  gator-jigsaw est la forme verte (Fatalii) : variante à écrire avec lineage
+- Gate : validation de contenu, lint, typecheck, tests, refs, jetons, build web et E2E (122 / 122)
+  verts ; 378 fiches publiées

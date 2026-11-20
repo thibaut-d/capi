@@ -215,12 +215,6 @@
       "folder": true,
       "priority": 3
     },
-    "aji-cajamarca": {
-      "name": "Cajamarca",
-      "aliases": [],
-      "folder": true,
-      "priority": 1
-    },
     "aji-calabaza": {
       "name": "Aji Calabaza",
       "aliases": [],
@@ -402,7 +396,9 @@
     },
     "aribibi-gusano": {
       "name": "Aribibi Gusano",
-      "aliases": [],
+      "aliases": [
+        "aji-gusanito"
+      ],
       "folder": true,
       "priority": 1
     },
@@ -1245,12 +1241,6 @@
       "folder": true,
       "priority": 2
     },
-    "piquillo-de-lodosa": {
-      "name": "Piquillo De Lodosa",
-      "aliases": [],
-      "folder": true,
-      "priority": 1
-    },
     "piri-piri": {
       "name": "Piri Piri",
       "aliases": [
@@ -1801,12 +1791,6 @@
       "folder": true,
       "priority": 1
     },
-    "aji-gusanito": {
-      "name": "Aji Gusanito",
-      "aliases": [],
-      "folder": true,
-      "priority": 1
-    },
     "aji-guyana": {
       "name": "Aji Guyana",
       "aliases": [],
@@ -2154,7 +2138,8 @@
     "condors-beak": {
       "name": "Condor's Beak",
       "aliases": [
-        "condor-s-beak"
+        "condor-s-beak",
+        "aji-cajamarca"
       ],
       "folder": true,
       "priority": 1
@@ -2593,7 +2578,9 @@
     },
     "machu-picchu": {
       "name": "Machu Picchu",
-      "aliases": [],
+      "aliases": [
+        "machu-pichu"
+      ],
       "folder": true,
       "priority": 1
     },
@@ -2891,7 +2878,10 @@
     },
     "puerto-rican": {
       "name": "Puerto Rican",
-      "aliases": [],
+      "aliases": [
+        "puerto-rican-yellow",
+        "puertorican"
+      ],
       "folder": true,
       "priority": 1
     },
@@ -2917,7 +2907,9 @@
     },
     "purple-prince": {
       "name": "Purple Prince",
-      "aliases": [],
+      "aliases": [
+        "pretty-in"
+      ],
       "folder": true,
       "priority": 1
     },
@@ -6902,12 +6894,6 @@
       "folder": true,
       "priority": 3
     },
-    "machu-pichu": {
-      "name": "Machu Pichu",
-      "aliases": [],
-      "folder": true,
-      "priority": 2
-    },
     "macska-sarga": {
       "name": "Macska Sarga",
       "aliases": [],
@@ -8290,12 +8276,6 @@
       "folder": true,
       "priority": 3
     },
-    "pretty-in": {
-      "name": "Pretty In",
-      "aliases": [],
-      "folder": true,
-      "priority": 2
-    },
     "prik-chi-faa": {
       "name": "Prik Chi Faa",
       "aliases": [],
@@ -8321,14 +8301,6 @@
     "pueblo": {
       "name": "Pueblo",
       "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "puerto-rican-yellow": {
-      "name": "Puerto Rican Yellow",
-      "aliases": [
-        "puertorican"
-      ],
       "folder": true,
       "priority": 3
     },
@@ -9508,7 +9480,8 @@
     "piquillo": {
       "name": "Piquillo",
       "aliases": [
-        "sweet-pimientos"
+        "sweet-pimientos",
+        "piquillo-de-lodosa"
       ],
       "folder": true,
       "priority": 1

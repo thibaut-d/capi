@@ -17,12 +17,23 @@
     {
       "icon": "window",
       "text": {
-        "fr": "Floraison, nouaison et fruits mûrs observés sans LED"
+        "fr": "Fruits mûrs observés derrière une fenêtre de chambre, pot de 5 L (Spicemad)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits blancs crème en forme de petits vers (Fatalii, Svenskafrön)"
       }
     }
   ],
   "aliases": [
-    "Caterpillar Pepper"
+    "Caterpillar Pepper",
+    "Aji Gusanito",
+    "Aribibi Gusanito",
+    "Arivivi",
+    "Aji Gusano",
+    "Habanero Aribibi Gusano"
   ],
   "related": [],
   "scores": {
@@ -72,19 +83,98 @@
         "fr": "Fort"
       },
       "why": {
-        "fr": "30 000 – 150 000 SHU annoncés (ChiliLovers.nu (Heat & Smoke AB), Victoriana Nursery Gardens, DiavoloPiccante, Gorol Chilli, Inferno Peppers, Graines Baumaux)"
+        "fr": "30 000 – 450 000 SHU annoncés (ChiliLovers.nu (Heat & Smoke AB), Victoriana Nursery Gardens, DiavoloPiccante, Gorol Chilli, Inferno Peppers, Graines Baumaux, Tummelsta Chili, Svenskafrön.se, CoqHot, Chilibaron, Red Dragon Seeds)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre ; Tummelsta Chili et Svenskafrön.se affichent aussi 75 000 SHU en en-tête de leurs pages « Aji Gusanito » ; Fatalii Seeds ne donne aucun SHU, seulement « Heat 4 / 5 » ; Gorol : 30 000 – 100 000 au texte, 50 000 – 100 000 dans ses caractéristiques ; Victoriana : 50 000 – 80 000 au texte, 50 000 – 100 000 en en-tête"
       },
       "estimated": false
     }
   },
-  "plant": {},
-  "fruit": {},
-  "taste": {},
-  "traits": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta, Svenskafrön et Chilibaron : 60-90 cm ; ChiliLovers et Gorol : 60-80 cm ; CoqHot : 50-70 cm ; DiavoloPiccante : 50-60 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Fatalii, Tummelsta) ; croissance de type nain (Tummelsta)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis blanc crème ou ivoire (Tummelsta) ; blanc crème (Fatalii, Svenskafrön) ; le tableau de Fatalii liste vert, jaune et blanc"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, fins et un peu courbés (Fatalii) ; allongés et courbés, comme de petites chenilles (Svenskafrön) ; ronds à ovales, dressés (Tummelsta)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, notes d'agrumes proches du citron et du pamplemousse (Tummelsta) ; fruité et agrumes (Svenskafrön) ; arôme net et attirant (Fatalii)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu (Tummelsta, Svenskafrön) ; « elle se faufile » (Tummelsta)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et marinades, frais avec parcimonie, séchage en poudre, huile pimentée (Tummelsta) ; sauces exotiques ou frais (Svenskafrön) ; frais ou séché (Fatalii)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying",
+        "powder",
+        "oil"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : 90-120 jours après repiquage ; Svenskafrön : 90-120 jours, base non dite ; Fatalii ne donne aucun nombre de jours"
+      }
+    }
+  },
   "evidence": {
     "windowProduction": {
       "grade": "B",
@@ -103,12 +193,94 @@
       }
     }
   },
-  "strengths": [],
-  "weaknesses": [],
+  "strengths": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plant compact : pots et rebords de fenêtre (Fatalii)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits crème rares, dressés, décoratifs (Tummelsta)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme net qui la distingue (Fatalii)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur qui s'installe longtemps (Tummelsta)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön) ; très facile (Fatalii)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Ne tolère pas le froid : serre nécessaire en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement moyen (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Peau fine : plus délicate à manipuler (Tummelsta)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 25-30 °C, 7 à 14 jours, tapis chauffant (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Passe en serre quand le gel est écarté et que les nuits restent au-dessus de 12-15 °C (Tummelsta)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pot assez grand, placé au chaud (Tummelsta)"
+      }
+    }
+  ],
   "identity": {
     "origin": {
-      "fr": "Origine non documentée par les sources disponibles."
+      "fr": "Bolivie (Fatalii) ; région amazonienne de Bolivie, autour d'Aribibi (Tummelsta) ; région amazonienne de Bolivie (Svenskafrön) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "« Gusanito » : « petit ver » en espagnol (Tummelsta, Svenskafrön) ; « little caterpillar chili » (Fatalii) ; « personne qui crie » pour Aribibi selon DiavoloPiccante ; « vers frétillants » selon CoqHot"
     }
+  },
+  "closing": {
+    "fr": "Espèce chinense (CoqHot, Fatalii, qui note aussi des traits de frutescens) ; hybride de chinense et de frutescens selon Tummelsta et Svenskafrön ; Pepperfriends doute de l'attribution d'espèce. Les fiches « Aji Gusanito » et « Aribibi Gusano » ont été réunies : Tummelsta dit l'Aji Gusanito « aussi connu comme Aribibi Gusano ou Caterpillar Pepper » ; Svenskafrön le dit seulement proche parent de l'Aribibi Gusano."
   },
   "market": {
     "stability": "unknown",
@@ -172,6 +344,24 @@
         "role": "producer",
         "url": "https://www.reddragonseeds.co.uk/shop/aribibi-gusano-caterpillar-pepper-chilli-seeds/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-gusanito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/aji-gusanito/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-gusanito/",
+        "seen": "2026-09-22"
       }
     ],
     "tier": "common"
@@ -182,7 +372,7 @@
     "scovilleShu": {
       "range": [
         30000,
-        150000
+        450000
       ],
       "basis": "vendor",
       "vendorRanges": [
@@ -217,18 +407,56 @@
         {
           "supplierId": "inferno",
           "range": [
-            100000,
+            50000,
             100000
           ]
         },
         {
           "supplierId": "baumaux",
           "range": [
-            40000,
+            30000,
             40000
           ]
+        },
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            300000,
+            450000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            350000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            150000,
+            250000
+          ]
         }
-      ]
+      ],
+      "why": {
+        "fr": "Les pages « Aji Gusanito » de Tummelsta Chili et de Svenskafrön.se donnent 50 000 – 100 000 dans le texte et 75 000 en en-tête ; Fatalii Seeds ne donne aucun SHU ; CoqHot 300 000 – 450 000, Chilibaron 100 000 – 350 000 et Red Dragon 150 000 – 250 000 ; Inferno Peppers 50 000 – 100 000 et Graines Baumaux 30 000 – 40 000"
+      }
     },
     "bellPepper": false
   },
@@ -238,14 +466,21 @@
       "url": "https://www.coqhot.com/shop/aribibi-gusano/",
       "supports": [
         "market.suppliers",
-        "chili.species"
+        "chili.species",
+        "plant.heightCm",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {
       "title": "Chilibaron — fiche semence",
       "url": "https://chilibaron.ch/produkt/aribibi-gusano-chilisamen-2/",
       "supports": [
-        "market.suppliers"
+        "market.suppliers",
+        "plant.heightCm",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {
@@ -254,7 +489,8 @@
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
-        "scores.heat"
+        "scores.heat",
+        "plant.heightCm"
       ]
     },
     {
@@ -270,7 +506,8 @@
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
-        "scores.heat"
+        "scores.heat",
+        "aliases"
       ]
     },
     {
@@ -279,7 +516,9 @@
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
-        "scores.heat"
+        "scores.heat",
+        "plant.heightCm",
+        "identity"
       ]
     },
     {
@@ -288,7 +527,8 @@
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
-        "scores.heat"
+        "scores.heat",
+        "plant.heightCm"
       ]
     },
     {
@@ -297,7 +537,8 @@
       "supports": [
         "market.suppliers",
         "chili.scovilleShu",
-        "scores.heat"
+        "scores.heat",
+        "aliases"
       ]
     },
     {
@@ -313,7 +554,9 @@
       "title": "Red Dragon Seeds — fiche semence",
       "url": "https://www.reddragonseeds.co.uk/shop/aribibi-gusano-caterpillar-pepper-chilli-seeds/",
       "supports": [
-        "market.suppliers"
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {
@@ -338,6 +581,68 @@
       "url": "https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html",
       "supports": [
         "evidence.windowProduction"
+      ]
+    },
+    {
+      "title": "Aji Gusanito (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/aji-gusanito/",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste.aromas",
+        "taste.uses",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "closing"
+      ]
+    },
+    {
+      "title": "Aji Gusanito (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/aji-gusanito/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "aliases",
+        "taste.sensation"
+      ]
+    },
+    {
+      "title": "Aji Gusanito (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-gusanito/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    },
+    {
+      "title": "Pepperfriends — Aribibi Gusano",
+      "url": "https://www.pepperfriends.org/dbpf/aribibi-gusano_001.asp",
+      "supports": [
+        "closing"
       ]
     }
   ],
