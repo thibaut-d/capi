@@ -1,0 +1,233 @@
+{
+  "id": "jess-moranga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jes's Moranga Purple Peach",
+    "en": "Jes's Moranga Purple Peach"
+  },
+  "subtitle": {
+    "fr": "Un chinense compact du Danemark, au feuillage sombre"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Croisement récent de Murupi Amarela × Pimenta de Neyde, par Jes Christensen (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "murupi",
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "750 000 – 1 000 000 SHU annoncés (CoqHot)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 50 – 70 cm ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Robuste et compacte (CoqHot)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage qui peut virer au violet foncé : attrait ornemental marquant (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair puis rouge, parfois taché de pourpre selon l'exposition (CoqHot) ; pêche pour la forme « Purple Peach » (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Cônes de 5 cm (CoqHot)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « fruits coniques de 5 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques, en abondantes grappes (CoqHot)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Profil aromatique complexe : fruité, sucré et végétal (CoqHot)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "vegetal"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces enflammées, huiles infusées, plats relevés avec parcimonie (CoqHot)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plante robuste et vigoureuse (CoqHot)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Abondantes grappes de fruits (CoqHot)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage pouvant virer au violet foncé (CoqHot)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Danemark (CoqHot)"
+    },
+    "breeder": {
+      "fr": "Jes Christensen (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "Couleur : rouge à maturité selon CoqHot ; pêche selon Red Dragon (champ couleur), qui vend « Jes's Purple Peach » sans aucune description."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/jess-moranga-purple-peach/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/jess-purple-peach-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "Jes's Purple Peach",
+      "color": "peach",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        750000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            750000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jes's Moranga Purple Peach (CoqHot)",
+      "url": "https://www.coqhot.com/shop/jess-moranga-purple-peach/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jes's Purple Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/jess-purple-peach-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "forms",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

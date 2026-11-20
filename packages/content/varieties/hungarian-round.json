@@ -1,0 +1,259 @@
+{
+  "id": "hungarian-round",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hungarian Round",
+    "en": "Hungarian Round"
+  },
+  "subtitle": {
+    "fr": "Un annuum doux, rond et rouge"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Piment hongrois classique, rond et doux (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 SHU à l'en-tête de Tummelsta Chili, au tableau et à la FAQ des deux pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili écrit aussi « about 500 SHU » au texte, Svenskafrön « runt 500 Scoville »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 70 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Croissance compacte, de type nain (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un rouge chaud à maturité (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, ronds, potelés, presque en forme de pomme, peau d'épaisseur moyenne, chair charnue (Tummelsta Chili) ; ronds et compacts (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux (Tummelsta Chili, Svenskafrön) ; fruité, avec le caractère classique du paprika (Tummelsta Chili)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans chaleur sensible (Tummelsta Chili) ; chaleur très douce (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcis, rôtis entiers, grillés en brochettes, en salade, en pickles (Tummelsta Chili) ; farcis, en ragoûts, en salade, en pickles (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 70 – 80 jours « from transplanting » ; Svenskafrön : 70 – 80 jours, base non dite ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Maturité précoce (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Compacte, bien en pot (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie : variété hongroise classique (Tummelsta Chili), traditionnelle (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Tummelsta Chili : le nom renvoie au pays d'origine et à la forme ronde des fruits"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Hongrie"
+      },
+      "refCity": "Szeged",
+      "zone": 4,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Johnny's Selected Seeds et Pepper Joe's vendent un « Round of Hungary » ; aucune page ne dit que c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/hungarian-round/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-round/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hungarian Round (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/hungarian-round/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Hungarian Round (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-round/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Round of Hungary (Johnny's Selected Seeds)",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/round-of-hungary-organic-cherry-pepper-seed-2393G.html",
+      "supports": [
+        "closing"
+      ]
+    },
+    {
+      "title": "Round of Hungary (Pepper Joe's)",
+      "url": "https://pepperjoe.com/products/round-of-hungary-pepper-seeds",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

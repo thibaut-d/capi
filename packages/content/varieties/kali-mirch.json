@@ -1,0 +1,139 @@
+{
+  "id": "kali-mirch",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kali Mirch",
+    "en": "Kali Mirch"
+  },
+  "subtitle": {
+    "fr": "Un piment de style thaï, noir brillant puis rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Piment de style thaï aux fruits d'abord noir brillant (South Devon Chilli Farm)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU annoncés (South Devon Chilli Farm)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir brillant puis rouge à maturité (South Devon Chilli Farm) ; rouges à maturité (Red Dragon, dont le champ couleur dit « Purple »)"
+      },
+      "tags": [
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces (South Devon Chilli Farm) ; allongés (Red Dragon)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Kali Mirch » veut dire poivre noir ; le plat « Kali Mirch chicken » est courant au menu des restaurants indiens (South Devon Chilli Farm)"
+    }
+  },
+  "closing": {
+    "fr": "Hauteur : plante haute selon South Devon Chilli Farm, de hauteur moyenne selon Red Dragon. Red Dragon décrit aussi des graines « dark black » au goût de poivre noir et classe la variété en feuillage sombre et panaché ; rien de cette description n'est repris hors l'espèce et le fruit allongé, rouge à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/kali-mirch-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/kali-mirch",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kali Mirch Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/kali-mirch",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Kali Mirch Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/kali-mirch-chilli-seeds/",
+      "supports": [
+        "fruit",
+        "closing",
+        "market.suppliers",
+        "chili.species"
+      ]
+    }
+  ]
+}

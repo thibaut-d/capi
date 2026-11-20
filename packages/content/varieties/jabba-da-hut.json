@@ -1,0 +1,107 @@
+{
+  "id": "jabba-da-hut",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jabba Da Hut",
+    "en": "Jabba Da Hut"
+  },
+  "subtitle": {
+    "fr": "Un chinense jaune au fruit en forme de visage"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Fruits jaunes qui ressemblent à un visage « à la Jabba Da Hut » (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Jabba Da Hutt"
+  ],
+  "related": [
+    "fatalii"
+  ],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaunes (Bjarne's) ; bruns pour la forme Chocolate (Red Dragon)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Croisement récent de Jack Skaggs entre Fatalii et Jay's Ghost (Bjarne's) ; lieu non documenté par les sources disponibles"
+    },
+    "breeder": {
+      "fr": "Jack Skaggs (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's : croisement récent, qui ne peut pas être attendu stable à 100 %, avec des variations possibles sur les fruits ; il le dit « meget lækker » et « ret stærk – ikke ubehageligt ». Red Dragon vend la forme Chocolate sans aucune description. La page de Red Dragon « Jabba Da Hutt Chocolate » n'a pas de description : rien ne dit qu'il s'agit d'une forme brune de la sélection de Jack Skaggs."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/jabba-da-hutt-chocolate-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jabba-da-hut-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "Jabba Da Hutt Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jabba Da Hut - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/jabba-da-hut-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "identity",
+        "closing",
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Jabba Da Hutt Chocolate Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/jabba-da-hutt-chocolate-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "forms",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

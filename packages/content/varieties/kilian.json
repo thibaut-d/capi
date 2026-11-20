@@ -1,0 +1,202 @@
+{
+  "id": "kilian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kilian",
+    "en": "Kilian"
+  },
+  "subtitle": {
+    "fr": "Un cayenne annuum aux fruits orange, longs et fins"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Cayenne à fruits orange sur des plants buissonnants (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "Environ 27 000 SHU (Sea Spring Seeds)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's ne donne aucun chiffre ; Bjarne's la classe en force moyenne (« Mellemstærke »), Sea Spring écrit « hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Buissonnante, moyennement haute ; tend à s'affaisser et demande un support (Sea Spring Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert puis orange (Sea Spring Seeds) ; orange à maturité (Bjarne's)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 8 cm de long (Sea Spring Seeds)"
+      },
+      "range": [
+        8,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « about 8cm long » ; Bjarne's : « kan blive 8 cm lange » (peut atteindre 8 cm, pas une borne) ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Étroits, pointus, à chair fine (Sea Spring Seeds) ; parois de 3 mm (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Compatible avec la plupart des cuisines ; utilisable vert comme orange (Sea Spring Seeds)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « best suited to growing in the ground or pots 5 to 10 litres in size » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits utilisables verts comme orange (Sea Spring Seeds)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Compatible avec la plupart des cuisines (Sea Spring Seeds)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Modérément précoce (Bjarne's : « moderat tidligt »)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds vend aussi deux variétés semblables qui mûrissent d'une autre couleur : Damian (rouge) et Kristian (jaune). La page de Bjarne's est épuisée, la référence retirée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kilian/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 46
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/kilian-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        27000,
+        27000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            27000,
+            27000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kilian cayenne chilli (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kilian/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "strengths",
+        "closing",
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Kilian - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/kilian-c-annuum",
+      "supports": [
+        "fruit",
+        "strengths",
+        "market.suppliers",
+        "chili.species"
+      ]
+    }
+  ]
+}

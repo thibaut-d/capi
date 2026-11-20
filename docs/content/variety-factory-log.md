@@ -3174,3 +3174,131 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup) verts
 - Progression : 517 fiches publiées
 - Arrêt : non ; le lot 26 est complet
+
+
+## Lot 27 — 2026-11-20 — priorité 2
+
+- Fiches écrites (25) : hungarian-round, hurt-berry, icicle-istapp, improved-naga, intergalactic, jabba-da-hut, jati-jolokia, jaydees-reaper,
+  jess-moranga, kala-morich, kali-mirch, kandy-sri-lanka, kilian, king-arthur, king-of-bishops, king-of-the-north, knights-arch-angel, komtesa,
+  kopay-cubai, korean-kimchi, ks-misery-sweet, ks-scarlet, ks-starrgazer, ks-starrracha-hornet, lanterna-de-foc
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page ne dit l'espèce)
+- Doublons vérifiés, aucun écarté : improved-naga contre naga-morich, dorset-naga, naga-viper (publiées) : aucune page lue ne le relie à
+  Dorset Naga ; Tummelsta et Svenskafrön le disent « version affinée » de la Naga Morich par Gerald Fowler (obtenteur de la Naga Viper) ; fiche à
+  part, `related` naga-morich. jati-jolokia contre bhut-jolokia : « sœur douce » (Chili-Shop24), même famille (ChiliLovers) ; fiche à part, `related`
+  bhut-jolokia. jaydees-reaper : `related` carolina-reaper (« likely » selon Tummelsta). Les quatre « KS » : quatre croisements distincts de
+  Khang Starr (ks-misery-sweet Scotch Bonnet × Thai Pepper ; ks-scarlet ; ks-starrgazer White Thai × StarrRacha Hornet ; ks-starrracha-hornet
+  Scotch Bonnet Yellow × Carolina Reaper), aucun n'est une forme de ks-peach-starrkist ni de ks-white-thai ; `related` : ks-starrgazer → ks-white-thai et
+  ks-starrracha-hornet (parents dits), ks-starrracha-hornet → carolina-reaper et ks-starrgazer, ks-scarlet → ks-peach-starrkist (Pepper Info : « cousin/variant
+  pheno » de Scarlet Rose). kala-morich contre kali-mirch : noms voisins, plantes décrites différemment (Kala Morich du Bangladesh ou d'Inde, cônes
+  de 8 × 35 mm ou 2 × 0,5 cm ; Kali Mirch de style thaï), aucune page ne les relie : deux fiches, sans `related`. jess-moranga contre pimenta-moranga
+  (publiée : brésilienne, grappes dressées) : cultivar de Jes Christensen (Murupi Amarela × Pimenta de Neyde), aucune page ne les relie ; `related` murupi et
+  pimenta-da-neyde. king-of-bishops contre bishops-crown (publiée) : Tummelsta vend les deux avec deux fiches techniques différentes (17 500 SHU, 50 – 70 cm,
+  80 – 90 jours contre 15 000 SHU, 90 – 120 cm, 90 – 100 jours) ; fiche à part, sans `related`, dit au closing. kilian : Damian (rouge) et Kristian (jaune)
+  ont leurs dossiers (non publiés), dits au closing. hungarian-round : Johnny's et Pepper Joe's vendent « Round of Hungary » (globe côtelé et aplati,
+  0 SHU) ; aucune page ne dit que c'est la même plante, rien n'en est repris, dit au closing (pages ajoutées aux sources avec supports « closing »)
+- Méthode : vingt-cinq fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque fiche relue contre ses pages, mot à mot, avant le gate ;
+  copies des pages dans tmp/lot27/pages (extracteur des tableaux de Tummelsta et de Svenskafrön, en-tête, tableau « Mognadstid » / « Höjd » et texte lus,
+  section « Starting from Seed » de Tummelsta lue pour la base des jours : « from transplanting » dit pour hungarian-round, king-of-the-north,
+  ks-misery-sweet et ks-starrgazer ; « från utplantering » à Svenskafrön pour king-arthur ; base non dite partout ailleurs). Pour chaque parenthèse
+  « (A, B) », le mot a été vérifié chez A et chez B, sinon « X (A) ; Y (B) ». Aucun script par heredoc. Consignes génériques écartées : gants,
+  « creeping heat » (improved-naga, jaydees-reaper, ks-misery-sweet, ks-scarlet, ks-starrracha-hornet : sensation laissée absente ; icicle-istapp garde
+  « sournoise » du descriptif propre à la variété), « Greenhouse cultivation is recommended / required », « does not need support », « a small amount goes a
+  long way », le semis et la culture de Tummelsta, de Svenskafrön, de ChiliLovers, de Bjarne's, de Red Dragon (graines et poivre noir de kali-mirch),
+  les FAQ et le guide de culture de CoqHot, l'échelle de Scoville de Chili-Shop24 et de Pepper Joe's. « 120+ jours » (jaydees-reaper), « jusqu'à 120 cm »
+  (jati-jolokia), « capable d'atteindre 1,5 m » (kala-morich), « plus de trois pieds » (hurt-berry), « kan blive 8 cm » (kilian) : aucune borne,
+  dits en note ou au closing. « 8 x 35mm » (kala-morich) lu largeur × longueur, la longueur 3,5 cm entre dans la fourchette. Aucune taille dans
+  highlights. Aucune image. Aucune écriture dans sources/. Marché : specialty pour les vingt-cinq (valeur du validateur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : intergalactic (Svenskafrön dit chinense, CoqHot annuum ; annuum retenu,
+  contradiction dite au closing ; SHU 15 000 – 50 000 de Svenskafrön « omkring » et 30 000 – 50 000 de CoqHot, force 2,5 sur 15 000 ; hauteur 70 – 100
+  contre 60 – 80 cm réunie), jati-jolokia (un seul chiffre, 900 000 – 1 100 000 de ChiliLovers, contredit par Chili-Shop24 « mild sister » et Bjarne's
+  « moderat » ; force 4,5 sur la borne basse, dite au caveat ; espèce annuum de Bjarne's et de la catégorie de ChiliLovers, chinense dans son paragraphe de
+  culture ; page Chili-Shop24 = extrait d'une page de catégorie), kala-morich (30 000 – 50 000 de Gorol contre 85 000 de Sea Spring ; plage 30 000 – 85 000, force
+  3 sur la borne basse ; hauteur 100 – 120 cm de Gorol retenue, « capable de 1,5 m » de Sea Spring en note ; Bangladesh contre Inde), kali-mirch (le texte de Red
+  Dragon décrit des graines « dark black » au goût de poivre noir : seuls l'espèce annuum, la couleur « Purple » et le fruit allongé rouge à maturité en sont repris ;
+  hauteur « tall » contre « moderate », aucune hauteur écrite), lanterna-de-foc (frutescens selon Chilibaron, annuum selon Bjarne's ; frutescens retenu ; aucun SHU ;
+  fruits « rouge » au texte de Chilibaron mais « orange » à sa fiche technique et chez Bjarne's), jabba-da-hut (une seule page décrit la plante, Bjarne's, en rupture ;
+  Red Dragon sans description, forme Chocolate brune en `forms`), king-arthur (poivron, bellPepper vrai ; le tableau de Svenskafrön note « 10/10 (Brutalt stark) »,
+  contraire de son texte « 0 Scoville »), komtesa (idem 10/10 au tableau de Svenskafrön ; 0 SHU de Tummelsta seul ; bellPepper faux, petits fruits), hurt-berry (Gorol
+  1 500 000 – 1 800 000 à l'en-tête et « údajně » 1,6 million au texte, sur ses deux pages ; stabilité stable d'après « prakticky stabilní » de Gorol ; taille 4 – 5 cm de
+  Gorol contre « un pouce » de Red Dragon ; Red Dragon ne dit pas Royaume-Uni), icicle-istapp (proprietary vrai et obtenteur Tummelsta, stabilité selection F5),
+  korean-kimchi (Tummelsta 5 000 – 15 000, Svenskafrön « cirka 10 000 » seul chiffre), improved-naga (Svenskafrön « Naga » : serpent ou montagne ; source Wikipédia
+  citée au closing seulement), les `coldTolerance` tirés d'une phrase à niveau explicite de Tummelsta (improved-naga, jaydees-reaper, king-arthur, king-of-the-north,
+  knights-arch-angel, kopay-cubai, korean-kimchi, ks-misery-sweet, ks-scarlet, ks-starrracha-hornet)
+- Semenciers écartés : aucun du brouillon mécanique. Ajoutés à market.suppliers (pages produit lues, hors relevé) : aucun. hungarian-round : le brouillon
+  donnait Tummelsta et Svenskafrön (pages lues, aucune ne figure au sources.md) ; Johnny's et Pepper Joe's sont hors marché. Pages hors référentiel des semenciers,
+  citées en source seulement : Pepper Info (ks-scarlet), Chili-Shop24 (jati-jolokia), Wikipédia Naga Morich (improved-naga), Johnny's et Pepper Joe's
+  (hungarian-round), Gorol « Hurt Berry - ISO » (hurt-berry)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - hungarian-round : Tummelsta et Svenskafrön (au marché, absentes du sources.md), Johnny's Selected Seeds et Pepper Joe's (au sources.md) ; hurt-berry :
+    Gorol « Hurt Berry - ISO » ; improved-naga : Wikipédia (anglais) « Naga Morich » ; jati-jolokia : Chili-Shop24 ; ks-scarlet : Pepper Info ;
+    king-of-bishops : Tummelsta « Bishops Crown » (comparaison, rien utilisé)
+  - Lues et non utilisées : lanterna-de-foc — ReinSaat « Lanterna de foc » (frutescens, 30 graines, « 5 – 7 », cultivée en plein air, hors market.suppliers et
+    absente du sources.md : lue, non citée) ; page ReinSaat « Sarit gat » du sources.md : autre variété (annuum), écartée
+  - Non lues : aucune (toutes les pages ont répondu 200 au premier essai)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : hungarian-round (Johnny's : « Round of Hungary », autre nom, globe
+  2 – 2 ½ × 3 – 3 ½ pouces, non 5-6 × 8-9 cm ; Tummelsta et Svenskafrön absents ; 70 – 80 jours, 60 – 70 cm, 500 SHU) ; hurt-berry (Gorol : 1 500 000 – 1 800 000 SHU,
+  fruits de 4 – 5 cm de diamètre et de longueur, non une queue de 4 – 5 cm ; Red Dragon : un pouce, pas d'espèce au texte) ; intergalactic (Svenskafrön : 15 000 – 50 000 « omkring »,
+  30 000 au tableau ; le texte « grön som omogen » n'y est pas ; CoqHot : annuum, 6 – 10 cm, 60 – 80 cm, « Pays d'origine : États-Unis ») ; jabba-da-hut (Bjarne's : « sold
+  out » ; ni ridés ni 100 % stables dans le sens du sources.md : « ne peut pas être attendu 100 % stable ») ; jati-jolokia (Chili-Shop24 : extrait d'une page de catégorie ;
+  Bjarne's : annuum, Assam, « moderat styrke », fruit mûr rouge « syltes » ; ChiliLovers : paragraphe de culture « tillhör Capsicum chinense », catégorie « Medelheta ») ;
+  jaydees-reaper (« 120+ jours » aux deux pages) ; jess-moranga (CoqHot : Danemark, feuillage sombre, vert pâle à immature) ; kala-morich (Gorol : annuum « s. l. », 30 000 –
+  50 000 à l'en-tête, « okolo 40-50 tisíc » au texte, 1 – 1,2 m, origine Inde ; Sea Spring : Bangladesh) ; kali-mirch (Red Dragon : annuum, feuillage sombre et panaché, « Purple » ;
+  South Devon : « tall plant ») ; kilian (Sea Spring : 8 cm environ, pots de 5 – 10 litres, Damian et Kristian ; Bjarne's : « moderat tidligt », 8 cm au plus) ; king-arthur et komtesa
+  (tableau de Svenskafrön à 10/10) ; king-of-the-north (Tummelsta : 0 – 1 000 au texte, 500 à l'en-tête) ; lanterna-de-foc (ReinSaat du sources.md = « Sarit gat » ; Chilibaron :
+  frutescens, Kosovo / Balkans, 8 ; Bjarne's : annuum, cayenne, 7) ; ks-scarlet (Pepper Info : essai de KS Peach StarrKist, « cousin/variant pheno » de Scarlet Rose)
+- Corrections apportées au brouillon mécanique : hungarian-round (aucun SHU : 500 de Tummelsta et de Svenskafrön, force 1) ; hurt-berry (aucun SHU : Gorol 1 500 000 –
+  1 800 000, force 5) ; icicle-istapp (20 000 – 30 000 inchangé, Svenskafrön ajouté aux vendorRanges, force 2,5) ; improved-naga (inchangé, Svenskafrön ajouté, force 4,5) ;
+  intergalactic (30 000 – 50 000 de CoqHot seul au brouillon : 15 000 – 50 000, force 2,5 au lieu de 3) ; jabba-da-hut (aucun SHU, pas de note de force) ; jati-jolokia
+  (inchangé, force 4,5) ; jaydees-reaper (inchangé, Svenskafrön ajouté, force 4,5) ; jess-moranga (aucun SHU : CoqHot 750 000 – 1 000 000, force 4,5) ; kala-morich (85 000 de
+  Sea Spring seul au brouillon : 30 000 – 85 000, force 3 au lieu de 3,5) ; kali-mirch (inchangé, force 2,5 ; l'espèce « <espèce> » du brouillon devient annuum) ; kandy-sri-lanka
+  (inchangé, Svenskafrön ajouté, force 2,5) ; kilian (27 000 inchangé, force 2,5) ; king-arthur (aucun SHU : 0, bellPepper vrai, force 1) ; king-of-bishops (inchangé,
+  Svenskafrön ajouté, force 2) ; king-of-the-north (1 000 au brouillon : 0 – 1 000, bellPepper vrai, force 1 au lieu de 1,5) ; knights-arch-angel (inchangé, force 2) ;
+  komtesa (aucun SHU : 0 de Tummelsta, force 1) ; kopay-cubai (inchangé, force 2) ; korean-kimchi (inchangé, Svenskafrön 10 000 ajouté, force 2) ; ks-misery-sweet (inchangé,
+  force 4) ; ks-scarlet (aucun SHU : 1 000 000 – 1 500 000, force 5) ; ks-starrgazer (100 000 au brouillon : 50 000 – 150 000, force 3 au lieu de 4) ; ks-starrracha-hornet
+  (inchangé, force 5) ; lanterna-de-foc (espèce frutescens ; aucun SHU lu, ni plage ni note de force)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D ; jati-jolokia (borne basse d'un seul vendeur, contredite par deux autres) ; kala-morich
+  (borne basse de Gorol, 30 000, contre 85 000 de Sea Spring)
+- Fiches pauvres : jabba-da-hut (une seule page décrit la plante, sans SHU, ni hauteur ni jours), kali-mirch (une seule page de contenu), kilian (un SHU, pas de goût),
+  lanterna-de-foc (aucun SHU, aucun jour), hungarian-round (rien hors Tummelsta et Svenskafrön)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : improved-naga → naga-morich ; jati-jolokia → bhut-jolokia ; jaydees-reaper →
+  carolina-reaper ; hurt-berry → carolina-reaper ; jabba-da-hut → fatalii ; jess-moranga → murupi, pimenta-da-neyde ; ks-scarlet → ks-peach-starrkist ; ks-starrgazer →
+  ks-white-thai, ks-starrracha-hornet ; ks-starrracha-hornet → carolina-reaper, ks-starrgazer, toutes existantes
+- Cas non tranchés : intergalactic — chinense (Svenskafrön) contre annuum (CoqHot) · jati-jolokia — force « extrême » contre « douce », espèce · kala-morich — 85 000 contre
+  30 000 – 50 000 SHU, Bangladesh contre Inde · kali-mirch — description Red Dragon à moitié sur le poivre noir · lanterna-de-foc — frutescens contre annuum, rouge contre orange ·
+  jabba-da-hut — forme Chocolate · king-of-bishops contre bishops-crown — même plante ou non · hurt-berry — « stable » d'après un vendeur · hungarian-round — « Round of Hungary » est-il le
+  même ? · improved-naga — lien avec dorset-naga non documenté
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 683 avertissements), lint, typecheck, 568 tests, refs, jetons et build web (1 234 pages) verts ; E2E :
+  122 / 122 au premier passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 27 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 27 — 2026-11-20 — lot entier, livré (25 fiches)
+
+- **11 FAITS NON SOURCÉS et 11 ERREURS sur 25 fiches** (lot 26 : 9 et 6) ; 11 fiches sans faute de
+  fond. Le rédacteur n'a lancé aucun heredoc
+- **jati-jolokia** : le rédacteur n'avait lu que l'extrait tronqué d'une page de catégorie de
+  Chili-Shop24 ; la page produit dit frutescens, 1 500 – 2 500 SHU, environ 100 cm, 90 – 100 jours,
+  Inde. Chili-Shop24 rejoint le marché ; plage 1 500 – 1 100 000 (ChiliLovers 900 000 – 1 100 000,
+  estimés, au texte et non à l'en-tête), note de force 4,5 → 1,5, contradiction dite ; trois espèces
+  selon trois pages
+- « l'en-tête et le tableau des deux pages notent X SHU » : chez Svenskafrön le chiffre est au
+  tableau « Odlingsinformation » et à la FAQ, pas à l'en-tête « Snabbfakta » ; formule corrigée sur
+  13 fiches
+- Sensation « The heat is immediate … » de Tummelsta : même phrase sur plusieurs pages, retirée
+  (gardée seulement là où Svenskafrön la dit)
+- coldTolerance de Tummelsta : un contrôleur y voyait un gabarit par espèce (low pour les chinense,
+  medium pour les annuum), un autre non (kopay-cubai, annuum, « low » ; king-of-the-north
+  « exceptionally high », que Svenskafrön confirme). Gardé, estimé vendeur, why « seule source ;
+  Svenskafrön n'en dit rien » ; à revoir si une page générale de Tummelsta le montre
+- Mots ajoutés ou prêtés retirés : « cultivateur » pour « creator », « longue saison » prêtée à
+  Svenskafrön (deux fois), « nommée d'après » prêté à Tummelsta, « base du kimchi et du gochujang »,
+  « profondeur » dite du fruit et non des plats, « orange très clair » pour « meget klar orange »,
+  « issu d'un poblano » et « doux » pour un croisement à 5 000 – 15 000 SHU, origine Bangladesh
+  tirée d'une étiquette de Sea Spring ; ks-starrgazer n'est plus liée à ks-white-thai (les pages
+  disent « White Thai »)
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup) verts
+- Progression : 542 fiches publiées
+- Arrêt : non ; le lot 27 est complet

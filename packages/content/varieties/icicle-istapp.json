@@ -1,0 +1,237 @@
+{
+  "id": "icicle-istapp",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Icicle/Istapp",
+    "en": "Icicle/Istapp"
+  },
+  "subtitle": {
+    "fr": "Un baccatum suédois aux fruits blancs en glaçon"
+  },
+  "highlights": [
+    {
+      "icon": "snowflake",
+      "text": {
+        "fr": "Fruits blancs, non mûrs comme mûrs, en forme de glaçons pointus (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [
+    "Icicle",
+    "Istapp"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta Chili, le tableau et la FAQ des deux pages notent 25 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Chili ornemental, fruits blancs en glaçons dressés sur les branches (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blancs aussi bien non mûrs que mûrs (Tummelsta Chili) ; ils gardent leur couleur claire à maturité, ce qui est inhabituel pour un baccatum (Svenskafrön)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En petits glaçons à plusieurs pointes, de petits à moyens, peau fine (Tummelsta Chili) ; longs et pointus (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et aromatique, typique d'un baccatum (Tummelsta Chili) ; profil fruité (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur sournoise qui monte progressivement (Tummelsta Chili) ; chaleur sournoise (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en décoration d'assiette, en salsa légère, en cocktail (Tummelsta Chili) ; ornemental et culinaire (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "snowflake",
+      "text": {
+        "fr": "Fruits blancs jusqu'à maturité (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plante ornementale : fruits blancs dressés sur les branches (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruits comestibles et savoureux (Tummelsta Chili)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement moyen (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Culture de difficulté moyenne (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "dna",
+      "text": {
+        "fr": "Encore en F5 : variations possibles entre plants (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Suède : variété développée par Tummelsta Chili (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Istapp » veut dire glaçon en suédois ; le nom décrit la forme des fruits (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Tummelsta Chili"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : le profil de saveur peut varier un peu d'un plant à l'autre tant que la variété est en cours de développement."
+  },
+  "market": {
+    "stability": "selection",
+    "generation": "F5",
+    "proprietary": true,
+    "breeder": {
+      "name": "Tummelsta Chili",
+      "supplierId": "tummelsta"
+    },
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/icicle-istapp/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 8
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/icicle-istapp/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Icicle/Istapp (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/icicle-istapp/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "closing",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Icicle/Istapp (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/icicle-istapp/",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "king-of-the-north",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "King of the North",
+    "en": "King of the North"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux patrimonial, pour les étés courts"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Poivron doux patrimonial, documenté dès 1934 et conçu pour les climats nordiques (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 1 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta Chili, le tableau et la FAQ des deux pages notent 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un vert forêt profond à un rouge chaud à maturité, en deux semaines environ (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 15 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        15,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 15 cm in length » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros, en bloc, silhouette carrée classique, parois charnues de 6 à 8 mm, dressés sur les branches (Tummelsta Chili) ; gros fruits charnus (Svenskafrön)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et riche, notes d'herbe fraîche, douceur qui s'intensifie du vert au rouge (Tummelsta Chili)"
+      },
+      "tags": [
+        "sweet",
+        "herbal"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, grillé, rôti ; frais en salade, en lanières avec du houmous (Tummelsta Chili) ; farci, grillé, rôti (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        68,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 68 – 75 jours « from transplanting » ; Svenskafrön : 68 – 75 jours, base non dite ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « exceptionally high cold tolerance » ; Svenskafrön : « köldtåliga sorten » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Maturité courte, 68 – 75 jours, même en été court (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Tolérance au froid exceptionnelle (Tummelsta Chili) ; variété tolérante au froid (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé et régulier (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis selon Svenskafrön ; vieille de 1934 et citée dans des catalogues de semences américains dès 1947 (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« King of the North » renvoie à sa capacité à prospérer dans les climats nordiques à saisons courtes (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/king-of-the-north/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/king-of-the-north/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            1000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "King of the North (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/king-of-the-north/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "King of the North (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/king-of-the-north/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "traits",
+        "strengths",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

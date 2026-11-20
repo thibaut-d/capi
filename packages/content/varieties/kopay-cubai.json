@@ -1,0 +1,243 @@
+{
+  "id": "kopay-cubai",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kopay Cubai",
+    "en": "Kopay Cubai"
+  },
+  "subtitle": {
+    "fr": "Un annuum indonésien, naturellement résistant aux pucerons"
+  },
+  "highlights": [
+    {
+      "icon": "shield",
+      "text": {
+        "fr": "Variété indonésienne naturellement résistante aux pucerons (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta Chili, le tableau et la FAQ des deux pages notent 7 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge profond à maturité (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Typiquement 3 – 5 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « typically 3-5 cm long » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et étroits, allongés, dressés sur la plante, peau fine (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en sautés, nouilles et currys, en pickles au vinaigre ou à l'huile, en sambal, en sauces fraîches et vinaigrettes (Tummelsta Chili) ; frais, en sauces, en conserve (« inläggning ») (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "oil",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Cold tolerance is low » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "shield",
+      "text": {
+        "fr": "Résistance naturelle aux pucerons, utile en culture bio (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé (Tummelsta Chili) ; bonne récolte (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Indonésie : Sumatra occidental (Tummelsta Chili), de Payakumbuh (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Kopay » veut dire piment en indonésien (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Syahrul Yondri (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/kopay-cubai/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/kopay-cubai/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kopay Cubai (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/kopay-cubai/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Kopay Cubai (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/kopay-cubai/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

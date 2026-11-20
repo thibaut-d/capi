@@ -1,0 +1,224 @@
+{
+  "id": "hurt-berry",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hurt Berry",
+    "en": "Hurt Berry"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge, aux fruits fortement ridés"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Croisement de Graham Lee Warburton : Reaper × Jigsaw, puis Moruga UV (Red Dragon)"
+      }
+    }
+  ],
+  "aliases": [
+    "HurtBerry",
+    "Hurt Berry ISO"
+  ],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU à l'en-tête de Gorol Chilli, sur ses deux pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol Chilli écrit aussi que la variété a été « údajně » (dit-on) mesurée à 1,6 million SHU, sans source ; Red Dragon ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "note": {
+        "fr": "Gorol Chilli : couronne de diamètre semblable. Red Dragon : plus de trois pieds en pot, plus haut en pleine terre."
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : buisson d'environ 1,5 m ; Red Dragon : plus de trois pieds en pot, plus haut en pleine terre (pas une borne) ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson moyennement haut (Gorol Chilli)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé puis rouge vif (Gorol Chilli) ; du vert à un rouge profond (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 5 cm de diamètre et de longueur (Gorol Chilli) ; environ un pouce de diamètre (Red Dragon)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : environ 4 – 5 cm de diamètre et de longueur ; Red Dragon : environ un pouce de diamètre ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, plutôt petits, terminés par une petite queue bien visible, surface fortement ridée (Gorol Chilli) ; surface très texturée et épineuse (Red Dragon)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût fortement épicé aux notes un peu sucrées, arôme exotique très intense (Gorol Chilli) ; notes fruitées (Red Dragon)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement inhabituellement élevé pour un superhot (Gorol Chilli)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Maturation relativement rapide pour un superhot (Red Dragon)"
+      }
+    },
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Variété pratiquement stable : presque aucune différence entre ses plants (Gorol Chilli)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni selon Gorol Chilli ; obtenue par Graham Lee Warburton (Gorol Chilli, Red Dragon)"
+    },
+    "breeder": {
+      "fr": "Graham Lee Warburton"
+    }
+  },
+  "closing": {
+    "fr": "Gorol Chilli la vend sur deux pages, « Hurt Berry » et « Hurt Berry - ISO », au même texte et aux mêmes chiffres. Gorol Chilli : croisement initial Carolina Reaper × Jigsaw, croisé ensuite avec Moruga UV Chocolate ; Red Dragon : Reaper × Jigsaw, puis Moruga UV. Gorol la dit « pratiquement stable », d'après ses propres plants."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/hurtberry-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/hurtberry",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hurt Berry (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hurtberry",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Hurt Berry - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hurt-berry-iso",
+      "supports": [
+        "closing"
+      ]
+    },
+    {
+      "title": "HurtBerry Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/hurtberry-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "market.suppliers",
+        "chili.species"
+      ]
+    }
+  ]
+}

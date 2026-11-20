@@ -1,0 +1,173 @@
+{
+  "id": "lanterna-de-foc",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lanterna de Foc",
+    "en": "Lanterna de Foc"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel du Kosovo, aux fruits dressés"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Piment traditionnel du Kosovo : des fruits dressés qui brillent comme de petites flammes (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Lanterna Di Foc"
+  ],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 60–80 cm » ; Bjarne's : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plante très décorative (Bjarne's) ; fruits qui brillent comme de petites flammes rouges (Chilibaron)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, orange puis rouge vif au texte de Chilibaron, mais « orange » à sa fiche technique ; vert puis orange très vif selon Bjarne's"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, étroits, dressés, à parois fines (Chilibaron) ; dressés en grappes (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique, avec une note fruitée et piquante intense (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, mouture et sauces épicées (Chilibaron) ; surtout le séchage (Bjarne's)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Extrêmement productive et robuste (Chilibaron)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plante très décorative (Bjarne's)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Fruits qui se prêtent excellemment au séchage (Chilibaron) ; surtout au séchage (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Kosovo et Balkans (Chilibaron) ; Kosovo (Bjarne's)"
+    },
+    "nameOrigin": {
+      "fr": "« Lanterna de Foc » veut dire « lanterne de feu » : le nom décrit les fruits dressés qui brillent comme de petites flammes (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "Espèce : frutescens selon Chilibaron, annuum selon Bjarne's, qui la dit de type cayenne. Aucun chiffre de Scoville : Chilibaron note un degré de force de 8, Bjarne's une force de 7."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/lanterna-de-foc-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/lanterna-di-foc-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lanterna de Foc Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/lanterna-de-foc-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "market.suppliers",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Lanterna Di Foc – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/lanterna-di-foc-c-annuum",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "aliases",
+        "identity",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

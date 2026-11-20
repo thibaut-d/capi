@@ -1,0 +1,234 @@
+{
+  "id": "komtesa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Komtesa",
+    "en": "Komtesa"
+  },
+  "subtitle": {
+    "fr": "Un annuum doux et compact, aux petits fruits ronds"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Variété douce et compacte, aux fruits d'abord jaune pâle puis rouges (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU au texte de Tummelsta Chili (« zero Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Svenskafrön ne donne aucun chiffre de SHU, écrit « utan någon märkbar hetta » (sans chaleur notable) au texte et note « 10/10 (Brutalt stark) » à son tableau"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 40 – 50 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte, port nain (Tummelsta Chili) ; port compact (Svenskafrön)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits dressés « comme des bijoux » au-dessus du feuillage, de plusieurs couleurs (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune pâle puis rouge (« clear red ») à maturité (Tummelsta Chili) ; blanc-jaune puis rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et ronds, peau fine et croquante, dressés (Tummelsta Chili) ; petits et ronds (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Purement doux, notes classiques de poivron qui se développent à maturité rouge (Tummelsta Chili) ; doux (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, entiers en en-cas, dans la boîte à lunch, en garniture de salades et de sandwichs, en tapas (Tummelsta Chili) ; frais en en-cas ou en accompagnement coloré (Svenskafrön)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 80 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « thrives excellently in pots of 3-5 liters » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Naine et compacte : bien en pot (Tummelsta Chili) ; idéale en pot (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Maturité précoce (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "heart",
+      "text": {
+        "fr": "Mini poivrons doux, appréciés des enfants (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le nom évoque l'élégance et le raffinement (Svenskafrön) ; il a une consonance aristocratique (Tummelsta Chili)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/komtesa/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/komtesa/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Komtesa (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/komtesa/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Komtesa (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/komtesa/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
