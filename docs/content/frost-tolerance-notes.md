@@ -262,7 +262,7 @@ Valeurs proposées pour `traits.frostTolerance` (à reporter dans les fiches) :
 | Fiche | `frostTolerance` | `minC` | `evidence.frostSurvival.grade` | Réserve en une phrase |
 | --- | --- | --- | --- | --- |
 | capsicum-flexuosum | `hardy` | −10 (réplicable) ; −22 observé une fois | A | lignée, âge, sol sec, abri ; 1 sur 22 sous −20 °C |
-| rocoto-canario, rocoto-mini-red, rocoto-montufar, rocoto-orange-cap-867, rocoto-turbo-pube, rocotillo (si pubescens), Manzano | `light` | −2 | B | une nuit de gel, pas un hiver ; le −5 °C est une rumeur de publication |
+| rocoto-canario, rocoto-mini-red, rocoto-montufar, rocoto-orange-cap-867, rocoto-turbo-pube, rocotillo (si pubescens), Manzano | `light` | −2 = définition du niveau, pas une mesure ; **minimum observé −0,8** (Pikantista) — ne jamais l'afficher comme observé (corrigé le 2026-11-20) | B | une nuit de gel, pas un hiver ; le −5 °C est une rumeur de publication |
 | chiltepin | `light` | −4 (feuillage perdu) | B | repart de la souche si le sol ne gèle pas ; « not frost tolerant » (NSS) |
 | capsicum-eximium, capsicum-cardenasii, rocopica, putapario, capsicum-tovarii | `none` | 2 | — (D : pas de bloc) | altitude ≠ gel ; aucune observation |
 | siberian-indoor-pepper et tout annuum / baccatum / chinense / frutescens | `none` | 2 | — | meurt dès 0 °C |
