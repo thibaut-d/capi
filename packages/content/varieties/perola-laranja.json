@@ -1,0 +1,235 @@
+{
+  "id": "perola-laranja",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Height 150 cm » au tableau et « grows up to 150 cm » au texte ; Svenskafrön : 150 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu, au feuillage dense (Tummelsta Chili)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « impressive ornamental chili » ; Svenskafrön : « både dekorativ och praktisk »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un orange chaud ou saumon (Tummelsta Chili) ; orange ou « laxfärgad » (Svenskafrön)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "0,25 – 0,75 cm de diamètre (Tummelsta Chili)"
+      },
+      "range": [
+        0.25,
+        0.75
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « just 0.25-0.75 cm in diameter » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Sphériques, comme de petites perles ou des baies ; fruits dressés, à peau fine (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et aromatique (Tummelsta Chili) ; fruité (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Garniture de salades, pizzas et tacos, pickles entiers à l'huile ou au vinaigre, séchés entiers comme épice (Tummelsta Chili) ; frais ou en conserve (« inläggning ») (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        95
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 95 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Cold tolerance is low » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Pérola Laranja",
+    "en": "Pérola Laranja"
+  },
+  "subtitle": {
+    "fr": "Un chinense sauvage du Brésil aux centaines de petites perles orange"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Des centaines de petits fruits ronds sur un même plant (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [
+    "Perola Laranja"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 5 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 3 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 3/10 (Lätt stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Région amazonienne du nord-est du Brésil (Tummelsta Chili) ; nord-est du Brésil et région amazonienne (Svenskafrön) ; type sauvage de la forêt tropicale (Tummelsta Chili), « vild chili » (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Pérola Laranja » veut dire « perle orange » en portugais (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que les peuples indigènes d'Amazonie la cultivent depuis « centuries » ; Svenskafrön écrit que les piments sauvages comme celui-ci sont « odlats och samlats » par eux « i tusentals år »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/perola-laranja/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/perola-laranja/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Perola Laranja (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/perola-laranja/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pérola Laranja (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/perola-laranja/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

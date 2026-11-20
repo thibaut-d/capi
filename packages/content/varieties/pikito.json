@@ -1,0 +1,234 @@
+{
+  "id": "pikito",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 30 – 50 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et touffu (Tummelsta Chili : « compact, bushy growth habit »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a wonderful ornamental plant », fruits dressés colorés"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge intense, avec des fruits verts, orange et rouges à la fois sur la plante (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 – 6 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 5-6 cm long » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, élégants, en pointe classique ; dressés, à peau lisse et brillante (Tummelsta Chili)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement sucré (Tummelsta Chili : « mildly sweet ») ; profil sucré (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur franche et immédiate (Tummelsta Chili : « direct, honest heat ») ; « omedelbara hettan » sans « långdragen efterbrännare » (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade, sur pizza ou pâtes, haché au wok ; séché en guirlande sur une ficelle (Tummelsta Chili) ; frais ou comme épice (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « only 70-90 days from transplant » ; Svenskafrön : 70 – 90 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Pikito",
+    "en": "Pikito"
+  },
+  "subtitle": {
+    "fr": "Un frutescens compact pour le pot, aux petits fruits pointus"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plus de 75 fruits par plant (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "apache-f1"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 45 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 5/10 (Stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles ; « modern alternative for hobby growers » (Tummelsta Chili), alternative au piment Apache (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Pikito » veut dire à peu près « petite lance » (Tummelsta Chili) ; « liten pika » ou « litet spjut » (Svenskafrön), pour les petits fruits pointus"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön disent la variété conçue pour la culture en pot."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-frutescens/pikito/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pikito/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        40000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            40000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pikito (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-frutescens/pikito/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pikito (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pikito/",
+      "supports": [
+        "highlights",
+        "related",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

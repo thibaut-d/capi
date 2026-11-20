@@ -1,0 +1,219 @@
+{
+  "id": "numex-easter",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        15,
+        30
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Fatalii Seeds : « semi-dwarf of 15–20 cm » ; Svenskafrön : « Planthöjd » et « Höjd » 25 – 30 cm ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Semi-nain (NMSU), naturellement bien ramifié, dense et uniforme (Fatalii Seeds)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 5,
+      "label": {
+        "fr": "Fatalii Seeds : titre « Bedding Plant » 2014 de l'All-America Selections ; NMSU : « ornamental chile pepper »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet pastel, puis jaune, puis orange à maturité (NMSU, Fatalii Seeds), avec parfois un stade rouge si les fruits restent plus longtemps (Fatalii Seeds) ; orange, jaune, crème et violet (Svenskafrön)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En balle, fasciculés, en grappes dressées de quatre à six (Fatalii Seeds ; NMSU : « bullet-shaped », « fasciculate ») ; petits fruits en forme de goutte (Svenskafrön)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée (Svenskafrön) ; comestibles mais pas spécialement savoureux (Fatalii Seeds)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, pour la décoration et pour assaisonner (Svenskafrön) ; en pot, sur un patio, en massif ou en plante d'intérieur (Fatalii Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 60 – 70 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Fatalii Seeds n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "NuMex Easter",
+    "en": "NuMex Easter"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental semi-nain aux grappes de fruits pastel"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "« First plant of any kind bred at New Mexico State University to win an All-America Selections award », 2014 (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "numex-april-fools"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "« omkring 1 000–5 000 Scoville » au texte de Svenskafrön, qui note 3 000 SHU à son tableau « Odlingsinformation » (l'en-tête « Snabbfakta » dit « 3/10 (Lätt stark) »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; NMSU écrit « Heat levels not measured » au tableau 1 de sa circulaire 706 et Fatalii Seeds que NMSU n'a jamais mesuré le piquant (« Heat 1 / 5 »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : université d'État du Nouveau-Mexique (NMSU), série « Holiday ornamental » (Fatalii Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "« Easter » renvoie à la palette de fruits qui rappelle des œufs de Pâques (Svenskafrön) ; Fatalii Seeds : une petite plante dense qui paraît tenir des paniers d'œufs pastel"
+    },
+    "breeder": {
+      "fr": "New Mexico State University (NMSU, Fatalii Seeds, Svenskafrön)"
+    },
+    "breederYear": 2010
+  },
+  "closing": {
+    "fr": "NMSU et Fatalii Seeds donnent 2010 ; Svenskafrön écrit « utvecklades 2014 » et que la variété a la même année remporté l'All-America Selections. Fatalii Seeds : « Challenge: 1 (easy to grow) », tolère la chaleur, la sécheresse, la pluie et le vent."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/numex-easter/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/numex-easter/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire 706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "plant.habit",
+        "plant.decorative",
+        "fruit",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "NuMex Easter (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/numex-easter/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "NuMex Easter (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/numex-easter/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

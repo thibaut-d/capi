@@ -3410,3 +3410,121 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup) verts
 - Progression : 568 fiches publiées
 - Arrêt : non ; le lot 28 est complet
+
+## Lot 29 — 2026-11-20 — priorité 2
+
+- Fiches écrites (27) : naga-salmon, naga-twister, navajo, ninfadora, numex-easter, numex-sunrise, numex-sunset, odinosaur, orange-blob, orange-ghost,
+  orange-locoto, orange-sun, orozco, panachel, patio-fire, peach-lisa, perola-laranja, peruvian-pointer, phat-karen, pi-260560, pi-49793-sao-paulo,
+  pikito, pimenta-bela, pimenta-jolokia-ice, pimienta-palmera, pinguita-de-mono, pink-habanero
+- **Non écrite : jays-chocolate-ghost-scorpion** et **goan-button** (consigne)
+- Doublons vérifiés, aucun écarté : orange-ghost contre bhut-jolokia (publiée, sans forme ni alias) : Tummelsta et Svenskafrön le disent « color variant » du Bhut Jolokia
+  avec un profil d'agrumes qui le distingue de la variante rouge ; fiche à part, `related` bhut-jolokia, sans `lineage` (le parent n'en porte pas). orange-locoto contre les
+  rocoto publiés : rocoto-manzano a une forme « Orange » (Chilibaron, Bjarne's), mais ChiliLovers cite le Rocoto Manzano Amarillo comme autre rocoto, plus grande et en forme de
+  pomme ; fiche à part, `related` rocoto-manzano. numex-easter, numex-sunrise, numex-sunset contre les autres NuMex publiées : cultivars distincts de NMSU (tableau 1 de la
+  circulaire 706) ; `related` numex-april-fools (Easter), numex-sunrise ↔ numex-sunset. peach-lisa contre pimenta-lisa (publiée, Pays-Bas) : mêmes parents, mais Peach Lisa est
+  donnée australienne des années 2010 (Tummelsta, Svenskafrön), couleur pêche, 500 000 – 700 000 SHU ; aucune page ne les relie ; fiche à part, `related` bhut-jolokia et
+  pimenta-da-neyde (parents dits), dit au closing. pimenta-jolokia-ice : « PJ ICE » de Svenskafrön (alias de variety-ids) lu comme le même nom (« PJ » pour Pimenta Jolokia) ;
+  les couleurs diffèrent de la page de Red Dragon (« Purple »), dit au closing. phat-karen contre cartel-karen (publiée) : couleurs et SHU différents (1 000 000 – 1 200 000
+  contre 500 000 – 700 000), aucune page ne les relie ; fiche à part, sans `related`, dit au closing. pimenta-bela : `related` fox-dark-naga (parent dit par CoqHot et Gorol),
+  « Pimenta Bella Purple » de Gorol en alias. pi-260560 et pi-49793-sao-paulo : accessions de banque de gènes, leurs pages ne valent que pour l'accession (dit au closing).
+  pink-habanero : deux plantes sous le même nom (Fatalii : « effectively heatless », allongée, compacte ; ChiliLovers : habanero rose de 100 000 – 150 000 SHU, 60 – 90 cm) ;
+  Fatalii Seeds dit lui-même que le nom désigne ailleurs un piment très fort ; on ne sait pas si c'est la même plante, rien de ChiliLovers n'est repris, retiré de `market.suppliers`
+  et dit au closing. pimienta-palmera : aucune fiche publiée de la lignée (« pimienta de mojo » et « picona » du sources.md non lus dans une page, non mis en alias)
+- Méthode : vingt-sept fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque fiche relue contre ses pages, mot à mot, avant le gate ; copies des pages dans
+  tmp/lot29/pages (extracteur des tableaux de Tummelsta et de Svenskafrön, en-tête « Snabbfakta », tableau « Odlingsinformation », texte lus ; base des jours : « from
+  transplanting » dit par Tummelsta pour orange-ghost, orange-sun, pi-260560, pimienta-palmera et « from transplant » pour pikito, base non dite ailleurs ; Svenskafrön ne dit
+  la base nulle part). Pour chaque parenthèse « (A, B) », le mot a été vérifié chez A et chez B, sinon « X (A) ; Y (B) ». Consignes génériques écartées : gants, « Greenhouse
+  cultivation », « sensitive to cold … night temperatures above 15°C » (odinosaur, orange-ghost, peach-lisa : aucun coldTolerance), « needs support », « a small amount goes a long
+  way », « creeping / sneaking heat » et « The heat is immediate » (sensation laissée absente pour orange-ghost, peach-lisa, peruvian-pointer, pi-49793, panachel, perola-laranja,
+  odinosaur ; gardée pour pikito où Svenskafrön la dit aussi, avec « utan långdragen efterbrännare »), les semis et la culture de Tummelsta, de Svenskafrön, de ChiliLovers (mois de
+  semis), l'échelle de Scoville, les guides de culture de CoqHot, la FAQ de CoqHot, le texte général de Towns-End. « up to 300,000 » (ninfadora), « up to 1,000,000 SHU or more »
+  (naga-twister), « or even higher » (naga-salmon), « over 100.000 » (orozco), « 1000 000+ » (naga-twister), « up to 60 cm » (ninfadora), « upp mot 1,5 meter » (orange-locoto), « sällan
+  högre än 40 cm » (patio-fire), « 3.f ft + » (naga-twister), « Standaard (-1 meter) » (phat-karen) : aucune borne, dits en caveat, en note ou au closing ; la borne haute de la plage reprend
+  le chiffre écrit (1 000 000 ; 100 000) et le caveat dit qu'elle est ouverte. Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché : specialty pour
+  les vingt-sept (valeur du validateur). **Aucun heredoc.** Deux commandes inertes lancées par erreur : « python3 - » sans entrée (aucun contenu, arrêtée) et une redirection vide ;
+  un `curl -k` vers conecte.es a été refusé par le système et abandonné (la page a été relue ensuite par un curl normal, sans -k)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : naga-salmon (Bjarne's 400 000 – 600 000, Red Dragon 800 000 – 1 000 000 « or even higher », plage
+  400 000 – 1 000 000 force 4,5 ; hauteur « omkring 50 cm (?) » en [50, 50]), naga-twister (Rebec Valley Farm, hors référentiel, 850 000 – 1 000 000 ; Passion Piment 700 000 – « 1000 000+ »,
+  plage 700 000 – 1 000 000 ; couleurs noir → violet → orange → rouge selon Rebec ; stabilité « Likely stable » dite au closing, market.stability unknown ; nom « Naga Twister
+  Black »), navajo (Bjarne's « middel stærk » contre Inferno « Doux 500 – 1 000 » ; « 80 à 90 jours après germination » mis au closing, pas en trait), ninfadora (stabilité `stable` d'après
+  « l'une des premières formes stables de chinense présentant naturellement des feuilles aux motifs » de CoqHot ; hauteur 30 – 45 cm), numex-easter (NMSU : chaleur non mesurée,
+  1 000 – 5 000 « omkring » de Svenskafrön au texte, 3 000 à son tableau ; 2010 contre 2014 ; hauteur 15 – 30 réunie ; decorative 5 pour le titre AAS de Fatalii), numex-sunrise et numex-sunset
+  (SHU `measured` grade B : 500 de NMSU, valeur commune aux trois cultivars, contre 5 000 – 10 000 de Chilibaron et 500 – 1 000 de South Devon, Tummelsta et Svenskafrön ; Eclipse « rot »
+  chez Chilibaron, brun chez NMSU ; coldTolerance medium de Tummelsta pour sunset), orange-blob (aucun SHU : « Heat 4 / 5 » de Fatalii seul ; page de The Hippy Seed Company en 404 trois fois),
+  orange-ghost (900 000 – 1 041 000 de Svenskafrön au texte, 970 713 au titre de Tummelsta ; Bharatpur contre Assam), orange-locoto (80 000 de Chilibaron contre 30 000 – 50 000 « estimés »
+  de ChiliLovers, plage 30 000 – 80 000 force 3), orange-sun (poivron doux, bellPepper vrai, 0 – 100), orozco (Chilibaron 30 000 – 50 000 contre Bjarne's « fra 20.000 til over 100.000 »,
+  plage 20 000 – 100 000 force 2,5 ; Amérique centrale contre Europe de l'Est ; violet profond contre « schwarz »), patio-fire (hauteur absente : « sällan högre än 40 cm » ; longueur 5 – 7
+  contre 7 – 10, réunie 5 – 10), peach-lisa (aucun lien avec Pimenta Lisa), perola-laranja (« up to 150 cm » et 150 cm au tableau, [150, 150] ; coldTolerance low de Tummelsta ; « centuries » contre
+  « tusentals år »), phat-karen (une seule page chiffrée, Peperhof ; couleurs violet-saumon contre rouge), pi-260560 (Tummelsta 0 – 1 000 au texte et 500 au titre, Svenskafrön « omkring 500 »),
+  pi-49793-sao-paulo (Towns-End « Mild/Medium » contre 30 000 – 50 000 ; aucune hauteur ; Towns-End cité en source seulement), pikito (related apache-f1 d'après « Apache-chilin » de Svenskafrön),
+  pimenta-bela (CoqHot 80 000 – 120 000 et 40 – 70 cm contre Gorol 50 000 – 100 000 et 80 – 130 cm ; rouge contre pêche ; stability `selection` F3 d'après Gorol), pimenta-jolokia-ice (1 000 000
+  « uppskattningsvis kring en miljon » de Svenskafrön, force 5 sur un chiffre estimé ; stabilité `unstable` d'après « varierar fortfarande mellan plantor och generationer » ; Red Dragon « Purple »),
+  pimienta-palmera (page de CONECT-e : seuls l'en-tête espèce et région sont rendus), pinguita-de-mono (frutescens de Chilibaron contre « C. annuum » du titre de Bjarne's ; frutescens retenu),
+  pink-habanero (deux plantes sous un nom), les `coldTolerance` tirés d'une phrase à niveau explicite de Tummelsta (numex-sunset medium, panachel medium, perola-laranja low)
+- Semenciers écartés : aucun du brouillon mécanique. Retiré du marché : pink-habanero → ChiliLovers (autre plante possible). Ajoutés à market.suppliers : aucun. Pages hors référentiel des
+  semenciers, citées en source seulement : NMSU (circulaire 706 : numex-easter, numex-sunrise, numex-sunset), Rebec Valley Farm (naga-twister), CONECT-e (pimienta-palmera), Towns-End
+  Chili & Spice (pi-49793-sao-paulo), Fatalii Photo (pi-260560), ChiliLovers « Pink Habanero » (pink-habanero, closing)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - naga-twister : Rebec Valley Farm ; numex-easter, numex-sunrise, numex-sunset : NMSU « The Chile Cultivars of New Mexico State University, 1913–2022 » ; pimienta-palmera : CONECT-e ;
+    pi-49793-sao-paulo : Towns-End ; pi-260560 : Fatalii Photo ; pink-habanero : ChiliLovers ; orange-locoto : PMC 2022 (copiée, non reprise : étude de l'espèce, non de la variété) ;
+    toutes les autres pages produit lues sont celles de semenciers de market.suppliers, au sources.md
+  - Non lues : The Hippy Seed Company « Orange Blob Habanero » (orange-blob : 404 au fetch, 404 à un second essai par curl, recherche du site sans lien) ; CONECT-e : onglets de description,
+    usages et noms populaires non rendus dans la page ouverte (pimienta-palmera)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : naga-twister (Rebec Valley Farm : ni « 5–7,5 cm, tordus et ridés » ni « 90–120 cm » à la page, mais
+  « 100+ » jours, 850 000 – 1 000 000 SHU, hauteur illisible « 3.f ft + » ; Red Dragon décrit la plante, aucune espèce au texte, catégorie Chinense) ; numex-easter (le croisement Black Prince × NuMex
+  Thanksgiving est dit par NMSU pour Valentine's Day, St. Patrick's Day, Halloween et Christmas, pas pour Easter ; piquant non mesuré ; Fatalii : 2010 et AAS 2014, Svenskafrön : 2014) ; numex-sunrise
+  et numex-sunset (NMSU : 500 SHU, 1988, Permagreen × New Mexico 6-4 ; sources.md muet sur ces deux fiches) ; orange-blob (la page Hippy Seed est en 404 : « 60 000–95 000 SHU, 40–50 cm » non relus ;
+  Fatalii ne donne aucun SHU) ; orange-ghost (Svenskafrön : 900 000 – 1 041 000 au texte) ; orange-locoto (Chilibaron : environ 80 000 SHU, 80 – 120 cm) ; orozco (Bjarne's : « 20.000 til over
+  100.000 », Europe de l'Est ; Chilibaron : 30 000 – 50 000, violet profond au texte) ; patio-fire (ChiliLovers : « sällan högre än 40 cm », non « ≤ 40 cm » ; Bjarne's : 7 – 10 cm, « dværg ») ;
+  peach-lisa et perola-laranja (SHU au texte, point au titre) ; pi-260560 (Tummelsta : 0 – 1 000 au texte, 500 au titre) ; pi-49793-sao-paulo (aucune hauteur ; Towns-End : « Mild/Medium » sans
+  chiffre) ; pimenta-bela (CoqHot : 80 000 – 120 000 SHU, 40 – 70 cm, pays Portugal ; Gorol : 50 000 – 100 000, 80 – 130 cm) ; pimenta-jolokia-ice (Svenskafrön : Towns-End, Floride, 2016) ;
+  pimienta-palmera (CONECT-e : seuls l'espèce et la région sont lisibles) ; pink-habanero (ChiliLovers décrit une autre plante, 100 000 – 150 000 SHU ; Fatalii : « Heat 1 / 5 »)
+- Corrections apportées au brouillon mécanique : naga-salmon (aucun SHU : 400 000 – 1 000 000, force 4,5) ; naga-twister (espèce « <espèce> » devenue chinense ; 700 000 – 1 000 000, force 4,5) ;
+  navajo (aucun SHU : 500 – 1 000, force 1) ; ninfadora (inchangé, Red Dragon au caveat, force 4) ; numex-easter (aucun SHU : 1 000 – 5 000, force 1,5) ; numex-sunrise (1 000 de South Devon au
+  brouillon : 500 mesuré par NMSU, Chilibaron 5 000 – 10 000 et South Devon 500 – 1 000, force 1 au lieu de 1,5, grade B) ; numex-sunset (1 000 de Tummelsta : 500 mesuré par NMSU, Tummelsta et
+  Svenskafrön 500 – 1 000, force 1 au lieu de 1,5, grade B) ; odinosaur (inchangé, Svenskafrön ajouté, force 4) ; orange-blob (aucun SHU, pas de force) ; orange-ghost (970 000 au brouillon :
+  900 000 – 1 041 000, force 4,5) ; orange-locoto (30 000 – 50 000 au brouillon : 30 000 – 80 000 avec Chilibaron, force 3) ; orange-sun (aucun SHU : 0 – 100, bellPepper vrai, force 1) ; orozco
+  (aucun SHU : 20 000 – 100 000, force 2,5) ; panachel (inchangé, Svenskafrön ajouté, force 2) ; patio-fire (inchangé, force 3) ; peach-lisa (inchangé, Svenskafrön ajouté, force 4,5) ;
+  perola-laranja, peruvian-pointer (inchangés, Svenskafrön ajouté, force 1,5 et 2,5) ; phat-karen (aucun SHU : 1 000 000 – 1 200 000, espèce chinense, force 5) ; pi-260560 (1 000 au brouillon :
+  0 – 1 000, Svenskafrön 500, force 1 au lieu de 1,5) ; pi-49793-sao-paulo (inchangé, Svenskafrön ajouté, force 3) ; pikito (inchangé, force 3) ; pimenta-bela (aucun SHU : 50 000 – 120 000,
+  espèce chinense, force 3) ; pimenta-jolokia-ice (aucun SHU : 1 000 000 estimé, espèce chinense, force 5) ; pimienta-palmera (inchangé, Svenskafrön 45 000 ajouté, force 3) ; pinguita-de-mono
+  (aucun SHU : 80 000 – 120 000, force 3,5) ; pink-habanero (aucun SHU : 100 000 – 150 000 de ChiliLovers au brouillon retirés, autre plante, pas de force)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D, sauf numex-sunrise et numex-sunset (measured, grade B, valeur NMSU) ; naga-salmon, naga-twister, orozco (borne
+  haute ouverte, dite au caveat) ; pimenta-jolokia-ice (un chiffre estimé d'après la parenté, force 5) ; orange-locoto, orozco, naga-salmon (fourchettes qui se contredisent entre vendeurs)
+- Fiches pauvres : phat-karen (une seule page chiffrée, aucune description), pink-habanero (un seul semencier, aucun SHU), orange-blob (aucun SHU, un seul vendeur décrit), pi-49793-sao-paulo
+  (aucune hauteur), pimenta-jolokia-ice (une seule page décrite, un chiffre estimé), navajo (aucune hauteur, aucun jour)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : orange-ghost → bhut-jolokia ; orange-locoto → rocoto-manzano ; numex-easter → numex-april-fools ; numex-sunrise ↔
+  numex-sunset ; navajo → anaheim ; peach-lisa, pimenta-jolokia-ice → bhut-jolokia, pimenta-da-neyde ; pikito → apache-f1 ; pimenta-bela → fox-dark-naga, toutes existantes
+- Cas non tranchés : naga-salmon — 400 000 contre 800 000 SHU · naga-twister — borne haute ouverte, stabilité · numex-sunrise, numex-sunset — mesure NMSU contre 5 000 – 10 000 · numex-easter — 2010 contre 2014 ·
+  orange-ghost — « variante » du Bhut Jolokia sans lineage · orange-locoto — même plante que la forme Orange de rocoto-manzano ou non · orozco — « over 100.000 » en plage, origine · peach-lisa — même plante
+  que Pimenta Lisa ou non · pimenta-bela — SHU, hauteur et couleur finale · pimenta-jolokia-ice — un chiffre estimé en force 5, stabilité `unstable` · pinguita-de-mono — frutescens contre annuum ·
+  pink-habanero — deux plantes sous un nom · phat-karen — lien avec Cartel Karen non documenté · pi-260560 — 0 – 1 000 contre 500
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 948 avertissements), lint, typecheck, 568 tests, refs, jetons et build web (1 340 pages) verts ; E2E : 122 / 122 au premier
+  passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 29 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 29 — 2026-11-20 — lot entier, livré (27 fiches)
+
+- **7 FAITS NON SOURCÉS et 2 ERREURS sur 27 fiches** (lot 28 : 9 et 5) ; 18 fiches sans faute de
+  fond, la meilleure part depuis le début de l'usine. Le rédacteur n'a lancé aucun heredoc
+- Règle appliquée à tout le lot : « over X », « X+ », « or even higher » ne donnent jamais une
+  borne haute, même dite ouverte au caveat. orozco (« fra 20.000 til over 100.000 ») : 20 000 –
+  50 000 ; naga-salmon et naga-twister : bornes hautes ouvertes au caveat ; notes inchangées
+- pimenta-jolokia-ice : le million de Svenskafrön est estimé d'après la parenté Bhut Jolokia,
+  sans valeur de l'obtenteur : plus de plage ni de note de force (comme aji-unicorn), estimation
+  au closing
+- orange-ghost reçoit un lineage de variante de bhut-jolokia (citron vert plutôt que fruité et
+  floral, selon Tummelsta et Svenskafrön) ; bhut-jolokia porte le lineage parent
+- Mots resserrés : « doux » pour « mildly sweet », « en Espagne » ajouté, « collectée » pour
+  « originally comes from », « parfumer » pour « smaksättning », « mariné » pour « inläggning »,
+  « l'habanero typique » terreux pour « certains », « NuMex 6-4 » de South Devon ; « petit format »
+  sorti des highlights ; « orange » du nom d'orange-ghost sans source
+- Ajouts : rang de vente de pimenta-bela, pot de 3 à 5 L de panachel, tolérance au froid de
+  pi-260560 (phrases de leurs pages)
+- NuMex Sunrise et Sunset : 500 SHU mesurés confirmés dans le tableau de la circulaire NMSU 706
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup) verts
+- Progression : 595 fiches publiées
+- Arrêt : non ; le lot 29 est complet

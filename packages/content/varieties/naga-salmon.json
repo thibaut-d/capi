@@ -1,0 +1,179 @@
+{
+  "id": "naga-salmon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « omkring 50 cm (?) », avec un point d'interrogation ; Red Dragon Seeds n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Couleur saumon à maturité (Bjarne's) ; « Peach » à la fiche de Red Dragon Seeds"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": [
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm en moyenne (Bjarne's)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « gennemsnitlig størrelse på 4-6 cm » ; Red Dragon Seeds n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme de corne particulièrement irrégulière (Bjarne's)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur raffinée et arôme fruité, avec des notes de cannelle et de cerise (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "cinnamon"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Naga Salmon",
+    "en": "Naga Salmon"
+  },
+  "subtitle": {
+    "fr": "Un chinense de la famille Naga, aux fruits saumon"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Notes de cannelle et de cerise (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 600 000 SHU chez Bjarne's ; 800 000 chez Red Dragon Seeds (« from 800,000 to 1,000,000 Scoville Heat Units (SHU) or even higher »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; Red Dragon Seeds : de 800 000 à 1 000 000 « or even higher », borne haute ouverte"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Inde selon Bjarne's ; Red Dragon Seeds ne dit pas l'origine"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds rattache la variété à la famille Naga. Aucune des deux pages ne nomme d'obtenteur ni ne dit la stabilité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/naga-salmon-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/naga-salmon-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            400000,
+            600000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            800000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naga Salmon Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/naga-salmon-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Naga Salmon - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/naga-salmon-c-chinense",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

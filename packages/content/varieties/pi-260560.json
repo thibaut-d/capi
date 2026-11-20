@@ -1,0 +1,215 @@
+{
+  "id": "pi-260560",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge net à pleine maturité (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et ronds ; fruits dressés, à peau fine (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée (Tummelsta Chili, Svenskafrön) ; qui rappelle les ajís plus connus, avec des nuances plus subtiles et un caractère sauvage (Tummelsta Chili)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, haché en salade ou en cuisine courante, ou séché (Tummelsta Chili) ; frais en salade et sauces douces (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 90-120 days from transplanting to ripe fruits » ; Svenskafrön : 90 – 120 jours, base non dite ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « variety with low cold tolerance » ; Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "PI 260560",
+    "en": "PI 260560"
+  },
+  "subtitle": {
+    "fr": "Une accession sauvage de baccatum, de Bolivie, très douce"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Accession sauvage de Bolivie, conservée par le programme d'introduction de plantes de l'USDA (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 1 000 SHU au texte de Tummelsta Chili ; « omkring 500 Scoville » au texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 500 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 1/10 (Mycket mild) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Bolivie (Tummelsta Chili : « rare wild chili originating from Bolivia » ; Svenskafrön : « specifik insamling från Bolivia »)"
+    },
+    "nameOrigin": {
+      "fr": "« PI » veut dire « Plant Introduction » et le numéro identifie cette accession de la banque de gènes américaine, dans le programme d'introduction de plantes de l'USDA (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Accession de banque de gènes : ces pages ne valent que pour elle. Fatalii Photo publie une photo de fleur de cette accession, sans texte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/pi-260560/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pi-260560/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        0,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            1000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "PI 260560 (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/pi-260560/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "PI 260560 (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pi-260560/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "C. baccatum var. 'PI 260560' (Fatalii Photo)",
+      "url": "https://www.fataliiphoto.net/index.php/flowers/pi260560_flow",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

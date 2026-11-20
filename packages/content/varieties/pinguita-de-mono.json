@@ -1,0 +1,198 @@
+{
+  "id": "pinguita-de-mono",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « kompakt, stark verzweigt, ca. 60–80 cm hoch » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et très ramifié (Chilibaron)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Chilibaron : petites gousses « besonders dekorativ » sur la plante riche en fruits"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif en passant par un ton brunâtre (Chilibaron) ; petit fruit rouge (Bjarne's : « Lækker lille rød frugt »)"
+      },
+      "tags": [
+        "green",
+        "chocolate",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "chocolate",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm de long (Chilibaron)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 2–3 cm lang » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Minces, à pointe effilée ; fruits dressés (Chilibaron)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, clair, avec une chaleur marquée (Chilibaron : « fruchtig, klar, mit deutlicher Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, vinaigres, huiles et séchage (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Pinguita de Mono",
+    "en": "Pinguita de Mono"
+  },
+  "subtitle": {
+    "fr": "Un frutescens compact aux petits fruits pointus, du vert au rouge par le brun"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Petits fruits dressés, particulièrement décoratifs (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 80 000 – 120 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron note aussi « Schärfegrad (1–10+++): 8 » ; Bjarne's ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (Chilibaron : « Südamerika »)"
+    },
+    "nameOrigin": {
+      "fr": "« Affen-Tröpfchen » en allemand, soit « petites gouttes de singe » ; nom humoristique qui joue sur la forme des fruits (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's titre sa fiche « C. annuum », Chilibaron écrit Capsicum frutescens à son texte et à son tableau ; la fiche de Bjarne's est en rupture."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pinguita-de-mono-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/pinguita-de-mono-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        80000,
+        120000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            120000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pinguita de Mono Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/pinguita-de-mono-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pinguita De Mono - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/pinguita-de-mono-c-annuum",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

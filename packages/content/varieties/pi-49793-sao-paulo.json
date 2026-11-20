@@ -1,0 +1,201 @@
+{
+  "id": "pi-49793-sao-paulo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : fruits pendants sous le feuillage, « a decorative appearance »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme variable, de taille moyenne ; fruits pendants (Tummelsta Chili)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes nettes de citron et de citron vert, avec un fond frais, presque floral (Tummelsta Chili) ; goût d'agrumes (Svenskafrön : « citrusartad smakprofil »)"
+      },
+      "tags": [
+        "citrus",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en salsas, en ceviche ou en garniture de tacos ; en sauces (Tummelsta Chili) ; frais et en sauces (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 85 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "PI 49793 Sao Paulo",
+    "en": "PI 49793 Sao Paulo"
+  },
+  "subtitle": {
+    "fr": "Une accession de baccatum du Brésil, aux notes de citron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Accession USDA originaire de la région de São Paulo, au Brésil (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "PI 49793 São Paulo"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 40 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 5/10 (Stark) ») ; Towns-End Chili & Spice écrit « Mild/Medium », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Région de São Paulo, au Brésil (Tummelsta Chili : « originally comes from the Sao Paulo region » ; Svenskafrön : « härstammar från São Paulo-regionen »)"
+    },
+    "nameOrigin": {
+      "fr": "« Pi 49793 » est un numéro de matériel génétique de la collection de l'USDA (Tummelsta Chili) ; le numéro d'accession officiel de la base de données américaine des ressources génétiques (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Accession de banque de gènes : ces pages ne valent que pour elle. Towns-End Chili & Spice la vend « C. Baccatum », « Non-Isolated »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/pi-49793-sao-paulo/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pi-49793-sao-paulo/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pi 49793 Sao Paulo (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/pi-49793-sao-paulo/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pi 49793 São Paulo (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pi-49793-sao-paulo/",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pi 49793 Sao Paulo (Pepper Seeds) (Towns-End Chili & Spice)",
+      "url": "https://towns-endchiliandspice.com/products/pi-49793-sau-paulo-pepper-seeds",
+      "supports": [
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    }
+  ]
+}

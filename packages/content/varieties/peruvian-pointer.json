@@ -1,0 +1,227 @@
+{
+  "id": "peruvian-pointer",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 80 cm tall » ; Svenskafrön : 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Touffu, avec de nombreuses branches latérales (Tummelsta Chili)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : fruits pendants en grappes qui donnent « a decorative appearance »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange-rouge chaud (Tummelsta Chili) ; orange-rouge (Svenskafrön)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 cm de long et 3 – 4 cm de large à la base (Tummelsta Chili)"
+      },
+      "range": [
+        7,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 7 cm long and 3-4 cm wide at the base » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Élégants, pointus, allongés comme un doigt qui pointe, à la pointe effilée ; pendants en grappes (Tummelsta Chili) ; fruits pointus, « pekande » (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Douceur fruitée, puis agrumes frais et notes tropicales (Tummelsta Chili) ; saveur d'agrumes (Svenskafrön : « citrusaktiga smak »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "citrus",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salades fraîches, en tranches fines sur du poisson, sauce péruvienne d'ají, sauce piquante maison au caractère tropical, ceviche (Tummelsta Chili) ; salsas fraîches, salades, aromate (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Peruvian Pointer",
+    "en": "Peruvian Pointer"
+  },
+  "subtitle": {
+    "fr": "Un ají baccatum péruvien aux fruits pointus, au goût d'agrumes"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruits en « doigt qui pointe », au goût d'agrumes (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 25 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 4/10 (Medelstark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Tummelsta Chili : « originates from Peru » ; Svenskafrön : « traditionell chilisort från Peru »)"
+    },
+    "nameOrigin": {
+      "fr": "« Pointer » renvoie aux fruits pointus, en forme de doigt (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : peau fine, légèrement translucide à pleine maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/peruvian-pointer/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/peruvian-pointer/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peruvian Pointer (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/peruvian-pointer/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peruvian Pointer (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/peruvian-pointer/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

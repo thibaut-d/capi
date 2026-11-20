@@ -1,0 +1,190 @@
+{
+  "id": "ninfadora",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 30 à 45 cm », « généralement » ; Red Dragon Seeds : « grows up to 60 cm tall », sans borne basse ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et bas (CoqHot)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : « a stunning ornamental variety » ; CoqHot : « son principal intérêt reste son incroyable aspect ornemental »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts au début, puis rouges à maturité (CoqHot) ; petits fruits rouges (Red Dragon Seeds)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits ronds, de la taille d'une bille ou d'un petit pois (CoqHot)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée et aromatique (CoqHot)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Forte sensation de chaleur (CoqHot)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais dans les sauces, marinades et préparations pimentées ; l'intérêt principal reste l'aspect ornemental (CoqHot)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Ninfadora",
+    "en": "Ninfadora"
+  },
+  "subtitle": {
+    "fr": "Un chinense rare au feuillage panaché et aux petits fruits ronds"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "« The only variegated Capsicum chinense that we know of » (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 250 000 SHU chez CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds écrit « can reach up to 300,000 Scoville Heat Units », sans borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Allemagne (CoqHot : « Pays d'origine »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot : le feuillage panaché, vert, blanc et parfois jaunâtre, peut être transmis à la descendance ; la variété intéresse les amateurs de sélection et de croisements. Red Dragon Seeds décrit un feuillage vert, blanc et parfois violet."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/ninfadora/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 39
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ninfadora-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        250000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            100000,
+            250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ninfadora (CoqHot)",
+      "url": "https://www.coqhot.com/shop/ninfadora/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Ninfadora Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/ninfadora-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

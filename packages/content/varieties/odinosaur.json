@@ -1,0 +1,217 @@
+{
+  "id": "odinosaur",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 100 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Croissance vigoureuse et touffue (Tummelsta Chili)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un brun profond à maturité, par des nuances intermédiaires (Tummelsta Chili) ; brun (Svenskafrön)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 5 cm (Tummelsta Chili)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « medium-sized, 3-5 cm » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En bloc ou arrondis (« blocky to rounded ») ; fruits dressés (Tummelsta Chili)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée (Tummelsta Chili, Svenskafrön), avec une douceur au départ (Tummelsta Chili)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces maison, sauces tropicales et marinades, séché et moulu en poudre brune (Tummelsta Chili) ; sauces fortes, frais en petites quantités (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "drying",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Odinosaur",
+    "en": "Odinosaur"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort aux fruits bruns"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits bruns, couleur « relatively uncommon among chili varieties » (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 300 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 200 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 7/10 (Mycket stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le brun, « ancient, almost prehistoric appearance », a pu inspirer le nom (Tummelsta Chili : « may have inspired »)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : les fruits verts ont déjà « significant heat » et s'emploient pour une saveur « somewhat milder and more vegetal »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/odinosaur/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/odinosaur/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            100000,
+            300000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Odinosaur (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/odinosaur/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Odinosaur (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/odinosaur/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

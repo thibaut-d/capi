@@ -1,0 +1,210 @@
+{
+  "id": "orozco",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 50–70 cm » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Chilibaron : « kompakten Wuchs »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Chilibaron : « spektakuläre Zierchilisorte » aux feuilles violet-vert ; Bjarne's : « en utrolig flot plante »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet profond au jaune, à l'orange puis au rouge vif (Chilibaron, texte) ; « von schwarz über gelb zu rot » (Chilibaron, tableau) ; du vert au violet, au jaune, à l'orange puis au rouge à pleine maturité (Bjarne's)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm de long (Chilibaron)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 2–3 cm lang » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Minces, à pointe effilée (Chilibaron : « schmal, spitz zulaufend »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Note fraîche et légèrement fruitée (Chilibaron, texte) ; « fruchtig, leicht grasig, aromatisch scharf » (Chilibaron, tableau)"
+      },
+      "tags": [
+        "fruity",
+        "vegetal"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Assaisonner, sécher, mariner ou en ornementale comestible (Chilibaron) ; utilisable à tous les stades (Bjarne's)"
+      },
+      "tags": [
+        "drying",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Orozco",
+    "en": "Orozco"
+  },
+  "subtitle": {
+    "fr": "Une ornementale comestible au feuillage violet-vert"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Ornementale comestible au feuillage violet-vert (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron (« ca. ») ; « fra 20.000 til over 100.000 SCU » à pleine maturité chez Bjarne's"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; Bjarne's : de 20 000 à « over 100.000 », borne haute ouverte ; Chilibaron note aussi « Schärfegrad (1–10+++): 7 » et « mittelscharf »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique centrale selon Chilibaron (« Mittelamerika ») ; Europe de l'Est selon Bjarne's (« Øst-Europæisk »)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron : « Schärfegrad (1–10+++): 7 »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/orozco-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/orozco-chilli",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orozco Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/orozco-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orozco - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/orozco-chilli",
+      "supports": [
+        "plant.decorative",
+        "fruit.color",
+        "taste.uses",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

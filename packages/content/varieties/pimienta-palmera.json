@@ -1,0 +1,223 @@
+{
+  "id": "pimienta-palmera",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge profond à pleine maturité (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 – 8 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        4,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 4-8 cm in length » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces ; fruits pendants (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux et complexe, avec un ton chaud et épicé ; plus marqué une fois séché (Tummelsta Chili) ; profil terreux (Svenskafrön)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Mojo picón avec ail, cumin, huile d'olive et vinaigre, autres sauces, ragoûts, assaisonnement, huile épicée, flocons (Tummelsta Chili) ; mojo picón, séché dans d'autres plats des Canaries et dans des mélanges d'épices (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "oil",
+        "drying",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 80-100 days from transplanting to harvest » ; Svenskafrön : 80 – 100 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Pimienta Palmera",
+    "en": "Pimienta Palmera"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel de l'île de La Palma, base du mojo picón"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Piment traditionnel de La Palma, ingrédient du mojo picón (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 50 000 SHU au texte de Tummelsta Chili ; « omkring 45 000 Scoville » au texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 45 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 5/10 (Stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Île de La Palma, aux Canaries (Tummelsta Chili, Svenskafrön ; CONECT-e : « Isla de la Palma / Santa Cruz de Tenerife / Canarias »)"
+    },
+    "nameOrigin": {
+      "fr": "Veut dire « poivre de Palma » en espagnol (Tummelsta Chili) ; « peppar från La Palma » (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit la peau d'épaisseur moyenne, Svenskafrön écrit que le « tunna skalet » la rend propre au séchage."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/pimienta-palmera/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pimienta-palmera/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            40000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            45000,
+            45000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimienta palmera (Descripción) (CONECT-e)",
+      "url": "https://conecte.es/index.php/es/variedades/353-pimienta-palmera/descripcion",
+      "supports": [
+        "identity",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Pimienta Palmera (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/pimienta-palmera/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimienta Palmera (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pimienta-palmera/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

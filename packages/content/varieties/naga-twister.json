@@ -1,0 +1,175 @@
+{
+  "id": "naga-twister",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : « both ornamental and productive », feuillage sombre, presque noir, en contraste avec les fruits colorés"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Pourpre très foncé, presque noir, puis rouge incandescent à maturité, avec des nuances noires qui restent (Passion Piment) ; d'un pourpre foncé ou noir au rouge vif (Red Dragon Seeds) ; du noir au violet, puis de l'orange au rouge (Rebec Valley Farm)"
+      },
+      "tags": [
+        "purple",
+        "black",
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée et fumée (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, poudres et salsas (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Naga Twister Black",
+    "en": "Naga Twister Black"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort aux fruits presque noirs, qui virent au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "« Le piment le plus sombre de notre collection » (Passion Piment)"
+      }
+    }
+  ],
+  "aliases": [
+    "Naga Twister Black Multicolor"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 SHU chez Passion Piment (« 700 000 - 1000 000+ », borne haute ouverte) ; 850 000 – 1 000 000 SHU chez Rebec Valley Farm"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Passion Piment écrit « 700 000 - 1000 000+ » à sa fiche technique et, au texte, « environ 700.000 unités » et « peu dépassé les 1 Million » selon le milieu de culture et le phénotype ; Red Dragon Seeds écrit « up to 1,000,000 SHU or more », sans borne basse ; Rebec Valley Farm n'est pas au référentiel des semenciers"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine inconnue (Rebec Valley Farm) ; croisement Naga Morich × Bhut Jolokia Chocolat que Passion Piment dit « semble avoir été obtenu » et que Rebec Valley Farm écrit « Unknown, Naga Morich x Bhut Jolokia Chocolate » ; « a cross involving Naga varieties » (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment : « très facile à cultiver et particulièrement résistant ». Rebec Valley Farm : « Days to Harvest: 100+ », « Open-Pollinated », stabilité « Likely stable (although the filial generation on ours is uncertain and might still be unstable) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/naga-twister-black-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/naga-twister-black-multicollor",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            700000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naga Twister Black Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/naga-twister-black-chilli-seeds/",
+      "supports": [
+        "plant.decorative",
+        "fruit.color",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de piment Naga Twister Black (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/naga-twister-black-multicollor",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Naga Twister Black Multicolor Pepper (Rebec Valley Farm)",
+      "url": "https://rebecvalleyfarm.com/product/naga-twister-black-multicolor-pepper/",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

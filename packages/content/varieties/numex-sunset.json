@@ -1,0 +1,249 @@
+{
+  "id": "numex-sunset",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson compact et productif (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « mild and beautiful ornamental chili » ; NMSU : « used primarily as ornamental chiles »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange vif et intense (Tummelsta Chili : « intensely bright orange ») ; « klarorange » (Svenskafrön)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 – 18 cm de long et 3 – 4 cm de large (Tummelsta Chili)"
+      },
+      "range": [
+        12,
+        18
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « a length of 12-18 cm and a width of 3-4 cm » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Type classique du Nouveau-Mexique, allongé et effilé en pointe ; fruits pendants (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré, avec une pointe de chaleur, goût de paprika (Tummelsta Chili) ; goût de paprika avec une pointe de chaleur (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Ristras, salsas et sauces (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 85 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The plant has medium cold tolerance » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "NuMex Sunset",
+    "en": "NuMex Sunset"
+  },
+  "subtitle": {
+    "fr": "Un annuum du Nouveau-Mexique aux longs fruits orange, pour les ristras"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Créé en 1988 pour les ristras (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "numex-sunrise"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 SHU pour NuMex Sunrise, NuMex Sunset et NuMex Eclipse (NMSU, tableau 1 et texte : « heat measured at 500 SHU »)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "une valeur commune aux trois cultivars, moyenne qui varie selon l'année et le lieu de culture (NMSU) ; Tummelsta Chili écrit « 750 SHU » à son titre et à son tableau et « 500-1,000 Scoville » à son texte, Svenskafrön « 500–1000 Scoville » à son texte et « 750 SHU » à son tableau « Odlingsinformation » (l'en-tête « Snabbfakta » dit « 2/10 (Mild) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : université d'État du Nouveau-Mexique (NMSU) ; croisement du poivron « Permagreen » et de New Mexico 6-4, comme NuMex Sunrise (jaune) et NuMex Eclipse (brun) (NMSU, Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« NuMex » pour le Nouveau-Mexique (Tummelsta Chili) ou pour l'université du Nouveau-Mexique (Svenskafrön) ; « Sunset » pour l'orange d'un coucher de soleil (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Paul Bosland, Jaime Iglesias et Steve Tanksley, New Mexico State University (NMSU : « released in 1988 » ; Tummelsta Chili, Svenskafrön)"
+    },
+    "breederYear": 1988
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : peau d'épaisseur moyenne."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/numex-sunset/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/numex-sunset/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        500
+      ],
+      "basis": "measured",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire 706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "plant.decorative",
+        "fruit.color",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "NuMex Sunset (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/numex-sunset/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "NuMex Sunset (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/numex-sunset/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

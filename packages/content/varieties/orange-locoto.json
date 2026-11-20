@@ -1,0 +1,211 @@
+{
+  "id": "orange-locoto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 80–120 cm » ; ChiliLovers : « upp mot 1,5 meter », sans borne basse ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Pousse souvent comme un petit buisson plutôt que comme un plant de piment traditionnel (ChiliLovers)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange vif (Chilibaron : « leuchtend orange ») ; « klar orange » à maturité (ChiliLovers)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 – 8 cm de long (ChiliLovers)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « ca 6–8 cm långa » ; Chilibaron n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds à ovales, à chair épaisse (Chilibaron : « rundlich bis leicht oval, dickwandig » ; ChiliLovers : « runda till äggformade », « tjockt fruktkött »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Chilibaron, ChiliLovers), légèrement sucré (Chilibaron) ; frais et plein, texture juteuse (ChiliLovers)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Forte mais équilibrée (Chilibaron : « kräftig, aber ausgewogen ») ; forte mais agréable (ChiliLovers : « starka men behagliga hetta »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Plats frais, salsas, farci, grillé ou mariné (Chilibaron) ; farci et gratiné, longs mijotés, chili con carne, salsas, séché lentement et moulu en poudre grossière (ChiliLovers)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Orange Locoto",
+    "en": "Orange Locoto"
+  },
+  "subtitle": {
+    "fr": "Un rocoto orange à chair épaisse et à graines noires"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Rocoto orange à chair épaisse et graines noires (ChiliLovers, Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "rocoto-manzano"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU « estimés » chez ChiliLovers ; environ 80 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; Chilibaron note aussi « Schärfegrad (1–10+++): 8 »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Andes, en Amérique du Sud (Chilibaron : « Südamerika (Andenregion) ») ; ChiliLovers dit seulement que le rocoto porte ce nom au Pérou et en Bolivie"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron vend à part une « Rocoto Manzano Orange », en forme de pomme et de 100 à 150 cm, et cette « Orange Locoto » ronde à ovale de 80 à 120 cm ; aucune page ne dit si ce sont deux plantes différentes."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/orange-locoto-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/orange-locoto/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            80000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Locoto Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/orange-locoto-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orange Locoto (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/orange-locoto/",
+      "supports": [
+        "highlights",
+        "related",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

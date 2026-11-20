@@ -1,0 +1,226 @@
+{
+  "id": "pimenta-bela",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        130
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 40 à 70 cm » ; Gorol : « 80-130 cm » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (CoqHot) ; de compact à moyennement haut, très ramifié (Gorol : « Kompaktní až středně vysoký keř », « bohatě větvený »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "CoqHot : « La plante est compacte, très ornementale, avec un feuillage mêlant vert foncé et nuances pourpres »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet profond et vibrant, vers un rouge intense à maturité (CoqHot) ; violet profond, puis pêche (Gorol : « broskvová »)"
+      },
+      "tags": [
+        "purple",
+        "red",
+        "peach"
+      ],
+      "sequence": [
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm de long (CoqHot, Gorol)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « environ 4 à 6 centimètres » ; Gorol : « 4-6 cm délky » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés (CoqHot) ; allongés, bosselés, à la surface ondulée (Gorol : « Podlouhlé, hrbolaté »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes florales et fruitées (CoqHot) ; goût fruité de chinense marqué, aux tons d'agrumes et légèrement amers (Gorol)"
+      },
+      "tags": [
+        "floral",
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur soutenue, de type Naga (CoqHot) ; la chaleur se développe lentement dans la gorge, comme chez les ghost peppers (Gorol)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, marinades, plats exotiques (CoqHot) ; poudres, tinctures, sauces fermentées (Gorol)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Pimenta Bela Purple",
+    "en": "Pimenta Bela Purple"
+  },
+  "subtitle": {
+    "fr": "Un chinense portugais de 2021, du violet profond au rouge ou au pêche"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Créé au Portugal en 2021 par Fox Peppers, d'une variation du Fox Dark Naga (CoqHot, Gorol)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pimenta Bella Purple"
+  ],
+  "related": [
+    "fox-dark-naga"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "80 000 – 120 000 SHU chez CoqHot ; 50 000 – 100 000 SHU chez Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Portugal (CoqHot : « Pays d'origine » ; Gorol : « Portugalsko »)"
+    },
+    "breeder": {
+      "fr": "Fox Peppers (CoqHot, Gorol)"
+    },
+    "breederYear": 2021
+  },
+  "closing": {
+    "fr": "Parenté : « une variation de la variété Fox Dark Naga Red » (CoqHot) ; « z varianty Fox Dark Naga F2, stabilizovaná v F3 pro barvu a tvar » (Gorol). La fiche de Gorol est en rupture."
+  },
+  "market": {
+    "stability": "selection",
+    "generation": "F3",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/pimenta-bela-purple/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 19
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pimenta-bella-purple",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        120000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            80000,
+            120000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Bela Purple (CoqHot)",
+      "url": "https://www.coqhot.com/shop/pimenta-bela-purple/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Pimenta Bella Purple - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pimenta-bella-purple",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

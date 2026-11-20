@@ -1,0 +1,225 @@
+{
+  "id": "orange-sun",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 60 cm tall » ; Svenskafrön : 60 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : fruits dressés qui donnent « a decorative appearance », « compact and ornamental »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un vert profond à un orange chaud (Tummelsta Chili) ; orange, « klarorange » (Svenskafrön)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 – 12 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        10,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « measure 10-12 cm in length » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros fruits en bloc, au corps carré ; dressés (Tummelsta Chili) ; carrés, en bloc, à chair épaisse (Svenskafrön)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, sucré, sans aucune chaleur, profil fruité (Tummelsta Chili) ; chair sucrée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en bâtonnets, en salade, au wok, gratiné, sur une pizza, grillé (Tummelsta Chili) ; frais en tranches en salade ou avec du houmous, grillé, au wok (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 75-80 days from transplanting » ; Svenskafrön : 75 – 80 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Orange Sun",
+    "en": "Orange Sun"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux orange, compact, à chair épaisse"
+  },
+  "highlights": [
+    {
+      "icon": "container",
+      "text": {
+        "fr": "Développé pour la culture en contenants et petits espaces (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 50 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 1/10 (Mycket mild) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Sud de l'Amérique du Nord et Amérique centrale (Tummelsta Chili : « has its origins in southern North and Central America »), phrase qui peut valoir pour l'espèce ; origine propre à la variété non documentée"
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie à la couleur orange des fruits, qui évoque un soleil (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la décrivent comme un poivron doux."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/orange-sun/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/orange-sun/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            100
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Orange Sun (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/orange-sun/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orange Sun (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/orange-sun/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

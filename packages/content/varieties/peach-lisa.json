@@ -1,0 +1,225 @@
+{
+  "id": "peach-lisa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « The dark leaves make the plant decorative even without fruit »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un blanc verdâtre clair à une teinte pêche ou rosée (Tummelsta Chili) ; ton de pêche ou d'abricot (Svenskafrön)"
+      },
+      "tags": [
+        "white",
+        "peach"
+      ],
+      "sequence": [
+        "white",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm (Tummelsta Chili)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The size varies between 4-6 cm » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds et bosselés, à la surface ridée, pendants (Tummelsta Chili)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et complexe, avec des notes tropicales nettes (Tummelsta Chili) ; profil fruité qui donne de la complexité aux sauces (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes fruitées, séché et moulu en poudre qui garde sa couleur claire (Tummelsta Chili) ; sauces fortes (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 100 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Peach Lisa",
+    "en": "Peach Lisa"
+  },
+  "subtitle": {
+    "fr": "Un hybride australien très fort, aux fruits pêche et au feuillage sombre"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Hybride australien Bhut Jolokia × Pimenta de Neyde, créé dans les années 2010 (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bhut-jolokia",
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 – 700 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le titre et le tableau de Tummelsta Chili, le tableau « Odlingsinformation » de Svenskafrön notent 600 000 SHU (l'en-tête « Snabbfakta » de Svenskafrön dit « 8/10 (Superstark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Australie, années 2010 : croisement du Bhut Jolokia et du Pimenta de Neyde brésilien, qui lui apporte les feuilles sombres (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie à la couleur pêche des fruits (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Aucune page lue ne relie cette variété à Pimenta Lisa, dont la fiche donne les Pays-Bas pour origine."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/peach-lisa/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/peach-lisa/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500000,
+            700000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peach Lisa (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/peach-lisa/",
+      "supports": [
+        "highlights",
+        "related",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peach Lisa (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/peach-lisa/",
+      "supports": [
+        "highlights",
+        "related",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

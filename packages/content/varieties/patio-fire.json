@@ -1,0 +1,193 @@
+{
+  "id": "patio-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact (ChiliLovers : « kompakt chili ») ; variante naine (Bjarne's : « dværg variant »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ChiliLovers : fruits qui « mognar successivt i flera färgsteg, vilket gör plantan dekorativ under hela säsongen »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge feu, en plusieurs étapes de couleur (ChiliLovers)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm de long (ChiliLovers) ; 7 – 10 cm de long (Bjarne's)"
+      },
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : « ca 5–7 cm långa » ; Bjarne's : « 7-10 cm lange » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, dressés, en grappes denses (ChiliLovers) ; qui rappellent des flammes (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et intense, avec une chaleur nette (ChiliLovers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas fortes, ragoûts asiatiques, piment frais haché pour tacos et woks, séché et moulu en flocons (ChiliLovers) ; plats et salsas (Bjarne's)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce",
+        "drying",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Patio Fire",
+    "en": "Patio Fire"
+  },
+  "subtitle": {
+    "fr": "Un annuum compact aux fruits allongés, du vert au rouge feu"
+  },
+  "highlights": [
+    {
+      "icon": "container",
+      "text": {
+        "fr": "Conçu pour une grosse récolte (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU « estimés » chez ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit seulement « fra mild til varm » et « mildere end den ser ud »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles ; ChiliLovers : « en modern variant framtagen för hobbyodlare »"
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie aux qualités de la plante pour les petits espaces et à ses fruits rouge feu (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers : la plante « blir sällan högre än 40 cm ». La fiche de Bjarne's est en rupture."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/patio-fire-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/patio-fire-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Patio Fire (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/patio-fire-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Patio Fire - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/patio-fire-c-annuum",
+      "supports": [
+        "plant.habit",
+        "fruit",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

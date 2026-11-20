@@ -1,0 +1,153 @@
+{
+  "id": "pimenta-jolokia-ice",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 80 – 120 cm ; Red Dragon Seeds n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "« Bränd orange, rödgul eller persikorosa beroende på planta » (Svenskafrön) ; « Purple » (Red Dragon Seeds)"
+      },
+      "tags": [
+        "orange",
+        "peach",
+        "purple"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée sous la chaleur (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Avec parcimonie dans les sauces fortes, séché et moulu en poudre, ou en extrait de piment (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 100 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Red Dragon Seeds n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Pimenta Jolokia Ice",
+    "en": "Pimenta Jolokia Ice"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort de Towns-End, variation « Ice » du croisement Pimenta Jolokia"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Variation spontanée de 2016 du croisement Bhut Jolokia × Pimenta de Neyde (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "PJ Ice"
+  ],
+  "related": [
+    "bhut-jolokia",
+    "pimenta-da-neyde"
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Towns-End Chili & Spice, en Floride : croisement de l'indien Bhut Jolokia et du brésilien Pimenta de Neyde, dont la variation « Ice » est apparue spontanément en 2016 (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« PJ » pour Pimenta Jolokia ; « Ice » pour la couleur claire, « isartade », des fruits mûrs (Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Towns-End Chili & Spice (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön : « Sorten varierar fortfarande mellan plantor och generationer » ; la lignée a donné Black Ice, Blue Ice et Pink Ice. Red Dragon Seeds range la variété parmi les « Dark Foliage Chilli Seeds » et note la couleur « Purple », sans description. Svenskafrön estime la force à environ un million de SHU d'après la parenté Bhut Jolokia, sans valeur de l'obtenteur. Rien ne dit que le « PJ ICE » de Svenskafrön est la même plante que le « Pimenta Jolokia Ice » de Red Dragon."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/pj-ice/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "PJ ICE (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/pj-ice/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "related",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Pimenta Jolokia Ice Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pimenta-jolokia-ice-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

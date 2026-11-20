@@ -1,0 +1,228 @@
+{
+  "id": "orange-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond au vert plus clair, puis à un orange chaud et vif à pleine maturité (Tummelsta Chili) ; orange (Svenskafrön)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 4 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « typically measure 3-4 cm in length » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et ridés, à la texture rugueuse, pendants en petits groupes (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes d'agrumes prononcées, avec des agrumes et des fruits tropicaux dans les premières secondes (Tummelsta Chili) ; notes d'agrumes (Svenskafrön)"
+      },
+      "tags": [
+        "citrus",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces artisanales très fortes, séché et moulu en poudre (Tummelsta Chili) ; sauces très fortes, séchage en poudre (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 100-120 days from transplanting to first harvest » ; Svenskafrön : 100 – 120 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Orange Ghost",
+    "en": "Orange Ghost"
+  },
+  "subtitle": {
+    "fr": "Une variante orange du Bhut Jolokia, aux notes d'agrumes"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Variante orange du Bhut Jolokia, aux notes d'agrumes (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 041 000 SHU au texte de Svenskafrön ; 970 713 SHU au titre et au tableau de Tummelsta Chili et au tableau « Odlingsinformation » de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili écrit aussi « an average of approximately 970,000 Scoville and peaks over 1 million SHU » (l'en-tête « Snabbfakta » de Svenskafrön dit « 9/10 (Extremt stark) »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Région de Bharatpur, au nord-est de l'Inde (Tummelsta Chili) ; Svenskafrön situe en Assam, au nord-est de l'Inde, le Ghost Pepper d'origine"
+    },
+    "nameOrigin": {
+      "fr": "« Ghost » vient de « bhut jolokia », où « bhut » veut dire fantôme en assamais (Tummelsta Chili) "
+    }
+  },
+  "lineage": {
+    "family": "bhut-jolokia",
+    "role": "variant",
+    "differs": {
+      "fr": "Notes d'agrumes, de citron vert, plutôt que fruitées et florales (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : rendement modéré. Les deux pages disent la variété une variante de couleur du Bhut Jolokia, et Tummelsta Chili dit que la chaleur est la même et que le profil de saveur diffère de celui de la variante rouge, plus fruitée et florale."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/orange-ghost/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/orange-ghost/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1041000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            970713,
+            970713
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            900000,
+            1041000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Ghost (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/orange-ghost/",
+      "supports": [
+        "highlights",
+        "related",
+        "lineage",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orange Ghost (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/orange-ghost/",
+      "supports": [
+        "highlights",
+        "related",
+        "lineage",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

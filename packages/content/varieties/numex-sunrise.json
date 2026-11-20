@@ -1,0 +1,219 @@
+{
+  "id": "numex-sunrise",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; South Devon Chilli Farm n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "NMSU : « used primarily as ornamental chiles », « used for full-sized colorful ristras »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune : « intensiven Gelb » au texte de Chilibaron, « hellgelb » à son tableau ; « vibrant yellow » (South Devon Chilli Farm) ; verts puis jaunes (NMSU)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 – 15 cm de long (Chilibaron)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 10–15 cm lang » ; South Devon Chilli Farm n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces (Chilibaron) ; longs, aux épaules arrondies et à l'extrémité pointue (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et aromatique (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcir, griller, sauces et salades (Chilibaron) ; sécher pour en faire des ristras (South Devon Chilli Farm ; NMSU : « full-sized colorful ristras »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "NuMex Sunrise",
+    "en": "NuMex Sunrise"
+  },
+  "subtitle": {
+    "fr": "Un annuum du Nouveau-Mexique aux longs fruits jaunes, pour les ristras"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement Permagreen × New Mexico 6-4, libéré en 1988 (NMSU)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "numex-sunset"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 SHU pour NuMex Sunrise, NuMex Sunset et NuMex Eclipse (NMSU, tableau 1 et texte : « heat measured at 500 SHU »)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "une valeur commune aux trois cultivars, moyenne qui varie selon l'année et le lieu de culture (NMSU) ; les vendeurs annoncent 5 000 – 10 000 SHU (Chilibaron) et « approximately 500 to 1,000 SHUs » (South Devon Chilli Farm)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "New Mexico, États-Unis (Chilibaron ; NMSU) : croisement du poivron « Permagreen » et de New Mexico 6-4 (NMSU) ; « NuMex 6-4 » selon South Devon Chilli Farm"
+    },
+    "breeder": {
+      "fr": "Paul Bosland, Jaime Iglesias et Steve Tanksley, New Mexico State University (NMSU : « released in 1988 »)"
+    },
+    "breederYear": 1988
+  },
+  "closing": {
+    "fr": "NMSU : trio Sunrise (jaune), Sunset (orange) et Eclipse (brun) ; Chilibaron écrit NuMex Eclipse « rot » (rouge)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/numex-sunrise-chilisamen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/numex-sunrise-chilli-seeds",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        500
+      ],
+      "basis": "measured",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire 706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit.color",
+        "taste.uses",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Numex Sunrise Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/numex-sunrise-chilisamen/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Numex Sunrise Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/numex-sunrise-chilli-seeds",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

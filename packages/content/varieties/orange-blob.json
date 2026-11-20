@@ -1,0 +1,132 @@
+{
+  "id": "orange-blob",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Petit, velu et touffu (Fatalii Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au vert pâle, puis à un orange vif et lumineux (Fatalii Seeds) ; orange profond (Bjarne's)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Trapus, noueux, profondément plissés, plus pliés que poussés ; deux fruits ne se ressemblent guère (Fatalii Seeds)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, plus rond et plus sucré qu'un habanero typique, sans le côté terreux que certains ont (Fatalii Seeds) ; goût sucré (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salsas, très bon en sauces, les fruits sèchent bien (Fatalii Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Orange Blob",
+    "en": "Orange Blob"
+  },
+  "subtitle": {
+    "fr": "Un chinense trapu et plissé, orange et sucré"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Fruits trapus, noueux et plissés, qui « look more folded than grown » (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Apparu chez les cultivateurs vers 2014 ; parenté jamais établie (Fatalii Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : « Challenge: 1 (easy to grow) » ; avec « plenty of light », la plante devient « remarkably productive » ; chaleur « squarely in habanero territory » (« Heat 4 / 5 »), sans chiffre de SHU. Bjarne's écrit « en smuk lille frugt » ; Fatalii Seeds note la plante « M » et les fruits « Medium » à son en-tête, mais dit les plantes petites au texte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/orange-blob/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/orange-blob-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Blob (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/orange-blob/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orange Blob - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/orange-blob-c-chinense",
+      "supports": [
+        "fruit.color",
+        "taste.aromas",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

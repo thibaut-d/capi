@@ -1,0 +1,183 @@
+{
+  "id": "navajo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé virant au rouge intense (Inferno Peppers) ; du vert au rouge (Bjarne's)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 15 cm (Inferno Peppers)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Inferno Peppers : « Fruits allongés et coniques (10 à 15 cm) », sans dire la dimension ; Bjarne's dit seulement « lange frugter » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, coniques et charnus (Inferno Peppers) ; longs (Bjarne's)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur terreuse et légèrement sucrée ; vert, plus frais, rouge, plus sucré et fumé (Inferno Peppers)"
+      },
+      "tags": [
+        "earthy",
+        "sweet",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces enchiladas et chili ; grillé, pelé ou séché en ristras ; vert ou rouge (Inferno Peppers)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "drying",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Navajo",
+    "en": "Navajo"
+  },
+  "subtitle": {
+    "fr": "Un chile de type New Mexico aux longs fruits"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Type « New Mexico » très proche de l'Anaheim (Inferno Peppers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Navaho"
+  ],
+  "related": [
+    "anaheim"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU chez Inferno Peppers (« Doux »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « middel stærk chili » (de force moyenne), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Sud-Ouest des États-Unis (Inferno Peppers : « variété ancestrale originaire des terres arides du Sud-Ouest des États-Unis »)"
+    }
+  },
+  "closing": {
+    "fr": "Inferno Peppers : « 80 à 90 jours après germination » ; plein soleil, « tolère bien la chaleur sèche », sol bien drainé. Bjarne's écrit « Navaho » ; sa fiche est en rupture."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/navaho-c-annuum",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Navaho - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/navaho-c-annuum",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "fruit.shape",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "10 graines de piment Navajo (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-navajo",
+      "supports": [
+        "highlights",
+        "related",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

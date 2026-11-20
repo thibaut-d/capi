@@ -1,0 +1,129 @@
+{
+  "id": "pink-habanero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Assez compact pour un pot (Fatalii Seeds : « Compact enough for a pot »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au pêche, puis à un rose-orangé doux (Fatalii Seeds)"
+      },
+      "tags": [
+        "peach",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "peach",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés plutôt qu'en lanterne (Fatalii Seeds)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Le parfum de l'habanero : floral, tropical, agrumes, légèrement sucré (Fatalii Seeds)"
+      },
+      "tags": [
+        "floral",
+        "tropical",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "« Effectively heatless » : on peut en manger un entier (Fatalii Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade ou sur un plateau de fromages, en grignotage, là où le parfum compte et où la chaleur gênerait ; aussi en préparations sucrées (Fatalii Seeds)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Pink Habanero",
+    "en": "Pink Habanero"
+  },
+  "subtitle": {
+    "fr": "Un chinense de la famille des habaneros, à l'arôme gardé et sans brûlure"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "L'arôme de l'habanero gardé, la brûlure retirée (Fatalii Seeds : « the aroma intact and the burn removed »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds note que le nom « pink habanero » est aussi employé ailleurs pour un piment très fort et que celui-ci est le doux ; sa page dit « Heat 1 / 5 », sans chiffre de SHU. ChiliLovers.nu vend sous le même nom une habanero rose de 100 000 – 150 000 SHU, de 60 – 90 cm et à fruits de 3 – 5 cm de forme d'habanero ; aucune page ne dit si c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/pink-habanero/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pink Habanero (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/pink-habanero/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pink Habanero (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/pink-habanero/",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}
