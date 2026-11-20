@@ -1,0 +1,221 @@
+{
+  "id": "purple-ghost-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Purple Ghost Scorpion",
+    "en": "Purple Ghost Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un piment violet, croisement de la Purple Bhut Jolokia et de la Trinidad Butch T Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Purple Bhut Jolokia croisée avec Trinidad Butch T Scorpion (Red Dragon)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "trinidad-scorpion-butch-t"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU selon la page Red de Red Dragon"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page Orange annonce « 1,000,000+ », la page Cream « surpassing 1 million »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        122,
+        122
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon, page Red : hauteur moyenne de « 4 feet », soit environ 122 cm ; la page Cream dit seulement « medium to large » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureuse et buissonnante (page Cream)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet crème, puis rouge avec des accents violets (page Red) ; pêche crème, chair violette conservée (page Orange)"
+      },
+      "tags": [
+        "purple",
+        "red",
+        "peach"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon, page Cream : 5 à 7 cm de long ; les pages Red et Orange ne donnent aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "5 à 7 cm de long (page Cream)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme de scorpion, queue pointue, surface texturée (page Cream)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense et persistante (page Cream)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Nombreuses gousses : « a prolific amount of pods » (page Red)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage sombre (page Red)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Striures violettes à l'intérieur du fruit (page Red) ; taches violettes à l'intérieur, signe d'une graine conforme (page Orange)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon vend trois formes sous trois pages : Red, Orange (pêche crème) et Cream. Les pages se contredisent sur le feuillage : sombre (Red), vert (Cream). Les pages de Tummelsta et de Svenskafrön.se, « Jay's Pink Purple Ghost Scorpion » (hybride de Giancarlo Fadda de 2020, nommé d'après Jay Weaver, 900 000 – 1 200 000 SHU, 80 à 120 cm, saveur d'agrumes), décrivent une autre plante : elles ne sont reprises nulle part ici."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-ghost-scorpion-red-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "Purple Ghost Scorpion Orange",
+      "color": "orange",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "Purple Ghost Scorpion Cream",
+      "color": "white",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Ghost Scorpion Red Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-ghost-scorpion-red-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "strengths",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Purple Ghost Scorpion Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-ghost-scorpion-orange-chilli-seeds/",
+      "supports": [
+        "forms",
+        "fruit.color",
+        "strengths",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Purple Ghost Scorpion Cream Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-ghost-scorpion-cream-chilli-seeds/",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

@@ -2423,3 +2423,110 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122) verts
 - Progression : 394 fiches publiées
 - Arrêt : non ; le lot 20 est complet
+
+
+## Lot 21 — 2026-11-20 — priorité 2
+
+- Fiches écrites (19) : hungarian-sweet-wax, inca-berry, jigsaw-moruga, maules-red-hot, naso-di-cane, peach-tiger, petit-marseillais,
+  purple-ghost-scorpion, tobago-seasoning, yatsufusa, 7-pot-congo, 7-pot-congo-sr-gigantic, 7-pot-lobotomy, 7-pot-madballz,
+  7-pot-nebru, 7-pot-orange-sr-gigantic, abchazskij-ostruyi, aci-kil, aci-sivri
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée)
+- **Non écrite : goan-button.** Une recherche web nouvelle n'a trouvé aucune page qui nomme l'espèce de la plante de Goa (Victoriana
+  « Goan Button », origine Goa, seule page de la lignée ; une page générale ICAR-CCARI dit seulement « Capsicum annuum » pour le piment
+  à Goa, sans citer la variété)
+- Doublons vérifiés : hungarian-sweet-wax est écrite à part (version douce, 500 – 1 000 SHU, du wax hongrois ; ChiliLovers : « den milda
+  versionen » ; la page piquante de Boutique Végétale « Hungarian Yellow », cultivar Hot Wax, écartée), related hungarian-hot-wax ;
+  jigsaw-moruga n'est ni fatalii-gourmet-jigsaw ni gator-jigsaw (Red Dragon : Jigsaw × Brown Moruga Scorpion de Paul Willet) ;
+  peach-tiger est un croisement Pink Tiger × Bhut Jolokia, fiche à part avec related pink-tiger ; purple-ghost-scorpion (Purple Bhut ×
+  Butch T) n'est pas une des fiches Jay's publiées, related trinidad-scorpion-butch-t ; 7-pot-orange-sr-gigantic : aucune fiche
+  « 7 pot orange » publiée ; 7-pot-congo et 7-pot-congo-sr-gigantic écrites séparées, aucune page ne dit qu'elles sont la même plante
+  (ChiliLovers vend « 7 Pot Congo SR » et « 7 Pot Congo Chocolate » avec le même texte) : doublon possible, à trancher par une session
+  qui tient le référentiel avec les dossiers 7-pot-congo-sr et 7-pot-sr
+- Méthode : dix-neuf fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot21/pages,
+  menus filtrés mais toutes les lignes d'information lues), pages bloquées lues par Chrome (Boutique Végétale, CoqHot, Chili Pepper
+  Madness) ; chaque texte descriptif relu contre ses pages après écriture, plusieurs mots retirés ou ré-attribués à la seule page qui
+  les dit. Consignes génériques écartées : « snabbväxande och tålig » et le semis de ChiliLovers, le « creeping 30-60 seconds » et la
+  tolérance au froid de Tummelsta (même phrase sur ses pages Mustard Moruga et Peach Tiger), le calendrier de La Bonne Graine, le
+  semis de Sow Diverse (mois nommés). Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : jigsaw-moruga (une seule page, Tummelsta et
+  Svenskafrön « Mustard Moruga Brains x Gator Jigsaw » écartées comme autre plante), purple-ghost-scorpion (une seule source Red Dragon,
+  trois pages ; Tummelsta et Svenskafrön « Jay's Pink Purple Ghost Scorpion » écartées), peach-tiger (page Peperhof « Super Bhut x Pink
+  Tiger x Peach Bhut » écartée), inca-berry (HR Seeds 5 000 – 30 000 contre CoqHot 5 000 – 15 000 ; Chilibaron « Inca Hot Berry »
+  gardée), 7-pot-lobotomy (Gorol 900 000 – 1 200 000 contre 400 000 – 500 000 sur la page Pink F4), 7-pot-madballz (Tyler Farms
+  1 200 000 – 1 800 000 contre 800 000 – 1 000 000), aci-sivri (plage 5 000 – 50 000 portée par Red Dragon, texte quasi identique à
+  Chili Pepper Madness), petit-marseillais (selectedAt recopié des refs, terroir Marseille)
+- Semenciers écartés : jigsaw-moruga — tummelsta, svenskafron (autre croisement) ; peach-tiger — peperhof (autre croisement) ;
+  purple-ghost-scorpion — tummelsta, svenskafron (autre plante) ; hungarian-sweet-wax — boutiquevegetale (forme piquante) ; aucun
+  autre
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - inca-berry : HR Seeds (sources.md « page non ouverte » : lue), CoqHot « Inca Berry XL »
+  - maules-red-hot : Roughwood Center (seedways.org)
+  - purple-ghost-scorpion : Red Dragon, pages Orange et Cream
+  - 7-pot-congo-sr-gigantic : Peperhof, forme Red
+  - 7-pot-lobotomy : Red Dragon Peach, Gorol Pink F4
+  - 7-pot-madballz : Tyler Farms
+  - 7-pot-nebru : Pepper Info
+  - aci-sivri : Chili Pepper Madness (Chrome)
+  - Non lues : The Hippy Seed Company (maules-red-hot, 7-pot-orange-sr-gigantic : 404), Bounty Hunter Seeds (7-pot-madballz : 403,
+    Chrome sans contenu), garden.org (abchazskij-ostruyi : 403, Chrome sans contenu), Chili Pepper Madness « Chocolate 7-Pot »
+    (7-pot-congo, non rouverte, page générique du 7 Pot chocolat)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : maules-red-hot (Roughwood : 8 à
+  10 pouces, 15 000 – 50 000 SHU de Hippy Seed non vérifiés ; Chilibaron 30 000 – 50 000) ; inca-berry (HR Seeds 5 000 – 30 000 SHU,
+  85 jours, 4 pieds) ; 7-pot-congo-sr-gigantic (Peperhof : 800 000 – 1 000 000, Trinidad) ; 7-pot-orange-sr-gigantic (Svenskafrön :
+  900 000 – 1 200 000 au texte, « SR » = Sara R) ; yatsufusa (Graines de Folie : « Yatzy », fruits rouges ; Diavolo Piccante : jaune
+  brillant)
+- Corrections apportées au brouillon mécanique : hungarian-sweet-wax (Chilibaron 500 – 1 000, force 1) ; inca-berry (CoqHot
+  5 000 – 15 000, HR Seeds en plage globale 5 000 – 30 000 : force 2) ; maules-red-hot (30 000 – 50 000 de Chilibaron, 30 000 de
+  ChiliLovers : force 3) ; naso-di-cane (Grelin et La Bonne Graine 5 000 ajoutés : 3 000 – 5 000, force 2) ; peach-tiger (Svenskafrön
+  ajouté : force 4) ; purple-ghost-scorpion (900 000 – 1 200 000 de Tummelsta, page écartée, remplacé par 800 000 – 1 000 000 de Red
+  Dragon : force 4,5) ; tobago-seasoning (30 000 – 80 000 : force 3) ; yatsufusa (70 000 : force 3,5) ; 7-pot-congo (900 000 –
+  1 200 000 de Gorol, ChiliLovers en caveat : force 4,5) ; 7-pot-congo-sr-gigantic (800 000 – 1 000 000 : force 4,5) ;
+  7-pot-lobotomy (900 000 – 1 200 000, plage globale 400 000 – 1 200 000 : force 4,5) ; 7-pot-madballz (800 000 – 1 000 000, Tyler
+  Farms en plage globale : force 4,5) ; 7-pot-nebru (700 000 – 1 000 000 : force 4,5) ; 7-pot-orange-sr-gigantic (Svenskafrön
+  ajouté, 900 000 – 1 200 000 : force 4,5) ; abchazskij-ostruyi (10 000 – 30 000 : force 2,5) ; aci-kil (24 000 : force 2,5) ;
+  aci-sivri (5 000 – 15 000 et 5 000 – 50 000 : force 2) ; jigsaw-moruga (aucun SHU : pas de note de force) ; petit-marseillais
+  (0 – 500 de CoqHot : force 1)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes sont basis vendor, grade D
+- Fiches pauvres : jigsaw-moruga (une seule page vendeur, ni SHU, ni hauteur, ni jours, ni conseils), purple-ghost-scorpion (une seule
+  source, trois pages Red Dragon), 7-pot-congo-sr-gigantic (peu de texte ; ni goût détaillé ni conseils), aci-kil (peu de pages,
+  ni hauteur ni goût)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune lineage écrite)
+- Doublons possibles, non fusionnés : voir plus haut ; madballz et madballz-chocolate-7-pot-burgundy (dossiers propres, la
+  « 7 Pot Madballz » de Tyler Farms est dite bordeaux clair) ; 7-pot-congo-sr, 7-pot-sr
+- Cas non tranchés : 7-pot-madballz — chocolat (Tummelsta, Svenskafrön) contre bordeaux clair (Tyler Farms) · 7-pot-lobotomy — force
+  900 000 – 1 200 000 contre 400 000 – 500 000 et « plus d'un demi-million » · yatsufusa — fruits rouges contre jaunes, 6 fruits par
+  branche contre 15 à 25 par bouquet · naso-di-cane — origine Calabre contre République tchèque (La Bonne Graine) · 7-pot-congo —
+  origine Congo (Gorol) contre Trinidad (ChiliLovers) · abchazskij-ostruyi — fruit mince et pointu contre grand à paroi épaisse ·
+  7-pot-nebru — hauteur 1 – 1,2 m (Gorol) contre moins d'1 m (Peperhof), « stable » de Gorol laissé hors market.stability
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 038 avertissements), lint, typecheck, 568 tests, refs, jetons et
+  build web (976 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 21 — 2026-11-20 — lot entier, livré (19 fiches)
+
+- **12 FAITS NON SOURCÉS et 7 ERREURS sur 19 fiches** (lot 20 : 17 et 9) ; 8 fiches sans faute de
+  fond. La comparaison des pages entre elles a porté : aucune valeur ne vient d'une page d'une
+  autre plante
+- Chiffres de Chilibaron oubliés deux fois : tobago-seasoning (15 000 – 30 000 SHU, note 3 → 2,5 ;
+  70 – 100 cm) et inca-berry (15 000 – 30 000, note inchangée)
+- yatsufusa : « fino a raggiungere 70.000 SHU » est un plafond, pas une borne basse : plage et note
+  de force retirées, chiffres au closing
+- Consignes génériques de Tummelsta retirées (gants, « une petite quantité suffit », « attends
+  quelques secondes ») : peach-tiger, 7-pot-madballz, 7-pot-orange-sr-gigantic, dont les tips
+  passent au closing ; « pas 100 % de pureté » de ChilliChump et « pour débutants comme experts »
+  de ChiliLovers retirés aussi (mêmes phrases sur leurs autres pages)
+- Mots ajoutés retirés : « (réglisse salée) », « superhot » (800 000 – 1 000 000 SHU), « lente »,
+  « surtout Cosenza », « productive » prêté à la page de la forme de base, « obtenteur » pour qui
+  a introduit la variété (maules-red-hot)
+- petit-marseillais reçoit sa preuve fenêtre (grade B, F N G, une observation) ; 7-pot-nebru
+  passe à « stable » (Gorol : « považovaná za stabilní »)
+- Doublons : dossier madballz (Chilibaron « Madballz Chocolate ») versé dans 7-pot-madballz ;
+  madballz-chocolate-7-pot-burgundy est un autre croisement. 7-pot-congo et
+  7-pot-congo-sr-gigantic restent deux fiches : probablement une lignée « Congo SR » à formes
+  (même texte ChiliLovers, mêmes forces), mais aucune page ne le dit et Gorol diffère sur le fruit
+  et l'origine ; 7-pot-sr reste distinct
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression : 413 fiches publiées
+- Arrêt : non ; le lot 21 est complet

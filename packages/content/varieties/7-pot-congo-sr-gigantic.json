@@ -1,0 +1,183 @@
+{
+  "id": "7-pot-congo-sr-gigantic",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Congo SR Gigantic",
+    "en": "7 Pot Congo SR Gigantic"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot de Trinidad, rouge ou brun"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Vendue en deux couleurs, rouge et brun (Peperhof)"
+      }
+    }
+  ],
+  "aliases": [
+    "7 Pot Gigantic Congo SR"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU selon Peperhof (formes Red et Chocolate) ; Red Dragon : « often exceeding 1,000,000 »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon écrit « often exceeding 1,000,000 » (souvent plus d'un million), sans borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) », donc plus d'un mètre ; borne basse retenue ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof, forme Red) ; rouge vif (Red Dragon) ; brun (Peperhof, forme Chocolate)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes fruitées et terreuses, saveur complexe (Red Dragon)"
+      },
+      "tags": [
+        "fruity",
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Plats, sauces et sauces piquantes, avec parcimonie (Red Dragon)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Trinidad (Peperhof)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon conseille de l'utiliser avec parcimonie pour relever plats et sauces, et de la manipuler avec précaution à cause de sa chaleur extrême. Aucune page ne donne la taille des fruits, les jours, ni l'obtenteur. ChiliLovers et Gorol vendent une « 7 Pot Congo » (fiche 7-pot-congo) ; aucune page ne dit si c'est la même plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-7-pot-congo-sr-gigantic-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/7-pot-gigantic-congo-sr-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "7 Pot Congo SR Gigantic Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Congo SR Gigantic Red (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-7-pot-congo-sr-gigantic-red/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "7 Pot Congo SR Gigantic Chocolate (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-7-pot-congo-sr-gigantic-chocolate/",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "7 Pot Gigantic Congo SR Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/7-pot-gigantic-congo-sr-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "taste",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

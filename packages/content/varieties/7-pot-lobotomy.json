@@ -1,0 +1,241 @@
+{
+  "id": "7-pot-lobotomy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Lobotomy",
+    "en": "7 Pot Lobotomy"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot tchèque, en cours de fixation et en plusieurs couleurs"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Apparue en République tchèque comme forme de graines croisées de 7 Pot Brown, puis déclinée en plusieurs phénotypes (Gorol)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol, forme Orange F4 ; 400 000 – 500 000 SHU sur sa page de la forme Pink F4 ; Red Dragon : « intense », sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Gorol écrit au texte de la forme Orange F4 que la force « dépasse la barre d'un demi-million de SHU » à son avis, sous son en-tête de 900 000 – 1 200 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : buisson de 1 à 1,5 m, couronne d'environ 1 m (forme Orange F4) ; plus d'un mètre (forme Pink F4) ; fourchette réunie, chiffres d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson relativement haut, couronne d'environ 1 m (Gorol, Orange F4) ; couronne riche mais peu étalée (Gorol, Pink F4)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Formes jaune et pêche (Red Dragon) ; vert, puis orange vif (Gorol, Orange F4) ; vert, puis rose-orangé (Gorol, Pink F4)"
+      },
+      "tags": [
+        "yellow",
+        "peach",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, effilé vers la pointe, lisse, côtes longitudinales nettes (Gorol, Orange F4) ; allongé, rappelle la Jolokia mais plus étroit, pointe nette (Gorol, Pink F4)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme et goût très fruités et exotiques (Gorol, Orange F4)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé (Gorol : « vysoký » aux deux pages)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût très fruité et exotique (Gorol, Orange F4)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plusieurs couleurs : jaune, pêche (Red Dragon), orange, rose (Gorol)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "République tchèque : apparue d'abord comme forme d'une graine croisée de 7 Pot Brown, puis divers phénotypes (Gorol, Orange F4) ; cultivée une première fois en 2017 par un cultivateur tchèque à partir de graines de 7 Pot Brown, sans que l'on sache avec quoi elle s'est croisée (Gorol, Pink F4)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend des graines de génération F4 et prévient que les plantes peuvent encore différer du modèle montré. Red Dragon vend les formes Yellow et Peach sans SHU, sans taille ni hauteur, en la disant de la famille 7 Pot (page Yellow)."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/7-pot-lobotomy-yellow-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-lobotomy-f2-orange",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F4"
+  },
+  "forms": [
+    {
+      "name": "7 Pot Lobotomy Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "7 Pot Lobotomy Peach",
+      "color": "peach",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "7 Pot Lobotomy Orange F4",
+      "color": "orange",
+      "suppliers": [
+        "gorol"
+      ]
+    },
+    {
+      "name": "7 Pot Lobotomy Pink F4",
+      "color": "peach",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Lobotomy Yellow Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/7-pot-lobotomy-yellow-chilli-seeds/",
+      "supports": [
+        "forms",
+        "fruit.color",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "7 Pot Lobotomy Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/7-pot-lobotomy-peach-chilli-seeds/",
+      "supports": [
+        "forms",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "7 Pot Lobotomy Orange F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-lobotomy-f2-orange",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "7 Pot Lobotomy Pink F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-lobotomy-pink",
+      "supports": [
+        "plant",
+        "fruit",
+        "strengths",
+        "identity",
+        "forms",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

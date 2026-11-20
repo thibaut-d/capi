@@ -1,0 +1,279 @@
+{
+  "id": "petit-marseillais",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Petit Marseillais",
+    "en": "Petit Marseillais"
+  },
+  "subtitle": {
+    "fr": "Un piment doux ancien du sud de la France"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété ancienne, emblématique de la région méditerranéenne (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU selon CoqHot (« sans aucune chaleur ») ; Sow Diverse et Graines et Bio : « sweet » et « douceur », sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : plants de 50 à 70 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureuse et buissonnante (CoqHot)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair à jaune vif (CoqHot) ; jaune (Sow Diverse) ; jaune-orangé à maturité (Graines et Bio)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : environ 10 à 15 cm ; Graines et Bio : 5 à 10 cm de long ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "Environ 10 à 15 cm (CoqHot) ; 5 à 10 cm de long (Graines et Bio)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, légèrement torsadés (CoqHot) ; légèrement ridés, arrondis à la base (Sow Diverse) ; forme irrégulière caractéristique (Graines et Bio)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chair douce, sucrée et parfumée (CoqHot) ; chair sucrée, goût fruité à maturité (Sow Diverse)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans aucune chaleur, chair juteuse, peau fine et tendre, digeste même crue (CoqHot)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade, grillé, farci, en ratatouille (CoqHot) ; salades, farcis (Sow Diverse) ; cuit ou cru, salades, taboulés, ratatouilles (Graines et Bio)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": [
+        "F",
+        "N",
+        "G"
+      ],
+      "winterEvidence": "none",
+      "observations": [
+        "obs-petit-marseillais-steph"
+      ],
+      "caveat": {
+        "fr": "Un seul cultivateur, sur fenêtre sans lumière d'appoint : « early and productive », sans chiffres."
+      }
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sow Diverse : « indicative days to maturity » 90 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive (CoqHot, Sow Diverse, Graines et Bio)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile, en pleine terre comme en pot (Graines et Bio)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tige solide : pas toujours besoin de tuteur (Graines et Bio)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Sud de la France, région méditerranéenne (CoqHot) ; région de Marseille (Sow Diverse) ; Provence (Graines et Bio)"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Marseille"
+      },
+      "refCity": "Marseille",
+      "zone": 2,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot dit son fruit sans aucune chaleur, 0 – 500 SHU ; CoqHot et Graines et Bio la nomment « poivron », Sow Diverse « sweet pepper ». Les longueurs de fruit se contredisent d'une page à l'autre : 10 à 15 cm (CoqHot), 5 à 10 cm (Graines et Bio)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/petit-marseillais/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 35
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/sweet-pepper-petit-marseillais",
+        "seen": "2026-09-22",
+        "bestsellerRank": 8
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-petit-marseillais",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Poivron Petit Marseillais (CoqHot)",
+      "url": "https://www.coqhot.com/shop/petit-marseillais/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Petit Marseillais Sweet Pepper (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/sweet-pepper-petit-marseillais",
+      "supports": [
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Poivron Petit Marseillais (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-petit-marseillais",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

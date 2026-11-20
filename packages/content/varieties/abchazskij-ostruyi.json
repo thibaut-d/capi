@@ -1,0 +1,239 @@
+{
+  "id": "abchazskij-ostruyi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Abchazskij Ostruyi",
+    "en": "Abchazskij Ostruyi"
+  },
+  "subtitle": {
+    "fr": "Un piment du Caucase, au goût de salmiak"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un goût de salmiak, rare chez les piments (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU selon Chilibaron (« Schärfegrad 5 » sur son échelle) ; ChiliLovers : chaleur « mild till medelstark » (douce à moyenne), sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 60 – 90 cm ; ChiliLovers : « omkring en meter » (environ un mètre) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Robuste et érigée (ChiliLovers, tableau « Upprätt ») ; buissonnante (Chilibaron)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond (Chilibaron) ; rouge clair et brillant (ChiliLovers)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, mince, pointu (Chilibaron) ; grand, à paroi épaisse (ChiliLovers)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique, légèrement sucré et piquant (Chilibaron) ; ton de salmiak net et inhabituel pour un piment (ChiliLovers)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce à moyenne (ChiliLovers) ; moyennement forte (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, séché, moulu, mariné ; sauces, plats de viande (Chilibaron) ; marinades, rubs, pickles, sauces, pâtes d'épices (ChiliLovers)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Ton de salmiak peu courant chez les piments (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Robuste, elle pousse en plein air comme en serre (Chilibaron : « unkompliziert und robust »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive : « mycket produktiva » (ChiliLovers) ; nombreuses gousses (Chilibaron)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Place-la au soleil, dans une terre meuble et riche (Chilibaron)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Moulue, elle parfume marinades et rubs pour viande et poisson (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "En pickles, elle relève plateaux de fromage et sandwichs (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "En petite quantité dans un dessert au chocolat, pour la surprise (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Abkhazie, dans le Caucase (Chilibaron) ; Russie, nommée d'après l'Abkhazie (ChiliLovers)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la région d'Abkhazie (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit variété traditionnelle de la région de la mer Noire, installée depuis des décennies dans la cuisine locale ; ChiliLovers dit une épice appréciée de la cuisine russe. Les pages se contredisent sur le fruit : mince et pointu (Chilibaron), grand à paroi épaisse (ChiliLovers). La fiche de garden.org n'a pas pu être lue (403, y compris par Chrome)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/abchazskij-ostruyi-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/abchazskij-ostruyi-2/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Abchazskij Ostruyi Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/abchazskij-ostruyi-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Abchazskij Ostruyi (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/abchazskij-ostruyi-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

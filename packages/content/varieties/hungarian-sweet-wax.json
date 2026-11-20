@@ -1,0 +1,246 @@
+{
+  "id": "hungarian-sweet-wax",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hungarian Sweet Wax",
+    "en": "Hungarian Sweet Wax"
+  },
+  "subtitle": {
+    "fr": "La version douce du wax hongrois"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Version douce du wax hongrois, qui existe aussi en version piquante (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hungarian Yellow Wax Sweet"
+  ],
+  "related": [
+    "hungarian-hot-wax"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU selon Chilibaron (« ca. 500–1'000 Scoville », force 2 sur une échelle de 1 à 10+++) ; ChiliLovers : « mild », sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron et ChiliLovers : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune pâle à rouge (ChiliLovers) ; jaune pâle, orange, puis rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        12,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : fruits de 12 à 15 cm de long ; Chilibaron ne donne aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "12 à 15 cm de long (ChiliLovers)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, conique (ChiliLovers) ; allongé, légèrement courbé (Chilibaron)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, sucré et fruité (ChiliLovers) ; « süßlich-würzig », doux, aromatique (Chilibaron)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Rappelle un poivron doux, avec une légère pointe de piquant (Chilibaron) ; chair fine, juteuse, croquante (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcir, griller, poêler, mariner (Chilibaron) ; frais, mariné, poêlé (ChiliLovers)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Populaire pour sa récolte précoce, sa douceur, sa polyvalence (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante vigoureuse, nombreux fruits allongés (Chilibaron)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Polyvalente : farcir, griller, mariner (Chilibaron)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chair fine, juteuse, croquante (ChiliLovers)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Farcis-la de fromage et grille-la (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Marine-la entière, ou coupe-la en salade (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Poêle-la dans l'huile d'olive, ail et herbes (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie (Chilibaron) ; ChiliLovers : la variété vient de Hongrie, où le « wax pepper » est un type courant de la cuisine locale"
+    }
+  },
+  "closing": {
+    "fr": "La page de Boutique Végétale « Hungarian Yellow » décrit une autre plante : le cultivar Hungarian Hot Wax, jaune, « relativement épicée », 90 à 120 cm, 60 à 70 jours de maturation. Elle n'est reprise nulle part ici ; pour la version piquante, voir la fiche Hungarian Hot Wax."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/hungarian-sweet-wax-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/hungarian-yellow-wax-sweet/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hungarian Sweet Wax Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/hungarian-sweet-wax-chilisamen-2/",
+      "supports": [
+        "fruit",
+        "plant.heightCm",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Hungarian Yellow Wax Sweet (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/hungarian-yellow-wax-sweet/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

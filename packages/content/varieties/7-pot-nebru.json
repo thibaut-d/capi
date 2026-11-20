@@ -1,0 +1,240 @@
+{
+  "id": "7-pot-nebru",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Nebru",
+    "en": "7 Pot Nebru"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot jaune australien, croisé avec un scotch bonnet"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Peperhof, Gorol, Pepper Info), créé en Australie (Gorol, Pepper Info)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "7-pot-jonah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU selon Peperhof ; 700 000 – 900 000 SHU à l'en-tête de Gorol, « 700–800 tisíc » (700 000 à 800 000) estimés dans son texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Pepper Info, qui l'a goûtée, la note 5 en chaleur et écrit qu'elle n'est pas dans la gamme des superhot, mais bien plus forte qu'un scotch bonnet"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : buisson de 1 à 1,2 m, de couronne comparable ; Peperhof : « Standaard (-1 meter) », soit moins d'un mètre ; chiffres de vendeurs qui se contredisent, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson compact de taille moyenne, couronne de diamètre comparable (Gorol)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert très foncé, puis jaune néon vif (Gorol) ; jaune (Peperhof)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 5 – 8 cm de long sur 3 – 4,5 cm de diamètre ; Peperhof ne donne aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "5 à 8 cm de long, 3 à 4,5 cm de diamètre (Gorol)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robuste, plutôt en tonneau, surface légèrement bosselée, certains fruits de forme « morugovitý » (Gorol)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût juteux, fruité à citronné, arôme épicé et exotique (Gorol) ; saveur fruitée (Pepper Info), qui garde beaucoup des saveurs du scotch bonnet"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Bien plus forte qu'un scotch bonnet (Pepper Info)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement « extrémní » (extrême), fruits en grappes de 2 à 3 à paroi épaisse (Gorol)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût juteux, fruité à citronné (Gorol)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Garde beaucoup des saveurs du scotch bonnet, avec plus de force (Pepper Info)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Australie : créée par un certain Brian (Pepper Info), croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Gorol)"
+    },
+    "breeder": {
+      "fr": "Brian, Australie (Pepper Info)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol la dit « considérée comme stable » à ce jour. Pepper Info précise qu'elle a été « grown out » (multipliée) par Hippy Seed Company, et que le fruit goûté pesait 12,3 g."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-7-pot-nebru/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-nebru-yellow",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "7 Pot Nebru Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            800000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Nebru (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-7-pot-nebru/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "7 Pot Nebru Yellow (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-nebru-yellow",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "7-Pot Nebru (Pepper Info)",
+      "url": "https://www.pepperinfo.com/2018/09/7-pot-nebru/",
+      "supports": [
+        "highlights",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

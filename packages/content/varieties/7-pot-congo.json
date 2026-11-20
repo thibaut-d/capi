@@ -1,0 +1,213 @@
+{
+  "id": "7-pot-congo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Congo",
+    "en": "7 Pot Congo"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot à gros fruits, vendu en brun"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Variante brune de la 7 Pot Congo « traditionnelle » (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol, « around 1 million » dans son texte ; ChiliLovers : peut dépasser 1 200 000 SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers écrit « upp över 1.200.000 » (peut atteindre plus de 1 200 000), sans borne basse ; Gorol : 900 000 – 1 200 000 à l'en-tête, environ 1 million au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : buisson de 1 à 1,5 m, de couronne comparable ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de taille moyenne, de couronne de diamètre comparable (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun soutenu (Gorol) ; variante brune de la 7 Pot Congo (ChiliLovers)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        6,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : environ 6 – 7 cm de long sur 5 – 6 cm de large ; ChiliLovers ne donne aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "Environ 6 à 7 cm de long, 5 à 6 cm de large (Gorol) ; certains fruits presque comme de petits poivrons (ChiliLovers)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robuste, ovoïde, surface légèrement bosselée (Gorol)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût fortement épicé, arôme riche et brûlant (Gorol)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits bien plus gros que ceux des 7 Pot classiques (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement « velice pěkný » au texte, « standardní » au tableau (Gorol), malgré des fruits le plus souvent solitaires (Gorol)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Même force que les autres 7 Pot (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "République démocratique du Congo selon Gorol ; Trinidad, où la variété pousse à l'origine, selon ChiliLovers"
+    },
+    "nameOrigin": {
+      "fr": "« 7 Pot » : nom venu de Trinidad, un fruit donne assez de force pour 7 marmites (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "Toutes les pages de cette lignée décrivent la forme Chocolate (brune) ; ChiliLovers la dit variante brune de la 7 Pot Congo « traditionnelle ». Peperhof et Red Dragon vendent une « 7 Pot Congo SR Gigantic » (fiche 7-pot-congo-sr-gigantic) : aucune page ne dit si c'est la même plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/7-pot-congo-chocolate/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-congo-chocolate",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "7 Pot Congo Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "chililovers",
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Congo Chocolate (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/7-pot-congo-chocolate/",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "strengths",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "7 Pot Congo Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-congo-chocolate",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

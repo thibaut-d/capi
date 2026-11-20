@@ -1,0 +1,203 @@
+{
+  "id": "aci-kil",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aci Kil",
+    "en": "Aci Kil"
+  },
+  "subtitle": {
+    "fr": "Un cayenne turc, mangé vert ou mûr"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Traditionnellement mangé vert et immature, rouge et moyennement fort à maturité (Sea Spring)"
+      }
+    }
+  ],
+  "aliases": [
+    "Aci Kil Biber"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 24 000 SHU selon Sea Spring (« medium ») ; Red Dragon : aucun chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge à maturité (Sea Spring) ; rouge (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        22,
+        22
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring : « about 1.5 x 22cm », la page donnant largeur × longueur, d'où une longueur de 22 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "Environ 1,5 × 22 cm (Sea Spring)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et mince, un cayenne turc (Sea Spring)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Moyennement fort à maturité rouge (Sea Spring)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Excellent en piment frais, adapté au séchage (Sea Spring)"
+      },
+      "tags": [
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        7.5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring : culture en pot « 7.5 to 10 litres in size » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plants chargés de fruits : « loaded with fruit » (Sea Spring)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Excellent frais, adapté au séchage (Sea Spring)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plants « medium tall », en pleine terre ou en pot (Sea Spring)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Turquie : un « Turkish cayenne » de la collection de piments turcs de Sea Spring, qui l'étiquette « British ethnic variety »"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring conseille de donner beaucoup de soutien aux plants chargés pour éviter qu'ils ne tombent. Red Dragon vend « Aci Kil Biber » sans description : rouge, rien d'autre. Aucune page ne donne la hauteur ni les jours."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/aci-kil-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 8
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aci-kil-biber-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        24000,
+        24000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            24000,
+            24000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aci Kil chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/aci-kil-chilli-seed/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aci Kil Biber Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aci-kil-biber-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
