@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { addToBasket, getBasket, onBasketChange, removeFromBasket } from '../compare/basket';
 import type { CompareData } from '../compare/types';
+import { CARDS_ADDED } from '../../lib/catalogue-cards';
 
 type Lang = 'fr' | 'en';
 type Labels = { add: string; added: string; bar: string; replace: string };
@@ -29,12 +30,18 @@ export function CompareBar({ lang, labels }: { lang: Lang; labels: Labels }) {
   }, []);
 
   useEffect(() => {
-    const selected = new Set(ids);
-    document.querySelectorAll<HTMLButtonElement>('[data-compare]').forEach((button) => {
-      const active = selected.has(button.dataset.compare ?? '');
-      button.setAttribute('aria-pressed', String(active));
-      button.textContent = active ? labels.added : labels.add;
-    });
+    const mark = () => {
+      const selected = new Set(ids);
+      document.querySelectorAll<HTMLButtonElement>('[data-compare]').forEach((button) => {
+        const active = selected.has(button.dataset.compare ?? '');
+        button.setAttribute('aria-pressed', String(active));
+        button.textContent = active ? labels.added : labels.add;
+      });
+    };
+    mark();
+    // Catalogue léger : les cartes au-delà du premier lot arrivent après coup, leurs boutons aussi.
+    window.addEventListener(CARDS_ADDED, mark);
+    return () => window.removeEventListener(CARDS_ADDED, mark);
   }, [ids, labels]);
 
   useEffect(() => {

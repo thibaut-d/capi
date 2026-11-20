@@ -23,6 +23,7 @@ import { profileRepo } from '../repos';
 import { useCatalogueSearchStore } from '../store/catalogueSearch';
 import { RangeChips } from '../components/RangeChips';
 import { PAGE_SIZE, rememberCard, restoreCard, shownFromQuery, withShown } from '../../lib/show-more';
+import { loadAllCards } from '../../lib/catalogue-cards';
 
 type Size = 'small' | 'medium' | 'large';
 type CatalogueData = {
@@ -37,7 +38,7 @@ export type CatalogueFilterLabels = {
   pepper: string; culture: string; aromas: string; decorative: string;
   earliness: string; ease: string; productivity: string; smallContainer: string;
   cold: string; heatTolerance: string; shortSeason: string; homeOnly: string;
-  sort: string; results: string; unknown: string; empty: string; relax: string; showMore: string; close: string; minimum: string;
+  sort: string; results: string; loading?: string; unknown: string; empty: string; relax: string; showMore: string; close: string; minimum: string;
   heatBands: Record<HeatBand, string>;
   tastes: Record<number, string>;
   sizes: Record<Size, string>;
@@ -53,6 +54,8 @@ type Props = {
   loadData?: () => Promise<CatalogueData>;
   /** Taille d'un lot de cartes ; un test la réduit. */
   pageSize?: number;
+  /** Charge les cartes au-delà du premier lot (catalogue léger, spec du 2026-11-20) ; un test la remplace. */
+  loadCards?: (lang: string) => Promise<unknown>;
 };
 
 const defaultLoadData = async (): Promise<CatalogueData> => {
@@ -85,7 +88,7 @@ const activeFilterKeys = (filters: FilterState): (keyof FilterState)[] =>
 
 const HOME_SYMBOL: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
 
-export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pageSize = PAGE_SIZE }: Props) {
+export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pageSize = PAGE_SIZE, loadCards = loadAllCards }: Props) {
   const initial = typeof window === 'undefined' ? { filters: {}, sort: 'taste' as SortKey } : queryToFilters(window.location.search);
   const [filters, setFilters] = useState<FilterState>(initial.filters);
   const [sort, setSort] = useState<SortKey>(initial.sort);
@@ -126,6 +129,24 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
     loadData().then((next) => { if (live) setData(next); }).catch(() => { if (live) setData({ varieties: [] }); });
     return () => { live = false; };
   }, [loadData]);
+
+  // Catalogue léger (spec du 2026-11-20) : la page ne porte que le premier lot. Le reste arrive au repos du
+  // navigateur, ou tout de suite si l'on demande plus que ce lot (filtre, recherche, tri, « Voir plus », adresse).
+  const [cardsReady, setCardsReady] = useState(() => typeof document === 'undefined' || !document.querySelector('[data-catalogue-partial]'));
+  const wantsAll = activeFilterKeys(filters).length > 0 || query.trim().length >= 2 || sort !== 'taste' || homeOnly || shownCount > pageSize;
+  useEffect(() => {
+    if (cardsReady) return;
+    let live = true;
+    const start = () => { loadCards(lang).then(() => { if (live) setCardsReady(true); }).catch(() => { /* réseau absent : le premier lot reste, une action relancera */ }); };
+    if (wantsAll) {
+      start();
+      return () => { live = false; };
+    }
+    const idle = typeof window.requestIdleCallback === 'function'
+      ? { id: window.requestIdleCallback(start, { timeout: 3000 }), cancel: (id: number) => window.cancelIdleCallback(id) }
+      : { id: window.setTimeout(start, 1500), cancel: (id: number) => window.clearTimeout(id) };
+    return () => { live = false; idle.cancel(idle.id); };
+  }, [cardsReady, wantsAll, loadCards, lang]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -216,11 +237,12 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
       const own = [...group.querySelectorAll<HTMLElement>('[data-id]')];
       group.hidden = own.length > 0 && own.every((card) => card.hidden);
     });
-    if (!restored.current) {
+    // Au retour d'une fiche au-delà du premier lot, la carte n'existe qu'une fois la liste complète arrivée.
+    if (!restored.current && (cardsReady || shownCount <= pageSize)) {
       restored.current = true;
       requestAnimationFrame(() => { restoreCard(); });
     }
-  }, [data, result, judgements, labels.home, shownCount]);
+  }, [data, result, judgements, labels.home, shownCount, cardsReady, pageSize]);
 
   const fullCount = result.shown.filter((item) => item.kind !== 'infoOnly').length;
   const left = Math.max(0, fullCount - shownCount);
@@ -321,7 +343,9 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
         </div>
       )}
 
-      <p className="catalogue-filters__count" aria-live="polite">{interpolate(labels.results, { shown: result.shown.length, hidden: result.hiddenCount })}</p>
+      <p className="catalogue-filters__count" aria-live="polite">{!cardsReady && wantsAll && labels.loading
+        ? labels.loading
+        : interpolate(labels.results, { shown: result.shown.length, hidden: result.hiddenCount })}</p>
       {result.shown.length === 0 && result.unknown.length === 0 && data && (activeFilterKeys(filters).length > 0 || homeOnly) && (
         <div className="catalogue-filters__empty"><p>{labels.empty}</p><button type="button" className="button" onClick={removeMostRestrictive}>{labels.relax}</button></div>
       )}

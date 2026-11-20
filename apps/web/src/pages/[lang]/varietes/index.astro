@@ -1,49 +1,30 @@
 ---
 // Le catalogue (docs/content/variety-data-design.md § 4.3, « Listes ») : la grille de cartes
-// pleines de toutes les fiches vendues, triées par nom dans la langue de la page, puis les fiches
-// « information seulement » en cartes compactes sous leur intertitre.
+// pleines de toutes les fiches vendues, triées par goût, puis les fiches « information seulement »
+// en cartes compactes sous leur intertitre.
 //
 // Recherche en place (spec catalogue § 3, décision du propriétaire du 2026-09-27) : une barre sous
 // le titre, portée Variétés présélectionnée, qui filtre les cartes ci-dessous sans changer de page —
 // puis les filtres et tris de la tâche 7 combinent ce texte avec les plages choisies.
-import { getCollection } from 'astro:content';
-import { pick, type Lang, type Variety } from '@capi/content';
+//
+// Catalogue léger (spec du 2026-11-20) : la page ne rend que le premier lot de cartes ; les autres
+// arrivent de /varietes/toutes/ au repos du navigateur ou à la première action (lib/catalogue-cards.ts).
+import type { Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
-import BrushBanner from '../../../ui/astro/BrushBanner.astro';
-import CardGrid from '../../../ui/astro/CardGrid.astro';
+import CatalogueList from './_CatalogueList.astro';
 import Text from '../../../ui/astro/Text.astro';
-import VarietyCard from '../../../ui/astro/VarietyCard.astro';
-import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
 import { SearchBox } from '../../../app/islands/SearchBox';
 import { CatalogueFilters } from '../../../app/islands/CatalogueFilters';
 import { t } from '../../../i18n/ui';
-import { buildVarietyIndex } from '@capi/content';
-import { sortCatalogue } from '@capi/domain';
-import { families } from '../../../lib/families';
 import { catalogueFilterLabels } from '../../../lib/catalogue-filter-labels';
 import { searchLabels, searchPlaceholderKey } from '../../../lib/search-labels';
-import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
+import { PAGE_SIZE } from '../../../lib/show-more';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
 }
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
-
-const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
-const images = (await getCollection('images')).map((i) => i.data);
-const all = (await getCollection('varieties'))
-  .map((e) => e.data)
-  .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
-// Chaque fiche est habillée avec la culture dont elle relève : les axes et les ancres en viennent.
-const ctx = (v: Variety, level: 2 | 3): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level });
-
-// Les cartes partent du serveur dans l'ordre du tri par défaut, avec la même règle que l'îlot de filtres :
-// sinon elles sautent toutes à son arrivée, et l'ordre sans JavaScript serait différent.
-const byId = new Map(all.map((v) => [v.id, v]));
-const index = buildVarietyIndex(all, [...crops.values()], families).filter((entry) => byId.get(entry.id)?.kind === 'variety');
-const varieties = sortCatalogue(index, 'taste', (entry) => pick(entry.name, lang), lang).map((entry) => byId.get(entry.id)!);
-const notSold = all.filter((v) => v.kind === 'infoOnly');
 ---
 
 <Base lang={lang} title={T('varieties')} description={T('varietiesLead')} indexable wide>
@@ -63,20 +44,7 @@ const notSold = all.filter((v) => v.kind === 'infoOnly');
   <div class="catalogue-filters-slot"><CatalogueFilters client:only="react" lang={lang} labels={catalogueFilterLabels(T)} /></div>
   <p class="catalogue-rankings-link"><a href={`/${lang}/varietes/classements/`}>{T('rankingsSeeAll')}</a></p>
 
-  <div data-catalogue-source>
-    <CardGrid>
-      {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
-    </CardGrid>
-    {/* Le bouton « Voir plus » de l'îlot de filtres vient ici, sous les cartes. */}
-    <div class="show-more-slot" data-catalogue-more></div>
-
-    {notSold.length > 0 && (
-      <section class="section" data-search-group>
-        <BrushBanner tone="red">{T('notSoldTitle')}</BrushBanner>
-        <CardGrid variant="compact">
-          {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v, 3))} />)}
-        </CardGrid>
-      </section>
-    )}
-  </div>
+  <CatalogueList lang={lang} limit={PAGE_SIZE} withInfoOnly={false}>
+    <noscript slot="after-cards"><p class="catalogue-all-link"><a href={`/${lang}/varietes/toutes/`}>{T('catalogueSeeAll')}</a></p></noscript>
+  </CatalogueList>
 </Base>

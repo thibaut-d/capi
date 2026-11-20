@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { Seed, SeedRepo } from '@capi/domain';
 import { gardenRepo } from '../repos';
+import { CARDS_ADDED } from '../../lib/catalogue-cards';
 
 type Labels = { interested: string; owned: string; interestedIcon: string; ownedIcon: string;
   addedInterested: string; addedOwned: string; removed: string; savedHere: string; viewList: string; error: string };
@@ -21,13 +22,17 @@ export function SeedButtons({
   const refresh = useCallback(async () => setSeeds(await repo.list()), [repo]);
 
   useEffect(() => {
-    setSlots([...document.querySelectorAll<HTMLElement>('[data-slot="seeds"][data-variety-id][data-crop]')]
+    const scan = () => setSlots([...document.querySelectorAll<HTMLElement>('[data-slot="seeds"][data-variety-id][data-crop]')]
       .map((element) => ({
         element,
         varietyId: element.dataset.varietyId!,
         crop: element.dataset.crop!,
       })));
+    scan();
     void refresh();
+    // Catalogue léger : les cartes au-delà du premier lot arrivent après coup, avec leurs emplacements.
+    window.addEventListener(CARDS_ADDED, scan);
+    return () => window.removeEventListener(CARDS_ADDED, scan);
   }, [refresh]);
 
   const choose = async (slot: Slot, status: Seed['status']) => {

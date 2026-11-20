@@ -7,6 +7,7 @@ import { expect, test } from '@playwright/test';
 const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/fr/', ready: 'heading' },
   { url: '/fr/varietes/', ready: 'heading' },
+  { url: '/fr/varietes/toutes/', ready: 'heading' },
   { url: '/fr/varietes/comparer/?ids=aji-charapita,carolina-reaper,quickfire', ready: 'comparison' },
   { url: '/fr/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/en/varietes/carolina-reaper/', ready: 'heading' },
@@ -21,9 +22,9 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
 
 for (const { url, ready } of PAGES) {
   test(`axe : ${url}`, async ({ page }) => {
-    // Le catalogue porte toutes les fiches dans sa page (≈ 540 Ko à 207 fiches) : axe dépasse les
+    // La page « toutes les variétés » porte toutes les fiches (≈ 690 Ko à 253 fiches) : axe dépasse les
     // 30 s par défaut quand la suite tourne en parallèle. Le poids de la page est suivi à part.
-    if (url === '/fr/varietes/') test.setTimeout(90_000);
+    if (url === '/fr/varietes/toutes/') test.setTimeout(90_000);
     await page.goto(url);
     if (ready === 'comparison') await expect(page.locator('.compare-card').first()).toBeVisible();
     else await expect(page.getByRole(ready).first()).toBeVisible();

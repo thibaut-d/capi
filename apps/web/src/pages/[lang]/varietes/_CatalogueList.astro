@@ -1,0 +1,59 @@
+---
+// La liste du catalogue (docs/content/variety-data-design.md § 4.3, « Listes ») : la grille de cartes
+// pleines des fiches vendues, dans l'ordre du tri par défaut, puis les fiches « information seulement »
+// en cartes compactes sous leur intertitre.
+//
+// Spec 2026-11-20 (catalogue léger) : la page /varietes/ n'en rend que le premier lot (`limit`) ; la page
+// /varietes/toutes/ rend tout, et l'îlot de filtres y prend les cartes manquantes à la demande
+// (lib/catalogue-cards.ts). Les deux pages gardent la même structure `[data-catalogue-source]`.
+import { getCollection } from 'astro:content';
+import { pick, type Lang, type Variety } from '@capi/content';
+import BrushBanner from '../../../ui/astro/BrushBanner.astro';
+import CardGrid from '../../../ui/astro/CardGrid.astro';
+import VarietyCard from '../../../ui/astro/VarietyCard.astro';
+import VarietyCardCompact from '../../../ui/astro/VarietyCardCompact.astro';
+import { t } from '../../../i18n/ui';
+import { buildVarietyIndex } from '@capi/content';
+import { sortCatalogue } from '@capi/domain';
+import { families } from '../../../lib/families';
+import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
+
+type Props = { lang: Lang; limit?: number; withInfoOnly?: boolean };
+const { lang, limit, withInfoOnly = true } = Astro.props;
+const T = t(lang);
+
+const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
+const images = (await getCollection('images')).map((i) => i.data);
+const all = (await getCollection('varieties'))
+  .map((e) => e.data)
+  .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
+// Chaque fiche est habillée avec la culture dont elle relève : les axes et les ancres en viennent.
+const ctx = (v: Variety, level: 2 | 3): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level });
+
+// Les cartes partent du serveur dans l'ordre du tri par défaut, avec la même règle que l'îlot de filtres :
+// sinon elles sautent toutes à son arrivée, et l'ordre sans JavaScript serait différent.
+const byId = new Map(all.map((v) => [v.id, v]));
+const index = buildVarietyIndex(all, [...crops.values()], families).filter((entry) => byId.get(entry.id)?.kind === 'variety');
+const sorted = sortCatalogue(index, 'taste', (entry) => pick(entry.name, lang), lang).map((entry) => byId.get(entry.id)!);
+const varieties = limit === undefined ? sorted : sorted.slice(0, limit);
+const notSold = withInfoOnly ? all.filter((v) => v.kind === 'infoOnly') : [];
+---
+
+{/* `data-catalogue-partial` : il manque des cartes, l'îlot de filtres doit aller chercher le reste. */}
+<div data-catalogue-source data-catalogue-partial={varieties.length < sorted.length || undefined}>
+  <CardGrid>
+    {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
+  </CardGrid>
+  {/* Le bouton « Voir plus » de l'îlot de filtres vient ici, sous les cartes. */}
+  <div class="show-more-slot" data-catalogue-more></div>
+  <slot name="after-cards" />
+
+  {notSold.length > 0 && (
+    <section class="section" data-search-group data-info-only>
+      <BrushBanner tone="red">{T('notSoldTitle')}</BrushBanner>
+      <CardGrid variant="compact">
+        {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v, 3))} />)}
+      </CardGrid>
+    </section>
+  )}
+</div>
