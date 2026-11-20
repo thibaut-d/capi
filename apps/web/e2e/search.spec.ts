@@ -12,6 +12,9 @@ test('la barre de recherche est visible en haut de la page Variétés, sans déf
   const fallback = page.locator('.search-fallback');
   await expect(fallback).toHaveAttribute('action', '/fr/recherche');
   await expect(fallback.locator('input[name="portee"]')).toHaveAttribute('value', 'varietes');
+  // La barre de l'îlot remplace le formulaire de repli après le chargement : capturer avant donnait
+  // l'autre forme sous charge (5 % de pixels différents, lot 14).
+  await expect(page.getByTestId('search-input')).toBeVisible();
   // Masques : le compteur et les cartes changent à chaque lot de fiches ; la capture porte sur la barre.
   await expect(page).toHaveScreenshot('varietes-barre.png', { maxDiffPixelRatio: 0.02, mask: [page.locator('.catalogue-filters__count'), page.locator('[data-catalogue-source]')] });
 });
