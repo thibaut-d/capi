@@ -1,0 +1,234 @@
+{
+  "id": "nepal-snakebite",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nepal Snakebite",
+    "en": "Nepal Snakebite"
+  },
+  "subtitle": {
+    "fr": "Un piment long et tordu, venu de l'Himalaya, à sécher"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Des gousses fines en forme de bébé serpent, parfaites à sécher (Bjarne's, Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond et vif (Fatalii Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "15 cm de long sur 0,75 cm de large (Bjarne's)"
+      },
+      "range": [
+        15,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : environ 0,75 × 15 cm ; chiffre de vendeur, jamais mesuré"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, mince et légèrement tordu (Fatalii Seeds) ; en forme de bébé serpent, à paroi fine (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur riche et aromatique (Fatalii Seeds) ; poivrée (Bjarne's)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur nette et moyenne, 3 sur 5 (Fatalii Seeds) ; douce à moyenne (Bjarne's) ; modérée (Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en poudre, ou frais en sautés (Fatalii Seeds) ; séché (Bjarne's)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Fatalii Seeds, Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile dehors : niveau 1 (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Variété précoce (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Paroi fine, idéale à sécher (Bjarne's, Fatalii Seeds)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Très sensible au froid (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Germination lente : les graines de piment peuvent mettre 35 jours et plus (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Espèce : annuum selon Fatalii Seeds et Red Dragon Seeds, frutescens selon Bjarne's"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Enfonce les graines d'environ 0,5 cm (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un pot par graine, si possible (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Évite un terreau détrempé, qui fait pourrir les graines (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Protège les plants du froid (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Région de l'Himalaya (Fatalii Seeds) ; pays et obtenteur non donnés"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/nepal-snakebite/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/nepal-snakebite-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/nepal-snakebite-c-frutescens",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Nepal Snakebite (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/nepal-snakebite/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Nepal Snakebite - C. frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/nepal-snakebite-c-frutescens",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Nepal Snakebite Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/nepal-snakebite-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

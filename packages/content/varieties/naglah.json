@@ -1,0 +1,302 @@
+{
+  "id": "naglah",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Naglah",
+    "en": "Naglah"
+  },
+  "subtitle": {
+    "fr": "Un croisement bhut jolokia × douglah, ridé et très fort"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un croisement du Douglah avec un bhut jolokia ou un naga (Bjarne's, Super Hot Chiles, Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Nagalah"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 000 000 SHU annoncés (ChiliLovers, Bjarne's)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers « environ 1 000 000 », Bjarne's « environ 1 million (certains disent bien plus) », Baumaux « 1 million et plus » (forme Beast) ; Super Hot Chiles « très élevée, comme un Scorpion », sans chiffre ; Red Dragon Seeds « chaleur extrême », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Super Hot Chiles : jusqu'à 4 pieds (environ 120 cm) ; forme Beast : 3 à 4 pieds (environ 90 à 120 cm) ; chiffres de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (ChiliLovers), rouge foncé (Baumaux, forme Beast) ; brun (Super Hot Chiles, forme Brown) ; moutarde (Red Dragon Seeds, forme Mustard)"
+      },
+      "tags": [
+        "red",
+        "chocolate",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Bosselé, rugueux, ridé, jusqu'à 3 pouces de long (Super Hot Chiles) ; légèrement ridé comme un bhut jolokia (Bjarne's) ; forme Beast en champignon (Super Hot Chiles)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Red Dragon Seeds, Bjarne's, Baumaux) ; douceur de naga en fin de bouche (Super Hot Chiles)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure immédiate et rapide, avec une douceur de naga à la fin (Super Hot Chiles)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très piquantes (Baumaux, Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très prolifique, parfois plus que les bhuts et les nagas (Super Hot Chiles)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût fruité (Red Dragon Seeds, Bjarne's, Baumaux)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Idéal pour les sauces très piquantes (Baumaux)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Parents donnés différemment : bhut jolokia × douglah, ou douglah × naga morich"
+      }
+    },
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Nouveau-Mexique selon Bjarne's et Baumaux, Angleterre selon ChiliLovers"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Couleur mûre rouge, brune ou moutarde selon les pages"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique (Bjarne's, Baumaux), Chile Pepper Institute (Bjarne's, Super Hot Chiles) ; Angleterre selon ChiliLovers"
+    },
+    "breeder": {
+      "fr": "Chile Pepper Institute, université d'État du Nouveau-Mexique, selon Bjarne's et Super Hot Chiles"
+    }
+  },
+  "forms": [
+    {
+      "name": "Naglah Mustard",
+      "color": "yellow",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "Naglah Beast",
+      "color": "red",
+      "suppliers": [
+        "baumaux"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/naglah/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/naglah-mustard-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/naglah-c-chinese",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306461-piment-naglah-beast-c-chinense.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naglah (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/naglah/",
+      "supports": [
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "weaknesses",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Naglah - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/naglah-c-chinese",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit.shape",
+        "taste.aromas",
+        "identity",
+        "weaknesses",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Naglah Mustard Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/naglah-mustard-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "forms",
+        "weaknesses",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Naglah Beast (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306461-piment-naglah-beast-c-chinense.html",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "strengths",
+        "identity",
+        "forms",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Naglah Variants Peppers (Super Hot Chiles)",
+      "url": "https://www.superhotchiles.com/crosses-hybrid-peppers/naglah-variants-peppers/",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "highlights"
+      ]
+    }
+  ]
+}

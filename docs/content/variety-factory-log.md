@@ -1227,3 +1227,169 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   passes), refs, jetons, build web et E2E (118 / 118) verts
 - Progression validée : priorité 1, 243 / 382 fiches
 - Arrêt : non ; le lot 12 est complet (19 fiches)
+
+## Lot 13 — 2026-11-20 — priorité 1
+
+- Fiches (19) : hot-portugal, krishna-jolokia, ks-peach-starrkist, ks-white-thai, kung-pao, lesya, lunchbox,
+  machu-picchu, naga-tiger-d-d, naglah, nazguls-breakfast, nepal-snakebite, numex-centennial, numex-sandia,
+  orange-ripple, peach-miasma, peito-de-moca, peperoncino-calabrese-tondo, piccante-a-mazzetti
+- **Non écrite : jays-chocolate-ghost-scorpion.** Identité non établie : les quatre semenciers du relevé
+  (Tummelsta, Svenskafrön, Red Dragon, Gorol) vendent « Chocolate Ghost Jami » (Enrico Lai, Peach Ghost Jami × père
+  inconnu ; Gorol : Italie, « The Mojo Pepper », hybride involontaire ; Tummelsta et Svenskafrön : États-Unis ; 800 000 –
+  1 200 000 SHU, brun chocolat, 60-90 cm, 90-120 jours), alors que la seule page qui porte le nom du dossier, Tyler
+  Farms (« Jay's Chocolate Ghost Scorpion », Innovation Acre, Jay's Peach Ghost Scorpion × Chocolate Ghost, 800 000 –
+  1 100 000 SHU, fournisseur absent du référentiel), décrit une autre lignée. `variety-ids.json` range « chocolate-ghost-jami »
+  en alias, mais aucune page lue ne dit que les deux noms désignent une seule variété. Décision pour la session
+  principale : écrire la fiche sous « Chocolate Ghost Jami » avec les quatre semenciers, ou la laisser. Le brouillon
+  est dans tmp/lot13/pending/ (hors git)
+- Méthode : chaque texte descriptif a sa citation en commentaire dans `tmp/lot13-data-*.mjs` (hors git) ; un mot sans
+  citation n'est pas écrit. Attribution : chaque page citée a été lue pour ce qu'on lui attribue ; Svenskafrön.se
+  n'est cité que pour ce que sa page dit (hauteur et jours lus dans l'en-tête, texte de description quand il existe ;
+  la page Lesya n'existe pas chez Svenskafrön). Port (`plant.habit`) seulement quand une page donne le mot :
+  « compact » (lesya, lunchbox, numex-centennial, orange-ripple, peito-de-moca, peperoncino-calabrese-tondo,
+  piccante-a-mazzetti), « buissonnant » (ks-peach-starrkist, machu-picchu, nazguls-breakfast), « dressé » (hot-portugal :
+  Harris Seeds, avec « ouvert » et « compact » cités ; ks-white-thai : Tummelsta ; numex-sandia : circulaire 706 pour
+  Sandia) ; aucun port sur krishna-jolokia,
+  kung-pao, naglah, naga-tiger-d-d, nepal-snakebite, peach-miasma. Aucune taille dans `highlights`. Plages qui combinent
+  plusieurs pages : estimées `derived`, avec les chiffres de chaque page. Chaque chiffre de SHU d'une page lue est dans
+  `vendorRanges` (semencier de `market.suppliers`) ou cité au `caveat` (True Leaf Market, Premier Seeds Direct, Sow Seeds,
+  Tyler Farms, PepperScale, Reimer Seeds, HR Seeds, Rebec Valley Farm, WikiPepper, Wikipédia, circulaire 706 de la
+  NMSU) et compté dans la borne basse
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du § 3.2). À regarder
+  en premier : numex-sandia (la circulaire 706 donne 1 500 – 2 000 SHU pour « Sandia » et 9 500 mesurés pour « NuMex Sandia
+  Select » ; force 1,5 lue sur 1 500, plage 1 500 – 9 500 ; aucun vendeur ne dit lequel il vend), numex-centennial (tableau 1
+  de HortScience 1994 lu dans le PDF : hauteurs 238 à 340 mm et fruits 18,9 à 21 mm, valeurs des deux cultivars
+  NuMex Centennial et Twilight réunies faute de pouvoir attribuer les colonnes ; 210 jours depuis le semis = 120 + 90 ;
+  `potMinL` 0,35 L nu), orange-ripple (force 2,5 lue sur HR Seeds 10 000 – 150 000 ; Gorol 900 000 – 1 200 000),
+  peito-de-moca (espèce baccatum contre chinense), ks-white-thai (couleur blanche ou rouge selon les pages, Passion Piment
+  écarté), lunchbox (page Pepperworld lue par la Wayback Machine ; en-tête « 10/10 » de Svenskafrön contredit son texte),
+  naglah (parents et origine contradictoires), hot-portugal (`potMinL` 19 L d'après « about a 5-gallon pot »), lesya
+  (note de goût recopiée du fichier de notes, dont les deux sources ne se retrouvent pas : Pepper Geek ne cite Lesya que
+  dans un commentaire, Reddit bloqué)
+- Semenciers écartés (page ouverte, autre variété ou forme) : machu-picchu — gorol (« Aji Roja de Machu Picchu » : rouge,
+  50 000 – 100 000 SHU, « Capsicum sp. », découverte par un touriste tchèque en 2015 ; autre piment) ; ks-white-thai —
+  passionpiment (« White Thaï » générique : frutescens, 100 000 – 300 000 SHU, Thaïlande, 3 à 4 cm) ; peach-miasma —
+  peperhof (page « Miasma », forme rouge, 850 000 – 1 250 000 SHU) ; peperoncino-calabrese-tondo — diavolopiccante
+  (page « Semi peperoncino calabrese », Diavolicchio de 3 cm, 25 000 – 35 000 SHU : autre cultivar du groupe) ;
+  nepal-snakebite — pepperworld (page non lisible : 404 à la Wayback, Cloudflare en direct). Gardés : naglah — baumaux
+  (page « Naglah Beast », forme à fruit rouge foncé, rangée en `forms`) ; hot-portugal — boutiquevegetale (page sans
+  aucune description ni chiffre) ; lunchbox — pepperworld (page lue via la Wayback Machine, forme Yellow)
+- Pages ouvertes (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - hot-portugal : Chilibaron, ChiliLovers, Red Dragon, Uprising Seeds, Hudson Valley Seed, Harris Seeds, True Leaf Market ;
+    Boutique Végétale (par Chrome : aucune description)
+  - jays-chocolate-ghost-scorpion : Tummelsta, Svenskafrön, Red Dragon, Gorol (par Chrome), Tyler Farms (non écrite)
+  - krishna-jolokia : Tummelsta, Svenskafrön, Red Dragon, Bjarne's, Premier Seeds Direct
+  - ks-peach-starrkist : Tummelsta, CoqHot, Svenskafrön, Ferme du Bois Taillis, Pepper Info, Tyler Farms (ouverte, alors que
+    le `sources.md` la dit non ouverte)
+  - ks-white-thai : Tummelsta, CoqHot, Svenskafrön, WikiPepper ; Passion Piment (écartée)
+  - kung-pao : Tummelsta, Svenskafrön, Red Dragon, Bjarne's, PepperScale, Reimer Seeds (ouverte, le `sources.md` la dit non ouverte)
+  - lesya : CoqHot (Rouge et Jaune), Peperhof, Red Dragon, Gorol (par Chrome), Pepper Geek ; Reddit (403, aussi par Chrome)
+  - lunchbox : Tummelsta, Svenskafrön, Kwekerij KWEEK, Johnny's Selected Seeds, Pepperworld (par Wayback ; Cloudflare en direct)
+  - machu-picchu : Tummelsta, Svenskafrön, Bjarne's, Sow Seeds ; Gorol (écartée)
+  - naga-tiger-d-d : Tummelsta, Svenskafrön, Peperhof, Gorol (par Chrome)
+  - naglah : ChiliLovers, Red Dragon, Bjarne's, Baumaux, Super Hot Chiles
+  - nazguls-breakfast : Gorol (par Chrome), Red Dragon, South Devon, Peperhof ; BWV Seeds (erreur TLS, aussi par Chrome)
+  - nepal-snakebite : Fatalii Seeds, Red Dragon, Bjarne's ; Chili-Planet (404) ; Pepperworld (Wayback 404)
+  - numex-centennial : PDF HortScience 29(9):1090 (extrait par script), circulaire 706 de la NMSU, Fatalii Seeds, ChiliLovers,
+    Victoriana Nursery, Bjarne's
+  - numex-sandia : circulaire 706 de la NMSU, Chilibaron, ChiliLovers, Red Dragon, Bjarne's
+  - orange-ripple : Tummelsta, Svenskafrön, Gorol (par Chrome), Red Dragon, HR Seeds
+  - peach-miasma : Tummelsta, Svenskafrön, Gorol (par Chrome), Rebec Valley Farm ; Peperhof (écartée)
+  - peito-de-moca : Tummelsta, Svenskafrön, Gorol (par Chrome), Victoriana Nursery, HR Seeds, Embrapa (dedo-de-moça, non reprise)
+  - peperoncino-calabrese-tondo : Tummelsta, Svenskafrön, Red Dragon, Wikipédia (it), Vivaio Menzani ; Diavolo Piccante (écartée)
+  - piccante-a-mazzetti : Tummelsta, Svenskafrön, Bjarne's, Peperhof
+  - Non ouvertes sans Chrome : Gorol (466) et Pepperworld / Boutique Végétale (403), rouvertes par scripts/fetch-with-chrome.mjs ;
+    sans succès : Pepperworld en direct (Cloudflare), BWV Seeds (TLS), Reddit (403), Chili-Planet (404)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` : numex-sandia (le
+  `sources.md` donne 6 500 SHU pour Sandia, chiffre du Big Jim ; la circulaire 706 dit 1 500 – 2 000 pour Sandia, 9 500 pour
+  Sandia Select) ; ks-peach-starrkist (Tyler Farms : page ouverte, 50 000 – 100 000 SHU, sans « stable and open pollinated » ;
+  « Texas » absent des pages lues) ; kung-pao (Reimer Seeds : page ouverte, 85 jours, F1, 10 000 SHU) ; krishna-jolokia
+  (Tummelsta annonce annuum dans son texte, le relevé disait chinense) ; ks-white-thai (CoqHot : rubrique « frutescens » mais
+  texte annuum ; WikiPepper ne donne pas la taille de 5 cm) ; lesya (Pepper Geek ne cite Lesya que dans un commentaire,
+  pas dans le classement) ; nazguls-breakfast (BWV Seeds non lisible : « Major Pain × Yaki Blue Fawn » non repris, Gorol dit
+  les parents inconnus) ; nepal-snakebite (aucun SHU sur les pages lues, les 50 000 – 150 000 du `sources.md` ne se retrouvent
+  pas) ; orange-ripple (Gorol 900 000 – 1 200 000 SHU, très loin des 250 000 – 500 000)
+- Corrections apportées au brouillon mécanique : hot-portugal (ChiliLovers seul au brouillon : Chilibaron 5 000 – 15 000,
+  Red Dragon 5 000 – 30 000, True Leaf 5 000 – 50 000 ajoutés, force 2) ; krishna-jolokia (espèce annuum, Svenskafrön 30 000
+  et Red Dragon 50 000 – 90 000 ajoutés, plage 30 000 – 90 000, force 3) ; ks-peach-starrkist (Svenskafrön, CoqHot et
+  Bois Taillis ajoutés, plage 50 000 – 350 000, force 3) ; ks-white-thai (Svenskafrön et CoqHot ajoutés, force 3) ;
+  kung-pao (Tummelsta 7 000 – 12 000 au lieu de 9 500, plage 7 000 – 12 000, force 2) ; lesya (aucune force au brouillon :
+  CoqHot et Gorol 0, Peperhof 1 – 1 000, force 1) ; lunchbox (aucune force : Svenskafrön 0, force 1) ; machu-picchu
+  (Svenskafrön ajouté, force 2,5) ; naga-tiger-d-d (aucune force : Peperhof 400 000 – 700 000, Gorol et Svenskafrön
+  1 – 1,5 million, Tummelsta 1,3 – 1,5 million, force 4,5) ; naglah (Bjarne's ajouté, force 5) ; nazguls-breakfast (Peperhof
+  et Gorol ajoutés, plage 800 000 – 1 200 000, force 4,5) ; nepal-snakebite (aucun SHU nulle part, donc ni `scovilleShu` ni
+  force) ; numex-centennial (force 1,5 sur Victoriana 1 000) ; numex-sandia (Chilibaron 6 000 – 8 000 et circulaire 706
+  ajoutés, plage 1 500 – 9 500, force 1,5 ; le brouillon prenait 5 000 – 7 000) ; orange-ripple (HR Seeds 10 000 – 150 000 et
+  Gorol ajoutés, plage 10 000 – 1 200 000, force 2,5) ; peach-miasma (Gorol 600 000 – 900 000, plage 600 000 – 1 200 000,
+  force 4,5) ; peito-de-moca (espèce baccatum, le brouillon disait chinense ; plage 10 000 – 80 000, force 2,5) ;
+  peperoncino-calabrese-tondo (Red Dragon 2 500 – 8 000 ajouté, plage 2 500 – 30 000, force 2 ; diavolopiccante retiré) ;
+  piccante-a-mazzetti (Svenskafrön et Bjarne's ajoutés, force 2,5). Marché `common` pour dix-neuf fiches
+- Forces lues sur une fourchette non mesurée : aucune (toutes `basis: "vendor"`, grade D)
+- Fiches pauvres : nepal-snakebite (aucun SHU, aucune hauteur, aucun jour), nazguls-breakfast (aucun jour, aucun usage),
+  naglah (aucune hauteur sourcée sauf Super Hot Chiles, aucun jour, aucun conseil), lesya (aucun jour, aucun conseil)
+- À relier (variante sans fiche parente) : aucune. `related` : hot-portugal → jimmy-nardello, numex-centennial →
+  numex-twilight (toutes existantes)
+- Doublons possibles, non fusionnés : **jays-chocolate-ghost-scorpion / chocolate-ghost-jami** (voir plus haut, non écrite) ;
+  **naga-tiger-d-d** (déjà fusionné dans le `sources.md` avec naga-tiger et naga-tiger-dd ; alias portés) ; **piccante-a-mazzetti**
+  (idem avec a-mazetti-piccante et picante-a-mazzetti) ; **numex-sandia / numex-sandia-select** (cultivar distinct de la
+  circulaire 706, sans dossier) ; **peito-de-moca / chupetinho** (Gorol : « probablement un synonyme », non repris) ;
+  **naglah** (formes Mustard et Beast en `forms`, forme Brown de Super Hot Chiles non rangée)
+- Cas non tranchés : hot-portugal — port dressé (Harris) / ouvert (ChiliLovers) / compact (True Leaf) ; fruit de 12 à 20 cm ;
+  force 5 000 à 50 000 · krishna-jolokia — 30 000 SHU contre 50 000 – 90 000 ; difficulté moyenne contre « facile » ; jours
+  90-100 après repiquage (Tummelsta) contre 100-120 (Svenskafrön) · ks-peach-starrkist — taille de plant de 70 à 150 cm ;
+  forme allongée ou ronde ; jours 80-90 contre « tardif » · ks-white-thai — fruit blanc à maturité (Tummelsta, Svenskafrön)
+  ou rouge (CoqHot, WikiPepper) ; origine Thaïlande ou États-Unis ; chair épaisse ou fine ; hauteur 40 à 120 cm ·
+  kung-pao — parois fines (PepperScale, Bjarne's, Reimer) contre « moyennes » (Tummelsta) ; origine États-Unis dite par
+  Reimer seul, obtenteur inconnu ; `stability: f1` d'après la seule page Reimer · lesya — poivron ou piment doux (`bellPepper`
+  laissé à faux) ; hauteur 50-80 contre « moins de 50 cm » (Peperhof) ; `stability: stable` d'après Gorol seul ·
+  lunchbox — hauteur « haute » (Johnny's) contre « basse » (Kweek) ; base des jours non dite (Johnny's : 60 vert, 80 mûr) ;
+  `stability` laissé à `unknown` malgré « Open Pollinated » (Johnny's) · machu-picchu — fruits dressés (Tummelsta) contre
+  pendants (Sow Seeds) ; 12 500 SHU en en-tête contre 10 000 – 15 000 · naga-tiger-d-d — hauteur 60-90 cm contre 1 – 1,5 m ;
+  parents Black Naga × Pink Tiger (Peperhof) contre croisement de nagas ; 400 000 à 1 500 000 SHU · naglah — Bhut × Douglah ou
+  7 Pot Douglah × Naga Morich ; Nouveau-Mexique ou Angleterre ; rouge, brun ou moutarde ; « attribution NMSU » non retrouvée
+  dans la circulaire 706 · nazguls-breakfast — créé par Enrico Lai (Gorol) ou développé par Francis Gagnon ; `stability:
+  selection`, génération « F6 à F7 » d'après Gorol seul ; Gorol : en-tête 900 000 – 1 200 000, texte « environ 1 million » ·
+  nepal-snakebite — espèce annuum (Fatalii, Red Dragon) contre frutescens (Bjarne's, Peperhof), annuum gardé ; Pepperworld
+  non lisible · numex-centennial — sortie en 1988 (circulaire 706, Fatalii, ChiliLovers) ou article de 1994 ; « compact »
+  (HortScience) ou « semi-compact » (circulaire) ; SHU de 1 000 à 50 000 ; `stability: selection`, génération S3 (HortScience) ·
+  numex-sandia — Sandia ou Sandia Select ; surface lisse (vendeurs) ou un peu rugueuse (circulaire) ; `breeder` « Dr Harper »
+  sans prénom · orange-ripple — force de 10 000 à 1 200 000 SHU ; tuteur nécessaire (HR Seeds) ou non (Tummelsta) ; `perennial`
+  vrai d'après HR Seeds seul · peach-miasma — parents BBM × Reaper × JPGS (Tummelsta, Svenskafrön, Rebec) ou BBM × Reaper
+  seul (Gorol) ; rendement modéré (Tummelsta) ou très élevé (Gorol) · peito-de-moca — espèce baccatum (trois pages) ou chinense
+  (Gorol, Victoriana), baccatum gardé ; fruit de 1,5 à 3 cm ; 10 000 à 80 000 SHU ; fiche Gorol peut-être une autre lignée
+  (Chupetinho) · peperoncino-calabrese-tondo — 2 500 à 30 000 SHU ; Vivaio Menzani « varietà brida » (hybride ?) contre
+  « traditionnel » (Svenskafrön) ; nom de groupe de cultivars (Wikipédia) · piccante-a-mazzetti — annuum (Tummelsta,
+  Svenskafrön) contre frutescens (Bjarne's, Peperhof), annuum gardé ; fruit 3-4 cm contre 4-6 cm ; `perennial` vrai d'après
+  Bjarne's seul
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 326 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (692 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 13 — 2026-11-20 — lot entier, livré
+
+- **13 FAITS NON SOURCÉS et 9 ERREURS sur 19 fiches** (lot 12 : 4 et 18) ; 4 fiches sans faute
+  (krishna-jolokia, kung-pao, naga-tiger-d-d, piccante-a-mazzetti, aux écarts de règle près)
+- Famille dominante, toujours : **l'attribution trop large** (« juteuse » prêté à Pepperworld,
+  « poire » à HR Seeds, « vert puis » à Peperhof, « Toadstool Gardens » à HR Seeds, « États-Unis » à
+  Gorol, « complexe » à Svenskafrön) ; quelques mots ajoutés (« à l'allure marquée », « classique »,
+  « sans doute un hybride ») ; chiffres lus oubliés (Tummelsta 0 SHU de lunchbox, Baumaux de naglah,
+  hauteur Reimer de kung-pao, base des jours de Tummelsta et Vivaio Menzani)
+- numex-centennial : hauteurs et taille tirées du tableau 1 de HortScience 1994, dont les colonnes ne
+  sont pas attribuables à un cultivar → retirées (hauteur de ChiliLovers seule) ; `potMinL` 0,35 L
+  (plus petit pot testé, pas un minimum) retiré ; Fatalii ne donne plus de SHU → retiré de la plage
+- **Preuve de goût corrigée à la source** : `obs-taste-lesya-peppergeek` citait « Sweet and juicy »,
+  qui décrit les Blot Peppers ; Lesya n'est dans l'article que par la photo d'ouverture et un
+  commentaire de lecteur → observation requalifiée en cultivateur (G) avec la vraie citation ; la
+  note reste 3 « Bon » (B), seule l'explication change
+- **Doublons fusionnés** : khang-starr-peach-starrkist → ks-peach-starrkist, khang-starr-white-thai →
+  ks-white-thai (« KS » = Khang Starr) ; leurs alias « Khang Starr … » restent dans les fiches
+- jays-chocolate-ghost-scorpion non écrite : ses semenciers vendent « Chocolate Ghost Jami » (Enrico
+  Lai), Tyler Farms seul porte le nom et décrit une autre lignée ; identité non tranchée, laissée en tête de file
+- machu-picchu : alias « Machu Pichu » retiré (un dossier machu-pichu distinct existe, décrit autrement
+  par Red Dragon) ; fusion non tranchée
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (122 / 122) verts ; check-variety-ids inchangé (17 dossiers A4)
+- Progression validée : priorité 1, 261 / 382 fiches (243 après le lot 12, moins Chi-Chien réunie à
+  Facing Heaven, plus les 19 du lot) ; 271 fiches publiées en tout
+- Arrêt : non ; le lot 13 est complet (19 fiches)

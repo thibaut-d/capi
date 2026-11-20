@@ -162,7 +162,7 @@ du plafond.
 
 <!-- taste-scores:start -->
 
-_Généré par `scripts/build-taste-scores.mjs` le 2026-11-19 — ne pas éditer._
+_Généré par `scripts/build-taste-scores.mjs` le 2026-11-20 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Éditeurs indép. (précis / vagues) | Forme | Descripteurs | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,7 +231,7 @@ _Généré par `scripts/build-taste-scores.mjs` le 2026-11-19 — ne pas éditer
 | jimmy-nardello | B | 4 | Très bon | 5 (3 / 2) | — | sweet, fruity, smoky | 5 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; un signal O ou S pour 5 |
 | kashmiri | B | 4 | Très bon | 2 (1 / 1) | dried | smoky | 2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé séché, pas cru | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | lemon-drop-aji-limon | B | 4 | Très bon | 4 (3 / 1) (−1) | — | citrus, sweet, fruity | 4 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) | signal O ou S ; un signal O ou S pour 5 |
-| lesya | B | 3 | Bon | 2 (1 / 1) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
+| lesya | B | 3 | Bon | 2 (0 / 2) | — | — | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | madame-jeanette | B | 4 | Très bon | 2 (2 / 0) | — | fruity, tropical, citrus, floral, sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |
 | malagueta | C | 3 | Bon | 1 (0 / 1) | cooked | — | une seule source indépendante (Wikipédia) ; pas de panel ni d'appellation ; réputé cuisiné, pas cru | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 ; descripteurs aromatiques ; un avis précis (arômes nommés) : les avis vagues plafonnent à 3 |
 | marconi | B | 4 | Très bon | 2 (2 / 0) | — | sweet | 2 sources indépendantes concordantes, pas de panel ni d'appellation | signal O ou S ; 2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1 |

@@ -1,0 +1,311 @@
+{
+  "id": "lesya",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lesya",
+    "en": "Lesya"
+  },
+  "subtitle": {
+    "fr": "Un piment doux ukrainien, à chair épaisse et sucrée"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment doux ukrainien, populaire dans les potagers d'Europe de l'Est (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [
+    "Ljesja"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Pepper Geek, Reddit r/vegetablegardening)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU (CoqHot, Gorol) ; 1 – 1 000 SHU (Peperhof)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; CoqHot et Gorol donnent 0, Peperhof 1 – 1 000 ; piment doux, sans capsaïcine selon Gorol"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : 50-70 cm ; Gorol : 60-80 cm ; fourchette réunie ; Peperhof classe la plante « petite (moins de 50 cm) », chiffre qui diffère ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et robuste (CoqHot, Gorol), à soutenir quand les fruits sont lourds (Gorol)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond (CoqHot, Gorol) ; rouge (Peperhof) ; jaune pour la forme jaune (CoqHot) ; du rouge profond à l'orange et au jaune vif (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red",
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 à 15 cm de long, paroi de 7 à 10 mm (Gorol)"
+      },
+      "range": [
+        12,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 12-15 cm de long ; chiffre de vendeur, jamais mesuré"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cœur, épaules larges, peau lisse et brillante (CoqHot) ; allongé, massif, à pointe marquée, en cœur ou en cône pointu (Gorol)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, riche et légèrement fruité (CoqHot) ; sucré intense, arôme fruité marqué (Gorol)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans piquant ; chair croquante et juteuse (Gorol), croquante (Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru, en salade, farci, rôti, sauté (CoqHot) ; grillé (Red Dragon Seeds, Gorol)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive, nouaison précoce (Gorol)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Paroi épaisse, 7 à 10 mm (Gorol)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile, même en climat frais (CoqHot)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Chair croquante, juteuse et sucrée (Gorol, CoqHot)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Ukraine (CoqHot, Peperhof, Gorol)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Lesya Jaune",
+      "color": "yellow",
+      "suppliers": [
+        "coqhot"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/lesya-rouge/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-lesya-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/lesya-sweet-pepper-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/lesya-red",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lesya Rouge (CoqHot)",
+      "url": "https://www.coqhot.com/shop/lesya-rouge/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Lesya Jaune (CoqHot)",
+      "url": "https://www.coqhot.com/shop/lesya-jaune/",
+      "supports": [
+        "forms",
+        "fruit.color"
+      ]
+    },
+    {
+      "title": "Lesya (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-lesya-red/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Lesya Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/lesya-sweet-pepper-seeds/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Lesya Red - ISO (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/lesya-red",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

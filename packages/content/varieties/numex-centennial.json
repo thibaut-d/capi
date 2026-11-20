@@ -1,0 +1,317 @@
+{
+  "id": "numex-centennial",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Centennial",
+    "en": "NuMex Centennial"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement pour petits pots, aux fruits qui changent de couleur"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "La première plante ornementale de la NMSU pour petits conteneurs, sortie pour son centenaire (circulaire 706)"
+      }
+    }
+  ],
+  "aliases": [
+    "Numex Centennial Hot"
+  ],
+  "related": [
+    "numex-twilight"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 30 000 SHU annoncés (Victoriana, ChiliLovers)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés et très dispersés : Victoriana 1 000 – 5 000, ChiliLovers 20 000 – 30 000, Fatalii Seeds : « medium heat », sans chiffre ; la NMSU dit le fruit piquant sans avoir évalué le niveau (HortScience) ; Bjarne's n'en donne aucun"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers.nu : 30-40 cm ; le tableau de HortScience 1994 ne permet pas d'attribuer ses hauteurs à Centennial"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (HortScience, ChiliLovers), semi-compact (circulaire 706) ; tige dressée, ramification polychotome à la base (HortScience)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage et fleurs violets, fruits de quatre couleurs"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet, puis jaune, orange et rouge (HortScience, circulaire 706) ; vert et violet foncé au départ selon Fatalii Seeds"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Dressé et lisse, calice en coupe (HortScience) ; en forme de goutte (Bjarne's)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur vive et fraîche (Fatalii Seeds)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant, niveau non évalué par la NMSU (HortScience) ; moyen (Fatalii Seeds) ; doux (ChiliLovers, Victoriana)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Plante d'ornement ; comestible : salsas, salades, garniture (Fatalii Seeds)"
+      },
+      "tags": [
+        "ornamental",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        210,
+        210
+      ],
+      "from": "sowing",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "HortScience 1994 : floraison 120 jours après semis, puis fruits rouges 90 jours plus tard, soit 210 jours ; mesure de culture en serre, en pot"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits de quatre couleurs, atout commercial (HortScience)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Très facile : niveau 1 (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Ornementale mais comestible (Victoriana, ChiliLovers)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Piquant non évalué par la NMSU ; vendeurs de 1 000 à 30 000 SHU"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Floraison à 120 jours du semis, fruits rouges 90 jours plus tard (HortScience)"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Vendue par plusieurs semenciers sous d'autres noms (circulaire 706)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Chihuahua, Mexique : sélection dans une accession (NMCA 10009), sans hybridation, par la NMSU (HortScience, circulaire 706) ; sortie en 1988 selon la circulaire 706, Fatalii Seeds et ChiliLovers, article de présentation en 1994"
+    },
+    "nameOrigin": {
+      "fr": "Pour le centenaire de l'université d'État du Nouveau-Mexique (circulaire 706, Fatalii Seeds, ChiliLovers, Bjarne's)"
+    },
+    "breeder": {
+      "fr": "P. W. Bosland, J. Iglesias et M. M. Gonzalez, université d'État du Nouveau-Mexique (HortScience 1994)"
+    }
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/numex-centennial/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/numex-centennial-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Centennial/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/numex-centennial-hot-chilli",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "generation": "S3"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "'NuMex Centennial' and 'NuMex Twilight' Ornamental Chiles (HortScience 29(9):1090, 1994)",
+      "url": "https://cpi.nmsu.edu/_assets/documents/Centtwilight.full11.pdf",
+      "supports": [
+        "subtitle",
+        "related",
+        "plant",
+        "fruit",
+        "taste.sensation",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "market.stability",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, Circular 706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit.color",
+        "weaknesses",
+        "identity"
+      ]
+    },
+    {
+      "title": "NuMex Centennial (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/numex-centennial/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "strengths",
+        "identity",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Numex Centennial (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/numex-centennial-2/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste.sensation",
+        "strengths",
+        "identity",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "NuMex Centennial Chilli Pepper Seed (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Centennial/",
+      "supports": [
+        "plant.decorative",
+        "taste.sensation",
+        "strengths",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Numex Centennial Hot - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/numex-centennial-hot-chilli",
+      "supports": [
+        "aliases",
+        "fruit.shape",
+        "identity",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

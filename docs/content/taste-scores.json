@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-11-19",
+  "generatedOn": "2026-11-20",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -2172,19 +2172,16 @@
       "score": 3,
       "label": "Bon",
       "signals": [
-        "E",
         "G"
       ],
-      "why": "3 — Bon · site spécialisé (Pepper Geek) · cultivateur (Reddit r/vegetablegardening)",
+      "why": "3 — Bon · cultivateur (Pepper Geek, Reddit r/vegetablegardening)",
       "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
-      "descriptors": [
-        "sweet"
-      ],
+      "descriptors": [],
       "freeDescriptors": [],
       "reputedForm": null,
       "variants": [],
-      "precisePublishers": 1,
-      "vaguePublishers": 1,
+      "precisePublishers": 0,
+      "vaguePublishers": 2,
       "independentPublishers": 2,
       "negativePublishers": 0,
       "observations": [
@@ -2193,7 +2190,9 @@
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1",
+        "descripteurs aromatiques",
+        "un avis précis (arômes nommés) : les avis vagues plafonnent à 3"
       ]
     },
     {

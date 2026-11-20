@@ -1,0 +1,267 @@
+{
+  "id": "nazguls-breakfast",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nazgul's Breakfast",
+    "en": "Nazgul's Breakfast"
+  },
+  "subtitle": {
+    "fr": "Un superhot brun très foncé, presque noir"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Créé par Enrico Lai, développé par Francis Gagnon (Gorol, South Devon Chilli Farm)"
+      }
+    }
+  ],
+  "aliases": [
+    "Nazguls Breakfast"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 200 000 SHU annoncés (South Devon Chilli Farm, Peperhof, Gorol)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; South Devon « environ 800 000 », Peperhof 1 000 000 – 1 200 000, Gorol 900 000 – 1 200 000 en en-tête et « environ 1 million » dans le texte ; Red Dragon Seeds : chaleur forte, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        130
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 0,8 à 1,3 m ; Peperhof classe la plante « grande (plus d'un mètre) » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne à haute, tiges noires, feuilles vert très foncé (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir, puis brun très foncé (Gorol) ; brun foncé ou brun violacé, mûr de violet à orange-rouge selon South Devon Chilli Farm ; brun moka presque noir (Red Dragon Seeds) ; brun et rouge (Peperhof)"
+      },
+      "tags": [
+        "chocolate",
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "black",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, en tonneau, très bosselé, parfois terminé par une pointe marquée (Gorol)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très épicé et terreux, arôme exotique brûlant (Gorol)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement vraiment élevé pour un superhot (Gorol)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits brun foncé ou brun violacé (South Devon Chilli Farm)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Tiges noires et feuilles vert très foncé (Gorol)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Lignée peut-être pas entièrement stable : des plants différents sont possibles (South Devon Chilli Farm, Gorol)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits mûrs parfois difficiles à reconnaître (Gorol)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force annoncée de 800 000 à 1 200 000 SHU selon les vendeurs"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Créé par Enrico Lai (Italie), puis travaillé par Francis Gagnon (Canada) selon Gorol, qui ignore les parents ; développé par Francis Gagnon selon South Devon Chilli Farm et Red Dragon Seeds ; hybride d'amateurs selon South Devon"
+    },
+    "breeder": {
+      "fr": "Francis Gagnon (South Devon Chilli Farm, Red Dragon Seeds, Gorol)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-nazguls-breakfast/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/nazguls-breakfast-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/nazguls-breakfast-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/nazguls-breakfast",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "generation": "F6 à F7 (Gorol)"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            800000,
+            800000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Nazgul's Breakfast (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/nazguls-breakfast",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Nazgul's Breakfast Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/nazguls-breakfast-chilli-seeds",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit.color",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Nazgul's Breakfast (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-nazguls-breakfast/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Nazguls Breakfast Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/nazguls-breakfast-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "fruit.color",
+        "identity",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
