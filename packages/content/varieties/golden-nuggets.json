@@ -1,0 +1,235 @@
+{
+  "id": "golden-nuggets",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Golden Nuggets",
+    "en": "Golden Nuggets"
+  },
+  "subtitle": {
+    "fr": "Un annuum compact, feuillage panaché et fruits dorés"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage panaché de vert et de blanc, fruits froissés comme des pépites d'or (Inferno Peppers, Ferme du Bois Taillis)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Inferno Peppers ; 35 000 – 50 000 SHU chez Ferme du Bois Taillis"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Inferno Peppers : port compact de 30 à 80 cm selon le contenant ; Ferme du Bois Taillis : environ 40 cm dans le texte, 40 à 60 cm à la fiche technique ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, très dense, compact (Ferme du Bois Taillis) ; port compact (Inferno Peppers)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage panaché de vert et de blanc crème aux touches pourpres (Inferno Peppers) ; nuances violettes ou rosées (Ferme du Bois Taillis)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert teinté de violet à un jaune doré, puis orangé (Inferno Peppers) ; vert, violet foncé, puis orange doré lumineux, parfois strié de rouge (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, bosselés et froissés (Inferno Peppers) ; coniques et légèrement froissés (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "cone",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et légèrement sucrée, notes terreuses (Inferno Peppers) ; arômes légèrement fruités (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "La saveur vient d'abord, puis le piquant s'installe nettement (Inferno Peppers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchée entière puis moulue en poudre dorée, crue en salsa ou en salade, au vinaigre, en huile parfumée (Inferno Peppers) ; sauces, salsas, marinades, séchée (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "fresh",
+        "pickles",
+        "oil",
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Compacte, adaptée au pot (Inferno Peppers, Ferme du Bois Taillis) ; aussi aux petits espaces (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Garde sa teinte dorée au séchage (Inferno Peppers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Michigan, États-Unis (Inferno Peppers, Ferme du Bois Taillis)"
+    },
+    "nameOrigin": {
+      "fr": "Inferno Peppers : il doit son nom à ses petits fruits bosselés et froissés, des pépites d'or"
+    },
+    "breeder": {
+      "fr": "Martha Perry (Ferme du Bois Taillis)"
+    }
+  },
+  "closing": {
+    "fr": "Inferno Peppers compte 80 à 90 jours de croissance après la germination et compare la chaleur à celle d'un piment de Cayenne."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-golden-nuggets",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21092337/piment-golden-nuggets",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            35000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "10 graines de piment Golden Nuggets (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-golden-nuggets",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Golden Nuggets (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21092337/piment-golden-nuggets",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

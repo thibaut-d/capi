@@ -1,0 +1,149 @@
+{
+  "id": "hj5-helix-nebula-space",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "HJ5 Helix Nebula Space",
+    "en": "HJ5 Helix Nebula Space"
+  },
+  "subtitle": {
+    "fr": "Un annuum du programme chinois de graines envoyées dans l'espace"
+  },
+  "highlights": [
+    {
+      "icon": "rocket",
+      "text": {
+        "fr": "Graines envoyées dans l'espace, exposées à la microgravité et aux rayons cosmiques, dans le programme chinois d'élevage spatial (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hangjiao 5",
+    "Helix Nebula Space"
+  ],
+  "related": [
+    "hangijaio-yellow-space"
+  ],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plantes buissonnantes, aux branches solides qui demandent un appui pour porter les gros fruits lourds (Bjarne's)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert frais à orange clair, puis rouge intense (Bjarne's) ; rouge (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, élégants, un peu tordus, jusqu'à 25 cm de long pour environ 4 cm de large, pendants (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fumée et légèrement sucrée (Red Dragon Seeds) ; douce, avec un soupçon de chaleur (Bjarne's)"
+      },
+      "tags": [
+        "smoky",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant modéré (Red Dragon Seeds) ; goût doux avec un soupçon de chaleur (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, au grill, sauté, en pickles (Bjarne's)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Chine : programme chinois d'élevage dans l'espace (Bjarne's)"
+    },
+    "nameOrigin": {
+      "fr": "Red Dragon Seeds : « Helix » pour la nébuleuse de l'Hélice, « Nebula » pour les motifs nébuleux qui ornent les gousses"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's : plants buissonnants « jusqu'à 90 cm », très productifs, qui portent des fruits pendants ; il attribue au programme spatial une taille, un rendement et une valeur nutritive améliorés. Même programme spatial chinois que la série Hangjiao Space (Bjarne's, Red Dragon Seeds). Aucune des deux pages ne donne de chiffre de Scoville."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/hj5-helix-nebula-space-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/helix-nebula-space-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "HJ5 Helix Nebula Space Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/hj5-helix-nebula-space-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "identity.nameOrigin",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Helix Nebula Space - C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/helix-nebula-space-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "related",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

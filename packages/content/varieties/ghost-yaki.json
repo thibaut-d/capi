@@ -1,0 +1,201 @@
+{
+  "id": "ghost-yaki",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ghost Yaki",
+    "en": "Ghost Yaki"
+  },
+  "subtitle": {
+    "fr": "Un chinense orange vif, croisement White Ghost × Yaki Blue Fawn"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits d'un des oranges les plus vifs, après le vert violacé puis le violet foncé (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Ghost Yaki Orange"
+  ],
+  "related": [
+    "yaki-blue-fawn"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU annoncés par Ferme du Bois Taillis"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 90 à 120 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, vigoureux, bien ramifié (Ferme du Bois Taillis)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair teinté de violet à violet plus foncé, puis orange vif (Red Dragon Seeds, Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm (Ferme du Bois Taillis)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 5–7 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, fripés, irréguliers (Ferme du Bois Taillis) ; grosses gousses (Red Dragon Seeds)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme fruité intense (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "breeder": {
+      "fr": "Faddas (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Croisement d'un White Ghost et d'un Yaki Blue Fawn (Red Dragon Seeds, Ferme du Bois Taillis). Feuillage sombre selon Red Dragon Seeds ; vert foncé, feuilles larges et souples selon Ferme du Bois Taillis, qui la dit tardive et lui donne une force « 10/10 – Explosif »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ghost-yaki-orange-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21375674/piment-ghost-yaki-orange",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ghost Yaki Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/ghost-yaki-orange-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit.color",
+        "fruit.shape",
+        "identity",
+        "closing",
+        "related",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Ghost Yaki Orange (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21375674/piment-ghost-yaki-orange",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "related",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "faddas-poison-tail",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Faddas Poison Tail",
+    "en": "Faddas Poison Tail"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot à longue queue de scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Longue queue enroulée comme un scorpion, voulue par son obtenteur (Wasserstrom)"
+      }
+    }
+  ],
+  "aliases": [
+    "Fadda's Poison Tail",
+    "Fadda's Poison Tail Red F6"
+  ],
+  "related": [
+    "jays-peach-ghost-scorpion",
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU en tête de la page de Gorol, « environ 1 à 1,5 million » à son texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeur, jamais mesurés ; Wasserstrom (blog professionnel) écrit « estimés à 1 500 000+ », sans borne basse : hors plage"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        180
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : environ 1,5 m ; Red Dragon Seeds : 180 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson moyennement haut, couronne d'un diamètre voisin de sa hauteur (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert profond à rouge vif (Red Dragon Seeds) ; de vert clair ou blanchâtre à rouge vif (Gorol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 8 – 11 cm de long (Gorol)"
+      },
+      "range": [
+        8,
+        11
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : longueur d'environ 8 à 11 cm, diamètre jusqu'à 2 cm ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits et très ridés (Gorol) ; ridés et bosselés, longue queue enroulée comme un scorpion (Wasserstrom)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et épicée, avec un arôme fort et agressif (Gorol)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive, fruits en grappes (Gorol)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Productive même en pot (Wasserstrom)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Stabilité annoncée (Wasserstrom, Red Dragon Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie : Giancarlo Fadda, cultivateur italien (Wasserstrom, Gorol)"
+    },
+    "breeder": {
+      "fr": "Giancarlo Fadda (Wasserstrom, Gorol)"
+    },
+    "breederYear": 2018
+  },
+  "closing": {
+    "fr": "Croisement manuel de 2018, premières plantes en 2019 (Red Dragon Seeds). Parents : Jay's Peach Ghost Scorpion, Carolina Reaper et SRTSL selon Red Dragon Seeds et Gorol ; Wasserstrom écrit « California Reaper ». Red Dragon Seeds dit des variantes orange et blanche apparues à la F2, et une variante rose, vue en F3 et F4, en cours de stabilisation. Gorol vend la F6."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/faddas-poison-tail-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/fadda-s-poison-tail-red",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "New Hot Pepper Hybrids for Chefs & Mixologists (Wasserstrom)",
+      "url": "https://www.wasserstrom.com/blog/2026/01/27/new-hot-pepper-hybrids-for-chefs-mixologists/",
+      "supports": [
+        "highlights",
+        "fruit.shape",
+        "strengths",
+        "identity",
+        "closing",
+        "related",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Faddas Poison Tail Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/faddas-poison-tail-chilli-seeds/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "strengths",
+        "identity.breederYear",
+        "closing",
+        "related",
+        "market"
+      ]
+    },
+    {
+      "title": "Fadda's Poison Tail Red F6 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/fadda-s-poison-tail-red",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "related",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

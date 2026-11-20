@@ -1,0 +1,242 @@
+{
+  "id": "fenir",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fenir",
+    "en": "Fenir"
+  },
+  "subtitle": {
+    "fr": "Un annuum doux, rouge sombre"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Rouge sombre, presque rouge vin, conservé à la cuisson (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 750 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un vert-noirâtre à un rouge foncé presque rouge vin (Tummelsta Chili) ; rouge foncé à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 – 10 cm (Tummelsta Chili)"
+      },
+      "range": [
+        8,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « elongated and reach a size of 8-10 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, pendants, peau d'épaisseur moyenne (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreuse et profonde, notes de légumes rôtis et une douceur discrète (Tummelsta Chili) ; terreuse (Svenskafrön)"
+      },
+      "tags": [
+        "earthy",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et douce (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade, séchée, en sauces et ragoûts, grillée ou rôtie (Tummelsta Chili) ; séchée en poudre, fraîche en ragoûts et sauces (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "sauce",
+        "cooked",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits nombreux toute la saison (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Niveau de culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Tolérance au froid moyenne à élevée (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie selon l'accroche de Tummelsta Chili ; Svenskafrön la dit d'origine « mystérieuse »"
+    },
+    "nameOrigin": {
+      "fr": "Svenskafrön : le nom évoque le loup géant Fenrir de la mythologie nordique, mais le lien avec la variété reste incertain"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit appréciée des photographes culinaires et des cuisiniers pour sa présentation."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/fenir/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/fenir/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fenir (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/fenir/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fenir (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/fenir/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "heart-thromb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Heart Thromb",
+    "en": "Heart Thromb"
+  },
+  "subtitle": {
+    "fr": "Un annuum moderne aux fruits en forme de cœur"
+  },
+  "highlights": [
+    {
+      "icon": "heart",
+      "text": {
+        "fr": "Fruits en forme de cœur (Tummelsta Chili, Svenskafrön), reconnaissables au premier regard selon Tummelsta Chili"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 40 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits dressés d'aspect décoratif (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à un beau rouge (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cœur, petits à moyens, dressés, peau d'épaisseur moyenne (Tummelsta Chili) ; en forme de cœur (Svenskafrön)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et agréable (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salade, sauces piquantes, salsa, conserve (Tummelsta Chili) ; salsas fraîches et sauces (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 85 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits dressés, récolte facile (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Croissance indéterminée : produit toute la saison (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Jeu de mots sur « heart » (cœur) et « throb » (battement) : la forme et la chaleur selon Svenskafrön ; la forme et « peut-être » la chaleur selon Tummelsta Chili"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit variété moderne, sélectionnée pour sa forme et son bon goût. Niveau de culture « moyen » aux deux pages."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/heart-thromb/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/heart-thromb/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Heart Thromb (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/heart-thromb/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Heart Thromb (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/heart-thromb/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity.nameOrigin",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

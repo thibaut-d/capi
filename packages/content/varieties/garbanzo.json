@@ -1,0 +1,172 @@
+{
+  "id": "garbanzo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Garbanzo",
+    "en": "Garbanzo"
+  },
+  "subtitle": {
+    "fr": "Un baccatum sud-américain aux fruits en goutte"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruits en goutte au goût fruité, légèrement floral (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 70 000 – 90 000 SHU annoncés par Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page de Pepperworld n'a pas pu être lue"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 70–100 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De jaune pâle à orange puis rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm de long (Chilibaron)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « tropfenförmig, 2–3 cm lang » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En goutte (Chilibaron)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, légèrement florale, très aromatique (Chilibaron)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, chutneys, séchage et « Einlegen », la mise en conserve (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron : plantes vigoureuses qui portent beaucoup de fruits ; chaleur « moyenne » au résumé, « moyenne à élevée » dans la description. Une seule page lue : celle de Pepperworld n'a pas pu être ouverte (403, puis défi Cloudflare)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/garbanzo-chilisamen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/garbanzo-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        90000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            70000,
+            90000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Garbanzo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/garbanzo-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

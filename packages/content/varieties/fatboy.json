@@ -1,0 +1,257 @@
+{
+  "id": "fatboy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fatboy",
+    "en": "Fatboy"
+  },
+  "subtitle": {
+    "fr": "Un chinense jaune à parois épaisses"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Parois épaisses là où les autres superhots les ont minces (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Fatboy Yellow"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 800 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 600 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 100 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert profond à jaune vif (Tummelsta Chili) ; jaune à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et robustes, parois épaisses, pendants (Tummelsta Chili) ; chair épaisse (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et aromatique, notes de fruit tropical et d'agrumes (Tummelsta Chili) ; nettement fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes (Tummelsta Chili, Svenskafrön) ; frais en sauce, séchée puis moulue en poudre (Tummelsta Chili) ; frais en petite quantité (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Cold tolerance is low – protect the plant if temperatures drop below 10°C » ; Svenskafrön ne le dit pas ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Gros fruits (Tummelsta Chili, Svenskafrön), lourds à maturité (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme fruité qui équilibre la chaleur (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Jaune stable et attrayant (Tummelsta Chili)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Tolérance au froid faible (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement moyen (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Peut demander un tuteur quand les fruits lourds mûrissent (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Fatboy » renvoie à la taille des fruits et à leurs parois épaisses, « Yellow » à leur couleur mûre jaune (Tummelsta Chili)"
+    }
+  },
+  "closing": {
+    "fr": "Niveau de culture « moyen » au tableau des deux pages ; Tummelsta Chili écrit « moyen à avancé » dans son texte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/fatboy-yellow/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/fatboy-yellow/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            400000,
+            800000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            400000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fatboy Yellow (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/fatboy-yellow/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fatboy Yellow (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/fatboy-yellow/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

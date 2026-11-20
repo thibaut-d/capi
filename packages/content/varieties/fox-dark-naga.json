@@ -1,0 +1,209 @@
+{
+  "id": "fox-dark-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fox Dark Naga",
+    "en": "Fox Dark Naga"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot, variante de Naga aux fruits ridés"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Variante de Naga rangée par Red Dragon Seeds parmi les piments à feuillage sombre"
+      }
+    }
+  ],
+  "aliases": [
+    "Fox Dark Naga Red"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU en tête de la page de Gorol (forme Orange)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur, jamais mesuré ; le texte de Gorol dit « environ 1 million de SHU ou plus » et Red Dragon Seeds « plus de 1 million » : ni l'un ni l'autre n'est une borne"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « environ 1,5 mètre » (forme Orange) ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson moyennement haut, couronne d'un diamètre voisin de sa hauteur (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge profond (Red Dragon Seeds) ; forme Orange : de vert-violet à jaune-orangé (Gorol)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 – 8 cm de long (Gorol, forme Orange)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol, forme Orange : « environ 5-8 cm » de long et 2 à 3,5 cm de large ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Peau ridée et rugueuse (Red Dragon Seeds) ; allongés, un peu robustes, parfois terminés par une queue marquée (Gorol)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement fumée et terreuse (Red Dragon Seeds) ; fruitée et épicée, arôme exotique brûlant (Gorol)"
+      },
+      "tags": [
+        "smoky",
+        "earthy",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes, poudres et autres condiments piquants (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Portugal : Fox Pepperx, d'après Gorol ; Red Dragon Seeds la dit variante du Naga du sous-continent indien"
+    },
+    "breeder": {
+      "fr": "Fox Pepperx, Portugal (Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol : la forme Orange est une variante de la « For Dark Naga » rouge (graphie de Gorol) ; tiges violettes à noires, feuilles vert foncé ou violettes selon le plant ; l'obtenteur ne la décrit pas sur son site, d'où le peu d'informations sur son origine."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/fox-dark-naga-red-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/fox-dark-naga-orange",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "Orange",
+      "color": "orange",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fox Dark Naga Red Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fox-dark-naga-red-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fox Dark Naga Orange (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/fox-dark-naga-orange",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

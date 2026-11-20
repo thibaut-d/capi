@@ -1,0 +1,158 @@
+{
+  "id": "galabert",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Galabert",
+    "en": "Galabert"
+  },
+  "subtitle": {
+    "fr": "Un petit piment de La Réunion, au goût sauvage"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Souche originale retrouvée dans le Sud sauvage de La Réunion et remise en culture (CoqHot, Passion Piment)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Galabert"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Passion Piment note « NC » à son échelle de Scoville"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Hauteur à maturité : 90 à 120 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé quand il est jeune, puis noir, puis rouge à maturité (CoqHot, Passion Piment)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "black",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur sauvage qui rappelle fortement l'odeur de la fleur de galabert, Lantana camara (CoqHot, Passion Piment)"
+      },
+      "tags": [
+        "floral"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "La Réunion selon CoqHot, qui le dit endémique ; Passion Piment le dit aussi endémique de La Réunion dans sa description, mais « Brésil / Uruguay » dans sa fiche technique"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot et Passion Piment racontent qu'on le trouvait jadis dans les champs de canne et les broussailles, semé par les oiseaux, et qu'il est aujourd'hui quasi introuvable à l'état sauvage. Ils ont retrouvé une souche originale dans le Sud sauvage de La Réunion, en ont récolté les graines et l'ont remis en culture. Selon sa page anglaise, Passion Piment le range parmi les « bird peppers » ; sa page française, parmi les Capsicum praetermissum."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/galabert/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/piment-galabert",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "praetermissum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Galabert (CoqHot)",
+      "url": "https://www.coqhot.com/shop/galabert/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de Piment Galabert (Passion Piment)",
+      "url": "https://www.passionpiment.com/en/product-page/piment-galabert",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "taste",
+        "identity",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

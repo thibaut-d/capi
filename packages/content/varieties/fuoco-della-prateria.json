@@ -1,0 +1,163 @@
+{
+  "id": "fuoco-della-prateria",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fuoco della Prateria",
+    "en": "Fuoco della Prateria"
+  },
+  "subtitle": {
+    "fr": "Un petit piment compact venu des États-Unis"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plante très petite et compacte, pour le pot et la décoration (DiavoloPiccante)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 SHU annoncés par DiavoloPiccante, « piquant moyen, pas élevé, adapté à tous »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's dit les petits fruits « milds » (doux) et ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Très petite et compacte (DiavoloPiccante) ; compacte, petites feuilles (Bjarne's)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Usage décoratif décrit (DiavoloPiccante)"
+      }
+    }
+  },
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm (Bjarne's)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « små milde frugter på 2-3 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques (DiavoloPiccante)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Adaptée au séchage et à la « syltning », la mise en conserve (Bjarne's)"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (DiavoloPiccante)"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante : fruits très nombreux, de couleur variable selon le degré de maturité. Bjarne's : « une super belle variété ». Espèce : chinense selon Bjarne's, non dite par DiavoloPiccante. Bjarne's vend à part une « Praire Fire » (70 000 SHU) et ce « Fuoco Della Prateria » aux petits fruits doux ; enGraineToi donne les deux noms pour une même page Prairie Fire."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/fuoco-della-prateria-c-chinense",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/106-semi-fuoco-della-prateria.html",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        20000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Fuoco della Prateria (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/106-semi-fuoco-della-prateria.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.shape",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Fuoco Della Prateria - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/fuoco-della-prateria-c-chinense",
+      "supports": [
+        "plant.habit",
+        "fruit.sizeCm",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

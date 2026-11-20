@@ -1,0 +1,191 @@
+{
+  "id": "green-trinidad",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Green Trinidad",
+    "en": "Green Trinidad"
+  },
+  "subtitle": {
+    "fr": "Un habanero doux dont les fruits virent du vert à l'olive"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un habanero doux dont les fruits virent du vert à l'olive à maturité (Sea Spring Seeds, South Devon Chilli Farm)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 5 000 SHU chez South Devon Chilli Farm ; environ 3 000 SHU chez Sea Spring Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent : Sea Spring Seeds écrit « mild » (doux), South Devon Chilli Farm « medium » (moyen)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Touffue, de hauteur moyenne (Sea Spring Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un vert normal à un vert olive jaunâtre à maturité (Sea Spring Seeds) ; reste vert, olive ou jaunâtre à maturité (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "green"
+      ],
+      "sequence": [
+        "green"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7,5 cm de long (Sea Spring Seeds)"
+      },
+      "range": [
+        7.5,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « about 7.5 cm long » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ovales (Sea Spring Seeds)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique (Sea Spring Seeds) ; très aromatique (South Devon Chilli Farm)"
+      }
+    },
+    "sensation": {
+      "text": {
+        "fr": "Doux, sans la chaleur brûlante typique des habaneros (Sea Spring Seeds) ; très doux (South Devon Chilli Farm)"
+      }
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds : pots de 7,5 à 10 litres ; South Devon Chilli Farm : pots de 5 à 10 litres ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds : tuteurer les plants pour qu'ils ne tombent pas ; South Devon Chilli Farm : plants à tuteurer, à cultiver en pleine terre ou en grands pots de 5 à 10 litres."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/green-trinidad-habanero-seed/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/green-trinidad-chilli-seeds",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            3000,
+            3000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Green Trinidad (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/green-trinidad-habanero-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Green Trinidad Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/green-trinidad-chilli-seeds",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "taste",
+        "traits.potRecommendedL",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

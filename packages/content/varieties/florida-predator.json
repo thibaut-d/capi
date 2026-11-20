@@ -1,0 +1,215 @@
+{
+  "id": "florida-predator",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Florida Predator",
+    "en": "Florida Predator"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot de Floride, aux fruits noueux"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Née d'un projet entre cultivateurs amateurs de Floride, pour créer des variantes extrêmes, avec du goût et un effet visuel marquant (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chili Florida Predator - C. chinense"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 300 000 SHU, « ca » et « estimé », aux pages de ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur, jamais mesuré ; Bjarne's ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Bjarne's : ca. 80 – 120 cm ; ChiliLovers, page Chocolate : ca. 100 – 120 cm, page Yellow : jusqu'à 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge intense (Bjarne's) ; de vert à brun chocolat foncé (ChiliLovers, forme Chocolate) ; jaune vif (ChiliLovers, forme Yellow)"
+      },
+      "tags": [
+        "red",
+        "chocolate",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros, noueux et irréguliers (Bjarne's) ; ridés et noueux (ChiliLovers, forme Chocolate) ; irréguliers et noueux (ChiliLovers, forme Yellow)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et pleine (Bjarne's) ; fumée et profonde, sous-ton terreux (ChiliLovers, forme Chocolate) ; fruitée et acidulée (ChiliLovers, forme Yellow)"
+      },
+      "tags": [
+        "fruity",
+        "smoky",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui frappe vite et fort (Bjarne's) ; chaleur rapide (ChiliLovers, forme Yellow)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, huiles de piment et poudre, marinades pour le grill (Bjarne's) ; sauces fumées, huile de piment, poudre (ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Floride, États-Unis : variété américaine moderne issue d'un projet entre cultivateurs amateurs (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers range ses formes Chocolate et Yellow parmi ses « croisements » et présente la Yellow comme une sélection faite aux États-Unis pour obtenir d'autres couleurs de la même variété superhot. Bjarne's décrit des fruits rouges à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/florida-predator/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chili-florida-predator-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "forms": [
+    {
+      "name": "Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "chililovers"
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "chililovers"
+      ]
+    }
+  ],
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Florida Predator Chocolate (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/florida-predator/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "forms",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Florida Predator Yellow (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/florida-predator-yellow/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "forms",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Chili Florida Predator - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chili-florida-predator-c-chinense",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

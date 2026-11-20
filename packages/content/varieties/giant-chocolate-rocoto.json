@@ -1,0 +1,148 @@
+{
+  "id": "giant-chocolate-rocoto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Giant Chocolate Rocoto",
+    "en": "Giant Chocolate Rocoto"
+  },
+  "subtitle": {
+    "fr": "Un rocoto rare aux gros fruits brun chocolat"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Rocoto rare aux fruits d'un brun chocolat profond (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 100 000 SHU annoncés par Red Dragon Seeds, « chaleur moyenne à forte »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun chocolat profond (Red Dragon Seeds)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros et en blocs (« blocky »), parois épaisses et juteuses, pouvant atteindre la taille de petites pommes (Red Dragon Seeds)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Note sucrée et fruitée (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur « moyenne à forte » (Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcis, rôtis ou en salsas (Red Dragon Seeds)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Andes, selon Red Dragon Seeds qui l'écrit des rocotos en général"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds rappelle que les rocotos ont des feuilles et des tiges couvertes de fins poils, et des graines noires. ChiliLovers vend une « Giant Rocoto » (fruits verts puis rouges ou orange, plus de 150 cm, 30 000 – 50 000 SHU) : on ne sait pas si c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/giant-chocolate-rocoto-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Giant Chocolate Rocoto Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/giant-chocolate-rocoto-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Giant Rocoto (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/giant-rocoto/",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

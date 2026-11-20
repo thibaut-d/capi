@@ -1,0 +1,202 @@
+{
+  "id": "holly-anne",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Holly-Anne",
+    "en": "Holly-Anne"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental compact, doux et comestible"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Piment ornemental comestible : fruits dressés qui passent du vert au rouge (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 7 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plante ornementale : petits fruits dressés, colorés à plusieurs stades de maturité (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge chaud en quelques semaines, avec des fruits verts, jaunes et rouges en même temps sur le plant (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, coniques, à pointe élégante, dressés, peau d'épaisseur moyenne (Tummelsta Chili)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Nette, goût de piment, sans sous-tons trop complexes (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en tranches fines, séchée entière ou moulue en poudre douce, au vinaigre avec ail et herbes (Tummelsta Chili) ; frais en salade, sur tartines, en salsas douces (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Compacte, bonne en pot, sur une fenêtre ou un balcon (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur douce, utilisable généreusement (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine peu claire selon Svenskafrön"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön la dit moins connue. Tummelsta Chili : croissance indéterminée, nouveaux fruits toute la saison ; elle convient aussi aux familles pour initier les enfants au piment."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/holly-anne/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/holly-anne/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Holly-Anne (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/holly-anne/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Holly-Anne (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/holly-anne/",
+      "supports": [
+        "fruit.color",
+        "taste.uses",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

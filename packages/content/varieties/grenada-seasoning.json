@@ -1,0 +1,214 @@
+{
+  "id": "grenada-seasoning",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Grenada Seasoning",
+    "en": "Grenada Seasoning"
+  },
+  "subtitle": {
+    "fr": "Un habanero jaune de la Grenade, presque sans piquant"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très peu de piquant, mais pleine de saveur et d'arôme (Reimer Seeds, Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Grenada Seasoning - C. chinense"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "1 – 1 000 SHU chez Peperhof, « sans chaleur » ; 1 100 SHU chez Reimer Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Reimer Seeds, qui n'est pas au marché de la fiche, donne 1 100 ; Bjarne's ne donne aucun chiffre et dit « presque sans force »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        91
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Reimer Seeds : 24 à 36 pouces, soit environ 61 – 91 cm ; Peperhof : « grand (+1 mètre) », pas une borne ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à jaune vif à maturité (Reimer Seeds) ; jaune (Peperhof)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4,4 cm de long sur 3,8 cm de large (Reimer Seeds)"
+      },
+      "range": [
+        4.4,
+        4.4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Reimer Seeds : « 1 ¾\" long by 1 ½\" wide », environ 4,4 cm de long sur 3,8 cm de large ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridés, de type habanero, chair d'épaisseur moyenne (Reimer Seeds)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Pleine de saveur et d'arôme (Reimer Seeds) ; beaucoup d'arôme, un goût sans pareil (Bjarne's)"
+      }
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très peu de piquant (Reimer Seeds) ; presque sans force (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En salade, dans les boîtes à lunch des enfants (Bjarne's)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Reimer Seeds : 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Grenade (Reimer Seeds, Peperhof)"
+    }
+  },
+  "closing": {
+    "fr": "Reimer Seeds la dit variété rare de la Grenade, de pollinisation libre, à tiges et feuilles vertes et fleurs blanches, et bonne productrice."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-grenada-seasoning/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 18
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/grenada-seasoning-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1,
+        1100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Grenada Seasoning (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-grenada-seasoning/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Grenada Seasoning - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/grenada-seasoning-c-chinense",
+      "supports": [
+        "aliases",
+        "highlights",
+        "taste",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Grenada Seasoning Pepper Seeds (Reimer Seeds)",
+      "url": "https://www.reimerseeds.com/grenada-seasoning-pepper-seeds",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste.aromas",
+        "taste.sensation",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

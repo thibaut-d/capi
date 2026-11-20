@@ -1,0 +1,232 @@
+{
+  "id": "hijo-puta-madre",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hijo Puta Madre",
+    "en": "Hijo Puta Madre"
+  },
+  "subtitle": {
+    "fr": "Un frutescens très fort, aux petits fruits dressés"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Très appréciée des amateurs de piments forts, malgré son nom provocateur (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol ; 100 000 – 150 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent ; le texte de Gorol dit « environ 50 – 80 mille », estimé « même au-delà de 100 mille » ; la note se lit sur la borne basse de Gorol"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : « ca. 60–90 cm » ; Gorol : environ 1 mètre ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante (Chilibaron) ; compacte et densément ramifiée, de hauteur moyenne (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à orange puis rouge vif (Chilibaron) ; de vert à rouge vif (Gorol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 – 3 cm de long, 1 cm de large (Gorol)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « 2-3 cm dlouhé a 1 cm široké », environ 2 à 3 cm de long et 1 cm de large ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, pointus, dressés (Chilibaron) ; coniques, oblongs, à paroi fine qui se met à sécher sur le plant une fois mûrs (Gorol)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et piquante, fort arôme de piment (Chilibaron) ; goût végétal marqué (Gorol)"
+      },
+      "tags": [
+        "fruity",
+        "vegetal"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur vive et très agressive (Gorol)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes, huiles de piment, mélanges d'épices, séchage (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive, nombreux fruits dressés (Chilibaron) ; fruits en grappes de deux ou trois (Gorol)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fort arôme de piment (Chilibaron)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits à paroi fine qui sèchent d'eux-mêmes sur le plant (Gorol)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Amérique centrale selon Chilibaron ; Mexique selon Gorol, dont les graines viennent des îles Canaries"
+    },
+    "nameOrigin": {
+      "fr": "Gorol : le nom serait censé traduire une insulte, mais l'orthographe ne correspond pas, l'expression espagnole étant « hijo de puta » ; Chilibaron parle d'un nom provocateur"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit que les graines viennent des îles Canaries, où l'on parle espagnol, ce qui le surprend vu le nom."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/hijo-puta-madre-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/hijo-puta-madre",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            150000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hijo Puta Madre Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/hijo-puta-madre-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Hijo Puta Madre (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hijo-puta-madre",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

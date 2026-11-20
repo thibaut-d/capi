@@ -3032,3 +3032,145 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup) verts
 - Progression : 494 fiches publiées
 - Arrêt : non ; le lot 25 est complet
+
+
+## Lot 26 — 2026-11-20 — priorité 2
+
+- Fiches écrites (23) : faddas-poison-tail, fatboy, fenir, florida-predator, florida-wild-bird, foradjido, fox-dark-naga, fuoco-della-prateria,
+  galabert, garbanzo, ghost-yaki, giant-chocolate-rocoto, golden-nuggets, green-trinidad, grenada-seasoning, hangijaio-yellow-space, harvey,
+  heart-thromb, hijo-puta-madre, himo-togarashi, hj5-helix-nebula-space, holly-anne, holy-mole
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page ne dit
+  l'espèce)
+- **Non écrite : friariello-di-napoli** (doublon probable de la fiche publiée friggitello, à trancher) : l'article de Wikipédia (anglais) du
+  sources.md, « Friggitello », ne contient pas le mot « friariello » ; Red Dragon ne dit que « color Red » et la catégorie « Annuum », sans
+  description ; Bjarne's (« Peber, sød - Friariello di Napoli ») ne dit que « super lækker tapas peber », frit à l'huile, meilleur cueilli vert,
+  250 graines — le même usage que friggitello, dont les cinq pages publiées (dont Bjarne's « peper-peperone-frigitello ») disent déjà fruits
+  verts frits à l'huile. Aucune page lue ne distingue les deux ni ne donne de SHU, de hauteur ou d'origine propres ; le dossier lui-même dit
+  « variantes régionales d'un même type ». Pas d'alias ajouté à friggitello (dossier propre) ; à verser par une session qui tient le référentiel
+- Doublons vérifiés : fox-dark-naga contre les naga publiés (bbg-naga, black-naga, dorset-naga, king-naga, naga-morich…) : aucune de leurs pages
+  ne cite « Fox Dark Naga » ; le dossier fox-dark-naga-ruby est une autre lignée (priorité 3, non écrite). hijo-puta-madre contre pimenta-puta-la-madre
+  (publiée : annuum, 20 000 – 40 000 SHU, fruits ronds comme des perles) : plantes différentes (frutescens, fruits coniques de 2 à 3 cm, 50 000 –
+  150 000 SHU) mais deux pages disent des graines des îles Canaries (Gorol pour l'une, ChiliLovers pour l'autre) ; fiche à part, sans related, à
+  trancher. giant-chocolate-rocoto contre les rocotos publiés (aucun n'est brun chocolat ; rocoto-arequipa a l'alias « Rocoto Arequipa Giant ») :
+  fiche à part. green-trinidad contre les trinidad publiés (congo-trinidad, trinidad-perfume, trinidad-moruga-scorpion, trinidad-scorpion-butch-t) :
+  aucune parenté, habanero doux qui reste vert. florida-predator, faddas-poison-tail, ghost-yaki : aucun doublon publié (faddas-boar-claws est
+  une autre lignée) ; faddas-poison-tail : related jays-peach-ghost-scorpion et carolina-reaper (parents dits par Red Dragon et Gorol, Wasserstrom
+  écrit « California Reaper »). ghost-yaki : related yaki-blue-fawn (parent dit par Red Dragon et Ferme du Bois Taillis). hj5-helix-nebula-space :
+  related hangijaio-yellow-space (même programme chinois de graines spatiales, dit par Bjarne's et par Tummelsta / Svenskafrön) ; le nom
+  « Helix Nebula Space » est un alias déclaré du référentiel pour cette fiche. holy-mole : related pasilla-bajio (hybride de type pasilla)
+- Méthode : vingt-trois fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot26/pages, extracteur
+  des tableaux de Tummelsta et de Svenskafrön, tableaux « Mognadstid » / « Höjd » et en-têtes lus, SHU de texte et SHU de tableau dits tous deux,
+  section « Starting from Seed » de Tummelsta lue pour la base des jours : « from transplanting » dit pour aucune des fiches du lot ; base non dite
+  partout, hors enGraineToi (harvey : « après repiquage ») et Chile Pepper Institute (himo-togarashi : « after transplant »)) ; chaque texte relu
+  contre ses pages après écriture, deux attributions resserrées (florida-predator : « extrêmes, savoureuses et spectaculaires » de ChiliLovers au
+  lieu de « chaleur » ; holly-anne : « à plusieurs stades de maturité »). Consignes génériques écartées : gants, « creeping heat » (heart-thromb :
+  Tummelsta dit « creeping », Svenskafrön « relativement rapide » : sensation laissée absente), « Greenhouse cultivation is recommended », « does
+  not need support » (seul le soutien dit pour les fruits lourds de fatboy et de hangijaio-yellow-space est repris), « Besondere Ansprüche »
+  de Chilibaron, le semis et la culture de Tummelsta, de Svenskafrön, de ChiliLovers, de Bjarne's (« Såvejledning »), de Baumaux (paragraphe
+  « piment très fort (chinense, frutescens et certains annuum) » et échelle de Scoville « 0 à 2 200 000 »), de Reimer Seeds (calendrier, instructions
+  générales), de CoqHot (calendrier et guide de culture), de Ferme du Bois Taillis (« Fiche de semis » et « cycle »), d'Inferno Peppers (conseils
+  de culture), les avis de clients (Pepperseeds.eu). Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché :
+  specialty pour les vingt-trois (valeur du validateur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : harvey (le relevé donnait 2 200 000 SHU, chinense et F1 : ce
+  sont l'échelle générale et le texte général de Baumaux ; page lue : 10 000 – 30 000 SHU, « semences reproductibles » ; enGraineToi annuum,
+  pollinisation libre ; stabilité laissée inconnue), holy-mole (page AAS illisible, 502 ; PepperScale 700 – 800 contre Bjarne's 700 – 1 000 et
+  Victoriana 700 ; plage 700 – 800 prise sur PepperScale, site d'information non vendeur, REDACTION § 3.10 ; stabilité f1 d'après « *F1* » du titre
+  de Bjarne's et « hybrid » des trois pages ; diseaseResistance tmv sourcée de PepperScale), giant-chocolate-rocoto (page ChiliLovers « Giant Rocoto »
+  écartée : fruits verts puis rouges ou orange contre brun chocolat, plus de 150 cm ; un seul semencier au marché), florida-wild-bird (plage
+  30 000 – 100 000 SHU des vendeurs gardée ; Florida Wildflower Foundation, non vendeuse, écrit « typiquement 50 000 – 100 000 », pour la plante
+  sauvage en général : cité au caveat, pas pris pour plage ; côte sud-ouest selon Tummelsta, sud-est selon Svenskafrön), himo-togarashi (plage 0 – 0
+  de Pepperseeds.eu seul, hors marché, sans vendorRanges ; stabilité stable d'après « Zaadvast » de la fiche technique de Pepperseeds.eu ; douceur
+  de Pepperseeds.eu contre « ni piquant ni sucré » de Kweek), florida-predator (couleur rouge de Bjarne's contre chocolat et jaune de ChiliLovers :
+  formes Chocolate et Yellow, URL ChiliLovers de la forme Chocolate au marché), hijo-puta-madre (Chilibaron 100 000 – 150 000 contre Gorol 50 000 –
+  100 000 ; Amérique centrale contre Mexique contre îles Canaries), faddas-poison-tail (Gorol 1 200 000 – 1 500 000 en tête, « 1 à 1,5 million » au
+  texte, plage 1 000 000 – 1 500 000 ; Wasserstrom « 1,500,000+ » pris pour aucune borne ; stabilité stable d'après Wasserstrom et Red Dragon),
+  galabert (Brésil / Uruguay à la fiche technique de Passion Piment contre La Réunion à sa description), grenada-seasoning (plage 1 – 1 100 : Peperhof
+  1 – 1 000, Reimer Seeds 1 100, Reimer hors référentiel ; 61 – 91 cm de Reimer contre « +1 mètre » de Peperhof), fatboy (coldTolerance « low » d'après
+  une phrase de Tummelsta), green-trinidad (« mild » de Sea Spring contre « medium » de South Devon), fox-dark-naga (obtenteur Fox Pepperx, Portugal,
+  d'après Gorol seul, qui écrit « For Dark Naga » pour la Dark Naga rouge), ghost-yaki (feuillage sombre de Red Dragon contre vert foncé de
+  Bois Taillis), fuoco-della-prateria (espèce chinense d'après Bjarne's seul ; « milds » de Bjarne's contre 20 000 SHU de DiavoloPiccante)
+- Semenciers écartés : aucun du brouillon mécanique. Pages écartées : giant-chocolate-rocoto — ChiliLovers « Giant Rocoto » (chililovers sort de
+  market.suppliers). Ajoutés à market.suppliers (pages produit lues, hors relevé) : aucun ; florida-predator : l'URL du marché de chililovers est
+  passée de la forme Yellow à la forme Chocolate (page de base, la couleur rouge n'étant vendue par aucun semencier du relevé). Pages hors référentiel des
+  semenciers, citées en source seulement : Reimer Seeds (grenada-seasoning), PepperScale (holy-mole), Pepperseeds.eu et Chile Pepper Institute
+  (himo-togarashi), Wasserstrom (faddas-poison-tail), Florida Wildflower Foundation (florida-wild-bird)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - faddas-poison-tail : Wasserstrom (blog) ; florida-wild-bird : Florida Wildflower Foundation (lue, 200) ; friariello-di-napoli : Wikipédia (anglais)
+    « Friggitello » (lue, 200) ; grenada-seasoning : Reimer Seeds (lue, 200) ; holy-mole : PepperScale (lue, 200) ; himo-togarashi : Pepperseeds.eu
+    (lue), Chile Pepper Institute (lue, 200) ; ghost-yaki : Ferme du Bois Taillis (au relevé, devenue page du marché) ; golden-nuggets : Ferme du Bois
+    Taillis (au relevé, page du marché) ; florida-predator : ChiliLovers « Florida Predator » (Chocolate) et « Florida Predator Chocolate », deux pages
+    identiques lues
+  - Lues et non utilisées : Gorol, produits voisins listés sur les pages de faddas-poison-tail et de fox-dark-naga ; Tummelsta, deuxième URL
+    de florida-wild-bird (même texte) ; page ChiliLovers « Giant Rocoto » (écartée)
+  - Non lues : All-America Selections (holy-mole : 502 « Hosting Server Connect Timeout » à trois essais, direct, direct et Chrome), Pepperworld
+    (garbanzo : 403, défi Cloudflare par Chrome), GBIF « Capsicum praetermissum » (galabert : 403)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : harvey (Baumaux : 10 000 – 30 000 SHU, non
+  2 200 000 ; le relevé a pris l'échelle générale ; espèce non dite par Baumaux, annuum selon enGraineToi ; couleur : enGraineToi « jaune clair
+  tirant sur l'orange », non « jaune pâle ») ; holy-mole (PepperScale : 700 – 800 SHU et 7 à 9 pouces, non 1 000 – 1 500 ; AAS non lue) ;
+  florida-wild-bird (Tummelsta : sud-ouest des États-Unis, Svenskafrön : sud-est ; Florida Wildflower Foundation lue, « typiquement 50 000 – 100 000 ») ;
+  himo-togarashi (Pepperseeds.eu : « Scoville Units : 0 », « up to 15 cm » ; Chile Pepper Institute lue : 4 – 6 pouces, 80 – 90 jours après repiquage) ;
+  galabert (Passion Piment ne dit pas l'espèce ; sa fiche technique dit « Origine : Brésil / Uruguay » ; CoqHot : Capsicum praetermissum, 30 000 – 50 000,
+  90 à 120 cm) ; golden-nuggets (Inferno : 30 000 à 50 000 SHU, non 50 000 ; Ferme du Bois Taillis : 35 000 – 50 000 SHU, 40 à 60 cm, Martha Perry) ;
+  fox-dark-naga (Red Dragon : catégorie « Dark Foliage Chilli Seeds », pas la phrase « dark foliage variety » ; Gorol : 900 000 – 1 200 000, forme Orange) ;
+  hijo-puta-madre (Chilibaron 100 000 – 150 000, Gorol 50 000 – 100 000 en tête) ; fenir (Tummelsta et Svenskafrön : 500 – 1 000 au texte, 750 en tête) ;
+  grenada-seasoning (Reimer : 1 100 SHU, 24 – 36 pouces, 100 jours ; Peperhof : 1 – 1 000, « +1 mètre ») ; garbanzo (Chilibaron : jaune pâle,
+  « moyenne » au résumé et « moyenne à élevée » à la description) ; ghost-yaki (Ferme du Bois Taillis non au sources.md : 800 000 – 1 000 000, 90 à 120 cm,
+  espèce chinense) ; giant-chocolate-rocoto (la page ChiliLovers « Giant Rocoto » du référentiel décrit une autre plante : le dossier fusionne
+  l'alias giant-rocoto à tort) ; florida-predator (Bjarne's : fruits rouges, sans SHU)
+- Corrections apportées au brouillon mécanique : faddas-poison-tail (aucun SHU au brouillon : Gorol 1 000 000 – 1 500 000, force 5) ; fatboy (aucun SHU :
+  400 000 – 800 000 au texte de Tummelsta et de Svenskafrön, force 4,5) ; fenir (1 000 au brouillon : 500 – 1 000 au texte, force 1 au lieu de 1,5) ;
+  florida-predator (aucun SHU : ChiliLovers 1 000 000 – 1 300 000, force 5) ; florida-wild-bird (30 000 – 100 000 inchangé, force 3) ; foradjido (20 000 –
+  30 000 inchangé, force 2,5) ; fox-dark-naga (aucun SHU : Gorol 900 000 – 1 200 000, force 4,5) ; fuoco-della-prateria (20 000 inchangé, force 2,5) ;
+  galabert (aucun SHU : CoqHot 30 000 – 50 000, force 3) ; garbanzo (aucun SHU : Chilibaron 70 000 – 90 000, force 3,5) ; ghost-yaki (aucun SHU : Bois
+  Taillis 800 000 – 1 000 000, force 4,5) ; giant-chocolate-rocoto (30 000 – 50 000 de ChiliLovers remplacé par 30 000 – 100 000 de Red Dragon, force 3) ;
+  golden-nuggets (50 000 au brouillon : Inferno 30 000 – 50 000, Bois Taillis 35 000 – 50 000, force 3) ; green-trinidad (1 000 – 5 000 inchangé, force 1,5) ;
+  grenada-seasoning (aucun SHU : Peperhof 1 – 1 000 et Reimer 1 100, force 1) ; hangijaio-yellow-space (aucun SHU : 25 000 – 60 000 au texte, force 2,5) ;
+  harvey (2 200 000, chinense et F1 du brouillon : 10 000 – 30 000, annuum, stabilité inconnue, force 2,5) ; heart-thromb (aucun SHU : 30 000 – 50 000 au
+  texte, force 3) ; hijo-puta-madre (aucun SHU : 50 000 – 150 000, force 3) ; himo-togarashi (aucun SHU : Pepperseeds.eu 0, force 1) ; hj5-helix-nebula-space
+  (aucun SHU lu : ni plage ni note de force) ; holly-anne (aucun SHU : 5 000 – 10 000 au texte, force 2) ; holy-mole (1 000 au brouillon : 700 – 800,
+  force 1 au lieu de 1,5)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D ; holy-mole (borne basse de PepperScale, 700, site d'information non
+  vendeur) ; himo-togarashi (0 de Pepperseeds.eu, hors marché)
+- Fiches pauvres : garbanzo (une seule page lue, Pepperworld non lue), giant-chocolate-rocoto (une seule page, un semencier au marché), fuoco-della-prateria
+  (deux pages courtes, aucun trait de culture), hj5-helix-nebula-space (aucun SHU, aucune hauteur ni durée lues), galabert (deux pages, aucun jour),
+  harvey (deux pages, un SHU), faddas-poison-tail (aucun jour, une seule hauteur par page)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : faddas-poison-tail → jays-peach-ghost-scorpion, carolina-reaper ;
+  ghost-yaki → yaki-blue-fawn ; hj5-helix-nebula-space → hangijaio-yellow-space ; holy-mole → pasilla-bajio, toutes existantes
+- Cas non tranchés : friariello-di-napoli — doublon de friggitello non écrit · giant-chocolate-rocoto — alias giant-rocoto du référentiel, page ChiliLovers
+  d'une autre plante · hijo-puta-madre — lien avec pimenta-puta-la-madre (publiée) non documenté, mêmes îles Canaries · holy-mole — plage prise sur le
+  non-vendeur PepperScale, AAS non lue · florida-wild-bird — plage des vendeurs contre fourchette de la Foundation (REDACTION § 3.10 : le non-vendeur
+  l'emporterait, pris ici pour la plante sauvage générale, non pour la variété) · himo-togarashi — SHU 0 d'un vendeur hors marché · harvey — stabilité
+  inconnue malgré « pollinisation libre » (enGraineToi) et « semences reproductibles » (Baumaux) · galabert — origine La Réunion contre Brésil / Uruguay ·
+  fox-dark-naga — origine Portugal contre sous-continent indien, couleur de base rouge contre forme Orange · florida-predator — couleur de base ·
+  grenada-seasoning — Reimer hors référentiel des semenciers
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 558 avertissements), lint, typecheck, 568 tests, refs, jetons et build web
+  (1 184 pages) verts ; E2E : 122 / 122 au premier passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 26 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 26 — 2026-11-20 — lot entier, livré (23 fiches)
+
+- **9 FAITS NON SOURCÉS et 6 ERREURS sur 23 fiches** (lot 25 : 5 et 5) ; 11 fiches sans faute de
+  fond. Toujours surtout des mots d'une page prêtés à deux (« petits espaces », « reconnaissable »,
+  le nom des « pépites d'or », la cause du tuteurage) et des mots ajoutés (« très » rouge sombre,
+  « dressés » pour « pointant vers le haut », « Franche » pour « clean »)
+- green-trinidad se disait « qui reste vert » alors que les deux pages le disent virer à l'olive
+- Pages oubliées ou relues : hauteur de Bjarne's 80 – 120 cm (florida-predator) ; la page All-America
+  Selections de holy-mole, illisible au rédacteur (502), se lit au contrôle : 700 SHU, 85 jours au
+  vert et 110 au brun depuis le repiquage, obtenteur Seminis, hauteur 20 pouces au tableau contre
+  3 pieds au texte
+- Contradictions ajoutées : germination faible (Florida Wildflower Foundation) contre robuste
+  (Tummelsta) pour florida-wild-bird ; « bird peppers » de la seule page anglaise de Passion Piment
+  (galabert)
+- giant-chocolate-rocoto : la page ChiliLovers « Giant Rocoto » n'est plus dite « autre plante »
+  (rien ne le prouve) mais « on ne sait pas si c'est la même plante, rien n'en est repris »
+- friariello-di-napoli non écrite : rien ne la distingue de friggitello, dossier versé
+- Le rédacteur et le correcteur ont chacun lancé des scripts par heredoc dans Bash, contre
+  CLAUDE.md ; sans dégât (fichiers repris par Edit, validation verte), à rappeler en tête du
+  prochain lot
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup) verts
+- Progression : 517 fiches publiées
+- Arrêt : non ; le lot 26 est complet

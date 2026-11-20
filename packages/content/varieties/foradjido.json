@@ -1,0 +1,248 @@
+{
+  "id": "foradjido",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Foradjido",
+    "en": "Foradjido"
+  },
+  "subtitle": {
+    "fr": "Un jalapeño F1 à parois épaisses"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Hybride F1 de type jalapeño, très répandu en Espagne, au Mexique et en Italie (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 25 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et robuste, croissance déterminée (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert foncé à rouge profond (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 – 7 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        6,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 6-7 cm length » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques et réguliers, dressés (Tummelsta Chili) ; parois épaisses (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreuse, notes de légumes (Tummelsta Chili) ; terreuse (Svenskafrön)"
+      },
+      "tags": [
+        "earthy",
+        "vegetal"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu (Svenskafrön : « smygande hettan »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Fumée en chipotle, séchée en poudre, farcie, fraîche en salsa et en guacamole (Tummelsta Chili) ; nachos, tacos et tapas, fumage et séchage (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        70
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 70 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement exceptionnellement élevé (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits réguliers, tous semblables (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Niveau de culture facile (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Svenskafrön : de l'espagnol « forajido », hors-la-loi ou bandit ; Tummelsta Chili dit seulement un nom « à la saveur espagnole » qui suggère un caractère audacieux"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : on la récolte souvent verte, comme un jalapeño ; rouge, elle est un peu plus sucrée et plus forte."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/foradjido/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/foradjido/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Foradjido (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/foradjido/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Foradjido (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/foradjido/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
