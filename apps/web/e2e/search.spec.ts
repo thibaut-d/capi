@@ -12,7 +12,8 @@ test('la barre de recherche est visible en haut de la page Variétés, sans déf
   const fallback = page.locator('.search-fallback');
   await expect(fallback).toHaveAttribute('action', '/fr/recherche');
   await expect(fallback.locator('input[name="portee"]')).toHaveAttribute('value', 'varietes');
-  await expect(page).toHaveScreenshot('varietes-barre.png', { maxDiffPixelRatio: 0.02 });
+  // Masques : le compteur et les cartes changent à chaque lot de fiches ; la capture porte sur la barre.
+  await expect(page).toHaveScreenshot('varietes-barre.png', { maxDiffPixelRatio: 0.02, mask: [page.locator('.catalogue-filters__count'), page.locator('[data-catalogue-source]')] });
 });
 
 // Le catalogue grandit à chaque lot de fiches : un test ne compte jamais les résultats d'un mot
@@ -59,7 +60,8 @@ test('une recherche sans résultat sur les Variétés dit « pas encore dans le 
   await expect(page.locator('.vcard').first()).toBeHidden();
   // L'intertitre d'un groupe entièrement caché disparaît avec ses cartes.
   await expect(page.locator('[data-search-group]')).toBeHidden();
-  await expect(page).toHaveScreenshot('varietes-sans-resultat.png', { maxDiffPixelRatio: 0.02 });
+  // Masques : les suggestions « Peut-être » et le compteur dépendent des fiches publiées.
+  await expect(page).toHaveScreenshot('varietes-sans-resultat.png', { maxDiffPixelRatio: 0.02, mask: [page.locator('.search-box__closest'), page.locator('.catalogue-filters__count')] });
 });
 
 test('la barre de recherche est visible en haut de l’index du guide, portée Guide présélectionnée', async ({ page }) => {
