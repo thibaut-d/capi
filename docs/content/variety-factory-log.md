@@ -3897,3 +3897,26 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Progression : 655 fiches publiées ; **fin de la priorité 2** (restent jays-chocolate-ghost-scorpion,
   goan-button et sibirischer-hauspaprika, non écrites faute d'identité ou d'espèce)
 - Arrêt : oui, en attente de la décision du propriétaire pour la priorité 3
+
+### Tri des doublons de la priorité 3 — 2026-11-21 — 60 premiers dossiers
+
+848 dossiers de priorité 3, 4 fiches écrites. Les 60 premiers dans l'ordre de l'usine ont été
+comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
+
+- **Versés comme alias** : aji-cachucha → aji-dulce (Wikipédia : « Ají dulce, ají cachucha… ») ;
+  korean-gochu → korean-kimchi ; jamaican-bell → bishops-crown (« Bishop's Crown also known as
+  Jamaican Bell ») ; variegata → purple-tiger ; 7-pot-congo-sr → 7-pot-congo-sr-gigantic ;
+  7-pot-defcon → defcon
+- **Versés comme formes** : peppapeach-stripey et peppared → peppapeach (formes déjà listées ou
+  « simple variante de couleur » selon Gorol) ; biquinho-yellow → biquinho (forme jaune à ajouter à
+  la fiche) ; 7-pot-red-gravedigger → 7-pot-brown-gravedigger (une lignée, deux couleurs)
+- **Variantes à écrire avec lineage** : sugar-rush-amarillo (de sugar-rush-peach), moruga-sweet
+  (de trinidad-moruga-scorpion, « mild »), habanero-chocolate et habanero-mellow (de
+  habanero-orange), mini-chocolate-bell (de chocolate-bell), xxl-longhorn (de
+  thunder-mountain-longhorn)
+- **Incertains, à écrire seulement si une page donne une identité** : x-strain, boule-de-turquie,
+  corno-di-capra, faddas-crazy-boy, rocoto-peru ; 7-pot-sr (base de la lignée Sara Ragoonan, fruits
+  de 4 – 5 cm, à distinguer de la forme géante publiée)
+- **À écrire ensemble** : poblano-ancho et mulato ; squash avec red-squash ; topepo-rosso avec tomato
+  et tomaatpaprika
+- Les 39 autres sont à écrire : aucune fiche publiée ne décrit leur plante

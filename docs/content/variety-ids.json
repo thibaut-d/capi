@@ -209,12 +209,6 @@
       "folder": true,
       "priority": 2
     },
-    "aji-cachucha": {
-      "name": "Aji Cachucha · Fairytale Cachucha",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "aji-calabaza": {
       "name": "Aji Calabaza",
       "aliases": [],
@@ -235,7 +229,9 @@
     },
     "aji-dulce": {
       "name": "Aji Dulce (rouge, Venezuela)",
-      "aliases": [],
+      "aliases": [
+        "aji-cachucha"
+      ],
       "folder": true,
       "priority": 1
     },
@@ -449,15 +445,11 @@
     },
     "biquinho": {
       "name": "Biquinho (Red, Yellow, White, Black)",
-      "aliases": [],
+      "aliases": [
+        "biquinho-yellow"
+      ],
       "folder": true,
       "priority": 1
-    },
-    "biquinho-yellow": {
-      "name": "Biquinho Yellow",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "bishops-crown": {
       "name": "Bishop's Crown",
@@ -465,7 +457,8 @@
         "bishops-hat",
         "bishop-s-hat",
         "christmas-bell",
-        "glockenchili"
+        "glockenchili",
+        "jamaican-bell"
       ],
       "folder": true,
       "priority": 1
@@ -943,12 +936,6 @@
       "folder": true,
       "priority": 2
     },
-    "jamaican-bell": {
-      "name": "Jamaican Bell",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "jamy": {
       "name": "Jamy",
       "aliases": [],
@@ -987,18 +974,6 @@
       "aliases": [],
       "folder": true,
       "priority": 2
-    },
-    "korean-gochu": {
-      "name": "Korean Gochu",
-      "aliases": [
-        "gochugaru",
-        "kimchi-gochugaru",
-        "korean-dark",
-        "korean-dark-green",
-        "korean-dark-green-gochugaru-kimchi"
-      ],
-      "folder": true,
-      "priority": 3
     },
     "lesya": {
       "name": "Lesya",
@@ -1150,16 +1125,12 @@
       "aliases": [
         "peppaw-peach-chilliseeds",
         "peppaw-chilliseeds",
-        "peachadew"
+        "peachadew",
+        "peppapeach-stripey",
+        "peppared"
       ],
       "folder": true,
       "priority": 1
-    },
-    "peppapeach-stripey": {
-      "name": "Peppapeach Stripey",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "pepper-x": {
       "name": "Pepper X",
@@ -1280,7 +1251,8 @@
     "purple-tiger": {
       "name": "Purple Tiger / Trifetti",
       "aliases": [
-        "variegata-purpletiger"
+        "variegata-purpletiger",
+        "variegata"
       ],
       "folder": true,
       "priority": 1
@@ -3149,7 +3121,8 @@
     "7-pot-brown-gravedigger": {
       "name": "7 Pot Brown Gravedigger",
       "aliases": [
-        "7-pot-gravedigger"
+        "7-pot-gravedigger",
+        "7-pot-red-gravedigger"
       ],
       "folder": true,
       "priority": 3
@@ -3172,25 +3145,14 @@
       "folder": true,
       "priority": 2
     },
-    "7-pot-congo-sr": {
-      "name": "7 Pot Congo Sr",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "7-pot-congo-sr-gigantic": {
       "name": "7 Pot Congo Sr Gigantic",
       "aliases": [
-        "7-pot-gigantic-congo-sr"
+        "7-pot-gigantic-congo-sr",
+        "7-pot-congo-sr"
       ],
       "folder": true,
       "priority": 2
-    },
-    "7-pot-defcon": {
-      "name": "7 Pot Defcon",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "7-pot-elizabeth": {
       "name": "7 Pot Elizabeth",
@@ -3247,14 +3209,6 @@
       "name": "7 Pot Prigo",
       "aliases": [
         "7-pot-prigo-f3"
-      ],
-      "folder": true,
-      "priority": 3
-    },
-    "7-pot-red-gravedigger": {
-      "name": "7 Pot Red Gravedigger",
-      "aliases": [
-        "7-pot-gravedigger"
       ],
       "folder": true,
       "priority": 3
@@ -5141,7 +5095,8 @@
     "defcon": {
       "name": "Defcon",
       "aliases": [
-        "defcon-7-pot"
+        "defcon-7-pot",
+        "7-pot-defcon"
       ],
       "folder": true,
       "priority": 2
@@ -6504,7 +6459,14 @@
     },
     "korean-kimchi": {
       "name": "Korean Kimchi",
-      "aliases": [],
+      "aliases": [
+        "korean-gochu",
+        "gochugaru",
+        "kimchi-gochugaru",
+        "korean-dark",
+        "korean-dark-green",
+        "korean-dark-green-gochugaru-kimchi"
+      ],
       "folder": true,
       "priority": 2
     },
@@ -7772,12 +7734,6 @@
         "peppacream-not",
         "peppacream-not-stripey"
       ],
-      "folder": true,
-      "priority": 3
-    },
-    "peppared": {
-      "name": "Peppared",
-      "aliases": [],
       "folder": true,
       "priority": 3
     },
@@ -9860,12 +9816,6 @@
       "aliases": [],
       "folder": true,
       "priority": 2
-    },
-    "variegata": {
-      "name": "Variegata",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "variegated-calcutta": {
       "name": "Variegated Calcutta",
