@@ -1,0 +1,139 @@
+{
+  "id": "bolivian-wild",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bolivian Wild",
+    "en": "Bolivian Wild"
+  },
+  "subtitle": {
+    "fr": "Un baccatum à minuscules baies rouges, très piquant"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Des collaborateurs de Rühlemann's l'ont jugée la plus piquante qu'ils aient goûtée"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Rühlemann's : « Höhe / Platzbedarf : 60/30 », unité non dite, lue en cm ; Bjarne's : environ 150 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité (Rühlemann's) ; rouge (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et ronds, de la taille de groseilles, tombent facilement à maturité (Rühlemann's) ; petits fruits charnus de la taille de groseilles (Bjarne's)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "« Je kleiner desto schärfer ? » : des collaborateurs l'ont dite la plus piquante qu'ils aient goûtée (Rühlemann's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Idéale pour les sauces (Bjarne's)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Rühlemann's : durée de vie « ausdauernd » (vivace) ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Rühlemann's l'a reçue d'un expert en piments, Boris Reinsch, et la dit robuste et tolérante à l'ombre ; les plantules apparaissent en deux semaines à 20 – 25 °C. Aucune des deux pages ne dit où elle pousse à l'état sauvage ; Bjarne's la dit « vild » (sauvage). Rühlemann's donne « Bird Aji » comme synonyme."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-bolivian-wild-saatgut",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bolivian-wild-c-baccatum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chili « Bolivian Wild » (Rühlemann's)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-bolivian-wild-saatgut",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.perennial",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bolivian Wild - C.baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bolivian-wild-c-baccatum",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ],
+  "scores": {}
+}

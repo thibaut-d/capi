@@ -1,0 +1,188 @@
+{
+  "id": "bellaforma",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bellaforma",
+    "en": "Bellaforma"
+  },
+  "subtitle": {
+    "fr": "Un habanero presque sans piquant, riche en saveur"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "« Seasoning pepper » des Caraïbes, habanero presque sans piquant (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "environ 700 SHU chez Sea Spring Seeds (« very mild »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge (Sea Spring Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2,5 × 4 cm (Sea Spring Seeds) ; jusqu'à 6 cm (Bjarne's)"
+      },
+      "range": [
+        4,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : environ 2,5 × 4 cm à taille adulte ; Bjarne's dit seulement « jusqu'à 6 cm », non pris pour borne"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Chair épaisse et juteuse (Sea Spring Seeds, Bjarne's)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Pleine de saveur (Sea Spring Seeds) ; arôme fruité (Bjarne's)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Presque sans piquant (Sea Spring Seeds) ; pour qui aime le goût habanero sans la force (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salades, sauces, farcie au fromage en amuse-bouche (Sea Spring Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        7.5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : pleine terre ou pots de 7,5 à 10 litres ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Tobago (Bjarne's) ; « seasoning pepper » connu dans les Caraïbes (Sea Spring Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Plant de taille moyenne (Sea Spring Seeds) ou assez haut (Bjarne's), à soutenir quand les fruits se forment (Sea Spring Seeds)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/bellaforma-habanero-chilli-seed/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 22
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bellaforma-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700,
+        700
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            700,
+            700
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bellaforma habanero (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/bellaforma-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bellaforma - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bellaforma-c-chinense",
+      "supports": [
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

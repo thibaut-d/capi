@@ -1,0 +1,126 @@
+{
+  "id": "black-kathumby",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Kathumby",
+    "en": "Black Kathumby"
+  },
+  "subtitle": {
+    "fr": "Un piment très sombre : fruits, feuilles et tiges"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Peut-être l'un des piments les plus sombres qui existent (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kathumby Black"
+  ],
+  "related": [],
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits très sombres, feuilles parmi les plus sombres selon Red Dragon Seeds, qui parle ailleurs de feuillage vert ; branches et feuillage mauve foncé, fleurs mauves (Passion Piment)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Mélange de noir et de rouge, après une maturation parfois très longue (Red Dragon Seeds) ; garde sa couleur définitive dès la formation et ne rougit pas (Passion Piment)"
+      },
+      "tags": [
+        "black"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légère note fruitée (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée (Red Dragon Seeds) ; « moyennement forte » (Passion Piment)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, sauces (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment la dit extrêmement rare, « probablement issue d'une pollinisation accidentelle », facile à cultiver, appréciée pour créer des hybrides et pour le bonsaï ; échelle de Scoville « NC » chez lui. Red Dragon Seeds la classe chinense. Les deux pages se contredisent sur la couleur mûre : mélange de noir et de rouge (Red Dragon Seeds), pas de rouge du tout (Passion Piment)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-kathumby-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/katumby-black",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Kathumby Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-kathumby-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Graines de piment Kathumby Black (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/katumby-black",
+      "supports": [
+        "aliases",
+        "plant.decorative",
+        "fruit",
+        "taste.sensation",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ],
+  "scores": {}
+}

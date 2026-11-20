@@ -1,0 +1,192 @@
+{
+  "id": "baumchili-rocoto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Baumchili Rocoto",
+    "en": "Baumchili Rocoto"
+  },
+  "subtitle": {
+    "fr": "Le « piment-arbre » : un rocoto rouge ou jaune"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Peut vivre plus de 15 ans, hiverne entre 0 et 10 °C (Rühlemann's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Baumchili",
+    "Baumchili rot",
+    "Baumchilli"
+  ],
+  "related": [
+    "rocoto-manzano",
+    "rocoto-canario",
+    "rocoto-de-seda"
+  ],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge ; jaune canari pour la forme jaune (Rühlemann's) ; rouge, jaune ou orange selon la variété de baumchili (Plantura)"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Très charnus, semblables à de petits poivrons (Rühlemann's) ; formes variées, bien plus petits que les piments ordinaires (Plantura)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Force 7 – 8 pour la rouge, 5 – 6 pour la jaune, « mittelscharf » (Rühlemann's), échelle non dite"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa mexicaine ; farci à la viande au Pérou (Plantura)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "frostTolerance": {
+      "level": "light",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Rühlemann's : supporte un gel léger et hiverne à 0 – 10 °C, au sec si frais ; Plantura : « nicht winterhart », en pot à rentrer au chaud ; aucune mesure indépendante"
+      }
+    },
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Rühlemann's : plus de 15 ans ; Plantura : jusqu'à 15 ans en région tropicale ; aucune mesure indépendante"
+      }
+    }
+  },
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Ombre, ou lieu très humide, au moins à la floraison (Rühlemann's) ; ombre complète à la floraison (Plantura)"
+      }
+    },
+    {
+      "icon": "droplet",
+      "text": {
+        "fr": "Bien plus d'eau que les autres piments (Plantura) ; aime l'humidité mais supporte la sécheresse (Rühlemann's)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Hivernage au chaud, ou au frais (0 – 10 °C) ; au frais, tenir au sec (Rühlemann's)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Ni vent ni soleil à la floraison : les fleurs tombent (Plantura)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Hauts plateaux du Mexique, vers 2 500 m, cultivé par les Indiens zapotèques (Rühlemann's) ; Mexique (Plantura)"
+    },
+    "nameOrigin": {
+      "fr": "« Baumchili » : piment-arbre, car le tronc devient ligneux (Plantura)"
+    }
+  },
+  "closing": {
+    "fr": "Rühlemann's dit les jeunes feuilles à l'arôme de compote de rhubarbe, les fleurs violettes et le tronc « annoncé » jusqu'à 20 cm d'épaisseur. Espèce pubescens selon Rühlemann's et Plantura ; annuum selon CoqHot pour son « Baumchili Orange ». CoqHot le dit venu des États-Unis, à fruits élancés de 6 à 8 cm et 15 000 – 30 000 SHU ; page écartée : espèce et origine différentes de celles de Rühlemann's et de Plantura."
+  },
+  "forms": [
+    {
+      "name": "Baumchili gelb",
+      "color": "yellow",
+      "suppliers": [
+        "ruhlemanns"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-rot-saatgut",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Baumchili, rot (Rühlemann's)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-rot-saatgut",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.sensation",
+        "traits",
+        "tips",
+        "identity",
+        "forms",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Baumchili, gelb (Rühlemann's)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/baumchili-gelb-saatgut",
+      "supports": [
+        "fruit.color",
+        "taste.sensation",
+        "forms",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Baumchili : Tipps zum Pflanzen und Pflegen (Plantura)",
+      "url": "https://www.plantura.garden/gemuese/chilis/baumchili",
+      "supports": [
+        "aliases",
+        "related",
+        "fruit",
+        "taste.uses",
+        "traits",
+        "tips",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ],
+  "scores": {}
+}

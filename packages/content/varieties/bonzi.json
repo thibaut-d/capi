@@ -1,0 +1,163 @@
+{
+  "id": "bonzi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bonzi",
+    "en": "Bonzi"
+  },
+  "subtitle": {
+    "fr": "Un annuum nain, sélectionné pour les pots"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sélectionné spécialement pour la culture en pot et en intérieur (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        20,
+        35
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : 20 – 35 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Très buissonnante (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, dressés (Chilibaron)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme de piment intense malgré le petit format (Chilibaron)"
+      }
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur moyenne (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Fruits frais ou séchés pour sauces, épices et décoration (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Sélection moderne de piment nain (Chilibaron : « moderne Zwerg-Chili-Züchtung »)"
+    }
+  },
+  "closing": {
+    "fr": "Une seule page lue, celle de Chilibaron : il la dit plante « Zwerg » à nombreux petits fruits, pour balcons, rebords de fenêtre et intérieur. La page de Pepperworld n'a pas pu être ouverte (contrôle anti-robot)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/bonzi-chilisamen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/bonzi-chilliseeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bonzi Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/bonzi-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

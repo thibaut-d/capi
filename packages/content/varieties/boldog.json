@@ -1,0 +1,213 @@
+{
+  "id": "boldog",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Boldog",
+    "en": "Boldog"
+  },
+  "subtitle": {
+    "fr": "Un paprika hongrois doux, fait pour la poudre"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Paprika traditionnel hongrois, cultivé depuis des générations (Chilibaron, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hungarian Boldog"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "environ 2 000 SHU chez Chilibaron ; 50 SHU au tableau de Svenskafrön, « praktiskt taget utan hetta » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; la note se lit sur la borne basse, celle de Svenskafrön"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 60 – 90 cm ; Svenskafrön : 45 – 61 cm au tableau ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, pointus, à paroi fine (Chilibaron)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme doux, légère douceur sucrée (Chilibaron) ; douceur aromatique (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Pratiquement sans chaleur (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en paprika, goulasch, ragoûts (Chilibaron) ; poudre pour goulasch et pörkölt, ou frais pour une saveur douce (Svenskafrön)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 70 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Hongrie, région autour de Boldog (Chilibaron) ; village de Boldog, au nord-est de Budapest, zone réputée du paprika avec Cece (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après Boldog : un village (Svenskafrön), une « Stadt » (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "La page de désambiguïsation de Wikipédia en hongrois cite un village Boldog dans le comitat de Heves ; elle ne parle pas du paprika. Niveau de culture « Lätt » (Svenskafrön)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/boldog-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-boldog/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50,
+        2000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            2000,
+            2000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50,
+            50
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Boldog Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/boldog-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Hungarian Boldog (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-boldog/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Boldog (Wikipédia, hongrois, page de désambiguïsation)",
+      "url": "https://hu.wikipedia.org/wiki/Boldog",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

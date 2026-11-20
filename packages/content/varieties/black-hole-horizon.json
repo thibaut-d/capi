@@ -1,0 +1,213 @@
+{
+  "id": "black-hole-horizon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Hole Horizon",
+    "en": "Black Hole Horizon"
+  },
+  "subtitle": {
+    "fr": "Un hybride chinense : fruits noirs, puis rouge sombre"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits presque noirs qui virent au rouge (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "environ 500 000 SHU au texte de Tummelsta Chili ; 400 000 – 600 000 au texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta Chili et le tableau de Svenskafrön notent 500 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte (Tummelsta Chili, Svenskafrön)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits dressés qui tranchent sur le feuillage sombre (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Presque noirs comme du charbon, puis rouge foncé, souvent marbré de taches sombres (Tummelsta Chili) ; du noir profond au rouge vif (Svenskafrön)"
+      },
+      "tags": [
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds à obtus, peau épaisse et charnue, dressés sur la branche (Tummelsta Chili) ; dressés (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Base fruitée, notes de fruits tropicaux (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes ; plante d'ornement en pot (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 75 – 90 jours après repiquage ; Svenskafrön : 75 – 90 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Svenskafrön : le passage du noir profond au rouge vif évoque l'horizon d'un trou noir ; Tummelsta Chili : le nom évoque la couleur sombre, presque noire, des fruits, comme un trou noir"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit un hybride chinense, sans en nommer les parents. Niveau de culture « Medium » (Tummelsta Chili) ou « Medel » (Svenskafrön) ; Svenskafrön la dit adaptée au pot, à la fenêtre et à la serre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/black-hole-horizon/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/black-hole-horizon/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        600000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500000,
+            500000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            400000,
+            600000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Hole Horizon (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/black-hole-horizon/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Hole Horizon (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/black-hole-horizon/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

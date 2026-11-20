@@ -1,0 +1,212 @@
+{
+  "id": "bird-eye-italico",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bird Eye Italico",
+    "en": "Bird Eye Italico"
+  },
+  "subtitle": {
+    "fr": "Un petit annuum buissonnant, chargé de fruits"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Jusqu'à 200 fruits sur un seul plant (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Italico Bird Eye"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 SHU chez ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers l'intitule « uppskattad scovillestyrka » (force estimée) ; Bjarne's note la force 9 sans échelle ni chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : environ 30 – 40 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante, basse et dense (ChiliLovers)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge intense (ChiliLovers) ; du vert-orange au rouge (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, minces et pointus (ChiliLovers) ; allongés (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et épicée (ChiliLovers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Clairement chaude sans être écrasante (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Poudre de fruits séchés ; frais en wok, ragoûts et salades chaudes ; en pickles avec ail et vinaigre ; congelés après la récolte (ChiliLovers) ; très utilisée dans les cuisines asiatiques (Bjarne's)"
+      },
+      "tags": [
+        "powder",
+        "drying",
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement extrême : jusqu'à 200 fruits par plant (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pour pots, suspensions et petits espaces (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Peau fine : sèche facilement, se garde longtemps (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Éthiopie et Asie du Sud-Est (Bjarne's) ; variantes traditionnelles de piments européens (ChiliLovers)"
+    },
+    "nameOrigin": {
+      "fr": "Fruits petits, pointus, « fågelliknande » (comme des oiseaux) ; origine dans des variantes européennes traditionnelles (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "Origine contradictoire : Éthiopie et Asie du Sud-Est selon Bjarne's, variantes européennes selon ChiliLovers."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/italico-bird-eye/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 15
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bird-eye-italico-capsicum-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Italico Bird Eye (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/italico-bird-eye/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "aliases",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bird Eye Italico - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bird-eye-italico-capsicum-annuum",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

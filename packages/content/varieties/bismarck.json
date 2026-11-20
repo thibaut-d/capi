@@ -1,0 +1,192 @@
+{
+  "id": "bismarck",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bismarck",
+    "en": "Bismarck"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense au fruit bosselé, du nom d'un cuirassé"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement Skunk Red × Wartryx, du producteur italien Rocco Maltesi (Ohio Peppers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Bismark",
+    "Bismark Red"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU chez Peperhof (formes Chocolate et Long Chocolate) ; 1 000 000 – 1 499 999 chez Ohio Peppers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; la note se lit sur la borne basse, celle d'Ohio Peppers (page lue, hors marché) ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif (Ohio Peppers, Red Dragon Seeds) ; brun pour les formes Chocolate et Long Chocolate (Peperhof)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros fruits bosselés, « scorpion-like » (Ohio Peppers)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Ohio Peppers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Italie : développée par le producteur italien Rocco Maltesi (Ohio Peppers)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après le cuirassé allemand Bismarck (Ohio Peppers)"
+    },
+    "breeder": {
+      "fr": "Rocco Maltesi (Ohio Peppers)"
+    }
+  },
+  "closing": {
+    "fr": "Ohio Peppers donne pour parents le Skunk Red de Rocco (lui-même Wartryx de Matthew Arthur × 7 Pot) et le Wartryx. Peperhof dit le plant de plus d'un mètre pour la forme Chocolate, de moins d'un mètre pour la Long Chocolate."
+  },
+  "forms": [
+    {
+      "name": "Bismarck Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "peperhof"
+      ]
+    },
+    {
+      "name": "Bismarck Long Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bismarck-long-chocolate/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/bismark-red-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bismarck (Ohio Peppers)",
+      "url": "https://ohiopeppers.com/product/bismarck/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Bismarck Long Chocolate (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bismarck-long-chocolate/",
+      "supports": [
+        "fruit.color",
+        "forms",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bismarck Chocolate (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bismarck-chocolate/",
+      "supports": [
+        "fruit.color",
+        "forms",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Bismark Red Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/bismark-red-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "black-cuban",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Cuban",
+    "en": "Black Cuban"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental : feuillage sombre, fruits noirs"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage sombre, fleurs violettes, fruits noirs puis rouges (The Hippy Seed Company)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez The Hippy Seed Company"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds dit une chaleur « moderate », Bjarne's note la force 9, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        80
+      ],
+      "note": {
+        "fr": "70 – 80 cm en pot (The Hippy Seed Company)"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "The Hippy Seed Company : 70 – 80 cm en pot ; chiffre d'un seul vendeur, aucune mesure indépendante ; Bjarne's dit « jusqu'à 90 cm », non pris pour borne"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte (The Hippy Seed Company)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage sombre, fleurs violettes (The Hippy Seed Company, Bjarne's) ; feuillage panaché de pourpre et de blanc (Red Dragon Seeds)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du noir profond au rouge vif (The Hippy Seed Company) ; du vert au noir puis au rouge, toutes les couleurs en même temps sur le plant (Bjarne's)"
+      },
+      "tags": [
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1 cm de long (The Hippy Seed Company)"
+      },
+      "range": [
+        1,
+        1
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "The Hippy Seed Company : cônes de 1 cm de long ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques (The Hippy Seed Company)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Évoque le poivron, avec une pointe acidulée (The Hippy Seed Company) ; saveur fumée riche (Red Dragon Seeds)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur moyenne (The Hippy Seed Company, Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, salades, pickles, poudre maison (The Hippy Seed Company)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Mexique (The Hippy Seed Company, Red Dragon Seeds) ; Cuba (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Origine contradictoire : Mexique selon The Hippy Seed Company (« a black beauty from Mexico ») et Red Dragon Seeds, Cuba selon Bjarne's, qui la dit chiltepin. The Hippy Seed Company écrit aussi, dans ses « faits amusants », qu'elle est nommée d'après son lieu d'origine, Cuba."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "hippyseed",
+        "role": "producer",
+        "url": "https://thehippyseedcompany.com/product/black-cuban-pepper/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-cuban-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/black-cuban-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "hippyseed",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Cuban Pepper (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/black-cuban-pepper/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Cuban Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-cuban-chilli-seeds/",
+      "supports": [
+        "plant.decorative",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Cuban - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/black-cuban-c-annuum",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

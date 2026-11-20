@@ -1,0 +1,239 @@
+{
+  "id": "arrowhead",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Arrowhead",
+    "en": "Arrowhead"
+  },
+  "subtitle": {
+    "fr": "Un chinense en pointe de flèche, récent et très fort"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Superhot récent d'Atlantic Pepper Seeds (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Arrow head"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 900 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 800 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 120 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge (Chili-Pepper.de) ; vert foncé à rouge intense (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 8 cm de long (Chili-Pepper.de) ; 5 à 6 cm (Tummelsta Chili)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chili-Pepper.de (forum) : environ 5 à 8 cm de long, 1,5 à 2 cm de large ; Tummelsta Chili : 5 à 6 cm de long ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, pointus, surface très rugueuse (Chili-Pepper.de) ; en pointe de flèche, pointe marquée, peau un peu irrégulière (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 100 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Fruits en forme de pointe de flèche (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Atlantic Pepper Seeds (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Force notée 8 sur 10 (Svenskafrön), 9 sur 10 (Tummelsta Chili) et 10 (Chili-Pepper.de), sans échelle commune. Chili-Pepper.de : plant « haut », pot conseillé à partir de 15 litres, fleurs blanches. Tummelsta Chili et Svenskafrön la rangent difficile ; Bjarne's dit les plants moyens, au rendement « assez bon »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/arrowhead/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/arrowhead/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/arrow-head-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            700000,
+            900000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Arrowhead (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/arrowhead/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Arrowhead (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/arrowhead/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Arrowhead (Chili-Pepper.de, forum)",
+      "url": "https://chili-pepper.de/threads/arrowhead.2049/",
+      "supports": [
+        "fruit",
+        "closing",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Arrow head (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/arrow-head-c-chinense",
+      "supports": [
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

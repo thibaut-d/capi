@@ -1,0 +1,165 @@
+{
+  "id": "boule-de-feu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Boule de Feu",
+    "en": "Boule de Feu"
+  },
+  "subtitle": {
+    "fr": "Un chinense rond, rouge vif, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Utilisé en Guyane et aux Caraïbes pour épicer les plats (Graines Baumaux) ; « très appréciés » selon La Bonne Graine"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "250 000 SHU chez Graines Baumaux"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; La Bonne Graine dit seulement « 10/10 sur l'échelle de Scoville », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif (Graines Baumaux) ; rouge vif à maturité (La Bonne Graine)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond (Graines Baumaux, La Bonne Graine) ; de la taille d'une grosse cerise (La Bonne Graine)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée (Graines Baumaux, La Bonne Graine)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très fort (Graines Baumaux) ; « explosive » (La Bonne Graine)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Pour épicer les plats (Graines Baumaux, La Bonne Graine)"
+      }
+    }
+  },
+  "traits": {
+    "heatTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "La Bonne Graine : « résistante à la chaleur » ; chiffre d'un seul vendeur, sans température, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Graines Baumaux et La Bonne Graine la disent utilisée en Guyane et aux Caraïbes. La Bonne Graine la dit demi-tardive, d'exposition chaude et ensoleillée, en pollinisation ouverte ; Graines Baumaux dit les semences reproductibles."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "labonnegraine",
+        "role": "reseller",
+        "url": "https://www.labonnegraine.com/graines-piments/2670-piment-boule-de-feu.html",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/281222-piment-boule-de-feu-c-chinense.html",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        250000,
+        250000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            250000,
+            250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Boule de Feu (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/281222-piment-boule-de-feu-c-chinense.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Piment Boule de feu (La Bonne Graine)",
+      "url": "https://www.labonnegraine.com/graines-piments/2670-piment-boule-de-feu.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.heatTolerance",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

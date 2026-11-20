@@ -1,0 +1,260 @@
+{
+  "id": "banjarmasin",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Banjarmasin",
+    "en": "Banjarmasin"
+  },
+  "subtitle": {
+    "fr": "Un annuum indonésien aux longs fruits, productif"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Piment traditionnel de Bornéo, nommé d'après une ville (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU chez Chilibaron, 10 000 – 30 000 à l'en-tête de Gorol Chilli, environ 25 000 dans son texte ; 1 000 – 5 000 chez HR Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; la note se lit sur la borne basse, celle de HR Seeds (page lue, hors marché)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        90
+      ],
+      "note": {
+        "fr": "35 cm environ en pot (HR Seeds)"
+      },
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 60 – 90 cm ; Gorol Chilli : 50 – 90 cm ; HR Seeds : peut atteindre 20 pouces (environ 50 cm), non repris comme borne ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et très solide, couverte de fruits (Gorol Chilli)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (HR Seeds, Chilibaron) ; du vert foncé au rouge carmin (Gorol Chilli)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 à 15 cm de long (Gorol Chilli) ; jusqu'à 10 pouces (HR Seeds)"
+      },
+      "range": [
+        12,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : 12 à 15 cm ; HR Seeds : jusqu'à 10 pouces (25 cm), maximum non repris comme borne ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et mince, « ähnlich Cayenne » (Chilibaron) ; cayenne « engraissé », peau brillante, paroi moyenne (HR Seeds) ; étroit mais massif, paroi très épaisse (Gorol Chilli)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée, lisse (HR Seeds) ; fruitée et épicée (Chilibaron) ; sucrée, poivrée, arôme épicé (Gorol Chilli)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "« Smooth » et très « chewy » (HR Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salades, riz aux haricots, farcie, salsa, séchée (HR Seeds) ; frais en cuisine asiatique, poudre, pâtes (Chilibaron) ; plats et poudre rouge foncé (Gorol Chilli)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "HR Seeds : « can over winter », vit des années en pot ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive (HR Seeds, Chilibaron, Gorol Chilli)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Culture facile (HR Seeds, Chilibaron)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Hivernable, vit des années en pot (HR Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Indonésie (HR Seeds, Chilibaron, Gorol Chilli) ; Bornéo, région de Kalimantan (Chilibaron)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la ville de Banjarmasin, place de commerce de Bornéo (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "HR Seeds : pollinisation libre, mi-saison à tardive, plant à soutenir. Gorol Chilli la dit utilisée en Indonésie pour une poudre rouge foncé."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/banjarmasin-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/banjarmasin",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Banjarmasin Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/banjarmasin-pepper",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.perennial",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Banjarmasin Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/banjarmasin-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Banjarmasin (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/banjarmasin",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

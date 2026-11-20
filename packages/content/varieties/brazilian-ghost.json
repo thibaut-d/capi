@@ -1,0 +1,241 @@
+{
+  "id": "brazilian-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Brazilian Ghost",
+    "en": "Brazilian Ghost"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense brésilien, fruité et tropical"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Ananas, mangue et melon, plus sucré et plus doux qu'un Bhut Jolokia (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Brazilian Ghost Pepper",
+    "Brazilian Ghost Pepper Red"
+  ],
+  "related": [
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 100 000 SHU chez ChiliLovers ; 1 200 000 – 1 500 000 chez Gorol Chilli (forme Chocolate)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; ChiliLovers l'intitule « uppskattad scovillestyrka » (force estimée) ; Gorol Chilli écrit aussi « environ 1,5 million » à son texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        140
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : 100 – 140 cm (base), 100 – 130 cm (forme Red) ; Gorol Chilli : environ 0,8 à 1 m (forme Chocolate) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Large ramification (ChiliLovers) ; dense et touffue (forme Red, ChiliLovers) ; arbuste plutôt moyen (forme Chocolate, Gorol Chilli)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (ChiliLovers) ; du vert à un brun plus sombre pour la forme Chocolate (Gorol Chilli)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 6 cm de long (ChiliLovers) ; 5 à 7 cm (Gorol Chilli)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : 5 à 6 cm de long ; Gorol Chilli : 5 à 7 cm de long, 2 à 3,5 cm de large (forme Chocolate) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits ridés (ChiliLovers) ; pendants comme de petites lanternes sous les feuilles (forme Red, ChiliLovers) ; robustes, plutôt allongés (Gorol Chilli)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Ananas, mangue, melon (ChiliLovers) ; baies, agrumes, fruit de la passion (forme Red, ChiliLovers) ; goût fruité « koženěná » et arôme poivré, terreux (forme Chocolate, Gorol Chilli)"
+      },
+      "tags": [
+        "tropical",
+        "fruity",
+        "melon",
+        "berry",
+        "citrus",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui mord sans paralyser (ChiliLovers) ; arrière-brûlure longue (forme Red, ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces aux fruits, huile pimentée, caramel de piment séché (ChiliLovers) ; fermentation, sauces fortes, glaçages barbecue en petite quantité (forme Red, ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Gorol Chilli) ; Amérique du Sud, croisement de superhots brésiliens et indiens (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol Chilli donne pour parents, pour la forme Chocolate, Bhut Jolokia, Trinidad Douglah et Trinidad Scorpion, génération filiale inconnue, « encore légèrement instable » ; ChiliLovers dit la forme du fruit stable et l'espèce chinense. Brun pour la forme Chocolate (Gorol Chilli) contre rouge pour les deux pages de ChiliLovers."
+  },
+  "forms": [
+    {
+      "name": "Brazilian Ghost Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/brazilian-ghost-pepper/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/brazilian-ghost-chocolate",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            800000,
+            1100000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Brazilian Ghost Pepper (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/brazilian-ghost-pepper/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "related",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brazilian Ghost Pepper red (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/brazilian-ghost-pepper-red/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Brazilian Ghost Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/brazilian-ghost-chocolate",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "forms",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

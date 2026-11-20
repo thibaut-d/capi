@@ -2643,3 +2643,133 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122) verts
 - Progression : 433 fiches publiées
 - Arrêt : non ; le lot 22 est complet
+
+
+## Lot 23 — 2026-11-20 — priorité 2
+
+- Fiches écrites (20) : arrowhead, bangalore-torpedo, banjarmasin, barak, baumchili-rocoto, bellaforma, bird-eye-demon, bird-eye-italico,
+  bismarck, black-cuban, black-hole-horizon, black-kathumby, bode, bola, boldog, bolivian-wild, bonzi, boule-de-feu,
+  brasileiro-tres-lobos, brazilian-ghost
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page
+  ne dit l'espèce)
+- **Non écrite : birds-eye-baby** (doublon évident de la fiche publiée bird-eye-baby : « Bird's Eye Baby » / « Birds Eye Baby », même
+  nom, un seul semencier propre au dossier, Chilibaron, plus Pepperworld non lue). Chilibaron dit annuum, 100 000 – 200 000 SHU,
+  30 – 50 cm, « abgeleitet aus der klassischen Bird's Eye » ; la fiche publiée dit frutescens (Tummelsta), 50 000 – 100 000 SHU,
+  40 – 60 cm : à verser dans bird-eye-baby par une session qui tient le référentiel
+- Doublons vérifiés : arrow-head (dossier de priorité 3, Bjarne's « Arrow head ») : même plante qu'arrowhead, page Bjarne's ajoutée à
+  market.suppliers d'arrowhead, nom non repris en alias (dossier propre) ; birds-eye-demon (dossier de priorité 3, Red Dragon « Birds Eye
+  Demon ») : même plante que bird-eye-demon, page Red Dragon ajoutée au marché, pas d'alias ; bode-amarelo et bode-roxa (dossiers de
+  priorité 3, formes de bode d'après leurs sources.md) : non aliasés, leurs pages Chilibaron et Gorol lues mais non utilisées ; bird-aji
+  (dossier propre) : Rühlemann's le donne comme synonyme de « Bolivian Wild », non repris ; boldog-whp : homonyme d'une autre plante
+  (non rouvert) ; bola contre cascabel : Tummelsta et Svenskafrön disent « Cascabel » le bola séché, Wikipédia dit « bola chili » le
+  cascabel frais ; fiche à part (dossier propre, décision du lot 20) avec related cascabel, doublon possible à trancher par une
+  session qui tient le référentiel
+- Méthode : vingt fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot23/pages, extracteur
+  des tableaux de Tummelsta et de Svenskafrön, tableaux « Mognadstid » / « Höjd » et en-têtes lus, SHU de texte et SHU de tableau dits
+  tous deux ; descriptions de Bjarne's lues dans la balise meta de la page) ; chaque texte relu contre ses pages après écriture, une
+  attribution corrigée (bode : peau fine, séché, fermenté). Consignes génériques écartées : gants, « creeping heat », serre conseillée,
+  « Besondere Ansprüche » de Chilibaron (banjarmasin, boldog, bonzi), le semis et la culture de ChiliLovers, de Svenskafrön, de Red
+  Dragon, les « faits amusants » de The Hippy Seed Company (la seule ligne « Cuba » est citée comme contradiction, pas comme fait),
+  l'avis de clients de Rühlemann's, le paragraphe générique de HR Seeds (« 58 à 100 jours »), l'échelle Scoville générique de Graines
+  Baumaux (2 200 000 SHU). Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché : common pour arrowhead,
+  bird-eye-demon et black-cuban (valeur du validateur), specialty pour les dix-sept autres
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : baumchili-rocoto (la page CoqHot « Baumchili Orange »
+  décrit une autre plante — annuum, États-Unis, fruits minces de 6 à 8 cm, 15 000 – 30 000 SHU — et sort du marché ; l'espèce pubescens
+  ne vient que de Plantura, Rühlemann's ne la dit pas ; un seul semencier), bode (cinq pages, deux formes, SHU de 20 000 à 75 000 dont
+  20 000 d'O Blog do Mestre en borne basse, hauteur 60 – 150 cm, origine et sens du nom contradictoires), bismarck (1 000 000 –
+  1 800 000 SHU, borne basse d'Ohio Peppers, page hors marché), banjarmasin (1 000 – 25 000 SHU, trois vendeurs qui se contredisent),
+  bangalore-torpedo (espèce annuum retenue d'après la catégorie de Red Dragon contre frutescens au titre de Bjarne's ; page Hippy
+  Seed introuvable), brazilian-ghost (forme Chocolate de Gorol 1 200 000 – 1 500 000 SHU, stabilité « unstable »), bola (doublon
+  possible de cascabel), boldog (50 SHU de Svenskafrön contre 2 000 de Chilibaron), bird-eye-demon (Bjarne's dit baccatum),
+  brasileiro-tres-lobos (20 000 au texte de Tummelsta contre 30 000 – 50 000 de Svenskafrön, 35 000 aux en-têtes)
+- Semenciers écartés : aucun du brouillon mécanique, hors baumchili-rocoto — coqhot (autre plante). Ajoutés à market.suppliers (pages
+  produit lues, hors relevé) : arrowhead — bjarnes ; bird-eye-demon — reddragon ; black-cuban — hippyseed
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - banjarmasin : HR Seeds ; bismarck : Ohio Peppers ; bode : O Blog do Mestre (Brésil) ; bola : Wikipédia (anglais, Cascabel chili) ;
+    boldog : Wikipédia (hongrois, désambiguïsation) ; baumchili-rocoto : Plantura ; arrowhead : Chili-Pepper.de (forum) ;
+    brasileiro-tres-lobos : Atlantic Pepper Seeds (pepperseeds.ca, page produit lue) ; black-hole-horizon, barak, bellaforma,
+    bird-eye-italico, bolivian-wild : aucune hors marché
+  - Lues et non utilisées : Tummelsta en finnois (brasileiro-tres-lobos, même texte que la page anglaise), Chilibaron « Bode Amarelo » et
+    Gorol « Bode Roxa » (dossiers propres), Wikipédia (anglais) Capsicum baccatum (bolivian-wild : article d'espèce)
+  - Non lues : The Hippy Seed Company « Bangalore Torpedo » (404 direct et par WebFetch, absente du plan du site, qui ne liste plus que
+    « Bangalore Whippet's Tail »), Instituto Brasil a Gosto (bode : 504 direct, par WebFetch et par Chrome), Pepperworld (bonzi,
+    birds-eye-baby : 403, défi Cloudflare par Chrome ; entrée de bonzi gardée au marché)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : arrowhead (Tummelsta et Svenskafrön :
+  700 000 – 900 000 au texte, 800 000 en-tête ; Svenskafrön attribue la sélection à Atlantic Pepper Seeds) ; bangalore-torpedo (Hippy
+  Seed 404 ; Red Dragon : 10 000 – 30 000 SHU, catégorie Annuum) ; banjarmasin (Chilibaron 5 000 – 15 000, Gorol 25 000 SHU, 12 – 15 cm,
+  50 – 90 cm, non 1 000 – 5 000 de HR Seeds seul) ; barak (Tummelsta 60 000 – 80 000 au texte, 70 000 en-tête) ; baumchili-rocoto
+  (Rühlemann's ne dit pas pubescens ; CoqHot « Orange » = autre plante) ; bode (O Blog do Mestre ne dit ni 60 % de la production ni
+  50 000 – 100 000 SHU mais environ 20 000 ; Brasil a Gosto non ouverte) ; boldog (Wikipédia hongrois : désambiguïsation, village de
+  Boldog dans le comitat de Heves, non de Pest ; Svenskafrön : 50 SHU, non 0 – 500) ; bolivian-wild (Rühlemann's ne dit ni Bolivie ni
+  forme sauvage : « Wildform » vient du nom ; Bjarne's : 150 cm) ; boule-de-feu (Graines Baumaux : 250 000 SHU, non 2 200 000, qui est
+  l'échelle générique ; les deux pages disent graines reproductibles, non F1) ; black-cuban (le sources.md dit Cuba, tiré d'un « fait
+  amusant » de Hippy Seed ; la page dit Mexique) ; bismarck (Peperhof 1 500 000 – 1 800 000, Ohio Peppers 1 000 000 – 1 499 999) ;
+  brasileiro-tres-lobos (Tummelsta ~20 000 au texte) ; black-hole-horizon (Svenskafrön 400 000 – 600 000) ; brazilian-ghost (Gorol
+  1 200 000 – 1 500 000, forme Chocolate)
+- Corrections apportées au brouillon mécanique : arrowhead (700 000 – 900 000 au texte de Tummelsta et de Svenskafrön, au lieu de
+  800 000 seul : force 4,5 inchangée) ; bangalore-torpedo (Red Dragon 10 000 – 30 000 ajouté : force 2,5 ; espèce annuum au lieu de
+  frutescens) ; banjarmasin (aucun SHU au brouillon : Chilibaron, Gorol, HR Seeds, force 1,5) ; barak (Svenskafrön 70 000 ajouté : force
+  3,5 inchangée) ; baumchili-rocoto (espèce pubescens à la place de annuum ; CoqHot écarté ; aucun SHU, pas de note de force) ;
+  bellaforma (Sea Spring 700 SHU : force 1) ; bird-eye-demon (Red Dragon 100 000 ajouté : force 3,5 inchangée) ; bird-eye-italico
+  (inchangée, force 3) ; bismarck (Peperhof 1 500 000 – 1 800 000 et Ohio Peppers : 1 000 000 – 1 800 000, force 5 ; espèce chinense
+  à la place de « <espèce> ») ; black-cuban (Hippy Seed 50 000 – 100 000 : force 3) ; black-hole-horizon (Svenskafrön 400 000 –
+  600 000 : force 4,5 inchangée) ; black-kathumby (espèce chinense d'après Red Dragon ; aucun SHU) ; bode (Tummelsta 25 000 –
+  35 000 de la forme Red au lieu de la forme Amarela, Svenskafrön, O Blog do Mestre : 20 000 – 75 000, force 2,5, au lieu de 3) ; bola
+  (Svenskafrön 1 000 – 8 000 ajouté : force 1,5 inchangée) ; boldog (Svenskafrön 50 SHU ajouté : 50 – 2 000, force 1 au lieu de 1,5) ;
+  bolivian-wild (aucun SHU : pas de note de force) ; bonzi (Chilibaron 30 000 – 50 000 : force 3) ; boule-de-feu (La Bonne Graine sans
+  chiffre, 250 000 de Baumaux : force 4 ; espèce chinense) ; brasileiro-tres-lobos (Tummelsta 20 000 et Svenskafrön 30 000 – 50 000 :
+  20 000 – 50 000, force 2,5 inchangée) ; brazilian-ghost (Gorol 1 200 000 – 1 500 000 ajouté : 800 000 – 1 500 000, force 4,5
+  inchangée)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes sont basis vendor, grade D
+- Fiches pauvres : bonzi (une seule page lue), bangalore-torpedo (deux pages, ni jours, ni goût détaillé), black-kathumby (deux pages
+  qui se contredisent sur la couleur mûre, aucun SHU), bolivian-wild (deux pages, aucun SHU, hauteur contradictoire), baumchili-rocoto
+  (un seul semencier, aucun SHU), bellaforma (deux pages, un seul chiffre de force)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : baumchili-rocoto → rocoto-manzano, rocoto-canario,
+  rocoto-de-seda ; bola → cascabel ; brazilian-ghost → bhut-jolokia, toutes existantes
+- Cas non tranchés : bangalore-torpedo — espèce annuum (Red Dragon, catégorie) contre frutescens (Bjarne's, titre) · baumchili-rocoto —
+  CoqHot, autre plante ou même nom ? · bode — origine (Recife, Brésil, région Nord), sens du nom (région de Bodó, chèvre, odeur),
+  hauteur 120 contre 60 – 90 contre 100 – 150 cm, SHU 25 000 – 35 000 / 50 000 – 75 000 / 20 000 · bola — doublon de cascabel ? ; paroi
+  mince (Tummelsta) contre épaisse (Svenskafrön) ; Espagne contre Mexique · black-cuban — Mexique contre Cuba · black-kathumby —
+  couleur mûre : noir et rouge (Red Dragon) contre jamais rouge (Passion Piment) · bird-eye-demon — annuum contre baccatum (Bjarne's) ·
+  bird-eye-italico — origine Éthiopie / Asie du Sud-Est contre Europe · boldog — village de Heves contre « région de Boldog » ·
+  bolivian-wild — 60 cm contre 150 cm · brazilian-ghost — rouge contre brun (Chocolate), 800 000 – 1 100 000 contre 1 200 000 –
+  1 500 000, « stabil » contre « légèrement instable » · bismarck — hauteur de plant (plus d'un mètre contre moins d'un mètre, Peperhof)
+  · boule-de-feu — F1 du relevé contre reproductible des deux pages (stability stable) · birds-eye-baby — doublon de bird-eye-baby, non
+  écrite
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 238 avertissements), lint, typecheck, 568 tests, refs, jetons et
+  build web (1 056 pages) verts ; E2E : 118 / 122 au premier passage (a11y de /fr/varietes/toutes, app-offline, captures, catalogue :
+  délais ou page détachée, charge de la machine), les quatre fichiers relancés une fois : 33 / 33 ; port 4321 libre avant le lancement,
+  aucun test ni aucune référence modifié
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 23 — 2026-11-20 — lot entier, livré (19 fiches)
+
+- **6 FAITS NON SOURCÉS et 16 ERREURS sur 20 fiches** (lot 22 : 8 et 7) ; 7 fiches sans faute de
+  fond. Hausse des erreurs de chiffres :
+  - « jusqu'à » pris pour borne : taille de bellaforma (« op til 6 cm ») et de banjarmasin (« up to
+    10 inches »), hauteur de black-cuban (« op til 90 cm ») ; l'en-tête de Gorol 10 000 – 30 000
+    remplacé par l'« environ 25 000 » de son texte (banjarmasin)
+  - base des jours de Tummelsta (« from transplanting ») dite « non dite » quatre fois
+    (black-hole-horizon, bola, bode, brasileiro-tres-lobos) ; jours du texte Amarela oubliés (bode)
+  - borne haute de Svenskafrön Amarela (75 000) absente de son vendorRanges (bode)
+- « stable » et « unstable » sans source de la variété : boule-de-feu (« semences reproductibles »
+  seulement), brazilian-ghost (l'instabilité de Gorol porte sur sa forme Chocolate) : « unknown »
+- Mots ajoutés retirés : « minces », « plein soleil », « vit plus de 15 ans » pour « peut vivre »,
+  « très difficiles », « presque en lanterne » prêté à Svenskafrön, « très apprécié » prêté à
+  Baumaux, usages « frais » ; résistance au froid « medium » tirée d'une phrase sans niveau
+- **bola non publiée, réunie dans cascabel** : Tummelsta et Svenskafrön « The variety is often
+  called "Cascabel" when dried », Wikipédia « Fresh cascabel … also known as bola chili ». Leurs
+  pages Bola, leurs chiffres (1 000 – 8 000 SHU, note inchangée), leur hauteur, leurs jours et
+  l'origine espagnole qu'elles disent (contre le Mexique de Wikipédia) sont dans cascabel ; la page
+  Red Dragon « Bola – Cascabel » (404) n'y est plus citée
+- Doublons de graphie versés : arrow-head → arrowhead, birds-eye-demon → bird-eye-demon,
+  birds-eye-baby → bird-eye-baby (les chiffres de Chilibaron, annuum 100 000 – 200 000, diffèrent de
+  la fiche publiée : à revoir lors d'un contrôle de bird-eye-baby)
+- E2E : 119 / 122 au passage complet (captures, app-offline, axe de /fr/varietes/toutes/ en
+  dépassement de délai), 17 / 17 relancés seuls ; même cas au rédacteur. La page « toutes » et le
+  précache grossissent à chaque lot : chantier à ouvrir si l'échec se répète en CI
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web verts
+- Progression : 452 fiches publiées
+- Arrêt : non ; le lot 23 est complet

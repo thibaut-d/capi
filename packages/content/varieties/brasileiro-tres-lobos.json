@@ -1,0 +1,219 @@
+{
+  "id": "brasileiro-tres-lobos",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Brasileiro Tres Lobos",
+    "en": "Brasileiro Tres Lobos"
+  },
+  "subtitle": {
+    "fr": "Un baccatum brésilien aux fruits jaunes à trois lobes"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Fruits jaunes à trois lobes (Tummelsta Chili, Svenskafrön), presque en lanterne selon Tummelsta Chili"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 20 000 SHU au texte de Tummelsta Chili ; 30 000 – 50 000 au texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; l'en-tête de Tummelsta Chili et le tableau de Svenskafrön notent 35 000 SHU ; Atlantic Pepper Seeds : environ 20 000 SHU (« 20,000 +/- »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 150 – 180 cm au tableau ; Tummelsta Chili : 180 – 200 cm au texte ; Atlantic Pepper Seeds : plus de 6 pieds ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune chaud (Tummelsta Chili) ; jaune (Svenskafrön, Atlantic Pepper Seeds)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Trois lobes ou côtés, presque en lanterne, dressés (Tummelsta Chili) ; « treflikiga », à trois lobes (Svenskafrön)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et agréable (Tummelsta Chili) ; fruitée, nuances complexes (Svenskafrön) ; très bon goût (Atlantic Pepper Seeds)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, ragoûts, salades, salsas, poudre séchée (Tummelsta Chili) ; frais en salade, en sauces, ou séché en poudre (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "fresh",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 90 – 120 jours au tableau, 100 – 120 jours après repiquage au texte ; Svenskafrön : 90 – 120 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Tummelsta Chili, Svenskafrön, Atlantic Pepper Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "« Brasileiro » : brésilien ; « Tres Lobos » : trois lobes, d'après la forme du fruit (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Rendement très élevé (Tummelsta Chili, Atlantic Pepper Seeds) ; Atlantic Pepper Seeds la dit parmi les plus hautes des baccatum, qui pousse vite. Tummelsta Chili la dit l'une des plus faciles dans son texte, mais note le niveau « Medium » à son en-tête ; Svenskafrön note « Medel »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/brasileiro-tres-lobos-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/brasileiro-tres-lobos/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            20000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Brasileiro Tres Lobos (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/brasileiro-tres-lobos-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brasileiro Tres Lobos (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/brasileiro-tres-lobos/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brasileiro Tres Lobos (Atlantic Pepper Seeds)",
+      "url": "https://pepperseeds.ca/index.php?product_id=180&route=product%2Fproduct",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste.aromas",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "bangalore-torpedo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bangalore Torpedo",
+    "en": "Bangalore Torpedo"
+  },
+  "subtitle": {
+    "fr": "Un piment long et touffu, à la chaleur modérée"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante large et touffue, très chargée en fruits longs (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU chez Red Dragon Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's note la force 5 sans échelle ni chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Large et touffue (Bjarne's)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge (Bjarne's) ; cueillis verts ou rouges (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 12 cm (Bjarne's) ; 4 à 6 pouces de long (Red Dragon Seeds)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Bjarne's : 10 à 12 cm ; Red Dragon Seeds : 4 à 6 pouces, soit environ 10 à 15 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Mince et allongée, en forme de torpille (Red Dragon Seeds)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée à élevée (Red Dragon Seeds) ; « pas si forte » (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salades (Bjarne's) ; cuisines indienne et d'Asie du Sud-Est (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Espèce annuum selon la catégorie de Red Dragon Seeds, frutescens selon le titre de Bjarne's. Bjarne's note la force 5, Red Dragon Seeds 10 000 – 30 000 SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/bangalore-torpedo-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bangalore-torpedo-c-frutescens",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bangalore Torpedo Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/bangalore-torpedo-chilli-seeds/",
+      "supports": [
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bangalore Torpedo - C. frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bangalore-torpedo-c-frutescens",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

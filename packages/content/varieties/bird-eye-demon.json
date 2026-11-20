@@ -1,0 +1,240 @@
+{
+  "id": "bird-eye-demon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bird Eye Demon",
+    "en": "Bird Eye Demon"
+  },
+  "subtitle": {
+    "fr": "Un bird's eye compact, sélectionné pour la force"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Bird's eye compact, sélectionné pour sa force et la culture en pot (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 100 000 SHU chez ChiliLovers ; environ 100 000 chez Red Dragon Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers l'intitule « uppskattad scovillestyrka » (force estimée) ; Bjarne's dit « jusqu'à 100 000 SCU », sans borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : 40 – 60 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante et dense (ChiliLovers) ; compacte, port bas (Red Dragon Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (ChiliLovers) ; rouges, d'abord verts (Red Dragon Seeds) ; du vert-orange au rouge (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 à 4 cm (ChiliLovers)"
+      },
+      "range": [
+        2,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : environ 2 à 4 cm ; Red Dragon Seeds dit seulement « miniature » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, coniques, dressés vers le haut (ChiliLovers) ; ronds à allongés (Bjarne's)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaude, intense, un peu acidulée, caractère « thaï » (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Wok, sauces fortes, marinades, poudre séchée (ChiliLovers)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive, fruits serrés sur le plant (ChiliLovers) ; abondance de fruits (Red Dragon Seeds)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pour les pots, les bordures et le patio (Red Dragon Seeds) ; sélectionnée pour la culture en pot (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Supporte mieux le frais que beaucoup de piments forts (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Demon » : petite mais « livsfarlig », dangereuse (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers la dit sélectionnée à partir des bird's eye traditionnels de la cuisine asiatique. Espèce annuum selon ChiliLovers et la catégorie de Red Dragon Seeds, baccatum selon Bjarne's, qui la dit aussi très proche du tepin et note la force 9. Red Dragon Seeds : graines assez difficiles à extraire, car minuscules."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/bird-eye-demon-2/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 13
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/birds-eye-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bird-eye-demon-chilli",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        80000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            80000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            100000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bird Eye Demon (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/bird-eye-demon-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Birds Eye Demon (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/birds-eye-chilli-seeds/",
+      "supports": [
+        "plant.habit",
+        "fruit.color",
+        "strengths",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Bird Eye Demon - C.baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bird-eye-demon-chilli",
+      "supports": [
+        "fruit",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
