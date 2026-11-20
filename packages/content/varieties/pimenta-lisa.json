@@ -1,0 +1,285 @@
+{
+  "id": "pimenta-lisa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta Lisa",
+    "en": "Pimenta Lisa"
+  },
+  "subtitle": {
+    "fr": "Un croisement néerlandais à fruits marbrés"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits violets virant au crème, marbrés de pourpre ou de violet (CoqHot, UK Chilli Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pimenta Lisa F6"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "125 000 – 325 000 SHU annoncés (CoqHot : 150 000 à 300 000 ; Peperhof : 125 000 – 325 000 ; UK Chilli Seeds : « autour de 150 000 selon certains relevés »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; UK Chilli Seeds (page hors fournisseurs) : environ 150 000, et plusieurs cultivateurs diraient la chaleur plus forte ; The Chilli Pepper Company ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : 90 à 120 cm ; Peperhof : « grand (+1 mètre) » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson compact (CoqHot)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé, puis blanc rosé (The Chilli Pepper Company) ; vert ou pourpre, puis crème à rose-pêche (CoqHot) ; vert, violet foncé presque noir, puis blanc crème marbré de violet (UK Chilli Seeds)"
+      },
+      "tags": [
+        "purple",
+        "peach",
+        "white"
+      ],
+      "sequence": [
+        "purple",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 8 cm"
+      },
+      "range": [
+        3,
+        8
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : 6 à 8 cm en moyenne ; UK Chilli Seeds : environ 3 à 5 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et légèrement floral, pointe d'acidité qui évoque certains habaneros (CoqHot) ; fruité-aromatique (The Chilli Pepper Company) ; fruité, avec des notes tropicales et un peu d'agrumes (UK Chilli Seeds)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "tropical",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte vite sur le palais (UK Chilli Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauce, petites portions hachées, séché et réduit en poudre (CoqHot) ; sauces, pâtes de piment, poudres séchées (UK Chilli Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Beaucoup de fruits (Bjarne's, UK Chilli Seeds)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits marbrés, très décoratifs (CoqHot)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Feuillage sombre (Bjarne's) ; nuancé de violet (CoqHot)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arômes fruités sous la chaleur (CoqHot, UK Chilli Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pays-Bas (CoqHot, The Chilli Pepper Company, UK Chilli Seeds) ; croisement Pimenta da Neyde × Bhut Jolokia selon Peperhof, Bjarne's et UK Chilli Seeds, Pimenta da Neyde × Habanero selon CoqHot, Pimenta da Neyde × Bhut Jolokia/Habanero selon The Chilli Pepper Company"
+    },
+    "breeder": {
+      "fr": "Stefan van Gelder (CoqHot, Bjarne's, The Chilli Pepper Company, UK Chilli Seeds)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/pimenta-lisa/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 11
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-pimenta-lisa/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pimenta-lisa-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/pimenta-lisa-f6-c-chinense",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        125000,
+        325000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            150000,
+            300000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            125000,
+            325000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Lisa Chilli Seeds (The Chilli Pepper Company)",
+      "url": "https://www.chileseeds.co.uk/shop/pimenta-lisa-chilli-seeds/",
+      "supports": [
+        "identity",
+        "fruit.color",
+        "taste.aromas",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Pimenta Lisa Chilli Pepper (UK Chilli Seeds)",
+      "url": "https://www.ukchilliseeds.co.uk/Pimenta-Lisa-Chilli-Pepper",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pimenta Lisa (CoqHot)",
+      "url": "https://www.coqhot.com/shop/pimenta-lisa/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pimenta Lisa F6 - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/pimenta-lisa-f6-c-chinense",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Pimenta Lisa (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-pimenta-lisa/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pimenta Lisa Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pimenta-lisa-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

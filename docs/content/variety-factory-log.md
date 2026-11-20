@@ -1393,3 +1393,131 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Progression validée : priorité 1, 261 / 382 fiches (243 après le lot 12, moins Chi-Chien réunie à
   Facing Heaven, plus les 19 du lot) ; 271 fiches publiées en tout
 - Arrêt : non ; le lot 13 est complet (19 fiches)
+
+## Lot 14 — 2026-11-20 — priorité 1
+
+- Fiches (20) : pimenta-lisa, piquillo, puerto-rican, puma-bbg, purple-flash, rocoto-arequipa, rocoto-oculto-clef,
+  scarlet-lantern-peru, tequila, thors-thunderbolt, thunderstorm, uchu, white-moruga, yaki-blue-fawn, yellow-bumpy,
+  zou-pi, 7-pot-lava, 7-pot-rennie, aji-cacho-de-cabra, aji-cochabamba
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée au lot 13, laissée en tête de file ;
+  `node scripts/variety-batches.mjs` la redonne encore)
+- Méthode : cinq fiches par rédacteur en parallèle (quatre rédacteurs), chaque texte descriptif avec sa citation en
+  commentaire dans `tmp/lot14-data-*.mjs` (hors git) ; un mot sans citation n'est pas écrit. Attribution page par page
+  (Svenskafrön.se lu séparément de Tummelsta). Chaque chiffre de SHU d'une page lue est dans `vendorRanges` (semencier de
+  `market.suppliers`) ou cité au `why` / `caveat` (HR Seeds, Tyler Farms, PepperScale, Slow Food, WikiPepper, UK Chilli
+  Seeds, Planting Justice, Hippy Seed, Backyard Gardener, Super Hot Chiles) et compté dans la borne basse. Plages qui
+  combinent plusieurs pages : estimées `derived`. Aucune taille dans `highlights`. Aucune image.
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du § 3.2). À regarder
+  en premier : puerto-rican (hauteur de 30 à 150 cm et fruit de 2,5 à 6 cm selon les pages ; port « compact » Tummelsta
+  contre « buissonnant » HR Seeds et Gorol, étiquette `bushy` attribuée aux trois ; plage 90 000 – 425 000 lue sur HR
+  Seeds, force 3,5), purple-flash (le highlight « Nommé Texas Superstar en 2014 » repose sur le titre et l'URL de la page
+  Texas A&M AgriLife Today, WebFetch n'a pas cité la phrase ; `plant.decorative` 5), thors-thunderbolt (le brouillon disait
+  800 000 – 1 000 000 SHU, qu'aucune page ne dit ; `stability: selection`, F6, d'après Hippy Seed seul ; `potMinL` 15 L,
+  `potRecommendedL` 20 L et jours 100-130 d'après la seule page Peach de Peperhof), puma-bbg (force 4 lue sur 100 000, borne
+  basse du Lemon Puma BBG de Peperhof, forme jaune ; sans lui 300 000, force 4 aussi), 7-pot-lava (espèce tranchée page par
+  page : la page Tummelsta rangée sous `capsicum-baccatum/carolina-lava/` dit « Capsicum chinense » ; URL du semencier
+  remplacée par la page `capsicum-chinense/7-pot-lava/`), zou-pi (espèce chinense contre annuum chez CoqHot seul ; `perennial`
+  estimé `vendor` avec les deux avis), aji-cacho-de-cabra (SHU 1 000 – 30 000 : Chilibaron 15 000 – 30 000 contre 1 500 –
+  5 000), tequila (poivron doux : ni `scovilleShu` ni force, `bellPepper: true`), rocoto-arequipa (alias « Rocoto de la selva
+  Rojo Arequipa », titre Gorol)
+- Semenciers écartés (page ouverte, autre variété ou forme) : aucun. Gardés : puma-bbg — peperhof (page « Lemon Puma BBG »,
+  forme jaune, rangée en `forms`) ; tequila — kweek (description divergente : fruits verts à jaune-orangé, plants bas
+  jusqu'à 60 cm, dite aux faiblesses et à la couleur) ; 7-pot-lava — tummelsta (URL remplacée, voir plus haut). Écartée du
+  `sources.md` : white-moruga — Pepper Joe's (l'URL renvoie une page de collection sans fiche produit, non citée)
+- Pages ouvertes hors `market.suppliers` (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - pimenta-lisa : UK Chilli Seeds, The Chilli Pepper Company (chileseeds.co.uk, 403 en direct, lue par WebFetch)
+  - piquillo : Wikipédia (en), Bjarne's (page Sweet Pimientos)
+  - puerto-rican : HR Seeds ; Gorol par Chrome (le lien du semencier : 466 en direct)
+  - puma-bbg : aucune (Patrick's Pepper Patch en 404, SpiceQuest ne cite pas Puma BBG)
+  - purple-flash : Texas A&M AgriLife Today, PanAmerican Seed
+  - rocoto-arequipa : Fatalii Seeds (aucun SHU) ; Gorol par Chrome
+  - rocoto-oculto-clef : Fatalii Seeds, Planting Justice ; Gorol par Chrome
+  - scarlet-lantern-peru : HR Seeds
+  - tequila : Holmes Seed, Specialty Produce (lisible, le `sources.md` la disait en 403)
+  - thors-thunderbolt : Hippy Seed Company, page Peach de Peperhof
+  - thunderstorm : aucune
+  - uchu : HR Seeds, Tomatofifou ; Gorol par Chrome
+  - white-moruga : Tyler Farms
+  - yaki-blue-fawn : The Mojo Pepper, HR Seeds
+  - yellow-bumpy : aucune
+  - zou-pi : HR Seeds
+  - 7-pot-lava : pages Tummelsta et Svenskafrön (7 Pot Lava, Carolina Lava, 7 Pot Lava Yellow), Super Hot Chiles ; Scoville
+    Republic (timeout en direct, lue par Chrome : « Semi Stable Hybrid », 120-150 jours, Moruga Scorpion × 7 Pot Primo ;
+    non citée dans la fiche, `stability` laissée à `unknown`)
+  - 7-pot-rennie : WikiPepper
+  - aji-cacho-de-cabra : Slow Food (Arche du goût), PepperScale (le `sources.md` la disait non ouverte), Wikipédia (Merkén)
+  - aji-cochabamba : Backyard Gardener ; Peperhof (texte extrait vide, fiche technique lue en brut)
+  - Sans succès : aucune page ne reste illisible après essai (Gorol et Scoville Republic par scripts/fetch-with-chrome.mjs)
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` : pimenta-lisa (UK
+  Chilli Seeds ne dit plus « 4 pieds / 5-8 cm ») ; puma-bbg (« Pimenta Puma × 7 Pot BBG » : SpiceQuest ne cite pas Puma BBG,
+  Patrick's en 404 ; seul « croisement avec 7 Pot BBG » est dit par Tummelsta et Svenskafrön) ; purple-flash (chiffres
+  attribués à PanAmerican et Texas A&M différents de ceux relus ; « non recommandé pour manger » non retrouvé) ; tequila
+  (Specialty Produce lisible) ; thors-thunderbolt (« parent du Thunderstorm » non retrouvé dans les pages lues) ;
+  yaki-blue-fawn (« Enrico Lai » absent de la page Mojo Pepper : obtenteur non nommé) ; aji-cacho-de-cabra (PepperScale
+  ouverte)
+- Corrections apportées au brouillon mécanique : pimenta-lisa (Peperhof 125 000 – 325 000 ajouté, plage 125 000 – 325 000,
+  force 4 ; brouillon 150 000 – 300 000) ; piquillo (Sea Spring « approx. 170 SHU », plage 170, force 1, brouillon sans SHU) ;
+  puerto-rican (HR Seeds 90 000 – 425 000, force 3,5, brouillon sans SHU) ; puma-bbg (Tummelsta et Svenskafrön 300 000 –
+  500 000, Peperhof Lemon 100 000 – 350 000, plage 100 000 – 500 000, force 4 ; brouillon sans SHU) ; rocoto-arequipa (plage
+  30 000 – 100 000 sur quatre vendeurs, force 3) ; rocoto-oculto-clef (plage 30 000 – 120 000 sur quatre vendeurs, force 3,
+  brouillon sans SHU) ; scarlet-lantern-peru (plage 30 000 – 400 000, force 3) ; thors-thunderbolt (plage 100 000 – 500 000,
+  force 4 ; le brouillon disait 800 000 – 1 000 000) ; thunderstorm (Tummelsta 300 000 – 500 000 au lieu de la moyenne 400 000,
+  Svenskafrön ajouté, force 4) ; uchu (plage 7 000 – 30 000 au lieu de 10 000, force 2) ; white-moruga (1 000 000 – 1 900 000,
+  force 5) ; yaki-blue-fawn (150 000 – 600 000, force 4 ; forme « Yaki Red » du brouillon non retenue, aucune page lue ne la
+  donne) ; yellow-bumpy (80 000 – 130 000, Svenskafrön ajouté, force 3,5) ; zou-pi (espèce chinense au lieu de annuum, 5 000 –
+  30 000, force 2) ; 7-pot-lava (800 000 – 1 500 000, force 4,5) ; 7-pot-rennie (400 000 – 1 400 000, force 4,5 au lieu de 5) ;
+  aji-cacho-de-cabra (Chilibaron ajouté, plage 1 000 – 30 000, force 1,5) ; aji-cochabamba (Peperhof ajouté, plage 5 000 –
+  50 000, force 2). tequila : ni plage ni force (aucun SHU nulle part). Marché `common` pour les vingt fiches
+- Forces lues sur une fourchette non mesurée : aucune (toutes `basis: "vendor"`, grade D)
+- Fiches pauvres : pimenta-lisa (aucun trait), rocoto-oculto-clef (aucune force fiable, goût et jours d'un seul vendeur),
+  uchu (ni faiblesses ni origine du nom), 7-pot-rennie (modérée : ni taille de fruit ni hauteur hors 100 cm)
+- À relier (variante sans fiche parente) : aucune. `related` : thunderstorm → thors-thunderbolt (écrite dans ce lot),
+  thors-thunderbolt → pimenta-da-neyde, white-moruga → trinidad-moruga-scorpion, puerto-rican → bolivian-bumpy,
+  yaki-blue-fawn → bhut-jolokia et filius-blue
+- Doublons possibles, non fusionnés : **puma-bbg / pimenta-puma** (vérifié : variétés distinctes) ; **7-pot-lava /
+  carolina-lava** (déjà fusionné au `sources.md`, alias porté) ; **uchu / uchu-cream** (alias du dossier ; la forme « cream
+  red » est la couleur de base, donc un alias) ; **piquillo / sweet-pimientos** (alias du référentiel) ; **thunderstorm /
+  thors-thunderbolt** (deux fiches, deux lignées pour les pages lues) ; **tequila / tequila-sunrise** (« Tequila Sunrise » est
+  un piment orange d'après Specialty Produce, autre plante : les formes Bjarne's du relevé ne sont pas reprises)
+- Cas non tranchés : pimenta-lisa — parents Pimenta da Neyde × Bhut Jolokia (Peperhof, Bjarne's, UK Chilli Seeds) ou × Habanero
+  (CoqHot) ; fruit de 6 à 8 cm (CoqHot) contre 3 à 5 cm (UK Chilli Seeds) ; `stability` laissée à `unknown` (« F6 » seulement
+  dans un titre) · piquillo — chair épaisse (Sea Spring) contre mince (Willemse) ; amer cru (Sow Diverse) contre collation
+  fraîche (Bjarne's) ; origine Lodosa (Espagne) contre « Amérique du Sud » (Sow Diverse) · puerto-rican — hauteur de 30 à
+  150 cm, fruit de 2,5 à 6 cm, port compact ou buissonnant ; Gorol 200 000 – 300 000 en en-tête contre « environ 200 000 » ;
+  `stability` laissée à `unknown` malgré « open pollinated » (HR Seeds) · puma-bbg — Red Dragon range la page sous « Annuum »,
+  couleur rouge, contre chinense des trois autres pages ; parenté non écrite · purple-flash — fruit mûr noir-violet (Tummelsta,
+  Svenskafrön) contre rouge (Red Dragon, Texas A&M) · rocoto-arequipa — SHU en-tête 45 000 contre texte 30 000 – 60 000
+  (Tummelsta) ; paroi épaisse contre « plus mince que les autres rocotos » (Gorol) ; diamètre 7-9 cm (Gorol) contre « jusqu'à
+  5 cm » (South Devon) ; peu de fruits mais gros (Tummelsta) contre rendement énorme (Gorol) ; origine Arequipa ou marché de
+  Lima ; South Devon « hybride pas stable » dans un texte générique : `stability` laissée à `unknown` · rocoto-oculto-clef —
+  origine Chili, sélection CLEF (Chilibaron) contre origine inconnue (Gorol) ; orange partout mais « rouge » dans le texte de
+  Red Dragon ; hauteur 60 à 150 cm (Planting Justice : 15 pieds, écarté de la plage et dit au `why`) ; fruit rond (Chilibaron)
+  contre très tordu de 7 à 11 cm (Gorol) · scarlet-lantern-peru — SHU de 30 000 à 400 000 ; hauteur 50 à 137 cm ; jours 73 à
+  120, base non dite sauf Tummelsta ; couleurs blanc-violet-rouge contre violet-jaune-orangé-rouge ; Red Dragon décrit un
+  piment allongé, dressé, rouge (texte générique) · tequila — fruits verts à jaune-orangé, plants bas (Kweek) contre fruits
+  lilas, grands plants (Bjarne's) ; obtenteur non nommé, origine « non documentée » · thors-thunderbolt — parenté non
+  divulguée (Hippy Seed, CoqHot) contre Bhut Jolokia × Pimenta da Neyde (Peperhof Peach) ; violet puis pêche contre vert,
+  jaune, orange, rouge (Red Dragon) ; Peperhof « pas entièrement stable » contre F6 (Hippy Seed) · thunderstorm — fruit
+  blanc-violet (Tummelsta) contre crème marbré de violet (Red Dragon, ChiliLovers) · uchu — fruit jeune blanc, os ou crème
+  (Tomatofifou, HR Seeds, Victoriana) contre vert panaché (Gorol, Red Dragon) ; Bois Taillis « Baccatum vigoureux » dans son bloc
+  technique contre annuum dans son texte, annuum gardé (cinq pages) ; hauteur de 20 cm à moins d'un mètre ; jours 48 à 99+ (HR
+  Seeds, base non dite) · white-moruga — origine village de Moruga (Tummelsta, Svenskafrön) contre hybride de passionnés
+  (South Devon) contre croisement ou mutation inconnu (Tyler Farms) ; South Devon « peut ne pas être tout à fait stable » ;
+  fruit blanc, crème ou blanc-jaune · yaki-blue-fawn — couleur mûre rouge (Tummelsta, Svenskafrön), bleu-violet à reflets
+  orange (HR Seeds), crème-pêche ou fauve (Red Dragon), brun, violet ou bordeaux (Bjarne's) ; chaleur « modérée à modérément
+  forte » (Red Dragon, texte générique) · yellow-bumpy — fruits dressés (Tummelsta) contre pendus comme des boules de Noël (Sea
+  Spring) ; origine Bolivie (Tummelsta, Svenskafrön) seule · zou-pi — espèce annuum (CoqHot) contre chinense (Peperhof, Red
+  Dragon, HR Seeds), chinense gardé ; HR Seeds 5 000 – 10 000 mais « sweet, no heat » ; `perennial` vrai (HR Seeds) contre
+  annuel (Sow Diverse) · 7-pot-lava — origine Trinidad et Tobago (Tummelsta, Svenskafrön) ou Tennessee ; parents Moruga Scorpion
+  × 7 Pot Primo (Super Hot Chiles, Red Dragon, Scoville Republic) ou Red Moruga × 7 Pot Primo (Tummelsta, Svenskafrön Carolina
+  Lava) ; fruit de 4 à 6 cm ou de 2 à 3 cm ; Red Dragon « jusqu'à 1,4 million » ; `stability` : « Semi Stable Hybrid » (Scoville
+  Republic, page non citée dans la fiche) · 7-pot-rennie — origine du nom : Rennie « a identifié et diffusé » la forme chocolat
+  (Tummelsta) ou « aurait aidé à conserver la variété » (ChiliLovers) ; rouge ou brun selon la forme ; port compact (Tummelsta,
+  forme Chocolate) ou très ramifié (ChiliLovers) · aji-cacho-de-cabra — SHU 15 000 – 30 000 (Chilibaron) contre 1 500 – 5 000 ;
+  région Maule (Tummelsta) ou La Araucanía (Slow Food, qui ajoute le Pérou) · aji-cochabamba — SHU 5 000 – 10 000 (Tummelsta,
+  Svenskafrön) contre 10 000 – 50 000 (Peperhof) ; fruit rond de 2 à 3 cm (Tummelsta) contre pointu de 10 cm (Backyard
+  Gardener) ; centaines de fruits (Tummelsta) contre environ 40 (Backyard Gardener)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 426 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (732 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)

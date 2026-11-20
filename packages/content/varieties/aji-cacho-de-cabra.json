@@ -1,0 +1,365 @@
+{
+  "id": "aji-cacho-de-cabra",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají Cacho de Cabra",
+    "en": "Ají Cacho de Cabra"
+  },
+  "subtitle": {
+    "fr": "Piment traditionnel du Chili, dit « corne de chèvre »"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Inscrit à l'Arche du goût de Slow Food (Slow Food, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cacho de Cabra",
+    "Cacho de Venado"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 30 000 SHU annoncés (PepperScale 1 000 – 5 000 ; Tummelsta et Svenskafrön 1 500 – 5 000 ; Chilibaron 15 000 – 30 000)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et d'un site d'information, jamais mesurés ; Tummelsta et Svenskafrön donnent aussi 3 250 en moyenne dans leur en-tête ; PepperScale (page hors fournisseurs) 1 000 – 5 000, médiane 3 000 ; Chilibaron 15 000 – 30 000, très au-dessus des autres"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 60 à 80 cm ; Chilibaron : environ 70 à 100 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Robuste et compacte (Tummelsta) ; buissonnante (Chilibaron)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond (Tummelsta, Chilibaron, Slow Food, PepperScale)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 12 cm de long"
+      },
+      "range": [
+        5,
+        12
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta : 10 à 12 cm de long ; PepperScale : 2 à 4 pouces, soit 5 à 10 cm environ ; chiffres de vendeur et de site d'information, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long et courbé, en corne de chèvre (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; fin et pointu (Slow Food) ; pendant (Tummelsta)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux et fumé (Tummelsta, Svenskafrön) ; fruité et épicé (Chilibaron) ; sucré et fruité, notes d'agrumes, puis fumé et terreux (PepperScale)"
+      },
+      "tags": [
+        "earthy",
+        "smoky",
+        "fruity",
+        "sweet",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et franche, sans montée progressive (Tummelsta) ; assez piquant et aromatique (Slow Food)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Merkén, la poudre fumée chilienne (Tummelsta, Svenskafrön, PepperScale) ; frais, séché ou fumé, pâtes, sauces, marinades (Chilibaron) ; frais en sauces au Pérou (Slow Food)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : 75 à 90 jours après repiquage ; Svenskafrön : 75 à 90 jours, base non dite ; chiffres de vendeurs"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « medium cold tolerance », supporte les nuits fraîches mieux que le habanero ; annonce de vendeur, aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta, Svenskafrön) ; bon pour débuter (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Supporte mieux le froid que le habanero et les types tropicaux (Tummelsta)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Ne se trouve plus que sur les marchés locaux ; on lui préfère des variétés commerciales (Slow Food)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force annoncée de 1 000 à 5 000 SHU (Tummelsta, Svenskafrön, PepperScale), mais 15 000 à 30 000 selon Chilibaron"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Région d'origine contradictoire : Maule (Tummelsta) ou La Araucanía (Slow Food)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème à l'intérieur 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 18-27 °C, sans tapis chauffant (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Plante quand les nuits restent au-dessus de 10 °C (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Place ensoleillée et abritée, bien aérée (Tummelsta) ; terre riche et meuble (Chilibaron)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Chili, cultivé par les Mapuche : région du Maule (Tummelsta), La Araucanía (Slow Food) ; aussi côte nord du Pérou, département de Lambayeque (Slow Food)"
+    },
+    "nameOrigin": {
+      "fr": "« Corne de chèvre » en espagnol, d'après la forme du fruit (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; « corne de cerf » aussi (Slow Food)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/aji-cacho-de-cabra/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-cacho-de-cabra-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-cacho-de-cabra/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Cacho de Cabra (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/aji-cacho-de-cabra/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Cacho de Cabra (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-cacho-de-cabra/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Cacho de Cabra Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-cacho-de-cabra-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cacho de Cabra Chili — Ark of Taste (Slow Food)",
+      "url": "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/cacho-de-cabra-pepper/",
+      "supports": [
+        "aliases",
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "weaknesses",
+        "identity"
+      ]
+    },
+    {
+      "title": "Cacho de Cabra Guide: Heat, Flavor, Uses (PepperScale)",
+      "url": "https://pepperscale.com/cacho-de-cabra/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Merkén (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Merk%C3%A9n",
+      "supports": [
+        "taste.uses"
+      ]
+    }
+  ]
+}

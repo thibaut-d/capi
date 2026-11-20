@@ -1,0 +1,387 @@
+{
+  "id": "thors-thunderbolt",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thor's Thunderbolt",
+    "en": "Thor's Thunderbolt"
+  },
+  "subtitle": {
+    "fr": "Un chinense australien aux fruits en zigzag, violet puis pêche"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Créé dans le nord du Queensland par Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 500 000 SHU annoncés (CoqHot, Peperhof, Red Dragon Seeds, Alsagarden, Hippy Seed)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; CoqHot, Red Dragon Seeds, Alsagarden et Hippy Seed (page hors fournisseurs) 300 000 – 500 000 ; Peperhof 100 000 – 500 000 sur la page de la variété et 300 000 – 500 000 sur celle de la forme Peach ; la force se lit sur la borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : 60 à 100 cm ; Hippy Seed : environ 1 m ; Peperhof : plus d'un mètre, et 80 cm à 1,2 m en pot (page de la forme Peach) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante, tiges presque violettes (Hippy Seed) ; touffue, tiges violettes, feuilles vert foncé (CoqHot) ; buissons robustes (Red Dragon Seeds)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet profond, puis pêche chaud à reflets violets (Hippy Seed, CoqHot) ; violet, mauve, puis pêche (Alsagarden) ; vert ou violet foncé, puis saumon (Peperhof, forme Peach) ; vert, jaune, orange, puis rouge selon Red Dragon Seeds"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": [
+        "purple",
+        "peach"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En zigzag, comme un éclair (CoqHot) ; bords déchiquetés, bout effilé (Red Dragon Seeds) ; très ridé, tantôt rond et noueux, tantôt allongé et anguleux (Peperhof, forme Peach)"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement fruité (Hippy Seed, CoqHot) ; fruité et légèrement sucré, comme le Ghost (Alsagarden) ; fruité, légèrement floral, pointe d'agrume (Peperhof, forme Peach)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "floral",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur proche du Bhut Jolokia (CoqHot, Hippy Seed) ; parfois une courte note amère d'abord, puis la chaleur (Peperhof, forme Peach)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Poudre d'épices, sauces, ornement du jardin (CoqHot) ; sauces, salsas, plats épicés (Alsagarden) ; frais en petits morceaux, en sauce ou avec une viande grasse, congelé (Peperhof, forme Peach)"
+      },
+      "tags": [
+        "powder",
+        "sauce",
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        130
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof (page de la forme Peach) : « 100 tot 130 dagen na het uitplanten », donc après repiquage ; un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "potMinL": {
+      "value": 15,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof (page de la forme Peach) : « een pot van minstens 15 liter, liever 20 » ; vendeur, aucune mesure de rendement en pot"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        20,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof (page de la forme Peach) : « minstens 15 liter, liever 20 » ; vendeur, aucune mesure de rendement en pot"
+      }
+    },
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Alsagarden : « Type de plante Vivace » ; un seul vendeur, aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver, croissance vigoureuse (Hippy Seed, génération F6)"
+      }
+    },
+    {
+      "icon": "flower",
+      "text": {
+        "fr": "Port décoratif remarquable, tiges violettes (CoqHot)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Se prête bien à la poudre d'épices (Hippy Seed, CoqHot)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Pas entièrement stable : fruits ronds et noueux ou allongés et anguleux (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Récolte tardive, 100 à 130 jours après repiquage ; un été frais la repousse à l'automne (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Grand plant : pot de 15 litres au moins, avec un tuteur (Peperhof, forme Peach)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 26-30 °C, 7 à 14 jours, parfois plus (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Plante dehors après la dernière gelée, en plein soleil : il fait ressortir le violet (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Cueille le fruit saumon : vert ou violet, il n'a pas encore son goût (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Dès les premiers fruits, nourris chaque semaine avec un apport de potassium (Peperhof, forme Peach)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Nord du Queensland, Australie (Hippy Seed, CoqHot, Peperhof) ; parenté non divulguée selon Hippy Seed et CoqHot, croisement Bhut Jolokia × Pimenta da Neyde selon Peperhof (forme Peach)"
+    },
+    "nameOrigin": {
+      "fr": "Nommé d'après le dieu nordique Thor (Hippy Seed) ; les fruits en zigzag rappellent des éclairs (CoqHot)"
+    },
+    "breeder": {
+      "fr": "Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Thor's Thunderbolt Peach",
+      "color": "peach",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/thors-thunderbolt/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-thors-thunderbolt/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/thors-thunderbolt-chilli-seeds/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 52
+      },
+      {
+        "id": "alsagarden",
+        "role": "reseller",
+        "url": "https://www.alsagarden.com/boutique/piment-thors-thunderbolt-variete-rare-graines/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "generation": "F6"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            300000,
+            500000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            100000,
+            500000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            300000,
+            500000
+          ]
+        },
+        {
+          "supplierId": "alsagarden",
+          "range": [
+            300000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Thor's Thunderbolt (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/thors-thunderbolt/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "strengths",
+        "identity",
+        "market.stability",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thor's Thunderbolt Peach (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-thors-thunderbolt-peach/",
+      "supports": [
+        "forms",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Thors Thunderbolt, variété rare (Alsagarden)",
+      "url": "https://www.alsagarden.com/boutique/piment-thors-thunderbolt-variete-rare-graines/",
+      "supports": [
+        "subtitle",
+        "fruit.color",
+        "taste",
+        "traits.perennial",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thor's Thunderbolt (CoqHot)",
+      "url": "https://www.coqhot.com/shop/thors-thunderbolt/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thor's Thunderbolt (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-thors-thunderbolt/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Thor's Thunderbolt (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/thors-thunderbolt-chilli-seeds/",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}
