@@ -1,0 +1,380 @@
+{
+  "id": "dream-catcher",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dream Catcher",
+    "en": "Dream Catcher"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental aux feuilles panachées"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Ornementale, plus piquante que bien des ornementales (Tummelsta)"
+      }
+    }
+  ],
+  "aliases": [
+    "Dream Catcher Dwarf",
+    "Dream Catcher Hybrid"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Tummelsta (« 30,000-50,000 Scoville », « around 40,000 » sur la page Hybrid), Svenskafrön (« 30 000–50 000 Scoville », en-tête 40 000) et Red Dragon (« 30,000 – 50,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; trois vendeurs concordent ; Tummelsta écrit que la force varie d'un plant à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        60
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön, pages Dwarf : 30-40 cm ; Tummelsta et Svenskafrön, pages Hybrid : 40-60 cm ; Red Dragon : « compact », sans chiffre ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte (Red Dragon, Tummelsta)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage panaché blanc, vert et pourpre (Red Dragon, Tummelsta, Svenskafrön)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Lilas, puis pourpre, puis rouge (Red Dragon) ; pourpre, jaune, orange, puis rouge (Tummelsta, page Hybrid) ; pourpre, puis rouge intense (Tummelsta, page Dwarf)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm de long (Tummelsta, page Hybrid)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta, page Hybrid : « approximately 3-4 cm long » ; chiffre de vendeur, aucune mesure indépendante ; les autres pages ne donnent aucune taille"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fine, conique, effilée, dressée (Tummelsta, page Hybrid) ; petite et fine (Tummelsta, page Dwarf)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Tummelsta, Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, dès la première bouchée (Tummelsta)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, sauces, garniture, poudre, huile pimentée (Tummelsta, page Hybrid) ; ragoûts, pickles, plats asiatiques (Tummelsta, page Dwarf) ; salsa, frais (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "powder",
+        "oil",
+        "cooked",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        3,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta, page Dwarf : au moins 3-5 litres ; Tummelsta, page Hybrid : un pot de 5-10 litres suffit ; chiffres de vendeur, aucune observation de culture en pot"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta, page Hybrid : « low cold tolerance, so keep it protected from cold nights » ; affirmation de vendeur, aucune mesure"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits à plusieurs stades en même temps (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Fruits dressés, bien visibles sur les feuilles (Tummelsta)"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Facile (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante pour une si petite plante (Tummelsta, page Dwarf)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peu tolérante aux nuits froides (Tummelsta, page Hybrid)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force variable d'un plant à l'autre (Tummelsta, page Hybrid) ; la page Hybrid de Tummelsta parle d'hybride, la page Dwarf d'une sélection fixée à la F5 (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Feuillage qui peut devenir plus vert si la lumière manque (Tummelsta, page Dwarf)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Donne-lui beaucoup de lumière : la panachure se renforce (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre conseillée en climat frais pour la page Hybrid ; aucune pour la page Dwarf (Tummelsta)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Petits fruits entiers dans les ragoûts, ou hachés fin (Tummelsta, page Dwarf)"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "70 à 90 jours après repiquage selon la page Dwarf (Tummelsta) ; 90 à 120 jours depuis le semis selon la page Hybrid (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis selon Svenskafrön (page Dwarf) ; les autres pages ne disent rien de l'origine ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Les attrape-rêves amérindiens (Tummelsta, Svenskafrön)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Dream Catcher Dwarf",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/dream-catcher-hybrid/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/dream-catcher-hybrid/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/dream-catcher-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "generation": "F5"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dream Catcher Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/dream-catcher-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Dream Catcher Hybrid (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/dream-catcher-hybrid/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity.nameOrigin",
+        "aliases",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Dream Catcher Hybrid (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/dream-catcher-hybrid/",
+      "supports": [
+        "plant",
+        "fruit.shape",
+        "taste",
+        "strengths",
+        "identity.nameOrigin",
+        "aliases",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Dream Catcher Dwarf (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/dream-catcher-dwarf/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "market.stability",
+        "strengths",
+        "tips",
+        "forms",
+        "aliases",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Dream Catcher Dwarf (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/dream-catcher-dwarf/",
+      "supports": [
+        "plant.heightCm",
+        "market.stability",
+        "identity",
+        "forms",
+        "aliases"
+      ]
+    }
+  ]
+}

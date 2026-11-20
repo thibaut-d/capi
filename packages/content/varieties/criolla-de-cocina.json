@@ -1,0 +1,290 @@
+{
+  "id": "criolla-de-cocina",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Criolla de Cocina",
+    "en": "Criolla de Cocina"
+  },
+  "subtitle": {
+    "fr": "Un piment doux aux fruits ridés"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Sert à la salsa criolla campesina (EFN)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU annoncés par ChilliChump (« Scoville (SHU): 0–100 ») ; 0 par Gorol (« SHU: 0 ») ; 5 000 – 15 000 par Chilibaron (« ca. 5’000–15’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Chilibaron contredit les deux autres (et EFN, ChilliChump et Gorol la disent douce) ; la borne basse vient de ChilliChump et de Gorol"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 50-70 cm ; Gorol : 60-90 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante ; les trois autres pages ne donnent aucune hauteur"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante et robuste (Chilibaron) ; robuste et dense (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond (Chilibaron, ChilliChump) ; vert foncé, puis rouge foncé soutenu (Gorol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron) ; 4 pouces, soit environ 10 cm (Sow True Seed) ; jusqu'à 8-10 cm de large (Gorol)"
+      },
+      "range": [
+        4,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 4-6 cm de long ; Sow True Seed : « four inch », soit environ 10 cm ; Gorol : largeur jusqu'à 8-10 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante, les trois pages ne décrivent pas le même fruit"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridée, comme un habanero surdimensionné, parois minces (EFN) ; très ridée (Sow True Seed) ; formes variées (ChilliChump) ; en bloc, légèrement côtelée (Chilibaron) ; aplatie, à volants et lobes, paroi jusqu'à 5 mm (Gorol)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Chilibaron) ; goût sucré intense, arôme de poivron marqué (Gorol) ; saveur riche (Sow True Seed) ; saveur forte (EFN)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Peu ou pas de chaleur (ChilliChump) ; chaleur agréable (Chilibaron) ; très croquante et ferme (EFN)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa criolla campesina, avec poisson ou poulet grillé ou frit (EFN) ; rôtie, farcie, en sauce, frite, fraîche (ChilliChump) ; sauces, ragoûts, pickles (Chilibaron) ; salades (Gorol)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChilliChump : « Time to Fruit » 70 jours ; Sow True Seed : « Days to Harvest » 80 jours ; base non dite par les deux, les catalogues comptent d'ordinaire depuis le repiquage ; EFN, Chilibaron et Gorol ne donnent aucun nombre de jours"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive et précoce (ChilliChump)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Vigoureuse, bonne même au frais (ChilliChump)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Croquante, se garde au frigo (EFN)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Nicaragua selon EFN, ChilliChump et Sow True Seed ; Bolivie selon Gorol ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Gorol : le nom se traduit « poivron local pour la cuisine »"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/criolla-de-cocina/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/criolla-de-cocina-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/criolla-de-cocina",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chillichump",
+          "range": [
+            0,
+            100
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "'Criolla de Cocina' Sweet Pepper (Experimental Farm Network)",
+      "url": "https://store.experimentalfarmnetwork.org/products/criolla-de-cocina-pepper",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit.shape",
+        "taste",
+        "strengths",
+        "identity.origin",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Criolla de Cocina Sweet Pepper Seeds (Sow True Seed)",
+      "url": "https://sowtrueseed.com/products/sweet-pepper-criolla-de-cocina",
+      "supports": [
+        "fruit.sizeCm",
+        "fruit.shape",
+        "taste.aromas",
+        "traits.maturationDays",
+        "identity.origin"
+      ]
+    },
+    {
+      "title": "Criolla De Cocina (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/criolla-de-cocina/",
+      "supports": [
+        "subtitle",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Criolla de Cocina Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/criolla-de-cocina-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Criolla de Cocina - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/criolla-de-cocina",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

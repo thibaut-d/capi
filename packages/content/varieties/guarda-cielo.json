@@ -1,0 +1,257 @@
+{
+  "id": "guarda-cielo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Guarda Cielo",
+    "en": "Guarda Cielo"
+  },
+  "subtitle": {
+    "fr": "Un piment italien aux fruits dressés"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Ses fruits regardent le ciel (Chilibaron, ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piccante Guardacielo",
+    "Piccante Guarda Cielo"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "50 000 – 75 000 SHU annoncés par Chilibaron (« ca. 50’000–75’000 Scoville ») ; 20 000 – 30 000 par ChiliLovers (« Uppskattad scovillestyrka Ca 20 000 – 30 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers est plus bas que Chilibaron ; Bjarne's ne donne qu'un titre ; la borne basse vient de ChiliLovers ; ChiliLovers range la fiche en frutescens mais l'écrit annuum dans son texte, Chilibaron dit annuum"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 50-70 cm ; ChiliLovers : jusqu'à 80 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et buissonnante (Chilibaron) ; compacte, bien ramifiée (ChiliLovers)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décorative (Chilibaron, ChiliLovers)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, brun foncé, puis rouge vif (Chilibaron) ; vert, puis rouge (ChiliLovers)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "chocolate",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 4–6 cm lang » ; chiffre de vendeur, aucune mesure indépendante ; ChiliLovers dit « små till medelstora » (petits à moyens)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Dressée comme de petites flammes (Chilibaron) ; petite à moyenne, conique, en grappes dressées (ChiliLovers)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et marquée, légèrement fumée (Chilibaron) ; fruitée, sous-note poivrée (ChiliLovers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur moyenne à forte (Chilibaron) ; moyenne à forte (ChiliLovers : « medelstark »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Pâtes, pizza, antipasti, séchée ; fraîche, séchée ou en huile en Italie (Chilibaron) ; saucisses épicées, sauces, mélanges séchés, pickles, flocons (ChiliLovers)"
+      },
+      "tags": [
+        "cooked",
+        "drying",
+        "fresh",
+        "oil",
+        "sauce",
+        "pickles",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Très décorative (Chilibaron)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productive, bien ramifiée (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Facile à cultiver (ChiliLovers)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie : sorte traditionnelle (Chilibaron), populaire dans le sud du pays (ChiliLovers) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "« Regarde le ciel » : les fruits sont dressés (Chilibaron, ChiliLovers)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/guarda-cielo-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/piccante-guardacielo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/peber-piccante-guarda-cielo",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        75000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            75000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Guarda Cielo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/guarda-cielo-chilisamen-2/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piccante Guardacielo (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/piccante-guardacielo/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "aliases",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Peber, Piccante - Guarda Cielo (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/peber-piccante-guarda-cielo",
+      "supports": [
+        "aliases",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

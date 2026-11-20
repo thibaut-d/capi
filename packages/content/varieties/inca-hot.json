@@ -1,0 +1,224 @@
+{
+  "id": "inca-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Inca Hot",
+    "en": "Inca Hot"
+  },
+  "subtitle": {
+    "fr": "Un piment baccatum des Andes, jaune vif"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Un baccatum des Andes aux fruits jaune vif (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 – 100 000 SHU annoncés par Chilibaron (« ca. 70’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, lu sur la page de base ; la page ChiliLovers de la forme Red dit 30 000 – 50 000 et n'est pas comptée ; la page PepperScale du sources.md décrit l'Inca Red Drop (10 000 – 30 000), autre variété, et n'est pas reprise ; Bjarne's ne donne aucun chiffre ; baccatum selon Chilibaron, Bjarne's et le texte de ChiliLovers, catégorie annuum sur la page ChiliLovers"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : environ 70 à 90 cm ; la forme Red de ChiliLovers est plus basse, 40 à 60 cm"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Chilibaron) ; compacte et basse (ChiliLovers, forme Red)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif (Chilibaron) ; forme Red : vert, puis rouge profond (ChiliLovers)"
+      },
+      "tags": [
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée, légèrement courbe (Chilibaron) ; effilée (ChiliLovers, forme Red)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, légère note tropicale (Chilibaron) ; fruitée, légèrement acidulée (ChiliLovers, forme Red)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur forte (Chilibaron) ; beaucoup de goût en petite quantité (ChiliLovers, forme Red)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, sauces, dips, plats relevés (Chilibaron) ; salsas, sauces, pickles (ChiliLovers, forme Red)"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Chilibaron)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Floraison abondante, très décorative (ChiliLovers, forme Red)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Beaucoup de goût en petite quantité (ChiliLovers, forme Red)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Andes (Chilibaron) ; Pérou (ChiliLovers, forme Red) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après le territoire de l'Empire inca (ChiliLovers, forme Red)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Inca Hot Red",
+      "color": "red",
+      "suppliers": [
+        "chililovers"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/inca-hot-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/inca-hot-red/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/inca-hot-c-baccatum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            70000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Inca Hot Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/inca-hot-chilisamen-2/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Inca Hot Red (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/inca-hot-red/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "forms",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Inca Hot - C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/inca-hot-c-baccatum",
+      "supports": [
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

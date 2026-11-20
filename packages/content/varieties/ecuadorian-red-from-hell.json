@@ -1,0 +1,263 @@
+{
+  "id": "ecuadorian-red-from-hell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ecuadorian Red Pepper from Hell",
+    "en": "Ecuadorian Red Pepper from Hell"
+  },
+  "subtitle": {
+    "fr": "Un rocoto d'Équateur, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Parmi les plus fortes de son espèce (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Ecuadorian Red From Hell",
+    "Rocoto Ecuadorian Red Pepper from Hell",
+    "Ecuadorian Red Pepper for Hell",
+    "Ecuadorian Devil's Breath"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 150 000 SHU annoncés par Chilibaron (« ca. 100’000–150’000 Scoville ») ; 100 000 – 200 000 par Gorol (en-tête de la page ; le texte de la même page dit « 100-150 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon ne donne aucun chiffre pour ce rocoto (son second paragraphe, qui décrit un type habanero de plus d'un million de SHU, n'est pas repris) ; Red Dragon range la page en catégorie Chinense / habanero et la décrit « habanero-type » ; Chilibaron et Gorol disent C. pubescens"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        180
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 100-150 cm ; Gorol : 1,5-1,8 m ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : couronne d'environ 1,5-2 m de diamètre ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Haut buisson (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Chilibaron) ; vert, puis rouge (Gorol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm (Chilibaron) ; 5 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+      },
+      "range": [
+        4,
+        7
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 4-6 cm ; Gorol : 5-7 cm de long ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rondelette, à paroi épaisse (Chilibaron) ; robuste, en forme de tonnelet à légèrement allongée (Gorol)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et juteux, typique du rocoto ; fruité tropical (Chilibaron) ; goût sucré et fruité, arôme épicé dense (Gorol)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Plus forte qu'un rocoto ou un manzano (Red Dragon) ; parmi les plus fortes de son espèce (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes, salsa rocoto, plats farcis, préparations fraîches (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement extrême (Gorol)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plants robustes (Chilibaron)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Le frais favorise floraison et nouaison (Chilibaron)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Équateur (Chilibaron, Gorol) ; Amérique du Sud selon Red Dragon ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Gorol : le nom vient de sa chaleur très agressive et unique"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocoto-ecuadorian-red-pepper-from-hell-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ecuadorian-devils-breath/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/ecuadorian-red-hell",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        100000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            150000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            100000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Ecuadorian Red Pepper from Hell Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocoto-ecuadorian-red-pepper-from-hell-chilisamen/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity.origin",
+        "aliases",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Ecuadorian Devil's Breath Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/ecuadorian-devils-breath/",
+      "supports": [
+        "taste.sensation",
+        "identity.origin",
+        "aliases",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ecuadorian Red Pepper from Hell (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/ecuadorian-red-hell",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

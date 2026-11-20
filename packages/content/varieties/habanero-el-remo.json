@@ -1,0 +1,288 @@
+{
+  "id": "habanero-el-remo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Habanero El Remo",
+    "en": "Habanero El Remo"
+  },
+  "subtitle": {
+    "fr": "Une variante douce de l'habanero, selon deux vendeurs"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Habanero à la chaleur presque retirée, selon Tummelsta et Svenskafrön"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "« about 100 Scoville » annoncés par Tummelsta et « omkring 100 SHU » par Svenskafrön ; 300 000 – 400 000 par Chilibaron (« ca. 300’000–400’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent : 100 SHU (Tummelsta, Svenskafrön, qui parlent d'une variante douce) contre 300 000 – 400 000 (Chilibaron, qui parle d'une habanero très forte) ; la borne basse vient de Tummelsta et de Svenskafrön"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 70-90 cm ; Tummelsta et Svenskafrön : 100-150 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif et chaud (Tummelsta) ; vert, orange, puis rouge intense (Chilibaron) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 cm (Tummelsta)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « approximately 5 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, en forme de lanterne, côtés ondulés, peau d'épaisseur moyenne (Tummelsta) ; paroi épaisse et brillante (Chilibaron) ; arrondie, légèrement côtelée (Chilibaron)"
+      },
+      "tags": [
+        "lantern",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, notes tropicales de mangue, d'abricot et d'agrumes (Tummelsta) ; fruitée, sucrée (Chilibaron) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur à peine perceptible selon Tummelsta et Svenskafrön ; « kräftig scharf » et « sehr feurig » selon Chilibaron"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salsas et salades, frite en snack, pickles, guacamole, salsas de fruits, fruits de mer (Tummelsta) ; frais, frite, pickles (Svenskafrön) ; sauces, marinades, chutneys, cuisine caribéenne (Chilibaron)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 70-90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Chilibaron ne donne aucun nombre de jours"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Facile (Svenskafrön) ; facile pour un chinense (Tummelsta)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Mûrit plus vite que bien des habaneros (Tummelsta)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Produit toute la saison (Tummelsta)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force contestée : 100 SHU selon deux vendeurs, 300 000 – 400 000 selon Chilibaron"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre plus fiable en région fraîche (Tummelsta)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tuteur utile quand le plant est chargé (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Habanero des Caraïbes (Chilibaron) ; variante douce obtenue par sélection d'après Tummelsta et Svenskafrön ; obtenteur et lieu non nommés"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/habanero-el-remo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/habanero-el-remo-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/habanero-el-remo/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100,
+        400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            100,
+            100
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100,
+            100
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            300000,
+            400000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Habanero El Remo (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/habanero-el-remo/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Habanero El Remo (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/habanero-el-remo/",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Habanero El Remo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/habanero-el-remo-chilisamen-2/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

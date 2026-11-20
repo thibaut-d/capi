@@ -1,0 +1,362 @@
+{
+  "id": "golden-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Golden Reaper",
+    "en": "Golden Reaper"
+  },
+  "subtitle": {
+    "fr": "Une variante dorée de la Carolina Reaper"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Plus fruité que bien des superhots (Tummelsta)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 800 000 en moyenne, pointes à 2 200 000 selon Tummelsta ; 1 400 000 – 2 200 000 selon Svenskafrön (en-tête 1 800 000) ; Gorol : 1 800 000 – 2 000 000 en en-tête et « 1,5-2 milionu SHU » dans le texte ; Reimer Seeds : 2 200 000 SHU (tableau de la page)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Reimer Seeds : 2 200 000 SHU (tableau de la page) ; les 1 641 183 SHU de la Carolina Reaper (Wikipédia) valent pour la variété rouge et ne sont pas comptés ; la borne basse vient de Svenskafrön"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 90-120 cm ; Reimer Seeds : 36-48 pouces (environ 91-122 cm) ; Gorol : 1-1,5 m ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : couronne d'un diamètre « obdobného » à la hauteur, soit 1-1,5 m ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Gros buisson (Tummelsta) ; buisson de taille moyenne (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, vert-jaune, puis jaune-orange (Tummelsta) ; jaune-orange (Svenskafrön) ; vert, puis jaune moutarde doré pâle (Reimer Seeds) ; vert clair, puis rouge très clair selon Gorol ; l'en-tête de la même page dit moutarde"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long (Tummelsta) ; 1 ¾ pouce sur 1 ¼ (Reimer Seeds) ; 4 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+      },
+      "range": [
+        4,
+        7
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta : 5-7 cm ; Reimer Seeds : 1 ¾ pouce (environ 4,4 cm) ; Gorol : 4-7 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongée, avec la queue typique des Reapers, peau d'épaisseur moyenne, surface ridée et bulleuse, fruits pendants (Tummelsta) ; ridée, pointue, chair mi-mince (Reimer Seeds) ; robuste, en tonnelet un peu allongé, très ridée, avec une queue (Gorol)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, aigre-douce, notes de fruits tropicaux (Tummelsta) ; notes de cerise et de chocolat (Svenskafrön) ; fruitée et sucrée (Reimer Seeds) ; goût terreux aux notes fruitées (Gorol)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "sweet",
+        "chocolate",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur sournoise qui monte et dure longtemps (Tummelsta, Svenskafrön) ; la chaleur arrive peu après la bouchée (Reimer Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, poudre (Tummelsta) ; jerky, sauces jerk, pickles, salsa, sauce forte, poudre d'assaisonnement (Reimer Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "pickles",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 100-120 jours, base non dite ; Reimer Seeds : « 110+ days », base non dite ; les catalogues comptent d'ordinaire depuis le repiquage"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « The plant has low cold tolerance » ; affirmation de vendeur, aucune mesure"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Bons rendements (Tummelsta, Reimer Seeds, Gorol)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Couleur dorée qui se remarque dans la serre (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Feuilles vert foncé, fleurs jaune crème (Reimer Seeds)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Stabilité contestée : pas encore stable selon Reimer Seeds, quasi stable selon Gorol"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Difficile : culture avancée (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peu tolérante au froid (Tummelsta)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Sème très tôt : la saison doit être très longue (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Tapis chauffant fortement conseillé à la germination (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre quand les nuits dépassent 12 °C, à l'endroit le plus chaud (Tummelsta)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Tuteure quand les fruits mûrissent (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Créée par Ed Currie, PuckerButt Pepper Company, Rock Hill, Caroline du Sud, selon Tummelsta et Svenskafrön ; apparue dans le jardin de Jeff Contoni comme variante hors-type de la Carolina Reaper selon Gorol ; « variety from North Carolina, USA » selon Reimer Seeds"
+    },
+    "nameOrigin": {
+      "fr": "Le nom dit la couleur jaune doré, qui la distingue de la Carolina Reaper rouge (Tummelsta)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/golden-reaper/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/golden-reaper/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/golden-reaper",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1800000,
+            2200000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1400000,
+            2200000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            1500000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Golden Reaper (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/golden-reaper/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Golden Reaper (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/golden-reaper/",
+      "supports": [
+        "subtitle",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Golden Reaper (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/golden-reaper",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.aromas",
+        "strengths",
+        "weaknesses",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Carolina Reaper Golden Pepper Seeds (Reimer Seeds)",
+      "url": "https://www.reimerseeds.com/carolina-reaper-golden-pepper-seeds",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "identity.origin",
+        "chili.species"
+      ]
+    }
+  ]
+}

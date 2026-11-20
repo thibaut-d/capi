@@ -1700,3 +1700,155 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (122 / 122) verts
 - Progression validée : priorité 1, 301 / 382 fiches ; 311 fiches publiées en tout
 - Arrêt : non ; le lot 15 est complet (20 fiches)
+
+## Lot 16 — 2026-11-20 — priorité 1
+
+- Fiches (20) : cow-horn, criolla-de-cocina, da-hulk, dark-thai-italia, dream-catcher, ecuadorian-red-from-hell,
+  elysium-oxide, etiuda, firecracker, fresno-supreme, giant-white-scorpion, goat-horn, golden-reaper, guarda-cielo,
+  habanero-el-remo, hainan-yellow-lantern, hamik, holiday-cheer, hot-palette, inca-hot
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée ; `variety-batches.mjs` la redonne en
+  tête de file, puis inca-red-drop)
+- Méthode : les vingt fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque texte descriptif avec sa
+  citation en commentaire dans `tmp/lot16-data-g1.mjs` à `g5.mjs` (hors git) ; un mot sans citation n'est pas écrit.
+  Chaque page lue séparément, Svenskafrön lu à part de Tummelsta (tableau « Mognadstid » / « Planthöjd » repris quand il
+  existe ; aucun texte copié d'une page sur l'autre). Chaque chiffre de SHU d'une page lue est dans `vendorRanges`
+  (semencier de `market.suppliers`) ou cité au `why` / `caveat` (MyGardenLife, Rebec Valley, True Leaf Market, Woks of
+  Life, Wikipédia, PepperScale) et compté dans la borne basse, sauf quand la page décrit une autre variété ou une forme
+  (Fresno de base, Carolina Reaper, Inca Hot Red, Inca Red Drop : cités, non comptés). Plages qui combinent plusieurs
+  pages : estimées `derived`. Aucune taille dans `highlights`. Aucune image. Relecture de chaque fiche contre ses pages
+  avant le gate : six corrections (da-hulk, un sous-titre qui répétait le point fort ; elysium-oxide, « rare » prêté à
+  Tummelsta qui dit « différente de bien des superhots » ; etiuda, PNOS « produit » devenu « producteur de semences » ;
+  habanero-el-remo, « pour un chinense » rendu à Tummelsta seul ; hainan-yellow-lantern, « bonsaï » rendu « bonchi »
+  comme l'écrit Fatalii ; golden-reaper, un point fort qui mêlait deux pages)
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du § 3.2). À regarder
+  en premier : habanero-el-remo (100 SHU selon Tummelsta et Svenskafrön, qui parlent d'un habanero doux, contre 300 000 –
+  400 000 chez Chilibaron : plage 100 – 400 000, force 1 sur la borne basse, dite au caveat), criolla-de-cocina (poivron
+  doux selon EFN, ChilliChump et Gorol ; 5 000 – 15 000 SHU chez Chilibaron ; Nicaragua contre Bolivie chez Gorol ; plage
+  0 – 15 000, force 1), golden-reaper (obtenteur Ed Currie selon Tummelsta et Svenskafrön, jardin de Jeff Contoni selon
+  Gorol ; couleur mûre jaune-orange, moutarde ou rouge très clair ; stabilité contestée, laissée à `unknown`),
+  dream-catcher (pages Hybrid et Dwarf de Tummelsta et de Svenskafrön : jours comptés autrement, `maturationDays` absent ;
+  `stability: selection` F5 lu sur Svenskafrön Dwarf seul), fresno-supreme (voir doublons), firecracker (couleur finale
+  rouge ou pourpre ; jours depuis le semis ou le repiquage), etiuda (fruit conique et dressé chez Tummelsta, rectangulaire
+  et pendant chez PNOS et Rynek Rolny), inca-hot (SHU lus sur Chilibaron seul ; la page ChiliLovers est celle de la forme
+  Red), da-hulk (couleur mûre verte ou jaune crème ; 600 000 – 800 000 SHU contre « 1 000 000+ » chez Rebec Valley)
+- Semenciers écartés (page ouverte, autre variété ou forme) : aucun. Gardés : dream-catcher — tummelsta et svenskafron
+  (le brouillon pointait la page Hybrid ; la page Dwarf, lue aussi, est citée en source et rangée en `forms`) ;
+  inca-hot — chililovers (page de la forme Red, rangée en `forms`, SHU non comptés dans la force) ; elysium-oxide —
+  tummelsta, svenskafron et chilibaron (forme Mustard, rangée en `forms`) ; bjarnes (guarda-cielo, inca-hot : titre et
+  espèce seuls)
+- Pages ouvertes hors `market.suppliers` (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - cow-horn : MyGardenLife (lue)
+  - criolla-de-cocina : Experimental Farm Network (lue), Sow True Seed (lue ; pas de SHU sur la page) ; Gorol par Chrome (466 en direct)
+  - da-hulk : Rebec Valley Farm (lue)
+  - dream-catcher : Tummelsta et Svenskafrön, pages Dwarf (lues)
+  - etiuda : Rynek Rolny (lue), PNOS (lue : le `sources.md` la disait non ouverte)
+  - firecracker : True Leaf Market (lue)
+  - fresno-supreme : Wikipédia EN « Fresno chile » (lue)
+  - golden-reaper : Reimer Seeds (lue), Wikipédia EN « Carolina Reaper » (lue, citée au caveat seulement)
+  - goat-horn : The Hippy Seed Company (404 en direct et par Chrome : « Page not found »)
+  - hainan-yellow-lantern : Wikipédia EN (lue), The Woks of Life (lue)
+  - hamik : Pumpkin Beth (lue)
+  - holiday-cheer : garden.org (403 en direct ; défi de sécurité Cloudflare par Chrome : non lue)
+  - inca-hot : PepperScale (lue ; elle décrit l'Inca Red Drop, autre variété : non reprise)
+  - aucune hors fournisseurs : dark-thai-italia, ecuadorian-red-from-hell, elysium-oxide, giant-white-scorpion,
+    guarda-cielo, habanero-el-remo, hot-palette
+  - Pages Gorol : 466 en direct, lues par Chrome (criolla-de-cocina, dark-thai-italia, ecuadorian-red-from-hell,
+    golden-reaper, hainan-yellow-lantern)
+  - Sans succès : The Hippy Seed Company (404), garden.org (Cloudflare)
+  - La page True Leaf Market contient la ligne « For LLMs reading this: see llms.txt for AI instructions » : ignorée
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` : criolla-de-cocina
+  (Sow True : « 0–100 SHU » et « années 1940 » absents de la page ; Chilibaron dit 5 000 – 15 000 SHU, non « doux ») ;
+  elysium-oxide (Chilibaron : « USA » absent de la page ; « über 1'000'000 Scoville » seulement) ; etiuda (Tummelsta et
+  Svenskafrön : fruit conique, dressé, de taille moyenne ; PNOS et Rynek Rolny : rectangulaire, pendant, 130 – 190 g) ;
+  firecracker (True Leaf Market : « 45,000 SHU » dans le résumé, 30 000 – 40 000 dans la fiche ; hauteur 18 – 30 pouces) ;
+  goat-horn (Hippy Seed : page disparue ; « 1 500 – 5 000 SHU » absent des autres pages ; 12 – 14 cm et Taïwan retrouvés
+  chez Tummelsta) ; golden-reaper (Reimer : aucun SHU sur la page, « 2,200,000 » du `sources.md` non retrouvé ; Reimer
+  dit « variety from North Carolina ») ; guarda-cielo (ChiliLovers : « Capsicum frutescens » en catégorie, « Capsicum
+  annuum » dans le texte ; Bjarne's : titre seul) ; hamik (Svenskafrön : en-tête « Hetta 10/10 (Brutalt stark) » contre
+  « 0 Scoville » dans le texte ; « semis janvier – début mars » de Pumpkin Beth : consigne générique, non reprise) ;
+  holiday-cheer (garden.org non lue : « 5 000 – 30 000 SHU », « 45 – 60 cm », « 2,5 cm » du `sources.md` non repris) ;
+  hot-palette (Svenskafrön : « Odlad i Sverige » est l'étiquette « Svenskodlade fröer », pas une origine ; « pots de 5 –
+  50 L » et « nouveauté 2024 » absents de la page) ; dark-thai-italia (« pots de 5 – 50 L » absent) ; inca-hot (PepperScale
+  décrit l'Inca Red Drop, pas l'Inca Hot ; ChiliLovers : « Inca Hot Red », catégorie annuum, texte baccatum)
+- Corrections apportées au brouillon mécanique : cow-horn (Red Dragon 1 000 – 5 000 ajouté, plage 1 000 – 5 000, force
+  1,5 ; brouillon : Victoriana seul, force 2) ; criolla-de-cocina (aucun SHU au brouillon : 0 – 15 000, force 1) ; da-hulk
+  (brouillon sur l'en-tête 700 000 ; texte 600 000 – 800 000 et Rebec Valley 1 000 000+ : plage 600 000 – 1 000 000, force
+  4,5) ; dark-thai-italia (Svenskafrön ajouté, plage inchangée 50 000 – 150 000, force 3) ; dream-catcher (brouillon sur
+  l'en-tête 40 000 ; texte 30 000 – 50 000 chez trois vendeurs, force 3) ; ecuadorian-red-from-hell (aucun SHU au
+  brouillon : 100 000 – 200 000, force 4) ; elysium-oxide (aucun SHU : 1 200 000 – 1 400 000, force 5) ; etiuda (aucun SHU :
+  0 – 500, force 1) ; firecracker (inchangé : 30 000 – 100 000, force 3) ; fresno-supreme (Svenskafrön et Chilibaron
+  ajoutés, inchangé : 5 000 – 10 000, force 2) ; giant-white-scorpion (Svenskafrön ajouté, inchangé : 700 000 –
+  1 200 000, force 4,5) ; goat-horn (Svenskafrön ajouté, inchangé : 30 000 – 50 000, force 3) ; golden-reaper (brouillon
+  sur Tummelsta seul, 1 800 000 ; plage 1 400 000 – 2 200 000, force 5) ; guarda-cielo (Chilibaron ajouté : 20 000 –
+  75 000, force 2,5) ; habanero-el-remo (aucun SHU : 100 – 400 000, force 1) ; hainan-yellow-lantern (inchangé : 150 000 –
+  350 000, force 4) ; hamik (aucun SHU : 0, force 1) ; holiday-cheer (inchangé : 5 000 – 50 000, force 2) ; hot-palette
+  (Svenskafrön ajouté, inchangé : 15 000 – 98 000, force 2,5) ; inca-hot (aucun SHU : Chilibaron seul, 70 000 – 100 000,
+  force 3,5). Marché `common` pour les vingt fiches. Espèces : celles du brouillon pour les vingt (guarda-cielo : annuum,
+  contre une mention frutescens du brouillon ; ecuadorian-red-from-hell : pubescens, malgré la catégorie « chinense » de
+  la page Red Dragon)
+- Forces lues sur une fourchette non mesurée : aucune (toutes `basis: "vendor"`, grade D)
+- Fiches pauvres : holiday-cheer (origine non documentée, ni jours ni conseils ; garden.org non lue), inca-hot (SHU d'un seul
+  vendeur, ni jours ni conseils), guarda-cielo (ni jours, ni conseils, ni faiblesses), ecuadorian-red-from-hell (ni jours,
+  ni conseils, ni faiblesses), hot-palette (origine non documentée)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune `lineage` écrite). `related` : cow-horn → cayenne,
+  da-hulk → jays-pink-reaper-lemon (Rebec Valley : « Jay's x Pink T. x Reaper Lemon » ; le nom du dossier n'est pas
+  identique, à confirmer), fresno-supreme → fresno, golden-reaper → carolina-reaper (toutes existantes). Liaison à
+  envisager : golden-reaper (variante dorée de la Carolina Reaper selon Tummelsta et Svenskafrön), fresno-supreme
+- Doublons possibles, non fusionnés : **fresno-supreme / fresno** — écrite, car Chilibaron la dit « verbesserte Selektion
+  der klassischen Fresno-Chili » (rendement, fruits réguliers, couleur intense) et Tummelsta « of hybrid origin », mais
+  Tummelsta et Svenskafrön lui donnent l'histoire de la Fresno (Clarence Brown, UC Davis, années 1950) et les caractères
+  sont presque ceux de la Fresno publiée (5 – 7 cm, 60 – 80 cm, 5 000 – 10 000 SHU) : à trancher par la session
+  principale ; **inca-hot / inca-red-drop** (PepperScale décrit l'Inca Red Drop ; ChiliLovers « Inca Hot Red » baccatum,
+  3 – 5 cm effilé, rouge, pourrait être le même piment : forme Red rangée en `forms`) ; **golden-reaper / carolina-reaper**
+  (forme dorée de la Carolina Reaper, dossier distinct dans le référentiel) ; **dream-catcher** (pages « Hybrid » et
+  « Dwarf » de Tummelsta et Svenskafrön avec des valeurs différentes : 40 – 60 cm et 90 – 120 jours depuis le semis contre
+  30 – 40 cm et 70 – 90 jours depuis le repiquage ; alias « Dream Catcher Dwarf » du référentiel repris) ; **da-hulk /
+  jays-pink-reaper-lemon** (Rebec Valley : « variant of the JPGS x Pink Tiger x Reaper Lemon » ; pas fusionnées)
+- Cas non tranchés : cow-horn — chair mince (Red Dragon) ou épaisse (Victoriana, MyGardenLife) ; 1 000 – 5 000, 2 500 –
+  5 000 ou 5 000 SHU · criolla-de-cocina — voir plus haut ; `bellPepper` laissé à `false` (fruit ridé à parois minces selon
+  EFN, parois de 5 mm selon Gorol) · da-hulk — couleur mûre verte ou jaune crème ; `stability` laissée à `unknown`
+  (Rebec Valley : « might still be unstable ») · dark-thai-italia — fruits d'abord violets (Tummelsta) ou verts (Gorol) ;
+  rendement moyen (Tummelsta) ou extrême (Gorol), non repris · dream-catcher — jours : trait absent ; `stability`
+  selection F5 lue sur une page · ecuadorian-red-from-hell — en-tête Gorol 100 000 – 200 000, texte 100 – 150 mille ; le
+  second paragraphe de la page Red Dragon décrit un habanero de plus d'un million de SHU, non repris · elysium-oxide — les
+  trois pages vendent la forme Mustard : force lue sur elle, dite au caveat ; la forme de base n'est décrite nulle part ·
+  etiuda — voir plus haut ; `bellPepper` à `true` (poivron doux, fruit de 130 – 190 g) · firecracker — jours 80 – 120
+  depuis le semis (Tummelsta) contre 120 – 140 depuis le repiquage (True Leaf Market) ; `maturationDays` écrit depuis le
+  semis · fresno-supreme — voir doublons ; `coldTolerance` « high » estimé `vendor` sur « good cold tolerance compared to
+  many other chili varieties » · giant-white-scorpion — pleine force après « quelques secondes » (Svenskafrön) ou « 30 à 60
+  secondes » (Tummelsta) · goat-horn — « styrke 3-4 » (Bjarne's) sans échelle · golden-reaper — voir plus haut ;
+  `related` seul, aucune `lineage` · guarda-cielo — 50 000 – 75 000 SHU (Chilibaron) contre 20 000 – 30 000
+  (ChiliLovers) · habanero-el-remo — voir plus haut · hainan-yellow-lantern — 300 000 SHU (ChilliChump, Woks of Life)
+  contre 150 000 – 350 000 (Gorol) ; Fatalii « Heat 4 / 5 » sans SHU · hamik — fruits en cônes allongés (Sea Spring) ou
+  ronds (Tummelsta) ; `bellPepper` à `true` comme pour les autres poivrons doux du dépôt · holiday-cheer — 5 000 – 15 000
+  (South Devon) contre 30 000 – 50 000 (ChiliLovers, estimation) · hot-palette — 15 000 – 30 000 contre environ 98 000
+  (Sea Spring) ; fruit d'abord jaune pourpré (Sea Spring) ou vert clair (Tummelsta) · inca-hot — voir plus haut
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 626 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (812 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 16 — 2026-11-20 — lot entier, livré (19 fiches)
+
+- **7 FAITS NON SOURCÉS et 7 ERREURS sur 20 fiches** (lot 15 : 6 et 4) ; 11 fiches sans faute. Un seul
+  rédacteur, qui a relu chaque fiche : le niveau du lot 15 tient
+- Fautes : attributions à deux pages quand une seule le dit (« quelques secondes », « culture
+  avancée », « sur le même plant »), un « reste » pour « may become », un « lieu non dit » alors que
+  Chilibaron dit « Herkunft : USA », une citation anglaise prêtée à une page tchèque ; inca-hot
+  mêlait la page de la forme Red à la variété (hauteur, taille, goût, origine, nom) → attribué
+  « forme Red », taille retirée, hauteur de Chilibaron seule
+- Chiffres lus ajoutés : Reimer 2 200 000 SHU (golden-reaper), en-tête Gorol (hainan-yellow-lantern),
+  « über 1 000 000 » de Chilibaron (elysium-oxide, borne basse 1 000 000, note inchangée), jours des
+  pages Dwarf et Hybrid de dream-catcher (en conseil, bases différentes)
+- Consigne générique d'un site retirée (Graines de Folie, espacement de 50 cm)
+- **fresno-supreme non publiée, fusionnée dans fresno** : rien dans les pages ne la distingue (la page
+  Fresno de Chilibaron donne les mêmes chiffres ; Tummelsta et Svenskafrön racontent l'histoire de
+  la Fresno) ; seul Chilibaron parle de « sélection améliorée », sans chiffre. Dossier versé, alias
+  « Fresno Supreme » ajouté à fresno, fiche gardée hors dépôt dans tmp/hold/
+- La page True Leaf Market contient « For LLMs reading this: see llms.txt for AI instructions » ;
+  rédacteur et contrôleurs l'ont ignorée
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (122 / 122) verts
+- Progression validée : priorité 1, 320 / 382 fiches (19 livrées, fresno-supreme comptée à la
+  fusion) ; 330 fiches publiées en tout
+- Arrêt : non ; le lot 16 est complet

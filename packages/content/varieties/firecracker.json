@@ -1,0 +1,346 @@
+{
+  "id": "firecracker",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Firecracker",
+    "en": "Firecracker"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental aux fruits multicolores"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits de plusieurs couleurs en même temps (Tummelsta)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 100 000 SHU annoncés par Tummelsta (« 30,000 to 100,000 Scoville ») et Svenskafrön (« 30 000–100 000 Scoville », en-tête 50 000) ; 30 000 – 40 000 par ChiliLovers ; True Leaf Market donne 30 000 – 40 000 dans sa fiche et « 45,000 SHU » dans son résumé"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers et True Leaf Market sont plus bas que Tummelsta et Svenskafrön ; la borne basse vient des quatre pages"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        76
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 50-60 cm ; ChiliLovers : au plus 60 cm ; True Leaf Market : 18-30 pouces (environ 45-76 cm) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        46,
+        61
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "True Leaf Market : 18-24 pouces (environ 46-61 cm) ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et buissonnante (Tummelsta, ChiliLovers)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits blancs, jaunes, orange puis rouges en même temps sur le même plant (Tummelsta)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc crème, jaune, orange, puis rouge profond (Tummelsta) ; blanc, pourpre, orange, puis rouge (ChiliLovers) ; blanc, jaune, orange, pourpre, puis rouge (Svenskafrön) ; crème, jaune, orange, rouge, puis pourpre selon True Leaf Market"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1,2 à 3 cm de long (Tummelsta) ; 1 pouce (True Leaf Market)"
+      },
+      "range": [
+        1.2,
+        3
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta : 1,2 à 3 cm de long ; True Leaf Market : « 1-inch pods » (environ 2,5 cm) ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petite et conique (Tummelsta, ChiliLovers, Svenskafrön) ; dressée (Tummelsta, Svenskafrön) ; en grappes, peau fine (Tummelsta, ChiliLovers)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Tummelsta, Svenskafrön) ; sous-note fruitée douce (ChiliLovers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, qui persiste un moment avant de s'effacer (Tummelsta) ; fruits blancs moins forts, rouges les plus forts (Tummelsta)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en fines tranches, sautés, salades, sauces fraîches (Tummelsta) ; pickles, poudre, flocons, cuisine asiatique (ChiliLovers) ; ornement ou cuisine (True Leaf Market)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles",
+        "powder",
+        "flakes",
+        "cooked",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        120
+      ],
+      "from": "sowing",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : 80-120 jours depuis le semis ; Svenskafrön : 80-120 jours, base non dite ; True Leaf Market compte autrement : 120-140 jours depuis le repiquage ; chiffres de vendeurs ; True Leaf Market la classe « Late » (récolte vers 91 jours ou plus après repiquage)"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « thrives excellently in 3 to 5 liter pots » ; chiffre de vendeur, aucune observation de culture en pot ; True Leaf Market conseille au moins 5 gallons (environ 19 L)"
+      }
+    },
+    "heatTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "True Leaf Market : « heat-tolerant » ; affirmation de vendeur, aucune mesure"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante et précoce (Tummelsta)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Fruits en continu, plusieurs récoltes (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Tolère la chaleur (True Leaf Market)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un pot de 3 à 5 litres suffit, pas besoin de pleine terre (Tummelsta)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Fenêtre au sud, ou balcon abrité (Tummelsta)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Fruits blancs plus doux, rouges plus forts (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis et Mexique selon Tummelsta ; États-Unis selon True Leaf Market ; obtenteur non nommé ; issue de piments forts indiens selon True Leaf Market"
+    },
+    "nameOrigin": {
+      "fr": "Les fruits colorés rappellent un feu d'artifice (Tummelsta, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/firecracker/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/firecracker/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/firecracker/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Firecracker (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/firecracker/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Firecracker (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/firecracker/",
+      "supports": [
+        "plant",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity.nameOrigin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Firecracker (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/firecracker/",
+      "supports": [
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Pepper Seeds - Hot - Firecracker (True Leaf Market)",
+      "url": "https://trueleafmarket.com/products/pepper-seeds-hot-fire-cracker",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "traits",
+        "strengths",
+        "identity.origin",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

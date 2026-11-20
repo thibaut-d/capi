@@ -1,0 +1,267 @@
+{
+  "id": "cow-horn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cow Horn",
+    "en": "Cow Horn"
+  },
+  "subtitle": {
+    "fr": "Un piment type cayenne, en forme de corne"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Une gousse en forme de corne de vache"
+      }
+    }
+  ],
+  "aliases": [
+    "Cowhorn"
+  ],
+  "related": [
+    "cayenne"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 5 000 SHU annoncés par Red Dragon (« typically ranges from 1,000 to 5,000 SHU ») ; 2 500 – 5 000 par Victoriana ; MyGardenLife donne 5 000 (« Scoville Heat Units rating of 5,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et d'une fiche de plante, jamais mesurés ; Bjarne's ne donne aucun chiffre (« middelstærk ») ; la borne basse vient de Red Dragon"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "MyGardenLife : 24-36 pouces (61-91 cm) ; Victoriana : environ 3 pieds (1 m) ; Bjarne's : « op til en meter » (jusqu'à un mètre) ; fourchette réunie, chiffres de vendeurs et d'une fiche de plante, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge (Victoriana) ; rouge vif à maturité (MyGardenLife) ; rouge vif ou rouge sombre à pleine maturité (Red Dragon) ; vert foncé selon Bjarne's"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "15 à 20 cm (Red Dragon, Victoriana, Bjarne's) ; 15 à 25 cm (MyGardenLife)"
+      },
+      "range": [
+        15,
+        25
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Red Dragon, Victoriana et Bjarne's : 15-20 cm ; MyGardenLife : 6-10 pouces (15-25 cm) ; fourchette réunie, chiffres de vendeurs et d'une fiche de plante, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longue et courbe (Red Dragon, MyGardenLife) ; peau lisse et brillante, chair mince (Red Dragon) ; peau parfois un peu ridée, chair épaisse (Victoriana) ; parois épaisses (MyGardenLife)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce selon Victoriana ; moyenne selon MyGardenLife et Bjarne's ; modérée selon Red Dragon"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchée et suspendue, friture, sauces (Victoriana) ; grillée, rôtie ou sautée, pickles, conserve, séchage, congélation (MyGardenLife)"
+      },
+      "tags": [
+        "drying",
+        "cooked",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Bjarne's : environ 75 jours ; MyGardenLife : 75-85 jours ; base non dite par les deux, les catalogues comptent d'ordinaire depuis le repiquage ; Victoriana et Red Dragon ne donnent aucun nombre de jours"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Belle séchée et suspendue (Victoriana)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Bonne en pickles (MyGardenLife)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Se grille, se rôtit ou se fait sauter (MyGardenLife)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique selon Victoriana ; Red Dragon la dit « heirloom » sans lieu ; les autres pages ne disent rien de l'origine ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Le nom dit la forme de corne de vache (Victoriana, MyGardenLife)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cow-horn-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cow-horn",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cow-Horn/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Pepper 'Cowhorn' (MyGardenLife)",
+      "url": "https://mygardenlife.com/plant-library/hot-pepper-cowhorn-capsicum-annuum",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity.nameOrigin",
+        "aliases",
+        "related",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cow horn Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cow-horn-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cow Horn Chilli Pepper Seed (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Cow-Horn/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "related",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cow Horn - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cow-horn",
+      "supports": [
+        "plant.heightCm",
+        "fruit.sizeCm",
+        "taste.sensation",
+        "traits.maturationDays",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
