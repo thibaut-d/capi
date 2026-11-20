@@ -1,0 +1,128 @@
+{
+  "id": "trinidad-bean",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        63.5,
+        63.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChilliChump : « Plant Height: Around 25 inches », soit 63,5 cm ; Bjarne's écrit « store vilde planter », sans chiffre ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert pâle à rouge vif (ChilliChump : « pale green to vibrant red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme de haricot, fruits pendants, à la chair d'épaisseur moyenne (ChilliChump : « bean-like shape », « pendant pods », « medium-thick flesh ») ; « på størrelse med og ligner en rød bønne » (Bjarne's)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur très aromatique et fruitée (Bjarne's : « aromatisk frugtagtig smag »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chair non croquante, plutôt comme une tomate bien mûre ; brûlure agréable mais brève, qui laisse un bon arrière-goût (Bjarne's : « kortvarig », « lækker eftersmag »)"
+      }
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Trinidad Bean",
+    "en": "Trinidad Bean"
+  },
+  "subtitle": {
+    "fr": "Un chinense de Trinidad aux fruits en forme de haricot"
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Fruits qui ressemblent à un haricot rouge (Bjarne's : « ligner en rød bønne » ; ChilliChump : « bean-like shape »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Trinidad (ChilliChump : « Origin: Trinidad »)"
+    }
+  },
+  "closing": {
+    "fr": "Aucun chiffre de SHU : « Very hot » chez ChilliChump, « Styrke ca 7 » chez Bjarne's. ChilliChump : maturité « Late season (over 90 days) », sans borne haute ni base dite ; rendement « prolific ». Bjarne's : « store vilde planter », là où ChilliChump donne environ 25 pouces."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/trinidad-bean/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/trinidad-bean-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Bean Seeds (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/trinidad-bean/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Trinidad Bean – C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/trinidad-bean-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

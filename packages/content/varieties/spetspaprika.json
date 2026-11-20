@@ -1,0 +1,215 @@
+{
+  "id": "spetspaprika",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 80-120 cm » ; Svenskafrön : « Planthöjd 80-120 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a highly decorative appearance »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un rouge vif à pleine maturité (Tummelsta Chili : « deep green to a beautiful, vibrant red ») ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 – 15 cm de long, 2 – 3 cm de diamètre au plus large (Tummelsta Chili : « 10-15 cm in length »)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « typically reaching 10-15 cm in length » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, en forme de corne, pointus, dressés vers le haut en grappes, à la peau d'épaisseur moyenne (Tummelsta Chili : « long and horn-shaped », « grow upward ») ; « spetsiga, hornliknande form » (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, rappelant le poivron doux avec une pointe de piquant (Tummelsta Chili : « reminiscent of sweet pepper ») ; profil fruité (Svenskafrön : « fruktiga smakprofilen »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades, sautés, sauces pour pâtes et plats de légumes (Tummelsta Chili) ; frais en salades, en sauces ou en épice douce du quotidien (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 80–100 days to maturity from transplanting » au texte et 80-100 jours à son tableau ; Svenskafrön : 80-100 dagar, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Spetspaprika",
+    "en": "Spetspaprika"
+  },
+  "subtitle": {
+    "fr": "Un annuum doux en corne, sélectionné pour les climats frais"
+  },
+  "highlights": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Sélectionné pour les climats nordiques (Tummelsta Chili : « cooler northern climates » ; Svenskafrön : « det nordiska klimatet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 500 SHU chez Tummelsta Chili (« 500–1,500 Scoville ») et chez Svenskafrön (« 500–1500 Scoville »), au texte de leurs pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 1 000 SHU (Tummelsta Chili à son résumé, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Suède (Svenskafrön : « en svensk paprikalantsort », « utvecklats för att passa det nordiska klimatet ») ; développé et sélectionné pour les climats nordiques frais (Tummelsta Chili)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom décrit la forme pointue, en corne, des fruits (Tummelsta Chili : « Pointed Pepper » ; Svenskafrön : « spetsiga, hornliknande form »)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/spetspaprika/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/spetspaprika/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            1500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            1500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Spetspaprika (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/spetspaprika/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Spetspaprika (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/spetspaprika/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "white-ufo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        75
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 60-75 cm » ; Svenskafrön : « Planthöjd 60-75 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, à croissance déterminée (Tummelsta Chili : « compact and reaches only 60-75 cm tall with a determinate growth habit »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a fascinating ornamental pepper »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à un beau blanc, voire jaune clair (Tummelsta Chili : « white to light yellow ») ; blanc ou jaune (Svenskafrön : « Vit/Gul »)"
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm de diamètre (Tummelsta Chili : « 2-3 cm in diameter »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « flat and disc-shaped, 2-3 cm in diameter » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Plats, en forme de disque, dressés vers le haut, à l'intérieur en étoile quand on les coupe en travers, à la peau fine (Tummelsta Chili : « flat and disc-shaped », « star-shaped interior ») ; « platta, diskformade frukten » (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et légèrement sucré (Tummelsta Chili : « sweet and mild flavor ») ; « Smakprofilen är söt » (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Aucun piquant (Tummelsta Chili : « completely without heat ») ; texture croquante grâce à la peau fine (Tummelsta Chili : « crispy texture »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en salades ou en garniture, aussi pour les boissons, les sandwichs et les antipasti ; fruits séchés pour des décorations (Tummelsta Chili) ; frais en salades ou en garniture décorative (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        110
+      ],
+      "from": "sowing",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Expect 90-110 days to maturity from sowing » ; Svenskafrön : 90-110 dagar, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "White UFO",
+    "en": "White UFO"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental blanc en forme de soucoupe, sans piquant"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits plats en forme de soucoupe volante, blancs à jaune clair (Tummelsta Chili) ; blancs ou jaunes (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 50 SHU chez Tummelsta Chili (« only 0-50 Scoville ») et chez Svenskafrön (« 0–50 Scoville »), au texte de leurs pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 25 SHU (Tummelsta Chili à son résumé, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Les fruits ressemblent à de petites soucoupes volantes (Tummelsta Chili : « small flying saucers » ; Svenskafrön : « flygande tefat »)"
+    }
+  },
+  "closing": {
+    "fr": "Aucune des deux pages ne la relie à Purple UFO (fiche publiée, 10 000 – 50 000 SHU) ; ici, 0 – 50 SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/white-ufo/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/white-ufo/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        50
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            50
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            50
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "White UFO (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/white-ufo/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "White UFO (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/white-ufo/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

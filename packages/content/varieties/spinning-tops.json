@@ -1,0 +1,214 @@
+{
+  "id": "spinning-tops",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 80 à 100 cm » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureuse et buissonnante (CoqHot : « vigoureuse, buissonnante »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "CoqHot : « une multitude de fruits très décoratifs »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune, à l'orange puis au rouge vif, parfois par des teintes intermédiaires marbrées (CoqHot) ; rouge à maturité (CoqHot, à son en-tête) ; petits fruits rouges (Bjarne's : « små røde frugter »)"
+      },
+      "tags": [
+        "red",
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 5 cm (CoqHot : « environ 3 à 5 cm ») ; Bjarne's écrit « op til 2 cm »"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Chaque fruit mesure environ 3 à 5 cm » ; Bjarne's écrit « Frugterne bliver op til 2 cm », sans borne basse ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Contours évasés et base étroite, rappelant des toupies (CoqHot ; Bjarne's : « ligner små snurretoppe »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et légèrement acidulée (CoqHot : « fruitée et légèrement acidulée »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chair fine et croquante (CoqHot : « chair fine et croquante »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, pickles, plats exotiques à relever (CoqHot)"
+      },
+      "tags": [
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Spinning Tops",
+    "en": "Spinning Tops"
+  },
+  "subtitle": {
+    "fr": "Un chinense décoratif aux fruits en toupie"
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Fruits en forme de toupie, très décoratifs (CoqHot : « rappellent des toupies »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 70 000 SHU chez CoqHot (« Échelle de Scoville : 30'000 – 70'000 SHU ») ; 50 000 SHU chez Bjarne's (« 50.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (CoqHot : « sélections artisanales en Amérique du Sud ») ; Brésil à l'en-tête de CoqHot"
+    },
+    "nameOrigin": {
+      "fr": "La forme des fruits, qui rappelle des toupies (CoqHot : « Son nom vient de la forme étonnante de ses fruits ») ; Bjarne's décrit des fruits qui « ligner små snurretoppe »"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's : plante « meget produktiv » portant un « væld af små røde frugter »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/spinning-tops/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 84
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/spinning-tops-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        30000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            70000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Spinning Tops (CoqHot)",
+      "url": "https://www.coqhot.com/shop/spinning-tops/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Spinning Tops - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/spinning-tops-c-chinense",
+      "supports": [
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

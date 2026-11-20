@@ -1,0 +1,221 @@
+{
+  "id": "trinidad-purple-coffee",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers.nu : « Plantstorlek 60–80 cm » ; Tomatofifou écrit « + or - 0.6m » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (ChiliLovers.nu : « Kompakt ») ; petit développement et port buissonnant (Tomatofifou : « bushy habit » ; Bjarne's : « En lille busket plante »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ChiliLovers.nu : « ett dekorativt tillskott i varje odling »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet-pourpre au blanc crème ou ivoire, puis à l'orange et enfin au rouge (Tomatofifou : « violet/purple, to white/ivory then orange » ; Bjarne's : « lilla til creme hvide over orange og tilsidst røde ») ; du lilas à la couleur café puis au rouge (ChiliLovers.nu : « lila till kaffe »)"
+      },
+      "tags": [
+        "purple",
+        "white",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "white",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 5 cm de long (ChiliLovers.nu : « 4–5 cm långa ») ; environ 5 cm de long et 2 cm de large (Tomatofifou : « about 5 cm long and 2 cm wide »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers.nu : « 4–5 cm långa » ; Tomatofifou : « about 5 cm long » ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques, dressés sur le plant (Bjarne's : « koniske opretvoksende ») ; tronconiques, port dressé (Tomatofifou : « frustoconical pod type ») ; légèrement effilés (ChiliLovers.nu : « lätt avsmalnande »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux à moyen, aux tons sucrés et à l'arôme net (ChiliLovers.nu : « sötaktiga toner och tydlig arom ») ; « Lidt sødlig » (Bjarne's)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas fraîches, conserves, pickles de fruits entiers, frais en salades ou haché en sauce (ChiliLovers.nu) ; plante d'ornement (Bjarne's : « pynte plante »)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Trinidad Purple Coffee",
+    "en": "Trinidad Purple Coffee"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental, du violet au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits dressés qui passent du violet au rouge (Tomatofifou, Bjarne's ; ChiliLovers : du lilas au rouge)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez ChiliLovers.nu (« Ca 30 000–50 000 SHU », « Uppskattad Scovillestyrka ») ; 50 000 – 100 000 SHU chez Tomatofifou (« 50k to 100K SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent d'un vendeur à l'autre ; Bjarne's écrit seulement « en smule styrke », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Trinidad supposée (ChiliLovers.nu : « Den tros ha sitt ursprung i Trinidad ») ; inconnue (Tomatofifou : « Unknow »)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom vient du jeu de couleurs, des fruits qui passent du lilas à la couleur café puis au rouge (ChiliLovers.nu)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers.nu écrit que la variété n'est « ännu inte helt stabiliserad » et la vend en graines « Öppet pollinerade » ; Tomatofifou la dit « Rare variety with an ornamental character » et à récolte « from mid-season »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/trinidad-purple-coffee/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 42
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/trinidad-purple-coffee-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Purple Coffee chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/trinidad-purple-coffee/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Trinidad Purple Coffee (Tomatofifou)",
+      "url": "https://www.tomatofifou.com/en/produit/trinidad-purple-coffee/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Trinidad Purple Coffee - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/trinidad-purple-coffee-c-annuum",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

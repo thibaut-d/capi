@@ -1,0 +1,187 @@
+{
+  "id": "volcan-de-teneguia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–100 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant (Chilibaron : « wachsen buschig »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge vif (Chilibaron : « von grün zu leuchtend rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 5 cm de long (Chilibaron : « 3–5 cm lang »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 3–5 cm lang » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Étroits et légèrement pointus, allongés (Chilibaron : « schmal, leicht spitz »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aromatique et piquant (Chilibaron : « fruchtig, aromatisch, scharf »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant agréablement persistant (Chilibaron : « angenehm lang anhaltende Schärfe »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, pâtes d'épices, chutneys et plats fruités et piquants (Chilibaron : « Saucen, Würzpasten, Chutneys »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Volcán de Teneguía",
+    "en": "Volcán de Teneguía"
+  },
+  "subtitle": {
+    "fr": "Un baccatum de La Palma, fruité et piquant"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Piment baccatum de La Palma, nommé d'après le volcan Teneguía (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Volcan de Teneguia"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 60 000 SHU chez Chilibaron (« ca. 30’000–60’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page de Pepperworld Hot Shop n'a pas pu être ouverte"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "La Palma, îles Canaries (Chilibaron : « Herkunft: La Palma (Kanarische Inseln) »)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après le volcan Teneguía, dont elle reflète le paysage ardent par son goût et sa couleur (Chilibaron : « Benannt nach dem Vulkan Teneguía »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Pepperworld Hot Shop n'a pas pu être ouverte (403) : rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/volcan-de-teneguia-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/volcan-de-teneguia-chilliseeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        60000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Volcán de Teneguía Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/volcan-de-teneguia-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

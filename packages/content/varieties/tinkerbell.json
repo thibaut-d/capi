@@ -1,0 +1,160 @@
+{
+  "id": "tinkerbell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Trois ou quatre ailes attachées au bas du fruit, d'allure vaguement de cloche ; chair croquante et assez épaisse (Sea Spring Seeds : « vaguely bell-like »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant concentré au cœur du fruit, ailes sans chaleur perceptible (Sea Spring Seeds : « the wings have no discernible heat at all »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade ou farci et cuit au four (Sea Spring Seeds : « raw in a salad or stuffed »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « Grow them either in the ground or large pots 10 to 15 litres » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Tinkerbell",
+    "en": "Tinkerbell"
+  },
+  "subtitle": {
+    "fr": "Un baccatum à ailes sous le fruit, de type Bishop's Crown"
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Trois ou quatre ailes sous le fruit, sans chaleur (Sea Spring Seeds : « 3 or 4 wings »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bishops-crown"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "Environ 13 000 SHU chez Sea Spring Seeds (« approx. 13,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la chaleur n'est pas répartie également : concentrée au cœur du fruit, les ailes sans chaleur perceptible"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles ; Sea Spring Seeds en a reçu les graines en 1999 d'un agronome italien (« originally sent to us by an Italian agronomist in 1999 »)."
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds : plants « very tall and undisciplined », qui donnent un bon nombre de fruits assez tard dans la saison, à planter avec beaucoup de place et un solide support ; fruits proches de Bishop's Crown ou Friar's Hat. La page de Chilibaron, sous le même nom, décrit un annuum doux de 100 – 500 SHU, de 40 – 60 cm, aux petits fruits ronds ou légèrement en cœur : on ne sait pas si c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/tinkerbell-chilli-seed/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 39
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        13000,
+        13000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            13000,
+            13000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tinkerbell chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/tinkerbell-chilli-seed/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "identity",
+        "closing",
+        "related",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Tinkerbell Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/tinkerbell-chilisamen-2/",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

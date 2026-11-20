@@ -3663,3 +3663,140 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122) verts
 - Progression : 622 fiches publiées
 - Arrêt : non ; le lot 30 est complet
+
+## Lot 31 — 2026-11-20 — priorité 2
+
+- Fiches écrites (26) : secret-potion, shabu-shabu, sili-a-top, sipka-zitronen, spetspaprika, spinning-tops, star-scream, starfire-purple, starrscream, stromboli,
+  sweet-apple-kambe, sweet-pickle, tekne-dolmasi, tiger-thunder, tinkerbell, tollis-sweet, trinidad-bean, trinidad-purple-coffee, turkish-flower, turtle-claw,
+  ukranian-sweet, vallero, volcan-de-teneguia, westlandse-lange-rode, white-ufo, why-not
+- **Non écrites : jays-chocolate-ghost-scorpion** et **goan-button** (consigne) ; **variegata-purpletiger**, doublon de purple-tiger ; **white-pineapple**, couleur blanche de
+  l'Aji Pineapple ; **sibirischer-hauspaprika**, aucune espèce lue (voir plus bas)
+- Doublons vérifiés : **variegata-purpletiger contre purple-tiger (publiée), non écrite** : Tummelsta écrit « Variegata, also known as Purple Tiger » et Svenskafrön « Variegata, även
+  känd som Purple Tiger eller Trifetti » ; aucune page ne distingue une sélection (5 000 – 10 000 SHU, 30 – 40 cm, 90 – 100 jours « from sowing », fruits de 2,5 × 1,3 cm, violet puis
+  rouge, feuillage panaché). À traiter par la session principale : alias « Variegata/PurpleTiger » et deux semenciers de plus (Tummelsta, Svenskafrön) au marché de purple-tiger.
+  **white-pineapple contre aji-pineapple (publiée), non écrite** : Tummelsta : « variant of the popular Aji Pineapple family », « unusual and sought-after », « the white color doesn't
+  affect the flavor, which is just as fruity and complex as its yellow relatives » ; Svenskafrön : « sällsynt vit variant av de populära ananaschilin från Peru » ; la seule différence
+  dite est la couleur (blanc au lieu de jaune) : une simple couleur est une forme (REDACTION § 3.10). À traiter par la session principale : forme « White Pineapple » de aji-pineapple
+  (Tummelsta 20 000 – 30 000 SHU, 80 – 120 cm, 90 – 150 jours, Pérou, baccatum ; Svenskafrön idem ; fruits blanc-violacé puis blanc) ou fiche à part avec lineage si une page la distingue.
+  star-scream contre starrscream : deux plantes (chinense de James Mallon, Jay's Red Ghost Scorpion × Yellow Carolina Reaper, selon HR Seeds et Bjarne's ; annuum de Khang Starr, KS Linzo
+  Chocolate × White Thai, selon Tummelsta et Svenskafrön) : ni graphies d'un même nom ni doublon. white-ufo contre purple-ufo et ufo-fluorescent : fiche à part (0 – 50 SHU, blanc ou
+  jaune ; Purple UFO 10 000 – 50 000 SHU, violet-noir ; aucune page ne les relie), sans related. tiger-thunder contre purple-tiger, pink-tiger, peach-tiger, mustard-tiger : croisement
+  de Jes Christensen (Purple Tiger × Thunder Mountain Longhorn), plante à part ; `related` purple-tiger et thunder-mountain-longhorn, parents dits par Tummelsta et Svenskafrön ; les
+  autres tigers ne sont pas cités. trinidad-purple-coffee : aucune fiche publiée de la lignée ; ChiliLovers la dit « ännu inte helt stabiliserad ». starfire-purple : « Starfire » (alias de
+  variety-ids) est une page de Red Dragon Seeds sans description (couleur « Yellow », catégorie Annuum) : on ne sait pas si c'est la plante de Fatalii, rien n'en est repris, retiré de
+  `market.suppliers` et dit au closing. spetspaprika : « poivron pointu » est un nom générique, mais Tummelsta et Svenskafrön décrivent un cultivar précis (500 – 1 500 SHU, 80 – 120 cm,
+  80 – 100 jours, sélection nordique) : fiche écrite. westlandse-lange-rode : Bjarne's (deux pages, la seconde « ØKO ») et Willemse décrivent un cultivar : fiche écrite, origine non documentée.
+  tinkerbell : deux plantes sous un même nom (Sea Spring : baccatum à 3 – 4 ailes sous le fruit, environ 13 000 SHU, graines reçues en 1999 d'un agronome italien ; Chilibaron : annuum
+  doux de 100 – 500 SHU, 40 – 60 cm, petits fruits ronds ou légèrement en cœur) ; la fiche suit Sea Spring seul (rang 39 de Sea Spring), Chilibaron est retiré de `market.suppliers` et dit au
+  closing : on ne sait pas si c'est la même plante, rien n'en est repris. tollis-sweet : « Tollis Sweet Italian » de Chilibaron (0 – 100 SHU, 12 – 15 cm, 70 – 90 cm, Italie) et « Tolli's
+  Sweet » de Semillas.de (aucun chiffre) lus comme le même nom (alias « Tollis Sweet Italian ») ; aucune page ne distingue. why-not : « WhyNot White » (alias) et « Whynot Peach » (forme
+  Peach) de Red Dragon Seeds, pages sans description. sweet-pickle : la page de Southern Exposure Seed Exchange du sources.md n'a pas pu être lue (contenu vide)
+- Méthode : vingt-six fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque fiche relue contre ses pages, mot à mot, avant le gate ; copies des pages dans
+  tmp/lot31/pages (extracteur du texte utile des pages, des tableaux de Tummelsta et de Svenskafrön : en-tête « Snabbfakta », tableau « Odlingsinformation », FAQ, texte) ; un script a de plus
+  vérifié que chaque citation entre « » figure dans une des pages copiées (corrections faites : « si fermano » devenu « si fermino », « op til ca 80. cm », « Auch für Kinder ist sie sehr
+  gut geeignet », « hotteste fersken farvede superhots », « Buenaventurense or Vallero » ; il reste 3 écarts qui ne sont que des entités HTML ou un signe de la page : « Puissance : 10 000 à
+  12 000 SHU » et « originaire d'équateur » (accents codés dans la page), « 28 - 30°C »). Base des jours : « from transplanting » dit par Tummelsta pour spetspaprika, tekne-dolmasi et
+  tiger-thunder ; « from sowing » dit par Tummelsta pour white-ufo (`sowing`) ; « after transplant » dit par Sandia Seed pour vallero (dans la plage) ; « après germination » dit par Inferno
+  Peppers pour sipka-zitronen et stromboli (aucun trait, dit au closing) ; « 85 to 100+ days » de HR Seeds sans base (star-scream : [85, 85], « 100+ » dit au why) ; base non dite ailleurs ;
+  Svenskafrön ne dit la base nulle part. Pour chaque parenthèse « (A, B) », le mot a été vérifié chez A et chez B, sinon « X (A) ; Y (B) ». Consignes génériques écartées : gants, « Greenhouse
+  cultivation », « sensitive to cold … above 15°C », « needs support », « a small amount goes a long way », « The heat is immediate » et « creeping heat » (sensation laissée absente pour
+  spetspaprika, starrscream, tiger-thunder, vallero, variegata), les semis et la culture de Tummelsta, de Svenskafrön, de ChiliLovers, de CoqHot, de Bjarne's (« Såvejledning », « Gode
+  tips », mois de semis), de Willemse (semis de février à avril, récolte d'août à novembre), de Chilibaron (« Besondere Ansprüche »), de Inferno Peppers (gants), de ChilliChump (« Seeds
+  Quality »), de Sea Spring (généralités sur les chilis). « 4+ feet » (star-scream), « 644,034+ » et « almeno 1 metro » (shabu-shabu), « op til ca 80. cm » (stromboli), « up to 2 cm » /
+  « op til 2 cm » (spinning-tops, Bjarne's, dit en note), « 100+ » (star-scream), « over 90 days » (trinidad-bean), « typisk 60–100 cm » gardé car donné comme plage par Bjarne's : aucune
+  borne dite ouverte, rien n'en fait une borne ; « Heat 2 / 5 », « Heat 5 / 5 », « Styrke 8/10 », « Styrke ca 7 », « Styrke ca 6 », « 6/10 » sans SHU : aucune plage ni force. Aucune
+  taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché : specialty pour les vingt-six (valeur du validateur). **Aucun heredoc.** Quatre commandes inertes lancées par
+  erreur : trois « cat > /dev/null </dev/null » (entrée vide, pas de heredoc, sans effet) et un « python3 -I -c "pass" » sans contenu. Aucun Chrome lancé, aucun serveur resté ouvert (port 4321
+  libre avant le lancement des tests E2E)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : shabu-shabu (Bjarne's « ca 600.000 », Victoriana « approximately 644,034+ » donné [644 034, 644 034],
+  Pepperfriends 644 034 – 800 000, plage 600 000 – 800 000 force 4,5 ; largeur 40 – 60 cm recopiée de Pepperfriends nue ; hauteur « almeno 1 metro » au closing ; origine Tengchong ou
+  Nagaland ; Pepperfriends traité comme source non vendeuse, basis vendor, grade D), star-scream (50 000 – 100 000 SHU d'un seul vendeur hors référentiel, HR Seeds, contre « super hot » de
+  Bjarne's et de Red Dragon : force 3,5 ; « 85 to 100+ days » [85, 85] ; couleur crème ou orangée / pêche / « Red » ; `related` jays-red-ghost-scorpion ; obtenteur James Mallon), spetspaprika
+  (500 – 1 500 SHU au texte, 1 000 au résumé et au tableau, 1 500 au brouillon ; force 1 ; nom générique), starrscream (nom « Starrscream Chocolate », alias retiré : doublon de l'id ;
+  50 000 – 100 000 ; Linzo contre Lizo ; aucun related), sipka-zitronen (Inferno 10 000 – 20 000 contre Bois Taillis 10 000 – 12 000 ; Bulgarie contre Équateur ; espèce annuum lue chez
+  Bois Taillis seul ; 4 – 6 cm contre 6 – 10 cm, plage dérivée 4 – 10 ; page de Bois Taillis absente du sources.md), stromboli (brouillon 25 000, page 14 000 – 25 000 ; « op til ca 80. cm »
+  non repris), tiger-thunder (10 000 – 40 000 des deux vendeurs, 25 000 aux en-têtes ; related purple-tiger et thunder-mountain-longhorn ; aucune stabilité), tinkerbell (deux plantes, Sea
+  Spring seul ; potRecommendedL 10 – 15 L de la phrase « large pots 10 to 15 litres » ; related bishops-crown), turtle-claw (`proprietary: true` et obtenteur Sea Spring d'après « A Sea Spring
+  Seeds variety » ; Sea Spring `breeder` au marché ; potRecommendedL 1 – 5 L ; alias « Finger Naga » ; related aribibi-gusano ; 9 × 38 mm lu en [3,8 ; 3,8]), trinidad-purple-coffee
+  (ChiliLovers 30 000 – 50 000 « Uppskattad », Tomatofifou 50 000 – 100 000, plage 30 000 – 100 000 force 3 ; ivoire chez Tomatofifou et Bjarne's contre « kaffe » chez ChiliLovers ;
+  stabilité unknown : « ännu inte helt stabiliserad » mais `selection` exige une génération), vallero (2 000 – 10 000 de Tummelsta et de Svenskafrön, 500 – 1 500 de Sandia Seed hors
+  référentiel : plage 500 – 10 000, force 1 ; hauteur 70 – 90 contre « 3-4 ft », plage dérivée 70 – 122 ; Wikipédia « Buenaventurense or Vallero » pour nameOrigin), why-not (aucun SHU ;
+  alias WhyNot et WhyNot White, forme Peach ; related jays-peach-ghost-scorpion, 7 Pot White non relié faute de fiche), white-ufo (0 – 50 SHU ; `sowing` de Tummelsta ; aucun related), les
+  bellPepper vrais de sweet-apple-kambe, tekne-dolmasi, ukranian-sweet (poivrons doux à parois épaisses, 0 – 500 SHU ou « no meaningful heat »), le `perennial` vendeur de turkish-flower
+  (« just keeps on going from season to season »), le `coldTolerance` medium d'ukranian-sweet (« The medium cold tolerance », Tummelsta), le `proprietary` de turtle-claw
+- Semenciers écartés : aucun du brouillon mécanique. Retirés du marché : starfire-purple → Red Dragon Seeds (page « Starfire » sans description), tinkerbell → Chilibaron (autre plante
+  possible). Ajoutés à market.suppliers : aucun. Pages hors référentiel des semenciers, citées en source seulement : HR Seeds (star-scream), Pepperfriends (shabu-shabu), Sandia Seed Company et
+  Wikipédia (vallero), Tomatofifou (trinidad-purple-coffee)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - star-scream : HR Seeds ; shabu-shabu : Pepperfriends (déjà au sources.md) ; vallero : Sandia Seed Company, Wikipédia San Buenaventura (déjà au sources.md) ; trinidad-purple-coffee :
+    Tomatofifou (déjà au sources.md) ; pages de market.suppliers lues et absentes du sources.md : sipka-zitronen (Ferme du Bois Taillis), westlandse-lange-rode (Willemse France) ;
+    toutes les autres pages produit lues sont celles de semenciers de market.suppliers, au sources.md
+  - Non lues : Pepperworld Hot Shop (sibirischer-hauspaprika, volcan-de-teneguia : 403 au fetch, 404 à Wayback, dites au closing pour volcan-de-teneguia, qui reste au marché) ; Southern
+    Exposure Seed Exchange (sweet-pickle : page ouverte, contenu vide, dite au closing)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : sipka-zitronen (Inferno ne dit aucune espèce ; Ferme du Bois Taillis : Capsicum annuum,
+  Équateur, 10 000 – 12 000 SHU, 50 – 70 cm, fruits 6 – 10 cm) ; spetspaprika (500 – 1 500 SHU au texte, 1 000 au résumé ; Svenskafrön décrit aussi la lignée) ; stromboli (Inferno : 14 000 –
+  25 000 SHU, 90 – 120 jours après germination ; Bjarne's : « ca 80. cm » et « Styrke ca 6 ») ; starfire-purple (le sources.md prête à la page Red Dragon une « version vert → jaune → orange
+  → rouge, ~60 cm, force moyenne » que la page ne porte pas : aucune description, couleur « Yellow ») ; tinkerbell (deux plantes, voir plus haut) ; tollis-sweet (fusion avec
+  tollis-sweet-italian : Chilibaron 0 – 100 SHU, 12 – 15 cm, 70 – 90 cm, Italie) ; trinidad-purple-coffee (la page de ChiliLovers dit « kaffe » pour la couleur, pas un arôme de café ni de
+  chocolat ; Tomatofifou : 50 – 100 000 SHU, ivoire ; Bjarne's : crème) ; vallero (Sandia : 500 – 1 500 SHU, 90 jours après repiquage, 3 – 4 ft ; Wikipédia : gentilé « Buenaventurense or
+  Vallero ») ; sweet-pickle (« about 5 cm » chez Fatalii, le sources.md écrit 3 – 5 cm) ; turtle-claw (« A Sea Spring Seeds variety », « Finger Naga », 9 × 38 mm) ; shabu-shabu (Victoriana
+  « 644,034+ » ; Pepperfriends « almeno 1 metro ») ; secret-potion (Bjarne's brun chocolat, « Styrke 8/10 », aucun SHU ; Red Dragon : « Red », page sans description) ; why-not (Red
+  Dragon : pages « WhyNot White » et « Whynot Peach » sans description) ; sibirischer-hauspaprika (Rühlemann's : « Capsicum » seulement ; Pepperworld refusé)
+- Corrections apportées au brouillon mécanique : secret-potion (inchangé, aucun SHU, aucune force) ; shabu-shabu (600 000 au brouillon : 600 000 – 800 000, force 4,5 inchangée) ; sili-a-top
+  (inchangé, force 2,5) ; sipka-zitronen (espèce « <espèce> » devenue annuum, Bois Taillis ajouté déjà au brouillon, force 2,5) ; spetspaprika (1 500 au brouillon : 500 – 1 500, Svenskafrön
+  ajouté, force 1 au lieu de 1,5) ; spinning-tops (50 000 de Bjarne's seul au brouillon : 30 000 – 70 000 avec CoqHot, force 3) ; star-scream (aucun SHU : 50 000 – 100 000 de HR Seeds, force
+  3,5) ; starfire-purple (inchangé, aucun SHU ; Red Dragon retiré) ; starrscream (aucun SHU : 50 000 – 100 000, force 3) ; stromboli (25 000 au brouillon : 14 000 – 25 000, force 2,5
+  inchangée) ; sweet-apple-kambe (aucun SHU, bellPepper vrai) ; sweet-pickle (aucun SHU) ; tekne-dolmasi (aucun SHU : 0 – 500, bellPepper vrai, force 1) ; tiger-thunder (10 000 – 40 000 de
+  Tummelsta au brouillon : Svenskafrön ajouté, force 2,5) ; tinkerbell (inchangé, Chilibaron retiré, force 2,5) ; tollis-sweet (aucun SHU : 0 – 100 de Chilibaron, force 1) ; trinidad-bean
+  (aucun SHU) ; trinidad-purple-coffee (30 000 – 50 000 au brouillon : 30 000 – 100 000 avec Tomatofifou, force 3) ; turkish-flower (aucun SHU) ; turtle-claw (inchangé, force 3,5,
+  proprietary et breeder ajoutés) ; ukranian-sweet (aucun SHU : 0 – 500, Svenskafrön 100, bellPepper vrai, force 1) ; vallero (2 000 – 10 000 au brouillon : 500 – 10 000 avec Sandia, force 1
+  au lieu de 1,5) ; volcan-de-teneguia (aucun SHU : 30 000 – 60 000 de Chilibaron, force 3) ; westlandse-lange-rode (aucun SHU : 1 000 – 1 500 de Bjarne's, force 1,5) ; white-ufo (aucun SHU :
+  0 – 50, force 1) ; why-not (aucun SHU)
+- Forces lues sur une fourchette non mesurée : toutes basis vendor, grade D (aucune fiche du lot n'a de SHU mesuré) ; shabu-shabu (borne « + » de Victoriana et Pepperfriends non vendeur,
+  dits au caveat), star-scream (un seul chiffre, hors référentiel, qui contredit les « super hot » des deux autres pages), trinidad-purple-coffee, vallero, sipka-zitronen, spinning-tops
+  (fourchettes qui se contredisent entre vendeurs) ; aucune force pour secret-potion, starfire-purple, sweet-apple-kambe, sweet-pickle, trinidad-bean, turkish-flower, why-not (aucun
+  chiffre de SHU lu)
+- Fiches pauvres : secret-potion (aucun SHU, aucune hauteur, une page décrite), starfire-purple (une seule page décrite, aucun SHU), sweet-apple-kambe (aucun SHU), sweet-pickle (aucun SHU),
+  trinidad-bean (aucun SHU, deux pages courtes), turkish-flower (aucun SHU), why-not (aucun SHU, une seule page décrite), volcan-de-teneguia (une seule page lue, Pepperworld illisible),
+  tinkerbell (une seule plante retenue, un semencier), westlandse-lange-rode (pages courtes, origine absente), sili-a-top (une seule page décrite)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : shabu-shabu → naga-morich ; star-scream → jays-red-ghost-scorpion ; tiger-thunder → purple-tiger,
+  thunder-mountain-longhorn ; tinkerbell → bishops-crown ; turtle-claw → aribibi-gusano ; why-not → jays-peach-ghost-scorpion, toutes existantes
+- Cas non tranchés : white-pineapple — forme blanche d'aji-pineapple ou fiche à part · variegata-purpletiger — doublon de purple-tiger, à verser · sibirischer-hauspaprika — aucune espèce lue
+  sur aucune page (Rühlemann's : « Capsicum » ; Pepperworld refusé), fiche non écrite, à écrire si une page donne l'espèce · tinkerbell — deux plantes sous un nom · star-scream — 50 000 – 100 000
+  contre « super hot », force 3,5 d'un seul chiffre · sipka-zitronen — Bulgarie ou Équateur, espèce d'une seule page · shabu-shabu — plage 600 000 – 800 000, Pepperfriends non vendeur ·
+  trinidad-purple-coffee — 30 000 – 50 000 contre 50 000 – 100 000, stabilité · vallero — SHU et hauteur de Sandia contre Tummelsta · turtle-claw — `proprietary` d'après « A Sea Spring Seeds
+  variety » · tollis-sweet — fusion avec tollis-sweet-italian · starrscream — nom « Starrscream Chocolate » · ukranian-sweet — nom « Ukranian Sweet Red » de la page, alias « Ukranian Sweet » ·
+  starfire-purple — page « Starfire » de Red Dragon retirée · ukranian-sweet, tekne-dolmasi, sweet-apple-kambe — bellPepper vrai
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 3 213 avertissements), lint, typecheck, 570 tests, refs, jetons et build web (1 458 pages) verts ; E2E : 122 / 122 au premier passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 31 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 31 — 2026-11-20 — lot entier, livré (26 fiches)
+
+- **12 FAITS NON SOURCÉS et 11 ERREURS sur 26 fiches** (lot 30 : 12 et 3) ; 11 fiches sans faute de
+  fond. Hausse des erreurs : pages dites « sans description » qui en ont une (Red Dragon pour
+  why-not et starfire-purple), chiffre lu dit absent (Red Dragon « 1 Million SHU » pour why-not, qui
+  reçoit une plage et une note de force 5 ; Red Dragon « up to 10 cm » pour sili-a-top)
+- shabu-shabu : sous-titre inversé (« parent possible du Naga Morich » pour « sélection naturelle
+  du Naga Morich ») ; « 644,034+ » de Victoriana dit « plus de » ; « chinois » et « bouillante »
+  prêtés à Victoriana
+- turtle-claw : « A Sea Spring Seeds variety » ne dit pas la graine réservée : plus de proprietary
+  ni d'obtenteur, Sea Spring producteur ; trinidad-bean : usages de ChilliChump communs à ses pages,
+  retirés ; sipka-zitronen : champ « Port : Buissonnant » commun aux pages de la Ferme du Bois
+  Taillis, retiré
+- Mots resserrés : « dressés » et « café » prêtés à une seule page (trinidad-purple-coffee),
+  « buissonnant » prêté à Victoriana, « vallée » prêté à trois pages, « éclatant » pour « stunning »,
+  « jaune clair » prêté à Svenskafrön, « lumineux » prêté à Inferno, « deux superhots », « reste
+  petit » pour « tend to stay small », origine du nom de Vallero donnée sans source, nom de
+  spinning-tops prêté à Bjarne's, alias « Ukranian Sweet » qu'aucune page n'écrit seul
+- Doublons versés : variegata-purpletiger → purple-tiger (« Variegata, also known as Purple
+  Tiger ») ; white-pineapple → aji-pineapple, en forme blanche (seule différence dite : la couleur) ;
+  tollis-sweet réunit « Tollis Sweet Italian ». Non écrite : sibirischer-hauspaprika (aucune page
+  lue ne dit l'espèce)
+- Deux contrôleurs ont écrit des scripts de lecture par heredoc ; le rédacteur et le correcteur
+  aucun
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup, 1,2 min) verts
+- Progression : 648 fiches publiées
+- Arrêt : non ; le lot 31 est complet

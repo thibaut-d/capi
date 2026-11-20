@@ -1,0 +1,193 @@
+{
+  "id": "sweet-pickle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « 30–40 cm and about as wide » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « 30–40 cm and about as wide » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fatalii Seeds : « A small ornamental that is genuinely worth eating »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Mûrissent par le jaune, l'orange, le violet et le rouge, avec les quatre couleurs sur le plant en même temps ; couleurs « Green, Orange, Purple, Red, Yellow » à l'en-tête (Fatalii Seeds) ; couleur « Red » à la fiche de Red Dragon Seeds"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "purple",
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 cm (Fatalii Seeds : « about 5 cm »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « blocky little things of about 5 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits carrés à parois épaisses, tenus dressés en grappes au-dessus du feuillage (Fatalii Seeds : « blocky little things », « held upright in clusters »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Entièrement sucrés (Fatalii Seeds : « completely sweet »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Aucun piquant (Fatalii Seeds : « no heat at all »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En pickles entiers, usage que le nom indique ; aussi crus en salades, en relishes, ou mangés sur le plant (Fatalii Seeds)"
+      },
+      "tags": [
+        "pickles",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        65,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « ready in around 65–75 days », base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Sweet Pickle",
+    "en": "Sweet Pickle"
+  },
+  "subtitle": {
+    "fr": "Un petit annuum ornemental sans piquant, quatre couleurs à la fois"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Surnommé « Christmas Tree pepper » : quatre couleurs sur le plant (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Christmas Tree pepper"
+  ],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie à l'usage en pickles entiers (Fatalii Seeds : « the use the name points at »)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : « nicknamed the Christmas Tree pepper » pour ses quatre couleurs simultanées ; plant « tiny and neat », qui porte des dizaines de fruits à la fois, signalé pour le rebord de fenêtre, un petit pot ou une bordure. La page de Southern Exposure Seed Exchange, au sources.md, n'a pas pu être lue (contenu vide)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/sweet-pickle/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/sweet-pickle-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sweet Pickle (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/sweet-pickle/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Sweet Pickle Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/sweet-pickle-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

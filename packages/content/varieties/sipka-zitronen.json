@@ -1,0 +1,210 @@
+{
+  "id": "sipka-zitronen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Inferno Peppers : « Le plant atteint 50-70 cm » ; Ferme du Bois Taillis : « Hauteur : 50 à 70 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Structure compacte, fructification érigée (Inferno Peppers)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert pâle à jaune intense et brillant (Inferno Peppers) ; vert clair puis jaune citron lumineux à maturité (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm chez Inferno Peppers ; environ 7 cm, 6 à 10 cm en fiche technique chez Ferme du Bois Taillis"
+      },
+      "range": [
+        4,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Inferno Peppers : « Taille du fruit : 4 à 6 cm » ; Ferme du Bois Taillis : « d'environ 7cm » au descriptif et « 6–10 cm » à sa fiche technique ; chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fins et légèrement recourbés (Inferno Peppers) ; allongés et pointus, coniques et fins (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes dominantes de citron, de poivron vert et d'herbe fraîche ; profil zesté, floral, évoquant subtilement la citronnelle (Inferno Peppers) ; fruité intense et exotique (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "citrus",
+        "floral",
+        "vegetal",
+        "herbal",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et réduit en poudre, ou pour l'arôme qu'il donne aux currys (Ferme du Bois Taillis) ; frais ou en pickles (Ferme du Bois Taillis) ; sauces fraîches, vinaigrettes, légumes grillés ou au wok, huile infusée (Inferno Peppers)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "cooked",
+        "fresh",
+        "pickles",
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Sipka Zitronen",
+    "en": "Sipka Zitronen"
+  },
+  "subtitle": {
+    "fr": "Un annuum jaune citron aux arômes zestés"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits jaune citron (Inferno Peppers : « jaune citron intense » ; Ferme du Bois Taillis : « jaune citron lumineux »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU chez Inferno Peppers (« Force : 10 000 - 20 000 SHU ») ; 10 000 – 12 000 SHU chez Ferme du Bois Taillis (« Puissance : 10 000 à 12 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent d'un vendeur à l'autre ; Ferme du Bois Taillis écrit aussi « Force 6/10 - Ardent »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Bulgarie (Inferno Peppers : « patrimoine bulgare », « Sélection bulgare (variétés Shipka) ») ; Équateur selon Ferme du Bois Taillis (« originaire d'équateur »)"
+    }
+  },
+  "closing": {
+    "fr": "Inferno Peppers : clone « CA13 », « enregistré officiellement en 2023 » ; 80 à 100 jours après germination, germination en 10 à 21 jours. Ferme du Bois Taillis : variété « précoce » au descriptif et « Mi-saison » à sa fiche technique. Espèce annuum selon la seule Ferme du Bois Taillis ; Inferno Peppers ne la nomme pas."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-sipka-zitronen",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/16497204/piment-sipka-zitronen-graines",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            10000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            10000,
+            12000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de piment Sipka Zitronen (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-sipka-zitronen",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Piment Sipka Zitronen graines (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/16497204/piment-sipka-zitronen-graines",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "turtle-claw",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact (Sea Spring Seeds, Victoriana) ; buissonnant, adapté à la culture sans support en petit pot (Sea Spring Seeds)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à jaune pastel (Sea Spring Seeds : « light green to pastel yellow ») ; de vert pâle à jaune clair (Victoriana : « pale green to a light yellow »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 9 mm de large sur 38 mm de long (Sea Spring Seeds : « about 9 x 38mm »)"
+      },
+      "range": [
+        3.8,
+        3.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « They measure about 9 x 38mm » ; Victoriana n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et noueux (Sea Spring Seeds : « elongated, knobbly fruit ») ; beaucoup disent qu'ils ressemblent à des chenilles ou à des vers (Victoriana : « caterpillars or worms »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur de citron (Sea Spring Seeds : « a flavour redolent of lemons » ; Victoriana : « fresh citrusy flavour »)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur vive et piquante qui s'adoucit à la cuisson (Victoriana : « 'sharp, spicy' heat », « this mellows when you cook »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Très bon en cuisine : cuit, il donne un goût frais d'agrumes aux plats (Victoriana : « great to cook with »)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        1,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « ideal for growing unsupported in small pots 1 to 5 litres in volume » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Turtle Claw",
+    "en": "Turtle Claw"
+  },
+  "subtitle": {
+    "fr": "Un habanero à fruits noueux, au goût de citron"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruits noueux et allongés, saveur de citron (Sea Spring Seeds : « redolent of lemons » ; Victoriana : « Citrus lemon flavour »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Finger Naga"
+  ],
+  "related": [
+    "aribibi-gusano"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 96 000 SHU chez Sea Spring Seeds (« approx. 96,000 SHU ») et chez Victoriana Nursery Gardens (« Approximately 96,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; « very hot » chez Sea Spring Seeds, « Extremely Hot » chez Victoriana"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds : « Finger Naga » chez ses amis et connaissances bangladais (« Bangladeshi friends and acquaintances »), proche de « Aribibi Gusano » et « Caterpillar » ; plants très productifs (« dozens and dozens of fruit ») ; variété difficile à faire germer (« 28 - 30°C » chez Victoriana). Sea Spring Seeds la présente comme « A Sea Spring Seeds variety »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/turtle-claw-habanero-chilli-seed/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 41
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Turtle-Claw/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        96000,
+        96000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            96000,
+            96000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            96000,
+            96000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Turtle Claw habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/turtle-claw-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "closing",
+        "related",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Turtle Claw Chilli Pepper Seed (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Turtle-Claw/",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

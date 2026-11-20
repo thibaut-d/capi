@@ -1,0 +1,154 @@
+{
+  "id": "starfire-purple",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « bushy and compact at around 80 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant et compact (Fatalii Seeds : « bushy and compact »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fatalii Seeds : « a decorative pepper that happens to be edible »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, puis violet sombre, puis jaune-orange, puis rouges ; un plant adulte porte les quatre stades à la fois (Fatalii Seeds)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de long et 3 cm de large (Fatalii Seeds : « roughly 6 cm long and 3 cm across »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « roughly 6 cm long and 3 cm across » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Minces et allongés, beaucoup tenus dressés au-dessus du feuillage (Fatalii Seeds : « slim and elongated »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce et imprévisible, d'une chaleur légère à aucune morsure perceptible (Fatalii Seeds : « mild and, honestly, unpredictable »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades et salsas, fruits au stade violet en pickles entiers, ou simplement cultivé là où on le voit (Fatalii Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Starfire Purple",
+    "en": "Starfire Purple"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental italien aux fruits de quatre couleurs"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits verts, violets, orange et rouges en même temps sur le plant (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Fatalii Seeds : « bred in Italy from a cross of Starfire Red and Marconi Purple »)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : plante qualifiée de « prolific », « well suited to a large pot, a balcony or bonchi work ». La page « Starfire » de Red Dragon Seeds décrit une plante verte, jaune, orange puis rouge, d'environ 60 cm, « medium heat », sans stade violet : on ne sait pas si c'est la même plante, rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/starfire-purple/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 5
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Starfire Purple (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/starfire-purple/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Starfire Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/starfire-chilli-seeds/",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

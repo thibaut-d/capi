@@ -1,0 +1,218 @@
+{
+  "id": "tiger-thunder",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 70-100 cm » ; Svenskafrön : « Planthöjd 70-100 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « as much an ornamental plant as a culinary chili »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au violet et aux tons orange, puis au rouge profond à pleine maturité, par des nuances variées (Tummelsta Chili : « variegated fruits ») ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, longs et minces, à la surface bosselée, dressés sur le plant, à la peau d'épaisseur moyenne (Tummelsta Chili : « long, slender form with a bumpy surface »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et complexe, avec une note rappelant Thunder Mountain Longhorn (Tummelsta Chili) ; profil fruité (Svenskafrön : « fruktig smakprofil »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades, sautés ou garniture ; séché en poudre colorée ou entier pour parfumer huiles et vinaigres (Tummelsta Chili) ; frais, séché en épice ou en poudre (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "powder",
+        "oil"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 75-90 days from transplanting to harvest » ; Svenskafrön : 75-90 dagar, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Tiger Thunder",
+    "en": "Tiger Thunder"
+  },
+  "subtitle": {
+    "fr": "Un hybride danois ornemental, aux fruits qui changent de couleur"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Hybride danois : Purple Tiger × Thunder Mountain Longhorn (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "purple-tiger",
+    "thunder-mountain-longhorn"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 40 000 SHU chez Tummelsta Chili et chez Svenskafrön (« 10 000–40 000 Scoville », au texte de leurs pages)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 25 000 SHU (Tummelsta Chili à son en-tête, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ) ; Tummelsta Chili : la chaleur varie entre les fruits d'un même plant"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Danemark (Tummelsta Chili : « Danish chili breeder Jes Christensen » ; Svenskafrön : « danska chiliförädlaren Jes Christensen »)"
+    },
+    "nameOrigin": {
+      "fr": "« Tiger » vient de Purple Tiger et « Thunder » de Thunder Mountain Longhorn (Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Jes Christensen (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : hybride qui « may show some variation » ; il écrit aussi « Yield is moderate »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/tiger-thunder/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/tiger-thunder/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            40000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tiger Thunder (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/tiger-thunder/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Tiger Thunder (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/tiger-thunder/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "tollis-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–90 cm » ; Semillas.de n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact à buissonnant, au jardin comme en pot (Semillas.de : « kompakt bis buschig ») ; vigoureux (Chilibaron : « kräftig »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à rouge vif (Semillas.de : « von grün zu leuchtend rot ») ; rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 – 15 cm de long (Chilibaron : « 12–15 cm lang ») ; « kleine bis mittelgroße » (Semillas.de)"
+      },
+      "range": [
+        12,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 12–15 cm lang » ; Semillas.de écrit « kleine bis mittelgroße, längliche Früchte », sans chiffre ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés (Semillas.de : « längliche ») ; longs, légèrement courbés (Chilibaron : « leicht gebogen »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, légèrement fruité et agréablement sucré (Semillas.de : « mild, leicht fruchtig und angenehm süß ») ; sucré, fruité, doux (Chilibaron : « süsslich, fruchtig, mild »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais ou cru, sauté, grillé ou farci (Semillas.de) ; griller, rôtir, farcir ou frais en salades (Chilibaron)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Tolli's Sweet",
+    "en": "Tolli's Sweet"
+  },
+  "subtitle": {
+    "fr": "Un annuum italien doux, aux longs fruits rouges"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété italienne traditionnelle, parmi les plus douces (Chilibaron : « traditionelle italienische Chilisorte »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Tollis Sweet Italian"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU chez Chilibaron (« 0–100 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Semillas.de écrit seulement « sehr milde » et « ohne spürbare Schärfe », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Italie (Chilibaron : « Herkunft: Italien »)"
+    }
+  },
+  "closing": {
+    "fr": "Semillas.de : très bien adaptée aux enfants (« Auch für Kinder ist sie sehr gut geeignet »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/tollis-sweet-italian-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "semillas",
+        "role": "producer",
+        "url": "https://www.semillas.de/products/tolli-s-sweet-paprika-samen",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tollis Sweet Italian Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/tollis-sweet-italian-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Tolli's Sweet Paprika Samen (semillas.de)",
+      "url": "https://www.semillas.de/products/tolli-s-sweet-paprika-samen",
+      "supports": [
+        "aliases",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

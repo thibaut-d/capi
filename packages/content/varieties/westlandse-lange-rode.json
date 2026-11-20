@@ -1,0 +1,203 @@
+{
+  "id": "westlandse-lange-rode",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's (page « ØKO ») : « Planterne bliver typisk 60–100 cm høje » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts puis rouge intense (Bjarne's : « modner fra grøn til intens rød ») ; rouge (Willemse)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Typiquement 15 – 20 cm de long (Bjarne's, page « ØKO » : « typisk 15–20 cm lange »)"
+      },
+      "range": [
+        15,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's (page « ØKO ») : « typisk 15–20 cm lange » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces, d'aspect brillant (Bjarne's : « lang og slank », « blankt udseende »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais et légèrement fruité (Bjarne's, page « ØKO » : « frisk og let frugtig med en moderat styrke ») ; saveur « intense » selon l'autre page de Bjarne's (« intense med hensyn til smag »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en plats et salades, mariné ou en conserve, séché, en poudre, en huile de piment (Bjarne's) ; sauces, marinades et plats relevés ; frais, séché ou conservé dans l'huile (Willemse)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "drying",
+        "powder",
+        "oil",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Westlandse Lange Rode",
+    "en": "Westlandse Lange Rode"
+  },
+  "subtitle": {
+    "fr": "Un annuum long et rouge, précoce, à la saveur fruitée"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Variété précoce (« Tidlig sort »), au rendement élevé et à la production stable (Bjarne's, page « ØKO » : « højt udbytte », « stabile produktion »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Westlandse Lange Rode ØKO",
+    "Westlandse lange rode Bio"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 1 500 SHU chez Bjarne's (« 1000-1500 på Scoville-skalaen »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page de Bjarne's pour la version « ØKO » écrit seulement « Mild til medium » ; Willemse ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's (page non « ØKO ») : variété « Tidlig », « Bedst i drivhus », qui peut donner une bonne récolte au dehors lors des étés chauds ; page « ØKO » : plants qui « kan have brug for støtte ». Willemse vend la version certifiée bio : sa page ne donne ni SHU, ni hauteur, ni taille ; elle fournit la couleur rouge, les « longs fruits rouges » et les usages."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/westlandse-lange-rode-c-annuum",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "willemse",
+        "role": "reseller",
+        "url": "https://www.willemsefrance.fr/products/graines-piment-westlandse-lange-rode-bio",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        1500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000,
+            1500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Westlandse Lange Rode - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/westlandse-lange-rode-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Westlandse Lange Rode - C. annuum - ØKO (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/westlandse-lange-rode-c-annuum-oko",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Westlandse lange rode Bio (Willemse)",
+      "url": "https://www.willemsefrance.fr/products/graines-piment-westlandse-lange-rode-bio",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

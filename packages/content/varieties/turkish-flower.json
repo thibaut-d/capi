@@ -1,0 +1,145 @@
+{
+  "id": "turkish-flower",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compact (Fatalii Seeds : « The compact plant »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ChilliChump : « unique, ornamental appearance »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au violet-noir profond, puis au rouge cerise brillant (Fatalii Seeds : « deep purple-black », « brilliant cherry red »)"
+      },
+      "tags": [
+        "purple",
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits dressés en grappes serrées (Fatalii Seeds : « tight clusters of upright pods ») ; grappes qui font penser à de petits bouquets colorés (ChilliChump : « small, colourful bouquets »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant moyen, à la piqûre vive et acidulée (Fatalii Seeds : « sharp, tangy sting »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Soupes, ragoûts et sauces à la viande, comme en Turquie ; séchés et écrasés (Fatalii Seeds : « Dry them, crush them »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "drying",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « just keeps on going from season to season » ; affirmation de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Turkish Flower",
+    "en": "Turkish Flower"
+  },
+  "subtitle": {
+    "fr": "Un annuum turc ornemental, en grappes dressées vert, violet-noir puis rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Grappes dressées qui passent du vert au violet-noir puis au rouge cerise (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Fatalii Seeds : « A rare Turkish gem », « just like they use them in Turkey »)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : « Heat 2 / 5 » et « medium hot », sans chiffre de SHU ; ChilliChump : « a pleasant kick of heat », sans chiffre. Fatalii Seeds la dit « one of the best performers in pots »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/turkish-flower-pepper/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/turkish-flower/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Turkish Flower Pepper (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/turkish-flower-pepper/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Turkish Flower (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/turkish-flower/",
+      "supports": [
+        "plant.decorative",
+        "fruit.shape",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

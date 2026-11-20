@@ -1,0 +1,141 @@
+{
+  "id": "sweet-apple-kambe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « compact and bushy at around 50–80 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant (Fatalii Seeds : « compact and bushy »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune pâle au rouge, souvent avec un reflet violet là où la lumière est forte (Fatalii Seeds : « pale yellow to red », « purple flush ») ; couleur « Red » à la fiche de Red Dragon Seeds"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Larges, aplatis, en forme de tomate, à la chair exceptionnellement épaisse et croquante ; les fruits de type kambe sont trapus, carrés, à parois épaisses et trois ou quatre lobes émoussés (Fatalii Seeds)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Aucune chaleur notable, tout au plus une faible chaleur dans quelques fruits (Fatalii Seeds : « no meaningful heat »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farcir, rôtir et conserver : le poivron « pimiento-style » que l'Europe de l'Est utilise ainsi (Fatalii Seeds)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Sweet Apple Kambe",
+    "en": "Sweet Apple Kambe"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux bulgare de type kambe, à chair épaisse"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Poivron doux bulgare de la classe kambe, à la chair exceptionnellement épaisse (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Bulgarie (Fatalii Seeds : « A Bulgarian sweet pepper »)"
+    },
+    "nameOrigin": {
+      "fr": "« Kambe » est le terme local pour ces fruits trapus, carrés, à parois épaisses et trois ou quatre lobes émoussés (Fatalii Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : pour farcir, cuire la farce d'abord et ne rôtir le fruit que brièvement, sinon les parois ramollissent et le croquant se perd. La taille du fruit est « Extra large » à son en-tête, sans chiffre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/sweet-apple-kambe/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/sweet-apple-kambe-pepper-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Sweet Apple Kambe (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/sweet-apple-kambe/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.bellPepper",
+        "market"
+      ]
+    },
+    {
+      "title": "Sweet Apple Kambe Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/sweet-apple-kambe-pepper-seeds/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

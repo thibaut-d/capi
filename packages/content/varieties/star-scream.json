@@ -1,0 +1,179 @@
+{
+  "id": "star-scream",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Buisson de taille moyenne à grande, qui tend à rester petit s'il est taillé (HR Seeds : « if pruned they tend to stay small »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Peau crème ou orangée à pleine maturité (HR Seeds : « cream/orangish skin when fully ripe ») ; superhot de couleur « fersken » (Bjarne's) ; couleur « Red » à la fiche de Red Dragon Seeds"
+      },
+      "tags": [
+        "peach",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1 à 2 pouces, soit 2,5 – 5 cm (HR Seeds : « 1 to 2 inches (2.5–5 cm) »)"
+      },
+      "range": [
+        2.5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "HR Seeds : « Pods get 1 to 2 inches (2.5–5 cm) long » ; Bjarne's et Red Dragon n'en disent rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Sauces et assaisonnements (HR Seeds : « sauces an seasonings »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        85,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "HR Seeds : « 85 to 100+ days », sans borne haute ni base dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Star Scream",
+    "en": "Star Scream"
+  },
+  "subtitle": {
+    "fr": "Un croisement américain Jay's Red Ghost Scorpion × Yellow Carolina Reaper, aux fruits crème ou orangés"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Croisement Jay's Red Ghost Scorpion × Yellow Carolina Reaper (HR Seeds, Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "jays-red-ghost-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez HR Seeds (« Scoville units: 50,000–100,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, et HR Seeds n'est pas au référentiel des semenciers ; Bjarne's écrit « hotteste fersken farvede superhots » et Red Dragon Seeds classe la variété en « Super Hot Chilli Seeds », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (HR Seeds : « It originates from the USA »)"
+    },
+    "breeder": {
+      "fr": "James Mallon (HR Seeds : « created by James Mallon »)"
+    }
+  },
+  "closing": {
+    "fr": "HR Seeds : plante pouvant atteindre « 4+ feet tall », soit plus de 120 cm, sans borne haute ; « late season ». Bjarne's décrit « en super hot lille fyr »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/star-scream-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/star-scream-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor"
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Star Scream Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/star-scream-pepper",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Star Scream - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/star-scream-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Star Scream Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/star-scream-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

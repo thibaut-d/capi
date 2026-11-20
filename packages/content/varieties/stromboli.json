@@ -1,0 +1,191 @@
+{
+  "id": "stromboli",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Assez compacte (Bjarne's : « ret kompakt ») ; plante dressée, très productive en grappes (Inferno Peppers : « Plante dressée »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Bjarne's : « utrolig dekorativ »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au jaune, puis à l'orange vif éclatant à maturité (Inferno Peppers) ; verts puis orange (Bjarne's : « grønne og modner til en flot orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 à 3 cm (Inferno Peppers : « 2,5 à 3 cm »)"
+      },
+      "range": [
+        2.5,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Inferno Peppers : « De petits fruits coniques et lisses (2,5 à 3 cm) » ; Bjarne's n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques et lisses, dressés en grappes (Inferno Peppers : « coniques et lisses » ; Bjarne's : « De sidder i klaser og peger opad »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement fruité et très concentré grâce à sa chair fine (Inferno Peppers)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage et conservation, grâce à son faible taux d'eau ; frais dans les sauces (Inferno Peppers)"
+      },
+      "tags": [
+        "drying",
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Stromboli",
+    "en": "Stromboli"
+  },
+  "subtitle": {
+    "fr": "Un annuum italien décoratif, en grappes dressées orange"
+  },
+  "highlights": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Grappes dressées évoquant des chandelles de lave (Inferno Peppers : « chandelles de lave »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "14 000 – 25 000 SHU chez Inferno Peppers (« Entre 14 000 et 25 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit seulement « Styrke ca 6 », sans chiffre de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Italie (Inferno Peppers : « sélectionnée en Italie » ; Bjarne's : « En Italiens chille »)"
+    },
+    "nameOrigin": {
+      "fr": "Inspiré de l'île volcanique, pour sa couleur éclatante et sa puissance (Inferno Peppers)"
+    }
+  },
+  "closing": {
+    "fr": "Inferno Peppers : lignées de type tabasco, 90 à 120 jours après germination. Bjarne's : plante « op til ca 80. cm » (sans borne basse), variété « forholdsvis tidligt modnende »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/stromboli-chilli",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-stromboli",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        14000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            14000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de piment Stromboli (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-stromboli",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Stromboli - capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/stromboli-chilli",
+      "supports": [
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "sili-a-top",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 70 à 120 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, parfois marqués de nuances violacées, puis orange vif à maturité (CoqHot) ; couleurs « Orange, Yellow » à la fiche de Red Dragon Seeds"
+      },
+      "tags": [
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Généralement 6 à 10 cm de long (CoqHot : « généralement 6 à 10 cm »)"
+      },
+      "range": [
+        6,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « up to 10 cm in length and 2 cm in width » (plafond, pas une borne) ; CoqHot : « généralement 6 à 10 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et légèrement courbés (CoqHot)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, frais et légèrement citronné (CoqHot : « fruitée, fraîche et légèrement citronnée »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur « bien présente » (CoqHot)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais dans les sauces, plats sautés, marinades, avec viandes ou poissons ; convient aussi au séchage (CoqHot)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Sili-A-Top",
+    "en": "Sili-A-Top"
+  },
+  "subtitle": {
+    "fr": "Un baccatum philippin, orange vif, fruité et citronné"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété traditionnelle des Philippines (CoqHot : « variété traditionnelle originaire des Philippines »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 – 50 000 SHU chez CoqHot (« Échelle de Scoville : 25 000 à 50 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Philippines (CoqHot : « originaire des Philippines »)"
+    },
+    "nameOrigin": {
+      "fr": "« Sili » est le terme couramment utilisé aux Philippines pour désigner les piments (CoqHot)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/sili-a-top/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/sili-a-top-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            25000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sili-A-Top (CoqHot)",
+      "url": "https://www.coqhot.com/shop/sili-a-top/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Sili-A-Top Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/sili-a-top-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "fruit.sizeCm",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

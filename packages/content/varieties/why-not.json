@@ -1,0 +1,187 @@
+{
+  "id": "why-not",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Dressé, à la manière d'un jeune arbre, au feuillage vert (Fatalii Seeds : « upright, sapling-like way »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Peau épaisse et texturée, jaune pâle à blanc crème ; couleurs « Green, Yellow, White » à l'en-tête (Fatalii Seeds) ; forme « Peach » vendue par Red Dragon Seeds ; blanc ivoire à maturité (Red Dragon Seeds : « ivory white »)"
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits de belle taille (« sizeable »), taille « Medium » à l'en-tête (Fatalii Seeds), à la peau épaisse et texturée, finissant parfois par une queue traînante, riches en placenta et en huile (Fatalii Seeds : « thick, textured », « trailing tail »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fond fruité prononcé (Fatalii Seeds : « pronounced fruity undertone »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes et poudres, à utiliser avec précaution (Fatalii Seeds : « Use it with care in hot sauces and powders »)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Why Not",
+    "en": "Why Not"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense blanc crème, croisement de Jay's Peach Ghost Scorpion et de 7 Pot White"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Croisement Jay's Peach Ghost Scorpion × 7 Pot White (Fatalii Seeds, Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "WhyNot",
+    "WhyNot White"
+  ],
+  "related": [
+    "jays-peach-ghost-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 SHU chez Red Dragon Seeds (« 1 Million SHU », page « WhyNot White ») ; Fatalii Seeds : « Heat 5 / 5 », sans chiffre de SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds : « Heat 5 / 5 », « very potent », sans chiffre de SHU ; variété « challenging and rewarding » (« Challenge: 2 (easy) » à l'en-tête). Red Dragon Seeds, page « WhyNot White » : hybride de Jays Peach Ghost Scorpion et de White 7 Pot, du vert clair au blanc ivoire, 1 Million SHU. Sa page « Whynot Peach » a un texte générique (« bushy », « smooth and glossy ») qui contredit Fatalii (« upright, sapling-like », « thick, textured ») : rien n'en est repris."
+  },
+  "forms": [
+    {
+      "name": "Whynot Peach",
+      "color": "peach",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/why-not/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/whynot-white-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Why Not (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/why-not/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "WhyNot White Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/whynot-white-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "highlights",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Whynot Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/peach-whynot-chilli-seeds/",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    }
+  ]
+}

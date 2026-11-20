@@ -1,0 +1,223 @@
+{
+  "id": "ukranian-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 60-80 cm » ; Svenskafrön : « Planthöjd 60-80 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant (Tummelsta Chili : « compact, bushy growth habit »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un rouge intense (Tummelsta Chili : « deep green color to an intensely red shade ») ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 – 10 cm (Tummelsta Chili : « approximately 7-10 cm »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « approximately 7-10 cm » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cœur, pendants, à la peau épaisse et charnue (Tummelsta Chili : « beautiful heart shape », « thick and meaty ») ; paroi épaisse (Svenskafrön : « tjocka fruktväggen »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et sucré, avec une note de poivron frais (Tummelsta Chili : « fruity and sweet with a fresh pepper tone ») ; « fruktig smakprofil » (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades, rôti au four, farci, en ajvar ou lecho, en sauces (Tummelsta Chili) ; en salades, avec les ragoûts, rôti ou farci (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The medium cold tolerance » ; Svenskafrön n'en dit rien ; affirmation de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Ukranian Sweet Red",
+    "en": "Ukranian Sweet Red"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux ukrainien en forme de cœur"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété cultivée depuis des générations dans les jardins familiaux ukrainiens (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU chez Tummelsta Chili (« only 0-500 Scoville », au texte) ; 100 SHU chez Svenskafrön (à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili écrit aussi 100 SHU à son résumé ; Svenskafrön écrit au texte « en helt söt paprika utan hetta », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Ukraine (Tummelsta Chili : « The variety comes from Ukraine » ; Svenskafrön : « ukrainska hemträdgårdar i generationer »)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/ukranian-sweet-red/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/ukranian-sweet-red/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Ukranian Sweet Red (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/ukranian-sweet-red/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Ukranian Sweet Red (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/ukranian-sweet-red/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -187,7 +187,16 @@
     ],
     "tier": "common"
   },
-  "forms": [],
+  "forms": [
+    {
+      "name": "White Pineapple",
+      "color": "white",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron"
+      ]
+    }
+  ],
   "chili": {
     "species": "baccatum",
     "scovilleShu": {
@@ -268,6 +277,20 @@
       "url": "https://xn--svenskafrn-mcb.se/produkt/aji-pineapple/",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "White Pineapple (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/white-pineapple/",
+      "supports": [
+        "forms"
+      ]
+    },
+    {
+      "title": "White Pineapple chilifrön (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/white-pineapple/",
+      "supports": [
+        "forms"
       ]
     },
     {

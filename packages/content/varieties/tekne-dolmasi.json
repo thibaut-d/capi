@@ -1,0 +1,213 @@
+{
+  "id": "tekne-dolmasi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 60-90 cm » ; Svenskafrön : « Planthöjd 60-90 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Port compact, à croissance déterminée (Tummelsta Chili : « compact growth habit with determinate growth »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un beau rouge (Tummelsta Chili : « deep green to a beautiful red ») ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Carrés et épais, aux larges épaules, pendants ; peau épaisse, parois robustes qui tiennent à la cuisson (Tummelsta Chili : « square and thick with broad shoulders ») ; chair épaisse et grandes cavités (Svenskafrön : « tjockt fruktkött, stora håligheter »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré, sans piquant sensible (Tummelsta Chili : « sweet and mild ») ; « söt och mild » (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chair juteuse et croquante (Tummelsta Chili : « juicy, crisp texture »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci (biber dolmasi : riz, viande hachée, oignon, persil), frais en salades, grillé, en ragoûts ou en sauce de poivrons rôtis (Tummelsta Chili) ; presque exclusivement farci, aussi grillé et frais (Svenskafrön)"
+      },
+      "tags": [
+        "cooked",
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 70-90 days from transplanting to harvest » ; Svenskafrön : 70-90 dagar, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Tekne Dolmasi",
+    "en": "Tekne Dolmasi"
+  },
+  "subtitle": {
+    "fr": "Un poivron turc traditionnel, fait pour farcir"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Variété turque traditionnelle créée pour le biber dolmasi, le poivron farci (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU chez Tummelsta Chili (« only 0-500 Scoville ») et chez Svenskafrön (« 0–500 Scoville »), au texte de leurs pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 200 SHU (Tummelsta Chili à son résumé, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Tummelsta Chili : « traditional Turkish pepper variety » ; Svenskafrön : « traditionell turkisk paprikasort »), cultivée depuis des générations"
+    },
+    "nameOrigin": {
+      "fr": "« Dolmasi » veut dire farcir en turc, pour la préparation du biber dolmasi (Tummelsta Chili : « means stuffing in Turkish » ; Svenskafrön : « dolma » : « fyld »)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön : fruits pouvant peser jusqu'à 450 g (« 450 grams », « 450 gram »), sans poids minimal."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/tekne-dolmasi/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/tekne-dolmasi/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Tekne Dolmasi (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/tekne-dolmasi/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Tekne Dolmasi (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/tekne-dolmasi/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "chili.bellPepper",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
