@@ -1,0 +1,190 @@
+{
+  "id": "cabai-tree",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cabai Chilli Tree",
+    "en": "Cabai Chilli Tree"
+  },
+  "subtitle": {
+    "fr": "Un annuum rouge à fruits fins dressés, très productif"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement très élevé, fruits dressés (Gorol)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit « environ 50 à 60 000 SHU » ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        130,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : environ 1,3 à 2 m, pour une couronne de 1 à 1,5 m de diamètre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne à élevée (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Gorol) ; rouge (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 6 cm de long, jusqu'à 1 cm de diamètre (Gorol)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 5 à 6 cm de long, jusqu'à 1 cm de diamètre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits, droits, à surface légèrement bosselée, dressés, le plus souvent seuls ou par deux (Gorol)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement sucrée, épicée, avec des notes végétales typiques (Gorol)"
+      },
+      "tags": [
+        "sweet",
+        "vegetal"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "« Majalsie » selon Gorol (probablement la Malaisie) ; aucune autre page ne donne d'origine"
+    },
+    "nameOrigin": {
+      "fr": "« Cabai » : piment en indonésien et en malais (Wiktionnaire) ; « Tree » n'est pas expliqué par les pages lues"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend la variété sous « Cabai Chilli Tree - ISO » et la note à rendement élevé. Red Dragon Seeds la classe parmi les annuum et les nouveautés, sans aucune description."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cabai-chilli-tree-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/cabai-chilli-tree-iso",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cabai Chilli Tree - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/cabai-chilli-tree-iso",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cabai Chilli Tree Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cabai-chilli-tree-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "cabai (Wiktionnaire, anglais)",
+      "url": "https://en.wiktionary.org/wiki/cabai",
+      "supports": [
+        "identity"
+      ]
+    }
+  ]
+}

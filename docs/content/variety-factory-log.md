@@ -2773,3 +2773,148 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web verts
 - Progression : 452 fiches publiées
 - Arrêt : non ; le lot 23 est complet
+
+
+
+## Lot 24 — 2026-11-20 — priorité 2
+
+- Fiches écrites (21) : brown-berber, btr-scorpion, butterscotch-gs, byadgi, c-galapagoense, cabacinha-laranja, cabai-kerinting, cabai-tree,
+  cabe-besar, camelot, capezzoli-di-scimmia, carboruga, cartel-karen, cascabella, cha-cha, charleston-hot, cheiro-recife, cheyenne,
+  chinesischer-runzelhaut, chocolate-reaper-brains, clavo-chocolate-reaper
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page
+  ne dit l'espèce)
+- **Non écrite : cabe-keriting** (doublon évident de cabai-kerinting : Svenskafrön écrit « Cabai Kerinting, ou "cabe keriting" comme il
+  s'écrit en indonésien » ; mêmes descriptions : piment frisé indonésien, annuum, 15 000 – 30 000 SHU). Ses deux semenciers, Chilibaron et
+  Gorol, et leurs chiffres sont versés dans cabai-kerinting ; le nom « Cabe Keriting » n'est pas repris en alias (dossier propre). Page
+  Hippy Seed du dossier : 404 direct
+- Doublons vérifiés : cascabella contre cascabel (publiée) : fiche à part, sans related ; Tummelsta et Svenskafrön la disent mexicaine,
+  Kokopelli californienne (Clarence Brown, vers 1950, proche du Fresno : related fresno). Wikipédia (anglais) lue, non citée faute d'être au
+  sources.md : « Cascabel chili : not to be confused with Cascabella pepper » et l'inverse ; « Cascabella pepper » : cultivar de wax pepper,
+  1 500 – 6 000 SHU, récolté jaune, vendu en pickles. chocolate-reaper-brains et clavo-chocolate-reaper contre les reaper publiés :
+  carolina-reaper porte une forme « Carolina Reaper Chocolate » dont Tummelsta et Svenskafrön sont fournisseurs ; Tummelsta vend à part la
+  « Carolina Reaper Chocolate » (page lue : 1 500 000 SHU, 120 – 150 jours, 100 – 120 cm, fruits de 3 à 5 cm) et la « Chocolate Reaper
+  Brains » (1 850 000 SHU, 100 – 120 jours, 90 – 120 cm, 3 à 4 cm) : fiche à part avec related carolina-reaper, non fusionnée, à trancher ;
+  le dossier chocolate-reaper (priorité 3, Alsagarden) n'est pas écrit. clavo-chocolate-reaper : croisement Clavo × Chocolate Reaper, nommé
+  tel par ses deux vendeurs ; fiche à part, related clavo et carolina-reaper. btr-scorpion : croisement de Trinidad Scorpion Butch T et de
+  Carolina Reaper, fiche à part, related trinidad-scorpion-butch-t et carolina-reaper. capezzoli-di-scimmia : le dossier capezzolo-di-scimmia
+  (priorité 3, Diavolo Piccante, 150 000 SHU) est un doublon probable (son sources.md le dit), non fusionné, nom non repris en alias.
+  Alias déjà versés : butterscotch-ghost-scorpion dans butterscotch-gs, camelot-vsrp-poblano dans camelot, chinesicher-runzelhaut dans
+  chinesischer-runzelhaut. brown-berber : « Berbere Coffee Brown » (Hippy Seed) et « Ethiopian Brown » (Specialty Produce) ont des fruits
+  de 10 et de 10 à 15 cm contre 2 à 3 cm chez Tummelsta Chili : non repris en alias, cités au closing. c-galapagoense : espèce sauvage,
+  `chili.species` = « other » (le schéma n'a pas « galapagoense » ; précédent : lanceolatum) — fiche écrite, à retirer si la consigne voulait
+  une valeur nommée
+- Méthode : vingt et une fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot24/pages,
+  extracteur des tableaux de Tummelsta et de Svenskafrön, tableaux « Mognadstid » / « Höjd » et en-têtes lus, SHU de texte et SHU de tableau
+  dits tous deux, section « Starting from Seed » de Tummelsta lue pour la base des jours : « from transplanting » dit pour cha-cha et
+  cheiro-recife seulement) ; chaque texte relu contre ses pages après écriture, cinq attributions corrigées (cabai-kerinting : usages, forme,
+  origine du nom ; charleston-hot : lieu du laboratoire ; cascabella : force chez Kokopelli). Consignes génériques écartées : gants, « creeping
+  heat » et chaleur « sneaky », « Greenhouse cultivation is recommended / required », « does not require greenhouse », le semis et la culture de
+  Tummelsta, de Svenskafrön, de ChiliLovers et de CoqHot, la FAQ de CoqHot (graines reproductibles), « Besondere Ansprüche » de Chilibaron,
+  « Fun Facts » et « Growing and Care » de The Hippy Seed Company, « Gorol : Capsicum annuum s. l. » (note générique), le mois de semis de
+  Svenskafrön et de Kokopelli, l'avis d'un client (ChilliChump, chinesischer-runzelhaut). Aucune taille dans highlights. Aucune image. Aucune
+  écriture dans sources/. Marché : common pour cabai-kerinting et cascabella (valeur du validateur), specialty pour les dix-neuf autres
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : c-galapagoense (espèce « other »), cabai-kerinting (fusion
+  de cabe-keriting ; le chapitre IntechOpen décrit un type de cultivars, non compté dans la plage), capezzoli-di-scimmia (plage 80 000 –
+  240 000 de l'Accademia, non vendeuse, contre Chilibaron 30 000 – 50 000 ; espèce chinense contre annuum chez Chilibaron ; origine
+  bolivienne contre calabraise ; hauteur 40 – 50 cm sourcée contre 60 – 80 cm chez Chilibaron), butterscotch-gs (stabilité « stable » tirée
+  de « une des variantes stabilisées » de Gorol), cheyenne (page Bjarne's écartée : titre frutescens, description annuum, fruits mûrs jaunes ;
+  Burpee lu par Chrome ; un seul semencier au marché), carboruga (parents contradictoires : Carbon Bhut 7 Pot ou Carbonero × Moruga
+  Scorpion ; hauteur 61 – 130 cm), cabacinha-laranja (hauteur 60 – 80 cm contre plus de 5 pieds, en liane), cartel-karen (parenté T-E Black
+  B@stard / 7JPN Dark ; Red Dragon dit « Purple, White »), camelot (couleur mûre jaune-orange contre « Red » de Red Dragon), cascabella
+  (Mexique contre Californie ; selectedAt recopié de refs ; précocité précoce contre mi-saison), charleston-hot (range 70 000 – 100 000 de
+  PepperScale et Bjarne's, Sea Spring 60 000 ; Bjarne's place la création à Clemson, l'USDA à Charleston), brown-berber, chocolate-reaper-brains
+- Semenciers écartés : aucun du brouillon mécanique, hors cheyenne — bjarnes (page « Cheyenne » à titre C. frutescens et à description annuum,
+  fruits mûrs jaunes, aucune mention de F1). Ajoutés à market.suppliers (pages produit lues, hors relevé) : cascabella — kokopelli ;
+  cabai-kerinting — chilibaron et gorol (pages du dossier cabe-keriting). cabe-besar : la page Pepperworld n'a pas pu être lue (403, puis défi
+  Cloudflare par Chrome), entrée gardée au marché
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - brown-berber : The Hippy Seed Company (Berbere Coffee Brown), Specialty Produce (lue, 200) ; btr-scorpion : Tyler Farms ;
+    cabacinha-laranja : Super Hot Chiles (lue, 200) ; cabai-kerinting et cabe-besar : IntechOpen (chapitre 2020) ; cabai-tree : Wiktionnaire ;
+    carboruga : UK Chilli Seeds ; cartel-karen : Towns-End Chili & Spice ; charleston-hot : USDA (Agricultural Research, 1995), PepperScale ;
+    cheiro-recife : Afterburn Grow ; cheyenne : Burpee (429 direct, lue par Chrome) ; byadgi : Wikipédia (anglais) ; cascabella : Kokopelli
+    (devenue page du marché) ; c-galapagoense, camelot, capezzoli-di-scimmia, cha-cha, chinesischer-runzelhaut, chocolate-reaper-brains,
+    clavo-chocolate-reaper, butterscotch-gs : aucune hors marché, hors les pages ISO de Gorol (camelot, butterscotch-gs) et
+    Accademia Italiana del Peperoncino (capezzoli-di-scimmia)
+  - Lues et non utilisées : Wikipédia (anglais) Cascabella pepper et Cascabel chili (hors sources.md), Tummelsta « Carolina Reaper Chocolate »
+    (comparaison), Bjarne's « Cheyenne » (écartée), pages parent de clavo-chocolate-reaper (Fatalii « Clavo, Red », Tyler Farms « Chocolate
+    Carolina Reaper », ouvertes, non reprises)
+  - Non lues : Dave's Garden (cheiro-recife : 403, défi Cloudflare par Chrome), Thompson & Morgan (cheyenne : 403 direct, « Product Not Found » par Chrome),
+    Pepperworld (cabe-besar : 403, défi Cloudflare), The Hippy Seed Company « Cabe Keriting Chilli » (404)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : brown-berber (Specialty Produce se lit
+  aujourd'hui ; Hippy Seed : 10 500 – 45 000 SHU, non 5 000 – 150 000) ; btr-scorpion (aucune page ne dit 1 000 000 – 1 463 700 SHU :
+  Chilibaron 1 500 000 – 2 200 000, Peperhof 1 400 000 – 2 200 000, Tyler « 1,000,000+ ») ; cabacinha-laranja (Super Hot Chiles ne donne pas
+  5 000 – 8 000 SHU, qui vient de CoqHot, ni plant compact : « over 5 feet tall », en liane) ; cabai-kerinting (Hippy Seed 404 ; Tummelsta :
+  Padang, 50 – 70 cm, 22 500 SHU au tableau) ; cabai-tree (Red Dragon sans description ; Gorol 50 000 – 100 000 SHU, 1,3 – 2 m) ;
+  capezzoli-di-scimmia (Accademia : « portamento variabile », non « dressés ou pendants » ; Chilibaron : Calabre ; Fatalii : souche bolivienne
+  de Mario Dadomo) ; cascabella (Kokopelli : « Fort » à la page, « soft » dans l'URL ; Tummelsta et Svenskafrön : 40 – 50 cm, 70 – 85 jours,
+  Mexique) ; charleston-hot (Bjarne's 70 – 100 000 SHU, non 100 000 ; PepperScale lue ; Sea Spring 60 000) ; cheiro-recife (Afterburn Grow ne
+  dit pas Recife) ; cheyenne (Burpee : 64 jours « depuis que le plant pousse activement au jardin », 36 pouces, fruits de 6 pouces, vert au
+  rouge) ; chocolate-reaper-brains (Svenskafrön : 1,5 – 2,2 millions au texte, 1 850 000 au tableau) ; clavo-chocolate-reaper (pages de
+  Tummelsta et de Svenskafrön lisibles aujourd'hui : 1 400 000 – 1 700 000 SHU, 80 – 100 cm, 120 – 150 jours)
+- Corrections apportées au brouillon mécanique : brown-berber (Tummelsta 30 000 – 50 000 au texte au lieu de 40 000 seul : force 3
+  inchangée) ; btr-scorpion (aucun SHU au brouillon : Chilibaron et Peperhof, 1 400 000 – 2 200 000, force 5) ; butterscotch-gs (aucun SHU :
+  Gorol 900 000 – 1 200 000, force 4,5) ; byadgi (Svenskafrön ajouté, 5 000 – 15 000, force 2 inchangée) ; c-galapagoense (espèce
+  « galapagoense » du brouillon changée en « other » ; Gorol 10 000 – 30 000, force 2,5) ; cabacinha-laranja (inchangée, force 2) ;
+  cabai-kerinting (Chilibaron, Gorol et Svenskafrön ajoutés : 10 000 – 30 000, force 2,5 inchangée) ; cabai-tree (aucun SHU : Gorol 50 000 –
+  100 000, force 3) ; cabe-besar (aucun SHU : Chilibaron 5 000 – 15 000, force 2) ; camelot (aucun SHU : Gorol 10 000 – 30 000, force 2,5) ;
+  capezzoli-di-scimmia (aucun SHU : Accademia 80 000 – 240 000 et Chilibaron 30 000 – 50 000, force 3,5 lue sur la plage de l'Accademia) ;
+  carboruga, cartel-karen, cha-cha (30 000 – 50 000 au texte de Tummelsta et de Svenskafrön) et cheiro-recife (inchangées) ; cascabella
+  (Svenskafrön ajouté, Kokopelli au marché : 1 000 – 6 000, force 1,5) ; charleston-hot (Bjarne's 70 000 – 100 000 au lieu de 100 000,
+  PepperScale, Sea Spring 60 000 : plage 70 000 – 100 000, force 3,5 inchangée) ; cheyenne (aucun SHU : ChiliLovers 40 000 – 50 000, force 3,
+  stabilité f1) ; chinesischer-runzelhaut (aucun SHU : Chilibaron 30 000 – 50 000, force 3) ; chocolate-reaper-brains (1 500 000 – 2 200 000 au
+  lieu de 1 850 000, force 5) ; clavo-chocolate-reaper (1 400 000 – 1 700 000 au lieu de 1 550 000, force 5)
+- Forces lues sur une fourchette non mesurée : capezzoli-di-scimmia (borne basse de l'Accademia, 80 000, basis vendor, grade D) ; charleston-hot
+  (borne basse de PepperScale et de Bjarne's, 70 000, basis vendor, grade D) ; toutes les autres sont basis vendor, grade D
+- Fiches pauvres : cabe-besar (une seule page lue, Pepperworld non lue), cheyenne (un seul semencier au marché), cabai-tree (une description
+  de Gorol, Red Dragon sans texte), camelot et butterscotch-gs (une description de Gorol, Red Dragon sans texte), c-galapagoense (deux
+  pages, aucun trait de culture)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : btr-scorpion → trinidad-scorpion-butch-t,
+  carolina-reaper ; butterscotch-gs → jays-peach-ghost-scorpion ; carboruga → carbonero, trinidad-moruga-scorpion ; cascabella → fresno ;
+  charleston-hot → cayenne ; chocolate-reaper-brains → carolina-reaper ; clavo-chocolate-reaper → clavo, carolina-reaper, toutes existantes
+- Cas non tranchés : c-galapagoense — valeur d'espèce (« other ») · cabai-kerinting — fusion de cabe-keriting, type IntechOpen · capezzoli-di-scimmia
+  — chinense contre annuum, Bolivie contre Calabre, plage de l'Accademia contre Chilibaron, doublon capezzolo-di-scimmia · cheyenne — page
+  Bjarne's écartée, un seul semencier · carboruga — parents Carbon Bhut 7 Pot ou Carbonero · cabacinha-laranja — port compact contre liane ·
+  cascabella — Mexique contre Californie, précoce contre mi-saison · chocolate-reaper-brains — forme Chocolate du Carolina Reaper ou fiche
+  propre ? · butterscotch-gs — « variantes stabilisées » et stabilité · camelot — jaune-orange contre rouge (Red Dragon) · cartel-karen —
+  Red Dragon « Purple, White » contre fruits d'abord clairs (CoqHot) · charleston-hot — création à Charleston contre Clemson · brown-berber —
+  tailles de fruit de 2 à 15 cm selon les pages
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 338 avertissements), lint, typecheck, 568 tests, refs, jetons et
+  build web (1 096 pages) verts ; E2E : 119 / 122 au premier passage (app-offline et captures en dépassement de délai, et « taper reaper »
+  sur la page Variétés, qui a révélé un alias de contenu : « Butch T Reaper (BTR) Scorpion » faisait remonter btr-scorpion sous « reaper »
+  alors que le test n'attend que des titres Reaper ; alias retiré de btr-scorpion, le nom restant dit à identity.nameOrigin, sans toucher au
+  test). Second passage complet : 119 / 122 (app-offline, captures et l'axe de /fr/varietes/toutes en dépassement de délai) ; les quatre
+  fichiers (captures, app-offline, a11y, search) relancés seuls : 25 / 25 ; port 4321 libre avant le lancement, aucun test ni aucune
+  référence modifié. Un test unitaire a dépassé son délai au premier passage de pnpm test (budget de l'index léger, 5 s, charge de la
+  machine) : réussi seul, puis 568 / 568 au second passage
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 24 — 2026-11-20 — lot entier, livré (20 fiches)
+
+- **4 FAITS NON SOURCÉS et 5 ERREURS sur 21 fiches** (lot 23 : 6 et 16) ; 13 fiches sans faute de
+  fond. Plus aucun « jusqu'à » pris pour borne ni base de jours oubliée : les consignes du lot 23 ont
+  porté
+- **chocolate-reaper-brains non publiée** : ses deux pages (Tummelsta, Svenskafrön) la disent la
+  version brun chocolat du Carolina Reaper, sans rien qui la distingue de la forme Chocolate de
+  carolina-reaper hormis les chiffres de vendeur ; alias et chiffres ajoutés au closing de
+  carolina-reaper, dossiers chocolate-reaper-brains et chocolate-reaper versés, fiche gardée hors
+  dépôt dans tmp/hold/ (même règle que fresno-supreme)
+- capezzoli-di-scimmia : la page Chilibaron « (Orange) » dit un annuum de Calabre, 30 000 – 50 000
+  SHU, contre le chinense de souche bolivienne de l'Accademia, Fatalii et Diavolo Piccante : page
+  écartée, dite au closing ; Diavolo Piccante (dossier capezzolo-di-scimmia versé) ajouté au marché,
+  150 000 SHU, 50 – 70 cm
+- Attributions resserrées : Tony Sherwood et la Floride (UK Chilli Seeds seul), pickles (Tummelsta
+  seul), « Chocolate Reaper » (Tummelsta seul), « sauces » (Svenskafrön seul), « amphore romaine »
+  de Passion Piment ; « rouge (UK Chilli Seeds) » retiré (la page ne décrit aucune couleur) ;
+  origine « Majalsie » de Gorol rétablie (cabai-tree) ; texte général de Towns-End sur les
+  croisements retiré
+- Doublons versés : cabe-keriting → cabai-kerinting (Svenskafrön : « cabe keriting, comme il
+  s'écrit en indonésien », alias ajouté) ; capezzolo-di-scimmia → capezzoli-di-scimmia.
+  c-galapagoense écrite en espèce « other » (Capsicum galapagoense, comme lanceolatum)
+- La capture de la fiche Carolina Reaper est régénérée (closing allongé, voulu). E2E : 118 / 122
+  au passage complet (captures, app-offline, axe de /fr/varietes/toutes/, et la capture voulue),
+  26 / 26 relancés seuls ; un test unitaire de budget (5 s) a aussi dépassé une fois chez le
+  rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web verts
+- Progression : 472 fiches publiées
+- Arrêt : non ; le lot 24 est complet

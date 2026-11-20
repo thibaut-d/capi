@@ -1,0 +1,171 @@
+{
+  "id": "cartel-karen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cartel Karen",
+    "en": "Cartel Karen"
+  },
+  "subtitle": {
+    "fr": "Une variante au nom plus convenable de la T-E Black B@stard"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Variante de la T-E Black B@stard, issue de la 7JPN Dark, qui circule déjà dans le monde des piments (Towns-End)"
+      }
+    }
+  ],
+  "aliases": [
+    "Karen"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 – 700 000 SHU chez CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Towns-End note « Very Hot » sans chiffre ; Red Dragon Seeds la classe parmi les très fortes"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 80 – 120 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord clairs, puis zébrés en fin de maturation (CoqHot) ; violet, blanc (Red Dragon Seeds)"
+      },
+      "tags": [
+        "white",
+        "purple"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme irrégulière, bosselée (CoqHot)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un léger accent fruité (Towns-End) ; une délicate pointe fruitée (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (CoqHot) ; sortie de chez Towns-End, située en Floride du Sud (Towns-End)"
+    },
+    "nameOrigin": {
+      "fr": "Un nom plus familial que celui de la T-E Black B@stard, dont elle est une variante (Towns-End) ; plus convenable pour tous les publics (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Parenté : la T-E Black B@stard est sortie de la 7JPN Dark ; Towns-End dit que Karen se comporte comme un nouveau croisement, mais qu'elle peut aussi être une variation ou une mutation de la 7JPN (Red Dragon Seeds dit de même). Non isolée (Towns-End). Plant vigoureux et très productif, de nombreux fruits par pied (CoqHot) ; « extrêmement productive » (Towns-End), « exceptionnellement prolifique » (Red Dragon Seeds)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cartel-karen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cartel-karen-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            500000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cartel Karen (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cartel-karen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cartel Karen Pepper Seeds (Towns-End Chili & Spice)",
+      "url": "https://towns-endchiliandspice.com/products/cartel-karen-pepper-seeds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cartel Karen Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cartel-karen-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "taste",
+        "identity",
+        "closing",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

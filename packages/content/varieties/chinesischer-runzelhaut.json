@@ -1,0 +1,206 @@
+{
+  "id": "chinesischer-runzelhaut",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chinesischer Runzelhaut",
+    "en": "Chinesischer Runzelhaut"
+  },
+  "subtitle": {
+    "fr": "Un annuum chinois traditionnel aux fruits rouges très ridés"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété traditionnelle chinoise aux fruits très ridés (Chilibaron, ChilliChump)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chinesicher Runzelhaut"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChilliChump dit une chaleur modérée, sans chiffre ; Chilibaron note la force 7 sur 10+++"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : 60 – 80 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte à moyenne (Chilibaron) ; compacte (ChilliChump)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif en passant par un rouge-brun (Chilibaron) ; rouge riche à maturité (ChilliChump)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 à 8 cm (Chilibaron)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : environ 6 à 8 cm ; chiffre d'un seul vendeur, aucune mesure indépendante ; ChilliChump dit « large » sans chiffre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses étroites, pointues, à paroi mince et à surface très ridée (Chilibaron) ; gousses grandes, très ridées et tordues (ChilliChump)"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme intense, légèrement fruité (Chilibaron) ; saveur nette, un peu vive (ChilliChump)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée (ChilliChump)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, wok, huile pimentée, soupes, frais ou séché (Chilibaron) ; plats frais, pickles, sauces douces (ChilliChump)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "cooked",
+        "sauce",
+        "oil",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Chine (Chilibaron, ChilliChump)"
+    }
+  },
+  "closing": {
+    "fr": "ChilliChump : variété traditionnelle, qui a fructifié très tôt chez lui et donné en abondance ; il la dit pour la culture en pot ou en pleine terre. Chilibaron : robuste, pour plein air, serre ou bac. Chaleur contradictoire : 30 000 – 50 000 SHU chez Chilibaron, modérée chez ChilliChump ; taille des gousses aussi (étroites, 6 à 8 cm chez Chilibaron, grandes chez ChilliChump)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/chinesicher-runzelhaut/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/chinesischer-runzelhaut-chili-chilisamen-2/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chinesischer Runzelhaut Chili Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/chinesischer-runzelhaut-chili-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chinesicher Runzelhaut (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/chinesicher-runzelhaut/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

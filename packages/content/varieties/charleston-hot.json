@@ -1,0 +1,236 @@
+{
+  "id": "charleston-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Charleston Hot",
+    "en": "Charleston Hot"
+  },
+  "subtitle": {
+    "fr": "Un cayenne de l'USDA, plus fort que le cayenne et résistant aux nématodes"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Cayenne créé par l'USDA, résistant aux nématodes à galles du Sud (USDA, PepperScale)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "cayenne"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 – 100 000 SHU chez PepperScale et Bjarne's"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres non mesurés ; Sea Spring Seeds dit environ 60 000 SHU ; PepperScale la dit double du cayenne courant (30 000 – 50 000)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plante compacte, pour jardins familiaux (USDA) ; port compact (PepperScale) ; de taille moyenne (Sea Spring Seeds)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune pastel à l'orange puis au rouge vif (Sea Spring Seeds) ; du vert aux orange et jaune, puis rouge (PepperScale) ; du vert clair à l'orange (Bjarne's)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 cm de long (Sea Spring Seeds) ; environ 9 cm de long sur 2 cm de large (PepperScale)"
+      },
+      "range": [
+        9,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds : environ 10 cm de long ; PepperScale : environ 3,5 pouces de long, soit 9 cm, pour 0,75 pouce de large ; Bjarne's dit jusqu'à 15 cm sur 3 cm, non pris pour borne ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, fins, profondément sillonnés, à chair mince, au sommet émoussé (Sea Spring Seeds) ; corps mince et allongé de cayenne (PepperScale) ; peau fine, forme un peu courbée (Bjarne's)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur poivrée de cayenne, plutôt neutre (PepperScale)"
+      }
+    },
+    "sensation": {
+      "text": {
+        "fr": "La chaleur domine l'expérience (PepperScale)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, mûr, en sauces piquantes et salsas ; séché en poudre ou en flocons (PepperScale) ; sauce « Holy City Heat » (USDA)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "powder",
+        "flakes",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "diseaseResistance": {
+      "tags": [
+        "nematodes"
+      ],
+      "note": {
+        "fr": "Résistante aux nématodes à galles du Sud (USDA) ; marquée « NR » (PepperScale)"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : créée à Charleston, Caroline du Sud, par l'USDA (USDA) ; par l'USDA à l'université Clemson, Caroline du Sud (Bjarne's)"
+    },
+    "nameOrigin": {
+      "fr": "Nom de la ville de Charleston, Caroline du Sud, et de l'été étouffant qui s'y vit (PepperScale)"
+    },
+    "breeder": {
+      "fr": "Philip Dukes et Richard L. Fery, USDA-ARS, U.S. Vegetable Laboratory de Charleston (USDA)"
+    }
+  },
+  "closing": {
+    "fr": "USDA : annoncée début 1993, plus de 28 000 demandes de graines, deux ans du laboratoire au marché ; sa popularité tient à son goût épicé, ses rendements élevés, sa résistance aux nématodes et sa taille compacte ; sœur du Carolina Cayenne, elle sert de source de résistance aux sélectionneurs du monde entier ; le laboratoire ne livre plus de graines. Sea Spring Seeds : abondante en fruits, elle demande un tuteur ; en pleine terre ou en grand pot de 7,5 à 10 litres."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/charleston-hot-chilli-seed/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/charleston-hot-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            60000,
+            60000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            70000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Charleston Hot Sizzles to Market (USDA, Agricultural Research)",
+      "url": "https://agresearchmag.ars.usda.gov/1995/oct/charleston/",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "taste.uses",
+        "traits.diseaseResistance",
+        "identity",
+        "closing"
+      ]
+    },
+    {
+      "title": "Charleston Hot Pepper Guide (PepperScale)",
+      "url": "https://pepperscale.com/charleston-hot-pepper/",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "traits.diseaseResistance",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Charleston Hot (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/charleston-hot-chilli-seed/",
+      "supports": [
+        "plant.habit",
+        "fruit",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Charleston Hot - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/charleston-hot-c-annuum",
+      "supports": [
+        "fruit",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

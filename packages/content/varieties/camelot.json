@@ -1,0 +1,189 @@
+{
+  "id": "camelot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Camelot",
+    "en": "Camelot"
+  },
+  "subtitle": {
+    "fr": "Un annuum très panaché, aux fruits violets puis jaune-orange"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Plants très panachés, fruits violets puis jaune-orange (Gorol)"
+      }
+    }
+  ],
+  "aliases": [
+    "Camelot VSRP Poblano"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit une chaleur « très faible », d'environ 15 000 SHU ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plants très panachés : tiges noires ou blanches, feuilles vertes à panachures blanches, violettes et roses, « esthétiquement très beaux » (Gorol)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord violets à noirs, puis jaune-orange soutenu, avec souvent des panachures ou de plus grandes plages violettes (Gorol) ; rouge (Red Dragon Seeds)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 6 cm de long, environ 2 à 2,5 cm de diamètre (Gorol)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 5 à 6 cm de long, environ 2 à 2,5 cm de diamètre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Plutôt petits, ovoïdes (Gorol)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût agréable, légèrement sucré, à l'arôme épicé et végétal (Gorol)"
+      },
+      "tags": [
+        "sweet",
+        "vegetal"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur « très faible » (Gorol)"
+      }
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Variegated SRP × Poblano, comme Barzakh (Gorol) ; pays non dit"
+    },
+    "breeder": {
+      "fr": "Eric Knight, qui a réalisé le croisement (Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol : ce phénotype se distingue de Barzakh par des plants plus sombres et un panachage bien plus marqué ; rendement noté « standard ». Gorol la dit aussi disponible dans sa section « production isolée », sous « Camelot - ISO ». Red Dragon Seeds la vend sous « Camelot VSRP Poblano », classée parmi les annuum, sans aucune description."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/camelot-vsrp-poblano-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/camelot",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Camelot (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/camelot",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Camelot - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/camelot-iso",
+      "supports": [
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Camelot VSRP Poblano Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/camelot-vsrp-poblano-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

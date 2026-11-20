@@ -1,0 +1,216 @@
+{
+  "id": "carboruga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carboruga",
+    "en": "Carboruga"
+  },
+  "subtitle": {
+    "fr": "Un croisement chinense à chaleur massive, fruité et floral"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement créé en Floride par Tony Sherwood, avec un Moruga Scorpion (UK Chilli Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Carboruga Red"
+  ],
+  "related": [
+    "carbonero",
+    "trinidad-moruga-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 400 000 SHU estimés chez ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's note la force 8 sans chiffre ; UK Chilli Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        130
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "UK Chilli Seeds : environ 2 à 4 pieds, soit 61 à 122 cm, aussi large que haute ; ChiliLovers : 100 à 130 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        61,
+        122
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "UK Chilli Seeds : environ 2 à 4 pieds, soit 61 à 122 cm, « just as wide » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange ou au rouge-orange (ChiliLovers)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridés, souvent terminés par une pointe en dard (ChiliLovers) ; allongés, rappelant un peu le Ghost mais plus arrondis à la pointe (Bjarne's)"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et florale (ChiliLovers) ; saveur douce et agréable (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur rapide et brûlante (ChiliLovers) ; une saveur douce, mais « HOT » (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Meilleure dans les produits concentrés : sauces fermentées, poudre ; aussi huile pimentée (ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Floride, États-Unis (UK Chilli Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "Fusion des noms des parents, Carbonero et Moruga (ChiliLovers)"
+    },
+    "breeder": {
+      "fr": "Tony Sherwood (UK Chilli Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Parents contradictoires : Carbon Bhut 7 Pot × Moruga Scorpion selon UK Chilli Seeds, Carbonero × Moruga Scorpion selon ChiliLovers. ChiliLovers la dit à croissance vigoureuse, à fructification abondante, de germination lente."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/carboruga/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/carboruga-red-c-chinense",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1400000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Carboruga (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/carboruga/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "plant",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Carboruga Red - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/carboruga-red-c-chinense",
+      "supports": [
+        "aliases",
+        "fruit.shape",
+        "taste",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Carboruga Red, Bhut 7 Pot et Moruga Scorpion (UK Chilli Seeds)",
+      "url": "https://www.ukchilliseeds.co.uk/Carboruga-Red---Bhut-7-Pot--Moruga-Scorpion-Cross-10-x--Chilli-Seeds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit.color",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    }
+  ]
+}

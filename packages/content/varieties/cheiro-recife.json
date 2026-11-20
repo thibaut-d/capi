@@ -1,0 +1,232 @@
+{
+  "id": "cheiro-recife",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheiro Recife",
+    "en": "Cheiro Recife"
+  },
+  "subtitle": {
+    "fr": "Un chinense brésilien parfumé, aux fruits blancs puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Rapporté de Recife, au Brésil, en 2001 par un collectionneur de graines (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 100 000 SHU au texte de Tummelsta Chili, de Svenskafrön et d'Afterburn Grow"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta Chili et de Svenskafrön notent 90 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 50 – 60 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte (Tummelsta Chili, Svenskafrön, Afterburn Grow)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits dressés qui passent du blanc au rouge, d'une réelle valeur ornementale (Tummelsta Chili) ; appréciée comme plante ornementale (Svenskafrön)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un blanc inhabituel à un rouge intense à pleine maturité (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "white",
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, ronds, compacts, dressés sur la plante, à peau fine (Tummelsta Chili) ; assez petits (Afterburn Grow)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée aux notes florales nettes, arôme intense et parfumé (Tummelsta Chili) ; aromatique et florale (Svenskafrön) ; très fruitée et aromatique (Afterburn Grow)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur persistante qui monte peu à peu (Tummelsta Chili) ; chaleur persistante (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas fraîches, sauces piquantes, poudre ou flocons (Tummelsta Chili) ; salsas fraîches, sauce fruitée (Svenskafrön) ; « very good for all kind of cooking » (Afterburn Grow)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "powder",
+        "flakes",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 75 – 85 jours après repiquage ; Svenskafrön : 75 – 85 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Recife, État de Pernambouc, nord-est du Brésil (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Cheiro » : « parfum » en portugais (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili : remise en circulation parmi les semenciers en 2001 par un collectionneur de graines qui l'a découverte au Brésil ; Svenskafrön la dit rare et « rapportée » de Recife la même année. Plant très productif malgré sa taille (Tummelsta Chili, Afterburn Grow), qui convient aussi à la culture en chili bonsaï (Afterburn Grow). La page Dave's Garden n'a pas pu être lue (403)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/cheiro-recife/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cheiro-recife/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        80000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            80000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            80000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheiro Recife (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/cheiro-recife/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Recife (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cheiro-recife/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cheiro Recife (Afterburn Grow)",
+      "url": "https://afterburngrow.co.za/product/cheiro-recife/",
+      "supports": [
+        "plant.habit",
+        "fruit.shape",
+        "taste",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    }
+  ]
+}

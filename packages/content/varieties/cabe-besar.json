@@ -1,0 +1,175 @@
+{
+  "id": "cabe-besar",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cabe Besar",
+    "en": "Cabe Besar"
+  },
+  "subtitle": {
+    "fr": "Un annuum indonésien à gros fruits charnus, doux à peu piquant"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Parmi les piments les plus utilisés en cuisine indonésienne (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; IntechOpen (2020) dit environ 12 500 SHU pour le type indonésien « cabai merah besar », non compté ici ; la page Pepperworld n'a pas pu être lue"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : 70 – 100 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, charnus, à paroi épaisse (Chilibaron)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et douce (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Douce à légèrement piquante (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Wok, currys, sauces, séchage (Chilibaron)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Indonésie (Chilibaron)"
+    },
+    "nameOrigin": {
+      "fr": "« Cabe » : piment en indonésien, « besar » : grand (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron note la force 4 sur 10. IntechOpen (2020) décrit un type indonésien voisin par le nom, le « cabai merah besar » : fruits longs, volumineux, à surface lisse et peau épaisse, 1 à 1,2 kg de fruits par plant et par période de récolte, moins piquant que le cabai keriting et le cabai rawit (IntechOpen), apprécié pour sa couleur, sa texture et son arôme."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/cabe-besar-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/cabe-besar-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cabe Besar Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/cabe-besar-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Diversity and Potency of Capsicum spp. Grown in Indonesia (IntechOpen, 2020)",
+      "url": "https://www.intechopen.com/chapters/72985",
+      "supports": [
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

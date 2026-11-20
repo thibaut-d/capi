@@ -1,0 +1,220 @@
+{
+  "id": "cabacinha-laranja",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cabacinha Laranja",
+    "en": "Cabacinha Laranja"
+  },
+  "subtitle": {
+    "fr": "Un chinense rare du Brésil, en forme de petite amphore orange"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Forme de petite courge butternut ou d'amphore antique (CoqHot) ; amphore romaine (Passion Piment)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cabacina Laranja"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 8 000 SHU chez CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Passion Piment dit la force modérée, Super Hot Chiles la dit proche du jalapeño, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 60 – 80 cm ; Super Hot Chiles dit au contraire plus de 5 pieds (plus de 1,5 m), non pris pour borne ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Aspect décoratif : autant ornementale que culinaire (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange vif (CoqHot) ; du vert à l'orange moyen (Super Hot Chiles) ; orange (Passion Piment)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 5 cm en moyenne, lisses et brillants (CoqHot)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 3 à 5 cm en moyenne ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites clochettes qui rappellent une courge butternut ou une amphore antique (CoqHot) ; amphore romaine (Passion Piment) ; forme de vase (Super Hot Chiles)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, qui évoque la pêche ou l'abricot (CoqHot) ; fruitée (Passion Piment, Super Hot Chiles)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée et équilibrée (CoqHot) ; force modérée (Passion Piment) ; proche du jalapeño (Super Hot Chiles)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, salades, plats mijotés, séché (CoqHot) ; salsa fraîche, sauces, pickles (Super Hot Chiles)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked",
+        "drying",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Brésil (CoqHot, Super Hot Chiles) ; Amérique du Sud, probablement sauvage (Passion Piment)"
+    },
+    "nameOrigin": {
+      "fr": "Nom tiré de sa forme, qui rappelle une petite courge butternut ou une amphore antique (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "Port contradictoire : plante compacte et très productive chez CoqHot, de plus de 5 pieds, en liane et à tuteurer chez Super Hot Chiles, qui la dit aussi très généreuse en fruits. Passion Piment : très peu d'informations disponibles sur cette variété."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cabacinha-laranja/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 63
+      },
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/cabacinha-laranja",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        5000,
+        8000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            5000,
+            8000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cabacinha Laranja (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cabacinha-laranja/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cabacinha Laranja, graines (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/cabacinha-laranja",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cabacina Laranja Pepper Seeds (Super Hot Chiles)",
+      "url": "https://www.superhotchiles.com/product/cabacina-laranja-pepper-seeds/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    }
+  ]
+}

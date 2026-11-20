@@ -1,0 +1,209 @@
+{
+  "id": "btr-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BTR Scorpion",
+    "en": "BTR Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort, croisement de Butch T et de Reaper"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement de Trinidad Scorpion Butch T et de Carolina Reaper (Tyler Farms, Chilibaron, Peperhof)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "trinidad-scorpion-butch-t",
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 2 200 000 SHU chez Peperhof ; 1 500 000 – 2 200 000 chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tyler Farms écrit « 1,000,000+ » et « well over 1,000,000 » (chaleur « believed »), sans borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : environ 80 – 120 cm ; Peperhof : « Groot (+1 meter) », plus de 1 m, non pris pour borne ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Chilibaron) ; rouge (Peperhof)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Peau très ridée, pointue, avec une queue de scorpion (Chilibaron) ; peau ridée et bosselée, souvent une pointe au bout qui rappelle le dard d'un scorpion (Tyler Farms)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et un peu florale, avec des notes tropicales dessous (Tyler Farms) ; fruitée et exotique (Chilibaron)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "La chaleur domine le goût (Tyler Farms)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, salsas, marinades (Tyler Farms) ; sauces, ferments, poudre (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Trinidad Scorpion Butch T et de Carolina Reaper (Tyler Farms, Chilibaron, Peperhof) ; obtenteur Butch Taylor (Tyler Farms)"
+    },
+    "nameOrigin": {
+      "fr": "« BTR » : Butch T et Reaper, d'après le croisement (Chilibaron) ; « Butch T Reaper Scorpion » (Tyler Farms)"
+    },
+    "breeder": {
+      "fr": "Butch Taylor, qui a aussi créé la Butch T Scorpion (Tyler Farms)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron note la force 10+++ et la dit parmi les chilis les plus forts du monde ; Peperhof la range « extrêmement forte ». Tyler Farms lui prête une chaleur « believed to be well over 1,000,000 SHU »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/btr-scorpion-chilisamen/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 18
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-btr-scorpion/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            1500000,
+            2200000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1400000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BTR Scorpion Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/btr-scorpion-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "BTR Scorpion (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-btr-scorpion/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Butch T Reaper (BTR) Scorpion Pepper Seeds (Tyler Farms)",
+      "url": "https://www.tyler-farms.com/butch-t-reaper-btr-scorpion-pepper-seeds/",
+      "supports": [
+        "highlights",
+        "fruit.shape",
+        "taste",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

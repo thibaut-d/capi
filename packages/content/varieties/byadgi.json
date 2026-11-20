@@ -1,0 +1,221 @@
+{
+  "id": "byadgi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Byadgi",
+    "en": "Byadgi"
+  },
+  "subtitle": {
+    "fr": "Un piment indien rouge profond, pour la couleur des masalas"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Piment indien à indication géographique depuis 2011, numéro 129 (Wikipédia)"
+      }
+    }
+  ],
+  "aliases": [
+    "Byadagi",
+    "Bedgi"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU au texte de Tummelsta Chili et de Svenskafrön, et chez Wikipédia"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta Chili et de Svenskafrön notent 10 000 SHU ; Wikipédia dit aussi une teneur en capsaïcine négligeable"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 100 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Tummelsta Chili) ; rouge (Svenskafrön) ; rouge profond (Wikipédia)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, allongés, en forme de cayenne, pendants (Tummelsta Chili) ; deux types : dabbi, petit et dodu, et kaddi, noueux, fin et long (Wikipédia)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreux, aromatique, avec des notes de fruits secs et une douceur discrète qui se développe au séchage (Tummelsta Chili) ; terreux (Svenskafrön)"
+      },
+      "tags": [
+        "earthy",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "La chaleur arrive directe et nette, puis devient vite une chaleur agréable (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en poudre pour les masalas, le sambar et le rasam (Tummelsta Chili, Svenskafrön) ; bisi bele bath, sambar, chutneys, viandes (Wikipédia)"
+      },
+      "tags": [
+        "powder",
+        "drying",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Inde : ville de Byadagi, district de Haveri, Karnataka (Tummelsta Chili, Svenskafrön, Wikipédia)"
+    },
+    "nameOrigin": {
+      "fr": "Nom de la ville de Byadagi (Tummelsta Chili, Svenskafrön, Wikipédia) ; écrit parfois « Bedgi » dans les magasins indiens (Wikipédia)"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia : le type dabbi, plus riche en graines et moins piquant, est préféré pour la couleur, le goût, les masalas et l'extraction d'oléorésine, utilisée dans les vernis à ongles et les rouges à lèvres ; valeur de couleur de 156,9 ASTA. Tummelsta Chili : cultivée depuis plus de 200 ans dans la région ; Svenskafrön : depuis le XIXe siècle. Tummelsta Chili la dit sensible au froid, mais tolérante aux étés tempérés. Wikipédia : floraison 40 jours après repiquage, la plupart 60 à 80 jours après repiquage."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/byadgi/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/byadgi/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Byadgi (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/byadgi/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Byadgi (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/byadgi/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Byadagi chilli (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Byadagi_chilli",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste.uses",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

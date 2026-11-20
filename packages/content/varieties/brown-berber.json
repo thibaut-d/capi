@@ -1,0 +1,229 @@
+{
+  "id": "brown-berber",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Brown Berber",
+    "en": "Brown Berber"
+  },
+  "subtitle": {
+    "fr": "Un annuum éthiopien brun, au goût fumé, pour le berbéré"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Ingrédient clé du berbéré, mélange d'épices éthiopien (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta Chili et de Svenskafrön notent 40 000 SHU ; Hippy Seed écrit 10 500 à 45 000 SHU pour sa « Berbere Coffee Brown », Specialty Produce 30 000 à 50 000 pour son « Ethiopian Brown »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis un brun inhabituel à maturité, qui rappelle les grains de café ou le chocolat noir (Tummelsta Chili) ; brun (Svenskafrön)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 à 3 cm de long (Tummelsta Chili)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : environ 2 à 3 cm de long ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, coniques, effilés, à peau d'épaisseur moyenne, dressés sur la plante (Tummelsta Chili)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Dominée par une fumée nette, renforcée au séchage, avec des notes terreuses (Tummelsta Chili) ; goût fumé (Svenskafrön)"
+      },
+      "tags": [
+        "smoky",
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchée et moulue pour le berbéré, sauce piquante maison au goût fumé, ragoûts et marinades (Tummelsta Chili) ; séchée en poudre, mélanges d'épices, sauces (Svenskafrön)"
+      },
+      "tags": [
+        "powder",
+        "drying",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 85 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Éthiopie (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Allusion au berbéré, le mélange d'épices éthiopien (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Hippy Seed vend sous « Berbere Coffee Brown » un piment éthiopien brun chocolat de 10 cm, et Specialty Produce décrit un « Ethiopian Brown » de 10 à 15 cm : ces tailles diffèrent des 2 à 3 cm de Tummelsta Chili, et les pages ne disent pas s'il s'agit de la même sélection."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/brown-berber/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/brown-berber/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Brown Berber (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/brown-berber/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Brown Berber (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/brown-berber/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Berbere Coffee Brown (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/berbere-coffee-brown/",
+      "supports": [
+        "closing",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Ethiopian Brown Chile Peppers (Specialty Produce)",
+      "url": "https://specialtyproduce.com/produce/Ethiopian_Brown_Chile_Peppers_15236.php",
+      "supports": [
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "cheyenne",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheyenne",
+    "en": "Cheyenne"
+  },
+  "subtitle": {
+    "fr": "Un hybride F1 de type cayenne, précoce, pour pots et jardin"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Hybride F1 précoce, à maturité rapide (Burpee, ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cheyenne F1"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 50 000 SHU estimés chez ChiliLovers"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Burpee la classe « hot », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        91
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : 60 – 80 cm ; Burpee : 36 pouces, soit environ 91 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        71,
+        71
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Burpee : 28 pouces, soit environ 71 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Dense et bien ramifiée (ChiliLovers) ; compacte (Burpee)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange intense (ChiliLovers) ; du vert au rouge (Burpee)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 à 10 cm de long (ChiliLovers) ; 6 pouces (Burpee)"
+      },
+      "range": [
+        8,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : 8 à 10 cm de long ; Burpee : 6 pouces, soit environ 15 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, coniques (ChiliLovers)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Classique, légèrement poivrée (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cuisine, conserves au vinaigre, base de sauces maison (ChiliLovers) ; frais ou cuit (Burpee)"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        64,
+        64
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Burpee : 64 jours, comptés depuis que le plant pousse activement au jardin ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers : hybride de première génération, conçu pour combiner résistance aux maladies, maturité rapide et bon rendement, longtemps utilisé en culture professionnelle avant d'arriver chez les jardiniers. La page de Bjarne's sous « Cheyenne » est écartée : titre en C. frutescens, description en Capsicum annuum, fruits mûrs jaunes, aucune mention de F1. La page Thompson & Morgan n'existe plus (« Product Not Found »)."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/cheyenne-f1-2/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheyenne F1 (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/cheyenne-f1-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Cheyenne Hot Pepper (Burpee)",
+      "url": "https://www.burpee.com/pepper-hot-cheyenne-hybrid-prod003164.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "scores.heat",
+        "market.stability"
+      ]
+    }
+  ]
+}

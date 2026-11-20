@@ -1,0 +1,218 @@
+{
+  "id": "clavo-chocolate-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Clavo X Chocolate Reaper",
+    "en": "Clavo X Chocolate Reaper"
+  },
+  "subtitle": {
+    "fr": "Un croisement chinense brun chocolat, en pointe de clou"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Croisement Clavo × Chocolate Reaper, fruits bruns en pointe de clou (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "clavo",
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 1 700 000 SHU au texte de Svenskafrön ; 1 550 000 SHU en moyenne chez Tummelsta Chili"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili écrit aussi des pointes « up to 1,700,000 SHU », sans borne basse ; Svenskafrön note 1 550 000 SHU à son tableau"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un brun chocolat riche (Tummelsta Chili) ; brun, chocolat (Svenskafrön)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 5 cm (Tummelsta Chili)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 4 à 5 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, pointus, avec la queue des Reaper, en forme de clou ou de griffe, à peau mince un peu ridée, pendants (Tummelsta Chili) ; en forme de clou (Svenskafrön)"
+      },
+      "tags": [
+        "elongated",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée avec une légère douceur (Tummelsta Chili) ; fruitée, aux tons profonds et complexes (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, séchée et moulue en poudre pour un dosage maîtrisé (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 120 – 150 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Clavo et de Chocolate Reaper (Tummelsta Chili, Svenskafrön) ; obtenteur et pays non dits"
+    },
+    "nameOrigin": {
+      "fr": "« Clavo » : clou en espagnol, d'après la forme du fruit (Tummelsta Chili, Svenskafrön) ; « Chocolate Reaper » : le Carolina Reaper en version brun chocolat (Tummelsta Chili)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la rangent difficile ; Tummelsta Chili note un rendement moyen, chaque fruit étant très fort. Svenskafrön l'appelle une « superhot-hybrid moderne », sans dire la génération."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/clavo-x-chocolate-reaper/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/clavo-x-chocolate-reaper/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        1700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1550000,
+            1550000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1400000,
+            1700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Clavo X Chocolate Reaper (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/clavo-x-chocolate-reaper/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Clavo X Chocolate Reaper (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/clavo-x-chocolate-reaper/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

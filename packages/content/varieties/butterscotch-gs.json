@@ -1,0 +1,208 @@
+{
+  "id": "butterscotch-gs",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Butterscotch GS",
+    "en": "Butterscotch GS"
+  },
+  "subtitle": {
+    "fr": "Un chinense doré à pointe aiguë, né d'un croisement spontané"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un plant aux fruits plus sombres repéré par Bryan Townsend, dont les graines ont donné toute une palette (Gorol)"
+      }
+    }
+  ],
+  "aliases": [
+    "Butterscotch Ghost Scorpion"
+  ],
+  "related": [
+    "jays-peach-ghost-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit « environ 1 million de SHU » ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : environ 1,5 m, pour une couronne de diamètre voisin ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis moutarde doré (Gorol) ; or (Red Dragon Seeds)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 9 cm de long, environ 3 cm de diamètre (Gorol)"
+      },
+      "range": [
+        7,
+        9
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : 7 à 9 cm de long, environ 3 cm de diamètre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, robustes, presque toujours terminés par une pointe aiguë bien visible (Gorol)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très particulier, terreux, aux notes fumées ; arôme très singulier, difficile à décrire (Gorol)"
+      },
+      "tags": [
+        "earthy",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur élevée (Gorol)"
+      }
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Croisement probablement spontané entre Bhut Jolokia Purple Peach et Jay's Peach Ghost Scorpion (Gorol) ; pays non dit"
+    },
+    "nameOrigin": {
+      "fr": "Nom complet : Butterscotch Ghost Scorpion (Gorol, Red Dragon Seeds)"
+    },
+    "breeder": {
+      "fr": "Bryan Townsend, qui l'a découverte (Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol : Bryan Townsend a trouvé, parmi des plants, un pied aux fruits plus sombres et en a semé les graines, ce qui a donné toute une palette de couleurs et de formes ; celle-ci est l'une des variantes stabilisées. Fruits le plus souvent par deux, parfois seuls ou par trois ; rendements « étonnamment très beaux ». Gorol la dit aussi disponible dans sa section « production isolée », sous « Butterscotch GS - ISO »."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/butterscotch-ghost-scorpion-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/butterscotch-gs",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Butterscotch GS (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/butterscotch-gs",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "aliases",
+        "related",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Butterscotch GS - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/butterscotch-gs-iso",
+      "supports": [
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Butterscotch Ghost Scorpion Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/butterscotch-ghost-scorpion-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "identity",
+        "aliases",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
