@@ -1,0 +1,221 @@
+{
+  "id": "dame-blanche",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dame Blanche",
+    "en": "Dame Blanche"
+  },
+  "subtitle": {
+    "fr": "Un baccatum français aux fruits blanc ivoire"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits d'un blanc ivoire, teinte rare, sucrés et fruités (CoqHot, Ferme du Bois Taillis)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "7 000 – 10 000 SHU chez CoqHot ; 50 000 – 80 000 SHU chez Ferme du Bois Taillis"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent fortement ; la note se lit sur la borne basse de CoqHot, 7 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "CoqHot : « 80 à 100 cm », plante vigoureuse ; Ferme du Bois Taillis : « 40 à 60 cm (compact) » ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits blancs très rares, variété hautement décorative (Ferme du Bois Taillis)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert pâle, puis blanc crème à maturité (CoqHot) ; blanc ivoire (CoqHot, Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 12 cm (CoqHot, Ferme du Bois Taillis) ; 7 – 8 cm au tableau de Ferme du Bois Taillis"
+      },
+      "range": [
+        7,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot et texte de Ferme du Bois Taillis : 7 à 12 cm ; le tableau de Ferme du Bois Taillis dit 7 – 8 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, un peu sinueux (CoqHot) ; allongés, peau lisse (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée et fruitée, notes de pêche, d'abricot et d'agrumes (CoqHot, Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant progressif : il commence en douceur, puis la chaleur monte (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces et marinades, cru ou cuit (CoqHot, Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "France : croisement créé par Mathieu, semencier chez CoqHot (CoqHot, Ferme du Bois Taillis)"
+    },
+    "nameOrigin": {
+      "fr": "Du nom de la légendaire Dame Blanche, figure mystérieuse dont il faut se méfier, comme de ce piment au piquant modéré sous une apparence délicate (CoqHot)"
+    },
+    "breeder": {
+      "fr": "Mathieu, semencier chez CoqHot (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot la dit issue du croisement Sugar Rush Peach × White Lightning Bolt, au stade de la 4e génération (F4)."
+  },
+  "market": {
+    "stability": "selection",
+    "generation": "F4",
+    "proprietary": true,
+    "breeder": {
+      "name": "Mathieu",
+      "supplierId": "coqhot"
+    },
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/dame-blanche/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 4
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20556740/piment-dame-blanche",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        7000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            7000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            50000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dame Blanche (CoqHot)",
+      "url": "https://www.coqhot.com/shop/dame-blanche/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Dame Blanche (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20556740/piment-dame-blanche",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

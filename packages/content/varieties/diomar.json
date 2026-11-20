@@ -1,0 +1,231 @@
+{
+  "id": "diomar",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Diomar",
+    "en": "Diomar"
+  },
+  "subtitle": {
+    "fr": "Un chinense brésilien compact, aux fruits en forme d'OVNI"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits en forme d'OVNI, productivité extrême sur un plant compact (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pimenta Diomar"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 30 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        36,
+        36
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 36 cm (14 pouces) ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Très compacte (Tummelsta Chili) ; compacte (Svenskafrön)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits rouges dressés, d'aspect très décoratif (Tummelsta Chili) ; valeur ornementale (Svenskafrön)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un beau rouge vif (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 – 3 cm de large (Tummelsta Chili)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « about 2-3 cm across » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme d'OVNI : corps aplati et bout pointu, dressés sur la plante, peau d'épaisseur moyenne (Tummelsta Chili) ; forme d'OVNI pointue (Svenskafrön)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et aromatique (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön), sans attendre une montée lente (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, séché, en sauces (Tummelsta Chili, Svenskafrön) ; séché puis moulu en poudre, salsas et sautés (Tummelsta Chili)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "sauce",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        58,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 58 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la classent « facile » à cultiver. Svenskafrön la dit riche en fruits dès la première année et capable de passer l'hiver à l'intérieur pour une récolte pluriannuelle."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/diomar/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/diomar/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Diomar (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/diomar/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Diomar (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/diomar/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "el-incendio",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "El Incendio",
+    "en": "El Incendio"
+  },
+  "subtitle": {
+    "fr": "Un frutescens de Floride, petit, à chaleur immédiate"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Issue du Florida Wild Bird, elle garde un caractère sauvage (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 30 000 SHU, moyenne de la fourchette"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et touffue, sans tuteur en conditions normales (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif intense (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "20 – 30 mm de long (Tummelsta Chili)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « length of 20-30 mm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et allongés, peau fine, dressés sur la plante, se détachent facilement une fois mûrs (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Tummelsta Chili, Svenskafrön) ; proche du Tabasco (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön), sans délai ni montée (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes fermentées à la façon du Tabasco, frais (Tummelsta Chili, Svenskafrön) ; salsas, tacos, ragoûts, soupes, sautés, poudre séchée (Tummelsta Chili)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        110
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 90-110 days from transplanting », soit depuis le repiquage ; Svenskafrön : 90 – 110 jours, base non dite ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis, Floride (Tummelsta Chili, Svenskafrön) ; climat subtropical (Tummelsta Chili)"
+    },
+    "nameOrigin": {
+      "fr": "« El Incendio » : « le feu » en espagnol (Tummelsta Chili) ; « Branden » en suédois (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la disent croisement du Florida Wild Bird et d'autres frutescens. Tummelsta Chili la dit robuste, productive tout au long de la saison, et relativement peu tolérante au froid ; les deux la classent au niveau de culture « moyen »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-frutescens/el-incendio/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/el-incendio/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "El Incendio (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-frutescens/el-incendio/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "El Incendio (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/el-incendio/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

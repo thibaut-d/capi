@@ -682,7 +682,10 @@
       "aliases": [
         "corno-de-toro",
         "peperfrugt-corno-di-bue",
-        "peperfrugt-corno-di-bue-rosso-ko"
+        "peperfrugt-corno-di-bue-rosso-ko",
+        "corno-di-torro",
+        "corno-di-torro-giallo",
+        "paprika-corno-di-torro-giallo"
       ],
       "folder": true,
       "priority": 1
@@ -4967,15 +4970,6 @@
       "folder": true,
       "priority": 3
     },
-    "corno-di-torro": {
-      "name": "Corno di Torro",
-      "aliases": [
-        "corno-di-torro-giallo",
-        "paprika-corno-di-torro-giallo"
-      ],
-      "folder": true,
-      "priority": 2
-    },
     "costa-rica": {
       "name": "Costa Rica",
       "aliases": [],
@@ -5084,15 +5078,11 @@
       "folder": true,
       "priority": 3
     },
-    "czech": {
-      "name": "Czech",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
     "czechoslovakian": {
       "name": "Czechoslovakian",
-      "aliases": [],
+      "aliases": [
+        "czech"
+      ],
       "folder": true,
       "priority": 2
     },
@@ -5255,15 +5245,11 @@
     },
     "dueling-horizon": {
       "name": "Dueling Horizon",
-      "aliases": [],
+      "aliases": [
+        "duelling-horizon"
+      ],
       "folder": true,
       "priority": 2
-    },
-    "duelling-horizon": {
-      "name": "Duelling Horizon",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
     },
     "dulce-de-espana": {
       "name": "Dulce de Espana",

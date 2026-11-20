@@ -1,0 +1,211 @@
+{
+  "id": "dumas",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dumas",
+    "en": "Dumas"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux russe, en forme de tomate"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Forme de petite tomate et parois épaisses, variété traditionnelle russe (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 250 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond, brillant (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De taille moyenne, ronds et aplatis comme une petite tomate, dressés sur la plante, surface lisse, parois épaisses de plusieurs millimètres (Tummelsta Chili) ; forme de tomate, parois épaisses (Svenskafrön)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Franchement sucré, net et frais, notes de légumes mûrs (Tummelsta Chili) ; sucré (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Aucune chaleur perceptible (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Conserves et marinades, salades, gril, ragoûts et soupes, farci (Tummelsta Chili) ; salades fraîches, conserves, cuisine, farci, en ragoûts et en sauces, cru en en-cas (Svenskafrön)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « moderate cold tolerance, bred into the variety from the Russian climate » ; annoncé par le semencier, aucune mesure indépendante ; Tummelsta conseille de protéger les plants si le gel menace"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Russie (Tummelsta Chili, Svenskafrön) ; cultivée depuis des générations (Tummelsta Chili) ; utilisée en Russie et en Europe de l'Est (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la classent « facile » à cultiver. Tummelsta Chili la dit abondante en fruits."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/dumas/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/dumas/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dumas (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/dumas/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dumas (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/dumas/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity.origin",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

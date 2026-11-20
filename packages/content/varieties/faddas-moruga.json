@@ -1,0 +1,209 @@
+{
+  "id": "faddas-moruga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Faddas Moruga White",
+    "en": "Faddas Moruga White"
+  },
+  "subtitle": {
+    "fr": "Une variante blanche du Trinidad Moruga Scorpion, à queue de scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits blanc crème, rares chez les superhots (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Faddas Moruga"
+  ],
+  "related": [
+    "trinidad-moruga-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 900 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Beaux fruits blancs sur feuillage vert foncé (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à blanc ou crème (Tummelsta Chili) ; blanc crème à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Corps bosselé et irrégulier terminé par une « queue » de scorpion, taille moyenne à grande, pendants en grappes, peau d'épaisseur moyenne (Tummelsta Chili)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très fruitée, notes tropicales, douceur complexe (Tummelsta Chili) ; fruitée et tropicale (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte graduellement (Svenskafrön : « smygande hetta som byggs upp gradvis »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, poudre claire, sauces à base de fruits comme la mangue ou la papaye (Tummelsta Chili) ; sauces, poudres et marinades, sauces claires dont la couleur ne change pas (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 120 – 150 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Région de Moruga, à Trinidad (Tummelsta Chili) ; Trinidad-et-Tobago (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Faddas » : le nom de l'obtenteur qui a stabilisé cette variante blanche (Tummelsta Chili) ; qui a sélectionné cette lignée blanche dans la population du Moruga Scorpion (Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Faddas (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Les deux semenciers la disent plus haute que 100 cm, de culture difficile (Tummelsta Chili : « Advanced »). Tummelsta Chili ajoute des branches solides qui peuvent demander un tuteur, et un rendement modéré. Svenskafrön rappelle que le Trinidad Moruga Scorpion rouge a été certifié le plus fort du monde en 2012 et que les variantes blanches partagent la même génétique."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/faddas-moruga-white/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/faddas-moruga-white/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            800000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Faddas Moruga White (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/faddas-moruga-white/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "related",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Faddas Moruga White (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/faddas-moruga-white/",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "related",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

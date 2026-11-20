@@ -1,0 +1,198 @@
+{
+  "id": "elefant",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Elefant",
+    "en": "Elefant"
+  },
+  "subtitle": {
+    "fr": "Un annuum d'Europe de l'Est, long, mince et liégé"
+  },
+  "highlights": [
+    {
+      "icon": "texture",
+      "text": {
+        "fr": "Longs fruits minces à la peau souvent liégée, d'un effet décoratif (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Elefant Chilisamen",
+    "Piment Elefant"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "20 000 – 40 000 SHU chez Chilibaron ; 600 – 1 000 SHU chez Graines Baumaux"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent fortement ; Chilibaron note aussi 6 sur 10 en force ; la note se lit sur la borne basse de Graines Baumaux, 600"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 70–90 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Chilibaron) ; rouge vif à maturité (Graines Baumaux)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "16 à 20 cm de long (Graines Baumaux)"
+      },
+      "range": [
+        16,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Graines Baumaux : « 16 à 20 cm de long » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces, parois fines, peau souvent liégée (Chilibaron) ; « fruit brodé » (Graines Baumaux)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique, arôme moyen et épicé (Chilibaron) ; douce saveur (Graines Baumaux)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché, mariné, fumé, en ragoûts et en sauces (Chilibaron) ; frais, grillé, cuit ou séché (Graines Baumaux)"
+      },
+      "tags": [
+        "drying",
+        "pickles",
+        "sauce",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Europe de l'Est (Chilibaron) ; Kosovo (Graines Baumaux)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit « mittelscharf », où Graines Baumaux la dit de douce saveur ; leurs chiffres de force divergent fortement."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/elefant-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/302911-piment-elefant-c-annuum.html",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        600,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            20000,
+            40000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            600,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Elefant Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/elefant-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Elefant (C. Annuum) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/302911-piment-elefant-c-annuum.html",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

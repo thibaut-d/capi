@@ -1,0 +1,195 @@
+{
+  "id": "comstock",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Comstock Purple",
+    "en": "Comstock Purple"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux petits fruits dressés, rouges et violets"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits dressés en forme de flamme, du vert et violet au rouge et violet (Sow Diverse)"
+      }
+    }
+  ],
+  "aliases": [
+    "Comstock Purple Chilli Pepper Irish grown"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Sow Diverse et Peperhof"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert et violet à différents tons de rouge et de violet, ondulés (Sow Diverse) ; violet, rouge (Peperhof)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de long (Sow Diverse)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sow Diverse : « about 6 cm long » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites gousses en forme de flamme, dressées, à parois minces (Sow Diverse)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée (Sow Diverse)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsa piquante, poudre de piment (Sow Diverse)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        60,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sow Diverse : « indicative days to maturity » 60 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Sow Diverse)"
+    },
+    "breeder": {
+      "fr": "Matthew Arthur (Sow Diverse)"
+    }
+  },
+  "closing": {
+    "fr": "Sow Diverse la dit de l'espèce annuum ; Peperhof l'annonce chinense, de couleur violette et rouge, de plus d'un mètre. Sow Diverse l'a cultivée et en a conservé les graines à Cork, en Irlande."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-comstock-purple/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/comstock-purple-chilli-pepper",
+        "seen": "2026-11-20",
+        "bestsellerRank": 12
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "sowdiverse",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Comstock Purple Chilli Pepper (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/comstock-purple-chilli-pepper",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Comstock Purple (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-comstock-purple/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "dulce-de-espana",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dulce de Espana",
+    "en": "Dulce de Espana"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux espagnol ancien, à grands fruits allongés"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Poivron doux espagnol, cultivé depuis des générations en Andalousie et à Murcie (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Dulce de España"
+  ],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        130
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : « cirka 80–100 cm » ; Pepperseeds : « around 1 meter » ; Red Dragon Seeds : 100 – 130 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (ChiliLovers) ; du vert au rouge (Pepperseeds, Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Grands et allongés (ChiliLovers, Red Dragon Seeds) ; jusqu'à 20 cm de long (ChiliLovers, Pepperseeds, Red Dragon Seeds) ; surface lisse, chair épaisse (ChiliLovers)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très sucré et aromatique, légère note fumée à la cuisson (ChiliLovers) ; sucré et fruité (Pepperseeds)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci au riz ou au fromage, au gril, rôti, en pisto, escalivada ou omelette espagnole, séché puis moulu en paprika doux (ChiliLovers) ; farci, frais, mariné (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "powder",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Espagne (Pepperseeds, Red Dragon Seeds) ; cultivée en Andalousie et à Murcie depuis des générations (ChiliLovers)"
+    },
+    "nameOrigin": {
+      "fr": "« Dulce de España » : doux d'Espagne (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds la dit fiable, aux récoltes abondantes, avec des plantes robustes. Pepperseeds et Red Dragon Seeds la disent variété ancienne ; Pepperseeds donne jusqu'à 450 g le fruit."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/dulce-de-espana/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/dulce-de-espana-sweet-pepper-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dulce de Espana (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/dulce-de-espana/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dulce De Espana Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/dulce-de-espana-sweet-pepper-seeds/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "identity.origin",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dulce de Espana (Pepperseeds)",
+      "url": "https://www.pepperseeds.eu/dulce-de-espana/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste.aromas",
+        "identity.origin",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ]
+}

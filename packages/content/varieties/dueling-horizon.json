@@ -1,0 +1,233 @@
+{
+  "id": "dueling-horizon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dueling Horizon",
+    "en": "Dueling Horizon"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense aux fruits qui changent de couleur"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Jaune, orange et rouge se disputent chaque fruit pendant la maturation (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Duelling Horizon"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 200 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 1 000 000 SHU ; Tummelsta Chili parle d'une chaleur « estimated »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits multicolores sur feuillage sombre (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Presque noir-vert au départ, puis jaune, orange et rouge, avec un reflet bleuté presque métallique (Tummelsta Chili) ; rouge à l'arrivée selon Tummelsta Chili ; jaune et orange à l'arrivée, avec des rougeurs, selon Towns-End, où le changement de couleur se fige presque ; jaune, orange, rouge « med blåslande » (Svenskafrön)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De taille moyenne, ronds à un peu allongés, pendants, peau d'épaisseur moyenne (Tummelsta Chili)"
+      },
+      "tags": [
+        "round",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes, fruits séchés moulus en poudre (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : mise au point par Towns-End Chili & Spice (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Dueling » : les transitions de couleur spectaculaires pendant la maturation (Tummelsta Chili) ; jaune, orange et rouge se disputent la place sur chaque fruit (Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "Towns-End Chili & Spice (Tummelsta Chili, Svenskafrön, Towns-End)"
+    }
+  },
+  "closing": {
+    "fr": "Towns-End la dit issue d'Orange Horizon Multicolored, croisement à la génération F7, sélection à la 4e génération ; elle réserve ses meilleures sélections à la vente et retient « West Select » pour la suite. Towns-End dit que plusieurs sous-sélections (North, Point Break) circulent chez d'autres sites : la couleur finale rouge de Tummelsta Chili et jaune-orange de Towns-End peut venir de sélections différentes.Tummelsta Chili et Svenskafrön la classent au niveau de culture « moyen »."
+  },
+  "market": {
+    "stability": "selection",
+    "generation": "Sélection à la 4e génération, croisement F7 (Towns-End)",
+    "breeder": {
+      "name": "Towns-End Chili & Spice"
+    },
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/dueling-horizon/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/dueling-horizon/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            800000,
+            1200000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            800000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dueling Horizon (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/dueling-horizon/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dueling Horizon (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/dueling-horizon/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dueling Horizon (North/Point Break) (Towns-End Chili & Spice)",
+      "url": "https://towns-endchiliandspice.com/products/dueling-horizon-north-point-breakpepper-seeds",
+      "supports": [
+        "fruit.color",
+        "identity.breeder",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

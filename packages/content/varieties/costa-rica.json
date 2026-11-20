@@ -1,0 +1,227 @@
+{
+  "id": "costa-rica",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Costa Rica Orange",
+    "en": "Costa Rica Orange"
+  },
+  "subtitle": {
+    "fr": "Un frutescens au feuillage noir et aux fruits orange"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Surnommée la « Mona Lisa » des piments : feuillage noir, fleurs violettes, fruits orange (The Hippy Seed Company, Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 100 000 SHU chez CoqHot ; 100 000 – 150 000 SHU chez The Hippy Seed Company"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent ; Bjarne's ne donne aucun chiffre ; Bjarne's parle d'une force douce (« mild »), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « 60 à 80 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte (The Hippy Seed Company) ; compacte et vigoureuse (CoqHot)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage noir, fleurs violettes, fruits orange : plante décorative (The Hippy Seed Company, Bjarne's, CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Fruits noirs brillants qui mûrissent en orange chaud (The Hippy Seed Company) ; du vert foncé à l'orange éclatant (CoqHot, qui dit aussi « noir » pour les fruits immatures) ; du vert à l'orange clair (Bjarne's)"
+      },
+      "tags": [
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm (CoqHot)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « de 4 à 6 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites billes un peu allongées, peau lisse et brillante, chair fine et juteuse (CoqHot)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légère douceur et note salée (The Hippy Seed Company) ; fruitée, florale, un peu citronnée (CoqHot)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "floral",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte lentement (The Hippy Seed Company)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fraîches, salsas maison, plats exotiques (CoqHot) ; sauces piquantes et condiments (The Hippy Seed Company) ; plante d'ornement en pot (Bjarne's)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Costa Rica, en Amérique centrale (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "The Hippy Seed Company la dit facile à cultiver en pot, à gros rendement et exclusive chez elle. CoqHot la dit peu diffusée hors de son pays d'origine. Selon The Hippy Seed Company et Bjarne's, la version à fruits rouges a remporté un prix en Europe. Obtenteur non documenté par les sources disponibles."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/costa-rica-orange/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/costa-rica-orange-c-frutescens",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "hippyseed",
+        "role": "producer",
+        "url": "https://thehippyseedcompany.com/product/chilli-costa-rica-orange/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "hippyseed",
+          "range": [
+            100000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Costa Rica Orange (CoqHot)",
+      "url": "https://www.coqhot.com/shop/costa-rica-orange/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Costa Rica Orange - C. Frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/costa-rica-orange-c-frutescens",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chilli Costa Rica Orange (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/chilli-costa-rica-orange/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

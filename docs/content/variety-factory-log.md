@@ -2918,3 +2918,117 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web verts
 - Progression : 472 fiches publiées
 - Arrêt : non ; le lot 24 est complet
+
+
+## Lot 25 — 2026-11-20 — priorité 2
+
+- Fiches écrites (22) : cobachina, comstock, cornaletto-da-appendere, costa-rica, cubo, czechoslovakian, dame-blanche, defcon, demre, diomar,
+  dolce-di-bergamo-chilliseeds, dorset-zinger, draky, dueling-horizon, dulce-de-espana, dulce-estrella, dumas, dundicut, el-incendio, elefant,
+  elephants-trunk, faddas-moruga
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page ne dit l'espèce)
+- **Non écrite : corno-di-torro** (doublon évident de la fiche publiée corno-di-toro : même plante, orthographe « torro » des vendeurs, la forme
+  « Corno di Toro Giallo » y est déjà). Pages lues : Chilibaron (annuum non dit, « ca. 0–500 Scoville », 70–100 cm, fruits « bis zu 20 cm »,
+  Italie), Kwekerij KWEEK (20 cm, jusqu'à 180 cm en serre), Piante & Passione et Ingegnoli (déjà au sources.md) ; Chilibaron et Kweek sont à verser
+  dans corno-di-toro par une session qui tient le référentiel
+- Doublons et fusions : czechoslovakian = « Czech Black » (dossier czech, priorité 3 : Red Dragon « Czech Black » lu et ajouté au marché, Fedco « Czech
+  Black » cité ; alias « Czech Black » ; nom « czech » non repris) ; defcon = « Defcon 7 Pot » de Bjarne's, « Defcon Chocolate » de Red Dragon et
+  « 7 Pot Defcon » de Peperhof (dossier 7-pot-defcon, priorité 3 : page Peperhof lue, ajoutée au marché ; fusion à confirmer, car les couleurs
+  disent brun, rouge rouille et rouge) ; elefant et elephants-trunk : deux fiches, longueur de fruit et hauteur différentes (16 – 20 cm et 70 – 90 cm
+  contre jusqu'à 40 cm et 1 – 1,5 m), doublon possible à trancher ; elefant contre slonovo-uvo (« Elephant Ear », publiée) : autre plante (blocky,
+  doux), non liée ; dundicut contre dynamite-dundicut (dossier priorité 3, croisement Dundicut × Aji Lemon) : fiche à part non écrite ; dueling-horizon
+  contre duelling-horizon (dossier priorité 3, Red Dragon sans description) : même nom, non lu, non fusionné ; faddas-moruga : « related »
+  trinidad-moruga-scorpion, pas de lineage (la fiche parente n'est pas à moi)
+- Méthode : vingt-deux fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot25/pages, extracteur des
+  tableaux de Tummelsta et de Svenskafrön, tableaux « Mognadstid » / « Höjd » et en-têtes lus, SHU de texte et SHU de tableau dits tous deux,
+  section « Starting from Seed » de Tummelsta lue pour la base des jours : « from transplanting » dit pour el-incendio seulement ; Fedco dit
+  « from transplanting date » en note de bas de page : czechoslovakian) ; chaque texte relu contre ses pages après écriture, trois attributions
+  resserrées (el-incendio : climat subtropical ; dulce-de-espana : surface lisse et chair épaisse ; diomar et el-incendio : « sans montée lente » à
+  Tummelsta seul). Consignes génériques écartées : gants, « creeping heat » (cobachina, dueling-horizon, faddas-moruga), « Greenhouse cultivation
+  is recommended / required », « Besondere Ansprüche » de Chilibaron, le semis et la culture de Tummelsta, de Svenskafrön, de ChiliLovers, de
+  Bjarne's (« Såvejledning »), de Sow Diverse, de Kwekerij KWEEK, la FAQ de CoqHot (graines reproductibles), la note « C. annuum sensu lato » de Gorol,
+  le texte général de Towns-End, l'échelle Scoville de Baumaux, les avis de clients, le « Fun Facts » de The Hippy Seed Company. Aucune taille dans
+  highlights. Aucune image. Aucune écriture dans sources/. Marché : common pour costa-rica, czechoslovakian et defcon (valeur du validateur),
+  specialty pour les dix-neuf autres
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : comstock (Sow Diverse dit annuum, Peperhof chinense ; annuum
+  retenu), costa-rica (Hippy Seed 100 000 – 150 000 SHU contre CoqHot 30 000 – 100 000 ; Hippy Seed ajouté au marché), cubo (poivron doux, bellPepper
+  vrai, stabilité f1 d'après « Cubo Orange is a hybrid » de Tummelsta ; le tableau de Svenskafrön dit « 10/10 Brutalt stark », contraire de son
+  texte ; ReinSaat hors référentiel des semenciers, citée en source seulement), czechoslovakian (ChiliLovers imprime « 15.000 – 5.000 » : lu
+  5 000 – 15 000, plage 2 000 – 15 000, force 1,5 sur la borne basse de Fedco et de Red Dragon), cornaletto-da-appendere (La Margherita, pépinière hors
+  marché : 250 – 1 000 SHU, plage 250 – 2 000, force 1), dame-blanche (CoqHot 7 000 – 10 000 SHU contre Ferme du Bois Taillis 50 000 – 80 000 ; baccatum,
+  F4, proprietary vrai, stabilité selection), defcon (plage 1 200 000 – 1 500 000 tirée de Peperhof seul, page d'un autre dossier ; force 5),
+  dolce-di-bergamo-chilliseeds et dulce-estrella (Pepperworld illisible, une seule page lue), dundicut (plage 30 000 – 65 000 de Wikipédia d'après un
+  vendeur d'épices, sans vendorRanges ; espèce annuum contre frutescens ou annuum), dueling-horizon (Towns-End hors référentiel : stabilité selection,
+  generation écrite en texte), elefant (600 – 40 000 SHU, deux vendeurs qui divergent), elephants-trunk (« plusieurs cultivars de ce nom » selon Gorol),
+  faddas-moruga (stabilité stable d'après « stabilized » de Tummelsta), demre et dumas (coldTolerance « medium » d'après une phrase à niveau
+  explicite de Tummelsta)
+- Semenciers écartés : aucun du brouillon mécanique. Ajoutés à market.suppliers (pages produit lues, hors relevé) : costa-rica — hippyseed ;
+  czechoslovakian — reddragon (page « Czech Black ») ; defcon — peperhof (page « 7 Pot Defcon ») ; dame-blanche et dulce-estrella — boistaillis déjà au
+  relevé. Pepperworld (dolce-di-bergamo-chilliseeds, dulce-estrella, dundicut) : entrée gardée au marché, page non lue
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - cornaletto-da-appendere : La Margherita (aalamargherita.com) ; cubo : ReinSaat ; czechoslovakian : Fedco ; demre : Pepperseeds ; dulce-de-espana :
+    Pepperseeds ; dueling-horizon : Towns-End Chili & Spice ; dundicut : Wikipédia (anglais) ; elephants-trunk : Gorol « ISO » (même texte que la page
+    standard) ; elefant : Graines Baumaux (au relevé, devenue source citée) ; corno-di-torro : Piante & Passione, Ingegnoli, Kwekerij KWEEK (doublon, rien
+    utilisé)
+  - Lues et non utilisées : Gorol, pages d'autres cultivars listées sur les pages Elephant's Trunk
+  - Non lues : Pepperworld (dolce-di-bergamo-chilliseeds, dulce-estrella, dundicut : 403 direct, 403 par WebFetch, défi Cloudflare par Chrome), garden.org
+    (dulce-de-espana : 403 direct, par WebFetch et défi Cloudflare par Chrome)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : costa-rica (Hippy Seed ne donne ni Costa Rica ni
+  60 cm : le chiffre vient du texte d'un autre cultivar ; CoqHot : 30 000 – 100 000 SHU, non 100 000) ; cubo (Svenskafrön :
+  « Utan hetta » au texte, 10/10 au tableau) ; czechoslovakian (Fedco ne dit pas Tchécoslovaquie ; ChiliLovers : « 15.000 – 5.000 ») ; dame-blanche
+  (CoqHot dit baccatum, F4 et 7 000 – 10 000 SHU ; Ferme du Bois Taillis n'est pas au sources.md) ; defcon (Peperhof 1 200 000 – 1 500 000, rouge) ;
+  dorset-zinger (Sea Spring Seeds : 1 060 000 SHU) ; draky (Bjarne's : 500 – 1 000 SHU, Sea Spring sans chiffre) ; dulce-estrella (Ferme du Bois Taillis
+  non au sources.md : 6 000 SHU, 50 – 70 cm) ; dueling-horizon (Towns-End : F7, sélection en 4e génération) ; elefant (Baumaux : 600 – 1 000 SHU, 16 – 20 cm,
+  Kosovo, non 1 000) ; elephants-trunk (Gorol : 10 000 – 30 000 au tableau, 25 000 au texte) ; comstock (Peperhof : chinense, 30 000 – 50 000)
+- Corrections apportées au brouillon mécanique : cobachina (Tummelsta et Svenskafrön 50 000 – 100 000 : force 3) ; comstock (Peperhof ajouté, 30 000 –
+  50 000 : force 3 inchangée, espèce annuum) ; cornaletto-da-appendere (La Margherita 250 – 1 000 : force 1 au lieu de 1,5) ; costa-rica (aucun SHU au
+  brouillon : CoqHot et Hippy Seed, 30 000 – 150 000, force 3) ; cubo (aucun SHU : Tummelsta 0, force 1) ; czechoslovakian (aucun SHU : 2 000 – 15 000, force
+  1,5) ; dame-blanche (aucun SHU : 7 000 – 80 000, force 2) ; defcon (aucun SHU : Peperhof, force 5) ; demre (Svenskafrön 4 000 ajouté : force 2
+  inchangée) ; diomar (10 000 – 50 000 au texte au lieu de 30 000 : force 2,5) ; dolce-di-bergamo-chilliseeds et dulce-de-espana (aucun SHU, pas de note de
+  force) ; dorset-zinger (inchangée, force 5) ; draky (aucun SHU au brouillon : Bjarne's 500 – 1 000, force 1) ; dueling-horizon (800 000 – 1 200 000 au texte
+  au lieu de 1 000 000 : force 4,5 inchangée) ; dulce-estrella (aucun SHU : 6 000, force 2) ; dumas (0 – 500 au texte : force 1) ; dundicut (aucun SHU :
+  Wikipédia 30 000 – 65 000, force 3) ; el-incendio (10 000 – 50 000 au texte au lieu de 30 000 : force 2,5) ; elefant (Baumaux 600 – 1 000 : force 1 au
+  lieu de 1,5) ; elephants-trunk (aucun SHU : Gorol 10 000 – 30 000, force 2,5) ; faddas-moruga (aucun SHU : 800 000 – 1 000 000, force 4,5)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D (dundicut : plage de Wikipédia, vendeur d'épices cité ; cornaletto :
+  borne basse d'une pépinière hors marché ; elefant : borne basse de Baumaux)
+- Fiches pauvres : dolce-di-bergamo-chilliseeds (une page lue, Pepperworld non lue), dulce-estrella (une page lue), dorset-zinger (deux pages, ni goût ni
+  jours), draky (deux pages, ni jours ni taille de plant), defcon (trois pages qui divergent sur la couleur, un seul chiffre), dundicut (Wikipédia et une
+  page de Bjarne's)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : faddas-moruga → trinidad-moruga-scorpion, existante
+- Cas non tranchés : comstock — annuum (Sow Diverse) contre chinense (Peperhof) · costa-rica — 100 000 – 150 000 contre 30 000 – 100 000, noir contre vert
+  foncé à l'immature · czechoslovakian — fusion avec le dossier czech, bornes inversées de ChiliLovers · defcon — fusion de trois noms et de trois couleurs ·
+  dame-blanche — 7 000 – 10 000 contre 50 000 – 80 000, 80 – 100 cm contre 40 – 60 cm · dundicut — espèce, plage de Wikipédia seule · elefant contre
+  elephants-trunk — même plante ou non · elefant — 20 000 – 40 000 contre 600 – 1 000 SHU · corno-di-torro — doublon non écrit · dueling-horizon —
+  couleur finale : rouge (Tummelsta) contre jaune et orange (Towns-End)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 443 avertissements), lint, typecheck, 568 tests, refs, jetons et build web
+  (1 138 pages) verts ; E2E : 122 / 122 au premier passage ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 25 — 2026-11-20 — lot entier, livré (22 fiches)
+
+- **5 FAITS NON SOURCÉS et 5 ERREURS sur 22 fiches** (lot 24 : 4 et 5) ; 15 fiches sans faute de
+  fond, la meilleure part depuis le début de l'usine
+- Restent des mots prêtés à une seconde page (« se disputent chaque fruit » de Svenskafrön prêté à
+  Tummelsta, feuillage violet de ChiliLovers prêté à Red Dragon, « générations » de Tummelsta prêté
+  à Svenskafrön), « mariné » pour « pickled », « curieux » ajouté
+- czechoslovakian : ChiliLovers imprime « 15.000 – 5.000 SHU », que le rédacteur avait lu
+  5 000 – 15 000 : bornes illisibles, retirées ; plage 2 000 – 5 000 (Fedco, Red Dragon), note
+  inchangée. L'identité avec « Czech Black » repose sur le nom et des traits concordants, dit au
+  closing ; dossier czech versé
+- cubo : « f1 » tiré d'un « hybrid » de Tummelsta qui dit aussi ReinSaat connu pour ses variétés
+  à pollinisation libre : « unknown »
+- dorset-zinger : « about 2 x 5 cm » n'est pas une plage 2 – 5 cm (5 cm, sans dire laquelle est la
+  longueur)
+- Contradictions ajoutées : port de defcon (compacte selon Red Dragon, plus d'un mètre selon
+  Peperhof), couleur finale de dueling-horizon (rouge selon Tummelsta, jaune et orange selon
+  Towns-End, qui dit plusieurs sous-sélections en circulation), espèce de dulce-estrella (baccatum
+  au descriptif, annuum à la fiche technique de la même page)
+- Doublons : corno-di-torro → corno-di-toro, duelling-horizon → dueling-horizon, czech →
+  czechoslovakian ; elefant et elephants-trunk restent deux fiches (16 – 20 cm du Kosovo contre
+  40 cm, aucune page ne relie les noms) ; dynamite-dundicut est un croisement dont dundicut est
+  parent
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122 du premier coup) verts
+- Progression : 494 fiches publiées
+- Arrêt : non ; le lot 25 est complet

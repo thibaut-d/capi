@@ -1,0 +1,149 @@
+{
+  "id": "dorset-zinger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dorset Zinger",
+    "en": "Dorset Zinger"
+  },
+  "subtitle": {
+    "fr": "Un superhot de type habanero aux fruits rouge mat"
+  },
+  "highlights": [
+    {
+      "icon": "gift",
+      "text": {
+        "fr": "Un superhot aux fruits rouge mat, offert au semencier par un ami (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 060 000 SHU chez Sea Spring Seeds"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné « approx. » ; Sea Spring Seeds écrit aussi « exceed 1 million SHU » ; Red Dragon Seeds écrit « over 1,000,000 SHU », sans borne"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à rouge mat (Sea Spring Seeds) ; Red Dragon Seeds note « White/Cream »"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 × 5 cm (Sea Spring Seeds)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : environ 2 × 5 cm, sans dire laquelle est la longueur ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Chair fine, surface lisse parsemée de minuscules aspérités (Sea Spring Seeds)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la dit offerte par un ami, vendue exclusivement chez elle selon Sea Spring Seeds, que Red Dragon Seeds propose aussi, et ses fruits cultivés à la pépinière ont dépassé 1 million de SHU. Port ouvert, plante moyennement haute qu'il faut tuteurer, en pot de 7,5 à 10 litres (Sea Spring Seeds) ; assez touffue, pas très haute, en pot d'au moins 20 litres (Red Dragon Seeds)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/superhot-chilli-seeds/dorset-zinger-superhot-chilli-seed/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/dorset-zinger-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1060000,
+        1060000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            1060000,
+            1060000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dorset Zinger (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/superhot-chilli-seeds/dorset-zinger-superhot-chilli-seed/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Dorset Zinger Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/dorset-zinger-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

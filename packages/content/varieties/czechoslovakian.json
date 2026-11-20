@@ -1,0 +1,252 @@
+{
+  "id": "czechoslovakian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Czechoslovakian Black",
+    "en": "Czechoslovakian Black"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux fruits noirs, puis rouges, et aux fleurs violettes"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits noirs et brillants qui mûrissent en rouge (ChiliLovers, Red Dragon Seeds), feuillage violet foncé (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Czech Black"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 5 000 SHU chez Fedco et Red Dragon Seeds ; ChiliLovers imprime « 15.000 – 5.000 », bornes illisibles, non reprises"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ChiliLovers imprime « 15.000 – 5.000 », bornes illisibles, non reprises ; Bjarne's ne donne aucun chiffre ; la note se lit sur la borne basse, 2 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        91
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Fedco : « 2½–3' plant », soit 76 – 91 cm ; ChiliLovers : 60 – 80 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plante décorative : feuilles violet foncé, presque noires, fleurs violettes (ChiliLovers)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noirs puis rouge grenat lustré (Fedco) ; noirs brillants puis rouge foncé (Bjarne's) ; du noir au rouge (ChiliLovers, Red Dragon Seeds)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2½ pouces, soit environ 6,4 cm (Fedco) ; 5 à 6 cm (Bjarne's)"
+      },
+      "range": [
+        5,
+        6.4
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Fedco : « 2½\"-long », soit 6,4 cm ; Bjarne's : « cirka 5-6 cm lang » ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques, pointus, à parois épaisses (Fedco) ; petits et minces (ChiliLovers)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Noix douce au stade noir ; cassis, mûre et citron vert une fois rouge (Bjarne's) ; légèrement fruité (ChiliLovers)"
+      },
+      "tags": [
+        "nutty",
+        "berry",
+        "citrus",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un peu moins forte qu'un jalapeño, chaleur dans les côtes et les graines (Fedco) ; douce à moyenne (Bjarne's) ; douce (ChiliLovers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en salades et en sauces (Bjarne's) ; salades, salsas, cuisson (Red Dragon Seeds) ; salsas fortes, poudre de piment, conserves où l'aspect compte (ChiliLovers) ; plante ornementale (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "powder",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        65,
+        65
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fedco : « 65 days », jours comptés depuis le repiquage d'après la note de bas de page de Fedco ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine exacte floue : cultivée en Europe centrale depuis des décennies, probablement dans l'ancienne Tchécoslovaquie (ChiliLovers) ; Red Dragon Seeds la dit variété ancienne"
+    }
+  },
+  "closing": {
+    "fr": "Fedco la dit à pollinisation libre et très précoce, environ vingt fruits pointus par plant. Bjarne's la dit abondante. Fedco et Red Dragon Seeds la vendent sous le nom « Czech Black ». L'identité avec « Czech Black » (Fedco, Red Dragon Seeds) repose sur le nom et des traits concordants (noir puis rouge, 2 000 – 5 000 SHU), aucune page ne disant que ce sont la même plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/czechoslovakian-black/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/czechoslovakian-black-chilli",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/czech-black-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            2000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Czechoslovakian Black (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/czechoslovakian-black/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Czechoslovakian Black - chilli (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/czechoslovakian-black-chilli",
+      "supports": [
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Czech Black Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/czech-black-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "highlights",
+        "fruit.color",
+        "taste.uses",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Czech Black Organic Hot Pepper (Fedco Seeds)",
+      "url": "https://fedcoseeds.com/seeds/czech-black-organic-hot-pepper-3816",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste.sensation",
+        "traits.maturationDays",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

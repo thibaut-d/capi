@@ -1,0 +1,227 @@
+{
+  "id": "cubo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cubo Orange",
+    "en": "Cubo Orange"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux orange, aux fruits en cube"
+  },
+  "highlights": [
+    {
+      "icon": "cube",
+      "text": {
+        "fr": "Fruits cubiques, presque carrés, à parois épaisses : faits pour être farcis (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez Tummelsta Chili ; « utan hetta » (sans chaleur) dans le texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le tableau de Svenskafrön note pourtant « 10/10 (Brutalt stark) », contraire de son propre texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Croissance vigoureuse et touffue (Tummelsta Chili)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé à l'orange profond (ReinSaat) ; vert puis orange à maturité (Tummelsta Chili)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Cubiques, presque carrés, à côtés plats et parois épaisses, dressés sur la plante, peau un peu brillante (Tummelsta Chili) ; larges, en bloc, à parois épaisses, environ 250 g (ReinSaat)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Purement sucré, notes fruitées (Tummelsta Chili) ; sucré et fruité (ReinSaat)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Aucune chaleur (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci à la viande hachée, au riz, à la feta ou aux olives, en salade, en lanières sautées, avec des viandes grillées (Tummelsta Chili) ; farci, en salade, sauté (Svenskafrön)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        85
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 85 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "diseaseResistance": {
+      "tags": [
+        "tswv"
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ReinSaat : « Resistant to Tomato spotted wilt orthotospovirus (TSWV) » ; annoncé par le semencier, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Autriche : mise au point par ReinSaat, semencier autrichien (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Cubo » : cube en espagnol, d'après la forme du fruit (Tummelsta Chili, Svenskafrön)"
+    },
+    "breeder": {
+      "fr": "ReinSaat (Tummelsta Chili, Svenskafrön, ReinSaat)"
+    }
+  },
+  "closing": {
+    "fr": "ReinSaat l'a sélectionnée pour sa santé, son rendement et son goût sucré et fruité. Tummelsta Chili la dit hybride, tout en disant ReinSaat connu pour ses variétés à pollinisation libre.Tummelsta Chili et Svenskafrön la classent « facile » à cultiver."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/cubo-orange/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cubo-orange/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Cubo Orange (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/cubo-orange/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "market",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cubo Orange (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cubo-orange/",
+      "supports": [
+        "plant.heightCm",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cubo Orange (ReinSaat)",
+      "url": "https://www.reinsaat.at/shop/EN/sweet_pepper/cubo_orange/",
+      "supports": [
+        "fruit",
+        "taste.aromas",
+        "traits.diseaseResistance",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

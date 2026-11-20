@@ -1,0 +1,198 @@
+{
+  "id": "defcon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Defcon",
+    "en": "Defcon"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense aux fruits ridés"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Goût sombre : chocolat, cassis et café (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Defcon 7 Pot"
+  ],
+  "related": [],
+  "forms": [
+    {
+      "name": "Defcon Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU chez Peperhof"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds écrit « often exceeding 1,000,000 SHU », sans borne ; Bjarne's dit la même force extrême que le 7 Pot Brown, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compacte et robuste selon Red Dragon Seeds ; grande, plus d'un mètre selon Peperhof"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun profond, presque chocolat (Red Dragon Seeds) ; rouge rouille au lieu de brun (Bjarne's) ; rouge (Peperhof)"
+      },
+      "tags": [
+        "chocolate",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ridés, de taille moyenne (Red Dragon Seeds)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Riche, terreuse, légèrement fruitée (Red Dragon Seeds) ; chocolat, cassis et café (Bjarne's)"
+      },
+      "tags": [
+        "earthy",
+        "fruity",
+        "chocolate",
+        "berry"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes, salsas, cuisine (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le nom suggère un hybride ; Bjarne's écrit qu'elle serait une variante naturelle du 7 Pot Brown"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's la dit mûrir rouge rouille au lieu de brun, avec la même force extrême que le 7 Pot Brown. Peperhof la vend sous le nom « 7 Pot Defcon », rouge, de plus d'un mètre. Red Dragon Seeds la dit compacte et la vend sous le nom « Defcon Chocolate »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/defcon-chocolate-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/defcon-7-pot-c-chinense",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-7-pot-defcon/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Defcon Chocolate Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/defcon-chocolate-chilli-seeds/",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Defcon 7 Pot - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/defcon-7-pot-c-chinense",
+      "supports": [
+        "aliases",
+        "fruit.color",
+        "taste.aromas",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "7 Pot Defcon (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-7-pot-defcon/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

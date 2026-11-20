@@ -1,0 +1,161 @@
+{
+  "id": "dundicut",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dundicut",
+    "en": "Dundicut"
+  },
+  "subtitle": {
+    "fr": "Un petit piment rond rouge foncé d'Asie du Sud, vendu séché"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Le piment national du Pakistan (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 65 000 SHU (Wikipédia, d'après un vendeur d'épices américain)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeur repris par Wikipédia, jamais mesurés ; Bjarne's dit seulement « assez forte pour un annuum », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge foncé (Wikipédia) ; du vert au rouge (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 1/2 à 1 pouce de diamètre, soit 1,3 – 2,5 cm (Wikipédia)"
+      },
+      "range": [
+        1.3,
+        2.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Wikipédia : « approx. 1/2\" to 1\" diameter », soit 1,3 – 2,5 cm ; conversion de pouces, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et ronds (Wikipédia) ; en forme de goutte (Bjarne's)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur pleine et complexe (un vendeur d'épices américain, cité par Wikipédia) ; proche du Scotch bonnet par la taille et la saveur (Wikipédia)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Assez forte pour un annuum (Bjarne's) ; moins forte qu'un Scotch bonnet (Wikipédia)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Vendu séché ; un seul piment écrasé donne chaleur et saveur à un plat pour deux (un vendeur d'épices américain, cité par Wikipédia)"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Cultivée dans le Sind au Pakistan, au Sikkim en Inde et à Ilam au Népal (Wikipédia) ; « piment national du Pakistan » (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia la dit cultivar de Capsicum frutescens ou de Capsicum annuum, et la nomme aussi « gol lal mirch » en Asie (mention « citation needed »). Bjarne's la dit annuum. La page de Pepperworld n'a pas pu être lue (accès refusé)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/dundicut-c-annuum",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/pakistani-dundicut-chilliseeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        65000
+      ],
+      "basis": "vendor"
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dundicut (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Dundicut",
+      "supports": [
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Dundicut – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/dundicut-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.sensation",
+        "identity",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

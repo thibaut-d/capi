@@ -1,0 +1,243 @@
+{
+  "id": "demre",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Demre",
+    "en": "Demre"
+  },
+  "subtitle": {
+    "fr": "Un annuum turc, long et mince, pour les kebabs"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Piment de cuisine turc des kebabs, récolté vert ou rouge (Tummelsta Chili, Svenskafrön, Pepperseeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "3 000 – 5 000 SHU au texte de Tummelsta Chili ; environ 4 000 SHU chez Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta Chili notent 4 000 SHU ; Pepperseeds écrit seulement « Mildheet » (chaleur douce), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge intense, les deux stades étant utilisés en cuisine (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 8 – 10 cm (Tummelsta Chili) ; Pepperseeds : jusqu'à 25 – 30 cm de long"
+      },
+      "range": [
+        8,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « about 8-10 cm » ; Pepperseeds écrit « up to 25 - 30 centimeters », ce qui n'est pas une borne ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et minces, de forme proche du cayenne, pendants, peau fine (Tummelsta Chili) ; peau plus mince que le cayenne (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreuse, profonde et complexe (Tummelsta Chili) ; terreuse (Svenskafrön) ; douce et fraîche (Pepperseeds) ; frais et un peu amer au stade vert (Tummelsta Chili)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce, immédiate, sans montée progressive (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Vert avec les kebabs et les viandes grillées ; rouge séché en poudre ou frais en sauces (Tummelsta Chili) ; frais au sortir du gril, séché en poudre, mezzés et sauces (Svenskafrön) ; vert mariné avec les kebabs, rouge en poudre de piment (Pepperseeds)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "powder",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; Pepperseeds : environ 75 jours du vert au rouge ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « medium cold tolerance » ; annoncé par le semencier, aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Turquie : cultivée depuis des générations dans la région de Demre, dans le sud du pays (Tummelsta Chili) ; variété turque traditionnelle nommée d'après la ville de Demre (Svenskafrön) ; Pepperseeds la dit originaire de Turquie et la nomme parfois « Turkish Hot »"
+    },
+    "nameOrigin": {
+      "fr": "Du nom de la ville de Demre, dans le sud de la Turquie (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Pepperseeds la disent abondante en fruits. Tummelsta Chili et Svenskafrön la classent « facile » à cultiver."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/demre/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/demre/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        3000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            3000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            4000,
+            4000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Demre (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/demre/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Demre (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/demre/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Demre (Pepperseeds)",
+      "url": "https://pepperseeds.eu/demre/",
+      "supports": [
+        "highlights",
+        "fruit.sizeCm",
+        "taste",
+        "traits.maturationDays",
+        "identity.origin",
+        "closing",
+        "chili.species",
+        "scores.heat"
+      ]
+    }
+  ]
+}

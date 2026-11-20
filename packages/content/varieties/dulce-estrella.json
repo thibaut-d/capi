@@ -1,0 +1,164 @@
+{
+  "id": "dulce-estrella",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dulce Estrella",
+    "en": "Dulce Estrella"
+  },
+  "subtitle": {
+    "fr": "Un piment jaune en clochette, farci ou en salade"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très résistante et productive, fruits jaunes en clochette (Ferme du Bois Taillis)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "6 000 SHU chez Ferme du Bois Taillis"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page note aussi « Force 5-6/10 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 50 à 70 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaunes (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm (Ferme du Bois Taillis)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 5–7 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de clochette, lobés (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur semblable à celle d'un paprika fort (Ferme du Bois Taillis)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Idéal farci, en décoration comestible ou en salade (Ferme du Bois Taillis)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "La page de Pepperworld n'a pas pu être lue (accès refusé). Capsicum baccatum selon le descriptif de Ferme du Bois Taillis ; Capsicum annuum selon la fiche technique de la même page."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/dulce-estrella-chili-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21373976/piment-dulce-estrella",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        6000,
+        6000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            6000,
+            6000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Dulce Estrella (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21373976/piment-dulce-estrella",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

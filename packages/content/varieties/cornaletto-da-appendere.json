@@ -1,0 +1,235 @@
+{
+  "id": "cornaletto-da-appendere",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cornaletto da Appendere",
+    "en": "Cornaletto da Appendere"
+  },
+  "subtitle": {
+    "fr": "Un annuum italien doux, à sécher en couronnes"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Séché en couronnes suspendues, farci au fromage de chèvre ou à la ricotta (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "1 000 – 2 000 SHU au texte de Tummelsta Chili et de Svenskafrön ; 250 – 1 000 SHU chez La Margherita"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta Chili et de Svenskafrön notent 1 500 SHU ; la note se lit sur la borne basse de La Margherita, 250 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 cm ; La Margherita : 50 – 60 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond au rouge (Tummelsta Chili) ; rouge à maturité (Svenskafrön, La Margherita)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 – 8 cm de long (La Margherita)"
+      },
+      "range": [
+        7,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "La Margherita : 7 – 8 cm de long ; Tummelsta Chili parle seulement d'une taille « généreuse » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, en forme de corne, un peu courbés, pendants, à parois épaisses (Tummelsta Chili) ; coniques, pendants (La Margherita)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et sucré (Tummelsta Chili) ; sucré (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et brève, la saveur domine (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci au fromage de chèvre ou à la ricotta, grillé, en conserve (Tummelsta Chili) ou à l'huile d'olive (Svenskafrön), séché en couronnes puis moulu en poudre (Tummelsta Chili, Svenskafrön) ; en ragoûts et en sauces (Tummelsta Chili) ; séché, émietté ou en poudre (La Margherita)"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "oil",
+        "drying",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        110
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 110 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Italie (Tummelsta Chili, Svenskafrön, La Margherita) ; cultivée depuis des générations (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Cornaletto » : petite corne ; « da appendere » : à suspendre, car les fruits se sèchent en couronnes (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la classent « facile » à cultiver. La Margherita, pépinière qui vend le plant, donne 50 – 60 cm, des fruits de 7 à 8 cm et 250 – 1 000 SHU, où les deux semenciers disent 80 cm et 1 000 – 2 000 SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/cornaletto-da-appendere/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cornaletto-da-appendere/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        250,
+        2000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cornaletto da Appendere (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/cornaletto-da-appendere/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cornaletto da Appendere (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cornaletto-da-appendere/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cornaletto da Appendere (La Margherita)",
+      "url": "https://www.aalamargherita.com/prodotto/cornaletto-da-appendere/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste.uses",
+        "identity.origin",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

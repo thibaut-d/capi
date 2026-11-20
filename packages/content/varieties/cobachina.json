@@ -1,0 +1,215 @@
+{
+  "id": "cobachina",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cobachina",
+    "en": "Cobachina"
+  },
+  "subtitle": {
+    "fr": "Un chinense orange de type habanero, fruité"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruitée : mangue mûre, abricot sucré, notes d'agrumes (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cobachina Orange"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau des deux pages notent 75 000 SHU, la moyenne de la fourchette"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm au tableau ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et touffu (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Piment ornemental à fruits orange dressés (Tummelsta Chili)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à l'orange vif (Tummelsta Chili) ; orange à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, ronds ou un peu irréguliers, dressés sur la plante (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée : mangue mûre, abricot sucré, notes d'agrumes (Tummelsta Chili) ; fruitée, tonalités tropicales (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, salsas tropicales, tacos, viandes grillées, poudre séchée (Tummelsta Chili) ; sauces fortes, frais en salsas et plats tropicaux (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "powder",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud : Tummelsta Chili la croit originaire des régions tropicales du Brésil ou des hautes Andes ; Svenskafrön dit seulement « sud-américaine »"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili et Svenskafrön la classent au niveau de culture « moyen ». Obtenteur non documenté par les sources disponibles."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/cobachina-orange/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/cobachina-orange/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cobachina Orange (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/cobachina-orange/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cobachina Orange (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/cobachina-orange/",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

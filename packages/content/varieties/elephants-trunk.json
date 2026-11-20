@@ -1,0 +1,214 @@
+{
+  "id": "elephants-trunk",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Elephant's Trunk",
+    "en": "Elephant's Trunk"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux très longs fruits minces, en trompe d'éléphant"
+  },
+  "highlights": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Gousses courbées et très longues, qui évoquent une trompe d'éléphant (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Elephant Trunk",
+    "Elephant's Trunk Pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU chez Gorol"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit environ 25 000 SHU ; Red Dragon Seeds la classe « Medium / Hot » et parle d'une chaleur « utile » en cuisine, sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,5 m » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : couronne « kolem 50-80 cm » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Arbuste plutôt haut (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, puis rouge foncé, avec parfois des stries longitudinales vert foncé à noires pendant la maturation (Gorol) ; verts puis rouges (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Très longs et étroits, jusqu'à 40 cm de long pour 1,5 cm de diamètre environ (Gorol) ; allongés, courbés, souvent un peu tordus, chair relativement fine (Red Dragon Seeds)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur très sucrée et légèrement épicée (Gorol)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur utile en cuisine (Red Dragon Seeds)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en sauces, curries et plats cuisinés ; mûrs, séchés puis écrasés en flocons ou moulus en poudre (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "flakes",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles : Gorol la dit inconnue et note que plusieurs cultivars portent ce nom"
+    },
+    "nameOrigin": {
+      "fr": "Ses gousses courbées ressemblent à une trompe d'éléphant (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol lui prête un rendement extrêmement élevé et la propose sous deux fiches, « Elephant's Trunk » et « Elephant's Trunk - ISO ». Gorol avertit que plusieurs cultivars différents portent ce nom."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/elephant-trunk-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/elephants-trunk",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Elephant Trunk Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/elephant-trunk-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "highlights",
+        "fruit",
+        "taste",
+        "identity.nameOrigin",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephant's Trunk (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/elephants-trunk",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephant's Trunk - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/elephant-s-trunk-iso",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}
