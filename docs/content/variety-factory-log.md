@@ -1521,3 +1521,31 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons et build web (732 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement)
 - Progression validée : inchangée tant que le contrôle n'a pas eu lieu
 - Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 14 — 2026-11-20 — lot entier, livré
+
+- **21 FAITS NON SOURCÉS et 10 ERREURS sur 20 fiches** (lot 13 : 13 et 9) ; 3 fiches sans faute
+  (piquillo, tequila, thors-thunderbolt). Le rédacteur avait réparti le lot entre quatre
+  sous-rédacteurs sans relire leurs fiches ; le taux remonte un peu
+- Attributions trop larges, toujours en tête (« presque noir », « bon pour débuter », « indulgent »,
+  « Andes », « plusieurs stades », « pendante ») ; traductions approximatives (« une demi-pulpe »
+  pour « half a fruit », « citronné » pour « citrus », « chair » pour « skin », « marbré » pour
+  « markings ») ; une citation inventée au caveat de puerto-rican
+- **Excès inverse de la règle Svenskafrön** : quatre fiches disaient que Svenskafrön ne donne aucun
+  nombre de jours, alors que son tableau (« Mognadstid ») le donne. REDACTION § 3.10 complété :
+  lire chaque page, dans un sens comme dans l'autre
+- puma-bbg : la borne basse venait de la page de la forme Lemon ; plage 300 000 – 500 000 (note
+  inchangée, 4) ; purple-flash : jours comptés depuis le semis (Tummelsta le dit) ; heatTolerance
+  marquée estimée (propos du représentant de l'obtenteur)
+- zou-pi : la page Sow Diverse, en 429 au contrôle, s'est lue par Chrome à la correction et confirme
+  tout ce qui lui était attribué ; elle dit « annual » contre « perennial » chez HR Seeds →
+  `traits.perennial` retiré, la contradiction dite en faiblesse
+- Doublon possible non fusionné : puerto-rican / puerto-rican-yellow (alias retiré)
+- Une page vendeur (Svenskafrön, purple-flash) contenait une consigne parasite ; le contrôleur l'a
+  ignorée
+- E2E : la capture de la barre de recherche partait parfois avant le chargement de la vraie barre
+  (formulaire de repli photographié) ; le test l'attend (commit b223bec1)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (122 / 122, deux passes) verts
+- Progression validée : priorité 1, 281 / 382 fiches ; 291 fiches publiées en tout
+- Arrêt : non ; le lot 14 est complet (20 fiches)
