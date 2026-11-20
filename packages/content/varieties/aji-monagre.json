@@ -1,0 +1,154 @@
+{
+  "id": "aji-monagre",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Monagre",
+    "en": "Aji Monagre"
+  },
+  "subtitle": {
+    "fr": "Un piment sucré d'Équateur, à farcir"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Gros fruits sucrés et très savoureux, idéaux à farcir (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Reste compacte (Fatalii Seeds)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Fatalii Seeds, texte) ; vert et orange (Fatalii Seeds, fiche technique) ; poudre rouge foncé (Bjarne's)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée et très savoureuse, avec de nets accents fruités (Fatalii Seeds) ; bon goût (Bjarne's)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur juste sous la moyenne, douce (Fatalii Seeds) ; peu de force (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "À farcir, grillée, en tranches dans des salsas et des salades (Fatalii Seeds) ; séchée, en poudre rouge foncé (Bjarne's)"
+      },
+      "tags": [
+        "cooked",
+        "fresh",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Gros fruits sucrés, excellents à farcir (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plant compact : la culture en conteneur convient et donne une bonne récolte (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Poudre rouge foncé après séchage (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Équateur (Fatalii Seeds, Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Taille des fruits : « Large » selon Fatalii Seeds, « mellemstore » (moyens) selon Bjarne's. Force : « Heat 1 / 5 » (Fatalii Seeds) et « Styrke 2 » (Bjarne's), sans chiffre de Scoville ni de l'un ni de l'autre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-monagre/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-monagre-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Monagre (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/aji-monagre/",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Monagre – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-monagre-c-annuum",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "aji-tapachula",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Tapachula",
+    "en": "Aji Tapachula"
+  },
+  "subtitle": {
+    "fr": "Un baccatum du Chiapas aux petits fruits rouges"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un baccatum du Chiapas, au Mexique, nommé d'après la ville de Tapachula (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU selon Chilibaron ; 5 000 – 20 000 SHU au texte de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se recouvrent mal ; le tableau de Svenskafrön note 12 500 SHU ; Atlantic Pepper Seeds écrit « medium heat » et « SHU 25,000+ » ; note de force lue sur la borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 80 – 120 cm ; Svenskafrön : 120 cm ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge vif (Chilibaron) ; rouge (Svenskafrön, Atlantic Pepper Seeds)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de petites cerises (Svenskafrön : « körsbärsformade ») ; de la taille d'une cerise (Atlantic Pepper Seeds) ; ronds et lisses (fiche technique de Chilibaron) ; allongés (texte de Chilibaron)"
+      },
+      "tags": [
+        "cherry",
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, aux notes d'agrumes (Chilibaron) ; fruitée (Svenskafrön) ; très bon goût (Atlantic Pepper Seeds)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur moyenne (Chilibaron, Atlantic Pepper Seeds) ; douce selon Svenskafrön (« mild hetta »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas, sauces et ragoûts ; frais, séchée ou fermentée (Chilibaron) ; au vinaigre ou séchée (Svenskafrön) ; très bonne poudre (Atlantic Pepper Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying",
+        "pickles",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        58,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 58 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Chilibaron, Svenskafrön) ; masse de fruits (Atlantic Pepper Seeds)"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Maturation précoce (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Très bonne poudre (Atlantic Pepper Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Région de Tapachula, au Chiapas, dans le sud du Mexique (Chilibaron, Svenskafrön) ; Mexique (Atlantic Pepper Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la ville de Tapachula, près de la frontière du Guatemala (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "La page d'Atlantic Pepper Seeds la donne en plantes très grandes, aux fruits rouges de la taille d'une cerise, et note « SHU 25,000+ »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-tapachula-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-tapachula/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Tapachula Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-tapachula-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Tapachula (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-tapachula/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Tapachula Pepper (Atlantic Pepper Seeds)",
+      "url": "https://pepperseeds.ca/index.php?route=product/product&product_id=140",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    }
+  ]
+}

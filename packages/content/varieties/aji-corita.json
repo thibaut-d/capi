@@ -1,0 +1,189 @@
+{
+  "id": "aji-corita",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Corita",
+    "en": "Aji Corita"
+  },
+  "subtitle": {
+    "fr": "Un annuum fruité, à la chaleur nette et brève"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chaleur immédiate et nette, sans traîne (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 15 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 60 – 90 cm au texte, 60 – 80 cm à son tableau ; Svenskafrön : 60 – 80 cm au tableau ; fourchette réunie, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond et saturé (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et complexe (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et nette, sans traîne (Tummelsta Chili) ; chaleur immédiate et pure (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, ou hachée fraîche sur tacos et ceviche (Tummelsta Chili) ; frais et en sauces, plats latino-américains (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que les informations détaillées sur cette variété rare sont limitées. Niveau de culture « Medium » (Tummelsta Chili) ou « Medel » (Svenskafrön)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/aji-corita/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-corita/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Corita (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/aji-corita/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Corita (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-corita/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

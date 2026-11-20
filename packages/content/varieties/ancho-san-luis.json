@@ -1,0 +1,250 @@
+{
+  "id": "ancho-san-luis",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ancho San Luis",
+    "en": "Ancho San Luis"
+  },
+  "subtitle": {
+    "fr": "Un ancho de San Luis Potosí, long et effilé"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Accession PI 281373, introduite à la Seed Savers Exchange dans les années 1980 (Tummelsta Chili ; Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 500 – 4 500 SHU au texte de Tummelsta Chili et de Svenskafrön ; 1 000 – 2 500 SHU selon AMSeed"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et de base de données, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 3 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge (Tummelsta Chili) ; rouge (Svenskafrön, AMSeed)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 10 à 15 cm de long et 5 à 7 cm de large ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "10 à 15 cm de long, 5 à 7 cm de large (Tummelsta Chili)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En cœur effilé en pointe, pendant, à paroi épaisse (Tummelsta Chili) ; conique, plus long et plus effilé que le poblano standard (AMSeed)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Terreuse et profonde, avec des notes de fruits secs, de chocolat noir et de tabac (Tummelsta Chili) ; terreuse (Svenskafrön)"
+      },
+      "tags": [
+        "earthy",
+        "raisin",
+        "chocolate"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant doux mais bien présent (Tummelsta Chili) ; doux (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Chiles rellenos farcis de fromage, de picadillo ou de haricots, anchos séchés pour le mole, fumé façon chipotle (Tummelsta Chili) ; chiles rellenos et mole (Svenskafrön) ; séchage et farcissage (AMSeed)"
+      },
+      "tags": [
+        "cooked",
+        "drying",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        78,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 78 – 85 jours ; AMSeed : 80 – 100 jours, base non dite ; fourchette réunie, aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Très gros fruits, parmi les plus grands de la famille poblano (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Paroi épaisse, idéale à farcir et à sécher (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta Chili : « Easy » ; Svenskafrön : « Lätt »)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Région de San Luis Potosí, au Mexique (Tummelsta Chili, Svenskafrön, AMSeed)"
+    }
+  },
+  "closing": {
+    "fr": "AMSeed la dit sélection régionale mexicaine de type ancho, cultivée pour le séchage plutôt que pour rôtir frais ; Tummelsta Chili décrit aussi des fruits frais farcis et récoltés verts. AMSeed la dit encore sans résistance aux maladies documentée, et à ne pas confondre avec l'Ancho 211, une lignée hybride commerciale ; sa seule source est le catalogue de Baker Creek."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/ancho-san-luis/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/ancho-san-luis/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        4500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1500,
+            4500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1500,
+            4500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ancho San Luis (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/ancho-san-luis/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ancho San Luis (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/ancho-san-luis/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit.color",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ancho San Luis Pepper: Traits, Maturity & Disease Resistance (AMSeed)",
+      "url": "https://amseed.com/varieties/ancho-san-luis-pepper",
+      "supports": [
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    }
+  ]
+}

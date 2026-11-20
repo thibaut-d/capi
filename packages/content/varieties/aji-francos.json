@@ -1,0 +1,230 @@
+{
+  "id": "aji-francos",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Francos",
+    "en": "Aji Francos"
+  },
+  "subtitle": {
+    "fr": "Un baccatum orange, fruité, à la chaleur montante"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruité aux notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; sucré et légèrement amer (Chili-Pepper.de)"
+      }
+    }
+  ],
+  "aliases": [
+    "Francos Aji"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 15 000 SHU ; Chili-Pepper.de (forum) note « Schärfe 4 », qu'un cultivateur sent plus forte, surtout vers le placenta, et qu'un autre note 7-8, en montant"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 90 cm ; Chili-Pepper.de dit seulement « große Pflanze » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange chaud (Tummelsta Chili) ; orange à maturité (Svenskafrön, Chili-Pepper.de)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        12,
+        12
+      ],
+      "why": {
+        "fr": "ca. 3 × 12 cm, fiche d'un cultivateur (Chili-Pepper.de)"
+      },
+      "text": {
+        "fr": "Environ 3 × 12 cm (Chili-Pepper.de)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Arrondi, en forme de cloche, pendant (Tummelsta Chili) ; allongé (Chili-Pepper.de)"
+      },
+      "tags": [
+        "bell",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; arôme sucré, un peu amer (Chili-Pepper.de)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur qui monte peu à peu (Tummelsta Chili) ; douce à modérée (Chili-Pepper.de)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces maison, salsas, en tranches sur des tacos (Tummelsta Chili) ; salsas fraîches et base de pâtes aux épices (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Chili-Pepper.de : environ 3 mois ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Tummelsta Chili) ; variété régionale péruvienne (Svenskafrön) ; le champ « Herkunft » de Chili-Pepper.de est vide"
+    }
+  },
+  "closing": {
+    "fr": "Chili-Pepper.de écrit que ces piments portent au Pérou le nom d'« Escabeche amarillo », que la variété met très longtemps entre la nouaison et la maturité, que l'un (mph) la dit non comparable à l'Aji Guyana, bien plus épaisse mais croquante ; l'autre (Timmey) la trouve plus croquante, moins sucrée, de même goût poivré, et que son pot idéal commence à 20 litres. La forme se contredit : arrondie en cloche chez Tummelsta Chili, allongée chez Chili-Pepper.de."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-francos/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-francos/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            10000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Francos (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-francos/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Francos (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-francos/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste.uses",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Francos Aji (Chili-Pepper.de, forum)",
+      "url": "https://chili-pepper.de/threads/francos-aji.1162/",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "chili.species",
+        "scores.heat",
+        "closing"
+      ]
+    }
+  ]
+}

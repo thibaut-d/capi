@@ -1,0 +1,206 @@
+{
+  "id": "aji-unicorn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Unicorn",
+    "en": "Aji Unicorn"
+  },
+  "subtitle": {
+    "fr": "Un baccatum blanc-jaune aux fruits tordus en spirale"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits qui se tordent en spirale, un trait peu courant (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "« omkring 30 000 » (environ 30 000 SHU) selon Svenskafrön ; Tummelsta Chili donne 30 000 – 50 000 SHU, une estimation fondée sur la famille, non retenue comme chiffre de vendeur"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta estime 30 000 – 50 000 d'après la famille, sans mesure ; 40 000 aux tableaux"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm à leur tableau ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc-jaune à maturité (Tummelsta Chili) ; blanc-jaune (Svenskafrön)"
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits qui se tordent en spirales (Svenskafrön)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, ou en décor dans les salades et les plats (Svenskafrön)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits tordus en spirale, peu courants (Svenskafrön)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta Chili : « Easy » ; Svenskafrön : « Lätt »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Convient au plein air, au pot et à la fenêtre (Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Unicorn » évoque l'aspect spiralé et presque féerique des fruits (Svenskafrön) ; Tummelsta Chili y voit plutôt un clin d'œil à la rareté de la variété"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que la variété « likely » appartient aux baccatum, que la documentation sur ses fruits est limitée et que sa force est estimée d'après la famille ; ses autres passages décrivent les baccatum en général et ne sont pas repris. Tummelsta Chili ne parle pas de fruits en spirale."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-unicorn-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-unicorn/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Unicorn (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-unicorn-2/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "strengths",
+        "traits.maturationDays",
+        "nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Unicorn (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-unicorn/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "aji-orchid",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Orchid",
+    "en": "Aji Orchid"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits en forme de fleur"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Petits fruits ronds et aplatis qui rappellent la Bishop's Crown, en plus petits, avec une forme évoquant une rose (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Flor",
+    "Orchid"
+  ],
+  "related": [
+    "bishops-crown"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 2 500 SHU selon CoqHot ; 20 000 – 30 000 SHU selon Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, très dispersés ; CoqHot la range parmi les piments doux, Chilibaron l'écrit « mittelscharf » (6 sur 10+++) ; note de force lue sur la borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 80 à 100 cm ; Chilibaron : 80 – 100 cm ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (CoqHot) ; vert clair, orange, puis rouge vif (Chilibaron)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : 3 – 5 cm ; CoqHot ne donne que « petits fruits » ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "3 à 5 cm (Chilibaron)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds et aplatis, évoquant une rose (CoqHot) ; en fleur ou en cloche (Chilibaron)"
+      },
+      "tags": [
+        "round",
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitées et florales, légères et subtiles (CoqHot) ; fruité, légèrement sucré (Chilibaron)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Douce, sans excès de piquant (CoqHot) ; douce à moyenne (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Crue en salade, en décoration de plats, en sauces douces (CoqHot) ; à farcir, décoration, salsas, sauces douces (Chilibaron)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "ornamental",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Abondance de petits fruits (CoqHot)"
+      }
+    },
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits en forme de fleur, rare effet esthétique (CoqHot) ; plante ornementale comestible (Chilibaron)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Notes fruitées et florales, légères (CoqHot)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (CoqHot) ; Amérique du Sud (Chilibaron)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot écrit que la variété a été répertoriée en 1967 et préservée grâce à l'Université fédérale de Viçosa, avec le soutien de la Fondation Rockefeller. Chilibaron l'appelle « Orchid » et la décrit comme une plante ornementale comestible."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-orchid/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 2
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/orchid-chilisamen-2/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1000,
+            2500
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Orchid (CoqHot)",
+      "url": "https://www.coqhot.com/shop/aji-orchid/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Orchid Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/orchid-chilisamen-2/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

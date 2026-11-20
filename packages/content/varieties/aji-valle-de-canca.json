@@ -1,0 +1,239 @@
+{
+  "id": "aji-valle-de-canca",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Valle de Canca",
+    "en": "Aji Valle de Canca"
+  },
+  "subtitle": {
+    "fr": "Un baccatum péruvien aux parois épaisses"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Parois épaisses qui rappellent un rocoto, sur un baccatum (The Hippy Seed Company)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU selon The Hippy Seed Company"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « lidt over medium skarphed » (un peu au-dessus de la moyenne), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "The Hippy Seed Company : environ 70 cm en pot, et ailleurs sur la même page « exceeding 100 cm in pots », davantage en pleine terre ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis à un rouge marqué (The Hippy Seed Company)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        6.5,
+        6.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "The Hippy Seed Company : 6,5 cm ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "6,5 cm (The Hippy Seed Company)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Parois épaisses, qui rappellent un rocoto (The Hippy Seed Company)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Acidité fruitée suivie d'une douceur subtile (The Hippy Seed Company) ; saveur sucrée et aromatique (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure profonde et persistante, de force moyenne (The Hippy Seed Company) ; un peu au-dessus de la moyenne (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En tranches fraîches sur les plats, en poudre (The Hippy Seed Company) ; frais, ou séchée en poudre (Bjarne's)"
+      },
+      "tags": [
+        "fresh",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive (Bjarne's : « fantastisk produktiv »)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver, gros rendements si la lumière est abondante (Bjarne's) ; facile (The Hippy Seed Company)"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Parois épaisses : bonne fraîche comme en poudre (The Hippy Seed Company)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Prévois un tuteur solide : la plante est étalée (The Hippy Seed Company)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Donne-lui beaucoup de lumière : elle produit tant que la lumière suffit (Bjarne's)"
+      }
+    },
+    {
+      "icon": "scissors",
+      "text": {
+        "fr": "Cueille les gousses vertes ou mûres : la plante continue de produire (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (The Hippy Seed Company)"
+    }
+  },
+  "closing": {
+    "fr": "Les deux pages de Bjarne's (20 et 25 kr) portent le même texte et la mention « Udsolgt » ; la page de Pepperworld n'a pas pu être lue (403, puis défi Cloudflare par Chrome). La hauteur se contredit sur la page de The Hippy Seed Company."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-valle-de-canca-c-baccatum-2",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/aji-valle-de-canca-chili-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "hippyseed",
+        "role": "producer",
+        "url": "https://thehippyseedcompany.com/product/aji-valle-de-canca/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "hippyseed",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Valle de Canca (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/aji-valle-de-canca/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Valle de Canca - C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-valle-de-canca-c-baccatum-2",
+      "supports": [
+        "taste",
+        "strengths",
+        "tips",
+        "chili.species",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

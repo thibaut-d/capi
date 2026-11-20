@@ -1,0 +1,243 @@
+{
+  "id": "alegria-riojana",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Alegría riojana",
+    "en": "Alegría riojana"
+  },
+  "subtitle": {
+    "fr": "Une guindilla rouge de Mendavia, à rôtir en lanières"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Joaquín Vela, à Mendavia, la met le premier en conserve en 1945 et dépose le nom « alegrías riojanas » (Directo al Paladar)"
+      }
+    }
+  ],
+  "aliases": [
+    "Alegrías riojanas",
+    "Alegria Riojana",
+    "Villano"
+  ],
+  "related": [
+    "piquillo"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU selon Chilibaron et Bjarne's"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Wikipédia (espagnol) écrit « muy picantes » ; selon Ignacio Vela (Directo al Paladar), les fruits piquent « endiabladamente » mais il parle d'« un picante ligero, muy agradable »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : 60 – 100 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron) ; du vert au rouge intense (Bjarne's) ; rouge (Wikipédia, espagnol)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : 10 à 15 cm de long ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "10 à 15 cm de long (Bjarne's)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé et lisse (Chilibaron) ; mince et ridé (Bjarne's) ; forme proche du piquillo mais plus grand (Wikipédia, espagnol ; Directo al Paladar)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique et sucrée (Chilibaron) ; sucrée et fruitée (Bjarne's)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Douce à moyenne (Chilibaron, Bjarne's) ; très piquante (Wikipédia, espagnol)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Rôtie et coupée en lanières à l'huile d'olive et au sel, pour accompagner tortillas et sandwiches (Wikipédia, espagnol) ; fraîche en salsa, séchée en poudre, au vinaigre ou en pâte (Chilibaron) ; frais, séchée, rôtie, au vinaigre (Bjarne's)"
+      },
+      "tags": [
+        "cooked",
+        "fresh",
+        "drying",
+        "powder",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "identity": {
+    "origin": {
+      "fr": "Mendavia, en Navarre, en Espagne (Wikipédia espagnol, Directo al Paladar) ; région de La Rioja (Chilibaron, Bjarne's)"
+    },
+    "nameOrigin": {
+      "fr": "Inspiré du pimiento « villano » de La Rioja, nommé ainsi pour sa forte consommation locale (Wikipédia, espagnol) ; « alegrías riojanas » est un nom inventé par le grand-père de Vela, qui l'a déposé ; Vela précise que Wikipédia l'explique par la « joie » que donne le fort piquant, ce qu'il conteste (Directo al Paladar) ; « Rioja-glæder », joies de la Rioja (Bjarne's)"
+    }
+  },
+  "closing": {
+    "fr": "Selon Ignacio Vela, le « villano » est de la même variété que le piment d'Espelette, un peu moins grand, qui se consomme séché ; un autre conserveur utilise aujourd'hui le même nom à cause d'un problème de brevet resté sans solution (Directo al Paladar). Chilibaron fait de la Rioja le lieu d'origine ; les autres pages disent Mendavia, en Navarre. Les pages de Bjarne's et de Chilibaron vendent « Alegrias Riojanas » et « Alegria Riojana »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/alegria-riojana-chilisamen/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/alegrias-riojanas-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Alegría riojana (Wikipédia, espagnol)",
+      "url": "https://es.wikipedia.org/wiki/Alegr%C3%ADa_riojana",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "related",
+        "chili.species",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Las alegrías riojanas se cultivan en Navarra (Directo al Paladar)",
+      "url": "https://www.directoalpaladar.com/ingredientes-y-alimentos/alegrias-riojanas-historia-pimiento-muy-picante-imprescindible-bares-ribera-cuencas-mineras",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit.shape",
+        "identity",
+        "scores.heat",
+        "closing"
+      ]
+    },
+    {
+      "title": "Alegria Riojana Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/alegria-riojana-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Alegrias Riojanas – Frø (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/alegrias-riojanas-c-annuum",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

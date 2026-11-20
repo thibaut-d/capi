@@ -1,0 +1,225 @@
+{
+  "id": "aji-lily-teolinda",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Lily Teolinda",
+    "en": "Aji Lily Teolinda"
+  },
+  "subtitle": {
+    "fr": "Un baccatum suédois aux fruits rayés d'orange-rouge"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Obtenue en Suède par Eva Ingelsson, croisement Aji Omnicolor × Aji White Fantasy (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "aji-omnicolor",
+    "aji-white-fantasy"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 SHU au tableau de Svenskafrön (« 4/10 ») ; « comparable à un jalapeño ou un peu plus douce » à son texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Svenskafrön écrit que les sources ne donnent aucune valeur exacte et la compare à un jalapeño ou un peu plus douce ; Red Dragon dit « Mild–Medium » sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 90 – 150 cm ; Red Dragon dit seulement des plantes vigoureuses ; aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fruits rayés"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Crème ou vert pâle, jaune, puis orange rayé d'orange-rouge plus foncé, rayures précoces (Red Dragon) ; rose pêche à orange, souvent rayé (Svenskafrön)"
+      },
+      "tags": [
+        "orange",
+        "peach"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée, juteuse, fruitée et aromatique, notes de melon (Red Dragon) ; croquante, avec une fraîche douceur d'agrumes (Svenskafrön)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "melon",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce à moyenne (Red Dragon ; Svenskafrön : « mild till medelstark »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en salsas et en sauces (Red Dragon) ; en tranches fraîches en salade, en salsa ou au vinaigre (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : 100 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Rayures précoces : les fruits sont rayés bien avant la couleur finale (Red Dragon)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante vigoureuse, très productive (Red Dragon)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Sucrée et juteuse, notes de melon (Red Dragon)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Suède (Red Dragon)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la grand-mère de l'obtenteuse, Teolinda (Red Dragon) ; Svenskafrön écrit seulement que « Teolinda » est un prénom donné à la variété"
+    },
+    "breeder": {
+      "fr": "Eva Ingelsson, Suède (Red Dragon) ; « Ava Inglesson » (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit que son aspect rappelle une Sugar Rush Peach Stripey, aux fruits généralement plus petits ; Svenskafrön la dit nouvelle et rare."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-lily-teolinda/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-lily-teolinda-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            15000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Lily Teolinda Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-lily-teolinda-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "related",
+        "chili.species",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Lily Teolinda (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-lily-teolinda/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

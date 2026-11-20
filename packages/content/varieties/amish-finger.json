@@ -1,0 +1,246 @@
+{
+  "id": "amish-finger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Amish Finger",
+    "en": "Amish Finger"
+  },
+  "subtitle": {
+    "fr": "Un annuum amish en forme de doigt, à mariner ou sécher"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété conservée de génération en génération par les communautés amish de Pennsylvanie (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 8 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 6 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta Chili : 60 – 90 cm au texte, 60 – 80 cm à son tableau ; Svenskafrön : 60 – 80 cm au tableau ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Dressée, qui a rarement besoin de tuteur (Tummelsta Chili)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond et brillant (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 5 à 8 cm de long ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "5 à 8 cm de long (Tummelsta Chili)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, mince, en forme de doigt, pendant en grappes (Tummelsta Chili) ; long, mince, en forme de doigt (Svenskafrön)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, avec un « distinct pepper character » (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate et sans surprise (Tummelsta Chili) ; chaleur douce et agréable (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Mariné entier dans du vinaigre ; séché et écrasé en condiment de table (Tummelsta Chili) ; mis en bocal entier, séché, moulu en poudre, frais en salades et sandwiches (Svenskafrön)"
+      },
+      "tags": [
+        "pickles",
+        "drying",
+        "powder",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Peau fine : se met en bocal entière et se sèche bien (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta Chili : « Easy » ; Svenskafrön : « Lätt »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plein air et pot (Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Communautés amish de Pennsylvanie, aux États-Unis (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom décrit le fruit, long, mince et en forme de doigt (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili écrit que la variété est cultivée et préservée depuis plus d'un siècle, un lien avec la cuisine américaine du XIXe siècle."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/amish-finger/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/amish-finger/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        8000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            8000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            8000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Amish Finger (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/amish-finger/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Amish Finger (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/amish-finger/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "aji-ahuachapan",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Ahuachapan",
+    "en": "Aji Ahuachapan"
+  },
+  "subtitle": {
+    "fr": "Un baccatum orange du Salvador, sucré et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur très sucrée et fruitée, qui rappelle les baies (The Hippy Seed Company)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 5 000 SHU selon Peperhof et The Hippy Seed Company"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Fatalii Seeds la dit « above average » (« Heat 3 / 5 »), sans chiffre ; Red Dragon la range parmi les piments doux (« Mild ») ; Peperhof écrit « Mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange (Peperhof, The Hippy Seed Company) ; orange et jaune (Red Dragon) ; vert clair puis orange chaud (The Hippy Seed Company)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        10,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "The Hippy Seed Company : 10 à 12 cm de long et 2 cm de large ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "10 à 12 cm de long, 2 cm de large (The Hippy Seed Company)"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très sucrée et fruitée, qui rappelle les baies (The Hippy Seed Company) ; fruitée, fumée et légèrement piquante, équilibrée (Red Dragon)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "berry",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Dans divers plats, en pickles ou en confiture de piment (The Hippy Seed Company) ; séchée en flocons ou en poudre, avec le poisson façon péruvienne (Fatalii Seeds) ; salsas et sauces (Red Dragon)"
+      },
+      "tags": [
+        "pickles",
+        "flakes",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Prolifique (The Hippy Seed Company) ; rendements « stunning » (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très sucrée et fruitée, goût de baies (The Hippy Seed Company)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Fatalii Seeds : « Challenge: 1 ») ; facile à cultiver (The Hippy Seed Company)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Prévois un tuteur solide : la plante est haute et fine (The Hippy Seed Company)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "La culture en pot convient (The Hippy Seed Company)"
+      }
+    },
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Sèche-la en flocons ou en poudre (Fatalii Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "El Salvador (Peperhof, The Hippy Seed Company, Fatalii Seeds) ; Ahuachapán, au Salvador (Red Dragon)"
+    }
+  },
+  "closing": {
+    "fr": "La plante se contredit : haute, fine et dégingandée, à tuteurer, dépassant un mètre (The Hippy Seed Company), grande, « +1 meter » (Peperhof), contre « very compact » de taille M (Fatalii Seeds) ; aucune hauteur chiffrée n'est retenue. Fatalii Seeds la donne « Out of stock »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-ahuachapan/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 3
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-ahuachapan-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "hippyseed",
+        "role": "producer",
+        "url": "https://thehippyseedcompany.com/product/aji-ahuachapan/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/aji-ahuachapan/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            2500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "hippyseed",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Ahuachapan (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-ahuachapan/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Ahuachapan Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-ahuachapan-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Ahuachapan (The Hippy Seed Company)",
+      "url": "https://thehippyseedcompany.com/product/aji-ahuachapan/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Ahuachapan Chili Seeds (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/aji-ahuachapan/",
+      "supports": [
+        "taste.uses",
+        "strengths",
+        "scores.heat",
+        "identity",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

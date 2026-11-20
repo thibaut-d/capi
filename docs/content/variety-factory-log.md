@@ -2530,3 +2530,116 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122) verts
 - Progression : 413 fiches publiées
 - Arrêt : non ; le lot 21 est complet
+
+
+## Lot 22 — 2026-11-20 — priorité 2
+
+- Fiches écrites (20) : adorno, aji-ahuachapan, aji-chicotillo, aji-corita, aji-francos, aji-jobita, aji-lemon-horn, aji-lily-teolinda,
+  aji-monagre, aji-orchid, aji-peach, aji-rainforest, aji-tapachula, aji-unicorn, aji-valle-de-canca, akabare-khursani,
+  alegria-riojana, amish-finger, ancho-san-luis, andromeda
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée). **Non écrite : goan-button** (consigne : aucune page
+  ne dit l'espèce)
+- Doublons vérifiés : aucun doublon évident parmi les vingt (aucune fiche publiée ni dossier du référentiel sous un autre nom, hors les
+  alias déjà versés : orchid dans aji-orchid, alegrias-riojanas dans alegria-riojana, aji-lilly-teolinda dans aji-lily-teolinda).
+  Possible, non fusionné : le dossier rainforest (Bjarne's « Rainforrest », annoncée chinense, « op til 2 meter », feuilles panachées
+  possibles ; HR Seeds dit aussi un feuillage panaché possible pour l'Aji Rainforest baccatum) peut être la même plante : aucune page ne
+  le dit. Fatalii vend aussi « Chicotillo Grueso Orange », non lue, hors référentiel
+- Méthode : vingt fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue (copies dans tmp/lot22/pages, extracteur
+  des tableaux de Tummelsta et de Svenskafrön, tableaux « Mognadstid » / « Höjd » et en-têtes lus, SHU de texte et SHU de tableau dits
+  tous deux) ; chaque texte descriptif relu contre ses pages après écriture, deux attributions corrigées (deux cultivateurs de
+  Chili-Pepper.de confondus ; « mûrit vite » ramené à Tummelsta seul). Consignes génériques écartées : les paragraphes « Growing … » et
+  « Starting … from Seed » de Tummelsta, le semis et la culture de Svenskafrön et de Red Dragon, « Besondere Ansprüche » de Chilibaron
+  (même phrase sur ses pages Tapachula, Alegria et Akabare), « Såvejledning » / « Vækstform » / « Høst » de Bjarne's, « Growing and
+  Care » et « Fun Facts » de The Hippy Seed Company, les traits d'espèce de Tummelsta pour Aji Unicorn (« likely » baccatum, fruits
+  « typiques »). Aucune taille dans highlights. Aucune image. Aucune écriture dans sources/. Marché : common pour aji-ahuachapan et
+  aji-valle-de-canca (valeur du validateur, après ajout de The Hippy Seed Company), specialty pour les dix-huit autres
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : aji-francos (la page Chili-Pepper.de ne dit ni La Palma
+  ni les Canaries, contrairement au sources.md ; forme en cloche chez Tummelsta contre allongée de 3 × 12 cm au forum : même plante ?),
+  aji-orchid (CoqHot 1 000 – 2 500 contre Chilibaron 20 000 – 30 000, note lue sur 1 000), aji-tapachula (Chilibaron 15 000 – 30 000 contre
+  Svenskafrön 5 000 – 20 000, tableau 12 500 ; Atlantic Pepper Seeds lue par sa description seule), aji-unicorn (Tummelsta : « likely »
+  baccatum et force estimée ; Svenskafrön : fruits en spirale, « omkring 30 000 », tableau 40 000), aji-lily-teolinda (15 000 SHU du
+  tableau de Svenskafrön alors que son texte dit « aucune valeur exacte » : force 2,5 à ce seul chiffre), akabare-khursani (note 4 sur
+  Chilibaron 100 000 – 250 000 et Wikipédia 100 000 – 350 000 ; hauteur 60 – 180 cm), adorno (espèce annuum retenue contre frutescens de
+  Bjarne's ; 20 000 SHU de SAIS, 30 000 de DiavoloPiccante), aji-ahuachapan (taille « très compacte » de Fatalii contre haute et à tuteurer
+  ailleurs), aji-lemon-horn (le sources.md la disait sans source : deux pages Tummelsta et Svenskafrön la décrivent), alegria-riojana
+  (Navarre contre Rioja ; « villano » dit même variété que le piment d'Espelette par Vela)
+- Semenciers écartés : aucun du brouillon mécanique. Ajoutés à market.suppliers (pages produit lues, hors relevé) : aji-ahuachapan —
+  hippyseed et fatalii ; aji-valle-de-canca — hippyseed. aji-valle-de-canca : la page Pepperworld n'a pas pu être lue (403, puis défi
+  Cloudflare par Chrome), entrée gardée au marché
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - adorno : SAIS Sementi (fiche « Patio pepper »)
+  - aji-francos : Chili-Pepper.de (forum)
+  - aji-jobita : Trade Winds Fruit (« Aji Jobito », en rupture)
+  - aji-rainforest : HR Seeds
+  - aji-tapachula : Atlantic Pepper Seeds (pepperseeds.ca, description seule)
+  - akabare-khursani : Wikipédia (anglais)
+  - alegria-riojana : Wikipédia (espagnol), Directo al Paladar
+  - ancho-san-luis : AMSeed (lue par Chrome après un 429)
+  - aji-ahuachapan : Fatalii Seeds et The Hippy Seed Company (devenues pages du marché) ; aji-valle-de-canca : The Hippy Seed Company
+  - Non lue : The Hot Pepper « The best tasting non-hot C.chinense ever — The Aji jobito » (aji-jobita : 403 direct et par WebFetch,
+    défi Cloudflare par Chrome), dite au closing ; Pepperworld (aji-valle-de-canca : 403, défi Cloudflare)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : aji-francos (Chili-Pepper.de ne dit pas
+  « discovered by Semillas on La Palma » : « Herkunft » vide, graines de Semillas, « Escabeche amarillo » ; Tummelsta : Pérou) ;
+  aji-jobita (Tummelsta et Svenskafrön : 0 – 1 000 au texte, 500 au tableau, non 1 000 ; The Hot Pepper non lu) ; aji-lemon-horn (deux
+  pages Tummelsta et Svenskafrön existent : 15 000 – 30 000 SHU, 80 – 100 cm, 80 – 90 jours) ; aji-lily-teolinda (Svenskafrön : « Ava
+  Inglesson », 90 – 150 cm, 100 – 120 jours, 15 000 SHU au tableau) ; aji-tapachula (Svenskafrön : 5 000 – 20 000 au texte, 120 cm ;
+  Chilibaron : 15 000 – 30 000, 80 – 120 cm ; Atlantic Pepper Seeds : seule description lue, sans 1,2 m ni 1,3 cm) ; aji-rainforest (HR
+  Seeds : 4,5 pieds, 110 jours après repiquage ; Gorol : 10 000 – 30 000 à l'en-tête, 20 – 25 000 au texte, 1 m, Peperhof 10 000 – 50 000) ;
+  aji-chicotillo (Gorol : 0 – 10 000 SHU, Andes péruviennes, 1,5 – 2 m ; Fatalii : « Heat 2 / 5 ») ; aji-ahuachapan (Fatalii Seeds : 3 / 5,
+  taille M, « very compact » ; Hippy Seed : haute à tuteurer, mais « long à mûrir » n'y figure pas) ; aji-unicorn (Tummelsta : force
+  « estimated », 40 000 à l'en-tête) ; akabare-khursani (Chilibaron : 100 000 – 250 000, 60 – 100 cm ; Wikipédia : 100 000 – 350 000)
+- Corrections apportées au brouillon mécanique : adorno (frutescens du brouillon changée en annuum, SAIS 20 000 ajoutée : 20 000 – 30 000,
+  force 2,5) ; aji-ahuachapan (aucun SHU au brouillon : Peperhof et Hippy Seed 2 500 – 5 000, force 2, espèce baccatum à la place de
+  « <espèce> ») ; aji-chicotillo (Gorol 0 – 10 000 ajouté : force 1) ; aji-corita (Svenskafrön 10 000 – 20 000 ajouté : force 2,5) ;
+  aji-francos (idem) ; aji-jobita (Tummelsta 1 000 devenu 0 – 1 000, Svenskafrön ajouté : force 1,5 → 1) ; aji-lemon-horn (Svenskafrön
+  ajouté : force 2,5) ; aji-lily-teolinda (Svenskafrön 15 000 ajouté : force 2,5, espèce baccatum) ; aji-monagre (aucun SHU : pas de note
+  de force) ; aji-orchid (Chilibaron 20 000 – 30 000 ajouté : 1 000 – 30 000, force 1,5 inchangée) ; aji-peach, aji-unicorn (Svenskafrön
+  ajouté ; force 2 et 3) ; aji-rainforest (Peperhof, Gorol : 10 000 – 50 000, force 2,5) ; aji-tapachula (Chilibaron, Svenskafrön :
+  5 000 – 30 000, force 2) ; aji-valle-de-canca (Hippy Seed 10 000 – 30 000 : force 2,5) ; akabare-khursani (Chilibaron, Wikipédia :
+  100 000 – 350 000, force 4) ; alegria-riojana (Chilibaron 5 000 – 15 000 ajouté : force 2 inchangée) ; amish-finger (Svenskafrön ajouté :
+  force 2) ; ancho-san-luis (Svenskafrön, AMSeed 1 000 – 2 500 : 1 000 – 4 500, force 1,5) ; andromeda (Tummelsta 0 – 500, Svenskafrön
+  100 : force 1)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes sont basis vendor, grade D
+- Fiches pauvres : aji-monagre (deux pages, aucun SHU, ni jours ni hauteur), aji-corita (deux pages, mêmes données, ni forces ni faiblesses),
+  aji-lily-teolinda (deux pages, un seul chiffre de force, venu d'un tableau), aji-unicorn (une page hésite sur l'espèce et la force),
+  adorno (trois pages, espèce contradictoire), aji-ahuachapan et aji-valle-de-canca (hauteur contradictoire)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : aji-lily-teolinda → aji-omnicolor, aji-white-fantasy ;
+  aji-orchid → bishops-crown ; alegria-riojana → piquillo, toutes existantes
+- Cas non tranchés : adorno — espèce annuum (DiavoloPiccante) contre frutescens (Bjarne's), SAIS muette · aji-francos — forme et origine ·
+  aji-jobita — The Hot Pepper non lu · aji-lily-teolinda — « Eva Ingelsson » contre « Ava Inglesson », force venue d'un tableau
+  · aji-ahuachapan — plante « compacte » contre « haute et fine » · aji-valle-de-canca — hauteur 70 cm en pot contre « plus de 100 cm
+  en pot » sur la même page · akabare-khursani — sens du nom (« rond » chez Chilibaron, « roi des piments » ailleurs) · alegria-riojana —
+  Rioja contre Navarre · aji-tapachula — Chilibaron « rund, glatt » contre « länglichen Schoten » · aji-chicotillo — paroi fine
+  (Fatalii) contre épaisse (Gorol)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 2 138 avertissements), lint, typecheck, 568 tests, refs, jetons et
+  build web (1 016 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 22 — 2026-11-20 — lot entier, livré (20 fiches)
+
+- **8 FAITS NON SOURCÉS et 7 ERREURS sur 20 fiches** (lot 21 : 12 et 7) ; 10 fiches sans faute de
+  fond, la meilleure part depuis le lot 15
+- Chiffre lu mais dit absent : Atlantic Pepper Seeds « SHU 25,000+ » (aji-tapachula, au caveat,
+  sans borne haute) ; base des jours de Tummelsta dite « non dite » alors qu'elle écrit « from
+  transplanting » (aji-peach)
+- aji-unicorn : le 30 000 – 50 000 de Tummelsta est « estimated … based on its family
+  characteristics » (estimation d'espèce) : sorti de vendorRanges, plage 30 000 (Svenskafrön), note
+  inchangée
+- Formules génériques retirées : « Greenhouse cultivation is recommended in temperate climates »
+  et « grown both in a greenhouse and outdoors » de Tummelsta (andromeda, amish-finger), « Handschuhe
+  beim Verarbeiten empfohlen » du champ « Besondere Ansprüche » de Chilibaron (akabare-khursani) ;
+  les tips de ces fiches passent au closing
+- Mots ajoutés retirés : « doux » et « gros » (aji-monagre), « goût de » pour « hints of »,
+  « proche » pour une ressemblance d'aspect, « une Bishop's Crown en plus petit » pour des fruits
+  qui la rappellent, « frais », « douce » prêté à Fatalii, « Tapachula » pour « Mexico » ; deux
+  cultivateurs de Chili-Pepper.de relus (l'un dit la Francos non comparable à l'Aji Guyana)
+- Doublons : dossiers aji-jobito → aji-jobita et aji-lilly-teolinda → aji-lily-teolinda (graphies) ;
+  rainforest (Bjarne's « Rainforrest », chinense, 2 m) reste distinct d'aji-rainforest (baccatum)
+- Notés hors fiches : le sources.md d'aji-francos prête La Palma à Chili-Pepper.de, qui ne le dit
+  pas ; le paragraphe de The Hippy Seed Company sur aji-valle-de-canca ressemble à celui de son
+  « Inca Drop Red »
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression : 433 fiches publiées
+- Arrêt : non ; le lot 22 est complet

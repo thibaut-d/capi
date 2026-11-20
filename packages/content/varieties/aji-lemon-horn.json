@@ -1,0 +1,243 @@
+{
+  "id": "aji-lemon-horn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Lemon Horn",
+    "en": "Aji Lemon Horn"
+  },
+  "subtitle": {
+    "fr": "Un baccatum jaune citron, très productif"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un des goûts d'agrumes les plus intenses du monde des piments (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 22 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 cm ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au jaune citron (Tummelsta Chili) ; jaune citron (Svenskafrön)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : 5 à 8 cm de long et 1,2 cm de large ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "5 à 8 cm de long, 1,2 cm de large (Tummelsta Chili)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongé, en forme de corne ; cône étroit à la surface légèrement ridée, pendant, peau fine et croquante (Tummelsta Chili) ; en forme de corne, allongé (Svenskafrön)"
+      },
+      "tags": [
+        "elongated",
+        "cone",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Citron et citron vert, l'un des goûts d'agrumes les plus purs des piments (Tummelsta Chili) ; citron vert intense (Svenskafrön)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate mais équilibrée (Tummelsta Chili)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Ceviche, fruits de mer, poulet, sautés ; frais, ou séchée en poudre ; sauces et vinaigrettes légères (Tummelsta Chili) ; ceviche, fruits de mer, légumes sautés, sauces fraîches (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 80-90 days from sowing to ripe fruits » ; Svenskafrön : 80 – 90 jours, base non dite ; aucune mesure indépendante"
+      },
+      "from": "sowing"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plus de 100 fruits par saison sur une plante bien soignée (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Agrumes parmi les plus purs des piments (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta Chili : « Easy » ; Svenskafrön : « Lätt »)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "« Lemon » dit le goût d'agrumes et « Horn » la forme de corne (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit étroitement liée à l'Aji Lemon Drop, appelé « qillu uchu » en quechua ; Svenskafrön la range dans la famille Aji Lemon et traduit « qillu uchu » par « chili jaune »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-lemon-horn/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-lemon-horn/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            15000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Lemon Horn (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-lemon-horn/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Lemon Horn (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-lemon-horn/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "fruit.shape",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

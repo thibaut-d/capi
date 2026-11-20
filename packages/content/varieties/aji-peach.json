@@ -1,0 +1,229 @@
+{
+  "id": "aji-peach",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Peach",
+    "en": "Aji Peach"
+  },
+  "subtitle": {
+    "fr": "Un baccatum haut aux fruits pêche-orange"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits d'un orange chaud à reflet rosé, comme une pêche mûre (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU au texte de Tummelsta Chili et de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête de Tummelsta et les tableaux des deux pages notent 17 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 150 – 200 cm ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un orange chaud à reflet rosé, dit pêche (Tummelsta Chili) ; orange et pêche (Svenskafrön)"
+      },
+      "tags": [
+        "orange",
+        "peach"
+      ],
+      "sequence": [
+        "green",
+        "peach"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyen, allongé (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée, sucrée et aromatique, notes de fruits tropicaux, d'agrumes et touche florale (Tummelsta Chili) ; sucrées, presque tropicales (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "tropical",
+        "citrus",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate mais équilibrée (Tummelsta Chili) ; chaleur immédiate (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauce douce, salades, viande grillée, chutneys, confiture (Tummelsta Chili) ; salsas, ceviches, sauces fruitées (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 80-100 days from transplanting » ; Svenskafrön : 80 – 100 jours, base non dite ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "En climat tempéré, la serre est fortement recommandée (Tummelsta Chili) ; Svenskafrön : « vaxthus »"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Prévois un tuteur solide et de la place : la plante est haute (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Utilise-la fraîche, en salade ou en tranches sur la viande grillée (Tummelsta Chili)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Racines andines (Tummelsta Chili)"
+    },
+    "nameOrigin": {
+      "fr": "« Peach » dit la teinte pêche des fruits mûrs (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Tummelsta Chili la dit de croissance indéterminée, au rendement élevé ; niveau de culture « Medium » (Tummelsta Chili) ou « Medel » (Svenskafrön)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/aji-peach/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-peach/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            5000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            5000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Peach (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/aji-peach/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "tips",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Peach (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-peach/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "tips",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

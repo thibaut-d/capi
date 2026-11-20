@@ -1,0 +1,253 @@
+{
+  "id": "aji-rainforest",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Rainforest",
+    "en": "Aji Rainforest"
+  },
+  "subtitle": {
+    "fr": "Un baccatum de la forêt brésilienne aux fruits en cloche"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Fruits pendants « blocky » de forme très étrange, du vert clair à l'orange puis au rouge (HR Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 50 000 SHU selon Peperhof et HR Seeds ; 10 000 – 30 000 SHU à l'en-tête de Gorol Chilli"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le texte de Gorol Chilli ramène la chaleur à environ 20-25 000 SHU, « très agressive » à la morsure ; HR Seeds écrit qu'elle n'est pas trop forte, une brûlure « warm glowing »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        137
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol Chilli : environ 1 m ; HR Seeds : 4,5 pieds, soit environ 137 cm ; Peperhof : grande, plus d'un mètre ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Étalée : les branches latérales portent l'essentiel de la récolte (Gorol Chilli) ; étalée (HR Seeds)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à l'orange puis au rouge (HR Seeds) ; vert puis rouge assez foncé (Gorol Chilli) ; rouge (Peperhof)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol Chilli : 4 à 5 cm de long, environ 4 cm de large, 8 à 10 g ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "4 à 5 cm de long, environ 4 cm de large, 8 à 10 g (Gorol Chilli)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Trapus, en cloche, légèrement côtelés dans la longueur (Gorol Chilli) ; pendants, « blocky » (HR Seeds)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très aromatique, fruitée, plutôt épicée que sucrée (Gorol Chilli) ; goût baccatum classique (HR Seeds)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Brûlure « warm glowing », qui n'est pas trop forte (HR Seeds) ; très agressive à la morsure (Gorol Chilli)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En salades de légumes ; en conserve dans une saumure douce-acide légère ; farcie au fromage et conservée dans l'huile (Gorol Chilli)"
+      },
+      "tags": [
+        "fresh",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        110,
+        110
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "HR Seeds : « 110 days from transplants » ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante : 1 à 1,5 kg par plante et par saison (Gorol Chilli) ; « heavy producer » (HR Seeds)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très aromatique (Gorol Chilli)"
+      }
+    },
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Forme de cloche étrange et peu courante (Gorol Chilli, HR Seeds)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Forêt tropicale brésilienne (Gorol Chilli, HR Seeds) ; Gorol Chilli précise que le terme est très large et qu'on ne sait rien de plus"
+    }
+  },
+  "closing": {
+    "fr": "Gorol Chilli la range parmi les C. baccatum var. umbilicatum, la variété reconnue la moins répandue de l'espèce. HR Seeds écrit qu'une partie des plants peut montrer un feuillage panaché, qu'elle n'a pas encore vu, et la dit à pollinisation ouverte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-rainforest/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-rainforest",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            10000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Rainforest (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-rainforest/",
+      "supports": [
+        "fruit.color",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "plant",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Rainforest (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-rainforest",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Rainforest Pepper (HR Seeds)",
+      "url": "https://www.hrseeds.com/product-page/aji-rainforest-pepper",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    }
+  ]
+}

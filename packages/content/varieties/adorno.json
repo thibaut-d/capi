@@ -1,0 +1,223 @@
+{
+  "id": "adorno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Adorno",
+    "en": "Adorno"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement compact aux feuilles pourpres"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Feuilles, tiges et fleurs pourpres sur une plante très compacte (SAIS)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 SHU selon SAIS ; 30 000 SHU selon DiavoloPiccante"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; DiavoloPiccante écrit aussi « piccantezza bassa » et Bjarne's « let krydret » (légèrement épicé), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « può crescere fino a 30-60 cm », varie selon le sol, le climat et la météo ; SAIS ne donne pas de hauteur ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Déterminée, très compacte (SAIS)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plant ornemental"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, violet, puis rouge vif (SAIS) ; vert, jaune, violet, bleu, noir, puis rouge (DiavoloPiccante)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        1,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "SAIS : 10-20 × 5 mm ; DiavoloPiccante : environ 1 cm de long ; chiffres de vendeurs, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "10 à 20 × 5 mm (SAIS) ; environ 1 cm de long (DiavoloPiccante)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Conique, dressé (SAIS) ; conique (DiavoloPiccante)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Légèrement épicée (Bjarne's) ; piquant faible (DiavoloPiccante)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Plante d'ornement (Bjarne's, DiavoloPiccante) ; en pot ou en pleine terre (SAIS)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plante déterminée, très compacte (SAIS)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Feuilles, tiges et fleurs pourpres (SAIS)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Convient au pot comme à la pleine terre (SAIS)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "L'espèce se contredit : annuum selon DiavoloPiccante, frutescens selon Bjarne's ; SAIS ne la dit pas. SAIS Sementi la range dans ses piments d'ornement (« Patio pepper ») sans dire qu'elle l'a obtenue. DiavoloPiccante écrit qu'une seule gelée la détruit."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/adorno-c-frutescens",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/975-semi-adorno.html",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Adorno - Patio pepper (SAIS Sementi)",
+      "url": "https://professionale.saissementi.it/en/prodotti/peperoncino-ornamentale/tutte-le-tipologie-peperoncino-ornamentale/adorno/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    },
+    {
+      "title": "Adorno - C. frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/adorno-c-frutescens",
+      "supports": [
+        "fruit",
+        "taste",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semi Adorno (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/975-semi-adorno.html",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "andromeda",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Andromeda",
+    "en": "Andromeda"
+  },
+  "subtitle": {
+    "fr": "Une ornementale russe naine aux fruits violets puis rouge-noir"
+  },
+  "highlights": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Ornementale russe dont les fruits, violets puis rouge-noir, sont entièrement comestibles (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 500 SHU au texte de Tummelsta Chili ; 100 SHU au tableau de Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'en-tête et le tableau de Tummelsta notent aussi 100 SHU ; Svenskafrön écrit une chaleur « mycket mild » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 40 – 60 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Naine, compacte, buissonnante, sans tuteur (Tummelsta Chili)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plant ornemental"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet, puis rouge presque noir (Tummelsta Chili) ; du violet à un rouge noir profond (Svenskafrön)"
+      },
+      "tags": [
+        "purple",
+        "black"
+      ],
+      "sequence": [
+        "purple",
+        "black"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, ronds, peau fine, dressés (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Douce et sucrée (Tummelsta Chili) ; sucrée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans piquant notable (Tummelsta Chili) ; très douce (Svenskafrön)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Garniture, tapas, salades, plante en pot, fruits séchés pour décorer (Tummelsta Chili) ; frais en salade (Svenskafrön)"
+      },
+      "tags": [
+        "ornamental",
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        93,
+        115
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 93 – 115 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Naine : convient à la culture en conteneur (Tummelsta Chili)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile (Tummelsta Chili : « Easy » ; Svenskafrön : « Lätt »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Fruits entièrement comestibles malgré le classement ornemental (Tummelsta Chili) ; comestibles (Svenskafrön)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Russie (Tummelsta Chili, Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la princesse de la mythologie grecque et la galaxie (Tummelsta Chili) ; d'après la constellation et la princesse (Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Aucune page ne nomme l'obtenteur. Pas besoin de tuteur (Tummelsta Chili)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/andromeda/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/andromeda/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Andromeda (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/andromeda/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Andromeda (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/andromeda/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "strengths",
+        "traits.maturationDays",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

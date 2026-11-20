@@ -1,0 +1,229 @@
+{
+  "id": "akabare-khursani",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Akabare Khursani",
+    "en": "Akabare Khursani"
+  },
+  "subtitle": {
+    "fr": "Le piment cerise de l'Himalaya, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Indication géographique du Sikkim en 2020, étendue à Darjeeling et Kalimpong en 2021 (Wikipédia)"
+      }
+    }
+  ],
+  "aliases": [
+    "Dalle Khursani",
+    "Dalle Pepper",
+    "Jyaanamara Khursani",
+    "Jyanmara Khursani",
+    "Red Cherry Pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 250 000 SHU selon Chilibaron ; 100 000 – 350 000 SHU selon Wikipédia (anglais)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeur et d'encyclopédie, jamais mesurés ; Red Dragon écrit « very hot » et « could be considered a super hot pepper », sans chiffre ; note de force lue sur la borne basse"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        180
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : 60 – 100 cm ; Wikipédia : 100 – 130 cm en plein champ, 150 – 180 cm en serre ; fourchette réunie, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureuse et buissonnante (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Chilibaron) ; rouge (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds à légèrement allongés (Chilibaron) ; petit fruit rond (Red Dragon)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et épicé (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très piquant (Red Dragon) ; piquant extrême (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Currys, pickles, sauces, fermentations ; frais ou séché, pilé frais avec du sel et de l'huile en dip au Népal (Chilibaron) ; relish avec le dal bhat, curries, chutney pour momo, achaar, fermenté au babeurre de yak (Wikipédia) ; vert, pour des pickles fermentés (Red Dragon)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Très riche en vitamine C : 240 mg pour 100 g de fruit frais (Wikipédia)"
+      }
+    },
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Se garde longtemps dans de bonnes conditions (Red Dragon)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peut hiverner si le temps le permet (Red Dragon)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Népal, Bhoutan, Sikkim, districts de Darjeeling et de Kalimpong (Wikipédia) ; Népal (Chilibaron, Red Dragon)"
+    },
+    "nameOrigin": {
+      "fr": "« Dalle Khursani » veut dire « piments ronds » en népalais ; « Akabare Khursani », « roi des piments » ; « Jyaanamara Khursani », « piments meurtriers » (Wikipédia ; Red Dragon : « Dalle » = « round chillies ») ; Chilibaron donne « Akabare Khursani » pour « piment rond »"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia écrit que c'est la seule variété de piment polyploïde connue. Cultive-la en pot et rentre-la l'hiver (Red Dragon). Évite le froid prolongé sous 10 °C (Red Dragon)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/akabare-khursani-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/akabare-khursani/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        100000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dalle Khursani (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Dalle_Khursani",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "taste.uses",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    },
+    {
+      "title": "Akabare Khursani Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/akabare-khursani-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Akabare Khursani Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/akabare-khursani/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "strengths",
+        "closing",
+        "identity",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
