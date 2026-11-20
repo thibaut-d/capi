@@ -1,0 +1,275 @@
+{
+  "id": "rokita",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rokita",
+    "en": "Rokita"
+  },
+  "subtitle": {
+    "fr": "Un annuum rouge, précoce et productif"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Récolte abondante et continue (Baumaux) ; très productif (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Rokita"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU selon ChiliLovers ; 5 000 – 10 000 selon Baumaux ; Bjarne's : « mellemstærke » (moyennement fort), sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs qui divergent, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « cirka 30–50 cm hög » ; chiffre de vendeur, aucune mesure indépendante ; Baumaux : « plante compacte », sans chiffre ; Bjarne's : « sturdy 50cm plants »"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact, bas (ChiliLovers) ; plante compacte (Baumaux)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge intense (ChiliLovers) ; rouge vif à maturité (Baumaux) ; utilisable vert (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Cônes de 2 à 3 cm (ChiliLovers) ; 14 à 16 cm de long, 30 à 45 g (Baumaux) ; 12 à 16 cm (Bjarne's)"
+      },
+      "range": [
+        2,
+        16
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ChiliLovers : « 2–3 cm » ; Baumaux : « 14/16 cm de long » ; Bjarne's : « 12-16 cm » ; descriptions qui se contredisent, fourchette réunie, chiffres de vendeurs"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits cônes dressés (ChiliLovers) ; fruits de 14 à 16 cm de long (Baumaux) ; 12 à 16 cm (Bjarne's)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Intense, fruitée, un peu poivrée (ChiliLovers) ; saveur exceptionnelle, chair croquante (Baumaux) ; bon goût (Bjarne's)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur nette, sans excès (ChiliLovers) ; peu fort (Baumaux) ; moyennement fort (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, séché, en pickles, flocons, poudre, antipasti, pâtes (ChiliLovers) ; sauces, marinades, plats cuisinés (Baumaux) ; aussi vert, un peu plus doux (Bjarne's)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "pickles",
+        "flakes",
+        "powder",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productif (ChiliLovers) ; récolte abondante et continue (Baumaux)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Précoce (Bjarne's)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chair croquante, saveur reconnue (Baumaux)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Récolte aussi verte : un peu plus doux (Bjarne's)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Pickles entiers au vinaigre, ou flocons et poudre séchés (ChiliLovers)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Jardin ou abri (Baumaux)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie selon ChiliLovers, seul à le dire ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Les pages décrivent deux plantes très différentes sous un même nom, par la taille du fruit et la force. Fruits de 2 à 3 cm selon ChiliLovers, de 12 à 16 cm selon Baumaux et Bjarne's ; force : 20 000 – 30 000 SHU selon ChiliLovers, 5 000 – 10 000 selon Baumaux."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/rokita/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/rokita-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306114-piment-rokita.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rokita (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/rokita/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Rokita - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/rokita-c-annuum",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "market.suppliers",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Piment Rokita (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306114-piment-rokita.html",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

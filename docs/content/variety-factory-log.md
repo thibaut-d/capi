@@ -1997,3 +1997,146 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122) verts
 - Progression validée : priorité 1, 340 / 382 fiches ; 350 fiches publiées en tout
 - Arrêt : non ; le lot 17 est complet
+
+
+## Lot 18 — 2026-11-20 — priorité 1
+
+- Fiches (16) : pimenta-caixo, pimenta-da-dog, pimenta-moranga, pimenta-puta-la-madre, piquant-d-algerie, primo-boc,
+  primo-lucifer, purple-prince, quintisho, rocoto-de-seda, rocoto-green-olive, rocoto-la-paz, rocoto-marlene, rokita,
+  rooster-spur, saco-de-velho
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée)
+- **Non écrite : peachadew — doublon évident de peppapeach (fiche publiée).** CoqHot : « Peachadew, également connu sous le
+  nom de Peppapeach, variété de Capsicum baccatum créée par Chris Fowler » ; le sources.md de peppapeach dit que Tummelsta
+  vend la même lignée sous le nom Peachadew, et la fiche peppapeach cite déjà la page Tummelsta « Peachadew ». Le dossier
+  peachadew du référentiel n'est pas fusionné dans variety-ids.json (aliases vides) : à fusionner par une session qui tient
+  ce fichier ; Tummelsta (1 000 – 5 000 SHU, 2 – 3 cm, 120 cm, 75 – 90 j) et CoqHot (1 000 – 3 000 SHU, 4 cm, 50 – 70 ou
+  90 cm) seraient alors à ajouter à peppapeach
+- Méthode : les seize fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue séparément (Svenskafrön
+  lu à part de Tummelsta, tableaux « Mognadstid » / « Planthöjd » repris) ; Gorol lu par Chrome ; chaque
+  texte descriptif relu contre ses pages après écriture ; scripts jetables et pages copiées dans tmp/lot18 (hors git). Chaque
+  chiffre de SHU d'une page lue est dans vendorRanges (semencier de market.suppliers) ou cité au why / caveat ; les
+  « plus de X » et « jusqu'à X » sont au caveat. Plages qui combinent plusieurs pages : estimées derived. Aucune taille dans
+  highlights. Aucune image. Aucune écriture dans sources/. Marché common pour les seize fiches (valeur du validateur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : pimenta-caixo (World of Chillies : annuum,
+  vert puis rouge, 500 – 1 500 SHU, texte de gabarit « pimento » : page non retenue pour les valeurs et dite au caveat et au
+  closing ; CoqHot 80 000 – 100 000 SHU et frutescens contre 30 000 – 50 000 chez Tummelsta et Svenskafrön), quintisho (trois
+  pages pour trois plantes : 500 – 2 000 SHU et 70 – 120 cm, fruit long conique rouge chez CoqHot ; 5 000 – 30 000 chez
+  Bjarne's ; 50 000 – 75 000, 40 – 60 cm, 1,5 – 2 cm rond jaune chez Chilibaron : plage 500 – 75 000, force 1), rokita
+  (ChiliLovers : mini-cônes de 2 – 3 cm, 30 – 50 cm, 20 000 – 30 000 SHU ; Baumaux et Bjarne's : fruits de 12 – 16 cm,
+  5 000 – 10 000 SHU / moyennement fort : deux plantes sous un nom, dit au closing ; le brouillon donnait 10 000 pour Baumaux,
+  la page dit 5.000/10.000), purple-prince (HR Seeds, page « Pretty in Purple » qui se dit « also known as Pretty Purple or
+  Purple Prince » : 100 – 3 000 SHU compté dans la borne basse, force 1 ; 10 000 – 25 000 chez Tummelsta et Svenskafrön),
+  rocoto-marlene (Gorol : obtenteur Dr Marlene Merle, Semillas La Palma, fruit orange ; Hippy Seed : Pérou ; market.proprietary
+  true sur le seul dire de Gorol), rocoto-green-olive (Gorol : phénotype vert de la lignée Rocoto Chocolate X PS de Peter Stanlay,
+  4 – 6 cm, 1 m ; Tummelsta : Rebecca Toubol, Danemark 2014), rocoto-de-seda (Pepperfriends : Mexique, 217 jours de la graine
+  au fruit mûr en pot, sourcés nus, heatTolerance high d'une seule culture de 2015), primo-lucifer (HR Seeds : origine inconnue ;
+  jours 79 – 100+ de HR non combinés aux 120 – 150 depuis le semis de Tummelsta), rooster-spur (Sea Spring : 180 000 SHU et
+  fruit de 4,5 × 20 mm contre 30 000 – 50 000 et 4 – 5 cm chez Tummelsta ; stability landrace d'après « family heirloom » ;
+  selectedAt recopié, Mississippi confirmé par Tummelsta et Bjarne's), saco-de-velho (Gorol : 100 000 – 300 000 au texte,
+  100 000 – 200 000 en en-tête ; 70 – 100 cm contre 50 – 60 ; stability landrace d'après Gorol « tradiční krajová odrůda »
+  et Tummelsta « generations »)
+- Semenciers écartés : aucun. Gardés : pimenta-moranga — bjarnes (page de la forme Peach, rangée en forms, aucune valeur de la
+  fiche n'en dépend sauf la couleur pêche) ; rocoto-green-olive — gorol (page « Olive Green Rocoto X », alias déjà fusionné au
+  référentiel) ; primo-lucifer — tummelsta et svenskafron (pages « Primo Lucifer XL », XL gardé en alias, pas en forme)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - pimenta-caixo : HR Seeds, World of Chillies (lues)
+  - pimenta-da-dog : Rebec Valley Farm (lue)
+  - pimenta-moranga : Rebec Valley Farm, Super Hot Chiles (lues)
+  - pimenta-puta-la-madre : Wikipédia « Capsicum chacoense » (lue : nom local « ají puta madre » de l'espèce chacoense, citée au
+    closing) ; The Hippy Seed Company (404 en direct et par Chrome : non lue)
+  - primo-boc : Hottoddy Pepper Co (lue : parents seulement, aucune valeur) ; The Hot Pepper, fil 55340 (403, puis défi
+    Cloudflare par Chrome : non lu)
+  - primo-lucifer : HR Seeds (lue)
+  - purple-prince : HR Seeds « Pretty in Purple » (lue)
+  - rocoto-de-seda : Pepperfriends (lue, source de la plante, des jours et des SHU 30 000 – 50 000)
+  - rocoto-la-paz : Atlantic Pepper Seeds (lue)
+  - rocoto-marlene : The Hippy Seed Company, ChilliChump Seeds (lues)
+  - saco-de-velho : Reimer Seeds (lue)
+  - aucune hors fournisseurs : quintisho, piquant-d-algerie, rokita, rooster-spur, rocoto-green-olive
+  - Pages Gorol : lues par Chrome, sans essai en direct (le lot 17 les avait trouvées en 466) : pimenta-da-dog,
+    rocoto-green-olive, rocoto-marlene, saco-de-velho
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : pimenta-caixo (World of Chillies :
+  la page dit annuum, rouge, « Mild » 500 – 1 500 SHU, texte de gabarit) ;
+  pimenta-moranga (Rebec dit « Approx. 200,000 », Super Hot Chiles « lower habanero level » sans chiffre, « over 4 feet tall »,
+  et ne parle pas de port « très dressé » : seuls les fruits pointent vers le haut) ;
+  pimenta-puta-la-madre (Hippy Seed Company en 404 : « Raul », 0,5 – 0,7 cm de ce vendeur absents des pages lues ; le 0,5 – 0,7 cm
+  vient de Tummelsta ; ChiliLovers dit îles Canaries, pas Chili) ; primo-boc (Hottoddy ne dit ni « sweet fruity » ni « medium to
+  high yields » : texte du sources.md absent de la page lue ; « F2 en 2015 » non vérifié, fil The Hot Pepper non lu ; Tummelsta
+  et Svenskafrön disent 2017, Royaume-Uni) ; primo-lucifer (HR : « 1.5 to almost 3 inch across », 79 – 100+ jours, « 48+ inches »
+  mais « often 30 inches » ; « encore un peu instable » absent de la page lue) ; purple-prince (HR Seeds : 100 – 3 000 SHU et
+  ~2 cm sont sur la page « Pretty in Purple », pas sur celle de Purple Prince) ; rocoto-green-olive (Gorol : 50 000 – 100 000,
+  « around 50 – 60 thousand » au texte, origine Peter Stanlay) ; rocoto-la-paz (Wikipédia non rouvert) ; rocoto-marlene (Hippy :
+  pas de couleur rouge sur la page lue ; Gorol : orange) ; saco-de-velho (Reimer : « tall plant », pas 1,2 – 1,5 m ; Tummelsta :
+  50 – 60 cm)
+- Corrections apportées au brouillon mécanique : pimenta-caixo (aucun SHU de CoqHot ni de Svenskafrön au brouillon : 8 000 –
+  100 000, force 2 ; brouillon : Tummelsta seul, 3) ; pimenta-da-dog (Gorol ajouté : 800 000 – 1 200 000 au lieu de 800 000 – 1 000 000, force 4,5 inchangée) ;
+  pimenta-moranga (200 000 – 400 000 au lieu de 300 000 ; force 4, inchangée) ; pimenta-puta-la-madre (Svenskafrön ajouté :
+  20 000 – 40 000, force 2,5, inchangé) ; piquant-d-algerie (espèce annuum au lieu du gabarit « <espèce> » : Alsagarden et La Bonne
+  Graine ; inchangé 1 000) ; primo-boc (Svenskafrön ajouté : 1 000 000 – 1 500 000, force 5, inchangé) ; primo-lucifer (aucun
+  SHU au brouillon : 1 100 000 – 1 800 000, force 5) ; purple-prince (HR Seeds ajouté : 100 – 25 000, force 1 ; brouillon :
+  10 000 – 25 000, 2,5) ; quintisho (CoqHot et Chilibaron ajoutés : 500 – 75 000, force 1 ; brouillon : Bjarne's seul, 5 000 –
+  30 000, 2) ; rocoto-de-seda (Pepperfriends ajouté : 30 000 – 70 000, force 3 ; brouillon : Tummelsta 40 000 – 70 000, 3) ;
+  rocoto-green-olive (Svenskafrön et Gorol ajoutés : 50 000 – 100 000, force 3 ; brouillon : 65 000 – 100 000, 3,5) ;
+  rocoto-la-paz (aucun SHU au brouillon : 40 000 – 50 000, force 3) ; rocoto-marlene (Hippy, ChilliChump, Gorol ajoutés :
+  inchangé 15 000 – 100 000, force 2,5) ; rokita (Baumaux : 5 000 – 10 000 au lieu de 10 000 : 5 000 – 30 000, force 2 ;
+  brouillon : 10 000 – 30 000, 2,5) ; rooster-spur (inchangé 30 000 – 180 000, force 3) ; saco-de-velho (Svenskafrön ajouté,
+  Gorol 100 000 – 300 000 : 60 000 – 300 000, force 3,5, inchangé)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes les seize sont basis vendor, grade D
+- Fiches pauvres : piquant-d-algerie (ni hauteur, ni jours, ni conseils, ni faiblesses : trois vendeurs, aucune valeur de
+  culture), rokita (deux plantes sous un nom), quintisho (trois plantes sous un nom), rocoto-marlene (pas de jours)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune lineage écrite). related : primo-boc → 7-pot-primo
+  et bhut-orange-copenhagen, primo-lucifer → 7-pot-primo, pimenta-da-dog → pimenta-da-neyde, rocoto-de-seda → rocoto-canario
+  et rocoto-manzano (notes héritées), toutes existantes
+- Doublons possibles, non fusionnés : **peachadew / peppapeach** (voir plus haut) ; **purple-prince / pretty-in** (dossier
+  pretty-in, priorité 2, pas encore écrit ; HR Seeds : « Pretty in Purple, also known as Pretty Purple or Purple Prince » : à
+  fusionner dans purple-prince, alias « Pretty Purple » seul repris ici faute de dossier propre) ; **rocoto-green-olive /
+  olive-green-rocoto** (déjà fusionné, alias repris) ; **pimenta-da-dog / pimenta-da-neyde** (parent cité en related,
+  lignées distinctes) ; **primo-lucifer / 7-pot-primo** (HR Seeds : « may just be an XL 7 pot primo » ; Tummelsta : descendant ;
+  fiches distinctes)
+- Cas non tranchés : pimenta-caixo — espèce chinense (Tummelsta, Svenskafrön, HR) contre frutescens (CoqHot) contre annuum
+  (World of Chillies), chinense retenu, dit au closing · pimenta-da-dog — port compact (CoqHot) ou étalé et à tuteurer (Gorol),
+  aucun port écrit ; Gorol dit la Pimenta da Neyde hybride chinense × annuum · pimenta-moranga — pas de port écrit, couleur mûre
+  rouge-brun ou rouge · pimenta-puta-la-madre — fruit sphérique ou allongé, Chili ou îles Canaries ; espèce annuum, Wikipédia
+  rattache le nom « ají puta madre » à C. chacoense · piquant-d-algerie — aucune hauteur, aucun jour dans les trois pages ·
+  primo-boc — stabilité laissée à unknown (Tummelsta : « refined … to stabilize ») ; variante crème (Svenskafrön) non reprise en
+  forme, aucun vendeur ne la propose sur les pages lues · quintisho — trois plantes ; plage de taille du fruit 1,5 – 8 cm ·
+  rocoto-de-seda — evidence.windowProduction non écrite (l'entrée du fichier de preuves vise « Rocoto de Seda, CAP 1492,
+  Vasco-Strain » par une observation sur San Isidro ; fil hot-pain non relu ici) ; origine Mexique (Pepperfriends) contre
+  récit andin générique de Tummelsta et Svenskafrön · rocoto-green-olive — origine et taille, dites en clair · rocoto-la-paz —
+  80 000+ (Atlantic) au caveat ; hauteur jusqu'à 180 cm (Bjarne's) contre 60 – 100 cm · rocoto-marlene — nameOrigin non écrit
+  (Gorol ne dit pas que le nom vient de l'obtenteur) ; couleur mûre orange (Gorol) seule · rokita — voir plus haut · rooster-spur —
+  taille du fruit 4,5 × 20 mm (Sea Spring) contre 4 – 5 cm · saco-de-velho — port non écrit (compact selon Tummelsta, robuste
+  selon Gorol, « tall » selon Reimer)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 802 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (882 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 18 — 2026-11-20 — lot entier, livré (16 fiches)
+
+- **3 FAITS NON SOURCÉS et 7 ERREURS sur 16 fiches** (lot 17 : 2 et 13) ; 11 fiches sans faute de
+  fond. Rectificatif du lot 17 : orange-lantern a été contrôlée sans faute, donc 12 fiches propres
+  et non 11
+- Chiffre lu oublié : Peperhof 850 000 – 1 250 000 SHU (primo-boc) → borne basse 850 000, note de
+  force 5 → 4,5
+- quintisho : sous-titre « doux » pris à la seule page CoqHot (Chilibaron dit 50 000 – 75 000 SHU),
+  séquence de couleur nue retirée, divergences dites page par page
+- rocoto-de-seda : origine andine de Tummelsta et Svenskafrön rétablie contre le Mexique de
+  Pepperfriends ; tolérance à la chaleur retirée (Pepperfriends la dit, Tummelsta dit l'inverse) ;
+  la preuve fenêtre de rocoto-de-seda (observation San Isidro, grade B) reste hors de la fiche,
+  à revoir avec docs/content/window-production-evidence.json
+- Traits tirés de l'espèce retirés (rocoto-green-olive : froid, pérenne) ; page de gabarit de World
+  of Chillies écartée et dite (pimenta-caixo) ; « juron » attribué aux pages qui le disent
+- « Aucune source indépendante » retiré des faiblesses (l'écran le calcule) ; rocoto-marlene, rokita
+  et rooster-spur passent sous trois faiblesses : section retirée, leurs faits reportés au closing.
+  market.proprietary retiré de rocoto-marlene (quatre semenciers vendent la graine)
+- **peachadew non publiée, fusionnée dans peppapeach** (CoqHot : « également connu sous le nom de
+  Peppapeach » ; Tummelsta vend la même lignée sous ce nom) : dossier versé, alias ajouté
+- À trancher plus tard : pretty-in (priorité 2) est la « Pretty in Purple » de HR Seeds, que HR dit
+  aussi « Purple Prince » ; market.stability « landrace » de rooster-spur repose sur « heirloom »
+  familial ; sources.md de quintisho ne reprend que CoqHot
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression validée : priorité 1, 357 / 382 fiches (16 livrées, peachadew comptée à la fusion) ;
+  366 fiches publiées en tout
+- Arrêt : non ; le lot 18 est complet
