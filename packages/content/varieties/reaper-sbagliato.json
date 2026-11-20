@@ -1,0 +1,177 @@
+{
+  "id": "reaper-sbagliato",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plante de taille moyenne, au feuillage touffu (Red Dragon Seeds : « medium-sized with bushy foliage »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Kleur Rood ») ; orange pour la forme Orange (Red Dragon Seeds)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses de taille moyenne, ridées (Red Dragon Seeds : « medium-sized, wrinkled orange pods »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aux notes d'agrumes (Red Dragon Seeds : « fruity, citrus-like flavor »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes et plats qui demandent une chaleur extrême (Red Dragon Seeds)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Reaper Sbagliato",
+    "en": "Reaper Sbagliato"
+  },
+  "subtitle": {
+    "fr": "Un chinense dérivé du Carolina Reaper"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Croisement Carolina Reaper × Pimenta Puma (Peperhof)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper",
+    "pimenta-puma"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 2 200 000 SHU chez Peperhof (« Scoville (SHU) 1.400.000 – 2.200.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds écrit « often reaching over 1,000,000 Scoville Heat Units », sans borne"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Parenté : croisement de Carolina Reaper et de Pimenta Puma (Peperhof) ; « Derived from the infamous Carolina Reaper » (Red Dragon Seeds). Peperhof écrit « Groot (+1 meter) » pour la plante, sans borne haute."
+  },
+  "forms": [
+    {
+      "name": "Reaper Sbagliato Orange",
+      "color": "orange",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-reaper-sbagliato/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/reaper-sbagliato-orange-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1400000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper Sbagliato (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-reaper-sbagliato/",
+      "supports": [
+        "highlights",
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Reaper Sbagliato Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/reaper-sbagliato-orange-chilli-seeds/",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

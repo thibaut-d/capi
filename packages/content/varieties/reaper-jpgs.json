@@ -1,0 +1,201 @@
+{
+  "id": "reaper-jpgs",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 90-120 cm » à son en-tête, « 100-120 cm tall » à son texte ; Svenskafrön : 90 – 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un rouge intense (Tummelsta Chili, texte) ; « Orange » à l'en-tête de Tummelsta Chili et au tableau de Svenskafrön"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Surface ridée et bosselée, avec la « tail » (queue) du Carolina Reaper ; forme variable, de ronde à plus allongée selon les fruits ; peau d'épaisseur moyenne (Tummelsta Chili)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Base fruitée, avec des notes de fruits tropicaux et une légère douceur (Tummelsta Chili) ; profil fruité (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, poudre (Tummelsta Chili)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Maturity time 100-120 days » à son en-tête mais « the 120-150 days it needs to ripen » à son texte ; Svenskafrön : 100 – 120 jours ; base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Reaper X JPGS",
+    "en": "Reaper X JPGS"
+  },
+  "subtitle": {
+    "fr": "Un croisement superhot de Carolina Reaper et de Jay's Peach Ghost Scorpion"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Croisement Carolina Reaper × JPGS, soit Jay's Peach Ghost Scorpion (Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper",
+    "jays-peach-ghost-scorpion"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU chez Tummelsta Chili (texte) ; 1 500 000 – 2 200 000 SHU chez Svenskafrön (texte)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; les deux écrivent aussi 1 500 000 SHU (Tummelsta Chili à son en-tête, Svenskafrön à son tableau « Odlingsinformation ») ; force relative 10/10 chez Tummelsta Chili, 9/10 chez Svenskafrön"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Tummelsta Chili : « has its origins in the USA »)"
+    }
+  },
+  "closing": {
+    "fr": "Parenté : Carolina Reaper et JPGS, Jay's Peach Ghost Scorpion (Svenskafrön) ; Tummelsta Chili dit seulement qu'elle inclut la génétique du Carolina Reaper."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/reaper-x-jpgs-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/reaper-x-jpgs/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000000,
+            1500000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1500000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper X JPGS (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/reaper-x-jpgs-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Reaper X JPGS (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/reaper-x-jpgs/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste.aromas",
+        "traits.maturationDays",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

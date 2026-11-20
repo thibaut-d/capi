@@ -1,0 +1,231 @@
+{
+  "id": "purple-sunset",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 100 – 150 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a decorative ornament in the greenhouse or on the windowsill » ; Svenskafrön : « dekorativa effekt », « prydnadsväxt »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au violet profond, puis blanc-violet et rose à pleine maturité (Tummelsta Chili) ; du vert au violet profond, puis blanc-violet (Svenskafrön)"
+      },
+      "tags": [
+        "purple",
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 – 4 cm de diamètre (Tummelsta Chili : « 3-4 cm in diameter »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 3-4 cm in diameter » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds, à peau d'épaisseur moyenne, dressés vers le ciel (Tummelsta Chili)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aux notes tropicales typiques des chinense, avec des notes de baies et de fruits à noyau derrière la chaleur (Tummelsta Chili) ; fruité (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "berry"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Surtout ornemental ; sauces piquantes, poudre, garniture (Tummelsta Chili) ; sauces piquantes, séché pour la décoration (Svenskafrön)"
+      },
+      "tags": [
+        "ornamental",
+        "sauce",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 90 – 120 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The plant has low cold tolerance » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Purple Sunset",
+    "en": "Purple Sunset"
+  },
+  "subtitle": {
+    "fr": "Un chinense ornemental, aux fruits qui virent du violet au blanc-violet"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits qui passent du violet au blanc-violet et rose, comme un coucher de soleil (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "environ 500 000 SHU chez Tummelsta Chili (« approximately 500,000 Scoville ») et chez Svenskafrön (« omkring 500 000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, tous deux approximatifs ; Tummelsta Chili à son en-tête, Svenskafrön à son tableau « Odlingsinformation » : 500 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Le nom fait référence au jeu de couleurs des fruits, qui évoque un coucher de soleil (Tummelsta Chili ; Svenskafrön : « lila solnedgång »)"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön la dit « modern hybrid »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/purple-sunset/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/purple-sunset/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500000,
+            500000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Sunset (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/purple-sunset/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Sunset (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/purple-sunset/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

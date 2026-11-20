@@ -1,0 +1,182 @@
+{
+  "id": "pyramid",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Diavolo Piccante : « circa 30-40 cm di altezza » ; Fatalii Seeds écrit seulement « Plant size S » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Petite plante (Diavolo Piccante : « pianta di piccole dimensioni ») ; très compacte (Fatalii Seeds : « erittäin kompakti »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Diavolo Piccante : « adatto come pianta ornamentale per ambienti ristretti » ; Fatalii Seeds : « ihanteellinen kotisi koristeluun »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blancs d'abord, puis jaunes, violet clair, violet foncé, orange et enfin rouges à pleine maturité (Diavolo Piccante) ; vert et rouge à l'en-tête de Fatalii Seeds"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "purple",
+        "yellow",
+        "white"
+      ],
+      "sequence": [
+        "white",
+        "yellow",
+        "purple",
+        "orange",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût agréable et peu piquant (Diavolo Piccante : « sapore amabile di bassa piccantezza »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Assaisonner et embellir les plats (Diavolo Piccante : « insaporire e abbellire piatti ») ; séché en poudre de piment (Fatalii Seeds) ; plante ornementale en pot (Diavolo Piccante) ; décoration de la maison, culture en intérieur, sur balcon, terrasse ou rebord de fenêtre (Fatalii Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "powder",
+        "drying",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Pyramid",
+    "en": "Pyramid"
+  },
+  "subtitle": {
+    "fr": "Un petit annuum ornemental, aux fruits multicolores"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits qui passent du blanc au jaune, au violet, à l'orange puis au rouge (Diavolo Piccante)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pyramid Chili"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 SHU chez Diavolo Piccante (« [5.000 SHU] »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Fatalii Seeds écrit « Heat 3 / 5 » et « Tulisuusaste on melko korkea » (taux de piquant assez élevé), sans chiffre, alors que Diavolo Piccante parle de « bassa piccantezza »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Mexique (Diavolo Piccante : « Di origini messicane »)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds vend sous « Jannen Chilipensas: Pyramid Chili » un annuum de petite taille (« Plant size S »), fruits verts et rouges, de chaleur 3 sur 5, sans autre détail : on ne sait pas si c'est la même plante que celle de Diavolo Piccante ; seuls son nom, son espèce, son aspect compact, son usage en poudre, la décoration et l'usage ornemental en sont repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/979-semi-pyramid.html",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/chilimix-pyramid-chili/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            5000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Pyramid (Diavolo Piccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/979-semi-pyramid.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Jannen Chilipensas: Pyramid Chili (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/chilimix-pyramid-chili/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit.color",
+        "taste.uses",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

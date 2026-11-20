@@ -1,0 +1,188 @@
+{
+  "id": "purple-smudge",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Red Dragon Seeds : « 60-70 cm » ; Inferno Peppers : « Environ 60-80 cm » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact (Inferno Peppers : « port compact »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Inferno Peppers : « l'un des poivrons les plus étonnants et décoratifs », « aspect ornemental »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du crème-violet au jaune foncé, accentué par une pigmentation d'anthocyanes bleu foncé (Red Dragon Seeds : « creamy-purple to dark yellow », « dark blue anthocyanin pigmentation ») ; fruits dorés marbrés de violet profond, aux épaules pourpres (Inferno Peppers)"
+      },
+      "tags": [
+        "yellow",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros, cubiques, à parois épaisses, de 200 – 250 g (Red Dragon Seeds) ; poivron lobé de 150 – 200 g (Inferno Peppers)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, sucré, aux notes rappelant le sirop d'érable (Inferno Peppers : « goût doux et légèrement fruité »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chair épaisse, croquante (Inferno Peppers)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cuisine fraîche ou grillée : salades, poêlées, farcis, plats sucrés-salés (Inferno Peppers)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Purple Smudge Gold",
+    "en": "Purple Smudge Gold"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux doré, marbré de violet"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits dorés marbrés de violet profond, dû aux anthocyanes (Inferno Peppers)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez Inferno Peppers (« 0 SHU (poivron doux, sans piquant) »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds n'en donne aucun"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Inferno Peppers : « originaire des États-Unis », « Sélection horticole américaine, diffusion depuis 2021 »)"
+    }
+  },
+  "closing": {
+    "fr": "Inferno Peppers : 90 à 110 jours « après la germination ». Red Dragon Seeds : variété de mi-saison, pour serre comme pour plein air."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-smudge-gold-sweet-pepper-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-purple-smudge-gold",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "inferno",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Purple Smudge Gold Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-smudge-gold-sweet-pepper-seeds/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "10 Graines de Purple Smudge Gold (Inferno Peppers)",
+      "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-purple-smudge-gold",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

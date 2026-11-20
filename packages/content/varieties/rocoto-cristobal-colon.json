@@ -1,0 +1,162 @@
+{
+  "id": "rocoto-cristobal-colon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange (ChiliLovers : « Grön → Orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds à légèrement en forme de cœur, aux parois épaisses (ChiliLovers : « runda till lätt hjärtformade, med kraftiga väggar »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (ChiliLovers : « mustig, fruktig »), avec une profondeur qui se développe à la cuisson"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Ragoûts de viande et farces (ChiliLovers : « köttgrytor och fyllningar ») ; farcis au fromage et grillés, plats péruviens classiques, sauce fumée de fruits rôtis (ChiliLovers)"
+      },
+      "tags": [
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Rocoto Cristobal Colon",
+    "en": "Rocoto Cristobal Colon"
+  },
+  "subtitle": {
+    "fr": "Un rocoto andin classique, nommé d'après Christophe Colomb"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Rocoto andin classique, nommé d'après Christophe Colomb (ChiliLovers)"
+      }
+    }
+  ],
+  "aliases": [
+    "Rocoto Cristobal Columbo"
+  ],
+  "related": [
+    "orange-locoto"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 60 000 SHU chez ChiliLovers (« Ca 30 000 – 60 000 SHU », « Uppskattad scovillestyrka »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit seulement « styrke 9 », sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud, Andes (ChiliLovers : « traditionell sydamerikansk chili », « en av de klassiska rocotosorterna från Anderna »)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom fait allusion à l'explorateur Christophe Colomb, « Cristóbal Colón » en espagnol (ChiliLovers)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers : plantes « kraftiga och höga – ofta 150 cm eller mer », sans borne haute. ChiliLovers cite l'Orange Locoto comme alternative orange du même type."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/rocoto-cristobal-columbo/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/rocoto-cristobal-colon-c-pubescens",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        60000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Cristobal Columbo (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/rocoto-cristobal-columbo/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Rocoto Cristobal Colon - C. pubescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/rocoto-cristobal-colon-c-pubescens",
+      "supports": [
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

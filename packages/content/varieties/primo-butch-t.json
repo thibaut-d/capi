@@ -1,0 +1,224 @@
+{
+  "id": "primo-butch-t",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 80–100 cm » ; ChiliLovers écrit « upp till 120 cm » (« Plantstorlek Upp till 120 cm »), sans borne basse ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureux (Chilibaron, ChiliLovers) et buissonnant (Chilibaron)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge vif (Chilibaron : « von grün nach leuchtend rot » ; ChiliLovers : « från grönt till eldrött »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 6 cm de long (Chilibaron : « 5–6 cm lang »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 5–6 cm lang » ; ChiliLovers n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fortement ridés et terminés en pointe (Chilibaron) ; noueux, tordus, souvent avec une petite « tagg » (épine) à l'extrémité (ChiliLovers : « knottriga, skruvade »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aux notes d'agrumes (Chilibaron : « fruchtig-zitrusartig » ; ChiliLovers : « fruktig och citrusaktig »), légèrement floral (Chilibaron)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces piquantes (Chilibaron, ChiliLovers) ; pâtes de piment et marinades (Chilibaron) ; huiles, extrait, sauces fermentées, séché et moulu en poudre (ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "oil",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Primo x Butch T",
+    "en": "Primo x Butch T"
+  },
+  "subtitle": {
+    "fr": "Un croisement américain de deux superhots, noueux et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Croisement 7 Pot Primo × Trinidad Scorpion Butch T (ChiliLovers, Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "7-pot-primo",
+    "trinidad-scorpion-butch-t"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 800 000 SHU chez Chilibaron (fiche technique « Schärfegrad ») ; 1 500 000 – 2 200 000 SHU chez ChiliLovers (« Uppskattad scovillestyrka »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; Chilibaron donne 1 000 000 – 1 500 000 SHU à sa forme jaune « Primo x Butch Yellow »"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Chilibaron : « Zuchtkreuzung (USA) » ; ChiliLovers : « framtagen i USA av odlare »)"
+    }
+  },
+  "closing": {
+    "fr": "La forme jaune « Primo x Butch T Yellow » de Chilibaron : 1 000 000 – 1 500 000 SHU, 80 – 100 cm, fruits de 5 – 6 cm, vert clair puis jaune vif."
+  },
+  "forms": [
+    {
+      "name": "Primo x Butch Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "chilibaron"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/primo-x-butch-t-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/primo-x-butch-t/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            1200000,
+            1800000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1500000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Primo x Butch T Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/primo-x-butch-t-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Primo x Butch T (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/primo-x-butch-t/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Primo x Butch Yellow Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/primo-x-butch-yellow-chilisamen/",
+      "supports": [
+        "forms",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

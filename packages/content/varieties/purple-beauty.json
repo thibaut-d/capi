@@ -1,0 +1,214 @@
+{
+  "id": "purple-beauty",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        46,
+        70
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Pepper Geek : « 18-24″ tall at maturity » (18 à 24 pouces, soit 46 à 61 cm) ; ChiliLovers : 50 – 70 cm ; deux chiffres réunis, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ChiliLovers : « fantastiskt dekorativ paprika », « prydnadsvärde »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au violet royal, presque noir, puis rouge (PepperScale) ; du vert à un lila intense, souvent rouge à pleine maturité (ChiliLovers) ; violet foncé, puis rouge-violet (Red Dragon Seeds) ; violet profond, puis rouge (Pepper Geek)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7,6 cm (3 pouces) de haut et de large (PepperScale : « three inches in each direction ») ; 8 – 10 cm de long (ChiliLovers)"
+      },
+      "range": [
+        7.6,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "PepperScale : « typically three inches in each direction » (3 pouces, soit 7,6 cm) ; ChiliLovers : « ca 8–10 cm långa » ; deux chiffres réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Type poivron, aux épaules larges et aux parois épaisses (PepperScale) ; à quatre lobes, parois épaisses (Red Dragon Seeds) ; poivrons « block » de taille moyenne (ChiliLovers : « blockpaprikor »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement sucré (Pepper Geek : « Mildly sweet bell pepper ») ; sucré (PepperScale, Red Dragon Seeds) ; doux, sucré et un peu fruité (ChiliLovers : « Mild, söt och lätt fruktig »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Croquant (Pepper Geek : « crunchy ») ; texture tendre et croquante (Red Dragon Seeds : « tender and crisp texture »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade (PepperScale, ChiliLovers), farci, rôti ou grillé (PepperScale, Pepper Geek) ; cuit, sauté ou congelé (Pepper Geek) ; en conserve au vinaigre (ChiliLovers : « inläggning med vinäger »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Purple Beauty",
+    "en": "Purple Beauty"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux, du vert au violet puis au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Du vert au violet royal, presque noir, puis rouge (PepperScale)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU (Pepper Geek : « 0 SHUs (sweet) » ; PepperScale : « Scoville heat units (SHU): 0 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de sites éditoriaux sur un poivron doux, jamais mesurés ; aucun semencier de la fiche n'en donne"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pepper Geek : « It is unclear exactly where the purple beauty pepper originates », peut-être un renommage du poivron Holland (Pays-Bas, début des années 1980) ; Amérique du Sud selon PepperScale"
+    }
+  },
+  "closing": {
+    "fr": "À la cuisson au stade violet, la couleur redevient vert vif (PepperScale) ; elle pâlit un peu (ChiliLovers : « bleknar något vid tillagning »). Pepper Geek la dit variété ancienne (« heirloom »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/purple-beauty/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-beauty-sweet-pepper-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Pepper Geek (« 0 SHUs (sweet) ») et PepperScale (« Scoville heat units (SHU): 0 ») écrivent 0 SHU pour ce poivron doux ; aucun semencier de la fiche n'en donne, aucune mesure"
+      }
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Purple Beauty Bell Peppers (Pepper Geek)",
+      "url": "https://peppergeek.com/purple-beauty-bell-peppers/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Purple Beauty Pepper: A Royal Bell (PepperScale)",
+      "url": "https://pepperscale.com/purple-beauty-pepper/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Purple Beauty (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/purple-beauty/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "chili.species",
+        "closing",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Beauty Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-beauty-sweet-pepper-seeds/",
+      "supports": [
+        "fruit",
+        "taste",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

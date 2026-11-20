@@ -1,0 +1,256 @@
+{
+  "id": "rocoto-san-isidro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 120–150 cm » ; Svenskafrön : « Planthöjd 80-120 cm » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert foncé à rouge vif (Chilibaron : « von dunkelgrün zu leuchtend rot ») ; « Röd/Orange » (Svenskafrön)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Grands, à parois épaisses, entre ronds et allongés (Chilibaron : « gross, dickwandig, rundlich-länglich »)"
+      },
+      "tags": [
+        "round",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, avec des notes de pomme et de paprika (Svenskafrön : « toner av äpple och paprika ») ; arôme fruité agréable (Chilibaron)"
+      },
+      "tags": [
+        "fruity",
+        "apple"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Juteux (Chilibaron : « saftig »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farces, sauces, plats frais (Chilibaron) ; farci, en rocoto relleno (Svenskafrön : « Rocoto Relleno – fyllda chilifrukter »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        150,
+        200
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Mognadstid 150-200 dagar », base non dite ; Chilibaron n'en dit rien ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Rocoto San Isidro",
+    "en": "Rocoto San Isidro"
+  },
+  "subtitle": {
+    "fr": "Un rocoto rouge, observé en fruits derrière une fenêtre"
+  },
+  "highlights": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Un membre du forum hot-pain avait déjà 20 fruits sur sa plante à l'intérieur, sur le rebord de fenêtre (forum hot-pain)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "rocoto-canario",
+    "rocoto-manzano"
+  ],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Estimé — Bon"
+      },
+      "why": {
+        "fr": "estimé d'après rocoto-canario : 3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; aucune source propre à cette fiche, score hérité de rocoto-canario"
+      },
+      "estimated": true
+    },
+    "earliness": {
+      "score": 1,
+      "label": {
+        "fr": "Estimé — Très tardif"
+      },
+      "why": {
+        "fr": "estimé d'après rocoto-manzano : 1 — Très tardif · ≈ 230 j plantation → mûr (médiane de 1 chiffre)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "aucune source propre à cette fiche, score hérité de rocoto-manzano"
+      },
+      "estimated": true
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "80 000 – 120 000 SHU chez Chilibaron ; 30 000 – 100 000 SHU chez Svenskafrön (texte)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent ; Svenskafrön écrit aussi 65 000 SHU à son tableau « Odlingsinformation » et à sa FAQ"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (Chilibaron : « Herkunft: San Isidro, Südamerika ») ; île de La Palma, aux Canaries, depuis longtemps (Svenskafrön)"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après la région de San Isidro (Chilibaron) ; d'après l'église de San Isidro, où la variété aurait été conservée et diffusée par les habitants (Svenskafrön)"
+    }
+  },
+  "evidence": {
+    "windowProduction": {
+      "grade": "B",
+      "events": [
+        "F",
+        "N",
+        "G"
+      ],
+      "winterEvidence": "none",
+      "observations": [
+        "obs-rocoto-san-isidro-indoor-window"
+      ],
+      "caveat": {
+        "fr": "Une seule observation, d'un membre du forum hot-pain en Allemagne : « Bei meiner Rocoto San Isidro im letzten Jahr waren die ersten 20 Früchte schon indoor dran als sie auf der Fensterbank stand » ; orientation, saison et éclairage non dits ; aucun fruit mûr dit."
+      }
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocoto-san-isidro-chilisamen-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-san-isidro/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        120000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            120000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto San Isidro Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocoto-san-isidro-chilisamen-2/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Rocoto San Isidro (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/rocoto-san-isidro/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Sammlung: Rocotos die indoor Früchte bilden (Hot-Pain.de, forum)",
+      "url": "https://chiliforum.hot-pain.de/threads/sammlung-rocotos-die-indoor-fruechte-bilden-rocotos-die-keine-nachtabkuehlung-benoetigen.25361/",
+      "supports": [
+        "highlights",
+        "evidence"
+      ]
+    }
+  ]
+}

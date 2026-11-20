@@ -1,0 +1,220 @@
+{
+  "id": "purple-bell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 30 – 40 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et nain (Tummelsta Chili : « compact and dwarf-growing ») ; compact (Svenskafrön : « kompakta växten »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a modern ornamental chili grown primarily for its stunning aesthetics » ; Svenskafrön : « modern prydnadschili »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un violet profond (Tummelsta Chili) ; violet (Svenskafrön : « Lila/Purple »)"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 – 3 cm (Tummelsta Chili : « only 2-3 cm in size »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « only 2-3 cm in size » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cloche, à parois épaisses, dressés sur la plante (Tummelsta Chili ; Svenskafrön : « klockliknande formen », « upprätta frukterna »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agréablement sucré, avec une discrète touche de paprika (Tummelsta Chili : « subtle paprika tone »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Surtout décoratif, en pot ; fruits comestibles en décoration de salades ou de sandwichs (Tummelsta Chili) ; fruits mangés frais comme un poivron doux (Svenskafrön)"
+      },
+      "tags": [
+        "ornamental",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 75 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Purple Bell",
+    "en": "Purple Bell"
+  },
+  "subtitle": {
+    "fr": "Un petit piment ornemental très doux, à fruits violets"
+  },
+  "highlights": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Piment ornemental moderne à fruits violets (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 SHU, « around 500 Scoville » chez Tummelsta Chili, « cirka 500 Scoville » chez Svenskafrön"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili à son en-tête et son titre, Svenskafrön à son tableau « Odlingsinformation » : 500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Purple » pour la couleur pourpre des fruits, « Bell » pour leur forme de cloche (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/purple-bell/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/purple-bell/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            500,
+            500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            500,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Bell (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/purple-bell/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Bell (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/purple-bell/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

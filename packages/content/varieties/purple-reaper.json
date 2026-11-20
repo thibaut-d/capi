@@ -1,0 +1,207 @@
+{
+  "id": "purple-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « Plant height 90-120 cm » à son en-tête, « 100-120 cm tall » à son texte ; Svenskafrön : 90 – 120 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « Its ornamental value with dark leaves and purple fruits » ; Svenskafrön : « mörka, nästan svarta blad »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé inhabituel, puis rouge (Tummelsta Chili : en-tête « Dark red ») ; de lila à un rouge foncé profond (Svenskafrön : « mörkröd »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Comme le Carolina Reaper : surface ridée, bosselée, et queue caractéristique (Tummelsta Chili : « rugose surface and iconic tail »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un peu plus fruité que le Carolina Reaper standard, avec des notes tropicales nettes (Tummelsta Chili) ; un peu plus fruité que la variante rouge (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, poudre, extrait, garniture (Tummelsta Chili)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        110,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "110 – 130 jours à l'en-tête et au tableau de Tummelsta Chili et chez Svenskafrön (base non dite) ; 120 – 150 jours depuis le repiquage au texte de Tummelsta Chili ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Purple Reaper",
+    "en": "Purple Reaper"
+  },
+  "subtitle": {
+    "fr": "Un chinense brésilien superhot, aux fruits violets puis rouge sombre"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Capiroto × Carolina Reaper, créé par Rafael Kenji au Brésil (Tummelsta Chili)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 600 000 SHU chez Tummelsta Chili et chez Svenskafrön (au texte de leurs pages)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 1 300 000 SHU (Tummelsta Chili : « an average of 1.3 million SHU » et son en-tête ; Svenskafrön : tableau « Odlingsinformation »)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Tummelsta Chili : « Created in Brazil by breeder Rafael Kenji »)"
+    },
+    "breeder": {
+      "fr": "Rafael Kenji (Tummelsta Chili)"
+    }
+  },
+  "closing": {
+    "fr": "Parenté : croisement du Capiroto et du Carolina Reaper (Tummelsta Chili) ; « färgvariant av Carolina Reaper » développée à partir de cette lignée (Svenskafrön). Svenskafrön ne nomme ni le Brésil ni l'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/purple-reaper-2/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/purple-reaper/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1600000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000000,
+            1600000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000000,
+            1600000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Reaper (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/purple-reaper-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Reaper (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/purple-reaper/",
+      "supports": [
+        "plant",
+        "fruit.color",
+        "taste.aromas",
+        "traits.maturationDays",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

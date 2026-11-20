@@ -1,0 +1,202 @@
+{
+  "id": "red-dd",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « a decorative impression »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond à un rouge intense (Tummelsta Chili) ; rouge (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens, allongés, dressés sur la plante, à la peau lisse d'épaisseur moyenne (Tummelsta Chili : « elongated shape that differs from the more chunky habanero types »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, avec de discrètes notes tropicales (Tummelsta Chili : « subtle tropical tones ») ; profil fruité (Svenskafrön)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement fortes, poudre, très petites quantités fraîches dans les ragoûts et les marinades (Tummelsta Chili) ; sauces fortes, poudre (Svenskafrön)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 80 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Red x DD",
+    "en": "Red x DD"
+  },
+  "subtitle": {
+    "fr": "Un hybride chinense moderne de 2024, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Hybride moderne introduit en 2024 (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU chez Svenskafrön (texte) et au résumé de Tummelsta Chili (« 1-1.5 million Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta Chili écrit aussi « an average of 1,250,000 Scoville and peaks up to 1,500,000 SHU » au texte et 1 250 000 SHU à son en-tête, Svenskafrön 1 250 000 SHU à son tableau « Odlingsinformation » ; Svenskafrön écrit aussi 1,5 million à son résumé"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Suède (Svenskafrön : « modern svensk Capsicum chinense-hybrid », « svenskt förädlingsarbete ») ; sélection locale (Tummelsta Chili : « local breeding work »)"
+    },
+    "nameOrigin": {
+      "fr": "« DD » renvoie probablement à l'un des parents (Svenskafrön : « sannolikt ») ; le nom suit la convention des hybrides, où les parents sont indiqués (Tummelsta Chili)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/red-x-dd/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/red-x-dd/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000000,
+            1500000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red x DD (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/red-x-dd/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Red x DD (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/red-x-dd/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

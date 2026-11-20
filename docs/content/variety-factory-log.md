@@ -3528,3 +3528,138 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   (122 / 122 du premier coup) verts
 - Progression : 595 fiches publiées
 - Arrêt : non ; le lot 29 est complet
+
+## Lot 30 — 2026-11-20 — priorité 2
+
+- Fiches écrites (27) : pockmark, portokolova-fifironka, portuguese-goat-heart, poseidon, primo-butch-t, purple-beauty, purple-bell, purple-haze, purple-reaper,
+  purple-serpent, purple-smudge, purple-sunset, pyramid, quindilla-blanca, ramiro-bell, reaper-jpgs, reaper-sbagliato, red-dd, roxi, sarit-gat, scotch-brains-xcp,
+  sea-buckthorn, rocoto-cristobal-colon, rocoto-guatemalan, rocoto-mini-olive, rocoto-rio-huallaga, rocoto-san-isidro
+- **Non écrites : jays-chocolate-ghost-scorpion** et **goan-button** (consigne) ; **rajs-wiri-wiri**, doublon (voir plus bas)
+- Doublons vérifiés : **rajs-wiri-wiri contre wiri-wiri (publiée), non écrite** : Sea Spring Seeds parle de « Raj's version » aux fruits « almost perfectly round », 13 mm, 88 000 SHU,
+  mais ne dit nulle part ce qui la distingue du wiri wiri (la fiche publiée donne déjà des fruits ronds de 1 à 1,3 cm) ; Red Dragon Seeds : « The Wiri Wiri pepper, often referred to as
+  "Raj's Wiri Wiri" » ; PepperScale décrit le type. Aucune page ne distingue la sélection : à traiter par la session principale (alias « Raj's Wiri Wiri » et deux semenciers de plus au
+  marché de wiri-wiri, ou fiche à part avec lineage si une page est trouvée). purple-reaper contre carolina-reaper et ses formes : Capiroto × Carolina Reaper créé par Rafael Kenji (Tummelsta) ;
+  « färgvariant av Carolina Reaper » (Svenskafrön) ; fiche à part, `related` carolina-reaper, sans lineage (la parenté se contredit). reaper-jpgs : croisement Carolina Reaper × JPGS
+  (Svenskafrön), `related` carolina-reaper et jays-peach-ghost-scorpion. reaper-sbagliato : Carolina Reaper × Pimenta Puma (Peperhof), forme Orange chez Red Dragon Seeds ; `related`
+  carolina-reaper et pimenta-puma. primo-butch-t contre primo-lucifer et primo-boc : aucune page ne les cite ; `related` 7-pot-primo et trinidad-scorpion-butch-t (parents dits par
+  ChiliLovers et Chilibaron), forme jaune « Primo x Butch Yellow » (Chilibaron) en `forms`. purple-beauty, purple-bell, purple-haze, purple-reaper, purple-serpent, purple-smudge,
+  purple-sunset : sept plantes que leurs pages décrivent différemment (poivron doux violet ; piment ornemental nain de 2 à 3 cm ; cayenne annuum ; superhot ; chinense aux fruits en serpent ;
+  poivron doré marbré ; chinense blanc-violet) ; aucune page ne les relie aux « purple » publiés ; aucun `related`. rocoto-cristobal-colon (alias « Rocoto Cristobal Columbo » de ChiliLovers),
+  rocoto-guatemalan, rocoto-rio-huallaga, rocoto-san-isidro : fiches à part, aucune page ne les relie aux rocoto publiés (rocoto-san-isidro : evidence.windowProduction recopiée du fichier de
+  preuves, l'observation du fil hot-pain relue : « waren die ersten 20 Früchte schon indoor dran als sie auf der Fensterbank stand ») ; rocoto-cristobal-colon `related` orange-locoto
+  (ChiliLovers : « Orange Locoto ett naturligt alternativ »). **rocoto-mini-olive** : la page de Bjarne's, intitulée « Rocoto Mini Olive », décrit un rocoto qui reste vert à maturité, mutation d'un
+  mini rocoto jaune reçue en 2014 par Rebecca Toubøl (Danemark) : c'est ce que disent Tummelsta et Svenskafrön du Rocoto Green Olive, fiche publiée ; la page de South Devon Chilli Farm décrit
+  d'autres fruits en olive (vert, brun, rouge bordeaux) d'un hybride d'amateurs. La fiche suit South Devon seul, Bjarne's est retiré de market.suppliers et dit au closing. scotch-brains-xcp :
+  Peperhof (croisement avec Bhutlah Scorpion, 400 000 – 800 000 SHU) contre Gorol (croisement avec une variété inconnue, trouvé par Christopher Phillips, 900 000 – 1 200 000) : les deux dits,
+  forme Chocolate de Gorol en `forms`, `related` scotch-brain. pyramid : Diavolo Piccante (faible piquant, 5 000 SHU, 30 – 40 cm, multicolore) contre Fatalii Seeds « Jannen Chilipensas: Pyramid
+  Chili » (3 sur 5, vert et rouge) : on ne sait pas si c'est la même plante, seuls le nom, l'espèce, le port et l'usage en poudre de Fatalii en sont repris, dit au closing ; alias « Pyramid Chili »
+  et « Jannen Chilipensas: Pyramid Chili » (noms des pages). pockmark : la page Red Dragon Seeds de la forme Peach décrit des fruits en forme de poivron à chaleur « mild to moderate », contre
+  900 000 – 1 200 000 SHU chez Gorol : on ne sait pas si c'est la même plante, rien n'en est repris, dit au closing. quindilla-blanca : aucune page ne la relie à guindilla-amarilla (publiée)
+- Méthode : vingt-sept fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque fiche relue contre ses pages avant le gate ; un script a de plus vérifié que chaque citation entre
+  « » figure dans une des pages copiées (tmp/lot30/pages, 4 corrections faites : « molten lava » et non « lave », « ca 8–10 cm långa », « längliche, leicht gebogene Früchte », « tail » ; les deux
+  écarts restants sont des signes de la page, « ″ » et gras) ; extracteur des tableaux de Tummelsta et de Svenskafrön (en-tête « Snabbfakta », tableau « Odlingsinformation », FAQ, texte) lus ;
+  base des jours : « from transplanting » dit par Tummelsta pour ramiro-bell (« 80-90 days from transplanting ») et sea-buckthorn (« 70-85 days from transplanting to first harvest »), « Récolte
+  après semis » dit par EnGraineToi pour poseidon (`sowing`), « après la germination » dit par Inferno Peppers pour purple-smudge (aucun trait, dit au closing), « 80 days » d'Uprising Seeds sans base
+  pour sarit-gat, base non dite ailleurs ; Svenskafrön ne dit la base nulle part. Pour chaque parenthèse « (A, B) », le mot a été vérifié chez A et chez B, sinon « X (A) ; Y (B) ». Consignes
+  génériques écartées : gants, « Greenhouse cultivation », « creeping / sneaking heat » et « The heat is immediate » (sensation laissée absente partout sauf là où la page dit une texture),
+  « a small amount goes a long way », « sensitive to cold … night temperatures above 15°C », « needs support », « doesn't require a greenhouse », les semis et la culture de Tummelsta, de
+  Svenskafrön, de ChiliLovers (mois de semis), de CoqHot (mois de semis, « Guide de culture », FAQ « variétés reproductibles »), de South Devon (« minimum 2 litres », « will need supporting »,
+  « tolerant of cooler conditions », phrases générales sur les rocotos), de Diavolo Piccante (hivernage), les phrases générales sur les rocotos de Svenskafrön. « up to 120 cm » / « upp till 120 cm »
+  (primo-butch-t, ChiliLovers), « over 1,000,000 » (pockmark, reaper-sbagliato), « Groot (+1 meter) » et « Standaard (-1 meter) » (reaper-sbagliato, scotch-brains-xcp), « 150 cm eller mer »
+  (rocoto-cristobal-colon), « plus d'un mètre » (rocoto-rio-huallaga, en plus de l'en-tête « 100 à 150 cm ») : aucune borne, dits en note ou au closing. Aucune taille dans highlights. Aucune image.
+  Aucune écriture dans sources/. Marché : specialty pour les vingt-sept (valeur du validateur). **Un heredoc vide a été lancé par erreur dans Bash** (`cat > /dev/null`, sans contenu, sans effet) ;
+  aucun autre. Chrome lancé une fois (scripts/fetch-with-chrome.mjs, Pepperworld) : défi Cloudflare, aucun processus resté ouvert
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : pockmark (900 000 – 1 200 000 de Gorol seul, « averaging over 1,000,000 » de Red Dragon sans borne, force 4,5 ;
+  page Peach de Red Dragon écartée ; hauteur 100 – 200 réunie de deux pages Gorol ; forme Peach en `forms`), primo-butch-t (Chilibaron 1 200 000 – 1 800 000 à la fiche technique, absent du
+  brouillon, contre ChiliLovers 1 500 000 – 2 200 000 ; plage 1 200 000 – 2 200 000 ; hauteur 80 – 100 de Chilibaron, « upp till 120 » de ChiliLovers non repris), purple-beauty (SHU 0 estimé `estimated`
+  d'après Pepper Geek et PepperScale, aucun semencier ne donne de chiffre ; hauteur 46 – 70 : 18 – 24 pouces de Pepper Geek convertis ; 7,6 – 10 cm avec 3 pouces de PepperScale convertis ; Pays-Bas
+  contre Amérique du Sud ; cuisson : vert vif contre pâlit ; bellPepper vrai), purple-haze (Sea Spring « approx. 75,000 » contre Chilibaron 50 000 – 70 000 ; habit `spreading` de Sea Spring contre
+  « buschig und kompakt » de Chilibaron, dit ; potRecommendedL 5 – 10 L de Sea Spring ; rang 31 de Chilibaron recopié), purple-reaper (la page /purple-reaper/ du sources.md est servie en finnois :
+  fiche faite sur /purple-reaper-2/ ; hauteur 90 – 120 à l'en-tête, 100 – 120 au texte ; parenté qui se contredit ; Svenskafrön sans obtenteur), purple-serpent (espèce « believed to belong to Capsicum
+  chinense » de Tummelsta, chinense sans réserve de Svenskafrön ; coldTolerance low de Tummelsta), purple-smudge (Red Dragon 200 – 250 g et 60 – 70 cm contre Inferno 150 – 200 g et 60 – 80 cm ; nom
+  « Purple Smudge Gold » dans les deux pages ; « après la germination »), poseidon (EnGraineToi ajouté au marché mais absent du sources.md : lu ; espèce chinense / annuum chez lui ; couleur mûre claire
+  contre foncée ; « peu fort » contre 30 – 50 mille SHU de Bjarne's ; stability `stable` d'après « pollinisation libre … non hybride » d'EnGraineToi ; origine Tchéquie ; Bjarne's « UDGÅET » au closing),
+  pyramid (deux pages qui ne se recoupent pas), ramiro-bell (Svenskafrön « 10/10 (Brutalt stark) » à l'en-tête et au tableau, « 0 Scoville » au texte ; bellPepper vrai ; nom « Ramiro Bell Red »),
+  reaper-jpgs (Svenskafrön 1,5 – 2,2 millions au texte contre Tummelsta 1 – 1,5 million ; 100 – 120 jours à l'en-tête et 120 – 150 jours au texte de Tummelsta ; couleur orange à l'en-tête contre rouge
+  au texte), reaper-sbagliato (Peperhof 1 400 000 – 2 200 000, rouge ; forme Orange de Red Dragon ; page de marché de Peperhof, chiffres absents du sources.md), red-dd (« 1-1.5 million » du résumé de
+  Tummelsta et du texte de Svenskafrön, 1 250 000 à l'en-tête ; nom du pays : Suède chez Svenskafrön seul), roxi (26 000 contre 30 000 – 40 000 ; potMinL 1 L ; « hybrid » contre « Öppet pollinerade »),
+  sarit-gat (aucun SHU : ni plage ni force ; ReinSaat, Uprising Seeds et Bjarne's lues ; couleur « Red » de Red Dragon ; origine Kosovo selon Uprising seul), scotch-brains-xcp (parenté et SHU qui se
+  contredisent ; hauteur 150 de Gorol contre « -1 meter » de Peperhof), sea-buckthorn, rocoto-cristobal-colon (Bjarne's « styrke 9 » sans chiffre), rocoto-guatemalan (80 000 – 120 000 de Chilibaron
+  contre 40 000 – 60 000 de CoqHot), rocoto-mini-olive (Bjarne's écarté, voir plus haut ; stabilité non retenue), rocoto-rio-huallaga (Pepperworld illisible, reste au marché), rocoto-san-isidro
+  (Chilibaron « Südamerika » contre Svenskafrön « La Palma » ; 80 000 – 120 000 contre 30 000 – 100 000 ; hauteur 80 – 150 réunie ; 150 – 200 jours ; notes taste et earliness recopiées du référentiel ;
+  evidence recopiée)
+- Semenciers écartés : aucun du brouillon mécanique. Retiré du marché : rocoto-mini-olive → Bjarne's (page d'une autre plante). Ajoutés à market.suppliers : aucun. Pages hors référentiel des
+  semenciers, citées en source seulement : Pepper Geek et PepperScale (purple-beauty), ReinSaat et Uprising Seeds (sarit-gat), forum Hot-Pain.de (rocoto-san-isidro, evidence)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - sarit-gat : ReinSaat, Uprising Seeds ; purple-beauty : Pepper Geek, PepperScale ; rocoto-san-isidro : forum Hot-Pain.de (fil 25361) ; rajs-wiri-wiri : PepperScale (lue, fiche non écrite) ;
+    pages de marché lues et absentes du sources.md : poseidon (EnGraineToi), rocoto-san-isidro (Chilibaron, Svenskafrön) ; pages de sources.md lues, non citées : pockmark (Gorol « Orange - ISO »,
+    « Peach - ISO », même texte que les pages sans ISO)
+  - Non lues : Pepperworld Hot Shop (quindilla-blanca, rocoto-rio-huallaga : 403 au fetch, défi Cloudflare par Chrome, dites au closing, restent au marché)
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : pockmark (Gorol : 900 000 – 1 200 000 SHU, noir ou violet → orange à reflets violets, hauteur 1 – 2 m ;
+  Red Dragon Peach : autre plante ; « Obtenteur … non documenté » : Gorol dit Bhut Jolokia × Pimenta da Neyde) ; portokolova-fifironka (Tummelsta : 40 000 SHU à l'en-tête, « low cold tolerance »,
+  « Portokolova » et non « Portokalova » ; Svenskafrön lue : 30 000 – 50 000) ; poseidon (EnGraineToi : Tchéquie, 70 – 90 jours après semis, 50 cm, espèce contradictoire ; Bjarne's : sans origine) ;
+  primo-butch-t (Chilibaron : page rouge 1 200 000 – 1 800 000, 80 – 100 cm, 5 – 6 cm ; le sources.md ne cite que la page Yellow ; « hybride présenté comme fixé par ChiliLovers » : non retrouvé dans la
+  page) ; purple-beauty (PepperScale : Amérique du Sud, 3 pouces ; ChiliLovers : 50 – 70 cm, 8 – 10 cm, inläggning ; Red Dragon : quatre lobes) ; purple-haze (Chilibaron : 50 – 70 cm, 50 000 – 70 000
+  SHU, 4 – 6 cm ; Sea Spring : « sélection du semencier » non dit par la page) ; purple-reaper (/purple-reaper/ en finnois ; Svenskafrön : « färgvariant » de Carolina Reaper, 1 – 1,6 million) ;
+  purple-smudge (Inferno : 90 – 110 jours après germination, 150 – 200 g) ; pyramid (Fatalii : « Heat 3 / 5 », vert et rouge ; Diavolo : « bassa piccantezza ») ; quindilla-blanca (Chilibaron : tableau
+  « Herkunft: Spanien » ; « blanca » non expliqué) ; ramiro-bell (Svenskafrön : 10/10 à l'en-tête) ; reaper-jpgs (Svenskafrön : 1,5 – 2,2 millions) ; reaper-sbagliato (Peperhof : Carolina Reaper × Pimenta
+  Puma, 1 400 000 – 2 200 000, rouge ; Red Dragon : « over 1,000,000 », « medium-sized with bushy foliage », orange) ; red-dd (Svenskafrön : « svensk », 1 – 1,5 million) ; roxi (ChiliLovers : 40 – 60 cm,
+  3 – 4 cm, 30 000 – 40 000, « hybrid ») ; sarit-gat (Bjarne's : 6 – 8 cm ; Red Dragon : « Red » ; ReinSaat : 8 – 10 cm, force 6) ; scotch-brains-xcp (Gorol : 900 000 – 1 200 000 et 1,5 m ; Peperhof :
+  400 000 – 800 000 et « -1 meter ») ; sea-buckthorn (Svenskafrön : 10 000 – 30 000 et 20 000) ; rocoto-cristobal-colon (ChiliLovers : « 150 cm eller mer », « Ca 30 000 – 60 000 ») ; rocoto-guatemalan
+  (CoqHot : 40 000 – 60 000 SHU, le sources.md dit 80 000 – 120 000 de Chilibaron seul) ; rocoto-mini-olive (Bjarne's : autre plante, Green Olive) ; rocoto-rio-huallaga (CoqHot : « 100 à 150 cm ») ;
+  rocoto-san-isidro (sources.md muet sur le fruit : Chilibaron « Südamerika », 80 000 – 120 000 ; Svenskafrön « La Palma », 30 000 – 100 000, 65 000, 150 – 200 jours)
+- Corrections apportées au brouillon mécanique : pockmark (aucun SHU : 900 000 – 1 200 000 de Gorol, force 4,5, espèce chinense, marché Gorol sur la page Orange) ; portokolova-fifironka (Svenskafrön
+  ajouté, force 3) ; portuguese-goat-heart (Svenskafrön ajouté, force 2) ; poseidon (inchangé, EnGraineToi sans chiffre, force 3) ; primo-butch-t (1 500 000 – 2 200 000 au brouillon : 1 200 000 – 2 200 000
+  avec Chilibaron, force 5) ; purple-beauty (aucun SHU : 0 estimé, bellPepper vrai, force 1) ; purple-bell (aucun SHU : 500, force 1) ; purple-haze (75 000 au brouillon : 50 000 – 75 000 avec Chilibaron,
+  force 3 au lieu de 3,5) ; purple-reaper (Svenskafrön ajouté, force 5) ; purple-serpent (Svenskafrön ajouté, force 3) ; purple-smudge (aucun SHU : 0 d'Inferno, bellPepper vrai, force 1) ; purple-sunset
+  (500 000 des deux vendeurs, force 4,5) ; pyramid (inchangé, Fatalii sans chiffre, force 2) ; quindilla-blanca (aucun SHU : 5 000 – 10 000 de Chilibaron, force 2) ; ramiro-bell (aucun SHU : 0,
+  bellPepper vrai, force 1) ; reaper-jpgs (1 000 000 – 1 500 000 au brouillon : 1 000 000 – 2 200 000 avec Svenskafrön, force 5) ; reaper-sbagliato (aucun SHU : 1 400 000 – 2 200 000 de Peperhof,
+  espèce chinense au lieu de « <espèce> », force 5) ; red-dd (1 250 000 au brouillon : 1 000 000 – 1 500 000, force 5) ; roxi (inchangé, force 2,5) ; sarit-gat (aucun SHU, aucune force) ;
+  scotch-brains-xcp (aucun SHU : 400 000 – 1 200 000, force 4,5) ; sea-buckthorn (aucun SHU : 10 000 – 30 000, Svenskafrön ajouté, force 2,5) ; rocoto-cristobal-colon (inchangé, force 3) ;
+  rocoto-guatemalan (aucun SHU : 40 000 – 120 000, force 3) ; rocoto-mini-olive (inchangé, Bjarne's retiré, force 3) ; rocoto-rio-huallaga (aucun SHU : 30 000 – 50 000 de CoqHot, force 3) ;
+  rocoto-san-isidro (aucun SHU : 30 000 – 120 000, force 3, evidence.windowProduction)
+- Forces lues sur une fourchette non mesurée : toutes sont basis vendor, grade D, sauf purple-beauty (basis estimated : 0 SHU de deux sites éditoriaux, grade D) ; pockmark, reaper-sbagliato (borne
+  haute ou basse ouverte d'un autre vendeur, dite au caveat) ; primo-butch-t, purple-haze, reaper-jpgs, roxi, scotch-brains-xcp, rocoto-guatemalan, rocoto-san-isidro (fourchettes qui se contredisent entre vendeurs)
+- Fiches pauvres : sarit-gat (aucun SHU, aucune hauteur), rocoto-mini-olive (une seule page retenue), rocoto-cristobal-colon (aucune hauteur, aucun SHU de Bjarne's), quindilla-blanca (une seule page lue,
+  Pepperworld illisible), rocoto-rio-huallaga (une seule page lue), reaper-sbagliato (aucune hauteur), purple-smudge (aucun jour)
+- À relier (variante sans fiche parente) : aucune (aucune lineage écrite). related : primo-butch-t → 7-pot-primo, trinidad-scorpion-butch-t ; purple-reaper → carolina-reaper ; reaper-jpgs → carolina-reaper,
+  jays-peach-ghost-scorpion ; reaper-sbagliato → carolina-reaper, pimenta-puma ; scotch-brains-xcp → scotch-brain ; rocoto-cristobal-colon → orange-locoto, toutes existantes
+- Cas non tranchés : rajs-wiri-wiri — doublon de wiri-wiri ou sélection à part · rocoto-mini-olive — page de Bjarne's = Rocoto Green Olive, deux plantes sous un nom · pockmark — page Peach de Red Dragon,
+  autre plante possible · pyramid — page de Fatalii, même plante ou non · purple-reaper — Capiroto × Carolina Reaper ou variante couleur · purple-serpent — chinense « believed » · purple-beauty — origine
+  (Pays-Bas ou Amérique du Sud), SHU 0 estimé de sites éditoriaux · poseidon — stabilité `stable`, annuum contre chinense · scotch-brains-xcp — parenté et SHU · rocoto-san-isidro — La Palma contre Amérique du Sud ·
+  reaper-sbagliato — rouge ou orange comme couleur de base · sarit-gat — aucune force · purple-haze — port étalé ou compact
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 3 083 avertissements), lint, typecheck, 568 tests, refs, jetons et build web (1 394 pages) verts ; E2E : 121 / 122 au premier passage,
+  l'échec était axe : /fr/varietes/toutes/ (timeout du test à 90 s, page de plus en plus lourde) ; relancé seul une fois, vert en 1,4 min ; port 4321 libre avant le lancement, aucun test ni aucune référence modifié
+- Contrôle du lot 30 : à faire par la session principale, lot entier
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 30 — 2026-11-20 — lot entier, livré (27 fiches)
+
+- **12 FAITS NON SOURCÉS et 3 ERREURS sur 27 fiches** (lot 29 : 7 et 2) ; 14 fiches sans faute de
+  fond
+- Phrases communes à toutes les pages rocoto d'un site retirées : « comme les autres rocotos,
+  charnus et très juteux » et « une très belle plante aux grandes feuilles » de Bjarne's
+  (rocoto-cristobal-colon), « as with all Rocotos … thick fleshy wall … black seeds » de South Devon
+  (rocoto-mini-olive), « chair épaisse, typique des rocotos » de Svenskafrön (rocoto-san-isidro)
+- poseidon : « stable » tiré de « pollinisation libre » → unknown ; EnGraineToi dit chinense dans sa
+  liste de caractéristiques, annuum dans son adresse : dit au closing
+- purple-reaper : les 120 – 150 jours depuis le repiquage du texte de Tummelsta s'ajoutent aux 110 –
+  130 de son tableau (plage 110 – 150, dérivée)
+- Mots retirés : « à maturité » prêté à Svenskafrön (deux fois), « buissonnant » prêté à
+  ChiliLovers, « vert » pour « unripe », « taches » pour « pigmentation », « souvent » ajouté,
+  « en pot » prêté à Fatalii ; 3 pouces = 7,6 cm et non 7,5 ; alias tiré du titre d'une page Fatalii
+  peut-être d'une autre plante retiré
+- Ajouts : trait ornemental de ramiro-bell et red-dd, related de rocoto-san-isidro vers les fiches
+  dont ses notes sont héritées, contradictions de force relative (reaper-jpgs) et de résumé (red-dd)
+- **rajs-wiri-wiri non écrite, versée dans wiri-wiri** : aucune page ne dit ce qui distingue la
+  « Raj's version » de Sea Spring ; Red Dragon : « often referred to as Raj's Wiri Wiri ». Alias ajouté
+- La page « toutes les variétés » (1,2 Mo à 620 fiches) faisait échouer l'analyse d'accessibilité
+  même seule : coupée en parties de 100 cartes dans un commit à part (spec du catalogue léger, § 7) ;
+  E2E 122 / 122 en 1,3 min ensuite
+- Un contrôleur a lancé un heredoc python en lecture seule ; le rédacteur un heredoc vide ; le
+  correcteur aucun
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression : 622 fiches publiées
+- Arrêt : non ; le lot 30 est complet

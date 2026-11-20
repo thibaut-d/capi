@@ -1,0 +1,229 @@
+{
+  "id": "purple-serpent",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tummelsta Chili : « one of the most decorative chili plants you can grow » ; Svenskafrön : « dekorativ chili »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet profond, gardé du fruit non mûr au fruit mûr (Tummelsta Chili : « throughout the ripening process » ; Svenskafrön : « genom hela mognadsprocessen »)"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": [
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 – 10 cm de long (Tummelsta Chili : « typically 7-10 cm long »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « typically 7-10 cm long » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, minces et courbes, pendants, évoquant de petits serpents (Tummelsta Chili ; Svenskafrön : « långsmala, krökta frukterna som påminner om ormar »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Salsas fraîches et sauces piquantes (Tummelsta Chili, Svenskafrön) ; décoration de l'assiette, séché en poudre décorative (Tummelsta Chili)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "ornamental",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        85,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 85 – 100 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    },
+    "coldTolerance": {
+      "level": "low",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « The plant has low cold tolerance » ; seule source, Svenskafrön n'en dit rien ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Purple Serpent",
+    "en": "Purple Serpent"
+  },
+  "subtitle": {
+    "fr": "Un chinense ornemental aux fruits violets courbes comme des serpents"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits violets qui gardent leur couleur jusqu'à maturité (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez Tummelsta Chili (« estimated Scoville rating ») et chez Svenskafrön (au texte de leurs pages)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 75 000 SHU (Tummelsta Chili à son en-tête, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "Les fruits longs, minces et courbes évoquent de petits serpents (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Espèce : Tummelsta Chili écrit « unknown origins but is believed to belong to Capsicum chinense based on its growth characteristics and flavor profile » ; Svenskafrön écrit « Capsicum chinense » sans réserve."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/purple-serpent/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/purple-serpent/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Serpent (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/purple-serpent/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Serpent (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/purple-serpent/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

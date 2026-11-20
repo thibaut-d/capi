@@ -1,0 +1,223 @@
+{
+  "id": "purple-haze",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 50–70 cm » ; Sea Spring Seeds écrit seulement « medium tall plants » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Étalé, au port ouvert, à soutenir (Sea Spring Seeds : « sprawling », « open growth habit », « need support to stay upright ») ; buissonnant et compact selon Chilibaron (« buschig und kompakt »)"
+      },
+      "tag": "spreading"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Sea Spring Seeds : « eye-catching cayenne chilli », plants « decorated with dark stems and purple flowers » ; Chilibaron : « Blickfang », « Dekoration »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Lilas, puis rouge teinté de violet (Sea Spring Seeds) ; violet profond, puis orange, puis rouge (Chilibaron)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7,5 cm de long (Sea Spring Seeds) ; 4 – 6 cm de long (Chilibaron)"
+      },
+      "range": [
+        4,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds : « about 7.5cm long » ; Chilibaron : « 4–6 cm lang » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Pointus, à chair mince (Sea Spring Seeds : « pointed », « thin-fleshed ») ; minces, lisses, longs et légèrement courbés (Chilibaron : « schlank, glatt », « längliche, leicht gebogene Früchte »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement sucré (Chilibaron : « fruchtig-scharf, leicht süsslich »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché ou frais en currys et sauces (Sea Spring Seeds) ; salsas fraîches, chutneys, plats colorés, décoration (Chilibaron)"
+      },
+      "tags": [
+        "drying",
+        "fresh",
+        "sauce",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : culture en pot « 5 to 10 litres in size » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Purple Haze",
+    "en": "Purple Haze"
+  },
+  "subtitle": {
+    "fr": "Un cayenne annuum aux fruits lilas puis rouge violacé"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits qui mûrissent du lilas à un rouge teinté de violet (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 75 000 SHU chez Sea Spring Seeds (« approx. 75,000 SHU », « very hot ») ; 50 000 – 70 000 SHU chez Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron écrit « Zuchtlinie mit Zier- und Nutzcharakter » à sa ligne « Herkunft »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/purple-haze-chilli-seed/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/purple-haze-chilisamen/",
+        "seen": "2026-11-20",
+        "bestsellerRank": 31
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        75000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            75000,
+            75000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Haze chilli (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/purple-haze-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Haze Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/purple-haze-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

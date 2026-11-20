@@ -1,0 +1,184 @@
+{
+  "id": "sarit-gat",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ReinSaat : « Very decorative, intensely colored peppers »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un jaune vif (ReinSaat) ; du vert à un jaune soleil (Bjarne's : « solgul ») ; jaune canari uniforme (Uprising Seeds) ; « Red » à la page de Red Dragon Seeds"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 – 10 cm de long (ReinSaat : « approx. 8-10 cm ») ; 6 – 8 cm de long (Bjarne's : « typisk mellem 6-8 cm »)"
+      },
+      "range": [
+        6,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "ReinSaat : « approx. 8-10 cm long » ; Bjarne's : « typisk mellem 6-8 cm lange » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Pointus, fermes (ReinSaat) ; élégants et minces (Bjarne's : « elegante og slanke ») ; forme d'un cayenne (Uprising Seeds)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Croquants (ReinSaat : « crisp, firm fruits » ; Bjarne's : « dejlig sprødhed »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Mis en conserve (ReinSaat : « pickling » ; Bjarne's : « syltning ») ; frais en salade, grillés, séchés (Bjarne's) ; sauce piquante, poudre, épicer les plats (Uprising Seeds)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "cooked",
+        "drying",
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Uprising Seeds : « 80 days » ; base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Sarit Gat",
+    "en": "Sarit Gat"
+  },
+  "subtitle": {
+    "fr": "Un annuum jaune de ReinSaat, issu de piments du Kosovo"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Sélection de ReinSaat à partir de piments jaunes d'un paysan du Kosovo (Uprising Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "identity": {
+    "origin": {
+      "fr": "Population de piments jaunes d'un paysan du Kosovo, sélectionnée par ReinSaat, entreprise autrichienne de semences bio (Uprising Seeds)"
+    },
+    "nameOrigin": {
+      "fr": "« Sarit Gat » veut dire « Long Yellow » (Uprising Seeds)"
+    },
+    "breeder": {
+      "fr": "Reinhild Frech-Emmelmann, de ReinSaat (Uprising Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Aucun chiffre de SHU dans les pages lues : « Degree of hotness: 6 » (ReinSaat), « en behagelig 6'er » (Bjarne's), « approximate heat ... of a cayenne » (Uprising Seeds). ReinSaat : « selected from ReinSaat for stability, color, high-yield and early ripeness » ; Uprising Seeds : aussi productif que Czech Black au champ, au point de demander un tuteur pour ne pas tomber sous le poids des fruits. Red Dragon Seeds ne donne que la couleur « Red »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/sarit-gat-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/sarit-gat-c-annuum",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sarit gat (ReinSaat)",
+      "url": "https://www.reinsaat.at/shop/EN/chilli_peppers_chill/sarit_gat_1/",
+      "supports": [
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Hot Pepper, 'Sarit Gat' (Uprising Seeds)",
+      "url": "https://www.uprisingorganics.com/products/hot-pepper-sarit-gat",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Sarit Gat - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/sarit-gat-c-annuum",
+      "supports": [
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Sarit Gat Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/sarit-gat-chilli-seeds/",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

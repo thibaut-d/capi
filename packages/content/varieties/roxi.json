@@ -1,0 +1,220 @@
+{
+  "id": "roxi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Plantstorlek Cirka 40–60 cm » ; Sea Spring Seeds écrit seulement « short, bushy plants » ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Court et buissonnant (Sea Spring Seeds : « short, bushy plants ») ; compact et buissonnant (ChiliLovers : « kompakta », « buskigt växtsätt »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Sea Spring Seeds : « a true edible ornamental » ; ChiliLovers : « dekorativ hybrid »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet au jaune, puis à l'orange et enfin au rouge (Sea Spring Seeds) ; du violet au rouge, souvent avec des variations de couleur pendant la maturation (ChiliLovers)"
+      },
+      "tags": [
+        "red",
+        "purple",
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2,4 à 2,5 cm de long (Sea Spring Seeds : « about 24 to 25mm ») ; 3 – 4 cm (ChiliLovers)"
+      },
+      "range": [
+        2.4,
+        4
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sea Spring Seeds : « averaging about 24 to 25mm in length » ; ChiliLovers : « cirka 3–4 cm » ; deux chiffres de vendeurs réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits et coniques (Sea Spring Seeds : « cone-shaped ») ; petits et pointus (ChiliLovers : « små och spetsiga »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais et fruité (ChiliLovers : « fräsch och fruktig smak »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais en salades ou en salsas, séché ou en pickles (ChiliLovers) ; plante ornementale comestible pour une fenêtre ensoleillée (Sea Spring Seeds)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "pickles",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {
+    "potMinL": {
+      "value": 1,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : les plants « can be grown unsupported in pots as small as 1 litre in volume » ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Roxi",
+    "en": "Roxi"
+  },
+  "subtitle": {
+    "fr": "Un petit annuum ornemental et comestible, aux fruits violets puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Ornementale comestible : fruits violets, jaunes, orange puis rouges (Sea Spring Seeds)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 26 000 SHU chez Sea Spring Seeds (« approx. 26,000 SHU ») ; 30 000 – 40 000 SHU chez ChiliLovers (« Ca 30 000 – 40 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui divergent"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers la dit « dekorativ hybrid » dans son texte et « Öppet pollinerade » à son en-tête."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/roxi/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/roxi/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        26000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            26000,
+            26000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Roxi chilli (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/roxi/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Roxi (ChiliLovers)",
+      "url": "https://chililovers.nu/produkt/roxi/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

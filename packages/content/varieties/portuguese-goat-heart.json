@@ -1,0 +1,217 @@
+{
+  "id": "portuguese-goat-heart",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 60 – 80 cm ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant (Tummelsta Chili : « compact, bushy growth »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge profond (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 – 10 cm de long (Tummelsta Chili : « 8-10 cm in length »)"
+      },
+      "range": [
+        8,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili : « 8-10 cm in length » ; Svenskafrön n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cœur de chèvre, allongé et pointu, à la courbe élégante ; peau épaisse et charnue ; fruits pendants (Tummelsta Chili)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Nettement sucré, aux notes fruitées (Tummelsta Chili : « distinctly sweet with fruity undertones ») ; saveur sucrée (Svenskafrön : « söt smakprofil »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé, frit, séché puis moulu en poudre (Tummelsta Chili, Svenskafrön) ; frais en salade (Svenskafrön)"
+      },
+      "tags": [
+        "cooked",
+        "drying",
+        "powder",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta Chili et Svenskafrön : 70 – 90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; aucune mesure indépendante"
+      }
+    }
+  },
+  "name": {
+    "fr": "Portuguese Goat Heart",
+    "en": "Portuguese Goat Heart"
+  },
+  "subtitle": {
+    "fr": "Un annuum portugais doux et sucré, à chair épaisse"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété traditionnelle portugaise (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 5 000 SHU chez Tummelsta Chili et chez Svenskafrön (au texte de leurs pages)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux écrivent aussi 3 750 SHU (Tummelsta Chili à son en-tête, Svenskafrön à son tableau « Odlingsinformation » et à sa FAQ)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Portugal (Tummelsta Chili : « originates from Portugal » ; Svenskafrön : « odlats i Portugal i generationer »)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom fait référence à la forme des fruits, qui rappelle un cœur de chèvre (Tummelsta Chili, Svenskafrön)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/portuguese-goat-heart/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/portuguese-goat-heart/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            2500,
+            5000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Portuguese Goat Heart (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/portuguese-goat-heart/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Portuguese Goat Heart (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/portuguese-goat-heart/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

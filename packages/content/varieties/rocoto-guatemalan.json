@@ -1,0 +1,207 @@
+{
+  "id": "rocoto-guatemalan",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 100–150 cm » ; CoqHot : « Hauteur à maturité : 100 à 150 cm » ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureux et buissonnant (Chilibaron : « kräftig und buschig »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange soutenu (Chilibaron : « von grün über orange zu einem satten Orangeton ») ; du vert foncé au jaune orangé à maturité (CoqHot)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm (Chilibaron : « 4–6 cm gross »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « 4–6 cm gross » ; CoqHot n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Légèrement allongés, aux parois épaisses (Chilibaron) ; légèrement allongés, rétrécis au sommet près de la tige (CoqHot)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme fruité et sucré, avec un soupçon d'agrumes (Chilibaron : « fruchtig-süsses Aroma mit einem Hauch Zitrus »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Juteux (Chilibaron : « saftig » ; CoqHot : « très juteux »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, farces, chutneys, ragoûts, plats frais (Chilibaron) ; farcis ou finement hachés pour assaisonner des plats de légumes (CoqHot)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Rocoto Guatemalan Orange",
+    "en": "Rocoto Guatemalan Orange"
+  },
+  "subtitle": {
+    "fr": "Un rocoto orange du Guatemala, au feuillage très velu"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Découvert dans des villages du sud-est du Guatemala (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "80 000 – 120 000 SHU chez Chilibaron ; 40 000 – 60 000 SHU chez CoqHot"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Guatemala, Amérique centrale (Chilibaron : « Guatemala / Mittelamerika ») ; villages du sud-est du Guatemala (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot : « C'est le Rocoto dont le feuillage est le plus poilu que je connaisse » ; « Plus la plante est grande, plus les fruits sont gros »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/rocoto-guatemalan-orange/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocoto-guatemalan-orange-chilisamen/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        40000,
+        120000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            120000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            40000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Guatemalan Orange (CoqHot)",
+      "url": "https://www.coqhot.com/shop/rocoto-guatemalan-orange/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Rocoto Guatemalan Orange Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocoto-guatemalan-orange-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

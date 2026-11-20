@@ -1,0 +1,229 @@
+{
+  "id": "pockmark",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : « 1-2 metrů » (forme Orange) et « 1-1,5 metru » (forme Peach) ; deux chiffres du même vendeur réunis, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : « a captivating ornamental, boasting not only a striking appearance »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Forme Orange : noir d'abord, puis diverses couleurs, orange vif à maturité, avec un aspect de « molten lava » orange-violacé (Red Dragon Seeds) ; violet foncé à noir, puis orange vif à reflets violets (Gorol). Forme Peach : vert clair taché de noir, puis pêche clair à reflets violets, parfois bleutés (Gorol)"
+      },
+      "tags": [
+        "orange",
+        "purple",
+        "black"
+      ],
+      "sequence": [
+        "black",
+        "purple",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 – 6 cm de long (Gorol : forme Peach « 4-6 cm », forme Orange « 5-6 cm »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol : « okolo 4-6 c » (Peach) et « okolo 5-6 cm » (Orange) ; deux chiffres du même vendeur réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme Orange : robuste, légèrement arrondie, à la surface plutôt lisse (Gorol : « mírně zakulacené », « spíše hladkým povrchem »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, aux notes terreuses (Red Dragon Seeds : « subtle earthy undertones » ; Gorol : « zemitými tóny »), arôme exotique rafraîchissant (Gorol) ; « surprisingly sweet » (Red Dragon Seeds)"
+      },
+      "tags": [
+        "fruity",
+        "earthy",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Piment ornemental (Red Dragon Seeds)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Pockmark",
+    "en": "Pockmark"
+  },
+  "subtitle": {
+    "fr": "Un chinense australien, noir puis orange à reflets violets"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Croisement australien : Ghost pepper (Red Dragon Seeds) ou Bhut Jolokia (Gorol) × Pimenta da Neyde"
+      }
+    }
+  ],
+  "aliases": [
+    "Pockmark Orange"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU chez Gorol Chilli (en-tête de ses pages Orange et Peach, ISO compris)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol écrit aussi « okolo 1 milionu SHU » au texte de la forme Orange ; Red Dragon Seeds écrit « averaging over 1,000,000 Scoville Heat Units » (aucune borne, rien n'en est repris)"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Australie (Red Dragon Seeds, Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol : sur la forme Orange, des fruits souvent en grappes de deux ou trois et des rendements étonnamment élevés pour un superhot sombre (« překvapivě vysoké výnosy »). La page Red Dragon Seeds de la forme Peach décrit des fruits en forme de poivron, à chaleur « mild to moderate » : elle contredit les 900 000 – 1 200 000 SHU de Gorol pour cette forme et la page Orange de Red Dragon Seeds ; on ne sait pas si c'est la même plante, rien n'en est repris."
+  },
+  "forms": [
+    {
+      "name": "Pockmark Peach",
+      "color": "peach",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pockmark-orange-chilli-seeds/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pockmark-orange",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pockmark Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pockmark-orange-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "PockMark Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pockmark-peach-chilli-seeds/",
+      "supports": [
+        "closing"
+      ]
+    },
+    {
+      "title": "Pockmark Orange (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pockmark-orange",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Pockmark Peach (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pockmark-peach",
+      "supports": [
+        "forms",
+        "plant.heightCm",
+        "fruit",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

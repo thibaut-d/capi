@@ -1,0 +1,180 @@
+{
+  "id": "rocoto-rio-huallaga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 100 à 150 cm » à sa fiche, « atteignant souvent plus d'un mètre de haut » à son texte ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "CoqHot : « une variété à la fois décorative et culinaire »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au jaune orangé à maturité (CoqHot)"
+      },
+      "tags": [
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Rond, de la taille d'une clémentine (CoqHot)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chaleur franche, arôme fruité et complexe (CoqHot)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très juteux, à la chair épaisse et dense (CoqHot)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, comme dans le plat péruvien rocoto relleno ; finement haché pour relever des plats de légumes (CoqHot)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Rocoto Rio Huallaga",
+    "en": "Rocoto Rio Huallaga"
+  },
+  "subtitle": {
+    "fr": "Un rocoto ancien du Pérou, rond et juteux"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété ancienne, connue depuis l'époque des Incas (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez CoqHot (« Échelle de Scoville : 30'000 – 50'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Pepperworld Hot Shop n'a pas pu être lu"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Pérou, vallée du Rio Huallaga, affluent du Marañón (CoqHot)"
+    },
+    "nameOrigin": {
+      "fr": "Nom tiré de la vallée du Rio Huallaga (CoqHot)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Pepperworld Hot Shop, protégée par un défi de sécurité, n'a pas pu être lue (403, puis défi de Cloudflare par Chrome) ; elle reste au marché."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/rocoto-rio-huallaga/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/rocoto-rio-huallaga-chilli-seeds/",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Rio Huallaga (CoqHot)",
+      "url": "https://www.coqhot.com/shop/rocoto-rio-huallaga/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Rocoto Rio Huallaga (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/rocoto-rio-huallaga-chilli-seeds/",
+      "supports": [
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

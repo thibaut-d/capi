@@ -1,0 +1,225 @@
+{
+  "id": "scotch-brains-xcp",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,5 metru » ; Peperhof écrit « Standaard (-1 meter) » ; chiffres de vendeurs qui se contredisent, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune et orange (Peperhof : « Geel, Oranje ») ; vert foncé, puis jaune vif (Gorol, forme Yellow). Forme Chocolate : vert foncé, puis brun terreux (Gorol)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm de long pour 3,5 – 5 cm de large (Gorol, forme Yellow)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « délky okolo 5-7 cm a průměru asi 3,5-5 cm » (forme Yellow) ; Peperhof n'en dit rien ; chiffre de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, coniques, nettement effilés vers la pointe (Gorol, forme Yellow : « kuželovité »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes fruitées et léger arôme d'agrumes (Gorol, forme Yellow : « ovocnými tóny », « jemným citrusovým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Épice et sauces (Gorol : « koření / omáčky »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Scotch Brains XCP",
+    "en": "Scotch Brains XCP"
+  },
+  "subtitle": {
+    "fr": "Un hybride chinense jaune, issu du Scotch Brains"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Hybride de Scotch Brains, trouvé par Christopher Phillips parmi ses plants (Gorol)"
+      }
+    }
+  ],
+  "aliases": [
+    "Scotch Brains XCP Yellow",
+    "Scotchbrains XCP Yellow"
+  ],
+  "related": [
+    "scotch-brain"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 800 000 SHU chez Peperhof ; 900 000 – 1 200 000 SHU chez Gorol (« okolo 1 milionu SHU » au texte)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés, qui se contredisent"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Hybride trouvé par Christopher Phillips parmi ses plants : croisement de Scotch Brains et d'une variété inconnue (Gorol) ; croisement de Scotch Brains et de Bhutlah Scorpion (Peperhof)"
+    },
+    "breeder": {
+      "fr": "Christopher Phillips (Gorol : « legendární Christopher Phillips »)"
+    },
+    "nameOrigin": {
+      "fr": "« X » indique un hybride et « CP » les initiales de Christopher Phillips (Gorol)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol : fruits noués par deux, rendement « vysoký » (élevé) pour les deux formes."
+  },
+  "forms": [
+    {
+      "name": "Scotchbrains XCP Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-scotch-brains-xcp-yellow/",
+        "seen": "2026-11-20"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/scotchbrains-xcp-yellow",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            800000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Scotch Brains XCP Yellow (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-scotch-brains-xcp-yellow/",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit.color",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Scotchbrains XCP Yellow (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/scotchbrains-xcp-yellow",
+      "supports": [
+        "aliases",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Scotchbrains XCP Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/scotchbrains-xcp-chocolate",
+      "supports": [
+        "forms",
+        "fruit.color",
+        "closing",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

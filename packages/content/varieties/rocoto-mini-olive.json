@@ -1,0 +1,137 @@
+{
+  "id": "rocoto-mini-olive",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au brun, puis à un rouge bordeaux (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "chocolate",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits en forme d'olive (South Devon Chilli Farm : « olive-shaped »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût frais et fruité, qui devient plus sucré à mesure que le fruit mûrit (South Devon Chilli Farm)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "name": {
+    "fr": "Rocoto Mini Olive",
+    "en": "Rocoto Mini Olive"
+  },
+  "subtitle": {
+    "fr": "Un rocoto hybride aux fruits en forme d'olive"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Fruits en forme d'olive qui passent du vert au brun puis au rouge bordeaux (South Devon Chilli Farm)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 – 100 000 SHU chez South Devon Chilli Farm (« Approx. 30,000-100,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Hybride créé par des passionnés de piment (South Devon Chilli Farm : « a hybrid created by chilli enthusiasts »)"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm : « there is a chance that the strain isn't fully stable » (une chance que la lignée ne soit pas tout à fait stable). La page de Bjarne's, intitulée « Rocoto Mini Olive », décrit un rocoto qui reste vert à maturité, mutation d'un mini rocoto jaune reçue en 2014 par Rebecca Toubøl au Danemark, au goût de kiwi épicé : cela correspond à la fiche Rocoto Green Olive et non à la plante de South Devon Chilli Farm ; rien n'en est repris, elle est retirée du marché de cette fiche."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/rocoto-mini-olive-chilli-seeds",
+        "seen": "2026-11-20"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Mini Olive Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/rocoto-mini-olive-chilli-seeds",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Rocoto Mini Olive - C. pubescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/rocoto-mini-olive-c-pubescens",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}
