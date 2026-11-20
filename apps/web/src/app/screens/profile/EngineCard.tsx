@@ -1,13 +1,15 @@
 import { useTranslation } from 'react-i18next';
 import { pick, type VarietyIndexEntry } from '@capi/content';
 import { RatingRow } from '../../../ui/react';
+import type { Verdict } from '@capi/domain';
 import { appLang } from '../../engine/format';
+import { VerdictIcon } from '../../components/VerdictIcon';
 
 /**
  * Carte compacte d'une variété, dessinée depuis l'index léger (hors ligne) avec les classes de
  * `VarietyCardCompact.astro` : nom vers la fiche, goût et force, puis la ligne du moteur.
  */
-export function EngineCard({ entry, line, level = 3 }: { entry: VarietyIndexEntry; line: string; level?: 2 | 3 }) {
+export function EngineCard({ entry, line, verdict, level = 3 }: { entry: VarietyIndexEntry; line: string; verdict?: Verdict; level?: 2 | 3 }) {
   const { t, i18n } = useTranslation();
   const lang = appLang(i18n.language);
   const Title = level === 2 ? 'h2' : 'h3';
@@ -26,7 +28,7 @@ export function EngineCard({ entry, line, level = 3 }: { entry: VarietyIndexEntr
           ) : null}
         </div>
       </div>
-      <p className="engine-line">{line}</p>
+      <p className="engine-line">{verdict ? <VerdictIcon verdict={verdict} /> : null}{line}</p>
     </article>
   );
 }

@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { calendarFor, judgeOutdoor, judgeSetup, type Check, type Needs } from '@capi/domain';
 import { fortnightText, verdictLine, verdictText, worstReason, type AppLang } from '../engine/format';
 import { useEngine } from '../engine/useEngine';
+import { VerdictIcon } from '../components/VerdictIcon';
 import { i18n } from '../i18n';
 import { repo } from '../repos';
 
@@ -46,7 +47,7 @@ export function FicheChezToi({ id, lang }: { id: string; lang: AppLang }) {
         {outdoor && city ? (
           <p className="fiche-engine__outdoor">
             <span className="fiche-engine__label">{t('ficheEngine.outdoor', { city: city.name })}</span>
-            <span>{verdictLine(t, lang, outdoor, needs, city, cfg)}</span>
+            <span><VerdictIcon verdict={outdoor.verdict} />{verdictLine(t, lang, outdoor, needs, city, cfg)}</span>
           </p>
         ) : (
           <a className="fiche-engine__where" href="/app/chez-moi">{t('ficheEngine.where')}</a>
@@ -75,7 +76,7 @@ export function FicheChezToi({ id, lang }: { id: string; lang: AppLang }) {
             {judged.map(({ s, j }) => (
               <li key={s.id} className="fiche-engine__setup">
                 <span className="fiche-engine__label">{s.name}</span>
-                <span>{verdictText(t, j.verdict, j.estimated)}</span>
+                <span><VerdictIcon verdict={j.verdict} />{verdictText(t, j.verdict, j.estimated)}</span>
                 {worstReason(t, j.checks) ? <span className="text-muted">{worstReason(t, j.checks)}</span> : null}
               </li>
             ))}

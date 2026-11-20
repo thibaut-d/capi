@@ -6,8 +6,11 @@ import { calendarFor, type Check, type ClimateCity, type EngineConfig, type Fort
 export type AppLang = 'fr' | 'en';
 export const appLang = (language: string | undefined): AppLang => (language?.startsWith('en') ? 'en' : 'fr');
 
-/** ✓✓ · ✓ · ! · ✕ · ? — des pictos, pas du texte : le mot du verdict les accompagne toujours. */
-export const VERDICT_ICON: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
+/**
+ * Pictogramme dessiné de chaque verdict (charte § pictogrammes : plus de signes tapés au clavier ; 2026-11-20).
+ * Il s'affiche devant le mot du verdict par `VerdictIcon`, masqué aux lecteurs d'écran : le mot dit tout.
+ */
+export const VERDICT_ICON: Record<Verdict, string> = { great: 'verdict-great', good: 'verdict-good', limited: 'verdict-limited', no: 'verdict-no', unknown: 'verdict-unknown' };
 
 export function fortnightText(t: TFunction, lang: AppLang, f: Fortnight): string {
   const month = new Intl.DateTimeFormat(lang, { month: 'long' }).format(new Date(2021, f.month - 1, 15));
@@ -18,9 +21,9 @@ export function meansText(t: TFunction, lang: AppLang, means: readonly Mean[]): 
   return new Intl.ListFormat(lang, { type: 'conjunction' }).format(means.map((m) => t(`chezMoi.means.${m}`)));
 }
 
-/** « ✓ Adaptée ~ » : picto, mot, et le tilde quand le verdict repose sur une estimation. */
+/** « Adaptée (estimé) » : le mot du verdict, et la mention quand il repose sur une estimation. */
 export function verdictText(t: TFunction, verdict: Verdict, estimated: boolean): string {
-  const word = `${VERDICT_ICON[verdict]} ${t(`chezMoi.verdict.${verdict}`)}`;
+  const word = t(`chezMoi.verdict.${verdict}`);
   return estimated ? `${word} ${t('chezMoi.tilde')}` : word;
 }
 

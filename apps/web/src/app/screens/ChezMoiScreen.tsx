@@ -42,7 +42,7 @@ export function ChezMoiScreen() {
 
   const card = (entry: VarietyIndexEntry, owned: Profile['means']) => {
     const j = judgeOutdoor(entry.needs, city, owned, data.engine);
-    return <EngineCard key={entry.id} entry={entry} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
+    return <EngineCard key={entry.id} entry={entry} verdict={j.verdict} line={verdictLine(t, lang, j, entry.needs, city, data.engine)} />;
   };
   const withMean = (m: Mean) => ({ ...profile.means, [m]: true });
   const strongest = [...ranked.unlocks].sort((a, b) => b.ids.length - a.ids.length)[0];

@@ -24,6 +24,7 @@ import { useCatalogueSearchStore } from '../store/catalogueSearch';
 import { RangeChips } from '../components/RangeChips';
 import { PAGE_SIZE, rememberCard, restoreCard, shownFromQuery, withShown } from '../../lib/show-more';
 import { loadAllCards } from '../../lib/catalogue-cards';
+import { VERDICT_ICON } from '../engine/format';
 
 type Size = 'small' | 'medium' | 'large';
 type CatalogueData = {
@@ -38,7 +39,7 @@ export type CatalogueFilterLabels = {
   pepper: string; culture: string; aromas: string; decorative: string;
   earliness: string; ease: string; productivity: string; smallContainer: string;
   cold: string; heatTolerance: string; shortSeason: string; homeOnly: string;
-  sort: string; results: string; loading?: string; unknown: string; empty: string; relax: string; showMore: string; close: string; minimum: string;
+  sort: string; results: string; resultsOne?: string; loading?: string; unknown: string; empty: string; relax: string; showMore: string; close: string; minimum: string;
   heatBands: Record<HeatBand, string>;
   tastes: Record<number, string>;
   sizes: Record<Size, string>;
@@ -86,7 +87,14 @@ const activeFilterKeys = (filters: FilterState): (keyof FilterState)[] =>
     return Array.isArray(value) ? value.length > 0 : value !== undefined && value !== false;
   });
 
-const HOME_SYMBOL: Record<Verdict, string> = { great: '✓✓', good: '✓', limited: '!', no: '✕', unknown: '?' };
+/** Le badge « chez moi » d'une carte : pictogramme dessiné du verdict (masqué aux lecteurs d'écran) puis son mot. */
+const homeBadge = (verdict: Verdict, word: string): Node[] => {
+  const icon = document.createElement('span');
+  icon.className = 'icon icon--inline';
+  icon.dataset.icon = VERDICT_ICON[verdict];
+  icon.setAttribute('aria-hidden', 'true');
+  return [icon, document.createTextNode(word)];
+};
 
 export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pageSize = PAGE_SIZE, loadCards = loadAllCards }: Props) {
   const initial = typeof window === 'undefined' ? { filters: {}, sort: 'taste' as SortKey } : queryToFilters(window.location.search);
@@ -220,7 +228,7 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
       const slot = card.querySelector<HTMLElement>('[data-slot="home"]');
       const verdict = judgements.get(id);
       if (slot) {
-        slot.textContent = verdict ? `${HOME_SYMBOL[verdict]} ${labels.home[verdict]}` : '';
+        slot.replaceChildren(...(verdict ? homeBadge(verdict, labels.home[verdict]) : []));
         slot.dataset.verdict = verdict ?? '';
       }
     }
@@ -345,7 +353,7 @@ export function CatalogueFilters({ lang, labels, loadData = defaultLoadData, pag
 
       <p className="catalogue-filters__count" aria-live="polite">{!cardsReady && wantsAll && labels.loading
         ? labels.loading
-        : interpolate(labels.results, { shown: result.shown.length, hidden: result.hiddenCount })}</p>
+        : interpolate(result.shown.length === 1 && labels.resultsOne ? labels.resultsOne : labels.results, { shown: result.shown.length, hidden: result.hiddenCount })}</p>
       {result.shown.length === 0 && result.unknown.length === 0 && data && (activeFilterKeys(filters).length > 0 || homeOnly) && (
         <div className="catalogue-filters__empty"><p>{labels.empty}</p><button type="button" className="button" onClick={removeMostRestrictive}>{labels.relax}</button></div>
       )}
