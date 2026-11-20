@@ -3,127 +3,614 @@
   "crop": "chili",
   "kind": "variety",
   "access": "free",
-
-  "name": { "fr": "Hungarian Hot Wax", "en": "Hungarian Hot Wax" },
-  "subtitle": { "fr": "Le piment cireux de Hongrie, pour les étés frais" },
-  "tagline": { "fr": "Jaune pâle, croquant, à peine piquant." },
-
-  "images": { "hero": "hungarian-hot-wax/hero.webp" },
-
-  "highlights": [{ "icon": "trophy", "text": { "fr": "Award of Garden Merit de la RHS, reconfirmé en 2023" }, "value": "2006" }],
-  "aliases": ["Hot Banana", "Hot Hungarian Wax"],
+  "name": {
+    "fr": "Hungarian Hot Wax",
+    "en": "Hungarian Hot Wax"
+  },
+  "subtitle": {
+    "fr": "Le piment cireux de Hongrie, pour les étés frais"
+  },
+  "tagline": {
+    "fr": "Jaune pâle, croquant, à peine piquant."
+  },
+  "images": {
+    "hero": "hungarian-hot-wax/hero.webp"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Award of Garden Merit de la RHS, reconfirmé en 2023"
+      },
+      "value": "2006"
+    }
+  ],
+  "aliases": [
+    "Hot Banana",
+    "Hot Hungarian Wax",
+    "Hungarian Yellow Hot Wax"
+  ],
   "related": [],
-
   "scores": {
-    "taste": { "score": 3, "label": { "fr": "Bon" }, "why": { "fr": "3 — Bon · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)" }, "grade": "B", "caveat": { "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation" }, "estimated": false },
-    "heat": { "score": 1.5, "label": { "fr": "À peine piquant" }, "why": { "fr": "1 000 – 15 000 SHU selon Wikipédia, 5 000 – 10 000 selon PepperScale ; les vendeurs annoncent de 1 000 à 15 000" }, "grade": "D", "caveat": { "fr": "jamais mesurés ; la plupart des vendeurs disent 5 000 – 10 000, certains fruits piquent donc nettement plus que la borne basse" }, "estimated": false },
-    "earliness": { "score": 4, "label": { "fr": "Précoce (annoncé)" }, "why": { "fr": "4 — Précoce · ≈ 76 j plantation → mûr (médiane de 2 chiffres, vendeurs)" }, "grade": "D", "caveat": { "fr": "chiffre de vendeurs seulement (Johnny's Selected Seeds, Fedco Seeds), souvent optimiste ; base non dite" }, "estimated": false },
-    "ease": { "score": 4, "label": { "fr": "Facile" }, "why": { "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1" }, "grade": "C", "caveat": { "fr": "un seul témoignage indépendant (RHS (essai variétal 2023))" }, "estimated": false },
-    "productivity": { "score": 4, "label": { "fr": "Productif" }, "why": { "fr": "4 — Productif · tendance « productif » (RHS (essai variétal 2023))" }, "grade": "C", "caveat": { "fr": "aucun comptage, seulement une tendance" }, "estimated": false },
-    "smallContainer": { "score": 3, "label": { "fr": "Pot moyen ~" }, "why": { "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété" }, "estimated": false },
-    "pruning": { "score": 2, "label": { "fr": "Difficile à tenir bas ~" }, "why": { "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)" }, "grade": "D", "caveat": { "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété" }, "estimated": false }
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · site spécialisé (PepperScale) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 15 000 SHU selon Wikipédia, 5 000 – 10 000 selon PepperScale ; les vendeurs annoncent de 1 000 à 15 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "jamais mesurés ; la plupart des vendeurs disent 5 000 – 10 000, certains fruits piquent donc nettement plus que la borne basse"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 76 j plantation → mûr (médiane de 2 chiffres, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeurs seulement (Johnny's Selected Seeds, Fedco Seeds), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile"
+      },
+      "why": {
+        "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (RHS (essai variétal 2023))"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · tendance « productif » (RHS (essai variétal 2023))"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "aucun comptage, seulement une tendance"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen ~"
+      },
+      "why": {
+        "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 2,
+      "label": {
+        "fr": "Difficile à tenir bas ~"
+      },
+      "why": {
+        "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    }
   },
-
   "plant": {
-    "heightCm": { "range": [50, 100], "note": { "fr": "85 × 60 cm en pot de 7,5 L à l'essai RHS 2023" } },
-    "widthCm": { "range": [10, 50] },
-    "habit": { "text": { "fr": "Dressé" }, "tag": "upright" }
+    "heightCm": {
+      "range": [
+        50,
+        100
+      ],
+      "note": {
+        "fr": "85 × 60 cm en pot de 7,5 L à l'essai RHS 2023"
+      }
+    },
+    "widthCm": {
+      "range": [
+        10,
+        50
+      ]
+    },
+    "habit": {
+      "text": {
+        "fr": "Dressé"
+      },
+      "tag": "upright"
+    }
   },
-
   "fruit": {
-    "color": { "text": { "fr": "Jaune pâle → orange → rouge" }, "tags": ["yellow", "red"], "sequence": ["yellow", "orange", "red"] },
-    "sizeCm": { "text": { "fr": "10 – 15 cm de long" }, "range": [10, 15] },
-    "shape": { "text": { "fr": "Long cône lisse et effilé" }, "tags": ["cone", "elongated"] }
+    "color": {
+      "text": {
+        "fr": "Jaune pâle → orange → rouge"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 – 15 cm de long"
+      },
+      "range": [
+        10,
+        15
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Long cône lisse et effilé"
+      },
+      "tags": [
+        "cone",
+        "elongated"
+      ]
+    }
   },
-
   "taste": {
-    "aromas": { "text": { "fr": "Acidulé • végétal croquant • un peu sucré, une pointe d'amertume" }, "tags": ["vegetal", "sweet"] },
-    "sensation": { "text": { "fr": "Doux à moyen, variable d'une source à l'autre" } },
-    "uses": { "text": { "fr": "En saumure, farci, frais" }, "tags": ["pickles", "cooked", "fresh"] }
+    "aromas": {
+      "text": {
+        "fr": "Acidulé • végétal croquant • un peu sucré, une pointe d'amertume"
+      },
+      "tags": [
+        "vegetal",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Doux à moyen, variable d'une source à l'autre"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En saumure, farci, frais"
+      },
+      "tags": [
+        "pickles",
+        "cooked",
+        "fresh"
+      ]
+    }
   },
-
   "traits": {
-    "maturationDays": { "range": [83, 83], "from": "transplant", "estimated": true, "basis": "vendor", "why": { "fr": "annoncé par Johnny's Selected Seeds : 83 jours du repiquage au fruit rouge (58 jours au stade jaune pâle, déjà récoltable) ; Fedco 68 et Urban Farmer 72 jours, stade et base non dits" } },
-    "shortSeason": { "level": "high", "estimated": true, "basis": "derived", "why": { "fr": "« précoce, excellent rendement » en tunnel et serre non chauffés (essai RHS 2023) ; souche sélectionnée pour les climats frais et humides (Johnny's), « surtout en climat frais » (Kokopelli) ; mais la RHS le conseille dehors seulement en situation abritée" } },
-    "coldTolerance": { "level": "medium", "estimated": true, "basis": "vendor", "why": { "fr": "« noue même par temps frais » (Fedco) ; deux autres vendeurs de climat frais concordent (Johnny's, Kokopelli) ; rusticité RHS H1c : à l'abri sous 5-10 °C" } },
-    "potRecommendedL": { "range": [7.5, 7.5], "estimated": true, "basis": "derived", "why": { "fr": "le pot de l'essai RHS 2023, où il a donné un excellent rendement ; aucun autre volume testé" } }
+    "maturationDays": {
+      "range": [
+        83,
+        83
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "annoncé par Johnny's Selected Seeds : 83 jours du repiquage au fruit rouge (58 jours au stade jaune pâle, déjà récoltable) ; Fedco 68 et Urban Farmer 72 jours, stade et base non dits"
+      }
+    },
+    "shortSeason": {
+      "level": "high",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "« précoce, excellent rendement » en tunnel et serre non chauffés (essai RHS 2023) ; souche sélectionnée pour les climats frais et humides (Johnny's), « surtout en climat frais » (Kokopelli) ; mais la RHS le conseille dehors seulement en situation abritée"
+      }
+    },
+    "coldTolerance": {
+      "level": "medium",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« noue même par temps frais » (Fedco) ; deux autres vendeurs de climat frais concordent (Johnny's, Kokopelli) ; rusticité RHS H1c : à l'abri sous 5-10 °C"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        7.5,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "le pot de l'essai RHS 2023, où il a donné un excellent rendement ; aucun autre volume testé"
+      }
+    }
   },
-
   "strengths": [
-    { "icon": "hourglass", "text": { "fr": "Récoltable jaune, tôt dans la saison" } },
-    { "icon": "thermometer", "text": { "fr": "Noue par temps frais" } },
-    { "icon": "basket", "text": { "fr": "Excellent rendement sous abri froid" } }
+    {
+      "icon": "hourglass",
+      "text": {
+        "fr": "Récoltable jaune, tôt dans la saison"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Noue par temps frais"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Excellent rendement sous abri froid"
+      }
+    }
   ],
   "weaknesses": [
-    { "icon": "flame", "text": { "fr": "Piquant annoncé très variable" } },
-    { "icon": "leaf", "text": { "fr": "Lots du commerce parfois mous" } },
-    { "icon": "sun", "text": { "fr": "Dehors seulement en coin abrité" } }
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Piquant annoncé très variable"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Lots du commerce parfois mous"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Dehors seulement en coin abrité"
+      }
+    }
   ],
   "tips": [
-    { "icon": "sun", "text": { "fr": "Serre, tunnel ou fenêtre ensoleillée" } },
-    { "icon": "scissors", "text": { "fr": "Pince la tête à 20 cm" } },
-    { "icon": "chef", "text": { "fr": "Cueille jaune, orange ou rouge pour la saumure" } }
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Serre, tunnel ou fenêtre ensoleillée"
+      }
+    },
+    {
+      "icon": "scissors",
+      "text": {
+        "fr": "Pince la tête à 20 cm"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Cueille jaune, orange ou rouge pour la saumure"
+      }
+    }
   ],
-
   "identity": {
-    "origin": { "fr": "Hongrie (variété ancienne, datée de 1941 par Fedco)" },
-    "selectedAt": { "place": { "fr": "Hongrie" }, "refCity": "Szeged", "zone": 4 }
+    "origin": {
+      "fr": "Hongrie (variété ancienne, datée de 1941 par Fedco)"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Hongrie"
+      },
+      "refCity": "Szeged",
+      "zone": 4
+    }
   },
-  "closing": { "fr": "Le piment des étés frais : tôt, sûr, et doux à croquer." },
-
+  "closing": {
+    "fr": "Le piment des étés frais : tôt, sûr, et doux à croquer."
+  },
   "market": {
     "stability": "unknown",
     "suppliers": [
-      { "id": "tummelsta", "role": "producer", "url": "https://tummelstachili.com/capsicum-annuum/hungarian-hot-wax/", "seen": "2026-09-22" },
-      { "id": "seaspring", "role": "producer", "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/hungarian-hot-wax-chilli-seed/", "seen": "2026-09-22", "bestsellerRank": 13 },
-      { "id": "chililovers", "role": "producer", "url": "https://chililovers.nu/produkt/hot-banana/", "seen": "2026-09-22" },
-      { "id": "svenskafron", "role": "producer", "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-hot-wax/", "seen": "2026-09-22" },
-      { "id": "reddragon", "role": "producer", "url": "https://www.reddragonseeds.co.uk/shop/hungarian-hot-wax-chilli-seeds/", "seen": "2026-09-22" },
-      { "id": "southdevon", "role": "producer", "url": "https://southdevonchillifarm.co.uk/products/hungarian-hot-wax", "seen": "2026-09-22", "bestsellerRank": 12 },
-      { "id": "bjarnes", "role": "reseller", "url": "https://www.barney.dk/products/hungarian-hot-wax", "seen": "2026-09-22" },
-      { "id": "victoriana", "role": "producer", "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Hungarian-Hot-Wax/", "seen": "2026-09-22" },
-      { "id": "gorol", "role": "producer", "url": "https://www.gorolchilli.cz/eshop/hungarian-hot-wax", "seen": "2026-09-22" },
-      { "id": "inferno", "role": "producer", "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-hungarian-hot-wax", "seen": "2026-09-22" },
-      { "id": "boutiquevegetale", "role": "reseller", "url": "https://www.boutique-vegetale.com/p/piment-hungarian-hot-wax-capsicum-annuum", "seen": "2026-09-22" },
-      { "id": "engrainetoi", "role": "reseller", "url": "https://www.engrainetoi.com/piment/1281-2135-graines-piment-hungarian-hot-wax-piment-fort-hot-seeds.html", "seen": "2026-09-22" },
-      { "id": "willemse", "role": "reseller", "url": "https://www.willemsefrance.fr/products/graines-de-piment-hungarian-hot-wax-et-jardiniere-zinc-bio", "seen": "2026-09-22" }
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/hungarian-hot-wax/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/hungarian-hot-wax-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 13
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/hot-banana/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/hungarian-hot-wax/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/hungarian-hot-wax-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/hungarian-hot-wax",
+        "seen": "2026-09-22",
+        "bestsellerRank": 12
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/hungarian-hot-wax",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Hungarian-Hot-Wax/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/hungarian-hot-wax",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "inferno",
+        "role": "producer",
+        "url": "https://www.inferno-peppers.fr/produits/graines/10-graines-de-piment-hungarian-hot-wax",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-hungarian-hot-wax-capsicum-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "engrainetoi",
+        "role": "reseller",
+        "url": "https://www.engrainetoi.com/piment/1281-2135-graines-piment-hungarian-hot-wax-piment-fort-hot-seeds.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "willemse",
+        "role": "reseller",
+        "url": "https://www.willemsefrance.fr/products/graines-de-piment-hungarian-hot-wax-et-jardiniere-zinc-bio",
+        "seen": "2026-09-22"
+      }
     ],
     "tier": "common"
   },
-
   "forms": [
-    { "name": "Hungarian Hot Wax Yellow", "color": "yellow", "suppliers": ["tummelsta", "svenskafron"] }
+    {
+      "name": "Hungarian Hot Wax Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "tummelsta",
+        "svenskafron"
+      ]
+    }
   ],
-
   "chili": {
     "species": "annuum",
     "scovilleShu": {
-      "range": [1000, 15000],
+      "range": [
+        1000,
+        15000
+      ],
       "basis": "vendor",
       "vendorRanges": [
-        { "supplierId": "tummelsta", "range": [1000, 15000] },
-        { "supplierId": "seaspring", "range": [6000, 6000] },
-        { "supplierId": "chililovers", "range": [5000, 10000] },
-        { "supplierId": "southdevon", "range": [2000, 2000] },
-        { "supplierId": "victoriana", "range": [5000, 15000] },
-        { "supplierId": "gorol", "range": [5000, 10000] },
-        { "supplierId": "inferno", "range": [1000, 15000] }
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            6000,
+            6000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            2000,
+            2000
+          ]
+        },
+        {
+          "supplierId": "victoriana",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            5000,
+            10000
+          ]
+        },
+        {
+          "supplierId": "inferno",
+          "range": [
+            1000,
+            15000
+          ]
+        }
       ]
     },
     "bellPepper": false
   },
-
   "sources": [
-    { "title": "Capsicum annuum 'Hungarian Hot Wax' (Royal Horticultural Society)", "url": "https://www.rhs.org.uk/plants/236718/capsicum-annuum-hungarian-hot-wax/details", "supports": ["highlights", "plant.heightCm", "plant.widthCm", "fruit.color", "fruit.shape", "traits.coldTolerance", "traits.shortSeason", "weaknesses", "tips"] },
-    { "title": "Chilli pepper Trial Results 2023 (RHS)", "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers", "supports": ["highlights", "scores.ease", "scores.productivity", "plant.heightCm", "traits.shortSeason", "traits.potRecommendedL", "strengths"] },
-    { "title": "AGM Plants — Fruit and Vegetables, décembre 2024 (RHS)", "url": "https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-fruit-and-vegetables.pdf", "supports": ["highlights"] },
-    { "title": "Hungarian wax pepper (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Hungarian_wax_pepper", "supports": ["chili.scovilleShu", "scores.heat", "fruit.sizeCm", "fruit.color", "taste.uses", "strengths"] },
-    { "title": "Hungarian Wax Pepper (PepperScale)", "url": "https://www.pepperscale.com/hungarian-wax-pepper/", "supports": ["scores.taste", "taste.aromas", "chili.scovilleShu", "scores.heat"] },
-    { "title": "Hungarian Hot Wax — Organic Pepper Seed (Johnny's Selected Seeds)", "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/hungarian-hot-wax-organic-pepper-seed-3092G.html", "supports": ["scores.earliness", "traits.maturationDays", "traits.shortSeason", "traits.coldTolerance", "plant.habit", "fruit.shape", "strengths", "weaknesses"] },
-    { "title": "Hungarian Hot Wax Hot Pepper (Fedco Seeds)", "url": "https://fedcoseeds.com/seeds/hungarian-hot-wax-hot-pepper-3837", "supports": ["scores.earliness", "identity", "traits.maturationDays", "traits.coldTolerance", "taste.uses", "strengths", "tips"] },
-    { "title": "Hot Hungarian Wax Pepper Seeds (Urban Farmer)", "url": "https://www.ufseeds.com/product/hot-hungarian-wax-pepper-seeds/PEHHW.html", "supports": ["aliases", "plant.habit", "plant.heightCm", "traits.maturationDays"] },
-    { "title": "Hungarian Hot Wax — Fort, précoce (Kokopelli)", "url": "https://kokopelli-semences.com/en/p/hungarian-hot-wax-fort-early-pepper", "supports": ["identity", "traits.shortSeason", "traits.coldTolerance", "plant.heightCm"] },
-    { "title": "Hot Banana (ChiliLovers.nu)", "url": "https://chililovers.nu/produkt/hot-banana-2-2/", "supports": ["aliases", "taste.sensation", "chili.scovilleShu", "market.suppliers"] },
-    { "title": "Hungarian Hot Wax (Tummelsta Chili)", "url": "https://tummelstachili.com/capsicum-annuum/hungarian-hot-wax/", "supports": ["chili.scovilleShu", "forms", "market.suppliers"] }
+    {
+      "title": "Capsicum annuum 'Hungarian Hot Wax' (Royal Horticultural Society)",
+      "url": "https://www.rhs.org.uk/plants/236718/capsicum-annuum-hungarian-hot-wax/details",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "plant.widthCm",
+        "fruit.color",
+        "fruit.shape",
+        "traits.coldTolerance",
+        "traits.shortSeason",
+        "weaknesses",
+        "tips"
+      ]
+    },
+    {
+      "title": "Chilli pepper Trial Results 2023 (RHS)",
+      "url": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/chilli-peppers",
+      "supports": [
+        "highlights",
+        "scores.ease",
+        "scores.productivity",
+        "plant.heightCm",
+        "traits.shortSeason",
+        "traits.potRecommendedL",
+        "strengths"
+      ]
+    },
+    {
+      "title": "AGM Plants — Fruit and Vegetables, décembre 2024 (RHS)",
+      "url": "https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-fruit-and-vegetables.pdf",
+      "supports": [
+        "highlights"
+      ]
+    },
+    {
+      "title": "Hungarian wax pepper (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_wax_pepper",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "fruit.sizeCm",
+        "fruit.color",
+        "taste.uses",
+        "strengths"
+      ]
+    },
+    {
+      "title": "Hungarian Wax Pepper (PepperScale)",
+      "url": "https://www.pepperscale.com/hungarian-wax-pepper/",
+      "supports": [
+        "scores.taste",
+        "taste.aromas",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Hungarian Hot Wax — Organic Pepper Seed (Johnny's Selected Seeds)",
+      "url": "https://www.johnnyseeds.com/vegetables/peppers/hot-peppers/hungarian-hot-wax-organic-pepper-seed-3092G.html",
+      "supports": [
+        "scores.earliness",
+        "traits.maturationDays",
+        "traits.shortSeason",
+        "traits.coldTolerance",
+        "plant.habit",
+        "fruit.shape",
+        "strengths",
+        "weaknesses"
+      ]
+    },
+    {
+      "title": "Hungarian Hot Wax Hot Pepper (Fedco Seeds)",
+      "url": "https://fedcoseeds.com/seeds/hungarian-hot-wax-hot-pepper-3837",
+      "supports": [
+        "scores.earliness",
+        "identity",
+        "traits.maturationDays",
+        "traits.coldTolerance",
+        "taste.uses",
+        "strengths",
+        "tips"
+      ]
+    },
+    {
+      "title": "Hot Hungarian Wax Pepper Seeds (Urban Farmer)",
+      "url": "https://www.ufseeds.com/product/hot-hungarian-wax-pepper-seeds/PEHHW.html",
+      "supports": [
+        "aliases",
+        "plant.habit",
+        "plant.heightCm",
+        "traits.maturationDays"
+      ]
+    },
+    {
+      "title": "Hungarian Hot Wax — Fort, précoce (Kokopelli)",
+      "url": "https://kokopelli-semences.com/en/p/hungarian-hot-wax-fort-early-pepper",
+      "supports": [
+        "identity",
+        "traits.shortSeason",
+        "traits.coldTolerance",
+        "plant.heightCm"
+      ]
+    },
+    {
+      "title": "Hot Banana (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/hot-banana-2-2/",
+      "supports": [
+        "aliases",
+        "taste.sensation",
+        "chili.scovilleShu",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Hungarian Hot Wax (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/hungarian-hot-wax/",
+      "supports": [
+        "chili.scovilleShu",
+        "forms",
+        "market.suppliers"
+      ]
+    }
   ]
 }

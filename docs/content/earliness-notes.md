@@ -60,7 +60,7 @@ le « mi-saison » de Kokopelli). Un 5 obtenu seulement par conversion depuis le
 
 <!-- earliness-scores:start -->
 
-_Généré par `scripts/build-earliness-scores.mjs` le 2026-09-20 — ne pas éditer._
+_Généré par `scripts/build-earliness-scores.mjs` le 2026-11-20 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Jours plantation→mûr | Écart | Sources indép. / chiffres | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -88,12 +88,12 @@ _Généré par `scripts/build-earliness-scores.mjs` le 2026-09-20 — ne pas éd
 | jalapeno-pot-a-peno | A | 5 | Très précoce | 63 | 63-63 | 1 / 1 | — | — |
 | jimmy-nardello | C | 3 | Mi-saison | 85 | 85-85 | 1 / 1 | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite | un essai officiel ou une étude chiffrée ; 1 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | kashmiri | D | 1 | Très tardif (annoncé) | 150 | 150-150 | 0 / 1 | chiffre de vendeur seulement (ChilliChump Seeds), souvent optimiste | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |
-| koral | D | 4 | Précoce (annoncé) | 70 | 60-80 | 0 / 2 | chiffre de vendeurs seulement (Impecta Fröhandel, The Original Garden), souvent optimiste ; de 60 à 80 j selon les sources ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
+| koral | D | 5 | Très précoce (annoncé) | 60 | 60-60 | 0 / 1 | chiffre de vendeur seulement (Impecta Fröhandel), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | manganji | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Baker Creek Heirloom Seeds), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | marconi | A | 4 | Précoce | 72 | 72-72 | 1 / 1 | base non dite | une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | nadapeno | D | 4 | Précoce (annoncé) | 70 | 70-70 | 0 / 1 | chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | peppapeach | D | 3 | Mi-saison (annoncé) | 83 | 83-83 | 0 / 1 | chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
-| piquillo-de-lodosa | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Tradewinds Fruit), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
+| piquillo | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Tradewinds Fruit), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | poblano-ancho | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Chile Pepper Institute (boutique)), souvent optimiste ; vert→mûr +20 ; écarté comme douteux : 140 j (Wikipédia) | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |
 | quickfire | A | 5 | Très précoce | 50 | 50-50 | 1 / 1 | base non dite ; écarté comme douteux : -10 j (Tozer Seeds (obtenteur)) | une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | rawit | D | 4 | Précoce (annoncé) | 75 | 75-75 | 0 / 1 | chiffre de vendeur seulement (Sow Diverse), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |

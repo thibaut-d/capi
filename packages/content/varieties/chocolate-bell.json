@@ -1,0 +1,224 @@
+{
+  "id": "chocolate-bell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chocolate Bell",
+    "en": "Chocolate Bell"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux brun chocolat"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Variété ancienne brun chocolat, cultivée depuis 1965 (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [
+    "Poivron Chocolate Bell",
+    "Poivron chocolat",
+    "Chocolate bell beauty pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU : « zero Scoville » selon Tummelsta, « 0 Scoville » selon Svenskafrön ; Boutique Végétale ne donne aucun chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; le tableau de Svenskafrön note pourtant « Hetta 10/10 (Brutalt stark) », en contradiction avec son propre texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 60 – 80 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante, compacte, avec de nombreuses branches (Tummelsta)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun foncé comme du chocolat à maturité (Tummelsta, Svenskafrön)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En cloche classique ; fruits très grands, sans chiffre (Tummelsta)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée, notes complexes de fruits à noyau mûrs (Tummelsta) ; sucrée (Svenskafrön)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans piquant (Tummelsta, Svenskafrön) ; chair épaisse, croquante et juteuse (Tummelsta)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, grillé, cru en salade (Tummelsta) ; frais, poêlé, en salade (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        85
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « 70-85 days from transplanting » ; Svenskafrön : 70 – 85 jours, base non dite ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "identity": {
+    "origin": {
+      "fr": "Tummelsta et Svenskafrön la font remonter à 1965, sans nommer de pays"
+    },
+    "nameOrigin": {
+      "fr": "« Chocolate » : la couleur brun chocolat du fruit mûr (Tummelsta, Svenskafrön)"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön note « Hetta 10/10 (Brutalt stark) » à son tableau de caractéristiques et « 0 Scoville » dans son texte. Tummelsta décrit un grand fruit en cloche. Boutique Végétale cite aussi le nom étranger « Chocolate bell beauty pepper » et la dit sensible au mildiou, à la pourriture du collet et à la fonte des semis. Boutique Végétale vend sous ce nom une plante de 30 à 50 cm aux baies coniques de 4 à 6 cm, 75 par pied : autre plante, non décrite ici. Entrées reportées faute d'un minimum de trois par section : forces, « Chair épaisse et juteuse (Tummelsta) » et « Facile à cultiver (Tummelsta, Svenskafrön) » ; conseils, « Tuteure : les fruits lourds font plier les branches (Tummelsta) » et « Emplacement chaud, ensoleillé et abrité (Tummelsta) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-annuum/chocolate-bell/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/chocolate-bell/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true,
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Chocolate Bell (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/chocolate-bell/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chocolate Bell (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/chocolate-bell/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Poivron 'Chocolate Bell' - Capsicum annuum (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/poivron-chocolate-bell",
+      "supports": [
+        "aliases",
+        "closing"
+      ]
+    }
+  ]
+}

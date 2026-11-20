@@ -1,0 +1,241 @@
+{
+  "id": "bonbon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bonbon",
+    "en": "Bonbon"
+  },
+  "subtitle": {
+    "fr": "Un petit piment doux rond, jaune vif"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Petits fruits ronds d'un jaune vif, doux (Graines et Bio, Boutique Végétale)"
+      }
+    }
+  ],
+  "aliases": [
+    "Bonbon Pfefferoni",
+    "Piment doux Bonbon",
+    "Poivron jaune doux",
+    "Pepperoni cerise jaune"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU selon Boutique Végétale (fiche technique) ; Graines et Bio : « piment doux » ; Graines de Folie : « saveur très douce » ; sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Boutique Végétale dit pourtant « sans piquant »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Boutique Végétale : 40 à 70 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et robuste, tiges bien ramifiées (Boutique Végétale)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif (Graines et Bio) ; jaune éclatant (Boutique Végétale) ; du vert au jaune (Boutique Végétale, Graines de Folie)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        2,
+        3.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Boutique Végétale : environ 2 à 3,5 cm de diamètre ; Graines de Folie : environ 3 cm de diamètre ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "2 à 3,5 cm de diamètre (Boutique Végétale) ; environ 3 cm (Graines de Folie)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit, rond, type « pepperoni cerise » (Boutique Végétale) ; petits fruits ronds (Graines et Bio, Graines de Folie)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Douce et sucrée (Boutique Végétale)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Sans piquant (Boutique Végétale) ; chair d'épaisseur moyenne (Graines et Bio)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade, en garniture, grillé, rôti, farci, en conserve, en pickles, en sauces douces (Boutique Végétale) ; frais ou séché, à l'apéritif, farci, en salade (Graines et Bio)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur douce et sucrée, accessible à tous (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Production abondante de fleurs et de fruits (Boutique Végétale)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits jaunes éclatants, décoratifs sur le feuillage vert (Boutique Végétale)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Italie selon Graines et Bio (« variété italienne ») ; Mexique et zones voisines d'Amérique centrale selon Boutique Végétale"
+    }
+  },
+  "closing": {
+    "fr": "Seule Boutique Végétale donne l'espèce (Capsicum frutescens) et la dit non rustique, avec une récolte 4 à 5 mois après le semis ; Graines et Bio et Graines de Folie n'annoncent aucune espèce. Boutique Végétale l'appelle aussi « poivron »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "grainesdefolie",
+        "role": "reseller",
+        "url": "https://grainesdefolie.com/piments/1493-1129-bio-piment-bonbon-pfefferoni.html",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-bonbon-pfefferoni-semence-bio",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "boutiquevegetale",
+        "role": "reseller",
+        "url": "https://www.boutique-vegetale.com/p/piment-bonbon-capsicum-frutescens",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "frutescens",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "boutiquevegetale",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Piment Bonbon Pfefferoni (Graines de Folie)",
+      "url": "https://grainesdefolie.com/piments/1493-1129-bio-piment-bonbon-pfefferoni.html",
+      "supports": [
+        "aliases",
+        "fruit",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment doux Bonbon Pfefferoni bio (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/piment-bonbon-pfefferoni-semence-bio",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Bonbon - Capsicum frutescens L. (Boutique Végétale)",
+      "url": "https://www.boutique-vegetale.com/p/piment-bonbon-capsicum-frutescens",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

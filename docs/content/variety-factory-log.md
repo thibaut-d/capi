@@ -2281,3 +2281,145 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   gator-jigsaw est la forme verte (Fatalii) : variante à écrire avec lineage
 - Gate : validation de contenu, lint, typecheck, tests, refs, jetons, build web et E2E (122 / 122)
   verts ; 378 fiches publiées
+
+## Lot 20 — 2026-11-20 — priorité 2
+
+- Fiches écrites (16) : starfish, fatalii-gourmet-jigsaw, peppadew, aji-delight, cascabel, feher-ozon, malagueta, rezha-macedonian,
+  koral, aji-ayuyo, bonbon, brazilian-red-olive, chocolate-bell, early-jalapeno, faddas-boar-claws, guindilla-amarilla
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée)
+- **Non écrites, doublons** (aucune fiche créée ; fusion à faire par une session qui tient le référentiel) :
+  - ciliegia-piccante-satans-kiss : le sources.md dit « même lignée que satans-kiss » ; la fiche satans-kiss porte déjà l'alias
+    « Ciliegia Piccante » ; l'unique page propre au dossier (ChiliLovers, 1 500 – 2 500 SHU, 50 – 70 cm, fruits de 3 cm, 2 semenciers)
+    n'est pas dans les sources de satans-kiss
+  - hungarian-yellow-wax : quatre pages sur sept disent « Hungarian Yellow Hot Wax » (Willemse, Graines et Semences, La Bonne Graine,
+    ChiliLovers ; piquant, jusqu'à 7 000 SHU) ; la fiche hungarian-hot-wax porte déjà la forme « Hungarian Hot Wax Yellow » et ses
+    sources (Wikipédia : Hungarian wax) ; Victoriana vend sous « Yellow Wax » une sélection douce à 0 SHU, « cousine » de la Hot Wax,
+    et Bjarne's une version « mild à middelstærk » : alias « Hungarian Yellow Wax », « Hungarian Yellow Hot Wax » et « Hungarian Wax »
+    à verser à hungarian-hot-wax
+- **Non écrite : goan-button.** Aucune page de la lignée ne dit l'espèce : Victoriana (seule page « Goan Button », origine Goa,
+  « Hot », rouge) écrit « Capsicum 'Goan Button' » ; les deux autres semenciers vendent « Button Yellow » (Ferme du Bois Taillis :
+  annuum, Brésil, gouttes jaunes, 1 000 SHU) et « Button Red » (La Bonne Graine : Amérique du Sud, goutte rouge de 2,5 cm, 2/10),
+  autres plantes selon leurs origines. Fiche à écrire si une page nomme l'espèce de la plante de Goa
+- Doublons vérifiés et écrits : peppadew n'est pas peppapeach (Peppapeach : Chris Fowler, Pays de Galles, alias Peachadew ; Peppadew :
+  Afrique du Sud, « Malawi Piquante ») ; early-jalapeno est un jalapeño précoce, fiche à part avec related vers jalapeno (la page
+  Bjarne's la dit « la même que le jalapeño ordinaire, mais plus tôt ») ; chocolate-bell n'est pas chocolate-beauty (aucune page ne
+  les identifie), mais Boutique Végétale cite « Chocolate bell beauty pepper » comme nom étranger, dit au nom et à la faiblesse de
+  la preuve : à confirmer au référentiel
+- Méthode : seize fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue séparément, Svenskafrön lu à
+  part de Tummelsta (tableaux « Mognadstid » / « Höjd » repris, SHU de tableau et SHU de texte dits tous deux) ; Gorol, Fatalii,
+  Peperhof, Red Dragon, ChilliChump, Boutique Végétale, Kwekerij Kweek (aji-delight) relus par Chrome quand la lecture directe
+  était vide ou refusée ; chaque texte descriptif relu contre ses pages après écriture ; scripts jetables et copies de pages dans
+  tmp/ (hors git). Chaque chiffre de SHU d'une page lue est dans vendorRanges (semencier de market.suppliers) ou cité au why /
+  caveat. Plages qui combinent plusieurs pages : estimées derived. Aucune taille dans highlights. Aucune image. Aucune écriture
+  dans sources/. Marché common pour quinze fiches, specialty pour guindilla-amarilla (valeur du validateur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : starfish (douze pages : plage 10 000 – 75 000
+  SHU avec Chilibaron 50 000 – 75 000 loin des autres, tableaux Tummelsta et Svenskafrön à 20 000 ; hauteur 80 – 400 cm de
+  Chilibaron à Fatalii ; taille 2,5 – 10 cm ; origine Brésil contre Pérou ; pages jaunes de Peperhof et Red Dragon écartées du
+  marché), fatalii-gourmet-jigsaw (cinq semenciers lus plus Fatalii ajouté comme obtenteur ; cinq pages d'autres plantes ou
+  formes écartées ; ChiliLovers « Jigsaw » violet-rose gardé et dit ; brouillon à 2 200 000 SHU pour Tummelsta corrigé en
+  1 000 000 – 1 700 000), peppadew (Gorol 10 000 – 30 000 contre 1 000 – 1 500 ailleurs ; origines Limpopo / Cap-Oriental / Malawi),
+  malagueta (deux pages vendeur seulement ; Slow Food décrit un « aji malagueta » d'Amazonie péruvienne), koral (quatre pages
+  sources.md hors référentiel : PNOS, Impecta, Seemnemaailm, The Original Garden), faddas-boar-claws (toutes les pages portent
+  « Purple »), guindilla-amarilla (les pages du marché du brouillon étaient celles de « Guindilla » : remplacées par les deux
+  pages « Guindilla Amarilla » de Tummelsta et Svenskafrön ; rang de ventes retiré)
+- Semenciers écartés : aucun du brouillon mécanique. Retirés de market.suppliers faute de page de la lignée : starfish — peperhof,
+  reddragon, pepperworld (forme jaune) ; fatalii-gourmet-jigsaw — coqhot (Jigsaw Gold), reddragon (Jigsaw Peach), victoriana
+  (annuum), laboiteagraines (annuum panaché), seaspring (poivron « Gourmet ») ; malagueta — coqhot (Bird's Eye), gorol (Naranja,
+  chinense) ; cascabel — reddragon (Bola, dossier bola) ; rezha-macedonian — laboiteagraines (404, y compris par Chrome) ;
+  koral — boutiquevegetale (forme Orange Koral, mise en forms[]) ; guindilla-amarilla — laboiteagraines et le rang de ventes
+  de tummelsta ; faddas-boar-claws, aucun. Ajouté : fatalii (obtenteur, role breeder) à fatalii-gourmet-jigsaw
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - starfish : Peperhof et Red Dragon, formes jaunes (lues, non reprises)
+  - fatalii-gourmet-jigsaw : fiche Fatalii Seeds de Gourmet Jigsaw et de Gator Jigsaw (lues)
+  - peppadew : PepperScale « Peppadew Piquantè Pepper Guide » et Wikipédia (anglais), lues
+  - malagueta : Wikipédia (anglais) et Slow Food Arche du goût, lues
+  - cascabel : Wikipédia (anglais), lue
+  - koral : PNOS (pnos.pl), Impecta, Seemnemaailm, The Original Garden (lues ; aucun de ces semenciers n'est dans refs/suppliers.json),
+    Boutique Végétale « Orange Koral » (forme, lue)
+  - guindilla-amarilla : Tummelsta et Svenskafrön, pages « Guindilla Amarilla » ; pages « Guindilla » des mêmes semenciers et de
+    La Boîte à Graines (lues, non reprises)
+  - aji-delight, cascabel, feher-ozon, rezha-macedonian, bonbon, brazilian-red-olive, chocolate-bell, early-jalapeno,
+    faddas-boar-claws, aji-ayuyo : aucune hors fournisseurs
+  - Non lues : Pepperworld (starfish, cascabel, malagueta, aji-ayuyo, hungarian-yellow-wax : 403 puis défi Cloudflare par Chrome,
+    dit au closing quand l'entrée de marché est gardée) ; Boutique Végétale (chocolate-bell, bonbon, koral) : 403 direct, lue par
+    Chrome ; La Boîte à Graines (rezha-macedonian) : 404 direct et par Chrome ; Tummelsta « Cascabella » et INIA / Reddit
+    (aji-ayuyo) non rouverts, citation retirée
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : starfish (ChiliLovers donne
+  20 000 – 30 000 SHU, non 15 000 – 30 000 ; Tummelsta annonce « 90-100 days from sowing » ; Fatalii : « Heat 2 / 5 ») ;
+  aji-delight (Kweek lu par Chrome : fruits « tot 7cm », absent du sources.md) ; peppadew (Bjarne's répond « Baby pepper … aka
+  Peppadew », non plus « kirsebærtomater » ; Red Dragon : 1 000 – 1 200 SHU) ; cascabel (le sources.md dit « 1 000 – 3 000 SHU » ;
+  Alsagarden 1 000 – 2 500, Chilibaron 3 000 – 6 000, Red Dragon (Bola) 5 000 – 8 000) ; koral (ChiliLovers « runt 15 000 SHU » ;
+  Seemnemaailm 30 000 en en-tête et 10 000 – 50 000 au texte) ; guindilla-amarilla (le brouillon prenait les URL de « Guindilla »,
+  non d'« Amarilla ») ; feher-ozon (Tummelsta : 0 – 1 000 SHU au texte, 500 au tableau, non 1 000 seul) ; chocolate-bell (Svenskafrön
+  « Hetta 10/10 (Brutalt stark) » au tableau contre « 0 Scoville » au texte)
+- Corrections apportées au brouillon mécanique : starfish (vendorRanges de Tummelsta, Svenskafrön, CoqHot, Chilibaron, Gorol et
+  Ferme du Bois Taillis ajoutés : 10 000 – 75 000, force 2,5 inchangée) ; fatalii-gourmet-jigsaw (Tummelsta 2 200 000 devient
+  1 000 000 – 1 700 000, Victoriana 5 000 – 30 000 retiré, Svenskafrön et Gorol ajoutés : 900 000 – 1 800 000, force 2 → 4,5) ;
+  peppadew (Tummelsta 1 000 – 1 500, Svenskafrön, Red Dragon, Gorol ajoutés : 1 000 – 30 000, force 1,5 inchangée) ; aji-delight
+  (0 SHU de Ferme du Bois Taillis ajouté : force 1) ; cascabel (Chilibaron, Alsagarden ajoutés, Red Dragon retiré : 1 000 – 6 000,
+  force 1,5) ; feher-ozon (Tummelsta 1 000 devient 0 – 1 000, Svenskafrön, Ferme du Bois Taillis ajoutés : force 1,5 → 1) ;
+  malagueta (Red Dragon 50 000 – 120 000, Bjarne's 60 000 – 175 000 : force 3) ; rezha-macedonian (Red Dragon 8 000 – 15 000
+  ajouté : 1 200 – 15 000, force 1,5) ; koral (Chililovers 15 000 inchangé, Bjarne's et Baumaux inchangés, plage élargie à
+  10 000 – 50 000 par Seemnemaailm : force 2,5) ; aji-ayuyo (Chilibaron 20 000 – 35 000 ajouté : 1 000 – 35 000, force 1,5) ; bonbon
+  (aucun SHU au brouillon : 500 – 1 000 de Boutique Végétale, force 1) ; brazilian-red-olive (aucun SHU : 3 000 – 8 000, force 2) ;
+  chocolate-bell (aucun SHU : 0, bellPepper true, force 1) ; early-jalapeno (inchangé 25 000, force 2,5) ; faddas-boar-claws (aucun
+  SHU : 400 000 – 600 000, force 4,5) ; guindilla-amarilla (Tummelsta 1 000 – 2 000 et Svenskafrön ajouté : force 1,5)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes sont basis vendor, grade D
+- Fiches pauvres : malagueta (deux pages vendeur et deux sources hors vente, ni hauteur ni jours de base fiable, ni conseils ni
+  faiblesses), bonbon (une page technique, ni conseils ni faiblesses, espèce d'un seul semencier), aji-ayuyo (deux pages qui
+  se contredisent de un à plus de dix sur les SHU), guindilla-amarilla (deux semenciers, mêmes données), cascabel (ni jours ni
+  faiblesses)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune lineage écrite). fatalii-gourmet-jigsaw : lineage non
+  écrite, gator-jigsaw (publiée, sans lineage) n'a pas de rôle parent et ce lot ne touche pas aux fiches publiées ; related :
+  gator-jigsaw. early-jalapeno : related jalapeno ; faddas-boar-claws : related jays-peach-ghost-scorpion, toutes existantes
+- Doublons possibles, non fusionnés : voir plus haut (ciliegia-piccante-satans-kiss, hungarian-yellow-wax) ; bola (dossier propre,
+  que Red Dragon vend sous « Bola – Cascabel » et que Wikipédia dit forme fraîche du cascabel) et cascabelle (alias déjà au
+  référentiel) ; starfish-yellow (dossier propre, jumeau accepté) ; guindilla-de-ibarra (dossier propre : la « Guindilla » de La
+  Boîte à Graines est dite écotype d'Ibarra)
+- Cas non tranchés : starfish — habit « spreading » sur « vid spridning » (ChiliLovers) et « similar spread » (Victoriana) contre
+  « sparse structure » (Gorol), grimpante (CoqHot) · fatalii-gourmet-jigsaw — croisement (Tummelsta, Svenskafrön) ou sélection
+  (Fatalii, Gorol) de la Moruga Scorpion ; Fatalii dit Gator Jigsaw « green-mustard form » de la Gourmet Jigsaw, non « forme verte »
+  d'une forme rouge ; ChiliLovers « Jigsaw » · peppadew — marque et graines (PepperScale : contrôle commercial ; Wikipédia : droits
+  d'obtenteur), market.proprietary laissé absent · aji-delight — habit « buissonnante » que Ferme du Bois Taillis dit « typique baccatum » ·
+  malagueta — pays d'origine, Slow Food « aji malagueta » du Pérou · rezha-macedonian — 60 – 150 jours sans base, 150 jours selon
+  Sainte Marthe · koral — origine non écrite (aucune page de la lignée ; Boutique Végétale « Orange Koral » dit « développée en
+  Pologne ») · aji-ayuyo — baccatum à fruits « rondelets » et « allongés » dans la même page (Chilibaron) · bonbon — espèce
+  frutescens d'un seul semencier, « sans piquant » contre 500 – 1 000 SHU, Italie contre Mexique · faddas-boar-claws — toutes les
+  pages portent « Purple », forme ou lignée entière · chocolate-bell — fruit en cloche (Tummelsta) contre conique de 4 à 6 cm
+  (Boutique Végétale)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 942 avertissements), lint, typecheck, 568 tests, refs, jetons
+  et build web (938 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+
+### Contrôle du lot 20 — 2026-11-20 — lot entier, livré (16 fiches)
+
+- **17 FAITS NON SOURCÉS et 9 ERREURS sur 16 fiches** (lot 19 : 15 et 3) ; 4 fiches sans faute de
+  fond. Premier lot de priorité 2 : plus de pages par fiche, donc plus de pages qui décrivent une
+  autre plante sous le même nom
+- Pages d'une autre plante retirées des valeurs et dites au closing : ChiliLovers « Jigsaw »
+  (annuum à feuillage violet) pour fatalii-gourmet-jigsaw (plage 900 000 – 1 700 000, hauteur
+  100 – 180, note inchangée) ; Boutique Végétale pour chocolate-bell (baies coniques de 4 à 6 cm sur
+  30 – 50 cm, contre la grosse cloche de Tummelsta et Svenskafrön) ; page de la forme jaune de
+  CoqHot remplacée par sa page rouge (starfish), chiffre Peperhof de la forme jaune retiré
+- Consignes génériques retirées : « Harvest 70 to 90 days » et espacement 50 × 40 de The Original
+  Garden (mot pour mot sur ses pages Jalapeño et Anaheim), espacement « en général » de PNOS (koral).
+  La note de précocité de koral reposait sur ce 70-90 : observation retirée de
+  earliness-evidence.json, note régénérée (5, ≈ 60 j)
+- Chiffres oubliés : Ferme du Bois Taillis 500 000 SHU et 50 – 70 cm (faddas-boar-claws), 1,3 et
+  1,5 million aux textes de Tummelsta et Svenskafrön (fatalii-gourmet-jigsaw)
+- selectedAt oubliés et recopiés des refs : cascabel, feher-ozon, rezha-macedonian, peppadew,
+  aji-ayuyo
+- Mots ajoutés retirés : « environ », « touffes », « très ramifiée », « une fois rôtie », « la
+  peau », « vif » et « brillant » prêtés à une seconde page, « sucré » et « sans piquant » prêtés
+  à des pages qui disent « pomme » ou « peu piquant »
+- Sources sans rôle retirées de sources[] (pages écartées citées par nom au closing)
+- Doublons versés au référentiel : ciliegia-piccante-satans-kiss → satans-kiss ;
+  hungarian-yellow-wax → hungarian-hot-wax (alias « Hungarian Yellow Hot Wax ») ;
+  brazilian-star-fish (priorité 3) → starfish. Non écrite : goan-button (aucune page de la lignée
+  ne dit l'espèce)
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression : 394 fiches publiées
+- Arrêt : non ; le lot 20 est complet

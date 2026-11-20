@@ -1,0 +1,255 @@
+{
+  "id": "aji-ayuyo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Ayuyo",
+    "en": "Aji Ayuyo"
+  },
+  "subtitle": {
+    "fr": "Un petit baccatum péruvien aux fruits qui changent de couleur"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Ancienne variété traditionnelle du Pérou aux petits fruits souvent comparés à des perles (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 2 000 SHU selon CoqHot ; 20 000 – 35 000 selon Chilibaron"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; les deux pages se contredisent de un à plus de dix"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : 80 à 120 cm ; Chilibaron : 80 – 120 cm ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Port compact à semi-érigé, en buisson chargé de fruits (CoqHot) ; buissonnante (Chilibaron)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet ou crème, puis jaune, orange et rouge vif (CoqHot) ; du vert au violet, jaune, orange et rouge (Chilibaron)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit, souvent comparé à une perle, charnu (CoqHot) ; rondelet et lisse, mais « längliche Schoten » dans le texte (Chilibaron)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Douce, fruitée, légèrement acidulée (CoqHot) ; fruitée-sucrée, avec une note d'agrume (Chilibaron)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant modéré, chair juteuse et étonnamment charnue (CoqHot) ; chaleur moyenne (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fraîches, salsas, marinades, cru (CoqHot) ; salsas, ragoûts, chutneys, séchage (Chilibaron) ; en conserve ou en pâte (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked",
+        "drying",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Grande productivité (CoqHot) ; sorte « ertragreich » (Chilibaron)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Couleurs changeantes, valeur ornementale (CoqHot)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur douce et fruitée (CoqHot)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou selon CoqHot, qui la dit cultivée dans les jardins familiaux sud-américains ; Bolivie / Pérou selon Chilibaron (« Herkunft »), qui la dit des Andes, employée en Bolivie et au Pérou"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Pérou"
+      },
+      "refCity": "Lima",
+      "zone": 14,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit « unkompliziert » et à l'aise en plein champ, en serre ou sur un balcon. Pepperworld vend une forme « Ayuyo Orange » (page non lue : contrôle anti-robot). Une accession péruvienne de banque de gènes citée au dossier de sources, classée Capsicum chinense à 4 800 SHU, ne décrit pas cette lignée : aucune valeur reprise."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-ayuyo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-ayuyo-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/ayuyo-orange-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        35000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            20000,
+            35000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Ayuyo (CoqHot)",
+      "url": "https://www.coqhot.com/shop/aji-ayuyo/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Ayuyo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-ayuyo-chilisamen/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Ayuyo Orange chilli seeds (Pepperworld, page non lue)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/ayuyo-orange-chilli-seeds/",
+      "supports": [
+        "market.suppliers",
+        "closing"
+      ]
+    }
+  ]
+}

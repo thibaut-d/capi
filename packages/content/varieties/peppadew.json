@@ -1,0 +1,433 @@
+{
+  "id": "peppadew",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peppadew",
+    "en": "Peppadew"
+  },
+  "subtitle": {
+    "fr": "Un petit piment baccatum rond, sucré, à mariner"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Piment rond sucré des conserves aigres-douces Peppadew (PepperScale, Wikipédia)"
+      }
+    }
+  ],
+  "aliases": [
+    "Malawi Peppadew",
+    "Malawi Piquante",
+    "Malawian Piquante",
+    "Baby pepper"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · site spécialisé (PepperScale)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; réputé cuisiné, pas cru"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 1 500 SHU selon Tummelsta et Svenskafrön (texte) ; 1 000 – 1 200 selon Red Dragon ; 1 100 – 1 200 selon PepperScale, qui rappelle « 1,177 » ; 10 000 – 30 000 en en-tête de Gorol, environ 20 000 dans son texte ; Bjarne's : « styrke 3 », sans chiffre de SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et d'un site éditorial, jamais mesurés ; Tummelsta et Svenskafrön notent 1 250 SHU à leur tableau de caractéristiques ; Gorol annonce dix à vingt fois plus que les autres pages"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 60 – 80 cm ; Bjarne's : jusqu'à 85 cm ; Gorol : 1,5 – 2 m ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte, de croissance indéterminée (Tummelsta) ; compacte (Red Dragon) ; buisson plutôt haut, couronne d'environ 1,5 m (Gorol)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis teintes jaune-orange, rouge brillant à maturité (Tummelsta) ; vert clair à rouge vif (Gorol) ; du vert au rouge (Bjarne's) ; rouge brillant (Red Dragon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        1.5,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta : 1,5 à 2 cm de diamètre ; PepperScale : environ 1 pouce de long ; Gorol : environ 5 cm de long sur 3 à 4,5 cm de diamètre ; fourchette réunie, chiffres de vendeurs et d'un site éditorial, aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "1,5 à 2 cm de diamètre (Tummelsta) ; environ 1 pouce de long (PepperScale) ; 5 cm de long sur 3 à 4,5 cm (Gorol)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petit et rond, comme un mini-poivron, fruits dressés (Tummelsta) ; rond, entre tomate cerise et piment (PepperScale) ; arrondi, en gousse, un peu conique vers la pointe (Gorol) ; piquanté « cherry » (Bjarne's)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée et fruitée (Tummelsta, Svenskafrön) ; douce, légèrement piquante, acidulée en conserve (PepperScale) ; douce, notes fruitées, riche arôme exotique (Gorol) ; douce et acidulée, fruitée (Red Dragon)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate mais douce, qui s'estompe vite (Tummelsta) ; plus poivron que piment (Svenskafrön) ; chair juteuse à peau fine (Tummelsta) ; brûlure à l'attaque rapide (Gorol)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Conserve en saumure aigre-douce, farcis au fromage, pizza, salades (Tummelsta, Red Dragon) ; croquée crue, farcie, en conserve (Svenskafrön) ; en sauces (Gorol)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        85
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta : « 70-85 days after transplanting » ; Svenskafrön : 70 – 85 jours, base non dite ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive : des centaines de petits fruits (Tummelsta) ; rendement élevé (Svenskafrön, Gorol)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Douce et sucrée, accessible aux enfants (Tummelsta)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver (Tummelsta, Svenskafrön, ChilliChump)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Peut devenir grande : 1,5 à 2 m (Gorol) ; prévoir de la place (ChilliChump)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Trop de soleil à éviter (ChilliChump)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Force incertaine : 10 000 – 30 000 SHU chez Gorol contre 1 000 – 1 500 ailleurs"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Évite l'excès de soleil (ChilliChump)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Laisse-lui de la place : elle peut devenir grande (ChilliChump)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Serre conseillée en climat frais, balcon ensoleillé possible (Tummelsta)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Mets-la en conserve dans une saumure aigre-douce (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Afrique du Sud selon Tummelsta (découverte en 1993 dans le Limpopo), Svenskafrön (1993), Wikipédia (Cap-Oriental, Johan Steenkamp ; société fondée en 1995) ; Gorol (sélectionnée en 1995), ChilliChump (années 1990) ; trouvée sauvage au Malawi puis cultivée en Afrique du Sud selon Red Dragon"
+    },
+    "nameOrigin": {
+      "fr": "« Peppadew » : marque déposée de Peppadew International, contraction de « Pepper » et « Dew » (Wikipédia, PepperScale) ; nom de la variété d'origine « Pequante / Piquante » selon Gorol, qui dit la marque devenue plus répandue"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Malawi → Limpopo (Peppadew)"
+      },
+      "refCity": "Lilongwe",
+      "zone": 14,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia : Peppadew est une marque déposée de Peppadew International ; elle sert à désigner la conserve du piment Juanita, un cultivar de Capsicum baccatum cultivé dans le Limpopo ; des droits d'obtenteur ont été demandés et obtenus en Afrique du Sud. PepperScale ajoute que les graines sont sous contrôle commercial de la marque ; six semenciers vendent pourtant des graines de « Malawi Piquante », que plusieurs disent « aka Peppadew ». Bjarne's précise que ce fruit sert à produire le Peppadew d'origine en Afrique du Sud."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-baccatum/malawi-peppadew/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/malawi-peppadew/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/malawi-piquante-peppadew/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/baby-pepper-c-baccatum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/peppadew",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/malawian-piquante-also-known-as-peppadew/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            1000,
+            1500
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            1500
+          ]
+        },
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000,
+            1200
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Malawi Peppadew (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-baccatum/malawi-peppadew/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Malawi Peppadew (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/malawi-peppadew/",
+      "supports": [
+        "plant.heightCm",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Malawi Piquante \"Peppadew\" Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/malawi-piquante-peppadew/",
+      "supports": [
+        "plant.habit",
+        "fruit",
+        "taste",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peppadew - C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/baby-pepper-c-baccatum",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peppadew (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peppadew",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Malawian Piquante (aka Peppadew) Seeds (ChilliChump)",
+      "url": "https://chillichumpseeds.com/s/malawian-piquante-also-known-as-peppadew/",
+      "supports": [
+        "aliases",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Peppadew Piquantè Pepper Guide (PepperScale)",
+      "url": "https://www.pepperscale.com/peppadew/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Peppadew (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Peppadew",
+      "supports": [
+        "highlights",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ]
+}
