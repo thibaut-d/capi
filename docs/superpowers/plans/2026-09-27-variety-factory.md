@@ -151,6 +151,10 @@ donnent pour chaque faute le champ, la citation et la correction, qu'un correcte
 quelle. On reviendra à l'échantillon quand deux lots de suite sortiront avec au plus deux fiches
 fautives sur vingt.
 
+**Rédaction (leçon des lots 14 et 15, 2026-11-20) : un seul rédacteur, qui relit chaque fiche contre
+ses pages avant le gate.** Le lot 14, réparti entre quatre sous-rédacteurs non relus, a eu 21 faits
+non sourcés et 10 erreurs ; le lot 15, écrit et relu par un seul rédacteur, 6 et 4.
+
 Le rédacteur corrige toute ERREUR et tout FAIT NON SOURCÉ signalés **avant** le commit.
 
 ### 3.3 Critère d'arrêt
