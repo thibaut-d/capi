@@ -9,15 +9,23 @@
 //   DUMP=15000 node scripts/fetch-with-chrome.mjs <url> <fichier.html>                → DOM après 15 s
 //   MATCH_URL=1  → enregistre la réponse dont l'URL est exactement <url> (HTML, JSON…)
 //   LOG=1        → liste les réponses réseau ; HEADED=1 → fenêtre réelle hors écran
-// Profil Chrome jetable dans tmp/chrome-profile (hors git).
+// Profil Chrome jetable propre à chaque lancement (tmp/chrome-profile-<pid>, hors git, supprimé à la fin)
+// et port de débogage libre choisi par le système : plusieurs agents peuvent lancer le script en même
+// temps sans se fermer leurs Chrome les uns les autres (incident du lot 17, 2026-11-20, port 9334 fixe).
 import { spawn } from 'node:child_process';
 import { promises as fs } from 'node:fs';
+import { createServer } from 'node:net';
 import path from 'node:path';
 
 const [url, outFile, warmup] = process.argv.slice(2);
 const chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const port = 9334;
-const proc = spawn(chrome, [...(process.env.HEADED ? ['--window-position=-32000,-32000', '--window-size=1200,900', '--disable-blink-features=AutomationControlled'] : ['--headless=new', '--disable-gpu', '--no-sandbox']), `--remote-debugging-port=${port}`, `--user-data-dir=${path.resolve('tmp/chrome-profile')}`,
+const port = await new Promise((resolve, reject) => {
+  const server = createServer();
+  server.once('error', reject);
+  server.listen(0, '127.0.0.1', () => { const { port: free } = server.address(); server.close(() => resolve(free)); });
+});
+const profile = path.resolve(`tmp/chrome-profile-${process.pid}`);
+const proc = spawn(chrome, [...(process.env.HEADED ? ['--window-position=-32000,-32000', '--window-size=1200,900', '--disable-blink-features=AutomationControlled'] : ['--headless=new', '--disable-gpu', '--no-sandbox']), `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
   '--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36', 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let targets;
@@ -50,4 +58,10 @@ await send('Page.navigate', { url });
 if (process.env.DUMP) { await sleep(Number(process.env.DUMP)); const r = await send('Runtime.evaluate', { expression: 'document.documentElement.outerHTML', returnByValue: true }); await fs.writeFile(outFile, r.result.result.value); saved = true; console.log('dumped', outFile); }
 for (let i = 0; i < 40 && !saved; i++) await sleep(1000);
 if (!saved) console.log('not captured');
-ws.close(); proc.kill(); process.exit(0);
+ws.close(); proc.kill();
+// Le profil jetable ne sert plus : on le retire une fois Chrome fermé (quelques essais, Windows garde les
+// fichiers verrouillés un instant après la fin du processus).
+for (let i = 0; i < 10; i++) {
+  try { await fs.rm(profile, { recursive: true, force: true }); break; } catch { await sleep(500); }
+}
+process.exit(0);
