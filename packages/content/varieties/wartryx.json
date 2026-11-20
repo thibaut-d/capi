@@ -1,0 +1,236 @@
+{
+  "id": "wartryx",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Wartryx",
+    "en": "Wartryx"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot aux gousses ridées, de Matthew Arthur"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Croisement Trinidad Scorpion, 7 Pot Jonah et Ubatuba Cambuci (ChilliChump, DiavoloPiccante)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 400 000 SHU selon ChilliChump ; 1 500 000 SHU selon DiavoloPiccante"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre ; le texte de Red Dragon Seeds (« mild to hot ») est un gabarit, non retenu"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Compacte, pas très haute (DiavoloPiccante)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (ChilliChump) ; du vert au rouge à pleine maturité (DiavoloPiccante)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses ridées (ChilliChump)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Douce, fruitée, notes florales subtiles (ChilliChump) ; florale, fruitée, agrumes (DiavoloPiccante)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "floral",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant extrême (DiavoloPiccante : « piccantezza estrema »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très fortes, poudres de piment (ChilliChump) ; sauces très piquantes, poudre extra-forte (DiavoloPiccante)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChilliChump : « Time to Fruit : 120–150 days », base non dite ; DiavoloPiccante : aucun nombre de jours ; aucune mesure indépendante"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Belle plante compacte, aux fruits colorés (DiavoloPiccante)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur douce, fruitée, florale (ChilliChump, DiavoloPiccante)"
+      }
+    },
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Variété « pazza » (folle) du « légendaire » Matthew Arthur (DiavoloPiccante)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (ChilliChump) ; obtenteur : Matthew Arthur (ChilliChump, DiavoloPiccante)"
+    },
+    "breeder": {
+      "fr": "Matthew Arthur (ChilliChump, DiavoloPiccante)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds : texte de gabarit (« mild to hot », fruit « warty », vert, jaune, orange ou rouge « selon la variété »), écarté ; seule sa catégorie Chinense concorde avec les autres pages."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/wartryx/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/wartryx-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/821-semi-wantrix.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chillichump",
+          "range": [
+            1000000,
+            1400000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1500000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Wartryx Seeds (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/wartryx/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semi Wartryx (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/821-semi-wantrix.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Wartryx Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/wartryx-chilli-seeds/",
+      "supports": [
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

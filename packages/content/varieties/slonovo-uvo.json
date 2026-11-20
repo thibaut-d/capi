@@ -1,0 +1,273 @@
+{
+  "id": "slonovo-uvo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Slonovo Uvo",
+    "en": "Slonovo Uvo"
+  },
+  "subtitle": {
+    "fr": "Un piment doux en forme d'oreille d'éléphant"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Grillé entier puis pelé : le goût doux et fumé de l'ajvar (Bjarne's)"
+      }
+    }
+  ],
+  "aliases": [
+    "Elephant Ear",
+    "Elephant's Ear",
+    "Elefantøre Peber",
+    "Elephant Ear Red"
+  ],
+  "related": [],
+  "forms": [
+    {
+      "name": "Elephant Ear Orange",
+      "color": "orange",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "Chilibaron : « ca. 0–1.000 Scoville » ; Bjarne's : « Ingen – mild og sød » (aucune chaleur), sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds ne donne aucun chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Bjarne's : 50–70 cm ; Chilibaron : 60–80 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnante (Bjarne's)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge brillant (Bjarne's) ; vert, puis rouge vif (Chilibaron) ; Red Dragon Seeds vend des fruits rouges et orange"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        20,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « op til 20 cm lange » (jusqu'à 20 cm de long) ; Chilibaron : « sehr groß », sans chiffre ; Red Dragon Seeds : aucun chiffre ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "Jusqu'à 20 cm de long (Bjarne's)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Grand, allongé, légèrement aplati, parois épaisses (Bjarne's) ; très grand, « blockig », charnu (Chilibaron) ; large, en oreille d'éléphant (Red Dragon Seeds)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée et fraîche (Bjarne's) ; sucrée et juteuse (Red Dragon Seeds, forme orange) ; douce (Chilibaron)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Aucune chaleur : douce et sucrée (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Grill, four, farcis, ajvar, salades (Bjarne's) ; farcir, rôtir ou frire, griller, salades crues (Chilibaron) ; grillades, farcis, salades (Red Dragon Seeds). Bjarne's : grillés entiers puis pelés, ils donnent le goût doux et fumé de l'ajvar maison"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement stable et important, en serre ou en plein air par un été chaud (Bjarne's) ; à haut rendement (Red Dragon Seeds, forme rouge et orange)"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Gros fruits à parois épaisses (Bjarne's, Chilibaron)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Sans piquant, sucrée (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Balkans selon Bjarne's ; Hongrie selon Chilibaron ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "« Slonovo Uvo » : « oreille d'éléphant » en serbe (Bjarne's) ; nom tiré de la forme large du fruit, en oreille (Chilibaron, Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's donne 75 à 85 jours à partir de la floraison, base que la fiche ne sait pas ramener au semis ou au repiquage. Red Dragon Seeds vend aussi un mélange rouge et orange."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/elephants-ear-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-red-sweet-pepper-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/elefantore-peber-slonovo-uvo-c-annuum",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Elefantøre Peber - Slonovo Uvo (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/elefantore-peber-slonovo-uvo-c-annuum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephants Ear Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/elephants-ear-chilisamen/",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephant Ear Orange Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-orange-sweet-pepper-seeds/",
+      "supports": [
+        "aliases",
+        "forms",
+        "fruit",
+        "taste",
+        "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephant Ear Red Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/elephant-ear-red-sweet-pepper-seeds/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Elephants Ear Red & Orange Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/elephants-ear-red-orange-sweet-pepper-seeds/",
+      "supports": [
+        "fruit",
+        "strengths",
+        "closing",
+        "identity"
+      ]
+    }
+  ]
+}

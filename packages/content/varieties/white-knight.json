@@ -1,0 +1,261 @@
+{
+  "id": "white-knight",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "White Knight",
+    "en": "White Knight"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot aux fruits blancs"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Superhot aux fruits blancs, croisement avec Jay's Peach Ghost Scorpion (Bjarne's, Gorol, Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [
+    "Jay's White Ghost Scorpion",
+    "Jays White Ghost Scorpion",
+    "White Ghost Scorpion"
+  ],
+  "related": [
+    "jays-peach-ghost-scorpion",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "Chilibaron : « über 800’000 – 1’000’000 Scoville » ; Gorol : 900 000 – 1 200 000 SHU en en-tête, chaleur estimée « okolo 1 milionu SHU » au texte ; Bjarne's : « meget krydret », sans chiffre"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Chilibaron écrit « über » (plus de) 800 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chilibaron : « 70–100 cm » ; Gorol : « okolo 1,5 metru » ; Bjarne's : aucune hauteur ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne, aussi large que haut (Gorol)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis ivoire, enfin blanc crème (Chilibaron) ; vert clair à blanchâtre, puis blanc franc (Gorol)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « 6-8 cm » de long, 2 à 3,5 cm de diamètre ; Chilibaron et Bjarne's : aucun chiffre ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "6 à 8 cm de long, 2 à 3,5 cm de diamètre (Gorol)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, étroit, surface ridée (Gorol) ; irrégulier, ridé, souvent à pointe « queue de scorpion » (Chilibaron) ; bizarre et pointu (Bjarne's)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruitée et légèrement citronnée (Chilibaron) ; goût plutôt doux et très épicé, touches de fruit (Gorol)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense et durable (Chilibaron)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fortes, poudres, ferments (Chilibaron)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement élevé (Gorol)"
+      }
+    },
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Fruits blancs, de forme étrange (Chilibaron, Bjarne's)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme fruité malgré la force (Chilibaron)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Chilibaron)"
+    },
+    "breeder": {
+      "fr": "Jay Weaver selon Chilibaron ; Tom Kleinfelter selon Gorol"
+    }
+  },
+  "closing": {
+    "fr": "Parents : Jay's Peach Ghost Scorpion et Bhut Jolokia White selon Bjarne's et Gorol ; Jay's Peach Ghost Scorpion et Bhut Jolokia selon Chilibaron. Bjarne's la dit « stabil ». Chilibaron la déconseille aux débutants."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/jays-white-gost-scorpion-chilisamen/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/white-knight-c-chinense",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/white-knight",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            800000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "White Knight - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/white-knight-c-chinense",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "closing",
+        "chili.species",
+        "market",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Jay's White Gost Scorpion Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/jays-white-gost-scorpion-chilisamen/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "White Knight (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/white-knight",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

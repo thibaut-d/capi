@@ -2140,3 +2140,120 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
 - Progression validée : priorité 1, 357 / 382 fiches (16 livrées, peachadew comptée à la fusion) ;
   366 fiches publiées en tout
 - Arrêt : non ; le lot 18 est complet
+
+## Lot 19 — 2026-11-20 — priorité 1
+
+- Fiches (14) : sepia-serpent, sivri-biber, slonovo-uvo, sweet-bonnet, sweet-julie, turuncu-spiral, uba-tuba,
+  ufo-fluorescent, vulcain, wartryx, white-knight, wiri-wiri, yellow-pointy, yolo-wonder
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée)
+- **Non écrite : piquillo-de-lodosa.** Aucun semencier listé (seed-catalogues-lineages) ; la fiche piquillo (publiée, quatre
+  semenciers) couvre déjà la lignée vendue ; le dossier de Lodosa ne décrit que l'appellation DOP (BOE, MAPA, Wikipédia :
+  pas de page de graine de la DOP), donc aucune source commerciale comptable et un doublon apparent du type piquillo.
+  Fiche infoOnly hors plan : à trancher par une session qui tient le référentiel (le fichier de notes porte déjà des lignes
+  pour piquillo-de-lodosa : goût A, précocité, taillé court)
+- C'est la fin de la priorité 1 de la liste du script (14 fiches écrites, 1 sautée, 1 non écrite) ; priorité 2 non commencée
+- Méthode : les quatorze fiches écrites par un seul rédacteur (pas de sous-rédacteurs) ; chaque page lue séparément (Svenskafrön
+  lu à part de Tummelsta, tableaux « Mognadstid » / « Höjd » repris) ; Gorol, Richters lus par Chrome ; chaque texte descriptif
+  relu contre ses pages après écriture ; scripts jetables et pages copiées dans tmp/lot19 (hors git). Chaque chiffre de SHU d'une
+  page lue est dans vendorRanges (semencier de market.suppliers) ou cité au why / caveat ; les « plus de X » au caveat.
+  Plages qui combinent plusieurs pages : estimées derived. Aucune taille dans highlights. Aucune image. Aucune écriture dans
+  sources/. Marché common pour les quatorze fiches (valeur du validateur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : wiri-wiri (PepperScale 100 000 – 350 000
+  SHU, page éditoriale non vendeuse, avec Gorol 50 000 – 100 000, South Devon 80 000 – 100 000 et Baumaux 60 000 : plage
+  50 000 – 350 000, force 3 sur la borne basse ; chinense selon Gorol et PepperScale contre « C. Frutescens » chez Baumaux ;
+  hauteur 50 – 80 cm contre 120 cm chez Baumaux), vulcain (frutescens selon Tummelsta et Svenskafrön, chinense selon Bjarne's ;
+  le brouillon donnait 800 000 pour Tummelsta, la page dit 700 000 – 900 000 au texte et 800 000 en en-tête), white-knight
+  (Chilibaron « über 800’000 – 1’000’000 » compté comme borne basse 800 000, force 4,5 ; obtenteur Jay Weaver selon Chilibaron,
+  Tom Kleinfelter selon Gorol ; market.stability stable sur le seul « stabil » de Bjarne's ; parents Bhut Jolokia ou Bhut Jolokia
+  White), sweet-julie (obtenteur Sativa lu sur sa page C ; tableau Svenskafrön « Hetta 10/10 » contre texte « totala avsaknad av hetta » ; 75 – 90 jours après semis
+  chez Bjarne's contre 70 – 80 jours sans base chez Tummelsta et Svenskafrön, seul 70 – 80 estimé), slonovo-uvo (Chilibaron
+  décrit un « Elephant's Ear » hongrois, Bjarne's un Slonovo Uvo balkanique : contradiction dite ; Bjarne's : 75 – 85 jours à partir
+  de la floraison, base non représentable, au closing ; bloc « Såvejledning » de Bjarne's écarté comme consigne de gabarit),
+  wartryx (Red Dragon : texte de gabarit « mild to hot », fruit verruqueux, écarté et dit au closing et au caveat), turuncu-spiral
+  (Chilibaron 50 000 – 100 000 contre Baumaux 80 000 ; Pepperworld bloqué), yolo-wonder (poivron, bellPepper true, SHU 0 sur le
+  seul « Styrke 0 » de Bjarne's ; Pepperworld bloqué), ufo-fluorescent (conseils de lumière et de sol tirés de la fiche technique
+  de Ferme du Bois Taillis), sepia-serpent (compacte et facile chez Fatalii, vigoureuse jusqu'à 120 cm chez ChiliLovers ; parents
+  Trinidad Scorpion Butch Taylor × Trinidad Douglah chez DiavoloPiccante, variante de 7 Pot chez ChiliLovers), uba-tuba (hauteur
+  90 – 120 cm en tableau, « around 90 cm » au texte de Tummelsta, jusqu'à 150 cm chez Bjarne's)
+- Semenciers écartés : aucun. Gardé : slonovo-uvo — reddragon (page de la forme rouge pour l'entrée de marché ; formes orange
+  et rouge-orange lues et citées)
+- Pages produit ouvertes hors market.suppliers (aucune ajoutée au sources.md : ce lot n'a pas touché à sources/) :
+  - slonovo-uvo : Red Dragon Seeds « Elephant Ear Orange », « Elephant Ear Red » et « Elephants Ear Red & Orange » (lues)
+  - sweet-julie : Sativa « Sweet Julie - Pepper pa72 » (obtenteur, niveau C) et ReinSaat (lues)
+  - turuncu-spiral : ReinSaat, liste des piments « hot » (lue : le nom seul, aucune valeur)
+  - wiri-wiri : PepperScale « Wiri Wiri Pepper Guide » (lue)
+  - yolo-wonder : Richters (lue par Chrome ; le 403 du sources.md vient du téléchargement direct), Sow True Seed (lue)
+  - aucune hors fournisseurs : sepia-serpent, sivri-biber, sweet-bonnet, uba-tuba, ufo-fluorescent, vulcain, white-knight,
+    yellow-pointy
+  - Non lues : wartryx — The Hippy Seed Company et Ohio Peppers du sources.md (404 en direct et par Chrome) ; Pepperworld (turuncu-spiral, yolo-wonder : 403 puis défi Cloudflare par Chrome, dit au closing) ; Gorol en direct
+    (466) : lu par Chrome
+- Écarts entre les sources.md et les pages relues, à corriger par une session qui tient sources/ : sepia-serpent (Fatalii : la
+  page lue ne contient plus « rumors that Sepia Serpent could rival… » ; elle donne « Heat 5 / 5 », compacte, pot, bonsaï, pollinisation
+  libre) ; sivri-biber (la page Sea Spring lue ne mentionne pas les souches piquantes « acı » ; South Devon est dans market.suppliers
+  avec 500 – 1 500 SHU, non 1 500 ; Bjarne's : « fra mild med bid i til lidt over Jalapeno ») ; slonovo-uvo (Chilibaron donne 0 – 1 000,
+  non 1 000 ; Bjarne's dit 75 – 85 jours « fra blomstring ») ; sweet-julie (Bjarne's 75 – 90 jours après semis ; Sativa dit le fruit jaune à maturité, ReinSaat orange vif : la fiche dit les deux) ; turuncu-spiral
+  (Baumaux : 80 000 SHU et 8 – 12 cm, absents du sources.md ; Pepperworld non lue) ;
+  yolo-wonder (Sow True Seed : la page lue ne nomme pas le comté de Yolo, seulement l'amélioration du California Wonder ; Richters
+  lue par Chrome : Campbell Soup Company 1952, 70 – 80 jours) ; wiri-wiri (PepperScale : environ un demi-pouce ; Gorol : découvert par
+  Rich Blood, moins de 1 cm) ; wartryx (Diavolo : URL « semi-wantrix », titre de page « Semi Wartryx » ; Hippy Seed Company et Ohio Peppers en 404 : ~1 000 000 SHU, ~1 m en pot, parois fines non repris)
+- Corrections apportées au brouillon mécanique : sepia-serpent (inchangé 1 000 000 – 1 500 000, force 5) ; sivri-biber (South Devon
+  500 – 1 500 au lieu de 1 500 : 500 – 1 500, force 1,5 → 1) ; slonovo-uvo (Chilibaron 0 – 1 000 au lieu de 1 000 : force 1,5 → 1) ;
+  sweet-bonnet (aucun SHU au brouillon : 0 – 500, force 1) ; sweet-julie (aucun SHU : 0 – 1, force 1) ; turuncu-spiral (Chilibaron
+  50 000 – 100 000 ajouté : 50 000 – 100 000, force 3,5 → 3) ; uba-tuba (aucun SHU : 100 – 500, force 1) ; ufo-fluorescent (aucun
+  SHU : 50 000 – 70 000, force 3) ; vulcain (Tummelsta 800 000 devient 700 000 – 900 000, Svenskafrön et Bjarne's ajoutés : force
+  4,5 inchangée) ; wartryx (inchangé 1 000 000 – 1 500 000, force 5) ; white-knight (aucun SHU : 800 000 – 1 200 000, force 4,5) ;
+  wiri-wiri (PepperScale, Gorol ajoutés : 50 000 – 350 000, force 3,5 → 3) ; yellow-pointy (Svenskafrön ajouté : inchangé
+  200 000 – 250 000, force 4) ; yolo-wonder (aucun SHU : 0 sur « Styrke 0 », force 1, bellPepper true)
+- Forces lues sur une fourchette non mesurée : aucune ; toutes sont basis vendor, grade D
+- Fiches pauvres : sepia-serpent (ni hauteur ni jours), wartryx (ni hauteur, ni conseils, ni faiblesses), turuncu-spiral (deux pages
+  lues, pas de conseils ni de jours), yolo-wonder (poivron, peu de chiffres)
+- À relier (variante sans fiche parente) : aucune au sens du § 7 (aucune lineage écrite). related : sweet-bonnet → scotch-bonnet,
+  white-knight → jays-peach-ghost-scorpion et bhut-jolokia, yolo-wonder → california-wonder, toutes existantes
+- Doublons possibles, non fusionnés : **piquillo-de-lodosa / piquillo** (voir plus haut) ; **wiri-wiri / rajs-wiri-wiri** (dossier propre,
+  sources.md de wiri-wiri : sélection de Sea Spring ; aucune page lue ne le dit, fiches distinctes, aucun related) ; **ufo-fluorescent /
+  purple-ufo** (fiches distinctes) ; alias « hot cherry » de wiri-wiri (PepperScale) non repris : alias d'un autre dossier du
+  référentiel
+- Cas non tranchés : sepia-serpent — parents (hybride Trinidad Scorpion Butch Taylor × Trinidad Douglah ou variante de 7 Pot), port,
+  origine géographique inconnue, aucun alias hors Serpia Serpent ; stabilité laissée à unknown (« inte en stabil sort » chez
+  ChiliLovers, pollinisation libre chez Fatalii) · sivri-biber — force variable, aucun SHU de Bjarne's · slonovo-uvo — origine
+  Balkans ou Hongrie, jours depuis la floraison non écrits, aucune faiblesse ni conseil (sections absentes) · sweet-bonnet — Caraïbes
+  ou Jamaïque, plage 0 – 500 (CoqHot) contre 100 – 500 · sweet-julie — voir plus haut, origine inconnue (Svenskafrön), obtenteur Sativa (« Variety bred by Sativa »), jaune (Sativa) contre orange, « stable » de ReinSaat non repris comme stabilité · turuncu-spiral —
+  Pepperworld non lue · uba-tuba — hauteur, origine Brésil ou Amérique du Sud · vulcain — espèce, aucun SHU aux bornes de l'en-tête ·
+  wartryx — aucune hauteur, port compact selon Diavolo seul, Red Dragon écartée · white-knight — voir plus haut · wiri-wiri — voir plus haut ; PepperScale (E)
+  et vendeurs (D) mêlés dans la plage · yellow-pointy — taille 8 – 10 cm contre 4 – 6 cm (Bjarne's), origine supposée seulement ·
+  yolo-wonder — « 70 – 80 jours » et « 75 » sans base, introducteur 1952 (Richters) contre d'autres attributions du sources.md non lues
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 872 avertissements), lint, typecheck, 568 tests, refs, jetons et
+  build web (910 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 19 — 2026-11-20 — lot entier, livré (14 fiches)
+
+- **15 FAITS NON SOURCÉS et 3 ERREURS sur 14 fiches** (lot 18 : 3 et 7) ; 5 fiches sans faute de
+  fond. Hausse nette des mots ajoutés : « en cerise » (wiri-wiri, trois fois), « rôti » pour
+  « grill », « aromatique », « comme de petites lumières », « corps creux », un 110 cm qu'aucune
+  page ne donne (sivri-biber, « up to 1m » → 100 cm)
+- Gabarit de Bjarne's : le bloc « SÅVEJLEDNING » (semis, exposition, « plus on récolte… »,
+  75-90 jours, farcis au four) est commun à toutes ses pages ; écarté de sweet-julie comme il
+  l'avait été de slonovo-uvo. Les contrôleurs ont eu des 429 sur Bjarne's : vérifications faites
+  dans les copies du rédacteur (« ikke for sarte sjæle », « bizar og spids form », « meget
+  krydret » y sont)
+- Attributions resserrées : « compacte » est de Gorol et non de South Devon (wiri-wiri), salade et
+  farce au fromage de Svenskafrön parlaient d'autres variétés (uba-tuba), « légendaire » qualifie
+  l'obtenteur (wartryx), jours de Svenskafrön comptés du repiquage (sweet-bonnet)
+- market.stability « stable » de white-knight remis à « unknown » (un seul « stabil » de vendeur,
+  au closing). « Poivron » retiré des textes de slonovo-uvo et sweet-julie, cohérents avec
+  bellPepper false
+- Écrit tel quel : la plage SHU de wiri-wiri compte PepperScale (100 000 – 350 000) avec les
+  vendeurs (borne basse 50 000, note 3) ; vulcain retient frutescens (Tummelsta, Svenskafrön)
+  contre chinense (Bjarne's), dit au closing
+- Non écrites : jays-chocolate-ghost-scorpion (identité non tranchée) ; piquillo-de-lodosa (aucun
+  semencier, seule la DOP est décrite ; la fiche piquillo couvre la lignée vendue, fusion à faire
+  au référentiel)
+- Doublons vérifiés : ufo-fluorescent et purple-ufo sont deux variétés (fruit, feuillage, SHU) ;
+  rajs-wiri-wiri (priorité 2) est une sélection nommée du wiri-wiri, à écrire en variante
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests, refs, jetons, build web et E2E
+  (122 / 122) verts
+- Progression validée : priorité 1, 371 / 382 fiches (14 livrées) ; 380 fiches publiées en tout.
+  Fin de la priorité 1 hors les deux cas ci-dessus et les fiches tenues hors dépôt
+- Arrêt : oui, fin de la priorité 1 ; la priorité 2 attend la décision du propriétaire

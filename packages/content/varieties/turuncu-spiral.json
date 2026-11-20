@@ -1,0 +1,219 @@
+{
+  "id": "turuncu-spiral",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Turuncu Spiral",
+    "en": "Turuncu Spiral"
+  },
+  "subtitle": {
+    "fr": "Un piment turc aux fruits spiralés, orange"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Longs fruits tordus en spirale, du vert à l'orange (Chilibaron)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "Chilibaron : « ca. 50'000–100'000 Scoville » ; Baumaux : 80 000 SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 60–80 cm » ; Baumaux : aucune hauteur ; aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis orange intense (Chilibaron) ; orange vif à maturité (Baumaux)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Baumaux : « 8/12 cm de long » ; Chilibaron : « lang », sans chiffre ; aucune mesure indépendante"
+      },
+      "text": {
+        "fr": "8 à 12 cm de long (Baumaux)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Long, spiralé, tordu (Chilibaron) ; paroi fine (Baumaux)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aroma fruité et piquant (Chilibaron)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, sauces, pickles, plats relevés (Chilibaron) ; frais, mise en bocaux (Baumaux)"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "pickles",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plante vigoureuse, nombreux fruits décoratifs (Chilibaron)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Relativement peu exigeante (Chilibaron : « relativ pflegeleicht »)"
+      }
+    },
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Forme et couleur qui attirent l'œil, au massif comme en pot (Chilibaron)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Chilibaron) ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Baumaux la dit nouveauté de son catalogue 2026 et ses semences « reproductibles ». La page Pepperworld n'a pas pu être lue (défi Cloudflare)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/turuncu-spiral-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/turuncu-spiral-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306015-piment-turuncu-spiral.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            100000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            80000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Turuncu Spiral Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/turuncu-spiral-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Turuncu Spiral (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306015-piment-turuncu-spiral.html",
+      "supports": [
+        "fruit",
+        "taste",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

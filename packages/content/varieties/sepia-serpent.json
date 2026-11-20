@@ -1,0 +1,251 @@
+{
+  "id": "sepia-serpent",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sepia Serpent",
+    "en": "Sepia Serpent"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot aux fruits ridés, brun sombre"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits noueux et ridés, brun sombre (Fatalii Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "Serpia Serpent"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 300 000 SHU selon ChiliLovers.nu (« Ca ») ; 1 500 000 SHU selon DiavoloPiccante ; Fatalii Seeds : « Heat 5 / 5 », sans chiffre de SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun à maturité (DiavoloPiccante) ; brun sombre « sepia » (Fatalii Seeds) ; brun-rouge sombre (ChiliLovers.nu)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Noueux et ridés (Fatalii Seeds) ; longs, ridés, parfois tordus (ChiliLovers.nu) ; rugueux au toucher (DiavoloPiccante)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée, terreuse, avec une pointe de fumé (ChiliLovers.nu) ; saveur « bold and complex » (Fatalii Seeds)"
+      },
+      "tags": [
+        "sweet",
+        "earthy",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces fermentées ou bases d'épices fortes, en très petites doses (ChiliLovers.nu)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver (Fatalii Seeds : « Challenge: 1 »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Reste compacte, bonne en petit pot et en bonsaï (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur sucrée, terreuse, avec une pointe de fumé (ChiliLovers.nu)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Brûlure extrême : « not for the faint-hearted » (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Non stable, variation entre plants (ChiliLovers.nu) ; pollinisation libre (Fatalii Seeds)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Vigoureuse, jusqu'à 120 cm, avec besoin de chaleur et d'espace (ChiliLovers.nu)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Très petites doses (ChiliLovers.nu)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Sauce forte, ou mélangée à des piments plus doux (ChiliLovers.nu)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Serre conseillée : elle y pousse grand (ChiliLovers.nu)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Origine non documentée par les sources disponibles."
+    },
+    "nameOrigin": {
+      "fr": "« Serpia Serpent » : nom tiré de son aspect sinueux, comme un serpent venimeux prêt à mordre (ChiliLovers.nu)"
+    }
+  },
+  "closing": {
+    "fr": "Parents : hybride Trinidad Scorpion Butch Taylor × Trinidad Douglah selon DiavoloPiccante ; variante de 7 Pot obtenue par croisements sélectifs selon ChiliLovers.nu, qui la vend sous le nom Serpia Serpent. Compacte et bonne en petit pot selon Fatalii Seeds ; vigoureuse, jusqu'à 120 cm, selon ChiliLovers.nu."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/sepia-serpent/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/serpia-serpent/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1300000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1500000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sepia Serpent (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/sepia-serpent/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "strengths",
+        "weaknesses",
+        "market.suppliers",
+        "chili.species",
+        "closing"
+      ]
+    },
+    {
+      "title": "Semi Sepia Serpent (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/220-sepia-serpent.html",
+      "supports": [
+        "fruit",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Serpia Serpent (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/serpia-serpent/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "weaknesses",
+        "tips",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    }
+  ]
+}
