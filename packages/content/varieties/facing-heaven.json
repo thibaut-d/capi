@@ -16,11 +16,19 @@
       "text": {
         "fr": "Un pilier des cuisines du Sichuan et du Hunan"
       }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment du mapo tofu et du hot pot"
+      }
     }
   ],
   "aliases": [
     "Chao Tian Jiao",
-    "朝天椒"
+    "朝天椒",
+    "Chi-Chien",
+    "Chi Chien"
   ],
   "related": [],
   "scores": {
@@ -30,11 +38,11 @@
         "fr": "Piquant"
       },
       "why": {
-        "fr": "10 000 – 50 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, Red Dragon Seeds, South Devon Chilli Farm)"
+        "fr": "10 000 – 75 000 SHU annoncés (Tummelsta Chili, Svenskafrön.se, Red Dragon Seeds, South Devon Chilli Farm, Chilibaron, Gorol Chilli)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; South Devon Chilli Farm descend à 10 000 ; les en-têtes de Svenskafrön.se annoncent 40 000"
+        "fr": "chiffres de vendeurs, jamais mesurés, et qui se contredisent : 30 000 – 50 000 sur les pages « Facing Heaven » de Tummelsta Chili et de Svenskafrön.se, 40 000 – 70 000 sur leurs pages « Chi-Chien » ; South Devon Chilli Farm descend à 10 000 ; Chilibaron monte à 75 000 ; Gorol Chilli annonce 30 000 – 50 000 dans ses spécifications et 30 000 – 60 000 dans sa description ; Trade Winds Fruit annonce « up to 70,000 » ; les en-têtes de Tummelsta Chili affichent 40 000 (« Facing Heaven ») et 55 000 (« Chi-Chien »), ceux de Svenskafrön.se 40 000 et 55 000"
       },
       "estimated": false
     }
@@ -43,12 +51,12 @@
     "heightCm": {
       "range": [
         45,
-        60
+        100
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "« 45-60 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+        "fr": "Tummelsta Chili : 45-60 cm sur la page « Facing Heaven », 60-80 cm sur la page « Chi-Chien » ; Chilibaron : 70-90 cm ; Gorol Chilli : 70-100 cm ; fourchette réunie, aucune mesure indépendante"
       }
     },
     "habit": {
@@ -61,7 +69,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert → rouge intense"
+        "fr": "Vert → rouge intense (vert-jaune clair au début selon Tummelsta « Facing Heaven »)"
       },
       "tags": [
         "red"
@@ -73,21 +81,21 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "3 – 6 cm de long"
+        "fr": "3 – 12 cm de long"
       },
       "range": [
         3,
-        6
+        12
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "« 3-6 cm » annoncé par Tummelsta Chili ; aucune mesure indépendante"
+        "fr": "Tummelsta Chili : 3-6 cm sur la page « Facing Heaven », 3-5 cm sur la page « Chi-Chien » ; Chilibaron : 8-12 cm ; fourchette réunie, aucune mesure indépendante"
       }
     },
     "shape": {
       "text": {
-        "fr": "Conique, dressé vers le ciel"
+        "fr": "Conique, pointu, fin, dressé vers le ciel"
       },
       "tags": [
         "cone"
@@ -97,10 +105,11 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrumes ; fumé, légèrement fruité selon Red Dragon"
+        "fr": "Agrumes selon Tummelsta « Facing Heaven » ; terreux, chaud, sans la douceur fruitée des variétés caribéennes selon Tummelsta « Chi-Chien » ; fumé, légèrement fruité selon Red Dragon"
       },
       "tags": [
         "citrus",
+        "earthy",
         "smoky",
         "fruity"
       ]
@@ -112,7 +121,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séché, entier ou concassé : sautés, hot pot ; huile pimentée, sauce fermentée"
+        "fr": "Séché, entier ou concassé : mapo tofu, hot pot, sautés, marinades ; huile pimentée, sauce fermentée"
       },
       "tags": [
         "drying",
@@ -125,14 +134,14 @@
   "traits": {
     "maturationDays": {
       "range": [
-        90,
+        70,
         120
       ],
       "from": "transplant",
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (« 90-120 days », Tummelsta Chili)"
+        "fr": "Tummelsta Chili : 90-120 jours sur la page « Facing Heaven » (base non dite), environ 80 jours après repiquage sur la page « Chi-Chien » ; Trade Winds Fruit : 70-80 jours, base non dite ; fourchette réunie, les catalogues comptent d'ordinaire depuis le repiquage, aucune mesure indépendante"
       }
     }
   },
@@ -140,13 +149,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte abondante"
+        "fr": "Très productif, récolte abondante"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Facile à cultiver"
       }
     },
     {
       "icon": "chef",
       "text": {
         "fr": "Se sèche, s'utilise entier ou concassé"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Sèche vite et garde son rouge : peau fine selon Tummelsta « Chi-Chien », South Devon, Gorol et Trade Winds ; d'épaisseur moyenne selon Tummelsta « Facing Heaven »"
       }
     },
     {
@@ -166,7 +187,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Un coin ensoleillé, à l'abri du vent"
+        "fr": "Dehors : un coin ensoleillé et abrité du vent suffit"
       }
     },
     {
@@ -174,14 +195,26 @@
       "text": {
         "fr": "Fais-les revenir à l'huile jusqu'à ce qu'ils embaument : ils libèrent leurs arômes"
       }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Fais frire les fruits secs entiers dans l'huile jusqu'à presque noircir"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Sèche la récolte pour tout l'hiver"
+      }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Chine : province du Sichuan"
+      "fr": "Chine : province du Sichuan selon Tummelsta « Facing Heaven » ; provinces du Sichuan et du Hunan selon Tummelsta « Chi-Chien » ; Asie de l'Est (Chine, Taïwan) selon Chilibaron"
     },
     "nameOrigin": {
-      "fr": "« Qui pointe vers le ciel » en chinois (朝天椒)"
+      "fr": "« Qui pointe vers le ciel » en chinois (朝天椒) ; « Chi-Chien » veut dire « face au ciel » selon Tummelsta : les fruits pointent vers le ciel ; Gorol Chilli en fait une graphie de « Qi Jian », « sept épées »"
     }
   },
   "market": {
@@ -192,7 +225,7 @@
         "role": "producer",
         "url": "https://tummelstachili.com/capsicum-annuum/facing-heaven/",
         "seen": "2026-09-22",
-        "bestsellerRank": 25
+        "bestsellerRank": 4
       },
       {
         "id": "svenskafron",
@@ -214,6 +247,18 @@
         "bestsellerRank": 47
       },
       {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/chi-chien-chilisamen-2/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/chi-chien-iso",
+        "seen": "2026-09-22"
+      },
+      {
         "id": "bjarnes",
         "role": "reseller",
         "url": "https://www.barney.dk/products/facing-heaven-c-annuum",
@@ -227,22 +272,25 @@
     "scovilleShu": {
       "range": [
         10000,
-        50000
+        75000
       ],
       "basis": "vendor",
+      "why": {
+        "fr": "Chiffres de vendeurs qui se contredisent : de 10 000 (South Devon Chilli Farm) à 75 000 (Chilibaron) ; Tummelsta Chili et Svenskafrön.se donnent 30 000 – 50 000 sur leurs pages « Facing Heaven » et 40 000 – 70 000 sur leurs pages « Chi-Chien »"
+      },
       "vendorRanges": [
         {
           "supplierId": "tummelsta",
           "range": [
             30000,
-            50000
+            70000
           ]
         },
         {
           "supplierId": "svenskafron",
           "range": [
             30000,
-            50000
+            70000
           ]
         },
         {
@@ -257,6 +305,20 @@
           "range": [
             10000,
             50000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            75000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            60000
           ]
         }
       ]
@@ -280,6 +342,25 @@
       "supports": [
         "aliases",
         "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "tips",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chi-Chien (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-annuum/chi-chien/",
+      "supports": [
+        "aliases",
         "highlights",
         "plant",
         "fruit",
@@ -330,11 +411,66 @@
       ]
     },
     {
+      "title": "Chi-Chien (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/chi-chien/",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chi Chien Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/chi-chien-chilisamen-2/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers",
+        "identity"
+      ]
+    },
+    {
+      "title": "Chi-Chien Pepper Seeds (Trade Winds Fruit)",
+      "url": "https://www.tradewindsfruit.com/chi-chien-pepper-seeds",
+      "supports": [
+        "fruit.shape",
+        "traits.maturationDays",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "strengths"
+      ]
+    },
+    {
+      "title": "Chi-Chien - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/chi-chien-iso",
+      "supports": [
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers",
+        "plant.heightCm",
+        "identity",
+        "strengths"
+      ]
+    },
+    {
       "title": "Facing Heaven – C. annuum (Bjarne's frø og planter)",
       "url": "https://www.barney.dk/products/facing-heaven-c-annuum",
       "supports": [
         "fruit.color",
         "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Chi-Chien - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chi-chien-chilli",
+      "supports": [
         "chili.species",
         "market.suppliers"
       ]
