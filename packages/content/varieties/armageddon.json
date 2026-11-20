@@ -1,0 +1,279 @@
+{
+  "id": "armageddon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Armageddon",
+    "en": "Armageddon"
+  },
+  "subtitle": {
+    "fr": "Un superhot britannique qui mûrit vite"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Superhot lancé au Royaume-Uni en 2019 (Wikipédia)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 300 000 SHU : South Devon « 1,000,000+ SHUs » ; Wikipédia 1,3 million"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeur et d'encyclopédie, jamais mesurés ; South Devon dit « 1,000,000+ » (un minimum) ; Red Dragon dit « can exceed 1,000,000 », sans plage ; Bjarne's ne donne aucun SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        76,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "76 cm en moyenne selon Wikipédia (2,5 pieds) ; plus d'un mètre selon South Devon ; fourchette réunie"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Red Dragon) ; vert à rouge, avec aussi jaune, orange et brun à maturité (South Devon) ; brun (Bjarne's)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Jusqu'à 2 pouces (environ 5 cm) de long (Wikipédia) ; petits (Red Dragon, South Devon)"
+      },
+      "range": [
+        5,
+        5
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, à la peau bosselée typique des superhots (South Devon)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et fumé (Red Dragon, South Devon) ; goût très vif de piment et de naga (Bjarne's)"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur explosive, écrasante si on la manie sans précaution (Red Dragon) ; aussi forte qu'un Douglah (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces très piquantes (Red Dragon)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Wikipédia : « up to 75 days », donc un maximum, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; les trois vendeurs ne donnent aucun nombre de jours"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Mûrit bien plus vite que le Carolina Reaper (Wikipédia)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Pensé pour croître vite, produire beaucoup, se récolter facilement (Wikipédia)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Notes fruitées et fumées malgré la force (Red Dragon, South Devon)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Pas tout à fait stable : fruits parfois différents de l'original (Bjarne's, South Devon)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Plant haut : tuteur en pot (South Devon)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur à manier avec précaution (Red Dragon)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni : créé par Tozer Seeds, premier cultivateur Salvatore Genovese, sur le marché en 2019 (Wikipédia) ; croisement 7 Pot Douglah × Naga que Bjarne's attribue à un sélectionneur australien ; hybride de passionnés (South Devon) ; Wikipédia (infobox) : hybride chinense × frutescens"
+    },
+    "breeder": {
+      "fr": "Tozer Seeds selon le texte de Wikipédia ; l'infobox donne Salvatore Genovese"
+    },
+    "nameOrigin": {
+      "fr": "Nom en rapport avec sa force « apocalyptique » (Red Dragon)"
+    }
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/armageddon-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/armageddon-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/armageddon-c-chinense",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common",
+    "generation": "F4"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Armageddon (pepper) (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Armageddon_(pepper)",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit.sizeCm",
+        "taste.aromas",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Armageddon Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/armageddon-chilli-seeds/",
+      "supports": [
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity.nameOrigin",
+        "chili.species",
+        "chili.scovilleShu",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Armageddon Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/armageddon-chilli-seeds",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Armageddon - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/armageddon-c-chinense",
+      "supports": [
+        "fruit.color",
+        "taste",
+        "weaknesses",
+        "identity.origin",
+        "market.stability",
+        "chili.species",
+        "market.suppliers"
+      ]
+    }
+  ]
+}

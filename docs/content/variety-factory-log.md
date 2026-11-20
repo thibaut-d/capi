@@ -1549,3 +1549,154 @@ décision : les cas signalés attendent une session qui tranche (REDACTION § 3.
   jetons, build web et E2E (122 / 122, deux passes) verts
 - Progression validée : priorité 1, 281 / 382 fiches ; 291 fiches publiées en tout
 - Arrêt : non ; le lot 14 est complet (20 fiches)
+
+## Lot 15 — 2026-11-20 — priorité 1
+
+- Fiches (20) : aji-golden, aji-gusanito, aji-limo, aji-little-finger, aji-margariteno, aji-minas-gerais, aji-rosita,
+  armageddon, bbg-naga, bird-eye-baby, black-monster, black-namaqualand, black-prince, capsicum-praetermissum,
+  cayennetta-f1, champion, clavo, cobanero-teardrop, condors-beak, congo-trinidad
+- **Non écrite : jays-chocolate-ghost-scorpion** (consigne : identité non tranchée aux lots 13 et 14 ; `variety-batches.mjs`
+  la redonne en tête de file)
+- Méthode : les vingt fiches écrites par un seul rédacteur (pas de sous-rédacteurs), chaque texte descriptif avec sa
+  citation en commentaire dans `tmp/lot15-data-g1.mjs` à `g6.mjs` (hors git) ; un mot sans citation n'est pas écrit.
+  Chaque page lue séparément (Svenskafrön lu à part de Tummelsta : tableau « Mognadstid » / « Planthöjd » repris quand
+  il existe, pas de texte copié d'une page sur l'autre). Chaque chiffre de SHU d'une page lue est dans `vendorRanges`
+  (semencier de `market.suppliers`) ou cité au `why` / `caveat` (HR Seeds, Wikipédia ES, Wikipédia EN, Pepperfriends,
+  Pepper Geek, Atlas Obscura, PepperScale, LexLatin, INIA non lu) et compté dans la borne basse. Plages qui combinent
+  plusieurs pages : estimées `derived`. Port (`plant.habit`) seulement quand une page donne le mot. Aucune taille dans
+  `highlights`. Aucune image. Capsicum praetermissum : la notice ne dit rien d'une fiche d'espèce, la fiche est traitée
+  comme les autres (espèce sauvage ; `chili.species` `praetermissum` ; Barboza et al. 2022 lu par Chrome sur Plazi)
+- Contrôle : à faire par la session principale, lot entier (quatre contrôleurs neufs, liste étendue du § 3.2). À regarder
+  en premier : champion (deux descriptions du fruit sous un seul nom : 30-40 mm allongé, rouge, 5 000 – 10 000 SHU chez
+  Tummelsta et Svenskafrön, contre gousse « palm-sized » en cloche, chair croquante, SHU absent chez Fatalii, qui la tient
+  d'une accession USDA : peut-être deux lignées ; fiche écrite en disant les deux), clavo (formes Red chez Fatalii, Peach
+  chez CoqHot et Bois Taillis, saveurs opposées : salé-tomaté contre fruité-floral ; SHU 40 000 – 50 000 lus sur la forme
+  Peach seulement), aji-rosita (SHU 5 000 – 25 000, 15 000 – 30 000 et 30 000 – 75 000 selon les trois pages ; Venezuela,
+  Pérou ou Amérique du Sud ; chinense pour Tummelsta et Chilibaron, baccatum chez Svenskafrön), cobanero-teardrop (plage
+  30 000 – 50 000 prise sur Pepper Geek et Atlas Obscura, qui ne vendent pas la graine, contre 100 000 et 50 000 – 70 000
+  chez les semenciers ; ces deux pages décrivent le chile Cobanero en général, pas la forme « Teardrop »), aji-limo
+  (hauteur de 60 à 200 cm, Wikipédia ES contre Tummelsta ; mesure INIA du `sources.md` non relue), black-namaqualand
+  (espèce annuum contre frutescens chez Alsagarden ; 5 000 SHU Pepperfriends contre 15 000 – 30 000 Alsagarden ; plage
+  5 000 – 30 000, force 2), armageddon (`stability: selection`, génération F4 d'après Bjarne's seul ; obtenteur Tozer Seeds
+  selon Wikipédia, sélectionneur australien selon Bjarne's ; plage 1 000 000 – 1 300 000), aji-margariteno (IGP : 2026
+  selon El Estímulo, 2024 selon LexLatin ; 0 – 10 000 SHU lus sur Gorol seul, force 1 « Doux »), cayennetta-f1 (valeurs de
+  l'AAS : 24 pouces, 3-4 pouces, 69 jours depuis le repiquage, `coldTolerance` et `heatTolerance` « high » estimés `derived`
+  d'après deux phrases ; fruits jaunes, orange puis rouges chez South Devon contre rouges chez l'AAS)
+- Semenciers écartés (page ouverte, autre variété ou forme) : aucun. Gardés : aji-margariteno — fatalii (aucun SHU),
+  reddragon (« copy » dans l'URL, aucun SHU) ; clavo — fatalii (forme Red, rangée en `forms`) ; bbg-naga — peperhof (forme
+  Peach, rangée en `forms`, SHU 1 000 000 – 1 200 000 propre à cette forme) ; aji-little-finger — bjarnes (page de la forme
+  Rød, rangée en `forms`) ; black-prince et cayennetta-f1 — pepperworld (403 « Just a moment » en direct, relevé du
+  2026-09-20 gardé, aucune valeur de la fiche n'en dépend ; la Wayback Machine n'a pas été tentée)
+- Pages ouvertes hors `market.suppliers` (aucune ajoutée au `sources.md` : ce lot n'a pas touché à `sources/`) :
+  - aji-golden, aji-gusanito, aji-little-finger, aji-minas-gerais, aji-rosita, black-monster : aucune hors fournisseurs
+  - aji-limo : Wikipédia ES (lue), Fatalii « Aji Limo Yellow » (lue) ; INIA (repositorio.inia.gob.pe : 403 en direct et par
+    Chrome, mesure du `sources.md` non reprise)
+  - aji-margariteno : El Estímulo, LexLatin ; Gorol par Chrome (466 en direct)
+  - armageddon : Wikipédia EN
+  - bbg-naga : Pepper Joe's (page de collection sans fiche produit, non citée)
+  - bird-eye-baby : aucune
+  - black-namaqualand : Pepperfriends par Chrome (999 en direct)
+  - black-prince : PepperScale
+  - capsicum-praetermissum : The Chilli Guru ; Barboza et al. 2022 sur Plazi (par Chrome) ; Kew POWO non ouverte (le
+    `sources.md` la dit en 403)
+  - cayennetta-f1 : AAS ; Norfolk Chamber of Commerce et Greenhouse Grower (403, non citées)
+  - champion : aucune
+  - clavo : aucune
+  - cobanero-teardrop : Pepper Geek ; Atlas Obscura par Chrome (403 en direct)
+  - condors-beak : HR Seeds
+  - congo-trinidad : Fiery Foods (DeWitt)
+  - Sans succès : INIA, Pepperworld, Norfolk Chamber, Greenhouse Grower ; Kew POWO non tentée
+- Écarts entre les `sources.md` et les pages relues, à corriger par une session qui tient `sources/` : aji-gusanito (Fatalii
+  ne dit plus « some genetic traits appear to come from C. frutescens » ; la page Tummelsta dit hybride chinense ×
+  frutescens) ; bird-eye-baby (Tummelsta ne dit plus « 1-2 cm » ; le `sources.md` donne une espèce frutescens, Bjarne's la
+  range en annuum) ; black-monster (Red Dragon donne « color Red », aucun SHU) ; armageddon (la page Wikipédia ne dit plus
+  « F1 hybrid cross between chinense and frutescens » ; elle dit « Landrace hybrid » et « variety of C. chinense » ; le
+  `sources.md` écrit « semences propriétaires non reproductibles », absent des pages lues) ; bbg-naga (Pepper Joe's :
+  collection sans fiche produit, parents et 850 000 – 1 000 000 SHU du `sources.md` non retrouvés) ; clavo (« Atlantic
+  Pepper Seeds, Canada » et « ~100 000+ SHU » absents des trois pages) ; cobanero-teardrop (30 000 – 50 000 SHU de Pepper
+  Geek, 100 000 de Tummelsta : « type traditionnel / heirloom » non dit par Tummelsta) ; condors-beak (HR Seeds 30 000 –
+  50 000 SHU, 1,5 à 2,5 pouces, 100 jours : le `sources.md` disait 4-6 cm et plant de 60-90 cm) ; cayennetta-f1 (« 8-10 cm »
+  et « 60 cm » : l'AAS dit 3-4 pouces et 24 pouces ; Floranova « Foxley, Norfolk » : pages en 403, non relues) ;
+  congo-trinidad (« fumé » du `sources.md` :
+  Tummelsta et Svenskafrön disent « fruité » et « tropical ») ; aji-limo (INIA 403)
+- Corrections apportées au brouillon mécanique : aji-golden (Chilibaron 15 000 – 30 000 ajouté, plage 15 000 – 30 000, force
+  2,5 ; brouillon : ChiliLovers seul) ; aji-gusanito (Svenskafrön ajouté, espèce chinense au lieu de frutescens, force 3) ;
+  aji-limo (Svenskafrön 30 000 – 50 000 ajouté, plage 30 000 – 50 000, force 3) ; aji-little-finger (aucun SHU au brouillon :
+  Tummelsta et Svenskafrön 2 000 – 5 000, force 1,5) ; aji-margariteno (aucun SHU au brouillon : Gorol 0 – 10 000, force 1) ;
+  aji-minas-gerais (Svenskafrön et Chilibaron ajoutés, plage 3 000 – 30 000, force 2) ; aji-rosita (espèce chinense au lieu
+  de baccatum ; aucun SHU au brouillon : 5 000 – 75 000, force 2) ; armageddon (aucun SHU au brouillon : 1 000 000 –
+  1 300 000, force 5) ; bbg-naga (aucun SHU au brouillon : Peperhof et South Devon, force 5) ; bird-eye-baby (Svenskafrön
+  ajouté, espèce frutescens, force 3) ; black-monster (Svenskafrön 500 000 – 1 000 000 ajouté, plage 500 000 – 1 000 000,
+  force 4,5 ; le brouillon prenait 750 000) ; black-namaqualand (aucun SHU au brouillon : 5 000 – 30 000, force 2) ;
+  black-prince (Svenskafrön ajouté, force 2) ; capsicum-praetermissum (Chilibaron 50 000 – 100 000, force 3) ; cayennetta-f1
+  (inchangé : 20 000, force 2,5) ; champion (Svenskafrön ajouté, force 2) ; clavo (aucun SHU au brouillon : 40 000 – 50 000,
+  force 3) ; cobanero-teardrop (plage 30 000 – 50 000 au lieu de 100 000, force 3) ; condors-beak (aucun SHU au brouillon :
+  30 000 – 100 000, force 3) ; congo-trinidad (150 000 – 400 000 au lieu de 275 000, force 4). Marché `common` pour les
+  vingt fiches
+- Forces lues sur une fourchette non mesurée : aucune (toutes `basis: "vendor"`, grade D)
+- Fiches pauvres : bbg-naga (ni goût, ni usages, ni jours, ni conseils), black-namaqualand (ni arômes, ni jours, ni conseils,
+  force sur des chiffres divergents), aji-margariteno (ni jours ni conseils, force 1 sur une seule page), capsicum-
+  praetermissum (ni jours ni conseils)
+- À relier (variante sans fiche parente) : aucune. `related` : aji-gusanito → aribibi-gusano, black-monster → black-naga,
+  black-prince → black-pearl, cayennetta-f1 → apache-f1, clavo → cheiro-do-norte, condors-beak → aji-cajamarca et
+  pink-tiger (toutes existantes)
+- Doublons possibles, non fusionnés : **aji-gusanito / aribibi-gusano** (Tummelsta : « aussi connue comme Aribibi Gusano » ;
+  Svenskafrön : « proche parente » ; alias « Aribibi Gusanito » et « Arivivi » portés d'après Fatalii, fiche aribibi-gusano
+  gardée distincte) ; **condors-beak / aji-cajamarca** (HR Seeds : « aussi connue comme la Cajamarca » ; aucun alias porté,
+  `related` seulement) ; **aji-limo / lemon-drop-aji-limon** (Wikipédia ES : « Lemon Drop » est la forme jaune de l'ají
+  limo ; le référentiel garde un dossier distinct baccatum ; non repris en alias) ; **aji-limo « Aji Limo Yellow »**
+  (rangée en `forms`, page Fatalii) ; **clavo Red / Peach** (deux formes, saveurs opposées, peut-être deux lignées) ;
+  **champion** (peut-être deux cultivars sous le même nom)
+- Cas non tranchés : aji-golden — « Heat 3 / 5 » de Fatalii sans SHU ; Chilibaron et ChiliLovers 15 000 – 30 000 · aji-
+  gusanito — espèce chinense (Fatalii) contre hybride chinense × frutescens (Tummelsta, Svenskafrön) ; difficulté « très
+  facile » (Fatalii) contre moyenne · aji-limo — hauteur 60 – 100 cm contre 1,5 – 2 m (Wikipédia ES) ; espèce chinense contre
+  baccatum (sources anglaises citées par Wikipédia ES) ; fruit de 4 à 8 cm contre 3 × 4,5 cm · aji-little-finger — forme
+  orange (deux producteurs) contre rouge (Bjarne's) ; « jusqu'à 5 000 » (Bjarne's) · aji-margariteno — IGP accordée en 2024
+  ou en 2026 ; chaleur douce ou « in or below the habanero range » · aji-minas-gerais — origine São Paulo (lieu de collecte)
+  contre Minas Gerais (Chilibaron) ; 3 000 – 20 000 contre 15 000 – 30 000 SHU ; `selectedAt` du référentiel (Minas
+  Gerais, terroir) recopié · aji-rosita — voir plus haut · armageddon — obtenteur Tozer Seeds contre sélectionneur
+  australien contre « passionnés » ; hauteur 76 cm contre plus d'un mètre · bbg-naga — base jaune ou pêche ; stabilité
+  laissée à `unknown` (« chance the strain isn't fully stable », South Devon) · bird-eye-baby — frutescens contre annuum ;
+  taille du fruit absente (le `sources.md` donnait 1-2 cm, non retrouvé) · black-monster — couleur mûre brune ou noire contre
+  rouge (tableau Red Dragon) · black-namaqualand — voir plus haut · black-prince — fruit rond (Tummelsta) contre conique
+  (PepperScale) ; 1 – 2 cm de diamètre contre 0,8 – 1,7 cm de long · capsicum-praetermissum — fruit de 5 à 11 mm
+  (Barboza et al., taxon C. rabenii) contre environ 1 cm (Red Dragon) ; hauteur 0,7 – 2,5 m contre 80 – 150 cm ; `perennial`
+  vrai d'après Chilibaron seul · cayennetta-f1 — origine (pays) non dite par les pages lues ; `selectedAt` du référentiel
+  (Floranova, Norwich, serre) recopié sans page qui le confirme · champion — voir plus haut · clavo — voir plus haut ;
+  croisement Habanero × Cheiro do Norte (CoqHot) contre origine inconnue (Bois Taillis) · cobanero-teardrop — fumé propre
+  à la variété (Tummelsta) contre produit du séchage au fumoir (Pepper Geek, Atlas Obscura) ; jours 75 – 90 ou 90 – 120 sur
+  la même page · condors-beak — origine Pérou, nord du Pérou, Amérique du Sud ou Amérique centrale et Caraïbes ; fruit
+  3,8 à 10 cm ; couleur de départ violette ou verte · congo-trinidad — SHU 150 000 – 400 000 (Tummelsta) contre 150 000 –
+  300 000 (Svenskafrön) ; « Congo pepper » de DeWitt non reliée à la variété vendue
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance, 1 526 avertissements), lint, typecheck, 568 tests, refs,
+  jetons et build web (772 pages) verts ; E2E 122 / 122 (port 4321 libre avant le lancement, aucun relancement)
+- Progression validée : inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non (aucun critère du § 3.3 déclenché par la rédaction ; décision après contrôle)
+
+### Contrôle du lot 15 — 2026-11-20 — lot entier, livré
+
+- **6 FAITS NON SOURCÉS et 4 ERREURS sur 20 fiches** (lot 14 : 21 et 10) ; 8 fiches sans faute. Le
+  rédacteur a écrit seul et relu chaque page, sans sous-rédacteur : le meilleur lot depuis le
+  contrôle complet (lot 7 : 52 et 6)
+- Fautes restantes : un mot de trop (« costaud », « franche », « doux » dans deux sous-titres), une
+  traduction (« salé » pour « savoury »), une attribution large (« pourpre » prêté à Chilibaron,
+  « vert » à Svenskafrön, « clair » à ChiliLovers), une consigne générique d'un site (arrosage
+  CoqHot) prise pour un conseil de la variété, et un point fort tiré d'une fiche Bois Taillis
+  contaminée par un gabarit baccatum (clavo)
+- Chiffres lus ajoutés : taille du fruit de bird-eye-baby (Tummelsta « only 1-2 cm long ») ; page
+  Atlantic Pepper Seeds d'aji-little-finger (5 000 – 15 000 SHU, cinq à six pieds), citée au caveat
+  et en source
+- Contradictions désormais dites : obtenteur d'armageddon (texte de Wikipédia : Tozer Seeds ;
+  infobox : Salvatore Genovese) et son espèce (infobox : chinense × frutescens) ; difficulté de
+  cobanero-teardrop (texte et tableau de Tummelsta se contredisent)
+- cayennetta-f1 : `selectedAt` (Floranova, Norwich) gardé selon la règle du référentiel, mais
+  l'origine dit qu'aucune page lue ne confirme ce lieu
+- clavo : les SHU (40 000 – 50 000) ne valent que pour la forme Peach, dit au caveat ; champion : deux
+  descriptions du fruit (Tummelsta / Svenskafrön contre Fatalii) correctement attribuées
+- Doublons possibles non fusionnés : aji-limo / lemon-drop-aji-limon (Wikipédia es : « El ají limo
+  (en inglés : Lemon Drop pepper, Ají Limón) »), aji-gusanito / aribibi-gusano, condors-beak /
+  aji-cajamarca
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance), lint, typecheck, tests, refs,
+  jetons, build web et E2E (122 / 122) verts
+- Progression validée : priorité 1, 301 / 382 fiches ; 311 fiches publiées en tout
+- Arrêt : non ; le lot 15 est complet (20 fiches)

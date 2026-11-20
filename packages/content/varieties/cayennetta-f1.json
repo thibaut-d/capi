@@ -1,0 +1,410 @@
+{
+  "id": "cayennetta-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cayennetta F1",
+    "en": "Cayennetta F1"
+  },
+  "subtitle": {
+    "fr": "Un cayenne F1 compact, doux, lauréat AAS"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Lauréat All-America Selections 2012, catégorie légumes (AAS)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cayennetta",
+    "Cayenetta"
+  ],
+  "related": [
+    "apache-f1"
+  ],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · patrimoine ou cuisine de référence (All-America Selections (jury d'essais indépendants)) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 69 j plantation → mûr (médiane de 1 chiffre)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "base non dite"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 4,
+      "label": {
+        "fr": "Facile"
+      },
+      "why": {
+        "fr": "4 — Facile · espèce annuum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "un seul témoignage indépendant (All-America Selections (jury d'essais indépendants))"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen ~"
+      },
+      "why": {
+        "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 2,
+      "label": {
+        "fr": "Difficile à tenir bas ~"
+      },
+      "why": {
+        "fr": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "Environ 20 000 SHU annoncés par Sea Spring Seeds (« not tested by Sea Spring Seeds ») et South Devon Chilli Farm"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; l'AAS dit seulement « mildly spicy », sans SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        61
+      ],
+      "note": {
+        "fr": "24 pouces (AAS)"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissonnant, compact, dressé (AAS) ; court, buissonnant, port net (Sea Spring)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à la récolte (AAS) ; vert, puis rouge (Sea Spring) ; jaune, puis orange, puis rouge (South Devon)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 10 cm de long"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "AAS : 3 à 4 pouces (7,6 à 10 cm) ; Sea Spring : environ 7 cm de long ; chiffres de concours et de vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme de baïonnette effilée (AAS) ; chair fine (Sea Spring)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Légèrement piquant (AAS) ; un peu plus doux que la plupart des cayennes, fruits à parois fines (témoignage d'un jardinier sur la page AAS)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séchage, plats qui demandent une chaleur modérée (Sea Spring) ; frais ou cuits, verts ou rouges, sauce piquante, flocons (témoignage sur la page AAS)"
+      },
+      "tags": [
+        "drying",
+        "cooked",
+        "fresh",
+        "sauce",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        69,
+        69
+      ],
+      "from": "transplant"
+    },
+    "coldTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "AAS : « good cold tolerance » ; lecture du niveau d'après cette seule phrase, aucune température donnée"
+      }
+    },
+    "heatTolerance": {
+      "level": "high",
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "AAS : « handled extreme heat very well » ; lecture du niveau d'après cette seule phrase, aucune température donnée"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        1,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « do their best when grown in pots 1 to 5 litres in size » ; chiffre de vendeur, aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Très facile, même pour les jardiniers novices (AAS)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Aucun tuteur nécessaire (AAS, Sea Spring)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Feuillage dense qui protège les fruits du coup de soleil (AAS)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Gros rendement, nouaison abondante (AAS)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Au mieux en pot de 1 à 5 L (Sea Spring)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème en serre ou à l'intérieur 4 à 6 semaines avant la dernière gelée (AAS)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 75 °F (environ 24 °C), humidité régulière, 7 à 12 jours (AAS)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Jeunes plants en pleine lumière, à 60-70 °F (16 à 21 °C environ) (AAS)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Endurcis avant de planter en sol chaud (AAS)"
+      }
+    },
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "97 jours du semis à la récolte, 69 depuis le repiquage (AAS)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Obtenu par Floranova Ltd. (AAS) ; le lieu de sélection (Norwich) vient du référentiel des obtenteurs, aucune page lue ne le dit"
+    },
+    "breeder": {
+      "fr": "Floranova Ltd. (AAS)"
+    },
+    "selectedAt": {
+      "breederId": "floranova",
+      "refCity": "Norwich",
+      "zone": 5,
+      "environment": "greenhouse"
+    }
+  },
+  "closing": {
+    "fr": "South Devon décrit sous le nom Cayenetta des feuilles vert jaunâtre et des fruits jaunes, puis orange, puis rouges ; l'AAS donne un feuillage vert foncé et des fruits rouges."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/cayenetta-chilli-seed/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 28
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/cayenetta-chilli-seeds",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "pepperworld",
+        "role": "reseller",
+        "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/cayenetta-chilli-seeds/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            20000,
+            20000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pepper Cayennetta F1 (All-America Selections)",
+      "url": "https://all-americaselections.org/product/pepper-cayennetta/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "strengths",
+        "tips",
+        "related",
+        "identity",
+        "closing",
+        "market.stability",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Cayennetta chilli (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/cayenetta-chilli-seed/",
+      "supports": [
+        "plant.habit",
+        "fruit",
+        "taste.uses",
+        "traits.potRecommendedL",
+        "strengths",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cayenetta Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/cayenetta-chilli-seeds",
+      "supports": [
+        "fruit.color",
+        "closing",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cayennetta F1 (Pepperworld Hot Shop)",
+      "url": "https://www.pepperworldhotshop.com/en/seeds/chilli-seeds/cayenetta-chilli-seeds/",
+      "supports": [
+        "market.suppliers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "bbg-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBG Naga",
+    "en": "BBG Naga"
+  },
+  "subtitle": {
+    "fr": "Un naga dont le jaune gagne le calice et la tige"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Le jaune des fruits remonte dans le calice et la tige (Red Dragon, South Devon)"
+      }
+    }
+  ],
+  "aliases": [
+    "BBG Naga Yellow",
+    "YellowGum"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 200 000 SHU annoncés : South Devon environ 1 000 000 (forme Yellow) ; Peperhof 1 000 000 – 1 200 000 (forme Peach)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs, jamais mesurés ; Red Dragon dit seulement « intense spiciness » sans SHU ; le chiffre de Peperhof est celui de la forme Peach"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof)"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof (page de la forme Peach) : « Groot (+1 meter) », donc un minimum ; chiffre de vendeur, aucune mesure indépendante ; Red Dragon et South Devon ne donnent aucune hauteur"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif (Red Dragon, South Devon), qui gagne le calice et la tige ; saumon pour la forme Peach (Peperhof)"
+      },
+      "tags": [
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Formes variées, allongées et tordues ; fruits parfois petits (South Devon)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur intense (Red Dragon) ; fruits qui « pack a punch » côté chaleur (South Devon)"
+      }
+    }
+  },
+  "traits": {
+    "potMinL": {
+      "value": 2,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "South Devon Chilli Farm : « Minimum pot size is 2 litres » ; chiffre de vendeur, aucune observation de culture en pot"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Couleur jaune qui remonte jusqu'à la tige (Red Dragon, South Devon)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur très forte, de la famille des nagas (Red Dragon, South Devon)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Pot de 2 L au minimum (South Devon)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Pas tout à fait stable : une plante peut différer de l'original (South Devon)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Fruits parfois petits (South Devon)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Grand plant, plus d'un mètre (Peperhof (page de la forme Peach))"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni : créé par Terry Smith, avec l'aide du Gallois Chris Fowler (South Devon)"
+    },
+    "breeder": {
+      "fr": "Terry Smith, avec Chris Fowler (South Devon)"
+    },
+    "nameOrigin": {
+      "fr": "« BBG » signifie « bleeding bubble gum » (South Devon)"
+    }
+  },
+  "forms": [
+    {
+      "name": "BBG Naga Peach",
+      "color": "peach",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bbg-naga-peach/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/bbg-naga-yellow/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/bbg-naga-yellow-chilli-seeds",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBG Naga Yellow Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/bbg-naga-yellow/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "aliases",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "BBG Naga Yellow Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/bbg-naga-yellow-chilli-seeds",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.potMinL",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "BBG Naga Peach (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bbg-naga-peach/",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "forms",
+        "weaknesses",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}

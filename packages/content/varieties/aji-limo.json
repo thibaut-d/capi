@@ -1,0 +1,460 @@
+{
+  "id": "aji-limo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Limo",
+    "en": "Aji Limo"
+  },
+  "subtitle": {
+    "fr": "Le piment péruvien du ceviche"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Le piment traditionnel du ceviche péruvien (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 4,
+      "label": {
+        "fr": "Très bon"
+      },
+      "why": {
+        "fr": "4 — Très bon · panel sensoriel / étude (INIA / Universidad Peruana Cayetano Heredia) · patrimoine ou cuisine de référence (Wikipédia) · semencier (Fatalii Seeds)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "profil différent selon la forme (toutes couleurs / rouge (accession 20-ICA) / jaune)"
+      },
+      "estimated": false
+    },
+    "ease": {
+      "score": 3,
+      "label": {
+        "fr": "Demande de l'attention ~"
+      },
+      "why": {
+        "fr": "3~ — Demande de l'attention · espèce chinense (3)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "note d'espèce (~)"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · ≈ 81 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "plein champ (INIA) : un plant en pot fera moins"
+      },
+      "estimated": false
+    },
+    "smallContainer": {
+      "score": 3,
+      "label": {
+        "fr": "Pot moyen ~"
+      },
+      "why": {
+        "fr": "3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation en pot sur cette variété"
+      },
+      "estimated": false
+    },
+    "pruning": {
+      "score": 3,
+      "label": {
+        "fr": "Tolère la coupe ~"
+      },
+      "why": {
+        "fr": "3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété"
+      },
+      "estimated": false
+    },
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Tummelsta et Svenskafrön, environ 35 000 par Sea Spring Seeds ; Wikipédia ES estime aussi 30 000 – 50 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et d'une encyclopédie, jamais mesurés ; Tummelsta et Svenskafrön affichent 40 000 SHU en en-tête ; Sea Spring dit « approx. 35,000 SHU » ; Fatalii (forme Yellow) dit « Heat 3 / 5 » sans SHU ; le sources.md cite une mesure de l'INIA (Pérou, accession « Ají limo 20-ICA » : 5 800 SHU frais, 34 400 séché) que la page, en 403 même par Chrome, n'a pas permis de relire : non reprise"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 60-100 cm ; Wikipédia ES : 1,5 à 2 m ; Sea Spring : « medium tall », sans chiffre ; chiffres qui divergent, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Croît à la verticale, très ramifié (Wikipédia ES) ; plants nets de taille moyenne (Sea Spring)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis orange ou orange-rouge (Tummelsta, Svenskafrön) ; jaune pastel à taches lilas, puis orange, puis rouge (Sea Spring) ; jaune, vert, rouge, orange ou violet (Wikipédia ES)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 8 cm de long"
+      },
+      "range": [
+        4,
+        8
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Tummelsta : 50-75 mm de long ; Sea Spring : environ 3 × 4,5 cm ; Wikipédia ES : 4 à 8 cm de long sur 2,5 à 3 cm de large ; chiffres de vendeurs et d'une encyclopédie, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, un peu coniques, terminés en pointe, pendants en grappes (Tummelsta) ; en toupie (Sea Spring)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Agrumes intenses, citron et lime (Tummelsta, Svenskafrön) ; arôme typique d'habanero (Sea Spring)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur immédiate, sans montée progressive, facile à doser ; peau fine (Tummelsta) ; agréablement piquant sans excès (Sea Spring)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Ceviche, salsas et sauces fraîches, guacamole, plats chauds (Tummelsta) ; sauces piquantes et marinades (Svenskafrön)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Tummelsta et Svenskafrön : 80-90 jours, base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; Wikipédia ES compte environ 80 jours entre la fécondation de la fleur et la maturité du fruit"
+      }
+    },
+    "potRecommendedL": {
+      "range": [
+        5,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : pots de 5 à 10 litres, « 5 litres or more » ; chiffre de vendeur, aucune observation indépendante"
+      }
+    }
+  },
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Arôme citron et lime marqué (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plus de 100 fruits par plant et par an (Wikipédia ES) ; production généreuse (Tummelsta)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits brillants, aux couleurs vives (Sea Spring)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Chaleur immédiate, facile à doser (Tummelsta)"
+      }
+    }
+  ],
+  "weaknesses": [
+    {
+      "icon": "magnifier",
+      "text": {
+        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Peu tolérant au froid (Tummelsta)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Besoin d'un tuteur pour rester droit (Sea Spring)"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Germination à 22-28 °C, 10 à 21 jours (Tummelsta) ; 27 °C (Sea Spring)"
+      }
+    },
+    {
+      "icon": "sun",
+      "text": {
+        "fr": "Repique en pleine lumière, à 20-25 °C (Sea Spring)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Sors les plants quand les nuits restent au-dessus de 10 °C ; la serre est plus sûre (Tummelsta)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Engrais tomates régulièrement (Tummelsta)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Pérou, ouest des Andes (Tummelsta, Svenskafrön) ; nord du Pérou, cultivé depuis 400 av. J.-C. (Wikipédia ES) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "« Limo » renvoie à Lima (Tummelsta, Svenskafrön) ; Svenskafrön y voit aussi une allusion au goût de lime"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Côte nord du Pérou"
+      },
+      "refCity": "Trujillo (PE)",
+      "zone": 14,
+      "environment": "field"
+    }
+  },
+  "closing": {
+    "fr": "Espèce chinense (Tummelsta, Svenskafrön, Sea Spring, Wikipédia ES) ; Wikipédia ES note que des sources anglaises la rangent en baccatum. Forme jaune « Aji Limo Yellow » chez Fatalii : gousses de 5 à 7 cm, vert puis jaune doré."
+  },
+  "forms": [
+    {
+      "name": "Aji Limo Yellow",
+      "color": "yellow",
+      "suppliers": []
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "tummelsta",
+        "role": "producer",
+        "url": "https://tummelstachili.com/capsicum-chinense/aji-limo/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/aji-limo-habanero-chilli-seed/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/aji-limo/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "tummelsta",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "supplierId": "seaspring",
+          "range": [
+            35000,
+            35000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Limo (Tummelsta Chili)",
+      "url": "https://tummelstachili.com/capsicum-chinense/aji-limo/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Limo (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/aji-limo/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "traits.maturationDays",
+        "weaknesses",
+        "identity",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Limo habanero chilli (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/aji-limo-habanero-chilli-seed/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste",
+        "traits.potRecommendedL",
+        "strengths",
+        "weaknesses",
+        "tips",
+        "identity.origin",
+        "chili.species",
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Ají limo (Wikipédia, espagnol)",
+      "url": "https://es.wikipedia.org/wiki/Aj%C3%AD_limo",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste.uses",
+        "traits.maturationDays",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Aji Limo Yellow (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/aji-limo-yellow/",
+      "supports": [
+        "forms",
+        "closing",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

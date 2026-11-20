@@ -1,0 +1,251 @@
+{
+  "id": "black-namaqualand",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Namaqualand",
+    "en": "Black Namaqualand"
+  },
+  "subtitle": {
+    "fr": "Un ornemental comestible au feuillage sombre"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Feuillage pourpre à noir, fruits noirs puis rouge profond (Red Dragon)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU : Pepperfriends « Bassa (5.000 SHU) » ; Alsagarden 15 000 – 30 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de vendeurs et d'une association, jamais mesurés ; Red Dragon dit seulement « moderate to high heat level » et Bjarne's « Styrke 8 », sans SHU ; Pepperfriends tient une base de données associative (niveau C), non un semencier de la fiche"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Alsagarden : 40 à 50 cm ; Bjarne's : 45 cm au maximum ; chiffres de vendeurs, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et touffu (Alsagarden)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuillage sombre (Red Dragon), fleurs pourpres, fruits noirs puis rouges (Alsagarden, Red Dragon)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir, puis rouge profond (Red Dragon) ; violet-noir, puis rouge vif (Alsagarden) ; violet, noir, puis rouge (Bjarne's) ; rouge (Pepperfriends)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": [
+        "purple",
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1 à 2 cm de long"
+      },
+      "range": [
+        1,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Alsagarden : « de 1 à 2 cm de long » ; chiffre de vendeur ; Red Dragon, Bjarne's et Pepperfriends ne donnent aucune taille"
+      }
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur moyenne à forte (Red Dragon) ; très piquant (Bjarne's)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Ornemental et comestible (Alsagarden) ; ornemental (Pepperfriends)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Feuilles presque noires en plein soleil (Pepperfriends)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits noirs puis rouge profond (Red Dragon)"
+      }
+    },
+    {
+      "icon": "flower",
+      "text": {
+        "fr": "Fleurs pourpres (Alsagarden, Bjarne's)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plante d'intérieur possible, 45 cm au plus (Bjarne's)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Namaqualand, Afrique du Sud (Red Dragon, Pepperfriends) ; côte ouest sud-africaine (Bjarne's) ; obtenteur non nommé"
+    },
+    "nameOrigin": {
+      "fr": "Du nom du Namaqualand, où elle a été découverte (Red Dragon)"
+    }
+  },
+  "closing": {
+    "fr": "Espèce annuum (Pepperfriends, Red Dragon, Bjarne's) ; Alsagarden écrit frutescens. Pepperfriends donne 5 000 SHU, Alsagarden 15 000 à 30 000 ; Alsagarden décrit un feuillage panaché de sombre et de vert."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-namaqualand-chilli-seeds/",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/black-namaqualand-c-annuum",
+        "seen": "2026-09-22"
+      },
+      {
+        "id": "alsagarden",
+        "role": "reseller",
+        "url": "https://www.alsagarden.com/boutique/piment-black-namaqualand-capsicum-frutescens-graines/",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "common"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "alsagarden",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Namaqualand Chilli Seeds (Red Dragon)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-namaqualand-chilli-seeds/",
+      "supports": [
+        "subtitle",
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Black Namaqualand (Alsagarden)",
+      "url": "https://www.alsagarden.com/boutique/piment-black-namaqualand-capsicum-frutescens-graines/",
+      "supports": [
+        "plant",
+        "fruit",
+        "taste.uses",
+        "strengths",
+        "identity.origin",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Namaqualand - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/black-namaqualand-c-annuum",
+      "supports": [
+        "plant.heightCm",
+        "fruit.color",
+        "taste",
+        "strengths",
+        "identity.origin",
+        "closing",
+        "chili.species",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Namaqualand (Pepperfriends, base de données Capsicum)",
+      "url": "http://www.pepperfriends.org/dbpf/black-namaqualand_001.asp",
+      "supports": [
+        "plant.decorative",
+        "fruit.color",
+        "taste.uses",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    }
+  ]
+}
