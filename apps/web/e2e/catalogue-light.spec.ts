@@ -13,21 +13,34 @@ test('la page du catalogue ne porte que le premier lot, puis « Voir plus » mon
   await expect(page).toHaveURL(/voir=48/);
 });
 
-test('la page « toutes les variétés » liste chaque fiche du catalogue, sans JavaScript nécessaire', async ({ page, request }) => {
+test('la page « toutes les variétés » liste chaque fiche du catalogue, en parties, sans JavaScript nécessaire', async ({ page, request }) => {
   const index = await (await request.get('/varieties.index.json')).json() as { id: string; kind: string }[];
   const sold = index.filter((entry) => entry.kind === 'variety').length;
   const infoOnly = index.filter((entry) => entry.kind === 'infoOnly').length;
-  const response = await request.get('/fr/varietes/toutes/');
-  expect(response.ok()).toBe(true);
-  const html = await response.text();
-  // Cartes pleines (fiches vendues) puis cartes compactes (fiches « information seulement »).
-  const compact = html.match(/class="vcard vcard--compact[ "]/g)?.length ?? 0;
-  expect((html.match(/class="vcard[ "]/g)?.length ?? 0) - compact).toBe(sold);
+  // Partie 1, puis autant de parties qu'elle en annonce (lot 30 : la liste d'un seul tenant pesait 1,2 Mo).
+  const first = await (await request.get('/fr/varietes/toutes/')).text();
+  const parts = Number(/data-catalogue-parts="(\d+)"/.exec(first)?.[1] ?? '1');
+  let full = 0;
+  let compact = 0;
+  for (let part = 1; part <= parts; part += 1) {
+    const response = await request.get(part === 1 ? '/fr/varietes/toutes/' : `/fr/varietes/toutes/${part}/`);
+    expect(response.ok()).toBe(true);
+    const html = await response.text();
+    expect(html).toContain('name="robots" content="noindex"');
+    // Cartes pleines (fiches vendues) puis cartes compactes (fiches « information seulement »).
+    const partCompact = html.match(/class="vcard vcard--compact[ "]/g)?.length ?? 0;
+    full += (html.match(/class="vcard[ "]/g)?.length ?? 0) - partCompact;
+    compact += partCompact;
+  }
+  expect(full).toBe(sold);
   expect(compact).toBe(infoOnly);
-  expect(html).toContain('name="robots" content="noindex"');
 
   await page.goto('/fr/varietes/toutes/');
-  await expect(page.getByRole('heading', { level: 1, name: 'Toutes les variétés' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: /^Toutes les variétés/ })).toBeVisible();
+  if (parts > 1) {
+    await page.getByRole('link', { name: 'Variétés suivantes ›' }).click();
+    await expect(page).toHaveURL(/\/fr\/varietes\/toutes\/2\/$/);
+  }
 });
 
 test('un filtre posé tout de suite porte sur toutes les fiches, pas seulement le premier lot', async ({ page, request }) => {

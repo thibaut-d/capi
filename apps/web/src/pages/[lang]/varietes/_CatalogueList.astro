@@ -18,8 +18,10 @@ import { sortCatalogue } from '@capi/domain';
 import { families } from '../../../lib/families';
 import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../../lib/variety-card';
 
-type Props = { lang: Lang; limit?: number; withInfoOnly?: boolean };
-const { lang, limit, withInfoOnly = true } = Astro.props;
+// `offset` et `parts` : la liste complète est coupée en parties (/varietes/toutes/, /toutes/2/…) ; chaque
+// partie annonce leur nombre pour que l'îlot de filtres aille chercher les suivantes.
+type Props = { lang: Lang; limit?: number; offset?: number; parts?: number; withInfoOnly?: boolean };
+const { lang, limit, offset = 0, parts, withInfoOnly = true } = Astro.props;
 const T = t(lang);
 
 const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
@@ -35,12 +37,12 @@ const ctx = (v: Variety, level: 2 | 3): CardContext => ({ lang, T, crop: crops.g
 const byId = new Map(all.map((v) => [v.id, v]));
 const index = buildVarietyIndex(all, [...crops.values()], families).filter((entry) => byId.get(entry.id)?.kind === 'variety');
 const sorted = sortCatalogue(index, 'taste', (entry) => pick(entry.name, lang), lang).map((entry) => byId.get(entry.id)!);
-const varieties = limit === undefined ? sorted : sorted.slice(0, limit);
+const varieties = limit === undefined ? sorted.slice(offset) : sorted.slice(offset, offset + limit);
 const notSold = withInfoOnly ? all.filter((v) => v.kind === 'infoOnly') : [];
 ---
 
 {/* `data-catalogue-partial` : il manque des cartes, l'îlot de filtres doit aller chercher le reste. */}
-<div data-catalogue-source data-catalogue-partial={varieties.length < sorted.length || undefined}>
+<div data-catalogue-source data-catalogue-partial={varieties.length < sorted.length || undefined} data-catalogue-parts={parts}>
   <CardGrid>
     {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
   </CardGrid>

@@ -83,3 +83,20 @@ Critère 1 : éléments tenus (1 159 < 2 000) ; DOMContentLoaded à 0,52 s pour 
 mesure. Critères 2 à 4 : 122 scénarios E2E verts (4 nouveaux), captures inchangées, axe sans violation
 sur les deux pages, Lighthouse dans ses budgets. La page complète ne grossit plus le coût de la page
 d'accueil du catalogue : elle n'est lue qu'au repos du navigateur ou à la première action.
+
+## 7. La liste complète coupée en parties (2026-11-20, lot 30)
+
+À 620 fiches, la page « toutes les variétés » pesait 1,2 Mo de HTML et gagnait ≈ 45 Ko par lot de
+l'usine. L'analyse axe de cette page dépassait 90 s au passage complet des E2E, puis même seule ; les
+captures, le hors-ligne et « chez moi » dépassaient aussi leur délai sous la charge.
+
+- La liste est coupée en parties de 100 cartes pleines : `/varietes/toutes/`, `/toutes/2/`… ; les fiches
+  « information seulement » ferment la dernière partie. Chaque partie porte `data-catalogue-parts` et
+  mène à la précédente et à la suivante (repli sans JavaScript, titre « Toutes les variétés (n/N) »).
+- `loadAllCards` lit la première partie, télécharge les suivantes ensemble, puis les verse dans l'ordre ;
+  rien n'est versé si une partie manque (la page garde son premier lot et pourra réessayer).
+- Le plan du site exclut toutes les parties ; toutes restent noindex.
+
+Résultat : première partie à 327 Ko (7 parties à 620 fiches), suite E2E 122 / 122 en 1,3 min au passage
+complet (2,4 min et 3 à 4 échecs de délai avant). Le coût ne grossit plus avec le catalogue : une partie
+de plus tous les 100 fiches.

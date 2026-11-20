@@ -1,0 +1,54 @@
+---
+// Toutes les variétés (spec du 2026-11-20, catalogue léger) : la liste complète des cartes du catalogue.
+// Deux usages : la page /varietes/ y prend les cartes au-delà du premier lot (lib/catalogue-cards.ts),
+// et c'est le repli sans JavaScript du bouton « Voir plus ». Ce n'est pas une page à référencer :
+// noindex, hors Pagefind (pas `indexable`) et hors plan du site (astro.config.mjs).
+//
+// Coupée en parties de ALL_CARDS_PART cartes depuis le lot 30 (une seule page pesait 1,2 Mo et faisait
+// dépasser le temps des tests d'accessibilité) : /toutes/, /toutes/2/… ; les fiches « information
+// seulement » ferment la dernière partie. Chaque partie mène à la précédente et à la suivante.
+import { getCollection } from 'astro:content';
+import type { Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import CatalogueList from '../_CatalogueList.astro';
+import Text from '../../../../ui/astro/Text.astro';
+import { t } from '../../../../i18n/ui';
+import { ALL_CARDS_PART, allCardsUrl } from '../../../../lib/catalogue-cards';
+
+export async function getStaticPaths() {
+  const sold = (await getCollection('varieties')).filter((entry) => entry.data.kind === 'variety').length;
+  const parts = Math.max(1, Math.ceil(sold / ALL_CARDS_PART));
+  return ['fr', 'en'].flatMap((lang) => Array.from({ length: parts }, (_, i) => ({
+    params: { lang, part: i === 0 ? undefined : String(i + 1) },
+    props: { part: i + 1, parts },
+  })));
+}
+const { lang } = Astro.params as { lang: Lang };
+const { part, parts } = Astro.props as { part: number; parts: number };
+const T = t(lang);
+const title = parts > 1 ? `${T('catalogueAllTitle')} (${part}/${parts})` : T('catalogueAllTitle');
+---
+
+<Base lang={lang} title={title} description={T('varietiesLead')} noindex wide back={{ href: `/${lang}/varietes/`, label: T('varieties') }}>
+  <header class="page-header">
+    <Text variant="display" as="h1">{title}</Text>
+    <Text variant="body"><a href={`/${lang}/varietes/`}>{T('catalogueAllBack')}</a></Text>
+  </header>
+  <CatalogueList lang={lang} offset={(part - 1) * ALL_CARDS_PART} limit={ALL_CARDS_PART} parts={parts} withInfoOnly={part === parts} />
+  {parts > 1 && (
+    <nav class="catalogue-parts" aria-label={T('catalogueAllTitle')}>
+      {part > 1 && <a href={allCardsUrl(lang, part - 1)} rel="prev">{T('catalogueAllPrev')}</a>}
+      {part < parts && <a href={allCardsUrl(lang, part + 1)} rel="next">{T('catalogueAllNext')}</a>}
+    </nav>
+  )}
+</Base>
+
+<style>
+  .catalogue-parts {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-md);
+    margin-block: var(--space-xl);
+  }
+  .catalogue-parts a[rel='next'] { margin-inline-start: auto; }
+</style>

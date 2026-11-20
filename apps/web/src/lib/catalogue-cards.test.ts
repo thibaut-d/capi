@@ -2,7 +2,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CARDS_ADDED, loadAllCards, mergeCards, resetAllCards } from './catalogue-cards';
 
-const page = (ids: string[], info = false) => `<div data-catalogue-source>
+const page = (ids: string[], info = false, parts?: number) => `<div data-catalogue-source${parts ? ` data-catalogue-parts="${parts}"` : ''}>
   <div class="card-grid">${ids.map((id) => `<article class="vcard" data-id="${id}"><a href="/fr/varietes/${id}/">${id}</a></article>`).join('')}</div>
   <div class="show-more-slot" data-catalogue-more></div>
   ${info ? '<section data-search-group data-info-only><div class="card-grid card-grid--compact"><article class="vcard vcard--compact" data-id="pepper-x"></article></div></section>' : ''}
@@ -47,6 +47,28 @@ describe('loadAllCards', () => {
     expect(fetcher).toHaveBeenCalledWith('/fr/varietes/toutes/');
     expect(heard).toHaveBeenCalledTimes(1);
     expect(ids()).toEqual(['a', 'b']);
+  });
+
+  it('suit les parties annoncées par la première page et les verse dans l’ordre', async () => {
+    document.body.innerHTML = page(['a']);
+    const parts: Record<string, string> = {
+      '/fr/varietes/toutes/': page(['a', 'b'], false, 3),
+      '/fr/varietes/toutes/2/': page(['c', 'd'], false, 3),
+      '/fr/varietes/toutes/3/': page(['e'], true, 3),
+    };
+    const fetcher = vi.fn(async (url: string) => new Response(parts[url], { status: 200 }));
+    expect(await loadAllCards('fr', fetcher as unknown as typeof fetch)).toBe(5);
+    expect(fetcher).toHaveBeenCalledTimes(3);
+    expect(ids()).toEqual(['a', 'b', 'c', 'd', 'e', 'pepper-x']);
+  });
+
+  it('ne verse rien si une partie manque', async () => {
+    document.body.innerHTML = page(['a']);
+    const fetcher = vi.fn(async (url: string) => (url.endsWith('/2/')
+      ? new Response('', { status: 404 })
+      : new Response(page(['a', 'b'], false, 2), { status: 200 })));
+    await expect(loadAllCards('fr', fetcher as unknown as typeof fetch)).rejects.toThrow('404');
+    expect(ids()).toEqual(['a']);
   });
 
   it('permet une nouvelle tentative après un échec', async () => {

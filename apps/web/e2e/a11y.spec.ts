@@ -22,8 +22,9 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
 
 for (const { url, ready } of PAGES) {
   test(`axe : ${url}`, async ({ page }) => {
-    // La page « toutes les variétés » porte toutes les fiches (≈ 690 Ko à 253 fiches) : axe dépasse les
-    // 30 s par défaut quand la suite tourne en parallèle. Le poids de la page est suivi à part.
+    // La première partie de « toutes les variétés » porte 100 cartes pleines (≈ 290 Ko) : axe y passe plus de
+    // 30 s quand la suite tourne en parallèle. Avant le découpage (lot 30, 620 fiches d'un seul tenant), il
+    // dépassait même 90 s.
     if (url === '/fr/varietes/toutes/') test.setTimeout(90_000);
     await page.goto(url);
     if (ready === 'comparison') await expect(page.locator('.compare-card').first()).toBeVisible();
