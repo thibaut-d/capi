@@ -1,0 +1,159 @@
+{
+  "id": "lingua-di-drago",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lingua di Drago",
+    "en": "Lingua di Drago"
+  },
+  "subtitle": {
+    "fr": "Un chinense apparu par hasard parmi des Carolina Reaper chez DiavoloPiccante, rugueux et très fruité, annoncé à 2 000 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride tout nouveau, né par hasard puis sélectionné parmi des plants de Carolina Reaper chez DiavoloPiccante, pour sa chaleur extrême, sa surface rugueuse au toucher et son fruit dur et compact ; annoncé à 2 000 000 SHU (DiavoloPiccante : « nato casualmente e selezionato tra alcune piante di Carolina Reaper », « piccantezza estrema », « la rugosità al tatto », « 2.000.000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi lingua di drago"
+  ],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "2 000 000 SHU chez DiavoloPiccante (« 2.000.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; les deux pages de DiavoloPiccante (rouge et jaune) donnent le même chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits rouges, beaux et appétissants, d'après le texte de la page rouge (DiavoloPiccante : « frutti belli, rossi e sfiziosi »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit rugueux au toucher, à la consistance dure et compacte ; DiavoloPiccante le dit très bien adapté à la coupe aux ciseaux, en rondelles (« la consistenza del frutto dura e compatta », « si presta benissimo al taglio con le forbici », « tanti cerchietti »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur très fruitée, une odeur forte et piquante, pour les amateurs de saveurs fortes (DiavoloPiccante : « Sapore molto fruttato, odore forte e pungente »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "DiavoloPiccante, qui l'a sélectionné dans les terrains de son exploitation (DiavoloPiccante : « selezionato tra alcune piante di Carolina Reaper nei terreni dell'azienda agricola Diavolo Piccante »)"
+    },
+    "nameOrigin": {
+      "fr": "DiavoloPiccante dit avoir choisi le nom parce qu'il rappelle la « lunga di drago » (sic), et que, vu sa chaleur extrême, on peut devenir un dragon (« Abbiamo scelto questo nome »)"
+    },
+    "origin": {
+      "fr": "Apparu par hasard parmi des plants de Carolina Reaper, en Italie, puis sélectionné dans les terrains de DiavoloPiccante (DiavoloPiccante : « nato casualmente e selezionato tra alcune piante di Carolina Reaper in Italia »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "DiavoloPiccante dit expressément qu'elle n'a « nulla a che vedere con l'artiglio di drago » (la griffe de dragon). La page rouge l'étiquette « C.Chinense » ; pour la génération : F2 selon la page de la forme rouge ; F1 selon la page de la forme jaune (la fiche retient F2, celui de la page principale). La page de la forme jaune annonce « Questo prodotto non è più disponibile » ; son texte reprend celui de la rouge, y compris « frutti belli, rossi ». Le fruit est « dura e compatta » dans le résumé ; « dura e carnosa » dans l'onglet Dettagli. DiavoloPiccante dit la plante forte, verte, belle et vigoureuse, à la production abondante (« cresce forte, verde, bella e vigorosa », « Produzione e fruttificazione abbondanti »), sans taille ni port."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1000-semi-lingua-di-drago.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            2000000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi lingua di drago (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1000-semi-lingua-di-drago.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Semi lingua di drago Yellow (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1033-semi-lingua-di-drago-yellow.html",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    }
+  ]
+}

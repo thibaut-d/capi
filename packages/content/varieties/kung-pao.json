@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Kung Po"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -31,7 +33,7 @@
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta et Svenskafrön donnent aussi une moyenne de 9 500 dans leur en-tête ; PepperScale (site d'information) 7 000 – 12 000 ; Reimer Seeds (page hors fournisseurs) 10 000"
+        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta et Svenskafrön donnent aussi une moyenne de 9 500 dans leur en-tête ; PepperScale (site d'information) 7 000 – 12 000 ; South Devon Chilli Farm et Reimer Seeds (page hors fournisseurs) 10 000"
       },
       "estimated": false
     }
@@ -39,13 +41,13 @@
   "plant": {
     "heightCm": {
       "range": [
-        61,
+        50,
         91
       ],
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "Tummelsta et Svenskafrön : 90 cm ; Red Dragon Seeds : jusqu'à 3 pieds ; Reimer Seeds : 24 à 36 pouces (61 à 91 cm) ; fourchette réunie, chiffres de vendeurs"
+        "fr": "Tummelsta et Svenskafrön : 90 cm ; Red Dragon Seeds : jusqu'à 3 pieds ; Reimer Seeds : 24 à 36 pouces (61 à 91 cm) ; South Devon Chilli Farm : 50 cm (« A tall plant (50cm) ») ; fourchette réunie, chiffres de vendeurs"
       }
     }
   },
@@ -125,7 +127,7 @@
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "Tummelsta : 85-100 jours après repiquage ; Svenskafrön : 85-100 jours et Reimer Seeds : 85 jours, base non dite ; chiffres de vendeurs"
+        "fr": "Tummelsta : 85-100 jours après repiquage ; Svenskafrön : 85-100 jours et Reimer Seeds : 85 jours, base non dite ; South Devon Chilli Farm : environ 85 jours après rempotage (« about 85 days from potting-on ») ; chiffres de vendeurs"
       }
     }
   },
@@ -215,6 +217,9 @@
       "fr": "Le nom vient du plat Kung Pao (Gong Bao Ji Ding), du Sichuan (Tummelsta) ; PepperScale précise que le plat ne porte pas le nom du piment"
     }
   },
+  "closing": {
+    "fr": "South Devon l'écrit « Kung Po » (adresse « kung-pao ») ; plante de 50 cm chez lui."
+  },
   "market": {
     "stability": "f1",
     "suppliers": [
@@ -242,6 +247,13 @@
         "role": "reseller",
         "url": "https://www.barney.dk/products/kung-pao-c-annuum",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/kung-pao",
+        "seen": "2026-11-21",
+        "bestsellerRank": 30
       }
     ],
     "tier": "common"
@@ -281,6 +293,13 @@
           "range": [
             7000,
             12000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            10000,
+            10000
           ]
         }
       ]
@@ -371,6 +390,19 @@
         "strengths",
         "identity",
         "market.stability",
+        "chili.scovilleShu",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Kung Po Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/kung-pao",
+      "supports": [
+        "aliases",
+        "closing",
+        "plant.heightCm",
+        "traits.maturationDays",
+        "market.suppliers",
         "chili.scovilleShu",
         "scores.heat"
       ]

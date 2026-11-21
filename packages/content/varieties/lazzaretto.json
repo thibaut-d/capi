@@ -1,0 +1,160 @@
+{
+  "id": "lazzaretto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lazzaretto Chocolate",
+    "en": "Lazzaretto Chocolate"
+  },
+  "subtitle": {
+    "fr": "Un piment annuum aux fruits allongés et charnus, du vert au brun chocolat, doux-fruité, à environ 5 000 – 15 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment aux fruits allongés et charnus, à la surface un peu noueuse, qui mûrissent du vert à un brun chocolat profond, au goût plein de douceur et de nuances fruitées, à 5 000 – 15 000 SHU environ (Bjarne's : « aflange, kødfulde frugter med en let knudret overflade », « dyb chokoladebrun farve », « fyldt med sødme og frugtige nuancer », « 5.000-15.000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Lazzaretto",
+    "Lazzaretto Chocolate - C.Annuum"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "« 3-4 på chiliskalaen (typisk omkring 5.000-15.000 SHU) » chez Bjarne's : borne basse 5 000 SHU"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme typique ; Bjarne's range la page sous « Chilifrø - Milde »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une croissance buissonnante (Bjarne's : « busket vækst »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (Bjarne's : « unikke og dekorative planter »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un brun chocolat profond (Bjarne's : « modner fra grøn til en dyb chokoladebrun farve »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés et charnus, à la surface un peu noueuse (Bjarne's : « aflange, kødfulde frugter med en let knudret overflade »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût plein de douceur et de nuances fruitées (Bjarne's : « Smagen er fyldt med sødme og frugtige nuancer »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's la dit parfaite pour les sauces, les plats mijotés, la « syltning » (conserve ou confiture, sans précision) et même crue (« saucer, gryderetter, syltning og endda til at spise rå »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "La page porte le titre « Lazzaretto Chocolate - C.Annuum ». La plante monte jusqu'à 80 cm selon Bjarne's (« op til 80 cm »), un plafond : aucune hauteur n'est posée. Ses blocs de semis et de culture ne sont pas repris : seul le texte principal l'est. Son paragraphe d'emploi parle de chilis « runde » alors que le texte principal dit les fruits « aflange ». Lazzaretto Abruzzese est une autre fiche : ses fruits sont rouges et sa chaleur « Medium / Hot » chez Red Dragon Seeds, et aucune page ne relie les deux noms."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/lazzaretto-chocolate-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lazzaretto Chocolate - C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/lazzaretto-chocolate-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

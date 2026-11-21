@@ -1,0 +1,137 @@
+{
+  "id": "la-fournaise",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "La Fournaise",
+    "en": "La Fournaise"
+  },
+  "subtitle": {
+    "fr": "Le premier piment extrême créé à La Réunion, croisement d'un Ghost Pepper et d'un 7 Pot Brain Strain, annoncé au-delà du million de SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Le premier piment extrême créé à l'île de la Réunion, né du croisement d'un Ghost Pepper et d'un 7 Pot Brain Strain, qui lui donne sa peau rugueuse ; Passion Piment l'annonce au-delà du million de SHU, sans test de laboratoire (Passion Piment : « Le premier piment extrême créé à l'île de la Réunion », « un 7 Pot Brain Strain », « aspect rugueux caractéristique », « Echelle de Scoville : + 1 000 000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "black-fournaise"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "« Echelle de Scoville : + 1 000 000 » chez Passion Piment, qui dit la barre du million incontestablement dépassée"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré : la page dit le classement « pas encore connu en l'absence de test de laboratoire » ; « + 1 000 000 », sans test de laboratoire selon Passion Piment"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verdâtres, puis jaunes, puis d'un rouge qui rappelle la lave incandescente (Passion Piment : « verdâtre », « un ton jaune », « un rouge rappelant la lave incandescente »)"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une peau qui prend une forme évoquant de la lave en fusion refroidissant, plissée comme une roche volcanique (Passion Piment : « lave en fusion refroidissant », « solide et plissée »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur proche de celle d'un Bhut Jolokia, avec un arôme plus fruité ; la chaleur arrive à retardement, sans rien sentir pendant les trois premières secondes (Passion Piment : « ressemble à celle d'un Bhut Jolokia », « arôme plus fruité », « à retardement »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "L'île de la Réunion : le premier croisement entre un Ghost Pepper et un 7 Pot Brain Strain y est né, sous un climat tropical (Passion Piment : « C'est sous ce climat tropical propice au bon développement des piments qu'est né le premier croisement ») ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment dit près de trois ans de développement pour stabiliser la variété, et la dit aujourd'hui au stade F3 (« près de trois ans de développement afin de stabiliser La Fournaise », « au stade F3 (troisième génération) »). Il la dit aussi vigoureuse et abondante en conditions idéales, et particulièrement résistante aux maladies. La page ne nomme pas l'espèce. La page cite Black Fournaise F2 parmi les articles similaires ; la page de Black Fournaise la dit issue d'un croisement entre une Fournaise et un Orange Dream."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/la-fournaise",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F3"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de piment La Fournaise (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/la-fournaise",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

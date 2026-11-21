@@ -1,0 +1,135 @@
+{
+  "id": "kusburnu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kuşburnu",
+    "en": "Kusburnu"
+  },
+  "subtitle": {
+    "fr": "Un frutescens turc traditionnel aux petits fruits dressés, très productif, à sécher ou à moudre en pul biber"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété turque traditionnelle de Capsicum frutescens, aux fruits étroits qui se tiennent dressés, très productive, à la forte chaleur (Chilibaron : « traditionelle türkische Capsicum frutescens », « klein, schmal, aufrecht stehend », « sehr produktiv », « intensive Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kusburnu Chilisamen"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: 50–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante à port dressé, très productive, qui porte les fruits dressés en masse (Chilibaron : « aufrechte Wuchsform », « massenhaft aufrechte Früchte »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge intense en passant par l'orange (Chilibaron : « von Grün über Orange zu einem intensiven Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits, étroits, dressés, à paroi mince (Chilibaron : « klein, schmal, aufrecht stehend », « dünnwandig »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût marqué, fruité, typique des frutescens (Chilibaron : « kräftig, fruchtig »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit idéale pour le séchage, la poudre, la mise en bocal et les sauces piquantes, et pour le pul biber (« zum Trocknen », « Pulver », « Einlegen », « scharfe Würzsaucen »)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "Chilibaron dit le nom tiré du cynorrhodon, le fruit de l'églantier (« Hagebutte »), pour les fruits d'un rouge vif et étroits (« wegen ihrer leuchtend roten, schmalen Früchte »)"
+    },
+    "origin": {
+      "fr": "Turquie (Chilibaron : « Herkunft: Türkei ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron donne « Schärfegrad: 8 », un niveau d'échelle sans unité de SHU, et la catégorie « scharf » ; aucune force n'en est tirée. La page de ReinSaat versée au dossier décrit une autre plante (fruits jaunes de 8 à 10 cm) et n'est pas utilisée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/kusburnu-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kusburnu Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/kusburnu-chilisamen/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

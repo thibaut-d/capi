@@ -1,0 +1,155 @@
+{
+  "id": "kumasi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kumasi",
+    "en": "Kumasi"
+  },
+  "subtitle": {
+    "fr": "Un habanero ghanéen aux petits fruits en bloc à la chair exceptionnellement épaisse, annoncé à environ 67 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Un piment ghanéen aux fruits en bloc d'une chair exceptionnellement épaisse pour un habanero, annoncé très fort, à environ 67 000 SHU (Sea Spring Seeds : « blocky fruit with an exceptionally thick flesh », « Ghanaian chilli », « approx. 67,000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 67 000 SHU chez Sea Spring Seeds (« approx. 67,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants courts et étalés, qui se cultivent en pots de 7,5 à 10 litres (Sea Spring Seeds : « short and spreading », « 7.5 to 10 litre pots »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Sea Spring Seeds : « mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2,7 cm de diamètre (Sea Spring Seeds : « about 2.7cm in diameter »)"
+      },
+      "range": [
+        2.7,
+        2.7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits en bloc, à la chair exceptionnellement épaisse pour un habanero (Sea Spring Seeds : « small, blocky fruit », « exceptionally thick flesh for a habanero »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Employé à la place du jalapeño : en tranches sur les pizzas, haché dans les salsas pico de gallo, farci pour des poppers (Sea Spring Seeds : « substitute for jalapeños »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "Nommé d'après la capitale de la région Ashanti, au Ghana (Sea Spring Seeds : « Named after the capital of the Ashanti region in Ghana »)"
+    },
+    "origin": {
+      "fr": "Ghana (Sea Spring Seeds : « Ghanaian chilli ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds range la page sous « habaneros » et la dit « extremely difficult to germinate » (graines ajoutées au paquet) ; la page écrit « habanero » sans nommer l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/kumasi-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        67000,
+        67000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            67000,
+            67000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kumasi chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/kumasi-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

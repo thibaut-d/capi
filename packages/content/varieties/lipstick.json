@@ -1,0 +1,119 @@
+{
+  "id": "lipstick",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lipstick",
+    "en": "Lipstick"
+  },
+  "subtitle": {
+    "fr": "Un piment doux pointu, ultra-précoce, sélectionné pour les maraîchers de climat frais, qui mûrit au rouge rouge à lèvres"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Un piment doux ultra-précoce, sélectionné spécialement pour les maraîchers des climats plus frais ; ses plants portent vite beaucoup de fruits pointus verts, qui mûrissent à un rouge « lipstick », savoureux, doux, crus ou cuits (Real Seeds : « ultra-early sweet pepper bred specifically for cooler climate market gardeners », « lipstick-red colour », « tasty, sweet and delicious raw or cooked »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, ils mûrissent à un rouge qui mérite son nom, celui du rouge à lèvres (Real Seeds : « ripen to a truly lipstick-red colour »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits de 4 pouces, soit environ 10 cm (Real Seeds : « 4\" pointy green fruit »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Real Seeds écrit 4 pouces (4\") ; la conversion en centimètres est faite ici, à 2,54 cm le pouce"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits pointus à la bonne chair épaisse (Real Seeds : « Pointy, good thick flesh »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Savoureux, doux et délicieux, crus ou cuits (Real Seeds : « tasty, sweet and delicious raw or cooked »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Real Seeds les dit délicieux crus ou cuits"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sélectionné pour les maraîchers de climat frais (Real Seeds : « bred specifically for cooler climate market gardeners ») ; Real Seeds a resélectionné la souche d'origine pour des poivrons plus gros et plus charnus (« reselected the original strain for bigger meatier peppers ») ; obtenteur d'origine non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon vend un « Sweet Lipstick » sans description, qu'aucune page ne relie à celui-ci. La fiche s'appuie sur la page de Real Seeds, qui dit les fruits « 4\" pointy green fruit » et la variété « a long standing favourite of ours », sans nommer l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "realseeds",
+        "role": "producer",
+        "url": "https://www.realseeds.co.uk/sweetpeppers.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sweet peppers (The Real Seed Catalogue)",
+      "url": "https://www.realseeds.co.uk/sweetpeppers.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

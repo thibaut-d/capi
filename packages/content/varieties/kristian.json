@@ -1,0 +1,153 @@
+{
+  "id": "kristian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kristian",
+    "en": "Kristian"
+  },
+  "subtitle": {
+    "fr": "Un cayenne très fort aux fruits fins et pointus de 7,5 à 8,5 cm, du vert au jaune citron vif"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un cayenne annuum très fort, aux fruits fins et pointus à chair fine, qui mûrissent du vert à un jaune citron vif et s'emploient à l'un ou l'autre stade ; annoncé à environ 76 000 SHU (Sea Spring Seeds : « very hot cayenne chilli », « skinny, pointed fruit », « bright lemon yellow », « approx. 76,000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "kilian",
+    "damian"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 76 000 SHU chez Sea Spring Seeds (« approx. 76,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants, très productifs, qui réussissent très bien en pots de 5 à 10 litres ; ils peuvent dépasser 60 cm et ont besoin d'un support pour rester droits (Sea Spring Seeds : « bushy plants », « very productive », « 5 to 10 litres », « over 60cm tall », « need support to stay upright »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune citron vif (Sea Spring Seeds : « ripen from green to bright lemon yellow »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7,5 à 8,5 cm de long (Sea Spring Seeds : « 7.5 to 8.5cm long »)"
+      },
+      "range": [
+        7.5,
+        8.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins, pointus, à chair fine (Sea Spring Seeds : « skinny, pointed fruit », « thin-fleshed »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un cayenne très fort, qui convient aux plats demandant beaucoup de chaleur (Sea Spring Seeds : « suited to dishes that need lots of heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds vend aussi deux variétés semblables aux fruits d'une autre couleur : Kilian (qui mûrit à l'orange) et Damian (qui mûrit au rouge), chacune sur sa fiche. Sa page dit que la plante peut dépasser 60 cm : c'est un minimum, non une plage, donc aucune hauteur n'est posée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kristian-cayenne-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        76000,
+        76000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            76000,
+            76000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kristian cayenne chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/kristian-cayenne-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

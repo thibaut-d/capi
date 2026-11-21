@@ -10,6 +10,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Droits : **inspiration seule (© Fatalii Seeds)**
   · Pages : « Identité », « Le fruit », « Force »
   · Ce qu'on y prend : « the stem and the calyx (…) often share the same striking colors as the pods » ; « green to gentle peach and a vivid lavender with a glossy sheen » ; « heat level is very high » ; « darker-than-average leaves ».
+  · Relue le 2026-11-21 (texte actuel de la page) : « often take on the same colour as the pod » ; « soft peach and a vivid lavender-purple » ; « The skin is smooth and the flesh soft » ; « a very high heat and an exotic, fruity aroma ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Lavender Peach](https://fataliiseeds.net/product/lavender-peach/) — Fatalii Seeds, Finlande, fiche semence

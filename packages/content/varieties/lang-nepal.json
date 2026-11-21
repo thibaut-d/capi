@@ -1,0 +1,123 @@
+{
+  "id": "lang-nepal",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lang Nepal",
+    "en": "Lang Nepal"
+  },
+  "subtitle": {
+    "fr": "Un chinense annoncé originaire du Népal, mais décrit comme un hybride d'amateurs, aux longs piments, annoncé à environ 70 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété annoncée originaire du Népal, mais décrite comme un hybride d'amateurs, qui donne de longs piments forts, bonne alternative aux piments thaï dans la cuisine de style thaï ou népalais, au bon goût et à la chaleur immédiate ; ses fruits mûrissent un peu plus tôt que ceux des piments thaï classiques (South Devon Chilli Farm : « originally from Nepal », « a hybrid created by chilli enthusiasts », « great alternative to Thai chillies », « instant heat », « ripen a little earlier than the classic Thai chillies »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Lang Nepal Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 70 000 SHU chez South Devon Chilli Farm (« Approx. 70,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (South Devon Chilli Farm : « Fruits ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un bon goût et une chaleur immédiate (South Devon Chilli Farm : « great taste and instant heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Le Népal (South Devon Chilli Farm : « originally from Nepal ») ; la même page dit pourtant un hybride créé par des passionnés (« hybrid created by chilli enthusiasts »), obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm prévient que, comme beaucoup de nouveaux hybrides, la lignée n'est peut-être pas entièrement stable et qu'on peut obtenir une plante un peu différente de l'originale (« isn't fully stable »). Les lignes « Harvest » de la page ne sont pas reprises."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/lang-nepal-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Lang Nepal Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/lang-nepal-chilli-seeds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

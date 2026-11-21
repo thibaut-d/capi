@@ -4817,3 +4817,53 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 184 pages), E2E 122 / 122
 - Progression : 1 007 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 52 est complet
+
+## Lot 53 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : kraken, kristian, kroo-town-street-market, kumasi, kung-po, kusburnu, la-fournaise, lamuyo-f1, lang-nepal, large-orange-thai, lavender, lazzaretto, lazzaretto-abruzzese, le-diable, lemonella, lingua-di-drago, lipstick, ljubo-palm. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **leopard-reaper** (Red Dragon, deux pages « Leopard Reaper » et « Leopard Reaper Gold » : titre, catégories « Chinense » et « Super Hot », rubrique « color », aucune description) et **lebanese-marble-chilliseeds** (seule page : Pepperworld, 403) ; aucune fiche vide
+- **Fusions : aucune.** La règle du lot 52 est tenue : une fusion exige qu'une page relie les deux noms. kung-po : la page South Devon dit « Kung Po » dans son titre et « kung-pao » dans son adresse, sans le dire dans le texte et sans nommer l'espèce ; elle est publiée séparément de la fiche Kung Pao (7 000 – 12 000 SHU, 61 – 91 cm contre 10 000 SHU et 50 cm), la question étant dite dans le closing ; lazzaretto et lazzaretto-abruzzese : Bjarne's « Lazzaretto Chocolate » (brun chocolat, 5 000 – 15 000 SHU) contre Red Dragon « Lazzaretto Abruzzese » (rouge, « Medium / Hot »), aucune page ne relie les noms, deux fiches ; kristian : fiche à part, `related` kilian et damian, que la page Sea Spring nomme (« Kilian », « Damian ») ; la-fournaise : fiche à part, la page ne nomme pas Black Fournaise, donc aucun `related` ; leopard-reaper : écartée, aucun lien avec carolina-reaper ; large-orange-thai : aucun lien avec les thaï publiés ; lingua-di-drago : la page dit « Non ha nulla a che vedere con l'artiglio di drago », donc aucun lien avec artiglio-di-drago ni les dragon publiés, `related` carolina-reaper que la page nomme (apparue parmi ses plants)
+- Lignées : aucune. `related` : kristian (kilian, damian), lingua-di-drago (carolina-reaper)
+- Séries et gabarits comparés : Bjarne's — kraken (deux pages au même nom, la seconde avec le bloc d'instabilité dit « kan ikke forventes at være 100% stabil », gardé comme stabilité), lazzaretto (blocs « Såvejledning » et « Anvendelse » gabarits, non repris, et « runde » du bloc d'emploi contre « aflange » du texte principal) ; Sea Spring Seeds — kristian, kumasi, lemonella : un tableau « Heat level : … (approx. N SHU) » par page, repris ; Willemse France — lamuyo-f1 : paragraphes de semis, de plantation et de récolte communs à ses pages, non repris ; Red Dragon : rubrique « color » non reprise comme fait ; South Devon Chilli Farm : lignes « Harvest » non reprises, avis clients de lang-nepal non repris ; DiavoloPiccante — lingua-di-drago : trois pages, la page « black » est la page jaune (même identifiant 1033), donc une seule forme « Yellow »
+- Onglets et en-têtes lus : DiavoloPiccante « Dettagli » (lingua-di-drago : mêmes informations plus l'emploi en rondelles) ; page ReinSaat versée au dossier de kusburnu : une autre plante (fruits jaunes de 8 à 10 cm), non utilisée ; page Real Seeds de lipstick lue après un échec du premier lecteur (téléchargée avec curl, convertie par tmp/lot53/conv.mjs)
+- Particularités : aucune taille dans les highlights ; plafonds et planchers non pris pour des plages (« op til 80 cm » de lazzaretto et « over 60cm » de kristian restent dans le texte, aucune hauteur posée ; « 12cm-long » et « A tall plant (50cm) » de kung-po sont des valeurs dites) ; « bushy » seulement sur « busket », « bushy plants » ; « spreading » sur « short and spreading » (kumasi, lemonella) ; « upright » sur « aufrechte Wuchsform » (kusburnu) ; « compact » seulement sur « compact » ; aucune forme de port posée pour lavender ni lingua-di-drago ; obtenteurs nommés par les pages : DiavoloPiccante (lingua-di-drago : « selezionato … nei terreni dell'azienda agricola ») ; origines : Freetown en Sierra Leone (kroo-town-street-market), Ghana (kumasi), Turquie (kusburnu), Réunion (la-fournaise), Abruzzes (lazzaretto-abruzzese), Serbie (ljubo-palm) ; traductions surveillées : « vanvittig » = folle, « syltning » laissé tel quel sans « au vinaigre », « Hagebutte » = cynorrhodon ; fatalii « Heat 5 / 5 » dit sans force ; Chilibaron « Schärfegrad: 8 » dit sans force ; aucun nom de mois ; aucune cause ajoutée ; selectedAt : aucune entrée du référentiel pour ces slugs, rien à recopier
+- Poivrons : seules lipstick (Real Seeds : « sweet pepper », « tasty, sweet ») et ljubo-palm (« super sweet », « Sweet Pepper Seeds ») portent `bellPepper` ; lamuyo-f1 ne le porte pas, la page ne disant que « Poivrons de type Lamuyo » sans piquant ni SHU
+- Stabilités : unstable pour kraken, lang-nepal, lavender (pages dites : « 100% stabil », « isn't fully stable », « still stabilising ») ; selection pour la-fournaise (F3) et lingua-di-drago (F2) ; f1 pour lamuyo-f1 (« F1 » au nom et « variété hybride », sans contradiction) ; unknown ailleurs, « open-pollinated » de kroo-town-street-market non pris pour stable
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot53/pages ; tmp/lot53/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (3 corrections avant le passage : « autre », « Medium / Hot » d'une autre page, une adresse reconstituée) ; fautes du lot 52 évitées : aucune fusion sans page de lien, plafonds et planchers laissés dans le texte, « poivron » d'une catégorie sans bellPepper, aucune stabilité tirée d'une pollinisation libre, traductions relues mot à mot
+- Pages d'une autre plante ou illisibles : Pepperworld (lebanese-marble-chilliseeds : 403) ; ReinSaat (kusburnu : autre plante) ; Red Dragon sans description (leopard-reaper)
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : kumasi (espèce dite « Capsicum chinense » nulle part : habanero seulement) ; lang-nepal (originaire du Népal mais « hybrid created by chilli enthusiasts ») ; lazzaretto (blocs en contradiction sur la forme) ; la-fournaise (« + 1 000 000 » sans test de laboratoire)
+- Forces (toutes `basis` vendor, grade D) : kristian 3,5 (76 000), kumasi 3,5 (67 000), kung-po 2,5 (10 000), lang-nepal 3,5 (70 000), lazzaretto 2 (5 000 – 15 000), lemonella 3 (55 000), lingua-di-drago 5 (2 000 000), la-fournaise 5 (« + 1 000 000 »). Sans force : kraken, kroo-town-street-market, kusburnu, lamuyo-f1, large-orange-thai, lavender (Fatalii « Heat 5 / 5 »), lazzaretto-abruzzese, le-diable, lipstick, ljubo-palm
+- Fiches pauvres : le-diable, large-orange-thai, kraken, lamuyo-f1, lazzaretto-abruzzese
+- Cas non tranchés : **kung-po / kung-pao** — même nom écrit de deux façons, aucun lien dit dans le texte ; à trancher au contrôle · **kumasi, kung-po** — espèce posée à autre faute de mot sur la page · **la-fournaise** — plancher « + 1 000 000 » posé comme plage [1 000 000 ; 1 000 000] · **lingua-di-drago** — F2 retenu contre le « F1 » de la page jaune · **lipstick** — page Red Dragon vide, fiche posée sur Real Seeds (fournisseur ajouté)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : kung-po, la-fournaise, lingua-di-drago, lipstick, kraken
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 936 sourcées, 1 818 estimées ; 5 105 avertissements ; passée du premier coup), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 220 pages) verts ; **E2E : 122 / 122** (le test chez-moi prend 31,9 s, sous le délai de 60 s, non touché) ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : une commande interdite lancée par inadvertance dans l'outil Bash, `cat > /dev/null` (inerte, sans fichier écrit), repérée tout de suite ; aucun heredoc, aucun `node -e`, aucun `python -c` ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot53/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot53/merge.mjs et post.mjs
+- Progression : 1 025 fiches publiées (1 007 + 18)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 53 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **23 FAITS NON SOURCÉS et 2 ERREURS sur 18 fiches et deux fiches publiées touchées** (lot 52 : 8 et 2).
+  Traductions : « paroi mince » pour « thin-fleshed », « tuteur » pour « support », « quartier » pour
+  « area », « mise en conserve » pour « Einlegen », « chair tendre » pour « flesh soft », « chaleur
+  franche » pour « clean, useful heat », « très précoce » pour « one of the earliest » ; « often » et
+  « principalement » perdus ; tailles dans les highlights (lemonella, lipstick, ljubo-palm, large-orange-thai) ;
+  phrases gabarit de Willemse (lamuyo-f1) ; trois pages DiavoloPiccante comptées pour deux (la même
+  page sous deux adresses) ; « F1 contredit trovato casualmente », inférence du rédacteur
+- **Stabilité** : « kan ikke forventes at være 100% stabil » est un avertissement que Bjarne's met sur
+  ses nouveaux croisements → unknown pour kraken et pour iscream-scorpion (publiée) ; lang-nepal aussi
+- **Fusion** : kung-po → kung-pao (adresse « kung-pao » de la page South Devon « Kung Po » ; SHU,
+  couleur, taille, forme et jours concordants ; hauteur 50 cm ajoutée à la plage)
+- **Lien refusé** : la page Red Dragon « Sweet Lipstick », sans description, n'est reliée par aucune page à
+  « Lipstick » de Real Seeds → retirée de la fiche, dite au closing ; bellPepper false (« sweet pepper »
+  pointu, pas un poivron décrit)
+- plant.decorative à 4 pour lazzaretto ; sources.md de lavender complété des citations de la page actuelle
+- Non appliqué : faiblesse unique de kumasi (le schéma demande 0 ou 3 à 5 entrées), gardée au closing
+- Écartées : leopard-reaper et lebanese-marble-chilliseeds
+- Deux contrôleurs ont lancé une commande Bash partie en arrière-plan (une avec heredoc et node -e),
+  arrêtées aussitôt, sans fichier écrit
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 218 pages), E2E 122 / 122
+- Progression : 1 024 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 53 est complet
