@@ -20,3 +20,26 @@ Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiff
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Fusionné depuis `black-thai-tq` (2026-11-19)
+
+**Black Thai Tq** — lignée relevée le 2026-09-20 dans les catalogues de **1 semenciers-producteurs** (relevé automatique des flux et pages produit, chantier 2 ; [seed-catalogues-notes.md](../../../docs/content/seed-catalogues-notes.md)). **Priorité 3 — rare ou spécialité d’un seul producteur** (à rédiger après les courantes).
+Espèce annoncée : non annoncée — à confirmer. SHU annoncés : aucun (chiffres vendeurs, niveau D). Stabilité annoncée : rien de lisible.
+
+**Ce qu'on sait (2026-09-22)** : **Black Thai TQ**, sélection « super noire, super brillante » du Thai Black : fruits vert → noir laqué (longtemps) → rouge brillant, noir « saignant » dans calice et tige, feuilles vert foncé teintées de noir (Red Dragon, sans SHU). « TQ » = sélectionneur non identifié ; doublon probable de `black-thai`.
+
+### Sources indépendantes (lues le 2026-09-22)
+- [Black Thai TQ Chilli Seeds](https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/) — Red Dragon Seeds (Royaume-Uni), fiche semence (niveau D)
+  · Droits : **inspiration seule (© Red Dragon Seeds)**
+  · Pages : « Le fruit », « La plante »
+  · Ce qu'on y prend : « super black and super glossy Thai Black » ; « hang around for ages before deciding to ripen up to a deep glossy red » ; « black colour can also bleed into calyx and stem ».
+
+### Fiches produit des semenciers (ouvertes par le relevé)
+- [Black Thai TQ Chilli Seeds](https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/) — Red Dragon Seeds, Royaume-Uni, fiche semence
+  · Droits : **inspiration seule** (© Red Dragon Seeds)
+  · Pages : « Identité », « Où trouver des graines »
+  · Ce qu'on y prend : prix 3.99 GBP (lu par script le 2026-09-20).
+
+### À compléter
+- Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
+- Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).

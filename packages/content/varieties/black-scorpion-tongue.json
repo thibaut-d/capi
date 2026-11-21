@@ -15,7 +15,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Black Scorpions Tounge"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -24,11 +26,11 @@
         "fr": "Fort"
       },
       "why": {
-        "fr": "50 000 – 100 000 SHU annoncés (Tummelsta Chili, PepperScale)"
+        "fr": "50 000 – 100 000 SHU annoncés (Tummelsta Chili, PepperScale) ; 40 000 – 80 000 chez ChiliLovers (« Ca 40 000 – 80 000 SHU »)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres jamais mesurés ; la chaleur s'attarde (PepperScale)"
+        "fr": "chiffres jamais mesurés ; la chaleur s'attarde (PepperScale) ; ChiliLovers écrit « Uppskattad scovillestyrka », une force estimée, pour sa page « Black Scorpions Tounge », nom de la même variété écrit autrement"
       },
       "estimated": false
     }
@@ -240,6 +242,13 @@
         "role": "producer",
         "url": "https://www.reddragonseeds.co.uk/shop/black-scorpion-tongue-variant-chilli-seeds/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/black-scorpions-tounge/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 45
       }
     ],
     "tier": "common"
@@ -248,7 +257,7 @@
     "species": "annuum",
     "scovilleShu": {
       "range": [
-        50000,
+        40000,
         100000
       ],
       "basis": "vendor",
@@ -258,6 +267,13 @@
           "range": [
             50000,
             100000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            40000,
+            80000
           ]
         }
       ]
@@ -320,6 +336,16 @@
       "url": "https://www.reddragonseeds.co.uk/shop/black-scorpion-tongue-variant-chilli-seeds/",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Black Scorpion's Tounge (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/black-scorpions-tounge/",
+      "supports": [
+        "aliases",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
       ]
     }
   ]

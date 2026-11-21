@@ -1,0 +1,141 @@
+{
+  "id": "black-fangs",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Fangs",
+    "en": "Black Fangs"
+  },
+  "subtitle": {
+    "fr": "Une plante amusante aux fruits de 6 cm, du violet foncé au rouge, au goût de Cayenne"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des fruits de 6 cm qui passent du violet foncé au rouge, au goût qui rappelle un peu le Cayenne (Bjarne's : « 6 cm lange frugter », « modner fra mørk lilla til rød », « Smagen minder lidt om Cayenne »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "71 000 SHU annoncés par Bjarne's (« 71.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's classe pourtant la plante en « Chilifrø - Milde » (doux), contre 71.000 SHU au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet foncé au rouge (Bjarne's : « modner fra mørk lilla til rød »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Fruits de 6 cm de long (Bjarne's : « 6 cm lange frugter »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût qui rappelle un peu le Cayenne (Bjarne's : « Smagen minder lidt om Cayenne »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Convient aux currys et aux sauces (Bjarne's : « Velegnet til karry retter og saucer »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/black-fangs-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        71000,
+        71000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            71000,
+            71000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Fangs - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/black-fangs-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

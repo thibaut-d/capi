@@ -1,0 +1,178 @@
+{
+  "id": "black-shark",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Shark",
+    "en": "Black Shark"
+  },
+  "subtitle": {
+    "fr": "Un hybride de Pimenta da Neyde et de Fatalii, créé chez Diavolo Piccante, en plusieurs formes"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride de Pimenta da Neyde et de Fatalii Red créé par Diavolo Piccante, aux fruits rouge foncé (DiavoloPiccante : « Ibrido creato tra Pimenta da Neyde x fatalii red dall'azienda agricola Diavolo Piccante », « frutti rosso scuro »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 SHU annoncés par DiavoloPiccante (« 500.000 SHU »), pour la forme de base comme pour les formes Dark, Purple, Peach et Yellow"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge foncé pour la forme de base (DiavoloPiccante : « frutti rosso scuro ») ; rouge feu aux nuances noires pour la forme Dark (« frutti rosso fuoco con fantastiche sfumature nere ») ; rouge feu, pendants, pour la forme Purple (« frutti rosso fuoco dal portamento pendulo ») ; jaune intense pour la forme Yellow (« frutti giallo intenso ») ; pêche clair pour la forme Peach (« frutti color pesca chiaro »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride de Pimenta da Neyde et de Fatalii Red créé par l'exploitation Diavolo Piccante ; la forme Yellow vient de Pimenta da Neyde et de Fatalii Yellow (DiavoloPiccante : « Ibrido creato tra Pimenta da Neyde x fatalii yellow dall'azienda agricola Diavolo Piccante »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Black Shark Dark",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    },
+    {
+      "name": "Black Shark Purple",
+      "color": "purple",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    },
+    {
+      "name": "Black Shark Peach",
+      "color": "peach",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    },
+    {
+      "name": "Black Shark Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "DiavoloPiccante annonce la forme de base en « F2 » et les formes Dark, Purple, Yellow et Peach en « F1 », et dit le Black Shark Peach un beau candidat pour qui veut tenter de le stabiliser (« un bel candidato per chi desidera sperimentare a stabilizzarlo »). Les feuilles sont vertes pour la forme de base, sombres pour la Purple, noires pour les formes Dark et Yellow."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/836-semi-black-shark.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            500000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Black shark (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/836-semi-black-shark.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Semi Black shark peach (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1072-semi-black-shark-peach.html",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    },
+    {
+      "title": "Semi Black shark purple (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/842-semi-black-shark-purple.html",
+      "supports": [
+        "forms",
+        "fruit",
+        "closing"
+      ]
+    },
+    {
+      "title": "Semi Black shark yellow (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/837-semi-black-shark-yellow.html",
+      "supports": [
+        "forms",
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    },
+    {
+      "title": "Semi Black shark dark (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1070-semi-black-shark-dark.html",
+      "supports": [
+        "forms",
+        "fruit",
+        "closing"
+      ]
+    }
+  ]
+}

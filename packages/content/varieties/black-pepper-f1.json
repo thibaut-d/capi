@@ -1,0 +1,147 @@
+{
+  "id": "black-pepper-f1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Pepper F1",
+    "en": "Black Pepper F1"
+  },
+  "subtitle": {
+    "fr": "Un piment F1 aux petits fruits coniques noirs à maturité, sur un plant à feuillage pourpre"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment F1 aux fruits noirs à maturité et au superbe feuillage pourpre (Graines Baumaux : « petits fruits noirs à maturité », « superbe plante à feuillage pourpre »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "150 000 SHU annoncés par Graines Baumaux (« 150.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Graines Baumaux : « superbe plante à feuillage pourpre »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noirs à maturité (Graines Baumaux : « petits fruits noirs à maturité »)"
+      },
+      "tags": [
+        "black"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 cm de long sur 2 cm de large (Graines Baumaux : « 6 cm de long x 2 cm de large »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques (Graines Baumaux : « coniques »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une forte saveur (Graines Baumaux : « forte saveur »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un piment F1 (Graines Baumaux : « Piment F1 Black Pepper ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Graines Baumaux n'est qu'une phrase ; elle ne nomme pas l'espèce. Son paragraphe sur les piments très forts et l'échelle de Scoville est un texte général qui n'est pas repris."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306675-piment-f1-black-pepper.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        150000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            150000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment F1 Black Pepper (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306675-piment-f1-black-pepper.html",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

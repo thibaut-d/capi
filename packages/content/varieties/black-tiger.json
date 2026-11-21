@@ -1,0 +1,185 @@
+{
+  "id": "black-tiger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Tiger",
+    "en": "Black Tiger"
+  },
+  "subtitle": {
+    "fr": "Un phénotype issu des graines de Pink Tiger, aux fruits violets puis violet-vert-jaune, à tiges noires"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un phénotype venu des graines d'origine du Pink Tiger (Bhut Jolokia × Pink Tiger), repéré par Bryan Townsend (Gorol : « původních semen Pink Tiger (tedy Bhut Jolokia x Pink Tiger) », « Tento konkrétní fenotyp pak z těchto semen objevil Bryan Townsend »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pink-tiger",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU annoncés par Gorol (« 900.000 - 1.200.000 », « okolo 1 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; 900 000 – 1 200 000 à l'en-tête, tranche commune à d'autres pages de Gorol ; « okolo 1 milionu SHU » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 0,6-1 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson étroit, de hauteur moyenne à haute (Gorol : « Středně vysoký až vyšší úzký keř »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Tiges noires d'un bel effet (Gorol : « černé stonky, což má za následek krásný estetický dojem »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé d'abord, puis mêlé de violet, de vert et de jaune (Gorol : « Zprvu jsou tmavě fialové », « fialovo-zeleno-žluté barvy »)"
+      },
+      "tags": [
+        "purple",
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "purple"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 10 cm de long sur 1,5 à 2 cm de diamètre (Gorol : « délky kolem 7-10 cm », « průměru okolo 1,5-2 cm »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, plutôt étroits et nettement bosselés (Gorol : « Podlouhlé, užší a značně hrbolaté »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très aromatique et terreux, avec un arôme exotique poivré (Gorol : « velmi kořeněnou a zemitou chutí », « peprným exotickým aroma »)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Venue des graines d'origine du Pink Tiger, d'abord diffusées par Enrico Lai (The Mojo Pepper), ce phénotype ayant été repéré par Bryan Townsend (Gorol : « poprvé rozšířil Enrico Lai (The Mojo Pepper) »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la génération de la lignée hybride inconnue mais les plants presque stables, donc fidèles à la photo (« rostliny jsou již téměř stabilní »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/black-tiger",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Tiger (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/black-tiger",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

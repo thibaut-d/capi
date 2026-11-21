@@ -1,0 +1,170 @@
+{
+  "id": "bird-aji",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bird Aji",
+    "en": "Bird Aji"
+  },
+  "subtitle": {
+    "fr": "Une variante primitive de baccatum, encore sauvage en Amérique du Sud, aux petits fruits forts"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variante primitive de Capsicum baccatum qui existe encore à l'état sauvage en Amérique du Sud, dont les graines sont dispersées par les oiseaux (Svenskafrön : « primitiv variant av Capsicum baccatum », « fortfarande förekommer i vilt tillstånd i Sydamerika », « fåglar spelar en viktig roll i spridningen av fröna »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Svenskafrön (« 50 000–100 000 Scoville », « 75 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Svenskafrön écrit « 6/10 (75 000 SHU) » au tableau « Odlingsinformation » et « 50 000–100 000 Scoville » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Höjd 80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité (Svenskafrön : « Fruktfärg (mogen) Röd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits en forme de baies (Svenskafrön : « små bärformade frukterna »)"
+      },
+      "tags": [
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme poivré net (Svenskafrön : « distinkt pepprig arom »)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur immédiate et intense (Svenskafrön : « omedelbar, intensiv hetta »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Convient aux sauces fortes et aux currys (Svenskafrön : « heta såser och curryrätter »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        120
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Mognadstid 90-120 dagar », base non dite, comptée comme le font d'ordinaire les catalogues depuis le repiquage ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud, où la variante existe encore à l'état sauvage (Svenskafrön : « fortfarande förekommer i vilt tillstånd i Sydamerika »)"
+    },
+    "nameOrigin": {
+      "fr": "« Bird » vient du rôle des oiseaux, qui mangent les petites baies et dispersent les graines (Svenskafrön : « Namnet ”Bird” syftar på att fåglar spelar en viktig roll i spridningen av fröna »)"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön classe la culture « Lätt » (facile), pour la pleine terre ou le pot (« Friland / Kruka »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/bird-aji/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bird Aji (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/bird-aji/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "black-thai",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Thai",
+    "en": "Black Thai"
+  },
+  "subtitle": {
+    "fr": "Un piment annuum de Thaïlande, annoncé à 50 000 – 100 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment Capsicum annuum originaire de Thaïlande (Peperhof : « Capsicum annuum », « Oorsprong Thailand »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Peperhof (« 50.000 – 100.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof classe la plante « Pittig » dans sa catégorie de force ; la page Black Thai TQ de Red Dragon la range dans les « Medium Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; « +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Kleur Rood ») ; vert, noir très brillant puis rouge selon la page Black Thai TQ de Red Dragon (« start green and quickly turn to a very very glossy deep black », « deep glossy red »)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande (Peperhof : « Oorsprong Thailand »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Black Thai TQ",
+      "color": "black",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "La page « Black Thai TQ » de Red Dragon (identité avec Black Thai non dite) décrit des gousses vertes, puis d'un noir très brillant, puis rouge profond (« super black and super glossy »), qui restent longtemps sur la plante (« hang around for ages »). Elle dit aussi les feuilles généralement vert foncé aux reflets noirs (« generally dark green with black hues ») et les range parmi les feuillages sombres. Aucune page ne dit ce que « TQ » veut dire. Aucune page ne dit que Black Thai et Black Thai TQ sont la même plante ; réunies sur la ressemblance des noms."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-black-thai/",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Thai (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-black-thai/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Black Thai TQ Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-thai-tq-chilli-seeds/",
+      "supports": [
+        "forms",
+        "fruit",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

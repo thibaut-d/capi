@@ -4237,3 +4237,45 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 732 pages), E2E 122 / 122
 - Progression : 784 fiches publiées (20 de plus)
 - Arrêt : non ; le lot 39 est complet
+
+## Lot 40 — 2026-11-21 — priorité 3
+
+- Fiches écrites (16) : bird-aji, black-beauty, black-dracharys, black-fangs, black-fournaise, black-ghost, black-horse, black-knight, black-peach-chupertinho-ninfadora, black-pepper-f1, black-phantom, black-shark, black-thai, black-tiger, blackbird-sr-71, blood-ghost
+- **Écartée (1)** : **bird-eye-orange-thailand** (seule page : Pepperworld, 403 Cloudflare ; aucune autre ; écartée comme super-chilli)
+- **Fusions (3), par `node tmp/merge-duplicates.mjs`** : **black-shark-dark → black-shark** (DiavoloPiccante : même hybride Pimenta da Neyde × Fatalii, même 500 000 SHU ; la « Dark » n'en diffère que par les feuilles noires et les nuances noires du fruit ; formes Dark, Purple, Peach et Yellow à la fiche, cinq pages citées) ; **black-thai-tq → black-thai** (Peperhof : annuum, Thaïlande, rouge, 50 000 – 100 000 SHU ; Red Dragon « Black Thai TQ » : annuum, gousses vert puis noir brillant puis rouge ; aucune page ne dit ce que « TQ » veut dire ni ne distingue les deux ; forme « Black Thai TQ », Red Dragon ajouté au marché) ; **black-scorpions-tounge → black-scorpion-tongue** (déjà publiée : mêmes fruits violet-noir puis rouge, annuum ; ChiliLovers écrit « Black Scorpion’s Tongue » et la fiche publiée « Black Scorpion Tongue » ; ChiliLovers ajouté au marché avec 40 000 – 80 000 SHU, plage de la fiche 40 000 – 100 000, force 3 inchangée, alias « Black Scorpion's Tounge » ; la page ChiliLovers dit aussi la plante « upp till 80–100 cm » et des fruits de 5 à 7 cm, non repris)
+- Doublons vérifiés, aucune autre fusion : black-tiger (Gorol : phénotype des graines d'origine du Pink Tiger, trouvé par Bryan Townsend ; `related` pink-tiger et bhut-jolokia, que Gorol nomme exactement) distinct de purple-tiger et pink-tiger ; black-ghost (Red Dragon : Red Bhut Jolokia, « also known as Ghost Chilli », × Pimenta De Neyde ; `related` bhut-jolokia et pimenta-da-neyde, nommés) distinct des ghost publiés ; blood-ghost : une phrase de Red Dragon, aucun lien écrit ; black-peach-chupertinho-ninfadora : `related` ninfadora (nommée au titre), « Chupertinho » écrit autrement que le chupetinho publié, non relié ; black-knight distinct de white-knight et knights-arch-angel ; black-fournaise : `related` carolina-reaper ; bird-aji distinct des bird-eye-* publiés (Svenskafrön : baccatum primitif, aucun lien)
+- Lignées : aucune. `related` : black-fournaise (carolina-reaper), black-ghost (bhut-jolokia, pimenta-da-neyde), black-peach-chupertinho-ninfadora (ninfadora), black-shark (pimenta-da-neyde), black-tiger (pink-tiger, bhut-jolokia)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot40/pages ; un script (tmp/lot40/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (correction : « very very glossy deep black » de Red Dragon) ; fautes du lot 39 évitées : aucune ligne de gabarit reprise comme fait (Svenskafrön comparé aux pages précédentes du site pour bird-aji : 80 cm et 90 – 120 jours diffèrent des autres pages ; Baumaux : paragraphe général sur les piments très forts non repris ; Bjarne's : « Tidlig sort (110-120 dage) » de black-horse dit au closing sans base, non posé en jours), « hybrid » sans « F1 » non rencontré (black-pepper-f1 : « F1 » écrit au titre de Baumaux), aucun lien de lignée ni related sur un nom voisin (« Chupertinho » ≠ « Chupetinho », « Fournaise » non relié), aucun feuillage panaché dit du fruit (black-phantom : feuilles dites dans le closing), aucun « petit », « couvert » ni attribut de fiche (« color Red » de blood-ghost, « color Peach » de black-peach, « color Chocolate » de blackbird-sr-71 non posés comme couleur du fruit), aucun closing qui inventorie les manques (retirés de black-beauty, black-fangs, black-pepper-f1, bird-aji…), fruit.shape seulement quand la page dit une forme
+- Pages d'une autre plante ou illisibles : Pepperworld (bird-eye-orange-thailand : 403) ; aucune autre
+- Notes d'axe : aucune des 16 fiches n'en a
+- Écarts entre les sources.md et les pages relues : black-ghost (le sources.md dit « sans SHU » : Red Dragon écrit « a heat that was at least tenfold » la De Neyde, sans chiffre) ; black-dracharys (Fatalii : « properly hot rather than superhot », « Heat 4 / 5 », « the fourth generation of a cross that is not finished ») ; black-fournaise (Passion Piment : « F2 », « de force perfectible », croisement avec un Carolina Reaper) ; black-knight (Bjarne's : « op til 120cm » dit au closing)
+- Forces (toutes `basis` vendor, grade D) : bird-aji 3 (50 000 – 100 000), black-fangs 3,5 (71 000), black-pepper-f1 4 (150 000), black-shark 4,5 (500 000), black-thai 3 (50 000 – 100 000), black-tiger 4,5 (900 000 – 1 200 000). Sans force (aucun SHU chiffré) : black-beauty, black-dracharys, black-fournaise, black-ghost, black-horse, black-knight, black-peach-chupertinho-ninfadora, black-phantom, blackbird-sr-71, blood-ghost
+- Fiches pauvres : blackbird-sr-71, blood-ghost, black-peach-chupertinho-ninfadora (catégories, une phrase ou un titre), black-horse, black-fangs, black-knight, black-phantom, black-beauty, black-fournaise (une page)
+- Cas non tranchés : **black-fournaise et black-pepper-f1 — `chili.species` « other »** (Passion Piment et Baumaux ne nomment pas l'espèce) · black-horse — `bellPepper` faux malgré « søde » et « Tykt kød » (« peber » peut dire poivron ou piment) · black-shark — forme Purple dite à fruits « rosso fuoco », la page ne l'explique pas ; stabilité selection F2 d'après la page de base ; formes Dark et Yellow à feuilles noires · black-thai — fusion de « TQ » sans qu'une page dise que c'est la même plante, `related` aucun · black-ghost — plants cultivés par Red Dragon, couleurs et taille dites pour eux · black-dracharys — selection F4 d'après « the fourth generation of a cross that is not finished »
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : black-thai (fusion TQ), black-shark (cinq pages), black-scorpion-tongue (fiche publiée modifiée), black-fournaise et black-pepper-f1 (espèce), black-ghost
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 796 sourcées, 1 644 estimées ; 3 985 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 764 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert. Un premier passage de la validation a refusé black-fangs (71 000 SHU donne 3,5 et non 3) : corrigé
+- Outils : aucun heredoc lancé, aucun `node -e`, aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot40/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot40/merge.mjs et post.mjs ; fusions de dossiers par tmp/merge-duplicates.mjs, fiche black-scorpion-tongue complétée par tmp/lot40/patch-tongue.mjs
+- Progression : 800 fiches publiées (784 + 16), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 40 — 2026-11-21 — lot entier, livré (16 fiches)
+
+- **23 FAITS NON SOURCÉS et 9 ERREURS sur 16 fiches et black-scorpion-tongue** (lot 39 : 18 et 3).
+  Red Dragon décrit souvent ses propres plants (black-ghost : couleur, taille, goût, « at least
+  tenfold ») : tout attribué « chez Red Dragon Seeds » ; « Qutie a new cross » rendu « très récent » ;
+  « shimmering » rendu « luisant » ; « søde » rendu « doux » ; « Styrke 8 » mis sur une échelle
+  inventée ; « perfectible » pris pour une force de piquant
+- **Fusions** : black-shark-dark → black-shark (même hybride, même 500 000 SHU ; formes Dark, Purple,
+  Peach, Yellow) ; black-scorpions-tounge → black-scorpion-tongue (orthographe seule ; ChiliLovers
+  ajouté, 40 000 – 80 000 SHU, rang 45) ; purple-delight → black-knight (« Chillien kaldes også Purple
+  delight », Bjarne's) ; black-thai-tq → black-thai, sur la ressemblance des noms seulement : ce que
+  dit la page Red Dragon « Black Thai TQ » (fruits noirs brillants) est attribué à cette forme, et
+  l'identité non dite est écrite
+- Catégories Bjarne's vérifiées dans le bloc « Kategorier » de la page produit (black-fangs « Milde »
+  à 71 000 SHU, black-knight « Mellemstærke » à « Styrke 8 »), dites en contradiction
+- Écartée : bird-eye-orange-thailand (seule page Pepperworld, 403)
+- Aucun heredoc ni node -e
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 764 pages), E2E 122 / 122
+- Progression : 800 fiches publiées (16 de plus)
+- Arrêt : non ; le lot 40 est complet

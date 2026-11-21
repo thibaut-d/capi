@@ -1,0 +1,120 @@
+{
+  "id": "black-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Ghost",
+    "en": "Black Ghost"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Red Bhut Jolokia et de Pimenta de Neyde, noir puis vert chatoyant puis rouge chez Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Red Bhut Jolokia et de la Pimenta De Neyde du Brésil, assez récent, dont les gousses ont d'abord une teinte noire chez Red Dragon Seeds (Red Dragon Seeds : « cross between Red Bhut Jolokia », « Brazil’s Pimenta De Neyde », « Qutie [sic] a new cross », « began with a black hue »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bhut-jolokia",
+    "pimenta-da-neyde"
+  ],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        122,
+        122
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « reached approximately 4 feet in height », soit environ 122 cm, sur ses propres plants ; chiffre d'un seul vendeur, aucune mesure indépendante ; 1 pied = 30,48 cm"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord noir, puis vert chatoyant, puis rouge vif, pour les plants cultivés par Red Dragon Seeds (« began with a black hue, transitioning to a shimmering green and then to a bright red »)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": [
+        "black",
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses de la longueur et de la rondeur de la De Neyde, sur les plants cultivés par Red Dragon Seeds (Red Dragon Seeds : « the length and roundness of De Neyde »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Red Dragon Seeds lui trouve une douceur inattendue, sans les notes florales qu'il dit ne pas aimer (« unexpected sweetness », « devoid of any floral undertones we typically dislike »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Red Dragon Seeds écrit que les gousses ont « a heat that was at least tenfold » celle de la De Neyde, sans chiffre"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Red Bhut Jolokia, aussi appelé Ghost Chilli, et de la Pimenta De Neyde du Brésil (Red Dragon Seeds : « Red Bhut Jolokia, also known as Ghost Chilli »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds dit un croisement assez récent (« Qutie [sic] a new cross »), dont des différences peuvent apparaître d'un plant à l'autre (« some differences might occur »), et range la plante dans « Chinense » et « Very Hot Chilli Seeds ». Sur ses propres plants, elle note une abondance de fruits, même pendant l'hiver plus doux de Red Dragon Seeds (« abundance of fruit even during our milder winter season ») ; elle leur trouve aussi une douceur inattendue (« unexpected sweetness »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-ghost-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Black Ghost Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-ghost-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

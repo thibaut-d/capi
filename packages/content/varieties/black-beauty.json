@@ -1,0 +1,133 @@
+{
+  "id": "black-beauty",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Black Beauty",
+    "en": "Black Beauty"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux qui vire du vert au violet puis au noir profond"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un poivron qui passe du vert au violet puis à un noir profond et riche (Red Dragon Seeds : « begin as green, transition to a purple hue, and ultimately mature into a deep, rich black color »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plants compacts, buissonnants, vigoureux et productifs (Red Dragon Seeds : « compact, vigorously productive, and bushy plants »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : « stunning », « decorative purposes »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis violet, puis noir profond (Red Dragon Seeds : « begin as green, transition to a purple hue, and ultimately mature into a deep, rich black color »)"
+      },
+      "tags": [
+        "black",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "black"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des poivrons de 3 pouces sur 3, soit environ 7,6 cm sur 7,6 (Red Dragon Seeds : « 3″x3″ bell peppers »)"
+      },
+      "range": [
+        7.62,
+        7.62
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « 3″x3″ » ; chiffre d'un seul vendeur, aucune mesure indépendante ; 1 pouce = 2,54 cm"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des poivrons robustes, qui rendent en abondance (Red Dragon Seeds : « abundance of stunning, robust, 3″x3″ bell peppers »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une combinaison fantastique de saveur et de texture (Red Dragon Seeds : « fantastic combination of flavor and texture »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "En salades, farci, en plats gastronomiques, et même en décoration (Red Dragon Seeds : « salads, as stuffing, in gourmet dishes, and even for decorative purposes »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Red Dragon Seeds)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/black-beauty-sweet-pepper-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Black Beauty Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/black-beauty-sweet-pepper-seeds/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
