@@ -1,0 +1,167 @@
+{
+  "id": "manganji",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Manganji",
+    "en": "Manganji"
+  },
+  "subtitle": {
+    "fr": "Un piment japonais traditionnel de Kyoto, annuum aux fruits lisses et brillants, surtout doux, à la chaleur occasionnelle"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment traditionnel de Kyoto, légume culturel reconnu, surnommé le roi des piments japonais, aux fruits lisses et brillants, surtout doux avec seulement une petite étincelle de chaleur à l'occasion (Baker Creek : « culinary treasure in Kyoto », « traditional cultural vegetable », « King of Japanese Chili peppers », « mostly sweet flavor and just an occasional little spark of heat »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Manganji Pepper",
+    "Manganji Sweet Pepper",
+    "万願寺とうがらし",
+    "万願寺甘唐"
+  ],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Baker Creek Heirloom Seeds), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Une peau brillante qui passe du vert au rouge à maturité (Sow Diverse : « shiny skin turning from green to red when mature »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 pouces de long, soit environ 15 cm (Sow Diverse : « about 6 inches long »)"
+      },
+      "range": [
+        15,
+        15
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Sow Diverse écrit environ 6 pouces ; la conversion en centimètres est faite ici, à 2,54 cm le pouce ; chiffre d'un seul vendeur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits lisses et brillants (Baker Creek : « Smooth glossy fruits »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût doux et sucré, avec parfois une petite étincelle de chaleur (Sow Diverse : « mild sweet taste » ; Baker Creek : « occasional little spark of heat »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Baker Creek le dit fait pour le rôtissage, le gril et la cuisine fraîche (« roasting, grilling, and fresh cooking »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Kyoto, au Japon : la page japonaise de Wikipédia le dit né à Maizuru, dans la préfecture de Kyoto, et légume de Kyoto (« 京都府 舞鶴市 », « 京野菜 ») ; Sow Diverse le dit variété ancienne japonaise de Kyoto (« traditional Japanese heirloom sweet pepper from Kyoto »)"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Manganji, Kyoto"
+      },
+      "refCity": "Kyoto",
+      "zone": 2,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "La page japonaise de Wikipédia donne aussi le nom local « 万願寺甘唐 » et dit la variété désignée « ブランド京野菜 » ; le nom commercial « 万願寺甘とう » est enregistré à la protection des indications géographiques (« 地理的表示保護制度 »). Baker Creek écrit « Capsicum annuum » ; Sow Diverse écrit « Scientific Name: Capsicum annuum » et ajoute que ses graines sont cultivées et récoltées en amateur à Cork, en Irlande. Aucune SHU. Les avis de jardiniers de la page Baker Creek ne sont pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/manganji-pepper",
+        "seen": "2026-11-21",
+        "bestsellerRank": 29
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Manganji Sweet Pepper Seeds (Baker Creek Heirloom Seeds)",
+      "url": "https://www.rareseeds.com/pepper-sweet-manganji",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Manganji Pepper (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/manganji-pepper",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "万願寺とうがらし (Wikipédia en japonais)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E9%A1%98%E5%AF%BA%E3%81%A8%E3%81%86%E3%81%8C%E3%82%89%E3%81%97",
+      "supports": [
+        "aliases",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

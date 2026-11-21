@@ -6602,19 +6602,10 @@
     },
     "locopica-group-a-pheno-d3": {
       "name": "Locopica Group A Pheno D3",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "locopica-group-a-pheno-d3-1": {
-      "name": "Locopica Group A Pheno D3 1",
-      "aliases": [],
-      "folder": true,
-      "priority": 3
-    },
-    "locopica-group-a-pheno-d3-3": {
-      "name": "Locopica Group A Pheno D3 3",
-      "aliases": [],
+      "aliases": [
+        "locopica-group-a-pheno-d3-1",
+        "locopica-group-a-pheno-d3-3"
+      ],
       "folder": true,
       "priority": 3
     },
@@ -6717,14 +6708,6 @@
       "folder": true,
       "priority": 3
     },
-    "magma-conico-variegata": {
-      "name": "Magma Conico Variegata",
-      "aliases": [
-        "magma-conico-variegata-f4"
-      ],
-      "folder": true,
-      "priority": 3
-    },
     "magma-pimenta-tiger-aispes-smooth": {
       "name": "Magma Pimenta Tiger Aispes Smooth",
       "aliases": [
@@ -6736,7 +6719,9 @@
     "magma-rotondo-variegata": {
       "name": "Magma Rotondo Variegata",
       "aliases": [
-        "magma-rotondo-variegata-f4"
+        "magma-rotondo-variegata-f4",
+        "magma-conico-variegata",
+        "magma-conico-variegata-f4"
       ],
       "folder": true,
       "priority": 3

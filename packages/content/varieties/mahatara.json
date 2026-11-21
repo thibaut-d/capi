@@ -1,0 +1,113 @@
+{
+  "id": "mahatara",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mahatara Orange",
+    "en": "Mahatara Orange"
+  },
+  "subtitle": {
+    "fr": "Un chinense orange rangé par Peperhof parmi les piments forts, annoncé à 400 000 – 800 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment de l'espèce Capsicum chinense, de couleur orange, que Peperhof range parmi les piments forts (Peperhof : « Capsicum chinense », « Oranje », « Heet »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Mahatara"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 800 000 SHU chez Peperhof (« 400,000 – 800,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange (Peperhof : « Oranje »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Peperhof"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof n'a pas de texte, seulement la fiche technique : « Soort Capsicum chinense », « Kleur Oranje », « Scoville (SHU) 400,000 – 800,000 », catégorie « Heet », rubrique « Hitte » : « Heet », et la rubrique de hauteur « Standaard (-1 meter) », soit moins d'un mètre selon la page, sans plage de hauteur. Fiche pauvre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-mahatara-orange/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mahatara Orange (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-mahatara-orange/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

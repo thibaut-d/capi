@@ -1,0 +1,111 @@
+{
+  "id": "loran",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Loran",
+    "en": "Loran"
+  },
+  "subtitle": {
+    "fr": "Un poivron changeant du violet à l'orange puis au rouge, aux fruits carrés à paroi épaisse, doux et sucré"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un poivron au jeu de couleurs inhabituel, du violet à l'orange puis au rouge, aux fruits carrés à paroi épaisse et au goût doux et sucré (Bjarne's : « flotte farveskift fra lilla → orange → rød », « firkantede og tykvæggede », « mild, sød smag »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Peberfrugt Loran",
+    "Peberfrugt - Loran C.Annuum"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte et productive (Bjarne's : « Planten er kompakt og produktiv »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet à l'orange puis au rouge (Bjarne's : « fra lilla → orange → rød »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits grands, carrés, à paroi épaisse et croquante, d'environ 190 g, à la paroi de 7 à 8 mm (Bjarne's : « store, firkantede og tykvæggede », « Tykkødede og sprøde », « ca. 190 g », « 7–8 mm væg »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût doux et sucré (Bjarne's : « Mild og sød smag »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range la page sous « Peberfrugt » et écrit « C.Annuum » dans le titre. Ses blocs de semis, de culture, de récolte et d'emploi sont des gabarits, non repris. Aucune SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/peberfrugt-loran-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Peberfrugt - Loran C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/peberfrugt-loran-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

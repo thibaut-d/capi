@@ -1,0 +1,141 @@
+{
+  "id": "magic-mick",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Magic Mick",
+    "en": "Magic Mick"
+  },
+  "subtitle": {
+    "fr": "Un habanero à maturité précoce et à fort rendement, aux fruits très forts à l'odeur agréable, creusés de sillons profonds"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Un habanero à maturité précoce et à fort rendement, qui donne des fruits très forts à l'odeur agréable, creusés de profonds sillons longitudinaux (Sea Spring Seeds : « early maturing, heavy yielding habanero », « nice smelling, very hot fruit », « deep longitudinal grooves »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "Environ 146 000 SHU chez Sea Spring Seeds (« approx. 146,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants de hauteur moyenne, très étalés (Sea Spring Seeds : « medium tall plants », « very spreading »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune doré en mûrissant selon le texte de la page (« change from green to golden yellow as they mature ») ; orange doré selon son en-tête (« ripen to a golden orange »)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2,8 cm de diamètre (Sea Spring Seeds : « about 2.8cm in diameter »)"
+      },
+      "range": [
+        2.8,
+        2.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre, non longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits vaguement en bloc à coniques, à la chair assez épaisse pour leur taille, marqués de sillons longitudinaux profonds (Sea Spring Seeds : « vaguely blocky to cone-shaped », « quite thick-fleshed for their size », « deep longitudinal grooves »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds range la page sous « habaneros » avec l'étiquette « Scotch bonnet » et écrit « Capsicum chinense ». Elle dit que les plants peuvent dépasser un mètre de large (« over a metre wide ») et se cultivent en pleine terre ou en pots de 7,5 à 15 litres."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/magic-mick/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        146000,
+        146000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            146000,
+            146000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Magic Mick (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/magic-mick/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "lord-ruthvendo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Lord Ruthvendo",
+    "en": "Lord Ruthvendo"
+  },
+  "subtitle": {
+    "fr": "Un chinense très ridé conçu par Drax Pepper, nommé d'après le personnage du vampire"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété conçue par Drax Pepper, dont le nom s'inspire du personnage imaginaire du célèbre récit du vampire, au fruit très ridé (DiavoloPiccante : « Varietà ideata da Drax pepper », « il nome si ispira al personaggio immaginario », « Frutto molto rugoso »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Lord Ruthvendo"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 SHU chez DiavoloPiccante (« 900.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Un fruit très ridé (DiavoloPiccante : « Frutto molto rugoso »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Drax Pepper (DiavoloPiccante : « Varietà ideata da Drax pepper »)"
+    },
+    "nameOrigin": {
+      "fr": "Le nom s'inspire du personnage imaginaire, figure principale du célèbre récit du vampire (DiavoloPiccante : « il nome si ispira al personaggio immaginario »)"
+    },
+    "origin": {
+      "fr": "Conçue par Drax Pepper (DiavoloPiccante : « Varietà ideata da Drax pepper ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de DiavoloPiccante tient en trois phrases et renvoie à une vidéo (« guarda il video »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1090-semi-lord-ruthvendo.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            900000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Lord Ruthvendo (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1090-semi-lord-ruthvendo.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

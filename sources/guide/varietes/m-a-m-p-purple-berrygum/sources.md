@@ -10,6 +10,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
   · Droits : **inspiration seule (© CoqHot)**
   · Pages : « Identité », « Histoire », « Le fruit »
   · Ce qu'on y prend : « developed in Italy by Enrico Lai from Mojo chili peppers » ; « small and round, typically measuring between 2 and 3 cm » ; « green to cream, with purple hues appearing on the sun-exposed parts » ; « fruity and slightly floral flavor, with citrus notes ».
+  · Relue le 2026-11-21 (page française actuelle) : fiche technique « Échelle de Scoville : 1'000'000 – 1'200'000 SHU », « Explosif », « Taille des plants : 50 à 70 cm », « Pays d'origine : Italie » ; texte « chaleur modérée », « entre 2 et 3 cm de diamètre ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [M.A.M.P. Purple BerryGum](https://www.coqhot.com/shop/m-a-m-p-purple-berrygum/) — CoqHot, France, fiche semence

@@ -1,0 +1,162 @@
+{
+  "id": "m-a-m-p-purple-berrygum",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "M.A.M.P. Purple BerryGum",
+    "en": "M.A.M.P. Purple BerryGum"
+  },
+  "subtitle": {
+    "fr": "Un chinense italien d'Enrico Lai, issu de piments Mojo, aux petits fruits ronds crème couverts de violet"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété relativement récente, créée en Italie par Enrico Lai à partir de piments Mojo, aux fruits ronds qui passent du vert au crème, couverts de violet sur les parties exposées au soleil (CoqHot : « créé en Italie par Enrico Lai à partir de piments Mojo », « du vert au crème se couvrant de violet sur les parties exposées au soleil »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 200 000 SHU à la fiche de CoqHot (« Échelle de Scoville : 1'000'000 – 1'200'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot écrit aussi, dans son texte, une chaleur modérée (« accompagnées d'une chaleur modérée »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 50 à 70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert pâle au crème, qui se couvre de violet sur les parties exposées au soleil ; la fiche technique de CoqHot dit « Crème et violet » pour les fruits mûrs (« Crème et violet », « Vert pâle »)"
+      },
+      "tags": [
+        "purple",
+        "white"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Généralement 2 à 3 cm de diamètre (CoqHot : « entre 2 et 3 cm de diamètre »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre, non longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits et ronds, à la peau lisse et brillante (CoqHot : « petits, ronds », « lisse et brillante »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et légèrement florale, avec des notes d'agrumes ; une chair juteuse et savoureuse (CoqHot : « fruitée et légèrement florale », « juteuse et savoureuse »)"
+      },
+      "tags": [
+        "fruity",
+        "floral",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Enrico Lai (CoqHot : « créé en Italie par Enrico Lai »)"
+    },
+    "origin": {
+      "fr": "Italie : créé par Enrico Lai à partir de piments Mojo (CoqHot : « créé en Italie par Enrico Lai à partir de piments Mojo », « Pays d'origine : Italie »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot donne « Capsicum chinense » et la plante robuste et productive, aux feuilles vert foncé (« robuste et productive »). Chaleur : « 1'000'000 – 1'200'000 SHU » selon la fiche technique de CoqHot ; « chaleur modérée » selon son texte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/m-a-m-p-purple-berrygum/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            1000000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "M.A.M.P. Purple BerryGum (CoqHot)",
+      "url": "https://www.coqhot.com/shop/m-a-m-p-purple-berrygum/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

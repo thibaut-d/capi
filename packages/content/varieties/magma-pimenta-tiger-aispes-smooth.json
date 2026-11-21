@@ -1,0 +1,170 @@
+{
+  "id": "magma-pimenta-tiger-aispes-smooth",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Magma (Pimenta Tiger AISPES) Smooth",
+    "en": "Magma (Pimenta Tiger AISPES) Smooth"
+  },
+  "subtitle": {
+    "fr": "Un chinense issu de graines du cultivar Magma (Pimenta Tiger AISPES), fruits noirs puis pêche et violet clair, très aromatiques, F4"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un cultivar détaché des graines d'origine du cultivar Magma (Pimenta Tiger AISPES), échappé trop tôt en culture ; Gorol ne sait pas si c'était un phénotype ou une plante hybride non voulue, mais les fruits étaient beaux et goûteux, les rendements élevés, et il en lance aujourd'hui la génération F4 (Gorol : « Kultivar se odštěpil od původních semen kultivaru Magma (Pimenta Tiger AISPES) », « unikl do kultivace předčasně », « Letošním rokem tak poprvé vypouštíme do světa semena pro rostliny F4 generace »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Magma Smooth",
+    "Magma (Pimenta Tiger AISPES) Smooth F4"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 500 000 SHU chez Gorol, à l'en-tête et dans le texte, donné comme une estimation (« 400.000 - 500.000 », « odhadem okolo 400-500 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt moyen, aux branches en général très denses, qui porte beaucoup de fruits venant un à un ; les tiges noires et les feuilles sombres le rendent très décoratif (Gorol : « Spíše střední keř », « velmi hustě větvené », « velmi dekorativně působící keře »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord noirs, puis une combinaison de pêche et de violet clair à maturité (Gorol : « Zprvu jsou černé », « broskvové a světle fialové barvy »)"
+      },
+      "tags": [
+        "peach",
+        "purple"
+      ],
+      "sequence": [
+        "black"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 à 9 cm de long pour 2 à 3 cm de diamètre (Gorol : « okolo 6-9 cm a průměru okolo 2-3 cm »)"
+      },
+      "range": [
+        6,
+        9
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, en forme de tonneau et légèrement ridés (Gorol : « Podlouhlé, soudečkovité a lehce pomačkané »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits très aromatiques, qui sentent le fruit exotique, au goût épicé et fruité (Gorol : « velmi aromatické, voní po exotickém ovoci », « kořeněnou ovocnou chuť »)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Détaché des graines d'origine du cultivar Magma (Pimenta Tiger AISPES), que Gorol cultivait pour la première fois trois ans plus tôt (Gorol : « Kultivar se odštěpil od původních semen kultivaru Magma (Pimenta Tiger AISPES) »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit le cultivar d'origine instable (« nestabilní kultivar »), celui-ci hybride, aux caractères déjà relativement stables, des écarts restant possibles (« hybridní kultivar », « relativně stabilní znaky »). Il nomme l'espèce « Capsicum chinense »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/magma-smooth",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F4"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            400000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Magma (Pimenta Tiger AISPES) Smooth F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/magma-smooth",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

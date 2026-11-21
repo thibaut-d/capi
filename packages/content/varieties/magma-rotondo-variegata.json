@@ -1,0 +1,172 @@
+{
+  "id": "magma-rotondo-variegata",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Magma Rotondo Variegata",
+    "en": "Magma Rotondo Variegata"
+  },
+  "subtitle": {
+    "fr": "Un annuum panaché de Gorol, venu de graines italiennes de Magma Rotondo, en phénotypes à fruits ronds ou coniques, F4"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variété issue de graines de Magma Rotondo reçues d'Italie : une plante F2 aux feuilles nettement panachées a donné la variété, puis la génération F3 a livré trois phénotypes, Rotondo (fruits ronds), Conico (fruits coniques) et Alongado (fruits allongés) Variegata, tous aux feuilles et aux fruits panachés (Gorol : « Odrůda pochází ze semen Magma Rotondo, které jsme obdrželi z Itálie », « 3 fenotypům », « Všechny rostliny, které jsmě pěstovali, měly panašované listy a plody »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Magma Rotondo Variegata F4",
+    "Magma Conico Variegata F4"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête des deux pages de Gorol (« 50.000 - 100.000 ») ; le texte dit « okolo 100 tisíc SHU » pour Rotondo et « 60-100 tisíc SHU » pour Conico, moins que la génération précédente"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « Nízký keřík dorůstající okolo 30 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un petit buisson bas ; les feuilles, vert foncé à panachures blanches et violettes, sont très décoratives, et Gorol conseille d'étêter la tige principale pour une panachure plus intense, les branches latérales étant plus mosaïquées (Gorol : « Nízký keřík », « velmi dekorativní »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rotondo : violets à noirs, puis orange rayé de vert ou de violet, puis rouge rayé de vert ; Conico : violets rayés de vert, puis rouge rayé de vert ; quelques jours après, uniformément rouges (Gorol : « Po pár dnech jsou plody jednolitě červené », « fialové se zelenými pruhy »)"
+      },
+      "tags": [
+        "red",
+        "purple"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds pour Rotondo, d'environ 2 cm de diamètre ; coniques pour Conico, de 2 à 3 cm de long et 1,5 à 2 cm de diamètre (Gorol : « Kulaté », « okolo 2 cm v průměru », « Kuželovité », « asi 2-3 cm dlouhé a 1,5-2 cm v průměru »)"
+      },
+      "tags": [
+        "round",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût plutôt sucré, légèrement épicé, à l'arôme typique de l'espèce annuum (Gorol : « Chuť je spíše sladká, mírně kořeněná »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Gorol : graines de Magma Rotondo reçues d'Italie ; une plante F2 aux feuilles panachées cultivée l'année précédente, puis la génération F3 de l'année suivante (Gorol : « Odrůda pochází ze semen Magma Rotondo, které jsme obdrželi z Itálie »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Magma Conico Variegata",
+      "color": "red",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol dit supposer le caractère panaché déjà stable et les générations suivantes ne différant plus que par la forme et la couleur des fruits, et le cultivar relativement stable, avec des écarts possibles (« Předpokládáme proto, že tento znak je již stabilní », « relativně stabilní »). Il nomme l'espèce « Capsicum annuum s. l. », au sens large, population hybride (« sensu lato »). Deux pages de Gorol, au même texte d'origine, au même en-tête et à la même plante : la fiche réunit Rotondo et Conico, que la page dit deux phénotypes de la même F3 ; le troisième, Alongado, n'a pas de page ici."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/magma-rotondo-variegata-f4",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F4"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Magma Rotondo Variegata F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/magma-rotondo-variegata-f4",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Magma Conico Variegata F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/magma-conico-variegata-f4",
+      "supports": [
+        "aliases",
+        "fruit",
+        "forms",
+        "closing"
+      ]
+    }
+  ]
+}

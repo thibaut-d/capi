@@ -1,0 +1,147 @@
+{
+  "id": "macarena",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Macarena",
+    "en": "Macarena"
+  },
+  "subtitle": {
+    "fr": "Une variété domestique créée à Parme par Mario Dadomo, aux fruits en pointe de lance, du vert au noir brillant puis au rouge sombre"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété domestique créée en Italie par Mario Dadomo, dans l'exploitation expérimentale Stuard de Parme, aux fruits à la forme aérodynamique qui rappelle la pointe d'une lance (DiavoloPiccante : « varietà domestica creata in Italia dal Sig. Mario Dadomo », « azienda agraria sperimentale Stuard di Parma », « la punta di una lancia »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Macarena"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 SHU chez DiavoloPiccante (« 50.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert d'abord, puis noir brillant, puis rouge sombre à pleine maturité (DiavoloPiccante : « bellissimo nero lucido », « rosso cupo »)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": [
+        "green",
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme aérodynamique, qui rappelle la pointe d'une lance (DiavoloPiccante : « forma aerodinamica », « la punta di una lancia »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Mario Dadomo (DiavoloPiccante : « creata in Italia dal Sig. Mario Dadomo »)"
+    },
+    "origin": {
+      "fr": "Italie : créée par Mario Dadomo dans l'exploitation expérimentale Stuard, à Parme (DiavoloPiccante : « azienda agraria sperimentale Stuard di Parma »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Macarena Penis",
+      "color": "red",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "DiavoloPiccante dit que la plante peut atteindre 80 cm (« può raggiungere 80 CM di altezza ») et les piments 2,5 à 3 cm de hauteur (« 2.5 – 3 cm di altezza ») : des plafonds, non des mesures. Il dit la plante très résistante, au tronc et aux branches flexibles qui tiennent au vent et aux averses (« resistente al vento e perfino acquazzoni »), conseillée comme plante ornementale. La variante « Macarena Penis », vendue sur une seconde page, est dite « variante a forma di pene » de la « Macarena » : plante qui peut atteindre 60 cm (« può raggiungere 60 CM »), un plafond, feuilles d'un vert plus clair, fleurs blanches, fruits vert puis rouge bordeaux, étiquetée « F1 » ; la forme de base a des fleurs blanches à légère nuance violacée et des fruits verts, noirs, puis rouge sombre. L'espèce n'est pas nommée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/219-semi-macarena.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        50000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Macarena (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/219-semi-macarena.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Semi Macarena Penis (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1001-semi-macarena-penis.html",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    }
+  ]
+}
