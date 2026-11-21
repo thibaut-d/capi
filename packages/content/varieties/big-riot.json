@@ -1,0 +1,120 @@
+{
+  "id": "big-riot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Riot",
+    "en": "Big Riot"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Big Black Mama et de 7 Pot Bubblegum, vendu en F3 (page de la forme Chocolate)"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Big Black Mama et de 7 Pot Bubblegum, aux fruits de grande taille, pas encore stable (DiavoloPiccante : « incrociando il Big Black Mama e BubbleGum 7 Pot », « Frutto di grande dimensioni », « ancora non è stabile »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "big-black-mama",
+    "7-pot-bubblegum"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "950 000 SHU annoncés par DiavoloPiccante (« 950.000 SHU »), page de la forme Chocolate"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré (page de la forme Chocolate)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Fruit de grande taille, pouvant donner des fruits au calice coloré, trait connu de son parent 7 Pot Bubblegum (DiavoloPiccante : « Frutto di grande dimensioni », « potrebbe dare anche frutti con il calice colorato »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Big Black Mama et de 7 Pot Bubblegum (DiavoloPiccante : « ottenuto incrociando il Big Black Mama e BubbleGum 7 Pot ») ; obtenteur non dit"
+    }
+  },
+  "forms": [
+    {
+      "name": "Big Riot Chocolate",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "DiavoloPiccante vend la plante sous « Semi Big Riot chocolate », annoncée « F3 », et prévient qu'elle n'est pas encore stable. Sa page, seule lue, porte un avis de client (« QUESTO peperoncino è esplosivoooo ») sans description de la plante. Aucune hauteur, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/816-semi-big-riot-chocolate.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F3"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        950000,
+        950000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            950000,
+            950000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Big Riot chocolate (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/816-semi-big-riot-chocolate.html",
+      "supports": [
+        "highlights",
+        "forms",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

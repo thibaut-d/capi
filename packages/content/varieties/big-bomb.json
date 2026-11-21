@@ -1,0 +1,152 @@
+{
+  "id": "big-bomb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Bomb",
+    "en": "Big Bomb"
+  },
+  "subtitle": {
+    "fr": "Un piment cerise précoce et compact, aux gros fruits ronds à parois épaisses"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Une variété précoce et productive, de plantes compactes, aux gros piments ronds de type cerise (South Devon Chilli Farm : « early and productive variety », « compact plants », « large, round, cherry-style chilli peppers »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 4 000 SHU annoncés par South Devon Chilli Farm : « 2,000 - 4,000 Scoville heat units » sous le titre, « around 1,000–2,000 Scoville Heat Units » dans les informations"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés, qui se contredisent sur la même page : « Medium » et 2 000 – 4 000 SHU sous le titre, « Mild heat » et 1 000 – 2 000 SHU dans les informations"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "South Devon Chilli Farm : « grow to around 40cm tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (South Devon Chilli Farm : « ripening from green to bright red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros fruits ronds de type cerise, qui peuvent atteindre 5 cm de large, à parois épaisses (South Devon Chilli Farm : « large, round, cherry-style chilli peppers up to 5cm wide », « thick-walled fruits »)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un piquant doux (South Devon Chilli Farm : « mild heat »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "À farcir de fromage, en bocal, rôti, ou ajouté aux plats (South Devon Chilli Farm : « stuffing with cheese, pickling, roasting or adding to dishes »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (South Devon Chilli Farm)"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm, seule page lue, dit la plante bonne en pots, bacs, serre ou coin ensoleillé du jardin. Elle donne aussi un nombre de jours depuis le rempotage (« from potting-on »), du même modèle que ses autres pages, non repris. Espèce non nommée par la page. Le fil Big Bomb Cherry Hybrid Pepper? de The Hot Pepper, refusé à la lecture (403), n'a pas pu être ouvert."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/big-bomb",
+        "seen": "2026-11-21",
+        "bestsellerRank": 21
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        1000,
+        4000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000,
+            4000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Big Bomb Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/big-bomb",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

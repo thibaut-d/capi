@@ -1,0 +1,123 @@
+{
+  "id": "bella-pianta",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bella Pianta",
+    "en": "Bella Pianta"
+  },
+  "subtitle": {
+    "fr": "Un chinense F1 aux nuances noires, violettes et vertes, aux fruits rouges rappelant le Bhut Jolokia"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "La plus belle plante de piment de la saison 2020 selon DiavoloPiccante, aux nuances noires, violettes et vertes (DiavoloPiccante : « la pianta di peperoncino più bella della stagione 2020 », « Sfumature Nere, viola, verde chiaro e scuro »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "850 000 SHU annoncés par DiavoloPiccante (« 850.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouges, peut-être un peu plus clairs que ceux du Bhut Jolokia (DiavoloPiccante : « I frutti sono rossi », « forse sono leggermente più chiari »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits qui rappellent le Bhut Jolokia par la forme (DiavoloPiccante : « ricordano il Bhut jolokia come forma »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût et un piquant qui rappellent ceux du Bhut Jolokia (DiavoloPiccante : « come forma, sapore e piccantezza »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits ; le nom vient de la beauté de la plante (DiavoloPiccante : « il nome si ispira proprio alle caratteristiche di questa pianta ovvero è una bella pianta »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de DiavoloPiccante, seule lue, annonce la variété « F1 » avec l'espèce C. chinense et ne donne ni hauteur, ni jours à maturité."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1093-semi-bella-pianta.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        850000,
+        850000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            850000,
+            850000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi bella pianta (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1093-semi-bella-pianta.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

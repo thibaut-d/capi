@@ -1,0 +1,148 @@
+{
+  "id": "bbm-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBM x Scorpion",
+    "en": "BBM x Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Big Black Mama et de Trinidad Scorpion, annoncé extrêmement fort"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement d'un Big Black Mama et d'un Trinidad Scorpion, annoncé à 1 400 000 – 2 200 000 SHU (Peperhof : « Kruising tussen een Big Black Mama en Trinidad Scorpion peperplant », « 1.400.000 – 2.200.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "big-black-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 2 200 000 SHU annoncés par Peperhof (« 1.400.000 – 2.200.000 »), pour la forme rouge comme pour la forme Chocolate"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, très large"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; « +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge pour la forme « BBM x Scorpion Red » (Peperhof : « Kleur Rood »), brun pour la forme « BBM x Scorpion Chocolate » (« Kleur Bruin »)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Big Black Mama et d'un Trinidad Scorpion (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "forms": [
+    {
+      "name": "BBM x Scorpion Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Les deux pages de Peperhof, « BBM x Scorpion Red » et « BBM x Scorpion Chocolate », disent le même croisement, la même espèce Capsicum chinense, le même chiffre de SHU et une grande plante ; seule la couleur change. Aucune description, aucun goût, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bbm-x-scorpion-red/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1400000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBM x Scorpion Red (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bbm-x-scorpion-red/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "BBM x Scorpion Chocolate (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bbm-scorpion-chocolate/",
+      "supports": [
+        "forms",
+        "fruit",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

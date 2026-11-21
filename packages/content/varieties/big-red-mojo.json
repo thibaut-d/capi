@@ -1,0 +1,136 @@
+{
+  "id": "big-red-mojo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Red Mojo",
+    "en": "Big Red Mojo"
+  },
+  "subtitle": {
+    "fr": "Un chinense superhot rouge intense, à grands fruits bosselés, issu d'un croisement fortuit dont Big Black Mama est la mère"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Une chili rouge intense, rejeton d'un croisement accidentel où le Big Black Mama est la mère, annoncée à 800 000 – 1 000 000 SHU (ChiliLovers : « intensiv röd färg », « oavsiktlig korning där Big Black Mama är modern »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "big-black-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU annoncés par ChiliLovers (« Ca 800 000–1 000 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que ChiliLovers écrit « Uppskattad » (estimé)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (ChiliLovers : « Grön → Röd », « mognar från grön till djupt röd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Grands fruits bosselés (ChiliLovers : « stora, buckliga frukter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité et plein, avec une brûlure qui prend vite le dessus (ChiliLovers : « Smaken är fruktig med fyllighet », « brännande hetta som snabbt tar över »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur brûlante qui prend vite le dessus (ChiliLovers : « brännande hetta som snabbt tar över »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement fortuit dont le Big Black Mama est la mère, selon ChiliLovers (« oavsiktlig korning där Big Black Mama är modern ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers, seule page lue, se contredit sur l'origine : « selektiv korsning » (croisement sélectif) et croisement fortuit au même texte. Elle dit la plante haute, jusqu'à 130 cm (« upp till 130 cm »), qu'il vaut mieux cultiver en grand pot ou en serre, et soutenir les branches quand les fruits sont nombreux. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/big-red-mojo/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Big Red Mojo chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/big-red-mojo/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

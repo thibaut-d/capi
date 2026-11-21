@@ -1,0 +1,178 @@
+{
+  "id": "big-bang-caramel-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Big Bang Caramel Naga",
+    "en": "Big Bang Caramel Naga"
+  },
+  "subtitle": {
+    "fr": "Un naga caramel ridé du Bangladesh, au goût fruité et épicé"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un naga du Bangladesh, aux fruits ronds très ridés qui mûrissent en un beau caramel (Gorol : « Tento kultivar pochází z Bangladéše », « zakulacené a s velmi zvrásněným povrchem », « nádherné karamelové barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU annoncés par Gorol (« 900.000 - 1.200.000 », « okolo 1 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 900 000 – 1 200 000 et le texte « okolo 1 milionu SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 0,9-1,2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « s průměrem okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne à haute, à la couronne très compacte (Gorol : « Středně vysoký až vyšší keř », « velmi kompaktní korunou »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis caramel (Gorol : « BARVA: karamelová », « Zprvu jsou zelené, následně zrají do nádherné karamelové barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long sur 4 à 6 cm de diamètre (Gorol : « okolo 5-7 cm délky », « průměru okolo 4-6 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, arrondis et très ridés (Gorol : « Robustní, zakulacené a s velmi zvrásněným povrchem »)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité et très épicé, doucereux, avec un arôme exotique terreux (Gorol : « ovocnou a velmi kořeněnou nasládlou chutí », « exotickým zemitým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bangladesh (Gorol : « Tento kultivar pochází z Bangladéše ») ; Gorol pense seulement que le nom n'a rien à voir avec le big bang et abrège « Big Bangladeshi Naga » (« Pouze se domníváme »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol, seule page lue, dit les fruits venant en grand nombre, seuls ou par deux, d'où des rendements élevés. La page ne donne ni jours à maturité ni obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/big-bang-naga-caramel",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Big Bang Caramel Naga (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/big-bang-naga-caramel",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

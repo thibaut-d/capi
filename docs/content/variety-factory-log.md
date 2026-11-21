@@ -4197,3 +4197,43 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 692 pages), E2E 121 / 122 au passage complet, navigation 14 / 14 relancée seule
 - Progression : 764 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 38 est complet
+
+## Lot 39 — 2026-11-21 — priorité 3
+
+- Fiches écrites (20) : bbm-scorpion, bell-boy, bell-of-lebanon, bella-pianta, belrubi, beni-highland, berbere-hot, besslers-cherry, bico-roxa, bido-tacana-pi543181, big-bang-caramel-naga, big-bomb, big-daddy, big-red-mojo, big-riot, bih-jolokia-light, bih-jolokia-sugar-rush, biker-billy-knight, billy-boy-douglah, billy-goat. Aucune écartée, aucune fusion de dossier
+- Doublons vérifiés : **bico-roxa** distinct de biquinho : Trade Winds Fruit la dit « a cross between the Biquinho and Pimenta Bode Roxa » (`related` biquinho) ; **bih-jolokia-light** posée en lineage variante de bhut-jolokia (Bjarne's : « modner dog ikke rød som de øvrige, men forbliver lysegrøn », « knap så stærk som den røde udgave » ; la fiche porte déjà le Bih Jolokia rouge de Bjarne's, la fiche parente existait et portait déjà `parent`) ; **bih-jolokia-sugar-rush** : croisement nommé de Gorol, fiche à part, `related` sugar-rush-peach et bhut-jolokia (Gorol écrit « Bih Jolokia ») ; **bbm-scorpion** : les deux pages Peperhof, Red et Chocolate, même croisement et mêmes SHU, une fiche avec la forme Chocolate (`related` big-black-mama) ; **big-riot** : forme Chocolate de DiavoloPiccante (`related` big-black-mama, 7-pot-bubblegum) ; **besslers-cherry** : « Besler's Cherry » de Mother Earth News et « Bessler's Cherry » de Bjarne's, même nom écrit de deux façons, une fiche ; **big-red-mojo** distinct d'aji-mojo (`related` big-black-mama, que ChiliLovers nomme) ; **billy-goat** : aucune page ne le relie au Bahamian Goat ni aux goat publiés ; **bell-boy** : aucun poivron publié de ce nom ; **bell-of-lebanon**, **bell-boy**, **big-daddy** : `bellPepper` vrai (poivrons doux)
+- Lignée posée (1 variante) : bih-jolokia-light → bhut-jolokia (pas de `parent` à ajouter, déjà posé). `related` : bico-roxa (biquinho), biker-billy-knight (bryans-blood, que Red Dragon nomme), bbm-scorpion, big-riot, big-red-mojo, bih-jolokia-sugar-rush comme ci-dessus
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot39/pages ; un script (tmp/lot39/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « go&ucirc;t » de la Ferme du Bois Taillis, titre de fil The Hot Pepper, deux citations traduites) ; fautes du lot 38 évitées : aucun « petit », « couvert », « station », « vinaigre » ajouté (bell-of-lebanon : « Mellemøsten » rendu Moyen-Orient ; besslers-cherry : « little round podded pepper » ; big-bomb : « pickling » rendu « en bocal » avec tag pickles) ; pays dits comme la page les dit (« aux États-Unis » non rencontré, Mother Earth News : Pennsylvanie et Nicaragua) ; aucun attribut de fiche pris pour la couleur du fruit (big-daddy : « color Purple » cité comme tel après la phrase « light lilac ») ; **texte entier des pages Peperhof lu**, pas seulement le tableau : bbm-scorpion, billy-goat n'ont rien de plus ; South Devon : « Harvest : about 100 days from potting-on » du même modèle que les autres pages du site, non repris (big-bomb) ; consignes de semis de Bjarne's (« Kort fortalt » de bell-of-lebanon : « Modningstid : Ca. 70–80 dage fra blomstring » non repris, base floraison) et de la Ferme du Bois Taillis non reprises ; alias publiés cherchés (findnames) pour bih, bico, satan : aucun nom traduit trouvé pour ces fiches
+- Pages d'une autre plante ou illisibles : King's Seeds pour bell-boy (403), The Hot Pepper pour big-bomb (403), Fatalii « Bico Roxa », Pepper Joe's et Trade Winds Fruit lues pour bico-roxa (Fatalii et Pepper Joe's ajoutés au marché, `tier` common valeur du validateur ; Trade Winds Fruit cité sans entrer au marché)
+- Notes d'axe : aucune des 20 fiches n'en a
+- Écarts entre les sources.md et les pages relues : bico-roxa (SHU 100 000 – 300 000 chez Chilibaron contre « 1,000-12,000 » chez Pepper Joe's, plage réunie 1 000 – 300 000, force 1,5 sur la borne basse de Pepper Joe's) ; big-bomb (2 000 – 4 000 sous le titre et 1 000 – 2 000 dans les informations de la même page : plage 1 000 – 4 000) ; belrubi (descriptif : pourpre presque noir, 12 cm et 25 g, légèrement piquant ; fiche technique : vert pâle puis rouge, 60 à 120 g, 0 SHU) ; big-red-mojo (« selektiv korsning » et croisement fortuit au même texte) ; bih-jolokia-sugar-rush (en-tête 700 000 – 900 000, texte « entre 0,5 et 1 million », plage 500 000 – 1 000 000)
+- Forces (toutes `basis` vendor, grade D) : bbm-scorpion 5, bella-pianta 4,5, belrubi 1, bico-roxa 1,5, big-bang-caramel-naga 4,5, big-bomb 1,5, big-red-mojo 4,5, big-riot 4,5, bih-jolokia-sugar-rush 4,5, billy-boy-douglah 5, billy-goat 3. Sans force (aucun SHU chiffré) : bell-boy, bell-of-lebanon, beni-highland, berbere-hot, besslers-cherry, bido-tacana-pi543181, big-daddy, bih-jolokia-light (« Styrke 10+ »), biker-billy-knight
+- Fiches pauvres : billy-goat, bbm-scorpion (tableaux Peperhof), billy-boy-douglah, beni-highland, berbere-hot, bido-tacana-pi543181, bih-jolokia-light (une page de Bjarne's), bella-pianta (une page DiavoloPiccante), big-daddy (une page Red Dragon)
+- Cas non tranchés : **big-bomb — `chili.species` « other »** et **bih-jolokia-sugar-rush — « other »** (South Devon ne nomme pas l'espèce ; Gorol : « Hybridní odrůdy » et croisement chinense × baccatum) · bico-roxa — plage de SHU très large entre deux vendeurs, quatre pages dont une (Trade Winds Fruit) hors marché · bih-jolokia-light — lineage variante d'après « den røde udgave » sans que la page nomme la fiche parente · besslers-cherry — Mother Earth News dit un piment « Small hot » alors que Bjarne's dit « Styrke 2 » ; hauteur 76 cm (« about 2 1/2 feet ») d'un plant de l'auteur, posée sans marquage d'estimation · belrubi — descriptif et fiche technique contradictoires · big-riot — `stability` selection génération F3 d'après « [F3] » · bell-boy — `stability` f1 d'après « Hybrid » de Sea Spring, sans « F1 » écrit
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : bico-roxa (quatre pages, SHU contradictoires), besslers-cherry (deux sources), bih-jolokia-light (lineage), bbm-scorpion et big-riot (forme versée), big-bomb et bih-jolokia-sugar-rush (espèce)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 791 sourcées, 1 634 estimées ; 3 906 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 732 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : aucun heredoc lancé ; **un `node -e "0"` inerte** (sans effet, par réflexe) ; aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot39/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot39/merge.mjs et post.mjs
+- Progression : 784 fiches publiées (764 + 20), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 39 — 2026-11-21 — lot entier, livré (20 fiches)
+
+- **18 FAITS NON SOURCÉS et 3 ERREURS sur 20 fiches** (lot 38 : 12 et 2). Gabarits de site repris
+  comme faits : « 0 SHU (piment doux) » de la Ferme du Bois Taillis (belrubi, force retirée) ; pot
+  de 7,5 à 10 litres et plants « top heavy » de Sea Spring (bell-boy) ; mots ajoutés ou trop
+  traduits (« proche » pour « nært beslægtet », « arbuste » pour « dwarf tree », « chair cireuse »
+  pour « waxy fruit », « britannique », « au vinaigre », « panaché » dit du fruit)
+- Liens retirés : lineage bih-jolokia-light → bhut-jolokia et related bhut-jolokia de
+  bih-jolokia-sugar-rush (les pages disent « Bih Jolokia » ou « den røde udgave », aucune source ne
+  relie ce nom au Bhut Jolokia)
+- bico-roxa : parents contradictoires dits (Biquinho × Bode Roxa selon Trade Winds Fruit ; Biquinho ×
+  Chupetinho selon Pepper Joe's ; « traditionelle brasilianische Sorte » selon Chilibaron) ; SHU 1 000
+  – 12 000 contre 100 000 – 300 000
+- besslers-cherry : « Besler's » (Mother Earth News) et « Bessler's » (Bjarne's) réunies sur le nom
+  seul, dit ; force non donnée par Mother Earth News
+- bell-boy : « Hybrid » sans « F1 » → stabilité inconnue
+- Aucun heredoc ; un « node -e "0" » inerte du rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 732 pages), E2E 122 / 122
+- Progression : 784 fiches publiées (20 de plus)
+- Arrêt : non ; le lot 39 est complet

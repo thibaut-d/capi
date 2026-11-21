@@ -1,0 +1,110 @@
+{
+  "id": "billy-goat",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Billy Goat",
+    "en": "Billy Goat"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge annoncé à 50 000 – 100 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense rouge, classé « Heet », à 50 000 – 100 000 SHU (Peperhof : « Capsicum chinense », « Rood », « 50.000 – 100.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Peperhof (« 50.000 – 100.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Kleur Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine, obtenteur et parenté non dits (Peperhof, tableau sans description)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante, par un simple tableau : Capsicum chinense, rouge, 50 000 – 100 000 SHU, plante « Standaard (-1 meter) », ce qui ne donne pas de hauteur chiffrée. Aucun goût, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-billy-goat/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Billy Goat (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-billy-goat/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

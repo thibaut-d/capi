@@ -1,0 +1,114 @@
+{
+  "id": "billy-boy-douglah",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Billy Boy Douglah",
+    "en": "Billy Boy Douglah"
+  },
+  "subtitle": {
+    "fr": "Un chinense très fort, autour de 2 millions de SHU, à la forme très variable"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense très fort, autour de 2 millions de SHU, dont la forme varie beaucoup d'un fruit à l'autre (Bjarne's : « omkring 2 millioner SHU », « Formen varierer meget fra frugt til frugt »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Environ 2 000 000 SHU annoncés par Bjarne's (« omkring 2 millioner SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, écrit « omkring » (environ)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Une forme qui varie beaucoup d'un fruit à l'autre (Bjarne's : « Formen varierer meget fra frugt til frugt »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Dans l'extrémité très forte (Bjarne's : « i den meget stærke ende »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's, seule page lue)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante, en trois phrases ; elle ne donne ni couleur, ni hauteur, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/billy-boy-douglah-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            2000000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Billy Boy Douglah - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/billy-boy-douglah-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

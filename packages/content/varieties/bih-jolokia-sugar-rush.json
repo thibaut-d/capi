@@ -1,0 +1,166 @@
+{
+  "id": "bih-jolokia-sugar-rush",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bih Jolokia x Sugar Rush Peach",
+    "en": "Bih Jolokia x Sugar Rush Peach"
+  },
+  "subtitle": {
+    "fr": "Un croisement interspécifique de Bih Jolokia et de Sugar Rush Peach, que Gorol décrit, « d'une certaine façon », comme un superhot au rendement d'aji (« superhot s výnosem ajin »)"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Bih Jolokia et de Sugar Rush Peach, entre C. chinense et C. baccatum, que Gorol décrit, « d'une certaine façon », comme un superhot au rendement d'aji (Gorol : « mezidruhového křížení mezi C. chinense a C. baccatum », « Svým způsobem », « superhot s výnosem ajin »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "sugar-rush-peach"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 – 1 000 000 SHU annoncés par Gorol : 700 000 – 900 000 à l'en-tête (« 700.000 - 900.000 »), en moyenne entre 0,5 et 1 million au texte (« v průměru », « mezi 0,5 a 1 milionem SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit la force variable selon la génétique de chaque plante (« Pálivost se liší dle genetiky jednotlivých rostlin »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5-2 metrů » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson plutôt haut, aux branches désordonnées, qui porte ses fruits en grappes de 2 à 3 (Gorol : « Spíše vysoký a chaoticky větvený keř », « v trsech po 2-3 kusech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange pâle (Gorol : « Zrají ze zelené do bledě oranžové barvy »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 à 12 cm de long sur environ 2 à 3 cm de diamètre (Gorol : « délky okolo 10-12 cm », « 2-3 cm v průměru »)"
+      },
+      "range": [
+        10,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, plutôt étroits, souvent terminés par une pointe marquée (Gorol : « Podlouhlé, spíše užší a často zakončené výraznou špičkou »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût épicé très intéressant, aux tons fruités (Gorol : « velmi zajímavou kořeněnou chuť s ovocnými tóny »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Bih Jolokia et de Sugar Rush Peach, qui n'a pour l'instant aucun autre nom (Gorol : « Odrůda vznikla křížením Bih Jolokia a Sugar Rush Peach », « nemá udělený jiný název »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « Hybridní odrůdy » à l'en-tête, sans espèce unique, et dit au texte le croisement entre C. chinense et C. baccatum. Les fruits viennent en grappes de 2 à 3, d'où de très beaux rendements. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bih-jolokia-x-sugar-rush-peach",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        500000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            500000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bih Jolokia x Sugar Rush Peach (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bih-jolokia-x-sugar-rush-peach",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

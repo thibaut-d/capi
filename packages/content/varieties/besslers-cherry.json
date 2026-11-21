@@ -1,0 +1,165 @@
+{
+  "id": "besslers-cherry",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Besler's Cherry",
+    "en": "Besler's Cherry"
+  },
+  "subtitle": {
+    "fr": "Un très ancien piment cerise, illustré en 1613, au port d'arbre nain"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un très ancien piment, que Basilius Besler a illustré dès 1613 sans l'avoir découvert ni appelé cerise (Mother Earth News : « did not discover this pepper, nor did he call it a cherry pepper », « earliest to illustrate it », « (1613) »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Bessler's Cherry"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        76,
+        76
+      ],
+      "note": {
+        "fr": "Mother Earth News : « about 2 1/2 feet tall », soit environ 76 cm"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un port d'arbre nain, avec un tronc ligneux et des tiges de fruits arquées (Mother Earth News : « similar to a dwarf tree », « woody trunk », « peculiarly arching stems »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Mother Earth News : « highly ornamental »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Fruits rouge brillant, cireux ; des sous-variétés à gousses jaune vif, blanc rayé de vert, ou blanc neige existent (Mother Earth News : « brilliant red, waxy fruit », « bright yellow pods »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 1/2 à 3/4 de pouce, soit 1,27 à 1,91 cm, la taille de la plupart des cerises sauvages (Mother Earth News : « ranging in size from 1/2 to 3/4 of an inch »)"
+      },
+      "range": [
+        1.27,
+        1.91
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits ronds, que Besler nommait « piper minimum siliguis rotundis », petit piment aux gousses rondes (Mother Earth News : « little round podded pepper »)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux et frais (Bjarne's : « sød og frisk i smagen »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Pas très fort, force 2 sur l'échelle de Bjarne's (Bjarne's : « ikke særlig stærk », « Styrke 2 »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Des plantes qui poussent fort et portent beaucoup de fruits (Bjarne's : « Kraftig voksende planter der sætter mange frugter »)"
+      }
+    },
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Très ornementale, cultivable en pot comme vivace (Mother Earth News : « highly ornamental », « cultivated as perennials in pots »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Doux et frais en bouche (Bjarne's : « sød og frisk i smagen »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "La souche de l'auteur descend de graines acquises dans les années 1860 par la famille Gompf, à Lititz en Pennsylvanie, venues de l'est du Nicaragua (Mother Earth News : « acquired in the 1860s by the Gompf family of Lititz », « eastern Nicaragua »)"
+    }
+  },
+  "closing": {
+    "fr": "Mother Earth News dit forts les petits piments cerise de ce type (« Small hot peppers of this type »), sans donner de force pour Besler's ; Bjarne's : « ikke særlig stærk », force 2. Mother Earth News dit la plante tardive, mûre tard dans la saison (« ripens late in the season »). Bjarne's écrit « Bessler's Cherry » et ne la relie pas à Basilius Besler ; les deux pages sont réunies sur le nom seul."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/besslers-cherry-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bessler's Cherry - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/besslers-cherry-c-annuum",
+      "supports": [
+        "aliases",
+        "taste",
+        "strengths",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Heirloom Peppers List : 'Besler's Cherry' Pepper (Mother Earth News)",
+      "url": "https://www.motherearthnews.com/organic-gardening/heirloom-pepper-varieties-zewz1309zpit/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "strengths",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

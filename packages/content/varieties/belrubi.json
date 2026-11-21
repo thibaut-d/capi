@@ -1,0 +1,120 @@
+{
+  "id": "belrubi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Belrubi",
+    "en": "Belrubi"
+  },
+  "subtitle": {
+    "fr": "Un piment espagnol très productif, qui se sèche pour un paprika"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une variété très productive venue d'Espagne, bonne séchée pour un excellent paprika (Ferme du Bois Taillis : « Variété très productive originaire d'Espagne », « excellent paprika »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Ferme du Bois Taillis : « 60 à 80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "« Rouge rubis » à l'en-tête, « pourpre presque noir à maturité » au descriptif, « Vert pâle → rouge brillant à maturité » à la fiche technique (Ferme du Bois Taillis : « Rouge rubis », « pourpre presque noir à maturité », « Vert pâle → rouge brillant à maturité »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs d'environ 12 cm et pesant 25 g au descriptif (« longs d'environs 12cm, pour un poids de 25g »), de forme allongée et de 60 à 120 g à la fiche technique (« allongée », « 60 à 120 g »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût proche de celui du poivron (Ferme du Bois Taillis : « proche de celui du poivron ») ; « excellent goût sucré » à la fiche technique (« Excellent goût sucré »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Adapté au séchage, pour un excellent paprika (Ferme du Bois Taillis : « Adapté au séchage, il fera un excellent paprika ») ; farci, grillé ou cru (« idéal farci, grillé ou cru »)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Espagne (Ferme du Bois Taillis : « originaire d'Espagne ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de la Ferme du Bois Taillis se contredit : fruits pourpre presque noir de 12 cm et 25 g au descriptif ; vert pâle puis rouge brillant, de 60 à 120 g, à la fiche technique. Sur le piquant, fiche technique : « 0 SHU (piment doux) », ligne identique sur d'autres pages du site ; en-tête : « Force 1 - très doux » ; descriptif : « légèrement piquant ». Les consignes de semis et le port de cette fiche, communs aux pages du site, ne sont pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20576492/piment-belrubi",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Belrubi (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20576492/piment-belrubi",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "market",
+        "chili.species"
+      ]
+    }
+  ]
+}
