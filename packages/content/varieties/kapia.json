@@ -1,0 +1,154 @@
+{
+  "id": "kapia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kapia",
+    "en": "Kapia"
+  },
+  "subtitle": {
+    "fr": "Un piment ancien de Turquie, aux fruits en corne à la chair épaisse, du vert au rouge, bon rôti ou mariné, selon Kokopelli et Sow Diverse"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété ancienne de Turquie, aux fruits en forme de corne, effilés, à la peau lisse un peu bosselée, du vert vif au rouge profond, à la chair épaisse et juteuse, qui révèlent toute leur saveur rôtis au four ou marinés (Sow Diverse : « heirloom variety from Turkey », « thick, juicy flesh » ; Kokopelli : « horn-shaped fruits », « oven-roasted or marinated »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kapya",
+    "Kapia Yag Biberi",
+    "Kapya Biber"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert vif au rouge profond à maturité (Sow Diverse : « vibrant green to a deep, rich red when ripe ») ; d'un beau rouge à maturité selon Kokopelli (« beautiful red color when ripe »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 10 à 15 cm de long selon Kokopelli (« 10 to 15 cm long »), de 16 à 18 cm de long et 5 à 6 cm de diamètre selon Sow Diverse (« 16 to 18 cm in length »)"
+      },
+      "range": [
+        10,
+        18
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Les deux vendeurs ne donnent pas les mêmes longueurs : la fiche réunit 10 à 15 cm (Kokopelli) et 16 à 18 cm (Sow Diverse) ; aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de corne, effilés, à l'extrémité pointue et à la peau lisse, un peu bosselée (Kokopelli : « horn-shaped fruits » ; Sow Diverse : « elongated, tapered peppers have a distinctive pointed end », « smooth, slightly bumpy skin »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sow Diverse : la saveur fraîche et herbacée du fruit vert, douce et un peu amère du fruit rouge (« fresh, grassy flavor of green Kapya peppers », « sweet, slightly bitter taste of red Kapya peppers »)"
+      },
+      "tags": [
+        "vegetal",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Kokopelli : révèle toute sa saveur rôti au four ou mariné (« oven-roasted or marinated »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Kokopelli : « traditional variety, originally from Turkey » ; Sow Diverse : « heirloom variety from Turkey ») ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Bulgarie, Balkans"
+      },
+      "refCity": "Plovdiv",
+      "zone": 4,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Kokopelli la range « Sweet / bell pepper Mid-season Pepper » (mi-saison) ; Sow Diverse la dit ancienne (« heirloom ») et ses graines produites et conservées à Cork, en Irlande, par un amateur, non certifiées pour un usage commercial (« not certified for commercial use »). Kokopelli la nomme « Kapia Yag Biberi » ; Sow Diverse la nomme « Kapya Pepper ». Aucun SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/kapya-biber-pepper",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.com/en/p/kapia-yag-biberi-sweet-bell-pepper-mid-season-pepper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kapya Pepper heirloom sweet pepper from Turkey (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/kapya-biber-pepper",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Kapia Yag Biberi (Kokopelli)",
+      "url": "https://kokopelli-semences.com/en/p/kapia-yag-biberi-sweet-bell-pepper-mid-season-pepper",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

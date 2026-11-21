@@ -1,0 +1,172 @@
+{
+  "id": "cubanelle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cubanelle",
+    "en": "Cubanelle"
+  },
+  "subtitle": {
+    "fr": "Un piment ancien, à frire ou à farcir, aux fruits coniques du vert-jaune au rouge, selon Graines et Bio"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Une variété ancienne très productive, idéale à frire ou à farcir, aux fruits en forme de cône à la peau fine, du vert-jaune au rouge-orangé, à la chair épaisse et douce, très employée dans les cuisines cubaine, dominicaine et portoricaine (Graines et Bio : « Variété ancienne très productive », « en forme de cône », « Sa chair épaisse et douce » ; Wikipédia : « criollo cooking and the cuisines of Cuba, the Dominican Republic and Puerto Rico »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cuban pepper",
+    "Ají cubanela"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "100 – 1 000 SHU donnés par Wikipédia (« Scoville scale 100 – 1,000 SHU »)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette d'encyclopédie, aucune mesure citée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert-jaune au rouge-orangé à maturité selon Graines et Bio (« du vert-jaune au rouge-orangé à maturité ») ; d'un vert jaunâtre clair quand il est immature, il devient rouge vif s'il mûrit, selon Wikipédia (« light, yellowish-green », « bright red »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "green",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 15 cm (Graines et Bio : « environ 15 cm »)"
+      },
+      "range": [
+        15,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur supposée, la page ne dit pas laquelle"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de cône (Graines et Bio : « en forme de cône ») ; plus allongés que ceux d'un poivron, à l'aspect un peu ridé, dit Wikipédia (« more elongated »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chair douce, à la saveur délicieuse (Graines et Bio : « Sa chair épaisse et douce a une saveur délicieuse incomparable »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Graines et Bio : idéal à frire, en bâtonnets passés dans la farine, l'œuf et la chapelure, ou à farcir (« idéale comme poivron à frire ou à farcir ») ; Wikipédia : l'un des principaux ingrédients du sofrito portoricain (« sofrito »)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Cuisines cubaine, dominicaine et portoricaine (Wikipédia : « criollo cooking and the cuisines of Cuba, the Dominican Republic and Puerto Rico »), la République dominicaine étant le principal exportateur du cultivar (« the main exporter of the cultivar ») ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Cuba, Italie"
+      },
+      "refCity": "La Havane",
+      "zone": 11,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Graines et Bio écrit « poivron rouge » dans son titre et vend 25 graines bio (« SACHET DE 25 GRAINES BIO »), et prévient de ne pas trop faire frire les fruits, qui deviendraient mous (« ne pas surfrire »). Wikipédia dit un « varietal of mild sweet pepper » de l'espèce Capsicum annuum, à la chair plus fine que celle des poivrons (« thinner flesh »), alors que Graines et Bio la dit épaisse."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-rouge-cubanelle",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        100,
+        1000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette publiée par Wikipédia, une encyclopédie qui ne vend pas la graine (« Scoville scale 100 – 1,000 SHU ») ; aucune mesure citée"
+      },
+      "vendorRanges": []
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Poivron rouge Cubanelle (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-rouge-cubanelle",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Cubanelle (Wikipédia, anglais)",
+      "url": "https://en.wikipedia.org/wiki/Cubanelle",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

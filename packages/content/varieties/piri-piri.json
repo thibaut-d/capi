@@ -24,7 +24,9 @@
   "aliases": [
     "Peri-peri",
     "Pili-pili",
-    "African Bird's Eye"
+    "African Bird's Eye",
+    "Jindungo",
+    "Gindungo"
   ],
   "related": [],
   "scores": {
@@ -90,7 +92,7 @@
         "fr": "Fort"
       },
       "why": {
-        "fr": "50 000 – 175 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux) ; 150 000 SHU selon la page « African Birds Eye » de Bjarne's"
+        "fr": "50 000 – 175 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux) ; 150 000 SHU selon la page « African Birds Eye » de Bjarne's ; 50 000 – 150 000 SHU à la Ferme du Bois Taillis (« Puissance : 50'000 a 150 000 SHU »)"
       },
       "grade": "D",
       "caveat": {
@@ -108,14 +110,20 @@
       "estimated": true,
       "basis": "vendor",
       "why": {
-        "fr": "Inferno Peppers annonce 80–120 cm ; aucune mesure indépendante"
+        "fr": "Inferno Peppers annonce 80–120 cm ; 60 à 100 cm selon la Ferme du Bois Taillis (« 60 à 100 cm ») ; aucune mesure indépendante"
       }
+    },
+    "habit": {
+      "text": {
+        "fr": "Port érigé, buissonnant, très productif, fruits dressés (Ferme du Bois Taillis : « Érigé, buissonnant, très productif ; nombreux petits fruits dressés »)"
+      },
+      "tag": "upright"
     }
   },
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert → rouge vif"
+        "fr": "Vert → rouge vif ; vert, orange puis rouge vif selon la Ferme du Bois Taillis (« Vert → orange → rouge vif »)"
       },
       "tags": [
         "red"
@@ -149,6 +157,14 @@
     }
   },
   "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur complexe et fruitée (Ferme du Bois Taillis : « saveur complexe et fruitée »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
     "sensation": {
       "text": {
         "fr": "Piquant franc, peu fruité selon un cultivateur"
@@ -156,13 +172,15 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces, marinades, poulet piri-piri, flocons"
+        "fr": "Sauces, marinades, poulet piri-piri, flocons ; en huile selon la Ferme du Bois Taillis (« les bouteilles d'huile pour les pizzas ») et Picantes.pt (« óleos, molhos e vinagres ») ; séché, entier ou en poudre selon Picantes.pt (« seco e adicionado inteiro ou em pó »)"
       },
       "tags": [
         "sauce",
         "cooked",
         "flakes",
-        "drying"
+        "drying",
+        "oil",
+        "powder"
       ]
     }
   },
@@ -171,8 +189,11 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone ; variété répandue dans les régions d'Asie du Sud et très utilisée dans la cuisine thaïlandaise selon la page « African Birds Eye » de Bjarne's."
+      "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone ; variété répandue dans les régions d'Asie du Sud et très utilisée dans la cuisine thaïlandaise selon la page « African Birds Eye » de Bjarne's. Angola selon la Ferme du Bois Taillis ; Angola et Mozambique selon Picantes.pt."
     }
+  },
+  "closing": {
+    "fr": "Force : 50 000 – 150 000 SHU (texte) ou 50 000 – 100 000 (fiche technique) selon la Ferme du Bois Taillis ; jusqu'à 200 000 selon Picantes.pt. Taille : 6 à 10 cm (texte du Bois Taillis), 2 – 4 cm (sa fiche technique), 1 à 3 cm selon Picantes.pt. Nom : Jindungo ou Gindungo, « sinónimo de piri-piri » selon Picantes.pt « em muitos casos » ; le Bois Taillis le dit aussi piment Thai ou piment oiseau ailleurs ; Reforma Agrária le nomme « Capsicum frutescens var. piri piri »."
   },
   "market": {
     "stability": "unknown",
@@ -245,6 +266,12 @@
         "url": "https://chillichumpseeds.com/s/cc-piri-piri/",
         "seen": "2026-09-22",
         "bestsellerRank": 4
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20556726/piment-jindungo",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -297,6 +324,13 @@
           "supplierId": "bjarnes",
           "range": [
             150000,
+            150000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            50000,
             150000
           ]
         }
@@ -426,6 +460,38 @@
         "identity.origin",
         "chili.species",
         "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Piment Jindungo (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20556726/piment-jindungo",
+      "supports": [
+        "market.suppliers",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity.origin",
+        "aliases",
+        "closing",
+        "chili.scovilleShu"
+      ]
+    },
+    {
+      "title": "Jindungo, 10 sementes (Picantes.pt)",
+      "url": "https://picantes.pt/pt/sementes/48-jindungo-10-sementes.html",
+      "supports": [
+        "taste.uses",
+        "identity.origin",
+        "aliases",
+        "closing"
+      ]
+    },
+    {
+      "title": "Jindungo (Capsicum frutescens var. piri piri) (Reforma Agrária)",
+      "url": "https://www.reformaagraria.pt/loja-agricola/8570/jindungo-capsicum-frutescens-var-piri-piri/",
+      "supports": [
+        "closing"
       ]
     }
   ],

@@ -1,0 +1,161 @@
+{
+  "id": "gabi-hot-wax",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Gabi Hot Wax",
+    "en": "Gabi Hot Wax"
+  },
+  "subtitle": {
+    "fr": "Un piment de type wax hongrois, productif même par temps frais, du jaune-vert au rouge, bon en pickles"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Un piment de type wax hongrois, extrêmement productif même dehors par temps frais, dont les fruits mûrissent du jaune-vert à l'orange puis au rouge, bons en pickles et qui se gardent très bien une fois cueillis (Carrick Seeds : « Hungarian wax-type pepper », « Great for pickling » ; Pepperseeds.eu : « extremely productive chili pepper, even outdoors in cool conditions », « keep very well once picked »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Pepperseeds.eu), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert citron au rouge selon Carrick Seeds (« Ripens from lime-green to red ») ; du jaune-vert à l'orange puis au rouge selon Pepperseeds.eu (« ripen from yellow-lime, to orange and then to red »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Un type wax hongrois (Carrick Seeds : « Hungarian wax-type pepper »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Au stade vert, une saveur proche de celle du pepperoncino (Pepperseeds.eu : « similar to that of Pepperoncini »)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Carrick Seeds : relativement douce, avec un peu de chaleur, surtout dans les graines (« relatively mild, but with a bit of heat (mostly in the seeds) ») ; Pepperseeds.eu : « mildly hot »"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Carrick Seeds : très bon pour les pickles (« Great for pickling ») ; Pepperseeds.eu : au stade vert, sauté en garniture de quesadillas ou presque n'importe quoi, et parfait pour faire de la poudre de paprika (« sautéed as a topping for quesadillas », « paprika powder »)"
+      },
+      "tags": [
+        "pickles",
+        "cooked",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        75,
+        75
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Pepperseeds.eu : « Harvest: 75 days after repotting » ; Peperzaden.nl : « Oogst: 75 dagen na het verpotten » ; les pages disent « repotting » et « verpotten » (rempotage), pris ici pour la plantation ; même chiffre sur deux pages du même vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Carrick Seeds, Pepperseeds.eu ni Peperzaden.nl ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Carrick Seeds dit la variété « quite productive even unwatered and in cooler weather » ; il la vend en sachets de 35 ou 140 graines (« 35 seeds », « 140 seeds »). Pepperseeds.eu dit qu'elle ressemble au Hungarian Hot Wax mais en 1,5 fois plus grande (« resembles the Hungarian Hot Wax chili pepper but is 1.5 times larger ») ; la fiche ne la relie pas à cette variété pour autant. Peperzaden.nl, en stock à la lecture, reprend le même texte en néerlandais, la range sous « Mildheet » (douceur) et vend 10 graines (« Aantal zaden : 10 »). Aucun SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperzaden",
+        "role": "reseller",
+        "url": "https://peperzaden.nl/gabi-hot-wax/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Gabi Hot Wax pepper (Carrick Seeds)",
+      "url": "https://carrickseeds.ca/shop/fruitveg/gabi-hot-wax-pepper/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    },
+    {
+      "title": "Gabi Hot Wax chili seeds (Pepperseeds.eu)",
+      "url": "https://pepperseeds.eu/gabi-hot-wax/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "closing"
+      ]
+    },
+    {
+      "title": "Gabi Hot Wax (Peperzaden.nl)",
+      "url": "https://peperzaden.nl/gabi-hot-wax/",
+      "supports": [
+        "traits.maturationDays",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

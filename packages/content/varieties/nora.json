@@ -1,0 +1,126 @@
+{
+  "id": "nora",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ñora",
+    "en": "Ñora"
+  },
+  "subtitle": {
+    "fr": "Le piment rond séché de Murcie et d'Alicante, dit bola, de saveur sucrée, base du romesco et de la paella, selon Wikipédia et Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment rond, rouge à maturité, qu'on laisse sécher au soleil, appelé bola à Alicante et à Murcie, de saveur sucrée, très employé dans la gastronomie du Levant espagnol et ingrédient clé de la sauce romesco et de la paella d'Alicante (Wikipédia : « forma redonda », « se deja secar al sol », « Tiene un sabor dulce », « muy utilizada en la gastronomía del Levante español » ; Bjarne's : « romesco », « Alicante paella »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Noras"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité (Wikipédia : « color rojo cuando está madura »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ronds (Wikipédia : « forma redonda »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur douce (Wikipédia : « Tiene un sabor dulce ») ; Bjarne's : une saveur excellente, qui convient à de nombreux plats de riz (« Dens fremragende smag er også velegnet til mange risretter »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Wikipédia : frite en accompagnement, et surtout pour le pimentón ; ingrédient caractéristique de la sauce romesco catalane (« la salsa romesco », « el pimentón ») ; Bjarne's : presque uniquement utilisée sèche (« næsten udelukkende bruges tørt »)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Alicante et Murcie, en Espagne, où elle s'est popularisée (Wikipédia : « Alicante y Murcia ») ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Murcie"
+      },
+      "refCity": "Murcia",
+      "zone": 13,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia écrit « Capsicum annuum » et dit la variété de petite taille (« pequeño tamaño ») ; à Carthagène on l'appelle « bolas secas ». Elle est séchée au soleil en grandes surfaces dans les champs (« se deja secar al sol en grandes superficies »). Bjarne's vend 10 graines (« 10 frø »), sous le titre « Noras - C. annuum », et la range sous « Capsicum annuum » et « Chilifrø - Milde » ; il dit ces fruits décoratifs, qu'on voit pendus dans les bars à tapas et sur les marchés (« dekorative peberfrugter »). Aucun SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/noras-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Noras - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/noras-c-annuum",
+      "supports": [
+        "highlights",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Ñora (Wikipédia, espagnol)",
+      "url": "https://es.wikipedia.org/wiki/%C3%91ora",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ]
+}

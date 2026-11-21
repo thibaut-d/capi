@@ -1,0 +1,121 @@
+{
+  "id": "canoncito-new-mexico",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Canoncito New Mexico",
+    "en": "Canoncito New Mexico"
+  },
+  "subtitle": {
+    "fr": "Une variété précoce adaptée aux régions fraîches ou de montagne, qui fleurit très tôt, aux fruits du vert au rouge, selon Kokopelli"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Une variété précoce, adaptée aux régions fraîches ou de montagne, qui fleurit très tôt dans la saison, dont les fruits de forme variable passent du vert au rouge et se préparent de plusieurs façons, séchés, rôtis ou farcis (Kokopelli : « early variety, adapted to cool or mountainous regions, flowers very early in the season », « vary in shape », « ripen from green to red », « dried, roasted, stuffed »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Kokopelli : « ripen from green to red »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 7 à 15 cm de long, de forme variable (Kokopelli : « Fruits vary in shape, from 7 to 15 cm long »)"
+      },
+      "range": [
+        7,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme variable d'un fruit à l'autre (Kokopelli : « Fruits vary in shape »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Kokopelli : peut se préparer de plusieurs façons, séché, rôti, farci ; se cueille vert ou mûr (« dried, roasted, stuffed », « picked green or ripe »)"
+      },
+      "tags": [
+        "drying",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Le nom renvoie à Cañoncito (Nouveau-Mexique) ; Kokopelli ne dit pas l'origine ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Cañoncito, Nouveau-Mexique"
+      },
+      "refCity": "Santa Fe",
+      "zone": 7,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Kokopelli écrit « Latin name : Capsicum annuum », « Precocity : early » et « Chilli strength : fort » (fort), sans chiffre de SHU, et titre la page « Canoncito New Mexico - Fort Early Pepper ». Il dit les piments cueillis verts ou mûrs, et vivaces si on les rentre en pot l'hiver (« grown as perennials »). Kokopelli : récolte 2 à 4 mois après le semis, piments cueillis verts ou mûrs (« Harvest: 2 to 4 months after sowing »). Sachet de 25 graines (« Bag of 25 seeds »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "kokopelli",
+        "role": "reseller",
+        "url": "https://kokopelli-semences.com/en/p/canoncito-new-mexico-fort-early-pepper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Canoncito New Mexico - Fort Early Pepper (Kokopelli)",
+      "url": "https://kokopelli-semences.com/en/p/canoncito-new-mexico-fort-early-pepper",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "mini-meanie",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mini Meanie",
+    "en": "Mini Meanie"
+  },
+  "subtitle": {
+    "fr": "Un piment à plant compact et aux fruits jaune soleil, pour pots, balcons et serres, selon South Devon Chilli Farm"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un plant compact qui donne en abondance des fruits jaune soleil, à récolter bien mûrs, adapté aux pots, patios, balcons, serres et rebords de fenêtre ensoleillés (South Devon Chilli Farm : « Compact plants producing an abundance of », « sunshine yellow fruits », « pots, patios, balconies, greenhouses and sunny windowsills »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "150 000 à 200 000 SHU chez South Devon Chilli Farm (« 150,000 to 200,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page écrit « Hot » en tête et « Very hot » au tableau"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts, adaptés aux pots, aux conteneurs, aux serres ou à un endroit ensoleillé et abrité du jardin (South Devon Chilli Farm : « compact chilli plants », « pots, containers, greenhouses or a sunny, sheltered spot in the garden »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune soleil à pleine maturité : on récolte quand les fruits sont de ce jaune et bien mûrs (South Devon Chilli Farm : « Pick when the fruits turn sunshine yellow and are fully ripe »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "South Devon Chilli Farm : pour relever les sauces, les salsas, les marinades et les recettes épicées (« sauces, salsas, marinades and your favourite spicy recipes »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par South Devon Chilli Farm ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm écrit « Heat : Very hot, 150,000-200,000 SHU » et dit que toutes ses graines sont récoltées sur ses propres plants et germent à 90 % ou plus (« Every variety achieves a 90% germination rate »). L'espèce n'est pas nommée. Onze avis de clients sont affichés : l'un dit la plante l'une des plus productives qu'il ait cultivées, qui passe bien l'hiver, et la compare au Fatalii ; un autre la trouve plus sensible à la lumière que ses autres piments et le goût moins bon que celui d'un habanero ; un troisième, des graines toutes germées. 15 graines (« 15 seeds per packet ») ; page indiquée « Out of Stock », « not for commercial crop production »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/mini-meanie",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        150000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            150000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mini Meanie Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/mini-meanie",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
