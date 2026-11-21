@@ -43,7 +43,7 @@ Drop 2~ (entre-nœuds longs observés) · Poblano 1~.
 
 <!-- pruning-scores:start -->
 
-_Généré par `scripts/build-pruning-scores.mjs` le 2026-11-19 — ne pas éditer._
+_Généré par `scripts/build-pruning-scores.mjs` le 2026-11-21 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
@@ -56,8 +56,8 @@ _Généré par `scripts/build-pruning-scores.mjs` le 2026-11-19 — ne pas édit
 | aji-fantasy-stripey | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-finlandia | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-golden | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
-| aji-jobito | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
-| aji-largo | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
+| aji-jobita | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
+| aji-largo | D | 1 ~ | Pas fait pour ça ~ | 1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (pubescens, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-limo | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-mango | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | aji-mochero | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
@@ -71,7 +71,7 @@ _Généré par `scripts/build-pruning-scores.mjs` le 2026-11-19 — ne pas édit
 | bahamian-goat | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | basket-of-fire | D | 4 ~ | Tient bas ~ | 4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | bhut-jolokia | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
-| biquinho-yellow | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
+| biquinho | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | bishops-crown | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | black-pearl | D | 4 ~ | Tient bas ~ | 4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | bulgarian-carrot | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
@@ -118,7 +118,7 @@ _Généré par `scripts/build-pruning-scores.mjs` le 2026-11-19 — ne pas édit
 | peperone-di-senise | D | 1 ~ | Pas fait pour ça ~ | 1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (annuum, fruits large) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | peruvian-white-habanero | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | pimiento-de-padron | D | 4 ~ | Tient bas ~ | 4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
-| piquillo-de-lodosa | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
+| piquillo | D | 2 ~ | Difficile à tenir bas ~ | 2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | piri-piri | D | 3 ~ | Tolère la coupe ~ | 3~ — Tolère la coupe · estimé d'après l'espèce et la taille du fruit (frutescens, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | poblano-ancho | D | 1 ~ | Pas fait pour ça ~ | 1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (annuum, fruits large) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |
 | prairie-fire | D | 4 ~ | Tient bas ~ | 4~ — Tient bas · estimé d'après l'espèce et la taille du fruit (annuum, fruits small) | note dérivée de l'espèce (~), aucune observation de taille sur cette variété |

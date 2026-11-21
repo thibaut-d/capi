@@ -1,0 +1,223 @@
+{
+  "id": "caviar-calabrais",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Caviar Calabrais",
+    "en": "Caviar Calabrais"
+  },
+  "subtitle": {
+    "fr": "Un petit piment doux de Calabre, croquant et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment du patrimoine calabrais : « Il fait partie du patrimoine culinaire régional » (CoqHot) ; « En Calabre, c'est leur caviar! » (Graines et Bio)"
+      }
+    }
+  ],
+  "aliases": [
+    "Mini poivron Caviar Calabrais"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU annoncés par CoqHot (« 0 à 100 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Graines et Bio ne donne aucun chiffre de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « 50 à 80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compact et buissonnant (CoqHot : « compacte et buissonnante ») ; port érigé (Graines et Bio : « port érigé »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif à maturité (CoqHot : « rouge brillant » ; Graines et Bio : « rouge vif »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 – 7 cm (CoqHot : « 5 à 7 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques, dressés vers le haut (CoqHot : « coniques », « dressés vers le haut ») ; conique (Graines et Bio : « conique »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Doux, sucré et fruité (CoqHot : « douce, sucrée et fruitée ») ; très parfumé et fruité (Graines et Bio : « très parfumée et fruitée »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Peau fine, chair charnue, croquante et très juteuse (CoqHot : « peau fine », « croquante et très juteuse » ; Graines et Bio : « charnue, croquante »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru, en salade, grillé, farci, en ratatouille, en pizza, en gaspacho (CoqHot : « cru, en salade, grillé, farci ») ; séché, en purée, en sauce (CoqHot : « séchage ») ; séché (Graines et Bio : « poivron séché »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Saveur exceptionnelle (CoqHot : « saveur exceptionnelle » ; Graines et Bio : « saveur gustative exceptionnelle »)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Rustique (CoqHot : « Rustique ») ; très rustique (Graines et Bio : « très rustique ») ; facile à cultiver (CoqHot : « facile à cultiver »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très polyvalent en cuisine (CoqHot : « Très polyvalent »)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Calabre, sud de l'Italie (CoqHot : « originaire de Calabre » ; Graines et Bio : « originaire de Calabre »), cultivé depuis toujours selon CoqHot (« cultivé depuis toujours »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot et Graines et Bio disent « poivron » ou « mini poivron » ce fruit conique de 5 à 7 cm à peau fine. Aucune des deux pages ne donne de nombre de jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/caviar-calabrais/",
+        "seen": "2026-09-22",
+        "bestsellerRank": 18
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/mini-poivron-caviar-calabrais-semence-bio",
+        "seen": "2026-09-22"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Caviar Calabrais (CoqHot)",
+      "url": "https://www.coqhot.com/shop/caviar-calabrais/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Mini poivron Caviar Calabrais bio (Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/mini-poivron-caviar-calabrais-semence-bio",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "axis": "PRUNING",
   "generatedFrom": "docs/content/pruning-evidence.json + docs/content/compact-pruning-evidence.json",
-  "generatedOn": "2026-11-19",
+  "generatedOn": "2026-11-21",
   "generator": "scripts/build-pruning-scores.mjs",
   "rule": "scores.pruning = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -147,7 +147,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-jobito",
+      "cultivarId": "aji-jobita",
       "grade": "D",
       "score": 3,
       "tilde": true,
@@ -164,10 +164,10 @@
       "estimated": false,
       "cultivarId": "aji-largo",
       "grade": "D",
-      "score": 2,
+      "score": 1,
       "tilde": true,
-      "label": "Difficile à tenir bas ~",
-      "why": "2~ — Difficile à tenir bas · estimé d'après l'espèce et la taille du fruit (baccatum, fruits medium)",
+      "label": "Pas fait pour ça ~",
+      "why": "1~ — Pas fait pour ça · estimé d'après l'espèce et la taille du fruit (pubescens, fruits medium)",
       "caveat": "note dérivée de l'espèce (~), aucune observation de taille sur cette variété",
       "observations": [],
       "missing": [
@@ -375,7 +375,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "biquinho-yellow",
+      "cultivarId": "biquinho",
       "grade": "D",
       "score": 3,
       "tilde": true,
@@ -1091,7 +1091,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "piquillo-de-lodosa",
+      "cultivarId": "piquillo",
       "grade": "D",
       "score": 2,
       "tilde": true,

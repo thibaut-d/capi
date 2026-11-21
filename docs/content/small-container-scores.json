@@ -1,7 +1,7 @@
 {
   "axis": "SMALL_CONTAINER",
   "generatedFrom": "docs/content/small-container-evidence.json + window-production-evidence.json + compact-pruning-evidence.json",
-  "generatedOn": "2026-11-19",
+  "generatedOn": "2026-11-21",
   "generator": "scripts/build-small-container-scores.mjs",
   "rule": "scores.smallContainer = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -147,7 +147,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-jobito",
+      "cultivarId": "aji-jobita",
       "grade": "D",
       "score": 3,
       "tilde": true,
@@ -386,7 +386,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "biquinho-yellow",
+      "cultivarId": "biquinho",
       "grade": "D",
       "score": 3,
       "tilde": true,
@@ -618,9 +618,9 @@
       "grade": "C",
       "score": 3,
       "tilde": false,
-      "potL": 2.5,
+      "potL": 2,
       "label": "Pot moyen (annoncé)",
-      "why": "3 — Pot moyen · recommandé en 2.5 L (The Chilli King)",
+      "why": "3 — Pot moyen · recommandé en 2 L (The Chilli King)",
       "caveat": "recommandation, pas une observation : « annoncé »",
       "observations": [
         "obs-demon-red-chilliking@pot"
@@ -759,17 +759,17 @@
       "estimated": false,
       "cultivarId": "habanero-chocolate",
       "grade": "B",
-      "score": 4,
+      "score": 3,
       "tilde": false,
       "potL": 5,
-      "label": "Petit pot",
-      "why": "4 — Petit pot · fruits mûrs en 5 L (Spicemad)",
-      "caveat": null,
+      "label": "Pot moyen",
+      "why": "3 — Pot moyen · fruits en croissance en 5 L (Spicemad)",
+      "caveat": "maturité non vue dans ce pot",
       "observations": [
         "obs-chocolate-habanero-spicemad-2019@pot"
       ],
       "missing": [
-        "des fruits mûrs dans moins de 5 L pour monter"
+        "une observation de fruits mûrs en pot chiffré (grade B)"
       ]
     },
     {
@@ -1129,7 +1129,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "piquillo-de-lodosa",
+      "cultivarId": "piquillo",
       "grade": "D",
       "score": 3,
       "tilde": true,

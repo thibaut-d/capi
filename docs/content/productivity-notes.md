@@ -42,7 +42,7 @@ de 4 à 5 au premier calcul) · Carolina Reaper 2 (un seul avis, négatif).
 
 <!-- productivity-scores:start -->
 
-_Généré par `scripts/build-productivity-scores.mjs` le 2026-09-20 — ne pas éditer._
+_Généré par `scripts/build-productivity-scores.mjs` le 2026-11-21 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Fruits / plant | Taille | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- | --- | --- |

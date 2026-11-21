@@ -1,7 +1,7 @@
 {
   "axis": "EASE",
   "generatedFrom": "docs/content/ease-evidence.json + pruning-evidence.json (espèce) + earliness-scores.json (cycle)",
-  "generatedOn": "2026-11-19",
+  "generatedOn": "2026-11-21",
   "generator": "scripts/build-ease-scores.mjs",
   "rule": "scores.ease = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -154,7 +154,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-jobito",
+      "cultivarId": "aji-jobita",
       "grade": "E",
       "score": 3,
       "tilde": true,
@@ -172,11 +172,11 @@
       "estimated": false,
       "cultivarId": "aji-largo",
       "grade": "E",
-      "score": 4,
+      "score": 2,
       "tilde": true,
-      "species": "baccatum",
-      "label": "Facile ~",
-      "why": "4~ — Facile · espèce baccatum (4)",
+      "species": "pubescens",
+      "label": "Délicat ~",
+      "why": "2~ — Délicat · espèce pubescens (2)",
       "caveat": "note d'espèce (~)",
       "observations": [],
       "missing": [
@@ -399,7 +399,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "biquinho-yellow",
+      "cultivarId": "biquinho",
       "grade": "E",
       "score": 3,
       "tilde": true,
@@ -1158,7 +1158,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "piquillo-de-lodosa",
+      "cultivarId": "piquillo",
       "grade": "E",
       "score": 4,
       "tilde": true,

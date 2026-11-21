@@ -38,7 +38,7 @@ l'espèce).
 
 <!-- ease-scores:start -->
 
-_Généré par `scripts/build-ease-scores.mjs` le 2026-11-19 — ne pas éditer._
+_Généré par `scripts/build-ease-scores.mjs` le 2026-11-21 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Pourquoi | Réserve |
 | --- | --- | --- | --- | --- | --- |
@@ -51,8 +51,8 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-11-19 — ne pas éditer.
 | aji-fantasy-stripey | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-finlandia | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-golden | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
-| aji-jobito | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
-| aji-largo | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
+| aji-jobita | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
+| aji-largo | E | 2 ~ | Délicat ~ | 2~ — Délicat · espèce pubescens (2) | note d'espèce (~) |
 | aji-limo | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | aji-mango | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-mochero | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
@@ -66,7 +66,7 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-11-19 — ne pas éditer.
 | bahamian-goat | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Pepper Geek) −1 | un seul témoignage indépendant (Pepper Geek) ; ce qui peut mal tourner : may face fungal disease challenges due to tight leaf clustering and poor airflow |
 | basket-of-fire | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | bhut-jolokia | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
-| biquinho-yellow | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
+| biquinho | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | bishops-crown | D | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~), « facile » annoncé par le vendeur |
 | black-pearl | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce annuum (4) · cycle long (précocité 2) −1 | note d'espèce (~) |
 | bulgarian-carrot | D | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~), réserve du vendeur |
@@ -113,7 +113,7 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-11-19 — ne pas éditer.
 | peperone-di-senise | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | peruvian-white-habanero | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | pimiento-de-padron | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
-| piquillo-de-lodosa | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
+| piquillo | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | piri-piri | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce frutescens (3) | note d'espèce (~) |
 | poblano-ancho | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : Früchte platzen (résumé) |
 | prairie-fire | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |

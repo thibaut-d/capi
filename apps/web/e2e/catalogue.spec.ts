@@ -114,8 +114,18 @@ test('un classement distingue les preuves des estimations sans les faire gagner 
   })).toBe(true);
 });
 
-test('un classement encore court le dit et ramène au catalogue', async ({ page }) => {
-  await page.goto('/fr/varietes/classements/meilleurs-superhots/?voir=2000');
+test('un classement encore court le dit et ramène au catalogue', async ({ page, request }) => {
+  // Aucun classement figé : ils s'allongent à chaque lot de fiches (« meilleurs superhots » a passé
+  // trois lignes au lot 33). On prend le premier classement encore court ; quand il n'y en a plus,
+  // la règle (moins de trois lignes) reste couverte par lib/rankings.test.ts.
+  const index = await (await request.get('/fr/varietes/classements/')).text();
+  const urls = [...new Set([...index.matchAll(/href="(\/fr\/varietes\/classements\/[^"/]+\/)"/g)].map((m) => m[1]!))];
+  let sparse: string | undefined;
+  for (const url of urls) {
+    if ((await (await request.get(url)).text()).includes('class="ranking-sparse"')) { sparse = url; break; }
+  }
+  test.skip(!sparse, 'aucun classement court : la règle est couverte par lib/rankings.test.ts');
+  await page.goto(`${sparse}?voir=2000`);
   await expect(page.getByText(/Peu de variétés notées/)).toBeVisible();
   await expect(page.getByRole('link', { name: 'Voir tout le catalogue ›' })).toHaveAttribute('href', '/fr/varietes/');
   expect(await page.locator('.ranking-row').count()).toBeLessThan(3);
