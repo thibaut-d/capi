@@ -1,0 +1,145 @@
+{
+  "id": "numex-halloween",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Halloween",
+    "en": "NuMex Halloween"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental nain de New Mexico State University, aux petits fruits en balle noir-violet devenant orange citrouille"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un piment ornemental de New Mexico State University, de la série des ornementales de fête ; ses petits fruits en forme de balle, d'un noir-violet profond, mûrissent à l'orange citrouille et se dressent en masse au-dessus des feuilles (Fatalii Seeds : « Bred at New Mexico State University and released in 2007 », « small bullet-shaped pods », « deep black-purple », « pumpkin orange », « standing upright in a mass above the leaves »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "numex-easter"
+  ],
+  "scores": {
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 90 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Fatalii Seeds), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        20,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Fatalii Seeds : « around 20 cm tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un vrai nain, aux feuilles vert foncé, sélectionné pour un port compact et une forte nouaison de fruits dressés ; parfait pour un petit pot, un rebord de fenêtre ou une table (Fatalii Seeds : « genuine dwarf », « selected for a compact habit and a heavy set of upright fruit »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir-violet profond au départ, puis orange citrouille ; NMSU dit « black to orange » (Fatalii Seeds : « deep black-purple », « pumpkin orange ») ; la rubrique « Fruit color » de la même page dit « Green, Purple, Red »"
+      },
+      "tags": [
+        "orange",
+        "black",
+        "purple"
+      ],
+      "sequence": [
+        "black",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des petits fruits en forme de balle (Fatalii Seeds : « small bullet-shaped pods » ; NMSU : « bullet-shaped pods »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Les fruits sont comestibles et un peu piquants ; la variété, faite pour être regardée plus que cuisinée, n'a jamais eu son piquant mesuré par NMSU (Fatalii Seeds : « edible and carry some heat », « never measured the pungency »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University (Fatalii Seeds : « Bred at New Mexico State University »)"
+    },
+    "origin": {
+      "fr": "New Mexico State University, lancée en 2007 selon Fatalii Seeds ; NMSU : issue de l'hybridation de Black Prince par NuMex Thanksgiving en 1995, avec cinq générations d'autofécondation (NMSU : « hybridization of ‘Black Prince’ by ‘NuMex Thanksgiving’ in 1995 »)"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds donne « Heat 3 / 5 », sans échelle donnée à la page, et dit que la plante prend environ 90 jours (« takes about 90 days »), sans dire depuis quel stade ; la rubrique « Fruit Size » dit « Medium », le texte « small ». NMSU dit ces variétés de fête développées pour la plante en pot (« developed for the potted plant and nursery industries »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/numex-halloween/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "NuMex Halloween (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/numex-halloween/",
+      "supports": [
+        "highlights",
+        "scores.earliness",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

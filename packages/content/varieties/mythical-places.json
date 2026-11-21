@@ -1,0 +1,167 @@
+{
+  "id": "mythical-places",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mythical Places",
+    "en": "Mythical Places"
+  },
+  "subtitle": {
+    "fr": "Un phénotype de la lignée hybride Variegated Sugar Rush × Poblano, aux plus petits fruits et aux plantes les plus sombres"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Avec Camelot et Barzakh, l'un des trois phénotypes de la lignée hybride Variegated Sugar Rush × Poblano, dite VSRP ; Gorol le dit celui des trois qui a les plus petits fruits et les plantes les plus sombres (Gorol : « fenotypy hybridní linie Variegated Sugar Rush x Poblano », « nejmenšími plody a nejtmavšími rostlinami »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "camelot",
+    "barzakh"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 ») ; le texte dit 15 000 à 20 000 (« okolo 15-20 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 0,7-1,2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, aux tiges et feuilles le plus souvent noires ou violet foncé, à panachure rose et blanche sur les feuilles (Gorol : « Středně vysoký keř », « Stonky i listy jsou zpravidla černé či tmavě fialové », « růžové a bílé panašování »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Au départ entièrement noirs, ou violet foncé, puis d'un orange foncé en mûrissant (Gorol : « zcela černé, případně tmavě fialové », « tmavého odstínu oranžové barvy »)"
+      },
+      "tags": [
+        "orange",
+        "black",
+        "purple"
+      ],
+      "sequence": [
+        "black",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm de long pour 2 à 2,5 cm de diamètre (Gorol : « okolo 3-4 cm a 2-2,5 cm v průměru »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonneau, anguleux, le plus souvent aux bouts plats, sans pointe ni arrondi (Gorol : « Soudečkovité, hranaté », « zcela zarovnanými konci »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur douce, légèrement acidulée, avec un arôme fin, épicé (Gorol : « sladkou, mírně kyselkavou chuť s jemným kořeněným aroma »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Lignée hybride Variegated Sugar Rush × Poblano, dite VSRP, dont Camelot et Barzakh sont les deux autres phénotypes (Gorol : « Spolu s odrůdami Camelot a Barzakh »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol nomme l'espèce « Capsicum annuum s. l. » et dit la variété mildement piquante (« mírně pálivou odrůdu »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/mythical-places",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mythical Places (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/mythical-places",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

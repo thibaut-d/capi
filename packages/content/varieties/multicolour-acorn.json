@@ -1,0 +1,101 @@
+{
+  "id": "multicolour-acorn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Multicolour Acorn",
+    "en": "Multicolour Acorn"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits de la taille ou de la forme d'un gland, qui passent par une palette de couleurs jusqu'au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une très belle plante qui porte de grandes quantités de fruits de la taille ou de la forme d'un gland, qui mûrissent dans une palette de couleurs, du vert clair et du vert foncé à la crème, au jaune, à l'orange puis à un beau rouge à maturité (Bjarne's : « agern størrelse/lignende frugter », « lys grøn, mørkegrøn, creme, gul orange til flot rød som moden »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, vert foncé, crème, jaune, orange, puis un beau rouge à maturité (Bjarne's : « lys grøn, mørkegrøn, creme, gul orange til flot rød som moden »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow",
+        "white",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "white",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits de la taille ou de la forme d'un gland (Bjarne's : « agern størrelse/lignende frugter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût peu impressionnant, mais bons séchés (Bjarne's : « Smagen er ikke imponerende, men de er gode tørre de »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la plante pouvant atteindre environ 90 cm (« op til ca 90 cm ») et donne « Styrke ca 8 », sans échelle donnée ; la page est rangée sous « Capsicum baccatum » et « Chilifrø - Mellemstærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/multicolour-acorn-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Multicolour Acorn – C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/multicolour-acorn-c-baccatum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

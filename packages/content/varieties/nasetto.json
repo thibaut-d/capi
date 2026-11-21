@@ -1,0 +1,111 @@
+{
+  "id": "nasetto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nasetto",
+    "en": "Nasetto"
+  },
+  "subtitle": {
+    "fr": "Un petit piment productif et peu piquant, conseillé à qui manque de place, adapté au pot"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Une variété agréable aux petits fruits, sur une plante productive et peu piquante, conseillée à qui a des problèmes de place et qui se prête bien à la culture en pot (DiavoloPiccante : « frutti di piccole dimensioni, pianta produttiva e poco piccante », « problemi di spazio », « coltivata in vaso »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 SHU chez DiavoloPiccante (« 20.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la même page dit la variété peu piquante (« poco piccante »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "De petits fruits (DiavoloPiccante : « frutti di piccole dimensioni »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "DiavoloPiccante dit les fruits conservables au congélateur et utilisables sur les plats en mono-portion (« conservati nel freezer », « Mono porzione »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par DiavoloPiccante"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1091-semi-nasetto.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Nasetto (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1091-semi-nasetto.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

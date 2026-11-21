@@ -1,0 +1,120 @@
+{
+  "id": "nebru",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nebru",
+    "en": "Nebru"
+  },
+  "subtitle": {
+    "fr": "Une variante de la famille 7 Pot × Trinidad Scorpion, aux très beaux fruits jaunes, au goût fruité"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variante de la famille 7 Pot × Trinidad Scorpion, aux très beaux fruits jaunes, au goût fruité délicieux ; des fruits variables peuvent apparaître (Bjarne's : « variant af 7 pot x Trinidad Scorpion familien », « Super smukke gule frugter », « frugtagtig lækker smag », « Varierende frugter kan forekomme »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Plus d'un million de SHU chez Bjarne's (« over 1 mio SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « over 1 mio » donne un plancher de 1 000 000, non une borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De très beaux fruits jaunes (Bjarne's : « Super smukke gule frugter »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité délicieux (Bjarne's : « frugtagtig lækker smag »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variante de la famille 7 Pot × Trinidad Scorpion (Bjarne's : « variant af 7 pot x Trinidad Scorpion familien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range la page sous « Capsicum chinense » et « Chilifrø - Super Stærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/nebru-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Nebru - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/nebru-c-chinense",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

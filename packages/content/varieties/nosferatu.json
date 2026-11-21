@@ -1,0 +1,146 @@
+{
+  "id": "nosferatu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nosferatu",
+    "en": "Nosferatu"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental aux feuilles noires et aux fleurs violettes, dont les fruits noirs deviennent rouge sang"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une belle plante ornementale aux feuilles noires, aux jolies fleurs violettes puis aux fruits noirs, qui y développent souvent de petites oreilles, et qui virent au rouge sang en mûrissant (Victoriana Nursery : « amazing black leaves », « pretty purple flowers », « often develop little ears », « turn blood red as they ripen »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "Environ 25 000 SHU chez Victoriana Nursery (« approximately 25,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page dit « Medium Hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Victoriana Nursery : « Plant reaches about 18\" (45 cm) high » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noirs au départ, puis rouge sang (Victoriana Nursery : « Fruits start black and turns to blood red »)"
+      },
+      "tags": [
+        "red",
+        "black"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 pouces, soit 5 cm de long (Victoriana Nursery : « approximately 2\" (5 cm) long »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits qui développent souvent de petites oreilles (Victoriana Nursery : « often develop little ears »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Victoriana Nursery"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery dit la variété appréciant une position ensoleillée, pour de meilleurs résultats en serre ou sous tunnel (« Likes a sunny position », « greenhouse or polytunnel ») ; elle écrit « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Nosferatu/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            25000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Nosferatu (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Nosferatu/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "nazgul-off-pheno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nazgul off pheno",
+    "en": "Nazgul off pheno"
+  },
+  "subtitle": {
+    "fr": "Un phénotype rouge sorti de graines de Nazgul Breakfast, aux fruits nettement écrasés, très productif"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une plante poussée de graines de Nazgul Breakfast ; Gorol dit à ses graines un fort potentiel, car on peut en tirer des variétés sombres vraiment intéressantes (Gorol : « Rostlina nám vyrostla ze semínek Nazgul Breakfast », « vysoký potenciál », « zajímavé tmavé odrůdy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "nazguls-breakfast"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 900 000 SHU à l'en-tête de Gorol (« 700.000 - 900.000 ») ; le texte dit 500 000 à 700 000 (« okolo 500-700 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, à la tige parfois violet foncé et aux feuilles vertes, très ramifié, aux rendements extrêmement élevés (Gorol : « Středně vysoký keř », « Stonky mohou být tmavě fialové, listy jsou zelené », « velmi bohatě větví »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé d'abord, puis rouge (Gorol : « Zprvu jsou tmavě zelené, následně zrají do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 8 cm de long pour 2,5 à 3 cm de diamètre (Gorol : « okolo 7-8 cm do délky a asi 2.5-3 cm v průměru »)"
+      },
+      "range": [
+        7,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, en forme de cosse et nettement écrasés, rétrécis vers la pointe (Gorol : « Podlouhlé, lluskovité », « výrazně promačkané », « směrem ke špičce se zúžují »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité légèrement sucré, avec un arôme exotique et brûlant (Gorol : « nasládlou ovocnou chutí », « exotickým palčivým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Plante sortie de graines de Nazgul Breakfast (Gorol : « Rostlina nám vyrostla ze semínek Nazgul Breakfast ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit, à la rubrique de l'espèce, « Hybridní odrůdy » (variété hybride), sans nommer d'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/nazgul-off-pheno",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        500000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            500000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Nazgul off pheno (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/nazgul-off-pheno",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "mustard-ghost-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mustard Ghost Scorpion",
+    "en": "Mustard Ghost Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un superhot chinense aux fruits très ridés, du vert vif au jaune moutarde profond, fruité"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un vrai superhot, dont les fruits, d'un vert vif au départ, mûrissent en un jaune moutarde profond ; ils sont très ridés et texturés, avec une saveur fruitée qui apporte de la complexité au feu (Fatalii Seeds : « starts out bright green and matures to a deep mustard yellow », « heavily wrinkled and textured », « a fruity flavour that brings real complexity to the fire »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Plus d'un million de SHU chez Fatalii Seeds (« heat of over a million Scoville units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « over a million » donne un plancher de 1 000 000, non une borne haute ; « Heat 5 / 5 » est dit sans échelle donnée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert vif au départ, puis jaune moutarde profond ; les fruits dorés se détachent sur le feuillage plus sombre (Fatalii Seeds : « bright green », « deep mustard yellow », « golden pods stand out beautifully against the darker foliage »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits très ridés et texturés (Fatalii Seeds : « heavily wrinkled and textured »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée qui apporte de la complexité au feu (Fatalii Seeds : « a fruity flavour that brings real complexity to the fire »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Fatalii Seeds dit de l'employer dans les sauces piquantes et les ragoûts, ou séché en poudre, avec parcimonie (« hot sauces and stews, or dried as a powder, and use them sparingly »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Fatalii Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds range la page sous « C. chinense » ; ses rubriques « Plant size M » et « Fruit Size Medium » n'ont pas d'unité donnée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/mustard-ghost-scorpion/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "fatalii",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mustard Ghost Scorpion (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/mustard-ghost-scorpion/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "naranja",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Naranja",
+    "en": "Naranja"
+  },
+  "subtitle": {
+    "fr": "Un chinense à l'arôme et au goût un peu d'orange, à chair épaisse et très juteuse, du vert au jaune puis à l'orange"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un chinense qui a, dit Bjarne's, un arôme et un goût fantastiques, un peu d'orange ; une chair épaisse et très juteuse, que le vendeur compte parmi ses favoris personnels de 2010 (Bjarne's : « fantastisk aroma og smag, lidt henad appelsin », « tykkødet og meget saftig », « mine personlige 2010 favoritter »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune puis à l'orange (Bjarne's : « modner fra grøn til gul til orange »)"
+      },
+      "tags": [
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme et un goût fantastiques, un peu d'orange (Bjarne's : « fantastisk aroma og smag, lidt henad appelsin »)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la plante vigoureuse, pouvant atteindre 180 cm (« op til 180 cm »), et donne « Styrke 10 », sans échelle donnée ; la page est rangée sous « Capsicum chinense » et « Chilifrø - Stærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/naranja-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naranja - Capsicum chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/naranja-chilli",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

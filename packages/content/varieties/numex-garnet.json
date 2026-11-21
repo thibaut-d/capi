@@ -1,0 +1,184 @@
+{
+  "id": "numex-garnet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Garnet",
+    "en": "NuMex Garnet"
+  },
+  "subtitle": {
+    "fr": "Un paprika doux de New Mexico State University, à pollinisation libre, aux longs fruits rouges très colorés"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un paprika à pollinisation libre, créé par la New Mexico State University (Chile Pepper Institute) et lancé en 2004, issu du croisement de B-18 et de TAES PA-5, sélectionné pour sa forte teneur en couleur extractible, son rendement élevé et sa faible chaleur ; il convient avant tout comme colorant rouge naturel, en poudre ou en oléorésine (NMSU : « released in 2004 as an open-pollinated paprika-type chile », « B-18 », « TAES PA-5 », « low heat levels », « natural red colorant » ; Victoriana Nursery : « Chilli Pepper Institute of New Mexico State University »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez Victoriana Nursery (« 0 SHUs ») ; 160 SHU selon NMSU (« at 160 SHU is considered a very mild chile pepper »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "deux chiffres d'origines différentes ; la plage les réunit"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Victoriana Nursery : « Plants grow to around 3 feet (90 cm) tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "NMSU l'a sélectionné pour son port compact (NMSU : « selected for its compact growth habit »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits d'un rouge profond, presque luxuriant, à maturité (Victoriana Nursery : « deep red colour »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Victoriana Nursery : 6 à 8 pouces, soit 15 à 20 cm (« 6 - 8\" (15 - 20 cm) long ») ; NMSU : en moyenne 6,2 pouces de long pour 1,5 de large (« 1.5 inches wide and 6.2 inches long »)"
+      },
+      "range": [
+        15,
+        20
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Victoriana Nursery : 15 à 20 cm ; NMSU : 6,2 pouces de long, soit environ 15,7 cm, dans cette plage ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minces et longs, à la chair très épaisse, d'environ un quart de pouce de paroi (Victoriana Nursery : « slender fruits », « very thick flesh » ; NMSU : « wall thickness of about 1/4 inch »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût intense et sucré, d'une douceur propre (Victoriana Nursery : « intensity of flavour », « a sweetness all of their own »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Créée pour le séchage et le paprika, Victoriana Nursery la dit parfaite pour tous les usages culinaires courants : paprika, sautés, salsas, rôtie, conservée à l'huile (« bred for drying and making into Paprika », « preserving in oil »)"
+      },
+      "tags": [
+        "drying",
+        "powder",
+        "cooked",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Chile Pepper Institute, New Mexico State University (Victoriana Nursery : « Bred by our friends at the Chilli Pepper Institute of New Mexico State University »)"
+    },
+    "origin": {
+      "fr": "New Mexico (Victoriana Nursery : « Origin: New Mexico »), issu de l'hybridation de B-18, un paprika peu piquant à croissance indéterminée, et de TAES PA-5, un type Nouveau-Mexique (NMSU : « originated from a hybridization between »)"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery écrit « Sweet Pepper » et la dit recommandée par la RHS comme excellent attrait et source de nectar pour les abeilles et autres insectes utiles (« excellent attractant and nectar source for bees »). NMSU dit 303 ASTA de couleur extractible et la variété bien adaptée à la récolte mécanique (« 303 ASTA », « mechanical harvesting »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Numex-Garnet/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        160
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sweet Pepper Seed NuMex Garnet (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Sweet-Pepper-Seed-Numex-Garnet/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

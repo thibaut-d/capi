@@ -1,0 +1,114 @@
+{
+  "id": "nha-tang-market",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Nha Tang Market",
+    "en": "Nha Tang Market"
+  },
+  "subtitle": {
+    "fr": "Un piment allongé du Vietnam ressemblant au cayenne, rouge à maturité et très productif"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment allongé, semblable à un cayenne, venu du Vietnam, qui mûrit au rouge et est très productif (Bjarne's : « aflang chilipeber, der ligner en cayennepeber », « modner til rød », « meget produktiv », « stammer fra Vietnam »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 60 000 SHU chez Bjarne's (« omkring 60.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la même page dit « lav styrke » (faible force)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité (Bjarne's : « modner til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Une chilipeber allongée, qui ressemble à un cayenne (Bjarne's : « aflang chilipeber, der ligner en cayennepeber »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Vietnam (Bjarne's : « stammer fra Vietnam ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/nha-tang-market-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        60000,
+        60000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            60000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Nha Tang market - C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/nha-tang-market-c-annuum",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "naga-khorika",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Naga Khorika",
+    "en": "Naga Khorika"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel d'Assam, en Inde, fumé et conservé, à la chaleur intense et à la fumée terreuse"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété de piment traditionnelle d'Assam, en Inde, célèbre pour être fumée et conservée afin de donner l'une des saveurs les plus distinctives de la région ; Red Dragon Seeds la dit étroitement apparentée au Bhut Jolokia (Ghost Pepper), avec une chaleur intense et une riche fumée terreuse (Red Dragon Seeds : « traditional chilli variety from Assam, India », « smoked and preserved », « Closely related to the Bhut Jolokia (Ghost Pepper) », « rich, earthy smokiness »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU chez Red Dragon Seeds (« SHU: 800,000-1,000,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge foncé (Red Dragon Seeds : « ripening from green to deep red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en général de taille moyenne, ridés, qui s'effilent en pointe (Red Dragon Seeds : « typically medium-sized, wrinkled, and taper to a point »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chaleur intense avec une riche fumée terreuse ; séchés ou fumés, les fruits développent un arôme reconnaissable entre tous (Red Dragon Seeds : « intense heat along with a rich, earthy smokiness », « When dried or smoked »)"
+      },
+      "tags": [
+        "smoky",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Assam, en Inde (Red Dragon Seeds : « traditional chilli variety from Assam, India »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page sous « Chinense » et « Super Hot Chilli Seeds » ; sa rubrique « color » dit « Red »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/naga-khorika-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Naga Khorika Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/naga-khorika-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
