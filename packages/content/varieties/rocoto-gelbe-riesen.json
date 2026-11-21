@@ -1,0 +1,159 @@
+{
+  "id": "rocoto-gelbe-riesen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Gelbe Riesen",
+    "en": "Rocoto Gelbe Riesen"
+  },
+  "subtitle": {
+    "fr": "Un Capsicum pubescens aux fruits jaune vif à paroi épaisse et juteuse, à l'arôme fruité et sucré, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un Capsicum pubescens aux fruits jaune vif à paroi épaisse et juteuse, que Chilibaron dit d'un arôme intense, fruité et sucré, avec une chaleur marquée et durable (Chilibaron : « leuchtend gelben Früchten », « dickwandig und saftig », « intensives, fruchtig-süsses Aroma mit kräftiger, lang anhaltender Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 120 000 SHU chez Chilibaron (« ca. 80’000–120’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 8 » sans dire l'échelle"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 100–150 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante ; le texte dit « Höhen bis zu 150 cm », un plafond"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes qui poussent fortes et buissonnantes, aux feuilles poilues, aux fleurs violettes et aux graines noires ; elles préfèrent un climat tempéré et réussissent très bien dans de grands pots ou sous serre (Chilibaron : « kräftig, buschig », « behaarte Blätter, violette Blüten und schwarze Samen », « gemässigtes Klima », « grossen Töpfen oder im Gewächshaus »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune vif (Chilibaron : « reift von grün zu gelb », « leuchtend gelben Früchten »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits dits gros, ronds à légèrement aplatis, à paroi épaisse (Chilibaron : « gross, rund bis leicht abgeflacht, dickwandig »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intense, fruité et sucré, avec une chaleur marquée et durable (Chilibaron : « intensives, fruchtig-süsses Aroma mit kräftiger, lang anhaltender Schärfe »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour farcir, pour les sauces, les salsas et les chutneys (« ideal zum Füllen, für Saucen, Salsas und Chutneys »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Région andine, Amérique du Sud (Chilibaron : « Herkunft: Andenregion, Südamerika ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron range la plante « Capsicum pubescens » et « gelb » à la rubrique « Farbe (in reifem Zustand) » ; la page est « Nicht vorrätig » (non disponible)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocoto-gelbe-riesen-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        80000,
+        120000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            120000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Gelbe Riesen Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocoto-gelbe-riesen-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

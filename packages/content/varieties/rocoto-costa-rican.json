@@ -1,0 +1,153 @@
+{
+  "id": "rocoto-costa-rican",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Costa Rican Red",
+    "en": "Rocoto Costa Rican Red"
+  },
+  "subtitle": {
+    "fr": "Un rocoto du Costa Rica aux fruits ronds à légèrement allongés qui mûrissent du vert au rouge profond, selon ChiliLovers"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un Capsicum pubescens du Costa Rica, aux fleurs violettes et aux graines noires, aux fruits à parois charnues qui mûrissent du vert au rouge profond, à la saveur profonde, légèrement sucrée et pleine, avec un peu d'acidité (ChiliLovers : « chili från Costa Rica », « lila blommor och svarta frön », « mognar från grönt till djupt rött », « djup, sötaktig och fyllig smak med viss syra »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 – 50 000 SHU, estimés par ChiliLovers (« Ca 30 000 – 50 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers l'intitule « Uppskattad scovillestyrka » (force estimée) et range la page sous « Styrka Medelheta »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (ChiliLovers : « mognar från grönt till djupt rött », « Fruktfärg Grön → Röd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 7 cm de long (ChiliLovers : « ca 5–7 cm långa »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ronds à légèrement allongés, aux parois charnues (ChiliLovers : « runda till lätt avlånga », « köttiga väggar »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur profonde, légèrement sucrée et pleine, avec un peu d'acidité, et une chaleur robuste (ChiliLovers : « djup, sötaktig och fyllig smak med viss syra och en robust hetta »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers : se prête aux plats de viande copieux, les parois épaisses conviennent aux plats au four ; pour ragoûts et soupes, pour les piments farcis, et se sèche et se moud (« kraftiga kötträtter », « perfekta för ugnsrätter », « Använd i grytor och soppor », « chili stuffed peppers », « torka och mala »)"
+      },
+      "tags": [
+        "cooked",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Costa Rica (ChiliLovers : « chili från Costa Rica ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers dit la plante grande et large, jusqu'à 150 cm (« Plantan blir stor och bred, upp till 150 cm » : un plafond, non une mesure), et la variété robuste, productive, aux grands fruits juteux (« kraftfull och produktiv », « stora, saftiga frukter »). Il vend 6 graines ; la page est en rupture de stock."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/rocoto-costa-rican-red/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Costa Rican Red (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/rocoto-costa-rican-red/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

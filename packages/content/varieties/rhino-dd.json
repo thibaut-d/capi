@@ -1,0 +1,175 @@
+{
+  "id": "rhino-dd",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rhino DD F5",
+    "en": "Rhino DD F5"
+  },
+  "subtitle": {
+    "fr": "Un cultivar de l'obtenteur italien Diego Drax, aux fruits en tonnelet jaune-orangé pâle à queue étroite, dit non stabilisé, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un cultivar issu de l'atelier de l'obtenteur italien Diego Drax, aux fruits robustes en tonnelet, souvent terminés par une queue étroite et longue, d'un jaune-orangé pâle à maturité, à la saveur fruitée et un peu sucrée ; Gorol le dit non stabilisé (Gorol : « z dílny italského šlechtitele Diega Draxe », « Soudečkovité », « bledé žluto-oranžové barvy », « příjemnou ovocnou a nasládlou chutí », « neustálený kultivar »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 700 000 SHU : l'en-tête de Gorol donne 500 000 – 700 000 (« 500.000 - 700.000 ») et le texte 400 000 à 500 000 (« okolo 400-500 tisíc SHU »), au niveau d'un habanero plus fort ; la plage réunit l'en-tête et le texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête et le texte de Gorol ne concordent pas"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson compact et vraiment massif, à couronne de diamètre semblable ; les fruits poussent en grappes de 3 à 5, exceptionnellement isolés ou par deux, d'où des rendements extrêmes (Gorol : « Kompaktní a opravdu mohutný keř », « v trsech po 3-5 », « extrémními výnosy »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un jaune-orangé pâle (Gorol : « Zprvu jsou zelené, později zrají do bledé žluto-oranžové barvy »)"
+      },
+      "tags": [
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 6,5 cm de long pour 3 à 4 cm de diamètre (Gorol : « délky okolo 5-6,5 cm a průměru kolem 3-4 cm »)"
+      },
+      "range": [
+        5,
+        6.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet, souvent terminés par une queue étroite et longue (Gorol : « Robustní, soudečkovité a často zakončené úzkým dlouhým ocáskem »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée agréable et un peu sucrée, avec un arôme épicé exotique (Gorol : « příjemnou ovocnou a nasládlou chutí spolu s kořeněným exotickým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Diego Drax, obtenteur italien (Gorol : « z dílny italského šlechtitele Diega Draxe »)"
+    },
+    "origin": {
+      "fr": "Lieu non dit par Gorol ; issu de l'atelier de l'obtenteur italien Diego Drax"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit le cultivar non stabilisé et prévient que les plants peuvent différer de la photo (« Jedná se o neustálený kultivar », « se mohou od vyobrazené předlohy lišit »). Il dit la variété disponible dans sa section de production isolée (« DOSTUPNÉ V SEKCI IZOLOVANÁ PRODUKCE ») ; deux pages, « Rhino DD F5 » et « Rhino DD F5 - ISO », au texte identique, la seconde versée aux sources. Rubriques : « BARVA: oranžová », « VÝNOS: extrémní »."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rhino-dd",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F5"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            500000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rhino DD F5 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rhino-dd",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Rhino DD F5 - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rhino-dd-f5-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

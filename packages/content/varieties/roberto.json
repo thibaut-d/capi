@@ -1,0 +1,109 @@
+{
+  "id": "roberto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Roberto",
+    "en": "Roberto"
+  },
+  "subtitle": {
+    "fr": "Une variété trouvée dans une foire, à plante en forme de petit arbre et à saveur sucrée, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété de piment trouvée dans une foire, à la plante en forme de petit arbre, à la saveur sucrée, qui se congèle bien en portions (DiavoloPiccante : « Varietà di peperoncino trovata in una fiera », « pianta a forma di alberello », « Sapore dolce », « Perfetti se congelati »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante écrit « piccantezza medio-bassa » (force moyenne à basse)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur sucrée (DiavoloPiccante : « Sapore dolce »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Trouvée dans une foire (DiavoloPiccante : « trovata in una fiera ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante dit la plante « a forma di alberello » (en forme de petit arbre), le piment parfait pour une portion de force moyenne à basse, et les fruits parfaits congelés, une réserve en monodoses commode qui dure toute l'année (« è una scorta in formato monodose comodissima che dura tutto l'anno »). L'espèce n'est pas nommée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/820-semi-roberto.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Roberto (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/820-semi-roberto.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -5416,3 +5416,51 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 602 pages), E2E 122 / 122
 - Progression : 1 214 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 64 est complet
+
+## Lot 65 — 2026-11-21 — priorité 3
+
+- Fiches écrites (19, pour 20 slugs) : rh-lilac, rhino-dd, rimmerhus-big, rimmerhus-bloody-mary, rimmerhus-petite, rimmerhus-purple-lemon, roberto, robertos-cuban-seasoning, rocky-road, rocotillo, rocoto-ambato-longo, rocoto-choco-grande, rocoto-chocolate-ps, rocoto-costa-rican, rocoto-gelbe-riesen, rocoto-grande, rocoto-guatemala, rocoto-onore, rocoto-p-360. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartée (1)** : **rocoto-de-la-selva-oxapampa** (Gorol : titre « Rocoto de la Selva Oaxapampa » et nombre de graines, aucun en-tête ni description) ; aucune fiche vide
+- Fusion : aucune
+- Doublons examinés, séparés : les rimmerhus-* (Bjarne's, quatre pages sans lien entre elles ; big et bloody-mary nomment le Bhut Orange Copenhagen : related bhut-orange-copenhagen) ; roberto (DiavoloPiccante, 30 000 SHU, « trovata in una fiera ») et robertos-cuban-seasoning (Bjarne's, 100-500 SHU, Cuba) : rien en commun ; rocotillo : Chilibaron, un baccatum malgré son nom, sans fiche publiée du même nom ; les rocoto-* contre les fiches publiées (rocoto-guatemalan « Guatemalan Orange », giant-chocolate-rocoto, rocoto-green-olive, aji-rocoto-pi-355812, giant-red-peruvian-rocoto, rocoto-turbo-pube) : aucune page ne les nomme, sauf la page ChiliLovers de rocoto-costa-rican qui cite Rocoto Turbo Pube comme produit de remplacement (non lié) ; rocoto-gelbe-riesen (Chilibaron « Gelbe Riesen ») et l'identifiant sans dossier rocoto-gelber-riese de variety-ids.json (cité par l'axe gel) : graphie voisine, la page ne relie pas les deux noms, fiches séparées, à trancher à la relecture ; rocoto-chocolate-ps (parents Ecuadorian Red Pepper from Hell et Pineapple Rocoto) et ecuadorian-red-from-hell publiée : nom écrit autrement (« Pepper »), aucun related ; rocoto-grande (graines de Rocoto Machu Picchu Amarillo) et machu-picchu publiée : nom différent, aucun related
+- Lignées : aucune. `related` : rimmerhus-big et rimmerhus-bloody-mary (bhut-orange-copenhagen)
+- Séries et gabarits comparés : Bjarne's — rocoto-choco-grande (« styrke 9 »), rocoto-guatemala (« styrke 6-7 »), rocoto-p-360 (« medium styrke »), rimmerhus-petite (« styrke ca 8-9 »), rimmerhus-big (« rimelig god (stærk) styrke »), rimmerhus-bloody-mary : sans échelle donnée ; les guides de semis du vendeur (rocoto-onore) non repris ; Chilibaron — rocotillo, rocoto-gelbe-riesen : « Schärfegrad (1–10+++) » sans échelle ; ChiliLovers — rocoto-costa-rican : « Uppskattad scovillestyrka » ; Gorol — en-tête et texte comptés (rhino-dd 500 000 – 700 000 contre 400 000 – 500 000, plage 400 000 – 700 000 dite au caveat), `vendorRanges` recopie l'en-tête ; page « Rhino DD F5 - ISO » au texte identique, versée aux sources
+- Onglets et en-têtes lus : pages Wikipédia « Capsicum pubescens » et Wikimedia Commons « Rocoto.jpg » du dossier : l'espèce et une image, non versées ; la Wikipédia « Capsicum pubescens » est sans objet pour une variété
+- Particularités : aucune force ni taille dans subtitle et highlights ; « mild » et « lækker » rendus par doux et bon ; « blød » rendu par moelleux et non doux ; « Einlegen » par mise en saumure ; « sötaktig » par légèrement sucrée ; aucun tag que la page ne dit pas ; suppositions de Bjarne's (rimmerhus-purple-lemon : « min formodning ») dites comme suppositions ; planchers et plafonds (« upp till 150 cm », « Höhen bis zu 150 cm ») au closing ; plant.decorative 4 posé pour rh-lilac et rocoto-onore (usage ornemental dit)
+- Précocité : aucune page ne donne de jours ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot65/pages ; tmp/lot65/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées) ; fautes du lot 64 évitées : « přelivy » non rencontré, chaque SHU lu posé, aucun mot ajouté, « Den » rapporté au piment
+- Pages d'une autre plante ou illisibles : aucune ; page Wikimedia Commons « Rocoto.jpg » (une image) et Wikipédia « Capsicum pubescens » (espèce) non versées
+- Notes d'axe : aucune des 19 fiches n'en a
+- Écarts entre les sources.md et les pages relues : rhino-dd (en-tête 500 000 – 700 000 contre texte 400 000 – 500 000) ; rimmerhus-petite (« styrke ca 8-9 » de la première génération) ; rocotillo, rocoto-gelbe-riesen (rubrique « Schärfegrad (1–10+++) » sans unité à côté du chiffre en Scoville)
+- Forces (toutes `basis` vendor, grade D) : rh-lilac 2,5 (15 000 – 30 000), rhino-dd 4,5 (400 000 – 700 000), roberto 3 (30 000), robertos-cuban-seasoning 1 (100 – 500), rocotillo 2 (5 000 – 15 000), rocoto-ambato-longo 3 (50 000 – 100 000), rocoto-chocolate-ps 3 (50 000 – 100 000), rocoto-costa-rican 3 (30 000 – 50 000), rocoto-gelbe-riesen 3,5 (80 000 – 120 000), rocoto-grande 3 (50 000 – 100 000). Sans force : rimmerhus-big, rimmerhus-bloody-mary, rimmerhus-petite, rimmerhus-purple-lemon, rocky-road (« very hot » sans SHU), rocoto-choco-grande, rocoto-guatemala, rocoto-onore, rocoto-p-360
+- Cas non tranchés : **rocoto-gelbe-riesen / rocoto-gelber-riese** — graphie voisine d'un identifiant sans dossier · **rocoto-de-la-selva-oxapampa** — écartée faute de description · **rimmerhus-bloody-mary** — la phrase du croisement s'interrompt après « Bhut Orange Copenhagen », second parent non écrit · **rocoto-onore** — stabilité posée stable sur « Stabil og kraftig pubescens-sort » (assertion du vendeur)
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : rocoto-gelbe-riesen, rocoto-onore, rimmerhus-bloody-mary, rocoto-grande
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 065 sourcées, 1 982 estimées ; 6 145 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 640 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : une commande `python3 --version` lancée dans l'outil Bash (ni `-c`, ni heredoc ; sans effet sur les fichiers) ; aucune autre commande interdite ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : aucun ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 233 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 65 — 2026-11-21 — lot entier, livré (19 fiches)
+
+- **4 FAITS NON SOURCÉS et 1 ERREUR sur 19 fiches** (lot 64 : 8 et 2). « Inattendu » ajouté et « sortie en
+  2022 » pour « vyrost » (rocoto-grande) ; stabilité « stable » tirée de « Stabil og kraftig pubescens-sort »,
+  qui peut dire une plante robuste (rocoto-onore, repassée à unknown) ; découvreur posé en obtenteur (rocoto-
+  chocolate-ps : « Kultivar objevil Peter Stanlay ») ; rubrique « Art » confondue avec « Farbe » (rocotillo).
+  « Vivace » tiré du guide de semis Bjarne's, gabarit non repris ; tailles et chair retirées des champs forme
+  (rh-lilac, rimmerhus-big, rocoto-guatemala) ; rimmerhus-petite passée à unstable (« kan man forvente
+  variationer ») et son goût attribué à la première génération
+- **Liens** : related ecuadorian-red-from-hell pour rocoto-chocolate-ps (le rédacteur le croyait écrit
+  autrement : la fiche publiée porte exactement « Ecuadorian Red Pepper from Hell ») ; bishops-crown pour
+  rocotillo (une page de Mille Variétés Anciennes citée par Bishop's Crown s'intitule « piment bonnet d'évêque
+  ou rocotillo » ; le nom désigne aussi un chinense ailleurs, aucune fusion) ; bhut-orange-copenhagen pour
+  rimmerhus-big et rimmerhus-bloody-mary
+- **rocoto-gelbe-riesen** : pas rattaché à l'id rocoto-gelber-riese (sans dossier, cité par l'axe fenêtre et
+  non par l'axe gel : note corrigée dans variety-ids.json) ; rien ne prouve la même graine
+- Séparées : roberto / robertos-cuban-seasoning ; rocoto-grande / machu-picchu (espèces différentes) ;
+  rocoto-costa-rican / Rocoto Turbo Pube (suggestion de stock, pas un lien de variété)
+- Écartée : rocoto-de-la-selva-oxapampa (page Gorol sans en-tête ni description)
+- Rédacteur : un `python3 --version`, sans effet, déclaré
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 640 pages), E2E 122 / 122
+- Progression : 1 233 fiches publiées (19 de plus)
+- Arrêt : non ; le lot 65 est complet

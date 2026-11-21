@@ -1,0 +1,109 @@
+{
+  "id": "rocky-road",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocky Road",
+    "en": "Rocky Road"
+  },
+  "subtitle": {
+    "fr": "Un rocoto aux traits typiques de l'espèce, aux fruits ovales à chair très épaisse qui mûrissent du vert au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "species",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) aux traits typiques de l'espèce, feuilles et tiges poilues, fleurs violettes, graines noires, aux fruits ovales à chair très épaisse qui réduit nettement la cavité des graines (Sea Spring Seeds : « A rocoto chilli that displays traits typical of the species », « The flesh is very thick (4.4mm) », « noticeably reducing the size of the seed cavity »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants qui deviennent des arbustes étalés faciles à conduire, adaptés aux pots de 7,5 à 10 litres, qui produisent abondamment (Sea Spring Seeds : « easily-managed spreading shrubs suitable for pots 7.5 to 10 litres in volume », « abundantly produced »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « Fruit mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En moyenne environ 27 × 38 mm (Sea Spring Seeds : « averaging about 27 x 38mm »), assez petit pour un rocoto (« quite small for a rocoto chilli »)"
+      },
+      "range": [
+        2.7,
+        3.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; moyenne, les deux dimensions de la page sont réunies, sans dire laquelle est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ovales (Sea Spring Seeds : « fruit that are oval »), à chair très épaisse, 4,4 mm (« The flesh is very thick (4.4mm) »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Sea Spring Seeds ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Heat level: very hot » sans SHU, et range la page sous « vegetable-types », avec les étiquettes « black seeds », « Capsicum pubescens » et « rocoto ». Il rappelle que tous les C. pubescens ont feuilles et tiges poilues, fleurs violettes et graines noires, que ces plantes sont en général grandes et à ramification ouverte, et que « rocoto » est le nom courant de tous les piments C. pubescens (« The common name for all C. pubescens chillies is “rocoto” chillies »). Environ 15 graines par sachet (« No. of seed: 15 seeds »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/rocky-road/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocky Road (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/rocky-road/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "closing",
+        "identity",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

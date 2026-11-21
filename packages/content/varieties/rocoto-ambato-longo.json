@@ -1,0 +1,165 @@
+{
+  "id": "rocoto-ambato-longo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Ambato Longo",
+    "en": "Rocoto Ambato Longo"
+  },
+  "subtitle": {
+    "fr": "Un rocoto à fruits ovoïdes rouge soutenu, à la riche saveur fruitée aux notes épicées, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) aux fruits ovoïdes qui mûrissent en rouge soutenu, à la riche saveur fruitée aux notes épicées et à l'arôme exotique (Gorol : « DRUH: Capsicum pubescens », « Vejčité », « sytě červené barvy », « bohatou ovocnou chutí s kořeněnými tóny doprovázenou exotickým aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »), comme au texte (« okolo 50-100 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        200,
+        300
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol dit que la hauteur et le diamètre des plantes peuvent atteindre environ 2 à 3 m selon les conditions (« Výška i průměr rostlin může dosáhnout okolo 2-3 metrů v závislosti na podmínkách ») ; la phrase porte sur la hauteur et le diamètre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé, puis rouge soutenu (Gorol : « Zprvu jsou tmavě zelené, následně zrají do sytě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 6 cm de long pour 3,5 à 5 cm de diamètre (Gorol : « délky okolo 5-6 cm a průměru asi 3,5-5 cm »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ovoïdes, légèrement rétrécis vers le pédoncule (Gorol : « Vejčité, směrem ke stopce se nepatrně zúžují »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une riche saveur fruitée aux notes épicées, avec un arôme exotique (Gorol : « bohatou ovocnou chutí s kořeněnými tóny doprovázenou exotickým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol range la variété sous les usages « nakládání / koření / omáčky » : pickles, épice et sauces (« POUŽITÍ: nakládání / koření / omáčky »)"
+      },
+      "tags": [
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine exacte inconnue de Gorol (« Přesný původ odrůdy není, bohužel, známý ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol décrit un buisson densément à chaotiquement ramifié qui s'étale dans l'espace (« Hustě až chaoticky větvený keř »), aux fruits portés en général isolément, exceptionnellement par deux, et aux rendements élevés, surtout compte tenu du poids des fruits (« Plody vyrůstají zpravidla jednotlivě, výjimečně ve dvojicích »). Rendement « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rocoto-ambato-longo",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Ambato Longo (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rocoto-ambato-longo",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

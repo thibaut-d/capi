@@ -1,0 +1,167 @@
+{
+  "id": "rocoto-chocolate-ps",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Chocolate X PS",
+    "en": "Rocoto Chocolate X PS"
+  },
+  "subtitle": {
+    "fr": "Un croisement d'Ecuadorian Red Pepper from Hell et de Pineapple Rocoto découvert par Peter Stanlay au Royaume-Uni, aux fruits bruns, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un cultivar découvert par Peter Stanlay au Royaume-Uni, croisement d'Ecuadorian Red Pepper from Hell et de Pineapple Rocoto, aux fruits qui mûrissent en un beau brun, que Gorol dit en F5 et pleinement stable (Gorol : « Kultivar objevil Peter Stanlay ve Velké Británii », « křížence mezi Ecuadorian Red Pepper from Hell a Pineapple Rocoto », « zrají do krásného odstínu hnědé barvy », « plně stabilní »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "ecuadorian-red-from-hell"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »), comme au texte (« okolo 50-100 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson relativement haut et densément ramifié, à couronne d'environ 1 m ; les fruits poussent isolés mais en grand nombre, d'où des récoltes élevées (Gorol : « Relativně vysoký a hustě větvený keř », « průměru koruny kolem 1 m », « jednotlivě, ale ve velkém množství »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un beau brun (Gorol : « Zprvu jsou zelené, poté zrají do krásného odstínu hnědé barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En général environ 7 à 9,5 cm de long pour 2,5 à 3,5 cm de large (Gorol : « zpravidla okolo 7-9,5 cm dlouhé a asi 2,5-3,5 cm široké »)"
+      },
+      "range": [
+        7,
+        9.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur ; « zpravidla » (en général)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, en forme de cône (Gorol : « Podlouhlé, šiškovité »)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur très riche, sucrée et fruitée, avec un arôme épicé dense, parfois jusqu'à une note de noix (Gorol : « velmi bohatou sladkou a ovocnou chutí doprovázenou hutným kořeněným, někdy až ořechovým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "nutty"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Découvert par Peter Stanlay au Royaume-Uni, croisement d'Ecuadorian Red Pepper from Hell et de Pineapple Rocoto (Gorol : « Kultivar objevil Peter Stanlay ve Velké Británii a jedná se o křížence mezi Ecuadorian Red Pepper from Hell a Pineapple Rocoto »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit l'hybride actuellement en génération F5, ne montrant plus de variabilité dans le monde entier et donc pleinement stable (« v generaci F5 », « žádnou variabilitu »). Les cultivars de C. pubescens ont les graines noires (« černě zbarvená semena »). Rubriques : « BARVA: hnědá », « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rocoto-choco-xps",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F5"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Chocolate X PS (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rocoto-choco-xps",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

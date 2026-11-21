@@ -1,0 +1,126 @@
+{
+  "id": "rh-lilac",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "RH Lilac",
+    "en": "RH Lilac"
+  },
+  "subtitle": {
+    "fr": "Une plante ornementale aux gousses d'aspect peinture au pinceau, aux fleurs rayées de violet et au feuillage panaché, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une plante ornementale attrayante, aux gousses qui ont l'aspect d'une peinture au pinceau, aux fleurs à belles lignes et touches violettes et au feuillage panaché de blanc, de vert et de violet (Red Dragon Seeds : « attractive ornamental plant », « brushed paint appearance », « lovely purple lines and accents », « variegated patterns of white green and purple »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU chez Red Dragon Seeds (« Scoville Heat Units: 15,000 – 30,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page est classée dans « Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Ornemental (Red Dragon Seeds : « attractive ornamental plant »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des gousses qui ont l'aspect d'une peinture au pinceau (Red Dragon Seeds : « pods that feature a brushed paint appearance »)"
+      },
+      "tags": [],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : une plante ornementale (« attractive ornamental plant »)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Red Dragon Seeds ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page dans « Annuum », « Dark Foliage Chilli Seeds », « Hot Chilli Seeds » et « Variegated Chilli Seeds ». Il dit que ses graines sont cultivées fraîches chaque année dans sa propre ferme (« grown fresh each year at our own chill farm »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/rh-lilac-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "RH Lilac Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/rh-lilac-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

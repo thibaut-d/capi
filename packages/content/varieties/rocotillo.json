@@ -1,0 +1,172 @@
+{
+  "id": "rocotillo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocotillo",
+    "en": "Rocotillo"
+  },
+  "subtitle": {
+    "fr": "Un baccatum de la Caraïbe aux fruits en forme de cloche, qui n'est pas un rocoto malgré son nom, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment aux fruits en forme de cloche, originaire de la Caraïbe, qui n'est pas un rocoto (Capsicum pubescens) malgré son nom mais un Capsicum baccatum, à l'arôme sucré et fruité (Chilibaron : « glockenförmigen Früchten », « ursprünglich aus der Karibik », « keine Rocoto (Capsicum pubescens) », « süss-fruchtiges Aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bishops-crown"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU chez Chilibaron (« ca. 5’000–15’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 5 » sans dire l'échelle, et dit une chaleur moyenne (« mittlere Schärfe »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis au rouge vif (Chilibaron : « reifen von grün über orange zu leuchtend rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm (Chilibaron : « 3–4 cm gross »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de cloche, qui rappellent de petites cloches (Chilibaron : « glockenförmig », « erinnern in ihrer Form an kleine Glocken »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme sucré et fruité à la chaleur douce, qui allie fruité tropical et chaleur agréable moyenne (Chilibaron : « süss-fruchtiges Aroma mit milder Schärfe », « tropische Fruchtigkeit mit angenehmer, mittlerer Schärfe »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : parfait pour des sauces caribéennes, des chutneys ou la mise en saumure (« perfekt für karibische Saucen, Chutneys oder zum Einlegen »)"
+      },
+      "tags": [
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Caraïbe / Amérique du Sud (Chilibaron : « Herkunft: Karibik / Südamerika »), le texte dit la variété venue à l'origine de la Caraïbe ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit que les plantes poussent de façon compacte à buissonnante, à environ 60 – 90 cm (« kompakt bis buschig »). Il range la plante sous « Art : baccatum » et la couleur à maturité « rot » sous « Farbe (in reifem Zustand) ». Une page de Mille Variétés Anciennes, citée par la fiche Bishop's Crown, s'intitule « piment bonnet d'évêque ou rocotillo » ; le nom Rocotillo désigne aussi, ailleurs, un chinense : aucune page ne dit que la plante de Chilibaron est la même que celle-là."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/rocotillo-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocotillo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/rocotillo-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
