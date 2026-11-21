@@ -1,0 +1,140 @@
+{
+  "id": "hj6-pulsar-space",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "HJ6 Pulsar Space",
+    "en": "HJ6 Pulsar Space"
+  },
+  "subtitle": {
+    "fr": "Un Hangjiao doux aux grandes gousses vertes puis rouges de plus de 8 pouces, de 500 à 5 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "De grandes gousses vertes puis rouges, relativement douces et au goût sucré (Red Dragon : « large pods », « relatively mild and boast a sweet flavor »)"
+      }
+    }
+  ],
+  "aliases": [
+    "HJ6 Pulsar Space Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 à 5 000 SHU chez Red Dragon (« ranging from 500 to 5,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon dit les piments relativement doux (« relatively mild »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "La plante pousse en style buissonnant compact, mais le nombre et la taille des gousses demandent un tuteurage pour un soutien suffisant (Red Dragon : « compact bushy style », « necessitate staking »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts au départ, ils mûrissent au rouge (Red Dragon : « begin as green and mature to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De grandes gousses de plus de 8 pouces, soit plus de 20 cm (Red Dragon : « large pods », « over 8 inches in length »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré (Red Dragon : « sweet flavor »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par la page de Red Dragon, qui la range dans « Hangjiao Space Chilli Seeds »"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon la range dans « Annuum », « Hangjiao Space Chilli Seeds » et « Mild »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/hj6-pulsar-space-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "HJ6 Pulsar Space Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/hj6-pulsar-space-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

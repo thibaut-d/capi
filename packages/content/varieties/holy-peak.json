@@ -1,0 +1,137 @@
+{
+  "id": "holy-peak",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Holy Peak",
+    "en": "Holy Peak"
+  },
+  "subtitle": {
+    "fr": "Un piment facile à cultiver, à fruits charnus, longs et pointus, d'une chaleur modérée, de type cayenne"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un piment facile à cultiver, à la chaleur modérée, aux fruits plutôt charnus qui mûrissent du vert au rouge, avec un fort potentiel de rendement (Sea Spring Seeds : « easy-to-grow chilli », « only a moderate amount of heat », « quite fleshy », « Yield potential is high »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 22 000 SHU chez Sea Spring Seeds (« approx. 22,000 SHU », « medium »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits allongés et pointus de 2 sur 14 cm (Sea Spring Seeds : « measuring an impressive 2 x 14cm »)"
+      },
+      "range": [
+        14,
+        14
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés, pointus et plutôt charnus (Sea Spring Seeds : « elongated, pointed fruit », « quite fleshy »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit les plantes de taille moyenne à haute (« medium tall plants »), à cultiver en pleine terre ou en grands pots de 7,5 à 10 litres, et à soutenir, tiges principales comme branches, avant que les fruits ne grossissent (« give support to both the main stems and branches »). Elle la range parmi les cayenne (« cayenne », « medium hot ») et donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/holy-peak-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 31
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        22000,
+        22000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            22000,
+            22000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Holy Peak (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/holy-peak-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

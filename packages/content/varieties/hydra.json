@@ -1,0 +1,94 @@
+{
+  "id": "hydra",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hydra",
+    "en": "Hydra"
+  },
+  "subtitle": {
+    "fr": "Un superhot à queue, aux grands fruits qui passent du vert au rouge, au goût remarquable"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Comme la plupart des chilis superhot de Bjarne's, un fruit à queue, aux grands fruits qui mûrissent du vert au rouge ; Bjarne's lui trouve un goût remarquable (Bjarne's : « også en frugt med hale på », « store frugter, der modnes grønt til rødt », « fremragende smag »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Bjarne's : « modnes grønt til rødt »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De grands fruits à queue (Bjarne's : « store frugter », « frugt med hale på »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un fruit « super hot » au goût remarquable (Bjarne's : « super hot frugt med fremragende smag »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Le bloc « Kategorier » classe la plante en « Capsicum chinense » et « Chilifrø - Super Stærke » ; la page est en « OUTLET » et ne donne aucun chiffre de SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/hydra-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hydra - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/hydra-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

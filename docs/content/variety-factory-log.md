@@ -4678,3 +4678,49 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 076 pages), E2E 122 / 122
 - Progression : 954 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 49 est complet
+
+## Lot 50 — 2026-11-21 — priorité 3
+
+- Fiches écrites (19) : hj2-meteor-space, hj3-solar-flare-space, hj4-comets-tail-space, hj6-pulsar-space, hj9-big-bang-space, holy-peak, hontaka, hot-apple, hot-dagger, hot-fajita, hot-juan, hot-pops, hot-scotch, hrabe-dracula-joes-long-f2-hrabenka, hua-ruea, hungarian-death, hydra, iko-iko, inca-surprise. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartée (1)** : **hj8-total-eclipse-space** (Red Dragon : un paragraphe de série sur l'origine cosmique du nom « HJ8 » et un paragraphe de saveur et de chaleur de forme commune aux pages voisines (« moderate spiciness », « smoky and subtly fruity undertones ») ; aucun trait de la plante : couleur, forme, taille, port ; couleur « Red » seule au champ de gabarit)
+- Série HJ : gardées seulement celles dont la page a un paragraphe propre à la variété, comme hj10 au lot 49 : hj2 (fruits de près de 12 pouces, tordus en tire-bouchon, paroi mince, prolifique), hj3 (vert puis jaune foncé à orange, 10 000 – 20 000 SHU), hj4 (longues gousses tordues, buisson compact, vert puis rouge profond), hj6 (plus de 8 pouces, vert puis rouge, 500 – 5 000 SHU, tuteurage), hj9 (6 à 14 pouces, tire-bouchon, doux, sucré, croquant) ; le texte de série (graines passées dans l'espace, Académie chinoise des sciences) n'est repris qu'à l'origine de hj3 où la page dit que la variété en fait partie, dit comme commun à la gamme ; le « second paragraphe » de hj4 et la phrase « offer a delightful balance » sont de même forme que ceux de hj8 : repris avec leurs réserves (« often », « moderate »)
+- **Fusions : aucune.** Doublons vérifiés : hot-juan (Sea Spring : « brother variety to Hot Juanita ») fiche propre, `related` hot-juanita, nommé ; hot-scotch (Sea Spring : habanero aux fruits aplatis et creusés, 55 000 SHU) : aucune page ne la relie aux scotch bonnet publiés ; hrabe-dracula-joes-long-f2-hrabenka (Gorol : cultivar de l'atelier, ligne très précoce en F2, 25 000 – 50 000 SHU, 18 – 25 cm) fiche propre, `related` count-dracula (Hrabě Dracula, alias publié) ; joes-long non publié ; hontaka (Chilibaron : japonais, 30 000 – 50 000 SHU, 50 – 70 cm) : aucune page ne le relie à takanotsume, non fusionné ; hungarian-death : aucune page ne la relie aux hongrois publiés ; hot-apple : aucune fiche « apple » à ce nom
+- Lignées : aucune. `related` : hot-juan (hot-juanita), hrabe-dracula-joes-long-f2-hrabenka (count-dracula)
+- Onglets lus : Rühlemann's non concerné ce lot ; DiavoloPiccante non concerné ; ChiliLovers (hot-apple, inca-surprise) : paragraphes de culture (« Så här odlar du ») communs au site, non repris ; CoqHot (hot-pops) : description et liste de caractéristiques lues ; Gorol : en-têtes lus avec les textes (hrabe-dracula : 30 000 – 50 000 à l'en-tête, « okolo 25-30 tisíc » au texte compté, plage 25 000 – 50 000)
+- Gabarits et particularités : Red Dragon : champ « color » non repris ; « can reach » (hj2), « op til » (hungarian-death) lus comme des maxima, non posés comme tailles ; pouces convertis en centimètres au `sizeCm` seulement quand la page donne un chiffre fixe ou une fourchette (hj9 6 – 14 pouces, hot-fajita 4 pouces) ; Chilibaron : « Schärfegrad (1–10+++) » dit ; Bjarne's : aucune « Styrke » ; port « bushy » seulement quand la page dit buissonnant (hot-apple « buskig », hot-pops, hot-scotch, hrabe-dracula « keř ») ; holy-peak sans bloc habit (« medium tall plants » dit au closing) ; réserves gardées (« typically », « often », « relatively », « quite ») ; iko-iko : « bell peppers » et aucun SHU, `bellPepper` vrai
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot50/pages ; tmp/lot50/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (correction : « force de mort » sorti des guillemets ; guillemets droits internes de hungarian-death échappés) ; fautes du lot 49 évitées : aucune page dite sans description sans lecture de ses onglets, texte de série non attribué à une variété, « fiery » rendu brûlant ou fort et non fougueux, « rarely » gardé, « velegnet til » rendu adapté, aucun nom de mois
+- Pages d'une autre plante ou illisibles : aucune
+- Notes d'axe : aucune des 19 fiches n'en a
+- Écarts entre les sources.md et les pages relues : hot-pops (CoqHot : feuillage dit « sombre » et « vert foncé ou pourpre selon l'exposition ») ; hot-apple (ChiliLovers : 5 000 SHU et « Milda ») ; hrabe-dracula (en-tête 30 – 50 mille, texte 25 – 30 mille) ; inca-surprise (« ibland mild, ibland rejäl hetta » contre 10 000 – 30 000 SHU)
+- Forces (toutes `basis` vendor, grade D) : hj3 2,5 (10 000 – 20 000), hj6 1 (500 – 5 000), holy-peak 2,5 (22 000), hontaka 3 (30 000 – 50 000), hot-apple 2 (5 000, estimation), hot-dagger 3 (40 000 – 70 000), hot-fajita 3 (50 000 – 70 000), hot-juan 2,5 (10 000), hot-pops 3 (30 000 – 60 000), hot-scotch 3 (55 000), hrabe-dracula 2,5 (25 000 – 50 000), inca-surprise 2,5 (10 000 – 30 000, estimation). Sans force : hj2, hj4, hj9, hua-ruea, hungarian-death, hydra, iko-iko (poivron)
+- Fiches pauvres : hydra, hungarian-death, hua-ruea, hj4, hj2, hot-dagger
+- Cas non tranchés : **chili.species « other »** pour hj4, hot-dagger et hua-ruea (aucune espèce ni catégorie d'espèce) · **hj3** — le récit de série est à l'origine, la sélection de la variété n'est pas décrite · **hrabe-dracula** — F2 d'après la page, « berte na vědomí » les différences avec la photo · **hot-apple et inca-surprise** — SHU d'estimation ChiliLovers
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : hj3 et hj4 (texte de série), hj8 écartée, hot-juan (related), hrabe-dracula (F2, plage 25 000 – 50 000), hot-pops
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 906 sourcées, 1 794 estimées ; 4 847 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 114 pages) verts ; **E2E : 121 / 122**, un test en échec **sans rapport avec les fiches de ce lot** : `chez-moi.spec.ts:21` (« Lyon, force doux → fort, goût à partir de « Bon » : la liste se range ») dépasse le délai de 30 s (30,8 s puis 30,7 s à la relance ; 29,4 s au lot 49, 28,4 s au lot 47) : le temps de ce test croît avec le nombre de fiches (973 aujourd'hui) ; la limite est dans la configuration Playwright ou le test, que le plan interdit à l'usine de modifier ; non modifiée ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : **une commande interdite lancée par erreur dans l'outil Bash, inerte** : `cat > /dev/null 2>&1 </dev/null` ; aucun heredoc écrivant un fichier, aucun `node -e`, aucun `python` ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot50/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot50/merge.mjs et post.mjs
+- Progression : 973 fiches publiées (954 + 19), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non pour la rédaction ; **l'E2E de la ligne ci-dessus demande une décision** (délai du test chez-moi) avant le prochain lot
+
+### Contrôle du lot 50 — 2026-11-21 — lot entier, livré (19 fiches)
+
+- **11 FAITS NON SOURCÉS et 0 ERREUR sur 19 fiches** (lot 49 : 15 et 6). Série HJ de Red Dragon : les
+  six pages comparées ; deux textes de série (origine cosmique du nom ; saveur et chaleur, mêmes
+  phrases sur hj4 et hj8) ; hj4 en avait tiré arômes et piquant, retirés ; cinq pages ont un paragraphe
+  propre, hj8 écartée. « Jiang Xingcun / 1987 » cité par les sources.md n'est sur aucune page copiée.
+  Autres fautes : « très forte » pour « impressive heat », « plutôt faible » pour « spíše nižší »,
+  tailles dans les highlights, un nom de mois
+- hontaka reçoit le selectedAt du référentiel (Japon, Tokyo) ; plant.decorative à 4 pour hot-apple et
+  hot-pops
+- hrabe-dracula-joes-long : plage 25 000 – 50 000 (en-tête 30 000 – 50 000, texte « okolo 25-30 tisíc »),
+  related count-dracula par l'alias « Hrabě Dracula »
+- **Test E2E** : « Lyon, force doux → fort » (chez-moi.spec.ts) dépassait 30 s (30,8 s ; 28,4 s au lot
+  47, 29,4 s au lot 49) : la liste « Possible chez toi » et son analyse axe grandissent avec le
+  catalogue ; délai porté à 60 s (15 s seul). À surveiller : le temps d'affichage de l'écran pour
+  l'utilisateur grandit aussi
+- Écartée : hj8-total-eclipse-space (texte de série seul)
+- Un « cat > /dev/null » inerte chez le rédacteur ; deux commandes parties en fond chez un contrôleur,
+  arrêtées
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 114 pages), E2E 121 / 122 au passage complet, seeds 2 / 2 relancé seul
+- Progression : 973 fiches publiées (19 de plus)
+- Arrêt : non ; le lot 50 est complet

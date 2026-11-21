@@ -1,0 +1,171 @@
+{
+  "id": "hot-apple",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Apple",
+    "en": "Hot Apple"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux fruits ronds rouge vif qui rappellent de petites pommes, au piquant doux, sucré et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits ronds, d'un rouge vif, qui par leur aspect rappellent de petites pommes, d'où le nom ; sucrés, d'une chaleur douce et d'une belle couleur selon ChiliLovers (ChiliLovers : « runda, klarröda frukter », « små äpplen », « sötma, milda hetta »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "environ 5 000 SHU chez ChiliLovers (« cirka 5 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "estimation d'un seul vendeur, jamais mesurée ; ChiliLovers la place dans le spectre « milda till medelheta » et dans sa catégorie de force « Milda »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « vanligtvis runt 50–70 cm hög » (en général) ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante buissonnante et compacte (ChiliLovers : « buskig och kompakt »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« Ett färgstarkt och dekorativt tillskott » (ChiliLovers)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge éclatant (ChiliLovers : « mognar från grönt till lysande rött »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 à 6 cm de diamètre (ChiliLovers : « ca 4–6 cm i diameter »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ronds, à la surface lisse et brillante (ChiliLovers : « runda frukter », « slät, glänsande yta »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré, fruité et frais, avec une douce épice (ChiliLovers : « söt, fruktig och frisk », « mild kryddighet »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété créée, dit ChiliLovers, pour allier fruité sucré et force gérable (« framtagen för att kombinera söt fruktighet med hanterbar styrka ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers la dit de l'espèce Capsicum annuum, bonne farcie, en tranches sur pizza ou tacos, séchée et moulue, ou en salsa. Les conseils de culture de sa page (période de semis, jours de maturité) sont les paragraphes communs du site et ne sont pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/hot-apple-4/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            5000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Apple chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/hot-apple-4/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

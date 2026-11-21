@@ -19,6 +19,9 @@ test('sans profil : « Où cultives-tu ? » et rien d’autre', async ({ page })
 });
 
 test('Lyon, force doux → fort, goût à partir de « Bon » : la liste se range', async ({ page }) => {
+  // La liste « Possible chez toi » grandit avec le catalogue (près de 1 000 fiches) : l'analyse axe de
+  // la page rangée dépasse les 30 s par défaut depuis le lot 50 de l'usine à fiches.
+  test.setTimeout(60_000);
   await page.goto('/app/chez-moi');
   await page.getByLabel('Ta ville').fill('Lyon');
   await page.getByRole('button', { name: 'Lyon (FR)' }).click();

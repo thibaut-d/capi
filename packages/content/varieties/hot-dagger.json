@@ -1,0 +1,136 @@
+{
+  "id": "hot-dagger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Dagger",
+    "en": "Hot Dagger"
+  },
+  "subtitle": {
+    "fr": "Un piment de style thaï, aux fruits longs et fins de 6 à 8 cm, de 40 000 à 70 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une plante qui donne beaucoup de fruits longs et fins de style thaï, forts, qui mûrissent du vert au rouge (South Devon Chilli Farm : « Thai-style long, thin chilli fruits », « Hot and ripen from green to red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 70 000 SHU chez South Devon Chilli Farm (« 40,000 - 70,000 Scoville Heat Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (South Devon Chilli Farm : « ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 à 8 cm de long (South Devon Chilli Farm : « about 6-8cm long »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits longs et fins, de style thaï (South Devon Chilli Farm : « Thai-style long, thin chilli fruits »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par South Devon Chilli Farm"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm dit la plante adaptée à un pot de rebord de fenêtre (« Suitable to be grown as a windowsill pot plant »). La page est « Out of Stock », avec 3 avis ; elle ne nomme pas l'espèce. Un des trois avis de la page dit les plants « very tall » en serre et les piments « quite mild »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/hot-dagger",
+        "seen": "2026-11-21",
+        "bestsellerRank": 31
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        40000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            40000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Dagger (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/hot-dagger",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

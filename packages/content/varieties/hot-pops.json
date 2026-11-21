@@ -1,0 +1,174 @@
+{
+  "id": "hot-pops",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Pops Purple",
+    "en": "Hot Pops Purple"
+  },
+  "subtitle": {
+    "fr": "Un petit piment ornemental à feuillage sombre, aux fruits ronds violets puis jaunes puis orange, piquants"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété récente de Capsicum annuum, appréciée autant pour sa beauté que pour son piquant, au feuillage sombre et aux fruits multicolores : de petits fruits ronds, d'abord violet profond, puis jaunes, puis orange à maturité (CoqHot : « variété récente de Capsicum annuum », « feuillage sombre », « petits fruits ronds, d’abord violet profond »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 60 000 SHU chez CoqHot (« Échelle de Scoville : 30'000 – 60'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        20,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 20 à 30 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte et buissonnante, idéale en pot ou en bordure de jardin ; son feuillage peut tirer vers le vert foncé ou le pourpre selon l'exposition (CoqHot : « compacte et buissonnante », « idéale en pot ou en bordure de jardin », « selon l’exposition »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« petit piment coloré, ornemental et piquant » (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord violet profond, puis jaune, puis orange à maturité (CoqHot : « d’abord violet profond, qui passent au jaune, puis orange à maturité »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits ronds (CoqHot : « petits fruits ronds »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur légèrement fruitée, sans grande complexité (CoqHot : « légèrement fruitée, sans grande complexité »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Plutôt forts, avec un piquant vif mais pas extrême (CoqHot : « plutôt forts », « piquant vif mais pas extrême »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Bonne pour relever des plats simples, des marinades ou des sauces piquantes, pour le séchage et pour des piments farcis façon antipasti (CoqHot)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (CoqHot : « Pays d'origine : États-Unis ») ; CoqHot dit l'origine précise difficile à retracer (« difficile à retracer »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot la dit bonne pour relever des plats simples, des marinades ou des sauces piquantes, pour le séchage et pour des piments farcis façon antipasti. Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/hot-pops-purple/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        60000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Pops Purple (CoqHot)",
+      "url": "https://www.coqhot.com/shop/hot-pops-purple/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

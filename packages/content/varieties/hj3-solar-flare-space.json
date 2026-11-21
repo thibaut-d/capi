@@ -1,0 +1,125 @@
+{
+  "id": "hj3-solar-flare-space",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "HJ3 Solar Flare Space",
+    "en": "HJ3 Solar Flare Space"
+  },
+  "subtitle": {
+    "fr": "Un Hangjiao qui mûrit du vert au jaune foncé à orange, assez fort, de 10 000 à 20 000 SHU environ"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment qui commence vert et mûrit à un jaune foncé à orange, assez fort et de bon goût selon Red Dragon, qui y voit une poudre orange (Red Dragon : « starts green and finally ripens to a dark yellow to orange colour », « quite hot and have a nice taste », « orange powder »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hangjiao HJ3 Solar Flare",
+    "HJ3 Solar Flare Space Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 10 000 à 20 000 SHU chez Red Dragon (« Around 10,000 – 20,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon dit les fruits « quite hot » et la range dans « Medium Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, ils mûrissent finalement à un jaune foncé à orange (Red Dragon : « starts green and finally ripens to a dark yellow to orange colour »)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Assez forts, avec un bon goût (Red Dragon : « quite hot and have a nice taste »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "L'une des dix variétés de piments envoyées dans l'espace par l'Académie chinoise des sciences, d'après le texte de Red Dragon (« part of the 10 chilli varieties that were sent to space by the Chinese Academy of Sciences ») ; ce récit est commun aux piments Hangjiao, la sélection de celle-ci n'est pas décrite"
+    }
+  },
+  "closing": {
+    "fr": "La page porte un titre « HJ3 Solar Flare Space Chilli Seeds » et le nom « No.3 the Solar Flare ». Red Dragon la range dans « Annuum », « Hangjiao Space Chilli Seeds » et « Medium Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/hj3-solar-flare-space-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "HJ3 Solar Flare Space Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/hj3-solar-flare-space-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

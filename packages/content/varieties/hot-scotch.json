@@ -1,0 +1,142 @@
+{
+  "id": "hot-scotch",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Scotch",
+    "en": "Hot Scotch"
+  },
+  "subtitle": {
+    "fr": "Un habanero de Sea Spring Seeds aux fruits aplatis et profondément creusés, très fort et aromatique"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un habanero très fort et aromatique, aux fruits de forme inhabituelle, aplatis et profondément creusés, d'environ 3 cm de diamètre, du vert au rouge (Sea Spring Seeds : « unusually-shaped fruit that are flattened and deeply indented », « about 3cm in diameter », « ripen from green to red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 55 000 SHU chez Sea Spring Seeds (« approx. 55,000 SHU », « very hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plantes bien formées, touffues, bien venues en pleine terre comme en pots de 5 à 7,5 litres ; Sea Spring Seeds les dit pas particulièrement lourdes du haut, mais un soutien serait utile (Sea Spring Seeds : « well-formed, bushy plants », « 5 to 7.5 litres », « not particularly top heavy »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 cm de diamètre (Sea Spring Seeds : « about 3cm in diameter »)"
+      },
+      "range": [
+        3,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Aplatis et profondément creusés (Sea Spring Seeds : « flattened and deeply indented »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété de Sea Spring Seeds (« A Sea Spring Seeds variety ») ; origine non dite"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la range parmi les habaneros et donne l'espèce « Capsicum chinense ». Aucune page ne la relie aux scotch bonnet publiés : elle n'est pas fusionnée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/hot-scotch-habanero-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 47
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        55000,
+        55000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            55000,
+            55000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Scotch (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/hot-scotch-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

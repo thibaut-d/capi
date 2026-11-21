@@ -1,0 +1,182 @@
+{
+  "id": "hrabe-dracula-joes-long-f2-hrabenka",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hrabě Dracula x Joes Long F2 (Hraběnka)",
+    "en": "Hrabě Dracula x Joes Long F2 (Hraběnka)"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Gorol entre Hrabě Dracula et Joe's Long, très précoce, en F2, aux longs fruits violets puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un cultivar de l'atelier de Gorol, une ligne très précoce d'un hybride en F2, aux longs fruits massifs, d'abord violets puis d'un rouge plus sombre (Gorol : « Kultivar pochází z naší dílny », « velmi ranou linii hybridního kultivaru v generaci F2 », « Dlouhé, mohutné »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hraběnka"
+  ],
+  "related": [
+    "count-dracula"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 »), « okolo 25-30 tisíc SHU » au texte, ce qui descend la borne basse à 25 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; l'en-tête 30 000 – 50 000 est une tranche que Gorol donne aussi à Red Peter Pepper ; Gorol dit le piquant « spíše nižší » (plutôt plus bas)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 50-80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        30,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny kolem 30-70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt de taille moyenne à plus basse (Gorol : « Spíše střední až nižší keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord violets, puis d'un rouge plus sombre (Gorol : « Zprvu jsou fialové », « tmavšího odstínu červené barvy »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 18 à 25 cm de long sur 1,5 à 2 cm de diamètre (Gorol : « asi 18-25 cm délky a 1,5-2 cm v průměru »)"
+      },
+      "range": [
+        18,
+        25
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et massifs (Gorol : « Dlouhé, mohutné »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût agréablement sucré, avec un arôme épicé délicat (Gorol : « příjemně sladkou chuť », « jemným kořeněným aroma »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Atelier de Gorol : un croisement entre Hrabě Dracula et Joes Long, nommé « Hraběnka » (Gorol : « Kultivar pochází z naší dílny »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol avertit que l'on achète une ligne très précoce d'un cultivar hybride en F2 : les plantes cultivées peuvent différer de la photo. Rendement « vysoký » à l'en-tête ; la page est « Není skladem ». L'espèce est notée « Capsicum annuum s. l. »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/dracula-joes-f2",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            25000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hrabě Dracula x Joes Long F2 (Hraběnka) (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/dracula-joes-f2",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

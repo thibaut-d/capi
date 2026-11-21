@@ -1,0 +1,146 @@
+{
+  "id": "hot-juan",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Juan",
+    "en": "Hot Juan"
+  },
+  "subtitle": {
+    "fr": "Un piment de Sea Spring Seeds aux fruits longs et pointus qui poussent droits en bouquets au sommet de la plante"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété frappante dont les fruits poussent de façon spectaculaire droits, en bouquets au sommet de la plante, longs et pointus, du jaune au rouge à maturité (Sea Spring Seeds : « fruit dramatically grow upright in bunches at the top of the plant », « turn from yellow to red as they mature »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "hot-juanita"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 10 000 SHU chez Sea Spring Seeds (« approx. 10,000 SHU », « medium »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plantes courtes et compactes, qui tiennent assez confortablement dans des pots de 3 à 5 litres ; elles deviennent lourdes du haut quand les fruits grossissent, et un bon soutien est essentiel pour qu'elles ne tombent pas (Sea Spring Seeds : « short and compact », « 3 to 5 litres », « top heavy », « good support is essential »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune au rouge à maturité (Sea Spring Seeds : « turn from yellow to red as they mature »)"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits allongés de 1,3 sur 10 cm (Sea Spring Seeds : « measure 1.3 x 10cm »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits longs, pointus, qui poussent droits en bouquets (Sea Spring Seeds : « long, pointed fruit », « upright in bunches »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété de Sea Spring Seeds, frère de Hot Juanita, autre variété de Sea Spring Seeds (Sea Spring Seeds : « brother variety to Hot Juanita »)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la range parmi les piments en bouquets et les cayenne (« Bunch chilli », « cayenne », « medium hot ») et donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juan-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            10000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Juan (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juan-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

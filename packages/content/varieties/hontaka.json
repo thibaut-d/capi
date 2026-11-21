@@ -1,0 +1,158 @@
+{
+  "id": "hontaka",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hontaka",
+    "en": "Hontaka"
+  },
+  "subtitle": {
+    "fr": "Un annuum traditionnel du Japon, aux longs fruits minces et pointus, d'une note aromatique moyennement piquante à piquante (« aromatische, mittelscharfe bis scharfe Note »)"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle du Japon, particulièrement appréciée dans la cuisine asiatique, souvent utilisée séchée, aux longs fruits minces qui mûrissent du vert au rouge vif (Chilibaron : « traditionelle japanische Chilisorte », « oft in getrockneter Form verwendet », « lange, schmale Früchte »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron (« ca. 30’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 6 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 50–70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes qui poussent de façon compacte et portent beaucoup de fruits (Chilibaron : « wachsen kompakt », « viele lange, schmale Früchte »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron : « von grün nach leuchtend rot abreifen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Minces, longs et pointus (Chilibaron : « schmal, lang, spitz »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une note aromatique moyennement piquante à piquante, avec une fine note fruitée (Chilibaron : « aromatische, mittelscharfe bis scharfe Note mit feiner Fruchtigkeit »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Japon (Chilibaron : « Herkunft: Japan ») ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Japon (takanotsume)"
+      },
+      "refCity": "Tokyo",
+      "zone": 2,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit parfaite pour les plats au wok, les nouilles, les marinades et le séchage. Sa fiche donne l'espèce « Capsicum annuum ». Aucune page ne la relie à la fiche takanotsume."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/hontaka-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hontaka Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/hontaka-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
