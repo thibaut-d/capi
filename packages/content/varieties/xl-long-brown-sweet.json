@@ -1,0 +1,170 @@
+{
+  "id": "xl-long-brown-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "XL Long Brown Sweet",
+    "en": "XL Long Brown Sweet"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux fruits robustes et plus ou moins tordus, du vert foncé à un beau brun, très sucrés et juteux, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un annuum aux fruits robustes et plus ou moins tordus, d'abord vert foncé puis d'un beau brun, très sucrés et juteux, portés un à un en nombre sur un buisson à haut rendement (Gorol : « robustní a více či méně pokroucení », « krásného odstínu hnědé barvy », « velmi sladké a šťavnaté », « vysoké úrodě »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 à 10 000 SHU chez Gorol, dont le texte dit les fruits verts à 500 – 1 000 SHU au plus et les mûrs sans chaleur (« SHU: 0 - 10.000 », « maximálně okolo 500-1000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête donne 0 – 10 000 SHU, le texte 500 – 1 000 SHU au plus pour les fruits verts et aucune chaleur pour les mûrs : la fiche retient la fourchette de l'en-tête, qui contient le texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 0,7-1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, d'un diamètre de couronne semblable, dont les fruits poussent un à un en nombre, d'où une forte récolte (Gorol : « Středně vyoký keř » [sic], « jednotlivě v bohatých počtech », « vysoké úrodě »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé, puis d'un beau brun à maturité (Gorol : « Zprvu jsou tmavě zelené, následně zrají do krásného odstínu hnědé barvy »)"
+      },
+      "tags": [
+        "chocolate",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 40 cm de long en moyenne (Gorol : « V průměru dorůstají délky okolo 40 cm »)"
+      },
+      "range": [
+        40,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur moyenne"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits robustes et plus ou moins tordus (Gorol : « robustní a více či méně pokroucení »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits très sucrés et juteux (Gorol : « velmi sladké a šťavnaté »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Gorol : les fruits verts ont une chaleur très discrète, au plus d'environ 500 à 1 000 SHU, et les mûrs n'en ont pas du tout (« velmi nenápadný pal », « zralé papriky jsou zcela bez palu »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "La plante vient de Chris Fowler (Gorol : « Rostlina pochází od Chrise Fowlera ») ; l'origine exacte n'est pas connue, et les informations disponibles en font une mutation plus robuste des cornes de bélier brunes, dit Gorol (« mohutnější mutaci hnědých beraních rohů ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol titre la page « XL Long Brown Sweet - ISO » et écrit « DRUH: Capsicum annuum s. l.* » : l'astérisque renvoie à une note qui dit la plante une population hybride dont les caractères de l'annuum dominent. Il dit les fruits, « v nejřirším místě mohou měřit až 3,5 cm » (jusqu'à 3,5 cm au plus large), un plafond que la fiche ne pose pas comme mesure. « BARVA: hnědá » (brun) sans dire de quelle partie. 10 graines (« POČET SEMEN: 10ks »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/xl-long-brown-sweet",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "XL Long Brown Sweet - ISO (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/xl-long-brown-sweet",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "wraith",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Wraith",
+    "en": "Wraith"
+  },
+  "subtitle": {
+    "fr": "Un habanero buissonnant aux fruits coniques souvent profondément cannelés, du vert clair au jaune puis à l'ivoire, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un habanero aux plants étalés et buissonnants, très productifs, aux fruits coniques souvent profondément cannelés qui passent subtilement du vert clair au jaune puis à l'ivoire, et qui sont fortement aromatiques (Sea Spring Seeds : « spreading, bushy plants », « very good yielders », « cone-shaped, often deeply-grooved fruit », « light green to yellow and finally ivory », « strongly aromatic »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 70 000 SHU chez Sea Spring Seeds (« approx. 70,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants étalés et buissonnants, très bons producteurs, qui poussent bien en pots, sans exigence particulière sur la taille : de 3 à 7,5 litres conviennent (Sea Spring Seeds : « spreading, bushy plants », « very good yielders », « anything from 3 to 7.5 litres will do »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au jaune puis à l'ivoire, par des changements subtils (Sea Spring Seeds : « subtle changes in colour », « light green to yellow and finally ivory »)"
+      },
+      "tags": [
+        "white",
+        "yellow",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "22 mm de large et 45 mm de long (Sea Spring Seeds : « 22mm wide and 45mm long »)"
+      },
+      "range": [
+        4.5,
+        4.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur, la page donne la largeur et la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits coniques, souvent profondément cannelés (Sea Spring Seeds : « cone-shaped, often deeply-grooved fruit »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Sea Spring Seeds : des fruits très forts et fortement aromatiques, deux traits typiques des habaneros (« very hot and strongly aromatic, two traits typical of habanero chillies »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Sea Spring Seeds ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsicum chinense » et range la page dans « Chilli seeds: habaneros ». Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »). La page ne dit pas que la variété est de sa propre sélection."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/wraith-habanero-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Wraith habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/wraith-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

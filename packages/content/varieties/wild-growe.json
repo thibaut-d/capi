@@ -1,0 +1,128 @@
+{
+  "id": "wild-growe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Wild Growe",
+    "en": "Wild Growe"
+  },
+  "subtitle": {
+    "fr": "Un frutescens de type sauvage, dans le moule du Tabasco, aux gousses fines dressées en bouquets, du vert pâle au rouge, selon Fatalii Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un Capsicum frutescens de type sauvage, dans le moule du Tabasco, aux gousses fines dressées en bouquets sur tout le buisson, qui mûrissent du vert pâle au rouge en passant par le jaune, de sorte qu'un plant en pleine activité porte les trois couleurs à la fois (Fatalii Seeds : « wild-type Capsicum frutescens in the Tabasco mould », « Slim pods », « stand upright in clusters », « ripening pale green through yellow to red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Les frutescens ont un aspect bien à eux : dressés, vert foncé, luisants, presque trop sains pour être vrais (Fatalii Seeds : « upright, dark green, glossy »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert pâle au rouge en passant par le jaune ; un plant en pleine activité porte les trois couleurs à la fois (Fatalii Seeds : « ripening pale green through yellow to red », « carries all three colours at once »)"
+      },
+      "tags": [
+        "red",
+        "yellow",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 cm (Fatalii Seeds : « Slim pods of about 3 cm »)"
+      },
+      "range": [
+        3,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur supposée, la page ne dit pas laquelle"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses fines (Fatalii Seeds : « Slim pods »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Fatalii Seeds : une chaleur élevée et franche, une brûlure vive et directe sans grande saveur de fruit derrière, qui traverse un plat plus qu'elle ne l'aromatise (« a sharp, direct burn without much fruit behind it », « cuts through a dish rather than flavouring it »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Fatalii Seeds : tout désigné pour le vinaigre de piment, une simple sauce de feu et le séchage (« pepper vinegar », « a simple fiery sauce », « drying »)"
+      },
+      "tags": [
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un type sauvage dans le moule du Tabasco (Fatalii Seeds : « wild-type Capsicum frutescens in the Tabasco mould ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds écrit « C. frutescens » et note « Heat 4 / 5 » sur sa propre échelle, sans SHU ; rubriques « Plant size M » et « Fruit Size Medium » ; couleur de fruit « Green, Red, Yellow » ; « Challenge: 1 (easy to grow) ». Il dit que celui-ci veut un endroit chaud et ensoleillé et demande très peu d'autre chose (« warm sunny spot »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/wild-growe/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Wild Growe (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/wild-growe/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

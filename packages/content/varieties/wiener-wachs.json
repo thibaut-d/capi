@@ -1,0 +1,173 @@
+{
+  "id": "wiener-wachs",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Wiener Wachs",
+    "en": "Wiener Wachs"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel d'Autriche aux fruits à chair épaisse, du vert clair à l'orange puis au rouge vif, au goût aromatique et fruité, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment traditionnel d'Autriche, l'une des classiques des chilis de type paprika, aux fruits à chair épaisse qui mûrissent du vert clair au rouge vif en passant par l'orange, d'un goût aromatique et légèrement sucré, sur des plants vigoureux et très productifs (Chilibaron : « traditionelle, milde Chilisorte aus Österreich », « dickfleischigen Früchte », « von hellgrün über orange bis leuchtend rot », « aromatisch und leicht süsslich », « kräftig und sind sehr ertragreich »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Wiener Waschs"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 à 500 SHU chez Chilibaron (« ca. 0–500 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 1 » et « mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à l'orange puis au rouge vif (Chilibaron : « von hellgrün über orange bis leuchtend rot »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 8 à 12 cm de long (Chilibaron : « 8–12 cm lang »)"
+      },
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés (Chilibaron : « dickfleischig, länglich »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût aromatique et légèrement sucré, une note douce et fruitée (Chilibaron : « aromatisch und leicht süsslich », « milde, fruchtige Note »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : à farcir, griller, rôtir ou mariner (« Füllen, Grillen, Braten oder Einlegen »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Autriche (Chilibaron : « traditionelle, milde Chilisorte aus Österreich ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron écrit « Gattung und Art: Capsicum annuum ». Le titre dit « Wiener Wachs » et le texte « Wiener Waschs » : deux graphies sur la même page. Il dit la variété appréciée des jardins et des balcons (« beliebte Sorte für Hausgärten und Balkone »). Rubriques « Farbe (in reifem Zustand) rot » et « Geschmack: mild, fruchtig, aromatisch »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/wiener-wachs-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Wiener Wachs Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/wiener-wachs-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -20,7 +20,8 @@
   ],
   "aliases": [
     "Shar Pei",
-    "Sharpei"
+    "Sharpei",
+    "Zoupi"
   ],
   "related": [],
   "scores": {
@@ -30,11 +31,11 @@
         "fr": "Piquant léger"
       },
       "why": {
-        "fr": "5 000 – 30 000 SHU annoncés (CoqHot 5 000 – 10 000 ; Peperhof 5 000 – 30 000 ; HR Seeds 5 000 – 10 000 ; Red Dragon 5 000 – 15 000)"
+        "fr": "5 000 – 30 000 SHU annoncés (CoqHot 5 000 – 10 000 ; Peperhof 5 000 – 30 000 ; HR Seeds 5 000 – 10 000 ; Red Dragon 5 000 – 15 000 ; Ferme du Bois Taillis 5 000 – 10 000)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; HR Seeds (page hors fournisseurs) annonce 5 000 – 10 000 SHU et écrit aussi « Pods are sweet NO heat » ; Sow Diverse ne donne aucun chiffre"
+        "fr": "chiffres de vendeurs, jamais mesurés ; HR Seeds (page hors fournisseurs) annonce 5 000 – 10 000 SHU et écrit aussi « Pods are sweet NO heat » ; Sow Diverse ne donne aucun chiffre ; Bois Taillis écrit aussi « Force 6-8/10 - Ardent » et « piquant modéré »"
       },
       "estimated": false
     }
@@ -48,12 +49,12 @@
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "CoqHot : 90 à 120 cm ; Peperhof : plus d'un mètre ; HR Seeds : plus de 3,5 pieds (environ 107 cm), souvent 2 pieds (environ 60 cm) et autour de 20 pouces (environ 50 cm) en pot ; chiffres de vendeurs, aucune mesure indépendante"
+        "fr": "CoqHot : 90 à 120 cm ; Peperhof : plus d'un mètre ; HR Seeds : plus de 3,5 pieds (environ 107 cm), souvent 2 pieds (environ 60 cm) et autour de 20 pouces (environ 50 cm) en pot ; Ferme du Bois Taillis : 60 à 90 cm ; chiffres de vendeurs, aucune mesure indépendante"
       }
     },
     "habit": {
       "text": {
-        "fr": "Très touffue (HR Seeds)"
+        "fr": "Très touffue (HR Seeds) ; buissonnant, très ramifié, abondamment florifère (Ferme du Bois Taillis)"
       },
       "tag": "bushy"
     }
@@ -61,7 +62,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge vif (CoqHot, Sow Diverse) ; rouge (Peperhof, HR Seeds)"
+        "fr": "Vert, puis rouge vif (CoqHot, Sow Diverse) ; rouge (Peperhof, HR Seeds) ; vert, puis jaune orangé, puis rouge vif (Ferme du Bois Taillis : « Vert → jaune orangé → rouge vif »)"
       },
       "tags": [
         "red"
@@ -87,10 +88,11 @@
     },
     "shape": {
       "text": {
-        "fr": "Fruits plissés et ridés (CoqHot) ; paroi fine (HR Seeds) ; peau fine (Sow Diverse)"
+        "fr": "Fruits plissés et ridés (CoqHot) ; paroi fine (HR Seeds) ; peau fine (Sow Diverse) ; conique et plissé (Ferme du Bois Taillis : « Conique et plisée »)"
       },
       "tags": [
-        "wrinkled"
+        "wrinkled",
+        "cone"
       ]
     }
   },
@@ -161,7 +163,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Espèce annoncée annuum (CoqHot) ou chinense (Peperhof, Red Dragon Seeds, HR Seeds)"
+        "fr": "Espèce annoncée annuum (CoqHot, Ferme du Bois Taillis : « Capsicum Annuum ») ou chinense (Peperhof, Red Dragon Seeds, HR Seeds)"
       }
     },
     {
@@ -229,6 +231,9 @@
       "fr": "Nom complet Zhou Pi La Jiao (皱皮辣椒), « piment à peau ridée » (CoqHot)"
     }
   },
+  "closing": {
+    "fr": "Ferme du Bois Taillis écrit annuum et 5 000 – 10 000 SHU, comme CoqHot ; Peperhof, Red Dragon Seeds et HR Seeds écrivent chinense. Sa page écrit « Force 6-8/10 - Ardent » et « piquant modéré ». Précocité « Mi-saison », sans nombre de jours."
+  },
   "market": {
     "stability": "unknown",
     "suppliers": [
@@ -257,6 +262,12 @@
         "url": "https://sowdiverse.ie/products/zou-pi-chilli-pepper",
         "seen": "2026-09-22",
         "bestsellerRank": 20
+      },
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/20556705/piment-zoupi",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -289,6 +300,13 @@
           "range": [
             5000,
             15000
+          ]
+        },
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            5000,
+            10000
           ]
         }
       ]
@@ -365,6 +383,20 @@
         "weaknesses",
         "tips",
         "identity",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Piment Zoupi (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/20556705/piment-zoupi",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "weaknesses",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
         "market.suppliers"
       ]
     }

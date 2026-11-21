@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Yellow Submarine"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -27,11 +29,11 @@
         "fr": "Brûlant"
       },
       "why": {
-        "fr": "environ 135 000 SHU chez Sea Spring Seeds (« approx. 135,000 SHU »)"
+        "fr": "environ 135 000 SHU chez Sea Spring Seeds (« approx. 135,000 SHU ») ; 135 000 SHU chez Bjarne's (« 135.000 SHU »)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot » ; Bjarne's la range sous « Chilifrø - Stærke »"
       },
       "estimated": false
     }
@@ -39,9 +41,15 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Des plants buissonnants aux branches étalées, qui peuvent pousser sans tuteur en pleine terre ou en pots de taille 5 à 7,5 (unité non dite ; « pots 5 to 7.5 in size ») (Sea Spring Seeds : « bushy plants have spreading branches », « grown unsupported in the ground »)"
+        "fr": "Des plants buissonnants aux branches étalées, qui peuvent pousser sans tuteur en pleine terre ou en pots de taille 5 à 7,5 (unité non dite ; « pots 5 to 7.5 in size ») (Sea Spring Seeds : « bushy plants have spreading branches », « grown unsupported in the ground ») ; assez buissonnante (Bjarne's : « ret busket »)"
       },
       "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décorative (Bjarne's : « meget dekorativ »)"
+      }
     }
   },
   "fruit": {
@@ -70,9 +78,11 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Un arôme et une saveur exceptionnels : l'un des habaneros à l'odeur et au goût les meilleurs que vend Sea Spring Seeds (Sea Spring Seeds : « Their aroma and flavour are exceptional », « one of the best smelling and tasting habaneros we sell »)"
+        "fr": "Un arôme et une saveur exceptionnels : l'un des habaneros à l'odeur et au goût les meilleurs que vend Sea Spring Seeds (Sea Spring Seeds : « Their aroma and flavour are exceptional », « one of the best smelling and tasting habaneros we sell ») ; saveur et arôme d'agrumes, frais (Bjarne's : « citrus/frisk smag og aroma »)"
       },
-      "tags": []
+      "tags": [
+        "citrus"
+      ]
     }
   },
   "traits": {},
@@ -87,7 +97,7 @@
     }
   },
   "closing": {
-    "fr": "Sea Spring Seeds écrit « measuring up to 4cm long » : jusqu'à 4 cm est un plafond, non une mesure. Il écrit « Capsicum chinense », range la page sous « habaneros » avec les étiquettes « Sea Spring Seeds variety » et « Very hot ». Environ 20 graines par sachet (« Approx. number of seeds per pack: 20 »)."
+    "fr": "Sea Spring Seeds écrit « measuring up to 4cm long » : jusqu'à 4 cm est un plafond, non une mesure. Il écrit « Capsicum chinense », range la page sous « habaneros » avec les étiquettes « Sea Spring Seeds variety » et « Very hot ». Environ 20 graines par sachet (« Approx. number of seeds per pack: 20 »). Bjarne's vend la lignée sous le nom « Yellow Submarine - C. chinense », sans citer Sea Spring ; le rapprochement repose sur le nom, 135 000 SHU, jusqu'à 4 cm et vert brillant à jaune."
   },
   "market": {
     "stability": "unknown",
@@ -98,6 +108,12 @@
         "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/submarine-habanero-chilli-seed/",
         "seen": "2026-11-21",
         "bestsellerRank": 27
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/yellow-submarine-c-chinense",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "specialty",
@@ -122,6 +138,13 @@
             135000,
             135000
           ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            135000,
+            135000
+          ]
         }
       ]
     },
@@ -141,6 +164,18 @@
         "closing",
         "chili",
         "market"
+      ]
+    },
+    {
+      "title": "Yellow Submarine - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/yellow-submarine-c-chinense",
+      "supports": [
+        "scores.heat",
+        "plant",
+        "taste",
+        "closing",
+        "chili.scovilleShu",
+        "market.suppliers"
       ]
     }
   ]

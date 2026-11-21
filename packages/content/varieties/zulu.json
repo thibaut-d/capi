@@ -1,0 +1,128 @@
+{
+  "id": "zulu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Zulu",
+    "en": "Zulu"
+  },
+  "subtitle": {
+    "fr": "Une paprika décorative à la peau violet foncé presque noire puis rouge foncé, de goût sucré et fruité, créée pour son effet de couleur, selon ChiliLovers.nu"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une paprika inhabituelle et décorative, à la peau violet foncé presque noire qui devient rouge foncé à pleine maturité, au goût sucré et fruité, créée pour un effet de couleur maximal avec un bon goût (ChiliLovers.nu : « ovanlig och dekorativ paprika », « mörkt lila nästan svart skal », « framtagen för att ge maximal färgeffekt i kombination med bra smak », « fruktig ton »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers.nu : « ca 60–80 cm hög » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décorative (ChiliLovers.nu : « ovanlig och dekorativ paprika »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet profond à noir tant que le fruit est immature, rouge foncé à pleine maturité (ChiliLovers.nu : « djupt lila till svart vid omogen frukt », « mörkröd när frukten är fullt mogen »)"
+      },
+      "tags": [
+        "red",
+        "purple",
+        "black"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de bloc (ChiliLovers.nu : « blockformade frukter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré, avec une note fruitée ; il est meilleur une fois le fruit mûri au rouge (ChiliLovers.nu : « mild och söt med en fruktig ton », « smaken är bäst när den mognat till rött »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers.nu : cru en salade pour l'effet de couleur, ou laissé mûrir jusqu'au rouge pour un maximum de sucré ; convient aussi au gril (« Använd rå i sallader för färgeffekt », « Fungerar även bra på grillen »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Créée pour un effet de couleur maximal avec un bon goût (ChiliLovers.nu : « framtagen för att ge maximal färgeffekt ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers.nu écrit « Capsicum annuum » et range la page sous « Paprika » et « Grönsaksfröer » ; il dit la couleur la plus intense quand le fruit est immature (« mest intensiv när frukten är omogen »). Il dit les fruits « medelstora » (de taille moyenne). Il demande beaucoup de lumière pour que la couleur se développe bien (« Ge gott om ljus för att färgen ska utvecklas väl ») et voit la plante à l'aise en serre comme en pot (« Trivs i både växthus och kruka »). 6 graines (« 6 Paprikafröer ») ; code « PAP45 ». Aucun SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/zulu/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Zulu (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/zulu/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "yellow-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Yellow Reaper",
+    "en": "Yellow Reaper"
+  },
+  "subtitle": {
+    "fr": "Un chinense aux fruits robustes et compacts, très ridés, du vert vif au jaune lumineux, d'une saveur épicée, sucrée et d'agrumes, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un chinense aux fruits robustes, compacts et très ridés, qui passent du vert vif au jaune lumineux, d'une saveur épicée, agréablement sucrée, avec un parfum fruité d'agrumes ; Gorol doute pourtant qu'il existe une version jaune de la Carolina Reaper (Gorol : « silně zvrásněný povrch », « z jasně zelené do svítivě žluté barvy », « kořeněná, příjemně nasládlá », « Carolina Reaper je ve své originální podobě jen a pouze červená »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 à 1 200 000 SHU chez Gorol, dont le texte dit environ 1 à 1,5 million (« SHU: 900.000 - 1.200.000 », « okolo 1-1,5 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête donne 900 000 – 1 200 000 SHU et le texte « okolo 1-1,5 milionu SHU » : la fiche réunit les deux, 900 000 – 1 500 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson compact de hauteur moyenne, d'un diamètre de couronne semblable, qui porte les fruits un à un, plus rarement par deux (Gorol : « Středně vysoký kompaktní keř », « jednotlivě, vzácněji ve dvojicích »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert vif au jaune lumineux (Gorol : « Zrají z jasně zelené do svítivě žluté barvy »)"
+      },
+      "tags": [
+        "yellow",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 6 cm de long et 3,5 à 4 cm de large (Gorol : « asi 5-6 cm dlouhé a okolo 3,5-4 cm široké »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits robustes, compacts, à la surface très ridée (Gorol : « Robustní, kompaktní », « silně zvrásněný povrch »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur épicée, agréablement sucrée, accompagnée d'un parfum fruité d'agrumes (Gorol : « kořeněná, příjemně nasládlá a doprovácená ovocnou citrusovou vůní »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Gorol rapporte que, d'après les sources disponibles, ce devrait être une version jaune de la Carolina Reaper (« žlutou verzi Caroliny Reaper »), mais il pense que la Carolina Reaper n'existe qu'en rouge dans sa forme d'origine et que les autres variantes de Reaper viennent de croisements ou ont seulement une forme semblable ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « DRUH: Capsicum chinense », « BARVA: bílá » (blanc) en rubrique, alors que le texte dit les fruits jaunes à maturité, et « VÝNOS: standardní ». 10 graines (« POČET SEMEN: 10ks »). La fiche relie Carolina Reaper sans en faire le parent ni une forme : Gorol ne croit pas à une version jaune de la Carolina Reaper (« Zastáváme však názor, že Carolina Reaper je ve své originální podobě jen a pouze červená »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/yellow-reaper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Yellow Reaper (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/yellow-reaper",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

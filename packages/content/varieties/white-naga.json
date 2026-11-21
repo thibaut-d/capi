@@ -1,0 +1,169 @@
+{
+  "id": "white-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "White Naga",
+    "en": "White Naga"
+  },
+  "subtitle": {
+    "fr": "Un chinense aux fruits en tonneau à surface lisse, du vert à un jaune très pâle parfois nuancé de blanc, d'une saveur fruitée, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un chinense aux fruits en forme de tonneau à surface lisse, d'abord verts puis d'un jaune très pâle, parfois nuancé de blanc, à la saveur agréablement fruitée et à l'arôme épicé et exotique, sur un buisson touffu que Gorol compte parmi les plus productifs qu'il ait cultivés (Gorol : « soudečkovité a s hladkým povrchem », « velmi bledého odstínu žluté barvy », « příjemně ovocnou chuť », « Jedna z nejvýnosnějších odrůd »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 à 900 000 SHU chez Gorol, dont le texte dit environ 700 à 800 000 (« SHU: 700.000 - 900.000 », « okolo 700-800 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête donne 700 000 – 900 000 SHU et le texte « okolo 700-800 tisíc SHU » (estimation), compris dans la même fourchette"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt de hauteur moyenne, très touffu, qui porte les fruits en grand nombre par bouquets (Gorol : « Spíše středně vysoký keř », « košatý », « plody nasazuje mohutně v početných trsech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un jaune très pâle, parfois nuancé de blanc (Gorol : « Zprvu jsou zelené, později zrají do velmi bledého odstínu žluté barvy, někdy až s bílým nádechem »)"
+      },
+      "tags": [
+        "yellow",
+        "white",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 6 cm de long, jusqu'à 2 cm de diamètre (Gorol : « délky jen okolo 5-6 cm a průměru do 2 cm »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de tonneau, à la surface lisse (Gorol : « soudečkovité a s hladkým povrchem »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur agréablement fruitée et un arôme épicé, exotique (Gorol : « příjemně ovocnou chuť a kořeněné exotické aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Gorol : un cultivar de type Jolokia plus modéré quant à la chaleur (« mírnější kultivar typu Jolokia »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Gorol rapporte qu'on le dit une autre variante de couleur du Naga Morich, de l'Inde et du Bangladesh (« Údajně se jedná o jinou barevnou variantu Naga Morich »), mais ne le croit pas, le Naga Morich étant très bosselé et plus grand, et tient l'origine pour inconnue (« považujeme jej v tuto chvíli za neznámý ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « DRUH: Capsicum chinense » et « BARVA: žlutá » (jaune) sans dire de quelle partie. 10 graines (« POČET SEMEN: 10ks »), rendement « VÝNOS: extrémní ». La fiche ne relie pas la variété au Naga Morich, que Gorol écarte lui-même."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/white-naga",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "White Naga (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/white-naga",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

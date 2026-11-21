@@ -1,0 +1,174 @@
+{
+  "id": "white-lightning-bolt",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "White Lightning Bolt",
+    "en": "White Lightning Bolt"
+  },
+  "subtitle": {
+    "fr": "Un baccatum hybride du Pérou aux fruits en forme d'éclair, légèrement torsadés, du vert pâle au blanc crème, selon CoqHot"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un piment hybride originaire du Pérou, issu d'un croisement d'Aji Penec et d'Aji Melocoton, aux fruits en forme d'éclair, légèrement torsadés, qui passent du vert pâle au blanc crème, à la chair croquante et aux arômes tropicaux délicats (CoqHot : « Originaire du Pérou », « piment hybride », « en forme d'éclair », « légèrement torsadés », « du vert pâle au blanc crème », « arômes tropicaux délicats »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "aji-melocoton"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 à 45 000 SHU chez CoqHot (« Échelle de Scoville : 30'000 – 45'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot écrit aussi « Brûlant » et « piquant modéré à vif »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 60 à 90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert pâle au blanc crème, avec parfois de subtiles teintes pêche ou violettes en fin de saison (CoqHot : « Leur couleur évolue du vert pâle au blanc crème, avec parfois de subtiles teintes pêche ou violettes en fin de saison »)"
+      },
+      "tags": [
+        "white",
+        "green",
+        "peach",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Entre 2 et 10 cm (CoqHot : « mesurant entre 2 et 10 cm »)"
+      },
+      "range": [
+        2,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme d'éclair, longs et légèrement torsadés (CoqHot : « fruits en forme d'éclair, longs et légèrement torsadés »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des arômes tropicaux délicats, relevés de notes d'agrumes doux, sur une chair croquante (CoqHot : « Sa chair croquante dégage des arômes tropicaux délicats, relevés de notes d'agrumes doux »)"
+      },
+      "tags": [
+        "tropical",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "CoqHot : à consommer cru en salsa, en marinade, ou intégré à des sauces et conserves (« cru en salsa, en marinade, ou intégré à des sauces et conserves »)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (CoqHot : « Pays d'origine : Pérou »), hybride entre Aji Penec et Aji Melocoton, sélectionné principalement par des passionnés d'Amérique du Nord et du Sud (« Sélectionné principalement par des passionnés de piments en Amérique du Nord et du Sud ») ; obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot écrit « Capsicum baccatum », dit le cultivar « encore méconnu du grand public » et lui prête une belle productivité et un feuillage généreux pour balcons, potagers et massifs. Couleur des fruits matures « Blanc crème », immatures « Vert pâle » ; feuillage « Normal (Vert) ». 10 graines (« 10 graines »). Aji Penec n'a pas de fiche : seul Aji Melocoton est relié."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/white-lightning-bolt/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        45000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            45000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "White Lightning Bolt (CoqHot)",
+      "url": "https://www.coqhot.com/shop/white-lightning-bolt/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
