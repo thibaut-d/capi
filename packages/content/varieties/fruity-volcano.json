@@ -1,0 +1,146 @@
+{
+  "id": "fruity-volcano",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fruity Volcano",
+    "en": "Fruity Volcano"
+  },
+  "subtitle": {
+    "fr": "Un habanero exceptionnel, aromatique et très fort, aux fruits distinctement ridés"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un habanero exceptionnel, remarquable par ses fruits aromatiques, très forts, distinctement ridés (Sea Spring Seeds : « exceptional habanero chilli », « aromatic, very hot fruit that are distinctively wrinkled »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "environ 189 000 SHU chez Sea Spring Seeds (« approx. 189,000 SHU », « very hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plantes de taille moyenne-haute, idéales en conteneur (Sea Spring Seeds : « busy [sic, pour « bushy »], medium-tall plants ideally suited to container growing »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à l'orange puis au rouge (Sea Spring Seeds : « ripen from light green to orange and then red »)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits allongés d'environ 70 mm de long en moyenne (Sea Spring Seeds : « average about 70mm in length »)"
+      },
+      "range": [
+        7,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Moyenne annoncée par un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés et distinctement ridés (Sea Spring Seeds : « elongated fruit », « distinctively wrinkled »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit les plants prolifiques (« grow in profusion ») ; sa fiche donne l'espèce « Capsicum chinense »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/fruity-volcano/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        189000,
+        189000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            189000,
+            189000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fruity Volcano (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/fruity-volcano/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

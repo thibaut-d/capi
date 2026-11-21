@@ -1,0 +1,138 @@
+{
+  "id": "giant-orange-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Giant Orange Scorpion",
+    "en": "Giant Orange Scorpion"
+  },
+  "subtitle": {
+    "fr": "Une variété de Trinidad Scorpion aux énormes gousses ridées orange, souvent donnée au-dessus d'un million de SHU par Red Dragon"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété du légendaire Trinidad Scorpion, aux gousses énormes, ridées, d'un orange éclatant, avec la queue de scorpion classique et une peau très texturée (Red Dragon : « variety of the legendary Trinidad Scorpion », « oversized, wrinkled pods in a glowing orange hue », « classic scorpion tail and deeply textured skin »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Red Dragon écrit que la chaleur teste souvent bien au-dessus de 1 000 000 SHU (« often testing well over 1,000,000 SHU »), lu comme 1 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon écrit « often testing well over 1,000,000 SHU » : souvent, sans borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants hauts, touffus et très productifs, aux gros rendements tout au long de la saison (Red Dragon : « tall, bushy, and very productive », « heavy yields »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un orange éclatant (Red Dragon : « a glowing orange hue »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses surdimensionnées et ridées, à la queue de scorpion classique et à la peau très texturée (Red Dragon : « oversized, wrinkled pods », « classic scorpion tail »)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et d'agrumes sous le feu (Red Dragon : « fruity, citrusy flavour lurking beneath the fire »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété de Trinidad Scorpion (Red Dragon : « variety of the legendary Trinidad Scorpion ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon la range dans « Chinense » et « Super Hot Chilli Seeds ». Elle n'est pas fusionnée avec giant-yellow-scorpion ni avec giant-yellow-cardi : leurs pages décrivent des gousses jaunes et ne se nomment pas l'une l'autre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/giant-orange-scorpion-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Giant Orange Scorpion Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/giant-orange-scorpion-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

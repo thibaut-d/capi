@@ -1,0 +1,132 @@
+{
+  "id": "ghorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ghorpion Peach",
+    "en": "Ghorpion Peach"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Bhut Jolokia et de Butch T Scorpion, orange et saumon, annoncé à 400 000 – 700 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Bhut Jolokia et un Butch-T Scorpion, orange et saumon, annoncé « Zeer Heet » à 400 000 – 700 000 SHU, haut de plus d'un mètre (Peperhof : « Kruising tussen een Bhut Jolokia en Butch-T Scorpion », « Oranje, Zalm », « 400.000 – 700.000 », « Groot (+1 meter) »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Ghorpion"
+  ],
+  "related": [
+    "bhut-jolokia",
+    "trinidad-scorpion-butch-t"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 700 000 SHU au tableau de Peperhof (« 400.000 – 700.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) », une rubrique de hauteur que Peperhof donne aussi à d'autres pages ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange et saumon, d'après le tableau de Peperhof (« Oranje, Zalm »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement d'un Bhut Jolokia et d'un Butch-T Scorpion (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à une phrase et à un tableau : espèce « Capsicum chinense », couleur « Oranje, Zalm », rubrique de chaleur « Zeer Heet » dans le tableau et « Heet » dans le chemin de la page, 15 graines. Le nom de la page est « Ghorpion Peach »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-ghorpion-peach/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ghorpion Peach (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-ghorpion-peach/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

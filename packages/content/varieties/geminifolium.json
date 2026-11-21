@@ -1,0 +1,165 @@
+{
+  "id": "geminifolium",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum geminifolium",
+    "en": "Capsicum geminifolium"
+  },
+  "subtitle": {
+    "fr": "Une espèce sauvage du nord-ouest de l'Amérique du Sud, aux petits fruits orange plutôt amers et sans piquant"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une espèce sauvage du nord-ouest de l'Amérique du Sud, de Colombie et d'Équateur jusqu'au sud-est du Pérou, dont les fruits sont plutôt amers et sans aucun piquant selon Gorol (Gorol : « na severozápadu Jižní Ameriky », « plody jsou spíše nahořklé a zcela bez palu »)"
+      }
+    }
+  ],
+  "aliases": [
+    "C. geminifolium"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU à l'en-tête de Gorol (« 0 - 10.000 »), tandis que le texte dit les fruits « zcela bez palu » (sans aucun piquant)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête et le texte de Gorol ne concordent pas"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,5 metru » la première année ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson dense et chaotique, comme C. lanceolatum, dont la tige principale ne se ramifie pas et qui s'élargit par une abondante ramification latérale, jusqu'à plusieurs dizaines de branches latérales à l'automne (Gorol : « hustý chaotický keř », « Hlavní stonek u tohoto druhu se nevětví », « několik desítek »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts d'abord, puis orange à rouge-orange (Gorol : « Nezralé plody jsou zelené », « oranžové až červeno oranžové barvy ») ; l'en-tête de Gorol écrit « červená » (rouge)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De petites boules d'environ 10 mm de diamètre, sur une longue tige (Gorol : « Drobné kuličky vyrůstající na dlouhé stopce », « okolo 10 mm »)"
+      },
+      "range": [
+        1,
+        1
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites boules (Gorol : « Drobné kuličky »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Des fruits plutôt amers et sans aucun piquant (Gorol : « spíše nahořklé a zcela bez palu »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nord-ouest de l'Amérique du Sud, aux lisières et clairières des forêts, de la Colombie et de l'Équateur au sud-est du Pérou ; la population de Gorol vient de la province de Piura, au Pérou (Gorol : « z provincie Piura (Peru) »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol juge la plante uniquement collectionneuse (« výhradně sběratelský potenciál ») et prévient : espèce récemment en culture, qui demande un lieu ombragé et au moins 80 à 90 % d'humidité de l'air, idéalement une tente de culture. Rendement noté « standardní » à l'en-tête. La page est « Není skladem », en semences ou en bouture racinée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/capsicum-geminifolium",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum geminifolium (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/capsicum-geminifolium",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

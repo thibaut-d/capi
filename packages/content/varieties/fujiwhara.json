@@ -1,0 +1,129 @@
+{
+  "id": "fujiwhara",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fujiwhara",
+    "en": "Fujiwhara"
+  },
+  "subtitle": {
+    "fr": "Un hybride de Towns-End Chili & Spice, Jigsaw × White Moruga, aux gousses pêche très ridées"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride rare, créé par Towns-End Chili & Spice en croisant le Jigsaw Pepper et le White Moruga, aux gousses pêche très ridées (Red Dragon : « developed by Towns-End Chili & Spice by crossing the legendary Jigsaw Pepper with the fearsome White Moruga », « heavily wrinkled, peach-coloured pods »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Red Dragon écrit que la chaleur dépasse régulièrement 1 000 000 SHU (« regularly exceeds 1,000,000 Scoville Heat Units »), lu comme 1 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon écrit « regularly exceeds 1,000,000 SHU », sans borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des gousses de couleur pêche, très texturées (Red Dragon : « peach-coloured pods », « heavily textured pods ») ; le filtre de couleur du site liste orange, rouge, jaune"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Très ridées, ou noueuses (Red Dragon : « heavily wrinkled », « uniquely gnarly peppers »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur étonnamment complexe, aux riches notes fruitées et à la finale légèrement fumée (Red Dragon : « surprisingly complex flavour with rich fruity notes and a subtle smoky finish »)"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Créé par Towns-End Chili & Spice, croisement du Jigsaw Pepper et du White Moruga (Red Dragon) ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit les plants vigoureux et très productifs, et les gousses bonnes pour des sauces très fortes, des poudres, des flocons et des mélanges d'assaisonnement extrêmes. La page la range dans « Chinense » et « Super Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/fujiwhara-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fujiwhara Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fujiwhara-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "godzilla-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Godzilla Reaper Peach",
+    "en": "Godzilla Reaper Peach"
+  },
+  "subtitle": {
+    "fr": "Un hybride obtenu en croisant un Carolina Reaper avec un California Reaper Peach, à l'allure monstrueuse"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride obtenu en croisant un Carolina Reaper avec un California Reaper Peach, à l'aspect monstrueux, qui garde la petite queue du Carolina Reaper (DiavoloPiccante : « Inbrido creato incrociando un Carolina Reaper con un california reaper Peach », « dall'aspetto mostruoso », « caratteristica codina del Carolina Reaper »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "2 000 000 SHU chez DiavoloPiccante (« 2.000.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante écrit « 2.000.000 » à l'identique sur ses pages Carolina Reaper Caramel et Carolina White"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« la pianta è grande e maestosa, molto bella da vedere » (DiavoloPiccante)"
+      }
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Un aspect monstrueux, avec la petite queue caractéristique du Carolina Reaper (DiavoloPiccante : « aspetto mostruoso », « caratteristica codina del Carolina Reaper »)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride obtenu en croisant un Carolina Reaper avec un California Reaper Peach (« Inbrido creato incrociando… ») ; DiavoloPiccante le note « [F1] » et « [C.Chinense] »"
+    }
+  },
+  "closing": {
+    "fr": "La page de DiavoloPiccante a pour titre « Godzilla Reaper Peach ». Sur la plante, elle écrit « Grandi foglie verdi classico del capsicum chinense » et « grande e maestosa » ; sur un balcon, elle conseille « un vaso adatto »."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1035-godzilla-reaper-peach.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            2000000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Godzilla Reaper Peach (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1035-godzilla-reaper-peach.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "fruitgum-orange-multicoloured",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "FruitGum Multicoloured",
+    "en": "FruitGum Multicoloured"
+  },
+  "subtitle": {
+    "fr": "Une variété australienne dont une culture a donné des plants à gousses rouges, blanches ou orange"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété intéressante d'Australie : Red Dragon n'a pas beaucoup d'informations, mais à la culture de l'année certains plants ont donné des gousses rouges, d'autres des blanches, d'autres des orange (Red Dragon : « Interesting variety from Australia », « some plants grew red pods, some plants white pods and some plants orange pods »)"
+      }
+    }
+  ],
+  "aliases": [
+    "FruitGum Orange Multicoloured",
+    "FruitGum White Multicoloured",
+    "FruitGum Red Multicoloured",
+    "Fruitigum"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, blanc ou orange selon le plant, la même année (Red Dragon : « this years grow, some plants grew red pods, some plants white pods and some plants orange pods »)"
+      },
+      "tags": [
+        "red",
+        "white",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Australie (Red Dragon : « Interesting variety from Australia »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "FruitGum White Multicoloured",
+      "color": "white",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "FruitGum Orange Multicoloured",
+      "color": "orange",
+      "suppliers": [
+        "reddragon"
+      ]
+    },
+    {
+      "name": "FruitGum Red Multicoloured",
+      "color": "red",
+      "suppliers": [
+        "reddragon"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Red Dragon vend trois pages, « FruitGum White », « FruitGum Orange » et « FruitGum Red Multicoloured », au même texte ; seule la page orange ajoute que la variété est probablement instable mais vaut la peine d'être cultivée pour le plaisir (« Probably unstable but worth growing for the fun »). Les trois la rangent dans « Chinense », « Dark Foliage Chilli Seeds » et « Super Hot Chilli Seeds », sans chiffre de SHU."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/fruitgum-white-multicoloured-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "FruitGum White Multicoloured Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fruitgum-white-multicoloured-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "forms",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "FruitGum Orange Multicoloured Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fruitgum-orange-multicoloured-chilli-seeds/",
+      "supports": [
+        "forms",
+        "closing",
+        "market"
+      ]
+    },
+    {
+      "title": "FruitGum Red Multicoloured Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fruitgum-red-multicoloured-chilli-seeds/",
+      "supports": [
+        "forms",
+        "closing"
+      ]
+    }
+  ]
+}

@@ -4588,3 +4588,50 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 006 pages), E2E 122 / 122
 - Progression : 919 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 47 est complet
+
+## Lot 48 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : fox-purple-ghost-gnarly-ruby, frankenstein-bbg, friburgense, fruitgum-orange-multicoloured, fruity-volcano, fujiwhara, fuszer, gelbe-kirsche, geminifolium, ghorpion, giallo, giant-orange-scorpion, giant-red-peruvian-rocoto, giant-yellow-cardi, giant-yellow-scorpion, giuzeppi, goan-hot-sweet, godzilla-reaper. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2), pages sans description de la plante** : **fox-dark-naga-ruby** (Red Dragon : titre, couleur « Red », catégories « Chinense », « Dark Foliage Chilli Seeds » et « Super Hot Chilli Seeds » ; la page Gorol de fox-purple-ghost-gnarly-ruby décrit un phénotype Fox Dark Naga mais ne nomme pas « Ruby » comme la plante de Red Dragon) ; **friariello-di-nocera** (Bjarne's : titre « Peber, sød - Friariello di nocera », description vide ; la page Wikipedia du dossier est celle du Friggitello, non du Friariello)
+- **Fusions : aucune.** Doublons vérifiés : fox-purple-ghost-gnarly-ruby (Gorol : phénotype des Fox Peppers du Portugal, violet puis rouge rubis, 1 – 1,5 million de SHU) : fiche propre, `related` fox-dark-naga (nommé), distincte de fox-dark-naga (rouge ou orange, 900 000 – 1 200 000, 150 cm) ; giant-orange-scorpion, giant-yellow-scorpion et giant-yellow-cardi : trois pages Red Dragon, trois fiches, aucune page ne les relie ni ne les distingue, dit aux trois closings (orange 1 000 000+ ; jaune d'or « 1 Million+ » ; Cardi sans SHU) ; giant-red-peruvian-rocoto distinct de giant-chocolate-rocoto et des rocoto publiés ; godzilla-reaper : `related` carolina-reaper, nommé, distinct des reaper publiés ; goan-hot-sweet : le dossier goan-button n'est pas publié, la page de Victoriana le nomme seulement ; gelbe-kirsche : aucune autre cerise jaune publiée ; friburgense et geminifolium : espèces sauvages, comparées aux fiches sauvages publiées, pas de doublon ; ghorpion : `related` bhut-jolokia et trinidad-scorpion-butch-t, nommés par Peperhof
+- Lignées : aucune. `related` : fox-purple-ghost-gnarly-ruby (fox-dark-naga), godzilla-reaper (carolina-reaper), ghorpion (bhut-jolokia, trinidad-scorpion-butch-t)
+- Espèces sauvages : **friburgense** et **geminifolium** — `chili.species` « other » (hors énumération). friburgense : Wikipedia (arbuste dressé de 0,8 à 2,5 m, rarement 3 m ; centre de l'État de Rio de Janeiro) ; Gorol ne la vend pas (soupçon d'hybrides, « botanicky čistý »), son en-tête (10 000 – 30 000 SHU, « žlutá ») n'est pas repris, dit au closing. geminifolium : en-tête Gorol 0 – 10 000 SHU et texte « zcela bez palu » dits tous deux, comme lanceolatum ; aucune force par le texte ; la fiche a la force 1 d'après la borne basse 0
+- En-têtes et onglets relus : en-têtes Gorol lus en plus du texte, SHU du texte compté dans la plage (fox-purple : « odhadem někde mezi 1 a 1,5 milionu SHU » abaisse la borne basse à 1 000 000 ; giallo et giant-red-peruvian-rocoto : texte 40 – 50 mille et 100 mille dans la plage) ; onglets « Dettagli » et « Recensioni » de DiavoloPiccante relus pour godzilla-reaper (un paragraphe sur la plante, aucun avis)
+- Gabarits et particularités : Baumaux (giuzeppi) : paragraphe général non repris ; Chilibaron : « Schärfegrad (1–10+++) » dit ; Peperhof : « Groot (+1 meter) » dit comme rubrique de hauteur ; Bjarne's (fuszer) : les deux premiers paragraphes sont des généralités sur le paprika, non repris ; « 1 Million+ », « often testing well over 1,000,000 », « regularly exceeds 1,000,000 » lus comme borne basse sans borne haute ; Red Dragon : champ « color » non repris ; « can be grown » écrit comme un possible (fruity-volcano, fuszer) ; unité FHU : aucune fiche Fatalii dans ce lot
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot48/pages ; tmp/lot48/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (correction : « parfumé » sorti des guillemets ; guillemets droits internes de giallo échappés) ; fautes du lot 47 évitées : deux plantes d'un même récit non confondues, espèce de catégorie contredite par le texte dite (friburgense, geminifolium), SHU du texte compté, « westlich von » sans objet, liens related des fiches publiées nommées par les pages ajoutés
+- Pages d'une autre plante ou illisibles : Wikipedia « Friggitello » (friariello-di-nocera, autre plante) ; aucune page en 403
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : giant-yellow-cardi (titre « Giant Yellow Cardi Scorpion », description « C. chinense | Superhot », catégories sans espèce) ; fruitgum (trois pages au même texte, seule l'orange dit « Probably unstable ») ; fox-purple (en-tête 1,2 – 1,5 million contre texte 1 – 1,5 million)
+- Forces (toutes `basis` vendor, grade D) : fox-purple-ghost-gnarly-ruby 5 (1 000 000 – 1 500 000), fruity-volcano 4 (189 000), fujiwhara 5 (« regularly exceeds 1,000,000 »), gelbe-kirsche 2 (5 000 – 10 000), geminifolium 1 (0 – 10 000), ghorpion 4,5 (400 000 – 700 000), giallo 3 (30 000 – 50 000), giant-orange-scorpion 5 (« well over 1,000,000 »), giant-red-peruvian-rocoto 3 (50 000 – 100 000), giant-yellow-scorpion 5 (« 1 Million+ »), giuzeppi 1,5 (1 000), godzilla-reaper 5 (2 000 000). Sans force : frankenstein-bbg, friburgense, fruitgum, fuszer, giant-yellow-cardi, goan-hot-sweet (« Medium » sans chiffre)
+- Fiches pauvres : frankenstein-bbg, fuszer, goan-hot-sweet, giuzeppi, ghorpion, friburgense
+- Cas non tranchés : **chili.species « other »** pour friburgense, geminifolium, fox-purple-ghost-gnarly-ruby (Gorol : « Hybridní odrůdy ») et goan-hot-sweet · **fruitgum** — une fiche à trois formes, aucun SHU, stabilité inconnue malgré « Probably unstable » sur une page · **godzilla-reaper** — `f1` d'après la mention « [F1] » du vendeur, croisement voulu · **fox-purple-ghost-gnarly-ruby** — dit un phénotype Fox Dark Naga, fiche à part
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : fox-purple-ghost-gnarly-ruby, fruitgum, friburgense, geminifolium, godzilla-reaper
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 885 sourcées, 1 765 estimées ; 4 671 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 042 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : **deux commandes interdites lancées par erreur dans l'outil Bash, toutes inertes** : `cat > /dev/null </dev/null` (deux fois, ajoutée à la fin d'un `sed` et d'un autre) ; aucun heredoc écrivant un fichier, aucun `node -e`, aucun `python` ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot48/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot48/merge.mjs et post.mjs
+- Progression : 937 fiches publiées (919 + 18), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 48 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **20 FAITS NON SOURCÉS et 6 ERREURS sur 18 fiches** (lot 47 : 14 et 5). Port « dressé » posé sans
+  que la page le dise (giallo, giant-*, fuszer, fruity-volcano, godzilla-reaper : tag bushy quand la
+  page dit « keř », sinon bloc retiré) ; « typically », « often », « podle všeho », « spíše » perdus ;
+  « baies » pour « plody », « très » pour « poměrně », « tropical » pour « exotické » ; un obtenteur
+  prêté au vendeur (godzilla-reaper « Inbrido creato incrociando », forme impersonnelle)
+- **Paliers de SHU par site** : DiavoloPiccante écrit « 2.000.000 » à l'identique pour toute sa
+  famille Reaper ; Red Dragon « well over / regularly exceeds / 1 Million+ » pour ses superhots ;
+  gardés selon la règle « over X » → [X, X], dits au caveat. Des fiches plus anciennes (madballz,
+  dorset-zinger, orion) mettent ces chiffres au caveat seulement : à harmoniser avec la décision du
+  propriétaire sur la plage SHU
+- Les trois « Giant » de Red Dragon (orange, yellow scorpion, yellow cardi) n'ont pas le même texte :
+  trois fiches, non reliées
+- friburgense : Gorol ne la vend pas (« NEDOSTUPNÉ DO ODVOLÁNÍ ») ; sans autre semencier, fiche passée
+  en infoOnly (raison noVendor), comme pepper-x ; hauteur de Wikipédia nue
+- Écartées : fox-dark-naga-ruby (page Red Dragon sans description), friariello-di-nocera
+  (description vide ; la page Wikipédia du dossier est celle du Friggitello)
+- Deux « cat > /dev/null » inertes chez le rédacteur ; un python3 en heredoc lancé puis arrêté par un
+  contrôleur ; un agent lancé sans tâche par la session principale
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 042 pages), E2E 122 / 122
+- Progression : 937 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 48 est complet

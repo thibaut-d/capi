@@ -1,0 +1,162 @@
+{
+  "id": "gelbe-kirsche",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Gelbe Kirsche",
+    "en": "Gelbe Kirsche"
+  },
+  "subtitle": {
+    "fr": "Un annuum rond et jaune vif, de la taille d'une cerise, sucré et fruité, de force moyenne"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits en boule, de la taille d'une cerise, d'un jaune vif, au goût sucré-fruité et à la chaleur moyenne (Chilibaron : « kugelrunden, kirschgrossen Früchten », « leuchtend gelbe Früchte », « süss-fruchtiges Aroma mit mittlerer Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU chez Chilibaron (« ca. 5’000–10’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 4 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 50–70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes qui portent beaucoup de fruits jaunes vifs (Chilibaron : « wachsen buschig », « tragen reichlich leuchtend gelbe Früchte »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune vif (Chilibaron : « leuchtend gelb »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 2 à 3 cm de diamètre (Chilibaron : « 2–3 cm Durchmesser »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds, en boule, de la taille d'une cerise (Chilibaron : « kugelrunden, kirschgrossen Früchten »)"
+      },
+      "tags": [
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme sucré et fruité avec une chaleur moyenne (Chilibaron : « süss-fruchtiges Aroma mit mittlerer Schärfe »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inconnue : Chilibaron écrit « Herkunft: unbekannt / Europa »"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit bonne à farcir, en pickles (« Einlegen »), pour garnir et en salades. Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/gelbe-kirsche-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Gelbe Kirsche Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/gelbe-kirsche-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

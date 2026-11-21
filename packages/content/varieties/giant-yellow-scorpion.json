@@ -1,0 +1,137 @@
+{
+  "id": "giant-yellow-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Giant Yellow Scorpion",
+    "en": "Giant Yellow Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un superhot jaune d'or, aux grosses gousses froissées en lanternes tordues, donné à « 1 Million+ » de SHU selon Red Dragon"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un superhot jaune aux gousses en lanternes tordues (Red Dragon : « resembling twisted lanterns »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "« 1 Million+ » selon Red Dragon (« SHU: 1 Million+ »), lu comme 1 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le « + » n'est pas une borne ; le texte dit une cote de Scoville qui « can rival other scorpions »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« eye-catching fruits » (Red Dragon)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un jaune d'or éclatant à maturité (Red Dragon : « vibrant golden yellow »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "De grosses gousses froissées, qui ressemblent à des lanternes tordues (Red Dragon : « large, crinkled pods », « twisted lanterns »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un coup de chaleur brûlant équilibré par des notes subtiles de fruits et d'agrumes (Red Dragon : « a searing punch », « subtle fruity and citrus undertones »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Red Dragon"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit les plants forts et productifs (« strong and productive »), avec une récolte impressionnante de gros piments tout au long de la saison (« oversized chillies throughout the season »). Il la dit bonne pour des sauces, des poudres et des marinades. La page la range dans « Chinense » et « Super Hot Chilli Seeds ». Elle n'est pas fusionnée avec giant-orange-scorpion ni avec giant-yellow-cardi : les pages ne se nomment pas l'une l'autre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/giant-yellow-scorpion-chilli/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Giant Yellow Scorpion Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/giant-yellow-scorpion-chilli/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

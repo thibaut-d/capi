@@ -1,0 +1,174 @@
+{
+  "id": "giant-red-peruvian-rocoto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Giant Red Peruvian Rocoto",
+    "en": "Giant Red Peruvian Rocoto"
+  },
+  "subtitle": {
+    "fr": "Un pubescens du Pérou aux gros fruits rouges, très sucrés et fruités, assez forts"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits robustes et massifs, du vert au rouge foncé, d'un goût vraiment très sucré et fruité (Gorol : « Robustní, mohutné », « velmi sladkou ovocnou chuť »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »), « kolem 100 tisíc SHU » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; Gorol dit le piquant relativement élevé ; l'en-tête 50 000 – 100 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        180
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5-1,8 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson très haut ; les fruits viennent un par un, mais vu leur poids les rendements sont très élevés (Gorol : « Velmi vysoký keř », « jednotlivě », « výnosy velmi vysoké »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge foncé (Gorol : « zrají do tmavého odstínu červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 cm de long sur 6 à 7 cm de large (Gorol : « asi 10 cm dlouhé a 6-7 cm široké »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes et massifs (Gorol : « Robustní, mohutné »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût vraiment très sucré et fruité, avec un arôme exotique dense (Gorol : « velmi sladkou ovocnou chuť a hutné exotické aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Gorol : « Kultivar pochází z Peru ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol rappelle que les C. pubescens ont des graines noires et environ 80 % de dihydrocapsaïcine, au piquant bien plus réchauffant et durable (« daleko více hřejivý a vytrvalý ») ; ce propos vaut pour le type, non pour cette variété seule. Rendement « vysoký » à l'en-tête. La page est « Není skladem ». Aucune fiche rocoto publiée ne porte ce nom ; aucune page ne la relie à giant-chocolate-rocoto."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/giant-red-peruvian",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Giant Red Peruvian Rocoto (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/giant-red-peruvian",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
