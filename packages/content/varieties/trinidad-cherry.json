@@ -1,0 +1,157 @@
+{
+  "id": "trinidad-cherry",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Cherry",
+    "en": "Trinidad Cherry"
+  },
+  "subtitle": {
+    "fr": "Un petit piment rond, presque parfaitement rond, rouge vif, version trinidadienne du Wiri Wiri du Guyana, selon South Devon Chilli Farm"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un petit piment rond, presque parfaitement rond, rouge vif à maturité, version trinidadienne du Wiri Wiri du Guyana, cultivé dans presque tous les jardins potagers de Trinité-et-Tobago (South Devon Chilli Farm : « A small, round chilli pepper that ripens to bright red », « almost perfectly round »,« Trinidad's version of the Guyanese Wiri Wiri chilli »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "wiri-wiri"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "60 000 à 80 000 SHU environ chez South Devon Chilli Farm (« Approximately 60,000 to 80,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page écrit « Approximately »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif à maturité (South Devon Chilli Farm : « ripens to bright red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 12 mm de diamètre (South Devon Chilli Farm : « around 12mm in diameter »)"
+      },
+      "range": [
+        1.2,
+        1.2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits, ronds, presque parfaitement ronds (South Devon Chilli Farm : « A small, round chilli pepper », « almost perfectly round »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée (South Devon Chilli Farm : « fruity flavour »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "South Devon Chilli Farm : une chaleur vive et brûlante (« Sharp, fiery heat »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "South Devon Chilli Farm : employé en général dans les salsas fortes, appelées « chow », et dans les chutneys des Caraïbes (« hot salsas (known as \"chow\") », « Caribbean chutneys »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Trinité-et-Tobago : « Trinidad's version of the Guyanese Wiri Wiri chilli », « grown in almost every kitchen garden on the islands of Trinidad & Tobago » (South Devon Chilli Farm) ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm écrit « Capsicum chinense » et « Hot ». Environ 15 graines par sachet (« An average of 15 seeds per packet ») ; page indiquée « Out of Stock », « not for commercial crop production »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/trinidad-cherry-pepper-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        60000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            60000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Cherry Pepper Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/trinidad-cherry-pepper-chilli-seeds",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

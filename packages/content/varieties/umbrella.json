@@ -1,0 +1,161 @@
+{
+  "id": "umbrella",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Umbrella",
+    "en": "Umbrella"
+  },
+  "subtitle": {
+    "fr": "Un annuum excentrique de la maison Sea Spring Seeds, extrêmement court et extraordinairement large comme un parapluie, pour petits pots et suspensions, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un piment excentrique de la maison Sea Spring Seeds, au plant extrêmement court mais extraordinairement large, qui donne l'impression nette d'un parapluie, pour petits pots et suspensions (Sea Spring Seeds : « An eccentric chilli plant distinguished by its umbrella shape », « hanging baskets »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 73 000 SHU chez Sea Spring Seeds (« approx. 73,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        14,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « only 14 to 15cm tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plants excessivement courts mais extraordinairement larges, 14 à 15 cm de haut pour 55 cm de large, à cultiver sans tuteur en pots de 1 à 5 litres en leur laissant la place de s'étaler, ou en suspension, les branches retombant sur le bord (Sea Spring Seeds : « excessively short but extraordinarily wide plants », « 55cm wide », « unsupported in pots 1 to 5 litres in size », « droop over the edge »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « mature from green to red »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 cm de long (Sea Spring Seeds : « just 6 x 40mm »)"
+      },
+      "range": [
+        4,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page écrit « 6 x 40mm », lu largeur × longueur, la longueur est posée"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits qui pendent des branches étalées (Sea Spring Seeds : « The small fruit », « hang from the spreading branches »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A Sea Spring Seeds variety »)"
+    },
+    "origin": {
+      "fr": "Variété de la maison Sea Spring Seeds (« A Sea Spring Seeds variety ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsicum annuum » et range la page dans « Chilli seeds: spice-types », avec les étiquettes « hanging basket » et « Very hot ». Il dit la variété tardive à mûrir (« late to mature »), sans nombre de jours, et d'une excentricité qui suffit à la rendre digne d'être cultivée (« Umbrella's eccentricity alone makes this variety worth growing »). Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/umbrella-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        73000,
+        73000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            73000,
+            73000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Umbrella chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/umbrella-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

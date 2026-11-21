@@ -1,0 +1,129 @@
+{
+  "id": "turdcicle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Turdcicle",
+    "en": "Turdcicle"
+  },
+  "subtitle": {
+    "fr": "Un chinense américain vendu en deux formes, Peach et Orange, selon Peperhof"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un chinense d'origine américaine, vendu en deux formes, Peach, dont la couleur est écrite « Zalm » (saumon), et Orange (Peperhof : « U.S.A. », « Capsicum chinense », « Zalm », « Oranje »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU chez Peperhof (« 800.000 – 1.000.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; les deux pages donnent la même fourchette et la même mention « Zeer Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Peperhof : « Oorsprong U.S.A. ») ; obtenteur non dit"
+    }
+  },
+  "forms": [
+    {
+      "name": "Turdcicle Peach",
+      "color": "peach",
+      "suppliers": [
+        "peperhof"
+      ]
+    },
+    {
+      "name": "Turdcicle Orange",
+      "color": "orange",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Deux pages de Peperhof, « Turdcicle Peach » et « Turdcicle Orange », au même tableau : l'une écrit « Kleur Zalm » (saumon), l'autre « Kleur Oranje » ; la rubrique ne dit pas de quelle partie de la plante, la fiche ne la porte donc pas sur le fruit. Hauteur « Standaard (-1 meter) », un plafond que la fiche ne pose pas comme mesure. 15 graines (« 15 zaden »). Aucun texte descriptif, aucune saveur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-turdcicle-peach/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Turdcicle Peach (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-turdcicle-peach/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Turdcicle Orange (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-turdcicle-orange/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

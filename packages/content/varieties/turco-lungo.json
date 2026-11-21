@@ -1,0 +1,112 @@
+{
+  "id": "turco-lungo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Turco lungo",
+    "en": "Turco lungo"
+  },
+  "subtitle": {
+    "fr": "Un annuum offert par un ami, aux traits proches du cayenne mais bien plus grand, sur un plant en forme de petit arbre, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un annuum offert par un ami à l'auteur de la page, aux traits proches du cayenne mais bien plus grand en forme et en dimensions, sur un plant adulte en forme de petit arbre (DiavoloPiccante : « donata da un amico », « simil caratteristiche dal cayenne », « molto più grande per forma e dimensioni », « forma ad alberello »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « alta un metro e venti - un metro e cinquanta » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété que l'auteur de la page dit avoir reçue d'un ami (DiavoloPiccante : « Questa varietà mi è stata donata da un amico ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante écrit « [30.000 SHU][C. annuum] » en tête de description. Le plant adulte prend « una forma ad alberello » ; à la floraison, dit-il, de petits piments sortent et grandissent sans arrêt jusqu'à toucher le sol (« dei piccoli peperoncini che crescono ininterrottamente fino a toccare per terra ») . Le début de la phrase (« Una folta che arriva ») n'est pas lu ; à la floraison, « si vedono spuntare dei piccoli peperoncini che crescono ininterrottamente fino a toccare per terra ». Il compare la variété au cayenne, sans dire qu'elle en descend. Page indiquée « Questo prodotto non è più disponibile » et « Ultimi articoli in magazzino! » sur la même page ; le nombre de graines se choisit entre 5 et 10 (« Numero semi »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/823-turco-lungo.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Turco lungo (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/823-turco-lungo.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

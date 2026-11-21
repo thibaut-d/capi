@@ -1,0 +1,154 @@
+{
+  "id": "trinity",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinity",
+    "en": "Trinity"
+  },
+  "subtitle": {
+    "fr": "Un habanero de la maison Sea Spring Seeds, à haut rendement et aromatique, aux fruits cannelés du vert citron au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un habanero à haut rendement et aromatique, de la maison Sea Spring Seeds, aux plants chargés de fruits profondément cannelés qui mûrissent du vert citron au rouge, d'une saveur distinctive qui sert en ketchup, en sauces piquantes et en salsas fraîches (Sea Spring Seeds : « A high yielding, aromatic habanero », « deeply-grooved », « lime green to red », « Their distinctive flavour », « tomato ketchup, hot sauces and fresh salsas »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 40 000 SHU chez Sea Spring Seeds (« approx. 40,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « hot » et dit que les fruits n'ont pas la chaleur cinglante des autres habaneros (« lack the searing heat typical of other habaneros »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants moyens, étalés, qui poussent bien en pleine terre ou en pots de 7,5 à 10 litres ; alourdis par les fruits, ils ont besoin d'un fort tuteurage pour ne pas abîmer les tiges principales et les branches (Sea Spring Seeds : « medium-sized, spreading plants », « 7.5 to 10 litres », « strong support »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert citron au rouge (Sea Spring Seeds : « ripen from lime green to red »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits profondément cannelés, dont la forme et la taille varient beaucoup (Sea Spring Seeds : « deeply-grooved », « vary considerably in shape and size »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits aromatiques à la saveur distinctive (Sea Spring Seeds : « aromatic fruit », « Their distinctive flavour »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Sea Spring Seeds : en ketchup de tomate, en sauces piquantes et en salsas fraîches (« tomato ketchup, hot sauces and fresh salsas »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A Sea Spring Seeds variety »)"
+    },
+    "origin": {
+      "fr": "Variété de la maison Sea Spring Seeds (« A Sea Spring Seeds variety ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsicum chinense » et range la page dans « Chilli seeds: habaneros », avec les étiquettes « hot » et « Scotch bonnet ». Il dit les fruits « as large as 3 x 6.5cm », un plafond que la fiche ne pose pas comme mesure. Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/trinity-habanero-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 24
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        40000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinity habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/trinity-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

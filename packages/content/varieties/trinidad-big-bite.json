@@ -1,0 +1,152 @@
+{
+  "id": "trinidad-big-bite",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Big Bite",
+    "en": "Trinidad Big Bite"
+  },
+  "subtitle": {
+    "fr": "Un chinense aux fruits bosselés à queue de scorpion, du vert au rouge feu, d'une saveur sucrée et fruitée, selon ChiliLovers.nu"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un chinense aux fruits bosselés, à la queue typique des Scorpion, qui mûrissent du vert au rouge feu, d'une saveur sucrée et fruitée au début, bons en sauces fermentées (ChiliLovers.nu : « stora, buckliga frukter », « Scorpion-liknande svans », « Grön → Eldröd », « söt och fruktig i början », « fermenterade såser »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 200 000 SHU annoncés par ChiliLovers.nu (« Ca 1 000 000–1 200 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers.nu écrit « Uppskattad Scovillestyrka » (force estimée)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge feu (ChiliLovers.nu : « Fruktfärg Grön → Eldröd », « mognar från grön till eldröd »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits bosselés, à la queue typique des Scorpion, qui ressemblent souvent à de petits monstres (ChiliLovers.nu : « buckliga frukter », « typisk Scorpion-liknande svans », « små monster »)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrée et fruitée au début (ChiliLovers.nu : « söt och fruktig i början »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "ChiliLovers.nu : la chaleur arrive vite et fort, puis devient intense et durable (« hettan kommer snabbt och kraftfullt », « intensiv och långvarig hetta »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers.nu : surtout en sauces fermentées et en mélanges de piment forts où une petite quantité suffit ; se garde en flocons séchés ou en poudre (« fermenterade såser », « starka chiliröror », « torkad flinga eller pulver »)"
+      },
+      "tags": [
+        "sauce",
+        "flakes",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "ChiliLovers.nu dit « troligtvis » (sans doute) un croisement de 7 Pot et de Brazilian Ghost Pepper (« troligtvis en korsning med 7 Pot och Brazilian Ghos Pepper ») ; lieu et obtenteur non dits"
+    },
+    "nameOrigin": {
+      "fr": "ChiliLovers.nu : le nom renvoie à la fois à la taille et à la morsure : les fruits sont grands pour leur espèce et la chaleur arrive vite et fort (« Namnet syftar på både storleken och bettet »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers.nu écrit « Capsicum chinense » et range la page sous « Superheta ». Il note « Växtsätt Kraftig » (port vigoureux) et dit la plante « kan bli över 1 meter hög », un plancher que la fiche ne pose pas comme mesure ; elle demande beaucoup de chaleur, de lumière et « en stor kruka », « helst i växthus ». 6 graines (« 6 Chilifröer »). Il recommande de l'employer « med stor försiktighet »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/trinidad-big-bite/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Big Bite (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/trinidad-big-bite/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

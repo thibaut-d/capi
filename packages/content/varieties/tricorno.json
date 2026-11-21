@@ -1,0 +1,178 @@
+{
+  "id": "tricorno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Tricorno",
+    "en": "Tricorno"
+  },
+  "subtitle": {
+    "fr": "Une spetspaprika italienne, rouge, au fruit épais et sucré, bonne crue, grillée ou farcie, selon Svenska Frön"
+  },
+  "highlights": [
+    {
+      "icon": "usage",
+      "text": {
+        "fr": "Une spetspaprika sucrée d'origine italienne, rouge à maturité, au fruit épais et sucré, qu'on mange crue en salade ou en en-cas, grillée entière ou farcie de riz, de fromage et d'herbes (Svenska Frön : « söt spetspaprika med italienskt ursprung », « tjockt, sött fruktkött », « Ät den rå i sallader », « fyll den med ris, ost och örter »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "250 SHU chez Svenska Frön (« 250 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page porte aussi « Brutalt stark » et « 10/10 » à côté de ce chiffre, alors que son texte dit que la variété manque de chaleur (« saknar Tricorno hetta ») : la fiche retient le chiffre en SHU"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 75 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Svenska Frön), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenska Frön : « Planthöjd 60-90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité (Svenska Frön : « Fruktfärg (mogen) Röd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un fruit épais et sucré (Svenska Frön : « tjockt, sött fruktkött »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Svenska Frön dit la variété sans chaleur (« saknar Tricorno hetta »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Svenska Frön : très polyvalente en cuisine, crue en salade ou en en-cas, grillée entière jusqu'à ce que la peau noircisse puis servie avec de l'huile d'olive et de l'ail, farcie de riz, de fromage et d'herbes et cuite au four, en lanières sautées dans des plats de pâtes ou sur une pizza (« mycket mångsidig », « grilla den hel tills skalet blir svart », « fyll den med ris, ost och örter », « stekt i strimlor i pastarätter och på pizza »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (Svenska Frön : « Mognadstid 70-80 dagar »)"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Svenska Frön : « italienskt ursprung ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Svenska Frön : le nom veut dire « trekantig hatt », un chapeau triangulaire, en italien (« Namnet betyder »)"
+    }
+  },
+  "closing": {
+    "fr": "Svenska Frön écrit « Capsicum annuum » et range la page sous « Chilifrön ». Fiche rapide : « Odlingsnivå Lätt », « Passar för kruka,vaxthus », « Svenskodlade fröer » ; 6 graines (« Innehåller 6 frön »). Mûrissement annoncé : « Mognadstid 70-80 dagar », sans dire depuis quel stade. L'échelle de la page se contredit : l'en-tête porte « Hetta 10/10 (Brutalt stark) », le texte dit que la variété manque de chaleur et donne 250 SHU, dans la partie douce de l'échelle."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/tricorno/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        250,
+        250
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            250,
+            250
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tricorno chilifrön (Svenska Frön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/tricorno/",
+      "supports": [
+        "highlights",
+        "scores",
+        "plant",
+        "traits",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

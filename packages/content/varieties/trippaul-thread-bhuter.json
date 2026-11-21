@@ -1,0 +1,180 @@
+{
+  "id": "trippaul-thread-bhuter",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trippaul Thread Bhuter",
+    "en": "Trippaul Thread Bhuter"
+  },
+  "subtitle": {
+    "fr": "Un hybride de chinense aux fruits en tonneau, verts à reflets violets puis jaune crème, d'une saveur sucrée d'agrumes, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un hybride issu d'un cultivateur nommé Tristen, entre Pimenta da Neyde et BJM, aux fruits robustes en forme de tonneau, verts à reflets violets puis jaune crème, d'une saveur très délicate, sucrée et d'agrumes, sur un buisson très productif (Gorol : « soudečkovité a spíše podlouhlé », « zrají do krémově žluté barvy », « velmi jemnou sladkou citrusovou chuť », « velmi vysoké výnosy »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Trippaul Thread Bhuter White"
+  ],
+  "related": [
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 300 000 SHU chez Gorol, dont le texte dit environ 250 000 (« SHU: 200.000 - 300.000 », « okolo 250 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête donne 200 000 – 300 000 SHU et le texte « odhadem okolo 250 tisíc SHU » (estimation d'environ 250 000), compris dans la même fourchette"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 0,7-1,2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus élevée, d'un diamètre de couronne semblable, qui porte les fruits le plus souvent par grappes de deux ou trois (Gorol : « Středně vysoký až vyšší keř », « v trsech po 2-3 »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (Gorol : « velmi dekorativní charakter »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts à reflets violets, puis jaune crème à maturité (Gorol : « zelené s fialovými přelivy », « zrají do krémově žluté barvy »)"
+      },
+      "tags": [
+        "yellow",
+        "green",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 5 à 8 cm de long et environ 2 cm de diamètre (Gorol : « Měří okolo 5-8 cm na délku a asi 2 cm v průměru »)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits robustes, en forme de tonneau et plutôt allongés (Gorol : « Robustní, soudečkovité a spíše podlouhlé »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur très délicate, sucrée et d'agrumes, et un arôme épicé (Gorol : « velmi jemnou sladkou citrusovou chuť a kořeněné aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Tristen, cultivateur (Gorol : « od pěstitele jménem Tristen »)"
+    },
+    "origin": {
+      "fr": "Un hybride entre Pimenta da Neyde et BJM, venu d'un cultivateur nommé Tristen (Gorol : « hybridní odrůdu mezi Pimenta da Neyde a BJM ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol titre la page « Trippaul Thread Bhuter White » et écrit « DRUH: Capsicum chinense » ; la rubrique « BARVA: bílá » (blanc) ne dit pas de quelle partie, et le texte donne des fruits jaune crème à maturité. Gorol écrit que personne n'a précisé le second parent (« to bohužel nikdo nespecifikoval ») : « BJM » peut désigner plusieurs variétés, d'où sa remarque sur les abréviations. 10 graines (« POČET SEMEN: 10ks »), rendement « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/trippaul-thread-bhuter-white",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trippaul Thread Bhuter White (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/trippaul-thread-bhuter-white",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

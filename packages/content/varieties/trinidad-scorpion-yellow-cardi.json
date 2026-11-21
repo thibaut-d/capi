@@ -1,0 +1,165 @@
+{
+  "id": "trinidad-scorpion-yellow-cardi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Scorpion Yellow Cardi",
+    "en": "Trinidad Scorpion Yellow Cardi"
+  },
+  "subtitle": {
+    "fr": "Un Scorpion jaune vif aux fruits bosselés à queue, d'une saveur fruitée, d'agrumes et sucrée, selon ChiliLovers.nu"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une version jaune éclatante de la famille Scorpion, aux fruits bosselés, en forme de Scorpion avec une queue, qui mûrissent du vert clair au jaune vif, d'une saveur fruitée, d'agrumes et sucrée, appréciée des fabricants de sauces (ChiliLovers.nu : « lysande gul version », « buckliga, Scorpionformade med svans », « från ljusgrönt till kraftigt gult », « fruktig, citrusaktig och söt », « favorit bland såstillverkare »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 800 000 SHU annoncés par ChiliLovers.nu (« Ca 1 200 000–1 800 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers.nu écrit « Uppskattad Scovillestyrka » (force estimée)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers.nu : « Plantstorlek Ca 100–120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au jaune vif (ChiliLovers.nu : « från ljusgrönt till kraftigt gult »)"
+      },
+      "tags": [
+        "yellow",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits bosselés, en forme de Scorpion avec une queue (ChiliLovers.nu : « buckliga, Scorpionformade med svans »)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée, d'agrumes et sucrée (ChiliLovers.nu : « fruktig, citrusaktig och söt »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "ChiliLovers.nu : une chaleur explosive qui dure longtemps (« explosiv hetta som sitter i länge »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers.nu : surtout en sauces fortes et fruitées, où la couleur et la saveur dominent ; fermentée en sauce jaune avec de la lime et de l'ail, séchée en poudre jaune, en huile de piment et en beurre épicé (« starka, fruktiga såser », « Fermentera till gul chilisås », « gult pulver », « chiliolja och kryddsmör »)"
+      },
+      "tags": [
+        "sauce",
+        "powder",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une sélection de Trinidad (ChiliLovers.nu : « selektion från Trinidad ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "ChiliLovers.nu : « Cardi » veut dire Caribbean Agricultural Research and Development Institute, qui a pris part au développement et à la conservation de cette variété (« Caribbean Agricultural Research and Development Institute », « varit delaktigt i utvecklingen och bevarandet »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers.nu écrit « Capsicum chinense » et range la page sous « Superheta » ; sa fiche rapide ne porte pas de rubrique de couleur de fruit, la couleur vient du texte. Il dit la plante « kraftig » (vigoureuse) et la veut de préférence en serre ou dans un endroit très chaud et abrité (« växthus »). 6 graines (« 6 Chilifröer »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/trinidad-scorpion-yellow-cardi/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1200000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Scorpion Yellow Cardi (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/trinidad-scorpion-yellow-cardi/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

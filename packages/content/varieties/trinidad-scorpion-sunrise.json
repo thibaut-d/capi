@@ -1,0 +1,102 @@
+{
+  "id": "trinidad-scorpion-sunrise",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Trinidad Scorpion Sunrise",
+    "en": "Trinidad Scorpion Sunrise"
+  },
+  "subtitle": {
+    "fr": "Un Scorpion de Trinidad aux fruits dressés, dit le plus productif de la famille Scorpion, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un Scorpion venu de Trinidad, appelé Sunrise parce que ses fruits poussent dressés, que Bjarne's dit le plus productif de toute la famille Scorpion (Bjarne's : « kommer fra Trinidad », « kaldes sunrise fordi frugterne er opretvoksende », « mest produktive chili af hele Scorpion familien »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 800 000 SHU annoncés par Bjarne's (« Styrke 700.000-800.000 scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Trinidad (Bjarne's : « kommer fra Trinidad ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Bjarne's : on l'appelle Sunrise parce que les fruits poussent dressés (« kaldes sunrise fordi frugterne er opretvoksende »)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's décrit la variété en trois phrases : « En lækker meget stærk chili » (un bon piment très fort). Titre « Trinidad Scorpion Sunrise - C.chinense » ; au moins 10 graines (« minimum 10 frø ») ; rubriques « Capsicum chinense » et « Chilifrø - Super Stærke ». Aucune couleur, aucune taille, aucune mention de stabilité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/trinidad-scorpion-sunrise-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            700000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Trinidad Scorpion Sunrise - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/trinidad-scorpion-sunrise-c-chinense",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
