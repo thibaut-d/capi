@@ -1,0 +1,98 @@
+{
+  "id": "red-delight",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Delight",
+    "en": "Red Delight"
+  },
+  "subtitle": {
+    "fr": "Un annuum rouge que Gorol ne décrit encore que par un tableau de caractéristiques"
+  },
+  "highlights": [
+    {
+      "icon": "species",
+      "text": {
+        "fr": "Un piment de l'espèce Capsicum annuum s. l., rouge, que Gorol annonce à rendement élevé et dont il dit la description et la galerie en préparation (Gorol : « DRUH: Capsicum annuum s. l.* », « BARVA: červená », « POPIS A GALERIE V PŘÍPRAVĚ »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU à l'en-tête de Gorol (« 0 - 10.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la fourchette part de zéro et couvre du doux au piquant"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Gorol ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Gorol, titrée « Red Delight - ISO », se réduit à un tableau : « DRUH: Capsicum annuum s. l.* », « SHU: 0 - 10.000 », « BARVA: červená », « VÝNOS: vysoký », et la mention « POPIS A GALERIE V PŘÍPRAVĚ » (description et galerie en préparation). Le « s. l.* » est de Gorol."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/red-delight-iso",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Delight - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/red-delight-iso",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

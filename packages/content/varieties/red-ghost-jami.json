@@ -1,0 +1,146 @@
+{
+  "id": "red-ghost-jami",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Ghost Jami",
+    "en": "Red Ghost Jami"
+  },
+  "subtitle": {
+    "fr": "La variante rouge du Peach Ghost Jami, lui-même variante du Bhut Jolokia du nord-est de l'Inde, aux fruits rouges ridés et pointus, selon Peperhof"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "La variante rouge du Peach Ghost Jami, lui-même variante du Bhut Jolokia, aux fruits mûrs rouge vif, ridés et pointus, dont Peperhof dit le goût d'abord fruité et sucré (Peperhof : « Rode variant van de Peach Ghost Jami, zelf een variant van de Bhut Jolokia », « felrood, gerimpeld en spits », « eerst fruitig en zoet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "jays-peach-ghost-scorpion",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "850 000 – 1 250 000 SHU chez Peperhof, au texte comme au tableau (« 850.000 tot 1.250.000 SHU », « 850.000 – 1.250.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Zeer Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif à maturité (Peperhof : « felrood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 8 cm (Peperhof : « ongeveer 5 tot 8 cm »)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des piments ridés et pointus (Peperhof : « gerimpeld en spits »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "D'abord fruité et sucré (Peperhof : « eerst fruitig en zoet »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inde, à la rubrique « Oorsprong » du tableau de Peperhof ; le texte dit le Bhut Jolokia originaire du nord-est de l'Inde (« uit Noordoost-India ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Peperhof donne au tableau l'espèce « Capsicum chinense », la couleur « Rood », la hauteur « Groot (+1 meter) » (plus d'un mètre : un plancher, non une mesure) et 15 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-red-ghost-jami/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        850000,
+        1250000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            850000,
+            1250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Ghost Jami (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-red-ghost-jami/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

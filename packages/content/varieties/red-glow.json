@@ -1,0 +1,132 @@
+{
+  "id": "red-glow",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Glow",
+    "en": "Red Glow"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits mûrs en beau rouge, beaucoup employé dans la cuisine mexicaine, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "usage",
+      "text": {
+        "fr": "Un baccatum dont Bjarne's dit les fruits mûrs en beau rouge et la cuisine mexicaine grande utilisatrice (Bjarne's : « modner til en flot rød farve », « Bruges meget i det Mexicanske køkken »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "27 000 SHU chez Bjarne's (« 27.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Mûrs en beau rouge (Bjarne's : « modner til en flot rød farve »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 cm de long (Bjarne's : « bliver ca 7 cm lange »)"
+      },
+      "range": [
+        7,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « ca » (environ)"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : beaucoup employé dans la cuisine mexicaine (« Bruges meget i det Mexicanske køkken »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's, titrée « Red Glow - C.baccatum », tient en trois phrases et un chiffre : « En super lækker sort » (une variété délicieuse, selon lui). Bjarne's la range sous « Chilifrø - Milde » bien qu'il annonce 27 000 SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/red-glow-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        27000,
+        27000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            27000,
+            27000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Glow - C.baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/red-glow-c-baccatum",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

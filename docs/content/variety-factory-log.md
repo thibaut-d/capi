@@ -5367,3 +5367,52 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 566 pages), E2E 122 / 122
 - Progression : 1 197 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 63 est complet
+
+## Lot 64 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18, pour 20 slugs) : reaper-purple-peach-pheno-2, reaper-srtsl, reaper-srtsl-purple-reaper, recurvatum, recurvatum-red-flower, red-bullet-bbg, red-delight, red-ghost-jami, red-glow, red-gum-tiger, red-missile, red-onyx, red-primotali, red-squash, red-torpedo, red-wine-ufo, redskin-f1, remmert. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (2)** : **reckless-hero-chilliseeds** et **red-rocket** (Pepperworld en 403, seule page de chacune) ; aucune fiche vide
+- Fusion : aucune
+- Doublons examinés, séparés : reaper-purple-peach-pheno-2 (Gorol, « Pimenta Puma x Carolina Reaper », graines de Justin W.) et la fiche publiée purple-peach-reaper-ds (Red Dragon, Enrico Lai de Mojo Peppers) : aucune page ne les relie ; reaper-srtsl et reaper-srtsl-purple-reaper : la seconde nomme la première (« Reaper x SRTSL spolu s Purple Reaper »), croisement avec un Purple Reaper, forces et fruits différents : fiches séparées, related reaper-srtsl et purple-reaper ; recurvatum et recurvatum-red-flower : deux pages Gorol à l'en-tête et à l'avis identiques, titre « Capsicum recurvatum, red flower » ; aucune fiche d'espèce publiée ; fiches séparées, related recurvatum ; red-ghost-jami (Peperhof, « variante rouge du Peach Ghost Jami ») et choco-ghost-jami / bbg7-red-ghost-jami publiées : aucune page ne les nomme ; « Peach Ghost Jami » est l'alias de jays-peach-ghost-scorpion dans variety-ids.json : related jays-peach-ghost-scorpion et bhut-jolokia ; red-primotali (South Devon, « Primotali ») et primotalii publiée : même croisement 7 Pot Primo × Fatalii par Chris Saunders, mais la page n'écrit pas « Primotalii » : séparées, à trancher à la relecture ; red-bullet-bbg et red-gum-tiger contre bbg / gum : aucune page ne les relie
+- Lignées : aucune. `related` : reaper-purple-peach-pheno-2 (pimenta-puma, carolina-reaper), reaper-srtsl (carolina-reaper), reaper-srtsl-purple-reaper (reaper-srtsl, purple-reaper), recurvatum-red-flower (recurvatum), red-ghost-jami (jays-peach-ghost-scorpion, bhut-jolokia), red-primotali (7-pot-primo)
+- Séries et gabarits comparés : Gorol — en-tête et texte comptés (reaper-srtsl-purple-reaper 900 000 – 1 200 000 contre 1,5 million, plage 900 000 – 1 500 000 dite au caveat), `vendorRanges` recopie l'en-tête ; recurvatum et red-delight : en-tête seul ; Bjarne's — red-gum-tiger, red-squash, red-torpedo, red-glow : « SUPER STÆRK », « ca middel », « mellem stærk » sans échelle ; guides de semis du vendeur (red-gum-tiger, red-wine-ufo, red-ghost-jami de Peperhof) non repris
+- Onglets et en-têtes lus : page AAS « Ornamental Pepper Onyx Red » (502 sur le robot, lue par curl) versée à red-onyx ; page Wikipédia « Capsicum recurvatum » (espèce) versée à recurvatum ; page Wikipédia « Piquillo » sans objet ici
+- Particularités : aucune force ni taille dans subtitle et highlights ; réserves de la source gardées (« formodentlig », « Believed to reach », « mnohdy », « zpravidla ») ; « mild » rendu par doux, « medium-hot » absent de ce lot ; planchers (« Groot (+1 meter) », « well over 1.5 million ») au closing, le second posé comme [1 500 000, 1 500 000] avec caveat de plancher ; red-onyx : l'AAS écrit « Onyx Red », CoqHot « Red Onyx » et dit le prix AAS 2018 ; obtenteur Takii & Co., Ltd. selon l'AAS, « Développé aux États-Unis » selon CoqHot (l'obtenteur n'est pas l'origine) ; hauteur 30 à 40 cm (CoqHot) contre 15 à 25 cm (AAS), dites ; les fiches rappelant « catégorie sans partie nommée » : aucune couleur de forme étendue à la lignée
+- Précocité : aucune page ne donne de jours exploitables ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot64/pages ; tmp/lot64/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions entre guillemets corrigées ; un label contenu dans une citation de red-onyx détournait l'attribution) ; fautes du lot 63 évitées : aucun mot de statut ajouté (« accession » non employé pour un cultivar), plancher posé, titre et catégories relus pour l'espèce
+- Pages d'une autre plante ou illisibles : Pepperworld (403, deux pages)
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : red-gum-tiger (couleur « lidt ubestemmelig » contre « skarp rød » à rayures) ; red-onyx (CoqHot « Chaud » contre « chaleur légère à modérée » ; hauteurs) ; red-delight (« POPIS A GALERIE V PŘÍPRAVĚ ») ; reaper-srtsl (« VÝNOS: vysoký » contre rendements plutôt standard) ; reaper-srtsl-purple-reaper (en-tête 900 000 – 1 200 000 contre 1,5 million au texte)
+- Forces (toutes `basis` vendor, grade D) : reaper-purple-peach-pheno-2 5 (1 200 000 – 1 500 000), reaper-srtsl 5 (1 500 000 – 1 800 000), reaper-srtsl-purple-reaper 4,5 (900 000 – 1 500 000), recurvatum 2,5 (10 000 – 30 000), recurvatum-red-flower 2,5 (10 000 – 30 000), red-bullet-bbg 4,5 (500 000 – 700 000), red-delight 1 (0 – 10 000), red-ghost-jami 4,5 (850 000 – 1 250 000), red-glow 2,5 (27 000), red-onyx 2,5 (15 000 – 30 000), red-primotali 5 (1 500 000, plancher), red-wine-ufo 1,5 (1 000 – 10 000), remmert 5 (2 000 000 – 4 000 000). Sans force : red-gum-tiger, red-missile, red-squash, red-torpedo, redskin-f1
+- Cas non tranchés : **red-primotali / primotalii** — même croisement et même créateur, page sans le nom publié · **recurvatum / recurvatum-red-flower** — pages identiques sauf titre et rendement, séparées · **red-onyx** — page AAS « Onyx Red » versée sans que la page de l'AAS écrive « Red Onyx » · **red-delight** — fiche réduite à un tableau
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : red-onyx (deux sources, deux noms), red-primotali, recurvatum, reaper-srtsl-purple-reaper
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 055 sourcées, 1 967 estimées ; 6 055 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 604 pages) verts ; **E2E : 122 / 122 au second passage** (le premier lancement a échoué sans détail relevé, port 4321 libre avant et après, aucun test modifié) ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python -c`, ni `cat >`) ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : aucun ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 215 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 64 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **8 FAITS NON SOURCÉS et 2 ERREURS sur 18 fiches et une fiche publiée** (lot 63 : 4 et 2). « À fleurs
+  violettes » pour « s fialovými přelivy » (reflets, reaper-srtsl-purple-reaper) ; chiffre de SHU lu et omis
+  (red-missile : 5 000 – 15 000 posés, note 2) ; « queue comprise » ajouté ; vente « arrêtée » alors que Gorol
+  dit ne pas vendre tant que la pureté n'est pas sûre (les deux recurvatum) ; « variante » ajouté ; « Den »
+  rendu par « la plante » (red-squash) ; « conservation au vinaigre » pour « syltning » ; « qui demande de la
+  précaution » ajouté ; tag « fresh » non dit. Traductions : « lækker » = bon, « UFO lignende » = ressemblant
+  à un OVNI, « fierce » = féroce, « believed to » = censé. Tailles retirées des subtitles et highlights
+  (red-wine-ufo, redskin-f1)
+- **Fusion** : red-primotali → primotalii (fiche publiée). Même croisement (7 Pot Primo × Fatalii), même
+  obtenteur (Chris Saunders), « Primotali » graphie du nom. Page South Devon versée : fournisseur, plage du
+  vendeur 1 000 000 – 2 200 000 (plage globale élargie, note 5 inchangée), réserve de stabilité contre
+  Pepper Geek dite au closing, alias « Red Primotali »
+- **red-onyx** : rapproché de la page AAS « Ornamental Pepper Onyx Red » par la description et le prix AAS
+  2018 (aucune page ne cite l'autre nom, dit au closing) ; Takii selon AAS contre « États-Unis » selon
+  CoqHot, hauteurs des deux sources dites ; plant.decorative à 5 (lauréate AAS)
+- plant.decorative à 4 pour red-gum-tiger et red-missile ; related reaper-srtsl et purple-reaper pour
+  reaper-srtsl-purple-reaper, jays-peach-ghost-scorpion et bhut-jolokia pour red-ghost-jami
+- Fiches d'en-tête seul : red-delight, recurvatum, recurvatum-red-flower (Gorol)
+- Écartées : reckless-hero-chilliseeds et red-rocket (seule page Pepperworld, 403)
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 602 pages), E2E 122 / 122
+- Progression : 1 214 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 64 est complet

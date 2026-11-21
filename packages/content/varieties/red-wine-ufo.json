@@ -1,0 +1,143 @@
+{
+  "id": "red-wine-ufo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Wine UFO",
+    "en": "Red Wine UFO"
+  },
+  "subtitle": {
+    "fr": "Un baccatum unique et rare, aux fruits plats et ronds en forme d'OVNI qui virent du vert au rouge vin, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un Capsicum baccatum que Bjarne's dit unique et rare, aux fruits plats et ronds en forme d'OVNI, qui passent du vert à une nuance rouge vin profond (Bjarne's : « unik og sjælden chili », « Små, flade, runde chilipebre med en tydelig UFO-form », « Modner fra grøn til dyb rød-vinfarve »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 10 000 SHU chez Bjarne's (« 1.000-10.000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « mild til let medium » (douce à légèrement moyenne) et « mild til moderat varme »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à une nuance rouge vin profond (Bjarne's : « Modner fra grøn til dyb rød-vinfarve »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, plats et ronds, en forme nette d'OVNI (Bjarne's : « Små, flade, runde chilipebre med en tydelig UFO-form »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement sucré et fruité, avec de doux fonds floraux (Bjarne's : « Let sød og frugtagtig med milde, blomsteragtige undertoner »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : adapté à l'emploi frais en salades, à la mise en conserve (« syltning »), à la décoration et aux sauces de piment douces (« Velegnet til frisk brug i salater, syltning, dekoration og milde chilisauser »)"
+      },
+      "tags": [
+        "fresh",
+        "ornamental",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit qu'on peut la cultiver en pot, en serre ou dehors pendant les étés chauds (« Kan dyrkes i potter, drivhuse eller udendørs i varme somre »). Titre « Red Wine Ufo - C.Baccatum » ; le reste de la page est un guide de semis."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/red-wine-ufo",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Wine Ufo - C.Baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/red-wine-ufo",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

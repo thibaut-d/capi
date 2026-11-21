@@ -1,0 +1,152 @@
+{
+  "id": "red-missile",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Missile",
+    "en": "Red Missile"
+  },
+  "subtitle": {
+    "fr": "Une plante ornementale naine aux fruits dressés qui passent de la couleur ivoire au rouge vif, selon South Devon Chilli Farm"
+  },
+  "highlights": [
+    {
+      "icon": "plant",
+      "text": {
+        "fr": "Une plante ornementale naine, aux fruits dressés qui passent de la couleur ivoire au rouge vif, que South Devon Chilli Farm dit un bon choix à cultiver à l'intérieur (South Devon Chilli Farm : « A dwarf ornamental chilli plant », « upright », « change from ivory-coloured to bright red », « A good choice for growing indoors »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU chez South Devon Chilli Farm (« 5,000 to 15,000 Scoville heat units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur ; la page classe la plante « Medium »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (South Devon : « A dwarf ornamental chilli plant »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De la couleur ivoire au rouge vif (South Devon Chilli Farm : « change from ivory-coloured to bright red »)"
+      },
+      "tags": [
+        "white",
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 cm de long (South Devon Chilli Farm : « upright and 4cm long »)"
+      },
+      "range": [
+        4,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits dressés (South Devon Chilli Farm : « Fruits are upright »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Une plante ornementale (South Devon Chilli Farm : « A dwarf ornamental chilli plant »)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par South Devon Chilli Farm ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La description de South Devon Chilli Farm tient en trois phrases. La page est en rupture de stock. L'espèce n'est pas nommée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/red-missile",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Red Missile (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/red-missile",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "market",
+        "scores.heat",
+        "plant",
+        "chili"
+      ]
+    }
+  ]
+}

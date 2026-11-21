@@ -1,0 +1,173 @@
+{
+  "id": "reaper-srtsl-purple-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Reaper x SRTSL x Purple Reaper",
+    "en": "Reaper x SRTSL x Purple Reaper"
+  },
+  "subtitle": {
+    "fr": "Un hybride issu du croisement de Reaper x SRTSL avec un Purple Reaper, aux fruits en tonnelet bosselés qui passent du vert à reflets violets au rouge carmin, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride né du croisement de Reaper x SRTSL avec un Purple Reaper, aux fruits en tonnelet à surface bosselée, souvent prolongés d'une très longue queue, du vert à reflets violets au rouge carmin (Gorol : « zkřížením Reaper x SRTSL spolu s Purple Reaper », « soudečkovité a s krabatým povrchem », « velmi dlouhý ocásek », « světle zelené barvy s fialovými přelivy do karmínově červené barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "reaper-srtsl",
+    "purple-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol (« 900.000 - 1.200.000 ») ; le texte dit environ 1,5 million (« okolo 1,5 milionu SHU »), hors de la fourchette de l'en-tête : la plage retenue réunit l'en-tête et le texte, soit 900 000 – 1 500 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête et le texte de Gorol ne concordent pas"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, aux tiges violettes à noires et aux feuilles vert foncé à nervures violettes ; les fruits poussent plutôt isolés, rarement par deux (Gorol : « Středně vysoký keř », « Stonky jsou fialové až černé, listy tmavě zelené s fialovou žilnatinou », « spíše jednotlivě, ojediněle ve dvojicích »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à reflets violets au rouge carmin (Gorol : « zrají ze světle zelené barvy s fialovými přelivy do karmínově červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "purple",
+        "green"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Longueur totale d'environ 4 à 5 cm, queue comprise, pour 2 à 3 cm de large (Gorol : « Celková délka se tedy pohybuje okolo 4-5 cm a šířka kolem 2-3 cm »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur totale"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, à surface bosselée ; une queue très longue en prolonge souvent le fruit, doublant sa longueur (Gorol : « soudečkovité a s krabatým povrchem », « mnohdy vyrůstá velmi dlouhý ocásek, který zdvojnásobuje délku plodů »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fortement épicée aux notes terreuses, accompagnée d'un arôme fumé exotique (Gorol : « silně kořeněná chuť se zemitými tóny », « kouřové exotické aroma »)"
+      },
+      "tags": [
+        "earthy",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol range la variété sous l'usage « koření » : l'épice (« POUŽITÍ: koření »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride issu du croisement de Reaper x SRTSL avec un Purple Reaper (Gorol : « zkřížením Reaper x SRTSL spolu s Purple Reaper ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la génération filiale inconnue, les plants pouvant montrer des écarts par rapport à la forme de la photo (« Filiální generace není známá, rostliny mohou vykazovat odchylky od vyobrazeného tvaru »). Il dit les fruits d'une petitesse inhabituelle (« Nebývale drobné »). Rendement « VÝNOS: standardní »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/reaper-x-srtsl-x-purple-reaper-180a",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper x SRTSL x Purple Reaper (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/reaper-x-srtsl-x-purple-reaper-180a",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

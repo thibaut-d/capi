@@ -1,0 +1,162 @@
+{
+  "id": "red-bullet-bbg",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Bullet BBG",
+    "en": "Red Bullet BBG"
+  },
+  "subtitle": {
+    "fr": "Un croisement reçu d'Italie entre Borg9 Chocolate Bleeding et Mutantgum, aux petits fruits ovoïdes à calice dit saignant, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement reçu d'Italie entre Borg9 Chocolate Bleeding et Mutantgum, aux fruits ovoïdes qui mûrissent en rouge profond et ont un calice dit saignant, dont une partie du calice et du pédoncule prend la couleur rouge du fruit (Gorol : « křížence mezi Borg9 Chocolate Bleeding a Mutantgum », « krvácejícím kalichem »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 – 700 000 SHU à l'en-tête de Gorol (« 500.000 - 700.000 »), comme au texte (« okolo 500-700 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, dont les fruits poussent dressés en grappes de 2 à 3, d'où un grand nombre de piments par plant (Gorol : « Středně vysoký keř », « vzpřímeně v trsech po 2-3 kusech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé, puis rouge profond (Gorol : « Zprvu jsou tmavě zelené, následně zrají do sytě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 cm de long pour moins d'un centimètre de large (Gorol : « jen okolo 2 cm dlouhé a necelý centimetr široké »)"
+      },
+      "range": [
+        2,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits ovoïdes, au calice dit saignant (Gorol : « Drobné, vejčité », « tzv. krvácejícím kalichem »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fortement épicée aux notes fruitées et un arôme exotique (Gorol : « silně kořeněnou chutí s ovocnými tóny a exotickým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Reçu d'Italie comme un croisement entre Borg9 Chocolate Bleeding et Mutantgum (Gorol : « Odrůdu jsme obdrželi z Itálie jako křížence mezi Borg9 Chocolate Bleeding a Mutantgum ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol l'a reçue d'Italie avec la mention qu'elle devrait être stable (« s tím, že by se mělo jednat o stabilní odrůdu »), mais que ses plants montraient de fortes variations et qu'une seule plante est restée fidèle à son modèle ; ne pouvant garantir la stabilité ni déterminer la génération filiale, il ne l'a pas mise en vente courante, et la propose en cadeau avec une commande de graines (« Naše rostliny však vykazovaly silné odchylky », « Tato jediná rostliny byla věrná své předloze », « nedokážeme zaručit stabilitu »). Le paquet compte 5 graines (« POČET SEMEN: 5ks »). En-tête « DRUH: Hybridní odrůdy » : l'espèce n'est pas nommée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/red-bullet-bbg",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        500000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            500000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Bullet BBG (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/red-bullet-bbg",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

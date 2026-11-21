@@ -21,7 +21,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Red Primotali"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -30,11 +32,11 @@
         "fr": "Superhot"
       },
       "why": {
-        "fr": "1 500 000 – 2 200 000 SHU annoncés (Fatalii Seeds, CoqHot)"
+        "fr": "1 000 000 – 2 200 000 SHU annoncés (Fatalii Seeds, CoqHot, South Devon Chilli Farm)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+        "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre ; South Devon écrit « 1,000,000 - 2,200,000+ SHUs » et dit qu'il est admis que la force dépasse largement 1,5 million (« well over 1.5 million SHUs »)"
       },
       "estimated": false
     }
@@ -165,6 +167,12 @@
         "role": "reseller",
         "url": "https://www.graines-baumaux.fr/306510-piment-primotalii-chocolate-c-chinense.html",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/red-primotali-chilli-seeds",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -178,7 +186,8 @@
         "reddragon",
         "bjarnes",
         "gorol",
-        "baumaux"
+        "baumaux",
+        "southdevon"
       ]
     },
     {
@@ -215,7 +224,7 @@
     "species": "chinense",
     "scovilleShu": {
       "range": [
-        1500000,
+        1000000,
         2200000
       ],
       "basis": "vendor",
@@ -231,6 +240,13 @@
           "supplierId": "coqhot",
           "range": [
             1500000,
+            2200000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            1000000,
             2200000
           ]
         }
@@ -322,6 +338,16 @@
       ]
     },
     {
+      "title": "Red Primotali Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/red-primotali-chilli-seeds",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "closing"
+      ]
+    },
+    {
       "title": "Primotalii Peppers (Pepper Geek)",
       "url": "https://peppergeek.com/primotalii-peppers/",
       "supports": [
@@ -340,5 +366,8 @@
   ],
   "images": {
     "hero": "primotalii/hero.webp"
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm, qui vend la forme « Red Primotali » (croisement de 7 Pot Primo et de Fatalii créé par Chris Saunders), dit qu'il y a une chance que la souche ne soit pas tout à fait stable (« a chance that the strain isn't fully stable »), alors que Pepper Geek la dit stable."
   }
 }

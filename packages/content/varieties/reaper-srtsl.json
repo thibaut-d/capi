@@ -1,0 +1,172 @@
+{
+  "id": "reaper-srtsl",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Reaper x SRTSL",
+    "en": "Reaper x SRTSL"
+  },
+  "subtitle": {
+    "fr": "Un croisement italien de Carolina Reaper et de SRTSL (Sara Ragoonan's Trinidad Scorpion Long), aux fruits rouges très bosselés à longue queue, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variété née en Italie du croisement Carolina Reaper × SRTSL (Sara Ragoonan's Trinidad Scorpion Long), aux fruits en tonnelet à en cloche, très bosselés, à queue d'une à deux fois la longueur du fruit, qui mûrissent en rouge vif (Gorol : « Odrůda vznikla v Itálii », « Carolina Reaper x SRTSL (Sara Ragoonan's Trinidad Scorpion Long) », « velmi krabatým povrchem », « jasně červené barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU à l'en-tête de Gorol (« 1.500.000 - 1.800.000 ») ; le texte dit environ 1,5 million (« okolo 1,5 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, à fruits portés isolément ou par deux, d'où des rendements plutôt standard (Gorol : « Středně vysoký keř », « jednotlivě či ve dvojicích », « výnosy jsou tedy spíše standardní »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis rouge vif (Gorol : « Plody jsou zprvu zelené, následně zrají do jasně červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Longueur d'environ 5 à 8 cm, pour 2 à 3,5 cm de large (Gorol : « Celková délka se pohybuje okolo 5-8 cm a šířka kolem 2-3,5 cm »)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur totale"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, parfois jusqu'à en cloche, à surface très bosselée ; les queues atteignent en général une à deux fois la longueur du fruit (Gorol : « Soudečkovité, někdy až zvonkovité », « velmi krabatým povrchem », « Ocásky dosahují zpravidla jeden- až dvojnásobku délky samotného plodu »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée riche aux notes exotiques et un arôme épicé (Gorol : « bohatou ovocnou chutí s exotickými tóny a kořeněným aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol range la variété sous l'usage « koření » : l'épice (« POUŽITÍ: koření »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie, par croisement de Carolina Reaper et de SRTSL (Sara Ragoonan's Trinidad Scorpion Long) (Gorol : « Odrůda vznikla v Itálii křížením mezi Carolina Reaper x SRTSL ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit que la génération filiale n'est pas connue pour l'instant, mais que les plants semblent stables (« Filiální generace není v tuto chvíli známá, rostliny se však jeví jako stabilní »). Rendement « VÝNOS: vysoký » à l'en-tête, alors que le texte le dit plutôt standard."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/reaper-x-srtsl",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper x SRTSL (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/reaper-x-srtsl",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

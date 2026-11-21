@@ -1,0 +1,131 @@
+{
+  "id": "remmert",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Remmert",
+    "en": "Remmert"
+  },
+  "subtitle": {
+    "fr": "Une variété obtenue par Jeff Remmert, aux gousses brun chocolat foncé à la saveur fumée, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété que Red Dragon Seeds dit exceptionnellement rare, obtenue par Jeff Remmert, aux gousses brun chocolat foncé à la saveur fumée et féroce (Red Dragon Seeds : « bred by Jeff Remmert », « dark chocolate-coloured pods with a fierce, smoky flavour »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "2 000 000 – 4 000 000 SHU chez Red Dragon Seeds (« SHU: 2-4 Million ») ; le texte écrit « Believed to reach between 2–4 million SHU »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « Believed to reach » : (censé atteindre) : une estimation du vendeur, non une mesure ; la page range la plante dans « Super Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des gousses brun chocolat foncé (Red Dragon Seeds : « dark chocolate-coloured pods »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur féroce et fumée, un arôme intense (Red Dragon Seeds : « a fierce, smoky flavour », « intense aroma »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : idéal pour les sauces et pour les amateurs de chaleur extrême, mais pas pour les débutants (« Ideal for sauces and extreme heat lovers, but definitely not for beginners »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Jeff Remmert (Red Dragon Seeds : « bred by Jeff Remmert »)"
+    },
+    "origin": {
+      "fr": "Lieu non dit par Red Dragon Seeds ; obtenue par Jeff Remmert"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds dit une brûlure instantanée et durable (« instant, long-lasting burn ») et une plante de longue saison à rendements modérés (« Long-season plant with moderate yields »). La page est classée « Chinense » et « Super Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/remmert-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        4000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            2000000,
+            4000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Remmert Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/remmert-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
