@@ -1,0 +1,126 @@
+{
+  "id": "bbg-hellwalker",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBG Hellwalker Peach",
+    "en": "BBG Hellwalker Peach"
+  },
+  "subtitle": {
+    "fr": "Un chinense violet et saumon annoncé à 1 300 000 – 1 700 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense violet et saumon, classé « Extreem Heet », à 1 300 000 – 1 700 000 SHU (Peperhof : « Paars, Zalm », « 1.300.000 – 1.700.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 300 000 – 1 700 000 SHU annoncés par Peperhof (« 1.300.000 – 1.700.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; « +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et saumon (Peperhof : « Kleur Paars, Zalm »)"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine, obtenteur et parenté non dits (Peperhof, tableau sans description)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof, titrée « BBG Hellwalker Peach », est la seule qui décrit la plante, par un simple tableau : Capsicum chinense, violet et saumon, 1 300 000 – 1 700 000 SHU, grande plante. Aucune description, aucun goût, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bbg-hellwalker-peach/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1300000,
+        1700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1300000,
+            1700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBG Hellwalker Peach (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bbg-hellwalker-peach/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

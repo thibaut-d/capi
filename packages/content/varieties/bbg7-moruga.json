@@ -1,0 +1,180 @@
+{
+  "id": "bbg7-moruga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBG7 x Moruga Peach",
+    "en": "BBG7 x Moruga Peach"
+  },
+  "subtitle": {
+    "fr": "Un croisement italien de 7 Pot Bubblegum et de Moruga Peach, à calice saignant"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Né en Italie du croisement de 7 Pot Bubblegum (BBG7) et de Moruga Peach, souvent à calice saignant (Gorol : « Odrůda vznikla v Itálii křížením 7 Pot Bubblegum », « krvácející kalich »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "7-pot-bubblegum"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU annoncés par Gorol (« 900.000 - 1.200.000 », « okolo 1 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 900 000 – 1 200 000 et le texte « se odhadujem pohybuje okolo 1 milionu SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "hauteur environ 1,5 m selon Gorol (« výšky okolo 1,5 metru »), couronne d'un diamètre « similaire » (« obdobného průměru koruny ») ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol : « Středně vysoký keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis pêche à orange ; le calice et une part de la tige prennent la couleur du fruit (Gorol : « tmavě zelené », « broskvové až oranžové barvy », « bleeding calyx »)"
+      },
+      "tags": [
+        "peach",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3,5 à 5 cm de long sur 3 à 4 cm de diamètre (Gorol : « délky okolo 3.5-5 cm a průměru 3-4 cm »)"
+      },
+      "range": [
+        3.5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet et très bosselés (Gorol : « Robustní, soudečkovité a velmi krabaté »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût aux épices marquées, aux tons fruités à citronnés, avec un riche arôme exotique (Gorol : « silně kořeněnou chuť s ovocnými až citrusovými tóny a bohatým exotickým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "tropical"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie, croisement de 7 Pot Bubblegum (BBG7) et de Moruga Peach ; Gorol ne connaît pas la génération exacte (Gorol : « Odrůda vznikla v Itálii křížením 7 Pot Bubblegum (zkráceně BBG7) a Moruga Peach », « není známá přesná filiální generace »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « Hybridní odrůdy » à l'en-tête sans nommer l'espèce. Il dit que les plants paraissent au moins stables en couleur (« minimálně barevně stabilní ») et le calice saignant le plus souvent présent ; les fruits viennent seuls ou par deux, avec un rendement plutôt standard. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bbg7-x-moruga-peach",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBG7 x Moruga Peach (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bbg7-x-moruga-peach",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

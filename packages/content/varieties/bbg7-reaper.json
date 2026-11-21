@@ -1,0 +1,138 @@
+{
+  "id": "bbg7-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBG7 x Reaper",
+    "en": "BBG7 x Reaper"
+  },
+  "subtitle": {
+    "fr": "Un croisement de BBG7 et de Carolina Reaper, à dard de Reaper et tige rouge"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de BBG7, variante du 7 Pot Bubblegum, et de Carolina Reaper, qui garde la forme et le dard du Reaper et le calice saignant du Bubblegum (ChiliLovers : « korsning mellan BBG7 », « Reaper-form och tagg », « bleeding calyx »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper",
+    "7-pot-bubblegum"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 2 000 000 SHU annoncés par ChiliLovers (« Ca 1 400 000 – 2 000 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers écrit « Uppskattad scovillestyrka », une force estimée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge intense ; certains fruits portent la tige rouge caractéristique du BBG7 (ChiliLovers : « kraftigt röd färg », « röda stjälken från BBG7 »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits noueux, souvent à queue pointue (ChiliLovers : « knottriga, ofta med spetsig ”tail” »)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chaleur extrême, avec des sous-notes fruitées et florales (ChiliLovers : « fruktiga och blommiga undertoner »)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur extrême, à employer avec prudence en sauces, pâtes et mélanges d'épices (ChiliLovers : « Extrem hetta », « används med försiktighet »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de BBG7, variante du 7 Pot Bubblegum, et de Carolina Reaper (ChiliLovers : « korsning mellan BBG7 », « och Carolina Reaper ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers, seule page lue, dit la plante pouvant monter vers 120 cm (« upp mot 120 cm »), ce qui ne donne pas de hauteur chiffrée, lente au départ (« långsam i starten »). Aucun jour à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/bbg7-x-reaper/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1400000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBG7 x Reaper (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/bbg7-x-reaper/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "ballito",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ballito",
+    "en": "Ballito"
+  },
+  "subtitle": {
+    "fr": "Un petit piment décoratif aux fruits sphériques, probablement d'Afrique du Sud"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment décoratif aux plantes compactes et aux fruits sphériques (Chilibaron : « dekorative Chili-Sorte », « kompakten Pflanzen mit kugeligen Früchten »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU annoncés par Chilibaron (« ca. 20’000–30’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittlerer Schaerfe » et « Schaerfegrad (1–10+++): 5 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 30–50 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Chilibaron : « dekorative Chili-Sorte », « ideal für Balkon, Terrasse oder als Zierchili »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Chilibaron : « von grün nach kräftig rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 4 cm de diamètre (Chilibaron : « kugelig, 3–4 cm Durchmesser »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; c'est un diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits sphériques (Chilibaron : « kugelig »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme épicé (Chilibaron : « würzigem Aroma »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais ou séché pour sauces, poudre ou mise en conserve (« Einlegen ») ; décoratif en pot (Chilibaron : « frisch oder getrocknet für Saucen, Pulver oder Einlegen », « dekorativ als Topfpflanze »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "drying",
+        "powder",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Probablement d'Afrique du Sud (Chilibaron : « vermutlich Südafrika ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Nommé d'après la localité côtière de Ballito (Chilibaron : « nach dem Küstenort Ballito benannt »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante ; elle ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/ballito-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ballito Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/ballito-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

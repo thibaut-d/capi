@@ -20,7 +20,8 @@
     "Baccio Ciliegia Piccante",
     "Ciliegia Piccante",
     "Hot Cherry",
-    "Baiser de Satan"
+    "Baiser de Satan",
+    "Bacio di Satana"
   ],
   "related": [],
   "scores": {
@@ -30,11 +31,11 @@
         "fr": "Piquant léger"
       },
       "why": {
-        "fr": "6 000 – 50 000 SHU annoncés (Sea Spring Seeds, Red Dragon Seeds, Victoriana Nursery Gardens)"
+        "fr": "6 000 – 50 000 SHU annoncés (Sea Spring Seeds, Red Dragon Seeds, Victoriana Nursery Gardens, Svenskafrön 10 000 – 20 000)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "jamais mesurés ; ils divergent beaucoup : Sea Spring (vendu « Hot Cherry ») annonce 6 000, Red Dragon 40 000 – 50 000"
+        "fr": "jamais mesurés ; ils divergent beaucoup : Sea Spring (vendu « Hot Cherry ») annonce 6 000, Red Dragon 40 000 – 50 000 ; Svenskafrön (« Bacio di Satana ») écrit « 4/10 (15 000 SHU) » au tableau et « 10 000–20 000 Scoville » au texte"
       },
       "estimated": false
     }
@@ -42,13 +43,13 @@
   "plant": {
     "heightCm": {
       "range": [
-        90,
+        60,
         120
       ],
       "estimated": true,
-      "basis": "vendor",
+      "basis": "derived",
       "why": {
-        "fr": "« 90-120 cm » annoncé par Victoriana Nursery Gardens ; aucune mesure indépendante"
+        "fr": "deux vendeurs, deux fourchettes réunies : Victoriana Nursery Gardens « 90-120 cm » ; Svenskafrön « Höjd 60-80 cm » ; aucune mesure indépendante"
       }
     }
   },
@@ -86,20 +87,44 @@
   "taste": {
     "uses": {
       "text": {
-        "fr": "Farci de mozzarella et d'anchois, grillé"
+        "fr": "Farci de mozzarella et d'anchois, grillé ; à Svenskafrön, farcis de thon, câpres et anchois puis conservés dans l'huile d'olive, aussi en pickles et frais en salades (« fylls med en blandning av tonfisk, kapris och sardeller », « pickling och färsk användning i sallader »)"
       },
       "tags": [
-        "cooked"
+        "cooked",
+        "oil",
+        "pickles",
+        "fresh"
+      ]
+    },
+    "aromas": {
+      "text": {
+        "fr": "Un profil fruité (Svenskafrön : « fruktig smakprofil »)"
+      },
+      "tags": [
+        "fruity"
       ]
     }
   },
-  "traits": {},
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Mognadstid 80-100 dagar », base non dite ; les catalogues comptent d'ordinaire depuis le repiquage ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
   "identity": {
     "origin": {
-      "fr": "Italie (sud)"
+      "fr": "Italie (sud) ; Sicile selon Svenskafrön (« traditionell chilisort från Sicilien »)"
     },
     "nameOrigin": {
-      "fr": "« Baccio ciliegia piccante » veut dire « piment cerise piquant » ; « Satan's Kiss » est le nom pris au Royaume-Uni"
+      "fr": "« Baccio ciliegia piccante » veut dire « piment cerise piquant » ; « Satan's Kiss » est le nom pris au Royaume-Uni ; « Bacio di Satana » veut dire « Satans kyss », le baiser de Satan, en italien (Svenskafrön : « betyder ”Satans kyss” på italienska ») et la variété s'y appelle aussi « Ciliegia Piccante » (Svenskafrön : « kallas även ”Ciliegia Piccante” »)"
     }
   },
   "market": {
@@ -140,6 +165,12 @@
         "role": "reseller",
         "url": "https://grainesdefolie.com/piments/3249-3214-piment-baiser-de-satan-bio.html",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/bacio-di-satana/",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -172,6 +203,13 @@
           "range": [
             40000,
             50000
+          ]
+        },
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            10000,
+            20000
           ]
         }
       ]
@@ -238,6 +276,25 @@
       "supports": [
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Bacio di Satana (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/bacio-di-satana/",
+      "supports": [
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
+      ]
     }
-  ]
+  ],
+  "closing": {
+    "fr": "Svenskafrön vend la variété sous le nom « Bacio di Satana » et la classe « Lätt » (facile), pour la pleine terre ou le pot (« Friland / Kruka ») ; sa page ne donne pas d'obtenteur."
+  }
 }

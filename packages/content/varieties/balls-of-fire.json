@@ -1,0 +1,128 @@
+{
+  "id": "balls-of-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Balls of Fire",
+    "en": "Balls of Fire"
+  },
+  "subtitle": {
+    "fr": "Un chinense très compact, portant 20 à 50 petits fruits ronds, bon en plante d'ornement"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Très compact, adapté en plante d'ornement (Bjarne's : « En meget kompakt plante », « Velegnet som prydplante »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 SHU annoncés par Bjarne's (« 20.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        35
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « bliver 30-35 cm høj » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Bjarne's : « Velegnet som prydplante »"
+      }
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "De nombreux petits fruits ronds, de 20 à 50 par plante (Bjarne's : « 20-50 små runde frugter »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's, seule page lue)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante, en trois phrases ; elle ne donne ni couleur, ni goût, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/balls-of-fire-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        20000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Balls Of Fire - C.chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/balls-of-fire-c-chinense",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "bahamian-beast",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bahamian Beast Peach",
+    "en": "Bahamian Beast Peach"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Bahamian Goat et d'un superhot rouge, à la belle saveur"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement d'un Bahamian Goat et d'un superhot rouge non identifié, d'une superbe saveur proche de son parent Bahamian Goat (Red Dragon Seeds : « crossing a Bahamian Goat pepper with an unidentified red superhot variety », « a superb taste akin to its parent »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Bahamian Beast"
+  ],
+  "related": [
+    "bahamian-goat"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 350 000 SHU annoncés par Red Dragon Seeds (« 100,o00 – 350,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, très large ; la borne basse est écrite « 100,o00 » avec la lettre o, lue 100 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Pêche (Red Dragon Seeds : « color Peach »)"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une superbe saveur, proche de celle de son parent le Bahamian Goat (Red Dragon Seeds : « a superb taste akin to its parent, the Bahamian Goat »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Bahamian Goat et d'un superhot rouge non identifié (Red Dragon Seeds : « the result of crossing a Bahamian Goat pepper with an unidentified red superhot variety ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds, titrée « Bahamian Beast Peach Chilli Seeds », est la seule qui décrit la plante, la range dans « Chinense » et « Very Hot Chilli Seeds », et ne donne ni hauteur, ni forme, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/bahamian-beast-peach-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            100000,
+            350000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bahamian Beast Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/bahamian-beast-peach-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

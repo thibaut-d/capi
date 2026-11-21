@@ -4155,3 +4155,45 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 654 pages), E2E 122 / 122
 - Progression : 745 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 37 est complet
+
+## Lot 38 — 2026-11-21 — priorité 3
+
+- Fiches écrites (20) : b9bpo, baccato-de-orto, bacio-di-satana, bad-brains, bagc-carliston, bahamian-beast, baklouti, ballito, balls-of-fire, barbaros-antipodes, barzakh, bbg-alchemy, bbg-black-jess, bbg-hellwalker, bbg-pumpkin, bbg-purple-ghost-scorpion, bbg7-jobito, bbg7-moruga, bbg7-reaper, bbg7-red-ghost-jami. Aucune écartée
+- **Fusion (1)** : **black-jes → bbg-black-jess**, par `node tmp/merge-duplicates.mjs black-jes:bbg-black-jess` (dossier sources versé, alias de variety-ids). La page de Red Dragon « Black Jes Chilli Seeds » n'a aucun texte (catégories « Chinense », « Dark Foliage Chilli Seeds », « Hot Chilli Seeds », couleur rouge) ; Gorol décrit « BBG Black Jes's » comme un chinense aux tiges et feuilles noires, rouge, créé par Jes Christensen : aucune page ne dit l'identité des deux, mais aucune ne les distingue (le dossier black-jes le disait lui-même « doublon probable ») ; Red Dragon ajouté au marché de bbg-black-jess et cité au closing
+- Doublons vérifiés, aucune autre fusion : bbg-purple-ghost-scorpion (Peperhof, tableau) distinct du purple-ghost-scorpion publié, aucune page ne les relie ; bbg7-moruga et bbg7-reaper : Gorol et ChiliLovers les vendent comme croisements nommés (BBG7 × Moruga Peach, BBG7 × Carolina Reaper), fiches à part, `related` carolina-reaper et 7-pot-bubblegum pour la seconde (ChiliLovers nomme les deux), 7-pot-bubblegum pour la première ; bbg7-jobito : croisement 7 Pot Bubblegum × Aji Jobito selon Gorol, `related` 7-pot-bubblegum et aji-jobita, fiche à part ; bbg-pumpkin distincte de brazilian-pumpkin et purple-pumpkin (Red Dragon : famille Bubblegum, « squat, pumpkin-like », aucune page ne les relie) ; bad-brains : Peperhof « Fatalli Yellow × Yellow Brain Strain », distinct des *-brain publiés ; bahamian-beast : croisement d'un Bahamian Goat, `related` bahamian-goat. **À regarder** : bbg-hellwalker, bbg-alchemy, bbg-purple-ghost-scorpion (noms BBG sans description)
+- Lignées : aucune posée ; `related` : b9bpo (borg-9), barbaros-antipodes (bhut-jolokia), bahamian-beast (bahamian-goat), bbg7-jobito (7-pot-bubblegum, aji-jobita), bbg7-moruga (7-pot-bubblegum), bbg7-reaper (carolina-reaper, 7-pot-bubblegum)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot38/pages ; un script (tmp/lot38/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : traductions sorties des guillemets (« baiser de Satan », « saigne »), citation ChiliLovers avec parenthèse découpée, « assez "carrés" » de Baumaux échappé) ; fautes du lot 37 évitées : « tangy », « søde », « carnoso » non rencontrés ; « jusqu'à », « op til max », « upp mot », « +1 meter » jamais pris pour bornes (bagc-carliston : pas de plage de SHU, bbg7-reaper : hauteur non chiffrée, Peperhof « Groot (+1 meter) » = 100 cm) ; tag « pickles » seulement pour « pickling » de Svenskafrön (bacio-di-satana) et jamais pour « Einlegen » ; Svenskafrön comparé à deux pages voisines (Cherry Bomb 60 – 90 cm, 75 jours ; Large Red Cherry 30 – 60 cm, 80 jours) : la hauteur 60 – 80 cm et les 80 – 100 jours de bacio-di-satana diffèrent, gardés ; gabarits Chilibaron retirés (« Geschichte », « wachsen buschig », « Besondere Ansprüche », « Verwendung » seulement quand elle varie) ; consignes de semis de Peperhof (b9bpo), de ChiliLovers (« Så här odlar du », mois de semis) et paragraphe général de Baumaux sur les piments très forts non repris ; aucun paragraphe générique pris pour un atout
+- Pages d'une autre plante ou illisibles : aucune
+- Notes d'axe : aucune des 20 fiches n'en a
+- Écarts entre les sources.md et les pages relues : baklouti (le sources.md dit « 40 000 – 50 000 SHU » et l'origine tunisienne, confirmés ; la page de Baumaux ne nomme pas l'espèce) ; bacio-di-satana (le sources.md dit « texte générique, lignée calabraise » : la page Svenskafrön a un texte propre qui dit la Sicile, « Ciliegia Piccante », 4/10 (15 000 SHU) au tableau et 10 000 – 20 000 au texte) ; bbg7-red-ghost-jami (en-tête 500 000 – 700 000, texte « okolo 1 milionu » : plage 500 000 – 1 000 000) ; bagc-carliston (le sources.md dit « ≤ 2 500 SHU » : Bjarne's écrit « op til max 2500 SHU », sans borne basse, donc pas de force) ; barbaros-antipodes (ChilliChump : « Origin: Germany », annuum au texte, « C.annuum x C.chinense » à la fiche) ; bbg-black-jess (400 000 – 500 000 à l'en-tête, « půl milionu » au texte, le sources.md disait ~500 000) ; bbg7-jobito (700 000 – 900 000 à l'en-tête, « 750 tisíc » au texte)
+- Forces (toutes `basis` vendor, grade D) : b9bpo 5, bad-brains 4,5, bahamian-beast 4 (« 100,o00 – 350,000 », lettre o dans la borne basse lue 100 000), baklouti 3, baccato-de-orto 2, ballito 2,5, balls-of-fire 2,5, barzakh 2,5, bacio-di-satana 2,5, bbg-black-jess 4,5, bbg-hellwalker 5, bbg-purple-ghost-scorpion 4,5, bbg7-jobito 4,5, bbg7-moruga 4,5, bbg7-reaper 5, bbg7-red-ghost-jami 4,5. Sans force (aucun SHU chiffré) : bagc-carliston, barbaros-antipodes, bbg-alchemy, bbg-pumpkin
+- Fiches pauvres : bbg-alchemy (page sans description), bbg-hellwalker, bbg-purple-ghost-scorpion, bad-brains (tableaux Peperhof), balls-of-fire, bagc-carliston, baklouti (une phrase), bahamian-beast, bbg-pumpkin
+- Cas non tranchés : **baklouti — `chili.species` « other »** et **bbg7-moruga — « other »** (Baumaux ne nomme pas l'espèce ; Gorol écrit « Hybridní odrůdy ») · barbaros-antipodes — annuum au texte contre annuum × chinense à la fiche, gardé annuum · bbg-black-jess — identité avec « Black Jes » de Red Dragon non écrite par une page · bbg-purple-ghost-scorpion — « Heet » (catégorie) contre 600 000 – 800 000 SHU · bbg7-jobito — `stability` unstable d'après Gorol (« nestabilní kultivar ») · bbg7-red-ghost-jami — fruits « mix barev » à l'en-tête de Gorol contre rouge intense au texte · bahamian-beast — borne « 100,o00 » · ballito — origine « vermutlich Südafrika » (Chilibaron), nom d'après la station de Ballito
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : bbg-black-jess (fusion de black-jes), bbg7-reaper et bbg7-moruga (fiches à part), baklouti et bbg7-moruga (espèce), barbaros-antipodes, bacio-di-satana (Svenskafrön)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 779 sourcées, 1 620 estimées ; 3 810 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 694 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : aucun heredoc lancé, aucun `node -e`, aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot38/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot38/merge.mjs et post.mjs ; fusion de dossier par tmp/merge-duplicates.mjs
+- Progression : 765 fiches publiées (745 + 20), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 38 — 2026-11-21 — lot entier, livré (19 fiches)
+
+- **12 FAITS NON SOURCÉS et 2 ERREURS sur 20 fiches** (lot 37 : 11 et 6). Mots ajoutés
+  (« tunisien », « l'Allemand », « petit », « couvert », « station » pour « Küstenort », « vinaigre »
+  pour « Einlegen ») ; un attribut « color Cream » pris pour la couleur du fruit ; b9bpo : hauteur
+  « 80 cm tot 1,2 m » et jours « 100 tot 130 dagen na het uitplanten » de Peperhof manqués
+- **Fusion manquée par le rédacteur** : bacio-di-satana → satans-kiss (« Bacio di Satana » est le nom
+  italien ; Svenskafrön : « kallas även "Ciliegia Piccante" », alias déjà porté) ; page Svenskafrön
+  versée (10 000 – 20 000 SHU, force inchangée)
+- **Fusion du rédacteur** : black-jes → bbg-black-jess, renommée « BBG Black Jes's » (titre de
+  Gorol) ; aucune page ne dit l'identité et Red Dragon range sa « Black Jes » en « Hot Chilli Seeds »
+  contre environ 500 000 SHU chez Gorol : dit au closing
+- barbaros-antipodes : un avis signé « Florian Hauch » sur la page ChilliChump (croisement de 2007,
+  onze ans de sélection, phénotype « mostly Annuum ») repris attribué, identité non vérifiée
+- Peperhof : la catégorie « Hitte » ne suit pas ses SHU (« Heet » à 600 000 – 800 000) ; « Groot (+1
+  meter) » gardé à 100 cm avec sa note, comme les lots précédents
+- Gorol : largeur tirée de « obdobného průměru koruny » marquée derived
+- Contrôleurs : deux ont laissé une commande Bash en fond, arrêtée ; aucun heredoc
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 692 pages), E2E 121 / 122 au passage complet, navigation 14 / 14 relancée seule
+- Progression : 764 fiches publiées (19 de plus)
+- Arrêt : non ; le lot 38 est complet

@@ -1,0 +1,175 @@
+{
+  "id": "barzakh",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Barzakh",
+    "en": "Barzakh"
+  },
+  "subtitle": {
+    "fr": "Un annuum panaché, aux fruits verts à panachure blanche puis rouge-orange marbrés de violet"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des plants panachés, dont les fruits verts à panachure blanche mûrissent en rouge-orange marbré de violet (Gorol : « Rostliny jsou panašované », « červeno oranžovou barvu s fialovým panašováním »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU annoncés par Gorol (« 10.000 - 30.000 », « dle rostlin okolo 10-30 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit la force variable selon les plants (« dle rostlin »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 0,7-1 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol : « Středně vysoký keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts à panachure blanche avant maturité, puis d'un rouge-orange particulier à panachure violette (Gorol : « zelené s bílým panašováním », « zvláštní červeno oranžovou barvu s fialovým panašováním »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 11 cm de long sur 3,5 à 5 cm de large (Gorol : « asi 7-11 cm dlouhé a 3,5-5 cm široké »)"
+      },
+      "range": [
+        7,
+        11
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes et ovoïdes (Gorol : « Robustní, vejčité »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré très agréable, aux notes et à l'arôme épicés (Gorol : « velmi příjemnou sladkou chuť s kořeněnými tóny a aroma »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une lignée de l'hybride Variegated SRP × Poblano créée par Eric Knight, dont Bryan Townsend a sélectionné ce phénotype (Gorol : « linii hybridní odrůdy Variegated SRP x Poblano, kterou vytvořil Eric Knight », « vyselektoval Bryan Townsend »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol, seule page lue, écrit « Capsicum annuum s. l. » à l'en-tête, dit les plants généralement verts, avec parfois une coloration violette secondaire des tiges, pédoncules ou nervures (« sekundární fialové zbarvení »), et un rendement standard. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/barzakh",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Barzakh (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/barzakh",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "bad-brains",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bad Brains",
+    "en": "Bad Brains"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Fatalii Yellow et de Yellow Brain Strain"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement d'un Fatalli Yellow et d'un Yellow Brain Strain (Peperhof : « Kruising tussen een Fatalli Yellow en een Yellow Brain Strain »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 700 000 SHU annoncés par Peperhof (« 400.000 – 700.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune et orange (Peperhof : « Kleur Geel, Oranje »)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Fatalli Yellow et d'un Yellow Brain Strain (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante : Capsicum chinense, jaune et orange, 400 000 – 700 000 SHU, plante « Standaard (-1 meter) », ce qui ne donne pas de hauteur chiffrée. Aucun goût, aucune forme, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-bad-brains/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bad Brains (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-bad-brains/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

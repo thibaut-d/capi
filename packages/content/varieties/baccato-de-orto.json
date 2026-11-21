@@ -1,0 +1,156 @@
+{
+  "id": "baccato-de-orto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Baccato de Orto",
+    "en": "Baccato de Orto"
+  },
+  "subtitle": {
+    "fr": "Un baccatum italien aux fruits dressés, allongés et coniques"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un baccatum d'Italie aux fruits qui se dressent, allongés et coniques, du vert profond au rouge vif (Chilibaron : « aufrecht wachsenden, länglich-konischen Früchte », « von sattgrün nach leuchtend rot »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU annoncés par Chilibaron (« ca. 5’000–15’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittleren Schaerfe » et « Schaerfegrad (1–10+++): 4 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert profond, puis rouge vif (Chilibaron : « von sattgrün nach leuchtend rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits à moyens, allongés et coniques, dressés (Chilibaron : « klein bis mittelgross, länglich-konisch, aufrecht wachsend »)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une note fruitée et aromatique (Chilibaron : « fruchtig-würzigen Note »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais dans les pâtes et plats méditerranéens, séché en poudre (Chilibaron : « frisch in Pasta und mediterranen Gerichten », « getrocknet für Pulver »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Chilibaron : « Herkunft: Italien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante ; elle ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/baccato-de-orto-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Baccato de Orto Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/baccato-de-orto-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

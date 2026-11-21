@@ -1,0 +1,131 @@
+{
+  "id": "baklouti",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Baklouti",
+    "en": "Baklouti"
+  },
+  "subtitle": {
+    "fr": "Un piment de la vraie harissa, ancienne variété importée en Tunisie, à gros fruits assez carrés"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment de la vraie harissa, très ancienne variété importée en Tunisie par les Espagnols dans les années 1540 (Graines Baumaux : « confectionner la vraie Harissa », « importée en Tunisie par les espagnols dans les années 1540 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 50 000 SHU annoncés par Graines Baumaux (« 40.000/50.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert passant au rouge (Graines Baumaux : « Gros fruits vert passant au rouge »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros fruits assez carrés, de 150 à 200 g (Graines Baumaux : « Gros fruits », « assez \"carrés\" », « 150/200 g. »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Frais, ou séchés puis pilés (Graines Baumaux : « s'utilisent frais ou séchés puis pillés »)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Très ancienne variété importée en Tunisie par les Espagnols dans les années 1540, « connue depuis plus de 115 ans » (Graines Baumaux) ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Graines Baumaux est la seule qui décrit la plante, en une phrase, et la dit à semences reproductibles. Elle ne nomme pas l'espèce, et ne donne ni hauteur ni jours à maturité. Son paragraphe sur les piments très forts et l'échelle de Scoville est un texte général qui n'est pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/294425-piment-baklouti.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        40000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Baklouti (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/294425-piment-baklouti.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

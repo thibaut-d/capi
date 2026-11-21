@@ -1,0 +1,168 @@
+{
+  "id": "b9bpo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "B9BPO",
+    "en": "B9BPO"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Borg 9 et de Black Panther Orange, rouge et très ridé"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Borg 9 et de Black Panther Orange, fait par Adam Turner (Peperhof : « Kruising tussen een Borg 9 en Black Panther Orange », « gemaakt door Adam Turner »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "borg-9"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU annoncés par Peperhof (« rond 1.000.000 tot 1.500.000 SHU », « 1.000.000 – 1.500.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, écrit « rond » (environ)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « in een pot meestal 80 cm tot 1,2 m » ; le tableau dit « Groot (+1 meter) » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge vif à maturité (Peperhof : « De rijpe pepers zijn felrood », « Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fortement ridés et allongés, terminés par une pointe ou une fine queue (Peperhof : « sterk gerimpeld en langwerpig », « een punt of een dun staartje »)"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité, légèrement terreux (Peperhof : « fruitige, licht aardse smaak »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Extrêmement fort (Peperhof : « extreem heet »)"
+      }
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        100,
+        130
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « 100 tot 130 dagen na het uitplanten » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Borg 9, croisement britannique de Jon Harper (7 Pot Bubblegum × Naglah), et d'un Black Panther Orange, venu de Pimenta da Neyde et de Bhut Jolokia, fait par Adam Turner (Peperhof : « Borg 9 is de Britse kruising van Jon Harper », « Black Panther Orange komt van Pimenta da Neyde en Bhut Jolokia »)"
+    },
+    "breeder": {
+      "fr": "Adam Turner"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante. Elle donne aussi des conseils de semis et de culture communs aux piments très forts du site, non repris ici."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-b9bpo/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "B9BPO (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-b9bpo/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market",
+        "traits.maturationDays",
+        "market.stability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "bbg7-jobito",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "BBG7 Jobito",
+    "en": "BBG7 Jobito"
+  },
+  "subtitle": {
+    "fr": "Un croisement de 7 Pot Bubblegum et d'Aji Jobito, savoureux, brun très foncé dans sa forme Chocolate"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Selon Gorol, l'une des superhots les plus savoureuses qu'il ait eues, au goût fruité et exotique, très riche, avec un arôme frais d'agrumes (Gorol : « Jedny z nejchutnějších superhot odrůd, které jsme kdy měli », « svěžím citrusovým aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "7-pot-bubblegum",
+    "aji-jobita"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 900 000 SHU annoncés par Gorol (« 700.000 - 900.000 », « okolo 750 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 700 000 – 900 000 et le texte « okolo 750 tisíc SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "hauteur environ 1 m selon Gorol (« výšky okolo 1 metru »), couronne d'un diamètre « similaire » (« obdobného průměru koruny ») ; aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buissons relativement hauts (Gorol : « Relativně vysoké keře »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun très foncé, couleur de la forme Chocolate de Gorol (« BBG7 Jobito Chocolate », « BARVA: hnědá » ; Gorol : « zelené », « velmi tmavého odstínu hnědé barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 10 cm de long sur 2 à 2,5 cm de large (Gorol : « asi 7-10 cm dlouhé a 2-2,5 cm široké »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet (Gorol : « Robustní, soudečkovité »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité, exotique, très riche et difficile à décrire, avec un arôme frais d'agrumes (Gorol : « ovocná, exotická, velmi bohatá a jen těžko popsatelná », « svěžím citrusovým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "tropical",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de 7 Pot Bubblegum et d'Aji Jobito, à l'origine peu claire (Gorol : « křížence mezi odrůdami 7 Pot Bubblegum a Aji Jobito s nejasným původem »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "BBG7 Jobito Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la forme brune sous « BBG7 Jobito Chocolate » et dit le cultivar encore instable : les plants peuvent s'écarter de ses photos (« nestabilní kultivar »). Les fruits viennent le plus souvent par deux, d'où des rendements élevés. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-bbg7-jobito",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "BBG7 Jobito Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-bbg7-jobito",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

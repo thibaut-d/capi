@@ -1,0 +1,104 @@
+{
+  "id": "bagc-carliston",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bağcı Çarliston",
+    "en": "Bağcı Çarliston"
+  },
+  "subtitle": {
+    "fr": "Un piment turc doux, long et vert clair, à frire ou à farcir"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment plus doux de Turquie, de longs fruits vert clair qui rougissent, frits en tapas ou farcis et grillés (Bjarne's : « En mildere peber fra Tyrkiet », « stegt som tilbehør/tapas », « fyldt og grillet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis rouge (Bjarne's : « lysegrønne frugter som modner til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs fruits (Bjarne's : « Lange lysegrønne frugter »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Doux en bouche, la force variant un peu d'un fruit à l'autre (Bjarne's : « Lækker mild i smagen », « varierer en smule i styrke »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frit en accompagnement ou en tapas, ou farci et grillé (Bjarne's : « stegt som tilbehør/tapas », « fyldt og grillet »)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Bjarne's : « En mildere peber fra Tyrkiet ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante : elle dit la force variable d'un fruit à l'autre, « op til max 2500 SHU », ce qui n'est pas une borne basse et ne donne donc pas de plage de SHU. Aucune hauteur, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bagci-carliston-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bağcı Çarliston - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bagci-carliston-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
