@@ -1,0 +1,156 @@
+{
+  "id": "antep-aci-dolma",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Antep Aci Dolma",
+    "en": "Antep Aci Dolma"
+  },
+  "subtitle": {
+    "fr": "Un gros piment turc en bloc, à chair épaisse, pour farcir"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un gros piment turc en bloc, traditionnellement farci, d'où son nom Dolma, qui veut dire farci en turc (Red Dragon Seeds : « large, blocky shape », « traditionally used for stuffing », « means “stuffed” in Turkish »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 5 000 SHU annoncés par Red Dragon Seeds (« typically between 1,000 to 5,000 units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds écrit « moderately hot » puis « mild to medium heat »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge profond (Red Dragon Seeds : « start green and ripen to a rich red », « Red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros et en bloc, à chair épaisse, qui retient bien les farces (Red Dragon Seeds : « large, blocky shape », « thick flesh that is perfect for holding various fillings »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût modérément piquant, de chaleur douce à moyenne malgré sa taille (Red Dragon Seeds : « moderately hot flavor », « mild to medium heat »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Farci, rôti, grillé, ou ajouté aux salades et aux sauces (Red Dragon Seeds : « not only great for stuffing but also for roasting, grilling, or adding to salads and sauces »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante robuste et productive (Red Dragon Seeds : « robust and productive »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Convient aux plates-bandes comme aux bacs (Red Dragon Seeds : « well-suited for both garden beds and containers »)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Chair épaisse, parfaite pour les farces (Red Dragon Seeds : « thick flesh »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie, région d'Antep (Red Dragon Seeds : « Originally from the Antep region of Turkey ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds est la seule qui décrit la plante ; elle dit qu'elle prospère en climat chaud (« thrives in warm climates ») et ne donne ni hauteur chiffrée ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/antep-aci-dolma-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Antep ACI Dolma Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/antep-aci-dolma-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

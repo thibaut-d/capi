@@ -1,0 +1,187 @@
+{
+  "id": "andys-unreaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Andy's UnReaper",
+    "en": "Andy's UnReaper"
+  },
+  "subtitle": {
+    "fr": "Un superhot brun aux fruits très ridés, venu des États-Unis"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment estimé à 1,2 – 1,5 million de SHU par Gorol, venu des États-Unis, dont Justin White dit tenir les graines d'un ami nommé Andy, sans en dire plus (Gorol : « Odrůda pochází z USA », « semínka obdržel od kamarády Andyho »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU annoncés par Gorol (« 1.200.000 - 1.500.000 », « odhadem se pohybuje okolo 1,2-1,5 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Gorol écrit comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obdobného průměru koruny », soit environ 1,5 m ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol : « Středně vysoký keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun vif à brun rougeâtre (Gorol : « Zprvu jsou zelené », « jasně hnědé až hnědočervené barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 9 cm de long sur 3 à 4 cm de large (Gorol : « délky okolo 7-9 cm », « šířky asi 3-4 cm »)"
+      },
+      "range": [
+        7,
+        9
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, allongés, à la surface très plissée (Gorol : « Robustní, podlouhlé, a s velmi zvrásněným povrchem »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très marqué de fruit, à notes de fruits à coque légèrement amères, et arôme fruité intense (Gorol : « velmi výraznou ovocnou chutí s ořechově nahořklými tóny », « intenzivním ovocným aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "nutty"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis ; Justin White écrit sur son site tenir les graines de son ami Andy, sans préciser l'origine (Gorol : « Justin White na svých stránkách uvádí, že semínka obdržel od kamarády Andyho, blíže původ nespecifikuje »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Andy's UnReaper Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la variété sous « Andy's UnReaper Chocolate » ; la seule page lue est celle de la forme Chocolate : couleur brune, fruits ridés et 7 – 9 cm sont les siens. Elle dit que les fruits viennent le plus souvent seuls, parfois par deux, et le rendement standard (« standardní »). Elle ne donne ni parenté ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/andys-unreaper-chocolate",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Andy's UnReaper Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/andys-unreaper-chocolate",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

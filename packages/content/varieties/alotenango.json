@@ -1,0 +1,148 @@
+{
+  "id": "alotenango",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Alotenango",
+    "en": "Alotenango"
+  },
+  "subtitle": {
+    "fr": "Un piment du Guatemala, rond à légèrement aplati"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment du Guatemala, de la localité d'Alotenango, utilisé pour les salsas, sauces et ragoûts (Chilibaron : « Herkunft: Guatemala (Ort Alotenango) », « für Salsas, Sossen und Eintöpfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU annoncés par Chilibaron (« ca. 10’000–20’000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittelscharf » et « Schaerfegrad (1–10+++): 5 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Chilibaron : « reifen von grün nach kräftig rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds à légèrement aplatis (Chilibaron : « rundlich bis leicht abgeflacht »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Frais pour salsas, sauces et ragoûts ; séché pour poudres ou pâtes (Chilibaron : « frisch für Salsas, Sossen, Eintöpfe », « getrocknet für Pulver oder Pasten »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Guatemala, localité d'Alotenango (Chilibaron : « Herkunft: Guatemala (Ort Alotenango) »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante ; elle ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/alotenango-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Alotenango Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/alotenango-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

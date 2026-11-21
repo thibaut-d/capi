@@ -1,0 +1,176 @@
+{
+  "id": "atarado",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Atarado",
+    "en": "Atarado"
+  },
+  "subtitle": {
+    "fr": "Un piment rouge probablement africain, très productif, aux fruits étroits"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un plant compact aux très hauts rendements, probablement venu d'Afrique sans que Gorol puisse le confirmer (Gorol : « velmi vysokými výnosy », « pravděpodobně pochází z Afriky », « nelze to s jistotou potvrdit »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU annoncés par Gorol (« 10.000 - 30.000 », « okolo 10-20 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; 10 000 – 30 000 à l'en-tête, tranche commune à d'autres pages de Gorol ; « okolo 10-20 tisíc SHU » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 0,7-1,2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 50-70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne et compact (Gorol : « Středně vysoký kompakrní keř »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge foncé soutenu (Gorol : « Zrají z tmavě zelené do sytě tmavě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long sur 1,5 à 2 cm de large (Gorol : « 5-7 cm dlouhé a 1,5-2 cm široké »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et étroits (Gorol : « Podlouhlé, úzké »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût épicé aux sous-notes sucrées, avec un arôme de légume (Gorol : « kořeněnou chuť se sladkými podtóny a zeleninovým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "vegetal"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Probablement d'Afrique, sans certitude (Gorol : « Odrůda pravděpodobně pochází z Afriky, ovšel nelze to s jistotou potvrdit »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol, seule page lue, écrit « Capsicum annuum s. l. » à l'en-tête, et dit un rendement « vysoký » (élevé) à l'en-tête, « velmi vysokými výnosy » (très élevés) au texte (Gorol). La page ne donne ni jours à maturité ni obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/atarado",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Atarado (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/atarado",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

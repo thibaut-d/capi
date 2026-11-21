@@ -1,0 +1,93 @@
+{
+  "id": "ancient-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ancient Sweet",
+    "en": "Ancient Sweet"
+  },
+  "subtitle": {
+    "fr": "Une plante de taille moyenne à gros fruits sucrés, rouge foncé à maturité"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une plante de taille moyenne qui porte beaucoup de gros fruits sucrés, rouge foncé à maturité (Bjarne's : « mange store søde frugter », « mørkerøde som modne »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge foncé à maturité (Bjarne's : « mørkerøde som modne »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "De gros fruits sucrés, qui peuvent atteindre 30 cm de long et 8 cm de large (Bjarne's : « store søde frugter », « op til 30 cm lange og 8 cm brede »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Fruits dits « søde » (sucrés), force 1 (« Styrke 1 ») ; rangé par Bjarne's dans « Chilifrø - Milde » (doux)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's, seule page lue)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante : elle dit les fruits capables d'atteindre 30 cm de long et 8 cm de large, ce qui demande un support car les branches cassent sinon (« planten kræver støtte da grenene ellers knækker »). Elle ne donne ni chiffre de SHU, ni hauteur, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/ancient-sweet-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ancient Sweet – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/ancient-sweet-c-annuum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

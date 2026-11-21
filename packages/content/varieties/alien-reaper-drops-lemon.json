@@ -1,0 +1,110 @@
+{
+  "id": "alien-reaper-drops-lemon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Alien Reaper Drops Lemon",
+    "en": "Alien Reaper Drops Lemon"
+  },
+  "subtitle": {
+    "fr": "Un chinense jaune annoncé à 100 000 – 150 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense jaune classé « Heet », à 100 000 – 150 000 SHU (Peperhof : « Capsicum chinense », « Geel », « 100.000 – 150.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 150 000 SHU annoncés par Peperhof (« 100.000 – 150.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune (Peperhof : « Kleur Geel »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine, obtenteur et parenté non dits (Peperhof, tableau sans description)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante, par un simple tableau : Capsicum chinense, jaune, 100 000 – 150 000 SHU, plante « Standaard (-1 meter) », ce qui ne donne pas de hauteur chiffrée. Aucune description, aucun goût, aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-alien-reaper-drops-lemon/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            100000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Alien Reaper Drops Lemon (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-alien-reaper-drops-lemon/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

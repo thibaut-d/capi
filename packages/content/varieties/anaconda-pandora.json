@@ -1,0 +1,175 @@
+{
+  "id": "anaconda-pandora",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Anaconda Pandora",
+    "en": "Anaconda Pandora"
+  },
+  "subtitle": {
+    "fr": "Un piment à pointe enroulée comme un serpent, dont l'histoire est peu documentée"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits allongés et légèrement torsadés, à la pointe semblable à un serpent enroulé autour d'une branche, d'où son nom (CoqHot : « légèrement torsadés », « semblable à un serpent enroulé autour d'une branche »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 400 000 SHU annoncés par CoqHot (« 100'000 – 400'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, très large ; CoqHot écrit « Explosif » à l'en-tête et « chaleur modérée à intense » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 100 à 150 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (CoqHot : « du vert au rouge vif », « Rouge »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 15 cm de longueur (CoqHot : « entre 10 et 15 cm de longueur »)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et légèrement torsadés, à la peau lisse et brillante (CoqHot : « allongés et légèrement torsadés », « peau est lisse et brillante »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur fruitée et légèrement florale ; chair juteuse et charnue (CoqHot : « fruitée et légèrement florale », « juteuse et charnue »)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée à intense (CoqHot : « chaleur modérée à intense »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, marinades, salsas et chutneys ; frais, séché ou en poudre (CoqHot : « sauces, les marinades », « salsas et les chutneys », « frais, séché ou en poudre »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil selon la fiche technique de CoqHot (« Pays d'origine : Brésil »), Amérique du Sud selon son texte (« Originaire d’ Amérique du Sud ») ; résultat de croisements et de sélections par des horticulteurs passionnés, à l'histoire exacte peu documentée (CoqHot : « Son histoire exacte reste peu documentée »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot, seule page lue, dit la plante vigoureuse et productive, et ne donne pas de jours à maturité ni d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/anaconda-pandora/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        100000,
+        400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            100000,
+            400000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Anaconda Pandora (CoqHot)",
+      "url": "https://www.coqhot.com/shop/anaconda-pandora/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

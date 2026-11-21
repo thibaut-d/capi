@@ -1,0 +1,141 @@
+{
+  "id": "artiglio-di-drago",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Artiglio di Drago",
+    "en": "Artiglio di Drago"
+  },
+  "subtitle": {
+    "fr": "Un piment rouge Ferrari charnu, d'un piquant moyen et d'un goût doux"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un piment de piquant moyen et de goût doux, pour qui ne supporte pas le piquant extrême, charnu et facile à cultiver (DiavoloPiccante : « piccantezza media », « sapore dolce », « Frutto carnoso », « Facile da coltivare »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 SHU annoncés par DiavoloPiccante (« 25.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page de la forme Orange Fluo dit le même chiffre mais « piccantezza medio-bassa »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge Ferrari (DiavoloPiccante : « colore rosso ferrari »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruit charnu (DiavoloPiccante : « Frutto carnoso »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant moyen selon la page de la forme rouge (« piccantezza media ») ; moyen-bas selon celle de la forme orange (« piccantezza medio-bassa »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété donnée par des amis (DiavoloPiccante : « donata da amici ») ; lieu et obtenteur non dits"
+    }
+  },
+  "forms": [
+    {
+      "name": "Artiglio di drago Orange Fluo",
+      "color": "orange",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "La page de DiavoloPiccante est la seule qui décrit la variété rouge. La page « Semi artiglio di drago orange fluo » du même semencier décrit une forme orange fluo, née spontanément dans son terrain à côté de la rouge, annoncée « F1 » : il attend des mutations et dit qu'il faut arriver à la septième génération pour la stabilité ; la plante y est dite petite, de 30 à 45 cm. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/934-semi-artiglio-di-drago.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            25000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi artiglio di drago (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/934-semi-artiglio-di-drago.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Semi artiglio di drago orange fluo (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/999-semi-artiglio-di-drago-orange-fluo.html",
+      "supports": [
+        "forms",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

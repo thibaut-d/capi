@@ -1,0 +1,151 @@
+{
+  "id": "ancho-l-pinky",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ancho L Pinky",
+    "en": "Ancho L Pinky"
+  },
+  "subtitle": {
+    "fr": "Une poblano à gros fruits, rouge foncé à brun chocolat"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une poblano à gros fruits (Svenskafrön : « storfruktig sort av poblano »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "poblano-ancho"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 000 – 2 000 SHU annoncés par Svenskafrön (« omkring 1 000–2 000 Scoville », « 1 500 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Svenskafrön écrit « 2/10 (Mild) » et « 1 500 SHU » à l'en-tête et au tableau, « omkring 1 000–2 000 Scoville » au texte ; « 1 500 SHU » identique sur les pages Poblano et Ancho 101 de Svenskafrön"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge foncé à brun chocolat à maturité (Svenskafrön : « Fruktfärg (mogen) Mörkröd till chokladbrun »)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Gros fruits (Svenskafrön : « storfruktig », « de stora frukterna »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût de terre et plein (Svenskafrön : « smaken är jordig och fyllig »)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Se fume très bien, et les gros fruits sont parfaits grillés (Svenskafrön : « passar också utmärkt att röka », « perfekta att grilla »)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        70,
+        80
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Mognadstid 70-80 dagar », base non dite, comptée comme le font d'ordinaire les catalogues depuis le repiquage ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une poblano, type né dans l'État de Puebla, au centre du Mexique (Svenskafrön : « storfruktig sort av poblano », « delstaten Puebla i centrala Mexiko ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Svenskafrön est la seule qui décrit la plante ; sa description décrit aussi la poblano en général (plat de fête, mole, chiles rellenos), ce qui n'est pas repris ici. Elle classe la culture « Lätt » (facile) et dit la variété adaptée à la culture en pot et en serre (« Kruka / Växthus »). La page donne « Höjd 60-90 cm », chiffre commun aux poblano du site (pages Poblano, Ancho 101 et Ancho San Luis de Svenskafrön), non repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/ancho-l-pinky/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1000,
+        2000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            1000,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ancho L Pinky chilifrön (Svenskafrön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/ancho-l-pinky/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

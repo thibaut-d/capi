@@ -1,0 +1,157 @@
+{
+  "id": "antalya-dan",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Antalya Dan",
+    "en": "Antalya Dan"
+  },
+  "subtitle": {
+    "fr": "Un piment doux de la côte d'Antalya, à la chaleur agréable (500 – 1 000 SHU annoncés)"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment doux et savoureux de la côte chaude d'Antalya, dans le sud de la Turquie, entre le doux et le légèrement piquant (Red Dragon Seeds : « warm coastal region of Antalya in southern Turkey », « bridges the gap between sweet and gently spicy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU annoncés par Red Dragon Seeds (« around 500–1,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, écrit « around »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Red Dragon Seeds : « ripen from green to bright red », « Red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses longues et brillantes (Red Dragon Seeds : « long, glossy pods »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur agréable, juste de quoi relever un plat sans l'écraser (Red Dragon Seeds : « a pleasant warmth », « lift a dish without overpowering it »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Grillé, farci, ou tranché en salades et kebabs (Red Dragon Seeds : « grilling, stuffing, or slicing into salads and kebabs »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plantes extrêmement productives (Red Dragon Seeds : « extremely productive »)"
+      }
+    },
+    {
+      "icon": "leaf",
+      "text": {
+        "fr": "Plantes hautes et robustes (Red Dragon Seeds : « tall, hardy »)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un produit de base de la cuisine turque (Red Dragon Seeds : « a Turkish kitchen staple »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie, côte chaude d'Antalya, au sud du pays (Red Dragon Seeds : « Originating from the warm coastal region of Antalya in southern Turkey ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds est la seule qui décrit la plante : elle la dit prospérer en conditions chaudes ou protégées (« thriving in warm or protected conditions ») et ne donne ni hauteur chiffrée ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/antalya-dan-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Antalya Dan Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/antalya-dan-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

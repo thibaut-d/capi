@@ -1,0 +1,108 @@
+{
+  "id": "alma-picante",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Alma Picante",
+    "en": "Alma Picante"
+  },
+  "subtitle": {
+    "fr": "Une variante de l'Alma paprika, aux fruits de la taille d'une cerise, rouges et de force agréable"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Une variante de l'Alma paprika aux fruits de la taille d'une cerise, d'une belle couleur rouge, de force agréable et de goût délicieux (Bjarne's : « En variant af Alma paprika », « på størrelse med kirsebær », « behagelig styrke og lækker smag »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Alma Picante PG8"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Belle couleur rouge (Bjarne's : « Smuk rød farve »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits de la taille d'une cerise (Bjarne's : « på størrelse med kirsebær »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une force agréable et un goût délicieux (Bjarne's : « behagelig styrke og lækker smag »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variante de l'Alma paprika (Bjarne's : « En variant af Alma paprika ») ; lieu et obtenteur non dits"
+    }
+  },
+  "lineage": {
+    "family": "alma-paprika",
+    "role": "variant",
+    "differs": {
+      "fr": "Bjarne's la dit variante de l'Alma paprika, aux fruits de la taille d'une cerise, rouges, de force agréable (« En variant af Alma paprika », « behagelig styrke »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante : elle ne donne ni chiffre de SHU, ni hauteur, ni jours à maturité. Bjarne's vend aussi « Alma Picante - C. annuum - PG8 » (1 gramme de graines), avec le même texte, sans la couleur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/alma-picante-c-annuum-2",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Alma Picante - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/alma-picante-c-annuum-2",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "lineage",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Alma Picante - C. annuum - PG8 (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/alma-picante-c-annuum",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

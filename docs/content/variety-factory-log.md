@@ -4115,3 +4115,43 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 618 pages), E2E 122 / 122
 - Progression : 727 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 36 est complet
+
+## Lot 37 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : albertos-locoto, alien-reaper-drops-lemon, alma-picante, alotenango, ampuis, anaconda-pandora, ancho-l-pinky, ancient-sweet, andys-unreaper, antalya-dan, antep-aci-dolma, aquiel, archibo, argent-f1-c-annuuum-pg3, artiglio-di-drago, ata-ijosi, atarado, azores-wild
+- **Écartée (1)** : **amachito** (seule page : Pepperworld « Amachito Rosso », 403 Cloudflare ; aucune autre ; écartée comme super-chilli). **Fusion (1)** : **artiglio-di-drago-orange-fluo → artiglio-di-drago** : DiavoloPiccante dit la forme orange fluo « nata spontaneamente » à côté de la rouge (« a fianco della varietà Artiglio di drago Red »), mêmes 25 000 SHU, la couleur seule change : une fiche avec la forme « Artiglio di drago Orange Fluo », dossier versé ; les pages des deux formes sont citées (F1, mutations attendues, septième génération pour la stabilité, plante de 30 à 45 cm dits au closing, pour la forme orange)
+- Doublons vérifiés, aucune autre fusion : albertos-locoto (rocoto « Alberto's Locoto » de Red Dragon) distinct d'orange-locoto ; alma-picante, « variante de l'Alma paprika » selon Bjarne's, posée en lineage sous alma-paprika ; ancho-l-pinky : Svenskafrön la dit « storfruktig sort av poblano », `related` poblano-ancho (les fiches ancho-101, ancho-grande, ancho-san-luis sont aussi séparées) ; antep-aci-dolma distinct d'aci-kil, aci-sivri et tekne-dolmasi (Red Dragon : gros piment en bloc d'Antep, aucune page ne le relie à eux) ; andys-unreaper et alien-reaper-drops-lemon : aucune page ne les relie au Carolina Reaper ni à un autre *-reaper ; azores-wild : aucune page ne le relie aux autres « wild » ni au piri-piri. **À regarder** : ancho-l-pinky pourrait n'être qu'une forme de poblano-ancho
+- Lignée posée (1 variante) : **alma-picante** → alma-paprika (Bjarne's : « En variant af Alma paprika », fruits de la taille d'une cerise, force agréable). Rôle `parent` ajouté à alma-paprika. Aucun autre related
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot37/pages ; un script (tmp/lot37/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « Schaerfegrad » de Chilibaron sans tréma, « not only great for stuffing but also for… » de Red Dragon, « farci » sorti des guillemets) ; fautes du lot 36 évitées : « can grow over » et « up to » gardés au conditionnel (ancient-sweet : « peuvent atteindre 30 cm », aucune taille chiffrée), « aux États-Unis » gardé à andys-unreaper (« Odrůda pochází z USA »), « sélectionneuse » seulement quand la page le dit, aucun passif rendu actif (« semínka obdržel od kamarády Andyho » dit au passif d'origine), lignes de gabarit Chilibaron retirées (« Geschichte », « wachsen buschig », « Besondere Ansprüche », « fruchtig-würziges Aroma und mittlere Schärfe » identique sur Aji Huánuco et Alotenango : non repris à alotenango) ; Bjarne's « Såvejledning » et « Anvendelse » de la fiche Argent non repris (consignes communes aux poivrons du site)
+- Pages d'une autre plante ou illisibles : Pepperworld (amachito : 403) ; aucune page d'un nom voisin reliée
+- Notes d'axe : aucune des 18 fiches n'en a (refs/scores sans ligne)
+- Écarts entre les sources.md et les pages relues : anaconda-pandora (le sources.md dit « SHU non lu » : CoqHot écrit « 100'000 – 400'000 SHU », « Brésil » à la fiche technique et « Amérique du Sud » au texte) ; ancho-l-pinky (le sources.md décrit « texte de culture générique » et 1 000 – 2 000 SHU : la page Svenskafrön a bien un texte propre, un tableau avec « 1 500 SHU », 60 – 90 cm, 70 – 80 jours, rouge foncé à brun chocolat) ; ancient-sweet (Bjarne's : « op til 30 cm lange og 8 cm brede », le sources.md dit « jusqu'à 30 × 8 cm ») ; andys-unreaper (Gorol : « Odrůda pochází z USA », 7 – 9 × 3 – 4 cm) ; aquiel (page sans description, seulement les catégories « Chinense » et « Super Hot ») ; atarado (« Capsicum annuum s. l. » à l'en-tête, 10 000 – 30 000 SHU à l'en-tête et 10 000 – 20 000 au texte)
+- Forces (toutes `basis` vendor, grade D) : alien-reaper-drops-lemon 4 (100 000 – 150 000), alotenango 2,5, anaconda-pandora 4 (100 000 – 400 000), ancho-l-pinky 1,5 (1 000 – 2 000), andys-unreaper 5, antalya-dan 1 (500 – 1 000), antep-aci-dolma 1,5, archibo 2,5, artiglio-di-drago 2,5, ata-ijosi 3,5 (80 000 « around », Clove Garden « H9 » non SHU), atarado 2,5, azores-wild 3. Sans force (aucun SHU chiffré) : albertos-locoto, alma-picante, ampuis, ancient-sweet (« Styrke 1 »), aquiel, argent-f1-c-annuuum-pg3
+- Fiches pauvres : aquiel (page sans description), alien-reaper-drops-lemon, archibo (tableau Peperhof), alma-picante, ancient-sweet, ampuis, argent-f1-c-annuuum-pg3 (une page de Bjarne's ou de Grelin), albertos-locoto, antalya-dan, antep-aci-dolma, alotenango, azores-wild (une page)
+- Cas non tranchés : **ampuis — `chili.species` « other »** (Grelin Graines écrit « Poivron » sans nommer l'espèce) · argent-f1-c-annuuum-pg3 — espèce annuum d'après le titre de Bjarne's (« C.Annuuum »), `bellPepper` vrai d'après « paprika-smag » et `stability` f1 d'après « F1-hybrid », nom « Argent F1 » (id gardé) · ancient-sweet — `bellPepper` faux malgré des fruits « søde » de 30 × 8 cm, la page ne dit rien des parois · anaconda-pandora — espèce baccatum d'après l'en-tête de CoqHot, 100 000 – 400 000 SHU contre « chaleur modérée à intense » · aquiel — « F4 » au titre sans autre précision, stabilité laissée inconnue · ata-ijosi — Clove Garden range l'Ata Ijosi avec l'Ata Wewe et l'Ata Gungun, non reliés ici ; son « H9 » est une échelle H1 – H10, pas des SHU · atarado — origine « probablement d'Afrique, sans certitude » (Gorol), le nom évoquant « ata rodo » n'est dit par aucune page
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : artiglio-di-drago (fusion de la forme orange), alma-picante (lineage), ancho-l-pinky (poblano), ata-ijosi (Red Dragon et Clove Garden), anaconda-pandora, ampuis (espèce)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 763 sourcées, 1 595 estimées ; 3 711 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 654 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : aucun heredoc lancé, aucun `node -e`, aucun `python`, aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot37/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot37/merge.mjs et post.mjs
+- Progression : 745 fiches publiées (727 + 18), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 37 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **11 FAITS NON SOURCÉS et 6 ERREURS sur 18 fiches** (lot 36 : 8 et 4). Mots traduits trop loin :
+  « vif » pour « tangy », « doux » pour « søde » (sucré), « chair épaisse » pour « carnoso »,
+  « noix amères » pour « ořechově nahořklými », « incontournable » pour « staple » ; un tag
+  « pickles » pour des marinades ; noms de mois d'une page Grelin
+- **Gabarits** : Svenskafrön donne « 60-90 cm » et « 1 500 SHU » à toutes ses poblano (Poblano,
+  Ancho 101, Ancho San Luis, Ancho L Pinky) : hauteur retirée d'ancho-l-pinky ; « traditionnel » de
+  Chilibaron retiré d'alotenango ; un paragraphe générique de Red Dragon retiré d'ata-ijosi
+- **Fusion** : artiglio-di-drago-orange-fluo → artiglio-di-drago, forme « Orange Fluo » (« nata
+  spontaneamente » à côté de la rouge, DiavoloPiccante) ; piquant moyen pour la rouge, moyen-bas
+  pour l'orange
+- albertos-locoto : second semencier, Real Seeds (catalogue des piments forts, pas de page propre)
+- Lignée : alma-picante → alma-paprika (« En variant af Alma paprika »)
+- Écartée : amachito (seule page Pepperworld, 403)
+- Aucun heredoc chez le rédacteur ni le correcteur dans ce lot
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 654 pages), E2E 122 / 122
+- Progression : 745 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 37 est complet

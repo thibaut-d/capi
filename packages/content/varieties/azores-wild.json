@@ -1,0 +1,148 @@
+{
+  "id": "azores-wild",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Azores Wild",
+    "en": "Azores Wild"
+  },
+  "subtitle": {
+    "fr": "Un petit piment sauvage des Açores, plus sauvage et plus intense qu'un Bird's Eye"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment sauvage des Açores, aux petits fruits très aromatiques qui rappellent le Bird's Eye mais au goût plus sauvage et plus intense (Chilibaron : « wilde Chili-Sorte von den Azoren (Portugal) », « noch wilder und intensiver »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Chilibaron (« ca. 50’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittlerer bis hoher Schaerfe » et « Schaerfegrad (1–10+++): 7 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif (Chilibaron : « reifen von grün nach kräftig rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits, allongés à légèrement pointus (Chilibaron : « klein, länglich bis leicht spitz »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Frais ou séché, en sauces, pickles, poudre ou ferments (Chilibaron : « frisch oder getrocknet in Saucen, Pickles, Pulver oder Fermente »)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "sauce",
+        "pickles",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Açores, Portugal (Chilibaron : « Herkunft: Azoren (Portugal) », « wilde Chili-Sorte von den Azoren »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante ; elle ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/azores-wild-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Azores Wild Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/azores-wild-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

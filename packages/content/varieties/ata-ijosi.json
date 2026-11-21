@@ -1,0 +1,164 @@
+{
+  "id": "ata-ijosi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ata Ijosi",
+    "en": "Ata Ijosi"
+  },
+  "subtitle": {
+    "fr": "Un piment-oiseau africain du Nigeria, compact et très prolifique"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment-oiseau africain traditionnel, de la région de Jos au Nigeria, dont le nom yoruba « ata » veut dire piment (Red Dragon Seeds : « traditional African bird pepper originating from the Jos region of Nigeria », « “ata” simply means chilli pepper »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 80 000 SHU annoncés par Red Dragon Seeds (« Heat levels hover around 80,000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Clove Garden dit seulement « hotness about H9 », une cote H sans SHU ni définition sur la page ; 80 000 est un « around » de Red Dragon, pas une plage"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : environ 50 cm (« compact at around 50 cm ») ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Plante compacte, qui porte des grappes de gousses dressées (Red Dragon Seeds : « Plants stay compact », « clusters of upright pods »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge vif à pleine maturité (Red Dragon Seeds : « ripen from green to a vivid red at full maturity »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits juteux à paroi molle, à la texture proche de celle des piments de type Tabasco (Red Dragon Seeds : « small, soft-walled, juicy fruits », « similar in texture to Tabasco-type chillies »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un piquant vif, la chaleur franche des frutescens, vive sans être extrême (Red Dragon Seeds : « a sharp, bright burn », « lively without being extreme »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, pickles express, relishes et poudres de piment séché (Red Dragon Seeds : « sauces, quick pickles, relishes, and dried chilli powders »)"
+      },
+      "tags": [
+        "sauce",
+        "pickles",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nigeria, région de Jos (Red Dragon Seeds : « originating from the Jos region of Nigeria ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds écrit parfois le nom « Ata Ljosa » et dit une vraie plante Capsicum frutescens, « impressively prolific ». Clove Garden dit l'Ata Ijosi très populaire au Nigeria, frais et séché, surtout pour la sauce Ata DinDin (« very popular in Nigeria, fresh and dried, especially for Ata DinDin sauce »). Il dit le fruit très petit, jusqu'à 0,75 pouce de long et 0,32 pouce de large (« up to 0.75 inch long and 0.32 inches wide »), range l'Ata Ijosi avec les Ata Wewe et Ata Gungun, et le dit parfois disponible en ligne en Amérique du Nord. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/ata-ljosi-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        80000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            80000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ata Ijosi Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/ata-ljosi-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Chilis of Africa (Clove Garden)",
+      "url": "https://www.clovegarden.com/ingred/cp_africz.html",
+      "supports": [
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}
