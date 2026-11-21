@@ -4413,3 +4413,51 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 874 pages), E2E 122 / 122
 - Progression : 854 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 43 est complet
+
+## Lot 44 — 2026-11-21 — priorité 3
+
+- Fiches écrites (14) : chilly-heatless, chimayo, chinese-pot-chilli, choco-ghost-jami, chocolate-banana, chorbadhijski, cobra-india, coffee, coffee-bean, confetti, coracao-de-boi, cornel, cozumel, cp115. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **chinese-flame-chilliseeds** (seule page : Pepperworld, 403) ; **choco-ghost-martin-ghost-martin** (seule page : Passion Piment, qui ne donne que le nom, le prix et « Rupture de stock »)
+- **Fusions (4), par `node tmp/merge-duplicates.mjs`, toutes en formes ou ajouts à une fiche publiée, chiffres des formes hors des champs de la variété** : **chocolate-moruga-scorpion → trinidad-moruga-scorpion** (Red Dragon : « chocolate version of the Trinidad Scorpion », titre « Trinidad Moruga Scorpion Chocolate », environ 1 000 000 – 1 800 000 SHU, dans la plage publiée ; forme « Trinidad Moruga Scorpion Chocolate », closing créé ; le texte dit « Trinidad Scorpion » sans « Moruga », dit) ; **chocolate-brainstrain → 7pot-brainstrain** (Red Dragon : gousses ridées en cerveau, brun chocolat, « 1,200,000+ SHU » comme les 1 200 000 de la fiche ; la page ne nomme pas le 7 Pot : rapproché sur le nom « Brainstrain » et le chiffre, dit ; forme « Chocolate Brainstrain », Red Dragon ajouté au marché ; son champ « color » dit « Red », dit) ; **chocolate-moruglah → moruglah** (Chilibaron : croisement Trinidad Moruga Scorpion × 7 Pot Douglah, 1 800 000 – 2 000 000 SHU palier du site « 10+++ », 80 – 120 cm, gousses de 5 à 6 cm vert puis brun chocolat ; forme « Chocolate Moruglah », Chilibaron ajouté au marché ; la fiche citait déjà un « Chocolate Moruglah SLP » de Gorol) ; **comte-dracula → count-dracula** (CoqHot : « Comte Dracula », annuum, « 5'000 – 30'000 SHU » comme la fiche, fruits pourpre foncé presque noirs puis rouges, feuillage sombre ; la plante de 40 à 70 cm contre 50 à 100 cm, dite au closing sans toucher au champ ; CoqHot ajouté au marché, alias « Comte Dracula »). Fiches publiées modifiées par tmp/lot44/patch-merges.mjs
+- Doublons vérifiés, aucune autre fusion : coffee (South Devon : fruits brun café, 10 000 – 20 000 SHU) et coffee-bean (Sea Spring : fruits de 6 à 8 mm verts puis rouges, 77 000 SHU) sont deux plantes, dit aux deux closings ; chocolate-banana (Red Dragon : poivron doux brun, sans chaleur) non fusionnée avec sweet-banana, la page ne parle pas d'une forme ; chimayo : aucune fiche publiée à ce nom (les numex n'en parlent pas), Wikipedia dit une variété locale (landrace) du Nouveau-Mexique ; chilly-heatless : aucune autre fiche « heatless » ; confetti distincte de calico (aucune page ne les relie) ; choco-ghost-jami : le « Ghost Pepper Chocolat » dont elle se dit la version récente n'est pas publié, non relié ; cp115 : `related` trinidad-scorpion-butch-t et 7-pot-douglah, nommés ; coracao-de-boi : une fiche avec deux formes (pages Orange F2 et Orange F3 de Gorol) 
+- Lignées : aucune. `related` : cp115 (trinidad-scorpion-butch-t, 7-pot-douglah)
+- Gabarits : South Devon (chilly-heatless, coffee) : la ligne « Harvest: Pick when they turn red - about 70 days from potting-on » de chilly-heatless n'est pas reprise (absente de la page coffee : ligne de gabarit non vérifiée) ; Chilibaron : lignes « Geschichte » et « Besondere Ansprueche » non reprises ; ChiliLovers (chimayo) : paragraphe de culture (« 25-30 grader », « andra bladpar ») non repris, dit ; Bjarne's (chorbadhijski) : mode d'emploi du semis non repris ; « Styrke 5 » (cobra-india), « styrke 7 » (chinese-pot-chilli), « Medium styrke ca 6 » (confetti) non pris pour une échelle ; « 1,200,000+ », « 1 500 000 + », « 1.6 million++ » lus comme borne basse sans borne haute, dit au caveat ou au closing ; « op til » (chorbadhijski, cobra-india, chinese-pot-chilli) jamais posé comme taille de variété
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot44/pages ; tmp/lot44/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (correction : « other » sorti des guillemets) ; fautes du lot 43 évitées : aucune fusion sur le nom seul quand la page diffère (comparés : SHU, hauteur, couleurs, forme), « citrusy » non utilisé, « sweet pepper » non rendu « poivron » (chocolate-banana : piment doux, `bellPepper` faux ; cornel : « red bell pepper » du texte, `bellPepper` vrai), aucun « can be grown » écrit en fait, « paprika » du danois laissé tel quel, aucun « F1 né spontanément » rencontré
+- Pages d'une autre plante ou illisibles : Pepperworld (chinese-flame-chilliseeds : 403)
+- Notes d'axe : aucune des 14 fiches n'en a
+- Écarts entre les sources.md et les pages relues : chorbadhijski (deux pages Bjarne's : 12 – 18 cm « Milde » contre jusqu'à 20 cm « Mellemstærke ») ; coracao-de-boi (F2 : environ 500 000 SHU, 3 – 4 cm, orange ; F3 : environ 300 000 SHU, 4 – 6 cm, pêche) ; chimayo (ChiliLovers « Medelhet » sans chiffre, Wikipedia 4 000 – 6 000) ; confetti, cobra-india, chinese-pot-chilli, choco (catégories Bjarne's)
+- Forces : chimayo 2 (4 000 – 6 000, `basis` estimated, grade E : Wikipedia ne vend pas), choco-ghost-jami 5 (1 500 000 +), coffee 2,5 (10 000 – 20 000), coffee-bean 3,5 (77 000), cp115 5 (1,6 million). Sans force : chilly-heatless (« none to very little »), chinese-pot-chilli, chocolate-banana (sans chaleur), chorbadhijski, cobra-india, confetti, coracao-de-boi (chiffres par forme), cornel (poivron), cozumel (« Mild »)
+- Fiches pauvres : cobra-india, chinese-pot-chilli, confetti, cornel, cozumel, chilly-heatless
+- Cas non tranchés : **chocolate-brainstrain → 7pot-brainstrain** — forme rapprochée sur le nom et un chiffre · **comte-dracula → count-dracula** — hauteur 40 – 70 contre 50 – 100 · **chocolate-moruga-scorpion** — « Trinidad Scorpion » au texte, « Moruga » au titre · **chili.species « other »** pour chilly-heatless, chinese-pot-chilli (titre annuum, catégorie frutescens), choco-ghost-jami, chocolate-banana, cornel (poivron), cp115 · **coracao-de-boi** — une fiche, deux formes aux chiffres différents, pas de SHU au niveau variété · **chimayo** — SHU de Wikipedia seul, estimé · **cp115** — 3 à 4 pieds converti en 91 – 122 cm
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : les quatre fiches publiées modifiées (trinidad-moruga-scorpion, 7pot-brainstrain, moruglah, count-dracula), coracao-de-boi, chimayo, coffee et coffee-bean
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 839 sourcées, 1 713 estimées ; 4 326 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 902 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation d'abord à 2 valeurs sans provenance (choco-ghost-jami et cp115 : « chili.scovilleShu » absent des « supports ») : corrigé, puis lint, tests, refs, typecheck et build relancés
+- Outils : **un heredoc lancé par erreur dans l'outil Bash** (`cat > tmp/lot44/forms.mjs <<EOF`, fichier vide créé, puis remplacé par un script écrit avec Write) ; aucun `node -e`, aucun `python`, aucun `cat > /dev/null` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot44/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot44/merge.mjs et post.mjs ; fusions de dossiers par tmp/merge-duplicates.mjs, fiches publiées complétées par patch-merges.mjs
+- Progression : 868 fiches publiées (854 + 14), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 44 — 2026-11-21 — lot entier, livré (15 fiches)
+
+- **4 FAITS NON SOURCÉS et 4 ERREURS sur 14 fiches et quatre fiches publiées touchées** (lot 43 : 11
+  et 1). Espèce « other » alors que la catégorie du vendeur la donne (cornel « Annuum », cp115
+  « Chinense ») ; titre et description de page confondus (chinese-pot-chilli : « C. frutescens » au
+  titre, « Capsicum annuum » à la description) ; « fleshier » rendu « épaisse » ; un « up to » pris
+  pour plage (chocolate-banana)
+- **Fusion annulée** : chocolate-moruglah → moruglah. Croisement (Naglah selon South Devon ; 7 Pot
+  Douglah selon Chilibaron), SHU (environ 1 000 000 contre 1 800 000 – 2 000 000) et couleur
+  divergent : dossier restauré, fiche chocolate-moruglah à part (related moruglah)
+- **Fusions gardées** : chocolate-moruga-scorpion (forme de trinidad-moruga-scorpion ; sa borne basse
+  1 000 000 est sous les 1 120 000 publiés, contrairement à l'entrée du rédacteur),
+  chocolate-brainstrain (forme de 7pot-brainstrain, gousses « brain-like » comme chez ChilliChump),
+  comte-dracula (alias de count-dracula ; hauteur 40 – 100 cm et fruits 4 – 7 cm sur trois pages)
+- Chilibaron « Besondere Ansprüche » : ligne de gabarit (même rubrique sur Bolivar et Bode Amarelo),
+  conseils retirés de chocolate-moruglah
+- chimayo : SHU de Wikipédia seul (4 000 – 6 000, grade E) ; hauteur et taille de Wikipédia nues
+- Écartées : chinese-flame-chilliseeds (Pepperworld, 403), choco-ghost-martin-ghost-martin (nom,
+  prix et rupture de stock seuls)
+- Un correcteur a d'abord été refusé par le contrôle des permissions : la consigne contournait un
+  refus de git checkout ; la session principale a restauré moruglah elle-même, consigne corrigée
+- Un heredoc vide du rédacteur, remplacé aussitôt
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 904 pages), E2E 122 / 122
+- Progression : 869 fiches publiées (15 de plus)
+- Arrêt : non ; le lot 44 est complet

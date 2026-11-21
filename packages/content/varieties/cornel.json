@@ -1,0 +1,89 @@
+{
+  "id": "cornel",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cornel",
+    "en": "Cornel"
+  },
+  "subtitle": {
+    "fr": "Un poivron rouge mi-tardif à pulpe épaisse, aux fruits arrondis et légèrement aplatis"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété de poivron rouge mi-tardive, à pulpe épaisse, bien adaptée à la culture en plein champ, aux fruits arrondis et légèrement aplatis (Red Dragon : « semi-late red bell pepper variety », « thick pulp », « well-suited for open-field cultivation », « rounded and slightly flattened »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cornel Sweet Pepper"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après le champ « color » de Red Dragon (« Red ») et son texte (« red bell pepper »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits arrondis et légèrement aplatis, de taille robuste (Red Dragon : « rounded and slightly flattened », « robust size »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Red Dragon"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon la nomme « Cornel Sweet Pepper Seeds » et la décrit comme une variété de « red bell pepper », classée par Red Dragon dans « Annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cornel-sweet-pepper-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Cornel Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cornel-sweet-pepper-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "coffee",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Coffee",
+    "en": "Coffee"
+  },
+  "subtitle": {
+    "fr": "Un chinense compact aux fruits brun café, d'un goût sucré, de force douce à moyenne"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment étrange, amusant à cultiver, aux fruits d'un brun couleur café, avec parfois des touches de vert et de jaune (South Devon Chilli Farm : « a strange chilli that is fun to grow », « brown coffee-like colour », « tinges of greens and yellows »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Coffee Chilli"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 10 000 à 20 000 SHU chez South Devon Chilli Farm (« approximately 10,000 to 20,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page affiche aussi « Mild » sous le titre et dit « mild to medium heat »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte (South Devon Chilli Farm : « a compact plant »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un brun couleur café, avec parfois des touches de vert et de jaune (South Devon Chilli Farm : « brown coffee-like colour », « tinges of greens and yellows »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits arrondis ou allongés, produits en abondance (South Devon Chilli Farm : « rounded/elongated fruits »)"
+      },
+      "tags": [
+        "round",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur sucrée, avec une chaleur de douce à moyenne (South Devon Chilli Farm : « a sweet flavour with a mild to medium heat »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par South Devon Chilli Farm ; l'adresse de la page porte « sri-lankan-green-chilli », que la page ne commente pas"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm dit que les plants peuvent venir en pots ou en pleine terre, avec au moins 2 litres de pot (« As a minimum, a 2 litre pot is recommended »). Cette fiche n'est pas fusionnée avec coffee-bean : Sea Spring Seeds y décrit des fruits de 6 à 8 mm, verts puis rouges, à environ 77 000 SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/sri-lankan-green-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Coffee Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/sri-lankan-green-chilli",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

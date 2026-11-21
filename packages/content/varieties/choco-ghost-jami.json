@@ -1,0 +1,108 @@
+{
+  "id": "choco-ghost-jami",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Choco Ghost Jami",
+    "en": "Choco Ghost Jami"
+  },
+  "subtitle": {
+    "fr": "Selon Passion Piment, la dernière version du Ghost Pepper chocolat, à l'allure de barre chocolatée, annoncée à 1,5 million de SHU et plus"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Passion Piment le dit la toute dernière version du célèbre Ghost Pepper Chocolat, ressemblant à une barre chocolatée, d'une beauté et d'une force extrêmes (Passion Piment : « la toute dernière version du célèbre Ghost Pepper Chocolat », « Ressemblant à une barre chocolatée »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "« Echelle de Scoville : 1 500 000 + » chez Passion Piment, lu comme 1 500 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré : Passion Piment dit qu'un test de laboratoire serait nécessaire (« Difficile à dire sans test de laboratoire »), et pense que le piment atteint 2 000 000 « tellement il nous a fait pleurer » ; le « + » n'est pas une borne"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Passion Piment dit la saveur améliorée par rapport au Ghost Pepper Chocolat (« la saveur a également été améliorée ») ; à la coupe, une émanation irritante de vapeur et des gouttes d'huile de capsaïcine pure sur les parois de la chair (« l'émanation irritante de vapeur », « gouttes d'huile de capsaïcine pure »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis (Passion Piment : « Origine : USA ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment le dit d'une productivité extraordinaire et l'un des plus amusants à cultiver. Aucune autre fiche publiée n'est le « Ghost Pepper Chocolat » dont il se dit la version récente."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/choco-ghost-jami",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            1500000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Choco Ghost Jami (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/choco-ghost-jami",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

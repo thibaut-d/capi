@@ -1,0 +1,145 @@
+{
+  "id": "cp115",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "CP115",
+    "en": "CP115"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Butch T Scorpion et de 7 Pot Douglah, du Michigan, brun à maturité"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Mis au point par Christopher Phillips, du Michigan, comme croisement d'un Butch T Scorpion et d'un 7 Pot Douglah, d'une chaleur extrême (Red Dragon : « Michigan grower Christopher Phillips developed the CP115 pepper », « a cross between a Butch T Scorpion and a 7 Pot Douglah »)"
+      }
+    }
+  ],
+  "aliases": [
+    "CP115 Chocolate",
+    "CP115 Chocolate Chilli"
+  ],
+  "related": [
+    "trinidad-scorpion-butch-t",
+    "7-pot-douglah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "« 1.6 million++ » SHU chez Red Dragon, lu comme 1 600 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon écrit « 1.6 million++ » : 1 600 000 est un plancher, sans borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        91,
+        122
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon : « heights of 3 to 4 feet » ; converti en centimètres, chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au brun à maturité (Red Dragon : « transition from green to brown as they ripen »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des notes fruitées et terreuses sous la chaleur intense (Red Dragon : « fruity and earthy flavour undertones »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Michigan, par Christopher Phillips (Red Dragon : « Michigan grower Christopher Phillips ») ; croisement d'un Butch T Scorpion et d'un 7 Pot Douglah"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit les plants très productifs (« demonstrate high productivity »). Son champ « color » indique « Brown ». Espèce classée par Red Dragon dans « Chinense »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cp115-chocolate-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1600000,
+        1600000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1600000,
+            1600000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "CP115 Chocolate Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cp115-chocolate-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

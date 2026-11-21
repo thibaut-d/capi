@@ -1,0 +1,186 @@
+{
+  "id": "chocolate-moruglah",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chocolate Moruglah",
+    "en": "Chocolate Moruglah"
+  },
+  "subtitle": {
+    "fr": "Un croisement superhot aux gousses brun chocolat, très ridées"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Croisement de Trinidad Moruga Scorpion et de 7 Pot Douglah (Chilibaron : « Kreuzung aus Trinidad Moruga Scorpion und 7 Pot Douglah »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "moruglah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 800 000 – 2 000 000 SHU chez Chilibaron (« ca. 1’800’000–2’000’000 »), lu sur la borne basse"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le site classe aussi la force « 10+++ » sur son échelle de 1 à 10+++, un palier de vendeur sans valeur de mesure"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshoehe: ca. 80–120 cm » ; chiffre d'un seul vendeur"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert à brun chocolat foncé (Chilibaron : « von grün zu dunkel schokoladenbraun »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 – 6 cm (Chilibaron : « ca. 5–6 cm »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 5–6 cm » ; chiffre d'un seul vendeur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses à paroi épaisse et très ridées (Chilibaron : « dickwandig, stark runzlig »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme fruité et terreux avec une pointe de cacao et de noix (Chilibaron : « fruchtig-erdiges Aroma mit einem Hauch Kakao und Nuss »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy",
+        "chocolate",
+        "nutty"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Extrêmement piquant (Chilibaron : « extrem scharf »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces extrêmement piquantes, poudre de piment, fermentation, pâtes de piment, à doser avec parcimonie (Chilibaron : « extrem scharfe Saucen, Chili-Pulver, Fermentation, Chilipasten – sparsam dosieren »)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Forme de sélection de Trinidad, croisée avec le 7 Pot Douglah (Chilibaron : « Zuchtform aus Trinidad & Kreuzung mit 7 Pot Douglah ») ; obtenteur et lieu non dits sur cette page"
+    }
+  },
+  "forms": [],
+  "closing": {
+    "fr": "Nom proche du Moruglah ; croisement et force différents de ses pages (South Devon Chilli Farm : croisement avec le Naglah, environ 1 000 000 SHU ; Chilibaron : croisement avec le 7 Pot Douglah, 1 800 000 – 2 000 000 SHU). Chilibaron dit les plantes vigoureuses et ramifiées (« kräftig, verzweigt »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/chocolate-moruglah-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1800000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            1800000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chocolate Moruglah Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/chocolate-moruglah-chilisamen/",
+      "supports": [
+        "highlights",
+        "subtitle",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Moruglah Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/moruglah-chilli-seeds-copy",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

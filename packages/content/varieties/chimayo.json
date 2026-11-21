@@ -1,0 +1,157 @@
+{
+  "id": "chimayo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chimayo",
+    "en": "Chimayo"
+  },
+  "subtitle": {
+    "fr": "Une variété locale du Nouveau-Mexique, de force moyenne, au goût sucré, terreux et fumé"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété locale (landrace) de piment du Nouveau-Mexique, nommée d'après la ville de Chimayó, où environ 200 hectares sont récoltés chaque année et que Wikipedia range parmi les deux meilleurs chiles de l'État (Wikipedia : « New Mexico chile pepper landrace », « roughly 200 hectares (500 acres) », « one of the two best chiles in the state »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chimayo pepper",
+    "Chimayó"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "4 000 – 6 000 SHU donnés par Wikipedia (« a heat level ranging from 4,000 to 6,000 on the Scoville scale »)"
+      },
+      "grade": "E",
+      "caveat": {
+        "fr": "fourchette d'une encyclopédie, qui ne vend pas la graine ; ChiliLovers dit seulement « Medelhet » (force moyenne), sans chiffre"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        60
+      ]
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Wikipedia : « transitioning from green to red as the fruit matures »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 10 à 15 cm de long sur 3 à 4 cm de large selon Wikipedia (« 10 to 15 cm (4 to 6 in) in length ») ; presque 10 cm et bien robustes selon ChiliLovers (« nästan 10 cm stora och är riktigt rejäla »)"
+      },
+      "range": [
+        10,
+        15
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme tordue une fois séchés, due au climat aride de Chimayó selon Wikipedia (« giving it a twisted shape when dried ») ; chair plus charnue et plus sèche (« fleshier and drier »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur décrite comme sucrée, terreuse et fumée, sans être trop piquante (Wikipedia : « sweet, earthy, and smoky, without being too hot »)"
+      },
+      "tags": [
+        "sweet",
+        "earthy",
+        "smoky"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Chimayó, au Nouveau-Mexique (Wikipedia : « named after the town of Chimayó, New Mexico ») ; ChiliLovers dit la variété assez inhabituelle et difficile à trouver (« svårt att få tag på »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers dit les fruits parfaits à farcir et à griller, et bons séchés et réduits en poudre (« perfekta att fylla med något gott och grilla »). Wikipedia dit le piment souvent séché en ristras, puis moulu en poudre ou en flocons, et employé frais en salsas, sautés, rôti ou farci. Le paragraphe de culture de la page ChiliLovers est un gabarit du site : il n'est pas repris."
+  },
+  "market": {
+    "stability": "landrace",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/chimayo-pepper/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        4000,
+        6000
+      ],
+      "basis": "estimated",
+      "why": {
+        "fr": "Fourchette publiée par Wikipedia, source qui ne vend pas la graine ; non mesurée ici."
+      },
+      "vendorRanges": []
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chimayo Pepper (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/chimayo-pepper/",
+      "supports": [
+        "identity",
+        "fruit",
+        "closing",
+        "market"
+      ]
+    },
+    {
+      "title": "Chimayó pepper (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chimay%C3%B3_pepper",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

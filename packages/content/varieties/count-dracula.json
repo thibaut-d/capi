@@ -16,7 +16,8 @@
     }
   ],
   "aliases": [
-    "Hrabě Dracula"
+    "Hrabě Dracula",
+    "Comte Dracula"
   ],
   "related": [],
   "scores": {
@@ -26,7 +27,7 @@
         "fr": "Piquant léger"
       },
       "why": {
-        "fr": "5 000 – 30 000 SHU annoncés (PepperScale) ; Tummelsta Chili : 25 000 – 50 000"
+        "fr": "5 000 – 30 000 SHU annoncés (PepperScale) ; Tummelsta Chili : 25 000 – 50 000 ; Gorol : 10 000 – 30 000 ; CoqHot : 5 000 – 30 000"
       },
       "grade": "D",
       "caveat": {
@@ -38,13 +39,13 @@
   "plant": {
     "heightCm": {
       "range": [
-        50,
+        40,
         100
       ],
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "Deux annonces : 50-70 cm chez Gorol Chilli, 80-100 cm chez Tummelsta Chili ; fourchette combinée."
+        "fr": "Trois annonces : 40 – 70 cm chez CoqHot, 50 – 70 cm chez Gorol Chilli, 80 – 100 cm chez Tummelsta Chili ; fourchette combinée."
       }
     },
     "habit": {
@@ -76,16 +77,16 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 – 5 cm"
+        "fr": "4 – 7 cm"
       },
       "range": [
         4,
-        5
+        7
       ],
       "estimated": true,
       "basis": "derived",
       "why": {
-        "fr": "Annonces concordantes : 4-5 cm chez Gorol Chilli, environ 5 cm chez Tummelsta Chili, jusqu'à 2 pouces selon PepperScale ; arrondi sur leur recoupement."
+        "fr": "Annonces : 4-5 cm chez Gorol Chilli, environ 5 cm chez Tummelsta Chili, environ 5 à 7 cm chez CoqHot, jusqu'à 2 pouces selon PepperScale ; fourchette combinée."
       }
     },
     "shape": {
@@ -188,11 +189,11 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Origine inconnue (États-Unis selon Tummelsta Chili)"
+      "fr": "Origine inconnue (États-Unis selon Tummelsta Chili et CoqHot)"
     }
   },
   "closing": {
-    "fr": "Une plante gothique, comestible et faite pour le jardin sombre."
+    "fr": "Une plante gothique, comestible et faite pour le jardin sombre. CoqHot vend « Comte Dracula », fusionné ici parce que l'espèce (annuum), la plage (« 5'000 – 30'000 SHU »), les fruits pourpre foncé presque noirs puis rouges et le feuillage sombre concordent ; CoqHot donne des fruits d'environ 5 à 7 cm, une plante de « 40 à 70 cm » et « Pays d'origine : États-Unis » : ces trois valeurs sont reprises dans la hauteur, la taille des fruits et l'origine."
   },
   "market": {
     "stability": "unknown",
@@ -220,6 +221,12 @@
         "role": "producer",
         "url": "https://www.gorolchilli.cz/eshop/hrabe-dracula",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/comte-dracula/",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -244,6 +251,13 @@
           "supplierId": "gorol",
           "range": [
             10000,
+            30000
+          ]
+        },
+        {
+          "supplierId": "coqhot",
+          "range": [
+            5000,
             30000
           ]
         }
@@ -306,6 +320,20 @@
       "url": "https://www.reddragonseeds.co.uk/shop/countdracula/",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Comte Dracula (CoqHot)",
+      "url": "https://www.coqhot.com/shop/comte-dracula/",
+      "supports": [
+        "aliases",
+        "identity",
+        "plant",
+        "fruit",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market"
       ]
     }
   ]

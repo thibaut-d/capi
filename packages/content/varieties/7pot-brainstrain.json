@@ -33,7 +33,7 @@
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « exceeds » et « + » ne sont pas une borne haute. La page de la forme Yellow écrit 1 400 000 – 1 700 000 au texte et 1 200 000 – 1 600 000 au tableau : ces chiffres ne sont pas repris"
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « exceeds » et « + » ne sont pas une borne haute. La page de la forme Yellow écrit 1 400 000 – 1 700 000 au texte et 1 200 000 – 1 600 000 au tableau : ces chiffres ne sont pas repris. Red Dragon : 1,200,000+ pour la forme Chocolate, non repris"
       },
       "estimated": false
     }
@@ -104,10 +104,17 @@
       "suppliers": [
         "chillichump"
       ]
+    },
+    {
+      "name": "Chocolate Brainstrain",
+      "color": "chocolate",
+      "suppliers": [
+        "reddragon"
+      ]
     }
   ],
   "closing": {
-    "fr": "ChilliChump Seeds dit les plants longs à mûrir et demandeurs de chaleur (« The plants take time to mature and need warmth to perform well »). La page de la forme « 7Pot Brainstrain Yellow » n'est pas reprise pour la variété de base."
+    "fr": "ChilliChump Seeds dit les plants longs à mûrir et demandeurs de chaleur (« The plants take time to mature and need warmth to perform well »). La page de la forme « 7Pot Brainstrain Yellow » n'est pas reprise pour la variété de base. Red Dragon Seeds vend un « Chocolate Brainstrain » : gousses ridées en forme de cerveau (« brain-like pods »), comme chez ChilliChump (« brain like surface »), « deeply wrinkled, brain-like pods that ripen to a rich, dark chocolate brown », « 1,200,000+ SHU » (le « + » n'est pas une borne), saveur « bold, earthy, slightly smoky » ; son champ « color » dit « Red ». Ces chiffres sont ceux de cette forme, hors des champs de la variété ; la page ne nomme pas le 7 Pot : forme rapprochée sur le nom « Brainstrain » et sur le chiffre de 1 200 000 SHU, commun aux deux pages."
   },
   "market": {
     "stability": "unknown",
@@ -116,6 +123,12 @@
         "id": "chillichump",
         "role": "producer",
         "url": "https://chillichumpseeds.com/s/7pot-brainstrain/",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/chocolate-brainstrain-chilli-seeds/",
         "seen": "2026-11-21"
       }
     ],
@@ -164,6 +177,15 @@
         "forms",
         "closing",
         "scores.heat"
+      ]
+    },
+    {
+      "title": "Chocolate Brainstrain Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/chocolate-brainstrain-chilli-seeds/",
+      "supports": [
+        "forms",
+        "closing",
+        "market"
       ]
     }
   ]

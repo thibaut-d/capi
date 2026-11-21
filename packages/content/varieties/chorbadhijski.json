@@ -1,0 +1,136 @@
+{
+  "id": "chorbadhijski",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chorbadhijski",
+    "en": "Chorbadhijski"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel des Balkans à longs fruits légèrement ondulés, de force douce à moyenne"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Une variété de piment traditionnelle des Balkans, très appréciée, à la chaleur douce et aux fruits juteux, qui rappelle une « paprika » longue et mince (Bjarne's : « traditionel og højt værdsat pebervariant fra Balkan », « milde varme », « minder om en lang, tynd paprika »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chorbadiiski",
+    "Chili Peber Chorbadiiski"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Højde: ca. 50–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond à maturité (Bjarne's : « fra grøn til dyb rød ») ; du vert clair au rouge selon l'autre page (« fra lys grøn til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 12 à 18 cm de long, légèrement ondulés (Bjarne's : « 12–18 cm lange, let bølgede ») ; jusqu'à 20 cm, légèrement courbés à l'extrémité selon l'autre page (« op til 20 cm lange let curvede i enden »)"
+      },
+      "range": [
+        12,
+        18
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre de la page principale de Bjarne's, aucune mesure indépendante ; l'autre page dit « op til 20 cm »"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits de 12 à 18 cm, légèrement ondulés ; ils ressemblent à une paprika longue et mince selon Bjarne's (« minder om en lang, tynd paprika ») ; légèrement courbés au bout selon l'autre page (« let curvede i enden »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Des fruits juteux au bon goût, ou un goût légèrement épicé selon l'autre page (Bjarne's : « saftige, velsmagende frugter », « Let krydret smag »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Balkans (Bjarne's : « fra Balkan ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la variété utilisable fraîche, grillée, en conserve (« syltet ») ou séchée, productive et adaptée à la serre ou à un endroit chaud et ensoleillé. Il écrit une force « mild til medium » et classe la page principale en « Chilifrø - Milde », l'autre page en « Chilifrø - Mellemstærke ». La page principale a un mode d'emploi du semis, non repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chorbadhijski-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chorbadhijski - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chorbadhijski-c-annuum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Chili Peber Chorbadiiski - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chili-peber-chorbadiiski-c-annuum",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "closing"
+      ]
+    }
+  ]
+}
