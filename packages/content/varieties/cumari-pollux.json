@@ -1,0 +1,169 @@
+{
+  "id": "cumari-pollux",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cumari Pollux",
+    "en": "Cumari Pollux"
+  },
+  "subtitle": {
+    "fr": "Une rareté brésilienne aux minuscules fruits en gouttes, très aromatiques, du vert à l'orange puis au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une rareté brésilienne aux minuscules fruits en forme de gouttes, qui mûrissent du vert à l'orange puis à un rouge franc, connus pour leur arôme intense et leur piquant net (Chilibaron : « brasilianische Rarität mit winzigen, tropfenförmigen Früchten », « intensives Aroma », « deutliche Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "capsicum-praetermissum"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez Chilibaron (« ca. 50’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 8 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 50–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes, très productives, qui portent une multitude de petits piments lumineux, idéales aussi en pot décoratif (Chilibaron : « wachsen buschig », « sehr ertragreich », « Ideal auch als dekorative Topfpflanze »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis à un rouge franc (Chilibaron : « von grün über orange bis zu einem kräftigen Rot »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 1 à 1,5 cm (Chilibaron : « ca. 1–1,5 cm »)"
+      },
+      "range": [
+        1,
+        1.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minuscules en forme de gouttes (Chilibaron : « winzigen, tropfenförmigen Früchten »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intense (Chilibaron : « intensives Aroma »)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un piquant net (Chilibaron : « deutliche Schärfe »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Chilibaron : « Herkunft: Brasilien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit très appréciée dans la cuisine brésilienne, et des collectionneurs pour sa croissance hors du commun (« außergewöhnlichen Wuchses ») et l'abondance de ses fruits. Il écrit « Gattung und Art: Capsicum praetermissum » et classe la plante parmi les « übrige Wildsorten » ; cette fiche n'est pas fusionnée avec cumari-do-para, un chinense."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/cumari-pollux-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "praetermissum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cumari Pollux Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/cumari-pollux-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "deadpool",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Deadpool",
+    "en": "Deadpool"
+  },
+  "subtitle": {
+    "fr": "Un superhot blanc-crème de Jeff Remmert, annoncé au-dessus de 2 millions de SHU"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un piment superhot mis au point par Jeff Remmert, dont Red Dragon dit la chaleur intense, avec un SHU rapporté au-dessus de 2 000 000 (Red Dragon : « developed by Jeff Remmert », « reportedly over 2,000,000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Red Dragon écrit un SHU « reportedly over 2,000,000 », lu comme 2 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre rapporté par un seul vendeur (« reportedly »), jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc ou crème, d'après le champ « Colour » de Red Dragon (« White/Cream »)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mis au point par Jeff Remmert (Red Dragon : « developed by Jeff Remmert ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon se réduit à une phrase et à une couleur ; elle range la plante en « Chinense » et « Super Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/deadpool-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            2000000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Deadpool Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/deadpool-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

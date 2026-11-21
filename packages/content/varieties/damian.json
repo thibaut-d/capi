@@ -1,0 +1,148 @@
+{
+  "id": "damian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Damian",
+    "en": "Damian"
+  },
+  "subtitle": {
+    "fr": "Un cayenne fiable et très fort, aux fruits fins et pointus qui virent du vert au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un cayenne fiable, avec beaucoup de chaleur, aux fruits minces et pointus d'environ 7 à 8 cm, très forts une fois rouges (Sea Spring Seeds : « a reliable cayenne chilli with plenty of heat », « about 7 to 8cm long », « very hot when red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "kilian"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 54 000 – 55 000 SHU chez Sea Spring Seeds (« approx. 55,000 SHU » à l'en-tête, « approx. 54,000 SHU » au texte)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; Sea Spring Seeds dit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants de hauteur moyenne-haute (« medium tall »), aux branches molles (« floppy »), qui demandent un soutien des tiges principales et des branches, dans des pots de 5 à 10 litres (Sea Spring Seeds : « bushy plants are medium tall with floppy branches », « 5 to 10 litres in size, giving support »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Sea Spring Seeds : « mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 à 8 cm de long (Sea Spring Seeds : « about 7 to 8cm long »)"
+      },
+      "range": [
+        7,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minces et pointus, à chair mince (Sea Spring Seeds : « slender, pointed fruit », « thin-fleshed »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la dit bonne fraîche, et ses fruits à chair mince sont aussi faciles à sécher. Elle vend deux variétés semblables qui mûrissent à d'autres couleurs : Kilian (orange) et Kristian (jaune). La page est « Out of stock »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/damian-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        54000,
+        55000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            54000,
+            55000
+          ]
+        }
+      ],
+      "why": {
+        "fr": "55 000 à l'en-tête, 54 000 au texte"
+      }
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Damian (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/damian-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

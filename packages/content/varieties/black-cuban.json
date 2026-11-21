@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Cuban Black"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -27,11 +29,11 @@
         "fr": "Fort"
       },
       "why": {
-        "fr": "50 000 – 100 000 SHU chez The Hippy Seed Company"
+        "fr": "50 000 – 100 000 SHU chez The Hippy Seed Company, 50 000 chez South Devon Chilli Farm"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds dit une chaleur « moderate », Bjarne's note la force 9, sans chiffre"
+        "fr": "chiffres de deux vendeurs (The Hippy Seed Company : 50 000 – 100 000 ; South Devon : 50 000), jamais mesurés ; Red Dragon Seeds dit une chaleur « moderate », Bjarne's note la force 9, sans chiffre"
       },
       "estimated": false
     }
@@ -134,7 +136,7 @@
     }
   },
   "closing": {
-    "fr": "Origine contradictoire : Mexique selon The Hippy Seed Company (« a black beauty from Mexico ») et Red Dragon Seeds, Cuba selon Bjarne's, qui la dit chiltepin. The Hippy Seed Company écrit aussi, dans ses « faits amusants », qu'elle est nommée d'après son lieu d'origine, Cuba."
+    "fr": "Origine contradictoire : Mexique selon The Hippy Seed Company (« a black beauty from Mexico ») et Red Dragon Seeds, Cuba selon Bjarne's, qui la dit chiltepin. The Hippy Seed Company écrit aussi, dans ses « faits amusants », qu'elle est nommée d'après son lieu d'origine, Cuba. South Devon Chilli Farm vend « Cuban Black Chilli Seeds », fusionné ici : « 50,000 Scoville Heat Units », une plante attrayante au feuillage et aux fleurs violets, des fruits en forme de cône qui mûrissent du « black » au rouge sombre (« dusky-red »), sur une plante buissonnante de 30 cm de haut (contre 70 à 80 cm en pot chez The Hippy Seed Company) ; la page dit aussi que les fruits « have been known to loose much of their heat as they ripen ». Le rapprochement repose sur l'inversion du nom et sur le SHU et la forme, qui concordent ; la hauteur et le rouge (« vif » chez The Hippy Seed Company, « sombre » chez South Devon) diffèrent."
   },
   "market": {
     "stability": "unknown",
@@ -156,6 +158,12 @@
         "role": "reseller",
         "url": "https://www.barney.dk/products/black-cuban-c-annuum",
         "seen": "2026-11-20"
+      },
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/cuban-black",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -174,6 +182,13 @@
           "range": [
             50000,
             100000
+          ]
+        },
+        {
+          "supplierId": "southdevon",
+          "range": [
+            50000,
+            50000
           ]
         }
       ]
@@ -221,6 +236,16 @@
         "chili.species",
         "scores.heat",
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Cuban Black Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/cuban-black",
+      "supports": [
+        "aliases",
+        "closing",
+        "chili.scovilleShu",
+        "market"
       ]
     }
   ]

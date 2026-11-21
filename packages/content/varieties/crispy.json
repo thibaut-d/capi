@@ -1,0 +1,121 @@
+{
+  "id": "crispy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Crispy",
+    "en": "Crispy"
+  },
+  "subtitle": {
+    "fr": "Un piment doux productif, aux fruits en blocs, sucrés, croquants et juteux"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un piment doux de bon rendement, aux fruits en blocs, à chair épaisse, sucrés, croquants et juteux (Sea Spring Seeds : « good-yielding sweet pepper », « sweet, crunchy and juicy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants, de taille moyenne à haute, faciles à conduire sous tunnel ou en serre, qui se plaisent en pots de 10 litres, la pleine terre étant tout aussi bonne (Sea Spring Seeds : « medium-tall, bushy plants », « easily managed », « 10 litre pots »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Sea Spring Seeds : « mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En moyenne environ 6 cm de large sur 8 cm de long (Sea Spring Seeds : « averaging about 6cm wide and 8cm long »)"
+      },
+      "range": [
+        8,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Moyenne annoncée par un seul vendeur, aucune mesure indépendante : environ 6 cm de large et 8 cm de long (« about 6cm wide and 8cm long »)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en blocs, à chair épaisse (Sea Spring Seeds : « bold, blocky fruit », « thick-fleshed »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrés, croquants et juteux (Sea Spring Seeds : « sweet, crunchy and juicy »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds range la page dans « Sweet pepper seeds » et nomme l'espèce « Capsicum annuum ». Le résumé qui précède la description (« An eye-catching blocky pepper whose young fruit have a dark purple skin covering a green flesh ») est mot pour mot celui de la page Cardinal : il ne correspond pas à la description de Crispy et n'est pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/crispy/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Crispy (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/crispy/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

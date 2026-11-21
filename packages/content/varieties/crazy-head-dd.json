@@ -1,0 +1,126 @@
+{
+  "id": "crazy-head-dd",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Crazy Head DD",
+    "en": "Crazy Head DD"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge d'Italie, annoncé à 400 000 – 800 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense rouge d'Italie, annoncé « Heet » à 400 000 – 800 000 SHU (Peperhof : « 400,000 – 800,000 », « Italië »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 800 000 SHU au tableau de Peperhof (« 400,000 – 800,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après le tableau de Peperhof (« Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Peperhof : « Italië ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum chinense », origine « Italië », couleur « Rood », rubrique de chaleur « Heet », 15 graines. Elle ne dit pas ce que « DD » veut dire. Aucune page ne relie cette variété à Crazy Head (Red Dragon, orange, sans description) : la fiche crazy-head n'est pas publiée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-crazy-head-dd/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Crazy Head DD (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-crazy-head-dd/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

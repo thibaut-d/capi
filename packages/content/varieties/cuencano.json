@@ -1,0 +1,177 @@
+{
+  "id": "cuencano",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cuencano",
+    "en": "Cuencano"
+  },
+  "subtitle": {
+    "fr": "Un Capsicum pubescens d'Équateur à fruits rouges allongés et robustes, sucré et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar de Capsicum pubescens originaire d'Équateur, aux fruits allongés et robustes, du vert au rouge, d'un goût sucré et fruité (Gorol : « Kultivar pochází z Ekvádoru », « sladkou a ovocnou chuť »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "Gorol écrit 30 000 – 50 000 SHU à l'en-tête et « okolo 50 tisíc SHU » au texte ; borne basse 30 000"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "Gorol : 30 000 – 50 000 à l'en-tête, « okolo 50 tisíc » au texte ; chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky asi 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny jen okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson haut et relativement étroit, aux rendements élevés vu le nombre de fruits (Gorol : « Vysoký a relativně úzký keř », « vysokými výnosy »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Gorol : « Zrají ze zelené do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 11 à 14 cm de long sur 2,5 à 3,5 cm de large (Gorol : « asi 11-14 cm dlouhé a 2,5-3,5 cm široké »)"
+      },
+      "range": [
+        11,
+        14
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et robustes (Gorol : « Podlouhlé, robustní »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré et fruité, avec un arôme épicé brûlant (Gorol : « sladkou a ovocnou chuť doprovázenou palčivým kořeněným aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Équateur (Gorol : « Kultivar pochází z Ekvádoru ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol rappelle que les C. pubescens ont des graines noires et environ 80 % de dihydrocapsaïcine, dont le profil de piquant est plus chaud et plus durable (« daleko více hřejivý a vytrvalý ») ; ce propos vaut pour le type, non pour cette variété seule. Rendement « vysoký » à l'en-tête. La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/cuencano-ecuador",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cuencano Ecuador (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/cuencano-ecuador",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

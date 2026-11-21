@@ -1,0 +1,147 @@
+{
+  "id": "dawn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dawn",
+    "en": "Dawn"
+  },
+  "subtitle": {
+    "fr": "Un petit piment buissonnant de Sea Spring Seeds, aux fruits dressés qui passent du jaune clair à l'orange puis au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Créé par Sea Spring Seeds : de petits plants buissonnants, de nombreux fruits colorés qui poussent dressés au-dessus du feuillage, du jaune clair à l'orange puis au rouge (Sea Spring Seeds : « Bred by Sea Spring Seeds », « grow upright above the foliage », « light yellow to orange and then red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 50 000 SHU chez Sea Spring Seeds (« approx. 50,000 SHU », « hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "De petits plants buissonnants, qui n'ont pas besoin de soutien et se plaisent en contenants de 1 à 5 litres ; leur petite taille convient là où la place manque, comme un rebord de fenêtre ou une tablette de serre (Sea Spring Seeds : « short, bushy plants need no support », « between 1 and 5 litres »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune clair à l'orange puis au rouge (Sea Spring Seeds : « light yellow to orange and then red »)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de long (Sea Spring Seeds : « measure about 6cm long »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins, à chair mince, dressés au-dessus du feuillage (Sea Spring Seeds : « thin-fleshed, skinny fruit », « upright above the foliage »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Obtenue par Sea Spring Seeds, sœur de « Dusk », variété très proche issue du même croisement, aux fruits violets qui mûrissent au rouge (Sea Spring Seeds : « sister variety to ‘ Dusk ‘ », « produced from the same cross »)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds propose de cultiver Dusk et Dawn ensemble pour un feu d'artifice (« fireworks »). Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dawn-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 20
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dawn (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dawn-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -4461,3 +4461,46 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 904 pages), E2E 122 / 122
 - Progression : 869 fiches publiées (15 de plus)
 - Arrêt : non ; le lot 44 est complet
+
+## Lot 45 — 2026-11-21 — priorité 3
+
+- Fiches écrites (14) : crazy-boy-pink-peach-cream-f8, crazy-head-dd, crispy, cuencano, cumari-colorado-red-f7, cumari-pollux, damian, dawn, daybreaker, de-agua, de-arbor-velvet, deadpool, demirbilek-f1, devils-lambs-heart. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (4), pages sans description de la plante** : **crazy-head** (Red Dragon : titre, couleur « Orange », catégories « Chinense » et « Super Hot Chilli Seeds » seulement) ; **creamo-b-o-c-primo** (Red Dragon : titre « Creamo B.O.C. X Primo », couleur « Yellow », mêmes catégories) ; **cuban-candy-fish** (Red Dragon : titre, couleur « Yellow », catégories « Annuum », « Medium Hot », « Variegated ») ; **delirio** (Red Dragon : titre, couleur « MultiColour », catégories « Chinense », « Super Hot »)
+- **Fusions (2), par `node tmp/merge-duplicates.mjs`, après comparaison de l'espèce, du SHU, de la couleur et de la forme** : **cuban → black-cuban** (South Devon : « Cuban Black Chilli Seeds » ; annuum, « 50,000 Scoville Heat Units » dans la plage 50 000 – 100 000, fruits en cône « black » à rouge poussiéreux, feuillage et fleurs violets : tout concorde sauf la hauteur, 30 cm contre 70 – 80 cm en pot, dite au closing ; South Devon ajouté au marché, alias « Cuban Black ») ; **criolla-de-coccina → criolla-de-cocina** (Bjarne's : « meget sød aromatisk sort fra Nicaragua », annuum, surface ridée, paroi mince, vert foncé à rouge, comme la fiche ; taille « baseball » contre 4 – 6 cm de Chilibaron, dite ; aucun SHU au texte de Bjarne's, « Milde » ; fusion aussi sur la graphie du nom ; Bjarne's ajouté au marché, alias « Criolla De Coccina »). Fiches publiées modifiées par tmp/lot45/patch-merges.mjs
+- Doublons vérifiés, aucune autre fusion : crazy-head-dd (Peperhof : chinense rouge d'Italie, 400 000 – 800 000 SHU) distinct de crazy-head écartée (orange, sans description) ; crazy-boy-pink-peach-cream-f8 : aucune fiche crazy boy publiée, le dossier `faddas-crazy-boy` du référentiel reste à traiter à part ; cumari-colorado-red-f7 (baccatum, Faddas Pepper) et cumari-pollux (Chilibaron : « Capsicum praetermissum », « übrige Wildsorten », fruits de 1 à 1,5 cm) distincts de cumari-do-para (chinense jaune) ; cumari-pollux : `related` capsicum-praetermissum, nommé au texte ; de-arbor-velvet (annuum, 25 000 SHU, queue de rat, pilosité) non fusionnée avec de-arbol, que la page ne nomme pas et dont elle ne dit pas la pilosité ; damian : `related` kilian, nommé au texte (Kristian non publié) ; dawn : sœur de « Dusk », non publiée
+- Lignées : aucune. `related` : cumari-pollux (capsicum-praetermissum), damian (kilian)
+- Gabarits et particularités des pages : Sea Spring (crispy) : le résumé qui précède la description (« An eye-catching blocky pepper whose young fruit have a dark purple skin… ») est mot pour mot celui de la page Cardinal (lot 43) : non repris, dit au closing, et les étiquettes « bell pepper » et « purple pepper » du même bloc non reprises (`bellPepper` faux) ; Baumaux (demirbilek-f1) : le paragraphe général sur les piments très forts non repris ; Bjarne's (devils-lambs-heart) : le mode d'emploi du semis non repris ; Peperhof (crazy-head-dd, daybreaker) : tableaux repris tels quels, « Klein (-50cm) » et « Groot (+1 meter) » dits comme rubriques de hauteur ; Chilibaron (cumari-pollux) : « Schärfegrad (1–10+++): 8 » dit, la plage reprise comme chiffre du vendeur ; Fatalii : « Heat 3 / 5 » sur l'échelle FHU du vendeur, pas un SHU, aucune force posée ; « Gorol : nad 1 000 000 SHU » et « reportedly over 2,000,000 » lus comme borne basse sans borne haute
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot45/pages ; tmp/lot45/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « intenzivně ovocnou chuť » et « Schärfegrad » recopiés comme sur la page, « mnohem » corrigé en « daleko » avant la vérification) ; fautes du lot 44 évitées : espèce « other » seulement quand ni la page ni sa catégorie ne la donnent (demirbilek-f1 : aucune ; de-agua : « Species: Capsicum annuum » ; deadpool : catégorie « Chinense », dite), titre et description comparés (cuencano : titre et en-tête « pubescens »), aucun « up to » posé comme plage, fusions comparées avant d'être faites
+- Pages d'une autre plante ou illisibles : aucune ; page Peperhof (crazy-head-dd, daybreaker) à tableau seul
+- Notes d'axe : aucune des 14 fiches n'en a
+- Écarts entre les sources.md et les pages relues : damian (Sea Spring : 55 000 SHU à l'en-tête, 54 000 au texte) ; devils-lambs-heart (Bjarne's : « mellemstyrke » et 20 000 – 30 000 SHU, mais catégorie « Milde ») ; cuencano (Gorol : SHU au texte seulement, 50 mille) ; cumari-colorado-red-f7 (Fatalii : F7 du titre non expliqué)
+- Forces (toutes `basis` vendor, grade D) : crazy-boy-pink-peach-cream-f8 5 (« nad 1 000 000 »), crazy-head-dd 4,5 (400 000 – 800 000), cuencano 3 (50 000), cumari-pollux 3 (50 000 – 100 000), damian 3 (54 000 – 55 000), dawn 3 (50 000), daybreaker 2,5 (10 000 – 20 000), de-arbor-velvet 2,5 (25 000), deadpool 5 (« reportedly over 2,000,000 »), devils-lambs-heart 2,5 (20 000 – 30 000). Sans force : crispy, cumari-colorado-red-f7, de-agua (« Medium / Hot » sans chiffre), demirbilek-f1
+- Fiches pauvres : daybreaker, crazy-head-dd (tableaux Peperhof), deadpool, de-arbor-velvet, demirbilek-f1
+- Cas non tranchés : **cuban → black-cuban** — hauteur 30 contre 70 – 80 · **criolla-de-coccina → criolla-de-cocina** — taille baseball contre 4 – 6 cm · **chili.species « other »** pour demirbilek-f1 uniquement · **cumari-pollux** — espèce « praetermissum » d'après la fiche technique de Chilibaron, catégorie « übrige Wildsorten », SHU 50 000 – 100 000 d'un vendeur · **crazy-boy-pink-peach-cream-f8** — origine « pravděpodobně Trinidad Scorpion a 7 Pot variant » seulement une supposition de Gorol, F8 d'après le titre et « F5-F8 » · **de-arbor-velvet** — pilosité, couleur non dite · **crispy** — `bellPepper` faux malgré « blocky » et la chair épaisse
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : black-cuban et criolla-de-cocina (fiches publiées modifiées), crazy-boy-pink-peach-cream-f8, cumari-pollux, de-arbor-velvet, crispy
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 852 sourcées, 1 728 estimées ; 4 401 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 932 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : **deux commandes interdites lancées par erreur dans l'outil Bash, toutes inertes** : `cat > /dev/null </dev/null` (deux fois, une fois seule, une fois ajoutée à la fin d'un `sed`) ; aucun heredoc écrivant un fichier, aucun `node -e`, aucun `python` ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot45/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot45/merge.mjs et post.mjs ; fusions de dossiers par tmp/merge-duplicates.mjs, fiches publiées complétées par patch-merges.mjs
+- Progression : 883 fiches publiées (869 + 14), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 45 — 2026-11-21 — lot entier, livré (14 fiches)
+
+- **13 FAITS NON SOURCÉS et 9 ERREURS sur 14 fiches et deux fiches publiées touchées** (lot 44 : 4 et
+  4). En-têtes Gorol manqués (crazy-boy-pink-peach-cream-f8 : 1 200 000 – 1 500 000 ; cuencano : 30 000
+  – 50 000, forces inchangées) ; « rocoto », « mexicain », « queue de rat », « poussiéreux » ajoutés ou
+  trop traduits ; consigne d'espèce de Gorol prise pour un conseil de la variété ; crispy décrit comme
+  un poivron sans en avoir le drapeau
+- **Fusions gardées** : cuban → black-cuban (SHU et forme concordent ; hauteur et rouge diffèrent,
+  dit) ; criolla-de-coccina → criolla-de-cocina (Nicaragua, surface ridée, paroi mince ; taille
+  « baseball » sans chiffre)
+- Bjarne's : la formule « Kompakt og busket, 50–70 cm høj » du bloc « Kort fortalt » est la même sur
+  Bell of Lebanon : hauteur et port retirés de devils-lambs-heart
+- de-arbor-velvet : la page DiavoloPiccante donnait couleur, hauteur, taille et usage non repris ;
+  ajoutés
+- Écartées : crazy-head, creamo-b-o-c-primo, cuban-candy-fish, delirio (pages Red Dragon sans
+  description)
+- Deux « cat > /dev/null » inertes chez le rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 932 pages), E2E 122 / 122
+- Progression : 883 fiches publiées (14 de plus)
+- Arrêt : non ; le lot 45 est complet

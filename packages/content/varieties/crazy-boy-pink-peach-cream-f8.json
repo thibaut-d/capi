@@ -1,0 +1,171 @@
+{
+  "id": "crazy-boy-pink-peach-cream-f8",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Crazy Boy Pink Peach Cream F8",
+    "en": "Crazy Boy Pink Peach Cream F8"
+  },
+  "subtitle": {
+    "fr": "Un chinense de la série Crazy Boy, très ridé, rose crème à pêche, annoncé à 1 200 000 – 1 500 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des fruits très ridés et bosselés, souvent terminés par une queue, qui mûrissent du vert clair à un rose crème à pêche, la couleur « Pink Peach Cream » (Gorol : « velmi silně zvrásněným a hrbolatým povrchem », « krémově růžové až broskvové (Pink Peach Cream) barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 à l'en-tête de Gorol, « nad 1 000 000 SHU » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 90–120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à haute, robuste et bien ramifié (Gorol : « Keř je robustní a dobře větvený »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un rose crème à pêche (Gorol : « Zrají ze světle zelené do unikátní, krémově růžové až broskvové »)"
+      },
+      "tags": [
+        "peach"
+      ],
+      "sequence": [
+        "green",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 4 à 6 cm de long (Gorol : « Plody dosahují délky 4–6 cm »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens à grands, très ridés et bosselés, souvent terminés par une queue typique des superhots, à paroi plus mince (Gorol : « hrbolatým povrchem », « špičkou (ocasem) », « Mají tenčí stěnu »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité intense, aux notes de fruits tropicaux, qui se développe vite avant d'être dépassé par la brûlure (Gorol : « intenzivně ovocnou chuť s tóny tropického ovoce »)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une brûlure qui démarre très vite, extrêmement forte et durable (Gorol : « Pal nastupuje velmi rychle, je extrémně silný a dlouhotrvající »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Crazy Boy est, selon Gorol, une série de cultivars du cultivateur Matthew C. Hinkle, aux États-Unis ; Gorol dit cette variété obtenue en croisant d'autres superhots, « pravděpodobně Trinidad Scorpion a 7 Pot variant » (probablement) ; le but était de stabiliser des variantes de couleur (rouge, brun, rose ou pêche)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la variété moderne et stabilisée, « často na úrovni F5-F8 » (souvent), qui, comme les autres chinense selon Gorol, demande une longue saison et des conditions chaudes et stables ; rendement « standardní » à l'en-tête, « velmi dobrý » au texte. La page décrit la plante en termes très généraux et son origine reste en partie une supposition de Gorol."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/crazy-boy-pink-peach-cream-f8",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F8"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Crazy Boy Pink Peach Cream F8 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/crazy-boy-pink-peach-cream-f8",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "daybreaker",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Daybreaker",
+    "en": "Daybreaker"
+  },
+  "subtitle": {
+    "fr": "Un annuum violet et rouge, de moins de 50 cm, annoncé à 10 000 – 20 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un annuum violet et rouge, petit (moins de 50 cm), annoncé « Mild » à 10 000 – 20 000 SHU (Peperhof : « Paars, Rood », « Klein (-50cm) », « 10.000 – 20.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU au tableau de Peperhof (« 10.000 – 20.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et rouge, d'après le tableau de Peperhof (« Paars, Rood »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Peperhof"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum annuum », couleur « Paars, Rood », rubrique de chaleur « Mild », 15 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-daybreaker/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Daybreaker (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-daybreaker/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

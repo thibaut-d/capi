@@ -1,0 +1,161 @@
+{
+  "id": "de-arbor-velvet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chile de Arbor Velvet",
+    "en": "Chile de Arbor Velvet"
+  },
+  "subtitle": {
+    "fr": "Un annuum à fruits longs et pendants en queue de souris, à la pilosité particulière"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété de Capsicum annuum très appréciée et cultivée au Mexique, à la forme qui rappelle une queue de souris et aux longs fruits pendants, dont la particularité est une pilosité venue du gène du piment mexicain (DiavoloPiccante : « molto apprezzato e coltivato in Messico », « coda di topo », « frutti lunghi penduli », « peluria »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi chile de arbor velvet"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 SHU chez DiavoloPiccante (« 25.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « piccantezza medio-bassa » au détail de la même page"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « raggiunge l'altezza di 50-70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Une forme qui rappelle une queue de souris, de longs fruits pendants (DiavoloPiccante : « coda di topo », « frutti lunghi penduli »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    },
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à pleine maturité (DiavoloPiccante : « Il frutto cambia da verde a rosso a completa maturazione »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 6 à 8 cm de long sur 1 cm de diamètre (DiavoloPiccante : « lunghezza 6-8 CM, diametro 1 CM »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Très indiquée pour le séchage (DiavoloPiccante : « Molto indicata per l'essiccazione »)"
+      },
+      "tags": [
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Cultivée au Mexique selon DiavoloPiccante (« molto apprezzato e coltivato in Messico »)"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante écrit « chile de arbor velvet » et dit la particularité de la variété une pilosité (« peluria ») prise du gène du piment mexicain. Le nom ressemble à celui de de-arbol (15 000 – 30 000 SHU, forme en queue de rat) mais aucune page ne les relie et la pilosité n'est pas dite de de-arbol : elles ne sont pas fusionnées."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1082-semi-chile-de-arbor-velvet.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            25000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi chile de arbor velvet (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1082-semi-chile-de-arbor-velvet.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market",
+        "plant",
+        "taste"
+      ]
+    }
+  ]
+}

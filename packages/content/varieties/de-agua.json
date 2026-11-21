@@ -1,0 +1,102 @@
+{
+  "id": "de-agua",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chile de Agua",
+    "en": "Chile de Agua"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel d'Oaxaca, qu'on récolte souvent vert, à chair épaisse, bon rôti"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment mexicain traditionnel célèbre, lié à Oaxaca, aux fruits coniques à allongés qu'on récolte souvent verts, mais qui passent à l'orange puis au rouge à pleine maturité (Red Dragon : « famous traditional Mexican pepper particularly associated with Oaxaca », « commonly harvested green but mature through orange to red »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chile de Agua Oaxaqueño"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Récoltés le plus souvent verts, ils passent à l'orange puis au rouge à pleine maturité (Red Dragon : « commonly harvested green but mature through orange to red »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits distincts, coniques à allongés, à paroi relativement épaisse (Red Dragon : « conical to elongated fruits », « relatively thick-walled »)"
+      },
+      "tags": [
+        "cone",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Bon frais, à la saveur complexe, avec une chaleur sensible mais gérable (Red Dragon : « excellent fresh, complex flavour », « noticeable but manageable heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Oaxaca, Mexique (Red Dragon : « Origin: Oaxaca, Mexico ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit qu'à Oaxaca on le rôtit traditionnellement pour des salsas, des plats farcis et d'autres recettes régionales ; sa chair abondante le rend particulièrement bon rôti et grillé. Sa chaleur est notée « Medium / Hot » sans chiffre de SHU, et sa catégorie « Annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/chile-de-agua-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chile De Agua Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/chile-de-agua-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
