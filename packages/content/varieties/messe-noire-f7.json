@@ -1,0 +1,167 @@
+{
+  "id": "messe-noire-f7",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Messe Noire F7",
+    "en": "Messe Noire F7"
+  },
+  "subtitle": {
+    "fr": "Un chinense multicolore de Gorol, apparu comme hybride inattendu d'OrangeGum Nagabrain, aux tiges et feuilles noires, F7"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Le fruit de plusieurs années de travail de Gorol : la première plante est apparue comme un hybride inattendu d'OrangeGum Nagabrain, puis des favoris ont été sélectionnés chaque année pour la couleur, la forme et le rendement ; les tiges et les feuilles sont noires (Gorol : « výsledkem naší několikaleté práce », « nečekaný hybrid OrangeGum Nagabrain », « Stonky i listy jsou černé »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol (« 900.000 - 1.200.000 »), et 1 à 1,5 million selon son texte (« okolo 1-1,5 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol décrit un aigu qui monte lentement (« pomalý náběh velmi silného palu »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        180
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dotůstající výšky okolo 1-1,8 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus haute, à la couronne de 1 m de diamètre au plus ; les fruits viennent en grappes de deux ou trois (Gorol : « Středně vysoký až vyšší keřík », « v trsech po 2-3 kusech », « průměru koruny do 1 m »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Avant maturité, le côté au soleil est noir sombre et le côté à l'ombre vert ; le noir mûrit en orange clair vif, le vert en rouge plus sombre à reflet violet, les deux couleurs passant doucement l'une dans l'autre (Gorol : « temně černá », « jasné světle oranžové barvy », « tmavší červené barvy s fialovým nádechem »)"
+      },
+      "tags": [
+        "orange",
+        "red",
+        "black"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En général 5 à 8 cm de long et 1 à 2 cm de large (Gorol : « zpravidla 5-8 cm dlouhé a 1-2 cm šičoké »)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, diversement tordus, à la surface fortement ridée, parfois terminés par une pointe nette ou une petite queue (Gorol : « Podlouhlé, různě zakroucené se silně zvrásněným povrchem », « drobným ocáskem »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme épicé très fort dès que le fruit est coupé ; le goût lui-même est plutôt épicé et fin ; en croquant, un piquant très fort monte lentement (Gorol : « velmi silné kořeněné aroma », « spíše kořeněná a jemná », « pomalý náběh velmi silného palu »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Gorol Chilli (Gorol : « výsledkem naší několikaleté práce »)"
+    },
+    "origin": {
+      "fr": "Un travail de plusieurs années chez Gorol : la première plante est apparue comme hybride inattendu d'OrangeGum Nagabrain, une génération F2 a été cultivée, puis des favoris ont été sélectionnés chaque année (Gorol : « První rostlinka se objevila jako nečekaný hybrid OrangeGum Nagabrain »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit avoir atteint un bon rendement vers la génération F5 et l'espèce « Capsicum chinense », la variété étant à présent presque stable, avec des écarts seulement de taille des fruits (« téměř stabilní », « odchylky pouze ve velikosti plodů »). Les tiges et les feuilles sont noires ; les feuilles peuvent être vertes si la plante pousse à l'ombre (« při pěstování ve stínu mohou být listy také zelené »)."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/messe-noire-f7",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F7"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Messe Noire F7 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/messe-noire-f7",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

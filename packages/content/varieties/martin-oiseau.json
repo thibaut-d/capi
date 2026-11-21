@@ -1,0 +1,112 @@
+{
+  "id": "martin-oiseau",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Martin (Piment Oiseau)",
+    "en": "Martin (Bird Pepper)"
+  },
+  "subtitle": {
+    "fr": "Le piment oiseau de La Réunion sous sa forme la plus pure, frutescens, de graines isolées"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Le piment oiseau sous sa forme la plus pure : un Capsicum frutescens très populaire à La Réunion pour sa saveur sauvage et son piquant moyen, dont Passion Piment propose des graines isolées de toute autre variété, d'une pureté génétique dite exceptionnelle (Passion Piment : « Le piment oiseau sous sa forme la plus pure », « capsicum frutescens », « saveur sauvage », « pureté génétique exceptionnelle »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Martin",
+    "Piment Oiseau",
+    "Piment Oeil d'Oiseau",
+    "Pili-Pili"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "« Echelle de Scoville : ~ 100 000 » chez Passion Piment"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, approximatif (« ~ »), jamais mesuré ; le texte de la même page dit un piquant moyen (« heat » moyen)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une saveur sauvage et un piquant moyen (Passion Piment : « saveur sauvage », « \"heat\" moyen »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud selon le texte de Passion Piment, espèce répandue en Afrique et en Asie par les colons espagnols et portugais ; Afrique selon sa rubrique « Origine » (Passion Piment : « originaire d'Amérique du Sud », « colons Espagnols et Portugais », « Origine »)"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment dit la pureté génétique de la variété altérée au fil des générations par des pollinisations naturelles, d'où ses graines dites « isolées », issues de plants isolés de toute autre variété (« pollinisations naturelles », « isolées »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/piment-oiseau",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        100000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            100000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de Piment MARTIN (Piment Oiseau) (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/piment-oiseau",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

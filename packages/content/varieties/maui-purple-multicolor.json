@@ -1,0 +1,107 @@
+{
+  "id": "maui-purple-multicolor",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Maui Purple Multicolor",
+    "en": "Maui Purple Multicolor"
+  },
+  "subtitle": {
+    "fr": "Un piment annuum violet et rouge rangé par Peperhof parmi les piments forts"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un piment de l'espèce Capsicum annuum, violet et rouge, que Peperhof range parmi les piments forts (Peperhof : « Capsicum annuum », « Paars, Rood », « Heet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 – 90 000 SHU chez Peperhof (« 70.000 – 90.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et rouge (Peperhof : « Paars, Rood »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Peperhof"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-maui-purple-multicolor/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        90000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            70000,
+            90000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Maui Purple Multicolor (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-maui-purple-multicolor/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

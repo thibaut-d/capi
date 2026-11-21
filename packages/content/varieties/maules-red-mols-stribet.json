@@ -1,0 +1,194 @@
+{
+  "id": "maules-red-mols-stribet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Maule's Red Mols Stribet",
+    "en": "Maule's Red Mols Stribet"
+  },
+  "subtitle": {
+    "fr": "Une variante rayée du Maule's Red, de type cayenne, sélectionnée par les gens de Molshaven (Bjarne's)"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variante du Maule's Red courant, probablement mutée, dont les gens de Molshaven ont sélectionné les plus beaux fruits rayés, originaire du Danemark (Bjarne's : « En variant af den almindelige Maules Red », « sandsynligvis muteret », « de flotteste stribede frugter » ; Gorol : « Odrůda pochází z Dánska »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Maules Red Mols Stribet - ISO",
+    "Maule's Red Mols Stribet - Capsicum Annuum",
+    "Maule's red Mols Stribet Original"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »), et environ 20 000 selon son texte (« okolo 20 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, Gorol, jamais mesuré ; Bjarne's ne donne pas de SHU, seulement « Styrke 7+ »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 0,6-1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis au rouge selon Bjarne's (« modner fra grøn over orange til rød ») ; rouge selon l'en-tête de Gorol (« červená »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "12 à 20 cm de long et environ 2 à 3 cm de diamètre (Gorol : « okolo 12-20 cm a průměru asi 2-3 cm »)"
+      },
+      "range": [
+        12,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, Gorol, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, plutôt robustes, la plupart du temps tordus en spirale, rappelant fortement les types cornes de bélier selon Gorol (« většinou spirálovitě zakroucené », « velmi připomínají kultivary typu beraních rohů ») ; Bjarne's les dit à rayures, les fruits verts étant le plus souvent les plus rayés (« stribede frugter », « de grønne frugter der er mest stribede »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très sucré et un arôme épicé, selon Gorol (« velmi sladkou chuť a kořeněné aroma »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's la dit très adaptée aux sauces et aux plats mijotés comme le chili con carne (« saucer og gryderetter som chili con carne »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Danemark (Gorol : « Odrůda pochází z Dánska ») ; Bjarne's attribue la sélection aux gens de Molshaven (« Folkene bag Molshaven »)"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit ses graines les originales, cultivées et sélectionnées sur six générations (« de ORIGINALE », « dyrket og selekteret i 6 generationer ») ; Gorol dit l'espèce « Capsicum annuum s. l. ». Les deux pages portent le même nom et la même origine danoise ; aucune ne cite l'autre. Gorol ne parle ni de Maule's Red ni de rayures ; Bjarne's ne donne ni SHU ni taille."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/maules-red-mols-stribet-iso",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/maules-red-stribet-mols-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Maules Red Mols Stribet - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/maules-red-mols-stribet-iso",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Maule's Red Mols Stribet - Capsicum Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/maules-red-stribet-mols-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

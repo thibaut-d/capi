@@ -1,0 +1,164 @@
+{
+  "id": "maor-asar",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Maor Asar",
+    "en": "Maor Asar"
+  },
+  "subtitle": {
+    "fr": "Un poivron traditionnel de Majorque aux grands fruits en bloc, doux, fruité et aromatique"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété de poivron traditionnelle de l'île espagnole de Majorque, cultivée depuis de nombreuses années dans le maraîchage méditerranéen, connue pour ses grands fruits aromatiques et agréablement sucrés (Chilibaron : « traditionelle Paprikasorte », « spanischen Insel Mallorca », « grossen, aromatischen und angenehm süssen Früchte »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 100 SHU chez Chilibaron (« Schärfegrad: 0-100 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé à un rouge intense (Chilibaron : « von Dunkelgrün zu einem intensiven Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 à 10 cm (Chilibaron : « 8–10 cm gross, blockig, dickwandig, rot »)"
+      },
+      "range": [
+        8,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De grands fruits en bloc, à paroi épaisse (Chilibaron : « grosse, blockige Früchte », « dickwandig »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité, sucré et tout à fait doux (Chilibaron : « fruchtig, süss und vollkommen mild »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit parfaite pour farcir, griller, pour les salades ou en légume d'accompagnement (« perfekt zum Füllen, Grillen, für Salate »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Majorque, Espagne (Chilibaron : « Herkunft: Mallorca, Spanien ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/maor-asar-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        100
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Maor Asar Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/maor-asar-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

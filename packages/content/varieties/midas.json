@@ -1,0 +1,119 @@
+{
+  "id": "midas",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Midas",
+    "en": "Midas"
+  },
+  "subtitle": {
+    "fr": "Un piment à chair épaisse et croquante, presque sans chaleur, vendu comme un poivron, du vert au jaune doré"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un piment à la chair épaisse et au bon goût, avec si peu de chaleur que Sea Spring Seeds pourrait le vendre comme poivron ; des plants ordonnés et buissonnants, très bons producteurs en pots d'au moins 7,5 litres (Sea Spring Seeds : « thick-fleshed, good tasting chilli with so little heat that we could sell it as a sweet pepper », « tidy, bushy plants », « very good yielders when grown in pots at least 7.5 litres »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants ordonnés et buissonnants, très bons producteurs en pots d'au moins 7,5 litres (Sea Spring Seeds : « tidy, bushy plants », « very good yielders », « at least 7.5 litres »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au jaune doré en mûrissant (Sea Spring Seeds : « mature from green to golden yellow »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 cm de large et 7 cm de long (Sea Spring Seeds : « about 5cm wide and 7cm long »)"
+      },
+      "range": [
+        7,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur, la largeur étant d'environ 5 cm"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits coniques de taille moyenne, à la chair épaisse et croquante (Sea Spring Seeds : « cone-shaped », « thick, crunchy flesh »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur quasi nulle : la chair n'en a pas, le cœur peut avoir une toute petite pointe de chaleur (Sea Spring Seeds : « virtually heatless (flesh heatless; core may have a tiny hint of heat) »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds range la page sous « Sweet pepper seeds » et « Chilli seeds: vegetable-types », avec l'étiquette « extremely mild », et écrit « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/midas-pepper/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Midas pepper (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/midas-pepper/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

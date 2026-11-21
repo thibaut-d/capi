@@ -60,7 +60,7 @@ le « mi-saison » de Kokopelli). Un 5 obtenu seulement par conversion depuis le
 
 <!-- earliness-scores:start -->
 
-_Généré par `scripts/build-earliness-scores.mjs` le 2026-11-20 — ne pas éditer._
+_Généré par `scripts/build-earliness-scores.mjs` le 2026-11-21 — ne pas éditer._
 
 | Fiche | Grade | Score | Label | Jours plantation→mûr | Écart | Sources indép. / chiffres | Réserve | Il manque |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,8 +89,10 @@ _Généré par `scripts/build-earliness-scores.mjs` le 2026-11-20 — ne pas éd
 | jimmy-nardello | C | 3 | Mi-saison | 85 | 85-85 | 1 / 1 | une seule source indépendante (Slow Food Foundation (Ark of Taste)) ; base non dite | un essai officiel ou une étude chiffrée ; 1 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | kashmiri | D | 1 | Très tardif (annoncé) | 150 | 150-150 | 0 / 1 | chiffre de vendeur seulement (ChilliChump Seeds), souvent optimiste | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |
 | koral | D | 5 | Très précoce (annoncé) | 60 | 60-60 | 0 / 1 | chiffre de vendeur seulement (Impecta Fröhandel), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
-| manganji | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Baker Creek Heirloom Seeds), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
+| manganji | D | 4 | Précoce (annoncé) | 80 | 75-85 | 0 / 2 | chiffre de vendeurs seulement (Baker Creek Heirloom Seeds, Sow Diverse), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | marconi | A | 4 | Précoce | 72 | 72-72 | 1 / 1 | base non dite | une source qui dit sa base (semis ou plantation, vert ou mûr) |
+| mariachi | A | 4 | Précoce | 66 | 66-66 | 1 / 2 | base non dite | une source qui dit sa base (semis ou plantation, vert ou mûr) |
+| mexibell | A | 4 | Précoce | 80 | 60-80 | 1 / 3 | de 60 à 80 j selon les sources ; semis→plantation −60, vert→mûr +20, base non dite | une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | peppapeach | D | 3 | Mi-saison (annoncé) | 83 | 83-83 | 0 / 1 | chiffre de vendeur seulement (Tummelsta Chili), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | piquillo | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Tradewinds Fruit), souvent optimiste ; base non dite | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) ; une source qui dit sa base (semis ou plantation, vert ou mûr) |
 | poblano-ancho | D | 3 | Mi-saison (annoncé) | 85 | 85-85 | 0 / 1 | chiffre de vendeur seulement (Chile Pepper Institute (boutique)), souvent optimiste ; vert→mûr +20 ; écarté comme douteux : 140 j (Wikipédia) | un essai officiel ou une étude chiffrée ; 2 source(s) indépendante(s) chiffrée(s) |

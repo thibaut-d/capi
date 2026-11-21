@@ -1,0 +1,201 @@
+{
+  "id": "mexibell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mexibell F1",
+    "en": "Mexibell F1"
+  },
+  "subtitle": {
+    "fr": "Un « chili-bell » F1 américain, au fruit en bloc de poivron mais piquant, primé par les All-America Selections"
+  },
+  "highlights": [
+    {
+      "icon": "trophy",
+      "text": {
+        "fr": "Un poivron en bloc qui n'en est pas un : au goût piquant, proche de celui d'un piment Anaheim, qui a remporté le prix All-America Selections dans la catégorie des légumes (All-America Selections : « 1988 AAS Edible », « looks like a sweet pepper, but it’s not », « flavor similar to an Anaheim pepper » ; ChiliLovers : « chili-bell »)"
+      }
+    }
+  ],
+  "aliases": [
+    "MexiBell F1",
+    "Mexibell F1 chilifrö"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 500 SHU, estimation de ChiliLovers sous le titre « Uppskattad scovillestyrka » (force Scoville estimée) ; All-America Selections dit seulement le goût « pungent » (piquant)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 3 chiffres)"
+      },
+      "grade": "A",
+      "caveat": {
+        "fr": "de 60 à 80 j selon les sources ; semis→plantation −60, vert→mûr +20, base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Plantorna blir ca 60–80 cm höga » ; All-America Selections : « Plant Height: 24 inches » (environ 61 cm) ; la plage est celle de ChiliLovers"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond, à la peau brillante (ChiliLovers : « mognar från grönt till djupt rött », « blankt skal »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3,5 à 3,75 pouces, soit environ 8,9 à 9,5 cm (All-America Selections : « Fruit Size: 3.5-3.75 inches ») ; ChiliLovers écrit 10 à 12 cm de large (« 10–12 cm breda »)"
+      },
+      "range": [
+        8.9,
+        9.5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "All-America Selections écrit des pouces ; la conversion en centimètres est faite ici, à 2,54 cm le pouce ; la page ne dit pas si c'est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en bloc à trois ou quatre lobes, à paroi épaisse, qui ressemblent à de vrais poivrons (All-America Selections : « 3 to 4 lobed blocky bell fruit shape » ; ChiliLovers : « tjockväggiga »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "ChiliLovers : un goût sucré et doux, avec une petite morsure qui ne se sent qu'après quelques secondes (« söt och mild med ett subtilt bett »). All-America Selections : un goût piquant, proche d'un piment Anaheim, dont on règle la force en retirant tout le cœur de graines et les nervures blanches (« pungent », « cutting out the entire seed core »)"
+      }
+    }
+  },
+  "traits": {
+    "diseaseResistance": {
+      "tags": [
+        "tmv"
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "All-America Selections : plants « tolerant of Tobacco Mosaic Virus » ; annonce d'une seule source, aucune évaluation indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Sun Seeds / Seeds By Design (All-America Selections : « Breeder: Sun Seeds/Seeds By Design »)"
+    },
+    "origin": {
+      "fr": "États-Unis : ChiliLovers la dit développée aux États-Unis, pour allier la forme et l'usage du poivron à la chaleur douce du piment (« Utvecklad i USA »)"
+    }
+  },
+  "closing": {
+    "fr": "All-America Selections écrit l'espèce « annum » (sic) ; ChiliLovers écrit « Capsicum annuum ». All-America Selections donne la récolte à 120 jours du semis pour le fruit vert mûr et 140 pour le rouge, et 60 jours après la plantation (« Days To Harvest (Sowing Seed): 120 to mature green, 140 to red », « Days To Harvest (Transplant): 60 »)."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/mexibell-f1-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        1500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            500,
+            1500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mexibell F1 chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/mexibell-f1-2/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Pepper MexiBell F1 (All-America Selections)",
+      "url": "https://all-americaselections.org/product/pepper-mexibell/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

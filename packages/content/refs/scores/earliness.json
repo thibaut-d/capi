@@ -1,7 +1,7 @@
 {
   "axis": "EARLINESS",
   "generatedFrom": "docs/content/earliness-evidence.json",
-  "generatedOn": "2026-11-20",
+  "generatedOn": "2026-11-21",
   "generator": "scripts/build-earliness-scores.mjs",
   "rule": "scores.earliness = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -639,21 +639,22 @@
       "estimated": false,
       "cultivarId": "manganji",
       "grade": "D",
-      "score": 3,
-      "label": "Mi-saison (annoncé)",
-      "days": 85,
+      "score": 4,
+      "label": "Précoce (annoncé)",
+      "days": 80,
       "spread": [
-        85,
+        75,
         85
       ],
       "vendorOnly": true,
       "fromTendency": false,
-      "why": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)",
-      "caveat": "chiffre de vendeur seulement (Baker Creek Heirloom Seeds), souvent optimiste ; base non dite",
+      "why": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 2 chiffres, vendeurs)",
+      "caveat": "chiffre de vendeurs seulement (Baker Creek Heirloom Seeds, Sow Diverse), souvent optimiste ; base non dite",
       "independentPublishers": 0,
-      "numericObservations": 1,
+      "numericObservations": 2,
       "observations": [
-        "obs-earl-manganji-rareseeds"
+        "obs-earl-manganji-rareseeds",
+        "obs-earl-manganji-sowdiverse"
       ],
       "missing": [
         "un essai officiel ou une étude chiffrée",
@@ -680,6 +681,57 @@
       "numericObservations": 1,
       "observations": [
         "obs-earl-marconi-aas"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "mariachi",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 66,
+      "spread": [
+        66,
+        66
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 66 j plantation → mûr (médiane de 1 chiffre)",
+      "caveat": "base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 2,
+      "observations": [
+        "obs-earl-mariachi-bjarnes",
+        "obs-earl-mariachi-aas"
+      ],
+      "missing": [
+        "une source qui dit sa base (semis ou plantation, vert ou mûr)"
+      ]
+    },
+    {
+      "estimated": false,
+      "cultivarId": "mexibell",
+      "grade": "A",
+      "score": 4,
+      "label": "Précoce",
+      "days": 80,
+      "spread": [
+        60,
+        80
+      ],
+      "vendorOnly": false,
+      "fromTendency": false,
+      "why": "4 — Précoce · ≈ 80 j plantation → mûr (médiane de 3 chiffres)",
+      "caveat": "de 60 à 80 j selon les sources ; semis→plantation −60, vert→mûr +20, base non dite",
+      "independentPublishers": 1,
+      "numericObservations": 3,
+      "observations": [
+        "obs-earl-mexibell-aas-green",
+        "obs-earl-mexibell-aas-red",
+        "obs-earl-mexibell-aas-transplant"
       ],
       "missing": [
         "une source qui dit sa base (semis ou plantation, vert ou mûr)"

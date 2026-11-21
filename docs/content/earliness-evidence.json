@@ -486,6 +486,30 @@
       "publisher": "Texas A&M AgriLife Extension (Masabni)",
       "rights": "inspiration seule",
       "sellsSeeds": false
+    },
+    {
+      "id": "aas-mexibell",
+      "url": "https://all-americaselections.org/product/pepper-mexibell/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
+    },
+    {
+      "id": "bjarnes-mariachi",
+      "url": "https://www.barney.dk/products/mariachi-c-annuum",
+      "type": "seedVendor",
+      "publisher": "Bjarne's frø og planter",
+      "rights": "inspiration seule",
+      "sellsSeeds": true
+    },
+    {
+      "id": "aas-mariachi",
+      "url": "https://all-americaselections.org/product/pepper-mariachi/",
+      "type": "institution",
+      "publisher": "All-America Selections (jury d'essais indépendants)",
+      "rights": "inspiration seule",
+      "sellsSeeds": false
     }
   ],
   "observations": [
@@ -1111,6 +1135,76 @@
       "limits": "guide « Jalapeño & other hot peppers » (Texas, plein champ commercial) : première récolte majoritairement verte, retardée pour le rendement ; portée type, pas cultivar",
       "verified": true,
       "reviewedOn": "2026-09-20"
+    },
+    {
+      "id": "obs-earl-mexibell-aas-green",
+      "cultivarId": "mexibell",
+      "sourceId": "aas-mexibell",
+      "signal": "O",
+      "independent": true,
+      "days": 120,
+      "from": "sowing",
+      "to": "green",
+      "quote": "can be harvested in 120 days from seed when mature green or at 140 days to red",
+      "limits": "page AAS de la lauréate 1988 ; « mature green » : fruit vert mûr",
+      "verified": true,
+      "reviewedOn": "2026-11-21"
+    },
+    {
+      "id": "obs-earl-mexibell-aas-red",
+      "cultivarId": "mexibell",
+      "sourceId": "aas-mexibell",
+      "signal": "O",
+      "independent": true,
+      "days": 140,
+      "from": "sowing",
+      "to": "ripe",
+      "quote": "can be harvested in 120 days from seed when mature green or at 140 days to red",
+      "limits": "page AAS de la lauréate 1988 ; fruit rouge",
+      "verified": true,
+      "reviewedOn": "2026-11-21"
+    },
+    {
+      "id": "obs-earl-mariachi-bjarnes",
+      "cultivarId": "mariachi",
+      "sourceId": "bjarnes-mariachi",
+      "signal": "V",
+      "independent": false,
+      "days": 66,
+      "from": "unspecified",
+      "to": "ripe",
+      "quote": "Planterne sætter mange frugter og modner på bare 66 dage",
+      "limits": "Bjarne's ne dit pas depuis quel stade ; base non dite",
+      "verified": true,
+      "reviewedOn": "2026-11-21"
+    },
+    {
+      "id": "obs-earl-mariachi-aas",
+      "cultivarId": "mariachi",
+      "sourceId": "aas-mariachi",
+      "signal": "O",
+      "independent": true,
+      "days": 66,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "Days To Harvest (Transplant): 66",
+      "limits": "page AAS de la lauréate 2006 ; « Days To Harvest (Transplant) » sans stade dans la rubrique ; le texte dit que les jardiniers récoltent au stade blanc crème",
+      "verified": true,
+      "reviewedOn": "2026-11-21"
+    },
+    {
+      "id": "obs-earl-mexibell-aas-transplant",
+      "cultivarId": "mexibell",
+      "sourceId": "aas-mexibell",
+      "signal": "O",
+      "independent": true,
+      "days": 60,
+      "from": "transplant",
+      "to": "harvest",
+      "quote": "Days To Harvest (Transplant): 60",
+      "limits": "page AAS de la lauréate 1988 ; « harvest » : récolte sans précision du stade",
+      "verified": true,
+      "reviewedOn": "2026-11-21"
     }
   ],
   "lineageFallbacks": [

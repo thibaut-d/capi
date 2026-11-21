@@ -1,0 +1,127 @@
+{
+  "id": "martinique",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Martinique",
+    "en": "Martinique"
+  },
+  "subtitle": {
+    "fr": "Un piment vivace aux fruits trapus orange-rouge, très fort et aromatique, qui demande une chaleur tropicale"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Une variété vivace aux fruits très forts, trapus, d'un orange-rouge, au bon arôme, qui demande une chaleur tropicale et se cultive donc de préférence en plante d'appartement ou de serre, même en été (Rühlemann's : « Ausdauernde Sorte mit sehr scharfen, gedrungenen, orangeroten Früchten », « Gutes Aroma », « Verlangt tropische Wärme »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Martinique-Chili",
+    "Martiniquechili"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Rühlemann's : « Höhe / Platzbedarf: 60/30 », unité non dite, lue en cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange-rouge d'après le texte de Rühlemann's (« orangeroten Früchten ») ; rouge clair d'après son titre (« Hellrote Früchte sind äußerst scharf »)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits trapus (Rühlemann's : « gedrungenen »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Des fruits très forts, au bon arôme ; Rühlemann's écrit que les fruits rouge clair sont extrêmement forts (« äußerst scharf »), sans chiffre de SHU"
+      }
+    }
+  },
+  "traits": {
+    "perennial": {
+      "value": true,
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Rühlemann's : « Ausdauernde Sorte » ; annonce d'un seul vendeur, aucune évaluation indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Rühlemann's"
+    }
+  },
+  "closing": {
+    "fr": "Rühlemann's vend la variété en deux fiches, « Martinique-Chili (Pflanze) » et « Martinique-Chili (Saatgut) » ; il écrit seulement « Capsicum species »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/martinique-chili-pflanze",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Martinique-Chili (Pflanze) (Rühlemann's Kräuter und Duftpflanzen)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/martinique-chili-pflanze",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Martinique-Chili (Saatgut) (Rühlemann's Kräuter und Duftpflanzen)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/martinique-chili-saatgut",
+      "supports": [
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

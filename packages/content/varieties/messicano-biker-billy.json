@@ -1,0 +1,101 @@
+{
+  "id": "messicano-biker-billy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Messicano Biker Billy Yellow",
+    "en": "Messicano Biker Billy Yellow"
+  },
+  "subtitle": {
+    "fr": "Un hybride de DiavoloPiccante, croisé à la main entre Messicano Biker Billy et Messicano Yellow"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un hybride créé dans l'exploitation de DiavoloPiccante par croisement manuel entre le Messicano Biker Billy et le piment Messicano Yellow (DiavoloPiccante : « Ibrido creato nell'azienda agricola Diavolo Piccante », « incrocio manuale tra Messicano Biker Billy e peperoncino Messicano Yellow »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Messicano Biker Billy Yellow"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "DiavoloPiccante (DiavoloPiccante : « Ibrido creato nell'azienda agricola Diavolo Piccante »)"
+    },
+    "origin": {
+      "fr": "Croisement manuel de Messicano Biker Billy et de Messicano Yellow, dans l'exploitation de DiavoloPiccante (DiavoloPiccante : « incrocio manuale tra Messicano Biker Billy e peperoncino Messicano Yellow »)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1724-semi-messicano-biker-billy-yellow.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Messicano Biker Billy Yellow (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1724-semi-messicano-biker-billy-yellow.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

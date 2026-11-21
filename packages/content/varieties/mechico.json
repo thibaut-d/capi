@@ -1,0 +1,154 @@
+{
+  "id": "mechico",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mechico",
+    "en": "Mechico"
+  },
+  "subtitle": {
+    "fr": "Un petit piment multicolore du Mexique, à plante dressée et buissonnante, ornemental"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un petit piment multicolore originaire du Mexique, employé aussi comme plante ornementale et cultivé sur les balcons par qui manque de place ; ses fruits passent du vert au jaune, à l'orange, au violet puis au rouge (DiavoloPiccante : « Originaria del Messico, multicolore, di piccole dimensioni », « coltivata nei balconi », « verde, giallo, arancio, viola ed infine rosso »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Mechico"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 SHU chez DiavoloPiccante (« 70.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante dressée et buissonnante (DiavoloPiccante : « eretta e cespugliosa »)"
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (DiavoloPiccante : « utilizzata anche come pianta ornamentale »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "En mûrissant, les fruits changent de couleur : vert, jaune, orange, violet, enfin rouge (DiavoloPiccante : « verde, giallo, arancio, viola ed infine rosso »)"
+      },
+      "tags": [
+        "red",
+        "yellow",
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange",
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits de forme conique (DiavoloPiccante : « dalla forma conica »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "DiavoloPiccante le dit parfait pour relever ou embellir les plats (« insaporire o abbellire i vostri piatti ») et employé en plante ornementale, presque en petite haie quand on les plante en série"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique (DiavoloPiccante : « Originaria del Messico ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante dit la plante pouvant atteindre jusqu'à 40-50 centimètres et les fruits de 2-3 cm environ (« fino a 40-50 centimetri di altezza », « 2-3 cm circa »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/981-semi-mechico.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Mechico (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/981-semi-mechico.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

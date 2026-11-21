@@ -1,0 +1,103 @@
+{
+  "id": "menderes-aci-kil",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Menderes Aci Kil",
+    "en": "Menderes Aci Kil"
+  },
+  "subtitle": {
+    "fr": "Un piment turc long et mince, de force douce à moyenne, mangé vert en meze, qui mûrit au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment venu de Turquie, au fruit long et mince, de force douce à moyenne, dont les fruits peuvent varier ; on le mange le plus souvent vert, frit ou cru, en accompagnement ou meze, avant qu'il mûrisse au rouge (Bjarne's : « Lang slank frugt med en mild til mellem styrke », « De enkelte frugter kan variere », « spises de oftest grønne enten stegt eller rå », « De modner til rød »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Menderes Aci Kil - C. annuum"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts le plus souvent mangés, ils mûrissent au rouge (Bjarne's : « De modner til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit long et mince (Bjarne's : « Lang slank frugt »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "En Turquie, mangés le plus souvent verts, frits ou crus, en accompagnement ou meze (Bjarne's : « spises de oftest grønne enten stegt eller rå som tilbehør / Meze (Tapas) »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie (Bjarne's : « I Tyrkiet hvor de stammer fra ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit que les fruits peuvent atteindre 21 cm (« op til 21 cm lange ») ; la page est rangée sous « Capsicum annuum » et « Chilifrø - Milde », sans chiffre de SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/menderes-aci-kil-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Menderes Aci Kil - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/menderes-aci-kil-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
