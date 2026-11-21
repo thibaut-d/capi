@@ -1,0 +1,164 @@
+{
+  "id": "rocoto-puno-pica",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Puno Pica Orange",
+    "en": "Rocoto Puno Pica Orange"
+  },
+  "subtitle": {
+    "fr": "Un rocoto de la ville péruvienne de Puno, aux fruits arrondis qui mûrissent du vert à un orange foncé à mat, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) dont Gorol dit le cultivar venu de la ville péruvienne de Puno, le mot « Pica » signifiant piquant, aux fruits arrondis qui mûrissent du vert à un orange foncé à mat (Gorol : « z peruánského města Puno », « Slovo \"Pica\" pak znamená pikantní », « zrají do tmavé až matné oranžové barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »); le texte dit environ 80 000 à 100 000 (« okolo 80-100 tisíc SHU »), dans la fourchette de l'en-tête"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit que « Pica » renvoie à la chaleur plus élevée de ce cultivar (« odkazuje na vyšší pal tohoto kultivaru »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající prvním rokem výšky okolo 1,5 metru » (la première année) ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt haut, à couronne de diamètre semblable ; les fruits poussent isolés mais en grand nombre, d'où des rendements élevés de toute la plante (Gorol : « Spíše vyšší keř », « obdobného průměru koruny », « jednotlivě ale ve velkém množství »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un orange foncé à mat (Gorol : « Zprvu jsou zelené, následně zrají do tmavé až matné oranžové barvy »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 6 cm de long pour 4 à 5 cm de large (Gorol : « asi 5-6 cm dlouhé a 4-5 cm široké »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, arrondis (Gorol : « Robustní, zaoblené »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et riche, avec un arôme épicé et exotique (Gorol : « ovocnou bohatou chutí », « kořeněným exotickým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Puno, Pérou (Gorol : « Kultivar pochází z peruánského města Puno ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Les cultivars de C. pubescens ont les graines noires (« černě zbarvená semena »). Rubriques : « BARVA: oranžová », « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/puno-pica-orange",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Puno Pica Orange (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/puno-pica-orange",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

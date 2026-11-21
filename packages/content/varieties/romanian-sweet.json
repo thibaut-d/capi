@@ -1,0 +1,107 @@
+{
+  "id": "romanian-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Romanian Sweet",
+    "en": "Romanian Sweet"
+  },
+  "subtitle": {
+    "fr": "Un piment doux de Roumanie, jaune puis rouge, adapté aux pots, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment doux venu de Roumanie, jaune, puis rouge à maturité, bon en salsa, en salade et en conserve (Bjarne's : « En mild chilli », « gule og modner til rød », « Stammer som navnet antyder fra Rumænien », « gode til både salsa, salater og syltede »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Lav plante 30-50 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaunes, qui mûrissent en rouge (Bjarne's : « gule og modner til rød »)"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : bons pour la salsa, les salades et en conserve (« gode til både salsa, salater og syltede »), et la plante convient très bien aux pots (« meget velegnet til krukker »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Roumanie, comme le nom l'indique (Bjarne's : « Stammer som navnet antyder fra Rumænien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit « En mild chilli » : un piment doux, sans SHU ni échelle. Titre « Romanian Sweet - C. annuum » ; 10 graines (« 10 frø »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/romanian-sweet",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Romanian Sweet - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/romanian-sweet",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

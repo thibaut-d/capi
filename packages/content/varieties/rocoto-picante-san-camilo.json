@@ -1,0 +1,165 @@
+{
+  "id": "rocoto-picante-san-camilo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Picante San Camilo",
+    "en": "Rocoto Picante San Camilo"
+  },
+  "subtitle": {
+    "fr": "Un rocoto du marché San Camilo d'Arequipa, au Pérou, aux fruits qui mûrissent du vert à un beau jaune, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) dont Gorol dit le cultivar venu de la ville péruvienne d'Arequipa, de son plus grand marché local, le Mercado San Camilo, aux fruits qui mûrissent du vert à un beau jaune (Gorol : « DRUH: Capsicum pubescens », « z peruánského města Arequipa », « Mercado San Camilo », « zrají do nádherné žluté barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 ») ; le texte dit environ 50 000 (« okolo 50 tisíc SHU »), chaleur dite plutôt basse (« spíše nižší »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol donne 30 000 – 50 000 à l'en-tête et environ 50 000 dans le texte (« okolo 50 tisíc SHU »), chaleur dite plutôt basse (« spíše nižší »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        180
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,5-1,8 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson haut et massif, à couronne d'environ 1,5 m ; les fruits poussent isolés en quantité énorme, d'où des rendements très élevés (Gorol : « Mohutný vysoký keř », « průměru koruny okolo 1,5 m », « jednotlivě v enormním množství »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un beau jaune (Gorol : « Zprvu jsou zelené, později zrají do nádherné žluté barvy »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En général environ 9 à 11 cm de long pour 4 cm de large (Gorol : « zpravidla 9-11 cm dlouhé a asi 4 cm široké »)"
+      },
+      "range": [
+        9,
+        11
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur ; « zpravidla » (en général)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, allongés et massifs ; le premier centimètre environ à la base est très nettement rétréci, comme un simple prolongement du pédoncule (Gorol : « Robustní, podlouhlé a masivní », « První asi centimetr u báze plodu je velmi nápadně zůžený »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur très fruitée aux notes d'agrumes, unique pour un rocoto, avec un léger arôme exotique (Gorol : « velmi ovocnou citrusovou … unikátní chutí », « jemným exotickým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Arequipa, Pérou, du Mercado San Camilo, le plus grand marché local (Gorol : « Kultivar pochází z peruánského města Arequipa, konkrétně z největší místní trřnice Mercado San Camilo ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Les cultivars de C. pubescens ont les graines noires (« černě zbarvená semena »). Rubriques : « BARVA: žlutá », « VÝNOS: extrémní »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rocoto-picante-s-camilo",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Picante San Camilo (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rocoto-picante-s-camilo",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

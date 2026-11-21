@@ -1,0 +1,168 @@
+{
+  "id": "roter-augsburger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Roter Augsburger",
+    "en": "Roter Augsburger"
+  },
+  "subtitle": {
+    "fr": "Une variété traditionnelle du sud de l'Allemagne, aux fruits allongés rouges d'un goût sucré et aromatique, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Une variété traditionnelle de piment du sud de l'Allemagne, de la région d'Augsbourg, que Chilibaron range parmi les classiques des variétés régionales, aux fruits allongés rouges au goût sucré et aromatique (Chilibaron : « aus Süddeutschland », « Herkunft: Deutschland (Region Augsburg) », « süss-aromatischen Geschmack »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "2 500 – 5 000 SHU chez Chilibaron (« ca. 2’500–5’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 3 » sans dire l'échelle, et dit la variété à chaleur douce à moyenne (« mild bis mittlere Schärfe »), et « mild » au tableau final de la page"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge soutenu (Chilibaron : « reifen von grün nach kräftig rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 à 15 cm de long (Chilibaron : « ca. 10–15 cm lang »)"
+      },
+      "range": [
+        10,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, légèrement courbes, à chair épaisse (Chilibaron : « länglich, leicht gebogen », « dickes Fruchtfleisch »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré et aromatique, avec une chaleur douce à moyenne (Chilibaron : « süsslich, aromatisch, mild bis mittlere Schärfe »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour griller, farcir, mariner ou mettre en conserve, ou manger frais (« ideal zum Grillen, Füllen, Einlegen oder für den Frischverzehr »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Allemagne, région d'Augsbourg (Chilibaron : « Herkunft: Deutschland (Region Augsburg) ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit les plantes robustes et productives, adaptées à la pleine terre ou à la serre, et la variété appréciée depuis de nombreuses années pour son goût et sa polyvalence (« robust, ertragreich », « über viele Jahre wegen ihres hervorragenden Geschmacks »). Il écrit « Gattung und Art: Capsicum annuum » et, au tableau, « Farbe (in reifem Zustand) : rot »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/roter-augsburger-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2500,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            2500,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Roter Augsburger Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/roter-augsburger-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

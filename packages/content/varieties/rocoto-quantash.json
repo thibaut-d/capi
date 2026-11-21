@@ -1,0 +1,148 @@
+{
+  "id": "rocoto-quantash",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto Quantash",
+    "en": "Rocoto Quantash"
+  },
+  "subtitle": {
+    "fr": "Un rocoto de Lima, au Pérou, aux fruits à quatre pans arrondis qui rappellent de petits poivrons, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) venu de Lima, la capitale du Pérou, aux fruits à quatre pans aux bords arrondis qui, au premier regard, rappellent de petits poivrons, à la saveur sucrée et très marquée (Gorol : « z peruánského hlavního města Lima », « čtyřhrané se zaoblenými okraji », « menší kapie », « Chuť je sladkáa velmi výrazná »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 200 000 SHU à l'en-tête de Gorol (« 100.000 - 200.000 ») ; le texte dit environ 100 000 à 120 000 (« okolo 100-120 tisíc SHU »), dans la fourchette de l'en-tête"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit le profil de la chaleur du C. pubescens proche de celui du C. chinense"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 0,6-1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson massif et densément ramifié, qui a tendance à pousser plutôt de côté, dont même les branches les plus hautes plient fortement sous le poids des fruits (Gorol : « Mohutný a hustě větvený keř », « růst spíše do stran », « silně prohýbají »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge (Gorol : « zrají z tmavě zelené do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, à quatre pans aux bords arrondis, qui peuvent rappeler de petits poivrons (Gorol : « Robustní, čtyřhrané se zaoblenými okraji »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme riche et singulier, difficile à décrire, que Gorol dit typique de tous les rocotos, et une saveur sucrée et très marquée (Gorol : « zváštní bohaté aroma », « typické pro všechny Rocota », « Chuť je sladkáa velmi výrazná »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Lima, capitale du Pérou (Gorol : « Toto Rocoto pochází z peruánského hlavního města Lima ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Rubriques de Gorol : « DRUH: Capsicum pubescens », « BARVA: červená ». Gorol dit que les plus gros fruits peuvent peser plus de 100 g (« mohou vážít více než 100 gramů »), un plancher."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/quantash-rocoto",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        100000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            100000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto Quantash (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/quantash-rocoto",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

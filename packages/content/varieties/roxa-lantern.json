@@ -1,0 +1,108 @@
+{
+  "id": "roxa-lantern",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Roxa Lantern",
+    "en": "Roxa Lantern"
+  },
+  "subtitle": {
+    "fr": "Un chinense de couleur « Paars, Zalm », que Peperhof décrit seulement par un tableau de caractéristiques"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un chinense de couleur « Paars, Zalm » (rubrique « Kleur », sans dire de quelle partie) (Peperhof : « Capsicum chinense », « Paars, Zalm »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 500 000 SHU au tableau de Peperhof (« 100.000 – 500.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rubrique « Kleur » : « Paars, Zalm » (Peperhof), sans dire de quelle partie"
+      },
+      "tags": [],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Peperhof ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum chinense », couleur « Paars, Zalm », rubrique de chaleur « Heet », hauteur « Groot (+1 meter) » (plus d'un mètre : un plancher, non une mesure), 15 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-roxa-lantern/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            100000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Roxa Lantern (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-roxa-lantern/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "romanian-tomato",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Romanian Tomato Pepper",
+    "en": "Romanian Tomato Pepper"
+  },
+  "subtitle": {
+    "fr": "Un piment doux roumain ancien aux fruits aplatis et arrondis rouge bordeaux qui ressemblent à une tomate, selon Sow Diverse"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment doux roumain ancien (« Romanian Heirloom »), aux fruits aplatis et arrondis à la surface convexe rouge bordeaux, qui ressemblent à une tomate, et à la saveur sucrée (Sow Diverse : « Romanian Heirloom pepper variety », « flattened, rounded shape and a convex surface burgundy red in color that makes it look like a tomato », « sweet taste »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Gogosari"
+  ],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 85 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Sow Diverse), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge intense à maturité (Sow Diverse : « turn intensely red when ripe »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme aplatie et arrondie, à surface convexe rouge bordeaux qui fait ressembler le fruit à une tomate ; chair compacte et juteuse, plus épaisse et plus croquante que celle d'autres variétés (Sow Diverse : « flattened, rounded shape », « a compact, juicy pulp, thicker and crispier than other varieties »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur sucrée, à chair compacte et juteuse (Sow Diverse : « The peppers have a sweet taste and a compact, juicy pulp »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sow Diverse : idéal en salade, rôti, en conserve (« pickled ») et farci (« ideal for using in salads, roasting, pickled and for stuffing »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        80,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (Sow Diverse : « Indicative Days to maturity: 80-90 days »)"
+      },
+      "from": "transplant"
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Roumanie : variété ancienne qu'on trouve encore en culture dans certaines régions de Roumanie, mais menacée de disparition à mesure que les jeunes générations quittent les terres agricoles (Sow Diverse : « Romanian Heirloom pepper variety », « still be found in Romania in some areas », « at risk of being lost ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sow Diverse dit la variété vigoureuse, tolérante aux températures élevées et de rendement élevé, aux fruits d'environ 150 à 200 g (« vigorous », « tolerant of high temperatures, with high yields », « about 150-200g »). Il écrit « Gogosari pepper is a bit difficult to grow so will be better for the experienced or adventurous gardener » (un peu difficile à cultiver, mieux pour un jardinier expérimenté ou aventureux). Fiche : « Scientific Name: Capsicum annum », « Plant Life Cycle: annual », « Indicative Days to maturity: 80-90 days ». Environ 10 graines (« Average Seed Count: 10 »). Variété à pollinisation libre selon le titre de la page (« open-pollinated »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/tomato-pepper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Romanian Tomato pepper organic (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/tomato-pepper",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.earliness",
+        "fruit",
+        "traits.maturationDays",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "royal-black",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Royal Black",
+    "en": "Royal Black"
+  },
+  "subtitle": {
+    "fr": "Un annuum dont les fleurs associent le blanc et le violet et dont les fruits passent du noir profond au rouge éclatant, selon Fatalii Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un Capsicum annuum aux fleurs dont les pétales associent le blanc et le violet, et aux fruits qui passent du noir profond au rouge éclatant, que Fatalii Seeds dit adapté à l'usage ornemental au jardin et sur les balcons (Fatalii Seeds : « terälehdet yhdistävät valkoisen ja violetin », « syvän mustasta säteilevän punaiseksi », « koristekäyttöön puutarhoissa ja parvekkeilla »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "black-pearl"
+  ],
+  "scores": {},
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Ornemental (Fatalii Seeds : « koristekäyttöön puutarhoissa ja parvekkeilla »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du noir profond au rouge éclatant à mesure que le fruit se développe (Fatalii Seeds : « syvän mustasta säteilevän punaiseksi ») ; la rubrique de la page donne « Black, Green, Purple, Red »"
+      },
+      "tags": [
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Fatalii Seeds : sa force et son goût piquant relèvent les plats poêlés, les currys et d'autres plats asiatiques (« Sen tulisuus ja terävä maku kohottavat paistettuja ruokia, curryja ja muita aasialaisia ruokia ») ; sa force, un peu au-dessus du moyen, ne couvre pas les autres saveurs ; usage ornemental au jardin et sur les balcons (« koristekäyttöön »)"
+      },
+      "tags": [
+        "ornamental",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Fatalii Seeds ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Fatalii Seeds est en finnois (« chilipippuri », URL « jannen-chilipensas-royal-black ») ; elle range la plante « C. annuum » et « Chilipensaat » : la page est celle d'un plant (« Chilipensaat »), au prix affiché de 0,00 €. Elle dit la force légèrement au-dessus du niveau moyen (« hieman keskitason yläpuolella ») et écrit « Heat 3 / 5 » et « Plant size M » sans unité ; aucun SHU n'est donné. Black Pearl descend d'une population de « Royal Black » (Stommel & Griesbach 2005) ; la page de Fatalii ne dit pas qu'il s'agit du même matériel."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/jannen-chilipensas-royal-black/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Royal Black (Fatalii Seeds, page en finnois)",
+      "url": "https://fataliiseeds.net/product/jannen-chilipensas-royal-black/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Capsicum annuum L. 'Black Pearl' (Stommel & Griesbach 2005, HortScience)",
+      "url": "https://doi.org/10.21273/HORTSCI.40.5.1571",
+      "supports": [
+        "related",
+        "closing"
+      ]
+    }
+  ]
+}

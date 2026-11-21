@@ -1,0 +1,135 @@
+{
+  "id": "saltillo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Saltillo",
+    "en": "Saltillo"
+  },
+  "subtitle": {
+    "fr": "Une variété tardive à fruits très particuliers qui poussent en touffes vertes devenant rouges à pleine maturité, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété tardive de piment dont les fruits très particuliers poussent en touffes vertes qui deviennent rouges à pleine maturité, à la saveur agréable (DiavoloPiccante : « peperoncino tardiva », « frutti molto particolari », « ciuffi verdi che diventano rossi a completa maturazione », « Sapore amabile »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 SHU chez DiavoloPiccante (« 25.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « 50 CM » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits verts en touffes qui deviennent rouges à pleine maturité (DiavoloPiccante : « ciuffi verdi che diventano rossi a completa maturazione »)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur agréable (DiavoloPiccante : « Sapore amabile »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par DiavoloPiccante ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante écrit « pianta di piccole dimensioni, 50 CM » (plante de petites dimensions, 50 cm). L'espèce n'est pas nommée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/982-semi-saltillo.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        25000,
+        25000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            25000,
+            25000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Saltillo (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/982-semi-saltillo.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

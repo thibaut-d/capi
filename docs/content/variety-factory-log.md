@@ -5464,3 +5464,50 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 640 pages), E2E 122 / 122
 - Progression : 1 233 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 65 est complet
+
+## Lot 66 — 2026-11-21 — priorité 3
+
+- Fiches écrites (19, pour 20 slugs) : rocoto-picante-san-camilo, rocoto-pineapple, rocoto-puerto-rico, rocoto-puno-pica, rocoto-quantash, rocoto-san-pedro, rocoto-sukanya-white-flower, romanian-giallo, romanian-sweet, romanian-tomato, rompedor, roter-augsburger, roxa-lantern, royal-black, rrc-420-moruga-scorpion, salatiga-orange-block, salmon, saltillo, salvatico. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartée (1)** : **sa215** (Pepperworld en 403, seule page) ; aucune fiche vide
+- Fusion : aucune
+- Doublons et liens examinés : rocoto-pineapple (Red Dragon, « Rocoto Pineapple ») et rocoto-chocolate-ps (Gorol, parent « Pineapple Rocoto », lot 65) : `related` posé de part et d'autre (fiche publiée rocoto-chocolate-ps modifiée : une entrée ajoutée à `related`, aucun autre champ ; l'autre entrée, ecuadorian-red-from-hell, y avait été posée par la session principale) ; les rocoto-* contre les rocoto publiés (rocoto-guatemalan, rocoto-green-olive, giant-chocolate-rocoto, minirocoto, rocoto-de-seda, etc.) : aucune page ne les nomme ; romanian-giallo, romanian-sweet, romanian-tomato : trois pages de semenciers différents (Bjarne's, Bjarne's, Sow Diverse), aucun lien ; l'identifiant `romanian` est un alias de romanian-giallo dans variety-ids.json ; l'alias « Gogosari » de romanian-tomato n'a pas de dossier ; rrc-420-moruga-scorpion contre trinidad-moruga-scorpion : la page écrit « Moruga » et « Moruga Scorpion », non « Trinidad Moruga Scorpion » : aucun related ; royal-black contre black-* publiées (black-pearl et psychedelic-black-pearl listent royal-black dans leur `related`) : la page de Fatalii n'en nomme aucune ; fiche séparée sans related ; rocoto-puerto-rico contre puerto-rican publiée : aucun lien
+- Lignées : aucune. `related` : rocoto-pineapple (rocoto-chocolate-ps)
+- Séries et gabarits comparés : Bjarne's — rocoto-puerto-rico (« styrke 9 »), romanian-giallo (« moderat styrke »), salmon (« Styrke 7 ») : sans échelle ; mêmes phrases que rocoto-choco-grande et rocoto-guatemala du lot 65 ; Chilibaron — roter-augsburger : « Schärfegrad (1–10+++): 3 » sans échelle ; Gorol — en-tête et texte comptés (rocoto-quantash 100 000 – 200 000 contre 100 000 – 120 000, dans l'en-tête ; rocoto-san-pedro : texte « 5 0 000 – 100 000 SHU » mal écrit, non interprété, en-tête 50 000 – 100 000) ; Fatalii Seeds — rocoto-sukanya-white-flower : « Heat 4 / 5 » sans unité, royal-black : page en finnois à 0,00 €
+- Onglets et en-têtes lus : Wikipédia « Capsicum pubescens » du dossier de six rocoto-* : l'espèce, non versée
+- Particularités : aucune force ni taille dans subtitle et highlights ; réserves de la source gardées (« zpravidla », « pravděpodobně », « odhadem ») ; « mild » rendu par doux, « mellow » par moelleux, « syltede » par en conserve ; « discovered » non employé comme obtenteur (aucun champ breeder pour un découvreur) ; planchers et plafonds (« op til 150 cm », « på op til 6 cm », « přes 2 metry », « Groot (+1 meter) ») au closing ; plant.decorative 4 posé pour royal-black (« koristekäyttöön puutarhoissa ja parvekkeilla ») ; la page romanian-tomato ne donne la stabilité nulle part : unknown (variété ancienne)
+- Précocité : un chiffre de jours versé à docs/content/earliness-evidence.json : romanian-tomato (Sow Diverse « Indicative Days to maturity: 80-90 days », observation V, base non dite) ; `node scripts/build-earliness-scores.mjs` puis `pnpm --filter @capi/refs run build` ont régénéré docs/content/earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json ; la ligne romanian-tomato (3, Mi-saison (annoncé), ≈ 85 j) est recopiée au caractère près dans la fiche
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot66/pages ; tmp/lot66/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées, une coquille de la page recopiée) ; fautes du lot 65 évitées : rubriques citées sous leur nom exact, aucun guide de semis gabarit repris, aucun breeder pour un découvreur
+- Pages d'une autre plante ou illisibles : Pepperworld (403) ; Wikipédia « Capsicum pubescens » (espèce)
+- Notes d'axe : aucune des 19 fiches n'en a
+- Écarts entre les sources.md et les pages relues : rocoto-san-pedro (en-tête 50 000 – 100 000 contre texte « 5 0 000 – 100 000 ») ; romanian-giallo (nom « Giallo » contre fruits dits rouges) ; rocoto-quantash (SHU 100 000 – 200 000 contre 100 000 – 120 000)
+- Forces (toutes `basis` vendor, grade D) : rocoto-picante-san-camilo 3 (30 000 – 50 000), rocoto-puno-pica 3 (50 000 – 100 000), rocoto-quantash 4 (100 000 – 200 000), rocoto-san-pedro 3 (50 000 – 100 000), roter-augsburger 2 (2 500 – 5 000), roxa-lantern 4 (100 000 – 500 000), saltillo 2,5 (25 000), salvatico 2,5 (10 000 – 30 000). Sans force : rocoto-pineapple, rocoto-puerto-rico, rocoto-sukanya-white-flower, romanian-giallo, romanian-sweet, romanian-tomato, rompedor, royal-black, rrc-420-moruga-scorpion, salatiga-orange-block, salmon
+- Cas non tranchés : **sa215** — écartée faute de page lisible · **royal-black** — page en finnois d'un plant à 0,00 €, sans lien avec black-pearl et psychedelic-black-pearl qui l'ont en related · **rocoto-pineapple** — related posé avec la fiche publiée rocoto-chocolate-ps sur l'écart « Pineapple Rocoto » et « Rocoto Pineapple »
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : rocoto-pineapple et rocoto-chocolate-ps, royal-black, rocoto-san-pedro, romanian-tomato
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 073 sourcées, 1 994 estimées ; 6 238 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 678 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : packages/content/varieties/rocoto-chocolate-ps.json (related), docs/content/earliness-evidence.json, earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json (précocité) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 252 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 66 — 2026-11-21 — lot entier, livré (19 fiches)
+
+- **4 FAITS NON SOURCÉS et 2 ERREURS sur 19 fiches et une fiche publiée** (lot 65 : 4 et 1). « Gorol ne
+  donne pas de chiffre dans le texte » alors qu'il dit « okolo 50 tisíc SHU » (rocoto-picante-san-camilo) ;
+  « devaient ressembler » pour un passé affirmé (« Takto nějak vypadaly », salvatico) ; « franche » pour
+  « bold » ; « poivron » que la page n'écrit pas (romanian-tomato, bellPepper gardé : fruit doux, aplati, à
+  farcir) ; couleurs « Paars, Zalm » posées sur le fruit sans partie nommée (roxa-lantern) ; une phrase sur la
+  force rendue comme sur le goût (royal-black, finnois). Traductions : « lækker » = savoureux, « Einlegen » =
+  mariner, « punch » ≠ « coup de feu ». Goûts omis ajoutés (rocoto-picante-san-camilo, rocoto-puno-pica) ;
+  nameOrigin de salvatico (« divoký », sauvage) ; maturationDays de romanian-tomato
+- **Liens** : rocoto-pineapple ↔ rocoto-chocolate-ps (Gorol écrit « Pineapple Rocoto », Red Dragon vend
+  « Rocoto Pineapple » : identité probable, dite non établie dans les deux closings) ; royal-black → black-pearl
+  avec Stommel & Griesbach 2005 (Black Pearl issu d'une population de « Royal Black » ; la page Fatalii ne dit
+  pas le même matériel, dit au closing) ; rrc-420-moruga-scorpion sans lien (la page ne dit pas « Trinidad »)
+- **E2E** : `e2e/catalogue-light.spec.ts` (tri par force sur tout l'index, plus de 1 200 fiches) dépassait les
+  5 s d'un `expect` en suite complète ; délai de 15 s pour la carte attendue. Passe seul et en suite
+- Précocité : observation Sow Diverse (80-90 j) pour romanian-tomato, référentiel régénéré dans l'ordre
+- Écartée : sa215 (seule page Pepperworld, 403)
+- chez-moi « Lyon » : 44,5 s pour 60 s permis
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 678 pages), E2E 122 / 122
+- Progression : 1 252 fiches publiées (19 de plus)
+- Arrêt : non ; le lot 66 est complet

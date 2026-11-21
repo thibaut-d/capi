@@ -1,0 +1,156 @@
+{
+  "id": "rocoto-san-pedro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rocoto San Pedro Orange",
+    "en": "Rocoto San Pedro Orange"
+  },
+  "subtitle": {
+    "fr": "Une variété traditionnelle des hautes terres des Andes, aux fruits ronds qui rappellent une pomme ou une poire, orange soutenu à maturité, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle (« krajová odrůda ») des hautes terres des Andes, dont San Pedro est une lignée précise, aux fruits potelés et ronds qui rappellent une pomme ou une poire et mûrissent du vert à un orange soutenu (Gorol : « tradiční krajová odrůda », « z horských oblastí And v Jižní Americe », « připomínající jablko nebo hrušku », « do sytě oranžové »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol écrit « 5 0 000 – 100 000 SHU », où le premier nombre est mal écrit : il n'est pas interprété, la fourchette est celle de l'en-tête"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange soutenu (Gorol : « zrají ze zelené barvy do sytě oranžové »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de diamètre, dits de taille moyenne à grande (Gorol : « Středně velké až velké (4–6 cm v průměru) »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Potelés et ronds, qui rappellent une pomme ou une poire, à paroi charnue très épaisse, idéale pour farcir ; graines noires à l'intérieur (Gorol : « buclaté a kulaté », « připomínající jablko nebo hrušku », « velmi silnou masitou stěnu », « černá semena »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et fraîche, unique, souvent décrite avec des notes d'agrumes et de sucré ; la chaleur est intense, mais l'arôme fruité lui donne une profondeur très agréable (Gorol : « unikátní, ovocnou a svěží chuť », « tóny citrusů a sladkosti », « ovocné aroma mu dává velmi příjemnou hloubku »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol : la paroi épaisse les rend idéaux pour les sauces et pour farcir, par exemple le Rocoto Relleno (« ideální pro omáčky a plnění »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hautes terres des Andes, en Amérique du Sud (Pérou, Équateur, Bolivie) ; San Pedro est une lignée précise de cette région (Gorol : « tradiční krajová odrůda pocházející z horských oblastí And v Jižní Americe (Peru, Ekvádor, Bolívie) ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol décrit une plante grande, robuste, jusqu'à buissonnante, qui pousse en vivace (« perennial ») en zone tropicale et peut dépasser 2 mètres (« může dosáhnout výšky přes 2 metry » : un plancher, non une mesure), aux feuilles poilues qui la rendent plus résistante au froid que d'autres espèces de piment ; la parenthèse « (publikace) » de ce passage n'est pas claire et n'est pas reprise. Rubriques : « DRUH: Capsicum pubescens », « BARVA: oranžová », « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rocoto-san-pedro-orange",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rocoto San Pedro Orange (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rocoto-san-pedro-orange",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

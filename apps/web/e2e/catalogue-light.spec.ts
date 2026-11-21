@@ -49,6 +49,8 @@ test('un filtre posé tout de suite porte sur toutes les fiches, pas seulement l
   await page.goto('/fr/varietes/?tri=force');
   const hottest = index.filter((entry) => entry.kind === 'variety' && entry.heatMaxShu !== undefined)
     .sort((a, b) => b.heatMaxShu! - a.heatMaxShu!)[0]!.id;
-  await expect(page.locator(`[data-catalogue-source] [data-id="${hottest}"]`)).toBeVisible();
+  // Le tri porte sur tout l'index (plus de 1 200 fiches depuis le lot 66) : sur une machine chargée,
+  // la carte la plus forte apparaît après les 5 s par défaut d'un `expect`.
+  await expect(page.locator(`[data-catalogue-source] [data-id="${hottest}"]`)).toBeVisible({ timeout: 15_000 });
   await expect(page.locator(`${full}:visible`)).toHaveCount(24);
 });

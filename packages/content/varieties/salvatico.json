@@ -1,0 +1,168 @@
+{
+  "id": "salvatico",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Salvatico",
+    "en": "Salvatico"
+  },
+  "subtitle": {
+    "fr": "Un baccatum d'Amérique du Sud, probablement de Bolivie, dont le nom signifie sauvage, aux fruits ovoïdes dressés, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un Capsicum baccatum d'Amérique du Sud, probablement de la région de Bolivie, dont le nom signifie littéralement sauvage, que Gorol dit déjà domestiqué, aux fruits ovoïdes dressés qui mûrissent du vert à l'orange puis au rouge (Gorol : « DRUH: Capsicum baccatum », « pravděpodobně z oblasti Bolívie », « doslova znamená \"divoký\" », « již domestikovaný »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 ») ; le texte dit environ 30 000 (« odhadem okolo 30 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit que, vu la petite taille des fruits, la chaleur agit localement et paraît plus forte (« působí lokálně »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un petit buisson de hauteur moyenne, très prolifique, à couronne compacte et massive (Gorol : « Středně vysoký keřík », « velmi prolifické a tvoří kompaktní mohutnou korunu »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis orange, puis rouges (Gorol : « Zprvu jsou želené, poté zrají přes oranžovou do červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 1,5 à 2 cm de long pour environ 1 cm de large (Gorol : « asi 1,5-2 cm dlouhé a okolo 1 cm široké »)"
+      },
+      "range": [
+        1.5,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits ovoïdes, qui poussent dressés, en général en grappes de 2 à 3 pédoncules (Gorol : « Drobné, vejčité », « vzpřímeně zpravidla v trsech po 2-3 stopkách »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits sucrés, épicés, à l'arôme exotique fruité (Gorol : « sladké, kořeněné s ovocným exotickým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud, probablement de la région de Bolivie (Gorol : « Odrůda pochází z Jižní Ameriky, pravděpodobně z oblasti Bolívie ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Le nom signifie littéralement « sauvage » selon Gorol (« doslova znamená \"divoký\" »), qui dit pourtant le cultivar déjà domestiqué"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit que le cultivar est cependant déjà domestiqué, ce que montrent surtout le calice pleinement développé et la taille des fruits (« plně vyvinutý kalich »), et que les premiers piments que sélectionnaient les peuples autochtones ressemblaient à peu près à cela (« Takto nějak vypadaly první chilli papričky, které šlechtili původní domorodí obyvatelé ») : une affirmation de Gorol, non un fait établi. Rubriques : « BARVA: červená » (couleur : rouge), « VÝNOS: vysoký » (rendement : élevé). Gorol écrit « až několik set plodů » (jusqu'à plusieurs centaines de fruits), un plafond."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/salvatico",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Salvatico (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/salvatico",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

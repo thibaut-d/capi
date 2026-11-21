@@ -1,0 +1,97 @@
+{
+  "id": "salmon",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Salmon",
+    "en": "Salmon"
+  },
+  "subtitle": {
+    "fr": "Un annuum très dressé et compact, adapté à la culture en pot, aux fruits qui poussent vers le haut en grappes, du vert au rouge franc, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "plant",
+      "text": {
+        "fr": "Un Capsicum annuum à la plante très dressée et compacte, très adaptée à la culture en pot, aux fruits qui poussent vers le haut en grappes et mûrissent du vert à un rouge franc (Bjarne's : « Capsicum annuum », « meget opret og kompakt », « vokser opad i klaser modner fra grøn til klar rød »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante très dressée et compacte, très adaptée à la culture en pot (Bjarne's : « meget opret og kompakt », « egnet til dyrkning i krukker »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge franc (Bjarne's : « modner fra grøn til klar rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés et fins, dont le bout s'arrondit en quelque sorte, qui poussent vers le haut en grappes (Bjarne's : « Aflange tynde frugter, hvor enden lissom afrunder », « vokser opad i klaser »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « på op til 6 cm » : jusqu'à 6 cm est un plafond, non une mesure. « Styrke 7 » (force 7, sans échelle) est donné sans échelle : aucun SHU n'est posé. Titre « Salmon - C. annuum » ; au moins 10 graines (« minimum 10 frø »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/salmon-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Salmon - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/salmon-chilli",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
