@@ -1,0 +1,168 @@
+{
+  "id": "mojo-blackie",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mojo Blackie",
+    "en": "Mojo Blackie"
+  },
+  "subtitle": {
+    "fr": "Un chinense sombre aux fruits légèrement ridés, du vert au brun chocolat foncé, terreux et légèrement fumé"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un piment chaud et sombre, à la fois décoratif et savoureux, dont les fruits passent du vert à un brun chocolat foncé ; un goût terreux, un peu fumé, aux notes de chocolat noir et de fruit sec (ChiliLovers : « het och mörk chilisort », « dekorativ och smakrik », « mörkt chokladbrunt », « jordig, något rökig med toner av mörk choklad och torkad frukt »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 300 000 SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré ; sa catégorie dit « Superheta »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Plantan blir 80–100 cm hög » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au brun chocolat foncé (ChiliLovers : « Fruktfärg Grön → Chokladbrun », « från grönt till mörkt chokladbrunt »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (ChiliLovers : « 4–6 cm långa »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Légèrement ridés, avec souvent une petite pointe (ChiliLovers : « lätt rynkiga », « en liten spets »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût terreux, un peu fumé, aux notes de chocolat noir et de fruit sec (ChiliLovers : « jordig, något rökig med toner av mörk choklad och torkad frukt »)"
+      },
+      "tags": [
+        "earthy",
+        "smoky",
+        "chocolate"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur qui monte vite et laisse un arrière-goût agréable (ChiliLovers : « Hetta som byggs upp snabbt men lämnar en behaglig eftersmak »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une sélection de variétés sombres de type habanero selon le texte de ChiliLovers (« tros vara en selektion från mörka varianter av habanero-typ »), page rangée sous « Korsningar » ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Nommée d'après sa saveur puissante et sa couleur très sombre, qui rappelle le café et le cacao, selon ChiliLovers (« har fått sitt namn från sin kraftfulla smak och sin djupt mörka färg som påminner om kaffe och kakao »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum Chinense » et range la page sous « Styrka Superheta »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/mojo-blackie/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mojo Blackie (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/mojo-blackie/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

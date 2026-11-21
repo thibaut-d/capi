@@ -1,0 +1,158 @@
+{
+  "id": "minirocoto-olive",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Minirocoto Olive",
+    "en": "Minirocoto Olive"
+  },
+  "subtitle": {
+    "fr": "Un rocoto gallois de Chris Fowler aux petits fruits ovoïdes verts, à la saveur d'agrumes et de fruit unique"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un cultivar venu du Pays de Galles, créé par Chris Fowler ; Gorol le dit au goût tout à fait unique, non seulement parmi les rocotos mais parmi les piments fruités, avec une saveur d'agrumes et de fruit unique et un arôme exotique incroyable (Gorol : « Kultivar pochází z Walesu, kde jej vyšlechtil Chris Fowler », « naprosto unikátní citrusovou a ovocnou chutí », « neuvěřitelným exotickým aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 ») ; le texte dit environ 50 000 (« kolem 50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky kolem 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé, puis d'un vert plus clair, parfois avec un reflet vert-jaune ; l'en-tête de Gorol dit « hořčicová » (moutarde) (Gorol : « zrají do světlejšího odstínu zelené barvy »)"
+      },
+      "tags": [
+        "green",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 à 3 cm de long pour 1,8 à 2 cm de large (Gorol : « asi 2,5-3 cm dlouhé a okolo 1,8-2 cm široké »)"
+      },
+      "range": [
+        2.5,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits ovoïdes (Gorol : « Drobnější, vejčité »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur d'agrumes et de fruit tout à fait unique, avec un arôme exotique incroyable (Gorol : « naprosto unikátní citrusovou a ovocnou chutí », « neuvěřitelným exotickým aroma »)"
+      },
+      "tags": [
+        "citrus",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Chris Fowler (Gorol : « kde jej vyšlechtil Chris Fowler »)"
+    },
+    "origin": {
+      "fr": "Pays de Galles (Gorol : « Kultivar pochází z Walesu »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit les plantes de ce rocoto étalées, malgré la taille des fruits, aux branches couvertes de dizaines de petits fruits (« rozložité keře », « desítkami drobných plodů »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/minirocoto-olive",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Minirocoto Olive (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/minirocoto-olive",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

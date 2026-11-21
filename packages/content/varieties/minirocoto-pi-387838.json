@@ -1,0 +1,160 @@
+{
+  "id": "minirocoto-pi-387838",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Minirocoto (PI 387838)",
+    "en": "Minirocoto (PI 387838)"
+  },
+  "subtitle": {
+    "fr": "Un rocoto de Bolivie aux petits fruits jaunes, fruité et aux arômes d'agrumes frais"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar de rocoto venu de Bolivie, aux fruits plutôt petits qui mûrissent au jaune vif, au goût fruité délicat et à l'arôme d'agrumes frais, sur des buissons massifs très productifs (Gorol : « Kultivar pochází z Bolívie », « mohutný », « svítivé žluté barvy », « jemnou ovocnou chuť », « citrusovým svěžím aroma », « velmi vysoké výnosy »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Minirocoto PI 387838"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête et au texte de Gorol (« 30.000 - 50.000 », « okolo 30-50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol le dit la limite basse des rocotos (« spíše spodní hranice Rocot »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        180
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1,5-1,8 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts au départ, puis jaune vif à maturité (Gorol : « Zprvu jsou zelené, následně zrají do svítivé žluté barvy »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 à 4 cm de long pour 2 à 3,5 cm de large (Gorol : « asi 2,5-4 cm dlouhé a 2-3,5 cm široké »)"
+      },
+      "range": [
+        2.5,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits plutôt petits (Gorol : « Spíše drobné »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée délicate, accompagnée d'un arôme d'agrumes frais (Gorol : « jemnou ovocnou chuť », « citrusovým svěžím aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie (Gorol : « Kultivar pochází z Bolívie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit un buisson massif et densément ramifié, au houppier jusqu'à environ 2 mètres si on lui laisse de la place, aux rendements très élevés (« mohutný a hustě větvený keř », « průměru koruny až okolo 2 metrů »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/minirocoto-387838",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Minirocoto (PI 387838) (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/minirocoto-387838",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

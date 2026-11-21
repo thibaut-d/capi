@@ -1,0 +1,154 @@
+{
+  "id": "mojo-scoundrel",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mojo Scoundrel",
+    "en": "Mojo Scoundrel"
+  },
+  "subtitle": {
+    "fr": "Un chinense buissonnant aux fruits irréguliers à surface bosselée, très productif, fruité et brûlant"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense aux fruits de forme irrégulière, souvent à la surface bosselée, qui passent du vert au rouge foncé ou brunâtre, sur une plante très productive ; un goût fruité, profond et intense, avec une chaleur brutale (ChiliLovers : « ojämnt formade », « knottrig yta », « mycket produktiv », « fruktig, djup och intensiv med en brutal hetta »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000+ SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré ; « 1 000 000+ » dit un plancher, non une borne haute ; sa catégorie dit « Mycket Heta » alors que son texte parle de « superheta sorter »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Plantan blir 90–120 cm hög » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un port buissonnant (ChiliLovers : « Växtsätt Buskig »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge foncé ou une nuance brunâtre (ChiliLovers : « Fruktfärg Grön → mörkröd eller brunaktig »)"
+      },
+      "tags": [
+        "red",
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits de forme irrégulière, souvent à la surface bosselée (ChiliLovers : « ojämnt formade, ofta med knottrig yta »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité, profond et intense, avec une chaleur brutale (ChiliLovers : « fruktig, djup och intensiv med en brutal hetta »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété moderne issue de croisements entre variétés chinense fortes, selon ChiliLovers (« modern sort som är resultatet av korsningar mellan olika heta chinense-sorter ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Le nom renvoie à son allure de « scélérat » : inattendue, puissante et un peu sournoise, selon ChiliLovers (« skurkliknande », « oväntat, kraftfullt och lite lömskt »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum Chinense » et range la page sous « Styrka Mycket Heta »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/mojo-scoundrel-2-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mojo Scoundrel (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/mojo-scoundrel-2-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

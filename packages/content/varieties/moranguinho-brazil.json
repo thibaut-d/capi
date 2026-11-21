@@ -1,0 +1,181 @@
+{
+  "id": "moranguinho-brazil",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Moranguinho Brazil",
+    "en": "Moranguinho Brazil"
+  },
+  "subtitle": {
+    "fr": "Un baccatum brésilien rare aux petits fruits en goutte, blancs puis rouges, sucrés et fruités, sur un buisson bas et dense"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un baccatum originaire du Brésil, rare en culture, dont le nom se traduit librement par petite fraise selon Gorol ; une saveur sucrée, rafraîchissante et fruitée, sur un buisson plus bas que la plupart des baccatum (Gorol : « Odrůda pochází z Brazílie », « vzácné », « lze volně přeložit jako jahůdka », « osvěžující sladkou a ovocnou chuť », « vzácnějším (pro C. baccatum) typem nižšího »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pimenta-barra-do-ribeiro",
+    "trepadeira-werner"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 ») ; le texte dit 20 000 à 25 000 (« okolo 20-25 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « asi 0,6-1 m vysokého » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson bas et densément ramifié, aux petites feuilles vert très foncé ; son caractère compact assure un rendement élevé sur une plante plus petite (Gorol : « hustě větveného keře », « Kompaktní charakter zajišťuje vysoký výnos »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blancs d'abord, violacés du côté exposé au soleil, puis jaunes, orange et enfin rouges (Gorol : « Zprvu jsou bílé », « nafialovělé », « přes žlutou a oranžovou do červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow",
+        "white"
+      ],
+      "sequence": [
+        "white",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2,5 à 3 cm de long pour 2 à 2,5 cm de large ; 3 à 4,5 g le fruit (Gorol : « jen okolo 2,5-3 cm dlouhé a 2-2,5 cm široké », « okolo 3-4,5 g »)"
+      },
+      "range": [
+        2.5,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en goutte, dodus et relativement petits (Gorol : « Kapkovité, baculaté a relativně drobné »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur sucrée, rafraîchissante et fruitée, avec un agréable arôme exotique (Gorol : « osvěžující sladkou a ovocnou chuť », « příjemným exotickým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol les dit très adaptés aux conserves, à la conservation dans l'huile et aux plats froids de légumes (« zavařování », « naložení do oleje », « studených zeleninových pokrmů »)"
+      },
+      "tags": [
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Gorol : « Odrůda pochází z Brazílie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la variété très semblable à Pimenta Barra do Ribeiro, Trepadeira do Werner et Piriz, et tient, d'après sa comparaison, l'avis majoritaire que Pimenta Barra do Ribeiro et Trepadeira do Werner sont deux Moranguinho renommés (« většinový názor »), mais les fiches de ces deux variétés les décrivent comme des variétés à part ; Piriz seul se distingue par ses fruits orange. Il dit l'espèce « Capsicum baccatum » et un rendement d'environ 500 g par plante (« okolo 500 g »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/moranguinho",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Moranguinho Brazil (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/moranguinho",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

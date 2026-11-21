@@ -1,0 +1,173 @@
+{
+  "id": "mini-bonnet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mini Bonnet",
+    "en": "Mini Bonnet"
+  },
+  "subtitle": {
+    "fr": "Une variante compacte à petits fruits du Scotch Bonnet, chinense, aromatique et très forte"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variante compacte, à petits fruits, du célèbre Scotch Bonnet, qui apporte l'arôme caribéen typique dans un format plus petit mais tout aussi intense (Chilibaron : « kompakte, kleinfruchtige Variante der berühmten Scotch Bonnet Chili », « typische karibische Aroma » )"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "scotch-bonnet"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "250 000 – 350 000 SHU environ chez Chilibaron (« ca. 250’000–350’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 9 » est sans unité"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante vigoureuse et buissonnante (Chilibaron : « wachsen kräftig und buschig »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge vif (Chilibaron : « reifen von Grün nach kräftig Rot ab »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm (Chilibaron : « 3–4 cm gross, rundlich, faltig »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits arrondis, ridés, à la forme typique du bonnet (Chilibaron : « kleine, rundliche Früchte mit typischer Bonnet-Form », « rundlich, faltig »)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intensément fruité et tropical, avec une forte chaleur (Chilibaron : « intensiv fruchtig, tropisch, sehr scharf »)"
+      },
+      "tags": [
+        "fruity",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit idéale pour les sauces caribéennes, les chutneys et les ragoûts épicés (« karibische Saucen, Chutneys und scharfe Eintöpfe »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Caraïbes (Chilibaron : « Herkunft: Karibik ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/mini-bonnet-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        250000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            250000,
+            350000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mini Bonnet Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/mini-bonnet-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

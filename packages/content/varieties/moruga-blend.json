@@ -1,0 +1,106 @@
+{
+  "id": "moruga-blend",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Moruga Blend",
+    "en": "Moruga Blend"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge annoncé à 1 800 000 – 2 000 000 SHU par Gorol, au rendement élevé"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un piment de l'espèce Capsicum chinense, rouge, au rendement élevé, dont la description est annoncée comme en préparation (Gorol : « DRUH: Capsicum chinense », « červená », « vysoký », « Popis připravujeme »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 800 000 – 2 000 000 SHU à l'en-tête de Gorol (« 1.800.000 - 2.000.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après l'en-tête de Gorol (« BARVA: červená »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Gorol"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/moruga-blend",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1800000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1800000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Moruga Blend (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/moruga-blend",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

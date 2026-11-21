@@ -1,0 +1,166 @@
+{
+  "id": "midwest-midnight",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Midwest Midnight",
+    "en": "Midwest Midnight"
+  },
+  "subtitle": {
+    "fr": "Un annuum à tiges noires et feuilles sombres, hybride spontané du Purple Flash, aux petites billes mûrissant en pêche vif"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété sélectionnée par un cultivateur du Kansas, sous le nom de Midwest Gardener, hybride spontané du Purple Flash avec un cultivar inconnu ; selon Gorol, probablement la seule variété buissonnante aux feuilles sombres qui atteigne cette couleur pêche à pleine maturité (Gorol : « Odrůdu vyšlechtil pěstitel pod jménem Midwest Gardener z Kansasu v USA », « spontánního hybrida odrůdy Purple Flash s neznámým kultivarem », « jedinou keříkovitou odrůdu s tmavými listy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 ») ; le texte dit environ 30 000 (« okolo 30 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 40-60 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson relativement bas, à la tige noire et aux feuilles violet foncé à noires, vertes si la plante pousse à l'ombre ou en faible lumière ; avec son port compact et ses fleurs en grappes, les plantes sont littéralement couvertes de fruits (Gorol : « Relativně nízký keřík », « Stonek je černý », « kompaktnímu vzrůstu »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un violet intense au départ, puis rose, enfin pêche vif à maturité (Gorol : « sytě fialové », « zrají přes růžovou do svítivě broskvové barvy »)"
+      },
+      "tags": [
+        "peach",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De petites billes d'environ 1,5 cm de diamètre (Gorol : « Drobné kuličky dosahující v průměru okolo 1,5 cm »)"
+      },
+      "range": [
+        1.5,
+        1.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites billes (Gorol : « Drobné kuličky »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très relevé et légèrement acidulé, accompagné d'une chaleur plutôt faible (Gorol : « velmi kořeněnou a lehce kyselkavou chutí », « spíše slabší pal »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Un cultivateur du Kansas sous le nom de Midwest Gardener (Gorol : « Odrůdu vyšlechtil pěstitel pod jménem Midwest Gardener z Kansasu v USA »)"
+    },
+    "origin": {
+      "fr": "Kansas, États-Unis : hybride spontané du Purple Flash avec un cultivar inconnu (Gorol : « spontánního hybrida odrůdy Purple Flash s neznámým kultivarem »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol nomme l'espèce « Capsicum annuum s. l. »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/midnight-sunset",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Midwest Midnight (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/midnight-sunset",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

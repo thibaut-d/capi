@@ -1,0 +1,108 @@
+{
+  "id": "minigum",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "MiniGum",
+    "en": "MiniGum"
+  },
+  "subtitle": {
+    "fr": "Un chinense très original au calice coloré, fruité et très piquant, annoncé à 900 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété de piment très originale, au calice coloré, au goût fruité et très piquant (DiavoloPiccante : « Simpatica varietà di peperoncino molto originale », « calice colorato », « sapore fruttato e molto piccante »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi MiniGum Orange"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 SHU chez DiavoloPiccante (« 900.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité et très piquant (DiavoloPiccante : « sapore fruttato e molto piccante »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par DiavoloPiccante"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/992-semi-minigum-orange.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            900000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi MiniGum Orange (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/992-semi-minigum-orange.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

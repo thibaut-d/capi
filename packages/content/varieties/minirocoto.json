@@ -1,0 +1,174 @@
+{
+  "id": "minirocoto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Minirocoto Brown",
+    "en": "Mini Rocoto Brown"
+  },
+  "subtitle": {
+    "fr": "Un rocoto compact à petits fruits qui mûrissent au brun, fruité, à la chaleur intense mais équilibrée"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Une variété de rocoto compacte et rare, à petits fruits qui mûrissent au brun, qui réunit l'arôme fruité caractéristique des rocotos et une chaleur intense mais équilibrée (Chilibaron : « seltene, kompakte Rocoto-Sorte », « braun abreifenden Früchten », « fruchtige Aroma der Rocotos », « intensiven, aber ausgewogenen Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Mini Rocoto Brown",
+    "Minirocoto Brown Chilisamen"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 100 000 SHU environ chez Chilibaron (« ca. 80’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 8 » est son échelle maison, non des SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes assez petites, buissonnantes et très robustes (Chilibaron : « eher klein, wachsen buschig und sind sehr robust »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au brun rougeâtre, puis au brun foncé (Chilibaron : « von Grün über Rotbraun zu Dunkelbraun »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm (Chilibaron : « rundlich, ca. 3–4 cm gross, dickwandig, braun »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits arrondis à paroi épaisse (Chilibaron : « rundlich », « dickwandig »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement sucré, intensément fort (Chilibaron : « fruchtig, leicht süss, intensiv scharf »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit idéale pour les sauces, les ragoûts, les pâtes ou pour farcir (« Saucen, Eintöpfe, Pasten oder zum Füllen »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud, région andine (Chilibaron : « Herkunft: Südamerika (Andenregion) ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/minirocoto-brown-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        80000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Minirocoto Brown Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/minirocoto-brown-chilisamen/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

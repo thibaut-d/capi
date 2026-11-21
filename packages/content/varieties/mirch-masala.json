@@ -1,0 +1,148 @@
+{
+  "id": "mirch-masala",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Mirch Masala",
+    "en": "Mirch Masala"
+  },
+  "subtitle": {
+    "fr": "Un annuum à fruits fins rouges ou verts, de goût épicé franc, employé dans la cuisine indienne et sud-asiatique"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Une variété connue pour sa chaleur modérée et son goût épicé affirmé, couramment employée dans la cuisine indienne et sud-asiatique, aux piments fins, rouges ou verts (Red Dragon Seeds : « moderate heat and bold, spicy flavor », « Indian and South Asian cuisine », « slender, and vibrant red or green peppers »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Mirch Masala Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Red Dragon Seeds (« 30,000 to 50,000 Scoville Heat Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la même page dit une chaleur modérée (« moderate heat »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante buissonnante, productive, qui prospère en climat chaud (Red Dragon Seeds : « bushy, productive, and thrives in warm climates »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouges ou verts (Red Dragon Seeds : « vibrant red or green peppers »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des piments de taille moyenne, fins (Red Dragon Seeds : « medium-sized, slender »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût épicé affirmé, avec une chaleur vive et piquante (Red Dragon Seeds : « bold, spicy flavor », « sharp and pungent heat level »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds les dit souvent employés frais ou séchés, dans des plats comme les currys, les pickles et les chutneys (« fresh or dried », « curries, pickles, and chutneys »)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Red Dragon Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page sous « Annuum » et « Medium Hot Chilli Seeds » ; sa rubrique « color » dit « Red »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/mirch-masala-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Mirch Masala Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/mirch-masala-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

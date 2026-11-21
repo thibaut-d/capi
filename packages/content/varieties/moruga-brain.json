@@ -1,0 +1,111 @@
+{
+  "id": "moruga-brain",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Moruga Brain Mustard",
+    "en": "Moruga Brain Mustard"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Moruga Scorpion et de 7 Pot Brain Strain, chinense couleur moutarde, rangé parmi les piments très forts"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Moruga Scorpion et un 7 Pot Brain Strain, de l'espèce Capsicum chinense, de couleur moutarde, que Peperhof range parmi les piments très forts (Peperhof : « Kruising tussen een Moruga Scorpion en 7 Pot Brain Strain chili peperplant », « Capsicum chinense », « Mosterd », « Zeer Heet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 500 000 SHU chez Peperhof (« 1.000.000 – 1.500.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Moutarde (Peperhof : « Mosterd »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Moruga Scorpion et d'un 7 Pot Brain Strain (Peperhof : « Kruising tussen een Moruga Scorpion en 7 Pot Brain Strain chili peperplant ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Peperhof donne sa rubrique de hauteur « Groot (+1 meter) » sans autre chiffre, non reprise comme hauteur. Peperhof écrit « Moruga Scorpion » et « 7 Pot Brain Strain » sans dire de quelles lignées il s'agit."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-moruga-brain-mustard/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Moruga Brain Mustard (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-moruga-brain-mustard/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

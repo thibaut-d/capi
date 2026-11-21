@@ -1,0 +1,170 @@
+{
+  "id": "mirabile-serra-da-cantareira",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum mirabile Serra da Cantareira",
+    "en": "Capsicum mirabile Serra da Cantareira"
+  },
+  "subtitle": {
+    "fr": "Une espèce sauvage du Brésil, de la Serra da Cantareira, aux minuscules billes jaune d'or presque translucides"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar de l'espèce sauvage Capsicum mirabile, endémique de la forêt atlantique du sud-est du Brésil, découvert dans la Serra da Cantareira par le Brésilien Rafael Paulo Guedes (Gorol : « pochází z Atlantického lesa v jihovýchodní Brazílii », « kde roste jako endemit », « kde jej objevil Brazilec Rafael Paulo Guedes » ; Wikipédia : « wild species of the genus Capsicum »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Capsicum mirabile"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU à l'en-tête de Gorol (« 0 - 10.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit que les fruits mûrs perdent une bonne part de leur piquant (« ztrácí podstatnou část svého palu »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : hauteur « okolo 1-1,5 metru » la première année ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert olive d'abord, puis jaune à doré ; les fruits mûrs sont presque translucides (Gorol : « olivově zelené », « zrají do žluté až zlatavé barvy », « téměř průsvitný »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De petites billes d'environ 0,8 cm de diamètre (Gorol : « Drobné kuličky dorůstající průměru asi 0,8 cm »)"
+      },
+      "range": [
+        0.8,
+        0.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites billes (Gorol : « Drobné kuličky »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Les fruits non mûrs ont un goût épicé très intéressant et unique, difficile à comparer ; les fruits mûrs, à la texture molle et gélatineuse, ont un goût très peu marqué, sucré (Gorol : « velmi zajímavou a unikátní kořeněnou chuť », « měkkou želatinovou texturu », « velmi málo znatelná, sladká »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Forêt atlantique du sud-est du Brésil, où l'espèce pousse comme endémique ; ce cultivar vient de la Serra da Cantareira, découvert par Rafael Paulo Guedes (Gorol : « pochází z pohoží Serra da Cantareira »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit des plantes aux feuilles poilues à la germination, aux feuilles d'adulte allongées à lancéolées, aux fleurs en grappes de deux ou trois, à centre vert devenant rouge-brun et bords blancs (« kopinaté listy », « Okraje květu jsou bílé »). Gorol écrit « DRUH: Capsicum mirabile » ; la page de Wikipédia dit une espèce sauvage de la forêt tropicale du Brésil, décrite pour la première fois en 1846 (« wild species of the genus Capsicum », « first described botanically in 1846 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/mirabile-serra-da-cantareira",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum mirabile Serra da Cantareira (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/mirabile-serra-da-cantareira",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Capsicum mirabile (Wikipédia en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_mirabile",
+      "supports": [
+        "highlights",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}
