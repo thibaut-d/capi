@@ -1,0 +1,135 @@
+{
+  "id": "taeyang-medium",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Taeyang Medium",
+    "en": "Taeyang Medium"
+  },
+  "subtitle": {
+    "fr": "Une variété traditionnelle coréenne, aromatique, aux fruits rouges allongés, appréciée pour le kimchi et les plats au wok, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle coréenne de Capsicum annuum, aux fruits minces, un peu courbes, qui mûrissent du vert au rouge, appréciée pour le kimchi et les plats sautés au wok, à l'arôme clair et frais (Chilibaron : « traditionelle koreanische Chilisorte », « Kimchi oder würziger Wokgerichte », « klaren, frischen Aroma », « Herkunft: Korea »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Chilibaron : « reifen von Grün über Rot », « reift von Grün zu Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 7 à 10 cm de long (Chilibaron : « 7–10 cm Länge »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minces et légèrement courbes, à peau lisse et mince (Chilibaron : « schlanke, leicht gebogene Früchte », « glatte, dünnwandige Haut »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme clair et frais, avec une chaleur moyenne agréable (Chilibaron : « klaren, frischen Aroma », « angenehme mittlere Schärfe », « aromatisch, frisch, mittelscharf »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour sécher, cuisiner ou mariner ; pour le kimchi, les sautés et les sauces asiatiques (« ideal zum Trocknen, Kochen oder Einlegen », « Kimchi, Pfannengerichte und asiatische Saucen »)"
+      },
+      "tags": [
+        "drying",
+        "cooked",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Corée (Chilibaron : « Herkunft: Korea ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit la plante très productive (« sehr ertragreich ») et la variété la moyenne de la série Taeyang, au rapport équilibré entre force et goût (« die mittlere Variante der Taeyang-Serie »). Il écrit « Schärfegrad: 6 » sans dire l'échelle ; aucun SHU. Il range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/taeyang-medium-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Taeyang Medium Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/taeyang-medium-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

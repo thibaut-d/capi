@@ -1,0 +1,137 @@
+{
+  "id": "targu-mures",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Targu Mureș",
+    "en": "Targu Mureș"
+  },
+  "subtitle": {
+    "fr": "Une variété traditionnelle roumaine aux fruits rouges allongés en pointe, d'un goût aromatique, à bon rendement, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Une variété traditionnelle de Capsicum annuum de Roumanie, aux fruits nombreux, allongés et se terminant en pointe, qui mûrissent du vert à un rouge soutenu, connue pour son rendement élevé et sa maturation fiable (Chilibaron : « traditionelle Chilisorte aus Rumänien », « längliche, spitz zulaufende Früchte », « hohen Ertrag und ihre zuverlässige Reifung »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge soutenu (Chilibaron : « von Grün nach kräftig Rot abreifen », « reift von Grün zu Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "7 à 10 cm de long (Chilibaron : « 7–10 cm lang »)"
+      },
+      "range": [
+        7,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et pointus (Chilibaron : « länglich, spitz »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme de piment classique, aromatique et légèrement fumé (Chilibaron : « klassisch aromatisches Chili-Aroma », « aromatisch, leicht rauchig »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : à sécher, mariner ou pour des mélanges d'épices forts ; frais aussi, en ragoûts et sauces (« Trocknen, Einlegen oder für scharfe Würzmischungen », « Eintöpfen und Saucen »)"
+      },
+      "tags": [
+        "drying",
+        "pickles",
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Roumanie (Chilibaron : « Herkunft: Rumänien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit les fruits de chaleur moyenne à forte (« mittlere bis starke Schärfe »), « mittelscharf bis scharf » à la rubrique « Geschmack ». Il écrit « Schärfegrad: 6 » sans dire l'échelle ; aucun SHU. Il range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/targu-mures-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Targu Mureș Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/targu-mures-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

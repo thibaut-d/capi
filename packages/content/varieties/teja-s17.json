@@ -1,0 +1,144 @@
+{
+  "id": "teja-s17",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Teja S17",
+    "en": "Teja S17"
+  },
+  "subtitle": {
+    "fr": "Un piment indien très populaire, vert haché en salade, rouge en curry, séché en poudre ou en flocons, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment venu d'Inde, que Red Dragon Seeds dit très populaire pour tous les usages : vert haché en salade, rouge pour cuisiner les currys, séché en poudre ou en flocons, aux fruits allongés à pointe, d'un rouge vif à maturité (Red Dragon Seeds : « from India », « very popular for all sorts of uses », « elongated shape, pointed tip », « vibrant red colour »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Teja",
+    "S17"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "60 000 – 110 000 SHU chez Red Dragon Seeds (« typically ranging between 60,000 to 110,000 Scoville heat units (SHU) and sometimes even higher »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « typically » : une fourchette courante, « sometimes even higher » (parfois plus), un plafond non chiffré ; la page est classée « Very Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants qui atteignent en général une taille moyenne, en buissons robustes au feuillage vert foncé (Red Dragon Seeds : « typically grow to a medium size, forming sturdy bushes with dark green foliage »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un rouge vif à maturité (Red Dragon Seeds : « vibrant red colour that signifies their ripeness and heat »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme allongée et une pointe (Red Dragon Seeds : « elongated shape, pointed tip »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : verts, hachés en salade ; rouges, pour cuisiner des currys ; séchés, en poudre ou en flocons (« green chillis chopped up in salads », « curries », « powder or flakes »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "drying",
+        "powder",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inde (Red Dragon Seeds : « very hot chilli from India ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page dans « Annuum », « Great For Cooking » et « Very Hot Chilli Seeds » ; il écrit « Teja or also know as S17 » (graphie de la page) ; l'en-tête de la description est « Teja S17 Chilli Seeds – 10 Fresh Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/teja-s17-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        60000,
+        110000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            60000,
+            110000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Teja S17 Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/teja-s17-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

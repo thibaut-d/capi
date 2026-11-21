@@ -17,7 +17,7 @@
     {
       "icon": "heat",
       "text": {
-        "fr": "Jusqu’à 1,5 million SHU estimés"
+        "fr": "Un superhot vendu en plusieurs couleurs : rouge, jaune, moutarde, chocolat, orange et olive"
       }
     }
   ],
@@ -30,7 +30,7 @@
         "fr": "Superhot"
       },
       "why": {
-        "fr": "1 000 000 – 1 500 000 SHU estimés"
+        "fr": "1 000 000 – 1 700 000 SHU estimés (Spicy Exchange : 1 000 000 – 1 500 000 ; Peperhof : 1 300 000 – 1 700 000)"
       },
       "grade": "E",
       "caveat": {
@@ -99,13 +99,21 @@
     "scovilleShu": {
       "range": [
         1000000,
-        1500000
+        1700000
       ],
       "basis": "estimated",
       "why": {
-        "fr": "Estimation publiée par Spicy Exchange, sans mesure de laboratoire citée."
+        "fr": "Estimation publiée par Spicy Exchange (1 000 000 – 1 500 000), sans mesure de laboratoire citée ; Peperhof annonce 1 300 000 – 1 700 000 pour la série."
       },
-      "vendorRanges": []
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1300000,
+            1700000
+          ]
+        }
+      ]
     }
   },
   "plant": {
@@ -207,8 +215,18 @@
       "suppliers": [
         "bjarnes"
       ]
+    },
+    {
+      "name": "T-Rex Olive",
+      "color": "green",
+      "suppliers": [
+        "peperhof"
+      ]
     }
   ],
+  "closing": {
+    "fr": "Peperhof dit « Extreem Heet » pour le rouge, le chocolat et l'olive, « Zeer Heet » pour le jaune, au même chiffre (« 1.300.000 – 1.700.000 ») ; il range le rouge et le chocolat sous « Standaard (-1 meter) », le jaune et l'olive sous « Groot (+1 meter) »."
+  },
   "sources": [
     {
       "title": "fatalii — fiche semence",
@@ -263,6 +281,16 @@
       "title": "baumaux — fiche semence",
       "url": "https://www.graines-baumaux.fr/306452-piment-t-rex-yellow-c-chinense.html",
       "supports": [
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "T-Rex Olive (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-t-rex-olive/",
+      "supports": [
+        "forms",
+        "closing",
+        "chili.scovilleShu",
         "market.suppliers"
       ]
     },

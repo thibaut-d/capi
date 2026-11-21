@@ -1,0 +1,135 @@
+{
+  "id": "sweet-cherry",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Red Cherry Sweet",
+    "en": "Red Cherry Sweet"
+  },
+  "subtitle": {
+    "fr": "Un paprika rond d'un rouge intense, sucré, juteux et croquant, très prisé en conserve, du vert au rouge franc, selon ChiliLovers"
+  },
+  "highlights": [
+    {
+      "icon": "usage",
+      "text": {
+        "fr": "Un paprika joliment rond, d'un rouge intense, à la saveur sucrée et juteuse, très apprécié pour la mise en conserve, qu'on peut aussi manger cru en snack ou en salade (ChiliLovers : « vackert rund paprika med intensiv röd färg och söt, saftig smak », « mycket populär för inläggning », « god att äta rå som snacks eller i sallad »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte qui donne beaucoup de fruits ronds, de 3 à 5 cm de diamètre, en abondance pendant l'été ; il faut la soutenir quand les fruits plient les branches (ChiliLovers : « Plantan är kompakt », « många små, runda frukter », « växer rikligt under sommaren », « Bör ges stöd när frukterna väger ner grenarna »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge franc (ChiliLovers : « mognar från grönt till klarrött », « Fruktfärg Grön → Klarröd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 5 cm de diamètre (ChiliLovers : « ca 3–5 cm i diameter »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ronds (ChiliLovers : « vackert rund paprika », « runda frukter »)"
+      },
+      "tags": [
+        "round",
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré et juteux ; sucré et croquant, à chair fine (ChiliLovers : « söt, saftig smak », « Söt och krispig, med tunt fruktkött »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers : excellent en conserve, à mettre en pickles entier avec vinaigre, sel et ail, aussi bon cru en snack ou en salade, et utile comme légume décoratif de table (« Utmärkt för inläggning », « pickla hel med vinäger, salt och vitlök », « dekorativ bordsgrönsak »)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par ChiliLovers ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "ChiliLovers : le nom vient de sa forme qui ressemble à une cerise et de sa couleur rouge intense (« Namnet kommer från dess körsbärsliknande form och starka röda färg »)"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers range la page « Paprika » et « Capsicum Annuum », « Växtsätt Kompakt », et dit la variété une classique des variétés anciennes (« En klassiker bland heirloom-sorter »). Il vend 6 graines (« 6 Paprikafröer »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/red-cherry-sweet/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Red Cherry Sweet (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/red-cherry-sweet/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "t-e-trixter-polychrome",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "T-E Trixter Polychrome",
+    "en": "T-E Trixter Polychrome"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Black Scorpion Tongue et de Golden Nugget (Bryan Townsend), aux fruits verts panachés de blanc puis orange rayé de violet, instable selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Black Scorpion Tongue et de Golden Nugget (Bryan Townsend), aux fruits verts à panachure blanche qui mûrissent en orange, souvent rayés de violet dans le sens de la longueur, sur un buisson aux feuilles panachées de violet à rosé, que Gorol dit actuellement instable (Gorol : « zkřížením Black Scorpion Tongue a Golden Nugget (Bryan Townsend) », « zelené s bílým panašováním », « často s fialovými porélnými proužky », « nestabilní »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "black-scorpion-tongue",
+    "golden-nugget"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 ») ; le texte dit environ 30 000 (« okolo 30 tisíc SHU »), dans la fourchette de l'en-tête"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        200,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 2 metrů » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson très haut, à couronne d'environ 1 m, qui monte en général très haut avant de se ramifier en plusieurs étages littéralement couverts d'au moins des centaines de fruits ; tiges violettes à noires, feuilles vert foncé à panachure violette, voire rosée (Gorol : « Velmi vysoký keř », « průměru koruny okolo 1 m », « několik pater doslova obalených minimálně stovkami plodů », « Stonky jsou fialové až černé »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts à panachure blanche, puis orange, souvent avec des rayures violettes longitudinales (Gorol : « Zprvu jsou zelené s bílým panašováním, následně zrají do oranžové barvy, často s fialovými porélnými proužky »)"
+      },
+      "tags": [
+        "green",
+        "orange",
+        "purple",
+        "white"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 à 3 cm de long pour 1 à 1,5 cm de diamètre (Gorol : « asi 2-3 cm dlouho a okolo 1-1,5 cm v průměru »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits en tonnelet (Gorol : « Drobné, soudečkovití »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur plutôt acidulée aux notes épicées et terreuses, avec un arôme de légume (Gorol : « spíše kyselkavou chuť s kořeněnými zemitými tóny a zeleninovým aroma »)"
+      },
+      "tags": [
+        "earthy",
+        "vegetal"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Bryan Townsend (Gorol : « (Bryan Townsend) »)"
+    },
+    "origin": {
+      "fr": "Croisement de Black Scorpion Tongue et de Golden Nugget, de Bryan Townsend (Gorol : « Odrůda vznikla zkřížením Black Scorpion Tongue a Golden Nugget (Bryan Townsend) ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la variété actuellement instable, ses plants pouvant encore différer entre eux (« Odrůda je v tuto chvíli nestabilní, rostliny se mezi sebou mohou stále lišit »). Rubriques : « DRUH: Capsicum annuum s. l. », « BARVA: multicolor », « VÝNOS: extrémní »."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/t-e-trixter-polychrome",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "T-E Trixter Polychrome (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/t-e-trixter-polychrome",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

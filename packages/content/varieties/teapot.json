@@ -1,0 +1,172 @@
+{
+  "id": "teapot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Teapot",
+    "en": "Teapot"
+  },
+  "subtitle": {
+    "fr": "Un chinense vendu en deux formes, Yellow et Red, aux plants chargés de fruits, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "plant",
+      "text": {
+        "fr": "Un Capsicum chinense vendu par Bjarne's sous deux pages, « Teapot Yellow » aux fruits à profusion, mûrs du vert foncé à un jaune franc, et « Teapot Red » aux nombreux fruits rouges allongés au bon goût (Bjarne's : « Kompakte planter der sætter vildt mange frugter », « mørkegrøn til klar gul », « MANGE røde aflange frugter », « en god smag »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 75 000 SHU à la page « Teapot Red » de Bjarne's (« 50.000-75.000 SHU ») ; la page « Teapot Yellow » ne donne aucun SHU et dit seulement « Stærk » (forte)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné par la seule forme Red"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Forme Yellow : du vert foncé à un jaune franc (Bjarne's : « De modner fra mørkegrøn til klar gul »). Forme Red : rouges (« En flot rød frugt »)"
+      },
+      "tags": [
+        "yellow",
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Forme Yellow : 1,5 × 3 cm (Bjarne's : « 1,5 x 3 cm »)"
+      },
+      "range": [
+        3,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; page de la forme Yellow seule ; « 1,5 x 3 cm » lu largeur × longueur, la longueur est posée"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Forme Red : des fruits rouges allongés (Bjarne's : « røde aflange frugter »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Forme Yellow : une force marquée avec un bon arôme (Bjarne's : « Stærk med en god aroma »). Forme Red : un fruit de bon goût (« en god smag »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "forms": [
+    {
+      "name": "Teapot Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "bjarnes"
+      ]
+    },
+    {
+      "name": "Teapot Red",
+      "color": "red",
+      "suppliers": [
+        "bjarnes"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Deux pages de Bjarne's, « Teapot Yellow - C. chinense » et « Teapot Red - C. chinense », la page Yellow en quatre énoncés, la page Red en trois : la forme Yellow compacte, 1,5 × 3 cm, « Stærk med en god aroma » ; la forme Red « 50.000-75.000 SHU ». La fiche réunit les deux pages comme deux formes. Au moins 10 graines pour chacune (« minimum 10 frø »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/teapot-yellow-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        75000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            50000,
+            75000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Teapot Yellow - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/teapot-yellow-c-chinense",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "forms",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Teapot Red - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/teapot-red-c-chinense",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

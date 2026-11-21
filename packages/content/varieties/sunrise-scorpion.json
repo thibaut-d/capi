@@ -1,0 +1,145 @@
+{
+  "id": "sunrise-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sunrise Scorpion",
+    "en": "Sunrise Scorpion"
+  },
+  "subtitle": {
+    "fr": "Une variante de la famille Trinidad Scorpion aux fruits ridés qui passent du jaune à l'orange puis au rouge, comme un lever de soleil, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une variante de la famille Trinidad Scorpion, sélection d'obtenteur issue de la lignée Trinidad Scorpion, aux fruits ridés, souvent un peu pliés, à la pointe typique des scorpions, dont les couleurs vont du jaune à l'orange puis au rouge vif, comme un lever de soleil, d'où le nom (Chilibaron : « Variante der Trinidad Scorpion -Familie », « Züchterselektion aus der Trinidad Scorpion Linie », « von Gelb über Orange bis hin zu kräftigem Rot », « daher der Name »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 80–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune à l'orange puis au rouge vif (Chilibaron : « von Gelb über Orange bis hin zu kräftigem Rot »)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron : « 4–6 cm lang »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De forme irrégulière, souvent légèrement pliés, avec la pointe typique des scorpions (Chilibaron : « unregelmäßig geformt und oft leicht gefaltet mit der typischen Scorpion-Spitze »)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une note fruitée et sucrée, avec une chaleur rapide et durable, qui rappelle les scorpions classiques ; un arôme tropical et fruité (Chilibaron : « fruchtig-süße Note mit einer schnellen, anhaltenden Hitze », « tropisch-fruchtigen Aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "tropical"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour les sauces de piment fortes, les fermentations ou le séchage en poudre superhot (« scharfe Chilisaucen, Fermente oder Trocknung zu Superhot-Pulver »)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sélection d'obtenteur issue de la lignée Trinidad Scorpion (Chilibaron : « Herkunft: Züchterselektion aus der Trinidad Scorpion Linie ») ; lieu et obtenteur non dits"
+    },
+    "nameOrigin": {
+      "fr": "Chilibaron : pendant la maturation, les fruits passent par des stades de couleur intenses qui rappellent un lever de soleil, d'où le nom « Sunrise » (« daher der Name „Sunrise“ »)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron écrit « Schärfegrad: 10 » sans dire l'échelle, et la range « extrem scharf » ; aucun SHU n'est donné. Il écrit « Capsicum chinense » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/sunrise-scorpion-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sunrise Scorpion Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/sunrise-scorpion-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

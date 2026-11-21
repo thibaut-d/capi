@@ -5610,3 +5610,52 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 748 pages), E2E 122 / 122
 - Progression : 1 287 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 68 est complet
+
+## Lot 69 — 2026-11-21 — priorité 3
+
+- Fiches écrites (20, pour 20 slugs) : sumher-f1, sunrise-scorpion, sweet-cherry, sweet-jemison, sweet-neyde-gc, sweet-spiralus, syrian-haskorea, szechuan-girl-f1, szegedi-paprika, t-e-trixter-polychrome, t-rex-olive, taeyang-medium, tap-de-corti, targu-mures, teapot, tears-of-fire, teja-s17, telica, tendre-de-chateaurenard, tenerife. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées** : aucune (aucune page en 403 ; toutes décrites)
+- Fusion : aucune
+- Doublons et liens examinés : sweet-neyde-gc (Gorol, « Pimenta da Neyde » × « Trinidad Scorpion Green », exclusif à Gorol) : related pimenta-da-neyde, pas de fusion (variété distincte, sans piquant) ; sweet-cherry (ChiliLovers « Red Cherry Sweet ») contre cherry-bomb, besslers-cherry, large-red-cherry, chocolate-cherry publiées : aucune page ne les relie ; le dossier contenait les pages CoqHot, TummelstaChili (Cherry Bomb, Hungarian Round) et Wikipédia « Cherry pepper », qui décrivent d'autres variétés, non versées ; sweet-spiralus : aucune fiche publiée « spiralus » (death-spiral, milder-spiral, turuncu-spiral : autres variétés) ; szegedi-paprika : aucune fiche publiée du même nom, page Wikipédia « Paprika » du dossier non versée ; t-rex-olive (Peperhof) contre t-rex publiée (« Le superhot aux multiples couleurs », pages Peperhof, Fatalii, Bohica, Spicy Exchange) : aucune page ne relie les deux noms, « T-Rex Olive » est peut-être une couleur de la série : fiches séparées, **fusion à proposer** ; teja-s17 : aucune fiche publiée « teja » (alias Teja et S17 posés, sans dossier propre) ; sunrise-scorpion contre les scorpions publiées : la page dit « Variante der Trinidad Scorpion -Familie », aucune fiche publiée ne porte ce nom : aucun related ; t-e-trixter-polychrome : related black-scorpion-tongue et golden-nugget (noms écrits par la page)
+- Lignées : aucune. `related` : sweet-neyde-gc (pimenta-da-neyde), t-e-trixter-polychrome (black-scorpion-tongue, golden-nugget), tears-of-fire (jalapeno, nom écrit par la page pour la ressemblance de goût et de force)
+- Séries et gabarits comparés : Chilibaron — sunrise-scorpion (« Schärfegrad: 10 »), taeyang-medium (6), targu-mures (6) sans échelle ; Gorol — sweet-neyde-gc (en-tête 0 – 10 000 SHU et texte « 1-5 tisíc » près du pédoncule, dits), t-e-trixter-polychrome ; Peperhof — t-rex-olive : « Kleur » (« Mosterd, Olijf ») au closing ; Bjarne's — szechuan-girl-f1 (« meget stærke » contre « Mellemstærke »), teapot (deux pages), tears-of-fire (« Styrke 3 ») ; Baumaux — tap-de-corti : l'en-tête générique « PIMENT TRÈS FORT … » contredit la fiche propre à la variété, non retenu ; Graines et Bio — sweet-jemison, tendre-de-chateaurenard : guide de semis gabarit non repris, « Producteur : KOKOPELLI » dit
+- Onglets et en-têtes lus : pages lues en entier (Description, Détails du produit pour Baumaux, « Conseils semis » de Graines et Bio)
+- Particularités : aucune force ni taille dans subtitle et highlights ; `market.proprietary` et `market.breeder` posés pour sweet-neyde-gc (« pochází exkluzivně z naší dílny », Gorol, supplierId gorol) ; `identity.breeder` pour t-e-trixter-polychrome (« Bryan Townsend », cultivateur, non semencier : pas de proprietary) ; `nameOrigin` pour sunrise-scorpion et sweet-cherry ; teapot : forme Yellow et forme Red, la taille de la seule forme Yellow et le SHU de la seule forme Red dits comme tels (le SHU, posé sur la fiche, est dit venir de la seule page Red) ; fournisseurs : toutes les pages de fournisseur du dossier ont été lues, la date du relevé est celle du jour ; le fichier docs/content/window-production-evidence.json et les autres fichiers de preuves n'ont aucune entrée pour ces vingt slugs ; « Einlegen » rendu par mettre en saumure ou mariner, « syltning » par mise en conserve ; aucune unité ajoutée
+- Précocité : un chiffre de jours versé à docs/content/earliness-evidence.json : szegedi-paprika (Sow Diverse « Indicative Days to maturity: 60-90 days », observation V, base non dite) ; `node scripts/build-earliness-scores.mjs` puis `pnpm --filter @capi/refs run build` ont régénéré docs/content/earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json ; la ligne szegedi-paprika (4, Précoce (annoncé), ≈ 75 j) est recopiée au caractère près dans la fiche, avec traits.maturationDays 60 – 90 (from transplant, estimé vendor)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot69/pages ; tmp/lot69/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle ; fautes du lot 68 évitées : aucun related sur un nom approchant, aucune unité ajoutée, aucune forme chargée d'une propriété d'une autre
+- Pages d'une autre plante ou illisibles : CoqHot et TummelstaChili (Cherry Bomb, Hungarian Round), Wikipédia « Cherry pepper » et « Paprika »
+- Notes d'axe : aucune des 20 fiches n'en a
+- Écarts entre les sources.md et les pages relues : szechuan-girl-f1 (« meget stærke » contre « Mellemstærke ») ; syrian-haskorea (« balanced medium » contre « Heat 4 / 5 ») ; tap-de-corti (en-tête générique contre fiche propre) ; sweet-neyde-gc (en-tête « 0 - 10.000 » contre « zcela bez palu »)
+- Forces (toutes `basis` vendor, grade D) : sweet-neyde-gc 1 (0 – 10 000), t-e-trixter-polychrome 2,5 (10 000 – 30 000), t-rex-olive 5 (1 300 000 – 1 700 000), teapot 3 (50 000 – 75 000, forme Red), teja-s17 3,5 (60 000 – 110 000). Sans force : les quinze autres
+- Cas non tranchés : **t-rex-olive / t-rex** — série de couleurs, fusion à proposer · **teapot** — SHU de la forme Red posé sur la fiche · **sweet-neyde-gc** — stable en F7 selon Gorol, stabilité posée stable · **tap-de-corti** — espèce non nommée
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : teapot, sweet-neyde-gc, t-rex-olive, tap-de-corti
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance ; 6 513 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 790 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : docs/content/earliness-evidence.json, earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json (précocité) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 307 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 69 — 2026-11-21 — lot entier, livré (19 fiches)
+
+- **2 FAITS NON SOURCÉS et 5 ERREURS sur 20 fiches et une fiche publiée** (lot 68 : 2 et 0). « Espèce non
+  nommée » alors que la page dit « Nom botanique Capsicum annuum » (sumher-f1, deux champs) ; « vraiment rond »
+  pour « vackert rund » et « poivron » pour « paprika » (sweet-cherry) ; un piquant au conditionnel (« se může
+  objevit ») posé comme certain et tag « fruity » non dit (sweet-neyde-gc) ; « effilés » ajouté ; nombre de
+  phrases d'une page mal compté (teapot). Notes de méthode (« le dossier contenait… ») retirées de deux
+  closings publics ; related jalapeno retiré de tears-of-fire (la page compare, ne relie pas)
+- **Fusion en forme** : t-rex-olive → t-rex (fiche publiée). Peperhof vend T-Rex, Yellow, Chocolate et Olive
+  sur le même tableau (Capsicum chinense, 1 300 000 – 1 700 000) : Olive est une couleur de la série. Forme
+  « T-Rex Olive », plage du vendeur Peperhof, écarts de « Heet » et de hauteur entre ses pages dits au
+  closing ; le highlight de T-Rex qui portait « 1,5 million SHU » est remplacé par la liste des couleurs
+- **teapot** : deux formes (Teapot Yellow, Teapot Red) ; la force (50 000 – 75 000) vient de la seule page Red,
+  dit au why et au caveat, la page Yellow étant rangée aussi sous « Stærke »
+- sweet-neyde-gc : proprietary Gorol (« pochází exkluzivně z naší dílny »), stable F7 ; selectedAt recopié pour
+  szegedi-paprika (Kalocsa et Szeged) ; tap-de-corti : en-tête gabarit Baumaux écarté, son « 2 200 000 SHU »
+  dit borne d'échelle
+- Précocité : observation Sow Diverse (60-90 j) pour szegedi-paprika, référentiel régénéré dans l'ordre
+- Écartées : aucune
+- Rédacteur : aucune commande interdite ; il signale un `node -e "0"` inerte oublié dans son rapport du lot 68
+- chez-moi « Lyon » : 45 s
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 788 pages), E2E 122 / 122
+- Progression : 1 306 fiches publiées (19 de plus)
+- Arrêt : non ; le lot 69 est complet
