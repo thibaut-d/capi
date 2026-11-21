@@ -1,0 +1,182 @@
+{
+  "id": "aji-rocoto-pi-355812",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Rocoto (PI 355812)",
+    "en": "Aji Rocoto (PI 355812)"
+  },
+  "subtitle": {
+    "fr": "Un rocoto d'Équateur aux fruits massifs, en quantité énorme"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un pubescens d'Équateur qui noue ses fruits en quantité énorme, d'où des récoltes extrêmes (Gorol : « Plody nasazuje v obrovském množství », « extrémními úrodami »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Gorol (« 50.000 - 100.000 », « okolo 50-100 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson haut et densément ramifié (Gorol : « Vysoký a hustě větvený keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge, souvent seulement en partie, avec des zones qui restent vert foncé (Gorol : « zrají do červené barvy », « často dozrávají částečně », « zůstávají tmavě zelené »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 13 cm de long sur 2 à 3 cm de large (Gorol : « okolo 10-13 cm dlouhé a 2-3 cm široké »)"
+      },
+      "range": [
+        10,
+        13
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, robustes et très massifs (Gorol : « Podlouhlé, robustní a velmi masivní »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût dense et fruité, avec un arôme exotique très épicé (Gorol : « hutnou ovocnou chuť », « exotickým, velmi kořeněným aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Équateur (Gorol : « Kultivar pochází z Ekvádoru »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend la plante sous « Aji Rocoto (PI 355812) » et aussi en « ISO », avec le même texte ; sa page, seule lue, ne donne ni jours à maturité ni obtenteur, et ne dit pas ce que désigne « PI 355812 ». Son en-tête écrit « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-rocoto-355812",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Rocoto (PI 355812) (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-rocoto-355812",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Aji Rocoto (PI 355812) - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-rocoto-355812-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

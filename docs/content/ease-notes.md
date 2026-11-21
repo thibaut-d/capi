@@ -58,7 +58,7 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-11-21 — ne pas éditer.
 | aji-mochero | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | aji-norteno | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
 | aji-pineapple | E | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~) |
-| aji-rico-f1 | C | 4 | Facile | 4 — Facile · espèce baccatum (4) · témoignages indépendants favorables (All-America Selections (jury d'essais indépendants)) +1 | un seul témoignage indépendant (All-America Selections (jury d'essais indépendants)) |
+| aji-rico-f1 | D | 4 ~ | Facile ~ | 4~ — Facile · espèce baccatum (4) | note d'espèce (~), « facile » annoncé par le vendeur |
 | aleppo-halaby | D | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~), « facile » annoncé par le vendeur |
 | anaheim | C | 3 | Demande de l'attention | 3 — Demande de l'attention · espèce annuum (4) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : Lauser (flop) : total anfällig für Blütenendfäule |
 | apache-f1 | B | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages partagés (±0) | avis partagés (1 pour, 1 contre) ; ce qui peut mal tourner : BeefTikkaMasala (flop) : zu unpraktisch (épépinage) |

@@ -1,0 +1,117 @@
+{
+  "id": "aji-strawberry-drop",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Strawberry Drop",
+    "en": "Aji Strawberry Drop"
+  },
+  "subtitle": {
+    "fr": "Une variante rouge de l'Aji Lemon Drop, au goût fruité et à la pointe de fraise"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un goût fruité agréable avec une subtile pointe de fraise, à parois épaisses et croquantes (Red Dragon Seeds : « a subtle hint of strawberry », « thick walls and crunchy texture »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Red Dragon Seeds : « color Red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 4 cm de long (Red Dragon Seeds : « typically reach a length of 3-4 cm »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité agréable, avec une subtile pointe de fraise (Red Dragon Seeds : « pleasant fruity taste complemented by a subtle hint of strawberry »)"
+      },
+      "tags": [
+        "fruity",
+        "berry"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Un piment à employer comme assaisonnement (Red Dragon Seeds : « suitable for use as a seasoning »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variante distincte de l'Aji Lemon Drop (Red Dragon Seeds : « a distinct variant of the Aji Lemon Drop pepper ») ; lieu et obtenteur non dits"
+    }
+  },
+  "lineage": {
+    "family": "lemon-drop-aji-limon",
+    "role": "variant",
+    "differs": {
+      "fr": "Rouge et à la subtile pointe de fraise (Red Dragon Seeds : « color Red », « a subtle hint of strawberry ») ; la page dit « a distinct variant of the Aji Lemon Drop pepper » sans dire en quoi"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds est la seule qui décrit la plante : elle la range dans les « Baccatum Chilli Seeds » et les « Medium Hot Chilli Seeds » sans chiffre de SHU, et la dit vendue aussi dans un lot « Aji Triple pack » avec l'Aji Lemon et l'Aji Pineapple. Elle ne donne ni hauteur ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-strawberry-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Strawberry Drop Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-strawberry-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "lineage",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

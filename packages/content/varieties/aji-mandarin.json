@@ -1,0 +1,116 @@
+{
+  "id": "aji-mandarin",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Mandarin",
+    "en": "Aji Mandarin"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits orange vif, au goût frais d'agrumes"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Des fruits d'un orange vif de mandarine, au goût frais d'agrumes et à la force modérée (Bjarne's : « klare, mandarinfavnede frugter », « friske citrusagtige smag », « moderat styrke »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis orange intense (Bjarne's : « modner fra grøn til intens orange », « Klar orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés à légèrement coniques, de taille moyenne (Bjarne's : « aflange til let kegleformede », « Mellemstor, aflang »)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme nettement fruité, goût frais d'agrumes (Bjarne's : « udpræget frugtig aroma », « friske citrusagtige smag »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Force moyenne, agréable (Bjarne's : « Styrke: Medium », « behagelig, moderat styrke »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En salsa, en sauces, dans des plats asiatiques, frais ou séché, là où le goût doit peser plus que la force (Bjarne's : « salsa, saucer, asiatiske retter », « Frisk, salsa, sauce, tørring »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's, seule page lue)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante ; elle ne donne ni chiffre de SHU, ni hauteur, ni jours à maturité. Aucune page ne la relie à l'Aji Tangerine."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-mandarin-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Mandarin - C. Baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-mandarin-c-baccatum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

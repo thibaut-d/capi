@@ -1,0 +1,170 @@
+{
+  "id": "aji-panameno",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Panameño",
+    "en": "Aji Panameño"
+  },
+  "subtitle": {
+    "fr": "Un chinense de type habanero, dont la forme brune (Negro) chez Gorol est très foncée, sucrée et fruitée"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un type habanero découvert par Rich Blood à San José, au Costa Rica, dont Gorol cultive la forme brune de façon stable (Gorol : « Odrůdu objevil Rich Blood na Kostarice », « ve všech ohledech je stabilní »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 200 000 SHU annoncés par Gorol (« 100.000 - 200.000 », « okolo 150-200 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 100 000 – 200 000 et le texte 150 000 – 200 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšku okolo 1,2-2 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 1,5 metru či více » ; 150 cm ou plus (« či více », Gorol), sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson très massif, qui nouaisonne le plus souvent en grappes de 2 à 3 fruits (Gorol : « Velmi mohutný keř », « v trsech po 2–3 »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Forme brune (Negro) chez Gorol : vert, puis brun très foncé (Gorol : « Zrají ze zelené do velmi tmavého odstínu hnědé barvy », « čokoládová »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes et massifs, à la surface lisse à cireuse et luisante (Gorol : « Robustní, mohutné s hladkým až voskově lesklým povrchem »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très agréable, fruité et sucré, dans le groupe des habaneros pour la taille, le goût et le piquant (Gorol : « velmi příjemnou a ovocnou sladkou chuť », « skupiny \"Habanero\" »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Costa Rica, ville de San José, où Rich Blood a découvert la variété ; Rich Blood a collecté des fruits rouges, et Gorol en a tiré aussi des plants bruns (Gorol : « Odrůdu objevil Rich Blood na Kostarice, konkrétně ve městě San José », « Ačkoliv původně sebral červené plody, oba dva jsme ze semen vypěstovali také rostliny hnědé »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Aji Panameño Negro",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la forme brune sous « Aji Panameño Negro » : stable selon Gorol pour le phénotype brun (« Tento fenotyp pěstujeme opakovaně a ve všech ohledech je stabilní »), et se demande si l'on ne cultive pas dans la région deux variétés très proches, l'une rouge, l'autre brune. Sa page, seule lue, ne donne ni jours à maturité ni obtenteur ; elle dit le rendement très riche (« velmi bohatým výnosem »)."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-panameno-negro",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            100000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Panameño Negro (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-panameno-negro",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

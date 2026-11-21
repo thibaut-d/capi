@@ -1,0 +1,176 @@
+{
+  "id": "aji-lucento",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Lucento",
+    "en": "Aji Lucento"
+  },
+  "subtitle": {
+    "fr": "Un pubescens équatorien utilisé pour la salsa traditionnelle"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un pubescens d'Équateur, employé pour la salsa traditionnelle (Gorol : « Capsicum pubescens », « Kultivar pochází z Ekvádoru, kde se používá k přípravě tradiční salsy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Gorol (« 30.000 - 50.000 », « okolo 30-50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny okolo 1,5-2 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson haut et très étalé (Gorol : « Vysoký a velmi rozložitý keř »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge (Gorol : « Zprvu jsou zelené, následně zrají do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 à 11 cm de long sur 2 à 2,5 cm de diamètre (Gorol : « okolo 8-11 cm », « kolem 2-2,5 cm »)"
+      },
+      "range": [
+        8,
+        11
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et étroits, le plus souvent coudés au tiers de leur longueur (Gorol : « Podlouhlé, úzké », « kolenovitě zalomené »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût riche, sucré et fruité, avec un arôme exotique très épicé (Gorol : « bohatou sladkou ovocnou chuť », « silně kořeněné exotické aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Équateur, où elle sert à préparer la salsa traditionnelle (Gorol : « Kultivar pochází z Ekvádoru »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol, seule page lue, dit la plante nouant ses fruits un à un mais en grand nombre, d'où des rendements élevés (« vysokými výnosy »). Elle ne donne ni jours à maturité ni obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-lucento",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Lucento (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-lucento",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

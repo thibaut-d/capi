@@ -4071,3 +4071,47 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 584 pages), E2E 122 / 122
 - Progression : 710 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 35 est complet
+
+## Lot 36 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17) : aji-huanuco, aji-limonero, aji-lucento, aji-mandarin, aji-mojo, aji-monika, aji-orange, aji-pacay, aji-panameno, aji-red, aji-rico-f1, aji-rocoto-pi-355812, aji-strawberry-drop, aji-tangerine, aji-verdion, aji-white-wax, albaregia
+- **Écartées (3)** : **aji-fee** (la page de Bjarne's « Aji Fee - C. baccatum » n'a aucune description : titre seul, aucun chiffre) · **aji-red-big-brasil** et **aji-red-hot-pyosil** (seules pages : Pepperworld, 403 Cloudflare ; aucune autre page ; écartées comme super-chilli)
+- Doublons vérifiés, aucune fusion : aji-limonero (« Aji Limonero Blanco », baccatum blanc du Pérou de Gorol) distinct d'aji-limo (chinense) et de lemon-drop-aji-limon (jaune) ; aji-tangerine (baccatum de Susan Garza, CoqHot) distinct de tangerine-dream (annuum) ; aji-white-wax (baccatum crème, Bjarne's) distinct d'hungarian-hot-wax ; aji-rocoto-pi-355812 : aucune autre fiche ne porte ce numéro ; aucune page du relevé au nom exact d'une de ces fiches n'est rangée sous une autre lignée (recherche dans seed-catalogues-lineages.json). **À regarder** : aji-strawberry-drop (rouge, fruits de 3 – 4 cm, « Strawberry Drop ») et inca-red-drop (petit baccatum rouge en goutte) pourraient être la même plante, aucune page ne les relie ; aji-mandarin (Bjarne's) et aji-tangerine (CoqHot) idem, aucune page ne les relie ; aji-red et aji-orange : noms génériques, chaque page décrit une plante de son nom exact
+- Lignées posées (2 variantes) : **aji-pacay** → aji-amarillo (Red Dragon Seeds : « a very variant of the Aji Amarillo which produces some of the largest pods », plante de plus de 3 – 4 m qui fait d'abord une longue tige ; « very variant » est une faute de la page, lue « variant ») ; **aji-strawberry-drop** → lemon-drop-aji-limon (Red Dragon Seeds : « a distinct variant of the Aji Lemon Drop pepper », la page écrit « Aji Lemon Drop », alias de la fiche publiée). Rôle `parent` ajouté à aji-amarillo et à lemon-drop-aji-limon. `related` : aji-monika (aji-omnicolor et aji-white-fantasy, parents que CoqHot nomme), aji-verdion (aji-verde, que Gorol nomme) ; aucun autre
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot36/pages ; un script (tmp/lot36/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « je stabilní » de Gorol (citation complétée), « frisk forbrug » de Bjarne's, les titres de pages de vrac de Fatalii sortis des guillemets) ; mots non écrits par les pages évités (« accession », « banque de gènes », « acidulé », « de long ») ; aucun découvreur pris pour obtenteur (aji-panameno : Rich Blood découvreur, pas de champ obtenteur ; aji-monika et aji-tangerine : « sélectionneuse » dit par CoqHot) ; aucun pays d'atelier pour Gorol ; « over » et « či více » jamais pris pour bornes hautes (aji-orange 200 cm, aji-pacay 300 cm et 12,7 cm, aji-panameno largeur 150 cm). Boilerplate écarté : « Besondere Ansprüche » / « unkompliziert » / « ertragreich » (Chilibaron), « Såvejledning » et « Vækstforhold » (Bjarne's), « Kort om sorten : Dyrkning » (Bjarne's, aji-mandarin), calendrier de culture de CoqHot, « Each pack contains » de Fatalii Seeds
+- Pages d'une autre plante ou illisibles : le sachet en vrac de Fatalii « Aji Mojo – Bulk Seeds » et « Aji Rico – Bulk Seeds » renvoient à la page d'accueil du site ; leurs vraies pages (https://fataliiseeds.net/product/aji-mojo/ et /aji-rico/) ont été lues, l'URL de marché de Fatalii corrigée pour ces deux fiches (rang de ventes 31 de aji-mojo recopié du brouillon) ; la fiche de All-America Selections pour aji-rico-f1 reste illisible (502 de pare-feu, Chrome compris), donc **le caractère hybride F1 n'est pas repris** et la fiche s'appelle « Aji Rico » (id aji-rico-f1)
+- Pages non lues : Pepperworld (aji-red-big-brasil, aji-red-hot-pyosil : 403), AAS et Reddit (aji-rico-f1), page YouTube d'aji-tangerine (seul le titre lisible : « What's That Pepper Ep26 - Aji Tangerine by Susan Garza »)
+- Notes d'axe : seule aji-rico-f1 en a (goût 3 B sur l'avis d'AAS et un avis Reddit, précocité 4 A « ≈ 73 j plantation → mûr », facilité 4 C, petit pot 2~ D et taillé court 2~ D sur « fruits medium » alors que Fatalii écrit « Fruit Size Large » : signalé, non modifié) ; les observations d'AAS et de Reddit sont celles du sources.md, non relues ici (AAS illisible)
+- Écarts entre les sources.md et les pages relues : aji-calabaza n'est pas de ce lot ; aji-tangerine (le sources.md dit SHU non chiffré : CoqHot écrit « 20 000 à 50 000 SHU ») ; aji-verdion (le sources.md dit F3 et 10 000 – 15 000 SHU : la page lue dit F4, 10 000 – 30 000 à l'en-tête et 10 – 15 000 au texte) ; aji-limonero (30 000 – 50 000 à l'en-tête, 30 – 40 000 au texte) ; aji-panameno (100 000 – 200 000 à l'en-tête, 150 – 200 000 au texte, le sources.md disait 150 – 200 000) ; aji-rocoto-pi-355812 (50 000 – 100 000 aux deux endroits ; le sources.md parle d'« accession USDA » que Gorol n'écrit pas)
+- Forces (toutes `basis` vendor, grade D) : aji-huanuco 2,5 (15 000 – 30 000), aji-limonero 3, aji-lucento 3, aji-monika 2,5, aji-panameno 4 (100 000 – 200 000), aji-red 3, aji-rocoto-pi-355812 3, aji-tangerine 2,5, aji-verdion 2,5, aji-white-wax 2, albaregia 1,5. Sans force (aucun SHU chiffré) : aji-mandarin, aji-mojo, aji-orange, aji-pacay, aji-rico-f1 (Fatalii « Heat 3 / 5 »), aji-strawberry-drop
+- Fiches pauvres : aji-mandarin, aji-orange, aji-pacay, aji-strawberry-drop (une page sans chiffre), aji-red (une page), aji-mojo, aji-rico-f1 (une page Fatalii sans SHU), aji-huanuco, albaregia (une page Chilibaron)
+- Cas non tranchés : **aji-red — `chili.species` « other »** (South Devon écrit seulement « Peruvian variety », aucune page ne dit l'espèce) · aji-orange et aji-pacay — baccatum d'après la seule catégorie « Baccatum Chilli Seeds » de Red Dragon · aji-strawberry-drop — baccatum d'après la catégorie de Red Dragon · aji-panameno — fiche bâtie sur la seule page « Aji Panameño Negro » (forme brune), stabilité `stable` d'après Gorol (« ve všech ohledech je stabilní »), hypothèse de deux populations rouge et brune · aji-verdion — `selection` génération F4, la page porte l'URL « aji-verdion-f3 » ; la queue de scorpion presque perdue · aji-rico-f1 — F1 et AAS non lus · aji-limonero — « Blanco » du titre non gardé dans le nom
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : aji-pacay et aji-strawberry-drop (lignées), aji-red (espèce), aji-rico-f1 (notes d'axe et F1), aji-panameno (stabilité et forme), aji-tangerine (YouTube), aji-mojo (URL corrigée)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 751 sourcées, 1 582 estimées ; 3 620 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 618 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : **un heredoc vide lancé par erreur dans Bash** (`cat > fichier <<EOF` suivi de `EOF`, sans contenu, fichier supprimé aussitôt) ; deux commandes inertes `cat > /dev/null </dev/null` ; aucun `node -e`, aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot36/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot36/merge.mjs et post.mjs
+- Progression : 727 fiches publiées (710 + 17), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 36 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **8 FAITS NON SOURCÉS et 4 ERREURS sur 17 fiches** (lot 35 : 9 et 5). Fautes surtout de ton :
+  un « can grow over » écrit comme un fait (« plante géante », « qui dépasse trois mètres »), un
+  passif rendu actif (« qui a fixé »), « clair » pour « klar » (vif), « chair » pour « konsistens »,
+  « américaine » pour « aux États-Unis »
+- **Gabarits Chilibaron** : les lignes « Geschichte » (« traditionnelle ») et « wachsen buschig » se
+  répètent d'une page à l'autre ; retirées d'aji-huanuco et d'albaregia
+- **aji-rico-f1** : hybride F1 posé d'après la page All-America Selections lue le 2026-09-19 (illisible
+  aujourd'hui) ; l'avis AAS ne dit ni bon goût ni facilité : goût B → C (un seul avis Reddit), facilité
+  sur le signal vendeur de Fatalii (« Challenge: 1 ») ; fruits « medium » gardés (8 – 10 cm ; « Large »
+  est l'en-tête de gabarit)
+- Lignées : aji-pacay → aji-amarillo, aji-strawberry-drop → lemon-drop-aji-limon, aji-verdion →
+  aji-verde (« Tvar, velikost a pal odlišná od původní Aji Verde »)
+- aji-panameno : fiche bâtie sur la forme brune « Negro » de Gorol, dit ; Rich Blood avait collecté
+  des fruits rouges
+- Écartées : aji-fee (titre seul), aji-red-big-brasil et aji-red-hot-pyosil (seule page Pepperworld,
+  403)
+- Contrôleurs : encore un heredoc Python vide lancé puis arrêté ; aucune trace dans les fiches
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 618 pages), E2E 122 / 122
+- Progression : 727 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 36 est complet

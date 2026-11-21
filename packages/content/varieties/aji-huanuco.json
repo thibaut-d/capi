@@ -1,0 +1,157 @@
+{
+  "id": "aji-huanuco",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Huánuco",
+    "en": "Aji Huánuco"
+  },
+  "subtitle": {
+    "fr": "Un ají péruvien de la région de Huánuco"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Du Pérou, région de Huánuco (Chilibaron : « Herkunft: Peru (Region Huánuco) »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU annoncés par Chilibaron (« ca. 15’000–30’000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittelscharf » et « Schärfegrad (1–10+++): 5 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 80–120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis orange, puis rouge vif (Chilibaron : « von hellgrün über orange nach kräftig rot »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses allongées et lisses (Chilibaron : « länglich, glatt »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme fruité et épicé (Chilibaron : « fruchtig-würziges Aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais pour salsas, pâtes et ragoûts ; séché ou fermenté (Chilibaron : « frisch für Salsas, Pasten, Eintöpfe », « zum Trocknen oder Fermentieren »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "cooked",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou, région de Huánuco (Chilibaron : « Herkunft: Peru (Region Huánuco) »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante ; elle ne donne ni jours à maturité ni nom d'obtenteur. Elle dit l'ají partie intégrante de la cuisine péruvienne (« fester Bestandteil peruanischer Küche »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-huanuco-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Huánuco Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-huanuco-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

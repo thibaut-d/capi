@@ -1,0 +1,110 @@
+{
+  "id": "aji-orange",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Orange",
+    "en": "Aji Orange"
+  },
+  "subtitle": {
+    "fr": "Un ají très productif à gousses orange foncé, qui peut dépasser deux mètres"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un ají qui donne un énorme nombre de gousses orange foncé et supporte mieux le froid, mais pas le gel (Red Dragon Seeds : « a huge number of deep orange pods », « will not tolerate frost »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        200,
+        200
+      ],
+      "note": {
+        "fr": "Red Dragon Seeds : « over 2 meters » ; « over » n'est pas une borne haute"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « can grow over 2 meters tall if allowed » ; lu comme 200 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange foncé (Red Dragon Seeds : « deep orange pods », « Orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Le goût sucré et fruité habituel des baccatum (Red Dragon Seeds : « the normal sweet and fruity Baccatum type flavour »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une bonne force (Red Dragon Seeds : « a nice heat level »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds est la seule qui décrit la plante, la range dans les « Baccatum Chilli Seeds » et les « Medium Hot Chilli Seeds » sans chiffre de SHU. Elle dit la plante à tuteurer solidement (« needs good staking ») et plus à l'aise en climat froid que d'autres, sans supporter le gel. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-orange-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Orange Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-orange-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "aji-verdion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Verdion",
+    "en": "Aji Verdion"
+  },
+  "subtitle": {
+    "fr": "Un phénotype d'Aji Verde repéré chez Gorol en 2019, très sucré et peu piquant"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Né d'un Aji Verde au phénotype différent, repéré chez Gorol en 2019 ; le nom mêle Aji Verde et scorpion (Gorol : « Aji Verde s odlišným fenotypem », « Aji Ver de + Scorp ion »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Verdion F4"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU annoncés par Gorol (« 10.000 - 30.000 », « okolo 10-15 tisíc SHU, někdy ještě méně »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 10 000 – 30 000 et le texte « jen okolo 10-15 tisíc SHU, někdy ještě méně » ; Gorol dit l'Aji Verde d'origine sans piquant (« zcela bez palu »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,2-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průběru koruny okolo 0,7-1 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson relativement haut (Gorol : « Relativně vysoký keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis orange, puis rouge (Gorol : « Zprvu jsou zelené, následně zrají přes oranžovou do červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 8 cm de long sur 2 à 3,5 cm de large (Gorol : « okolo 5-8 cm na délku a 2-3,5 cm na šířku »)"
+      },
+      "range": [
+        5,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, plutôt allongés, tordus, souvent à nettes côtes longitudinales, sur une très long pédoncule qui peut mesurer jusqu'au double du fruit (Gorol : « Robustní, spíše podlouhlé, pokroucené », « výrazným podélným žebrováním », « dvojnásobek samotného plodu »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très sucré et fruité, avec un arôme exotique d'agrumes (Gorol : « velmi sladkou a ovocnou chutí », « citrusové exotické aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Atelier de Gorol : en 2019, une plante d'Aji Verde au phénotype différent, aux fruits à queue en pointe et à environ 10 000 SHU ; la queue de scorpion s'est presque perdue avec le temps (Gorol : « Kultivar pochází z naší dílny », « do roku 2019 », « se časem, bohužel, téměř zcela vytratil »)"
+    },
+    "breeder": {
+      "fr": "Gorol Chilli"
+    },
+    "breederYear": 2019
+  },
+  "closing": {
+    "fr": "Gorol dit avoir relativement fixé la forme, la taille et le piquant, différents de l'Aji Verde d'origine, mais prévient que l'on achète des graines de génération F4, dont les plants peuvent encore différer de la photo (« kupujete osivo generace F4 »). Les fruits viennent un à un, en grand nombre, d'où une récolte élevée. Sa page, seule lue, ne donne pas de jours à maturité. L'URL de Gorol dit « f3 », le titre et le texte F4."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-verdion-f3",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F4"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Verdion F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-verdion-f3",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ],
+  "lineage": {
+    "family": "aji-verde",
+    "role": "variant",
+    "differs": {
+      "fr": "Forme, taille et piquant différents de l'Aji Verde d'origine (Gorol : « Tvar, velikost a pal odlišná od původní Aji Verde »), qui est sans piquant"
+    }
+  }
+}

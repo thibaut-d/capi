@@ -1,0 +1,163 @@
+{
+  "id": "albaregia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Albaregia",
+    "en": "Albaregia"
+  },
+  "subtitle": {
+    "fr": "Un piment hongrois à gros fruits pointus, pour farcir et griller"
+  },
+  "highlights": [
+    {
+      "icon": "kitchen",
+      "text": {
+        "fr": "Variété hongroise, à la fois piment et paprika, aux grands fruits pointus pour farcir, griller ou réduire en poudre (Chilibaron : « Chili- und Paprika », « gross, länglich, spitz zulaufend », « frisch, gefüllt, gegrillt, für Pulver »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 5 000 SHU annoncés par Chilibaron (« ca. 2’000–5’000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Mild bis mittlere Schaerfe » et « Schaerfegrad (1–10+++): 3 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis jaunâtre, puis rouge vif (Chilibaron : « von grün über gelblich nach kräftig rot »)"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Grands, allongés, terminés en pointe (Chilibaron : « gross, länglich, spitz zulaufend »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Saveur aromatique et sucrée (Chilibaron : « aromatisch-süssen Geschmack »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Force douce à moyenne (Chilibaron : « Mild bis mittlere Schaerfe »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, farci, grillé, en poudre de paprika, mariné ou en sauces (Chilibaron : « frisch, gefüllt, gegrillt, für Pulver, zum Einlegen oder in Saucen »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "powder",
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie (Chilibaron : « Herkunft: Ungarn », « gezüchtet für aromatische, grosse Früchte mit leichter Schaerfe »)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron, seule page lue, appelle Albaregia une variété de « Chili- und Paprika » ; elle ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/albaregia-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            2000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Albaregia Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/albaregia-chilisamen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

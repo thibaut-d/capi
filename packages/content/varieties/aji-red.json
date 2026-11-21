@@ -1,0 +1,146 @@
+{
+  "id": "aji-red",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Red",
+    "en": "Aji Red"
+  },
+  "subtitle": {
+    "fr": "Un ají péruvien retombant, productif et facile, aux fruits rouge translucide"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une variété péruvienne très productive et facile à cultiver, à la plante grande et retombante (South Devon Chilli Farm : « heavy cropping and easy-to-grow Peruvian variety », « large, drooping plant »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 70 000 SHU annoncés par South Devon Chilli Farm (« 40,000 - 70,000 Scoville Heat Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; South Devon Chilli Farm classe aussi la plante « Hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plante grande et retombante, qui convient à une suspension et à la culture en extérieur (South Devon Chilli Farm : « large, drooping plant », « good choice for a hanging basket and for growing outdoors »)"
+      },
+      "tag": "trailing"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert jaunâtre translucide, puis rouge vif translucide (South Devon Chilli Farm : « translucent yellowy green to a translucent bright red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 à 8 cm de long (South Devon Chilli Farm : « fruits 6-8cm long »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Le fruit frais a une saveur d'agrumes bien nette (South Devon Chilli Farm : « distinctive citrus flavour »)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (South Devon Chilli Farm : « Peruvian variety ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm, seule page lue, ne nomme pas l'espèce ; elle vend aussi les fruits séchés (« available dried all year »). Deux avis de clients figurent sur la page, sans description de la plante. Aucun jour à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/aji-red",
+        "seen": "2026-11-21",
+        "bestsellerRank": 43
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        40000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            40000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Red Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/aji-red",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "aji-white-wax",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji White Wax",
+    "en": "Aji White Wax"
+  },
+  "subtitle": {
+    "fr": "Un baccatum rare aux fruits blanc crème à jaune pâle, comme de petits fruits de cire"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une chili rare aux fruits blanc crème à jaune pâle, lisses, qui ressemblent à de petits fruits de cire (Bjarne's : « sjælden og unik chilipeber », « Cremehvide til bleggule », « små voksfrugter »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU annoncés par Bjarne's (« 5.000-15.000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « mild til medium varme »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blanc crème à jaune pâle (Bjarne's : « Cremehvide til bleggule »)"
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et lisses (Bjarne's : « aflange, glatte chilipebre »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement sucré et frais ; texture juteuse et croquante (Bjarne's : « Frugtagtig, let sød og frisk », « saftig, sprød konsistens »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Chaleur douce à moyenne (Bjarne's : « mild til medium varme »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en salades, salsa, pickles, sauces et plats mijotés (Bjarne's : « frisk forbrug, i salater, salsa, pickles, saucer og gryderetter »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Bjarne's, seule page lue)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante ; elle ne donne ni hauteur, ni jours à maturité, ni origine."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/aji-white-wax-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji White Wax - C.Baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/aji-white-wax-c-baccatum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
