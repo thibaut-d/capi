@@ -1,0 +1,146 @@
+{
+  "id": "pimenta-de-cheiro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta de Cheiro Roja",
+    "en": "Pimenta de Cheiro Roja"
+  },
+  "subtitle": {
+    "fr": "Une variété régionale traditionnelle du Brésil, surtout d'Amazonie, à l'arôme tropical et fruité, que Gorol dit employé pour assaisonner"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle du Brésil, notamment des régions d'Amazonie (États du Pará et d'Amazonas), à l'arôme extrêmement intense et riche, tropical et fruité, qui rappelle la goyave ou la mangue et domine tout le piment ; Gorol dit qu'au Brésil on l'emploie pour assaisonner les plats, à cause de son odeur unique plutôt que pour la chaleur (Gorol : « tradiční krajová odrůda pocházející z Brazílie », « mimořádně intenzivní a bohaté, tropické a ovocné aroma », « připomínající guavu nebo mango », « nikoli primárně pro dosažení palu »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pimenta de Cheiro"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU à l'en-tête de Gorol (« 0 - 10.000 ») ; le texte dit 500 à 10 000, souvent plutôt vers la borne basse (« 500 – 10 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 70–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge vif (Gorol : « Zrají ze zelené barvy do jasně červené »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits d'une forme irrégulière, souvent un peu ridés, soit ovales, ronds ou légèrement allongés selon la lignée régionale, à la paroi mince (Gorol : « nepravidelného tvaru », « často mírně zvrásněné », « tenkou stěnu »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme extrêmement intense et riche, tropical et fruité, qui rappelle la goyave ou la mangue et domine tout le piment (Gorol : « tropické a ovocné aroma », « připomínající guavu nebo mango »)"
+      },
+      "tags": [
+        "tropical",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil, surtout les régions d'Amazonie, États du Pará et d'Amazonas (Gorol : « zejména z oblastí Amazonie (státy Pará a Amazonas) ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « DRUH: Capsicum chinense » et dit la plante très productive et bien ramifiée, qui peut porter des fruits de longs mois dans la chaleur (« velmi produktivní »). Son titre dit « Pimenta de Cheiro Roja »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pimenta-de-cheiro-red",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta de Cheiro Roja (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pimenta-de-cheiro-red",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

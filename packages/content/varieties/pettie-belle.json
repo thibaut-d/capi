@@ -1,0 +1,144 @@
+{
+  "id": "pettie-belle",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pettie Belle",
+    "en": "Pettie Belle"
+  },
+  "subtitle": {
+    "fr": "Un habanero ghanéen sélectionné dans la lignée locale kpakpo shito, aux petits fruits en bloc, utilisés jeunes et verts"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un habanero ghanéen sélectionné dans la lignée locale appelée kpakpo shito, aux petits fruits en bloc, traditionnellement utilisés jeunes et verts, qui mûrissent au rouge s'ils restent sur la plante (Sea Spring Seeds : « selection from the landrace called kpakpo shito », « small, blocky fruit », « Traditionally used young and green », « ripen to red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "cheeky"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "Environ 38 000 SHU chez Sea Spring Seeds (« approx. 38,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants moyennement hauts, dressés, qui se cultivent en pleine terre ou en pots de 1 à 5 litres et ont besoin d'un soutien pour rester droits (Sea Spring Seeds : « medium tall, upright plants », « 1 to 5 litre pots », « support to stay upright »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts quand ils sont utilisés jeunes, rouges à maturité sur la plante (Sea Spring Seeds : « used young and green », « ripen to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2,5 cm de diamètre (Sea Spring Seeds : « about 2.5cm in diameter »)"
+      },
+      "range": [
+        2.5,
+        2.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en bloc (Sea Spring Seeds : « blocky fruit »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Ghana : sélection de la lignée locale kpakpo shito (Sea Spring Seeds : « Ghanaian habanero », « selection from the landrace called kpakpo shito ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsicum chinense », range la page sous « habaneros » avec les étiquettes « bell pepper », « Ghanian », « hot » et « kpakpo shito », et dit vendre deux autres versions du kpakpo shito, Cheeky et Raindrop (« two other versions of kpakpo shito – Cheeky and Raindrop »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/pettie-belle-habanero-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 43
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        38000,
+        38000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            38000,
+            38000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pettie Belle habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/pettie-belle-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

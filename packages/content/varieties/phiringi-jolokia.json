@@ -1,0 +1,110 @@
+{
+  "id": "phiringi-jolokia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Phiringi Jolokia",
+    "en": "Phiringi Jolokia"
+  },
+  "subtitle": {
+    "fr": "Un piment des montagnes d'Assam, en Inde, à la forme de fruit atypique, dont le nom Phiringi veut dire étranger"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment venu des régions montagneuses d'Assam, en Inde, dont la forme de fruit est atypique pour les variétés indiennes, d'où son nom de « Phiringi », qui signifie étranger ; Bjarne's le dit un délicieux fruit (Bjarne's : « stammer fra bjergegnene i Assam, Indien », « atypisk for de indiske sorter », « Det er en lækker frugt »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "75 000 – 100 000 SHU chez Bjarne's (« 75-100.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Une forme de fruit atypique pour les variétés indiennes (Bjarne's : « Formen på frugten er atypisk for de indiske sorter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "« Phiringi » veut dire étranger, nom donné parce que la forme du fruit est atypique pour les variétés indiennes (Bjarne's : « som betyder 'fremmed' »)"
+    },
+    "origin": {
+      "fr": "Les montagnes d'Assam, en Inde (Bjarne's : « stammer fra bjergegnene i Assam, Indien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « Capsicum annuum » au titre de la page et à sa catégorie, et range la page sous « Chilifrø - Stærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/phiringi-jolokia-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        75000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            75000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Phiringi Jolokia - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/phiringi-jolokia-chilli",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

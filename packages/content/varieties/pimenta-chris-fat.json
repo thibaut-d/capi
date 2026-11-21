@@ -1,0 +1,166 @@
+{
+  "id": "pimenta-chris-fat",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta Chris Fat",
+    "en": "Pimenta Chris Fat"
+  },
+  "subtitle": {
+    "fr": "Un chinense brésilien aux fruits à chair épaisse, d'un arôme intensément fruité, du vert clair au rouge vif"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment brésilien de l'espèce Capsicum chinense, aux fruits épais et charnus, à l'arôme intensément fruité, dont les gousses mûrissent du vert clair à un rouge vif et ont une surface irrégulière, un peu ridée (Chilibaron : « beeindruckende brasilianische Chili », « dickwandigen, fleischigen Früchte », « intensiv fruchtige Aroma », « unregelmässige, leicht runzelige Oberfläche »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "250 000 – 350 000 SHU environ chez Chilibaron (« ca. 250’000–350’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 9 » est dit sans unité de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un rouge vif (Chilibaron : « von hellgrün zu kräftig rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron : « 4–6 cm lang, dickwandig, unregelmässig »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits irréguliers, à la surface légèrement ridée (Chilibaron : « unregelmässige, leicht runzelige Oberfläche »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intensément fruité, avec une chaleur intense et durable (Chilibaron : « intensiv fruchtige Aroma », « intensiven, lang anhaltenden Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit excellente pour les sauces piquantes, les pâtes de piment et les marinades (« Hot Sauces, Pasten und Marinaden »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Chilibaron : « Herkunft: Brasilien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit que le nom rappelle les sélections Pimenta de Christopher Phillips (« erinnert an »), et qu'il vient « wahrscheinlich » (probablement) d'une lignée brésilienne indépendante — sans réserve dans sa description courte (« stammt jedoch aus einer unabhängigen Linie ») ; il ne nomme aucun obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pimenta-chris-fat-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        250000,
+        350000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            250000,
+            350000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Chris Fat Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/pimenta-chris-fat-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

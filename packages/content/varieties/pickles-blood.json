@@ -1,0 +1,147 @@
+{
+  "id": "pickles-blood",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pickle's Blood",
+    "en": "Pickle's Blood"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental d'Eric Knight au feuillage panaché, aux fruits coniques violet foncé puis cramoisis marbrés"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un cultivar de Capsicum annuum développé par l'obtenteur Eric Knight, ornemental, au feuillage panaché de vert, de crème et de violet, aux fruits coniques qui sortent violet foncé et mûrissent cramoisis, marbrés ou striés (Red Dragon Seeds : « developed by breeder Eric Knight », « variegated foliage in shades of green, cream, and purple », « conical fruits », « mature to crimson with marbled or striped patterns »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pickles Blood"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "4 000 – 8 000 SHU chez Red Dragon Seeds, dans son texte (« around 4,000–8,000 Scoville Heat Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page dit des piments doux à moyennement forts (« mild to moderately hot »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « typically reaching 45–60 cm in height » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes qui restent compactes, faciles à cultiver en conteneur ou en plate-bande de jardin (Red Dragon Seeds : « The plants remain compact », « containers or garden beds »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé au départ, puis cramoisi, marbré ou strié (Red Dragon Seeds : « emerge dark purple and mature to crimson with marbled or striped patterns »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits coniques (Red Dragon Seeds : « conical fruits »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Eric Knight (Red Dragon Seeds : « developed by breeder Eric Knight »)"
+    },
+    "origin": {
+      "fr": "Développé par l'obtenteur Eric Knight (Red Dragon Seeds : « developed by breeder Eric Knight »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page sous « Annuum », « Medium Hot Chilli Seeds » et « Variegated Chilli Seeds » ; sa rubrique « color » dit « Purple, Red »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pickles-blood-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        4000,
+        8000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            4000,
+            8000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pickles Blood Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pickles-blood-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

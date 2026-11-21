@@ -1,0 +1,123 @@
+{
+  "id": "piment-sauvage-enrage",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Piment sauvage enragé",
+    "en": "Piment sauvage enragé"
+  },
+  "subtitle": {
+    "fr": "Un piment sauvage, aussi appelé piment buissonnant, aux petits fruits allongés qui passent du vert au rouge, précoce selon Alsagarden"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une espèce de piment sauvage, aussi appelée piment buissonnant, aux petits fruits allongés qui passent du vert au rouge à pleine maturité, très précoce selon Alsagarden, qui s'emploie frais comme séché (Alsagarden : « espèce de piment sauvage aux petits fruits allongés », « Piment buissonnant », « très précoce », « aussi bien frais que séché »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment enragé",
+    "Piment buissonnant"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Alsagarden : « port compact et buissonnant de 40 cm de haut »"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un port compact et buissonnant (Alsagarden : « port compact et buissonnant »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à pleine maturité (Alsagarden : « passent du vert au rouge à pleine maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits allongés (Alsagarden : « petits fruits allongés »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Frais ou séché en cuisine (Alsagarden : « aussi bien frais que séché »)"
+      },
+      "tags": [
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Alsagarden"
+    }
+  },
+  "closing": {
+    "fr": "Alsagarden écrit « Capsicum frutenscens » au titre de sa page et dans son texte ; il dit le niveau de piquant « noté 6 à 7 sur l'échelle de Scoville », sans unité de SHU donnée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "alsagarden",
+        "role": "reseller",
+        "url": "https://www.alsagarden.com/boutique/piment-sauvage-enrage-capsicum-frutenscens-graines/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment sauvage enragé (Capsicum frutenscens) Graines (Alsagarden)",
+      "url": "https://www.alsagarden.com/boutique/piment-sauvage-enrage-capsicum-frutenscens-graines/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

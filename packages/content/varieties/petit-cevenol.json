@@ -1,0 +1,128 @@
+{
+  "id": "petit-cevenol",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Petit Cevenol",
+    "en": "Petit Cevenol"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux productif de la région des Cévennes, créé avec un chef Michelin, au goût intense, séché puis moulu en poudre"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un poivron doux productif de la région des Cévennes, en France, d'un rouge intense, presque sans chaleur et d'un goût intense, créé par Christian et Brigitte Colautti avec un chef Michelin ; on le dit exhausteur de goût, surtout séché et réduit en poudre pour la cuisine (Sow Diverse : « productive sweet pepper variety from the Cevennes Region of France », « intense red color, very little heat and an intense taste », « created by Christian et Brigitte Colautti in collaboration with a Michelin chef », « taste enhancer »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 95 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Sow Diverse), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un rouge intense (Sow Diverse : « intense red color »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût intense, presque sans chaleur, à la peau fine et au goût sucré, faciles à digérer selon Sow Diverse (« very little heat and an intense taste », « thin skin and sweet taste makes it easy to digest »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "D'ordinaire séché, moulu en poudre et employé dans des préparations culinaires (Sow Diverse : « dried, grounded into a powder and used in culinary preparations »)"
+      },
+      "tags": [
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        90,
+        100
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (Sow Diverse : « Indicative Days to maturity: 90-100 days »)."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Christian et Brigitte Colautti, avec un chef Michelin (Sow Diverse : « created by Christian et Brigitte Colautti in collaboration with a Michelin chef »)"
+    },
+    "origin": {
+      "fr": "Région des Cévennes, en France (Sow Diverse : « Cevennes Region of France »)"
+    }
+  },
+  "closing": {
+    "fr": "Sow Diverse écrit « Capsicum annuum » et dit les jours de maturité « Indicative Days to maturity: 90-100 days », sans dire depuis quel stade. Il intitule la page « organic heirloom »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/sweet-pepper-petit-cevenol",
+        "seen": "2026-11-21",
+        "bestsellerRank": 18
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Petit Cevenol Sweet Pepper organic heirloom (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/sweet-pepper-petit-cevenol",
+      "supports": [
+        "highlights",
+        "scores.earliness",
+        "fruit",
+        "taste",
+        "identity",
+        "traits.maturationDays",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

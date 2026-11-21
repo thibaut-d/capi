@@ -1,0 +1,141 @@
+{
+  "id": "pimenta-black-bhut",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta Black Bhut",
+    "en": "Pimenta Black Bhut"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Bhut Jolokia et de Pimenta de Neyde, chinense aux fruits qui peuvent virer au violet-noir, souvent cité comme semi-stable par ChiliLovers"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement où le Bhut Jolokia ou Ghost Pepper rencontre le Pimenta de Neyde, chinense aux fruits ridés dont la couleur peut passer du vert au violet foncé ou noir et rester sombre à maturité, que ChiliLovers dit souvent cité comme semi-stable (ChiliLovers : « Bhut Jolokia/Ghost Pepper möter Pimenta de Neyde », « skrynkliga », « Kan skifta från grön till mörklila/svart », « semistabil »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bhut-jolokia",
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "600 000 – 1 000 000 SHU environ chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée) : « ofta ungefär 600 000–1 000 000 SHU »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré ; ChiliLovers dit que, beaucoup de lignées étant semi-stables, forme, couleur et force peuvent varier un peu (« Eftersom många linjer är semistabila kan både form, färg och styrka variera något »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Peut passer du vert au violet foncé ou noir, et les fruits mûrs gardent souvent beaucoup d'aspect sombre (ChiliLovers : « Kan skifta från grön till mörklila/svart », « även mogna frukter kan behålla mycket av det mörka utseendet »)"
+      },
+      "tags": [
+        "purple",
+        "black"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ridés, d'allure de Bhut (ChiliLovers : « skrynkliga och tydligt bhut-inspirerade »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chaleur fruitée qui monte et s'attarde (ChiliLovers : « en rejäl, fruktig hetta som bygger på och gärna dröjer sig kvar »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces, fermentation, séchage et poudre, mélanges d'épices (ChiliLovers)"
+      },
+      "tags": [
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Bhut Jolokia et de Pimenta de Neyde (ChiliLovers : « en korsning där Bhut Jolokia/Ghost Pepper möter Pimenta de Neyde ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum Chinense » et range la page sous « Styrka Superheta » ; il dit la variété vendue aussi sous des noms voisins comme « Black Bhut Jolokia » et « Black Ghost » (« Black Bhut Jolokia », « Black Ghost »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/pimenta-black-bhut/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        600000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            600000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Black Bhut (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/pimenta-black-bhut/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "pi-260567",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "PI 260567",
+    "en": "PI 260567"
+  },
+  "subtitle": {
+    "fr": "Un baccatum de Bolivie aux petits fruits en forme de haricot, vert, orange puis rouge, d'une saveur épicée exotique"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar de Bolivie, de l'espèce Capsicum baccatum, d'une saveur fortement épicée et exotique, avec un arôme fumé et terreux que Gorol dit typique des espèces sauvages de piment (Gorol : « Kultivar pochází z Bolívie », « DRUH: Capsicum baccatum », « silně kořeněnou exotickou chuť », « kouřovým zemitým aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 ») ; le texte dit environ 50 000 (« okolo 50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit la chaleur locale, qui se plante comme le tranchant d'un couteau après la morsure (« zabodne jako ostří nože »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 0,5-0,8 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson compact et densément ramifié, qui peut se cultiver dans de petits pots d'environ 7 litres et porte des centaines de petits piments (Gorol : « hustě větvený kompaktní keřík », « malých květináčích o objemu kolem 7 l », « stovky drobných paprik »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts d'abord, puis orange, puis rouges (Gorol : « zelené, následně zrají přes oranžovou do červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1 à 1,2 cm de long pour au plus 0,5 cm de large (Gorol : « asi 1-1,2 cm dlouhé a nejvíc 0,5 cm široké »)"
+      },
+      "range": [
+        1,
+        1.2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de petit haricot (Gorol : « Drobné, fazolkovité »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fortement épicée et exotique, accompagnée d'un arôme fumé et terreux (Gorol : « silně kořeněnou exotickou chuť doprovázenou kouřovým zemitým aroma »)"
+      },
+      "tags": [
+        "smoky",
+        "earthy"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol les dit excellents pour préparer une épice extrêmement aromatique ou pour être conservés dans le vinaigre, méthode très appréciée en Amérique du Sud (« extrémně aromatického koření », « naložení do octa »)"
+      },
+      "tags": [
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie (Gorol : « Kultivar pochází z Bolívie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Gorol porte pour titre « PI 260567 » sans dire ce que ce code veut dire."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pi260567",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "PI 260567 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pi260567",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

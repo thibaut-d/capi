@@ -1,0 +1,171 @@
+{
+  "id": "pico-de-pajaro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pico de Pájaro",
+    "en": "Pico de Pajaro"
+  },
+  "subtitle": {
+    "fr": "Un piment d'Amérique latine, dit traditionnel par Chilibaron, aux fruits minces et pointus, dont le nom veut dire bec d'oiseau, au goût fruité et frais selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle d'Amérique latine, connue pour son arôme intense, sa couleur rouge éclatante et une chaleur nette mais agréable, au goût fruité et frais (Chilibaron : « traditionelle Chilisorte », « aus Lateinamerika », « intensives Aroma », « fruchtig-frisch »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "Environ 80 000 SHU chez Chilibaron (« ca. 80’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 8 » est dit sans unité de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes, qui portent beaucoup de fruits (Chilibaron : « wachsen buschig », « zahlreiche »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis au rouge selon le texte de Chilibaron (« von grün über orange zu rot ») ; du vert au rouge selon sa fiche technique (« reift von grün zu rot »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 à 8 cm de long (Chilibaron : « 6–8 cm lang, schlank, spitz zulaufend »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minces et effilés en pointe, ce que Chilibaron dit le sens du nom, bec d'oiseau (« schlanke, spitz zulaufende Form »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et frais, avec une chaleur nette (Chilibaron : « fruchtig-frisch mit einer klaren Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit parfaite pour les salsas, les marinades, la mise en saumure ou le séchage, et couramment employée fraîche ou séchée en Amérique centrale et du Sud (« Salsas, Marinaden, Einlegen oder zum Trocknen », « frisch oder getrocknet »)"
+      },
+      "tags": [
+        "sauce",
+        "drying",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "Le nom signifie bec d'oiseau, un indice de la forme mince et effilée des fruits (Chilibaron : « „Vogelschnabel“ », « schlanke, spitz zulaufende Form »)"
+    },
+    "origin": {
+      "fr": "Amérique latine (Chilibaron : « Herkunft: Lateinamerika ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pico-de-pajaro-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        80000,
+        80000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            80000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pico de Pájaro Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/pico-de-pajaro-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
