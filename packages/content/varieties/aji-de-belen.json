@@ -1,0 +1,112 @@
+{
+  "id": "aji-de-belen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ají de Belén",
+    "en": "Aji de Belen"
+  },
+  "subtitle": {
+    "fr": "Un baccatum rouge"
+  },
+  "aliases": [
+    "Aji De Bélen"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Peperhof (« 30.000 – 50.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, qui se contredit : Peperhof classe la même plante « Mild » dans sa catégorie de force"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Kleur Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Peperhof, tableau sans description)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante, par un simple tableau : « Klein (-50cm) », soit moins de 50 cm selon la catégorie, sans hauteur mesurée. Elle se contredit sur la force : « Mild » au tableau, avec 30 000 – 50 000 SHU, alors que Peperhof classe « Pittig » ses pages à 5 000 – 30 000."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-de-belen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji De Bélen (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-de-belen/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un baccatum rouge à petite plante (Peperhof : « Capsicum baccatum », « Rood », « Klein »)"
+      }
+    }
+  ]
+}

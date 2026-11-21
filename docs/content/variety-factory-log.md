@@ -4024,3 +4024,50 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   E2E 120 / 122 au passage complet, captures et chez-moi 5 / 5 relancés seuls
 - Progression : 693 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 34 est complet
+
+## Lot 35 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17) : 7jpn, 7pot-brainstrain, a7nx, acapulco-multicolor, african-naga, africansk, aji-bodysnatcher, aji-boliviano, aji-brazilian-bonanza, aji-calabaza, aji-chinchi, aji-chirel, aji-de-belen, aji-de-boton, aji-de-jardin, aji-ethiopian-fire, aji-fantasy-stripey
+- **Non écrites (3), fusions ou écarts à décider par la session principale** : **african-birds-eye = piri-piri** (Wikipédia : le piri piri est « a cultivar of Capsicum frutescens commonly known as the African Birds Eye chilli » ; Bjarne's : « Også ofte kaldet Piri Piri » ; fusion proposée : alias « African Bird's Eye » et page Bjarne's au marché de piri-piri, dossier versé) · **aji-ahuachapau = aji-ahuachapan** (Chilibaron écrit « Ahuachapáu », fautif, pour le Salvador, baccatum, 15 000 – 30 000 SHU, nommé d'après la ville d'Ahuachapán ; fusion proposée : alias « Aji Ahuachapáu » et page Chilibaron au marché de aji-ahuachapan) · **aji-chirotielo** : la seule page, Pepperworld « Aji Chirotielo Rojo », est refusée (403 Cloudflare), aucune autre ; aucune page lue ne décrit la plante, écartée comme super-chilli (le rapport avec les rocoto n'a pas pu être examiné)
+- Distinctions : **7pot-brainstrain** gardée distincte de 7-pot-yellow (celle-ci dit déjà la « 7 Pot Yellow Brain Strain » une variante distincte) ; forme « 7Pot Brainstrain Yellow » de ChilliChump versée à 7pot-brainstrain, ses chiffres (1 400 000 – 1 700 000 au texte, 1 200 000 – 1 600 000 au tableau) non repris ; aucun lien avec 7-pot-yellow ni aucun autre 7 Pot. **aji-fantasy-stripey** distincte d'aji-white-fantasy et de cream-fantasy : Fatalii la vend comme variante rayée de la ligne Aji Fantasy, produit séparé de « Aji Fantasy, Sparkly White » ; aucune page ne la rattache à « Aji White Fantasy » précisément, donc ni lineage ni related. **aji-bodysnatcher** : related lemon-drop-aji-limon et aji-white-fantasy (Peperhof les nomme comme parents). a7nx, 7jpn : 7jpn related 7-pot-jonah et pimenta-da-neyde (Gorol les nomme) ; a7nx aucun related (Apricot 7 Nagabrain sans fiche). african-naga related dorset-naga (Bjarne's compare la force)
+- Aucune lineage posée. related : 3 fiches (7jpn, aji-bodysnatcher, african-naga) ; les autres aucun
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot35/pages ; un script (tmp/lot35/verify.mjs) a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « odhadem okolo … » coupé en deux, « perform better in a pot », « Green, Multicolor… » et « Large » attribués à Fatalii, « Son nom signifie « citrouille » » sans guillemets imbriqués, « hybridní odrůdu », « svými plody, výnosem… ») ; faits non dits retirés dès l'écriture : aucun pays d'atelier pour Gorol (7jpn, a7nx : « u nás » n'est pas « Tchéquie »), aucun habit de plante tiré de « vigoureuse », « X+ » jamais pris pour borne (Peperhof « Groot (+1 meter) » donne 100 cm ; « Klein (-50cm) » ne donne aucune hauteur ; « 1,200,000+ » de ChilliChump et « over 1 million » ne sont pas des bornes), aucun related sans page qui relie, aucune faiblesse qui ne soit qu'une force à l'envers (sections laissées vides plutôt que remplies). Boilerplate écarté : « Besondere Ansprüche », « unkompliziert und ertragreich », « Culinary Uses » de ChilliChump, calendrier de culture de CoqHot, « Seeds Quality » de ChilliChump, sacs de graines de Peperhof
+- Pages d'une autre plante ou d'une forme, non reprises : ChilliChump « 7Pot Brainstrain Yellow » (forme, versée en forme), Gorol « Aji Boliviano - ISO » (même texte que « Aji Boliviano », cité au closing). Aucun semencier retiré du brouillon mécanique ; Fatalii Seeds ajouté au marché de aji-fantasy-stripey (page « Aji Fantasy Stripey » du sources.md, ouverte)
+- Pages non lues : Pepperworld pour aji-chirotielo (403), Tumblr pour aji-chirel (403), Reddit pour aji-fantasy-stripey (page en JavaScript, 6 octets) ; les notes d'axe de aji-fantasy-stripey citent encore ce fil et deux fils de forum sur les formes crème et blanche (recopiées du référentiel, goût 2 « Correct » : à revoir au contrôle car ils ne portent pas sur la Stripey)
+- Écarts entre les sources.md et les pages relues : aji-calabaza (le brouillon prenait 2 000 SHU ; CoqHot écrit « 800 à 2 000 SHU », plage corrigée à 800 – 2 000, force 1) ; aji-chinchi (Gorol : 10 000 – 30 000 à l'en-tête, « okolo 30 tisíc » au texte) ; aji-boliviano (en-tête « 0 - 10.000 », texte « pár stovek SHU » au placenta) ; aji-chirel (Gorol « 30 000 – 50 000 » en-tête et estimation ; The Chilli Guru dit « Yield : low », Gorol dit au contraire « Vysoké výnosy ») ; aji-ethiopian-fire (CoqHot : annuum au texte, baccatum en en-tête ; 30 000 – 50 000 SHU contre « modérément piquant ») ; aji-bodysnatcher (Peperhof « Groot (+1 meter) » et non « > 1 m ») ; aji-de-belen (Peperhof « < 50 cm » est « Klein (-50cm) » et « mild » est la catégorie de force : 30 000 – 50 000 SHU)
+- Forces (toutes basis vendor, grade D) : 7jpn 4, 7pot-brainstrain 5, a7nx 4, acapulco-multicolor 2, africansk 2, aji-bodysnatcher 2, aji-boliviano 1, aji-brazilian-bonanza 2,5, aji-calabaza 1, aji-chinchi 2,5, aji-chirel 3, aji-de-belen 3, aji-de-jardin 2, aji-ethiopian-fire 3, aji-fantasy-stripey 2. Sans force : african-naga, aji-de-boton (aucun SHU chiffré)
+- Fiches pauvres : african-naga, aji-de-boton, aji-de-belen, aji-brazilian-bonanza, aji-bodysnatcher, aji-de-jardin (une page, tableau ou deux phrases), acapulco-multicolor, africansk (une page)
+- Cas non tranchés : a7nx — `chili.species` « other » (Gorol écrit « Capsicum sp. », aucune page ne dit l'espèce ; le référentiel annonçait chinense) · aji-de-jardin — annuum d'après la seule catégorie « Annuum » de Red Dragon, pour un nom en « ají » · aji-ethiopian-fire — annuum (texte) contre baccatum (en-tête) · aji-chirel — rendement élevé (Gorol) contre faible (The Chilli Guru) · aji-boliviano — `bellPepper` faux malgré « bez špetky palu » (quelques centaines de SHU au placenta) · aji-de-boton — accession USDA PI 593933 vendue comme variété, pas de page qui la dise cultivar · aji-fantasy-stripey — stabilité `unstable` d'après Fatalii (« Not fully stable yet ») · 7jpn — hybride 7 Pot Jonah × Pimenta da Neyde, génération inconnue
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : aji-fantasy-stripey (notes d'axe sur d'autres formes), aji-boliviano, aji-chirel (deux pages en contradiction), a7nx (espèce), aji-ethiopian-fire, 7pot-brainstrain (forme Yellow, durée « Time to Fruit »)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 740 sourcées, 1 551 estimées ; 3 532 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 584 pages) verts ; **E2E : 122 / 122** au premier passage complet ; port 4321 libre avant le lancement ; aucun Chrome ni serveur de ce lot laissé ouvert
+- Outils : **heredocs vides lancés par erreur dans Bash : deux** (`cat > fichier <<EOF` suivi de `EOF`, sans contenu, fichier supprimé aussitôt) **et un `python3 - <<EOF` vide** (processus resté en fond, arrêté aussitôt, aucun effet) ; aucun `node -e` ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot35/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot35/merge.mjs et post.mjs
+- Progression : 710 fiches publiées (693 + 17), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 35 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **9 FAITS NON SOURCÉS et 5 ERREURS sur 17 fiches** (lot 34 : 12 et 3). Fiches de un ou deux
+  semenciers (Gorol, Peperhof, Bjarne's, CoqHot) : fautes de mots (« accession », « banque de gènes »,
+  « de long », « acidulé » pour « zesty »), un découvreur pris pour obtenteur (Aji Boliviano)
+- **aji-fantasy-stripey** : trois des quatre avis de goût et l'avis de productivité visaient la forme
+  blanche ; reversés à aji-white-fantasy (goût 2 → 1 « Pour le piquant », productivité 4 ajoutée),
+  goût de la Stripey 3 sur un seul avis. Quatre pages au nom exact (CoqHot, Tummelsta, Svenskafrön,
+  Ferme du Bois Taillis « Striped ») versées depuis aji-white-fantasy : 5 000 – 15 000 SHU, 50 – 120 cm,
+  rang 72 chez CoqHot, selectedAt recopié (Fatalii, Helsinki)
+- **Fusions** : african-birds-eye → piri-piri (« commonly known as the African Birds Eye chilli »,
+  Wikipédia ; « Også ofte kaldet Piri Piri », Bjarne's) ; aji-ahuachapau → aji-ahuachapan (graphie
+  Chilibaron) : 15 000 – 30 000 SHU selon Chilibaron contre 2 500 – 5 000 ailleurs, dit
+- Écartée : aji-chirotielo (seule page Pepperworld, 403)
+- Regénération des notes de goût : les alias de fusions antérieures (aji-cachucha, aji-jobito,
+  biquinho-yellow, piquillo-de-lodosa) sont désormais rattachés à leur fiche ; aji-dulce gagne
+  Hot-Pain.de (3 sources)
+- Noms : « Aji » sans accent comme les fiches publiées ; aji-de-belen garde « Ají de Belén »
+- Les textes d'absence (« origine non dite ») restent là où le schéma exige identity.origin et un
+  highlight (aji-brazilian-bonanza, aji-de-belen, aji-de-jardin) : rendre ces champs facultatifs
+  est un chantier de schéma à part
+- Le rédacteur et un contrôleur ont lancé des heredocs vides, un processus Python resté en fond
+  arrêté ; aucune trace dans les fiches
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 584 pages), E2E 122 / 122
+- Progression : 710 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 35 est complet

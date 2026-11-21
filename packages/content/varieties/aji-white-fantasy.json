@@ -22,19 +22,21 @@
     }
   ],
   "aliases": [],
-  "related": [],
+  "related": [
+    "aji-fantasy-stripey"
+  ],
   "scores": {
     "taste": {
-      "score": 2,
+      "score": 1,
       "label": {
-        "fr": "Correct"
+        "fr": "Pour le piquant"
       },
       "why": {
-        "fr": "2 — Correct · cultivateur (Reddit r/HotPeppers)"
+        "fr": "1 — Pour le piquant · cultivateur (Chili-Pepper.de (forum), Reddit r/HotPeppers)"
       },
-      "grade": "C",
+      "grade": "B",
       "caveat": {
-        "fr": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers"
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum), Reddit r/HotPeppers ; profil différent selon la forme (forme crème / blanche / forme blanche)"
       },
       "estimated": false
     },
@@ -49,6 +51,20 @@
       "grade": "D",
       "caveat": {
         "fr": "chiffres de vendeurs, jamais mesurés ; ils divergent d'un vendeur à l'autre"
+      },
+      "estimated": false
+    },
+    "productivity": {
+      "score": 4,
+      "label": {
+        "fr": "Productif"
+      },
+      "why": {
+        "fr": "4 — Productif · tendance « productif » (Chili-Pepper.de (forum))"
+      },
+      "grade": "C",
+      "caveat": {
+        "fr": "aucun comptage, seulement une tendance"
       },
       "estimated": false
     }
@@ -144,12 +160,6 @@
         "id": "gorol",
         "role": "producer",
         "url": "https://www.gorolchilli.cz/eshop/aji-fantasy-orange",
-        "seen": "2026-09-22"
-      },
-      {
-        "id": "boistaillis",
-        "role": "producer",
-        "url": "https://www.ferme-du-bois-taillis.fr/product/16497159/piment-aji-fantasy-striped-graines",
         "seen": "2026-09-22"
       },
       {
@@ -250,13 +260,6 @@
       ]
     },
     {
-      "title": "Ferme du Bois Taillis — fiche semence",
-      "url": "https://www.ferme-du-bois-taillis.fr/product/16497159/piment-aji-fantasy-striped-graines",
-      "supports": [
-        "market.suppliers"
-      ]
-    },
-    {
       "title": "Chilibaron — fiche semence",
       "url": "https://chilibaron.ch/produkt/aji-white-fantasy-chilisamen-2/",
       "supports": [
@@ -308,5 +311,8 @@
   ],
   "images": {
     "hero": "aji-white-fantasy/hero.webp"
+  },
+  "closing": {
+    "fr": "La forme rayée, vendue sous le nom « Aji Fantasy Stripey » (dont la page « Piment Aji Fantasy Striped » de la Ferme du Bois Taillis), a sa propre fiche : Aji Fantasy Stripey."
   }
 }

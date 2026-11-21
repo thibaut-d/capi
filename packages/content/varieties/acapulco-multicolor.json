@@ -1,0 +1,181 @@
+{
+  "id": "acapulco-multicolor",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Acapulco Multicolor",
+    "en": "Acapulco Multicolor"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental et comestible, du violet au rouge vif"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Petits fruits qui passent par le violet, le crème, le jaune, l'orange puis le rouge vif, « un véritable arc-en-ciel végétal » (CoqHot)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "7 000 – 10 000 SHU annoncés par CoqHot (« 7'000 – 10'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot écrit aussi « chaleur modérée à soutenue » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        15,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 15 à 30 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Compacte et buissonnante (CoqHot : « compacte et buissonnante »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "CoqHot : « variété ornementale et comestible », « idéal pour orner vos potagers »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet, crème, jaune, orange, puis rouge vif (CoqHot : « violet, crème, jaune, orange puis rouge vif ») ; la fiche technique de CoqHot dit « Rouge » à maturité et « Violet et Orange » avant"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 3 cm (CoqHot : « petits fruits coniques (2 à 3 cm) »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques, en grand nombre (CoqHot : « une multitude de petits fruits coniques »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Chaleur modérée à soutenue, saveur assez neutre, peu intéressante sur le plan aromatique (CoqHot : « chaleur modérée à soutenue », « assez neutre »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Surtout décoratif, ou pour un peu de piquant sans changer le goût d'un plat (CoqHot : « apporter une touche de piquant sans altérer le goût d’un plat »)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique (CoqHot : « originaire du Mexique », « Pays d'origine : Mexique ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot, seule page lue, dit le piment fait pour les yeux plus que pour les papilles (« à choisir plus pour les yeux que pour les papilles »), pour le pot ou la bordure. La page ne donne ni jours à maturité ni nom d'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/acapulco-multicolor/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 25
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        7000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            7000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Acapulco Multicolor (CoqHot)",
+      "url": "https://www.coqhot.com/shop/acapulco-multicolor/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

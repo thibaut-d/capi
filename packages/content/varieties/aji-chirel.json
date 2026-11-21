@@ -1,0 +1,186 @@
+{
+  "id": "aji-chirel",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Chirel",
+    "en": "Aji Chirel"
+  },
+  "subtitle": {
+    "fr": "Un piment vénézuélien de type tabasco, base de salsa"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment du Venezuela, utilisé surtout comme base de salsa (Gorol : « pochází z Venezuely », « základ salty » ; The Chilli Guru : « Origin : Venezuela »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Cirel"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Gorol (« 30.000 - 50.000 », « odhadem », « 30-50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Gorol écrit comme une estimation (« odhadem ») ; The Chilli Guru écrit seulement « Pungency : hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne et compact selon Gorol (« Středně vysoký kompaktní keř ») ; vigoureux et buissonnant, à grandes feuilles vert moyen selon The Chilli Guru (« vigorous, bushy », « large, mid green »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis orange, puis rouge vif (Gorol : « světle zelené », « přes oranžovou do svítivě červené barvy ») ; rouge foncé selon The Chilli Guru (« Ripe Chillies : dark red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 5 cm de long, jusqu'à 1,2 cm de diamètre (Gorol : « okolo 4-5 cm », « do 1,2 cm »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; The Chilli Guru dit seulement les fruits un peu plus gros que ceux du Tabasco"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits et relativement lisses (Gorol : « Podlouhlé, úzké a relativně hladké ») ; en doigt, pendants, à chair fine (The Chilli Guru : « Shape : finger », « pendant », « Flesh : thin »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût frais de légume avec un fort arôme épicé (Gorol : « svěží zeleninovou chutí se silným kořeněným aroma ») ; fumé (The Chilli Guru : « Flavour : smoky »)"
+      },
+      "tags": [
+        "vegetal",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Fort (The Chilli Guru : « Pungency : hot »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Venezuela (Gorol : « Kultivar pochází z Venezuely » ; The Chilli Guru : « Origin : Venezuela »)"
+    }
+  },
+  "closing": {
+    "fr": "Rendement : « standardní » à l'en-tête de Gorol, « Vysoké výnosy » à son texte ; « Yield : low » selon The Chilli Guru (« produces very few chillies » en pleine terre, « performs better in a pot »). The Chilli Guru l'écrit « Aji Cirel ». The Chilli Guru dit les fruits un peu plus gros que ceux du Tabasco, sans l'améliorer (« not otherwise an improvement on that variety »), la saison « fairly late », la plante de type tabasco. La page Tumblr du sources.md, refusée à la lecture (403), n'a pas pu être ouverte."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-chirel",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Chirel (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-chirel",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Aji Cirel chillies (The Chilli Guru)",
+      "url": "http://chilliguru.uk/frutescens/ajicirel.html",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "a7nx",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "A7NX",
+    "en": "A7NX"
+  },
+  "subtitle": {
+    "fr": "Un hybride apparu chez Gorol parmi des Apricot 7 Nagabrain"
+  },
+  "highlights": [
+    {
+      "icon": "flask",
+      "text": {
+        "fr": "Un hybride apparu parmi des plants d'Apricot 7 Nagabrain, gardé pour ses fruits, son rendement et surtout son goût (Gorol : « mezi rostlinami Apricot 7 Nagabrain », « svými plody, výnosem a hlavně chutí »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 300 000 SHU annoncés par Gorol (« 200.000 - 300.000 », « 200-300 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Gorol écrit comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obdobného průměru koruny », soit environ 1 à 1,5 m ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne, à ramification dense, qui noue ses fruits en grappes (Gorol : « Středně vysoký keř », « hustému větvení », « v trsech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge soutenu (Gorol : « tmavě zelené », « sytě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long sur 2 à 3 cm de diamètre (Gorol : « 5-7 cm », « 2-3 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, robustes, rétrécis en une pointe nette (Gorol : « Podlouhlé, robustní, na konci se zužují do nápadné špičky »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très épicé et fruité, avec un arôme agréablement doucereux (Gorol : « velmi kořeněnou ovocnou chutí », « příjemně nasládlé aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Apparue chez Gorol parmi des plants d'Apricot 7 Nagabrain ; Gorol la dit hybride sans nommer ses parents (Gorol : « Odrůda se objevila u nás mezi rostlinami Apricot 7 Nagabrain (= A7N) »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « Capsicum sp. » : l'espèce n'est pas dite. Il écrit aussi que c'est une variété hybride qui peut, à la génération suivante, beaucoup différer de son modèle, et que « řada fenotypů » promet. Les fruits sont en grappes et le rendement est élevé au tableau (« VÝNOS: vysoký ») et très élevé au texte (« velmi vysokých výnosů ») selon Gorol. La page ne donne pas de jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/a7nx",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        200000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "A7NX (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/a7nx",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

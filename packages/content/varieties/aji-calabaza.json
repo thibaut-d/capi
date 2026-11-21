@@ -1,0 +1,186 @@
+{
+  "id": "aji-calabaza",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Calabaza",
+    "en": "Aji Calabaza"
+  },
+  "subtitle": {
+    "fr": "Un baccatum en forme de petite citrouille, doux et parfumé"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des gousses côtelées qui rappellent des mini-citrouilles, vert foncé puis orange vif (CoqHot : « rappelle des mini-citrouilles », « orange vif à maturité »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "800 – 2 000 SHU annoncés par CoqHot (« 800 à 2 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot écrit « Très doux » au texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 90 à 150 cm » et « près de 1,50 m de haut » au texte ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis orange vif (CoqHot : « d’abord vert foncé puis orange vif à maturité »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Petites gousses côtelées et épaisses, qui rappellent des mini-citrouilles (CoqHot : « petites gousses côtelées et épaisses », « mini-citrouilles »)"
+      },
+      "tags": [
+        "pod"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement épicé, presque sucré, évoquant un bonbon fruité (CoqHot : « légèrement épicée, presque sucrée, évoquant un bonbon fruité »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Très doux et croquant (CoqHot : « Très doux et croquant »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru à grignoter, en salade, ou pour décorer les plats (CoqHot : « Idéal à grignoter cru, en salade, ou pour décorer vos plats »)"
+      },
+      "tags": [
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Très productive tout au long de la saison (CoqHot : « très productive », « tout au long de la saison »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très doux et croquant, au goût de bonbon fruité (CoqHot : « Très doux et croquant », « bonbon fruité »)"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Forme originale de mini-citrouille (CoqHot : « Leur forme originale »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : variété créée en 2014 par Pepperlover (CoqHot : « créée en 2014 par Pepperlover aux États-Unis »)"
+    },
+    "nameOrigin": {
+      "fr": "Calabaza veut dire citrouille en espagnol, en référence à la forme et à la couleur des fruits (CoqHot : « en référence directe à la forme et à la couleur de ses fruits »)"
+    },
+    "breeder": {
+      "fr": "Pepperlover"
+    },
+    "breederYear": 2014
+  },
+  "closing": {
+    "fr": "CoqHot écrit « près de 1,50 m » au texte et « 90 à 150 cm » à la fiche technique."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-calabaza/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 62
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        800,
+        2000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            800,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Calabaza (CoqHot)",
+      "url": "https://www.coqhot.com/shop/aji-calabaza/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

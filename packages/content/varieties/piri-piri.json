@@ -23,7 +23,8 @@
   ],
   "aliases": [
     "Peri-peri",
-    "Pili-pili"
+    "Pili-pili",
+    "African Bird's Eye"
   ],
   "related": [],
   "scores": {
@@ -89,7 +90,7 @@
         "fr": "Fort"
       },
       "why": {
-        "fr": "50 000 – 175 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux)"
+        "fr": "50 000 – 175 000 SHU annoncés (Tummelsta Chili, ChiliLovers.nu (Heat & Smoke AB), Graines Baumaux) ; 150 000 SHU selon la page « African Birds Eye » de Bjarne's"
       },
       "grade": "D",
       "caveat": {
@@ -170,7 +171,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone."
+      "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone ; variété répandue dans les régions d'Asie du Sud et très utilisée dans la cuisine thaïlandaise selon la page « African Birds Eye » de Bjarne's."
     }
   },
   "market": {
@@ -291,6 +292,13 @@
             175000,
             175000
           ]
+        },
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            150000,
+            150000
+          ]
         }
       ]
     },
@@ -377,6 +385,17 @@
       "url": "https://www.barney.dk/products/bird-eye-african-piri-piri-capsicum-annuum",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "African Birds Eye - C. frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/african-birds-eye-c-frutescens",
+      "supports": [
+        "market.suppliers",
+        "aliases",
+        "identity.origin",
+        "chili.scovilleShu",
+        "scores.heat"
       ]
     },
     {

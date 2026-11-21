@@ -1,0 +1,131 @@
+{
+  "id": "aji-de-jardin",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji de Jardin",
+    "en": "Aji de Jardin"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental aux fruits violets puis orange puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des gousses qui mûrissent du violet clair à l'orange puis au rouge profond, la plante montrant plusieurs couleurs à la fois (Red Dragon Seeds : « ripen from a light purple through to orange and finally a deep red », « multiple colours »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "8 000 – 20 000 SHU annoncés par Red Dragon Seeds (« 8,000 – 20,000 on the Scoville Heat Scale »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Red Dragon Seeds écrit « can put out »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : « Great as an ornamental », « a striking looking pepper plant »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet clair, puis orange, puis rouge profond (Red Dragon Seeds : « a light purple through to orange and finally a deep red », « Purple, Red »)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un bon goût et une bonne force (Red Dragon Seeds : « a good taste and heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Red Dragon Seeds)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Red Dragon Seeds est la seule qui décrit la plante, la range dans la catégorie « Annuum » et « Ornamental », et ne donne ni hauteur, ni taille de fruit, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/aji-de-jardin-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        8000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            8000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji de Jardin Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/aji-de-jardin-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

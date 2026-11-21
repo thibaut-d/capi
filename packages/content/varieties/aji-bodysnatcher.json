@@ -1,0 +1,130 @@
+{
+  "id": "aji-bodysnatcher",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Bodysnatcher",
+    "en": "Aji Bodysnatcher"
+  },
+  "subtitle": {
+    "fr": "Un baccatum jaune, croisement de Lemon Drop et d'Aji White Fantasy"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Croisement d'un Lemon Drop et d'un Aji White Fantasy (Peperhof : « Kruising tussen een Lemon Drop en Aji White Fantasy chili peperplant »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "lemon-drop-aji-limon",
+    "aji-white-fantasy"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU annoncés par Peperhof (« 5.000 – 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof classe aussi la plante « Pittig »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; « +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune (Peperhof : « Kleur Geel »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Lemon Drop et d'un Aji White Fantasy (Peperhof : « Kruising tussen een Lemon Drop en Aji White Fantasy »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est la seule qui décrit la plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-aji-bodysnatcher/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 17
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            5000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Bodysnatcher (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-aji-bodysnatcher/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

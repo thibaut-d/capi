@@ -1,0 +1,170 @@
+{
+  "id": "7pot-brainstrain",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Brainstrain",
+    "en": "7 Pot Brainstrain"
+  },
+  "subtitle": {
+    "fr": "Une sélection de 7 Pot à la surface de cerveau et au piquant constant"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un 7 Pot sélectionné pour sa surface de cerveau et son piquant constant (ChilliChump Seeds : « bred for its distinctive brain like surface and consistent burn »)"
+      }
+    }
+  ],
+  "aliases": [
+    "7Pot Brainstrain"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 SHU annoncés par ChilliChump Seeds (« Heat regularly exceeds 1,200,000 SHU », « 1,200,000+ »), lu comme 1 200 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « exceeds » et « + » ne sont pas une borne haute. La page de la forme Yellow écrit 1 400 000 – 1 700 000 au texte et 1 200 000 – 1 600 000 au tableau : ces chiffres ne sont pas repris"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge (ChilliChump Seeds : « Pods ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Gousses noueuses, à la surface de cerveau (ChilliChump Seeds : « gnarly looking pods », « brain like surface »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût vif et fruité sous le piquant (ChilliChump Seeds : « a sharp, fruity flavour beneath the heat »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant extrême et constant (ChilliChump Seeds : « extreme heat », « consistent burn »)"
+      }
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChilliChump Seeds : « Time to Fruit: 120–150 days », base non dite, comptée comme le font d'ordinaire les catalogues depuis le repiquage ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une sélection de 7 Pot (ChilliChump Seeds : « Parentage: 7 Pot selection ») ; lieu et obtenteur non dits sur cette page"
+    }
+  },
+  "forms": [
+    {
+      "name": "7Pot Brainstrain Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "chillichump"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "ChilliChump Seeds dit les plants longs à mûrir et demandeurs de chaleur (« The plants take time to mature and need warmth to perform well »). La page de la forme « 7Pot Brainstrain Yellow » n'est pas reprise pour la variété de base."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chillichump",
+        "role": "producer",
+        "url": "https://chillichumpseeds.com/s/7pot-brainstrain/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chillichump",
+          "range": [
+            1200000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7Pot Brainstrain Seeds (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/7pot-brainstrain/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "traits.maturationDays",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "7Pot Brainstrain Yellow Seeds (ChilliChump Seeds)",
+      "url": "https://chillichumpseeds.com/s/7potbrainstrainyellow/",
+      "supports": [
+        "forms",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

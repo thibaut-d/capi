@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Aji Ahuachapáu"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -27,20 +29,32 @@
         "fr": "Piquant léger"
       },
       "why": {
-        "fr": "2 500 – 5 000 SHU selon Peperhof et The Hippy Seed Company"
+        "fr": "2 500 – 5 000 SHU selon Peperhof et The Hippy Seed Company ; 15 000 – 30 000 SHU selon Chilibaron"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; Fatalii Seeds la dit « above average » (« Heat 3 / 5 »), sans chiffre ; Red Dragon la range parmi les piments doux (« Mild ») ; Peperhof écrit « Mild »"
+        "fr": "chiffres de vendeurs, jamais mesurés, et qui divergent : la tranche de Chilibaron est de 15 000 à 30 000 SHU, celle de Peperhof et The Hippy Seed Company de 2 500 à 5 000 ; la note suit la borne basse ; Fatalii Seeds la dit « above average » (« Heat 3 / 5 »), sans chiffre ; Red Dragon la range parmi les piments doux (« Mild ») ; Peperhof écrit « Mild »"
       },
       "estimated": false
     }
   },
-  "plant": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron annonce 80–120 cm, plante buissonnante ; The Hippy Seed Company et Peperhof la disent haute, plus d'un mètre, et Fatalii Seeds « very compact » ; aucune mesure indépendante"
+      }
+    }
+  },
   "fruit": {
     "color": {
       "text": {
-        "fr": "Orange (Peperhof, The Hippy Seed Company) ; orange et jaune (Red Dragon) ; vert clair puis orange chaud (The Hippy Seed Company)"
+        "fr": "Orange (Peperhof, The Hippy Seed Company) ; orange et jaune (Red Dragon) ; vert clair puis orange chaud (The Hippy Seed Company) ; vert clair, orange puis rouge profond (Chilibaron)"
       },
       "tags": [
         "orange"
@@ -79,7 +93,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Dans divers plats, en pickles ou en confiture de piment (The Hippy Seed Company) ; séchée en flocons ou en poudre, avec le poisson façon péruvienne (Fatalii Seeds) ; salsas et sauces (Red Dragon)"
+        "fr": "Dans divers plats, en pickles ou en confiture de piment (The Hippy Seed Company) ; séchée en flocons ou en poudre, avec le poisson façon péruvienne (Fatalii Seeds) ; salsas et sauces (Red Dragon) ; frais, en salsas, sauces ou ragoûts, séchée ou en pickles (Chilibaron)"
       },
       "tags": [
         "pickles",
@@ -132,11 +146,11 @@
   ],
   "identity": {
     "origin": {
-      "fr": "El Salvador (Peperhof, The Hippy Seed Company, Fatalii Seeds) ; Ahuachapán, au Salvador (Red Dragon)"
+      "fr": "El Salvador (Peperhof, The Hippy Seed Company, Fatalii Seeds, Chilibaron) ; Ahuachapán, au Salvador (Red Dragon) ; ville d'Ahuachapán, au Salvador (Chilibaron)"
     }
   },
   "closing": {
-    "fr": "La plante se contredit : haute, fine et dégingandée, à tuteurer, dépassant un mètre (The Hippy Seed Company), grande, « +1 meter » (Peperhof), contre « very compact » de taille M (Fatalii Seeds) ; aucune hauteur chiffrée n'est retenue. Fatalii Seeds la donne « Out of stock »."
+    "fr": "La plante se contredit : haute, fine et dégingandée, à tuteurer, dépassant un mètre (The Hippy Seed Company), grande, « +1 meter » (Peperhof), contre « very compact » de taille M (Fatalii Seeds) et 80 à 120 cm, buissonnante (Chilibaron) ; la seule hauteur chiffrée, celle de Chilibaron, reste une annonce de vendeur. Fatalii Seeds la donne « Out of stock »."
   },
   "market": {
     "stability": "unknown",
@@ -165,6 +179,12 @@
         "role": "producer",
         "url": "https://fataliiseeds.net/product/aji-ahuachapan/",
         "seen": "2026-11-20"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/aji-ahuachapau-chilisamen-2/",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -174,7 +194,7 @@
     "scovilleShu": {
       "range": [
         2500,
-        5000
+        30000
       ],
       "basis": "vendor",
       "vendorRanges": [
@@ -190,6 +210,13 @@
           "range": [
             2500,
             5000
+          ]
+        },
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            15000,
+            30000
           ]
         }
       ]
@@ -243,6 +270,22 @@
         "strengths",
         "scores.heat",
         "identity",
+        "closing",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Aji Ahuachapau Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/aji-ahuachapau-chilisamen-2/",
+      "supports": [
+        "aliases",
+        "plant.heightCm",
+        "fruit.color",
+        "taste.uses",
+        "identity",
+        "chili.species",
+        "chili.scovilleShu",
+        "scores.heat",
         "closing",
         "market.suppliers"
       ]

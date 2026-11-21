@@ -1,0 +1,174 @@
+{
+  "id": "aji-ethiopian-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Ethiopian Fire",
+    "en": "Aji Ethiopian Fire"
+  },
+  "subtitle": {
+    "fr": "Un piment d'Éthiopie à la saveur proche du Scotch Bonnet, en beaucoup plus doux selon CoqHot"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment rare d'Éthiopie, à la saveur très proche de celle du Scotch Bonnet, en beaucoup plus doux selon CoqHot (CoqHot : « piment rare originaire d’ Éthiopie », « très similaire à celle du piment Scotch Bonnet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par CoqHot (« 30'000 – 50'000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, qui se contredit : CoqHot écrit « Modérément piquant » et « un niveau de piquant beaucoup plus doux » que le Scotch Bonnet au texte, et « Brûlant » dans le bloc de caractéristiques"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 60 à 80 cm » et « 60 à 80 cm de hauteur » au texte ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Vigoureuse et buissonnante (CoqHot : « vigoureuse, buissonnante »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge éclatant (CoqHot : « du vert foncé au rouge éclatant »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm (CoqHot : « petits fruits allongés de 5 à 7 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits allongés, au port dressé, à la peau lisse et fine (CoqHot : « petits fruits allongés », « au port dressé », « peau lisse et fine »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Notes vives, légèrement fumées et poivrées, finale sèche et piquante (CoqHot : « notes vives, légèrement fumées et poivrées », « finale sèche et piquante »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, en sauce, ou séché pour des mélanges d'épices (CoqHot : « parfait frais, en sauce, ou séché »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Éthiopie, cultivé traditionnellement dans les régions d'altitude de la Corne de l'Afrique (CoqHot : « originaire d’ Éthiopie », « régions d’altitude de la Corne de l’Afrique », « Pays d'origine : Ethiopie »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot se contredit sur l'espèce : annuum selon son texte ; baccatum selon son fil d'Ariane et l'étiquette au-dessus du titre. Il se contredit aussi sur le piquant (30 000 – 50 000 SHU contre « Modérément piquant »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/aji-ethiopian-fire/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Ethiopian Fire (CoqHot)",
+      "url": "https://www.coqhot.com/shop/aji-ethiopian-fire/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

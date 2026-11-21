@@ -1,0 +1,155 @@
+{
+  "id": "africansk",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Africansk",
+    "en": "Africansk"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel d'Europe de l'Est, conique et de force moyenne"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Piment traditionnel d'Europe de l'Est, répandu surtout en Russie et en Ukraine (Chilibaron : « traditionelle Chili-Sorte aus Osteuropa », « Russland und der Ukraine »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 15 000 SHU annoncés par Chilibaron (« ca. 5’000–15’000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « mittelscharf » et « Schärfegrad (1–10+++): 4 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair, puis rouge profond (Chilibaron : « von hellgrün nach tiefrot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques, légèrement pointus, de taille moyenne (Chilibaron : « konisch, leicht spitz, mittelgross »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique et épicé, à la force moyenne (Chilibaron : « Aromatisch-würzig mit mittlerer Schärfe »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais, mariné, séché ou en poudre et en flocons ; soupes, ragoûts et viandes (Chilibaron : « frisch, eingelegt, getrocknet oder zu Pulver/Flocken », « Suppen, Eintöpfe und Fleischgerichte »)"
+      },
+      "tags": [
+        "fresh",
+        "pickles",
+        "drying",
+        "powder",
+        "flakes",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Europe de l'Est, Russie et Ukraine (Chilibaron : « Herkunft: Osteuropa (Russland/Ukraine) »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Chilibaron est la seule qui décrit la plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/africansk-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Africansk Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/africansk-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

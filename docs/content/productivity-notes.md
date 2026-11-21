@@ -48,10 +48,10 @@ _Généré par `scripts/build-productivity-scores.mjs` le 2026-11-21 — ne pas 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | aji-amarillo | A | 5 | Très productif | 27 | large | 5 — Très productif · ≈ 27 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits large | plein champ (INIA) : un plant en pot fera moins |
 | aji-charapita | A | 5 | Très productif | 127 | small | 5 — Très productif · ≈ 127 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small | plein champ (INIA) : un plant en pot fera moins |
-| aji-fantasy-stripey | C | 4 | Productif | — | medium | 4 — Productif · tendance « productif » (Chili-Pepper.de (forum)) | aucun comptage, seulement une tendance |
 | aji-finlandia | C | 4 | Productif | — | medium | 4 — Productif · tendance « productif » (Hot-Pain.de (forum)) | aucun comptage, seulement une tendance |
 | aji-guaguao | B | 3 | Correct | 15 | unknown | 3 — Correct · ≈ 15 fruits par plant (Spicemad), fruits unknown | — |
 | aji-limo | A | 4 | Productif | 81 | small | 4 — Productif · ≈ 81 fruits par plant (INIA / Universidad Peruana Cayetano Heredia), fruits small | plein champ (INIA) : un plant en pot fera moins |
+| aji-white-fantasy | C | 4 | Productif | — | unknown | 4 — Productif · tendance « productif » (Chili-Pepper.de (forum)) | aucun comptage, seulement une tendance |
 | aleppo-halaby | D | 3 | Correct (annoncé) | — | medium | 3 — Correct · « productif » de vendeur seulement (Truelove Seeds) | aucun comptage, seulement une tendance ; chiffre ou avis de vendeur, souvent optimiste |
 | anaheim | B | 5 | Très productif | 15 | large | 5 — Très productif · ≈ 15 fruits par plant (Hot-Pain.de (forum)), fruits large | — |
 | apache-f1 | B | 4 | Productif | 71 | small | 4 — Productif · ≈ 71 fruits par plant (Werner (HatchChileFestival)), fruits small | — |

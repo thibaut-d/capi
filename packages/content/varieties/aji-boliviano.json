@@ -1,0 +1,185 @@
+{
+  "id": "aji-boliviano",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Aji Boliviano",
+    "en": "Aji Boliviano"
+  },
+  "subtitle": {
+    "fr": "Un gros ají bolivien doux, sans piquant ou presque"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un gros ají sans piquant, bon farci, en salade ou à croquer (Gorol : « Netradiční chuťovka bez špetky palu », « plněných paprik », « do salátu »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 – 10 000 SHU annoncés par Gorol (« 0 - 10.000 ») ; au texte, seulement « pár stovek SHU » au placenta"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 0 – 10 000 et le texte « prakticky úplnou absencí palu », avec quelques centaines de SHU au placenta ; 0 – 10 000 est une tranche du catalogue de Gorol"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,2-1,5 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson haut et enchevêtré, dont les branches sont à attacher à cause du poids des fruits (Gorol : « vysoký, splětitý keř », « doporučujeme vyvazovat větve »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge très sombre, avec par endroits des zones verdâtres non mûres (Gorol : « z tmavě zelené do velmi tmavého odstínu červené barvy », « nazelenalá, nedozrálá místa »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 13 cm de long, jusqu'à 4 à 5 cm de large, de 30 à 45 g (Gorol : « okolo 10-13 cm dlouhé », « 30-45 g »)"
+      },
+      "range": [
+        10,
+        13
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « až 4-5 cm široké » donne la largeur maximale"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Massifs et robustes (Gorol : « Masivní, robustní »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucrés, très juteux et charnus (Gorol : « sladké, velmi šťavnaté a masité »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Presque aucun piquant, un peu au placenta (Gorol : « prakticky úplnou absencí palu », « nepatrný pal »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Séché et moulu en poudre pour la couleur et la texture, base de sauces à la place du poivron doux, cru à croquer, farci, en salade (Gorol : « pomleté na prášek », « namísto klasické sladké papriky », « křoupat syrové », « plněných paprik »)"
+      },
+      "tags": [
+        "powder",
+        "drying",
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bolivie, où Rich Blood l'a découvert puis diffusé (Gorol : « Kultivar pochází z Bolívie, kde ji objevil Rich Blood »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol est la seule page qui décrit la plante (la page « Aji Boliviano - ISO » a le même texte) ; il écrit qu'il s'agit très probablement de l'Aji Asta de Toro Café, très recherché. Gorol a récolté environ 1,8 kg de fruits sur un plant en une saison (« cca 1,8 kg paprik »), rendement classé « standardní » par la même page ; séchés et moulus, les fruits donnent une excellente couleur et texture aux plats (« výbornou barvu a texturu »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/aji-boliviano",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        0,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            0,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Aji Boliviano (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-boliviano",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Aji Boliviano - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/aji-boliviano-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

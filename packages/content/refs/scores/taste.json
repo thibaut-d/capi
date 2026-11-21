@@ -1,7 +1,7 @@
 {
   "axis": "TASTE_REPUTATION",
   "generatedFrom": "docs/content/taste-reputation-evidence.json",
-  "generatedOn": "2026-11-20",
+  "generatedOn": "2026-11-21",
   "generator": "scripts/build-taste-scores.mjs",
   "rule": "scores.taste = ce fichier ; ne jamais éditer à la main",
   "scores": [
@@ -145,37 +145,6 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-cachucha",
-      "grade": "B",
-      "score": 4,
-      "label": "Très bon",
-      "signals": [
-        "P",
-        "G"
-      ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum))",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
-      "descriptors": [
-        "smoky"
-      ],
-      "freeDescriptors": [],
-      "reputedForm": null,
-      "variants": [],
-      "precisePublishers": 1,
-      "vaguePublishers": 1,
-      "independentPublishers": 2,
-      "negativePublishers": 0,
-      "observations": [
-        "obs-taste-aji-cachucha-wiki",
-        "obs-taste-aji-cachucha-hp2019"
-      ],
-      "missing": [
-        "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
-      ]
-    },
-    {
-      "estimated": false,
       "cultivarId": "aji-charapita",
       "grade": "A",
       "score": 5,
@@ -291,8 +260,8 @@
         "P",
         "G"
       ],
-      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation",
+      "why": "4 — Très bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Hot-Pain.de (forum), Reddit r/HotPeppers)",
+      "caveat": "3 sources indépendantes concordantes, pas de panel ni d'appellation",
       "descriptors": [
         "smoky"
       ],
@@ -300,53 +269,48 @@
       "reputedForm": null,
       "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 1,
-      "independentPublishers": 2,
+      "vaguePublishers": 2,
+      "independentPublishers": 3,
       "negativePublishers": 0,
       "observations": [
         "obs-taste-aji-dulce-wiki",
+        "obs-taste-aji-cachucha-wiki",
+        "obs-taste-aji-cachucha-hp2019",
         "obs-taste-aji-dulce-reddit-goldfinch82"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "un signal O ou S pour 5"
       ]
     },
     {
       "estimated": false,
       "cultivarId": "aji-fantasy-stripey",
-      "grade": "B",
-      "score": 2,
-      "label": "Correct",
+      "grade": "C",
+      "score": 3,
+      "label": "Bon",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Chili-Pepper.de (forum), Reddit r/PepperLovers)",
-      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum) ; profil différent selon la forme (forme crème / blanche / forme blanche / Stripey)",
+      "why": "3 — Bon · cultivateur (Reddit r/PepperLovers)",
+      "caveat": "une seule source indépendante (Reddit r/PepperLovers) ; pas de panel ni d'appellation",
       "descriptors": [
         "sweet",
         "fruity"
       ],
       "freeDescriptors": [],
       "reputedForm": null,
-      "variants": [
-        "forme crème / blanche",
-        "forme blanche",
-        "Stripey"
-      ],
+      "variants": [],
       "precisePublishers": 1,
-      "vaguePublishers": 1,
-      "independentPublishers": 2,
-      "negativePublishers": 1,
+      "vaguePublishers": 0,
+      "independentPublishers": 1,
+      "negativePublishers": 0,
       "observations": [
-        "obs-taste-aji-fantasy-cpde2019",
-        "obs-taste-aji-fantasy-hotpain-2020",
-        "obs-taste-aji-fantasy-hotpain-auswahl",
         "obs-taste-aji-fantasy-stripey-reddit-dakoko"
       ],
       "missing": [
         "signal O ou S",
-        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -411,7 +375,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "aji-jobito",
+      "cultivarId": "aji-jobita",
       "grade": "B",
       "score": 3,
       "label": "Bon",
@@ -733,14 +697,14 @@
     {
       "estimated": false,
       "cultivarId": "aji-white-fantasy",
-      "grade": "C",
-      "score": 2,
-      "label": "Correct",
+      "grade": "B",
+      "score": 1,
+      "label": "Pour le piquant",
       "signals": [
         "G"
       ],
-      "why": "2 — Correct · cultivateur (Reddit r/HotPeppers)",
-      "caveat": "une seule source indépendante (Reddit r/HotPeppers) ; pas de panel ni d'appellation ; avis négatif : Reddit r/HotPeppers",
+      "why": "1 — Pour le piquant · cultivateur (Chili-Pepper.de (forum), Reddit r/HotPeppers)",
+      "caveat": "2 sources indépendantes concordantes, pas de panel ni d'appellation ; avis négatif : Hot-Pain.de (forum), Reddit r/HotPeppers ; profil différent selon la forme (forme crème / blanche / forme blanche)",
       "descriptors": [
         "sweet",
         "melon",
@@ -750,12 +714,18 @@
         "grape"
       ],
       "reputedForm": null,
-      "variants": [],
+      "variants": [
+        "forme crème / blanche",
+        "forme blanche"
+      ],
       "precisePublishers": 1,
-      "vaguePublishers": 0,
-      "independentPublishers": 1,
-      "negativePublishers": 1,
+      "vaguePublishers": 1,
+      "independentPublishers": 2,
+      "negativePublishers": 2,
       "observations": [
+        "obs-taste-aji-fantasy-cpde2019",
+        "obs-taste-aji-fantasy-hotpain-2020",
+        "obs-taste-aji-fantasy-hotpain-auswahl",
         "obs-taste-aji-white-fantasy-reddit-fishthatwalks-7959",
         "obs-taste-aji-white-fantasy-reddit-semaj356",
         "obs-taste-aji-white-fantasy-reddit-obi-vayne-kenobi",
@@ -764,7 +734,7 @@
       ],
       "missing": [
         "signal O ou S",
-        "2 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
+        "1 éditeur(s) indépendant(s) de plus (sur ce cultivar) pour +1"
       ]
     },
     {
@@ -968,7 +938,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "biquinho-yellow",
+      "cultivarId": "biquinho",
       "grade": "B",
       "score": 3,
       "label": "Bon",
@@ -2506,7 +2476,7 @@
     },
     {
       "estimated": false,
-      "cultivarId": "piquillo-de-lodosa",
+      "cultivarId": "piquillo",
       "grade": "A",
       "score": 4,
       "label": "Très bon",

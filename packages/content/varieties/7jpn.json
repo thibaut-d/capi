@@ -1,0 +1,166 @@
+{
+  "id": "7jpn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7JPN",
+    "en": "7JPN"
+  },
+  "subtitle": {
+    "fr": "Un croisement de 7 Pot Jonah et de Pimenta da Neyde, noir puis orange"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Hybride de 7 Pot Jonah et de Pimenta da Neyde, dont les initiales font son nom (Gorol : « hybridní odrůdu mezi 7 Pot J onah a P imenta da N eyde »)"
+      }
+    }
+  ],
+  "aliases": [
+    "7JPN Black"
+  ],
+  "related": [
+    "7-pot-jonah",
+    "pimenta-da-neyde"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 300 000 SHU annoncés par Gorol (« 200.000 - 300.000 », « okolo 300 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Gorol écrit comme une estimation (« odhadem »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « šířky koruny jen okolo 50-70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson haut, étiré et étroit, aux tiges et aux feuilles noires (Gorol : « Vysoký, vytáhlý a úzký keř », « Stonky i listy jsou černé »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Noir d'abord, puis orange vif seulement par endroits ; certains fruits restent noirs à pleine maturité (Gorol : « Zprvu jsou černé », « jen na některých místech dozrají do svítivě oranžové barvy », « mohou výjimečně zůstat černé »)"
+      },
+      "tags": [
+        "black",
+        "orange"
+      ],
+      "sequence": [
+        "black",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet, avec de très nettes côtes latérales (Gorol : « robustní, soudečkovité s velmi výraznými bočními prolisy »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Goût très fruité et doucereux, avec un arôme épicé (Gorol : « velmi ovocnou a nasládlou chuť », « kořeněným aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hybride de 7 Pot Jonah et de Pimenta da Neyde ; Gorol ne connaît ni le créateur ni la génération actuelle (Gorol : « nevíme bližší informace o tvůrci odrůdy ani aktuální filiální generaci »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend la variété sous « 7JPN Black » et prévient que les plants peuvent s'écarter plus ou moins de la photo, surtout par la forme des fruits. Les plants nouent leurs fruits un à un et donnent un rendement standard (« standardní výnos »). La page ne donne pas de jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7jpn-black",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7JPN Black (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7jpn-black",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
