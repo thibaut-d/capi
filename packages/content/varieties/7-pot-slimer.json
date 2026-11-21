@@ -1,0 +1,150 @@
+{
+  "id": "7-pot-slimer",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Slimer",
+    "en": "7 Pot Slimer"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot aux fruits d'aspect gluant, moutarde et verts, créé sous le nom de 7 Pot Rust"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Création attribuée à John Ford, qui l'a nommée 7 Pot Rust (Red Dragon Seeds)"
+      }
+    }
+  ],
+  "aliases": [
+    "7 Pot Rust"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 1 000 000 SHU annoncés par Red Dragon Seeds (« around 700,000 – 1,000,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, écrit « around »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        91.44,
+        121.92
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « approximately 3-4 feet », soit 91 à 122 cm ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Moutarde et vert (Red Dragon Seeds : « Mustard, Green », « mustard/green peppers »)"
+      },
+      "tags": [
+        "yellow",
+        "green"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 3 pouces de long, soit 5 à 7,6 cm (Red Dragon Seeds : « around 2-3 inches in length »)"
+      },
+      "range": [
+        5.08,
+        7.62
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; 1 pouce = 2,54 cm"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Un piment à l'aspect très gluant (Red Dragon Seeds : « Super Slimey looking pepper »), dont Kevin Bane a stabilisé la forme (« stabilizing both their color and shapes »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Création attribuée à John Ford, qui l'a nommée 7 Pot Rust, puis stabilisée par Kevin Bane (Red Dragon Seeds : « credited to John Ford », « Kevin Bane »)"
+    },
+    "nameOrigin": {
+      "fr": "Nommé d'après le Slimer de Ghostbusters (Red Dragon Seeds : « named after the slimer in ghostbusters »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds est la seule page lue qui décrit la plante : elle la dit « a great producer » aux plants « known for their high productivity ». La page de l'obtenteur John Ford, citée comme source de l'origine, n'a pas pu être ouverte (domaine injoignable)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/7-pot-slimer-chilli-seeds-copy/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            700000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Slimer Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/7-pot-slimer-chilli-seeds-copy/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

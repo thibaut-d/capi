@@ -1,0 +1,159 @@
+{
+  "id": "hot-juanita",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hot Juanita",
+    "en": "Hot Juanita"
+  },
+  "subtitle": {
+    "fr": "Un annuum court, aux fruits pointus dressés en bouquets"
+  },
+  "highlights": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits pointus qui se dressent en bouquets au sommet de la plante (Sea Spring Seeds : « grow upright in bunches at the top of the plant »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 SHU annoncés par Sea Spring Seeds (« approx. 40,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "un seul vendeur, qui est aussi l'obtenteur ; chiffre jamais mesuré, écrit « approx. » et « hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plants courts et compacts, qui deviennent lourds du haut quand les fruits grossissent (Sea Spring Seeds : « short, compact plants », « top heavy »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge à maturité (Sea Spring Seeds : « turn from green to red as they ripen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "1,3 cm de large sur 10 cm de long (Sea Spring Seeds : « 1.3 x 10cm »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; 1,3 × 10 cm lu comme largeur × longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et pointus (Sea Spring Seeds : « long, pointed fruit »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {
+    "potRecommendedL": {
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « suited to pots 3 to 5 litres in volume » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Obtention de Sea Spring Seeds, variété sœur du Hot Juan (Sea Spring Seeds : « A Sea Spring Seeds' variety », « the sister variety to Hot Juan »)"
+    },
+    "breeder": {
+      "fr": "Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds est la seule page qui décrit la plante : elle demande un bon tuteurage (« good support is necessary ») parce que le plant devient lourd du haut. Graines Baumaux vend sous « Piment Juanita (C. Baccatum) » une autre plante, le piment doux du Malawi, rond, de la grosseur d'une balle de golf, à 1 100 SHU, celui des préparations Peppadew : rien n'en est repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juanita-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hot Juanita (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/hot-juanita-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "traits.potRecommendedL",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

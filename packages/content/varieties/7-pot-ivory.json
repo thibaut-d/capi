@@ -1,0 +1,140 @@
+{
+  "id": "7-pot-ivory",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Ivory",
+    "en": "7 Pot Ivory"
+  },
+  "subtitle": {
+    "fr": "Un 7 Pot très aromatique, moins piquant que d'autres 7 Pot, mais superhot"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très aromatique, au super goût, moins piquant que d'autres 7 Pot mais mesuré à plus d'un million de SHU (Bjarne's : « meget aromatisk med en super smag », « målt til over 1 million SHU »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Plus d'un million de SHU chez Bjarne's (« målt til over 1 million SHU »), lu comme 1 000 000 SHU, sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "un seul vendeur, qui écrit « målt » (mesuré) sans dire par qui ni comment ; « over » n'est pas une borne haute, le même texte dit le 7 Pot Ivory « ikke så skarp som andre 7 pots »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Un gros fruit, très bon, dont les plus grands peuvent approcher une balle de tennis (Bjarne's : « meget lækker og stor frugt », « næsten som en tennis bold »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très aromatique, avec un super goût (Bjarne's : « meget aromatisk med en super smag »)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Moins piquant que d'autres 7 Pot, mais super fort (Bjarne's : « ikke så skarp som andre 7 pots », « super stærk »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Très aromatique, avec un super goût (Bjarne's : « meget aromatisk med en super smag »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Grandes et belles plantes qui portent beaucoup de fruits (Bjarne's : « store flotte planter der bærer mange frugter »)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits qui peuvent devenir presque aussi gros qu'une balle de tennis (Bjarne's : « næsten som en tennis bold »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un 7 Pot ; lieu, obtenteur et date non dits (Bjarne's : « 7 Pot Ivory »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est la seule qui décrit la plante : elle ne dit ni la couleur du fruit, ni la hauteur, ni les jours à maturité, ni la mesure ou le laboratoire derrière « målt til over 1 million SHU »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/7-pot-ivory-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Ivory - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/7-pot-ivory-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "pusa-jwala",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pusa Jwala",
+    "en": "Pusa Jwala"
+  },
+  "subtitle": {
+    "fr": "Le piment-doigt indien, dit le plus populaire du pays"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Piment indien très populaire (Red Dragon Seeds : « most popular chili variety »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Finger Hot Pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Red Dragon Seeds (« 30,000 – 50,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        50
+      ],
+      "note": {
+        "fr": "Red Dragon Seeds : « around 50 cm » en pot, et la taille « can significantly increase » en pleine terre, sans chiffre"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon Seeds : « around 50 cm when cultivated in a pot » ; chiffre d'un seul vendeur, valable en pot seulement, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert vif, puis rouge à maturité (Red Dragon Seeds : « Starting as vibrant green », « striking red upon reaching maturity »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 cm de long (Red Dragon Seeds : « 10 cm-long wrinkled chilies »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Piments ridés (Red Dragon Seeds : « wrinkled chilies »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inde (Red Dragon Seeds : « Hailing from India »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds vend la variété sous « Pusa Jwala », la dit aussi connue comme « Finger Hot Pepper », parle de « numerous 10 cm-long wrinkled chilies » à la nouaison et ne nomme pas l'obtenteur. La Boîte à Graines vend un 'Jwala' (Tamil Nadu, 80 cm, « 6/10 », « équivalente à un piment de Cayenne ») sans le nom Pusa ; aucune page ne dit que c'est la même plante."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/pusa-jwala-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pusa Jwala Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/pusa-jwala-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant.heightCm",
+        "fruit",
+        "strengths",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

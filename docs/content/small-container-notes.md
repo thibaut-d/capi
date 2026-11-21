@@ -94,7 +94,7 @@ _Généré par `scripts/build-small-container-scores.mjs` le 2026-11-21 — ne p
 | golden-limon | B | 3 | Pot moyen | 10 L | 3 — Pot moyen · fruits mûrs en 10 L (mph) | — |
 | habanada | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | habanero-chocolate | B | 3 | Pot moyen | 5 L | 3 — Pot moyen · fruits en croissance en 5 L (Spicemad) | maturité non vue dans ce pot |
-| habanero-mellow | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits small) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
+| habanero-mellow | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (chinense, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | habanero-orange | B | 4 | Petit pot | 5 L | 4 — Petit pot · fruits mûrs en 5 L (Spicemad, 30 fruits) | — |
 | hot-portugal | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |
 | hungarian-hot-wax | D | 3 ~ | Pot moyen ~ | — | 3~ — Pot moyen · estimé d'après l'espèce et la taille du fruit (annuum, fruits medium) | note dérivée de l'espèce (~), aucune observation en pot sur cette variété |

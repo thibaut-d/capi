@@ -1,0 +1,183 @@
+{
+  "id": "murasaki",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Murasaki",
+    "en": "Murasaki"
+  },
+  "subtitle": {
+    "fr": "Un piment japonais ancien, violet profond, doux"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Piment ancien du Japon, violet profond, doux et presque sans piquant (Red Dragon Seeds : « Japanese heirloom pepper », « deep purple colour », « almost heatless » ; Ferme de Sainte Marthe : « Variété très ancienne », « originaire du Japon »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 2 500 SHU annoncés par Red Dragon Seeds (« 500-2,500 Scoville heat units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la Ferme de Sainte Marthe écrit « Pas de piquant en bouche (score de 0/10) » sans chiffre de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Red Dragon Seeds : catégorie « Ornamental » du site"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet profond (Red Dragon Seeds : « deep purple colour », « Purple ») ; la saveur change avec la couleur et la Ferme de Sainte Marthe conseille de le manger rouge (« La saveur évolue avec le changement de couleur », « de couleur rouge »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 8 cm de long, de 8 à 15 g, à bout pointu et à 2 loges (Ferme de Sainte Marthe : « d'environ 8 cm de long », « de 8 à 15 grammes », « à bout pointu »)"
+      },
+      "range": [
+        8,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Sucré (Red Dragon : « sweet ») ; mangé rouge, acidulé, fruité et rafraîchissant (Sainte Marthe : « saveur acidulée, fruitée et rafraichissante »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Doux, presque sans piquant (Red Dragon Seeds : « mild almost heatless taste », « very low level of heat ») ; aucun piquant en bouche (Ferme de Sainte Marthe : « Pas de piquant en bouche »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En pickles, en décoration de plats, séché puis moulu en poudre pour assaisonner (Red Dragon Seeds : « pickling recipes », « decorative element in dishes », « ground into a powder »)"
+      },
+      "tags": [
+        "pickles",
+        "ornamental",
+        "powder",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Japon (Red Dragon Seeds : « Japanese heirloom pepper » ; Ferme de Sainte Marthe : « originaire du Japon »)"
+    },
+    "nameOrigin": {
+      "fr": "Il tire son nom de sa couleur violet profond (Red Dragon Seeds : « gets its name from its deep purple colour »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds ne dit ni la hauteur, ni les jours à maturité ; la Ferme de Sainte Marthe vend sous « Murasaki Purple » un poivron, que nous lisons comme la même variété, et dit qu'elle produit environ 15 fruits par pied, sans chiffre de SHU ; ni l'une ni l'autre ne nomme l'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/murasaki-chilli-seeds/",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "grainesetbio",
+        "role": "reseller",
+        "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-murasaki-purple",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        500,
+        2500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            500,
+            2500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Murasaki Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/murasaki-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "plant.decorative",
+        "fruit.color",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Poivron Murasaki Purple (Ferme de Sainte Marthe, Graines et Bio)",
+      "url": "https://www.graines-et-bio.fr/graines-de-poivron-et-piment/poivron-murasaki-purple",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste.aromas",
+        "taste.sensation",
+        "identity",
+        "closing",
+        "chili.species",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

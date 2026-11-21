@@ -1,0 +1,217 @@
+{
+  "id": "xxl-longhorn",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "XXL Longhorn",
+    "en": "XXL Longhorn"
+  },
+  "subtitle": {
+    "fr": "Proche du Thunder Mountain Longhorn, mais plus épais, à très longs fruits rouges"
+  },
+  "highlights": [
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Très longs fruits sur une plante très productive (Red Dragon Seeds : « very long pods », « Very productive plant »)"
+      }
+    }
+  ],
+  "aliases": [
+    "XXL Longhorn SLP Hot Chili"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 20 000 SHU annoncés : environ 5 000 chez Red Dragon Seeds (« around 5,000 SHU »), 15 000 – 20 000 chez Graines Baumaux (« 15.000/20.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de deux vendeurs, jamais mesurés, qui se contredisent : Red Dragon Seeds écrit « mild heat », Graines Baumaux écrit « excellente saveur piquante »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Graines Baumaux : « 120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Red Dragon Seeds : « Red » ; Graines Baumaux : « rouge à maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "15 à 23 cm de long (Graines Baumaux : « 15 à 23 cm de long »)"
+      },
+      "range": [
+        15,
+        23
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; Red Dragon Seeds dit seulement « very long pods »"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très longs et bien plus épais que ceux du Thunder Mountain Longhorn (Red Dragon Seeds : « very long pods », « much thicker ») ; effilés mais charnus (Graines Baumaux : « effilés mais charnus »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Piquant doux (Red Dragon Seeds : « mild heat ») ; excellente saveur piquante (Graines Baumaux : « excellente saveur piquante »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Frais et en poudre (Graines Baumaux : « S’utilise frais et en poudre »)"
+      },
+      "tags": [
+        "fresh",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Plante très productive (Red Dragon Seeds : « Very productive plant »)"
+      }
+    },
+    {
+      "icon": "ruler",
+      "text": {
+        "fr": "Fruits très longs et épais (Red Dragon Seeds : « very long pods », « much thicker »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Culture en pot possible (Graines Baumaux : « culture en pot possible »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Proche du Thunder Mountain Longhorn (Red Dragon Seeds : « Similar to Thunder Mountain Longhorn ») ; lieu et obtenteur non dits"
+    }
+  },
+  "lineage": {
+    "family": "thunder-mountain-longhorn",
+    "role": "variant",
+    "differs": {
+      "fr": "Plus épais que le Thunder Mountain Longhorn, à piquant doux (Red Dragon Seeds : « Similar to Thunder Mountain Longhorn but much thicker with mild heat »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds et Graines Baumaux, qui l'appelle « XXL Longhorn SLP Hot Chili », se contredisent sur le piquant (environ 5 000 SHU contre 15 000 – 20 000) et sur la forme des fruits : Red Dragon Seeds dit « much thicker », Graines Baumaux « effilés mais charnus ». Aucune des deux pages ne nomme l'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/xxl-longhorn-chilli-seeds/",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306494-piment-xxl-longhorn-slp-hot-chili-c-annuum.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            5000,
+            5000
+          ]
+        },
+        {
+          "supplierId": "baumaux",
+          "range": [
+            15000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "XXL Longhorn Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/xxl-longhorn-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "lineage",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Piment XXL Longhorn SLP Hot Chili (C. Annuum) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306494-piment-xxl-longhorn-slp-hot-chili-c-annuum.html",
+      "supports": [
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "strengths",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "ora-long",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ora Long",
+    "en": "Ora Long"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux effilé et pointu, jaune à maturité"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un poivron doux pointu, bon à croquer cru, grillé ou farci, et à mariner une fois grillé (Graines-Semences : « Il se croque cru, se grille ou se farcit » ; Bjarne's : « Meget velegnet til syltning af grillet peberfrugt »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Poivron long jaune italien",
+    "Ora Long Jaune"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Graines-Semences : « Hauteur 50 cm à 60 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Plants compacts et bas (Graines-Semences : « plants compacts », « reste basse ») ; poussant fort (Bjarne's : « stærkt voksende »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis jaune vif (Graines-Semences : « du vert au jaune vif en mûrissant », « d'un jaune éclatant »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "15 à 20 cm de long (Graines-Semences : « fruit allongé de 15 à 20 cm »)"
+      },
+      "range": [
+        15,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Effilés et pointus, à peau lisse et fine (Graines-Semences : « fruits effilés et pointus , à peau lisse et fine ») ; pointus (Bjarne's : « spids »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Chair sucrée et croquante, sans amertume (Graines-Semences : « chair sucrée et croquante, sans amertume »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piment doux (Graines-Semences : « poivron doux » ; Bjarne's : « sød peber »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru, grillé, farci (Graines-Semences : « se croque cru, se grille ou se farcit ») ; mariné après grillade (Bjarne's : « syltning af grillet peberfrugt »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Productif (Graines-Semences : « réputée productive et robuste » ; Bjarne's : « producerer mange store og smukke frugter »)"
+      }
+    },
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Se croque cru, se grille ou se farcit (Graines-Semences : « se croque cru, se grille ou se farcit »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Chair fine, juteuse et sucrée (Graines-Semences : « chair fine, juteuse et sucrée »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie selon Graines-Semences (« Originaire d'Italie », « variété italienne ») ; Pays-Bas selon Bjarne's (« udviklet i Holland »)"
+    }
+  },
+  "closing": {
+    "fr": "Graines-Semences vend la forme jaune sous « Ora Long Jaune » (synonyme donné : « Poivron long jaune italien ») ; Bjarne's vend « Ora Long » sans dire la couleur du fruit. Les deux pages divergent sur le lieu d'origine, Italie contre Pays-Bas, et aucune ne nomme l'obtenteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "grainessemences",
+        "role": "reseller",
+        "url": "https://www.graines-semences.com/legumes/3437-poivron-ora-long-jaune-capsicum-semer-conseils-5420000003255.html",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/soed-peber-ora-long-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Poivron Ora Long Jaune (Graines-Semences)",
+      "url": "https://www.graines-semences.com/legumes/3437-poivron-ora-long-jaune-capsicum-semer-conseils-5420000003255.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Sød Peber - Ora Long - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/soed-peber-ora-long-c-annuum",
+      "supports": [
+        "highlights",
+        "plant.habit",
+        "fruit.shape",
+        "taste.uses",
+        "strengths",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

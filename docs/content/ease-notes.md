@@ -91,7 +91,7 @@ _Généré par `scripts/build-ease-scores.mjs` le 2026-11-21 — ne pas éditer.
 | golden-limon | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
 | habanada | C | 2 | Délicat | 2 — Délicat · espèce chinense (3) · témoignages indépendants défavorables (Chili-Pepper.de (forum)) −1 | un seul témoignage indépendant (Chili-Pepper.de (forum)) ; ce qui peut mal tourner : reteP (flop) : kommt … nicht so richtig voran, die mickert so vor sich hin |
 | habanero-chocolate | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
-| habanero-mellow | E | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~) |
+| habanero-mellow | D | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~), « facile » annoncé par le vendeur |
 | habanero-orange | D | 3 ~ | Demande de l'attention ~ | 3~ — Demande de l'attention · espèce chinense (3) | note d'espèce (~), « facile » annoncé par le vendeur |
 | hot-portugal | E | 4 ~ | Facile ~ | 4~ — Facile · espèce annuum (4) | note d'espèce (~) |
 | hungarian-hot-wax | C | 4 | Facile | 4 — Facile · espèce annuum (4) · témoignages indépendants favorables (RHS (essai variétal 2023)) +1 | un seul témoignage indépendant (RHS (essai variétal 2023)) |

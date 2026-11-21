@@ -1,0 +1,196 @@
+{
+  "id": "7-pot-shardana-bbg7",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Shardana BBG7",
+    "en": "7 Pot Shardana BBG7"
+  },
+  "subtitle": {
+    "fr": "Un croisement de 7 Pot Primo et de Puma BBG, rouge, dont la couleur monte sur la tige"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Croisement des lignées 7 Pot Primo et de la variété Puma BBG, dont la couleur du fruit monte sur la tige comme chez les BBG7 (Gorol : « křížením linií 7 Pot Primo s odrůdou Puma BBG », « barva plodu šplhá nahoru na stopku »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "7-pot-primo",
+    "puma-bbg",
+    "7-pot-bubblegum"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 1 200 000 SHU annoncés par Gorol : 700 000 – 900 000 à l'en-tête (« 700.000 - 900.000 »), « 1 200 000 – 1 800 000+ SHU » au texte, dont seule la borne basse compte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; 1 800 000+ au texte de Gorol, chiffre ouvert, pas un maximum"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 90–120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson robuste, de hauteur moyenne (Gorol : « Středně vysoká », « Keř je robustní »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis rouge soutenu à vif (Gorol : « Zrají ze zelené barvy do sytě, až jasně červené »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Moyens à gros, à surface très irrégulière, cloquée et bosselée ; forme souvent froissée et ronde comme un 7 Pot, avec un net plissage rappelant la lignée Bubblegum (Gorol : « bublinatým a hrbolatým povrchem », « zmuchlaný a kulatý », « Bubblegum linii (BBG7) »)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Arôme très intense, fruité et légèrement terreux et sucré, typique d'un C. chinense (Gorol : « intenzivní, ovocné a lehce zemitě sladké aroma », « typické pro C. chinense »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy",
+        "sweet"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant immédiat, massif et durable, typique des 7 Pot (Gorol : « Pal je okamžitý, mohutný a dlouhotrvající »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendement qui peut être variable à cause de sa génétique d'hybride complexe selon le texte de Gorol ; « standardní » selon l'en-tête de la même page"
+      }
+    },
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Demande une saison de culture longue et chaude (Gorol : « dlouhou a teplou vegetační dobu »)"
+      }
+    },
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Piquant extra fort, immédiat et durable (Gorol : « extra pálivé », « okamžitý, mohutný a dlouhotrvající »)"
+      }
+    }
+  ],
+  "identity": {
+    "origin": {
+      "fr": "Croisement des lignées 7 Pot Primo et de la variété Puma BBG ; lieu et obtenteur non dits (Gorol : « vytvořený křížením linií 7 Pot Primo s odrůdou Puma BBG »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "7 Pot Shardana BBG7 Red",
+      "color": "red",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la forme rouge sous « 7 Pot Shardana BBG7 Red » et classe la plante à l'en-tête en « Hybridní odrůdy » ; c'est son texte qui la dit C. chinense. La page ne dit ni l'obtenteur ni le lieu de l'obtention, et ne donne pas de jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-shardana-bbg7-red",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "burn": {
+      "onset": "fast",
+      "duration": "long"
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Shardana BBG7 Red (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-shardana-bbg7-red",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "weaknesses",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

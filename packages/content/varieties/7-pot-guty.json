@@ -1,0 +1,170 @@
+{
+  "id": "7-pot-guty",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "7 Pot Guty",
+    "en": "7 Pot Guty"
+  },
+  "subtitle": {
+    "fr": "Un coucou apparu dans des semis de 7 Pot Primo, vendu en F2"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un coucou sorti de graines de 7 Pot Primo, dont l'autre parent est inconnu (Gorol : « Odrůda vzešla ze semen 7 Pot Primo », « nečekané kukačky »)"
+      }
+    }
+  ],
+  "aliases": [
+    "7 Pot Guty F2"
+  ],
+  "related": [
+    "7-pot-primo"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU annoncés par Gorol (« 900.000 - 1.200.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol écrit que le piquant « rozhodně přesahuje 1 milion SHU », ce qui n'est pas une borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Petit buisson de hauteur moyenne au port compact, qui nouaisonne le plus souvent en grappes de 2 à 3 fruits sur une couronne étalée (Gorol : « Středně vysoký keřík kompaktního vzrůstu », « v trsech po 2-3 kusech »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge (Gorol : « z tmavě zelené do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, ronds en coupe, un peu bosselés, à paroi épaisse (Gorol : « Podlouhlé, na průřezu kulaté, mírně hrbolaté se silnou stěnou »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement épicé, avec un arôme brûlant (Gorol : « Chuť je ovocná, mírně kořeněná s palčivým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Piquant très élevé, au-delà d'un million de SHU (Gorol : « Pal je velmi vysoký, rozhodně přesahuje 1 milion SHU »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Rendements très élevés, en grappes de 2 à 3 fruits (Gorol : « velmi vysoké výnosy », « v trsech po 2-3 kusech »)"
+      }
+    },
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Forme jugée très intéressante par Gorol (« Tvarově je však velmi zajímavá »)"
+      }
+    },
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Plante compacte (Gorol : « kompaktního vzrůstu »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Apparu dans des graines de 7 Pot Primo, croisement dont Gorol ignore l'autre parent (Gorol : « Odrůda vzešla ze semen 7 Pot Primo », « skutečně netušíme, s čím se zkřížila »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend la variété en « 7 Pot Guty F2 » : « Kupujete osivo rané F2 generace » — graine de génération F2 précoce, dont les plants peuvent s'écarter nettement de la description (« značně lišít ») et où des « nečekané kukačky » sont possibles selon Gorol. Gorol ne sait pas avec quoi le 7 Pot Primo s'est croisé (« skutečně netušíme, s čím se zkřížila »). Sa page ne donne ni hauteur, ni taille de fruit, ni jours à maturité."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/7-pot-gutyf2",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "7 Pot Guty F2 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/7-pot-gutyf2",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "weaknesses",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

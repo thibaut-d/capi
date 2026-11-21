@@ -1,0 +1,198 @@
+{
+  "id": "cream-fantasy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cream Fantasy",
+    "en": "Cream Fantasy"
+  },
+  "subtitle": {
+    "fr": "Un baccatum compact aux fruits crème à blanc ivoire"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Fruits crème, qui mûrissent vers le blanc ivoire (Ferme du Bois Taillis : « du vert au blanc ivoire, presque translucide » ; ChiliLovers : « mjukt krämfärgade frukter », « gräddvit »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Aji Cream Fantasy"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU annoncés : 5 000 – 15 000 chez la Ferme du Bois Taillis (« 5 000 à 15 000 SHU »), 20 000 – 30 000 chez ChiliLovers (« Ca 20.000-30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres de deux vendeurs, jamais mesurés, qui ne se recouvrent pas ; la Ferme du Bois Taillis écrit aussi « Force 6/10 - Ardent » à l'en-tête et « chaleur modérée » au texte ; ChiliLovers écrit « mild hetta » au texte et « medelhet » en étiquette, avec ses 20 000 – 30 000 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chiffres de deux vendeurs réunis, aucune mesure indépendante : Ferme du Bois Taillis « 50 à 60 cm » ; ChiliLovers « Cirka 40–60 cm »"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Basse et compacte (ChiliLovers : « Kompakt », « låg och kompakt »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "ChiliLovers : « en ovanlig, dekorativ chilisort », « Dekorativ på ostbrickor eller i sallader »"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Ivoire selon Bois Taillis ; blanc crème mûrissant vers une nuance blanche ou abricot selon ChiliLovers (« mild vit/aprikos-nyans »)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de lanterne (Ferme du Bois Taillis : « en forme de lanterne ») ; petits fruits allongés (ChiliLovers : « små, avlånga »)"
+      },
+      "tags": [
+        "lantern",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité (Bois Taillis : « doux et fruité » ; ChiliLovers : « frisk, fruktig smak »), doux (Bois Taillis ; ChiliLovers : « Mild och söt smak »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Cru en salade, en sauce douce, en pickles (Ferme du Bois Taillis : « cru en salade, en sauce douce, en pickles ») ; frais, en pickles ou en salade (ChiliLovers : « äta färsk, pickla eller använda i sallader »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Finlande (Ferme du Bois Taillis : « originaire de Finlande ») ; variété moderne (ChiliLovers : « modern sort »)"
+    }
+  },
+  "closing": {
+    "fr": "Les deux pages disent un baccatum à fruits pâles mais se contredisent sur le piquant : 5 000 – 15 000 SHU selon la Ferme du Bois Taillis, 20 000 – 30 000 selon ChiliLovers, qui écrit pourtant « mild hetta ». La Ferme du Bois Taillis dit la variété « rare », originaire de Finlande ; ni l'une ni l'autre ne nomme l'obtenteur, ni ne la compare à l'Aji White Fantasy."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "boistaillis",
+        "role": "producer",
+        "url": "https://www.ferme-du-bois-taillis.fr/product/21374113/piment-aji-cream-fantasy",
+        "seen": "2026-11-21"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/cream-fantasy/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "boistaillis",
+          "range": [
+            5000,
+            15000
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Aji Cream Fantasy (Ferme du Bois Taillis)",
+      "url": "https://www.ferme-du-bois-taillis.fr/product/21374113/piment-aji-cream-fantasy",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Cream Fantasy chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/cream-fantasy/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
