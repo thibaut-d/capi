@@ -1,0 +1,110 @@
+{
+  "id": "campanilla",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Campanilla",
+    "en": "Campanilla"
+  },
+  "subtitle": {
+    "fr": "Un petit piment espagnol à tapas, aux fruits rouge rosé en rosettes, dont certains sont forts et d'autres non"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "De petits piments que Sow Diverse dit idéaux pour les tapas, des piments espagnols très productifs et d'une certaine résistance au froid (Sow Diverse : « Fabulous little peppers ideal for tapas », « very productive spanish peppers with a certain resistance to cold conditions »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pepper Campanilla",
+    "pimiento campanilla"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge rosé (Sow Diverse : « red pink »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits d'environ 5 cm (Sow Diverse : « Stunning fruits of about 5 cm »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits qui ressemblent à des rosettes (Sow Diverse : « that look like rosettes »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Certains sont piquants et d'autres non (Sow Diverse : « Some are hot and some are not »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Espagne : Sow Diverse parle de piments espagnols (« spanish peppers ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page est un produit « Pepper Campanilla organic », « backordered », sans chiffre de SHU. L'espèce « Capsicum baccatum » est celle de la fiche technique de Sow Diverse, qui donne aussi chinense à l'Ají amarillo, un baccatum."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "sowdiverse",
+        "role": "producer",
+        "url": "https://sowdiverse.ie/products/pepper-campanilla",
+        "seen": "2026-11-21",
+        "bestsellerRank": 15
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pepper Campanilla organic (Sow Diverse)",
+      "url": "https://sowdiverse.ie/products/pepper-campanilla",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

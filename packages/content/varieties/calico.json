@@ -1,0 +1,171 @@
+{
+  "id": "calico",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Calico",
+    "en": "Calico"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement aux feuilles panachées, petits fruits ovales violets puis rouges, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Des feuilles panachées de taches vertes, violettes, roses et blanches sur des tiges gorgées de violet (Sea Spring Seeds : « variegated leaves of green, purple, pink and white », « The stems are drenched in purple »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 70 000 SHU chez Sea Spring Seeds (« approx. 70,000 SHU », « Very hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        35,
+        35
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « grow a respectable 35cm high and 25cm wide in 1 litre pots » chez eux, en pots de 1 litre ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        25,
+        25
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « 35cm high and 25cm wide in 1 litre pots » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plants bien proportionnés, qui peuvent grandir davantage en pots jusqu'à 5 litres (Sea Spring Seeds : « The well-proportioned plants », « larger pots up to 5 litres in size »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Plant ornemental (Sea Spring : « A colourful chilli that brightens up a conservatory »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet profond au rouge à maturité (Sea Spring Seeds : « turn from deep purple to red as they ripen »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Petits fruits ovales de 1,2 sur 2,5 cm (Sea Spring Seeds : « small, oval-shaped fruit that measure 1.2 x 2.5cm »)"
+      },
+      "range": [
+        2.5,
+        2.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits ovales qui pendent comme des ornements (Sea Spring Seeds : « small, oval-shaped fruit », « hang down like ornaments »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la propose pour égayer une véranda, une serre ou un rebord de fenêtre ensoleillé, et dit ses fruits très forts de quoi satisfaire les amateurs les plus exigeants (« can satisfy even the most demanding chilli head »). Les fleurs sont d'un violet vif (« Bright purple flowers »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/calico-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 32
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Calico (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/calico-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

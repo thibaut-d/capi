@@ -1,0 +1,286 @@
+{
+  "id": "capsicum-flexuosum",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum flexuosum",
+    "en": "Capsicum flexuosum"
+  },
+  "subtitle": {
+    "fr": "Une espèce sauvage du Brésil, dont des cultivateurs rapportent des survies de −5 à −12 °C"
+  },
+  "highlights": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "Six plants sur six ont passé un hiver dans une serre non chauffée sur l'île de Vancouver, jusqu'à −10 °C, avec un sol resté assez sec (forum Open Source Plant Breeding, Michalina Hunter : « All 6 plants survived the winter in mid-Vancouver Island, Canada », « It got down to -10 degrees Celsius last winter »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Des fruits que Gorol dit sucrés, d'un goût de raisin sec piquant une fois légèrement séchés (Gorol : « neskutečně sladké », « pikantní rozinky »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête des deux pages de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page « Monteiro Lobato » dit « okolo hranice 10 tisíc SHU » et un piquant d'un caractère très agréable, chaud ; la page « Rio Grande do Sul » ne donne pas de chiffre au texte ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Gorol, première année : « okolo 1 metru » pour la forme Monteiro Lobato, « okolo 1-1,5 metru » pour la forme Rio Grande do Sul ; chiffres d'un seul vendeur réunis, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt haut et peu ramifié pour la forme Monteiro Lobato, aux branches très souples bien qu'elles paraissent fragiles (Gorol : « Spíše vyšší a řídčeji větvený keř », « Větve jsou velmi pružné ») ; plutôt haut et compact pour la forme Rio Grande do Sul, d'un diamètre de couronne d'environ 1 m (« Spíše vyšší a kompaktní keř », « průměru koruny okolo 1 m »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts d'abord, puis rouge vif pour la forme Monteiro Lobato (Gorol : « Zprvu jsou zelené », « svítivě červené barvy ») ; verts, parfois comme couverts de petits points blanchâtres, puis orange, puis rouge vif pour la forme Rio Grande do Sul, dont la peau devient transparente au stade orange et laisse voir les graines noires (« přes oranžovou do svítivě červené barvy », « slupka plodů průhledná »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Petites boules d'environ 0,7 cm de diamètre pour la forme Monteiro Lobato (Gorol : « asi 0,7 cm v průměru »), d'environ 1 cm pour la forme Rio Grande do Sul (« okolo 1 cm v průměru »)"
+      },
+      "range": [
+        0.7,
+        1
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chiffres des deux pages de Gorol réunis, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites boules (Gorol : « Drobné kuličky »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Mûrs, des fruits très sucrés à la consistance molle, comparée à celle d'une tomate sauvage, qui rappellent des raisins secs piquants une fois séchés, au goût de miel (Gorol, forme Monteiro Lobato : « neskutečně sladké », « měkkou konzistenci podobnou divokému rajčeti », « pikantní rozinky », « sladká medová chuť »). Frais, épicé et citronné pour la forme Rio Grande do Sul (« svěží, kořeněné a citrusové »), que Gorol dit probablement le meilleur goût de toutes les espèces sauvages qu'il ait goûtées (« Pravděpodobně chuťově nejlepší divoký druh, který jsme kdy měli možnost ochutnat ») ; frais et aromatique, au piquant plus vif pour les fruits verts de la forme Monteiro Lobato (« svěží aromatickou chutí a ostřejším palem »)"
+      },
+      "tags": [
+        "sweet",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {
+    "frostTolerance": {
+      "level": "hardy",
+      "minC": -10
+    },
+    "perennial": {
+      "value": true
+    }
+  },
+  "strengths": [
+    {
+      "icon": "thermometer",
+      "text": {
+        "fr": "A passé un hiver à −10 °C en serre non chauffée, sol resté assez sec (forum Open Source Plant Breeding : « All 6 plants survived the winter »)"
+      }
+    },
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Des fruits mûrs très sucrés (Gorol : « neskutečně sladké »)"
+      }
+    },
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une production que Gorol dit énorme pour la forme Rio Grande do Sul : des fleurs en grappes de 3 à 8, dont, semble-t-il, toutes donnent un fruit (« snad ze všech » ;Gorol : « neskutečně výnosné rostliny », « v trsech po 3-8 »)"
+      }
+    }
+  ],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil, surtout au sud-est : la forme à fleurs violettes n'est connue que de la région de Monteiro Lobato ; la forme Rio Grande do Sul vient de l'État le plus au sud du Brésil (Gorol : « rostou převážně na území Brazílie », « zejména z oblastí jihovýchodní Brazílie », « státu Rio Grande do Sul », « nejjižnější brazilský stát »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Monteiro Lobato",
+      "suppliers": [
+        "gorol"
+      ]
+    },
+    {
+      "name": "Rio Grande do Sul",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Les chiffres de gel de cette fiche sont des observations de cultivateurs. Le −13 °C d'un cultivateur de Vérone est rapporté par la presse italienne (Il Manifesto : « inverni con punte di -13°C ») et le −15 °C est une affirmation de pépinière (Cicada Seeds : « hardy to -15°C (5°F) »). Les deux pages de Gorol sont « NEDOSTUPNÉ DO ODVOLÁNÍ » ; la page Monteiro Lobato a un rendement « vysoký » à l'en-tête, la page Rio Grande do Sul « extrémní »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/flexuosum-mt-lobato",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "flexuosum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum flexuosum Monteiro Lobato (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/flexuosum-mt-lobato",
+      "supports": [
+        "highlights",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Capsicum flexuosum Rio Grande do Sul (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/flexuosum-rio-grande",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "strengths",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Cold hardy chili pepper (Open Source Plant Breeding forum)",
+      "url": "https://opensourceplantbreeding.org/forum/index.php?topic=451.0",
+      "supports": [
+        "highlights",
+        "strengths",
+        "traits",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Wie winterhart ist C. flexuosum? Das Experiment (Hot-Pain.de, forum)",
+      "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/",
+      "supports": [
+        "evidence.frostSurvival"
+      ]
+    },
+    {
+      "title": "Il collezionista di peperoncini piccantissimi (Il Manifesto)",
+      "url": "https://ilmanifesto.it/luomo-che-coltiva-i-peperoni",
+      "supports": [
+        "closing",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Cold hardy chili pepper seeds (Cicada Seeds)",
+      "url": "https://cicadaseeds.ca/products/cold-hardy-chili-pepper-seeds-capsicum-01802",
+      "supports": [
+        "closing"
+      ]
+    }
+  ],
+  "evidence": {
+    "frostSurvival": {
+      "grade": "A",
+      "minObservedC": -22,
+      "reliableRangeC": [
+        -12,
+        -5
+      ],
+      "regrowthFromBase": true,
+      "observations": [
+        "obs-flex-hotpain-2021-survivor",
+        "obs-flex-hotpain-2019-2020",
+        "obs-flex-hotpain-bluesman-2018",
+        "obs-flex-hotpain-iguana-2018",
+        "obs-flex-hotpain-kiwi58-died-2021",
+        "obs-flex-dalzovo-verona",
+        "obs-flex-hunter-vancouver-island",
+        "obs-flex-vinci-aquitaine",
+        "obs-flex-wildtomatoguy-illinois",
+        "obs-flex-chillicrosser-uk"
+      ],
+      "caveat": {
+        "fr": "Le −22 °C est un seul plant sur 22 (Hot-Pain, 2020-21, massif surélevé sous un sapin) ; la survie est répliquée de −5 à −12 °C. Lignée, âge du plant, sol sec et abri comptent : la plupart des succès ont un sol sec ou un abri de pluie, les jeunes plants sont plus fragiles et un autre cultivateur a perdu 2 plants sur 2. Les −5, −12 et −22 °C viennent du dossier gel du dépôt (fil Hot-Pain), non relus dans ce lot."
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "cabai-burung-ungu",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cabai Burung Ungu",
+    "en": "Cabai Burung Ungu"
+  },
+  "subtitle": {
+    "fr": "Un piment oiseau au nom indonésien, aux fruits lilas puis jaune-orangé puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des fruits lilas au début, puis jaune-orangé, puis d'un rouge ardent (Bjarne's : « Frugterne starter lilla, skifter til gul-orange og ender i en glødende rød farve »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 75 000 – 100 000 SHU au texte de Bjarne's (« ca. 75.000–100.000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Stærk selon le texte (« Varme: Stærk ») ; Mellemstærke selon le bloc Kategorier de la même page (« Chilifrø - Mellemstærke »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Kompakt, 50–80 cm høj » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un port compact (Bjarne's : « Kompakt, 50–80 cm høj »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« dekorativt udseende », « perfekt både til køkken og pryd » (Bjarne's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Lilas, puis jaune-orangé, puis rouge ardent (Bjarne's : « lilla », « gul-orange », « glødende rød »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des fruits petits, de 2 à 3 cm, minces (Bjarne's : « Små (2–3 cm), slanke »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût frais, fruité et intense, avec une force franche et rapide, celle d'un piment oiseau classique d'Asie du Sud-Est (Bjarne's : « Frisk, frugtig og intens », « hurtig, ren styrke »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nom indonésien (Bjarne's : « indonesisk for “lilla fuglechili” ») ; le type fuglechili est utilisé partout en Asie du Sud-Est (Bjarne's) ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's conseille la plante pour la cuisine comme pour l'ornement, en sambal, currys, sautés et huile de piment, fraîche, séchée ou fermentée, et propose de sécher les fruits rouges mûrs en flocons. La page est longue, avec un mode d'emploi du semis : ses consignes générales de culture ne sont pas reprises."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cabai-burung-ungu-c-frutescens",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        75000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            75000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cabai Burung Ungu - C. frutescens (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cabai-burung-ungu-c-frutescens",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

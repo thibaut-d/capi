@@ -1,0 +1,147 @@
+{
+  "id": "burundi-pheno-3",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Burundi Pheno 3",
+    "en": "Burundi Pheno 3"
+  },
+  "subtitle": {
+    "fr": "Un phénotype F2 de graines « Burundi », aux fruits étroits tachés de violet avant de rougir"
+  },
+  "highlights": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Des fruits allongés, étroits, arrondis au bout, verts puis couverts de taches violettes avant de mûrir en rouge sombre (Gorol : « podlouhlé, na konci zaoblené úzké plody », « pokryté fialovými fleky », « temně červené barvy »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Burundi pheno 3 F2"
+  ],
+  "related": [
+    "burundi-pheno-1"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol ne donne pas de chiffre ; l'en-tête 30 000 – 50 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, aux feuilles vert foncé étroites et allongées, aux tiges vertes et aux fleurs à pointes de pétales violettes (Gorol : « Středně vysoký keřík », « Květy mají fialové špičky okvětních lístků »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis couverts de taches violettes plus tard dans la maturation, et enfin rouge sombre (Gorol : « Nejprve jsou zelené », « fialovými fleky », « temně červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits, arrondis au bout (Gorol : « podlouhlé, na konci zaoblené úzké plody »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré, à l'arôme qui rappelle les « feferonky » ordinaires (Gorol : « Chuť je sladká, aroma připomíná běžné feferonky »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Découvert par Gorol dans des graines achetées comme « Burundi » à Jukka Fatalii : trois phénotypes issus d'un croisement avec une variété inconnue ; la culture se fait ensuite chez Gorol (Gorol : « Celkem 3 nové fenotypy jsme objevili v osivu zakoupeném jako Burundi od Jukky Fataliiho », « zkřížením s neznámou odrůdou »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit que l'acheteur reçoit « nestabilní, hybridní odrůdu druhé generace » et que la génération F3 diffère probablement par ses caractères. Rendement « vysoký » à l'en-tête. La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/burundi",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Burundi pheno 3 F2 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/burundi",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

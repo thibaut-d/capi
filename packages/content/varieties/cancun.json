@@ -1,0 +1,129 @@
+{
+  "id": "cancun",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cancun",
+    "en": "Cancun"
+  },
+  "subtitle": {
+    "fr": "Une belle plante basse pour pot, bordure ou massif d'été, aux fruits noirs, violets, orange puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Une belle plante à cultiver en pot, en bordure ou en massif d'été de petite hauteur, aux fruits qui passent du noir au violet brillant, à l'orange et enfin au rouge « Ferrari » brillant (DiavoloPiccante : « adatta per essere coltivata in vaso, creare delle bordure o bellissime aiuole estive di bassa statura », « rosso ferrari lucente »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Cancun"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 SHU chez DiavoloPiccante (« 20.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page dit des fruits « mediamente piccanti »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« Pianta bella da vedere » (DiavoloPiccante)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du noir au violet brillant, puis à l'orange et enfin à un rouge Ferrari brillant (DiavoloPiccante : « partono dal colore nero », « bellissimo viola brillante, arancio ed infine un rosso ferrari lucente »)"
+      },
+      "tags": [
+        "black",
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "purple",
+        "orange",
+        "red"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (DiavoloPiccante : « Origine: Italia ») ; la page ne dit pas si c'est l'origine de la variété ou des graines ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Espèce non dite par DiavoloPiccante : la fiche la note « autre »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/983-semi-cancun.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        20000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            20000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Cancun (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/983-semi-cancun.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

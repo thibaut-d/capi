@@ -1,0 +1,170 @@
+{
+  "id": "butch-jonah",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Butch X Jonah",
+    "en": "Butch X Jonah"
+  },
+  "subtitle": {
+    "fr": "Le croisement de deux superhots, Trinidad Scorpion Butch T et 7 Pot Jonah"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre Trinidad Scorpion Butch T et 7 Pot Jonah (ChiliLovers : « en kraftfull korsning mellan två legendariska superheta sorter: Trinidad Scorpion Butch T och 7 Pot Jonah »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "trinidad-scorpion-butch-t",
+    "7-pot-jonah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 000 000 – 1 400 000 SHU estimés par ChiliLovers (« Ca 1 000 000 – 1 400 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "estimation d'un seul vendeur, jamais mesurée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        140
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Ca 100–140 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante à la ramure forte (ChiliLovers : « starkt grenverk »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge feu (ChiliLovers : « Mognar från ljusgrönt till eldröd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Fruits de 5 à 6 cm de long (ChiliLovers : « 5–6 cm långa »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits bosselés, souvent terminés par une queue pointue (ChiliLovers : « knottriga », « ofta med spetsig ”tail” »)"
+      },
+      "tags": [
+        "wrinkled",
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une entrée fruitée et d'agrumes, suivie d'une explosion de chaleur (ChiliLovers : « Fruktig, citrusaktig inledning – följt av en explosion av hetta »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement de deux superhots (ChiliLovers) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers dit le Butch T ancien détenteur du record de piment le plus fort du monde (« Butch T innehöll tidigare världsrekordet »), et ce croisement « produktiv, stabil och våldsamt het ». Il conseille de l'utiliser en petites quantités dans des sauces superhot, d'en faire des huiles, ou de le sécher en poudre. La page est « Slut i lager »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/butch-x-jonah/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1400000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1400000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Butch X Jonah chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/butch-x-jonah/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

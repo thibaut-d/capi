@@ -1,0 +1,147 @@
+{
+  "id": "cardiff-queen",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cardiff Queen",
+    "en": "Cardiff Queen"
+  },
+  "subtitle": {
+    "fr": "Un piment d'ornement comestible à port traînant, aux fruits en cônes allongés vert puis rouge-orangé"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "De nombreux fruits peu piquants sur de courtes plantes traînantes, particulièrement attrayantes en pot (Sea Spring Seeds : « yields lots of mildly hot fruit on short trailing plants », « particularly attractive when grown in pots »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "environ 3 500 SHU chez Sea Spring Seeds (« approx. 3,500 SHU », « mild »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "De courtes plantes traînantes, bien venues en pots de 5 litres chez Sea Spring Seeds (Sea Spring Seeds : « short trailing plants », « pots that are 5 litres in volume »)"
+      },
+      "tag": "trailing"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« edible ornamental », « particularly attractive when grown in pots » (Sea Spring)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un rouge-orangé inhabituel à maturité (Sea Spring Seeds : « change from light green to an unusual orange red as they mature »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 50 mm de long (Sea Spring Seeds : « Measuring about 50mm long »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En cônes allongés (Sea Spring Seeds : « shaped like elongated cones »)"
+      },
+      "tags": [
+        "cone",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds, qui la range parmi ses nouveaux favoris (« One of our newest favourite chillies »)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/cardiff-queeen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        3500,
+        3500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            3500,
+            3500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cardiff Queen (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/cardiff-queeen/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

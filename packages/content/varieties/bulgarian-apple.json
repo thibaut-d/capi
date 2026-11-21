@@ -1,0 +1,109 @@
+{
+  "id": "bulgarian-apple",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bulgarian Apple",
+    "en": "Bulgarian Apple"
+  },
+  "subtitle": {
+    "fr": "Un baccatum qui mûrit du vert au rouge franc, bon farci sur le gril"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Bjarne's le dit fantastique sur le gril, farci par exemple de fromage ou de légumes ou de farce (Bjarne's : « Smager fantastisk på grillen med fyld af f.eks ost eller grøntsager/fars »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU au texte de Bjarne's (« 5,000 to 30,000 Scoville Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le bloc « Kategorier » de la page classe la plante en « Chilifrø - Milde », et la page note « Styrke 5 » sans donner l'échelle"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un fruit qui mûrit du vert au rouge franc (Bjarne's : « modner fra grøn til klart rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bulgarian-apple-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            5000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bulgarian Apple - C. baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bulgarian-apple-c-baccatum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

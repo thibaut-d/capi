@@ -1,0 +1,152 @@
+{
+  "id": "bulgarian-fish",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bulgarian Fish",
+    "en": "Bulgarian Fish"
+  },
+  "subtitle": {
+    "fr": "Un piment bulgare très doux, à la chair croquante comme un poivron, fait pour les pickles"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Un piment bulgare très doux, traditionnellement utilisé pour les pickles (à mariner), à la chair assez épaisse et croquante comme celle d'un poivron (Sea Spring Seeds : « A very mild Bulgarian chilli traditionally used for pickling », « The flesh is fairly thick and has a crunchy texture like a sweet pepper »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "environ 900 SHU chez Sea Spring Seeds (« approx. 900 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants de taille moyenne-haute (« medium tall »), à soutenir pour qu'ils ne versent pas (Sea Spring Seeds : « Fish’s medium tall plants », « They will need some support to keep them from falling over »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Sea Spring Seeds : « change from green to red as they ripen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Fruits allongés de 3 sur 11,5 cm (Sea Spring Seeds : « The elongated fruit measure 3 x 11.5cm »)"
+      },
+      "range": [
+        11.5,
+        11.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits allongés (Sea Spring Seeds : « The elongated fruit »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits croquants et sucrés (Sea Spring Seeds : « both crispy and sweet »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bulgarie, variété traditionnelle (Sea Spring Seeds : « A traditional Bulgarian variety ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds donne environ 900 SHU (« approx. 900 SHU », « very mild ») et suggère les fruits crus en salsas et salades, ou cuits en sautés et en sauces, si l'on ne veut pas en faire des pickles (« If you don't fancy making pickles »). Aucune page n'a été trouvée qui relie cette variété au Fish Pepper américain : elles ne sont pas fusionnées."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/bulgarian-fish-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        900,
+        900
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bulgarian Fish (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/bulgarian-fish-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

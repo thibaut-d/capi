@@ -1,0 +1,180 @@
+{
+  "id": "c0-0948",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "C0 0948",
+    "en": "C0 0948"
+  },
+  "subtitle": {
+    "fr": "Un baccatum compact à très forte production, fruits blancs puis rouges, sucrés et fruités"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un baccatum à la production extrême, dont on peut récolter sans problème 2 kg de fruits, avec un buisson compact, plutôt rare chez les baccatum (Gorol : « extrémní », « sklidit bez problému 2kg plodů », « Tento kompaktní keříkovitý charakter, je pro kultivary druhu C. baccatum spíše vzácný »)"
+      }
+    }
+  ],
+  "aliases": [
+    "C0 0948 - ISO"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit un piquant frais d'environ 20 000 SHU ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 80 - 120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : couronne « přibližně 80 - 100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante fortement ramifiée, en buisson, vert foncé aux feuilles assez petites, avec un accès aisé aux centaines de fruits ; elle se laisse très bien mettre en forme (Gorol : « silně větvená », « tmavě zelená s drobnějšími lístky », « velmi dobře zvládají tvarování »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Blancs à l'état immature, avec du blanc à rosé du côté exposé au soleil, puis rouges (Gorol : « V nezralém stavu jsou bílé », « bílý až narůžovělý nádech », « červené »)"
+      },
+      "tags": [
+        "white",
+        "red"
+      ],
+      "sequence": [
+        "white",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "En général de 3 à 5 cm de long et environ 2 cm de large (Gorol : « zpravidla 3-5 cm dlouhé a okolo 2 cm široké »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, plutôt de forme ovoïde (Gorol : « Podlouhlé, spíše vejčitého tvaru »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "À maturité, un goût fruité très marqué et une douceur énorme, avec un piquant frais (Gorol : « velmi výraznou ovocnou chutí a nesmírnou sladkostí doprovázené svěžím palem »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud ; le nom est le numéro de lot d'une banque de graines en Asie, où Gorol dit avoir obtenu la variété il y a plusieurs années (Gorol : « Kultivar pochází z Jižní Ameriky », « název nese označení čísla partie semenné banky v Ásii ») ; Gorol dit être, d'après ses informations, le seul en Europe à la proposer"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la variété bonne pour les sauces de fruits et la mise en saumure (« nakládání / omáčky »). L'en-tête porte « POZOR: RARITA ». La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/c0-0948-iso",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "C0 0948 - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/c0-0948-iso",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "capsicum-tovarii",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum tovarii",
+    "en": "Capsicum tovarii"
+  },
+  "subtitle": {
+    "fr": "Une espèce sauvage des Andes du Pérou, en buisson couché aux petites baies vert petit pois qui sèchent vite"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une espèce endémique des Andes du centre du Pérou, que Gorol dit menacée dans la nature (Gorol : « z oblasti andskéhopohoří středního Peru, kde roste jako endemit », « klasifikován jako ohrožený »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit une chaleur faible, estimée à environ 10 mille SHU (« odhadem se pohybuje okolo 10 tisíc SHU ») ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Plutôt un buisson étalé, d'un peu moins d'un mètre la première année (« necelého metru »), avec des pousses latérales avant même la première fourche de la tige principale, des tiges qui poussent en partie à l'horizontale, couchées, d'où des pousses dressées, comme un grand chandelier (Gorol : « Spíše rozložitý keř », « poléhavý charakter », « mohutný svícen »)"
+      },
+      "tag": "spreading"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert petit pois, puis orange et rouge foncé à maturité (Gorol : « hráškově zelené », « přes oranžovou do tmavě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De petites baies d'environ 5 à 7 mm de diamètre (Gorol : « Drobné bobulky o průměru asi 5-7 mm »)"
+      },
+      "range": [
+        0.5,
+        0.7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites baies (Gorol : « Drobné bobulky »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Les fruits verts sont particulièrement épicés et aromatiques ; les fruits mûrs ont un goût épicé à l'arôme fumé (Gorol : « Nezralé papriky jsou zvláště kořeněné a aromatické », « kořeněná s kouřovým aroma »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un piquant faible chez Gorol, qui baisse encore à maturité tandis que la chair s'amincit nettement, car les baies mûres sèchent très vite (Gorol : « Pal je nízký », « velmi rychle schnou »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Andes du centre du Pérou, où l'espèce est endémique ; la population en culture en vient (Gorol : « Populace C. tovarii v kultivaci pochází z oblasti andskéhopohoří středního Peru »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol décrit les fleurs en grappes riches, à corolle en cloche, crème-blanc à jaunâtre à l'extérieur et tachée de vert à jaune au centre. Rendement noté « vysoký » à l'en-tête. La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/tovarii",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum tovarii (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/tovarii",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

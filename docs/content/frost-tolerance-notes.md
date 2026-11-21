@@ -80,7 +80,7 @@ Une observation = une plante ou un lot, un épisode de gel ou un hiver, une sour
 
 | Grade | Nature | Exemple |
 | --- | --- | --- |
-| **A** | épisode mesuré ou daté, plusieurs plants ou plusieurs hivers, issue documentée, idéalement répliqué | flexuosum : Hot-Pain 2018-2021 (22 plants, < −20 °C mesurés) + Vancouver (6/6 à −10 °C, deux hivers) + Vérone (−12 °C, deux hivers) + Aquitaine |
+| **A** | épisode mesuré ou daté, plusieurs plants ou plusieurs hivers, issue documentée, idéalement répliqué | flexuosum : Hot-Pain 2018-2021 (22 plants, < −20 °C mesurés) + Vancouver (6/6 à −10 °C, un hiver) + Vérone (−12 °C, deux hivers) + Aquitaine |
 | **B** | un cultivateur, un hiver ou une nuit, température approximative | rocoto une nuit de gel (Günter) ; tepin −4 °C (Harald13) |
 | **C** | affirmation d'une source professionnelle, associative ou institutionnelle sans observation primaire consultable | Cicada Seeds « hardy to −15 °C » ; Native Seeds/SEARCH « not frost tolerant » ; SDSU « no frost tolerance » |
 | **D** | plausibilité écologique (altitude, climat d'origine) | *C. cardenasii* à 2 400-3 000 m (Barboza 2022) |
@@ -129,7 +129,7 @@ Le « Capsicum flexuosum » d'une pépinière n'est pas celui d'une autre.
 | `obs-flex-hotpain-2019-2020` | Hesse, 2019-20 (doux) | pots sous conifère, terrasse, pots emboîtés dans l'eau | non mesuré | la plupart survivent, repousse par la base, 2 morts |
 | `obs-flex-hotpain-bluesman-2018` | Allemagne, nov. 2018 | serre non chauffée | −5 °C une nuit | vivant, les autres variétés mortes |
 | `obs-flex-hotpain-iguana-2018` | Allemagne, 2018 | oublié dehors sur la pelouse | « sous zéro », plusieurs jours | repousse et fleurit ; ses chiltepins ont gelé |
-| `obs-flex-hunter-vancouver-island` | île de Vancouver, 2019-21 | serre non chauffée, sol sec | **−10 °C** | **6 plants sur 6**, deux hivers, repousse des racines |
+| `obs-flex-hunter-vancouver-island` | île de Vancouver, un hiver (année non précisée ; fil 2019-21) | serre non chauffée, sol sec | **−10 °C** | **6 plants sur 6**, un hiver, repousse des racines |
 | `obs-flex-dalzovo-verona` | Vérone (Caldiero), plusieurs hivers | dehors « senza alcuna protezione » | **−13 °C** (*Il Manifesto* 2020, lu) ; −12 °C en pots, deux hivers (cité sur Hot-Pain) | survie |
 | `obs-flex-chillicrosser-uk` | Royaume-Uni, plusieurs hivers | non précisé | non chiffré (photos de givre) | plants qui repartent chaque année ; feuilles et branches abîmées, « root ball pretty tough » ; autofertile chez lui |
 | `obs-flex-vinci-aquitaine` | Aquitaine, 2021-22 | pleine terre, sans protection | non mesuré | « passé l'hiver sans encombre », redémarré |

@@ -1,0 +1,160 @@
+{
+  "id": "burke-backyard",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Burke Backyard",
+    "en": "Burke Backyard"
+  },
+  "subtitle": {
+    "fr": "Un piment de type thaï australien, très compact, aux fruits crème, violets puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un piment de type thaï mis au point en Australie par le Plant Breeding Institute de l'Université de Sydney à Cobbity, pour allier l'allure compacte d'un petit piment d'ornement à une vraie qualité culinaire (CoqHot : « développée en Australie par le University of Sydney Plant Breeding Institute de Cobbity », « l'aspect compact et décoratif d'un petit piment ornemental »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 50 000 SHU chez CoqHot (« Échelle de Scoville : 20 000 à 50 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot dit une « chaleur franche » et les fruits crème et violets légèrement moins piquants que les verts et les rouges"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        50
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 30 à 50 cm » dans sa liste de caractéristiques, mais « d'environ 50 cm de hauteur et de largeur » dans son texte ; chiffres d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un petit buisson très compact et ramifié (CoqHot : « un petit buisson très compact et ramifié »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« l'aspect compact et décoratif d'un petit piment ornemental » (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Au fil de la maturation, des teintes crème, violet et vert, puis rouge à pleine maturité (CoqHot : « différentes teintes crème, violet et vert, avant de devenir rouges à pleine maturité »)"
+      },
+      "tags": [
+        "red",
+        "purple"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De nombreux petits fruits de 4 à 8 cm de longueur (CoqHot : « de nombreux petits fruits de 4 à 8 cm de longueur »)"
+      },
+      "range": [
+        4,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un piment bien relevé et aromatique, à la chaleur franche (CoqHot : « un piment bien relevé et aromatique, avec une chaleur franche »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "University of Sydney Plant Breeding Institute (Cobbity)"
+    },
+    "origin": {
+      "fr": "Australie, Cobbity (CoqHot : « Pays d'origine : Australie ») ; CoqHot dit que la variété s'est ensuite fait connaître en Australie grâce à l'émission de jardinage Burke's Backyard"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot propose de la consommer à différents stades de maturité, en currys thaïlandais ou indiens, sauces, marinades, sautés, séchée ou en poudre. Sa liste de caractéristiques donne des fruits immatures « Vert, jaune et violet », là où son texte dit crème, violet et vert. La page de l'émission elle-même (burkesbackyard.com.au) a répondu 403."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/burke-backyard/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            20000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Burke Backyard (CoqHot)",
+      "url": "https://www.coqhot.com/shop/burke-backyard/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
