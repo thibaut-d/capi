@@ -1,0 +1,161 @@
+{
+  "id": "pellegrino",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pellegrino",
+    "en": "Pellegrino"
+  },
+  "subtitle": {
+    "fr": "Une chili italienne classique, longue, mince et légèrement courbée, d'après ChiliLovers, pour la cuisine de tous les jours"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "Une chili que ChiliLovers dit classique, d'origine italienne, des traditionnelles variétés de peperoncino ; elle sert souvent fraîche, séchée ou à l'huile, et donne au plat une chaleur nette sans le dominer (ChiliLovers : « italiensk klassiker », « har sitt ursprung i Italien », « färsk, torkad eller i olja », « tydlig hetta utan att ta över »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 40 000 SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « runt 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante de hauteur moyenne et buissonnante, qui donne beaucoup de fruits longtemps (ChiliLovers : « medelhög och buskig », « rikligt med frukt under lång tid »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge franc (ChiliLovers : « Fruktfärg Grön → Klarröd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "8 à 12 cm de long (ChiliLovers : « vanligtvis 8–12 cm långa »)"
+      },
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits longs, minces et légèrement courbés (ChiliLovers : « långa, smala och lätt böjda »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût net et direct, de chili classique, avec une chaleur rapide et nette (ChiliLovers : « ren och rak: klassisk chilismak med snabb, tydlig hetta »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie, selon ChiliLovers (« har sitt ursprung i Italien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum annuum » et range la page en « Medelheta » mais la tague « Milda » ; sa rubrique « Styrka » est vide à l'en-tête. Il dit la chair mince des fruits parfaite pour le séchage (« tunna fruktväggen »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/pellegrino-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pellegrino (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/pellegrino-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

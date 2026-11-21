@@ -1,0 +1,101 @@
+{
+  "id": "peperoncino-calabrese-big",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peperoncino Calabrese Big",
+    "en": "Peperoncino Calabrese Big"
+  },
+  "subtitle": {
+    "fr": "Une version « big » du peperoncino calabrese diavolicchio, apparue spontanément chez DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une version « big » du peperoncino calabrese diavolicchio, née spontanément dans le terrain de DiavoloPiccante, qui a les mêmes caractéristiques sauf les fruits (DiavoloPiccante : « Versione big del peperoncino calabrese diavolicchio », « nata spontaneamente nel terreno dell'azienda agricola Diavolo Piccante », « frutti di triple dimensioni »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "diavolicchio-calabrese"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Apparue spontanément dans le terrain de DiavoloPiccante, version « big » du peperoncino calabrese diavolicchio (DiavoloPiccante : « nata spontaneamente »)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1720-semi-peperoncino-calabrese-big.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi peperoncino calabrese BIG (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1720-semi-peperoncino-calabrese-big.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "chili",
+        "market",
+        "closing"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "DiavoloPiccante dit des fruits « di triple dimensioni »."
+  }
+}

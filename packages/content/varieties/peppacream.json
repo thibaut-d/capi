@@ -1,0 +1,186 @@
+{
+  "id": "peppacream",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peppacream",
+    "en": "Peppacream"
+  },
+  "subtitle": {
+    "fr": "La variante crème de Peppapeach, un baccatum créé par Chris Fowler, au goût doux et aux touches d'agrumes"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété créée par Chris Fowler, du Pays de Galles, qui est la variante de couleur crème de Peppapeach ; ses fruits coniques passent du vert clair au crème blanchâtre, au goût très fin, légèrement sucré, aux touches d'agrumes (Gorol : « Odrůdu vytvořil Chris Fowler s Walesu », « krémovou barevnou variantu odrůdy Peppapeach », « krémové bělavé barvy », « citrusovými tóny »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "peppapeach"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 50 000 SHU chez Gorol : 30 000 – 50 000 à l'en-tête (« 30.000 - 50.000 ») et environ 20 000 dans le texte (« jen okolo 20 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        130,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,3-2 metrů » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson plutôt haut, au houppier d'environ 1,5 m, dont les fruits poussent un à un mais en grand nombre, pour de forts rendements (Gorol : « Spíše vysoký keř », « jednotlivě, ovšem ve velkém množství »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Crème blanchâtre selon le texte (« krémové bělavé barvy ») ; « broskvová » (pêche) à l'en-tête"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 6 cm de long, pour un diamètre semblable (Gorol : « okolo 5-6 cm a obdobného průměru »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques, arrondis, parfois terminés par une pointe arrondie bien visible (Gorol : « Kónické, zaoblené »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très délicat, légèrement sucré, avec des notes d'agrumes et un arôme floral (Gorol : « velmi jemnou nasládlou chuť s citrusovými tóny a květinovým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "citrus",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol note comme usage les sauces (« POUŽITÍ: omáčky »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Chris Fowler, dit « s Walesu » (du Pays de Galles) par Gorol (« Odrůdu vytvořil Chris Fowler s Walesu »)"
+    },
+    "origin": {
+      "fr": "Créée par Chris Fowler, variante de couleur crème de Peppapeach (Gorol : « krémovou barevnou variantu odrůdy Peppapeach »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « DRUH: Capsicum baccatum » et vend aussi une version « Peppacream NOT Stripey - ISO », au texte descriptif identique."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/peppacream",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peppacream (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peppacream",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Peppacream NOT Stripey - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peppacream-not-stripey-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

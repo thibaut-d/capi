@@ -1,0 +1,104 @@
+{
+  "id": "peach-drax",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peach x Drax",
+    "en": "Peach x Drax"
+  },
+  "subtitle": {
+    "fr": "Un grand classique de la maison Drax, chinense en F6"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un grand classique de la maison Drax, dont la génétique viendrait, dit-on, du Jay's Peach, mais rien n'est sûr selon DiavoloPiccante, qui lui trouve un arôme agréable (DiavoloPiccante : « Grande classico di casa Drax », « si vocifera che la genetica deriva dal Jay's Peach ma nulla di sicuro », « aroma gradevole »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 SHU chez DiavoloPiccante (« 900.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme agréable sous une chaleur extrême, selon DiavoloPiccante (« La sua piccantezza è estrema dall'aroma gradevole »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un grand classique de la maison Drax (DiavoloPiccante : « Grande classico di casa Drax »)"
+    }
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1092-semi-peach-x-drax.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F6"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            900000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi peach x drax (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1092-semi-peach-x-drax.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

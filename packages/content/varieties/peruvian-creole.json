@@ -1,0 +1,103 @@
+{
+  "id": "peruvian-creole",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peruvian Creole",
+    "en": "Peruvian Creole"
+  },
+  "subtitle": {
+    "fr": "Un baccatum du Pérou, très aromatique selon Bjarne's, aux nombreux fruits orange allongés à chair mince"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un baccatum originaire du Pérou, très aromatique selon Bjarne's, dont la plante porte beaucoup de beaux fruits orange allongés, à la chair mince, à l'arôme délicieux, très adaptés aux ragoûts ou séchés (Bjarne's : « Meget aromatisk baccatum der stammer fra Peru », « flotte orange aflange frugter », « tynd i kødet », « gryderet eller tørret »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange (Bjarne's : « orange aflange frugter »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés, à la chair mince (Bjarne's : « aflange frugter », « tynd i kødet »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme délicieux, dit très aromatique par Bjarne's (« lækker aroma », « Meget aromatisk »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's la dit très adaptée aux ragoûts ou séchée (« meget velegnet i en gryderet eller tørret »)"
+      },
+      "tags": [
+        "cooked",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pérou (Bjarne's : « stammer fra Peru ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « (USDA PI-393605) » à la fin de sa description et dit la plante grande (« stor plante ») ; il donne « Styrke ca 6 », sans échelle donnée, et range la page sous « Capsicum baccatum » et « Chilifrø - Mellemstærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/peruvian-creole-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peruvian Creole – C. Baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/peruvian-creole-c-baccatum",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

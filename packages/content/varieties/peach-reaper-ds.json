@@ -1,0 +1,174 @@
+{
+  "id": "peach-reaper-ds",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peach Reaper DS",
+    "en": "Peach Reaper DS"
+  },
+  "subtitle": {
+    "fr": "Un hybride de Carolina Reaper et de Death Spiral, chinense aux fruits à queue, violet-noir puis pêche"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride que Gorol dit moderne et complexe (« moderní, složitý hybrid ») et appelle Death Spiral Peach, créé en croisant le Carolina Reaper et le Death Spiral Red ou Yellow, eux-mêmes croisements de Trinidad Scorpion et de Naga ou Bhut Jolokia, avec l'objectif de maximiser la chaleur et d'obtenir une forme et une couleur uniques (Gorol : « Peach Reaper DS (Death Spiral Peach) », « křížením Caroliny Reaper a Death Spiral Red/Yellow », « maximalizovat pálivost »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Death Spiral Peach"
+  ],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU à l'en-tête de Gorol (« 900.000 - 1.200.000 ») ; le texte dit 1 000 000 – 1 500 000+ (« 1 000 000 – 1 500 000+ SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « 1 500 000+ » dit un plancher"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        140
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 90–140 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord violet foncé à noirs, puis d'un pêche soutenu avec une part variable de violet à maturité (Gorol : « tmavě fialové až černé », « sytě broskvového odstínu s různým podílem fialové »)"
+      },
+      "tags": [
+        "peach",
+        "purple",
+        "black"
+      ],
+      "sequence": [
+        "purple",
+        "black",
+        "peach"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm queue comprise, pour 3 à 4 cm de diamètre (Gorol : « asi 5-7 cm včetně ocásku a okolo 3-4 cm v průměru »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur queue comprise"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits robustes, plutôt allongés, terminés par une queue marquée qui finit en pointe nette (Gorol : « Robustní, spíše podlouhlé », « výrazným ocáskem zakončeným zřetelnou špičkou »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme fruité et floral très marqué, typique de C. chinense, avec une chaleur immédiate, agressive et durable, qui atteint toute la gorge (Gorol : « velmi výrazné, ovocné a květinové aroma », « okamžitý, útočný a dlouhotrvající »)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hybride obtenu en croisant le Carolina Reaper et le Death Spiral Red ou Yellow (Gorol : « křížením Caroliny Reaper a Death Spiral Red/Yellow ») ; éleveur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit le buisson robuste et très variable, qui demande une saison de culture longue et chaude (« vysoce variabilní », « dlouhou a teplou vegetační dobu »), et sa variété d'élevage (« šlechtitelskou odrůdu »). Il vend aussi une version « ISO » au texte identique. Gorol écrit « DS » dans le nom et le développe en Death Spiral Peach."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/peach-reaper-ds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Peach Reaper DS (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peach-reaper-ds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Peach Reaper DS - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/peach-reaper-ds-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

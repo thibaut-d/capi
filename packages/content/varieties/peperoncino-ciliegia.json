@@ -1,0 +1,118 @@
+{
+  "id": "peperoncino-ciliegia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Peperoncino Ciliegia Giallo",
+    "en": "Yellow Cherry Pepper"
+  },
+  "subtitle": {
+    "fr": "Un piment cerise jaune, que DiavoloPiccante présente comme le piment classique farci au thon, proposé par DiavoloPiccante pour varier les couleurs"
+  },
+  "highlights": [
+    {
+      "icon": "chef",
+      "text": {
+        "fr": "La variété des piments cerises jaunes, le piment classique farci au thon, que DiavoloPiccante recommande aussi pour un usage commercial, comme nouveauté de couleur des piments farcis au thon classiques (DiavoloPiccante : « yellow cherry peppers », « Classic chilli stuffed with tuna », « chromatic novelty of the classic stuffed peppers with tuna »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 SHU chez DiavoloPiccante (« 10,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune, dit par le nom de la variété (DiavoloPiccante : « yellow cherry peppers »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Le piment classique farci au thon (DiavoloPiccante : « Classic chilli stuffed with tuna »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par DiavoloPiccante"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante invite à consulter, par un lien, son encyclopédie des piments à la rubrique « cherry peppers » ; la page ne nomme pas l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/474-semi-peperoncino-ciliegia-giallo.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        10000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            10000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi peperoncino ciliegia giallo (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/474-semi-peperoncino-ciliegia-giallo.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

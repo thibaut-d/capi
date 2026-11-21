@@ -1,0 +1,118 @@
+{
+  "id": "peber-pintea-pg2",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pintea",
+    "en": "Pintea"
+  },
+  "subtitle": {
+    "fr": "Un annuum de force moyenne selon Bjarne's, qui mûrit du vert au rouge en 75 à 80 jours annoncés (base non dite)"
+  },
+  "highlights": [
+    {
+      "icon": "clock",
+      "text": {
+        "fr": "Un piment que Bjarne's dit de force moyenne, qui mûrit du vert au rouge ; la page annonce une maturité en 75 à 80 jours (Bjarne's : « Modner på 75-80 dage », « modner fra grøn til rød », « medium stærk »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 78 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Bjarne's frø og planter), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Bjarne's : « modner fra grøn til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 15 cm de long (Bjarne's : « ca 15 cm lange »)"
+      },
+      "range": [
+        15,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une force moyenne, selon Bjarne's (« medium stærk »), sans chiffre de SHU"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range la page sous « Capsicum annuum » et « Chilifrø - Mellemstærke », vend 1 gramme de graines, et écrit « PG2 » dans le titre (« Chili Peber - Pintea C.annuum - PG2 ») sans dire ce que ce code veut dire."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chili-peber-pintea-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chili Peber - Pintea C.annuum - PG2 (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chili-peber-pintea-c-annuum",
+      "supports": [
+        "highlights",
+        "scores.earliness",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
