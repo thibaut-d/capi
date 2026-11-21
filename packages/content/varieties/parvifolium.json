@@ -1,0 +1,158 @@
+{
+  "id": "parvifolium",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum parvifolium (Araripe)",
+    "en": "Capsicum parvifolium (Araripe)"
+  },
+  "subtitle": {
+    "fr": "Un cultivar de l'espèce sauvage Capsicum parvifolium venu d'Araripe, au Brésil, aux petites billes olive puis jaune doré"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar de l'espèce sauvage Capsicum parvifolium, qui vit surtout dans la région de la Caatinga, dans le nord-est du Brésil ; ce cultivar-ci vient de la ville d'Araripe, dans l'État de Pernambuco (Gorol : « Divoké druhy chilli », « Caatinga », « z města Araripe (stát Pernambuco) » ; Wikipédia : « species of wild chili pepper »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Capsicum parvifolium"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la rubrique « Chuť a pal » de la page est vide"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        120,
+        200
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : hauteur « okolo 1,2-2 m » la première année ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert olive foncé d'abord, puis jaune doré (Gorol : « tmavě olivově zelené », « žluto zlaté barvy »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De petites billes d'environ 0,8 cm de diamètre (Gorol : « Drobné kuličky dorůstající okolo 0,8 cm v průměru »)"
+      },
+      "range": [
+        0.8,
+        0.8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites billes (Gorol : « Drobné kuličky »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Surtout le nord-est du Brésil, dans la Caatinga, avec des populations très isolées en Colombie et au Venezuela ; ce cultivar vient d'Araripe, dans l'État de Pernambuco, au Brésil (Gorol : « z města Araripe (stát Pernambuco) v Brazílii »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la tige monopodiale, qui ne se ramifie pas et monte sans cesse, la ramification passant par les branches latérales, que l'on peut étêter à environ un demi-mètre pour une forme étalée (« monpodiálnímu charakteru stonku »). Il dit les fleurs en grappes pouvant compter 8 à 10 fleurs, à centre vert devenant violet, aux bords blancs, et prévient que les plantes ne fleurissent pas forcément la première année : les siennes, semées en début d'année, n'ont fleuri qu'au début de l'automne ; il ne recommande l'espèce qu'aux collectionneurs qui veulent des plantes vivaces (« Rostliny nemusí prvním rokem kvést », « jako trvalky »). Wikipédia dit l'espèce sauvage, native du Brésil, de la Colombie et du Venezuela, décrite par Otto Sendtner en 1846 (« native to Brazil, Colombia and Venezuela », « described by Otto Sendtner in 1846 »). Gorol écrit « DRUH: Divoké druhy chilli ». L'en-tête de Gorol range la couleur sous « červená » (rouge), alors que sa description dit vert olive puis jaune doré."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/parvifolium-araripe",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum parvifolium (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/parvifolium-araripe",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Capsicum parvifolium (Wikipédia en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_parvifolium",
+      "supports": [
+        "highlights",
+        "closing"
+      ]
+    }
+  ]
+}

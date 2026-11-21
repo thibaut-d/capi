@@ -1,0 +1,140 @@
+{
+  "id": "numex-xmas",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Christmas",
+    "en": "NuMex Christmas"
+  },
+  "subtitle": {
+    "fr": "Un piment ornemental de New Mexico State University, de la série des ornementales de fête, aux fruits en balle qui passent par plusieurs couleurs"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un piment ornemental de la New Mexico State University, de la série des ornementales de fête, issu de l'hybridation de Black Prince par NuMex Thanksgiving ; plante compacte aux fruits qui changent de couleur : vert, jaune, orange puis rouge selon Red Dragon Seeds, vert foncé à rouge selon NMSU (Red Dragon Seeds : « festive, ornamental appearance », « starting as green, then turning to yellow, orange, and finally red » ; NMSU : « dark green to red with bullet-shaped pods »)"
+      }
+    }
+  ],
+  "aliases": [
+    "NuMex Xmas"
+  ],
+  "related": [
+    "numex-halloween"
+  ],
+  "scores": {
+    "earliness": {
+      "score": 4,
+      "label": {
+        "fr": "Précoce (annoncé)"
+      },
+      "why": {
+        "fr": "4 — Précoce · ≈ 78 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Red Dragon Seeds), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte, idéale pour la culture en conteneur (Red Dragon Seeds : « compact plant », « ideal for container gardening »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (Red Dragon Seeds : « festive, ornamental appearance »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert d'abord, puis jaune, orange et enfin rouge selon Red Dragon Seeds (« starting as green, then turning to yellow, orange, and finally red ») ; vert foncé à rouge selon NMSU (« dark green to red »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de balle selon NMSU (« bullet-shaped pods »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur douce à moyenne (Red Dragon Seeds : « mild to medium heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University (Red Dragon Seeds : « developed at New Mexico State University »)"
+    },
+    "origin": {
+      "fr": "New Mexico State University : hybridation de Black Prince par NuMex Thanksgiving en 1995, avec cinq générations d'autofécondation et de sélection de plants isolés (NMSU : « hybridization of ‘Black Prince’ by ‘NuMex Thanksgiving’ in 1995 »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds dit la plante atteignant en général jusqu'à 12 pouces (« typically growing up to 12 inches in height ») et la maturité en 75 à 80 jours environ (« mature in about 75-80 days ») ; sa page range la variété sous « Annuum », « Dwarf » et « Ornamental », et sa rubrique « color » dit « Orange, Red, Yellow ». NMSU donne l'année 2007 à son tableau de lancement."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/numex-xmas-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Numex Christmas Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/numex-xmas-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

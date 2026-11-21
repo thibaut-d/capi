@@ -1,0 +1,178 @@
+{
+  "id": "ojos-de-pescado",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ojos de Pescado",
+    "en": "Ojos de Pescado"
+  },
+  "subtitle": {
+    "fr": "Un chinense rare d'Amérique latine aux petits fruits rouges brillants, intensément fruité avec une note légèrement fumée"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété rare d'Amérique latine, connue pour ses fruits d'un rouge éclatant, brillants, qui mûrissent du vert clair à l'orange puis à un rouge vif ; un arôme intensément fruité, avec une légère note fumée (Chilibaron : « seltene Chilisorte aus Lateinamerika », « leuchtend roten, glänzenden Früchte », « intensiv fruchtig mit einer leicht rauchigen Note »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "80 000 – 100 000 SHU environ chez Chilibaron (« ca. 80’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 8 » est dit sans unité de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes compactes et buissonnantes, qui portent de nombreux fruits (Chilibaron : « kompakt und buschig », « zahlreiche »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à l'orange, puis à un rouge vif (Chilibaron : « von hellgrün über orange bis kräftig rot »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 3 cm de long (Chilibaron : « 2–3 cm lang »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de poire et brillants selon la fiche technique et le texte de Chilibaron (« birnenförmig, glänzend ») ; le texte parle aussi d'une forme ronde et chatoyante des petites gousses (« runde, schimmernde Form »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intensément fruité, avec une légère note fumée (Chilibaron : « intensiv fruchtig mit einer leicht rauchigen Note »)"
+      },
+      "tags": [
+        "fruity",
+        "smoky"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur agréable mais nettement sensible (Chilibaron : « angenehmer, aber deutlich spürbarer Schärfe »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit idéale pour les salsas, les ragoûts épicés, les marinades et les plats exotiques (« Salsas, scharfe Eintöpfe, Marinaden und exotische Gerichte »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "Le nom signifie yeux de poisson en espagnol, une allusion à la forme ronde et chatoyante des petites gousses (Chilibaron : « „Fischaugen“ », « runde, schimmernde Form der kleinen Schoten »)"
+    },
+    "origin": {
+      "fr": "Amérique latine (Chilibaron : « Herkunft: Lateinamerika ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/ojos-de-pescado-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        80000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            80000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ojos de Pescado Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/ojos-de-pescado-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

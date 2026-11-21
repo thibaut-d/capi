@@ -1,0 +1,111 @@
+{
+  "id": "pandemonio",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pandemonio",
+    "en": "Pandemonio"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Lion Shark et de Naga Boom, chinense violet et saumon, rangé par Peperhof parmi les piments forts"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Lion Shark et un Naga Boom, de l'espèce Capsicum chinense, aux couleurs violet et saumon, que Peperhof range parmi les piments forts (Peperhof : « Kruising tussen een Lion Shark en Naga Boom chili peperplant », « Capsicum chinense », « Paars, Zalm », « Heet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "600 000 – 800 000 SHU chez Peperhof (« 600.000 – 800.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et saumon (Peperhof : « Paars, Zalm »)"
+      },
+      "tags": [
+        "purple",
+        "peach"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Lion Shark et d'un Naga Boom (Peperhof : « Kruising tussen een Lion Shark en Naga Boom chili peperplant ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Peperhof donne sa rubrique de hauteur « Groot (+1 meter) » sans autre chiffre, non reprise comme hauteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-pandemonio/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        600000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            600000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pandemonio (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-pandemonio/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

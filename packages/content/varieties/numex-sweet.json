@@ -1,0 +1,155 @@
+{
+  "id": "numex-sweet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Sweet",
+    "en": "NuMex Sweet"
+  },
+  "subtitle": {
+    "fr": "Un paprika de type Nouveau-Mexique peu piquant, sélectionné à New Mexico State University, d'un rouge vif"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un paprika, ou piment peu piquant, lancé par la New Mexico State University en 1990, issu d'une sélection d'un plant unique dans une population à pollinisation libre de New Mexico 6-4 ; une variété de type Nouveau-Mexique à la couleur forte selon NMSU (« high color ») ; d'un rouge vif et à la saveur délicieuse selon Victoriana Nursery (NMSU : « released in 1990 », « New Mexico 6-4 », « low-heat New Mexican-type chile » ; Victoriana Nursery : « bright red flesh and delicious flavour »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez Victoriana Nursery (« 0 SHUs ») ; 300 SHU selon NMSU (« The heat level of ‘NuMex Sweet’ is 300 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "deux chiffres d'origines différentes ; la plage les réunit"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        61,
+        61
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "NMSU : « Plant height and width of 24 and 30 inches, respectively » ; hauteur de 24 pouces convertie ici en centimètres, à 2,54 cm le pouce"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un rouge vif (Victoriana Nursery : « Bright red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un piment de type Nouveau-Mexique aux épaules rondes, à la pointe pointue, au fruit lisse et à deux loges (NMSU : « round shoulders, a pointed tip, smooth fruit, two locules »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Victoriana Nursery dit la variété souvent employée pour faire du paprika, et délicieuse crue en salade ou cuite en sautés (« often used to make paprika », « raw in salad or cooked in stir fries »)"
+      },
+      "tags": [
+        "powder",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University (Victoriana Nursery : « Origin: New Mexico State University, USA »)"
+    },
+    "origin": {
+      "fr": "New Mexico State University, États-Unis : sélection d'un plant unique dans un champ de la population à pollinisation libre de New Mexico 6-4, un piment fort de type Nouveau-Mexique (NMSU : « single-plant selection »)"
+    }
+  },
+  "closing": {
+    "fr": "NMSU dit 157 ASTA de couleur extractible et un rendement remarquable, 7 781 livres par acre de piment rouge sec en une récolte (« 157 ASTA », « 7,781 lb/acre »). Victoriana Nursery écrit « Capsicum annuum » et « Sweet Pepper »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Sweet/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        300
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed NuMex Sweet (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Sweet/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

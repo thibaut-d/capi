@@ -1,0 +1,139 @@
+{
+  "id": "pdn-douglah-1-1",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "PDN x Douglah 1.1",
+    "en": "PDN x Douglah 1.1"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Pimenta da Neyde et de 7 Pot Douglah, chinense buissonnant aux fruits bosselés brun chocolat ou presque noirs"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre la légendaire Pimenta da Neyde et le 7 Pot Douglah, un superhot au port buissonnant et vigoureux, aux fruits bosselés d'un brun chocolat profond ou presque noirs, que ChiliLovers dit encore relativement instable (ChiliLovers : « korsning mellan den legendariska Pimenta da Neyde och 7 Pot Douglah », « buskig och kraftfull », « knottriga », « fortfarande relativt instabil »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pimenta-da-neyde",
+    "7-pot-douglah"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 300 000 SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante buissonnante et vigoureuse, aux feuilles violettes et vert foncé (ChiliLovers : « buskig och kraftfull », « lila- och mörkgröna blad »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun chocolat profond ou presque noirs (ChiliLovers : « Chokladbrun eller nästan svart »)"
+      },
+      "tags": [
+        "chocolate",
+        "black"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits bosselés, qui rappellent par la forme les autres 7 Pot (ChiliLovers : « knottriga », « påminner till formen om andra 7 Pot-sorter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Très fort, avec des notes profondes de fruit séché, de fumée et des sous-tons terreux (ChiliLovers : « djupa toner av torkad frukt, rökighet och jordiga undertoner »)"
+      },
+      "tags": [
+        "smoky",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Pimenta da Neyde et de 7 Pot Douglah, PDN pour Pimenta da Neyde (ChiliLovers : « PDN står för Pimenta da Neyde ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum Chinense » et range la page sous « Styrka Superheta »."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/pdn-x-douglah-1-1-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1000000,
+            1300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "PDN x Douglah 1.1 (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/pdn-x-douglah-1-1-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

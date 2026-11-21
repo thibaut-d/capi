@@ -1,0 +1,133 @@
+{
+  "id": "ontara",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ontara",
+    "en": "Ontara"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux d'Europe de l'Est aux fruits ronds comme une tomate, à la chair exceptionnellement épaisse, très sucrée et juteuse"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un poivron doux peu conventionnel venu d'Europe de l'Est, aux fruits ronds comme une tomate, qui mûrissent du blanc crème au rouge profond, à la chair très sucrée et juteuse, excellents farcis et cuits (Sea Spring Seeds : « hails from Eastern Europe », « round like a tomato », « creamy white to deep red », « very sweet, juicy flesh », « superb stuffed and baked »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        40
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « a mere 40cm tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du blanc crème au rouge profond (Sea Spring Seeds : « mature from creamy white to deep red »)"
+      },
+      "tags": [
+        "red",
+        "white"
+      ],
+      "sequence": [
+        "white",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 cm de diamètre (Sea Spring Seeds : « 5cm in diameter »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits ronds comme une tomate (Sea Spring Seeds : « round like a tomato »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chair très sucrée et juteuse (Sea Spring Seeds : « very sweet, juicy flesh »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Sea Spring Seeds les dit superbes farcis et cuits au four, ou frits ou rôtis, ou crus en salades et salsas (« superb stuffed and baked », « fried or roasted », « raw in salads and salsas »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Europe de l'Est (Sea Spring Seeds : « hails from Eastern Europe ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit une chair de 8 mm d'épaisseur, l'une des plus épaisses qu'il ait rencontrées (« 8mm thick »), et des plants très courts et prolifiques, qui ont besoin d'un peu de soutien pour ne pas tomber, cultivables en pleine terre ou en pots de 7,5 à 10 litres ; elle écrit « Capsicum annuum » et les étiquettes « Ontara sweet pepper » et « stuffing pepper »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/ontara-sweet-pepper-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Ontara sweet pepper seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/ontara-sweet-pepper-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

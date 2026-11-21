@@ -1,0 +1,124 @@
+{
+  "id": "orange-glow",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Orange Glow",
+    "en": "Orange Glow"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux fruits d'un bel orange clair, que Bjarne's dit très savoureux et très employé dans la cuisine mexicaine"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété que Bjarne's dit super savoureuse, aux fruits qui mûrissent en un bel orange clair, très employée dans la cuisine mexicaine (Bjarne's : « super lækker sort », « flot lys orange farve », « Bruges meget i det Mexicanske køkken »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 SHU chez Bjarne's (« 10.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page est rangée sous « Chilifrø - Milde »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un bel orange clair à maturité (Bjarne's : « modner til en flot lys orange farve »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 12 cm de long (Bjarne's : « ca 12 cm lange »)"
+      },
+      "range": [
+        12,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range la page sous « Capsicum baccatum » et écrit « Orange Glow - C.baccatum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/orange-glow-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            10000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Glow - C.baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/orange-glow-c-baccatum",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

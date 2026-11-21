@@ -1,0 +1,148 @@
+{
+  "id": "numex-trick-or-treat",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Trick-or-Treat",
+    "en": "NuMex Trick-or-Treat"
+  },
+  "subtitle": {
+    "fr": "Un habanero orange sans chaleur de New Mexico State University, au goût fruité, croisement d'Orange Habanero et d'une accession colombienne"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un habanero sans chaleur, issu de l'hybridation d'Orange Habanero et d'une accession de Capsicum chinense sans chaleur de Colombie ; un fruit orange en forme de lanterne qui ressemble à l'Orange Habanero et a un goût fruité semblable, mais sans la chaleur (NMSU : « a no-heat habanero cultivar », « no-heat C. chinense accession from Colombia » ; Victoriana Nursery : « orange lantern-shaped fruit », « none of the heat »)"
+      }
+    }
+  ],
+  "aliases": [
+    "NuMex Trick Or Treat"
+  ],
+  "related": [
+    "habanero-orange"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "aucune chaleur décelable, au test organoleptique comme par HPLC, selon NMSU (« No discernible heat was detected … by the HPLC method ») ; 0 à son tableau 1 ; 0 SHU aussi chez Victoriana Nursery (« 0 SHUs »)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "NMSU donne 0 à son tableau des cultivars et, par HPLC, donne en moyenne 300 000 SHU pour Orange Habanero, sur la matière sèche"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange à maturité, comme Orange Habanero (Victoriana Nursery : « Orange colour » ; NMSU : « mature to similar orange colors »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit en forme de lanterne (Victoriana Nursery : « orange lantern-shaped fruit »)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité semblable à celui de l'Orange Habanero, sans sa chaleur (Victoriana Nursery : « similar fruity flavour to the orange Habanero ») ; NMSU : saveur et arôme égaux ou meilleurs que ceux d'Orange Habanero (« equal to—or better than—‘Orange Habanero’ »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University (Victoriana Nursery : « Developed by New Mexico State University »)"
+    },
+    "origin": {
+      "fr": "New Mexico State University : hybridation d'Orange Habanero et d'une accession de Colombie, avec un rétrocroisement sur Orange Habanero puis quatre générations de sélection de plants isolés (NMSU : « originated from a hybridization between ‘Orange Habanero’ »)"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery dit la variété à pollinisation libre (« Open pollinated ») et écrit « Capsicum chinense » ; elle porte aussi l'étiquette « Sweet pepper » en tête de page. NMSU donne un rendement moyen de 6 940 livres par acre, sans différence significative avec Orange Habanero (« 6,940 lb/acre »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Trick-Or-Treat/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "measured",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed NuMex Trick Or Treat (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Numex-Trick-Or-Treat/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili"
+      ]
+    }
+  ]
+}

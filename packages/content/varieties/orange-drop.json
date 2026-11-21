@@ -1,0 +1,165 @@
+{
+  "id": "orange-drop",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Orange Drop",
+    "en": "Orange Drop"
+  },
+  "subtitle": {
+    "fr": "Un baccatum d'Amérique du Sud aux fruits minces d'un orange vif, à l'arôme frais d'agrumes et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un baccatum d'Amérique du Sud d'un orange éclatant, aux fruits allongés et étroits, qui mêle un arôme frais d'agrumes et de fruit à une chaleur agréable, moyenne (Chilibaron : « leuchtend orange Chilisorte aus Südamerika », « länglichen, schmalen Früchten », « fruchtig-frisches Zitrusaroma », « mittleren Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU environ chez Chilibaron (« ca. 30’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, donné comme approximatif (« ca. ») ; « Schärfegrad (1–10+++): 7 » est dit sans unité de SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 80–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange intense (Chilibaron : « von grün zu einem intensiven Orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long (Chilibaron : « 5–7 cm lang, schlank, spitz zulaufend »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés, minces et effilés en pointe (Chilibaron : « länglichen, schmalen Früchten », « schlank, spitz zulaufend »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, frais, légèrement d'agrumes (Chilibaron : « fruchtig, frisch, leicht zitrusartig »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron la dit idéale pour les salsas, les sauces, les salades et le séchage (« Salsas, Saucen, Salate und zum Trocknen »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (Chilibaron : « Herkunft: Südamerika ») ; obtenteur non dit"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/orange-drop-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orange Drop Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/orange-drop-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

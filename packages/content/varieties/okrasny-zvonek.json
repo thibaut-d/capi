@@ -1,0 +1,142 @@
+{
+  "id": "okrasny-zvonek",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Okrasny Zvonek",
+    "en": "Okrasny Zvonek"
+  },
+  "subtitle": {
+    "fr": "Un fruit décoratif en forme de lampion, rouge vif, très employé en Pologne, de force assez élevée"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Un fruit décoratif en forme de lampion, d'un rouge vif, assez fort, aux nombreux usages : sauces, marinades, huile aromatisée, pâtes, salsas, viandes et poissons ; très utilisé en Pologne (Graines Baumaux : « fruit décoratif en forme de lampion, rouge vif, assez fort », « très utilisé en Pologne »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 SHU chez Graines Baumaux (« 200.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Graines Baumaux : « 100 cm » en fin de ligne descriptive ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un rouge vif (Graines Baumaux : « rouge vif »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit décoratif en forme de lampion (Graines Baumaux : « en forme de lampion »)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Graines Baumaux cite les sauces, les marinades, l'huile aromatisée, les pâtes et les salsas, et dit le fruit délicieux ajouté aux plats de viande et de poisson (« sauces, marinades, huile aromatisé, pâtes, salsas », « plats de viandes et de poissons »)"
+      },
+      "tags": [
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine non dite ; Graines Baumaux dit la variété très utilisée en Pologne (« très utilisé en Pologne ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Graines Baumaux titre la page « PIMENT OKRASNY ZVONEK (C. BACCATUM) » et dit les semences reproductibles (« semences reproductibles »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/306237-piment-okrasny-zvonek-c-baccatum.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        200000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            200000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Okrasny Zvonek (C. Baccatum) (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/306237-piment-okrasny-zvonek-c-baccatum.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

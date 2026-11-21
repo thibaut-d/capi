@@ -1,0 +1,156 @@
+{
+  "id": "numex-jalmundo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "NuMex Jalmundo",
+    "en": "NuMex Jalmundo"
+  },
+  "subtitle": {
+    "fr": "Un jalapeño géant de New Mexico State University, issu du croisement de Keystone Resistant Giant et d'Early Jalapeno"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un jalapeño de type géant, issu de l'hybridation de Keystone Resistant Giant, un poivron, et d'Early Jalapeno, parfait pour les poppers, qui mûrit du vert au rouge (NMSU : « jumbo-type jalapeño pepper perfect for poppers », « Keystone Resistant Giant », « Early Jalapeno », « mature from green to red » ; South Devon Chilli Farm : « large, medium-hot jalape ñ o pepper »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "keystone-resistant"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "17 000 SHU à la fois chez South Devon Chilli Farm (« Approx 17,000 SHUs ») et chez NMSU, sur la matière sèche (« 17,000 SHU on a dry weight basis »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur et chiffre d'institution, identiques ; NMSU dit une chaleur moyenne (« medium heat level »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (NMSU : « mature from green to red » ; South Devon Chilli Farm : « mature from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "NMSU : gousses de 3,7 pouces de long et 1,4 pouce de large, soit environ 9,4 cm sur 3,6 cm (« 3.7 inches long and 1.4 inches wide »)"
+      },
+      "range": [
+        9.4,
+        9.4
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "NMSU écrit des pouces ; la conversion en centimètres est faite ici, à 2,54 cm le pouce ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Un jalapeño de type géant, aux grosses gousses, convenant à la farce (NMSU : « jumbo-sized pods » ; South Devon Chilli Farm : « suitable for stuffing »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "South Devon Chilli Farm le dit adapté à la farce et à des plats comme les jalapeño poppers (« stuffing and dishes like jalapeño poppers »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "New Mexico State University (circulaire CR706 de NMSU)"
+    },
+    "origin": {
+      "fr": "Hybridation de Keystone Resistant Giant, un poivron, et d'Early Jalapeno, à la New Mexico State University (NMSU : « originated from a hybridization between ‘Keystone Resistant Giant’ (a bell pepper) and ‘Early Jalapeno’ »)"
+    }
+  },
+  "closing": {
+    "fr": "NMSU dit de bons rendements, 30 tonnes à l'acre, égaux à ceux de l'hybride F1 Grande, et un poids par gousse supérieur à celui d'Early Jalapeno (« yield of 30 tons/acre »). South Devon Chilli Farm écrit « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/numex-jalmundo-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        17000,
+        17000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            17000,
+            17000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "NuMex Jalmundo Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/numex-jalmundo-chilli-seeds",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (NMSU, circulaire CR706)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

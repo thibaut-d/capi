@@ -1,0 +1,149 @@
+{
+  "id": "orozoco",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Orozoco",
+    "en": "Orozoco"
+  },
+  "subtitle": {
+    "fr": "Un piment que ChiliLovers dit du centre du Mexique, long et mince, à la saveur profonde presque terreuse, fumée, un peu sucrée"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété que ChiliLovers dit venue du centre du Mexique, où elle sert traditionnellement séchée dans les sauces classiques, à la saveur profonde, presque terreuse, avec des touches de fumée et une certaine douceur (ChiliLovers : « härstammar från centrala Mexiko », « i torkad form till klassiska såser », « djup, nästan jordig smak med inslag av rök och viss sötma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 40 000 SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré ; la catégorie dit « Medelheta »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Plantorna blir cirka 70–90 cm höga » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Souvent d'un ton vert foncé qui passe au rouge ou à un brun-rouge profond à maturité (ChiliLovers : « ofta med en mörkgrön ton som övergår till röd eller djupt brunröd som mogen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits longs, minces et légèrement courbés (ChiliLovers : « långsmala och lätt krökta »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur profonde, presque terreuse, avec des touches de fumée et une certaine douceur (ChiliLovers : « djup, nästan jordig smak med inslag av rök och viss sötma »)"
+      },
+      "tags": [
+        "earthy",
+        "smoky",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "ChiliLovers dit le nom tiré d'un nom de famille courant dans la région (« döpt efter ett vanligt efternamn i regionen »)"
+    },
+    "origin": {
+      "fr": "Centre du Mexique selon ChiliLovers (« härstammar från centrala Mexiko ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers écrit « Capsicum Annuum » et range la page sous « Styrka Medelheta ». La page se contredit sur la force : « kraftig hetta » au chapeau, « Medelheta » à l'en-tête et « mild » aux étiquettes."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/orozoco/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            20000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Orozoco (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/orozoco/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

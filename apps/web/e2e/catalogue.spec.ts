@@ -9,6 +9,9 @@ import { expect, test } from '@playwright/test';
 const full = '.vcard:not(.vcard--compact)';
 
 test('le catalogue liste les variétés en cartes, la fiche introuvable en compacte', async ({ page }) => {
+  // Plus de 1 100 cartes depuis le lot 58 de l'usine à fiches : filtrer les cartes par leur titre
+  // dépasse les 5 s par défaut d'un `expect` quand la machine est chargée.
+  test.setTimeout(60_000);
   await page.goto('/fr/varietes/?voir=2000');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Variétés');
   expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
@@ -16,7 +19,7 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
   // Le titre exact, pas un `hasText` : le jour où « Carolina Reaper jaune » aura sa fiche, un
   // filtre par texte en attraperait deux et le test deviendrait faux sans prévenir.
   const reaper = page.locator(full).filter({ has: page.getByRole('heading', { name: 'Carolina Reaper', exact: true }) });
-  await expect(reaper).toHaveCount(1);
+  await expect(reaper).toHaveCount(1, { timeout: 15_000 });
   await expect(reaper.getByRole('heading', { name: 'Carolina Reaper', exact: true })).toBeVisible();
   await expect(reaper.getByText('Courante')).toBeVisible();
   // Le goût et la force sont sur la carte ; le SHU, lui, reste dans la fiche (§ 3).
@@ -25,7 +28,7 @@ test('le catalogue liste les variétés en cartes, la fiche introuvable en compa
   await expect(reaper).not.toContainText('SHU · 1');
 
   const pepperX = page.locator('.vcard--compact').filter({ hasText: 'Pepper X' });
-  await expect(pepperX).toHaveCount(1);
+  await expect(pepperX).toHaveCount(1, { timeout: 15_000 });
   await expect(pepperX).toContainText('Connue, introuvable dans le commerce');
   await expect(pepperX).toContainText('graines non diffusées');
   // Sans notes : on ne les a pas, on n'en invente pas.
