@@ -1,0 +1,186 @@
+{
+  "id": "stumpy",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Stumpy",
+    "en": "Stumpy"
+  },
+  "subtitle": {
+    "fr": "Un annuum de la maison Sea Spring Seeds aux fruits en cône dressés qui passent du jaune crème à l'orange puis au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un Capsicum annuum de la maison Sea Spring Seeds, aux fruits en cône dressés en bouquets, portés au-dessus du feuillage, qui passent du jaune crème à l'orange puis au rouge (Sea Spring Seeds : « A Sea Spring Seeds variety », « cone-shaped fruit grow upright in bunches », « sit above the foliage », « creamy yellow, to orange then red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "environ 27 000 SHU chez Sea Spring Seeds (« approx. 27,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        12,
+        17
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Sea Spring Seeds : « grow only 12 to 17cm tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts et buissonnants, parfaits en pots de 1 à 3 litres, dits la plus petite variété que vend Sea Spring Seeds (Sea Spring Seeds : « compact, bushy plants », « smallest variety we sell », « pots 1 to 3 litres in volume »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Étiqueté ornemental (Sea Spring Seeds : « ornamental chilli »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune crème à l'orange puis au rouge (Sea Spring Seeds : « creamy yellow, to orange then red »)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 cm de long (Sea Spring Seeds : « only about 3cm long »)"
+      },
+      "range": [
+        3,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en cône, dressés en bouquets (Sea Spring Seeds : « cone-shaped fruit grow upright in bunches »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variété de la maison Sea Spring Seeds (« A Sea Spring Seeds variety ») ; lieu non dit"
+    },
+    "nameOrigin": {
+      "fr": "Sea Spring Seeds : « True to its name, Stumpy is the smallest variety we sell » : le nom (« stumpy », courtaud) renvoie à sa petite taille"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit la plante parfaite là où la place manque : rebords de fenêtre ensoleillés, petits châssis et serres bondées (« perfect in pots 1 to 3 litres in volume », « where space is limited »). Il range la page sous « spice-types », avec les étiquettes « hot », « ornamental chilli » et « Sea Spring Seeds variety ». Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 37
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        27000,
+        27000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            27000,
+            27000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Stumpy chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/stumpy-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market",
+        "evidence.windowProduction"
+      ]
+    }
+  ],
+  "evidence": {
+    "windowProduction": {
+      "grade": "C",
+      "events": [
+        "F",
+        "N",
+        "G",
+        "M"
+      ],
+      "winterEvidence": "fruitMaturation",
+      "observations": [
+        "obs-numex-twilight-stumpy-seaspring-claim"
+      ],
+      "caveat": {
+        "fr": "Une affirmation de semencier, sans observation datée complète derrière une fenêtre."
+      }
+    }
+  }
+}

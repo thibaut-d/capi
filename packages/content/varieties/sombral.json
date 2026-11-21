@@ -1,0 +1,174 @@
+{
+  "id": "sombral",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sombral",
+    "en": "Sombral"
+  },
+  "subtitle": {
+    "fr": "Une création française croisant Ghost Yaki Purple Orange et Pimenta da Neyde, aux fruits d'abord noirs puis rouges tachés de noir, selon CoqHot"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une création française, croisement de Ghost Yaki Purple Orange et de Pimenta da Neyde, à la plante au feuillage sombre et aux fruits allongés légèrement bosselés, d'abord noir profond puis rouge intense ponctué de touches noires, à l'arôme floral et fruité sur un fond fumé subtil (CoqHot : « création française », « Ghost Yaki Purple Orange », « Pimenta da Neyde », « rouge intense ponctué de touches noires », « notes florales et fruitées, avec un fond fumé subtil »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "pimenta-da-neyde",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU chez CoqHot (« 800 000 à 1 000 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot classe la plante « Explosif » et dit une chaleur extrême, comparable au Bhut Jolokia (« comparable au Bhut Jolokia »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 80 à 120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord noir profond ; au fil de la maturation des nuances orangées apparaissent en gardant des zones sombres, pour finir en rouge intense ponctué de touches noires (CoqHot : « débutent par un noir profond », « nuances orangées apparaissent tout en conservant des zones sombres », « rouge intense ponctué de touches noires »)"
+      },
+      "tags": [
+        "black",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés et légèrement bosselés (CoqHot : « fruits allongés et légèrement bosselés »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme complexe, aux notes florales et fruitées, avec un fond fumé subtil (CoqHot : « arôme complexe », « notes florales et fruitées, avec un fond fumé subtil »)"
+      },
+      "tags": [
+        "floral",
+        "fruity",
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "CoqHot : idéal pour des sauces explosivement aromatiques, des marinades ou des poudres hautement concentrées, pour des palais avertis (« sauces explosivement aromatiques, des marinades ou poudres hautement concentrées »)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "France : croisement créé par Mathieu, semencier chez CoqHot (CoqHot : « Pays d'origine : France », « croisement créé par Mathieu, semencier chez CoqHot »)"
+    },
+    "breeder": {
+      "fr": "Mathieu, semencier chez CoqHot (CoqHot)"
+    },
+    "nameOrigin": {
+      "fr": "CoqHot : le nom a été choisi pour refléter la dualité de la variété, son apparence noire et mystérieuse et sa puissance aromatique, son piquant extrême (« Le nom de la variété a été choisi pour refléter la dualité de cette variété »)"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot dit la plante au port vigoureux, au feuillage sombre, qui produit généreusement (« port vigoureux », « feuillage sombre »). Rubriques : « Stabilisation génétique : 4ème génération (F4) » ; couleur des fruits matures « Rouge et Noir », immatures « Noir »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/sombral/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 54
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F4",
+    "proprietary": true,
+    "breeder": {
+      "name": "Mathieu",
+      "supplierId": "coqhot"
+    }
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sombral (CoqHot)",
+      "url": "https://www.coqhot.com/shop/sombral/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

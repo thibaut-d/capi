@@ -1,0 +1,147 @@
+{
+  "id": "submarine",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Submarine",
+    "en": "Submarine"
+  },
+  "subtitle": {
+    "fr": "Un habanero de la sélection propre de Sea Spring Seeds, aux fruits allongés et noueux qui passent du vert brillant au jaune étincelant, d'un arôme exceptionnel, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un habanero issu de la sélection propre de Sea Spring Seeds, chargé de fruits allongés et noueux qui passent du vert brillant au jaune étincelant, que le semencier dit parmi les habaneros à l'odeur et au goût les meilleurs de son catalogue (Sea Spring Seeds : « A result of Sea Spring Seed’s own breeding », « elongated, knobbly fruit », « shiny green to sparkling yellow », « one of the best smelling and tasting habaneros we sell »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "environ 135 000 SHU chez Sea Spring Seeds (« approx. 135,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants aux branches étalées, qui peuvent pousser sans tuteur en pleine terre ou en pots de taille 5 à 7,5 (unité non dite ; « pots 5 to 7.5 in size ») (Sea Spring Seeds : « bushy plants have spreading branches », « grown unsupported in the ground »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert brillant au jaune étincelant (Sea Spring Seeds : « shiny green to sparkling yellow »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés et noueux, dont la longueur va jusqu'à 4 cm (Sea Spring Seeds : « elongated, knobbly fruit »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme et une saveur exceptionnels : l'un des habaneros à l'odeur et au goût les meilleurs que vend Sea Spring Seeds (Sea Spring Seeds : « Their aroma and flavour are exceptional », « one of the best smelling and tasting habaneros we sell »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A result of Sea Spring Seed’s own breeding »)"
+    },
+    "origin": {
+      "fr": "Résultat de la sélection propre de Sea Spring Seeds (Sea Spring Seeds : « A result of Sea Spring Seed’s own breeding ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « measuring up to 4cm long » : jusqu'à 4 cm est un plafond, non une mesure. Il écrit « Capsicum chinense », range la page sous « habaneros » avec les étiquettes « Sea Spring Seeds variety » et « Very hot ». Environ 20 graines par sachet (« Approx. number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/submarine-habanero-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 27
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        135000,
+        135000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            135000,
+            135000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Submarine habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/submarine-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

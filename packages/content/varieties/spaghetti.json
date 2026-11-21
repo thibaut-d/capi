@@ -20,7 +20,8 @@
   ],
   "aliases": [
     "Spaghetti Pepper",
-    "Spaghetti Chilli"
+    "Spaghetti Chilli",
+    "Spagetti"
   ],
   "related": [],
   "scores": {
@@ -30,11 +31,11 @@
         "fr": "Piquant léger"
       },
       "why": {
-        "fr": "5 000 – 10 000 SHU annoncés (Sea Spring Seeds, ChilliChump, Red Dragon Seeds, Bjarne's, Victoriana)"
+        "fr": "5 000 – 15 000 SHU annoncés (Sea Spring Seeds, ChilliChump, Red Dragon Seeds, Bjarne's, Victoriana, ChiliLovers)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; Sea Spring Seeds, Bjarne's et Victoriana annoncent environ 8 500, ChilliChump 7 000 – 10 000, Red Dragon Seeds 5 000 – 10 000"
+        "fr": "chiffres de vendeurs, jamais mesurés ; Sea Spring Seeds, Bjarne's et Victoriana annoncent environ 8 500, ChilliChump 7 000 – 10 000, Red Dragon Seeds 5 000 – 10 000, ChiliLovers environ 5 000 – 15 000 (« Ca 5 000–15 000 SHU », force estimée)"
       },
       "estimated": false
     }
@@ -50,7 +51,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge ; rouge vif ou orange selon Red Dragon Seeds"
+        "fr": "Vert, puis rouge ; rouge vif ou orange selon Red Dragon Seeds ; vert puis jaune-orangé selon ChiliLovers (« Grön → gul-orange »)"
       },
       "tags": [
         "red"
@@ -191,6 +192,9 @@
     },
     "breeder": {
       "fr": "Sea Spring Seeds"
+    },
+    "nameOrigin": {
+      "fr": "ChiliLovers : le nom vient de la forme des fruits, minces et sinueux comme des spaghettis cuits (« Sortens namn kommer från dess unika form »)"
     }
   },
   "market": {
@@ -227,6 +231,12 @@
         "role": "producer",
         "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Spaghetti/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/spagetti-3/",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common",
@@ -241,7 +251,7 @@
     "scovilleShu": {
       "range": [
         5000,
-        10000
+        15000
       ],
       "basis": "vendor",
       "vendorRanges": [
@@ -278,6 +288,13 @@
           "range": [
             8500,
             8500
+          ]
+        },
+        {
+          "supplierId": "chililovers",
+          "range": [
+            5000,
+            15000
           ]
         }
       ]
@@ -367,6 +384,22 @@
         "scores.heat",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Spagetti (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/spagetti-3/",
+      "supports": [
+        "aliases",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market.suppliers"
+      ]
     }
-  ]
+  ],
+  "closing": {
+    "fr": "ChiliLovers la dit jusqu'à 120 cm (« upp till 120 cm », un plafond), aux fruits « krokiga », pour le frais et la conserve ; il n'en nomme pas l'obtenteur. « Spagetti » est la graphie suédoise de la page ChiliLovers."
+  }
 }

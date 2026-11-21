@@ -5560,3 +5560,53 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 712 pages), E2E 122 / 122
 - Progression : 1 269 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 67 est complet
+
+## Lot 68 — 2026-11-21 — priorité 3
+
+- Fiches écrites (19, pour 20 slugs) : sigaretta-dolce, siling-labuyo, slp-improved-naga, snacking-red, sombral, sombrero, soul-squeeze, spagetti, sparkler, spike, srtsl-sara-ragoonan-trinidad-scorpion, st-lucia-island, st-lucia-seasoning, st-thomas-usvi, stalagtite, stryama, stumpy, submarine, sugar-drop. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartée (1)** : **sugar-rush-stripey** (Fatalii : page de vente en gros « 1000 pcs » sans description ; reddit : page vide ; Wikimedia : 404 ; deux fils de forums allemands, hot-pain.de et chili-pepper.de, qui ne disent qu'une phrase d'expérience chacun, un rendement et un arôme, un « Flop des Jahres » à 6 fruits, sous le nom « Sugar Rush Peach Striped » : aucune page ne décrit la variété) ; aucune fiche vide
+- Fusion : aucune
+- Doublons et liens examinés : sigaretta-dolce (Bjarne's, « pepperocini » italienne, jusqu'à 20 cm) et sigaretta-di-bergamo (Chilibaron, lot 67, 10 à 15 cm) : noms différents, aucun lien par une page : séparées ; spagetti (ChiliLovers, annuum, fruits longs, fins et tortueux, 5 000 – 15 000 SHU, du vert au jaune-orangé) et la fiche publiée spaghetti (Sea Spring Seeds, annuum, 5 000 – 10 000 SHU, rouge ou orange) : graphie à une lettre près, même description générale, mais ni parents ni obtenteur dits par la page ChiliLovers : **fusion à proposer**, fiche séparée dans ce lot ; srtsl-sara-ragoonan-trinidad-scorpion : aucune fiche publiée de ce nom ; les reaper-srtsl* publiées (lots 64) citent « SRTSL » comme parent sans que la page de Red Dragon les nomme ; st-lucia-island (Bjarne's) et st-lucia-seasoning (Red Dragon) : deux pages sans lien, noms proches, Caraïbe : séparées ; slp-improved-naga (Gorol, « off-fenotyp SLP Improved Naga ») : related improved-naga (le nom y est écrit tel quel, préfixe « SLP » en plus) et carolina-reaper (nom écrit par la page) ; submarine contre yellow-submarine : pas de fiche publiée de ce nom ; sugar-drop (Gorol, croisement d'Aji Lemon Drop et de Sugar Rush Peach) : related lemon-drop-aji-limon (alias « Aji Lemon Drop ») et sugar-rush-peach ; soul-squeeze (Red Dragon, « Dulce Sol × Sugar Rush Peach ») : related sugar-rush-peach ; sombral (CoqHot, « Ghost Yaki Purple Orange » × « Pimenta da Neyde ») : related pimenta-da-neyde et bhut-jolokia (nom écrit par la page) ; la page « Numex Twilight » du dossier stumpy (Sea Spring Seeds) est une autre variété déjà publiée, non versée
+- Lignées : aucune. `related` : slp-improved-naga (improved-naga, carolina-reaper), soul-squeeze (sugar-rush-peach), sombral (pimenta-da-neyde, bhut-jolokia), sugar-drop (lemon-drop-aji-limon, sugar-rush-peach)
+- Séries et gabarits comparés : Sea Spring Seeds — sparkler, spike, stumpy, submarine, stryama : fiches lues en entier, y compris l'encadré « More information » de stryama (graines données par une Bulgare, essai de 2020, 40 cm × 45 cm) ; « 4x45mm » de spike lu largeur × longueur (longueur 4,5 cm) ; Gorol — en-tête et texte comptés (slp-improved-naga 1 800 000 – 2 000 000 dans l'en-tête, texte « přesahuje hranici 1,8 milionu » : plancher dans la fourchette ; sugar-drop 30 000 – 50 000 contre 30 000 au texte) ; Peperhof — sombrero : « Kleur » (« Geel, Oranje ») dit au closing, non posé sur le fruit ; Red Dragon — srtsl, st-lucia-seasoning, st-thomas-usvi : « Colour » / « color » rubriques dites au closing sans partie nommée ; Bjarne's — snacking-red : guide de semis non repris ; ChiliLovers — spagetti : bloc « Bakgrund och namn » non repris sauf l'explication du nom
+- Onglets et en-têtes lus : pages entières relues ; aucune page DiavoloPiccante dans ce lot ; contrôle fait sur les trois pages DiavoloPiccante du lot 67 : l'onglet « Dettagli » de sex-bomb et de salvatore-jones était déjà versé aux fiches publiées ; celui de sepia-reaper ne dit rien de plus que le résumé
+- Particularités : aucune force ni taille dans subtitle et highlights ; `nameOrigin` posé pour sombral, spagetti, stumpy, srtsl et siling-labuyo (pages qui expliquent le nom) ; maturationDays et précocité pour st-lucia-island (« (95 dage) ») ; siling-labuyo : seule page lue, l'article Wikipédia en anglais « Siling labuyo », qui décrit ce cultivar nommé (la page Pepperworld du dossier, « Siling Labujo », est en 403 : fournisseur conservé car le validateur exige un fournisseur daté) ; SHU de Wikipédia posé en basis estimated, grade E ; planchers et plafonds (« op til 20 cm », « up to 5 feet », « okolo 1,5 metrů či více », « kan bli upp till 120 cm », « Klein (-50cm) ») au closing, jamais en plage ; st-lucia-island : espèce `other` car le texte dit « Capsicum chinense » et le titre et la catégorie « C. annuum »
+- Précocité : un chiffre de jours versé à docs/content/earliness-evidence.json : st-lucia-island (Bjarne's « (95 dage) », observation V, base non dite) ; `node scripts/build-earliness-scores.mjs` puis `pnpm --filter @capi/refs run build` ont régénéré docs/content/earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json ; la ligne st-lucia-island (3, Mi-saison (annoncé), ≈ 95 j) est recopiée au caractère près dans la fiche, avec traits.maturationDays 95 (from transplant, estimé vendor)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot68/pages ; tmp/lot68/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle ; deux erreurs de barème corrigées par le validateur avant le passage propre (stumpy 27 000 SHU : 2,5 ; submarine 135 000 SHU : 4) ; fautes du lot 67 évitées : « 4 × 16 cm » lu largeur × longueur, aucun tag non dit, pages lues en entier
+- Pages d'une autre plante ou illisibles : Pepperworld (403, siling-labuyo), reddit et Wikimedia (sugar-rush-stripey), page « Numex Twilight » (stumpy)
+- Notes d'axe : aucune des 19 fiches n'en a
+- Écarts entre les sources.md et les pages relues : st-lucia-island (espèce « chinense » au texte contre « annuum » au titre et en catégorie ; « Stærke » en catégorie contre « ikke alt for stærk » au texte) ; sparkler (« very hot » contre 160 000 SHU) ; slp-improved-naga (rendement « vysoký » à l'en-tête contre « solidní » au texte)
+- Forces (toutes `basis` vendor, grade D sauf siling-labuyo, estimated, grade E) : siling-labuyo 3,5 (80 000 – 100 000), slp-improved-naga 5 (1 800 000 – 2 000 000), sombral 4,5 (800 000 – 1 000 000), sombrero 1 (1 – 1 000), spagetti 2 (5 000 – 15 000), sparkler 4 (160 000), spike 3,5 (97 000), srtsl 4 (100 000 – 750 000), st-lucia-seasoning 1 (500 – 1 000), st-thomas-usvi 1 (200), stumpy 2,5 (27 000), submarine 4 (135 000), sugar-drop 3 (30 000 – 50 000). Sans force : sigaretta-dolce, snacking-red, soul-squeeze, st-lucia-island, stalagtite, stryama
+- Cas non tranchés : **spagetti → spaghetti** — fusion à proposer sur la graphie et la description · **siling-labuyo** — fiche faite sur Wikipédia seul, fournisseur Pepperworld non lu · **slp-improved-naga** — related improved-naga sur le préfixe « SLP » · **sugar-rush-stripey** — écartée faute de page décrivant la variété
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : spagetti / spaghetti, siling-labuyo, slp-improved-naga, st-lucia-island
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 097 sourcées, 2 031 estimées ; 6 418 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 750 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : **deux écarts** — deux commandes Bash du type `cat > /dev/null <<< ""` (inertes, sans effet sur les fichiers) lancées par erreur ; aucune autre commande interdite ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : docs/content/earliness-evidence.json, earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json (précocité) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 288 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 68 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **2 FAITS NON SOURCÉS et 0 ERREUR sur 19 fiches et une fiche publiée** (lot 67 : 5 et 4). related
+  improved-naga posé sur « SLP Improved Naga », qu'aucune page ne relie à l'Improved Naga (retiré, dit au
+  closing) ; « litres » ajouté à « pots 5 to 7.5 in size » (submarine). Le reste : force retirée d'un highlight
+  (sigaretta-dolce), « bosselés » pour « krabaté » (ridés), champs forme sans forme retirés (snacking-red,
+  stalagtite), « type cayenne » pour une étiquette « cayanne », plant.decorative sur une seule étiquette
+  « ornamental chilli » retiré (spike), contradiction de force de la page soul-squeeze dite
+- **Fusion** : spagetti → spaghetti (fiche publiée). « Spagetti » est la graphie suédoise du même nom de type ;
+  même espèce, SHU recouvrants, fruits très longs, fins et pendants. ChiliLovers ajouté (plage du vendeur
+  5 000 – 15 000, plage globale élargie, note 2 inchangée), couleur jaune-orangé selon lui dite, nameOrigin
+- **siling-labuyo** : seule page lue = Wikipédia (cultivar nommé ; SHU 80 000 – 100 000 en estimated, grade E,
+  comme chimayo). Le validateur exige un fournisseur daté : Pepperworld reste, daté du relevé (2026-09-20) et
+  non du jour où sa page a répondu 403 ; dit au closing. related tabasco et malagueta (Wikipédia)
+- **Obtenteur-semencier** : sparkler, spike, submarine (« A Sea Spring Seeds variety » / « own breeding ») et
+  sombral (« créé par Mathieu, semencier chez CoqHot ») passent en proprietary avec market.breeder
+- stumpy reçoit evidence.windowProduction (l'entrée stumpy du fichier de preuves fenêtre existait)
+- related que les pages font : carolina-reaper (slp-improved-naga), lemon-drop-aji-limon et sugar-rush-peach
+  (sugar-drop), sugar-rush-peach (soul-squeeze), pimenta-da-neyde et bhut-jolokia (sombral)
+- Précocité : observation Bjarne's (95 j) pour st-lucia-island, référentiel régénéré dans l'ordre
+- Écartée : sugar-rush-stripey (page Fatalii de vente en gros sans description ; forums d'une phrase)
+- Rédacteur : deux `cat > /dev/null <<< ""` inertes, déclarés
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 748 pages), E2E 122 / 122
+- Progression : 1 287 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 68 est complet

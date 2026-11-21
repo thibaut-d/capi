@@ -1,0 +1,171 @@
+{
+  "id": "sparkler",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sparkler",
+    "en": "Sparkler"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental dont les fruits pointus, portés au-dessus du feuillage, passent du jaune pastel à l'orange puis au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un Capsicum annuum de la maison Sea Spring Seeds, récompensé par la RHS (Award of Garden Merit), aux fruits pointus qui mûrissent du jaune pastel à l'orange puis au rouge, au-dessus du feuillage, et qu'on peut mettre en pickles entiers ou employer dans la cuisine thaïe à la place du prik kii nuu (Sea Spring Seeds : « A Sea Spring Seeds variety », « RHS Award of Garden Merit », « pastel yellow to orange, then red », « pickled whole », « prik kii nuu »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "environ 160 000 SHU chez Sea Spring Seeds (« approx. 160,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants courts et compacts, un peu tardifs à mûrir mais capables de donner beaucoup de fruits, qui poussent sans tuteur en pots de 1 à 3 litres (Sea Spring Seeds : « short, compact plants », « somewhat late to mature », « unsupported in pots 1 to 3 litres in size »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Ornemental comestible (Sea Spring Seeds : « edible ornamental »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du jaune pastel à l'orange, puis au rouge (Sea Spring Seeds : « ripen from pastel yellow to orange, then red »)"
+      },
+      "tags": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 3,5 cm de long (Sea Spring Seeds : « about 3 to 3.5 cm long »)"
+      },
+      "range": [
+        3,
+        3.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits pointus, portés au-dessus du feuillage (Sea Spring Seeds : « pointed fruit », « position above the foliage »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Sea Spring Seeds : précieux en cuisine, où l'on peut les mettre en pickles entiers, les ajouter aux sautés et les employer dans la cuisine thaïe chaque fois qu'il faut du prik kii nuu (« pickled whole », « stir fries », « Thai cooking whenever prik kii nuu is needed ») ; un bon choix pour un ornemental comestible à l'intérieur (« edible ornamental »)"
+      },
+      "tags": [
+        "pickles",
+        "cooked",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variété de la maison Sea Spring Seeds (« A Sea Spring Seeds variety ») ; lieu non dit"
+    },
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A Sea Spring Seeds variety »)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds range la page sous « spice-types », avec les étiquettes « hanging basket », « hot » et « ornamental chilli ». Environ 20 graines par sachet (« Approx. number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/sparkler-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 44
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        160000,
+        160000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            160000,
+            160000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sparkler chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/sparkler-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

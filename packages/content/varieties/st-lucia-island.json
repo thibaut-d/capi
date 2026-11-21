@@ -1,0 +1,136 @@
+{
+  "id": "st-lucia-island",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "St. Lucia Island",
+    "en": "St. Lucia Island"
+  },
+  "subtitle": {
+    "fr": "Un piment venu des petites Antilles, aux fruits fripés qui mûrissent du vert au rouge, d'un arôme délicieux, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment venu des petites Antilles, dans la Caraïbe, aux fruits fripés qui mûrissent du vert au rouge, que Bjarne's dit bons frais comme séchés, à l'arôme délicieux (Bjarne's : « stammer fra de små Antiller i Caribien », « krøllede frugter », « Den modner fra grøn til rød », « dejlig aroma », « god både frisk og tørret »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 95 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Bjarne's frø og planter), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Bjarne's : « Den modner fra grøn til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fripés (Bjarne's : « krøllede frugter »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un fruit délicieux, pas trop fort, d'un arôme délicieux (Bjarne's : « lækker frugt », « dejlig aroma »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : très bon frais comme séché (« rigtig god både frisk og tørret »)"
+      },
+      "tags": [
+        "fresh",
+        "drying"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        95,
+        95
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Base non dite ; les catalogues comptent d'ordinaire depuis le repiquage (Bjarne's : « (95 dage) »)."
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Petites Antilles, Caraïbe (Bjarne's : « stammer fra de små Antiller i Caribien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « op til 6,5 x 3,5 cm » : jusqu'à 6,5 × 3,5 cm est un plafond, non une mesure. Il dit le fruit pas trop fort (« ikke er alt for stærk »), sans SHU ni échelle ; la page porte « Chilifrø - Stærke » en catégorie. Espèce : « Capsicum chinense » dans le texte, « C. annuum » dans le titre et en catégorie : la fiche pose autre. Maturation « (95 dage) » (95 jours), sans point de départ dit."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/st-lucia-island-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "St. Lucia Island - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/st-lucia-island-chilli",
+      "supports": [
+        "highlights",
+        "scores.earliness",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

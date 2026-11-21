@@ -1,0 +1,151 @@
+{
+  "id": "spike",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Spike",
+    "en": "Spike"
+  },
+  "subtitle": {
+    "fr": "Un annuum étiqueté « cayanne » par Sea Spring Seeds aux fruits fins, allongés et très pointus qui passent du vert au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un Capsicum annuum de la maison Sea Spring Seeds, récompensé par la RHS (Award of Garden Merit), aux fruits fins, allongés et très pointus qui passent du vert au rouge sur des plants buissonnants très productifs (Sea Spring Seeds : « A Sea Spring Seeds variety », « RHS Award of Garden Merit », « thin, sharply-pointed and elongated fruit », « change from green to red », « highly productive »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "97 000 SHU chez Sea Spring Seeds (« 97,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « Hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants courts, un peu étalés et buissonnants, très productifs, qui réussissent aussi bien en petits qu'en grands pots (Sea Spring Seeds : « short, slightly sprawling, bushy plants », « highly productive », « grow well in both small and large pots »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « change from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "« 4x45mm » (lu largeur × longueur) (Sea Spring Seeds : « measure 4x45mm »)"
+      },
+      "range": [
+        4.5,
+        4.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « 4x45mm » se lit largeur × longueur, la longueur est posée"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins, très pointus et allongés (Sea Spring Seeds : « thin, sharply-pointed and elongated fruit »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variété de la maison Sea Spring Seeds (« A Sea Spring Seeds variety ») ; lieu non dit"
+    },
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A Sea Spring Seeds variety »)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit les fruits plutôt tardifs à mûrir (« fairly late to mature »), sans jours. La page porte les étiquettes « cayanne » (graphie de la page), « hot » et « ornamental chilli ». Environ 20 graines par sachet (« Approx. number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/spike-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "proprietary": true,
+    "breeder": {
+      "name": "Sea Spring Seeds",
+      "supplierId": "seaspring"
+    }
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        97000,
+        97000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            97000,
+            97000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Spike chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/spike-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

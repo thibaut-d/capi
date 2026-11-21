@@ -1,0 +1,140 @@
+{
+  "id": "st-lucia-seasoning",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "St Lucia Seasoning",
+    "en": "St Lucia Seasoning"
+  },
+  "subtitle": {
+    "fr": "Un piment d'assaisonnement de type habanero de Sainte-Lucie, d'une saveur tropicale et florale très aromatique, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment de type habanero venu de Sainte-Lucie, dans la Caraïbe, employé comme piment d'assaisonnement, frais haché ou séché en poudre ou en flocons, d'une saveur tropicale et florale, très aromatique, avec une note d'agrumes (Red Dragon Seeds : « habanero type pepper », « comes from St Lucia in the Caribbean », « seasoning pepper », « tropical and floral flavour, very aromatic with a citrus note »)"
+      }
+    }
+  ],
+  "aliases": [
+    "St Lucia Yellow Seasoning"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "500 – 1 000 SHU chez Red Dragon Seeds (« 500 – 1,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds écrit « mild habanero type pepper » et range la page dans « Mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 à 2,5 pouces de long pour 1 pouce de large, soit environ 5 à 6,4 cm de long (Red Dragon Seeds : « around 2 – 2.5 inches long and 1 inch wide »)"
+      },
+      "range": [
+        5.1,
+        6.4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; conversion de 2 à 2,5 pouces, longueur"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur tropicale et florale, très aromatique, avec une note d'agrumes (Red Dragon Seeds : « nice tropical and floral flavour, very aromatic with a citrus note to it »)"
+      },
+      "tags": [
+        "tropical",
+        "floral",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : employé comme piment d'assaisonnement, soit en gousses fraîches hachées, soit séchées pour faire de la poudre ou des flocons, qu'on utilise alors comme sel et poivre sur les plats (« fresh pods chopped », « chilli powder or flake », « like salt and pepper on dishes »)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "powder",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sainte-Lucie, Caraïbe (Red Dragon Seeds : « This pepper comes from St Lucia in the Caribbean ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds titre la page « St Lucia Yellow Seasoning Chilli Seed » ; la rubrique « color » donne « Yellow » sans dire de quelle partie. Il range la page dans « Chinense », « Habanero Chilli Seeds » et « Mild »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/st-lucia-seasoning-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            500,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "St Lucia Yellow Seasoning Chilli Seed (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/st-lucia-seasoning-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

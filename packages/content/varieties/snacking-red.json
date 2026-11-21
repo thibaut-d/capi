@@ -1,0 +1,130 @@
+{
+  "id": "snacking-red",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Snacking Red",
+    "en": "Snacking Red"
+  },
+  "subtitle": {
+    "fr": "Un « snackpeber » (piment à grignoter) compact et très productif, aux fruits rouges sucrés, croquants et à peau fine, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "usage",
+      "text": {
+        "fr": "Un « snackpeber » compact et très productif, aux fruits rouges sucrés et croquants, à peau fine, sans amertume, que Bjarne's dit idéaux comme snack frais, pour la boîte à lunch ou en salade (Bjarne's : « kompakt og meget produktiv snackpeber », « søde og knasende røde frugter », « tynd skal, masser af sødme og nul bitterhed », « frisk snack, til madpakken eller i salater »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Planten bliver kun 50–60 cm høj » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte, idéale en pot et en petite serre, qui donne un nombre impressionnant de fruits (Bjarne's : « Kompakt plante – ideel til krukker og små drivhuse », « imponerende antal pebre »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits rouges (Bjarne's : « røde frugter »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "6 à 8 cm (Bjarne's : « på kun 6–8 cm »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits sucrés, à peau fine, sans amertume (Bjarne's : « tynd skal, masser af sødme og nul bitterhed »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : en snack ou pour la boîte à lunch, en salades et wraps, grillés ou cuits au four (« Som snack eller madpakkepeber », « I salater og wraps », « Grillet eller ovnbagt »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit une récolte précoce et stable (« Tidlig og stabil høst »), sans jours ; le mot « stabil » qualifie la récolte, non la variété. Titre « Snack Peber - Snacking red C.Annuum ». La page ajoute un guide de semis, non repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/snack-peber-snacking-red-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Snack Peber - Snacking red C.Annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/snack-peber-snacking-red-c-annuum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

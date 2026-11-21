@@ -1,0 +1,117 @@
+{
+  "id": "st-thomas-usvi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "St Thomas USVI",
+    "en": "St Thomas USVI"
+  },
+  "subtitle": {
+    "fr": "Un piment d'assaisonnement unique originaire de l'île de Saint-Thomas, à toute la saveur des piments scorpion, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment d'assaisonnement unique originaire de l'île de Saint-Thomas, à toute la riche saveur des piments scorpion, sur des plants incroyablement productifs, bons pour les assaisonnements, les sauces piquantes, à manger frais ou à cuisiner (Red Dragon Seeds : « seasoning pepper originating from the island of St. Thomas », « rich flavor of scorpion peppers », « incredibly productive »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "200 SHU chez Red Dragon Seeds (« mild 200 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon Seeds dit les piments pratiquement sans chaleur (« virtually heatless »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Toute la riche saveur des piments scorpion (Red Dragon Seeds : « all the rich flavor of scorpion peppers »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : parfait pour les assaisonnements, les sauces de piment et divers usages culinaires ; excellent à manger frais ou en cuisine familiale (« seasonings, pepper sauces », « excellent for fresh eating or cooking family meals »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Île de Saint-Thomas (Red Dragon Seeds : « originating from the island of St. Thomas ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds dit les plants incroyablement productifs, avec des milliers de gousses chacun (« yielding thousands of pods each »). La rubrique « color » donne « Red » sans dire de quelle partie. Il range la page dans « Chinense » et « Mild »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/st-thomas-usvi-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200,
+        200
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            200,
+            200
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "St Thomas USVI Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/st-thomas-usvi-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

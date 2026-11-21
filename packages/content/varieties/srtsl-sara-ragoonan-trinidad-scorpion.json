@@ -1,0 +1,152 @@
+{
+  "id": "srtsl-sara-ragoonan-trinidad-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "SRTSL (Sara Ragoonan Trinidad Scorpion)",
+    "en": "SRTSL (Sara Ragoonan Trinidad Scorpion)"
+  },
+  "subtitle": {
+    "fr": "Une version allongée du Trinidad Scorpion, originaire de Trinidad, aux saveurs fruitées mêlant sucré et chaleur, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment dont Red Dragon Seeds dit l'origine à Trinidad, dont le sigle « SRTSL » se lit « Sara Ragoonan Trinidad Scorpion Long », une version allongée du Trinidad Scorpion, aux saveurs fruitées qui mêlent sucré et chaleur, et dont les fruits portent souvent un nez ou une queue distinctifs (Red Dragon Seeds : « traces its origins to the tropical paradise of Trinidad », « Sara Ragoonan Trinidad Scorpion Long », « fruity flavours, blending sweetness and heat », « distinctive nose or tail at one end »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 750 000 SHU chez Red Dragon Seeds (« Scoville units ranging from 100,000 to 750,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page est classée « Super Hot Chilli Seeds » et « Very Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants qui restent compacts, généreux en gousses : des centaines par plant (Red Dragon Seeds : « the plants themselves remain compact », « hundreds of pods per plant »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 pouces de long, soit environ 7,6 cm (Red Dragon Seeds : « measure about 3 inches in length »)"
+      },
+      "range": [
+        7.6,
+        7.6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; conversion de 3 pouces"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses qui portent souvent un nez ou une queue distinctifs à un bout (Red Dragon Seeds : « often sporting a distinctive nose or tail at one end »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des saveurs fruitées qui mêlent douceur sucrée et chaleur (Red Dragon Seeds : « a delightful combination of fruity flavours, blending sweetness and heat »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : exceptionnellement bien adaptés aux sauces piquantes, ou à manger frais (« crafting fiery hot sauces or enjoying fresh »)"
+      },
+      "tags": [
+        "sauce",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Trinidad (Red Dragon Seeds : « traces its origins to the tropical paradise of Trinidad ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Red Dragon Seeds : le sigle « SRTSL » se lit « Sara Ragoonan Trinidad Scorpion Long », ce qui signifie une version allongée du célèbre Trinidad Scorpion"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds écrit que les plants peuvent atteindre 5 pieds de haut (« up to 5 feet »), un plafond, non une mesure. La rubrique « Colour » donne « Red » sans dire de quelle partie. Titre « SRTSL ( Sara Ragoonan Trinidad Scorpion) Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/srtsl-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        750000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            100000,
+            750000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "SRTSL (Sara Ragoonan Trinidad Scorpion) Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/srtsl-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "sombrero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sombrero",
+    "en": "Sombrero"
+  },
+  "subtitle": {
+    "fr": "Un annuum que Peperhof décrit seulement par un tableau de caractéristiques"
+  },
+  "highlights": [
+    {
+      "icon": "species",
+      "text": {
+        "fr": "Un Capsicum annuum que Peperhof décrit par son tableau de caractéristiques (Peperhof : « Capsicum annuum »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "1 – 1 000 SHU au tableau de Peperhof (« 1 – 1.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Zonder Hitte » (sans chaleur)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Peperhof ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum annuum », rubrique « Kleur » : « Geel, Oranje » (sans dire de quelle partie), rubrique de chaleur « Zonder Hitte », « 1 – 1.000 » SHU, hauteur « Klein (-50cm) » (moins de 50 cm : un plafond, non une mesure), 15 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-sombrero/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 23
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1,
+        1000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1,
+            1000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Sombrero (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-sombrero/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
