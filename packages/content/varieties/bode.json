@@ -20,7 +20,8 @@
   ],
   "aliases": [
     "Pimenta de bode",
-    "Pimenta-bode"
+    "Pimenta-bode",
+    "Bode Amarelo"
   ],
   "related": [],
   "scores": {
@@ -34,7 +35,7 @@
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; les en-têtes et tableaux notent 30 000 (Red) et 31 000 (Amarela) ; la note se lit sur la borne basse, celle d'O Blog do Mestre (page lue, hors marché)"
+        "fr": "chiffres de vendeurs qui se contredisent, jamais mesurés ; les en-têtes et tableaux notent 30 000 (Red) et 31 000 (Amarela) ; la note se lit sur la borne basse, celle d'O Blog do Mestre (page lue, hors marché) ; 80 000 – 150 000 SHU selon la page de la forme Bode Amarela de Chilibaron, même chiffre et même « Schärfegrad 7 » que sa page Bolivar de Minas Gerais (palier du site)"
       },
       "estimated": false
     }
@@ -162,7 +163,7 @@
     }
   },
   "closing": {
-    "fr": "Tummelsta Chili la dit un classique régional de Recife. Les deux formes sont vendues sous des fiches séparées : Red (rouge) et Amarela (orange aux tableaux). Une page de l'Instituto Brasil a Gosto n'a pas pu être ouverte (erreur serveur)."
+    "fr": "Tummelsta Chili la dit un classique régional de Recife. Les deux formes sont vendues sous des fiches séparées : Red (rouge) et Amarela (orange aux tableaux de Tummelsta et Svenskafrön ; jaune vif selon Chilibaron). Une page de l'Instituto Brasil a Gosto n'a pas pu être ouverte (erreur serveur)."
   },
   "forms": [
     {
@@ -175,10 +176,11 @@
     },
     {
       "name": "Bode Amarela",
-      "color": "orange",
+      "color": "yellow",
       "suppliers": [
         "tummelsta",
-        "svenskafron"
+        "svenskafron",
+        "chilibaron"
       ]
     }
   ],
@@ -196,9 +198,15 @@
         "role": "producer",
         "url": "https://xn--svenskafrn-mcb.se/produkt/bode-orange/",
         "seen": "2026-11-20"
+      },
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/bode-amarelo-chilisamen/",
+        "seen": "2026-11-21"
       }
     ],
-    "tier": "specialty"
+    "tier": "common"
   },
   "chili": {
     "species": "chinense",
@@ -303,6 +311,16 @@
         "chili.species",
         "chili.scovilleShu",
         "scores.heat"
+      ]
+    },
+    {
+      "title": "Bode Amarelo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/bode-amarelo-chilisamen/",
+      "supports": [
+        "aliases",
+        "forms",
+        "scores.heat",
+        "market"
       ]
     }
   ]

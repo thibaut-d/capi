@@ -1,0 +1,180 @@
+{
+  "id": "bradleys-bahamian",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bradley's Bahamian",
+    "en": "Bradley's Bahamian"
+  },
+  "subtitle": {
+    "fr": "Un frutescens des Bahamas, aux fruits étroits et allongés, très productif"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment des Bahamas, parfois appelé Eleuthera Pepper (Gorol : « Odrůda pochází z Baham », « Eleuthera Pepper »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Eleuthera Pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU annoncés par Gorol (« 30.000 - 50.000 », « okolo 50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 30 000 – 50 000 et le texte « okolo 50 tisíc SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 0,8-1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obdobného průměru koruny », soit environ 0,8 à 1 m ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol : « Středně vysoký keř »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert jaunâtre clair, puis orange, puis rouge (Gorol : « světlé, zelenožluté », « přes oranžovou barvu do červené »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 5 cm de long sur au plus 1 cm de diamètre (Gorol : « délky okolo 4-5 cm », « průměru do 1 cm »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits et lisses (Gorol : « Podlouhlé, úzké a s hladkým povrchem »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits fortement aromatiques, au goût frais de légume (Gorol : « silně aromatické plody svěží zeleninové chuti »)"
+      },
+      "tags": [
+        "vegetal"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Bahamas (Gorol : « Odrůda pochází z Baham ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit des rendements très élevés grâce à la riche nouaison des fruits (« velmi vysokými výnosy »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bradleys-bahamian",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bradley's Bahamian (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bradleys-bahamian",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

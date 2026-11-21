@@ -1,0 +1,180 @@
+{
+  "id": "bombay-morich",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bombay Morich",
+    "en": "Bombay Morich"
+  },
+  "subtitle": {
+    "fr": "Un piment asiatique de type Jolokia, rouge ou orange, au goût fruité sans l'amertume habituelle"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un type Jolokia au goût fruité aux tons doucereux, là où le Bhut Jolokia et le Naga Morich sont souvent connus pour une saveur légèrement amère (Gorol : « Odrůdy Bhut Jolokia, Naga Morich atd. jsou často známé lehce nahořklou chutí », « ovocnou chutí s bohatými nasládlými tóny »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 200 000 SHU annoncés par Gorol (« 900.000 - 1.200.000 », « 1,1 milionu SHU », « okolo 1 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; Gorol écrit que la force « byla měřena na hodnotu 1,1 milionu SHU » pour la forme rouge, sans dire par qui ni comment, et « okolo 1 milionu SHU » pour la forme orange"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        200
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chiffres de pages de Gorol réunis, aucune mesure indépendante : « okolo 1,5 metru (či více) » pour la forme rouge ; « okolo 1,5-2 metru » pour la forme orange"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à haute pour la forme rouge, aux fruits le plus souvent en grappes de 2 à 4, parfois seuls (Gorol : « Středně vysoký až vyšší keř », « v trsech po 2-4 kusech, občas také jednotlivě ») ; un buisson peu ramifié, étroit et haut pour la forme orange (« řídce větvený, úzký a vysoký keř »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis un beau rouge vif pour la forme rouge (Gorol : « zrají do krásně jasné červené barvy ») ; vert foncé, puis un bel orange pour la forme orange (« zrají do krásné oranžové barvy »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, allongés, rétrécis en une pointe nette, pouvant atteindre 8 à 11 cm de long pour la forme rouge (Gorol : « Robustní, podlouhlé a u konce zúžené do nápadné špičky », « Mohou dorůst délky až 8-11 cm ») ; environ 10 à 12,5 cm de long, à paroi plus épaisse, pour la forme orange, « nejmohutnější kultivar typu Jolokia, který jsme kdy pěstovali »"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité aux tons doucereux et un arôme poivré intense (Gorol : « ovocnou chutí s bohatými nasládlými tóny », « intenzivním peprným aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Asie : les graines sont d'abord apparues dans la base de données de l'AVRDC, disponibles dès 2000 (Gorol : « Odrůda pochází z Asie », « AVRDC »). La forme orange vient de White Hot Peppers, l'entreprise de Justin White aux États-Unis, qui l'a tirée d'une variété d'abord rouge (« z dílny White Hot Peppers », « Z původně červené odrůdy vypěstoval oranžovou »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Bombay Morich Orange",
+      "color": "orange",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la forme rouge sous « Bombay Morich » et la forme orange sous « Bombay Morich Orange », aussi en « ISO ». Justin White l'a cultivée deux années de suite ; Gorol dit que ses propres plants correspondent à la photo, d'où « považujeme za stabilní » ; il y voit peut-être une rare variation naturelle de couleur ; elle donne moins de fruits que le Jolokia ne le fait d'ordinaire. La forme rouge donne des rendements très élevés, comme le type Naga / Jolokia."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bombay-morich",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bombay Morich (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bombay-morich",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Bombay Morich Orange (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bombay-morich-orange",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "scores.heat"
+      ]
+    },
+    {
+      "title": "Bombay Morich Orange - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bombay-morich-orange-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "boia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Boia",
+    "en": "Boia"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Chocolate Nagabrain et de Big Mustard Mama, par l'Italien Diego Drax"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement de Chocolate Nagabrain et de Big Mustard Mama, de l'atelier de l'obtenteur italien Diego Drax (Gorol : « z dílny italského šlechtitele Diega Draxe », « zkřížením odrůd Chocolate Nagabrain a Big Mustard Mama »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "nagabrain",
+    "big-mustard-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 – 1 500 000 SHU annoncés par Gorol : 900 000 – 1 200 000 pour la Chocolate et 1 200 000 – 1 500 000 pour la Red à l'en-tête (« 900.000 - 1.200.000 », « 1.200.000 - 1.500.000 »), « okolo 1 milionu SHU » au texte des deux pages"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; pour la forme rouge, l'en-tête de Gorol dit 1 200 000 – 1 500 000 et le texte « okolo 1 milionu SHU » ; Gorol met les mêmes tranches d'en-tête à d'autres variétés (Raja Mirchi, 7 Pot SR : 900 000 – 1 200 000)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chiffres de deux pages de Gorol réunis, aucune mesure indépendante : « okolo 1 metru » pour la Chocolate, « okolo 1,5 metru » pour la Red"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun plutôt clair pour la Chocolate (Gorol : « zrají do spíše světlejšího odstínu hnědé barvy ») ; vert, puis rouge soutenu pour la Red (« zrají do sytě červené barvy »)"
+      },
+      "tags": [
+        "chocolate",
+        "red"
+      ],
+      "sequence": [
+        "green"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "4 à 6 cm de long sur 3 à 5 cm de large (Gorol : « asi 4-6 cm dlouhé a 3,5-5 cm široké » pour la Chocolate, « okolo 3-4 cm široké » pour la Red)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffres d'un seul vendeur, aucune mesure indépendante ; 4 à 6 cm de long aux deux pages"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet et à la surface très ridée (Gorol : « Robustní, soudečkovité a s velmi zvrásněným povrchem »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme riche, fruité et épicé, avec un goût doux et fruité, voire de noix pour la Chocolate (Gorol : « bohatým ovocným a kořeněným aroma », « sladkou, ovocnou až ořechovou chutí »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "nutty"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "L'atelier de l'obtenteur italien Diego Drax, croisement de Chocolate Nagabrain et de Big Mustard Mama (Gorol : « Kultivar pochází z dílny italského šlechtitele Diega Draxe »)"
+    },
+    "breeder": {
+      "fr": "Diego Drax"
+    }
+  },
+  "lineage": {
+    "family": "boia",
+    "role": "parent"
+  },
+  "forms": [
+    {
+      "name": "Boia Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    },
+    {
+      "name": "Boia Red",
+      "color": "red",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol vend la forme brune sous « Boia Chocolate » et la forme rouge sous « Boia Red », cette dernière pour le « koření / omáčky » (épice et sauces) ; les fruits viennent seuls, d'où des rendements standard."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/boia-chocolate",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1500000
+          ]
+        }
+      ],
+      "why": {
+        "fr": "900 000 – 1 200 000 à l'en-tête de la page Boia Chocolate, 1 200 000 – 1 500 000 à celui de la page Boia Red"
+      }
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Boia Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/boia-chocolate",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Boia Red (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/boia-red",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "closing",
+        "scores.heat"
+      ]
+    }
+  ]
+}

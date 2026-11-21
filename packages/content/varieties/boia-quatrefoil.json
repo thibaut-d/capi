@@ -1,0 +1,176 @@
+{
+  "id": "boia-quatrefoil",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Boia Quatrefoil",
+    "en": "Boia Quatrefoil"
+  },
+  "subtitle": {
+    "fr": "Une version de la Boia Chocolate, plus rugueuse, plus forte et plus productive"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Une version qui se distingue de la Boia Chocolate classique par des fruits d'aspect plus rugueux, un piquant plus fort et des rendements plus élevés (Gorol : « drsnějším vzhledem plodů, vyšším palem a zvýšenými výnosy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "nagabrain",
+    "big-mustard-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU annoncés par Gorol (« 1.200.000 - 1.500.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit au texte que le piquant dépasse 1 million de SHU (« nad hranicí 1 milionu SHU »), ce qui n'est pas une borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obdobného průmeru koruny », soit environ 1 m ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Buisson plutôt de hauteur moyenne et compact (Gorol : « Spíše středně vysoký kompaktní keř »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert, puis brun clair (Gorol : « zrají do světlého odstínu hnědé barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en tonnelet, parfois à l'apex étranglé qui rappelle un champignon atomique, à la surface extrêmement ridée (Gorol : « Robustní, soudečkovité », « atomový hříbek », « extrémně zvrásněným povrchem »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût riche, fruité et fortement épicé, avec un arôme terreux et exotique (Gorol : « ovocnou a silně kořeněnou bohatou chutí », « zemitým exotickým aroma »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "L'atelier de l'obtenteur italien Diego Drax, croisement de Chocolate Nagabrain et de Big Mustard Mama (Gorol : « z dílny italského šlechtitele Diega Draxe »)"
+    },
+    "breeder": {
+      "fr": "Diego Drax"
+    }
+  },
+  "lineage": {
+    "family": "boia",
+    "role": "variant",
+    "differs": {
+      "fr": "Aspect des fruits plus rugueux, piquant plus fort et rendements plus élevés que la Boia Chocolate classique (Gorol : « se od klasické Boia Chocolate liší zejména drsnějším vzhledem plodů, vyšším palem a zvýšenými výnosy »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol vend la plante sous « Boia Quatrefoil Chocolate », et dit la plante porteuse de nombreux fruits venant seuls, d'où des rendements élevés."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/boia-quatrefoil-chocolate",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Boia Quatrefoil Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/boia-quatrefoil-chocolate",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "lineage",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

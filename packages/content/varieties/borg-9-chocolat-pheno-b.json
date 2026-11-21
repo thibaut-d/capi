@@ -1,0 +1,128 @@
+{
+  "id": "borg-9-chocolat-pheno-b",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Borg 9 Chocolat Pheno B",
+    "en": "Borg 9 Chocolat Pheno B"
+  },
+  "subtitle": {
+    "fr": "Le phénotype B du Borg 9 chocolat, à la queue qui rappelle le Carolina Reaper"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Le phénotype B du Borg 9 se différencie du phénotype d'origine (A) par une queue qui lui donne un fort air de ressemblance avec le Carolina Reaper (Passion Piment : « Il se différencie du phénotype originale (A) par la présence d'une queue », « un fort air de ressemblance avec le Carolina Reaper »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "borg-9",
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "« + 1 000 000 » SHU annoncés par Passion Piment (« Echelle de Scoville : + 1 000 000 »), lu comme 1 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur : Passion Piment dit qu'aucun test officiel n'a été fait (« Aucun test officiel n’a été fait à ce jour »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "La variante de couleur chocolat du Borg 9, dont la couleur d'origine est le rouge (Passion Piment : « la variante de couleur chocolat du chili Borg 9 », « dont la couleur originelle est rouge »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Une texture rugueuse et une forme qui rappelle le Carolina Reaper (Passion Piment : « sa texture rugueuse et sa forme rappelant le Carolina Reaper »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Plus fort que l'original selon Passion Piment, qui parle d'une « force caniculaire » (Passion Piment : « Plus fort que l'original ! », « sa force caniculaire »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Royaume-Uni : le Borg 9 a d'abord été créé par Jon Harper, cultivateur expérimenté du Royaume-Uni et créateur de cet hybride ; Passion Piment a sélectionné ce phénotype pour sa rareté, sa beauté et sa puissance (Passion Piment : « Origine : Royaume-Uni », « initialement créé par Jon Harper », « Nous avons donc sélectionné ce phénotype »)"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment raconte l'origine du Borg 9 : Jon Harper a d'abord conçu le 7BBG (7 Pot Bubblegum), puis l'a croisé avec le Naglah (Bhut Jolokia × 7 Pot Douglah). Passion Piment rapporte que certains rattachent le nom à l'acteur Ernest Borgnine, d'autres aux Borg de Star Trek. Ce phénotype B se différencie du phénotype d'origine (A) par la présence d'une queue."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/borg9-chocolat-pheno-b",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Borg 9 Chocolat Pheno B (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/borg9-chocolat-pheno-b",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

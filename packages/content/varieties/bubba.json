@@ -1,0 +1,126 @@
+{
+  "id": "bubba",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bubba",
+    "en": "Bubba"
+  },
+  "subtitle": {
+    "fr": "Un baccatum au fruit brillant de 10 cm, doux et fruité, qui tient dans un pot de 10 litres"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Une plante d'un mètre en pot de 10 litres, au beau rendement (Bjarne's : « Planten bliver 1 meter i 10 liters krukke med et flot udbytte »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « 1 meter i 10 liters krukke » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert d'abord, puis rouge à maturité (Bjarne's : « først grøn så moden rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 cm de long (Bjarne's : « 10 cm lang »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit long et brillant (Bjarne's : « 10 cm lang blank frugt »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un piment au goût doux et fruité, utilisable pour tout (Bjarne's : « En dejlig mild og frugtig smagende chili 'all round' »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's parle d'une chili « mild » et d'une « middel styrken » et note « Styrke 5 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; son bloc « Kategorier » classe la plante en « Chilifrø - Milde »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/bubba-c-baccatum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bubba - C. Baccatum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/bubba-c-baccatum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

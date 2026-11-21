@@ -1,0 +1,155 @@
+{
+  "id": "brazil-2",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Brazil 2",
+    "en": "Brazil 2"
+  },
+  "subtitle": {
+    "fr": "Un annuum mexicain cultivé au Brésil, petits cônes rouges, qui sèchent sur la plante"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "D'origine mexicaine, cultivé depuis un temps au Brésil, où on l'aime en conserve aigre-douce en accompagnement (Gorol : « pochází původně z Mexika », « pěstuje v Brazílii », « ve sladkokyselém nálevu »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Gorol (« 50.000 - 100.000 », « okolo 80-100 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; l'en-tête de Gorol dit 50 000 – 100 000 et le texte 80 000 – 100 000"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Taille très liée aux conditions de culture : un petit buisson dans moins de 2 litres, et dans au moins 10 à 12 litres il peut dépasser 1,5 m ; structure compacte (Gorol : « V menším objemu do 2 litrů », « alespoň 10-12 litrů », « kompaktní stavbě »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert foncé à violet d'abord, puis rouge foncé soutenu (Gorol : « tmavě zelené až fialové », « syté, tmavě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 cm de long sur 1 cm de large (Gorol : « asi 3 cm dlouhé a 1 cm široké »)"
+      },
+      "range": [
+        3,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Coniques et allongés (Gorol : « Kónické, podlouhlé »)"
+      },
+      "tags": [
+        "cone",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût légèrement sucré et épicé, avec un piquant vif qui monte vite (Gorol : « nasládlou kořeněnou chuť », « ostrý a rychle nastupující pal »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique à l'origine, cultivé depuis un temps au Brésil (Gorol : « pochází původně z Mexika, nějakou dobu se však pěstuje v Brazílii ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit la paroi mince : les fruits sèchent sur la plante si on les y laisse, ce qui les rend bons pour faire des épices ; verts, ils conviennent à la conserve. Il dit aussi les rendements très élevés grâce à la structure compacte. Il marque l'espèce « Capsicum annuum s. l. » et explique que c'est en réalité une population hybride."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/brazil-2",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Brazil 2 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/brazil-2",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

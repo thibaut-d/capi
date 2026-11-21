@@ -1,0 +1,107 @@
+{
+  "id": "blot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Blot",
+    "en": "Blot"
+  },
+  "subtitle": {
+    "fr": "Un poivron doux marbré, du blanc crème et violet aux rouges et oranges"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des poivrons au motif marbré, d'abord blanc crème et violet brillant striés, puis rouges et oranges vifs (Red Dragon Seeds : « distinctive marbled pattern », « creamy white and glistening violet with streaking », « vibrant reds and oranges »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord des nuances de blanc crème et de violet brillant avec des stries, puis des rouges et des oranges vifs (Red Dragon Seeds : « shades of creamy white and glistening violet with streaking before maturing into vibrant reds and oranges »)"
+      },
+      "tags": [
+        "white",
+        "purple",
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des poivrons au motif marbré (Red Dragon Seeds : « bell peppers with a distinctive marbled pattern »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût doux et sucré et une texture croquante (Red Dragon Seeds : « mild, sweet taste and a crisp texture »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "À farcir, au gril ou frais en salades (Red Dragon Seeds : « stuffing, grilling, or enjoying fresh in salads »)"
+      },
+      "tags": [
+        "cooked",
+        "fresh"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits (Red Dragon Seeds)"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/blot-sweet-pepper-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Blot Sweet Pepper Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/blot-sweet-pepper-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

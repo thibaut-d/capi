@@ -1,0 +1,180 @@
+{
+  "id": "bode-roxa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Bode Roxa",
+    "en": "Bode Roxa"
+  },
+  "subtitle": {
+    "fr": "Un type de Pimenta Bode brésilien noir, aux fruits violet foncé puis brun-rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une plante entièrement noire, aux fruits violet foncé à noirs puis brun-rouge foncé, l'un des types de la « Pimenta Bode » du Brésil (Gorol : « Celá rostlina je černá », « tmavě fialové až zcela černé », « jeden z několika typů odrůdy \"Pimenta Bode\" »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "bode"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU annoncés par Gorol (« 50.000 - 100.000 », « okolo 60-80 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, que Gorol écrit comme une estimation au texte (« odhadem ») : 60 000 – 80 000 SHU, contre 50 000 – 100 000 à l'en-tête"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1 metru výšky » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « zhruba stejné šířky », soit environ 1 m ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un petit buisson compact, entièrement noir, dont les fleurs viennent le plus souvent en grappes de 2 à 3 (Gorol : « Kompaktní keřík », « Celá rostlina je černá », « v trsech po 2-3 »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet foncé à tout à fait noir, puis violet clair, puis brun-rouge foncé (Gorol : « tmavě fialové až zcela černé », « přes světle fialovou do tmavě hnědo-červené barvy »)"
+      },
+      "tags": [
+        "purple",
+        "black",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 2 cm de diamètre (Gorol : « okolo 2 cm v průměru »)"
+      },
+      "range": [
+        2,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; c'est un diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, parfois presque ronds (Gorol : « Soudečkovité, někdy téměř kulaté »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût typique des chinense, doux et fruité, aux tons exotiques (Gorol : « sladká, ovocná s exotickými tóny »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil, l'un des types de la variété « Pimenta Bode » (Gorol : « Odrůda pochází z Brazílie »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol range la plante en en-tête « červená » (rouge) alors que ses fruits mûrissent brun-rouge foncé, et la dit au rendement standard."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/bode-roxa",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Bode Roxa (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/bode-roxa",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

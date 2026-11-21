@@ -1,0 +1,126 @@
+{
+  "id": "boldog-whp",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Boldog WHP",
+    "en": "Boldog WHP"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge de Hongrie, annoncé extrêmement fort"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense rouge de Hongrie annoncé à 850 000 – 1 250 000 SHU, classé « Extreem Heet » (Peperhof : « Oorsprong Hongarije », « Capsicum chinense », « 850.000 – 1.250.000 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "850 000 – 1 250 000 SHU annoncés par Peperhof (« 850.000 – 1.250.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) » ; « +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Kleur Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie (Peperhof : « Oorsprong Hongarije ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof est un simple tableau. Elle décrit un chinense extrêmement fort. Il existe une fiche Boldog (paprika hongrois doux, annuum) ; la page de Peperhof ne dit rien de son lien avec celui-ci. Aucune page ne dit ce que « WHP » veut dire."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-boldog-whp/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        850000,
+        1250000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            850000,
+            1250000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Boldog WHP (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-boldog-whp/",
+      "supports": [
+        "highlights",
+        "plant.heightCm",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

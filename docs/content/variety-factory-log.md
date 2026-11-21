@@ -4279,3 +4279,46 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 764 pages), E2E 122 / 122
 - Progression : 800 fiches publiées (16 de plus)
 - Arrêt : non ; le lot 40 est complet
+
+## Lot 41 — 2026-11-21 — priorité 3
+
+- Fiches écrites (16) : blot, blue-sky, bode-roxa, boia, boia-quatrefoil, boldog-whp, bolivar-de-minas-gerais, bombay-morich, bonnet-bell-hot, borg-9-chocolat-pheno-b, boyanska-kapiya, bradleys-bahamian, brasiliera-marimbondo, brazil-2, btr-the-end, bubba
+- **Écartée (1)** : **buenos-caribe-chilliseeds** (seule page : Pepperworld, 403 ; aucune autre)
+- **Fusions (3), par `node tmp/merge-duplicates.mjs`** : **boar-claw → faddas-boar-claws** (Peperhof : même croisement Jay's Peach Ghost Scorpion × Ghost Yaki Purple Orange ; Peperhof ajouté au marché avec 850 000 – 1 250 000 SHU, plage de la fiche 400 000 – 1 250 000, force 4,5, alias « Boar Claw », par tmp/lot41/patch-boar.mjs) ; **bode-amarelo → bode** (Chilibaron : fusion sur la seule ressemblance des noms avec la forme « Bode Amarela » de la fiche publiée, dite telle au caveat de la force ; Chilibaron ajouté au marché avec 80 000 – 150 000 SHU, plage 20 000 – 150 000, force 2,5, alias « Bode Amarelo », par tmp/lot41/patch-bode.mjs) ; **braziliera-3-lobos → brasileiro-tres-lobos** (Bjarne's : baccatum, « Meget høje planter », mais « flotte orange frugter » là où les autres pages disent jaune ; fusion sur la seule ressemblance des noms, dite au closing avec la contradiction de couleur, par tmp/lot41/patch-lobos.mjs ; pas de fournisseur ajouté, page « Udsolgt »)
+- Doublons vérifiés, aucune autre fusion : bode-roxa gardée à part avec `related` bode (Gorol la dit l'un des types de « Pimenta Bode », plante entièrement noire) ; boia et boia-quatrefoil deux fiches reliées par une lignée (Gorol dit la Quatrefoil plus rugueuse, plus forte, plus productive que la Boia Chocolate : variante) ; boldog-whp (Peperhof : chinense hongrois, 850 000 – 1 250 000 SHU) distinct du paprika « boldog » publié, même nom court ; bombay-morich distinct de naga-morich (Gorol les oppose) ; bonnet-bell-hot sans lien écrit avec bishops-crown ni les scotch bonnets ; bradleys-bahamian sans lien écrit avec bahamian-goat ; boyanska-kapiya sans lien écrit avec les kapia publiées ; brazil-2 et brasiliera-marimbondo sans lien écrit avec les fiches brésiliennes ; borg-9-chocolat-pheno-b en variante de borg-9
+- Lignées : **boia-quatrefoil → boia** (variant), **borg-9-chocolat-pheno-b → borg-9** (variant ; Passion Piment : le phénotype B se distingue du A par une queue) ; rôle `parent` ajouté à boia.json et borg-9.json. `related` : bode-roxa (bode), boia (nagabrain, big-mustard-mama), borg-9-chocolat-pheno-b (borg-9, carolina-reaper), btr-the-end (trinidad-scorpion-butch-t, carolina-reaper, naga-morich, nommés au texte « believed to originate from… »)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot41/pages ; tmp/lot41/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « Schaerfegrad » écrit sans tréma sur Chilibaron, « guêpe » sorti des guillemets) ; fautes du lot 40 évitées : faits des plants propres au vendeur attribués (Red Dragon, btr-the-end), « quite », « shimmering » et « søde » non sur-traduits (blot : « brillant »), « Styrke N » non pris pour une échelle (bubba, brasiliera-marimbondo, braziliera-3-lobos), catégories Bjarne's lues au bloc « Kategorier » (bubba « Milde » dit en contradiction avec « middel styrken » ; brasiliera-marimbondo « Stærke » ; bonnet-bell-hot « Stærke » et « Capsicum chinense » dits en contradiction avec le titre « C. annuum x C. chinense »), lignes de gabarit Chilibaron non reprises (bolivar-de-minas-gerais), fusions sur le nom seul dites
+- Pages d'une autre plante ou illisibles : Pepperworld (buenos-caribe-chilliseeds : 403) ; aucune autre
+- Notes d'axe : aucune des 16 fiches n'en a
+- Écarts entre les sources.md et les pages relues : bonnet-bell-hot (le titre dit annuum × chinense, la catégorie dit chinense) ; btr-the-end (champ « color Yellow » contre « red pods » au texte, dit au closing) ; bubba (Bjarne's : « Styrke 5 » et catégorie « Milde ») ; bode-roxa (Gorol : 50 – 100 k à l'en-tête et 60 – 80 k au texte) ; bradleys-bahamian (30 – 50 k à l'en-tête, « okolo 50 tisíc » au texte) ; brazil-2 (50 – 100 k à l'en-tête, 80 – 100 k au texte)
+- Forces (toutes `basis` vendor, grade D) : bode-roxa (50 000 – 100 000), boia (900 000 – 1 500 000, 4,5), boia-quatrefoil (1 200 000 – 1 500 000, 5), boldog-whp (850 000 – 1 250 000, 4,5), bolivar-de-minas-gerais (80 000 – 150 000, 3,5), bombay-morich (900 000 – 1 200 000, 4,5), borg-9-chocolat-pheno-b (« + 1 000 000 », lu 1 000 000 sans borne haute, 5), bradleys-bahamian (30 000 – 50 000, 3), brazil-2 (50 000 – 100 000, 3). Sans force : blot (poivron), blue-sky (« upp till 30 000 » dit au closing), bonnet-bell-hot, boyanska-kapiya, brasiliera-marimbondo, btr-the-end, bubba
+- Fiches pauvres : brasiliera-marimbondo, bubba, bonnet-bell-hot, boyanska-kapiya, blot, blue-sky, btr-the-end (une page, souvent un paragraphe)
+- Cas non tranchés : **boyanska-kapiya et bonnet-bell-hot — `chili.species` « other »** (Grelin Graines dit « Poivron » sans espèce ; Bjarne's se contredit) · **borg-9-chocolat-pheno-b — « other »** (Passion Piment ne nomme pas l'espèce) · boldog-whp — nom commun avec le paprika « boldog » publié, rien ne les relie · bode-roxa — « Pimenta Bode » dit de plusieurs types, relation à la fiche bode non établie, `related` seulement · bode et braziliera-3-lobos — fusions sur la ressemblance des noms · borg-9-chocolat-pheno-b — « Echelle de Scoville : + 1 000 000 » sans test officiel (dit par le vendeur) · bubba — catégorie « Milde » contre « middel styrken » · btr-the-end — origine « believed to originate » seulement
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : bode (fiche publiée modifiée, fusion bode-amarelo), brasileiro-tres-lobos (fiche publiée modifiée, orange contre jaune), faddas-boar-claws (fiche publiée modifiée), boia / boia-quatrefoil (lignée), borg-9-chocolat-pheno-b (lignée, 1 000 000 SHU), bonnet-bell-hot (espèce)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 805 sourcées, 1 661 estimées ; 4 066 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 798 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation a d'abord refusé : des étiquettes de forme ou de goût hors liste (brazil-2 : conical, spicy ; bubba : glossy), trois forces qui ne suivaient pas la borne basse (bolivar-de-minas-gerais 4 au lieu de 3,5 ; brazil-2 3,5 au lieu de 3) et le `market.tier` de bode (specialty au lieu de common) : corrigés
+- Outils : un `node -e "0"` inerte et un `cat > /dev/null </dev/null` inerte lancés par erreur dans l'outil Bash (aucun contenu, aucun effet) ; aucun heredoc écrivant un fichier, aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot41/f/*.json), fusionnés avec le brouillon mécanique par tmp/lot41/merge.mjs et post.mjs ; fusions de dossiers par tmp/merge-duplicates.mjs, fiches publiées complétées par patch-boar.mjs, patch-bode.mjs et patch-lobos.mjs
+- Progression : 816 fiches publiées (800 + 16), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 41 — 2026-11-21 — lot entier, livré (16 fiches)
+
+- **11 FAITS NON SOURCÉS et 11 ERREURS sur 16 fiches et quatre fiches publiées touchées** (lot 40 :
+  23 et 9). Mots ajoutés (« couvertes de », « longs », « petits », « couverte ») ; gabarit Grelin
+  « Plante rustique et productive » pris pour deux atouts (boyanska-kapiya) ; quantités perdues
+  (« au moins 10-12 litrů », « zpravidla … občas ») ; « deux ans » de Justin White prêtés à Gorol
+- **Paliers de SHU par site** : Chilibaron donne la même plage aux variétés de même « Schärfegrad »
+  (80 000 – 150 000 pour le niveau 7), Peperhof la même plage à plusieurs fiches (850 000 – 1 250 000),
+  Gorol les mêmes tranches d'en-tête (900 000 – 1 200 000). Gardés comme chiffres du vendeur, dits
+  « palier du site » au caveat quand le contrôle l'a constaté
+- **Fusions** : boar-claw → faddas-boar-claws (même croisement ; Peperhof ajouté) ; bode-amarelo →
+  bode et braziliera-3-lobos → brasileiro-tres-lobos sur les noms seuls, dits. La page Chilibaron de
+  bode est celle de la forme jaune « Bode Amarela » : ses 80 000 – 150 000 SHU sortent de la plage
+  (20 000 – 75 000, force 2,5 inchangée)
+- Lignées : boia-quatrefoil → boia gardée ; borg-9-chocolat-pheno-b → borg-9 retirée (la page compare
+  au phénotype A du Borg 9 Chocolat, pas à la fiche borg-9) : related
+- Écartée : buenos-caribe-chilliseeds (seule page Pepperworld, 403)
+- Un « node -e "0" » et un « cat > /dev/null » inertes chez le rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 798 pages), E2E 122 / 122
+- Progression : 816 fiches publiées (16 de plus)
+- Arrêt : non ; le lot 41 est complet

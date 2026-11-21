@@ -21,7 +21,8 @@
   "aliases": [
     "Faddas Boar Claws Purple",
     "Boar Claws Purple",
-    "Griffre de sanglier"
+    "Griffre de sanglier",
+    "Boar Claw"
   ],
   "related": [
     "jays-peach-ghost-scorpion"
@@ -33,11 +34,11 @@
         "fr": "Extrême"
       },
       "why": {
-        "fr": "400 000 – 600 000 SHU selon Tummelsta et Svenskafrön (texte) ; 500 000 SHU selon Ferme du Bois Taillis (« modéré » dans sa fiche, « 10/10 Explosif » en tête)"
+        "fr": "400 000 – 600 000 SHU selon Tummelsta et Svenskafrön (texte) ; 500 000 SHU selon Ferme du Bois Taillis (« modéré » dans sa fiche, « 10/10 Explosif » en tête) ; 850 000 – 1 250 000 chez Peperhof (« 850.000 – 1.250.000 »)"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés ; Tummelsta et Svenskafrön notent 500 000 SHU à leur tableau de caractéristiques"
+        "fr": "400 000 – 600 000 selon Tummelsta et Svenskafrön ; 850 000 – 1 250 000 selon Peperhof (même plage sur sa page Boldog WHP : palier du site)"
       },
       "estimated": false
     }
@@ -202,7 +203,7 @@
     }
   },
   "closing": {
-    "fr": "Les trois semenciers lus vendent la variété sous le nom « Faddas Boar Claws Purple » ou « Boar Claws Purple » : aucune page ne décrit une autre forme."
+    "fr": "Les trois semenciers lus vendent la variété sous le nom « Faddas Boar Claws Purple » ou « Boar Claws Purple » : aucune page ne décrit une autre forme. Peperhof (« Boar Claw ») : « Kleur: Oranje, Zalm », contre violet presque noir ailleurs ; classe « Groot (+1 meter) »."
   },
   "market": {
     "stability": "unknown",
@@ -224,6 +225,12 @@
         "role": "producer",
         "url": "https://www.ferme-du-bois-taillis.fr/product/20556772/piment-boar-claws-purple",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-boar-claw/",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -234,7 +241,7 @@
     "scovilleShu": {
       "range": [
         400000,
-        600000
+        1250000
       ],
       "basis": "vendor",
       "vendorRanges": [
@@ -257,6 +264,13 @@
           "range": [
             500000,
             500000
+          ]
+        },
+        {
+          "supplierId": "peperhof",
+          "range": [
+            850000,
+            1250000
           ]
         }
       ]
@@ -316,6 +330,17 @@
         "chili.scovilleShu",
         "scores.heat",
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Boar Claw (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-boar-claw/",
+      "supports": [
+        "aliases",
+        "chili.scovilleShu",
+        "scores.heat",
+        "market",
+        "closing"
       ]
     }
   ]
