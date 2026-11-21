@@ -1,0 +1,156 @@
+{
+  "id": "dusk",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dusk",
+    "en": "Dusk"
+  },
+  "subtitle": {
+    "fr": "Un petit piment buissonnant de Sea Spring Seeds, aux fruits dressés qui passent du violet profond au rouge sombre"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un produit des efforts de sélection de Sea Spring Seeds : une plante très jolie, couverte de fruits qui mûrissent d'un violet profond à un rouge sombre et poussent dressés au-dessus du feuillage (Sea Spring Seeds : « A product of Sea Spring Seeds’ breeding efforts », « deep purple to dark red », « grow upright above the foliage »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "dawn"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 45 000 SHU chez Sea Spring Seeds (« approx. 45,000 SHU », « hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "De petits plants buissonnants, qui n'ont besoin que de peu de place, très bien sur un rebord de fenêtre ensoleillé, en petite serre ou en châssis froid (Sea Spring Seeds : « short, bushy plants », « need only a little space », « great on a sunny windowsill, small greenhouses or cold frame »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« An extremely pretty chilli » (Sea Spring Seeds)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet profond au rouge sombre (Sea Spring Seeds : « mature from a deep purple to dark red »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de long (Sea Spring Seeds : « about 6cm long »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits pointus, dressés au-dessus du feuillage (Sea Spring Seeds : « pointed fruit grow upright above the foliage »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Obtenue par Sea Spring Seeds, sœur de Dawn, variété très proche issue du même croisement, dont les fruits de Dawn sont jaunes et mûrissent au rouge selon la description, mais violets au rouge selon l'encadré « Interesting factoids » (Sea Spring Seeds : « sister variety to ‘ Dawn ‘ », « produced from the same cross »)"
+    },
+    "breeder": {
+      "fr": "Sea Spring Seeds (« A product of Sea Spring Seeds’ breeding efforts »)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit les fruits chauds une fois rouges, utiles quand il faut un piquant raisonnable (« manageable levels of heat »). Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dusk-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 11
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        45000,
+        45000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            45000,
+            45000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dusk (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/dusk-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

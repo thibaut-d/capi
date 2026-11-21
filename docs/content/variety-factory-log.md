@@ -4504,3 +4504,44 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 932 pages), E2E 122 / 122
 - Progression : 883 fiches publiées (14 de plus)
 - Arrêt : non ; le lot 45 est complet
+
+## Lot 46 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : devils-naga-brain, devils-rib, devon-flame, diamante-branco, diavoletto, dong-xuan-market, dragon-claw, dragons-toe, drax-in-fire, dusk, dynamite-dundicut, ear-bob, earliest, early-perfect-italian, ecuador-purple, ecuadorian-devil, elicendio, embassy-naga. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **dystopia** (Red Dragon : titre, couleur « Red », catégories « Chinense » et « Super Hot Chilli Seeds » seulement) ; **doux-long-d-antibes-chilliseeds** (seule page : Pepperworld, 403)
+- **Fusions : aucune.** Doublons vérifiés : dusk (Sea Spring : « sister variety to ‘ Dawn ‘ », même croisement) fiche propre, `related` dawn (publiée au lot 45, nommée au texte) ; dragon-claw (Bjarne's : cayenne, fruits lisses et recourbés) et dragons-toe (CoqHot : hybride du sud de la Chine, gousses ridées et tordues) distincts, aucune autre fiche « dragon » ne leur ressemble ; devils-naga-brain (Red Dragon : croisement Devil's Brain × Chocolate Nagabrains) fiche propre, `related` nagabrain (dont la forme Chocolate est nommée) ; dynamite-dundicut (Peperhof : croisement Dundicut × Aji Lemon, jaune et orange, 55 000 – 65 000 SHU) distinct de dundicut (rouge, 30 000 – 65 000), `related` dundicut, nommé ; ecuador-purple distinct des purple publiés (Rühlemann's : lila, jaune, orange, rouge, feuilles lilas ; aucune page ne les relie) ; embassy-naga sans lien avec les naga publiés ; doux-long-d-antibes : seule page Pepperworld, 403, écartée ; drax-in-fire : `related` carbon-bhut-7-pot (publiée au lot 42) et fatalii-gourmet-jigsaw, que la page nomme (« Carbon Bhut 7 pot X Fatalii Jigsaw Gourmet »)
+- Lignées : aucune. `related` : dusk (dawn), devils-naga-brain (nagabrain), dynamite-dundicut (dundicut), drax-in-fire (carbon-bhut-7-pot, fatalii-gourmet-jigsaw)
+- En-têtes et onglets relus : en-têtes Gorol lus en plus du texte, les deux dits (diamante-branco : 50 000 – 100 000 à l'en-tête, « okolo 80-100 tisíc SHU » au texte ; dong-xuan-market : 10 000 – 30 000 à l'en-tête, 25-30 mille au texte) ; onglets « Dettagli » et « Recensioni » de DiavoloPiccante relus pour drax-in-fire et elicendio (mêmes textes, un complément pour elicendio : saveur classique des Annuum, fruits mûrs dès juillet) ; l'en-tête de la page devon-flame (South Devon) donne le SHU sous le titre
+- Gabarits : Baumaux (diavoletto) : paragraphe général non repris ; Peperhof : « Groot (+1 meter) » dit comme rubrique de hauteur ; Bjarne's : « Styrke » non pris pour une échelle, aucune formule du bloc « Kort fortalt » reprise (dragon-claw, ecuadorian-devil : textes courts) ; Kwekerij Kweek : les consignes de semis d'early-perfect-italian sont celles de sa page, dites comme telles ; South Devon : lignes « Harvest » et « Starts fruiting » non reprises ; « up to » (devon-flame « up to 15 cm », dragon-claw « op til 20 cm », ecuadorian-devil « op til 80-90 cm », dragons-toe « pouvant atteindre ») jamais posé comme taille ni plage de variété ; « surpassing 1 million » (devils-naga-brain) lu comme borne basse sans borne haute
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot46/pages ; tmp/lot46/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « divokou odrůdu » recopié comme sur la page, « other » sorti des guillemets) ; fautes du lot 45 évitées : en-têtes Gorol lus, onglets lus, consigne d'espèce non reprise, poivrons décrits sans SHU mis `bellPepper` vrai (earliest, early-perfect-italian), « pickling » non rendu conserve (diamante-branco : « mise en saumure aigre-douce »)
+- Pages d'une autre plante ou illisibles : Pepperworld (doux-long-d-antibes-chilliseeds : 403)
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : ecuadorian-devil (Bjarne's : « Capsicum chinense » au titre, « Capsicum annuum » au bloc « Kategorier » ; fiche en « other », dit) ; elicendio (DiavoloPiccante : « poco piccante » et 30 000 SHU, dit au caveat) ; diavoletto (4 000 – 5 000 SHU, espèce non dite) ; devils-rib (espèce lue dans « Habanero »)
+- Forces (toutes `basis` vendor, grade D) : devils-naga-brain 5 (« often surpassing 1 million »), devon-flame 3,5 (70 000), diamante-branco 3 (50 000 – 100 000), diavoletto 2 (4 000 – 5 000), dong-xuan-market 2,5 (10 000 – 30 000), dragons-toe 3 (30 000 – 100 000), drax-in-fire 5 (1 900 000), dusk 3 (45 000), dynamite-dundicut 3 (55 000 – 65 000), ear-bob 2,5 (10 000 – 30 000), elicendio 3 (30 000). Sans force : devils-rib, dragon-claw, earliest et early-perfect-italian (poivrons), ecuador-purple, ecuadorian-devil, embassy-naga
+- Fiches pauvres : drax-in-fire, dynamite-dundicut, earliest, early-perfect-italian, embassy-naga, ecuador-purple, dragon-claw, diavoletto
+- Cas non tranchés : **chili.species « other »** pour devon-flame, diavoletto, earliest, early-perfect-italian, ecuador-purple, ecuadorian-devil, embassy-naga ; devils-rib en chinense lu dans « Habanero » · **devils-naga-brain** — espèce chinense d'après la catégorie Red Dragon · **elicendio** — « poco piccante » contre 30 000 SHU · **dong-xuan-market et diamante-branco** — en-tête et texte Gorol différents, dits · **drax-in-fire** — « 1.900.000 SHU » et rumeur « più forte del Carolina » d'un seul vendeur · **embassy-naga** — histoire racontée par Red Dragon, sans description de la plante
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : devils-rib (espèce), drax-in-fire (related, SHU), diamante-branco, dong-xuan-market, embassy-naga, early-perfect-italian (consignes de la page)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 863 sourcées, 1 735 estimées ; 4 496 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 968 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot46/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot46/merge.mjs et post.mjs
+- Progression : 901 fiches publiées (883 + 18), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 46 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **9 FAITS NON SOURCÉS et 7 ERREURS sur 18 fiches** (lot 45 : 13 et 9). Chronologie mal rendue
+  (embassy-naga : « Around 2010 » datait les échanges de graines, la demi-gousse est arrivée plus d'un
+  an après) ; titre et description de page encore confondus (ecuadorian-devil : « C. annuum » au titre,
+  « Capsicum chinense » à la description) ; espèce tirée de « Habanero variety » (devils-rib, passée en
+  « other ») ; nom de mois glissé (elicendio) ; réserves perdues (« Sembrano ricordare », « a bit like »,
+  « op til ») ; « jolis » pour « great », « gomme » pour « gumballs »
+- dawn (publiée au lot 45) : « only with purple fruit » de sa page décrit Dusk, pas Dawn ; corrigé
+- Rühlemann's : « Haltbarkeit: ausdauernd » est un champ de gabarit (même valeur sur Glockenchili),
+  non repris ; ecuador-purple reçoit le selectedAt du référentiel (Équateur, Quito)
+- Attribut « color » de Red Dragon : commun au catalogue, non pris pour la couleur du fruit
+  (embassy-naga)
+- Écartées : dystopia (page sans description), doux-long-d-antibes-chilliseeds (Pepperworld, 403)
+- Aucune commande interdite chez le rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 968 pages), E2E 122 / 122
+- Progression : 901 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 46 est complet

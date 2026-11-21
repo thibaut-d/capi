@@ -1,0 +1,122 @@
+{
+  "id": "elicendio",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Elicendio",
+    "en": "Elicendio"
+  },
+  "subtitle": {
+    "fr": "Un annuum que DiavoloPiccante dit peu piquant, à 30 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "Une variété que DiavoloPiccante dit peu piquante, découverte par hasard, dont les fruits semblent rappeler les « Roberto » mais en plus charnus, sur une plante de dimensions contenues qui se cultive sans problème en pot (DiavoloPiccante : « varietà poco piccante scoperta per caso », « più carnosi », « le dimensioni sono contenute »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "DiavoloPiccante écrit à la fois « 30.000 SHU » et « poco piccante » sur la même page ; chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante qui se présente bien, de dimensions contenues, qu'on peut cultiver sans problème en pot (DiavoloPiccante : « La pianta si presenta bene, le dimensioni sono contenute », « anche in vaso »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Des fruits qui semblent rappeler ceux des Roberto, mais plus charnus (DiavoloPiccante : « Sembrano ricordare i Roberto ma più carnosi »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Le goût classique des Annuum (DiavoloPiccante : « Il sapore è il classico degli Annuum »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une variété découverte par hasard (DiavoloPiccante : « scoperta per caso ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante dit la maturation un peu plus précoce que celle des chinense (« leggermente anticipata rispetto ai chinense »). L'espèce « C. Annuum » est annoncée dans l'en-tête de la page ; la couleur n'est pas dite."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1032-semi-elicendio.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Elicendio (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1032-semi-elicendio.html",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

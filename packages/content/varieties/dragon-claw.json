@@ -1,0 +1,86 @@
+{
+  "id": "dragon-claw",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dragon Claw",
+    "en": "Dragon Claw"
+  },
+  "subtitle": {
+    "fr": "Un piment de type cayenne sur de grandes plantes robustes, aux fruits rouge foncé lisses et recourbés"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un piment de type cayenne sur de grandes plantes robustes, aux fruits rouge foncé, lisses et recourbés (Bjarne's : « cayenne type chilli », « store kraftige planter », « mørkerøde glatte krumme og op til 20 cm lange »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge foncé (Bjarne's : « mørkerøde »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Lisses et recourbés, jusqu'à 20 cm de long (Bjarne's : « glatte krumme », « op til 20 cm lange »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit les fruits très bons séchés. Il note « styrke 6 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; le bloc « Kategorier » classe la plante en « Capsicum annuum » et « Chilifrø - Mellemstærke ». Cette fiche n'est pas fusionnée avec dragons-toe : CoqHot y décrit des fruits ridés et tordus."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/dragon-claw-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dragon Claw - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/dragon-claw-chilli",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

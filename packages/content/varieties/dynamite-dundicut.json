@@ -1,0 +1,141 @@
+{
+  "id": "dynamite-dundicut",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dynamite Dundicut",
+    "en": "Dynamite Dundicut"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Dundicut et d'Aji Lemon, jaune et orange, annoncé à 55 000 – 65 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Dundicut et un piment Aji Lemon, jaune et orange, de plus d'un mètre (Peperhof : « Kruising tussen een Dundicut en Aji Lemon chili peperplant », « Geel, Oranje », « Groot (+1 meter) »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Dynamite Dundicut Orange"
+  ],
+  "related": [
+    "dundicut"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "55 000 – 65 000 SHU au tableau de Peperhof (« 55.000 – 65.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Pittig »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) », une rubrique de hauteur que Peperhof donne aussi à d'autres pages ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune et orange, d'après le tableau de Peperhof (« Geel, Oranje »)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement d'un Dundicut et d'un Aji Lemon (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à une phrase et à un tableau : espèce « Capsicum annuum », couleur « Geel, Oranje », rubrique de chaleur « Pittig », 15 graines. Le nom de la page est « Dynamite Dundicut Orange »."
+  },
+  "forms": [
+    {
+      "name": "Dynamite Dundicut Orange",
+      "color": "orange",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-dynamite-dundicut-orange/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        55000,
+        65000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            55000,
+            65000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dynamite Dundicut Orange (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-dynamite-dundicut-orange/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

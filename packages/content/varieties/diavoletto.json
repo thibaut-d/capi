@@ -1,0 +1,132 @@
+{
+  "id": "diavoletto",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Diavoletto",
+    "en": "Diavoletto"
+  },
+  "subtitle": {
+    "fr": "Un piment à fruits de 13 à 15 cm, violets puis rouge orangé, de 4 000 à 5 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Des fruits originaux de 13 à 15 cm de long, d'une jolie couleur violette puis rouge orangé (Graines Baumaux : « originaux fruits de 13/15 cm de long », « jolie couleur violette puis passant rouge orangé »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Diavoletto"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "4 000 – 5 000 SHU chez Graines Baumaux (« 4.000/5.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'une jolie couleur violette, puis rouge orangé (Graines Baumaux : « jolie couleur violette puis passant rouge orangé »)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 13 à 15 cm de long (Graines Baumaux : « fruits de 13/15 cm de long »)"
+      },
+      "range": [
+        13,
+        15
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Graines Baumaux"
+    }
+  },
+  "closing": {
+    "fr": "Graines Baumaux la dit bonne en consommation fraîche, en sauces et pour le vinaigre, aux « semences reproductibles ». Le long paragraphe général de la page sur les piments très forts n'est pas repris ; la page ne nomme pas l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "baumaux",
+        "role": "reseller",
+        "url": "https://www.graines-baumaux.fr/305142-piment-diavoletto.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        4000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "baumaux",
+          "range": [
+            4000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Diavoletto (Graines Baumaux)",
+      "url": "https://www.graines-baumaux.fr/305142-piment-diavoletto.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

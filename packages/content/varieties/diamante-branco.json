@@ -1,0 +1,165 @@
+{
+  "id": "diamante-branco",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Diamante Branco",
+    "en": "Diamante Branco"
+  },
+  "subtitle": {
+    "fr": "Une variété sauvage du Brésil, Capsicum annuum var. glabriusculum, à petits fruits coniques rouges"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété sauvage du Brésil, de l'espèce « Capsicum annuum var. glabriusculum », cultivée surtout pour le séchage ou la conservation dans un bain aigre-doux (Gorol : « Kultivar pochází z Brazílie », « sušení nebo zavařování do sladkokyselého nálevu », « divokou odrůdu »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »), « okolo 80-100 tisíc SHU » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; l'en-tête 50 000 – 100 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, densément ramifié, de diamètre semblable à sa hauteur ; les petits fruits poussent en grappes (Gorol : « Středně vysoký a hustě větvený keř », « obdobného průměru koruny », « v trsech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé à noir selon l'intensité du soleil, puis rouge ; les fruits se dressent sur la plante (Gorol : « tmavě zelené až černé (dle intenzity slunce) », « do červené barvy », « vzpřímeně »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Petits fruits d'environ 1,5 à 2 cm de long sur 0,5 cm de large (Gorol : « asi 1,5-2 cm dlouho a okolo 0,5 cm široké »)"
+      },
+      "range": [
+        1.5,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Petits fruits coniques (Gorol : « Drobné, kónické »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût plutôt acide, aux tons terreux et fumés (Gorol : « kyselejší chutí se zemitými kouřovými tóny »)"
+      },
+      "tags": [
+        "earthy",
+        "smoky"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Gorol : « Kultivar pochází z Brazílie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit que, la variété étant sauvage (« divokou odrůdu »), les fruits mûrs se détachent du calice au toucher (récoltés sans pédoncule) ; ils attirent aussi les oiseaux, qui répandent les graines dans la nature. Rendement « vysoký » à l'en-tête."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/diamante-branco-1",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Diamante Branco (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/diamante-branco-1",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

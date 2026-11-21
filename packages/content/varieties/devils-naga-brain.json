@@ -1,0 +1,131 @@
+{
+  "id": "devils-naga-brain",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Devil's Naga Brain",
+    "en": "Devil's Naga Brain"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Devil's Brain et de Chocolate Nagabrains, aux gousses bosselées en cerveau"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride créé à partir d'un croisement entre Devil's Brain et Chocolate Nagabrains, aux gousses bosselées qui ressemblent à un cerveau, du brun foncé au rouge profond à maturité (Red Dragon : « a cross between Devil’s Brain and Chocolate Nagabrains », « bumpy, brain-like appearance », « dark brown to deep red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "nagabrain"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "Red Dragon écrit une chaleur « often surpassing 1 million Scoville Heat Units », lue comme 1 000 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon écrit « often surpassing 1 million SHU » : souvent, pas toujours ; sans borne haute"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du brun foncé au rouge profond à maturité (Red Dragon : « ranges from dark brown to deep red when fully matured ») ; son champ « color » indique « Red »"
+      },
+      "tags": [
+        "chocolate",
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses bosselées, d'allure de cerveau, qualifiées de très grandes (Red Dragon : « bumpy, brain-like appearance », « Very Large Pods »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un profil de saveur fruité et complexe (Red Dragon : « complex, fruity flavor profile »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride issu d'un croisement entre Devil's Brain et Chocolate Nagabrains (Red Dragon) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon la range parmi les « Chinense » et « Super Hot Chilli Seeds », étiquette « New Chilli Seeds 2024 », et conseille la prudence : la chaleur peut facilement dominer les plats."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/devils-naga-brain-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Devils Naga Brain Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/devils-naga-brain-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

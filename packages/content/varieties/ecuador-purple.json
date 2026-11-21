@@ -1,0 +1,102 @@
+{
+  "id": "ecuador-purple",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ecuador Purple",
+    "en": "Ecuador Purple"
+  },
+  "subtitle": {
+    "fr": "Une plante comestible aux fruits qui passent du lila vif au jaune, à l'orange puis au rouge, aux feuilles lilas"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une plante comestible au jeu de couleurs magnifique : d'abord lila vif, puis jaune, orange, enfin rouge, avec des feuilles de la même couleur lila (Rühlemann's : « Erst leuchtend lila, dann gelb, orange, und schließlich rot abreifend », « Auch die Blätter haben diese lila Färbung »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« ein prächtiges Farbenspiel », feuilles violettes (Rühlemann's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord lila vif, puis jaune, orange et enfin rouge ; plusieurs gousses à des stades différents sur un même plant font un effet de couleur particulier (Rühlemann's : « Erst leuchtend lila, dann gelb, orange, und schließlich rot abreifend »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Rühlemann's"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Équateur"
+      },
+      "refCity": "Quito",
+      "zone": 14,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "La page de Rühlemann's classe la plante en « Capsicum species » sans la nommer plus précisément et donne « Höhe / Platzbedarf: 50/30 » sans unité ; aucun chiffre de SHU. Les avis de clients de la page (dont l'un la dit très productive et piquante) ne sont pas ceux du vendeur et ne sont pas repris comme faits."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "ruhlemanns",
+        "role": "producer",
+        "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-ecuador-purple-saatgut",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chili 'Ecuador Purple' (Saatgut) (Rühlemann's Kräuter und Duftpflanzen)",
+      "url": "https://www.kraeuter-und-duftpflanzen.de/pflanzen-saatgut/gagelstrauch-guduchi/gewuerzpaprika-chili/chili-ecuador-purple-saatgut",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

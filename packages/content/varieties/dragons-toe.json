@@ -1,0 +1,160 @@
+{
+  "id": "dragons-toe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dragon's Toe",
+    "en": "Dragon's Toe"
+  },
+  "subtitle": {
+    "fr": "Un hybride du sud de la Chine, aux gousses ridées et très tordues en forme de griffe"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un hybride exotique originaire du sud de la Chine, devenu populaire chez les amateurs de piments rares pour sa forme tortueuse et son port décoratif (CoqHot : « hybride exotique originaire du sud de la Chine », « forme tortueuse et son port décoratif »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 100 000 SHU chez CoqHot (« Échelle de Scoville : 30 000 à 100 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot parle d'une chaleur « estimée entre 30 000 et 100 000 SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 80 à 120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante élancée, assez verticale, au feuillage plutôt clair (CoqHot : « élancée, assez verticale », « feuillage reste plutôt clair »)"
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« esthétique saisissante », « port décoratif » (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts à l'état immature, puis rouge vif à maturité (CoqHot : « verts, puis passent à rouge vif à maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses allongées et ridées, pouvant atteindre environ 12 à 13 cm de long, pendantes légèrement et très tortueuses, en « forme de griffe » (CoqHot : « pouvant atteindre environ 12-13 cm de long », « allongées et ridées », « très tortueux », « forme de griffe »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur initialement douce suivie d'une montée de chaleur notable, fruitée, légèrement sucrée, avec une touche végétale (CoqHot : « saveur initialement douce », « fruité, légèrement sucré, avec une touche végétale »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet",
+        "vegetal"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sud de la Chine (CoqHot : « Pays d'origine : Chine ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot la dit excellente en sautés, en salade, ou rôtie ou grillée. La plante porte une abondance de gousses (« abondance de gousses »). Le feuillage est « plutôt clair » au texte, « Normal (Vert) » au bloc de caractéristiques."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/dragons-toe/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 52
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            30000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dragon's Toe (CoqHot)",
+      "url": "https://www.coqhot.com/shop/dragons-toe/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "dong-xuan-market",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Dong Xuan Market",
+    "en": "Dong Xuan Market"
+  },
+  "subtitle": {
+    "fr": "Un baccatum traditionnel du marché de Hanoï, aux fruits en tonnelet qui sèchent sur le plant"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un cultivar traditionnel découvert sur un marché de Hanoï, au Vietnam, ce qui est très rare pour un Capsicum baccatum (Gorol : « Kultivar pochází z Vietnamu », « tradiční kultivar objevenu na tržnici v Hanoji », « velmi vzácné »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »), un piquant d'environ 25 à 30 mille SHU au texte (« 25-30 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky jen okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson relativement bas, à ramification clairsemée mais fructification relativement riche ; Gorol a récolté environ 1 kg de piments sur un seul plant (Gorol : « Relativně nízký keř », « větví řídce », « okolo 1 kg paprik »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "De vert clair à blanchâtre, puis orange et rouge (Gorol : « světle zelené až bělavé barvy přes oranžovou do červené »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, plutôt robustes, brusquement terminés par une pointe étroite bien visible ; les fruits commencent assez vite à sécher et à se rider sur le plant, et pèsent environ 10 à 15 g (Gorol : « Soudečkovité », « nápadnou zúženou špičkou », « okolo 10-15 g »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Plutôt sucré et légèrement fruité (Gorol : « spíše sladkou a lehce ovocnou chutí »)"
+      },
+      "tags": [
+        "sweet",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Vietnam : un cultivar traditionnel découvert sur un marché de Hanoï, non une variété sélectionnée par un passionné local (Gorol : « nejedná o vyšlechtěnou odrůdu nějakého místního nadšence »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit les fruits très bons à sécher et pour des épices, car ils sèchent déjà sur le plant sans trace de pourriture ni de moisissure. Rendement « vysoký » à l'en-tête. La page est « Pěstování ukončeno »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/dong-xuan-market",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Dong Xuan Market (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/dong-xuan-market",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

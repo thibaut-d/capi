@@ -1,0 +1,133 @@
+{
+  "id": "ear-bob",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ear Bob",
+    "en": "Ear Bob"
+  },
+  "subtitle": {
+    "fr": "Un baccatum aux petits fruits pointus et écrasés pendants un peu comme des cerises, de force moyenne"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une plante superbe qui donne des masses de petits piments d'une forme inhabituelle, un peu comme des boules de chewing-gum pointues et écrasées, ou des cerises, pendantes en grappes avec une pointe prononcée (South Devon Chilli Farm : « masses of small chillies », « pointy, squashed gumballs or cherries », « hang downwards like bunches of cherries »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU chez South Devon Chilli Farm (« Medium (10,000 – 30,000 SHU) »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert jaunâtre à l'orange, puis au rouge (South Devon Chilli Farm : « yellowy green to orange and finally to red »)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme inhabituelle, un peu comme des boules de chewing-gum pointues et écrasées, ou des cerises, pendantes, avec une pointe prononcée (South Devon Chilli Farm : « unusual shape », « pronounced pointy tip »)"
+      },
+      "tags": [
+        "cherry"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Le goût fruité typique des Aji, avec une chaleur moyenne (South Devon Chilli Farm : « typical Aji fruity flavour and a medium heat »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par South Devon Chilli Farm"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm dit l'espèce « Baccaatum » (sic) et la plante adaptée à un pot de rebord de fenêtre (« Suitable to grow in a windowsill pot »). La page est « Out of Stock »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/ear-bob",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ear Bob (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/ear-bob",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

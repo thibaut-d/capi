@@ -1,0 +1,134 @@
+{
+  "id": "devon-flame",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Devon Flame",
+    "en": "Devon Flame"
+  },
+  "subtitle": {
+    "fr": "Un piment de type curry indien, né en Asie et nommé dans le Devon, aux fruits minces jusqu'à 15 cm"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment de type curry indien classique, né en Asie et désormais cultivé et nommé dans le Devon, à la chaleur vive comparable à celle des piments thaïs (South Devon Chilli Farm : « Asia-born and now Devon-grown and named », « lively heat comparable to Thai chillies »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Devon Flame Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 70 000 SHU chez South Devon Chilli Farm (« Approximately 70,000 Scoville Heat Units »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page dit « Hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (South Devon Chilli Farm : « Fruits ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits minces, qui peuvent atteindre 15 cm de long, à paroi mince et nombreuses graines (South Devon Chilli Farm : « slim fruits », « grow up to 15 cm long », « thin walls and plenty of seeds »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Frais et vifs verts, ils deviennent des piments plus doux et plus riches en mûrissant (South Devon Chilli Farm : « Fresh and vibrant when green », « sweeter, richer chillies as they ripen »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Né en Asie, cultivé et nommé dans le Devon (South Devon Chilli Farm : « Asia-born and now Devon-grown and named ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm le dit bon en currys, sauces et sautés. La page est « Out of Stock » et ne nomme pas l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/devon-flame-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Devon Flame Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/devon-flame-chilli-seeds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
