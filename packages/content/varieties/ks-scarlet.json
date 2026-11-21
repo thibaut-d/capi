@@ -19,7 +19,8 @@
     }
   ],
   "aliases": [
-    "Scarlet Rose"
+    "Scarlet Rose",
+    "Khang Starr Scarlett Rose"
   ],
   "related": [
     "ks-peach-starrkist"
@@ -178,7 +179,7 @@
     }
   },
   "closing": {
-    "fr": "Pepper Info, dans son essai, dit KS Peach StarrKist « cousin/variant pheno » de KS Lemon StarrBurst et de Scarlet Rose."
+    "fr": "Pepper Info, dans son essai, dit KS Peach StarrKist « cousin/variant pheno » de KS Lemon StarrBurst et de Scarlet Rose. Fusion du 2026-11-21 : la fiche « Khang Starr Scarlett » est versée ici, car la page de Red Dragon Seeds (« Khang Starr Scarlett Rose ») concorde avec les deux autres sur l'espèce (catégorie « Chinense »), la chaleur (« over 1,000,000 Scoville Heat Units », dans la plage de 1 000 000 – 1 500 000), la couleur (« deep red colour ») et l'aspect (« unique, twisted appearance ») ; Red Dragon Seeds ne donne ni hauteur ni plage de SHU, et dit ces fruits plus gros que ceux de KS Lemon Starrburst et de KS Peach Starrkist (« surpass both the Lemon Starrburst and Peach Starrkist in size »)."
   },
   "market": {
     "stability": "unknown",
@@ -194,9 +195,15 @@
         "role": "producer",
         "url": "https://xn--svenskafrn-mcb.se/produkt/ks-scarlet-rose/",
         "seen": "2026-11-20"
+      },
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/khang-starr-scarlett-rose-chilli-seeds/",
+        "seen": "2026-11-21"
       }
     ],
-    "tier": "specialty"
+    "tier": "common"
   },
   "chili": {
     "species": "chinense",
@@ -256,6 +263,15 @@
         "identity",
         "chili.scovilleShu",
         "scores.heat",
+        "market.suppliers"
+      ]
+    },
+    {
+      "title": "Khang Starr Scarlett Rose Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/khang-starr-scarlett-rose-chilli-seeds/",
+      "supports": [
+        "aliases",
+        "closing",
         "market.suppliers"
       ]
     },

@@ -1,0 +1,162 @@
+{
+  "id": "keystone-resistant",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Keystone Resistant",
+    "en": "Keystone Resistant"
+  },
+  "subtitle": {
+    "fr": "Un poivron américain classique, doux, à parois épaisses, résistant à la mosaïque du tabac, variété ancienne reproductible"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un poivron en bloc américain classique, présent depuis longtemps dans le commerce, variété ancienne à pollinisation libre dont on peut garder les graines ; « Resistant » dit sa résistance à la mosaïque du tabac (Svenskafrön : « klassisk amerikansk blockpaprika », « öppet pollinerad kulturarvssort », « motståndskraft mot tobaksmosaikvirus »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Keystone Resistant Giant"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "250 SHU au tableau de Svenskafrön (« 250 SHU ») ; le texte dit la variété sans chaleur (« saknar hetta »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la ligne « 10/10 (Brutalt stark) » du même tableau contredit le texte et n'est pas reprise"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « 60-80 cm » à la fiche de la page ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Svenskafrön : « Fruktfärg Röd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un poivron en bloc, à parois épaisses et juteuses (Svenskafrön : « blockpaprika », « söta, tjocka och saftiga väggar »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Sans chaleur, aux parois douces, épaisses et juteuses (Svenskafrön : « saknar hetta », « söta, tjocka och saftiga väggar »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Svenskafrön la dit un excellent poivron pour tout faire : en bâtonnets, en salade, farci, grillé, en plats mijotés ou sautés (« utmärkt allroundpaprika i köket »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {
+    "diseaseResistance": {
+      "tags": [
+        "tmv"
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « motståndskraft mot tobaksmosaikvirus » ; annonce d'un seul vendeur, aucune évaluation indépendante"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "États-Unis : Svenskafrön la dit un poivron américain classique (« klassisk amerikansk blockpaprika ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön dit la variété souvent vendue sous le nom plus long « Keystone Resistant Giant » (« Keystone Resistant Giant »). Ses paragraphes généraux sur le Scoville, le toppage et le Capsicum annuum sont communs à ses pages et ne sont pas repris. Stabilité non posée : Svenskafrön dit seulement « öppet pollinerad » et « funnits länge i handeln », ce qui ne dit pas stable."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/keystone-resistant/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        250,
+        250
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            250,
+            250
+          ]
+        }
+      ]
+    },
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Keystone Resistant chilifrön (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/keystone-resistant/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "traits",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

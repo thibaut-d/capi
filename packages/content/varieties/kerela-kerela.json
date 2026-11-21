@@ -1,0 +1,120 @@
+{
+  "id": "kerela-kerela",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kerela Kerela",
+    "en": "Kerela Kerela"
+  },
+  "subtitle": {
+    "fr": "Un piment rouge de Goa, doux et savoureux, estimé autour de 2 000 SHU par le vendeur"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété de piment très populaire à Goa : des fruits rouges au bon goût mais peu de chaleur, dont la graine d'origine a été donnée à Victoriana Nursery Gardens par un ami jardinier, au retour de vacances (Victoriana Nursery : « very popular in Goa », « Red Chilli », « the original seed was given to us by a gardening friend after a holiday »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kerela Kerela Chilli Pepper Seed"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "Victoriana Nursery dit la chaleur douce, estimée autour de 2 000 SHU (« Heat: Mild, thought to be around 2,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation (« thought to be around »), jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits qui mûrissent au rouge (Victoriana Nursery : « The fruits ripen to red », « Red Chilli »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un bon goût, mais peu de chaleur ; Victoriana Nursery précise qu'on peut en ajouter avec une variété plus forte, comme en Inde et à Goa (« Great flavour », « not a lot of heat », « as they do in India and Goa »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Goa, en Inde (Victoriana Nursery : « Origin: Goa ») ; la graine d'origine a été donnée à la pépinière par un ami jardinier, et la pépinière l'a gardée pour la première fois après l'avoir appréciée en 2019 (« we first saved this seed after enjoying it in 2019 »)"
+    }
+  },
+  "closing": {
+    "fr": "La page écrit seulement « Capsicum » : l'espèce n'est pas dite. Victoriana Nursery propose la variété pour un curry (« if you love to cook a curry »). Aucune taille ni forme de fruit sur la page."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Kerela-Kerela/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        2000,
+        2000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            2000,
+            2000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Kerela Kerela (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Kerela-Kerela/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "jinda-thai",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jinda Thai",
+    "en": "Jinda Thai"
+  },
+  "subtitle": {
+    "fr": "Un annuum thaïlandais traditionnel aux piments fins et pointus, du vert au rouge vif, annoncé à 50 000 – 100 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété traditionnelle de Capsicum annuum, largement cultivée dans toute la Thaïlande, appréciée pour ses récoltes fiables de piments fins et pointus qui passent du vert au rouge vif (Red Dragon Seeds : « traditional Capsicum annuum variety », « widely grown throughout Thailand », « slender, pointed chillies », « green to bright red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez Red Dragon Seeds (« 50,000 to 100,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la même page range la variété sous « Mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts, productifs et bien adaptés à la culture en conteneur ; sous la chaleur, ils donnent beaucoup de piments sur une longue période de récolte (Red Dragon Seeds : « compact, productive and well-suited to container growing », « large numbers of chillies over an extended harvest period »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif à maturité (Red Dragon Seeds : « mature from green to bright red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des piments fins et pointus (Red Dragon Seeds : « slender, pointed chillies »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur vive et un goût affirmé, dits ceux qu'il faut à la vraie cuisine thaïlandaise (Red Dragon Seeds : « fiery heat and bold flavour needed for genuine Thai cuisine »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds dit les fruits parfaits pour les currys, les sautés, les pâtes de piment, les sauces, la conserve au vinaigre et le séchage (« curries, stir-fries, chilli pastes, sauces, pickling and drying »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce",
+        "pickles",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande : Red Dragon Seeds la dit largement cultivée dans tout le pays (« widely grown throughout Thailand »)"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range aussi la page sous « Jalapeno Chilli Seeds » et « Mild », alors qu'elle annonce 50 000 – 100 000 SHU ; sa rubrique « color » liste « Orange, Red, Yellow » et n'est pas reprise, le texte ne disant que vert puis rouge vif. Aucune taille ni obtenteur sur la page."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/jinda-thai-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jinda Thai Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/jinda-thai-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

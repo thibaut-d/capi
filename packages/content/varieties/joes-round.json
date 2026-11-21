@@ -1,0 +1,114 @@
+{
+  "id": "joes-round",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Joe's Round",
+    "en": "Joe's Round"
+  },
+  "subtitle": {
+    "fr": "Une petite plante compacte de Calabre qui porte quantité de petits fruits ronds, verts puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété de Calabre, en Italie : une petite plante compacte qui donne de grandes quantités de petits fruits ronds, aussi très décorative (Bjarne's : « En lille kompakt plante som sætter store mængder af små runde frugter », « En variant fra Calabria, Italien », « meget velegnet som prydplante »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une petite plante compacte (Bjarne's : « En lille kompakt plante »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (Bjarne's : « modner fra grøn til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits ronds (Bjarne's : « små runde frugter »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Des fruits assez forts, dit Bjarne's (« De er ret stærke »), sans chiffre de SHU"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's les dit très bons pour la conserve et la salsa (« rigtig gode til syltning og salsa »)"
+      },
+      "tags": [
+        "pickles",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Calabre, Italie (Bjarne's : « En variant fra Calabria, Italien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range la page sous « Chilifrø - Milde » alors que son texte dit les fruits « ret stærke » : les deux sont dits, sans chiffre de SHU, donc aucune force posée. La page dit l'espèce dans le titre, « C. annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/joes-round-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Joe's Round - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/joes-round-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

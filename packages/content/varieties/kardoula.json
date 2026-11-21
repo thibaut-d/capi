@@ -1,0 +1,140 @@
+{
+  "id": "kardoula",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kardoula",
+    "en": "Kardoula"
+  },
+  "subtitle": {
+    "fr": "Un piment turc traditionnel aux fruits en forme de cœur, fruité et acidulé, à 10 000 – 30 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Une variété de piment turque traditionnelle, aimée pour ses fruits en forme de cœur et sa chaleur vive, qui passent du vert à un rouge éclatant (Red Dragon Seeds : « traditional Turkish chilli variety », « distinctive heart-shaped pods », « lively heat », « start green and ripen to a vibrant red »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kardoula Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU chez Red Dragon Seeds (« SHU: 10,000 – 30,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page dit une brûlure moyenne"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts et très productifs, parfaits pour les pots, les patios ou la pleine terre (Red Dragon Seeds : « Highly productive, compact plants », « perfect for pots, patios, or open ground »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge éclatant (Red Dragon Seeds : « Fruits start green and ripen to a vibrant red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de cœur (Red Dragon Seeds : « distinctive heart-shaped pods »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et acidulée, avec une brûlure moyenne (Red Dragon Seeds : « fruity, tangy flavour with a medium burn »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Turquie : Red Dragon Seeds la dit une variété turque traditionnelle (« traditional Turkish chilli variety ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page sous « Annuum » et « Medium Hot Chilli Seeds » ; sa rubrique « color » ne dit que « Red ». Aucune taille de plante ni de fruit sur la page."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/kardoula-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kardoula Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/kardoula-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "korean-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Korean Hot",
+    "en": "Korean Hot"
+  },
+  "subtitle": {
+    "fr": "Un petit piment coréen cultivé depuis des siècles, compact et touffu, aux fruits multicolores, à 25 000 – 40 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flag",
+      "text": {
+        "fr": "Un petit piment cultivé depuis des siècles en Corée, souvent en pot au bord des fenêtres, dont les fruits mûrissent de façon irrégulière et affichent plusieurs couleurs sur un même plant (CoqHot : « petit piment cultivé depuis des siècles en Corée », « mûrissent de façon irrégulière », « blanc crème, vert, bleuâtre, orange rouge, puis rouge vif à maturité »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 – 40 000 SHU chez CoqHot (« 25 000 à 40 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot dit une chaleur franche et persistante"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 40 à 60 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte et touffue (CoqHot : « La plante est compacte et touffue »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« apportent une touche décorative » (CoqHot)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Une maturation irrégulière qui montre blanc crème, vert, bleuâtre, orange rouge, puis rouge vif ; la fiche technique de CoqHot ne retient que le rouge pour les fruits mûrs (« Couleur(s) des fruits matures : Rouge »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "3 à 5 cm en moyenne (CoqHot : « mesurent en moyenne 3 à 5 cm »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur franche et persistante, légèrement fruitée (CoqHot : « chaleur franche et persistante, légèrement fruitée »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Corée du Sud (CoqHot : « Pays d'origine : Corée du Sud ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot range la page sous « Capsicum annuum ». Ses réponses sur les graines reproductibles, communes à toutes ses pages, ne sont pas reprises. La fiche est distincte de Korean (Kimchi) et de Cheongyang, dont les SHU et les tailles diffèrent."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/korean-hot/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 47
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            25000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Piment Korean Hot (CoqHot)",
+      "url": "https://www.coqhot.com/shop/korean-hot/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

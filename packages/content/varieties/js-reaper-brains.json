@@ -1,0 +1,112 @@
+{
+  "id": "js-reaper-brains",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "JS Reaper Brains",
+    "en": "JS Reaper Brains"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Carolina Reaper et de Scotch Brains, rouge, chinense, annoncé à 1 400 000 – 2 200 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Carolina Reaper et un Scotch Brains, de l'espèce Capsicum chinense, rouge, rangé par Peperhof parmi les piments extrêmement forts (Peperhof : « Kruising tussen een Carolina Reaper en Scotch Brains chili peperplant », « Capsicum chinense », « Extreem Heet »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 400 000 – 2 200 000 SHU chez Peperhof (« 1.400.000 – 2.200.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; plage identique à celle que la fiche du Carolina Reaper publie"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Peperhof : « Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement d'un Carolina Reaper et d'un Scotch Brains (Peperhof : « Kruising tussen een Carolina Reaper en Scotch Brains chili peperplant ») ; obtenteur et sens de « JS » non dits"
+    }
+  },
+  "closing": {
+    "fr": "Peperhof donne sa rubrique de hauteur « Standaard (-1 meter) » sans chiffre, non reprise comme hauteur ; la page ne dit rien du goût ni de la forme du fruit."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-js-reaper-brains/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1400000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1400000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "JS Reaper Brains (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-js-reaper-brains/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

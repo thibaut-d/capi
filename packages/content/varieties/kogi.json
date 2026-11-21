@@ -1,0 +1,109 @@
+{
+  "id": "kogi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Kogi",
+    "en": "Kogi"
+  },
+  "subtitle": {
+    "fr": "Un piment de type cayenne, un peu plus doux au goût que le cayenne ordinaire, à 30 000 – 50 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un beau piment de type cayenne, un peu plus doux au goût que le cayenne ordinaire, annoncé à 30 000 – 50 000 SHU (Bjarne's : « En flot cayenne type chili », « lidt mildere i smagen end den almindelige cayenne », « 30.000-50.000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Kogi - C. annuum"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Bjarne's (« 30.000-50.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's range la page sous « Chilifrø - Mellemstærke »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un peu plus doux au goût que le cayenne ordinaire (Bjarne's : « lidt mildere i smagen end den almindelige cayenne »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "La page tient en deux phrases : aucune couleur, taille, forme ni origine. Bjarne's dit l'espèce dans le titre, « C. annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/kogi-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Kogi - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/kogi-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

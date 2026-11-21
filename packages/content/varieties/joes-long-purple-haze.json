@@ -1,0 +1,152 @@
+{
+  "id": "joes-long-purple-haze",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Joe's Long Purple Haze",
+    "en": "Joe's Long Purple Haze"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Gorol entre Joe's Long et Purple Haze, aux fruits longs du violet au rouge, facile à cultiver"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement fait par Gorol en 2018 entre Joe's Long et Purple Haze, pour obtenir des fruits longs de teinte violette, ce qui a réussi ; la page annonce un hybride non fixé (Gorol : « V sezóně 2018 jsme zkřížili odrůdy », « podlouhlých plodů fialového zbarvení », « neustáleného hybrida F2 generace »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Joe's Long X Purple Haze F4",
+    "Joe's Long × Purple Haze"
+  ],
+  "related": [
+    "purple-haze"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête de Gorol (« 30.000 - 50.000 ») ; le texte dit une piquance agréable autour de 50 000, souvent moins (« okolo 50 tisíc SHU, mnohdy méně »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; hybride non fixé, les plantes cultivées peuvent différer de la description"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à la couronne large, qui fleurit abondamment et donne de hauts rendements ; toute la plante est verte (Gorol : « Středně vysoký keřík s širokou korunou », « Bohatě kvete a má vysoké výnosy », « rostlina je zelená »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet, puis du noir, au rouge à maturité (Gorol : « Zrají z fielové až černé barvy do červené », « fielové » étant écrit ainsi sur la page)"
+      },
+      "tags": [
+        "red",
+        "purple"
+      ],
+      "sequence": [
+        "purple",
+        "black",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, étroits à l'extrémité, terminés par une très légère pointe (« Podlouhlé, úzké na konci s nepatrnou špičkou »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût sucré, légèrement épicé, aux notes de terre, avec une piquance agréable (Gorol : « Chuť je sladká, mírně kořeněná se zemitými tóny », « Pal je příjemný »)"
+      },
+      "tags": [
+        "sweet",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Gorol Chilli (Gorol : « V sezóně 2018 jsme zkřížili odrůdy »)"
+    },
+    "breederYear": 2018,
+    "origin": {
+      "fr": "Croisement de Joe's Long et de Purple Haze fait par Gorol pendant la saison 2018, parmi d'autres croisements visant des fruits longs de teinte violette (Gorol : « V sezóně 2018 jsme zkřížili odrůdy », « chtěli docílit podlouhlých plodů fialového zbarvení »)"
+    }
+  },
+  "closing": {
+    "fr": "Le titre de la page dit « Joe's Long X Purple Haze F4 » et son avertissement dit un hybride non fixé de génération F2 : les deux sont dits, sans choisir. Gorol note la culture « Snadná, odrůda vhodná pro začátečníky » et l'espèce « Capsicum annuum s. l. ». Joe's Long n'a pas de fiche publiée ; Purple Haze, si, et sert de lien."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/joes-ph-f2",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Joe's Long X Purple Haze F4 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/joes-ph-f2",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

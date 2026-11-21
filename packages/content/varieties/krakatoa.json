@@ -1,0 +1,148 @@
+{
+  "id": "krakatoa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Krakatoa",
+    "en": "Krakatoa"
+  },
+  "subtitle": {
+    "fr": "Un annuum bas et buissonnant aux fruits coniques, du vert au rouge feu, estimé à 70 000 – 100 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Une variété de Capsicum annuum basse et buissonnante, qui porte quantité de fruits coniques et pointus, du vert au rouge feu, estimés à 70 000 – 100 000 SHU (ChiliLovers : « lågväxande och buskig », « koniska, spetsiga frukter som mognar från grönt till eldrött », « Ca 70 000 – 100 000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "70 000 – 100 000 SHU chez ChiliLovers, sous le titre « Uppskattad scovillestyrka » (force Scoville estimée)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, une estimation de sa part, jamais mesuré ; la page range pourtant la force dans « Medelheta » (moyenne)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante basse et buissonnante, très productive, à la forme dense (ChiliLovers : « lågväxande och buskig », « Växtsätt Buskig »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« en prydnads- och brukschili » (ChiliLovers)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge feu (ChiliLovers : « Fruktfärg Grön → Eldröd »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits coniques et pointus (ChiliLovers : « koniska, spetsiga frukter »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chaleur directe, suivie d'un goût un peu fumé et vert (ChiliLovers : « en direkt hetta följt av en något rökig och grön smak »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "nameOrigin": {
+      "fr": "Nommé d'après le volcan Krakatoa ; ChiliLovers juge ce nom approprié à la force de chaque petit fruit (« vilket är passande »)"
+    },
+    "origin": {
+      "fr": "Origine et obtenteur non dits par ChiliLovers"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers dit l'espèce, « Krakatoa tillhör Capsicum annuum ». Son paragraphe de culture est un gabarit commun à ses pages et n'est pas repris ; ses conseils d'emploi non plus. Hauteur : en général pas plus de 30 – 40 cm (« inte mer än »), un plafond, non posé comme taille."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/krakatoa-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        70000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            70000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Krakatoa chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/krakatoa-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
