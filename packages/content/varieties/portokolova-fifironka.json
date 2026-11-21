@@ -67,7 +67,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fumé (Tummelsta Chili : « distinct smokiness » ; Svenskafrön : « rökiga smakprofil »)"
+        "fr": "Fumé (Tummelsta Chili : « distinct smokiness » ; Svenskafrön : « rökiga smakprofil ») ; une saveur délicieuse, typique de chili ou de cayenne (Bjarne's : « lækker, typisk chili- eller cayenne-smag »)"
       },
       "tags": [
         "smoky"
@@ -75,7 +75,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séché puis moulu en poudre (Tummelsta Chili, Svenskafrön) ; frais en sauces et ragoûts, ou rôti en accompagnement de viande grillée (Svenskafrön)"
+        "fr": "Séché puis moulu en poudre (Tummelsta Chili, Svenskafrön) ; frais en sauces et ragoûts, ou rôti en accompagnement de viande grillée (Svenskafrön) ; adaptés aux sauces, aux épices et au séchage (Bjarne's : « velegnede til saucer, til krydderier og tørring »)"
       },
       "tags": [
         "drying",
@@ -122,8 +122,13 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Portokolova Fifironca"
+  ],
   "related": [],
+  "closing": {
+    "fr": "Espèce : annuum selon Tummelsta Chili et Svenskafrön ; chinense selon Bjarne's (titre « C. chinense » et catégorie « Capsicum chinense »), qui la range aussi sous « Chilifrø - Super Stærke ». La page de Bjarne's écrit « Portokolova Fifironca » au titre et « Portokolova Fifironka Chili » dans son texte, ce qui relie les deux graphies ; elle dit les fruits très forts (« Frugterne er meget stærke ») sans SHU ni échelle, et vend environ 10 graines (« ca. 10 frø »)."
+  },
   "scores": {
     "heat": {
       "score": 3,
@@ -142,7 +147,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Macédoine, Balkans (Tummelsta Chili : « Macedonia », « Balkan culinary traditions » ; Svenskafrön : « Makedonien »)"
+      "fr": "Macédoine, Balkans (Tummelsta Chili : « Macedonia », « Balkan culinary traditions » ; Svenskafrön : « Makedonien » ; Bjarne's : « sjældent udbudt variant fra Makedonien », une variante rarement proposée)"
     },
     "nameOrigin": {
       "fr": "« Portokolova » veut dire orange en bulgaro-macédonien, « fifironka » est le mot local pour un petit piment (Tummelsta Chili, Svenskafrön)"
@@ -162,9 +167,15 @@
         "role": "producer",
         "url": "https://xn--svenskafrn-mcb.se/produkt/portokolova-fifironka/",
         "seen": "2026-11-20"
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/portokolova-fifironca-c-chinense",
+        "seen": "2026-11-21"
       }
     ],
-    "tier": "specialty"
+    "tier": "common"
   },
   "chili": {
     "species": "annuum",
@@ -223,6 +234,17 @@
         "chili.species",
         "chili.scovilleShu",
         "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Portokolova Fifironca - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/portokolova-fifironca-c-chinense",
+      "supports": [
+        "aliases",
+        "taste",
+        "identity",
+        "closing",
         "market"
       ]
     }

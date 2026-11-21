@@ -1,0 +1,142 @@
+{
+  "id": "purple-massacre",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Purple Massacre",
+    "en": "Purple Massacre"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Moribundus et de Purple Phantom, vendu en deux formes, brune et orange, selon Peperhof"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Moribundus et un Purple Phantom, que Peperhof vend sous deux pages, « Purple Massacre Brown » et « Purple Massacre Orange » (Peperhof : « Kruising tussen een Moribundus en Purple Phantom chili peperplant », « Bruin », « Oranje »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 700 000 SHU au tableau de Peperhof, identique sur les deux pages (« 400.000 – 700.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Forme Brown : « Bruin » au tableau de Peperhof ; forme Orange : « Oranje »"
+      },
+      "tags": [
+        "chocolate",
+        "orange"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement d'un Moribundus et d'un Purple Phantom (Peperhof : « Kruising tussen een Moribundus en Purple Phantom chili peperplant ») ; lieu et obtenteur non dits"
+    }
+  },
+  "forms": [
+    {
+      "name": "Brown",
+      "color": "chocolate",
+      "suppliers": [
+        "peperhof"
+      ]
+    },
+    {
+      "name": "Orange",
+      "color": "orange",
+      "suppliers": [
+        "peperhof"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Deux pages de Peperhof, « Purple Massacre Brown » et « Purple Massacre Orange », de même phrase de croisement et de même tableau : espèce « Capsicum chinense », « Heet », « 400.000 – 700.000 », hauteur « Groot (+1 meter) » (plus d'un mètre : un plancher, non une mesure), 15 graines ; seule la couleur change (« Bruin », « Oranje »). La fiche réunit les deux pages comme deux formes."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-purple-massacre-brown/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        700000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            700000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Massacre Brown (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-purple-massacre-brown/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Purple Massacre Orange (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-purple-massacre-orange/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "forms",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

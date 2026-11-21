@@ -1,0 +1,133 @@
+{
+  "id": "psypepper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "PsyPepper",
+    "en": "PsyPepper"
+  },
+  "subtitle": {
+    "fr": "Un hybride de chupetinho découvert par hasard sur le terrain de Diavolo Piccante, aux fruits de couleurs si vives qu'elles rappellent un voyage psychédélique"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride d'un chupetinho, découvert par hasard sur le terrain de l'exploitation Diavolo Piccante, dont les fruits ont des couleurs si vives qu'elles rappellent un voyage psychédélique (DiavoloPiccante : « scoperta per caso nel terreno dell'azienda agricola Diavolo Piccante », « un ibrido di un chupetinho », « colori cosi vivaci che ricordano un viaggio psichedelico »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "chupetinho"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 SHU chez DiavoloPiccante (« 100.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une grande plante qui pousse surtout en hauteur (DiavoloPiccante : « La pianta è di grandi dimensioni e si sviluppa per lo più in altezza ») ; les feuilles et la tige montrent des nuances de jaune, vert clair, vert foncé, bleu et violet (« Le foglie cosi come lo stelo hanno diverse sfumature, giallo, verde chiaro, verde scuro, blu, viola »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet vif fluo jusqu'à maturité, puis brusquement blancs nuancés de violet et de jaune à l'approche de la maturité (DiavoloPiccante : « viola accesso fluo », « Questo colore rimane fino alla completa maturazione del frutto », « diventano improvvisamente bianchi con sfumature violacee e gialle »)"
+      },
+      "tags": [
+        "purple",
+        "white",
+        "yellow"
+      ],
+      "sequence": [
+        "purple",
+        "white"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme qui rappelle beaucoup le chupetinho allongé (DiavoloPiccante : « la forma ricorda molto il chupetinho allungato »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Découvert par hasard sur le terrain de l'exploitation Diavolo Piccante, hybride d'un chupetinho (DiavoloPiccante : « scoperta per caso nel terreno dell'azienda agricola Diavolo Piccante »)"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante étiquette la page « [100.000 SHU][C.Chinense][F1] ». Elle dit la plante très productive et facile à cultiver (« La pianta è molto produttiva e di facile coltivazione »). Pour la culture en pot, elle conseille un grand pot, en partant de 15 litres pour le pot définitif (« partirei con 15 litri con il vaso definitivo »), et un tuteur, bambou ou élément solide, là où le vent souffle en fortes rafales (« un bastone di sostegno »)."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1044-semi-psypepper.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            100000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi PsyPepper (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1044-semi-psypepper.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

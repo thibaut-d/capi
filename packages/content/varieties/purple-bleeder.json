@@ -1,0 +1,140 @@
+{
+  "id": "purple-bleeder",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Purple Bleeder",
+    "en": "Purple Bleeder"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Purple Ghost Pepper et de BBG, aux fruits d'un violet profond, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Purple Ghost Pepper et un BBG, aux fruits d'un violet profond, que Red Dragon Seeds dit d'allure frappante (Red Dragon Seeds : « Cross between a Purple Ghost Pepper and a BBG », « deep purple coloration », « visually striking »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU chez Red Dragon Seeds (« typically have a Scoville heat unit (SHU) rating ranging from 10,000 to 30,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « typically » : une fourchette courante ; la page est pourtant classée dans « Very Hot Chilli Seeds » (voir le closing)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante qui atteint en général une taille moyenne, de port buissonnant, aux feuilles vertes (Red Dragon Seeds : « typically grow to a medium size with a bushy growth habit », « The leaves are green »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un violet vif et profond (Red Dragon Seeds : « vibrant purple hue », « deep purple coloration »)"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Petits à moyens, de 2 à 4 cm de long (Red Dragon Seeds : « small to medium in size, ranging from 2 to 4 centimeters (0.8 to 1.6 inches) in length »)"
+      },
+      "range": [
+        2,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « usually » (en général)"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Une forme légèrement allongée, qui rappelle un piment classique (Red Dragon Seeds : « slightly elongated shape, resembling a classic chili pepper »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement d'un Purple Ghost Pepper et d'un BBG (Red Dragon Seeds) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds classe la page dans « Chinense », « BBG Bleeding Chilli Seeds » et « Very Hot Chilli Seeds », alors que son texte dit une chaleur moyenne à forte, de 10 000 à 30 000 SHU (« medium to high level of spiciness »). Il dit que les fruits sont en général petits à moyens (« usually small to medium »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/purple-bleeder-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Purple Bleeder Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/purple-bleeder-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

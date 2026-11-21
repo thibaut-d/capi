@@ -5266,3 +5266,52 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 506 pages), E2E 122 / 122
 - Progression : 1 167 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 61 est complet
+
+## Lot 62 — 2026-11-21 — priorité 3
+
+- Fiches écrites (14, pour 20 slugs) : portokolova-fifironca, pueblo, prik-chi-faa, psypepper, puma-bubblegum-yellow, purple-bhut-br, purple-bleeder, purple-cacho-white-leaf, purple-flowered-chacoense, purple-massacre, purple-naga-jolokia, purple-peach-reaper-ds, purple-princess, purple-thai. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (6)** : **polombo**, **poot**, **poot-hot**, **purple-cream-chilliseeds** (Pepperworld en 403, seule page de chacune) ; **positano-rs** (Bjarne's : titre, catégories « Capsicum annuum », « Mellemstærke » et frais de port, aucune description) ; **purple-pinger** (Red Dragon : titre, catégories et rubrique « color Red », aucune description) ; aucune fiche vide
+- Fusion : aucune
+- Doublons examinés, séparés : poot / poot-hot (écartées) ; purple-peach-reaper-ds (Red Dragon, créé par Enrico Lai de Mojo Peppers) et la fiche publiée peach-reaper-ds (Gorol, « Death Spiral Peach ») : la page Red Dragon ne nomme ni Gorol ni Death Spiral ; purple-naga-jolokia (Red Dragon, « Naga Jolokia (Ghost Pepper) family ») et purple-bhut-br (ChiliLovers) contre bhut-jolokia : aucun lien par une page, la seconde dit « variant av Ghost Pepper » au titre ; purple-flowered-chacoense contre c-chacoense-cgn-22084 (Gorol) : aucune page ne les relie ; puma-bubblegum-yellow contre puma-bbg et les bubblegum : la page ne nomme aucune autre variété ; purple-thai contre les thai publiées : aucun lien
+- Lignées : aucune. `related` : pueblo (jalapeno, nom de la page), psypepper (chupetinho, « un ibrido di un chupetinho »), purple-bhut-br (bhut-jolokia), purple-cacho-white-leaf (purple-tiger, « crossbreeding between the Purple Tiger and the Cacho Negro »)
+- Séries et gabarits comparés : Red Dragon (prik-chi-faa, purple-bleeder, purple-cacho-white-leaf, purple-naga-jolokia, purple-peach-reaper-ds, purple-thai) : catégories contre texte (voir écarts) ; Peperhof — purple-massacre : deux pages Brown et Orange, deux formes ; Bjarne's — portokolova-fifironca, pueblo : « stærke » et « styrke ca 6 » sans échelle ; Fatalii Seeds — purple-flowered-chacoense : « Heat 4 / 5 » et « Challenge » sans unité ; DiavoloPiccante — psypepper, puma-bubblegum-yellow : une phrase
+- Onglets et en-têtes lus : aucun onglet caché ; page Wikipédia « New Mexico chile » du dossier pueblo : une autre plante (cultivar group annuum), non versée ; page Wikipédia « Capsicum chacoense » : l'espèce, non versée
+- Particularités : aucune force ni taille dans subtitle et highlights ; réserves gardées (« typically », « usually », « sjældent », « tros stå för » non repris) ; plafonds et planchers (« op til 8 cm », « op til 15 frugter », « Groot (+1 meter) ») au closing, jamais en plage ; « calice » de puma-bubblegum-yellow non traduit ; « 50,000 100,000 SHU » de purple-thai non interprété ; « can reach or even exceed 1 million » de purple-naga-jolokia non posé en SHU ; « busy » absent ici ; purple-massacre : forme Brown / Orange dites une à une
+- Précocité : aucune page ne donne de jours ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot62/pages ; tmp/lot62/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées) ; fautes du lot 61 évitées : « sucré » non traduit par doux, hésitations de la source gardées, aucune force ni taille au subtitle
+- Pages d'une autre plante ou illisibles : Pepperworld (403, quatre pages), Wikipédia New Mexico chile, Wikipédia Capsicum chacoense
+- Notes d'axe : aucune des 14 fiches n'en a
+- Écarts entre les sources.md et les pages relues : prik-chi-faa (« milder » contre « Medium Hot Chilli Seeds ») ; purple-bleeder (10 000 – 30 000 SHU contre « Very Hot Chilli Seeds » et « Chinense ») ; purple-cacho-white-leaf (rendement « more modest » contre « substantial productivity ») ; purple-naga-jolokia (« Annuum » contre famille Naga Jolokia) ; purple-flowered-chacoense (« Heat 4 / 5 » contre « moderate heat » et catégories « Medium », « Hot »)
+- Forces (toutes `basis` vendor, grade D) : prik-chi-faa 2 (5 000 – 30 000), psypepper 4 (100 000), puma-bubblegum-yellow 4,5 (900 000), purple-bhut-br 4,5 (800 000 – 1 000 000), purple-bleeder 2,5 (10 000 – 30 000), purple-massacre 4,5 (400 000 – 700 000). Sans force : portokolova-fifironca, pueblo, purple-cacho-white-leaf, purple-flowered-chacoense, purple-naga-jolokia, purple-peach-reaper-ds, purple-princess, purple-thai
+- Cas non tranchés : **positano-rs** — écartée faute de description · **purple-peach-reaper-ds** — séparée de peach-reaper-ds sans lien par une page · **purple-thai** — SHU illisible non posé · **purple-massacre** — deux pages vendeur réunies en deux formes · **purple-bhut-br** — related bhut-jolokia sur le titre « variant av Ghost Pepper »
+- Contrôle : à faire par la session principale, lot entier
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 028 sourcées, 1 938 estimées ; 5 885 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 534 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : **un écart** — une commande Bash avec un heredoc Python vide (`python3 - <<'EOF'`), lancée par erreur, sans effet sur les fichiers, passée en fond puis arrêtée par TaskStop ; aucune autre commande interdite ; seule commande git modifiant des fichiers : aucune (pas de fusion dans ce lot) ; fichiers modifiés hors fiches nouvelles : aucun
+- Progression : 1 181 fiches publiées (14 de plus)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 62 — 2026-11-21 — lot entier, livré (13 fiches)
+
+- **2 FAITS NON SOURCÉS et 3 ERREURS sur 14 fiches et une fiche publiée** (lot 61 : 8 et 2). Alias
+  « Portokolova Fifironka » qui avait son propre dossier publié ; « Environ » ajouté à « Minimum 10 frø » ;
+  « ne nomme aucune couleur » alors que le bloc « Dettagli » de DiavoloPiccante en nomme (psypepper, dont le
+  rédacteur n'avait lu que l'accroche : plante, couleur et forme ajoutées) ; couleurs posées sur le fruit
+  alors que la page ne dit pas quelle partie les prend (puma-bubblegum-yellow) ; « usually » perdu
+- **Fusion** : portokolova-fifironca → portokolova-fifironka (fiche publiée). La page Bjarne's écrit
+  « Portokolova Fifironka Chili » dans son texte. Espèce dite en contradiction (annuum chez Tummelsta Chili et
+  Svenskafrön, chinense chez Bjarne's) ; la fiche publiée garde annuum ; tier passé à common (trois vendeurs)
+- **puma-bubblegum-yellow** : un commentaire signé Giancarlo Fadda sous la page donne l'origine (Sardaigne,
+  Pimenta Puma × 7 Pot BBG, F1 en 2017) ; attribué au commentaire ; related puma-bbg (même croisement dans
+  les sources de Puma BBG, sans page qui dise la même plante)
+- **purple-thai** : « Heat level around 50,000 100,000 SHU », tiret absent de la page, lu 50 000 – 100 000
+  (seule lecture possible), note 3, grade D, dit au closing
+- pueblo : espèce other (frutescens au titre, annuum à la catégorie) ; plant.decorative à 4 pour purple-bhut-br ;
+  purple-massacre réunit ses pages Brown et Orange en deux formes (même nom, même croisement, aucune page
+  ne cite l'autre, dit au closing)
+- Écartées : polombo, poot, poot-hot, purple-cream-chilliseeds (seule page Pepperworld, 403) ; positano-rs
+  et purple-pinger (pages sans description)
+- Rédacteur et correcteur : un heredoc vide chacun, sans effet, déclarés
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 532 pages), E2E 122 / 122
+- Progression : 1 180 fiches publiées (13 de plus)
+- Arrêt : non ; le lot 62 est complet

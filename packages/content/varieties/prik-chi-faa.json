@@ -1,0 +1,142 @@
+{
+  "id": "prik-chi-faa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Prik Chi FAA",
+    "en": "Prik Chi FAA"
+  },
+  "subtitle": {
+    "fr": "Un piment de Thaïlande aux gousses fines et allongées, vertes puis rouge vif, de la cuisine thaïe, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment originaire de Thaïlande, aux gousses fines et allongées, vertes qui mûrissent en rouge vif, que Red Dragon Seeds dit couramment utilisé dans la cuisine thaïe, frais et séché (Red Dragon Seeds : « native to Thailand », « slender, elongated green pods that mature to a vibrant red », « commonly used in Thai cuisine, both fresh and dried »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 30 000 SHU chez Red Dragon Seeds (« typically have a Scoville heat rating ranging from 5,000 to 30,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « typically » : une fourchette courante ; la page dit aussi la chaleur plus douce que d'autres piments (« milder compared to other chili varieties ») et la range pourtant dans « Medium Hot Chilli Seeds »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante buissonnante aux feuilles brillantes, aux gousses pendantes vers le bas (Red Dragon Seeds : « bushy with glossy leaves », « the pods hang downwards »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vertes, mûrissant en rouge vif ; la rubrique de Red Dragon Seeds donne « Red » (« slender, elongated green pods that mature to a vibrant red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses fines et allongées (Red Dragon Seeds : « slender, elongated green pods »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : utilisés couramment dans la cuisine thaïe, frais et séchés ; encore verts, ils servent pour la pâte de curry vert, les sauces à tremper, la sauce satay aux cacahuètes et les sautés thaïs (Red Dragon Seeds : « commonly used in Thai cuisine, both fresh and dried », « green curry paste, chili dip sauces, peanut satay sauce, and Thai stir-fries »)"
+      },
+      "tags": [
+        "fresh",
+        "drying",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande (Red Dragon Seeds : « native to Thailand ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds range la page dans « Annuum » et « Medium Hot Chilli Seeds », et écrit « moderately spicy », « mild to medium level of heat » ; ces rubriques et ces mots ne se recoupent pas exactement. Il dit la chaleur savoureuse, qui relève le goût des plats sans les dominer (« can enhance the overall taste of dishes without being overpowering »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/prik-chi-faa-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            5000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Prik Chi FAA Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/prik-chi-faa-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
