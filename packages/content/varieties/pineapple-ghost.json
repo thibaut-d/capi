@@ -1,0 +1,171 @@
+{
+  "id": "pineapple-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pineapple Ghost",
+    "en": "Pineapple Ghost"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Ghost Pepper et d'Aji Pineapple, jaune, à la saveur tropicale et d'agrumes, fumée et terreuse, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un cultivar hybride issu d'un croisement entre Ghost Pepper et Aji Pineapple, jaune à maturité, dont Gorol dit la saveur extraordinairement marquée et complexe, aux notes tropicales et d'agrumes rappelant l'ananas, sur des fonds fumés et terreux (Gorol : « Ghost Pepper x Aji Pineapple », « BARVA: žlutá », « mimořádně výraznou a komplexní chuť », « tropické a citrusové tóny (připomínající ananas) s kouřovými a zemitými podtóny »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "aji-pineapple",
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 1 200 000 SHU : l'en-tête de Gorol donne 700 000 – 900 000 (« 700.000 - 900.000 ») et le texte 800 000 – 1 200 000 (« 800 000 – 1 200 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit la chaleur lente à monter, avec une longue persistance dans la gorge (« Žár je plíživý a pomalu narůstající, s dlouhým dozvukem v krku »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « Středně vysoká až vysoká, obvykle 90–120 cm » (« obvykle » : en général) ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson robuste, bien productif dans des conditions optimales, qui peut avoir une saison de végétation plus longue (Gorol : « Keř je robustní a v optimálních podmínkách dobře produktivní », « Může mít delší vegetační dobu »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts d'abord, puis jaune vif, jusqu'à la couleur de l'ananas (Gorol : « Zrají ze zelené barvy do jasně žluté, až ananasové barvy »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Fruits de taille moyenne, 5 à 7 cm (Gorol : « Středně velké (5–7 cm) »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur non précisée comme telle"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, ridés de façon irrégulière, à bout légèrement pointu, typique des piments de type Naga ou Bhut Jolokia selon Gorol ; surface ridée et un peu bosselée (Gorol : « protáhlé a nepravidelně zvrásněné », « lehce špičatým koncem », « typickým pro papričky typu Naga/Bhut Jolokia »)"
+      },
+      "tags": [
+        "wrinkled",
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur que Gorol dit extraordinairement marquée et complexe, combinant des notes tropicales et d'agrumes qui rappellent l'ananas à des fonds fumés et terreux (Gorol : « mimořádně výraznou a komplexní chuť », « tropické a citrusové tóny (připomínající ananas) s kouřovými a zemitými podtóny »)"
+      },
+      "tags": [
+        "tropical",
+        "citrus",
+        "smoky",
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Cultivar hybride croisé entre Ghost Pepper et Aji Pineapple, que Gorol dit sélectionné pour la saveur unique et la taille du Bhut Jolokia d'origine (Gorol : « hybridní kultivar křížený mezi Ghost Pepper x Aji Pineapple », « vyšlechtěný pro unikátní chuť a velikost původní Bhut Jolokie ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Gorol range la page sous « DRUH: Hybridní odrůdy » sans nommer l'espèce ; la fiche la pose à autre. Rendement « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pineapple-ghost",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pineapple Ghost (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pineapple-ghost",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

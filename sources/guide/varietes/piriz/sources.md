@@ -10,6 +10,9 @@ Espèce annoncée : *C. baccatum* (1) — à confirmer. SHU annoncés : aucun (c
   · Droits : **inspiration seule (© Fatalii Seeds)**
   · Pages : « Identité », « Le fruit », « La plante », « Culture »
   · Ce qu'on y prend : « thick-fleshed baccatum with small, plump, almost heart-shaped pods that ripen to a warm orange (…) It invites comparison with Trepadeira Werner (…) but Piriz carries bigger pods, ripens orange rather than red, and stays a far more manageable plant, closer to a compact 60 cm bush » ; « Challenge: 1 (very easy to grow) ».
+- [Moranguinho Brazil — Gorol Chilli](https://www.gorolchilli.cz/eshop/moranguinho) — Gorol Chilli (Tchéquie), page d'une autre variété qui nomme Piriz (niveau D), lue le 2026-11-21
+  · Droits : **inspiration seule (© Gorol Chilli)**
+  · Ce qu'on y prend : « Celkově velmi připomíná kultivary typu Pimenta Barra do Ribeiro, Trepadeira do Werner či Piriz » ; « Jediný Piriz se odlišuje oranžovým zbarvením plodů ».
 
 ## Fiches produit des semenciers (ouvertes par le relevé)
 - [Piriz](https://fataliiseeds.net/product/piriz/) — Fatalii Seeds, Finlande, fiche semence

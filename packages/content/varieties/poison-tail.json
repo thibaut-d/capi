@@ -1,0 +1,114 @@
+{
+  "id": "poison-tail",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Poison Tail",
+    "en": "Poison Tail"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Jays Peach Ghost Scorpion × Carolina Reaper et de SRTSL, rouge, selon Peperhof"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Jays Peach Ghost Scorpion × Carolina Reaper et un SRTSL (Sara Ragoonan Trinidad Scorpion), rouge (Peperhof : « Kruising tussen een Jays Peach Ghost Scorpion x Carolina Reaper en SRTSL (Sara Ragoonan Trinidad Scorpion) chili peperplant », « Rood »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "jays-peach-ghost-scorpion",
+    "carolina-reaper",
+    "faddas-poison-tail"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 – 1 200 000 SHU au tableau de Peperhof (« 1.000.000 – 1.200.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Zeer heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après le tableau de Peperhof (« Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement de Jays Peach Ghost Scorpion × Carolina Reaper et de SRTSL (Sara Ragoonan Trinidad Scorpion) (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à une phrase et à un tableau : espèce « Capsicum chinense », couleur « Rood », rubrique de chaleur « Zeer Heet », hauteur « Standaard (-1 meter) » (moins d'un mètre : un plafond, non une mesure), 15 graines. Le nom de la page est « Poison Tail ». Même nom et mêmes trois parents que la fiche Fadda's Poison Tail ; la page de Peperhof ne nomme pas Fadda, et ses chiffres diffèrent (SHU, hauteur)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-poison-tail/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1000000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Poison Tail (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-poison-tail/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

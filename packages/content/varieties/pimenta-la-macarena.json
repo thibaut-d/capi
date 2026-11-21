@@ -1,0 +1,163 @@
+{
+  "id": "pimenta-la-macarena",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta La Macarena",
+    "en": "Pimenta La Macarena"
+  },
+  "subtitle": {
+    "fr": "Une forme sauvage de Capsicum chinense originaire de Colombie, en buisson compact, aux fruits en larme du vert au jaune-orangé, selon CoqHot"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une forme sauvage de Capsicum chinense originaire de Colombie, en buisson compact très vigoureux portant des fruits en forme de larme en grappes, dont CoqHot dit le parfum fruité et floral (CoqHot : « forme sauvage de Capsicum chinense originaire de Colombie », « buisson compact », « fruits en forme de larme », « parfum fruité et floral »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "scotch-bonnet"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 150 000 SHU chez CoqHot (« 100 000 à 150 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; CoqHot classe la plante « Explosif » et dit une chaleur franche mais équilibrée par une belle complexité aromatique (« chaleur franche mais équilibrée par une belle complexité aromatique »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « 60 à 80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson compact, au port solide et au feuillage de taille moyenne, extrêmement vigoureux, qui produit une grande abondance de fruits en grappes très généreuses (CoqHot : « buisson compact », « port solide », « extrêmement vigoureuse », « grappes très généreuses »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune-orangé lumineux (CoqHot : « du vert à un jaune-orangé lumineux ») ; la rubrique de CoqHot donne « Orange » pour les fruits mûrs et « Vert » pour les immatures"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de larme, d'une morphologie en « goutte » (CoqHot : « fruits en forme de larme », « goutte »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un parfum fruité et floral que CoqHot dit rappeler les meilleurs chinense sauvages, sur une chair juteuse, fine et très parfumée (CoqHot : « parfum fruité et floral rappelant les meilleurs chinense sauvages », « chair juteuse, fine et très parfumée »)"
+      },
+      "tags": [
+        "fruity",
+        "floral"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "CoqHot le dit idéal frais, en sauces, en condiments ou séché pour obtenir une poudre parfumée, et le dit mettre en valeur les plats tropicaux et les plats mijotés (CoqHot : « Idéal frais, en sauces, en condiments, ou séché pour obtenir une poudre parfumée », « plats mijotés »)"
+      },
+      "tags": [
+        "fresh",
+        "sauce",
+        "drying",
+        "powder",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Colombie (CoqHot : « Pays d'origine : Colombie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot dit que cette variété rare est parfois présentée comme un ancêtre naturel de lignées telles que l'Adjuma, l'Habanero ou le Scotch Bonnet, en raison de similitudes aromatiques et morphologiques (« parfois présentée comme un ancêtre naturel »). Il range le feuillage « Normal (Vert) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/pimenta-la-macarena/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        100000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            100000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta La Macarena (CoqHot)",
+      "url": "https://www.coqhot.com/shop/pimenta-la-macarena/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

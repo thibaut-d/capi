@@ -1,0 +1,149 @@
+{
+  "id": "pixie-lights",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pixie Lights",
+    "en": "Pixie Lights"
+  },
+  "subtitle": {
+    "fr": "Un annuum ornemental dit extraordinaire, aux fruits fins qui virent du violet au jaune teinté de violet, à l'orange puis au rouge, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un annuum que Sea Spring Seeds dit extraordinaire, aux fruits multicolores qui passent du violet au jaune teinté de violet, puis à l'orange et enfin au rouge, portés au-dessus du feuillage pour mieux montrer ce jeu de couleurs (Sea Spring Seeds : « An extraordinary chilli », « multi-coloured fruit maturing from purple to yellow (tinged with purple), then orange and finally red », « grow above the foliage, allowing the show of colours to be better appreciated »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 55 000 SHU chez Sea Spring Seeds (« approx. 55,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot » en tête de page et à la rubrique de chaleur, mais « hot » dans la description (« producing masses of hot, multi-coloured fruit »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet au jaune teinté de violet, puis à l'orange et enfin au rouge (Sea Spring Seeds : « maturing from purple to yellow (tinged with purple), then orange and finally red »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3,5 cm de long en moyenne (Sea Spring Seeds : « average length of about 35mm »)"
+      },
+      "range": [
+        3.5,
+        3.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « average » : une moyenne, non une borne"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins et allongés, portés au-dessus du feuillage (Sea Spring Seeds : « The thin fruit are elongated », « grow above the foliage »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "La page porte l'étiquette « edible ornamental » (comestible ornemental) (Sea Spring Seeds : « edible ornamental »)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Sea Spring Seeds ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds dit des plantes courtes et « busy » (mot tel qu'écrit), aux tiges violettes et aux feuilles sombres à nervures violettes (« The short, busy plants have purple stems and dark leaves with purple veins ») : aucune hauteur n'est donnée. Il vend environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »). Origine et obtenteur non dits. Elle dit la plante bonne en pot de 1 à 5 litres (« great performers when grown in pots 1 to 5 litres in volume »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/pixie-lights/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        55000,
+        55000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            55000,
+            55000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pixie Lights (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/pixie-lights/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

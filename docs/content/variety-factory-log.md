@@ -5215,3 +5215,54 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 472 pages), E2E 122 / 122
 - Progression : 1 150 fiches publiées (17 de plus)
 - Arrêt : non ; le lot 60 est complet
+
+## Lot 61 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17, pour 20 slugs) : pimenta-jolokia-peach-fire, pimenta-la-macarena, pimenta-leopard, pimenta-morango, pimenta-project-no5-3, pimiento-choricero, pineapple-ghost, pink-spiral-reaper, pinocchios-nose, pinot-noir-f1, piriz, pis-bas-harari, pixie-lights, poblano-vsrp, podzilla, poison-tail, poivron-anaconda-geant. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (2)** : **pipi-de-mono-lima-chilliseeds** (Pepperworld en 403, seule page) et **piquillo-marron** (Pepperworld en 403 ; la seule page lue est la page Wikipédia en anglais « Piquillo pepper », qui décrit le piment piquillo en général, non la variété « Piquillo Marrón ») ; aucune fiche vide
+- **Fusion (1), par `node tmp/merge-duplicates.mjs pimenta-project-no5-3-olive:pimenta-project-no5-3`** : **pimenta-project-no5-3-olive → pimenta-project-no5-3** : la page Gorol « Pimenta Project NO5-3 Olive Gold » dit ce phénotype détaché de la variante « Pimenta Project NO 5-3 Purple Orange » (« Tento fenotyp se odštěpil od varianty Pimenta Project NO 5-3 Purple Orange ») ; même obtenteur (Rocco Maltesi, Sorana pepper), même en-tête 700 000 – 900 000 SHU, même taille de plante et mêmes grappes de 2 à 3 fruits ; couleurs de fruit, port et rendement diffèrent, dits un à un ; deux formes « Purple Orange » et « Olive Gold » dans la fiche, chaque page gardant son url dans les sources
+- Doublons examinés, séparés : pimenta-la-macarena (CoqHot : forme sauvage de C. chinense de Colombie, 100 000 – 150 000 SHU) et la fiche publiée macarena (DiavoloPiccante : variété domestique créée à Parme par Mario Dadomo) : aucune page ne les relie ; pimenta-leopard (DiavoloPiccante : « nata dai semi dell'ibrido Macarena Penis », titre « Ex macarena penis ») : fiche à part, related macarena ; pimenta-morango (Bjarne's, chinense, forme de fraise) et moranguinho-brazil (Gorol, baccatum) : espèces différentes, aucun lien par une page ; piriz et moranguinho-brazil : la page Gorol Moranguinho dit le Piriz semblable et distingué par ses fruits orange, versée aux sources de piriz et à son closing, related moranguinho-brazil, pimenta-barra-do-ribeiro et trepadeira-werner (noms de la page) ; poblano-vsrp (Red Dragon : croisement de Poblano et de Variegated Sugar Rush Peach) et camelot / barzakh / mythical-places : la page Red Dragon ne nomme aucun des trois ; poison-tail (Peperhof : même croisement que la fiche publiée faddas-poison-tail) : la page ne nomme pas Fadda, aucune fusion ; pimenta-jolokia-peach-fire et fiches peach-* : aucun lien par une page ; poivron-anaconda-geant (poivron doux, 22 à 28 cm) et anaconda-pandora : rien de commun ; piquillo-marron et piquillo-de-lodosa : piquillo-marron écartée
+- Lignées : aucune. `related` : pimenta-la-macarena (scotch-bonnet, cité par la page), pimenta-leopard (macarena), pineapple-ghost (aji-pineapple, bhut-jolokia), pink-spiral-reaper (death-spiral), piriz (trepadeira-werner, moranguinho-brazil, pimenta-barra-do-ribeiro), poblano-vsrp (poblano-ancho), poison-tail (jays-peach-ghost-scorpion, carolina-reaper)
+- Séries et gabarits comparés : Peperhof — pimenta-jolokia-peach-fire, podzilla, poison-tail : tableau et une phrase, « Groot (+1 meter) » et « Standaard (-1 meter) » dits au closing, jamais en plage ; Gorol — en-tête et texte comptés tous deux (pineapple-ghost 700 000 – 900 000 contre 800 000 – 1 200 000, pimenta-project-no5-3 700 000 – 900 000 contre environ 800 000 et 500 000 – 700 000, pink-spiral-reaper 1 200 000 – 1 500 000), `vendorRanges` recopie l'en-tête ; Chilibaron — pis-bas-harari : « Schärfegrad: 9 » sans échelle donnée ; Fatalii Seeds — piriz : « Heat 3 / 5 » et « Challenge » sans unité donnée
+- Onglets et en-têtes lus : Gorol (en-tête et texte comptés) ; aucun article lié du même semencier dans ce lot
+- Particularités : pas de taille ni de force dans subtitle et highlights ; réserves de la source conservées (« Mělo by se jednat o již stabilní odrůdu », « může se jednat o nestabilní variantu », « parfois présentée comme un ancêtre », « stammt wahrscheinlich », « obvykle ») ; jugements du vendeur attribués ; « busy » (Sea Spring Seeds) reproduit tel qu'écrit, sans port posé ; hauteur de pink-spiral-reaper : le texte de Gorol écrit « 1,5 milionu SHU » à la place d'une hauteur, non interprété, aucune hauteur posée ; « Stinky » (même page) non repris ; « koření » rendu par épice ; supposition de pimenta-leopard (« sicuramente ha preso qualche gene dal pimenta da nayde ») dite comme supposition de la page au closing, sans related ; piquillo, Pepperworld : voir écartées
+- Précocité : aucune page ne donne de jours ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot61/pages ; tmp/lot61/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées, une citation à l'ordre des mots rétabli) ; fautes du lot 60 évitées : réserves gardées, « pend comme » non transformé, traductions imposées, chiffre illisible non interprété
+- Pages d'une autre plante ou illisibles : Pepperworld (403, deux pages), Wikipédia en anglais « Piquillo pepper » (espèce, non variété) ; page Wikipédia en espagnol de pimiento-choricero relue et retenue (pungence « nulo » contre 2 000 – 4 000 SHU chez Bjarne's, dits au closing)
+- Notes d'axe : aucune des 17 fiches n'en a
+- Écarts entre les sources.md et les pages relues : pimenta-project-no5-3 (Olive Gold : « Hybridní odrůdy » contre « Capsicum chinense » pour Purple Orange) ; pimiento-choricero (« nulo » contre 2 000 – 4 000 SHU) ; pixie-lights (« very hot » en tête de page, « hot » dans la description) ; poblano-vsrp (« heat is mild » contre catégorie « Medium Hot Chilli Seeds »)
+- Forces (toutes `basis` vendor, grade D) : pimenta-jolokia-peach-fire 4,5 (400 000 – 800 000), pimenta-la-macarena 4 (100 000 – 150 000), pimenta-leopard 4,5 (600 000), pimenta-project-no5-3 4,5 (500 000 – 900 000), pimiento-choricero 1,5 (2 000 – 4 000), pineapple-ghost 4,5 (700 000 – 1 200 000), pink-spiral-reaper 5 (1 200 000 – 1 500 000), pinocchios-nose 2,5 (15 000 – 30 000), pis-bas-harari 4 (100 000 – 150 000), pixie-lights 3 (55 000), podzilla 5 (1 100 000 – 1 300 000), poison-tail 5 (1 000 000 – 1 200 000). Sans force : pimenta-morango, pinot-noir-f1, piriz, poblano-vsrp, poivron-anaconda-geant
+- Cas non tranchés : **pimenta-project-no5-3-olive → pimenta-project-no5-3** — fusion sur une page qui dit le phénotype détaché de Purple Orange, espèce non nommée sur la page Olive Gold · **poison-tail** — même croisement que faddas-poison-tail, mais la page de Peperhof ne nomme pas Fadda : fiche séparée, à trancher à la relecture · **pimenta-leopard** — related macarena sur le seul nom « Macarena Penis » (forme de la fiche publiée) · **piquillo-marron** — écartée faute de page décrivant la variété
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : la fusion pimenta-project-no5-3, poison-tail, pimiento-choricero (deux pages et deux niveaux de piquant), pink-spiral-reaper (génération F7)
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 022 sourcées, 1 935 estimées ; 5 815 avertissements ; passée au second essai, identity.origin manquant), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 506 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python -c`, ni `cat >`) ; aucun processus en fond ; seule commande git modifiant des fichiers : celle du script de fusion ; fichiers modifiés hors fiches nouvelles : docs/content/variety-ids.json et sources/guide/varietes/ (script de fusion seulement) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 167 fiches publiées (17 de plus)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 61 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **8 FAITS NON SOURCÉS et 2 ERREURS sur 17 fiches** (lot 60 : 0 et 5). « Citronnée » pour « citrusové »
+  (agrumes, trois champs de pineapple-ghost) ; « typique » étendu du bout pointu à toute la forme ; deux
+  phrases de Bjarne's fusionnées, si bien que « pas très fort » était dit de la plante (pimiento-choricero,
+  caveat et closing) ; nord de l'Espagne, ristras et pulpe attribués aussi à Bjarne's ; « fuselés » ajouté
+  et couleur d'un phénotype donnée à toute la lignée (pimenta-project-no5-3) ; « très doux » pour « Mycket
+  söt » (très sucré, pinot-noir-f1). Réserves rendues : « souvent » (pimenta-leopard), « probablement »
+  (pis-bas-harari). Force et taille retirées des highlights de podzilla, poison-tail, poivron-anaconda-geant
+- **Fusion** : pimenta-project-no5-3-olive → pimenta-project-no5-3 (la page Olive Gold dit le phénotype
+  « odštěpil » de Purple Orange) ; deux formes, chaque valeur à sa forme, taille marquée derived
+- **Séparées** : poison-tail et la fiche publiée faddas-poison-tail ont le même nom et les mêmes trois parents
+  (Jay's Peach Ghost Scorpion, Carolina Reaper, SRTSL), mais la page de Peperhof ne nomme pas Fadda et ses SHU
+  et sa hauteur diffèrent : related dans les deux sens, écart dit au closing. pimenta-la-macarena séparée de
+  macarena ; pimenta-morango (chinense) de moranguinho-brazil (baccatum)
+- related que les pages font : macarena pour pimenta-leopard (« nata dai semi dell'ibrido Macarena Penis ») ;
+  sugar-rush-peach pour poblano-vsrp, avec la contradiction d'espèce dite (Annuum chez Red Dragon, baccatum
+  dans la fiche Sugar Rush Peach) ; piriz relié par la page Gorol de Moranguinho, ajoutée à son sources.md
+- nameOrigin de pinot-noir-f1 (couleur rouge vin du raisin)
+- Écartées : pipi-de-mono-lima-chilliseeds (Pepperworld, 403) et piquillo-marron (Pepperworld, 403 ; la page
+  Wikipédia « Piquillo pepper » décrit le type, pas la variété)
+- Deux contrôleurs ont lancé un python3 parti en arrière-plan, arrêté par eux-mêmes
+- chez-moi « Lyon » : 36 s
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 506 pages), E2E 122 / 122
+- Progression : 1 167 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 61 est complet

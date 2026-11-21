@@ -1,0 +1,109 @@
+{
+  "id": "pimenta-jolokia-peach-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimenta Jolokia Peach Fire",
+    "en": "Pimenta Jolokia Peach Fire"
+  },
+  "subtitle": {
+    "fr": "Un chinense violet et saumon, que Peperhof décrit seulement par un tableau de caractéristiques"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un chinense aux fruits violets et saumon, que Peperhof annonce « Heet » à 400 000 – 800 000 SHU, sur une grande plante (Peperhof : « Capsicum chinense », « Paars, Zalm », « 400,000 – 800,000 », « Groot (+1 meter) »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "400 000 – 800 000 SHU au tableau de Peperhof (« 400,000 – 800,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Violet et saumon, d'après le tableau de Peperhof (« Paars, Zalm »)"
+      },
+      "tags": [
+        "purple"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Peperhof ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum chinense », couleur « Paars, Zalm », rubrique de chaleur « Heet », hauteur « Groot (+1 meter) » (plus d'un mètre : un plancher, non une mesure), 15 graines. Le nom de la page est « Pimenta Jolokia Peach Fire » ; origine et obtenteur non dits."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-pimenta-jolokia-peach-fire/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        400000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            400000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimenta Jolokia Peach Fire (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-pimenta-jolokia-peach-fire/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

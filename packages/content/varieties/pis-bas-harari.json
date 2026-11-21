@@ -1,0 +1,173 @@
+{
+  "id": "pis-bas-harari",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pis Bas Harari",
+    "en": "Pis Bas Harari"
+  },
+  "subtitle": {
+    "fr": "Un frutescens traditionnel d'Éthiopie, probablement de la région de Harar, aux petits fruits dressés vert, orange puis rouge, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un frutescens traditionnel d'Éthiopie, probablement de la région de Harar selon Chilibaron, aux petits fruits dressés et pointus qui virent du vert à l'orange puis au rouge, dits typiques du mélange d'épices berbéré (Chilibaron : « traditionelle äthiopische Capsicum frutescens aus der Harar-Region », « aufrecht stehend, spitz zulaufend, reift von Grün über Orange zu Rot », « typischer Bestandteil der Berbere-Gewürzmischung »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "100 000 – 150 000 SHU chez Chilibaron (« 100’000–150’000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad: 9 » sans dire l'échelle, et dit la plante « sehr scharf », ce que la fiche ne tranche pas"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « buschig, ca. 50–80 cm hoch » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson, à la forme de croissance dite « buschig », compact, qui porte beaucoup de fruits et se plaît en pot ou en pleine terre (Chilibaron : « Wuchsform: buschig », « Die Pflanzen sind kompakt, reich tragend und gedeihen gut in Töpfen oder im Freiland »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis au rouge (Chilibaron : « reift von Grün über Orange zu Rot »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 4 cm de long (Chilibaron : « 2–4 cm lang »)"
+      },
+      "range": [
+        2,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits fruits dressés, se terminant en pointe (Chilibaron : « aufrecht stehend, spitz zulaufend »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et épicé, très piquant (Chilibaron : « fruchtig, würzig, sehr scharf »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron le dit idéal pour les mélanges d'épices berbéré, les plats africains, les sauces d'assaisonnement et le séchage (Chilibaron : « ideal für Berbere-Gewürzmischungen, afrikanische Gerichte, Würzsoßen und zum Trocknen »)"
+      },
+      "tags": [
+        "drying",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Harar, Éthiopie (Chilibaron : « Herkunft: Harar, Äthiopien ») ; le texte dit la variété issue probablement de la région de Harar, à l'est de l'Éthiopie (« stammt wahrscheinlich aus der Region Harar im Osten Äthiopiens ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit qu'aucune documentation historique claire de la variété n'existe (« Eine eindeutige historische Dokumentation der Sorte existiert nicht »), et cite en note des études botaniques et ethnobotaniques (Fekadu et al., Addis Ababa University 2010 ; EIAR 2017) qui, selon lui, confirment la culture en Éthiopie de petits frutescens à fruits dressés comme « Pis Bas » : c'est une affirmation du vendeur, que la fiche ne vérifie pas. « Schärfegrad: 9 » n'a pas d'échelle donnée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/pis-bas-harari-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "frutescens",
+    "scovilleShu": {
+      "range": [
+        100000,
+        150000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            100000,
+            150000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pis Bas Harari Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/pis-bas-harari-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

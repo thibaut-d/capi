@@ -1,0 +1,159 @@
+{
+  "id": "pinocchios-nose",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pinocchio's Nose",
+    "en": "Pinocchio's Nose"
+  },
+  "subtitle": {
+    "fr": "Un annuum d'Italie de type cayenne, aux fruits fins rouge profond qui n'arrêtent pas de s'allonger, selon Victoriana Nursery"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un annuum d'Italie dont les fruits fins de type cayenne, du vert au rouge riche, ne cessent de s'allonger comme le nez de Pinocchio, selon Victoriana Nursery (Victoriana Nursery : « Origin: Italy », « Just like Pinocchio's nose, they grow longer and longer », « The thin Cayenne-type fruits », « Maturing from green to a rich red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 – 30 000 SHU chez Victoriana Nursery (« 15,000 - 30,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Victoriana Nursery écrit « approximately » (« Approcimately » à l'en-tête) et range la plante « Medium Hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        90,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Victoriana Nursery : « around 3 - 4 feet (90 - 120 cm) tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge riche, rouge profond à maturité (Victoriana Nursery : « Maturing from green to a rich red », « Deep red fruits »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Normalement environ 20 à 25 cm de long, mais ils peuvent aller plus loin ; ils poussent parfois enroulés et tordus (Victoriana Nursery : « normally grow to around », « (20 - 25 cm), but can grow longer », « Sometimes they grow curled and contorted »)"
+      },
+      "range": [
+        20,
+        25
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; « around » et « normally » : une longueur courante, non une borne"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins de type cayenne, très denses et charnus (Victoriana Nursery : « The thin Cayenne-type fruits », « Being very dense and fleshy »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Victoriana Nursery les dit parfaits pour le séchage ou pour des sauces piquantes épaisses (Victoriana Nursery : « perfect for drying or for making thick hot sauces »)"
+      },
+      "tags": [
+        "drying",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Victoriana Nursery : « Origin: Italy ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery dit une plante d'environ 90 à 120 cm de haut, à port élancé d'environ 60 cm de large (« with a slender habit of around 2 feet (60 cm) wide »). Il juge la variété « fantastic » (« This is a fantastic variety »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Pinocchios-Nose/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Pinocchio's Nose (Victoriana Nursery)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Pinocchios-Nose/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

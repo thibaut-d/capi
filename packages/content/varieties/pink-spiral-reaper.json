@@ -1,0 +1,146 @@
+{
+  "id": "pink-spiral-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pink Spiral Reaper",
+    "en": "Pink Spiral Reaper"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Death Spiral et de Pink Reaper créé en Italie par Giancarlo Fadda, aux fruits rouge carmin à petite queue, en génération F7 selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété créée en Italie par Giancarlo Fadda (Fadda's Pepper) en croisant Death Spiral et Pink Reaper, aux fruits en tonnelet à allongés qui mûrissent en rouge carmin plus sombre ; Gorol la dit en génération F7, graines vendues en F8, et assez stable (Gorol : « Odrůda vznikla v Itálii », « zkřížením odrůd Death Spiral a Pink Reaper », « v generaci F7 (kupujete osivo pro generaci F8) », « poměrně stabilní »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "death-spiral"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU à l'en-tête de Gorol (« 1.200.000 - 1.500.000 ») ; le texte dit environ 1,5 million (« okolo 1,5 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol juge ce niveau en quelque sorte le standard d'un superhot moyen aujourd'hui (« standard průměrného superhotu »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Un buisson de taille moyenne, à ramification massive ; les fruits sont portés en général par deux ou isolément, et les rendements sont plus élevés qu'on ne s'y attendrait à cause de cette ramification (Gorol : « Středně vysoký keř », « masivnímu větvení », « zpravidla ve dvojicích či jednotlivě », « výnosy vyšší, než by se dalo čekat »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord vert foncé à violet, puis rouge carmin plus sombre (Gorol : « Zprvu jsou tmavě zelené až fialové, následně zrají do tmavšího karmínově červeného odstínu »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet à allongés, en général terminés par une petite queue bien visible (Gorol : « Soudečkovité až podlouhlé, zpravidla zakončené nápadným krátkým ocáskem »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur épicée marquée aux notes fruitées, avec un riche arôme brûlant (Gorol : « výraznou kořeněnou chutí s ovocnými tóny a bohatým palčivým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol range la variété sous l'usage « koření », l'épice (« POUŽITÍ: koření »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Giancarlo Fadda (Fadda's Pepper) (Gorol : « Giancarlo Fadda (Fadda's Pepper) »)"
+    },
+    "origin": {
+      "fr": "Italie, par croisement de Death Spiral et de Pink Reaper (Gorol : « Odrůda vznikla v Itálii », « zkřížením odrůd Death Spiral a Pink Reaper »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol range la page sous « DRUH: Hybridní odrůdy » sans nommer l'espèce ; la fiche la pose à autre. Le texte de Gorol écrit la hauteur du buisson avec un chiffre en SHU (« okolo 1,5 milionu SHU »), qui n'est pas une hauteur : aucune hauteur n'est posée. Rendement « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/pink-spiral-reaper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F7"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pink Spiral Reaper (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/pink-spiral-reaper",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

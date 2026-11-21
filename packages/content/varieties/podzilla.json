@@ -1,0 +1,109 @@
+{
+  "id": "podzilla",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Podzilla",
+    "en": "Podzilla"
+  },
+  "subtitle": {
+    "fr": "Un chinense rouge, que Peperhof décrit seulement par un tableau de caractéristiques"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un chinense rouge, que Peperhof décrit par un tableau de caractéristiques (Peperhof : « Capsicum chinense », « Rood »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 100 000 – 1 300 000 SHU au tableau de Peperhof (« 1.100.000 – 1.300.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Zeer heet »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après le tableau de Peperhof (« Rood »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Peperhof ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum chinense », couleur « Rood », rubrique de chaleur « Zeer Heet », hauteur « Groot (+1 meter) » (plus d'un mètre : un plancher, non une mesure), 15 graines. Le nom de la page est « Podzilla » ; origine et obtenteur non dits."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-podzilla/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1100000,
+        1300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1100000,
+            1300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Podzilla (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-podzilla/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

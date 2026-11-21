@@ -1,0 +1,145 @@
+{
+  "id": "pimiento-choricero",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Pimiento choricero",
+    "en": "Pimiento choricero"
+  },
+  "subtitle": {
+    "fr": "Un piment du nord de l'Espagne, séché en ristras, dont on n'emploie en cuisine que la pulpe réhydratée, selon Wikipédia ; Bjarne's le dit un grand piment rouge espagnol, séché"
+  },
+  "highlights": [
+    {
+      "icon": "usage",
+      "text": {
+        "fr": "Un piment rouge espagnol qu'on sèche à l'air en ristras pour le conserver, et dont on n'emploie en cuisine que la pulpe réhydratée ; Bjarne's le dit celui des saucisses chorizo (Wikipédia : « se suele secar al aire en ristras », « solo la pulpa hidratada » ; Bjarne's : « En stor rød Spansk chili », « er det denne som bruges i de lækre chorizo pølser »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Pimiente Chorizero",
+    "Choricero"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 4 000 SHU chez Bjarne's (« ca 2000-4000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Wikipédia inscrit une pungence nulle (« nulo »), que Bjarne's ne rejoint pas : il le dit « ikke ret stærk » (pas très fort) et le range sous « Chilifrø - Milde »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Bjarne's : « En stor rød Spansk chili »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Plus allongé que la ñora, qui est presque ronde (Wikipédia : « este último es más alargado, mientras que la primera es casi redonda »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Séché à l'air en ristras, puis réhydraté quelques heures avant l'emploi, pour n'en prendre que la pulpe, à l'aspect de pâte rouge très intense, dans des ragoûts de poisson, de légumes ou de viande et dans la charcuterie (Wikipédia : « se suele secar al aire en ristras », « Se suele hidratar horas antes de ser empleado », « aspecto de pasta de color rojo muy intenso », « guisos de pescado, verduras, carnes », « embutidos ») ; Bjarne's dit qu'on le sèche et l'emploie pour le « paprika » (« Den tørres og bruges til paprika »)"
+      },
+      "tags": [
+        "drying",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nord de l'Espagne (Wikipédia : « norte de España ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit une grande et belle plante qui porte beaucoup de fruits (« Stor flot plante der sætter mange frugter ») ; du piment, il dit « Den er meget delikat og ikke ret stærk » (il est très délicat et pas très fort). Wikipédia dit de ne pas remplacer la ñora par le choricero dans les recettes, car les saveurs diffèrent beaucoup (« No se debe intercambiar en las recetas la ñora por el pimiento choricero »), et nomme en Basilicate, en Italie, une variété semblable, le « peperone crusco ». Piquant : « (nulo) » au tableau de Wikipédia, 2 000 – 4 000 SHU chez Bjarne's ; la fiche retient le chiffre de Bjarne's."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/pimiente-chorizero-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        4000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            2000,
+            4000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Pimiente Chorizero - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/pimiente-chorizero-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Pimiento choricero (Wikipédia)",
+      "url": "https://es.wikipedia.org/wiki/Pimiento_choricero",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}
