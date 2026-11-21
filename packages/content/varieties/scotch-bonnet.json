@@ -253,7 +253,18 @@
     ],
     "tier": "common"
   },
-  "forms": [],
+  "closing": {
+    "fr": "La forme brune est vendue par ChiliLovers.nu, qui la dit sélectionnée pour une couleur et un goût plus profonds (« odlats fram för att ge en djupare färg och smak ») et lui donne 250 000 – 400 000 SHU et 60 – 80 cm."
+  },
+  "forms": [
+    {
+      "name": "Scotch Bonnet Brown",
+      "color": "chocolate",
+      "suppliers": [
+        "chililovers"
+      ]
+    }
+  ],
   "chili": {
     "species": "chinense",
     "scovilleShu": {
@@ -343,6 +354,14 @@
       "supports": [
         "market.suppliers",
         "chili.species"
+      ]
+    },
+    {
+      "title": "Scotch Bonnet Brown (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/scotch-bonnet-brown-2/",
+      "supports": [
+        "forms",
+        "closing"
       ]
     },
     {

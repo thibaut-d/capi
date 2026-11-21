@@ -1183,14 +1183,11 @@
       "folder": true,
       "priority": 2
     },
-    "piment-d-anglet": {
-      "name": "Piment doux des Landes et d'Anglet",
-      "aliases": [],
-      "folder": true
-    },
     "piment-doux-des-landes": {
       "name": "Piment Doux Des Landes",
-      "aliases": [],
+      "aliases": [
+        "piment-d-anglet"
+      ],
       "folder": true,
       "priority": 3
     },
@@ -1405,15 +1402,11 @@
     "scotch-bonnet": {
       "name": "Scotch Bonnet",
       "aliases": [
-        "jamaican-scotch"
+        "jamaican-scotch",
+        "scotch-bonnet-brown"
       ],
       "folder": true,
       "priority": 1
-    },
-    "scotch-bonnet-brown": {
-      "name": "Scotch Bonnet Brown",
-      "aliases": [],
-      "folder": true
     },
     "serrano": {
       "name": "Serrano",
@@ -1450,15 +1443,11 @@
     "starfish": {
       "name": "Starfish",
       "aliases": [
-        "brazilian-star-fish"
+        "brazilian-star-fish",
+        "starfish-yellow"
       ],
       "folder": true,
       "priority": 2
-    },
-    "starfish-yellow": {
-      "name": "Starfish Yellow",
-      "aliases": [],
-      "folder": true
     },
     "stumpy": {
       "name": "Stumpy",

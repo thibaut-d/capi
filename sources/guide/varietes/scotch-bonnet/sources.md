@@ -67,3 +67,17 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Bjarne's frø og planter)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 34.95 · espèce annoncée *C. chinense* · « 150.000 SHU » · forme « yellow » (lu par script le 2026-09-20).
+
+## Fusionné depuis `scotch-bonnet-brown` (2026-11-19)
+
+Dossier ouvert le 2026-09-19 par l'axe « fenêtre sans LED » ; les autres angles (identité, goût, culture générale) restent à documenter.
+
+<!-- window-production:start -->
+
+### Production derrière une fenêtre sans LED ⌂
+
+Candidat **secondaire** de l'axe `WINDOW_NATURAL_LIGHT_PRODUCTION` ([window-production-notes.md](../../../../docs/content/window-production-notes.md) § 7) — état de la documentation : **D**, pas une note.
+
+Aucune observation derrière une fenêtre dans le corpus : la variété est ici comme **candidate** (grade D : plausibilité horticole — compacte, précoce, petits fruits), pas comme variété documentée. Pas de bloc `evidence.windowProduction` tant qu'aucune observation A-C n'existe ; le moteur dérive la plausibilité des traits et l'écran affiche « estimé ».
+
+<!-- window-production:end -->

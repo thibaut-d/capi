@@ -1,0 +1,160 @@
+{
+  "id": "guindilla-de-ibarra",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Guindilla de Ibarra",
+    "en": "Guindilla de Ibarra"
+  },
+  "subtitle": {
+    "fr": "L'écotype de guindilla du Pays basque autour d'Ibarra, la piparra, tendre et parfumée, mangée au vinaigre ou frite, selon Wikipédia et La Boîte à Graines"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un écotype de guindilla du Pays basque, dans la zone d'Ibarra, la piparra, réputée pour sa saveur et sa tendreté, qu'on mange en général au vinaigre mais aussi frite, aux fruits fins, souvent courbés, verts virant au rouge, sur une plante vigoureuse (Wikipédia : « ecotipo de guindilla elaborado en el País Vasco en la zona de Ibarra », « sabor y ternura », « se consume encurtida » ; La Boîte à Graines : « Fruit fin allongé, souvent courbé », « plante vigoureuse »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piparra",
+    "Piparra de Ibarra",
+    "Langostinos de Ibarra"
+  ],
+  "related": [],
+  "scores": {
+    "taste": {
+      "score": 3,
+      "label": {
+        "fr": "Bon"
+      },
+      "why": {
+        "fr": "3 — Bon · patrimoine ou cuisine de référence (Wikipédia) · cultivateur (Reddit r/HotPeppers)"
+      },
+      "grade": "B",
+      "caveat": {
+        "fr": "2 sources indépendantes concordantes, pas de panel ni d'appellation"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert virant au rouge à maturité (La Boîte à Graines : « vert virant au rouge à maturité ») ; Wikipédia décrit la guindilla cueillie en vert jaunâtre (« verde amarillenta ») et dit le fruit mûr rouge intense (« un color rojo intenso »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 à 16 cm selon La Boîte à Graines ; 5 à 12 cm selon Wikipédia (« entre 5 y 12 cm »)"
+      },
+      "range": [
+        5,
+        16
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "La Boîte à Graines dit « de 10 à 16 cm », Wikipédia « entre 5 y 12 cm » ; la fiche réunit 5 à 16 cm ; aucune mesure indépendante ; longueur supposée"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit fin, allongé, souvent courbé (La Boîte à Graines : « Fruit fin allongé, souvent courbé »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un piment très parfumé (La Boîte à Graines : « Très parfumé ») ; connu des consommateurs pour sa saveur et sa tendreté (Wikipédia : « sabor y ternura »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Wikipédia : en général mangé en conserve au vinaigre, frit aussi, et employé depuis peu pour faire du pimentón (« se consume encurtida », « comerla frita ») ; La Boîte à Graines : récolté vert pour le garder dans du vinaigre et le déguster en tapas (« Récolter les piments vert pour les conserver dans du vinaigre »)"
+      },
+      "tags": [
+        "pickles",
+        "cooked",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pays basque, dans la zone d'Ibarra, en Guipuscoa (Wikipédia : « País Vasco en la zona de Ibarra ») ; cultivar créé au Pays basque selon La Boîte à Graines (« Cultivar créée au Pays Basque »), Wikipédia : à partir d'une variété autochtone transformée en s'adaptant au climat de la zone, que les agriculteurs et les services de recherche agraire du Pays basque ont améliorée en un « ecotipo específico »"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "Ibarra, Guipuscoa"
+      },
+      "refCity": "Saint-Sébastien",
+      "zone": 3,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "Wikipédia dit le piment « tierna, prácticamente exenta de picor » et dit qu'un Label Vasco de Calidad « Guindilla de Ibarra » encadre la zone de culture, à basse altitude, et la conserve au vinaigre (« Label Vasco de Calidad ») ; beaucoup de guindillas du marché usurpent le nom de « vascas ». La Boîte à Graines écrit « Capsicum annuum L. 'Guindilla' » et dit le piment peu piquant, très parfumé, renommé pour les bocaux de piments au vinaigre (« bocaux de piments au vinaigre »). Aucun SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "laboiteagraines",
+        "role": "producer",
+        "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-guindilla-bio/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Guindilla de Ibarra (Wikipédia, espagnol)",
+      "url": "https://es.wikipedia.org/wiki/Guindilla_de_Ibarra",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing"
+      ]
+    },
+    {
+      "title": "Piment Guindilla Bio (La Boîte à Graines)",
+      "url": "https://www.laboiteagraines.com/boutique/legumes/piments/piment-guindilla-bio/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

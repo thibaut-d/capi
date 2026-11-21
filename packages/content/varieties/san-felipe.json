@@ -1,0 +1,100 @@
+{
+  "id": "san-felipe",
+  "crop": "chili",
+  "kind": "infoOnly",
+  "access": "free",
+  "name": {
+    "fr": "San Felipe Pueblo",
+    "en": "San Felipe Pueblo"
+  },
+  "subtitle": {
+    "fr": "Un piment de terroir du pueblo de San Felipe, au Nouveau-Mexique, gardé par la communauté et adapté aux conditions locales, selon la NMSU"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment de terroir que les habitants du pueblo de San Felipe tiennent pour leur piment de famille ou de communauté, dont la graine est sauvée chaque saison sur les fruits rouges et mûrs, et qui s'est adapté à la sécheresse, aux maladies et aux ravageurs locaux (NMSU : « a family or community chile pepper », « Seed is saved from red, ripe fruit every season », « drought, disease, and pest pressures »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge à maturité : la graine est sauvée sur les fruits rouges et mûrs (NMSU : « red, ripe fruit »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 1,9 pouce de long (4,9 cm) et 0,68 pouce de large (1,7 cm) dans les essais (NMSU : table 1, « 1.94 », « 0.68 ») ; le tableau ne dit pas si le fruit est mesuré frais ou sec"
+      },
+      "range": [
+        4.9,
+        4.9
+      ],
+      "estimated": false
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Pueblo de San Felipe, dont le nom traditionnel est « Kay-tichi-tya », à 25 miles au nord d'Albuquerque, au Nouveau-Mexique (NMSU : « 25 miles north of Albuquerque ») ; les piments de terroir du nord du Nouveau-Mexique portent souvent le nom du lieu où la graine a été collectée (« named after the geographical location where the seeds were collected ») ; obtenteur non dit"
+    },
+    "selectedAt": {
+      "place": {
+        "fr": "San Felipe Pueblo, Rio Grande, Nouveau-Mexique"
+      },
+      "refCity": "Santa Fe",
+      "zone": 7,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "La publication de la NMSU (circulaire CR-679, « The Landrace Chiles of Northern New Mexico ») dit que ce piment de terroir a donné, dans les essais de Los Lunas, le rendement moyen en fruits rouges secs le plus élevé, sans différence significative avec les autres accessions (« highest average dried red fruit yield »), soit 2 897 livres à l'acre, pour 15 370 SHU mesurés. Elle dit les piments de terroir du Nouveau-Mexique menacés par les pollinisations croisées avec d'autres cultivars de C. annuum, par l'abandon de l'agriculture et par la perte de terres (« cross-pollination from other C. annuum cultivars »)."
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15370,
+        15370
+      ],
+      "basis": "measured",
+      "why": {
+        "fr": "Moyenne des essais de 2011 à 2013 de la NMSU à Los Lunas (table 1 de la circulaire CR-679) ; sur fruits secs, capsaïcinoïdes convertis à 16 SHU par mg/kg de matière sèche (« 1 mg-kg⁻¹ capsaicinoid = 16 SHU per dry weight basis »)"
+      },
+      "vendorRanges": []
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Landrace Chiles of Northern New Mexico (CR-679, NMSU)",
+      "url": "https://pubs.nmsu.edu/_circulars/CR679/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "unavailable"
+      ]
+    }
+  ],
+  "unavailable": {
+    "reason": "noVendor",
+    "text": {
+      "fr": "Aucun semencier du référentiel ne la propose (relevé des catalogues) ; la circulaire de la NMSU dit que de la graine des piments de terroir du Nouveau-Mexique reste en vente chez des semenciers spécialisés (« some New Mexico landrace chile pepper seed is available for purchase from various specialty seed companies ») et auprès de Native Seeds/SEARCH (« seed can still be sourced from Native Seeds/SEARCH »), hors référentiel ; la graine est sauvée chaque saison sur les fruits rouges et mûrs (« Seed is saved from red, ripe fruit every season »)."
+    }
+  }
+}
