@@ -1,0 +1,106 @@
+{
+  "id": "testa-rossa-drax",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Testa Rossa Drax",
+    "en": "Testa Rossa Drax"
+  },
+  "subtitle": {
+    "fr": "Un chinense que DiavoloPiccante dit un autre chef-d'œuvre de Drax, à l'arôme piquant"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un Capsicum chinense que DiavoloPiccante appelle un autre chef-d'œuvre de Drax, à l'arôme piquant (DiavoloPiccante : « C.Chinense », « aroma pungente », « un altro capolavoro di Drax »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 000 000 SHU chez DiavoloPiccante (« 1.000.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante écrit « Piccantezza estrema »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme piquant (DiavoloPiccante : « aroma pungente »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Drax (DiavoloPiccante : « un altro capolavoro di Drax »)"
+    },
+    "origin": {
+      "fr": "Œuvre de Drax, selon DiavoloPiccante"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1099-testa-rossa-drax.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Testa Rossa Drax (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1099-testa-rossa-drax.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "taste",
+        "identity",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

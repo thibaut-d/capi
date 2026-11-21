@@ -1,0 +1,148 @@
+{
+  "id": "thors-hammer",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thor's Hammer Peach",
+    "en": "Thor's Hammer Peach"
+  },
+  "subtitle": {
+    "fr": "Un croisement aux gousses ridées et allongées qui mûrissent de vert clair à pêche ou orange rosé, à la saveur fruitée et un peu d'agrumes, selon Red Dragon Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Un croisement aux gousses ridées et allongées qui mûrissent du vert clair à un ton pêche ou orange rosé, à la saveur fruitée et légèrement d'agrumes, sur un plant buissonnant et robuste (Red Dragon Seeds : « crossbreed », « wrinkled, elongated peppers », « light green to a peach or pinkish-orange hue », « fruity and slightly citrusy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "bien au-delà de 1 000 000 SHU, souvent selon Red Dragon Seeds (« often reaching well over 1,000,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "Le vendeur écrit « often reaching well over 1,000,000 » (souvent, sans borne haute) ; 1 000 000 est posé comme borne basse par convention ; chiffre d'un seul vendeur"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Un plant buissonnant et robuste, qui se plaît dans les conditions chaudes et ensoleillées (Red Dragon Seeds : « bushy and sturdy, thriving in warm, sunny conditions »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un ton pêche ou orange rosé à pleine maturité (Red Dragon Seeds : « ripen from light green to a peach or pinkish-orange hue when fully mature »)"
+      },
+      "tags": [
+        "peach",
+        "orange",
+        "green"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses grandes, ridées et allongées (Red Dragon Seeds : « large, wrinkled, elongated peppers »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et légèrement d'agrumes (Red Dragon Seeds : « fruity and slightly citrusy »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Red Dragon Seeds : idéal pour les sauces piquantes et les plats épicés qui demandent chaleur et saveur (« ideal for hot sauces and spicy dishes »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement (Red Dragon Seeds : « crossbreed ») ; parents, lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon Seeds titre la page « Thors Hammer Peach Chilli Seeds » ; la rubrique « color » donne « Peach » sans dire de quelle partie. Il range la page dans « Chinense » et « Super Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/thors-hammer-peach-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Thors Hammer Peach Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/thors-hammer-peach-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

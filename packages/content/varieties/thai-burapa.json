@@ -1,0 +1,167 @@
+{
+  "id": "thai-burapa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thai Burapa",
+    "en": "Thai Burapa"
+  },
+  "subtitle": {
+    "fr": "Un piment thaï traditionnel aux fruits fins et dressés, du vert clair au rouge soutenu, pour le wok et le curry, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment thaï traditionnel de Capsicum annuum, aux fruits fins, dressés, à paroi mince, qui mûrissent du vert clair à un rouge soutenu, d'un arôme intense, fruité et piquant, un vrai classique de la cuisine thaïe, utilisé de façons variées en plats au wok, currys et sauces (Chilibaron : « traditionelle Thai-Chili », « ein echter Klassiker … vielseitig … verwendet »,« schlanken, aufrecht wachsenden Früchte », « intensives, fruchtig-scharfes Aroma », « Wok-Gerichten, Currys und Soßen »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez Chilibaron (« ca. 50’000–100’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 8 » sans dire l'échelle"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un rouge soutenu (Chilibaron : « von Hellgrün zu kräftig Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 7 cm de long (Chilibaron : « etwa 5–7 cm langen »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits fins, allongés, dressés, à paroi mince (Chilibaron : « schmal, länglich », « dünnwandigen Schoten », « aufrecht wachsenden »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme intense, fruité et piquant (Chilibaron : « intensives, fruchtig-scharfes Aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : parfait pour les plats au wok, les currys, les pâtes de piment ou de curry (« Pasten ») et les sauces (« perfekt für Wok-Gerichte, Currys, Pasten und Soßen »)"
+      },
+      "tags": [
+        "cooked",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande (Chilibaron : « Herkunft: Thailand ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit les plantes extrêmement productives, qui conviennent en pot comme en plate-bande (« äußerst ertragreich », « Beet ») et une variété classique de type thaï (« klassischer Thai-Typ »). Il range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/thai-burapa-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Thai Burapa Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/thai-burapa-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "thai-pumpkin",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Thai Pumpkin",
+    "en": "Thai Pumpkin"
+  },
+  "subtitle": {
+    "fr": "Un piment thaï en forme de citrouille, aux fruits aplatis et fortement côtelés, du vert au rouge, bon farci, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un piment thaï en forme de citrouille, aux fruits aplatis, fortement côtelés et à chair épaisse, qui mûrissent du vert au rouge, bons pour farcir (Sea Spring Seeds : « a Thai chilli shaped like a pumpkin », « flattened and strongly ribbed », « ripen from green to red », « ideal receptacles for stuffing »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 36 000 SHU chez Sea Spring Seeds (« approx. 36,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants, de hauteur moyenne, qui réussissent bien en pots de 7,5 litres, mais qu'il faut tuteurer pour qu'ils ne tombent pas (Sea Spring Seeds : « bushy, medium tall plants », « 7.5 litre pots », « support must be provided »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Sea Spring Seeds : « ripen from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 cm de diamètre (Sea Spring Seeds : « about 4cm in diameter »)"
+      },
+      "range": [
+        4,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; diamètre"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits aplatis et fortement côtelés, à chair épaisse (Sea Spring Seeds : « flattened and strongly ribbed », « thick-fleshed »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Sea Spring Seeds : leur forme et leur taille en font d'excellents réceptacles pour farcir, mais on peut aussi les trancher dans tout plat qui demande de la chaleur (« ideal receptacles for stuffing », « sliced up and used in any dish where heat is required »)"
+      },
+      "tags": [
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Piment thaï (Sea Spring Seeds : « a Thai chilli shaped like a pumpkin ») ; lieu et obtenteur non dits"
+    },
+    "nameOrigin": {
+      "fr": "Sea Spring Seeds : « Its name says it all: a Thai chilli shaped like a pumpkin » (le nom dit tout : un piment thaï en forme de citrouille)"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsium annuum » (graphie de la page) et précise que cette variété ne doit pas être confondue avec « Pumpkin », autre variété qu'il vend, un habanero à petits fruits (« should not be confused with »). Étiquettes « hot », « Stuffing » et « Thai ». Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/thai-pumpkin-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        36000,
+        36000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            36000,
+            36000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Thai Pumpkin chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/vegetable-type-chilli-seeds/thai-pumpkin-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

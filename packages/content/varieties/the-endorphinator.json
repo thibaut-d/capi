@@ -1,0 +1,139 @@
+{
+  "id": "the-endorphinator",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "The Endorphinator",
+    "en": "The Endorphinator"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Carolina Reaper et de Zing, aux fruits noueux et fortement ridés, d'un rouge intense à maturité, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un Capsicum chinense créé en croisant Carolina Reaper et Zing, aux fruits noueux et fortement ridés, d'un rouge intense à maturité, à la saveur fruitée et complexe (Bjarne's : « krydsning mellem Carolina Reaper og Zing », « knudrede og kraftigt rynkede », « intens rød farve ved modenhed », « frugtig og kompleks »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "plus de 1 000 000 SHU chez Bjarne's (« typisk over 1.000.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; « typisk over 1.000.000 » (en général plus de 1 000 000) est un plancher, posé comme 1 000 000 ; la page écrit aussi « Superhot – over 1.000.000 SHU »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Un rouge intense à maturité (Bjarne's : « intens rød farve ved modenhed »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits noueux et fortement ridés (Bjarne's : « knudrede og kraftigt rynkede »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et complexe, avec une chaleur violente (Bjarne's : « Smagen er frugtig og kompleks », « voldsom varme »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : idéal pour la sauce piquante et la poudre (« Ideel til hot sauce og pulver »)"
+      },
+      "tags": [
+        "sauce",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Carolina Reaper et de Zing (Bjarne's : « Krydsning af Carolina Reaper x Zing ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la plante demander une place chaude, de préférence en serre (« Kræver varm placering – bedst i drivhus »). Titre « The Endorphinator C.Chinense »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/the-endorphinator-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1000000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            1000000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "The Endorphinator C.Chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/the-endorphinator-c-chinense",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

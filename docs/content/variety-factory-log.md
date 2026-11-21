@@ -5659,3 +5659,53 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 788 pages), E2E 122 / 122
 - Progression : 1 306 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 69 est complet
+
+## Lot 70 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18, pour 20 slugs) : tepin-amarela, tepin-cappuccino, testa-rossa-drax, testanera-green-sensation, testanera-magma, testarossa, tesuque-pueblo, teufelskuss, thai-burapa, thai-green-curry, thai-ladyfinger, thai-pumpkin, the-endorphinator, thor-f1, thors-hammer, tianjin, tomato, tongues-of-fire. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (2)** : **tennessee-tear-drop-hot** (Pepperworld en 403, seule page) et **thai-denchai** (Red Dragon : titre, catégories « Annuum », « New » et rubrique « color Red », aucune description) ; aucune fiche vide
+- Fusion : aucune
+- Doublons et liens examinés : tepin-amarela et tepin-cappuccino (Fatalii Seeds, deux pages de même gabarit où seule la couleur change, jaune et brun café) contre la fiche publiée chiltepin : chaque page dit « A yellow chiltepin » / « A chiltepin » : related chiltepin ; **formes de chiltepin à proposer** (deux couleurs vendues sur le même tableau) ; testa-rossa-drax (DiavoloPiccante, « un altro capolavoro di Drax ») et testarossa (Bjarne's) : graphies voisines, vendeurs différents, aucune page ne les relie : séparées, à trancher ; testanera-green-sensation et testanera-magma (Gorol) contre la fiche publiée testanera (Testanera Chocolate, Fatalii, Red Dragon, Tummelsta, Svenska Frön) : trois variétés de la série Testanera dont les SHU, couleurs et descriptions diffèrent : séparées, aucune page ne les relie ; thor-f1 (Bjarne's, poivron F1) et thors-hammer (Red Dragon, superhot Peach) : rien en commun ; teufelskuss contre satans-kiss et devils-tongue publiées : aucun lien par une page ; les thai-* (thai-burapa, thai-green-curry, thai-ladyfinger, thai-pumpkin) entre elles et contre black-thai, dark-thai-italia, jinda-thai, large-orange-thai, purple-thai, thai-dragon, thai-hot publiées : quatre variétés de quatre pages, sans lien ; tomato (DiavoloPiccante) contre romanian-tomato publiée (Sow Diverse) : deux variétés de poivron de forme de tomate, aucune page ne les relie ; tongues-of-fire contre tears-of-fire (lot 69) : seul le nom approche, aucune page ne les relie ; refs/variety-selected-at.json : aucune entrée pour ces vingt slugs
+- Lignées : aucune. `related` : tepin-amarela et tepin-cappuccino (chiltepin), the-endorphinator (carolina-reaper, nom écrit par la page)
+- Séries et gabarits comparés : Chilibaron — teufelskuss, thai-burapa : « Schärfegrad (1–10+++) » sans échelle ; Gorol — testanera-green-sensation (en-tête 400 000 – 500 000 SHU contre 600 000 au texte, plage 400 000 – 600 000 dite au caveat), testanera-magma (« a více », plancher) ; Bjarne's — testarossa (guide de semis non repris), thai-ladyfinger, tianjin, tongues-of-fire (phrase inintelligible non interprétée, « Styrke 5 » sans échelle), the-endorphinator (« typisk over 1.000.000 SHU », plancher) ; Fatalii Seeds — tepin-* : « Heat 4 / 5 », « Tiny » ; Sea Spring Seeds — thai-green-curry (« A Sea Spring Seeds variety »), thai-pumpkin
+- Onglets et en-têtes lus : pages lues en entier ; page DiavoloPiccante de testa-rossa-drax sans onglet « Dettagli » (une seule phrase, deux fois) ; page DiavoloPiccante de tomato : onglet « Dettagli » et résumé lus ; page Wikipédia « Capsicum annuum var. glabriusculum » du dossier tepin-* : l'espèce, non versée ; page du revendeur SouthEastern Horticultural pour thor-f1 : 403, non lue (fournisseur Bjarne's seul)
+- Particularités : aucune force ni taille dans subtitle et highlights ; `market.proprietary` et `market.breeder` pour thai-green-curry (« A Sea Spring Seeds variety », supplierId seaspring) ; `identity.breeder` Drax pour testa-rossa-drax (« un altro capolavoro di Drax ») ; `nameOrigin` pour testanera-green-sensation (« černá hlava »), thai-pumpkin (« Its name says it all »), tianjin (« får sit navn fra oprindelsesstedet »), tomato (« prende il nome proprio dai frutti … ») ; « arrebatado » des cueilleurs mexicains désigne la chaleur, non le nom des tepins : dit au closing, non posé en nameOrigin ; planchers et plafonds (« typisk over 1.000.000 », « often reaching well over 1,000,000 », « op til 10 cm », « raggiunge negli anni anche i 150 cm ») au closing ou posés comme [X, X] avec caveat de plancher ; testanera-magma : la supposition sur les parents (« pravděpodobně křížením jiných superhot papriček ») dite comme supposition au closing ; thor-f1 : « peberfrugt » rendu par poivron avec le mot de la page ; « beliebte » rendu par apprécié ; « Einlegen » par mettre en saumure
+- Précocité : aucune page de ce lot ne donne de jours exploitables ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot70/pages ; tmp/lot70/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées, caractères de largeur nulle de la page de thai-ladyfinger contournés) ; une erreur de barème corrigée par le validateur (thai-burapa 50 000 SHU : 3) ; fautes du lot 69 évitées : aucune note de méthode dans un closing public, related seulement sur une page qui relie, espèce relue aux catégories
+- Pages d'une autre plante ou illisibles : Pepperworld (403, tennessee-tear-drop-hot), SouthEastern Horticultural (403, thor-f1), Wikipédia « Capsicum annuum var. glabriusculum »
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : testanera-green-sensation (en-tête 400 000 – 500 000 contre 600 000 au texte) ; testanera-green-sensation (« Hybridní odrůdy » contre goût « typique du C. chinense ») ; tongues-of-fire (phrase sur le goût inintelligible)
+- Forces (toutes `basis` vendor, grade D) : testa-rossa-drax 5 (1 000 000), testanera-green-sensation 4,5 (400 000 – 600 000), testanera-magma 4,5 (900 000 – 1 200 000), teufelskuss 2 (5 000 – 10 000), thai-burapa 3 (50 000 – 100 000), thai-pumpkin 3 (36 000), the-endorphinator 5 (1 000 000, plancher), thors-hammer 5 (1 000 000, plancher), tomato 2 (5 000). Sans force : les neuf autres
+- Cas non tranchés : **tepin-amarela / tepin-cappuccino → chiltepin** — formes à proposer · **testa-rossa-drax / testarossa** — graphies voisines · **testanera-green-sensation** — espèce posée chinense sur le goût dit typique du C. chinense, en-tête « Hybridní odrůdy » · **thai-denchai** — écartée faute de description
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : tepin-*, testanera-green-sensation, thor-f1, tomato
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance ; 6 598 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 824 pages) verts ; **E2E : 122 / 122 au second passage** (le premier lancement a échoué sur captures.spec.ts, app-offline.spec.ts et navigation.spec.ts:150 sous charge de la machine, port 4321 libre avant et après, aucun test modifié) ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : aucun ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 324 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 70 — 2026-11-21 — lot entier, livré (16 fiches)
+
+- **9 FAITS NON SOURCÉS et 3 ERREURS sur 18 fiches et une fiche publiée** (lot 69 : 2 et 5). Traductions de
+  l'allemand : « Hingucker » rendu « point d'attraction », « Einlegen » rendu « saumure », « Pasten » rendu « les
+  pâtes » (pâtes de piment), « Beet » rendu « carré » ; « clear yellow-orange » rendu « jaune-orangé clair »
+  (franc) ; « très employé » et « à élevée » ajoutés ; « surtout en plein soleil » pour « quand le soleil ne
+  manque pas » ; tag « round » d'une autre page ; « premier importateur en Italie » et « une très belle plante »
+  absents des pages copiées (retirés) ; la chaleur du tepin rangée dans les arômes. Contradictions de pages dites
+  (Super Stærke / « moderate », very mild / mild, mittelscharf / mild, Thai Chili / « kinesiske chili », rouge
+  vif / bordeaux) ; champs forme sans forme retirés (thai-ladyfinger, tianjin, tomato, tongues-of-fire)
+- **Fusion en formes** : tepin-amarela et tepin-cappuccino → chiltepin (fiche publiée). Fatalii les dit « a yellow
+  chiltepin » et « a chiltepin » ; mêmes baies rondes dressées de moins d'un centimètre, seule la couleur change.
+  Fatalii ajouté à la forme Chiltepin Amarillo (alias « Tepin Amarela »), nouvelle forme Chiltepin Cappuccino
+  (Fatalii, Red Dragon) ; Fatalii fournisseur (rang 9)
+- **Séparées** : testarossa (Bjarne's, jeune hybride) et testa-rossa-drax (DiavoloPiccante, 1 000 000 SHU, Drax) —
+  aucune page ne les relie ; testanera-green-sensation et testanera-magma séparées de testanera (couleurs, SHU et
+  origines différentes) ; teufelskuss séparé de satans-kiss
+- thai-green-curry proprietary Sea Spring Seeds ; the-endorphinator et thors-hammer : planchers « over 1 000 000 »
+  posés à 1 000 000 avec caveat ; tomato : onglet « Dettagli » lu (Hongrie, famille Hussli, 1912)
+- Écartées : tennessee-tear-drop-hot (Pepperworld, 403) et thai-denchai (page Red Dragon sans description)
+- E2E du rédacteur : 3 échecs sous charge au premier passage, 122 / 122 au second
+- chez-moi « Lyon » : 45,5 s
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 820 pages), E2E 122 / 122
+- Progression : 1 322 fiches publiées (16 de plus)
+- Arrêt : non ; le lot 70 est complet

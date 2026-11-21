@@ -1,0 +1,180 @@
+{
+  "id": "teufelskuss",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Teufelskuss",
+    "en": "Teufelskuss"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux fruits rouges en forme de cerise sur une plante qui reste compacte, d'un goût fruité, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un Capsicum annuum aux fruits d'un rouge vif nettement en forme de cerise, sur une plante compacte, très productive, d'une note fruitée et aromatique, qui se prête à farcir, mariner ou en piment ornemental (Chilibaron : « auffällig kirschförmigen, leuchtend roten Früchten », « fruchtige, aromatische Note », « Füllen, Einlegen oder Grillen », « Zierchili »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU chez Chilibaron (« ca. 5’000–10’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 5 » sans dire l'échelle, et « mild-scharf » ; la rubrique de classement dit « mittelscharf » alors que le texte dit « milder Schärfe »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 40–60 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte, qui reste relativement petite et très productive, qui attire le regard au jardin comme en pot (Chilibaron : « kompakte Chilisorte », « relativ klein », « sehr ertragreich », « ein echter Hingucker »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Piment ornemental apprécié (Chilibaron : « beliebte Zierchili »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge vif (Chilibaron : « reifen von Grün nach kräftig Rot ab », « reift von Grün zu Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "2 à 3 cm (Chilibaron : « 2–3 cm groß »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits en forme de cerise, ronds à légèrement en goutte (Chilibaron : « kirschförmigen », « rundlich bis leicht tropfenförmigen », « rund bis tropfenförmig »)"
+      },
+      "tags": [
+        "cherry",
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une note fruitée et aromatique, avec une chaleur douce (Chilibaron : « fruchtige, aromatische Note mit milder Schärfe », « fruchtig, aromatisch, mild-scharf »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour farcir, mariner ou griller (« Ideal geeignet zum Füllen, Einlegen oder Grillen »)"
+      },
+      "tags": [
+        "cooked",
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Europe (Chilibaron : « Herkunft: Europa ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit la plante « dekorative, kompakt wachsende Sorte mit hohem Ertrag » à la rubrique « Besonderheit ». Il range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/teufelskuss-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Teufelskuss Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/teufelskuss-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

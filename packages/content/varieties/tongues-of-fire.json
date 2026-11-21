@@ -1,0 +1,116 @@
+{
+  "id": "tongues-of-fire",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Tongues of Fire",
+    "en": "Tongues of Fire"
+  },
+  "subtitle": {
+    "fr": "Un annuum très compact, très décoratif en pot, aux fruits dressés en grappes, du vert au rouge, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "plant",
+      "text": {
+        "fr": "Un Capsicum annuum, une plante très compacte, fantastiquement décorative en pot, qui porte beaucoup de fruits en grappes dressées, mûrs du vert au rouge (Bjarne's : « meget kompakt », « masser af frugter i klynger som peger opad », « fra grøn til rød », « fantastisk dekorativ »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « bliver 60-80 cm høj » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante très compacte, qui porte beaucoup de fruits en grappes dressées (Bjarne's : « meget kompakt », « masser af frugter i klynger som peger opad »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Fantastiquement décorative en pot (Bjarne's : « fantastisk dekorativ »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Bjarne's : « De modner fra grøn til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : à utiliser en pot sur la terrasse, car la plante est fantastiquement décorative (« Brug planten i en krukke på terassen etc, da den er fantastisk dekorativ »)"
+      },
+      "tags": [
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « De smager og men er meget nemme og velegnede til tørring » : la phrase est inintelligible telle qu'écrite, mais contient « velegnede til tørring » (adaptés au séchage), sans qu'on sache de quoi ; la phrase n'est pas interprétée. « Styrke 5 » est donné sans échelle : aucun SHU. Titre « Tongues of Fire – C. annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/tongues-of-fire-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Tongues of Fire – C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/tongues-of-fire-c-annuum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}
