@@ -1,0 +1,90 @@
+{
+  "id": "wenks-yellow-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Wenk's Yellow Hot",
+    "en": "Wenk's Yellow Hot"
+  },
+  "subtitle": {
+    "fr": "Un annuum jaune à chair épaisse, d'Albuquerque, très employé dans la cuisine locale et bon en conserve, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment venu de South Valley, à Albuquerque, où il est beaucoup utilisé dans la cuisine locale, aux fruits jaunes à chair épaisse, très adaptés à la mise en conserve (Bjarne's : « stammer fra Albuquerque's South Valley », « meget brugt i den lokale mad », « gule tykkødede frugter », « meget velegnede til bl.a syltning »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Wenk's Hot Yellow"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits jaunes (Bjarne's : « gule tykkødede frugter »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Bjarne's : très adaptés à la mise en conserve, entre autres usages (« meget velegnede til bl.a syltning »)"
+      },
+      "tags": [
+        "pickles"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "South Valley, à Albuquerque (Bjarne's : « stammer fra Albuquerque's South Valley ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « mellemstærke » (de force moyenne) à propos des fruits et range la page sous « Chilifrø - Mellemstærke », sans chiffre de SHU. Il dit les fruits à chair épaisse (« tykkødede »). Titre « Wenk's Yellow Hot - Chilli » ; au moins 10 graines (« minimum 10 frø ») ; rubrique « Capsicum annuum ». Aucune hauteur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/wenks-yellow-hot-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Wenk's Yellow Hot - Chilli (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/wenks-yellow-hot-chilli",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

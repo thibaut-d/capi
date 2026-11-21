@@ -1,0 +1,131 @@
+{
+  "id": "variegated-cobra",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Variegated Cobra",
+    "en": "Variegated Cobra"
+  },
+  "subtitle": {
+    "fr": "Une version panachée du Black Cobra ou Goats Weed, aux feuilles et tiges bordées de poils argentés, selon South Devon Chilli Farm"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une version panachée des populaires Black Cobra ou Goats Weed, aux feuilles et aux tiges bordées d'une couche de poils argentés, avec de rares stries blanc crème, dont les fruits passent du vert au noir puis au rouge vif (South Devon Chilli Farm : « A variegated version of the popular Black Cobra or Goats Weed peppers », « silvery hair », « occasional creamy white streaks », « Fruits ripen from green to black to red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "goats-weed"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 à 40 000 SHU chez South Devon Chilli Farm (« Heat level: 20,000-40,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page écrit aussi « Medium »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au noir puis au rouge vif (South Devon Chilli Farm : « Fruits ripen from green to black to red », « black/purple, and eventually ripening to a vibrant red color »)"
+      },
+      "tags": [
+        "red",
+        "black",
+        "purple",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "black",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "South Devon Chilli Farm : se sèchent facilement et se transforment en flocons et en poudre (« easily dried and turned into flakes and powder »)"
+      },
+      "tags": [
+        "drying",
+        "flakes",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Une version panachée du Black Cobra ou Goats Weed (South Devon Chilli Farm : « A variegated version of the popular Black Cobra or Goats Weed peppers ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "South Devon Chilli Farm écrit « Capsicum annum » (graphie de la page) et « Medium ». Il dit la plante bien au-delà d'un mètre et à soutenir si elle est cultivée en pot (« well over 1m and will require support if grown in pots ») : un plancher que la fiche ne pose pas comme mesure. À récolter quand les fruits ont atteint leur taille maximale (« Pick when the fruits have reached their maximum size »). Environ 10 graines (« Average contents 10 seeds ») ; page indiquée « Out of Stock », « not for commercial crop production »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/variegated-cobra-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            20000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Variegated Cobra Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/variegated-cobra-chilli-seeds",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "v-2",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chile V. 2",
+    "en": "Chile V. 2"
+  },
+  "subtitle": {
+    "fr": "Un chinense découvert par hasard dans une foire, au fruit qui rappelle une lanterne avec beaucoup de graines à l'intérieur, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un chinense découvert par hasard dans une foire, dont le fruit rappelle une lanterne avec beaucoup de graines à l'intérieur (DiavoloPiccante : « scoperta per caso in una fiera », « il frutto ricorda una lanterna dove nel suo interno si trovano molti semi »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "500 000 SHU chez DiavoloPiccante (« 500.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Un fruit qui rappelle une lanterne, avec beaucoup de graines à l'intérieur (DiavoloPiccante : « il frutto ricorda una lanterna »)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "DiavoloPiccante : saveur pas trop piquante ; très piquant (« Sapore non troppo pungente. Molto piccante. »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Découverte par hasard dans une foire, dit DiavoloPiccante (« scoperta per caso in una fiera ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante écrit « [500.000 SHU][Capsicum.Chinense] » en tête de description. Il dit la variété « tutta da scoprire » et promet pour l'année suivante des photos et la description de la plante, dont sa grandeur et la difficulté de culture : la page ne les donne pas. Un avis client de 2019 dit le goût fruité avec une chaleur élevée, la plante pas très difficile à cultiver, des graines germées en peu de temps (« sapore frutta dalla piccantezza alta », « i semi germinano in poco tempo »). Page indiquée « Questo prodotto non è più disponibile » ; le nombre de graines se choisit entre 5 et 10 (« Numero semi »). Aucune couleur."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/830-chile-v-2.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        500000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            500000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chile V. 2 (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/830-chile-v-2.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

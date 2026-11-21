@@ -1,0 +1,173 @@
+{
+  "id": "vietnamese-tears",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Vietnamese Tears",
+    "en": "Vietnamese Tears"
+  },
+  "subtitle": {
+    "fr": "Un annuum du Vietnam aux fruits allongés à la surface bosselée, du vert foncé au rouge, au rendement extrême, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un annuum du Vietnam, aux fruits allongés à la surface bosselée, iconiques par leur surface bosselée, qui passent du vert foncé au rouge et poussent dressés en bouquets, sur un buisson au rendement extrême (Gorol : « Odrůda pochází z Vietnamu », « Podlouhlé », « hrbolatým povrchem », « Zrají z tmavě zelené do červené barvy », « VÝNOS: extrémní »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 à 100 000 SHU chez Gorol, qui écrit aussi que la chaleur se tient au-dessus de 50 000 (« SHU: 50.000 - 100.000 », « nad 50 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte donne un plancher, « nad 50 tisíc SHU », compris dans la fourchette de l'en-tête ; la page ISO de Gorol donne les mêmes chiffres"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « dorůstající výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus élevée, dont la couronne atteint environ un mètre de diamètre, qui porte des fruits dressés en bouquets plus ou moins nombreux (Gorol : « Středně vysoký až vyšší keř », « průměru koruny okolo 1 m », « vzpřímeně v různě početných trsech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge (Gorol : « Zrají z tmavě zelené do červené barvy »)"
+      },
+      "tags": [
+        "red",
+        "green"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 2 à 3 cm de long et quelques millimètres seulement de diamètre (Gorol : « délky okolo 2-3 cm a jen několik málo mm v průměru »)"
+      },
+      "range": [
+        2,
+        3
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés, à la surface bosselée, iconiques par leur surface bosselée (Gorol : « Podlouhlé », « Jsou ikonické svým hrbolatým povrchem »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût typique de légume et un arôme brûlant ; les fruits mûrs sont plus sucrés et plus épicés, les verts plus frais (Gorol : « typickou zeleninovou chuť a palčivé aroma », « Zralé plody jsou sladší a více kořeněné, zelené svěžejší »)"
+      },
+      "tags": [
+        "vegetal",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Vietnam, où on la cultive pour préparer des plats relevés et pour la faire sécher (Gorol : « Odrůda pochází z Vietnamu », « pálivých pokrmů a sušení »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol écrit « DRUH: Capsicum annuum s. l.* » et « BARVA: červená » (rouge) sans dire de quelle partie. Il donne 10 graines (« POČET SEMEN: 10ks »). Deux pages au même texte : « Vietnamese Tears » et « Vietnamese Tears - ISO » (production isolée), celle-ci à 69 Kč ; la fiche les porte comme sources, le semencier restant Gorol."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/vietnamese-tears",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Vietnamese Tears (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/vietnamese-tears",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Vietnamese Tears - ISO (Gorol)",
+      "url": "https://www.gorolchilli.cz/eshop/vietnamese-tears-iso",
+      "supports": [
+        "closing"
+      ]
+    }
+  ]
+}
