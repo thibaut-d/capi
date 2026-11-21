@@ -1,0 +1,87 @@
+{
+  "id": "rainforest",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Rainforest",
+    "en": "Rainforest"
+  },
+  "subtitle": {
+    "fr": "Un fruit anguleux qui, dit-on, viendrait du Brésil, aux plants vigoureux et aux fruits qui mûrissent en rouge, selon Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un fruit anguleux qui, d'après la rumeur, viendrait du Brésil, sur des plants qui poussent vigoureusement et portent beaucoup de beaux fruits mûrs en rouge (Bjarne's : « En kantet frugt », « som efter sigende skulle stamme fra Barzilien », « Planterne vokser kraftigt », « modner i rød »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Rainforrest"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Mûrs en rouge (Bjarne's : « modner i rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit anguleux (Bjarne's : « En kantet frugt »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil, d'après la rumeur : Bjarne's écrit que le fruit « som efter sigende skulle stamme fra Barzilien » (« Barzilien » tel qu'écrit) ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's écrit « Planterne kan blive op til 2 meter høje » : jusqu'à 2 mètres est un plafond, non une mesure. Il dit que quelques plants développent des feuilles panachées, très belles, mais que, bien que les graines soient produites sur ces plants, rien ne garantit que les plants suivants le seront aussi (« Nogle få planter udvikler brogede blade », « ingen garanti for at de næste planter også bliver brogede »). « Styrke 6-7 » est donné sans échelle : aucun SHU n'est posé. Bjarne's titre la page « Rainforrest - C. chinense » et la range sous « Capsicum chinense » et « Chilifrø - Mellemstærke ». Environ 10 graines au minimum (« Minimum 10 frø »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/rainforrest-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Rainforrest - Chilli (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/rainforrest-chilli",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

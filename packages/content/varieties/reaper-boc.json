@@ -1,0 +1,142 @@
+{
+  "id": "reaper-boc",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Reaper x BOC",
+    "en": "Reaper x BOC"
+  },
+  "subtitle": {
+    "fr": "Un hybride de Carolina Reaper et de Bhut Orange Copenhagen, aux fruits tordus et ridés, pas encore tout à fait stable selon ChiliLovers"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride qui combine les gènes du Carolina Reaper et du Bhut Orange Copenhagen (BOC), aux fruits tordus, ridés et bosselés, souvent à petite queue, que ChiliLovers dit pas encore tout à fait stable (ChiliLovers : « Carolina Reaper och Bhut Orange Copenhagen (BOC) », « vriden, skrynklig », « ofta med liten “svans” », « inte fullständigt stabil än »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper",
+    "bhut-orange-copenhagen"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "environ 1 500 000 – 2 200 000 SHU, estimés par ChiliLovers (« Ca 1 500 000 – 2 200 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; ChiliLovers l'intitule « Uppskattad scovillestyrka » (force estimée) et range la page sous « Styrka Superheta »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange ou au rouge (ChiliLovers : « mognar från grönt till orange/rött », « Fruktfärg Grön → Orange/röd »)"
+      },
+      "tags": [
+        "orange",
+        "red"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Un fruit tordu et ridé, de taille moyenne, à surface irrégulière et bosselée, souvent avec une petite queue qui rappelle le Carolina Reaper (ChiliLovers : « vriden, skrynklig », « medelstora frukter », « Ytan är ojämn och knottrig », « ofta med liten “svans” som påminner om Carolina Reaper »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur intense, fruitée et un peu d'agrumes, avec une chaleur qui vient tout de suite et dure longtemps (ChiliLovers : « Smaken är intensiv, fruktig och något citrusaktig », « hetta som kommer omedelbart och sitter i länge »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "ChiliLovers : employé surtout en petites quantités dans des sauces et des huiles de piment fortes ; il propose la fermentation, des chutneys forts aux fruits exotiques et, avec une extrême prudence, des mélanges d'épices (« främst i små mängder i starka såser och chilioljor », « Perfekt för fermentering », « Gör starka chutneys med exotiska frukter », « Använd ytterst försiktigt i kryddblandningar »)"
+      },
+      "tags": [
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride de Carolina Reaper et de Bhut Orange Copenhagen (ChiliLovers : « kombinerar generna från två superheta giganter ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "ChiliLovers dit la plante grande, souvent au-dessus de 100 cm (« Plantan blir stor, ofta över 100 cm » : un plancher, non une mesure), très productive à bonne conduite mais lente au départ (« Långsam i starten men mycket produktiv vid rätt skötsel »). Il dit la variété pas complètement stable, la forme du fruit pouvant varier un peu (« Den är inte fullständigt stabil än, vilket innebär att fruktformen kan variera något »). Vendu 6 graines (« 6 Chilifröer ») ; la page est en rupture de stock."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/reaper-x-boc/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        2200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            1500000,
+            2200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper x BOC (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/reaper-x-boc/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

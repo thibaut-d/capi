@@ -33,7 +33,7 @@
       },
       "grade": "E",
       "caveat": {
-        "fr": "aucun test de laboratoire ; Harmony Springs Farm cite aussi des chiffres de 1,5 à plus de 2,4 millions ; CoqHot annonce 1 200 000 – 2 000 000, South Devon Chilli Farm environ 2 000 000, Graines Baumaux 2,4 millions, Peperhof 1 300 000 – 1 700 000"
+        "fr": "aucun test de laboratoire ; Harmony Springs Farm cite aussi des chiffres de 1,5 à plus de 2,4 millions ; CoqHot annonce 1 200 000 – 2 000 000, South Devon Chilli Farm environ 2 000 000, Graines Baumaux 2,4 millions, Peperhof 1 300 000 – 1 700 000 ; Gorol annonce 1 800 000 – 2 000 000 (« 1.800.000 - 2.000.000 »)"
       },
       "estimated": false
     }
@@ -47,7 +47,7 @@
       "estimated": true,
       "basis": "vendor",
       "why": {
-        "fr": "CoqHot : 80 à 130 cm ; Peperhof écrit « Standaard (-1 meter) », moins d'un mètre ; aucune mesure indépendante"
+        "fr": "CoqHot : 80 à 130 cm ; Peperhof écrit « Standaard (-1 meter) », moins d'un mètre ; aucune mesure indépendante ; Gorol : au-dessus de 120 à 150 cm (« nad 120–150 cm », un plancher)"
       }
     }
   },
@@ -153,7 +153,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Pas toujours stable selon South Devon, reproductible selon Graines Baumaux"
+        "fr": "Pas toujours stable selon South Devon, reproductible selon Graines Baumaux ; stable selon Gorol (« Stabilní generace vykazují konzistentní tvar i pal »)"
       }
     }
   ],
@@ -194,6 +194,9 @@
       "fr": "Ross Barber"
     }
   },
+  "closing": {
+    "fr": "Gorol vend la graine sous « RB 003 - ISO » et dit la variété créée en Australie par le sélectionneur Ross Barber (« RB = Ross Barber »), croisement de Carolina Reaper et de 7 Pot Brainstrain, aux fruits très bosselés dits « gnarly » (« Vyšlechtěn v Austrálii selektérem Rossem Barberem », « kříženec Carolina Reaper x 7 Pot Brainstrain »). Il donne aux fruits 4 à 7 cm de long queue comprise pour 3 à 4,5 cm de large (« 4–7 cm délky včetně ocasu, 3–4,5 cm šířky ») et dit les générations stables d'une forme et d'une force constantes (« Stabilní generace vykazují konzistentní tvar i pal »). La plante est dite haute et robuste, au-dessus de 120 à 150 cm (« nad 120–150 cm » : un plancher, non une mesure), et la maturation de plus de 100 jours (« zrání 100+ dní » : un plancher, sans point de départ dit). Gorol juge la variété l'une des plus fortes qu'il ait cultivées (« jednu z nejpálivějších »), l'écrit « RB 003 » avec une espace et l'avertit d'une chaleur extrême (« POZOR: EXTRÉMNÍ PAL »)."
+  },
   "market": {
     "stability": "unknown",
     "suppliers": [
@@ -226,6 +229,12 @@
         "role": "producer",
         "url": "https://www.reddragonseeds.co.uk/shop/rb003-arby-chilli-seeds/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/rb-003",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -268,6 +277,13 @@
           "range": [
             1300000,
             1700000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            1800000,
+            2000000
           ]
         }
       ]
@@ -351,6 +367,18 @@
       "supports": [
         "aliases",
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "RB 003 - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/rb-003",
+      "supports": [
+        "plant.heightCm",
+        "weaknesses",
+        "closing",
+        "chili.scovilleShu",
+        "market.suppliers",
+        "scores.heat"
       ]
     }
   ]

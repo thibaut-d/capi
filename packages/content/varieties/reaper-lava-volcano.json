@@ -1,0 +1,130 @@
+{
+  "id": "reaper-lava-volcano",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Reaper Lava Volcano",
+    "en": "Reaper Lava Volcano"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Carolina Reaper Chocolat et de 7 Pot Primo développé à La Réunion, aux fruits rugueux qui rappellent la lave refroidie, selon Passion Piment"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement du Carolina Reaper Chocolat et d'un 7 Pot Primo développé à La Réunion, suivi d'une sélection des phénotypes les plus rugueux et les plus homogènes, aux fruits qui rappellent la lave volcanique refroidie et fragmentée (Passion Piment : « Carolina Reaper Chocolat et un 7 Pot Primo », « les phénotypes les plus rugueux et les plus homogènes », « rappelant sans nul doute la lave volcanique refroidie et fragmentée »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper",
+    "7-pot-primo"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 SHU et plus : Passion Piment écrit « Echelle de Scoville : 1 500 000 +++ »"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "« +++ » est un plancher sans plafond ; Passion Piment dit que certains fruits peuvent dépasser les 2 000 000 ; chiffre d'un seul vendeur, sans mesure citée"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plantes compactes et touffues (Passion Piment : « des plantes compactes et touffues »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Des fruits rugueux, qui rappellent la lave volcanique refroidie et fragmentée (Passion Piment : « les phénotypes les plus rugueux », « rappelant sans nul doute la lave volcanique refroidie et fragmentée »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très aromatique, avec des notes très fruitées soulignées par une saveur persistante en bouche (Passion Piment : « très aromatique », « des notes très fruitées soulignée par une saveur persistante en bouche »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "La Réunion, par croisement du Carolina Reaper Chocolat et d'un 7 Pot Primo, puis sélection (Passion Piment : « Origine : Réunion », « développé à l'île de la Réunion ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Passion Piment écrit « Echelle de Scoville : 1 500 000 +++ » : un plancher, sans plafond. Il dit que certains fruits peuvent, d'après ses estimations, dépasser les 2 000 000 comme le Carolina Reaper, et qu'il faut le manipuler avec précaution (« Certains fruits peuvent d'après nos estimations dépasser les 2 000 000 »). La page ne nomme pas l'espèce ; elle est en rupture de stock, pour 10 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "passionpiment",
+        "role": "producer",
+        "url": "https://www.passionpiment.com/product-page/reaper-lava-volcano",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": false,
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "passionpiment",
+          "range": [
+            1500000,
+            1500000
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Reaper Lava Volcano (Passion Piment)",
+      "url": "https://www.passionpiment.com/product-page/reaper-lava-volcano",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "market",
+        "scores.heat",
+        "chili.scovilleShu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "reaper-naga",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Reaper Naga",
+    "en": "Reaper Naga"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Carolina Reaper et de Naga Jolokia, aux fruits rouges en tonnelet à queue pointue, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variété née du croisement Carolina Reaper × Naga Jolokia, aux fruits rouges en tonnelet, trapus, à surface très bosselée et à queue pointue bien visible, à la saveur fortement épicée aux notes fruitées (Gorol : « křížením Carolina Reaper x Naga Jolokia », « Soudečkovité, zavalité a se silně krabatým povrchem », « nápadným ostrým ocáskem », « silně kořeněnou chutí s ovocnými tóny »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 200 000 – 1 500 000 SHU à l'en-tête de Gorol (« 1.200.000 - 1.500.000 ») ; le texte dit environ 1,2 million (« okolo 1,2 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne ; les fruits sont portés isolément, d'où des rendements plutôt standard (Gorol : « Středně vysoký keř », « Plody nasazuje jednotlivě, takže výnosy jsou spíše standardní »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair d'abord, puis rouge (Gorol : « Zrají ze světle zelené do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 à 5,5 cm de long pour 3 à 4,5 cm de diamètre (Gorol : « okolo 4-5,5 cm do délky a asi 3-4,5 cm v průměru »)"
+      },
+      "range": [
+        4,
+        5.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, trapus, à surface très bosselée, terminés par une queue pointue bien visible (Gorol : « Soudečkovité, zavalité a se silně krabatým povrchem », « nápadným ostrým ocáskem »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fortement épicée aux notes fruitées, et un arôme exotique brûlant (Gorol : « silně kořeněnou chutí s ovocnými tóny a palčivým exotickým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Gorol range la variété sous l'usage « koření / omáčky » : épice et sauces (« POUŽITÍ: koření / omáčky »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Croisement de Carolina Reaper et de Naga Jolokia, dont Gorol dit que l'origine exacte et la génération filiale ne sont pas connues (Gorol : « Odrůda vznikla křížením Carolina Reaper x Naga Jolokia », « Přesný původ ani filiální generace nejsou známy ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit que, l'origine exacte et la génération filiale n'étant pas connues, la variété peut encore montrer une légère variabilité (« mohou vykazovat ještě mírnou variabilitu »). Rendement « VÝNOS: standardní ». Il écrit que les plants ont une couronne de diamètre « obrobného », mot qui n'est pas clair et qui n'est pas repris."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/reaper-naga",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1200000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1200000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Reaper Naga (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/reaper-naga",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

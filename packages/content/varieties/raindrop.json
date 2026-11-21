@@ -1,0 +1,152 @@
+{
+  "id": "raindrop",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Raindrop",
+    "en": "Raindrop"
+  },
+  "subtitle": {
+    "fr": "Un habanero choisi dans la variété ghanéenne kpakpo shito, aux petits fruits pendants vaguement en forme de goutte de pluie, selon Sea Spring Seeds"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un habanero dit « odd » (singulier), sélectionné dans la variété locale ghanéenne kpakpo shito, aux petits fruits vaguement en forme de goutte de pluie, pendants, sur des plants compacts et buissonnants (Sea Spring Seeds : « Selected from the Ghanaian landrace kpakpo shito », « odd habanero », « Small, raindrop-shaped fruit that hang downwards on compact, bushy plants »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "cheeky",
+    "pettie-belle"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 88 000 SHU chez Sea Spring Seeds (« approx. 88,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Sea Spring Seeds écrit « very hot »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts et buissonnants, qui conviennent aux pots de 1 à 7,5 litres, plus grands dans de plus grands pots, et qui ont besoin d'un tuteur quelle que soit leur taille (Sea Spring Seeds : « compact, bushy plants », « growing in pots 1 to 7.5 litres in size », « will need some support regardless of their size »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Traditionnellement utilisés jeunes et verts, ils mûrissent au rouge s'ils restent sur la plante (Sea Spring Seeds : « Traditionally used young and green, they ripen to red if left on the plant »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "À peine 1,5 × 2 cm (Sea Spring Seeds : « a mere 1.5 x 2cm »)"
+      },
+      "range": [
+        1.5,
+        2
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; les deux dimensions de la page (1,5 et 2 cm) sont réunies, sans dire laquelle est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Vaguement en forme de goutte de pluie, pendants (Sea Spring Seeds : « vaguely shaped like a raindrop », « hang downwards »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits aromatiques (Sea Spring Seeds : « The aromatic fruit »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sélectionné dans la variété locale ghanéenne kpakpo shito (Sea Spring Seeds : « Selected from the Ghanaian landrace kpakpo shito ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds écrit « Capsicum chinense », range la page sous « habaneros » avec les étiquettes « Ghanian », « hot » et « kpakpo shito », et dit vendre aussi deux autres versions du kpakpo shito, Cheeky et Pettie Belle (« Sea Spring Seeds sells also two other versions of kpakpo shito – Cheeky and Pettie Belle »). Environ 20 graines par sachet (« Approximate number of seeds per pack: 20 »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/raindrop-habanero-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        88000,
+        88000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            88000,
+            88000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Raindrop habanero chilli seed (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/raindrop-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ramiro",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ramiro",
+    "en": "Ramiro"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux fruits charnus à la saveur douce et délicieuse, vendu sous le nom Ramiro Orange par Bjarne's"
+  },
+  "highlights": [
+    {
+      "icon": "fruit",
+      "text": {
+        "fr": "Un annuum vendu sous le nom « Ramiro Orange », aux beaux fruits à chair épaisse, à la saveur douce et délicieuse (Bjarne's : « Ramiro Orange - C. annuum », « tyk kødede frugter », « mild lækker smag »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Ramiro Orange"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "250 – 500 SHU chez Bjarne's (« 250-500 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's écrit « kun » (seulement) 250-500 SHU"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "De grands et beaux fruits à chair épaisse (Bjarne's : « Store flotte tyk kødede frugter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur douce et délicieuse (Bjarne's : « mild lækker smag »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Bjarne's ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La page de Bjarne's est titrée « Ramiro Orange - C. annuum » et tient en trois phrases, dont l'une dit de petits plants qui portent beaucoup de fruits (« Små planter som sætter mange frugter ») ; elle ne dit pas que le fruit est orange à maturité, seulement le mot « Orange » au titre. Au minimum 10 graines (« minimum 10 frø »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/ramiro-orange-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        250,
+        500
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            250,
+            500
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ramiro Orange - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/ramiro-orange-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

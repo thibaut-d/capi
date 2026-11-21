@@ -1,0 +1,139 @@
+{
+  "id": "python-poivron",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Poivron Python",
+    "en": "Python Sweet Pepper"
+  },
+  "subtitle": {
+    "fr": "Un poivron rare originaire de Russie, aux fruits tortueux qui font penser à un serpent, du vert au rouge brillant, selon La Boîte à Graines"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Une variété rare de poivron originaire de Russie, aux fruits tortueux, fins, qui font penser à un serpent et passent du vert au rouge brillant (La Boîte à Graines : « Cette variété rare de poivron », « Ce cultivar originaire de Russie », « fruits tortueux, longs et fins », « faisant penser à un serpent », « passent du vert au rouge brillant à maturité »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Python",
+    "Poivron Piton",
+    "Sweet Pepper Piton"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "La Boîte à Graines : « Hauteur à maturité » : « 70-100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un port dressé, presque arbustif, ramifié (La Boîte à Graines : « Dressé, presque arbustif, ramifié »)"
+      },
+      "tag": "upright"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge brillant à maturité (La Boîte à Graines : « passent du vert au rouge brillant à maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "25 à 30 cm, à chair fine d'environ 3 mm (La Boîte à Graines : « longs et fins (25 à 30 cm) », « chair fine (environ 3mm) »)"
+      },
+      "range": [
+        25,
+        30
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur, mais parle de fruits « longs et fins »"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits tortueux, longs et fins, qui pendent (La Boîte à Graines : « fruits tortueux, longs et fins », « longs fruits pendant »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "La Boîte à Graines : idéal en salade, en poêlée ou au four ; le caractère ornemental est certain à cause des longs fruits qui pendent (« Idéal en salade, en poêlée ou au four », « son caractère ornemental est certain »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Russie, pour le cultivar (La Boîte à Graines : « Cultivar originaire de Russie ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La Boîte à Graines dit la variété productive, avec une bonne résistance au virus de la mosaïque du tabac (« Variété productive », « Bonne résistance au virus de la mosaïque du tabac (TMV) »), et très peu forte (« très peu fort (1/10 sur l'échelle de Scoville) ») : le « 1/10 » n'est pas un SHU, aucun SHU n'est posé. Elle range la page « Fruit comestible » et « Plante ornementale », et donne les synonymes « Piment Python, Poivron Piton, Sweet Pepper Piton »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "laboiteagraines",
+        "role": "producer",
+        "url": "https://www.laboiteagraines.com/boutique/legumes/piments/poivron-phyton-bio/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de Poivron Python Bio (La Boîte à Graines)",
+      "url": "https://www.laboiteagraines.com/boutique/legumes/piments/poivron-phyton-bio/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

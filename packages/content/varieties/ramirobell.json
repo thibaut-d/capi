@@ -1,0 +1,160 @@
+{
+  "id": "ramirobell",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ramirobell Choklad",
+    "en": "Ramirobell Choklad"
+  },
+  "subtitle": {
+    "fr": "Une spetspaprika sucrée de type Ramiro, brun chocolat à maturité, aromatique, selon Svenska Frön"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une spetspaprika sucrée de type Ramiro, brun chocolat à maturité, dont Svenska Frön dit le goût aromatique, à manger crue en salade ou grillée (Svenska Frön : « Söt spetspaprika av Ramirotyp i chokladbrunt », « aromatisk sötma », « Chokladbrun »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "ramiro"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "250 SHU chez Svenska Frön (« 250 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page porte aussi « Brutalt stark » et « 10/10 » à côté de ce chiffre, alors que son texte dit que la variété manque de chaleur (« Sorten saknar hetta ») : la fiche retient le chiffre en SHU"
+      },
+      "estimated": false
+    },
+    "earliness": {
+      "score": 3,
+      "label": {
+        "fr": "Mi-saison (annoncé)"
+      },
+      "why": {
+        "fr": "3 — Mi-saison · ≈ 83 j plantation → mûr (médiane de 1 chiffre, vendeurs)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre de vendeur seulement (Svenska Frön), souvent optimiste ; base non dite"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenska Frön : « Höjd 70-90 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun chocolat à maturité (Svenska Frön : « Fruktfärg (mogen) Chokladbrun »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une douceur sucrée aromatique, sans chaleur (Svenska Frön : « aromatisk sötma », « Sorten saknar hetta »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Svenska Frön : se mange traditionnellement crue et cuite, en lanières dans des salades et des plateaux de légumes, ou grillée et rôtie jusqu'à ce que la peau noircisse ; rôtie, elle sert en sauces pour pâtes, sur des sandwichs et en accompagnement de viande et de poisson grillés (« äts traditionellt både rå och tillagad », « grilla och rosta den tills skalet blir svart »)"
+      },
+      "tags": [
+        "fresh",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Non dite par Svenska Frön ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Svenska Frön dit que Ramiro s'appelle aussi Red Romano ou simplement spetspaprika, et qu'il est cultivé à grande échelle pour la consommation fraîche (« Ramiro, som även kallas Red Romano eller helt enkelt spetspaprika », « odlas i stor skala för färskkonsumtion »). Le « Choklad » du nom désigne la couleur brune à maturité (« Tillägget Choklad syftar på den bruna mognadsfärgen »). Mûrissement annoncé : « Mognadstid 75-90 dagar ». Il vend 6 graines (« 6 st »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/ramirobell-choklad/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        250,
+        250
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            250,
+            250
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ramirobell Choklad chilifrön (Svenska Frön)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/ramirobell-choklad/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "scores.earliness",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

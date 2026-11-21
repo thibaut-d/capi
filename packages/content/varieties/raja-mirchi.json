@@ -1,0 +1,165 @@
+{
+  "id": "raja-mirchi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Raja Mirchi",
+    "en": "Raja Mirchi"
+  },
+  "subtitle": {
+    "fr": "Un phénotype détaché du Naga Morich, originaire d'Inde, aux fruits rouges en tonnelet à côtes marquées, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un cultivar originaire d'Inde, dit phénotype détaché de la variété Naga Morich, aux fruits rouges en tonnelet robustes à côtes latérales marquées, à l'arôme fruité et à la saveur sucrée et épicée (Gorol : « Kultivar pochází z Indie », « odštěpený fenotyp odrůdy Naga Morich », « Soudečkovité, robustní s výrazným bočním žebrováním », « ovocné aroma a sladkou kořeněnou chuť »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "naga-morich"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 200 000 SHU : l'en-tête de Gorol donne 900 000 – 1 200 000 (« 900.000 - 1.200.000 ») et le texte dit en général 800 000 à 1 million (« zpravidla od 800 tisíc do 1 milionu SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte dit « zpravidla » (en général) ; la plage réunit l'en-tête de Gorol (900 000 – 1 200 000) et son texte (« od 800 tisíc do 1 milionu »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,5 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à élevée, à couronne de diamètre semblable ; les fruits sont portés en général par deux, d'où des rendements élevés (Gorol : « Středně vysoký až vysoký keř », « obdobného průměru koruny », « zpravidla ve dvojicích », « vysoké výnosy »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis rouges (Gorol : « Zprvu jsou zelené, následně zrají do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "5 à 7 cm de long pour 2,5 à 3,5 cm de diamètre (Gorol : « délky okolo 5-7 cm a průměru okolo 2,5-3,5 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, robustes, à côtes latérales marquées (Gorol : « Soudečkovité, robustní s výrazným bočním žebrováním »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme fruité et une saveur sucrée et épicée (Gorol : « ovocné aroma a sladkou kořeněnou chuť »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inde, phénotype détaché du Naga Morich (Gorol : « Kultivar pochází z Indie a jedná se odštěpený fenotyp odrůdy Naga Morich ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Gorol range la page sous « DRUH: Capsicum chinense », « VÝNOS: vysoký »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/raja-mirch",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            900000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Raja Mirchi (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/raja-mirch",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

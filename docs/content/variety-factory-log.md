@@ -5315,3 +5315,55 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 532 pages), E2E 122 / 122
 - Progression : 1 180 fiches publiées (13 de plus)
 - Arrêt : non ; le lot 62 est complet
+
+## Lot 63 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17, pour 20 slugs) : purple-uprising, purrira, python-poivron, rabenii-cgn-22795, rabenii-joao-city-araguari, rabenii-pi-441654, raindrop, rainforest, raja-mirchi, ramiro, ramirobell, razzamatazz, reaper-boc, reaper-lava-volcano, reaper-moruga, reaper-naga, reaper-of-death. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (2)** : **pusztagold** (Pepperworld en 403, seule page) et **puta-madre-chilliseeds** (Pepperworld en 403 ; la seule autre page est la page Wikipédia en anglais « Capsicum chacoense », qui décrit l'espèce et cite « ají puta madre » comme nom local, non une variété) ; aucune fiche vide
+- **Fusion (1), par `node tmp/merge-duplicates.mjs rb-003:rb003`** : **rb-003 → rb003** (fiche publiée modifiée) : la page Gorol « RB 003 - ISO » est la variété de Ross Barber (« RB = Ross Barber »), croisement de Carolina Reaper et de 7 Pot Brainstrain, comme la fiche publiée ; seule la graphie diffère (« RB 003 » et « RB003 ») ; Gorol ajouté aux fournisseurs (1 800 000 – 2 000 000 SHU à l'en-tête, vendorRanges), caveat de force complété, closing et source ajoutés (script tmp/lot63/rb003-edit.mjs, aller-retour du JSON vérifié) ; aucun autre champ de la fiche publiée modifié
+- Doublons examinés, séparés : les trois rabenii-* (accessions CGN 22795 et PI 441654, cultivar João city, Araguari) : aucune page de lien, fiches séparées ; raindrop : la page Sea Spring Seeds nomme Cheeky et Pettie Belle comme autres versions du kpakpo shito, related cheeky et pettie-belle ; ramiro (Bjarne's, « Ramiro Orange ») et ramirobell (Svenska Frön, « Ramirobell Choklad », « Ramirotyp ») : la page ramirobell nomme Ramiro, related ramiro ; ramiro-bell publiée (Tummelsta) : aucune page ne la nomme ; raja-mirchi (Gorol, « phénotype détaché du Naga Morich ») et naga-raja-mirch publiée (Bjarne's) : aucun lien, related naga-morich ; reaper-boc, reaper-lava-volcano, reaper-naga : related carolina-reaper (nom écrit par la page), plus bhut-orange-copenhagen et 7-pot-primo
+- Lignées : aucune. `related` : purple-uprising (aucun), raindrop (cheeky, pettie-belle), raja-mirchi (naga-morich), ramirobell (ramiro), reaper-boc (carolina-reaper, bhut-orange-copenhagen), reaper-lava-volcano (carolina-reaper, 7-pot-primo), reaper-naga (carolina-reaper), reaper-of-death (star-scream)
+- Séries et gabarits comparés : Gorol — en-tête et texte comptés tous deux (raja-mirchi 900 000 – 1 200 000 contre 800 000 – 1 000 000, rabenii-pi-441654 10 000 – 30 000 contre 30 000 – 50 000, reaper-of-death 1 200 000 – 1 800 000 pour deux formes), `vendorRanges` recopie l'en-tête ; Red Dragon — purple-uprising (« Annuum » contre « Chinense »), razzamatazz : catégories contre texte ; Chilibaron — purrira : « Schärfegrad (1–10+++): 7 » sans échelle donnée ; Bjarne's — rainforest : « Styrke 6-7 » sans échelle ; Svenska Frön — ramirobell : « Brutalt stark 10/10 » contre « Sorten saknar hetta » ; ChiliLovers — reaper-boc : « Uppskattad scovillestyrka »
+- Onglets et en-têtes lus : Gorol : en-tête et texte comptés ; page « Reaper of Death Orange - ISO » au texte identique à « Orange », versée aux sources ; page Wikipédia « Capsicum praetermissum » des dossiers rabenii : l'espèce, non versée ; page Wikipédia « New Mexico chile » : non utilisée ici
+- Particularités : aucune force ni taille dans subtitle et highlights ; réserves de la source gardées (« zpravidla », « usually », « mohou vykazovat ještě mírnou variabilitu », « měla být červená », « s největší pravděpodobností ») ; suppositions de Gorol (reaper-of-death, rabenii-pi-441654) dites comme suppositions ; « citrus / citrusové » rendu par agrumes, « söt » par sucré ; planchers et plafonds (« över 100 cm », « 1 500 000 +++ », « op til 2 meter ») au closing, jamais en plage ; « obrobného » (reaper-naga) non interprété ; forme orange de purple-uprising : « Orange, Purple » sans partie nommée, aucune couleur de fruit posée ; plage de tailles de reaper-of-death réunissant deux formes en basis derived
+- Précocité : un chiffre de jours versé à docs/content/earliness-evidence.json : ramirobell (Svenska Frön « Mognadstid 75-90 dagar », observation V, base non dite) ; `node scripts/build-earliness-scores.mjs` puis `pnpm --filter @capi/refs run build` ont régénéré docs/content/earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json ; la ligne ramirobell (3, Mi-saison (annoncé), ≈ 83 j) est recopiée au caractère près dans la fiche
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot63/pages ; tmp/lot63/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (traductions placées entre guillemets corrigées) ; fautes du lot 62 évitées : alias vérifiés contre variety-ids.json (rb003 avait son dossier : fusion, non alias), aucun mot ajouté, « usually » gardé
+- Pages d'une autre plante ou illisibles : Pepperworld (403, deux pages), Wikipédia « Capsicum chacoense » (espèce)
+- Notes d'axe : aucune des 17 fiches n'en a
+- Écarts entre les sources.md et les pages relues : purple-uprising (« Annuum » contre « Chinense » entre les deux pages) ; purrira (sous-titre « Violett über Gelb zu Rot » contre texte « über Gelb und Orange ») ; reaper-of-death (« VÝNOS: vysoký » contre « výnosy jsou tedy spíše standardní ») ; ramirobell (« Brutalt stark 10/10 » contre « saknar hetta ») ; razzamatazz (« medium heat » contre « mild heat »)
+- Forces (toutes `basis` vendor, grade D) : purrira 3 (50 000 – 75 000), rabenii-cgn-22795 2,5 (10 000 – 30 000), rabenii-joao-city-araguari 2,5 (10 000 – 30 000), rabenii-pi-441654 2,5 (10 000 – 50 000), raindrop 3,5 (88 000), raja-mirchi 4,5 (800 000 – 1 200 000), ramiro 1 (250 – 500), ramirobell 1 (250), razzamatazz 2 (5 000 – 35 000), reaper-boc 5 (1 500 000 – 2 200 000), reaper-naga 5 (1 200 000 – 1 500 000), reaper-of-death 5 (1 200 000 – 1 800 000). Sans force : purple-uprising, python-poivron, rainforest, reaper-lava-volcano, reaper-moruga
+- Cas non tranchés : **rb-003 → rb003** — fusion qui modifie une fiche publiée, sur le nom « RB 003 » et l'obtenteur et les parents identiques · **reaper-of-death** — trois pages Gorol dont une « ISO », deux formes · **purple-uprising** — espèce non tranchée entre les deux pages · **raja-mirchi** contre naga-raja-mirch — séparées sans page de lien · **rabenii-*** — accessions séparées
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : la fusion rb003 (fiche publiée modifiée), reaper-of-death, purple-uprising, rabenii-pi-441654
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 041 sourcées, 1 954 estimées ; 5 965 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 566 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : **un écart** — une commande Bash `node -e "0"` lancée par erreur (inerte, sans effet) ; aucune autre commande interdite ni commande en fond ; seule commande git modifiant des fichiers : celle du script de fusion ; fichiers modifiés hors fiches nouvelles : packages/content/varieties/rb003.json (Gorol, closing, source), docs/content/variety-ids.json et sources/guide/varietes/ (script de fusion seulement), docs/content/earliness-evidence.json, earliness-scores.json, earliness-notes.md et packages/content/refs/scores/earliness.json (précocité) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 197 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 63 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **4 FAITS NON SOURCÉS et 2 ERREURS sur 17 fiches et une fiche publiée** (lot 62 : 2 et 3). « Accession »
+  que la page Gorol ne dit pas (rabenii-cgn-22795 ; rabenii-pi-441654, que la page dit « kultivar ») ;
+  couleur posée sur la forme Orange de purple-uprising alors que « color Orange, Purple » ne nomme aucune
+  partie ; « force moyenne à forte » pour « medium-hot » ; « espèce non nommée » alors que Bjarne's titre
+  « C. chinense » (rainforest) ; dinosaure « décrit au Canada » pour « původem z Kanady » (reaper-of-death)
+- **Règle « X+ » appliquée** : reaper-lava-volcano « 1 500 000 +++ » → [1 500 000, 1 500 000], note 5,
+  grade D, plancher dit au caveat (le rédacteur n'avait posé aucun SHU)
+- **Fusion** : rb-003 → rb003 (fiche publiée) : la page Gorol « RB 003 - ISO » donne le même obtenteur
+  (« RB = Ross Barber ») et les mêmes parents (Carolina Reaper × 7 Pot Brainstrain) ; fournisseur, plage du
+  vendeur, closing, source, et l'avis de Gorol ajouté à la hauteur et à la stabilité ; aucun autre champ changé
+- **Séparées** : les trois rabenii-* (deux accessions et un cultivar, aucune page de lien, chacune avec ses
+  seuls chiffres Gorol) ; raja-mirchi et naga-raja-mirch (aucune page de lien) ; ramirobell et ramiro-bell
+  (aucune page ne nomme Ramiro Bell)
+- related que les pages font : cheeky et pettie-belle pour raindrop ; ramiro pour ramirobell ; naga-morich
+  pour raja-mirchi ; carolina-reaper pour reaper-boc, reaper-lava-volcano, reaper-naga ; star-scream pour
+  reaper-of-death (par l'obtenteur)
+- Formes : purple-uprising (Red, Orange ; la page Orange dit la forme issue de la Red) ; reaper-of-death
+  (Orange, Red ; deux plages vendeur Gorol, une par forme)
+- Précocité : observation Svenska Frön (75-90 j) pour ramirobell, référentiel régénéré dans l'ordre
+- Écartées : pusztagold (Pepperworld, 403) et puta-madre-chilliseeds (Pepperworld, 403 ; la page Wikipédia
+  « Capsicum chacoense » décrit l'espèce)
+- Rédacteur : un `node -e "0"` inerte, déclaré ; un contrôleur : un python3 sans script, arrêté
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 566 pages), E2E 122 / 122
+- Progression : 1 197 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 63 est complet
