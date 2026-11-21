@@ -1,0 +1,164 @@
+{
+  "id": "jays-gold-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jay's Gold Scorpion",
+    "en": "Jay's Gold Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un hybride superhot de Jay Weaver entre Bhut Jolokia et Trinidad Scorpion, jaune d'or à brunâtre, fruité"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride de piment extrême créé par Jay Weaver, en Pennsylvanie, aux États-Unis, croisement du Bhut Jolokia (Ghost Pepper) et du Trinidad Scorpion, aux fruits jaune d'or à brunâtres, terminés par la queue de scorpion caractéristique (Svenskafrön : « skapad av Jay Weaver i Pennsylvania, USA », « korsning mellan Bhut Jolokia (Ghost Pepper) och Trinidad Scorpion », « guldgula till brunaktiga färg », « skorpionsvansen »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Jay’s Gold Scorpion"
+  ],
+  "related": [
+    "bhut-jolokia"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 200 000 SHU au texte de Svenskafrön (« 800 000–1 200 000 Scoville »), et 1 000 000 SHU à l'en-tête (« 1 000 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; le sous-titre de la page dit « över 1 miljon Scoville »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « 80-100 cm » à la fiche de la page ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun et jaune au tableau de la page (« Brun/Gul ») ; le texte dit le nom « Gold » pour la couleur jaune d'or à brunâtre des fruits (« guldgula till brunaktiga färg »)"
+      },
+      "tags": [
+        "yellow",
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Terminés par la queue de scorpion caractéristique (Svenskafrön : « karaktäristiska skorpionsvansen »)"
+      },
+      "tags": [
+        "scorpionTail"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un profil de saveur fruité ; la chaleur est sournoise et monte graduellement, laissant le temps d'apprécier les saveurs avant que la chaleur prenne le dessus (Svenskafrön : « fruktig smakprofil », « smygande och byggs upp gradvis »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {
+    "maturationDays": {
+      "range": [
+        120,
+        150
+      ],
+      "from": "transplant",
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Svenskafrön : « Mognadstid 120-150 dagar » ; base non dite, les catalogues comptent d'ordinaire depuis le repiquage"
+      }
+    }
+  },
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "Jay Weaver (Svenskafrön : « skapad av Jay Weaver i Pennsylvania, USA »)"
+    },
+    "origin": {
+      "fr": "Pennsylvanie, États-Unis : créé par Jay Weaver, que Svenskafrön dit l'un des obtenteurs les plus respectés de la communauté des superhots (Svenskafrön : « en av de mest respekterade förädlarna »)"
+    }
+  },
+  "closing": {
+    "fr": "Svenskafrön la dit idéale pour des sauces extrêmement fortes où l'on veut à la fois force et fruité. Elle classe la culture « Svår » (difficile)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "svenskafron",
+        "role": "producer",
+        "url": "https://xn--svenskafrn-mcb.se/produkt/jays-gold-scorpion/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "svenskafron",
+          "range": [
+            800000,
+            1200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jay's Gold Scorpion chilifrön (Svenskafrön.se)",
+      "url": "https://xn--svenskafrn-mcb.se/produkt/jays-gold-scorpion/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "traits.maturationDays",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

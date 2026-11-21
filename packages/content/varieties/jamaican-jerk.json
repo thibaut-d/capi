@@ -1,0 +1,153 @@
+{
+  "id": "jamaican-jerk",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jamaican Jerk",
+    "en": "Jamaican Jerk"
+  },
+  "subtitle": {
+    "fr": "Un habanero trouvé sur le marché de Brixton à Londres, aux fruits profondément sillonnés qui sentent l'orange, très fort"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un habanero dont les fruits profondément sillonnés, très forts, sentent doucement l'orange, trouvé à l'origine sur le marché de Brixton à Londres, le choix naturel pour la cuisine caribéenne (Sea Spring Seeds : « deeply grooved fruit », « smell sweetly of oranges », « Originally found in London’s Brixton market », « Caribbean dishes »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "environ 105 000 SHU chez Sea Spring Seeds (« approx. 105,000 SHU », « very hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plantes touffues de taille moyenne-haute (« medium tall ») qui demandent un soutien pour ne pas tomber ; assez peu exigeantes, elles peuvent se cultiver en pleine terre, en sacs de culture ou en pots de 7,5 à 10 litres (Sea Spring Seeds : « bushy plants are medium tall », « need support », « quite undemanding »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un jaune-orangé vif (Sea Spring Seeds : « mature from green to a sprightly orange-yellow »)"
+      },
+      "tags": [
+        "orange",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 3,5 cm de diamètre (Sea Spring Seeds : « about 3 to 3.5cm in diameter »)"
+      },
+      "range": [
+        3,
+        3.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits profondément sillonnés (Sea Spring Seeds : « deeply grooved fruit »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits aussi féroces que parfumés, au parfum doux d'orange (Sea Spring Seeds : « As ferocious as they are fragrant », « smell sweetly of oranges »)"
+      },
+      "tags": [
+        "citrus"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Trouvé à l'origine sur le marché de Brixton, à Londres (Sea Spring Seeds : « Originally found in London’s Brixton market ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds avertit que cette plante peut être très difficile à faire germer et que seuls des cultivateurs expérimentés devraient tenter de la cultiver à partir de graines (« can be very difficult to germinate »). Elle la range parmi les habaneros (« Jamaican », « Scotch bonnet », « Very hot ») et donne l'espèce « Capsicum chinense »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/jamaican-jerk-habanero-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 35
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        105000,
+        105000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            105000,
+            105000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jamaican Jerk (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/jamaican-jerk-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

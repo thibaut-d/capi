@@ -1,0 +1,124 @@
+{
+  "id": "iscream-scorpion",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Iscream Scorpion",
+    "en": "Iscream Scorpion"
+  },
+  "subtitle": {
+    "fr": "Un chinense jaune moins fort que ses congénères, de 200 000 à 500 000 SHU, au goût d'agrumes et de fruits"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un fruit jaune délicieux, moins fort que ses congénères, avec un goût super délicieux d'agrumes et de fruits, selon Bjarne's (Bjarne's : « lækker gul frugt knap så stærk som sine artsfæller », « super lækker citrus/frugtagtig smag »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Iscream Scorpion C. chinense"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 500 000 SHU chez Bjarne's (« 200.000 - 500.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Bjarne's classe la plante en « Chilifrø - Stærke » au bloc « Kategorier »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Jaune (Bjarne's : « gul frugt »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût d'agrumes et de fruits, dit « super lækker » par Bjarne's (« citrus/frugtagtig smag »)"
+      },
+      "tags": [
+        "citrus",
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's range cette chili parmi les nombreux nouveaux croisements des dernières années et dit qu'elle « kan ikke forventes at være 100% stabil » ; l'acheteur accepte que les fruits puissent varier. Elle écrit « Iscream Scorpion C. chinense » et classe la plante en « Capsicum chinense »."
+  },
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/iscream-scorpion-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            200000,
+            500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Iscream Scorpion - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/iscream-scorpion-c-chinense",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

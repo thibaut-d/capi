@@ -1,0 +1,167 @@
+{
+  "id": "jb-variegrande",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "JB Variegrande",
+    "en": "JB Variegrande"
+  },
+  "subtitle": {
+    "fr": "Un rocoto à feuilles panachées, sélectionné par John Booth, aux fruits charnus jaune à orange"
+  },
+  "highlights": [
+    {
+      "icon": "eye",
+      "text": {
+        "fr": "La seule variété de rocoto connue de Gorol à feuilles panachées, sélection de J.B. Variegrande par le cultivateur John Booth, de l'espèce Capsicum pubescens (Gorol : « jediná známá odrůda ROCOTO s panašovanými listy », « vyšlechtěný pěstitelem Johnem Boothem (JB) »)"
+      }
+    }
+  ],
+  "aliases": [
+    "J.B. Variegrande",
+    "JB Variegrande - ISO"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU à l'en-tête et au texte de Gorol (« 30.000 - 50.000 », « 30 000 – 50 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol dit que cela correspond à la force des rocotos"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « obvykle 50–70 cm, ale může být i vyšší » (en général, mais peut être plus haute) ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante qui devient assez vite un buisson haut et robuste, aux tiges parfois semi-ligneuses, très bien adaptée aux conditions plus fraîches, vivace, aux fleurs violet-bleu et aux feuilles poilues (Gorol : « vysokého, robustního keře », « polodřevnaté stonky », « víceletá », « chlupaté listy »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé à une couleur finale jaune-orangé pour cette variante (Gorol : « z tmavě zelené barvy », « žlutá - ranžová »)"
+      },
+      "tags": [
+        "yellow",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Charnus, à paroi épaisse, à tendance ronde ou en forme de petite pomme, avec de petites graines noires (Gorol : « masité, silnostěnné », « kulaté / jablíčkovitého tvaru », « černá, drobná semena »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité marqué, aux notes fraîches, avec un piquant fort et chaleureux, idéal pour des sauces et des pâtes épaisses (Gorol : « výraznou ovocnou chutí s čerstvými tóny », « silným a hřejivým pálením »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Sauces épaisses et pâtes (Gorol : « ideální pro přípravu hustých omáček a past »)"
+      },
+      "tags": [
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "John Booth (Gorol : « vyšlechtěný pěstitelem Johnem Boothem (JB) »)"
+    },
+    "origin": {
+      "fr": "Un cultivar sélectionné par John Booth (JB) : une sélection à feuilles panachées de Capsicum pubescens (Rocoto) ; Gorol dit le rocoto connu depuis l'époque des Aztèques (« které je známé už od dob Aztéků ») (Gorol : « vyšlechtěný pěstitelem Johnem Boothem (JB) », « panošaovaými listy »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol note la page en deux variantes, « A » et « B », rendement « standardní » à l'en-tête, couleur « žlutá » ; il dit l'espèce adaptée aux hauteurs du Pérou et de la Bolivie (« z vyšších poloh Peru a Bolívie »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/jb-variegrande-iso",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "JB Variegrande - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/jb-variegrande-iso",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

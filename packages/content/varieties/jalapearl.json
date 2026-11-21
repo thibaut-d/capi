@@ -1,0 +1,116 @@
+{
+  "id": "jalapearl",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jalapearl",
+    "en": "Jalapearl"
+  },
+  "subtitle": {
+    "fr": "Un hybride F1 né dans le champ de DiavoloPiccante en croisant le Jalapeno et le Black Pearl"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride F1 né dans le champ de DiavoloPiccante, en croisant le Jalapeno avec le Black Pearl ; la plante a des caractéristiques proches du Jalapeno, légèrement plus ramifiée, au feuillage plus sombre (DiavoloPiccante : « nato nel nostro campo », « incrociando il peperoncino Jalapeno con il black pearl », « leggermente più ramificata dal fogliame più scuro »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi peperoncino Jalapearl"
+  ],
+  "related": [
+    "jalapeno",
+    "black-pearl"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 SHU chez DiavoloPiccante (« 15.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante dit une piquance qui se fait sentir mais n'est pas extrême"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur aimable, douceâtre (« dolciastro »), avec une piquance qui se fait sentir mais n'est pas extrême (DiavoloPiccante : « sapore amabile, dolciastro dalla piccantezza che si fa sentire ma non estrema »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Né dans le champ de DiavoloPiccante à l'été 2018, du croisement du Jalapeno et du Black Pearl (DiavoloPiccante : « nato nel nostro campo (Estate 2018) »)"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante l'étiquette « Ibrido F1 » ; sa page ne nomme pas l'espèce. Onglet « Dettagli » relu : mêmes informations."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/841-semi-peperoncino-jalapearl.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        15000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            15000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi peperoncino Jalapearl (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/841-semi-peperoncino-jalapearl.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

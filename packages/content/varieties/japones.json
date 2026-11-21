@@ -1,0 +1,102 @@
+{
+  "id": "japones",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Japones",
+    "en": "Japones"
+  },
+  "subtitle": {
+    "fr": "Un piment cultivé dans une grande partie de la Chine, du Vietnam, de l'Inde et du Mexique, souvent utilisé séché"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment cultivé dans de grandes parties de la Chine, du Vietnam, de l'Inde et du Mexique, de force 15 000 à 30 000 SHU selon Bjarne's, dont le fruit est le plus souvent utilisé séché (Bjarne's : « dyrket i store dele af Kina, Vietnam, Indien og Mexico », « oftest brugt tørret », « 15.000 til 30,000 SHU »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Japones - C.annuum"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 à 30 000 SHU chez Bjarne's (« 15.000 til 30,000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le bloc « Kategorier » classe la plante en « Chilifrø - Mellemstærke »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Cultivé en Chine, au Vietnam, en Inde et au Mexique selon Bjarne's (« bliver dyrket i store dele af Kina, Vietnam, Indien og Mexico ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's le dit une variété robuste et très facile à cultiver (« hårdfør sort der er super let at dyrke »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/japones-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        15000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "bjarnes",
+          "range": [
+            15000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Japones - C.annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/japones-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

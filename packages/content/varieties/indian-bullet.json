@@ -1,0 +1,131 @@
+{
+  "id": "indian-bullet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Indian Bullet",
+    "en": "Indian Bullet"
+  },
+  "subtitle": {
+    "fr": "Un piment de type bird's eye aux jolies grappes de gousses, compact et bien venu en pot, d'environ 60 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un piment de type bird's eye qui donne de belles grappes de gousses, sur une plante compacte qui pousse bien en pot (South Devon Chilli Farm : « birds-eye type chilli », « attractive clusters of pods », « compact and grows well in pots »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Indian Bullet Chilli Seeds"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 60 000 SHU chez South Devon Chilli Farm (« Approximately 60,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; South Devon Chilli Farm dit une chaleur « Hot » qui convient aux sautés et aux currys"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte, qui pousse bien en pot (South Devon Chilli Farm : « The plant is compact and grows well in pots »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits verts qui mûrissent à un rouge vif (South Devon Chilli Farm : « green fruits that ripen to a to a vibrant red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Une bonne dose de chaleur pour les sautés et les currys (South Devon Chilli Farm : « good amount of heat for stir fries and curries »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par South Devon Chilli Farm"
+    }
+  },
+  "closing": {
+    "fr": "La page de South Devon Chilli Farm est « Out of Stock » et donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "southdevon",
+        "role": "producer",
+        "url": "https://southdevonchillifarm.co.uk/products/indian-bullet-chilli-seeds",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        60000,
+        60000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "southdevon",
+          "range": [
+            60000,
+            60000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Indian Bullet Chilli Seeds (South Devon Chilli Farm)",
+      "url": "https://southdevonchillifarm.co.uk/products/indian-bullet-chilli-seeds",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

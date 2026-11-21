@@ -1,0 +1,150 @@
+{
+  "id": "jalahot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jalahot F1",
+    "en": "Jalahot F1"
+  },
+  "subtitle": {
+    "fr": "Un hybride F1 créé au Mexique à partir du Jalapeno, de force moyenne-basse, résistant aux écarts de température"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une nouvelle variété hybride, rare en Italie, créée et réalisée en 2015 au Mexique en modifiant la variété Jalapeno ; ses fruits, même plus petits, sont plus charnus et plus piquants que la variété mère (DiavoloPiccante : « creata e realizzata nel 2015 in Messico modificando la varietà Jalapeno », « più carnosi e piccanti della varietà madre »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "15 000 SHU chez DiavoloPiccante (« 15.000 SHU », « Piccantezza medio-bassa »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « raggiunge tranquillamente 1.5 metri di altezza » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge à maturité (DiavoloPiccante : « dal verde al rosso »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 7 à 8 cm de long sur 3 à 4 cm de large (DiavoloPiccante : « lungi 7-8 cm, larghi 3-4 cm »)"
+      },
+      "range": [
+        7,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité qui se rapproche beaucoup du jalapeno, mais avec « una marcia in più » (DiavoloPiccante : « sapore fruttato, che si avvicina molto al jalapeno »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Mexique, en 2015, à partir du Jalapeno (« creata e realizzata nel 2015 in Messico modificando la varietà Jalapeno ») ; DiavoloPiccante dit la cultiver en premier (« coltivata in primis da noi »), obtenteur non nommé"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante la dit bonne pour les sauces et en accompagnement de premiers plats (« primi piatti »), et variété hybride stable (« varietà ibrida stabile »). Elle donne « Piccantezza da 1 a 10 : 6 » à la fiche technique. Onglet « Dettagli » relu : mêmes informations, plus des conseils de semis et de plantation non repris ; la plante est dite de grandes dimensions, aux feuilles larges (« La pianta è di grandi dimensioni »), renforcée génétiquement et résistante aux écarts de température (« sotto i 10 °C »). La page ne nomme pas l'espèce."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/139-semi-jalahot.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        15000,
+        15000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            15000,
+            15000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Jalahot (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/139-semi-jalahot.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

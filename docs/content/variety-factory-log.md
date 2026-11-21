@@ -4724,3 +4724,50 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 114 pages), E2E 121 / 122 au passage complet, seeds 2 / 2 relancé seul
 - Progression : 973 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 50 est complet
+
+## Lot 51 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : indian-bullet, indian-ghost, indien-de-navdanya, indonesian-vareigated-sweet-sunshine, ingrid, invidia, iscream-scorpion, jais-ghost-scorpion, jalahot, jalape-ntilde-o-fooled-you, jalapearl, jamaican-jerk, jamaican-red-mushroom, japanese-lantern, japones, jaune-du-burkina, jays-gold-scorpion, jb-variegrande. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartée (1)** : **jemez-pueblo-chilliseeds** (seule page : Pepperworld, 403 ; aucune fiche « jemez » publiée)
+- **Fusion (1), par `node tmp/merge-duplicates.mjs`** : **jamaican-red-red-mushroom → jamaican-red-mushroom** (les deux brouillons venaient d'une même page Bjarne's « Jamaican Red », que la fiche garde en seconde source avec celle de Fatalii Seeds ; les pages concordent sur la couleur rouge, la forme de champignon ou de béret et le buisson productif, mais Fatalii Seeds dit un C. annuum constamment pris pour un chinense et Bjarne's classe la plante en « Capsicum chinense » : les deux dits, espèce annuum d'après Fatalii Seeds)
+- Doublons vérifiés, aucune autre fusion : jais-ghost-scorpion (DiavoloPiccante : Bhut Jolokia × Trinidad Moruga Scorpion croisés à la main, créateur nommé « Jay », 1 100 000 SHU) et jays-gold-scorpion (Svenskafrön : Jay Weaver, Bhut Jolokia × Trinidad Scorpion, 800 000 – 1 200 000, jaune d'or à brunâtre) : deux fiches, aucune page ne les relie entre elles ni aux jays-* publiés ; jalape-ntilde-o-fooled-you (Victoriana : sans aucun piquant, 0 SHU) : aucune fiche « fooled-you » publiée, distincte du jalapeno ; jalahot (15 000 SHU, créé en 2015 au Mexique « modificando la varietà Jalapeno ») et jalapearl (15 000 SHU, Jalapeno × Black Pearl, DiavoloPiccante) : fiches propres, `related` jalapeno et black-pearl pour jalapearl, que la page nomme ; indian-ghost (Peperhof : Big Black Mama × Moruga Brains) : `related` big-black-mama, nommé, aucune page ne le relie au bhut-jolokia publié ; japones (Bjarne's : 15 000 – 30 000 SHU) : aucune page ne le relie aux japonaises publiées ; jemez : aucune fiche
+- Lignées : aucune. `related` : indian-ghost (big-black-mama), jais-ghost-scorpion (bhut-jolokia, trinidad-moruga-scorpion), jalapearl (jalapeno, black-pearl), jays-gold-scorpion (bhut-jolokia)
+- Séries et gabarits comparés : Svenskafrön (jays-gold-scorpion) : le tableau « Planthöjd 80-100 cm » diffère de celui de bird-aji (80 cm), donc propre à la page ; les paragraphes généraux (Scoville, toppage, Capsicum chinense) sont communs et non repris ; Bjarne's (iscream-scorpion) : le paragraphe sur les croisements récents figure aussi sur jabba-da-hut (lot 27) : gabarit, non repris ; ChiliLovers : aucune page ce lot ; Mille Variétés Anciennes (indien-de-navdanya) : bandeau du Conservatoire et rubriques de culture communs, non repris, la page Wikipedia du dossier (Vandana Shiva) est une personne ; Chilibaron : « Schärfegrad (1–10+++) » dit ; Peperhof : « Groot (+1 meter) » dit comme rubrique de hauteur
+- Onglets et en-têtes lus : DiavoloPiccante « Dettagli » (jais-ghost-scorpion : quatre phrases, un complément sur la brûlure retardée ; jalahot : paragraphes de plante et de culture, résistance aux écarts de température, hauteur ; jalapearl : plante proche du Jalapeno) ; Gorol : en-têtes lus avec les textes (invidia : 1 500 000 – 1 800 000 et « okolo 1,5 milionu » ; jb-variegrande : 30 000 – 50 000 aux deux)
+- Particularités : aucune taille dans les highlights ; aucun port « dressé » posé (jalahot et jalapearl sans bloc habit, la page ne le disant pas) ; « bushy » seulement sur « keř », « keřík » (invidia, jb-variegrande) ou « bushy » (jamaican-jerk) ; Fatalii « Heat 4 / 5 » : dit sans nommer d'unité, aucune force posée (jamaican-red-mushroom) ; « 10/10 sur l'échelle de Scoville » de La Bonne Graine : note de vendeur, aucune force (jaune-du-burkina) ; aucun nom de mois ; jalape-ntilde-o-fooled-you : « 0 SHUs » compté, force 1 ; selectedAt : aucune entrée du référentiel pour ces slugs (docs/content/variety-selected-at.json relu), rien à recopier
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot51/pages ; tmp/lot51/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « palčivým aroma », « délicieux » sorti des guillemets, « runden, bunten Früchte », « tam o' shanter » rattaché à Bjarne's) ; fautes du lot 50 évitées : « impressive heat » non utilisé, « spíše nižší » sans objet, séries comparées (aucune ici), aucun nom de mois
+- Pages d'une autre plante ou illisibles : Pepperworld (jemez-pueblo-chilliseeds : 403) ; Wikipedia « Vandana Shiva » (indien-de-navdanya : autre sujet)
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : jamaican-red-mushroom (Fatalii : annuum ; Bjarne's : chinense) ; jays-gold-scorpion (en-tête 1 000 000, texte 800 000 – 1 200 000, sous-titre « över 1 miljon ») ; iscream-scorpion (Bjarne's : 200 000 – 500 000 SHU mais « Stærke » et paragraphe de gabarit) ; jalahot (créé en 2015 au Mexique)
+- Forces (toutes `basis` vendor, grade D) : indian-bullet 3,5 (60 000), indian-ghost 4,5 (800 000 – 1 000 000), invidia 5 (1 500 000 – 1 800 000), iscream-scorpion 4 (200 000 – 500 000), jais-ghost-scorpion 5 (1 100 000), jalahot 2,5 (15 000), jalape-ntilde-o-fooled-you 1 (0), jalapearl 2,5 (15 000), jamaican-jerk 4 (105 000), japanese-lantern 3 (30 000 – 50 000), japones 2,5 (15 000 – 30 000), jays-gold-scorpion 4,5 (800 000 – 1 200 000), jb-variegrande 3 (30 000 – 50 000). Sans force : indien-de-navdanya, indonesian-vareigated-sweet-sunshine, ingrid (poivron), jamaican-red-mushroom, jaune-du-burkina
+- Fiches pauvres : jais-ghost-scorpion, japones, indien-de-navdanya, jalapearl, indian-ghost
+- Cas non tranchés : **chili.species « other »** pour indien-de-navdanya, ingrid (poivron, `bellPepper` vrai), jais-ghost-scorpion, jalahot, jalapearl, jaune-du-burkina · **jamaican-red-mushroom** — annuum d'après Fatalii contre chinense chez Bjarne's · **jalahot et jalapearl** — F1 d'après les mentions « f1 » et « Ibrido F1 » de DiavoloPiccante, espèce non nommée · **invidia** — « F3 » du titre non expliqué
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : jamaican-red-mushroom (fusion, espèce), jais-ghost-scorpion, jays-gold-scorpion, indien-de-navdanya, jalahot
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 919 sourcées, 1 805 estimées ; 4 936 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 150 pages) verts ; **E2E : 122 / 122** (le test chez-moi prend 31,3 s, sous le délai de 60 s, qui reste à surveiller) ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : aucune commande interdite lancée dans l'outil Bash cette fois (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot51/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot51/merge.mjs et post.mjs ; fusion de dossier par tmp/merge-duplicates.mjs
+- Progression : 991 fiches publiées (973 + 18), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 51 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **5 FAITS NON SOURCÉS et 6 ERREURS sur 18 fiches** (lot 50 : 11 et 0). jaune-du-burkina : la page
+  donne « Nom botanique Capsicum chinense » et « Couleur extérieure Jaune », que le rédacteur disait
+  absents ; espèce et couleur posées. Autres : cause ajoutée (« tellement savoureux que »), « pâtes »
+  pour « primi piatti », « béret » pour « skotsk hat », « buisson » prêté à Fatalii, obtenteur prêté à
+  DiavoloPiccante (jalahot), mot suédois resté (« chilihybride »)
+- **Fusions** : jamaican-red-red-mushroom → jamaican-red-mushroom (rouge, forme de champignon ou de
+  chapeau écossais ; espèce annuum selon Fatalii, chinense selon Bjarne's, dit ; Bjarne's ajouté au
+  marché) ; jais-ghost-scorpion → jays-red-ghost-scorpion, faite par la session principale (Jay,
+  Pennsylvanie, 1 100 000 SHU dans la plage publiée 950 000 – 1 200 000 ; variety-ids portait déjà
+  l'alias « jays-ghost-scorpion ») ; page DiavoloPiccante versée
+- Peperhof : « Zeer Heet » couvre des plages différentes selon les pages (400 000 – 700 000 et
+  800 000 – 1 000 000) : chiffre gardé comme celui du vendeur (indian-ghost)
+- Obtenteurs ajoutés que les pages nomment : Jay Weaver (jays-gold-scorpion), John Booth
+  (jb-variegrande) ; iscream-scorpion instable (« kan ikke forventes at være 100% stabil »)
+- Écartée : jemez-pueblo-chilliseeds (Pepperworld, 403)
+- Deux agents lancés sans tâche par la session principale ; un heredoc vide et deux commandes en fond
+  chez un contrôleur, arrêtés
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 148 pages), E2E 122 / 122
+- Progression : 990 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 51 est complet

@@ -1,0 +1,160 @@
+{
+  "id": "japanese-lantern",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Japanese Lantern",
+    "en": "Japanese Lantern"
+  },
+  "subtitle": {
+    "fr": "Un annuum aux petits fruits ronds qui passent du violet au jaune, à l'orange puis au rouge, comestible et décoratif"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété hors du commun, aux fruits ronds colorés dont les petites gousses changent de couleur en mûrissant, du violet au jaune puis à l'orange jusqu'à un rouge éclatant, un vrai jeu de couleurs sur la plante (Chilibaron : « runden, bunten Früchte », « von Violett über Gelb und Orange bis hin zu einem leuchtenden Rot », « Farbenspiel »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron (« ca. 30’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 6 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        40,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 40–60 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« Zierpflanze », « dekorativ » (Chilibaron)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet au jaune, puis à l'orange et à un rouge éclatant (Chilibaron : « von Violett über Gelb und Orange bis hin zu einem leuchtenden Rot »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "De petites gousses rondes (Chilibaron : « rund, klein »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité, légèrement épicé (Chilibaron : « fruchtig-würzig », « fruchtiges, leicht würziges Aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur de moyenne à franche (Chilibaron : « mittlere bis deutliche Schärfe »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Japon (Chilibaron : « Herkunft: Japan ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit comestible et ornementale (« essbare Chili », « Zierpflanze »), bonne en pot ou comme plante décorative au jardin, idéale pour le séchage et les pickles. Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/japanese-lantern-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Japanese Lantern Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/japanese-lantern-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

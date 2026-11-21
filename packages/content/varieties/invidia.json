@@ -1,0 +1,161 @@
+{
+  "id": "invidia",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Invidia Red F3",
+    "en": "Invidia Red F3"
+  },
+  "subtitle": {
+    "fr": "Un hybride de l'atelier de Diego Drax, aux fruits en tonnelet très bosselés, rouge soutenu, annoncé à 1,5 – 1,8 million de SHU"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Un hybride issu de l'atelier de l'Italien Diego Drax, aux fruits en tonnelet, légèrement allongés, à la surface extrêmement bosselée, du vert à un rouge soutenu (Gorol : « z dílny italského šlechtitel Diega Draxe », « Soudečkovité, mírně podlouhlé s extrémně hrbolatým povrchem », « sytě červené barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU à l'en-tête de Gorol (« 1.500.000 - 1.800.000 »), « okolo 1,5 milionu SHU » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; l'en-tête 1 500 000 – 1 800 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus élevée, de diamètre de couronne semblable, aux feuilles et tiges vertes (Gorol : « Středně vysoký až vyšší keřík », « obdobného průměru koruny », « Listy i stonky jsou zelené »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis d'un rouge soutenu (Gorol : « Zprvu jsou zelené », « sytě červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 à 6 cm de long sur 2 à 3 cm de large (Gorol : « asi 4-6 cm dlouhé a 2-3 cm široké »)"
+      },
+      "range": [
+        4,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En tonnelet, légèrement allongés, à la surface extrêmement bosselée (Gorol : « Soudečkovité, mírně podlouhlé s extrémně hrbolatým povrchem »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût très épicé, avec un arôme brûlant (Gorol : « velmi kořeněnou chuť », « palčivým aroma »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Atelier de l'Italien Diego Drax, hybride (Gorol : « Tato hybridní odrůda pochází z dílny italského šlechtitel Diega Draxe ») ; le « F3 » du titre n'est pas expliqué"
+    }
+  },
+  "closing": {
+    "fr": "Gorol note la page « Pěstování ukončeno » et le rendement « vysoký » à l'en-tête."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/invidia-red",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Invidia Red F3 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/invidia-red",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

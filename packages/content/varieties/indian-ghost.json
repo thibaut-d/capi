@@ -1,0 +1,131 @@
+{
+  "id": "indian-ghost",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Indian Ghost Chocolate",
+    "en": "Indian Ghost Chocolate"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Big Black Mama et de Moruga Brains, brun, annoncé à 800 000 – 1 000 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement entre un Big Black Mama et un Moruga Brains, brun, annoncé « Zeer Heet » à 800 000 – 1 000 000 SHU (Peperhof : « Kruising tussen een Big Black Mama en Moruga Brains », « Bruin », « 800.000 – 1.000.000 »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Indian Ghost"
+  ],
+  "related": [
+    "big-black-mama"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "800 000 – 1 000 000 SHU au tableau de Peperhof (« 800.000 – 1.000.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Peperhof range la plante dans « Zeer heet », une rubrique qui couvre des plages différentes selon ses pages (400 000 – 700 000 sur Ghorpion et Bad Brains) ; même plage 800 000 – 1 000 000 sur la page Bhut Jolokia Chocolate de Peperhof"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      },
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Peperhof : « Groot (+1 meter) », une rubrique de hauteur que Peperhof donne aussi à d'autres pages ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Brun, d'après le tableau de Peperhof (« Bruin »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement d'un Big Black Mama et d'un Moruga Brains (Peperhof) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à une phrase et à un tableau : espèce « Capsicum chinense », couleur « Bruin », rubrique de chaleur « Zeer Heet », 15 graines. Le nom de la page est « Indian Ghost Chocolate » ; aucune page ne la relie au bhut-jolokia publié : elle n'est pas fusionnée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-indian-ghost-chocolate/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        1000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            800000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Indian Ghost Chocolate (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-indian-ghost-chocolate/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

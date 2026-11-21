@@ -1,0 +1,133 @@
+{
+  "id": "jamaican-red-mushroom",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jamaican Red Mushroom",
+    "en": "Jamaican Red Mushroom"
+  },
+  "subtitle": {
+    "fr": "Un piment jamaïcain rouge en forme de champignon aplati, souvent pris pour un Scotch Bonnet, productif et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un piment courge jamaïcain : une gousse large et aplatie en champignon, au large calice évasé, qui mûrit du vert à un rouge profond, portée en quantité sur une plante productive ; Bjarne's la décrit en forme de « tam o' shanter », le chapeau écossais (« skotsk hat ») (Fatalii Seeds : « Jamaican squash pepper », « broad, flattened mushroom of a pod », « ripening green to a deep red » ; Bjarne's : « tam o' shanter »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Jamaican Red"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante productive (Fatalii Seeds : « productive plant ») ; un buisson compact et dense qui porte de grandes quantités de fruits selon Bjarne's (« Kompakt tæt busk »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un rouge profond (Fatalii Seeds : « ripening green to a deep red ») ; rouges et à peau mince (Bjarne's : « røde tyndskindede stærke frugter »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Une gousse large et aplatie, en champignon, au large calice évasé (Fatalii Seeds : « broad, flattened mushroom of a pod with a wide flaring calyx ») ; en forme de tam o' shanter, chapeau écossais (Bjarne's : « skotsk hat »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fruitée et marquée, avec une nette note d'agrumes et une douceur plus ronde que celle d'un bonnet (Fatalii Seeds : « fruity and bold with a clear citrus note », « rounder sweetness than a bonnet has »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un vrai coup de chaleur, sans aller aux extrêmes d'un bonnet (Fatalii Seeds : « a proper kick without going to bonnet extremes ») ; plutôt fort selon Bjarne's (« Ret stærk »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Jamaïque : Fatalii Seeds l'appelle « the Jamaican squash pepper » ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Fatalii Seeds dit que ce piment est constamment pris pour un Scotch Bonnet et étiqueté à tort Capsicum chinense, alors que c'est un C. annuum, qu'on reconnaît au calice et à la feuille (« constantly mistaken for a Scotch Bonnet », « a C. annuum »). Bjarne's, sous « Jamaican Red », le classe pourtant en « Capsicum chinense » : les deux pages se contredisent, et la fiche suit Fatalii Seeds. Paroi mince, graines concentrées en haut (« Thin walls and seeds concentrated at the top »), bon en sauces, salsas, marinades jerk et poudre ; Bjarne's le dit bon frais, séché et en pickles. Fatalii Seeds note « Heat 4 / 5 » sur son échelle, qui n'est pas un chiffre de SHU. La fiche jamaican-red-red-mushroom, qui ne reposait que sur la page Bjarne's, y est fusionnée : les deux pages concordent sur la couleur rouge et la forme de champignon ou de chapeau écossais (« skotsk hat ») ; Fatalii dit une plante productive, Bjarne's un buisson compact et dense. Espèce : annuum selon Fatalii Seeds ; chinense selon Bjarne's."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "fatalii",
+        "role": "producer",
+        "url": "https://fataliiseeds.net/product/jamaican-red-mushroom/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 32
+      },
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/jamaican-red",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Jamaican Red Mushroom (Fatalii Seeds)",
+      "url": "https://fataliiseeds.net/product/jamaican-red-mushroom/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Jamaican Red (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/jamaican-red",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "closing",
+        "market"
+      ]
+    }
+  ]
+}

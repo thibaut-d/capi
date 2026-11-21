@@ -16,7 +16,8 @@
     }
   ],
   "aliases": [
-    "Jays Red Ghost Scorpion"
+    "Jays Red Ghost Scorpion",
+    "Jais Ghost Scorpion"
   ],
   "related": [],
   "scores": {
@@ -26,7 +27,7 @@
         "fr": "Extrême"
       },
       "why": {
-        "fr": "950 000 – 1 200 000 SHU annoncés par les vendeurs de la forme rouge"
+        "fr": "950 000 – 1 200 000 SHU annoncés par les vendeurs de la forme rouge, dont 1 100 000 SHU chez DiavoloPiccante (« 1.100.000 SHU »)"
       },
       "grade": "D",
       "caveat": {
@@ -85,6 +86,12 @@
         "role": "producer",
         "url": "https://peperhof.be/product/zaden-jays-orange-ghost-scorpion/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/234-semi-jais-ghost-scorpion-red.html",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -110,6 +117,13 @@
           "range": [
             1000000,
             1200000
+          ]
+        },
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1100000,
+            1100000
           ]
         }
       ]
@@ -179,6 +193,9 @@
     "breeder": {
       "fr": "Jay Weaver"
     }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante l'écrit « Jais » ; réunie sur le créateur, l'origine et la force. Sa page dit la brûlure non perçue à l'instant mais « dopo qualche secondo » (après quelques secondes), et la piquance décidément élevée vu les parents (Bhut Jolokia et Trinidad Moruga Scorpion croisés à la main)."
   },
   "forms": [
     {
@@ -265,6 +282,17 @@
       "url": "https://peperhof.be/product/zaden-jays-orange-ghost-scorpion/",
       "supports": [
         "market.suppliers"
+      ]
+    },
+    {
+      "title": "Semi Jais Ghost Scorpion Red (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/234-semi-jais-ghost-scorpion-red.html",
+      "supports": [
+        "market.suppliers",
+        "chili.scovilleShu",
+        "scores.heat",
+        "aliases",
+        "closing"
       ]
     },
     {

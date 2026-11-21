@@ -1,0 +1,125 @@
+{
+  "id": "jalape-ntilde-o-fooled-you",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Jalapeño Fooled You",
+    "en": "Jalapeño Fooled You"
+  },
+  "subtitle": {
+    "fr": "Un jalapeño sans aucun piquant, aux longs fruits verts à paroi épaisse, au goût de jalapeño"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un jalapeño sans aucun piquant, dont les fruits verts, longs et à paroi épaisse, ont toute la saveur traditionnelle d'un jalapeño, pour des plats pleins de saveur sans épice (Victoriana Nursery : « A Jalapeño Chilli with absolutely no heat », « Long, thick-walled, green fruits », « flavoursome but spice-less dishes »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1,
+      "label": {
+        "fr": "Doux"
+      },
+      "why": {
+        "fr": "0 SHU chez Victoriana Nursery (« 0 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Victoriana Nursery dit « absolutely no heat »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des fruits verts (Victoriana Nursery : « green fruits »)"
+      },
+      "tags": [
+        "green"
+      ],
+      "sequence": []
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et à paroi épaisse (Victoriana Nursery : « Long, thick-walled, green fruits »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Toute la saveur traditionnelle magnifique d'un jalapeño (Victoriana Nursery : « all the traditional gorgeous flavour of a Jalapeño »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Victoriana Nursery"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery l'écrit « Capsicum annuum 'Jalapeño Fooled You' » et « Sweet Chilli Pepper ». Aucune fiche « fooled-you » n'est publiée."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo-Fooled-You/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        0,
+        0
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Jalapeño Fooled You (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Jalapeo-Fooled-You/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
