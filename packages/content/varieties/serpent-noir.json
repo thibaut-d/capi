@@ -1,0 +1,176 @@
+{
+  "id": "serpent-noir",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Serpent Noir",
+    "en": "Serpent Noir"
+  },
+  "subtitle": {
+    "fr": "Une variété très décorative aux fruits légèrement tordus ou courbes qui passent du violet-noir profond au rouge, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "color",
+      "text": {
+        "fr": "Une variété que Chilibaron dit exceptionnellement décorative, aux fruits qui passent d'un violet-noir profond à un rouge soutenu en passant par un rouge-violet, et qui poussent légèrement tordus ou courbes, d'où son nom (Chilibaron : « außergewöhnlich dekorative », « von tiefem Violett-Schwarz über Rotviolett bis zu kräftigem Rot », « leicht gedreht oder gebogen wachsen », « daher der Name »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Serpent Noire"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "20 000 – 30 000 SHU chez Chilibaron (« ca. 20’000–30’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 6 » sans dire l'échelle, et « mittelscharf »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes qui restent compactes et portent de nombreux fruits, de croissance élégante (Chilibaron : « Die Pflanzen bleiben kompakt und tragen zahlreiche Früchte », « elegantem Wuchs »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Décoratif (Chilibaron : « als essbare Zierpflanze »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet-noir profond au rouge-violet, puis à un rouge soutenu (Chilibaron : « von tiefem Violett-Schwarz über Rotviolett bis zu kräftigem Rot »)"
+      },
+      "tags": [
+        "black",
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "black",
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs et étroits, légèrement tordus ou courbes (Chilibaron : « lang, schmal, leicht gedreht », « leicht gedreht oder gebogen »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme fruité et épicé, avec une chaleur moyenne agréablement chaude, et une légère note amère (Chilibaron : « fruchtig-würziges Aroma mit einer mittleren, angenehm warmen Schärfe », « mit milder Bitternote »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal à sécher, mariner ou mettre en conserve, ou frais pour les salsas et la poudre de piment ; plante ornementale comestible (« Ideal zum Trocknen, Einlegen oder frisch für Salsas und Chilipulver », « essbare Zierpflanze »)"
+      },
+      "tags": [
+        "drying",
+        "pickles",
+        "fresh",
+        "powder",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Inconnue (Chilibaron : « Herkunft: unbekannt (Zier- und Genusssorte) ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Chilibaron : les fruits poussent légèrement tordus ou courbes, « daher der Name » « Serpent Noir »"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) », et la dit adaptée au jardin, au balcon ou comme plante ornementale comestible (« Perfekt für Garten, Balkon »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/serpent-noire-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        20000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            20000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Serpent Noir Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/serpent-noire-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

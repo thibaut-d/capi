@@ -1,0 +1,105 @@
+{
+  "id": "sepia-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sepia Reaper",
+    "en": "Sepia Reaper"
+  },
+  "subtitle": {
+    "fr": "Un croisement de Sepia Serpent et de Carolina Reaper créé par ChiliRiot, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une variété créée par ChiliRiot en croisant le Sepia Serpent et le Carolina Reaper, à la piquance explosive selon DiavoloPiccante (« Creato da ChiliRiot, ottenuto incrociando il Sepia Serpent e Carolina reaper », « piccantezze esplosiva »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "sepia-serpent",
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 SHU chez DiavoloPiccante (« 1.500.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante écrit « piccantezze esplosiva »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "breeder": {
+      "fr": "ChiliRiot (DiavoloPiccante : « Creato da ChiliRiot »)"
+    },
+    "origin": {
+      "fr": "Croisement de Sepia Serpent et de Carolina Reaper, créé par ChiliRiot (DiavoloPiccante : « ottenuto incrociando il Sepia Serpent e Carolina reaper ») ; lieu non dit"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante étiquette la page « [1.500.000 SHU] [C.Chinense] » et la décrit en une phrase ; il écrit « C reato » (avec une espace) pour « Creato »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/259-sepia-reaper.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1500000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            1500000,
+            1500000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Sepia Reaper (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/259-sepia-reaper.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

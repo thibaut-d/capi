@@ -1,0 +1,106 @@
+{
+  "id": "schottianum",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Capsicum schottianum",
+    "en": "Capsicum schottianum"
+  },
+  "subtitle": {
+    "fr": "Une espèce sauvage de Capsicum du Brésil, que Gorol ne vend pas faute de certitude sur la pureté botanique de ses plants"
+  },
+  "highlights": [
+    {
+      "icon": "species",
+      "text": {
+        "fr": "Une espèce botanique de la branche Atlantic Forest Clade, dont Gorol a cultivé les plants plusieurs années et trouvé des signes de populations hybrides, d'où la décision de ne pas vendre ses graines tant que sa pureté n'est pas sûre (Gorol : « DRUH: Capsicum schottianum », « Atlantic Forest Clade », « vykazují známky hybridních populací », « NEDOSTUPNÉ DO ODVOLÁNÍ »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Gorol ne décrit pas la plante en texte, la fourchette est celle de son en-tête"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {},
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Espèce originaire du sud-est du Brésil, qui y pousse en climat tropical humide (Wikipédia : « native to southeastern Brazil », « wet tropical climate »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Gorol ne décrit pas la plante. Elle porte l'en-tête « DRUH: Capsicum schottianum », « SHU: 10.000 - 30.000 », « BARVA: žlutá », « VÝNOS: standardní » et la mention « NASKLADNÍME: NEDOSTUPNÉ DO ODVOLÁNÍ » (non disponible jusqu'à nouvel ordre). Gorol explique que la graine de cette espèce ne sera vendue que lorsqu'il sera sûr qu'elle est botaniquement pure (« botanicky \"čistý\" druh »), que la taxonomie de la branche Atlantic Forest Clade est très difficile et variable, que la graine mondiale vient de revendeurs locaux et non de botanistes, et que ses propres plants, cultivés plusieurs années, montrent des signes de populations hybrides. Wikipédia décrit l'espèce comme un arbuste dressé de 1 à 2,5 m ou un petit arbre de 3 à 5 m, très ramifié, aux branches dichotomes en zigzag (« An erect shrub 1–2.5 m tall », « a small tree 3–5 m tall »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/c-schottianum-02-green-flower",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Capsicum schottianum (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/c-schottianum-02-green-flower",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "closing",
+        "chili",
+        "market"
+      ]
+    },
+    {
+      "title": "Capsicum schottianum (Wikipédia)",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_schottianum",
+      "supports": [
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

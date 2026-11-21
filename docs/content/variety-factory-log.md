@@ -5511,3 +5511,52 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 678 pages), E2E 122 / 122
 - Progression : 1 252 fiches publiées (19 de plus)
 - Arrêt : non ; le lot 66 est complet
+
+## Lot 67 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18, pour 20 slugs) : salvatore-jones, san-miguel-de-tucuman, sangria, santa-domingo-pueblo, santaka, sativa-rosso, schottianum, schottianum-red-flower, scotch-brains, scotch-tfm, semorah, sepia-reaper, serpent-noir, sex-bomb, shakira, shata-baladi, sheepnose, sigaretta-di-bergamo. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out`
+- **Écartées (2)** : **saraga-giant-chocolate** (Red Dragon : titre, catégorie « Sweet Pepper Seeds » et formulaire d'avis, aucune description) et **shuhorn-longhorn** (CoqHot, seule page : « Database Error », trois tentatives par curl à quelques secondes d'intervalle, page de 2 482 octets sans fiche) ; aucune fiche vide
+- Fusion : aucune
+- Doublons et liens examinés : schottianum / schottianum-red-flower : deux pages Gorol à l'en-tête et à l'avis identiques à ceux de recurvatum (lot 64), titre « Capsicum schottianum Red Flower » : fiches séparées, related schottianum ; scotch-brains (Gorol, « 7 Pot Brainstrain et Scotch Bonnet », déjà stable) contre les fiches publiées scotch-brain (Chilibaron, ChiliLovers) et scotch-brains-xcp : même croisement que scotch-brain, nom écrit avec un « s » ; la page de Gorol n'écrit pas « Scotch Brain » : fiches séparées, à trancher à la relecture ; scotch-brains et scotch-tfm : related scotch-bonnet (nom écrit par les deux pages) ; sheepnose : pas de fiche publiée du même nom (page Slow Food de l'Arche du goût citée par la source en 404, non versée) ; santaka contre hontaka publiée (aussi Chilibaron) : aucun lien par une page, la page Wikipédia « Santaka pepper » est en 404 ; sepia-reaper contre sepia-serpent publiée : la page nomme le Sepia Serpent comme parent : related sepia-serpent et carolina-reaper ; serpent-noir contre sepia-serpent et purple-serpent publiées : aucun lien par une page ; sigaretta-di-bergamo : la fiche voisine sigaretta-dolce est dans le lot suivant ; semorah : la page cite Çarliston biber et d'autres piments turcs vendus par Sea Spring Seeds, sans lien de parenté : aucun related
+- Lignées : aucune. `related` : schottianum-red-flower (schottianum), scotch-brains et scotch-tfm (scotch-bonnet), sepia-reaper (sepia-serpent, carolina-reaper)
+- Séries et gabarits comparés : Chilibaron — santa-domingo-pueblo, santaka, scotch-tfm, serpent-noir, shata-baladi : « Schärfegrad (1–10+++) » sans échelle ; sheepnose « Schärfegrad: 0 (süß) » et sigaretta-di-bergamo « Schärfegrad: 1 » sans échelle : aucun SHU ; Fatalii Seeds — sangria : page en finnois à 0,00 €, « Heat 1 / 5 » sans unité ; Gorol — en-tête et texte comptés (scotch-brains 200 000 – 300 000 contre 600 000 – 800 000, plage 200 000 – 800 000 dite au caveat), `vendorRanges` recopie l'en-tête ; Bjarne's — shakira, sativa-rosso
+- Onglets et en-têtes lus : Wikipédia « Capsicum schottianum » (espèce) versée à schottianum, comme la page « Capsicum recurvatum » au lot 64 ; Wikipédia « Capsicum pubescens » du dossier san-miguel-de-tucuman : l'espèce, non versée
+- Particularités : aucune force ni taille dans subtitle et highlights ; `nameOrigin` posé quand la page explique le nom (san-miguel-de-tucuman, serpent-noir, shata-baladi, sheepnose, sigaretta-di-bergamo) ; réserves de la source gardées (« dle dostupných informací », « skulle kunne ») ; « mild » rendu par doux, « mellow » absent, « sød » par sucré ; planchers et plafonds (« Groot (+1 meter) » absent de ce lot) ; le « Giallo » ne se rencontre pas ; plant.decorative 4 posé pour serpent-noir (« als essbare Zierpflanze ») et sangria (« koristeellisiin tarkoituksiin ») ; sheepnose : « samenfeste » dit tel quel, stabilité unknown
+- Précocité : aucune page de ce lot ne donne de jours ; référentiel non touché
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot67/pages ; tmp/lot67/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (deux citations corrigées : orthographe de la page recopiée) ; fautes du lot 66 évitées : rubriques sous leur nom exact, chiffres relus avant d'écrire « pas de chiffre », une page en finnois lue avec ses mots
+- Pages d'une autre plante ou illisibles : CoqHot (shuhorn-longhorn, base de données), Slow Food (page de sheepnose en « Page not found »), Wikipédia « Santaka pepper » (404)
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : scotch-brains (en-tête 200 000 – 300 000 contre texte 600 000 – 800 000) ; serpent-noir (« mittelscharf » contre « Schärfegrad (1–10+++): 6 » sans échelle ; « mit milder Bitternote ») ; salvatore-jones (titre « yellow » sans couleur de fruit au texte)
+- Forces (toutes `basis` vendor, grade D) : salvatore-jones 4,5 (900 000), san-miguel-de-tucuman 4 (100 000 – 200 000), santa-domingo-pueblo 2,5 (10 000 – 20 000), santaka 3 (40 000 – 50 000), schottianum 2,5 (10 000 – 30 000), schottianum-red-flower 2,5 (10 000 – 30 000), scotch-brains 4 (200 000 – 800 000), scotch-tfm 4 (200 000 – 300 000), sepia-reaper 5 (1 500 000), serpent-noir 2,5 (20 000 – 30 000), sex-bomb 3 (30 000), shakira 2 (5 000 – 30 000), shata-baladi 2,5 (25 000 – 40 000). Sans force : sangria, sativa-rosso, semorah, sheepnose, sigaretta-di-bergamo
+- Cas non tranchés : **scotch-brains** — même croisement que la fiche publiée scotch-brain, page sans le nom publié · **shuhorn-longhorn** — écartée faute de page lisible · **saraga-giant-chocolate** — écartée faute de description · **sativa-rosso** — « Peberfrugt » en titre, espèce non nommée
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : scotch-brains, sangria, sheepnose, shata-baladi
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 1 086 sourcées, 2 013 estimées ; 6 328 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 714 pages) verts ; **E2E : 122 / 122** ; port 4321 libre avant le lancement, rien n'écoute après ; aucun processus ni serveur de ce lot laissé ouvert
+- Outils : **un écart** — une commande Bash `cat > /dev/null 2>&1 <<< ""` (inerte, sans effet sur les fichiers) lancée par erreur ; aucune autre commande interdite ; aucun processus en fond ; aucune commande git modifiant des fichiers (pas de fusion) ; fichiers modifiés hors fiches nouvelles : aucun (le maturationDays de romanian-tomato demandé était déjà posé) ; .dev/, TODO.md et sources/guide/31-a-propos-de-ce-guide/ non touchés
+- Progression : 1 270 fiches publiées (décompte du dossier packages/content/varieties)
+- Arrêt : non ; décision après contrôle
+
+### Contrôle du lot 67 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **5 FAITS NON SOURCÉS et 4 ERREURS sur 18 fiches et une fiche publiée** (lot 66 : 4 et 2). Bloc
+  « Dettagli » de DiavoloPiccante encore sauté : salvatore-jones (couleur vert → jaune, taille, goût, usage)
+  et sex-bomb (taille, couleur, goût, usage ; closing qui disait la page « en une phrase ») ; « Gorol ne
+  donne pas de chiffre dans le texte » alors qu'il dit « okolo 80-120 tisíc SHU » (san-miguel-de-tucuman :
+  plage 80 000 – 200 000, note 3,5) ; « 4 × 16 cm » lu comme une plage de longueur (semorah) ; « variante »
+  et « arrêt de la vente » repris des recurvatum du lot 64 (les deux schottianum) ; « répandue » pour
+  « beliebt » ; « saumure » pour « Einlegen » ; tag « cooked » non dit
+- **Fusion** : scotch-brains → scotch-brain (fiche publiée). Mêmes parents (7 Pot Brainstrain × Scotch Bonnet),
+  nom à un « s » près (Peperhof et Gorol écrivent aussi « Scotch Brains »), couleur, forme et force
+  compatibles ; aucun obtenteur nommé chez Gorol. Fournisseur gorol, plage du vendeur 200 000 – 300 000,
+  plage globale élargie à 200 000, note 4 inchangée ; écarts de hauteur et de stabilité dits au closing
+- related que les pages font : scotch-bonnet (scotch-tfm), sepia-serpent et carolina-reaper (sepia-reaper),
+  schottianum (schottianum-red-flower) ; santaka séparée de hontaka ; serpent-noir sans lien
+- plant.decorative à 4 pour sangria et serpent-noir ; nameOrigin pour san-miguel-de-tucuman, shata-baladi,
+  serpent-noir, sheepnose, sigaretta-di-bergamo
+- Écartées : saraga-giant-chocolate (page Red Dragon sans description) et shuhorn-longhorn (page CoqHot en
+  « Database Error »)
+- Rédacteur : un `cat > /dev/null <<< ""` inerte, déclaré
+- chez-moi « Lyon » : 44 s
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 712 pages), E2E 122 / 122
+- Progression : 1 269 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 67 est complet

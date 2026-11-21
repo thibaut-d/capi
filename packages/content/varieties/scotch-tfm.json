@@ -1,0 +1,181 @@
+{
+  "id": "scotch-tfm",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Scotch Bonnet TFM",
+    "en": "Scotch Bonnet TFM"
+  },
+  "subtitle": {
+    "fr": "Une sélection de Scotch Bonnet faite en Angleterre au True Food Market, aux fruits arrondis et plissés qui mûrissent du vert clair à un orange soutenu, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une sélection de Scotch Bonnet faite en Angleterre au True Food Market (TFM), que Chilibaron dit tenue parmi les amateurs pour l'une des variantes les plus authentiques du Scotch Bonnet caribéen, aux fruits arrondis et plissés qui mûrissent du vert clair à un orange soutenu (Chilibaron : « vom True Food Market (TFM) in England selektiert », « authentischsten Varianten der karibischen Scotch Bonnet », « von hellgrün nach kräftig orange abreifen »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Scotch TFM"
+  ],
+  "related": [
+    "scotch-bonnet"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "200 000 – 300 000 SHU chez Chilibaron (« ca. 200’000–300’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 9 » sans dire l'échelle"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes qui portent de nombreux fruits (Chilibaron : « wachsen buschig und tragen zahlreiche »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair à un orange soutenu (Chilibaron : « von hellgrün nach kräftig orange abreifen »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 à 5 cm (Chilibaron : « 4–5 cm »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; la page ne dit pas que c'est la longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits arrondis, légèrement plissés (Chilibaron : « rundlich bis leicht gefaltet »)"
+      },
+      "tags": [
+        "round",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme plein, tropical et sucré, très aromatique, intensément fruité, avec une chaleur forte mais qui reste agréable (Chilibaron : « vollmundigen, tropisch-süßen Aroma », « tropisch-fruchtig, süßlich, sehr aromatisch », « kräftig, aber angenehm bleibt »)"
+      },
+      "tags": [
+        "tropical",
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour les sauces caribéennes, les marinades, les chutneys et les grillades, comme le « jerk chicken » (« ideal für karibische Saucen, Marinaden, Chutneys und Grillgerichte »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Sélection faite en Angleterre au True Food Market (Chilibaron : « Herkunft: Selektion aus England (True Food Market) ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit la variété l'une des meilleures et des plus aromatiques sélections de Scotch Bonnet (« eine der besten und aromatischsten Scotch-Bonnet-Selektionen ») : un jugement du vendeur. Il range la plante « Capsicum chinense » et « orange » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/scotch-tfm-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        200000,
+        300000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            200000,
+            300000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Scotch TFM Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/scotch-tfm-chilisamen/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

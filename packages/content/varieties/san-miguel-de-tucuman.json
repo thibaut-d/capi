@@ -1,0 +1,168 @@
+{
+  "id": "san-miguel-de-tucuman",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "San Miguel de Tucuman",
+    "en": "San Miguel de Tucuman"
+  },
+  "subtitle": {
+    "fr": "Un rocoto de la capitale de la province argentine de Tucumán, aux fruits lisses en cône allongé qui ressemblent à des poivrons ordinaires, selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Un rocoto (Capsicum pubescens) dont Gorol dit la forme la plus étrange de tous ceux qu'il a cultivés : ses fruits lisses, allongés et rétrécis en cône vers la pointe ressemblent à de vrais poivrons doux ordinaires (Gorol : « DRUH: Capsicum pubescens », « nejpodivnější tvar », « hladké, podlouhlé a směrem ke špičce se kuželovitě zužují », « skutečně naprosto běžné sladké papriky »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "100 000 – 200 000 SHU à l'en-tête de Gorol (« 100.000 - 200.000 »), 80 000 – 120 000 selon son texte (« okolo 80-120 tisíc SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "Gorol estime lui-même le chiffre (« Odhadujeme ») ; chiffre d'un seul vendeur, jamais mesuré ; la plage réunit l'en-tête et le texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus élevée, à couronne d'environ 1 m, dimensions très compactes pour un rocoto selon Gorol, qui porte un nombre énorme de fruits, d'où des rendements très élevés (Gorol : « Středně vysoký až vyšší keřík », « průměru koruny okolo 1 m », « velmi kompaktní rozměry », « obrovské množství plodů »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis rouges (Gorol : « Zprvu jsou zelené, poté zrají do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 à 9 cm de long pour 2 à 3 cm de diamètre (Gorol : « Jejich délka se pohybuje kolem 6-9 cm průměr okolo 2-3 cm »)"
+      },
+      "range": [
+        6,
+        9
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Lisses, allongés, rétrécis en cône vers la pointe ; Gorol rappelle que les rocotos ont en général des fruits plutôt massifs et arrondis, et que les cultivars allongés sont plutôt étroits et très tordus (Gorol : « hladké, podlouhlé a směrem ke špičce se kuželovitě zužují », « mohutnými zaoblenými plody »)"
+      },
+      "tags": [
+        "elongated",
+        "cone"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité dense, très particulier, difficile à décrire, avec un arôme épicé et exotique (Gorol : « velmi osobitou hutnou ovocnou chuť, která se jen těžko popisuje slovy doprovázenou kořeněným exotickým aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Capitale de la province argentine de Tucumán (Gorol : « z hlavního města argentinské provincie Tucumán ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Gorol : le cultivar porte le nom de la capitale de la province argentine de Tucumán, d'où il vient (« podle kterého nese svůj název »)"
+    }
+  },
+  "closing": {
+    "fr": "Les cultivars de C. pubescens ont les graines noires (« černě zbarvená semena »). Rubriques : « BARVA: červená », « VÝNOS: extrémní »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/san-miguel-de-tucuman",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "pubescens",
+    "scovilleShu": {
+      "range": [
+        80000,
+        200000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            100000,
+            200000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "San Miguel de Tucuman (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/san-miguel-de-tucuman",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market",
+        "taste"
+      ]
+    }
+  ]
+}

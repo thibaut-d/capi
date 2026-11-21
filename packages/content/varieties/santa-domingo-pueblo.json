@@ -1,0 +1,169 @@
+{
+  "id": "santa-domingo-pueblo",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Santa Domingo Pueblo",
+    "en": "Santa Domingo Pueblo"
+  },
+  "subtitle": {
+    "fr": "Une variété traditionnelle du Nouveau-Mexique, cultivée à l'origine par les Pueblo, aux fruits rouges allongés au goût fruité et épicé, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Une variété traditionnelle de Capsicum annuum du Nouveau-Mexique, cultivée à l'origine par les Pueblo, aux fruits allongés qui mûrissent du vert au rouge vif, au goût aromatique, fruité et épicé (Chilibaron : « traditionelle Capsicum annuum -Sorte aus New Mexico », « von den Pueblo-Ureinwohnern kultiviert », « von grün nach leuchtend rot abreifen », « fruchtig-würziges Aroma »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 20 000 SHU chez Chilibaron (« ca. 10’000–20’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 5 » sans dire l'échelle, et « mittelscharf »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 70–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron : « von grün nach leuchtend rot abreifen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 8 à 10 cm de long (Chilibaron : « ca. 8–10 cm lang »)"
+      },
+      "range": [
+        8,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés et légèrement courbes (Chilibaron : « länglich, leicht gebogen »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un arôme fruité et épicé, avec une chaleur moyenne agréable (Chilibaron : « fruchtig-würziges Aroma und eine angenehme, mittlere Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour les salsas, les ragoûts, ou à sécher et moudre en fine poudre de piment (« Salsas, Eintöpfen oder zum Trocknen und Mahlen zu feinem Chili-Pulver »)"
+      },
+      "tags": [
+        "sauce",
+        "cooked",
+        "drying",
+        "powder"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique, États-Unis (Santa Domingo Pueblo) (Chilibaron : « Herkunft: New Mexico, USA (Santa Domingo Pueblo) ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit la variété robuste et productive, cultivée depuis des générations dans la région (« robuste und ertragreiche Sorte », « seit Generationen in der Region angebaut »). Il range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/santa-domingo-pueblo-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        20000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            10000,
+            20000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Santa Domingo Pueblo Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/santa-domingo-pueblo-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

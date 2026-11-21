@@ -18,7 +18,9 @@
       }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "Scotch Brains"
+  ],
   "related": [],
   "scores": {
     "heat": {
@@ -27,11 +29,11 @@
         "fr": "Brûlant"
       },
       "why": {
-        "fr": "300 000 – 1 000 000 SHU annoncés (CoqHot, ChiliLovers.nu, Peperhof, Chilibaron)"
+        "fr": "200 000 – 1 000 000 SHU annoncés (CoqHot, ChiliLovers.nu, Peperhof, Chilibaron, Gorol) ; Gorol donne 200 000 – 300 000 à l'en-tête (« 200.000 - 300.000 ») et écrit « okolo 600-800 tisíc SHU » dans son texte"
       },
       "grade": "D",
       "caveat": {
-        "fr": "chiffres de vendeurs, jamais mesurés, lus sur des pages de formes différentes (ChiliLovers.nu : 800 000 – 1 000 000 pour la forme Red, 700 000 – 900 000 pour la forme Yellow ; Peperhof : forme Orange) ; The Hippy Seed Company annonçait 300 000 – 800 000 (page lue le 2026-09-22, introuvable le 2026-11-19) ; Red Dragon Seeds ne donne pas de chiffre"
+        "fr": "chiffres de vendeurs, jamais mesurés, lus sur des pages de formes différentes (ChiliLovers.nu : 800 000 – 1 000 000 pour la forme Red, 700 000 – 900 000 pour la forme Yellow ; Peperhof : forme Orange) ; The Hippy Seed Company annonçait 300 000 – 800 000 (page lue le 2026-09-22, introuvable le 2026-11-19) ; Red Dragon Seeds ne donne pas de chiffre ; l'en-tête et le texte de Gorol ne concordent pas"
       },
       "estimated": false
     }
@@ -273,6 +275,12 @@
         "role": "producer",
         "url": "https://chilibaron.ch/produkt/yellow-scotch-brain-chilisamen/",
         "seen": "2026-09-22"
+      },
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/scotch-brains",
+        "seen": "2026-11-21"
       }
     ],
     "tier": "common"
@@ -281,7 +289,7 @@
     "species": "chinense",
     "scovilleShu": {
       "range": [
-        300000,
+        200000,
         1000000
       ],
       "basis": "vendor",
@@ -312,6 +320,13 @@
           "range": [
             800000,
             1000000
+          ]
+        },
+        {
+          "supplierId": "gorol",
+          "range": [
+            200000,
+            300000
           ]
         }
       ]
@@ -399,6 +414,20 @@
         "scores.heat",
         "market.suppliers"
       ]
+    },
+    {
+      "title": "Scotch Brains (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/scotch-brains",
+      "supports": [
+        "scores.heat",
+        "plant.heightCm",
+        "chili.scovilleShu",
+        "closing",
+        "market.suppliers"
+      ]
     }
-  ]
+  ],
+  "closing": {
+    "fr": "Hauteur : environ 1,5 m selon Gorol, 80 à 120 cm selon les autres pages ; Gorol la dit désormais stable (« V tuto chvíli se jedná již o stabilní odrůdu »), alors que The Hippy Seed Company la disait pas entièrement stable ; Gorol ne nomme pas l'obtenteur."
+  }
 }

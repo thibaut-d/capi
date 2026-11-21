@@ -1,0 +1,177 @@
+{
+  "id": "shata-baladi",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Shata Baladi",
+    "en": "Shata Baladi"
+  },
+  "subtitle": {
+    "fr": "Un piment traditionnel du Proche-Orient, cultivé depuis des générations en Égypte et en Jordanie, aux fruits rouges en forme de poire, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Un piment traditionnel du Proche-Orient, cultivé depuis des générations en Égypte et en Jordanie, aux fruits en forme de poire d'un rouge vif (Chilibaron : « traditionelle Chili aus dem Nahen Osten », « in Ländern wie Ägypten und Jordanien seit Generationen angebaut », « charakteristisch birnenförmigen, leuchtend roten Früchte »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 – 40 000 SHU chez Chilibaron (« ca. 25’000–40’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 7 » sans dire l'échelle"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 50–70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes et compactes, très productives et robustes (Chilibaron : « wachsen buschig und kompakt, sind sehr ertragreich und robust »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert profond au rouge intense (Chilibaron : « von tiefem Grün zu intensivem Rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 5 cm de long (Chilibaron : « ca. 3–5 cm lang »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "En forme de poire, lisses, à paroi épaisse et juteux (Chilibaron : « birnenförmig, glatt », « dickwandig, saftig »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un équilibre entre fruité et forte chaleur ; fruité, fort, légèrement sucré (Chilibaron : « ausgewogenes Verhältnis zwischen Fruchtigkeit und kräftiger Schärfe », « fruchtig, kräftig, leicht süßlich »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : idéal pour la mise en saumure, le séchage, les plats orientaux et méditerranéens frais, ou en décoration de table (« ideal zum Einlegen, Trocknen oder als frische Zutat in orientalischen und mediterranen Gerichten », « Tischdeko »)"
+      },
+      "tags": [
+        "pickles",
+        "drying",
+        "fresh",
+        "ornamental"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Proche-Orient, notamment l'Égypte et la Jordanie (Chilibaron : « Herkunft: Naher Osten ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "Chilibaron : le nom signifie à peu près piquant du pays (« einheimische Schärfe »)"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/shata-baladi-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            25000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Shata Baladi Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/shata-baladi-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

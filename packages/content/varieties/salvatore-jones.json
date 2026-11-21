@@ -1,0 +1,146 @@
+{
+  "id": "salvatore-jones",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Salvatore Jones",
+    "en": "Salvatore Jones"
+  },
+  "subtitle": {
+    "fr": "Une variété italienne découverte par hasard parmi des Trinidad Muruga Scorpion, aux fruits aromatiques, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété italienne découverte par hasard parmi quelques variétés de Trinidad Muruga Scorpion, dont DiavoloPiccante dit les fruits aromatiques et la plante très productive (DiavoloPiccante : « Varietà Italiana scoperta casualmente tra alcune varietà di Trinidad Muruga Scorpion », « frutti molto piccanti e aromatici », « Pianta molto produttiva »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "900 000 SHU chez DiavoloPiccante (« 900.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante dit les fruits très piquants (« molto piccanti »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, puis jaunes à pleine maturité (DiavoloPiccante : « inizialmente è verde, passa al giallo quando è arrivato a completa maturazione »)"
+      },
+      "tags": [
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 6 cm de long pour 2,5 cm de diamètre (DiavoloPiccante : « lungo circa 6 centimetri per 2.5 di diametro »)"
+      },
+      "range": [
+        6,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « lungo circa 6 centimetri per 2.5 di diametro » ; chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Des fruits aromatiques (DiavoloPiccante : « aromatici »)"
+      },
+      "tags": []
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un fruit dur au toucher, charnu et croquant (DiavoloPiccante : « duro al tatto », « carnosità e croccantezza »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "Se marie très bien avec les plats de poisson (DiavoloPiccante : « sia abbina molto bene ai piatti di pesce »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie : découverte par hasard parmi quelques variétés de Trinidad Muruga Scorpion (DiavoloPiccante : « Varietà Italiana scoperta casualmente ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante titre la page « Semi salvatore jones yellow » et l'étiquette « [900.000 SHU][C.Chinense][F1] ». Il dit la plante de grandes dimensions, verte, très productive, aux fruits pendants (« Pianta di grandi dimensioni verde molto produttiva, frutti dal portamento pendulo »)."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1098-semi-salvatore-jones-yellow.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        900000,
+        900000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            900000,
+            900000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Salvatore Jones Yellow (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1098-semi-salvatore-jones-yellow.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market",
+        "fruit"
+      ]
+    }
+  ]
+}

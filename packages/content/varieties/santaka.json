@@ -1,0 +1,174 @@
+{
+  "id": "santaka",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Santaka",
+    "en": "Santaka"
+  },
+  "subtitle": {
+    "fr": "Un piment japonais classique à fruits pointus rouges, souvent séché dans la cuisine japonaise, selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle de Capsicum annuum du Japon, aux fruits pointus d'un rouge vif, que Chilibaron dit appréciée dans la cuisine japonaise, où on la sèche souvent pour assaisonner nouilles et riz (Chilibaron : « traditionelle Capsicum annuum-Sorte aus Japan », « beliebt », « spitzen Früchte », « häufig getrocknet und zum Würzen von Nudel- und Reisgerichten »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "40 000 – 50 000 SHU chez Chilibaron (« ca. 40’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 7 » sans dire l'échelle ; il dit la chaleur nettement perceptible mais agréablement équilibrée (« deutlich spürbar, bleibt aber angenehm ausgewogen »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « Wuchshöhe: ca. 50–70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes compactes et ramifiées, aux fruits nombreux d'un rouge vif (Chilibaron : « wachsen kompakt und verzweigt », « zahlreichen, leuchtend roten Früchten »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge, d'un rouge vif (Chilibaron : « reift von grün nach rot », « leuchtend roten Früchten »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 4 à 5 cm de long (Chilibaron : « ca. 4–5 cm lang »)"
+      },
+      "range": [
+        4,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Pointus et légèrement courbes (Chilibaron : « spitz, leicht gebogen »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique et piquant ; séchés, les fruits développent un arôme intense, légèrement fumé (Chilibaron : « aromatisch, scharf, leicht rauchig beim Trocknen », « intensives, leicht rauchiges Aroma »)"
+      },
+      "tags": [
+        "smoky"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "Chilibaron : parfait pour les plats asiatiques, les pâtes de piment, les sauces et l'huile de piment ; idéal pour les mélanges d'épices (« perfekt für asiatische Gerichte, Chilipasten, Saucen und Chiliöl »)"
+      },
+      "tags": [
+        "drying",
+        "sauce",
+        "oil"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Japon (Chilibaron : « Herkunft: Japan ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron range la plante « Capsicum annuum » et « rot » à la rubrique « Farbe (in reifem Zustand) », et la dit une variété japonaise classique (« klassische japanische Sorte »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/santaka-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            40000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Santaka Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/santaka-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

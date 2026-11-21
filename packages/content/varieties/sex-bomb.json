@@ -1,0 +1,148 @@
+{
+  "id": "sex-bomb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Sex Bomb",
+    "en": "Sex Bomb"
+  },
+  "subtitle": {
+    "fr": "Un piment de la famille des « Cayenna », à la plante vigoureuse et facile à cultiver, aux fruits plus charnus que ceux des cayennes ordinaires, selon DiavoloPiccante"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un piment de la famille de la variété « Cayenna », à la plante vigoureuse et facile à cultiver, dont DiavoloPiccante dit les fruits plus charnus que ceux des cayennes ordinaires (DiavoloPiccante : « proviene dalla famiglia della varietà \"Cayenna\" », « vigorosa e facile da coltivare », « carnosi dei comuni cayenna »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante écrit « Peperoncino piccante »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Des fruits plus grands et plus charnus que ceux des cayennes ordinaires (DiavoloPiccante : « più grandi e carnosi dei comuni cayenna ») ; lisses au toucher (« sono lisci al tatto »)"
+      },
+      "tags": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Longs de 15 à 16 cm pour environ 2 cm de diamètre (DiavoloPiccante : « lunghi 15-16 cm con un diametro di circa 2 cm »)"
+      },
+      "range": [
+        15,
+        16
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : « lunghi 15-16 cm con un diametro di circa 2 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante ; longueur"
+      }
+    },
+    "color": {
+      "text": {
+        "fr": "Vert foncé, puis rouge à pleine maturité (DiavoloPiccante : « Inizialmente sono di colore verde scuro per poi diventare rossi a completa maturazione »)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur agréable, qui rappelle beaucoup le poivron, avec un piquant modéré mais perceptible (DiavoloPiccante : « Il sapore è amabile, ricorda molto un peperone con un livello di piccantezza moderato ma comunque percettibile »)"
+      },
+      "tags": []
+    },
+    "uses": {
+      "text": {
+        "fr": "Souvent coupé en rondelles pour relever hors-d'œuvre et accompagnements (DiavoloPiccante : « Viene spesso tagliato a cerchietti e utilizzato per insaporire antipasti e contorni »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "De la famille de la variété « Cayenna » (DiavoloPiccante : « proviene dalla famiglia della varietà \"Cayenna\" ») ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante étiquette la page « [30.000 SHU] ». L'espèce n'est pas nommée. Le vendeur ajoute à la première personne qu'on dirait un croisement de cayenne et de jalapeño (« sembra un incrocio tra cayenna e Jalapeno »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/976-semi-sex-bomb.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Sex Bomb (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/976-semi-sex-bomb.html",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market",
+        "taste"
+      ]
+    }
+  ]
+}
