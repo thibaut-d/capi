@@ -4635,3 +4635,46 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (2 042 pages), E2E 122 / 122
 - Progression : 937 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 48 est complet
+
+## Lot 49 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17) : gorol-gnarly, green-pearl, guampinho-de-veado, guindilla-larga, habareaper, halloween-black-and-orange-thai, hanoi, happy-birds, harold-st-bart, hawaiian-sweet-hot, heat-n-neat, heavyweight-hybrid, hegyes-eros, hells-bent, hidalgo, hinkelhatz-chickenheart, hj10-after-glow-space. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **goldie-prawn-chilliseeds** (seule page : Pepperworld, 403 ; aucune fiche « prawn » publiée) ; **hj1-corona-space** (Red Dragon : texte de série sur les piments Hangjiao passés dans l'espace, sans aucun trait de la plante ; seul avis de client, non repris)
+- **Fusion (1), par `node tmp/merge-duplicates.mjs`** : **hainan-yellow-lantern-chilliseeds → hainan-yellow-lantern** (même nom avec le suffixe du catalogue Pepperworld ; seule page : Pepperworld, 403 ; l'autre page du dossier est celle du Starfire Purple, sans rapport) : dossier de sources versé, alias ajouté par le script, **fiche publiée non modifiée, aucun chiffre repris, fusion sur le nom seul**
+- Doublons vérifiés, aucune autre fusion : guindilla-larga (Bjarne's : grands piments en guirlandes, bons séchés, annuum) distincte de guindilla-amarilla (jaune puis rouge, 1 000 – 2 000 SHU), dit au closing ; hinkelhatz-chickenheart : aucune fiche publiée, fiche propre ; habareaper (croisement Carolina Reaper × Red Savina Habanero) : `related` carolina-reaper, nommé, distinct des reaper publiés ; halloween-black-and-orange-thai : annuum noir ou violet sombre puis orange, 30 000 – 50 000 SHU, distinct des thai publiés (aucune page ne les relie) ; green-pearl : `related` black-pearl, nommé (« la cosi detta Black Pearl ») ; hj10-after-glow-space : fiche propre, la série Hangjiao (hj5-helix-nebula-space, hangijaio-yellow-space déjà publiées) ne se recoupe pas ; hells-bent : deux pages Gorol, Chocolate et Yellow, une fiche avec deux formes, les SHU par forme au closing
+- Lignées : aucune. `related` : green-pearl (black-pearl), habareaper (carolina-reaper)
+- Source en plus : hinkelhatz-chickenheart — la page Mother Earth News du dossier est un article sur le Hinkelhatz (Capsicum annuum var. annuum, Hollandais de Pennsylvanie depuis plus de 150 ans, 1¼ pouce de long, buissons de 1,5 à 2 pieds, mûr à la mi-septembre, utilisé presque exclusivement en pickles) : relue et reprise, avec les chiffres de Bjarne's (5 cm) dits séparément
+- Gabarits et particularités : Rühlemann's (hidalgo) : « Haltbarkeit: ausdauernd » champ de gabarit non repris, « Dickfleischige, wärmeliebende, scharfe Sorte » lu dans le champ de semis, dit ; avis de clients non repris ; Chilibaron : « Schärfegrad (1–10+++) » dit (guampinho-de-veado, hanoi, hegyes-eros) ; Bjarne's : « Styrke » non pris pour une échelle ; Gorol : en-têtes lus avec les textes (gorol-gnarly : 900 000 – 1 200 000 et « okolo 1 milionu » ; hells-bent : deux en-têtes, un texte) ; « 800,000+ » (habareaper) lu comme borne basse sans borne haute ; port « bushy » seulement quand la page dit « keř » (gorol-gnarly, hells-bent, heavyweight-hybrid) ou « cespugliosa » ; guindilla, happy-birds, hegyes-eros sans bloc habit ; « typically » gardé (halloween-black-and-orange-thai)
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot49/pages ; tmp/lot49/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (correction : « Styrke » sorti des guillemets ; guillemets droits internes de happy-birds échappés) ; fautes du lot 48 évitées : « plody » rendu fruits, « štiplavé » rendu piquant et non âcre, « exotické » non utilisé, pas d'obtenteur prêté à une forme impersonnelle (green-pearl : « creata da noi » est à la première personne, DiavoloPiccante)
+- Pages d'une autre plante ou illisibles : Pepperworld (goldie-prawn-chilliseeds et hainan-yellow-lantern-chilliseeds : 403) ; fataliiseeds.net/starfire-purple (autre plante, dossier hainan)
+- Notes d'axe : aucune des 17 fiches n'en a
+- Écarts entre les sources.md et les pages relues : hinkelhatz (Bjarne's 5 cm ; Mother Earth News 1¼ pouce) ; heavyweight-hybrid (SHU 0 à l'en-tête, « Bell papriky ») ; hells-bent (chocolat : 1,2 – 1,5 million à l'en-tête, texte 1 million) ; happy-birds (« hybrid af » Facing Heaven, F1 au titre) ; harold-st-bart (aucune force chiffrée)
+- Forces (toutes `basis` vendor, grade D) : gorol-gnarly 4,5 (900 000 – 1 200 000), green-pearl 3 (30 000), guampinho-de-veado 2,5 (25 000 – 50 000), habareaper 4,5 (« 800,000+ »), halloween-black-and-orange-thai 3 (30 000 – 50 000), hanoi 3 (30 000 – 50 000), heat-n-neat 4 (225 000), hegyes-eros 1,5 (1 500 – 3 000). Sans force : guindilla-larga, happy-birds, harold-st-bart, hawaiian-sweet-hot, heavyweight-hybrid (poivron, SHU 0), hells-bent (par forme au closing), hidalgo, hinkelhatz-chickenheart, hj10-after-glow-space (« Mild »)
+- Fiches pauvres : guindilla-larga, hidalgo, habareaper, hawaiian-sweet-hot, happy-birds, harold-st-bart
+- Cas non tranchés : **chili.species** : hidalgo frutescens (étiquette Rühlemann's), green-pearl « other » (DiavoloPiccante ne nomme pas l'espèce) · **hells-bent** — une fiche, deux formes aux SHU différents, rien posé à la variété · **happy-birds** — `f1` d'après le « F1 » du titre, hybride de « Facing Heaven » · **heavyweight-hybrid** — `bellPepper` vrai, F1 commercial dit par Gorol · **hinkelhatz** — fiche enrichie d'un article tiers, tailles différentes entre les deux sources
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : hinkelhatz-chickenheart (deux sources), hells-bent (formes), hainan-yellow-lantern (alias seul), hidalgo, heavyweight-hybrid
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 894 sourcées, 1 779 estimées ; 4 752 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 076 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : aucune commande interdite lancée dans l'outil Bash cette fois (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot49/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot49/merge.mjs et post.mjs ; fusion de dossier par tmp/merge-duplicates.mjs
+- Progression : 954 fiches publiées (937 + 17), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 49 — 2026-11-21 — lot entier, livré (17 fiches)
+
+- **15 FAITS NON SOURCÉS et 6 ERREURS sur 17 fiches** (lot 48 : 20 et 6). hidalgo : la page Rühlemann's a
+  une vraie description (onglet Artikelbeschreibung : port compact, feuilles poilues, fruits charnus
+  longs comme un doigt, « mittlerer Schärfe ») que le rédacteur avait dite absente ; reprise.
+  hj10-after-glow-space : le texte de série Hangjiao (graines passées dans l'espace, Jiang Xingcun)
+  n'est plus attribué à la variété. Traductions : « citronné » pour « citrusovou », « ridé » pour
+  « krapatým », « fougueux » pour « fiery », « presque jamais » pour « rarely », « très bon séché » pour
+  « meget velegnet til tørring » ; noms de mois retirés
+- **Fusion** : hainan-yellow-lantern-chilliseeds → hainan-yellow-lantern (même nom au suffixe de
+  catalogue près ; seule page Pepperworld, 403 ; fiche publiée inchangée)
+- Liens ajoutés que les pages nomment : facing-heaven, red-savina ; plusieurs plant.decorative à 4 ;
+  gorol-gnarly stable (« Kultivar je již velmi stabilní »)
+- hells-bent : deux formes Gorol aux SHU différents, rien aux champs de la variété
+- Écartées : goldie-prawn-chilliseeds (Pepperworld, 403), hj1-corona-space (texte de série seul)
+- Aucune commande interdite chez le rédacteur ; un heredoc lancé puis arrêté par un contrôleur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 076 pages), E2E 122 / 122
+- Progression : 954 fiches publiées (17 de plus)
+- Arrêt : non ; le lot 49 est complet

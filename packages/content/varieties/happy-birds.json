@@ -1,0 +1,109 @@
+{
+  "id": "happy-birds",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Happy Birds F1",
+    "en": "Happy Birds F1"
+  },
+  "subtitle": {
+    "fr": "Un hybride de type bird, hybride de Facing Heaven, aux grappes de fruits rouges brillants de 10 cm, très décoratif"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Un piment de type bird, hybride de « Facing Heaven », qui donne de belles grappes d'environ 10 fruits rouges brillants de 10 cm de long (Bjarne's : « hybrid af \"Facing Heaven\" », « skinnende 10 cm lange røde frugter med ca 10 frugter pr. klynge »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "facing-heaven"
+  ],
+  "scores": {},
+  "plant": {
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« meget dekorativ » (Bjarne's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouges et brillants (Bjarne's : « skinnende 10 cm lange røde frugter »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "10 cm de long, en grappes d'environ 10 fruits (Bjarne's : « 10 cm lange », « ca 10 frugter pr. klynge »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Assez fort, mais sans grande expérience gustative sur le plan culinaire (Bjarne's : « Ret stærk, men ikke den store kulinariske smagsoplevelse »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride F1 de « Facing Heaven » (Bjarne's) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la plante très décorative (« meget dekorativ »). Il écrit « Happy Birds - Chilli *F1* » au titre, et « Happy Birds F1 - Capsicum annuum » en tête de description ; le bloc « Kategorier » la classe en « Capsicum annuum » et « Chilifrø - Mellemstærke », sans chiffre de SHU."
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/happy-birds-chilli-f1",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Happy Birds - Chilli F1 (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/happy-birds-chilli-f1",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market",
+        "plant"
+      ]
+    }
+  ]
+}

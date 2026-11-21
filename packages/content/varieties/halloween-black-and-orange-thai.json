@@ -1,0 +1,140 @@
+{
+  "id": "halloween-black-and-orange-thai",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Halloween Black and Orange Thai",
+    "en": "Halloween Black and Orange Thai"
+  },
+  "subtitle": {
+    "fr": "Un annuum compact et touffu aux gousses petites à moyennes qui passent du noir ou violet sombre à l'orange vif"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une plante à l'allure frappante, connue pour sa combinaison de couleurs unique : des gousses petites à moyennes qui passent d'un noir ou violet sombre frappant à un orange vif, d'aspect festif, « Halloween » (Red Dragon : « visually stunning variety », « small to medium-sized chili pods », « striking black or dark purple to a vibrant orange »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 à 50 000 SHU chez Red Dragon (« around 30,000 to 50,000 »), qui dit les piments « typically » dans cette cote"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon dit une chaleur modérée (« moderate heat »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte et touffue, qui prospère dans les climats chauds et ensoleillés (Red Dragon : « compact and bushy, thriving in warm, sunny climates »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« often grown for ornamental purposes » (Red Dragon)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'un noir ou violet sombre frappant à un orange vif à maturité (Red Dragon : « striking black or dark purple to a vibrant orange as they ripen »)"
+      },
+      "tags": [
+        "black",
+        "purple",
+        "orange"
+      ],
+      "sequence": [
+        "black",
+        "orange"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur vive, légèrement fruitée (Red Dragon : « sharp, slightly fruity flavor »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Red Dragon"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit la plante souvent cultivée pour l'ornement (« often grown for ornamental purposes »), mais les piments comestibles, bons en salsas, sauces et sautés. Il la range dans « Annuum », « Dark Foliage Chilli Seeds » et « Medium Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/halloween-black-and-orange-thai-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Halloween Black and Orange Thai Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/halloween-black-and-orange-thai-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

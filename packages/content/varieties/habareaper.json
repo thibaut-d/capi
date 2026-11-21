@@ -1,0 +1,123 @@
+{
+  "id": "habareaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "HabaReaper",
+    "en": "HabaReaper"
+  },
+  "subtitle": {
+    "fr": "Un croisement réussi entre le Carolina Reaper et le Red Savina Habanero, annoncé à « 800,000+ SHU » par Red Dragon"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement réussi entre le brûlant Carolina Reaper et le Red Savina Habanero savoureux, dont la plante donne des gousses très épicées, est productive et a un profil de goût satisfaisant (Red Dragon : « successful crossbreed between the fiery Carolina Reaper and the flavourful Red Savina Habanero », « demonstrates productivity »)"
+      }
+    }
+  ],
+  "aliases": [
+    "HabaReaper Chilli Seeds"
+  ],
+  "related": [
+    "carolina-reaper",
+    "red-savina"
+  ],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "« 800,000+ SHU » chez Red Dragon, lu comme 800 000 sans borne haute"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le « + » n'est pas une borne"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge (Red Dragon : « Colour Red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Des gousses très épicées, au profil de goût satisfaisant (Red Dragon : « highly spicy pods », « satisfying taste profile »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un croisement du Carolina Reaper et du Red Savina Habanero (Red Dragon) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon range la plante dans « Chinense », « Habanero Chilli Seeds » et « Hot Chilli Seeds »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/habareaper-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        800000,
+        800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            800000,
+            800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "HabaReaper Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/habareaper-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market",
+        "fruit"
+      ]
+    }
+  ]
+}

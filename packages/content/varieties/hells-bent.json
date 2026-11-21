@@ -1,0 +1,163 @@
+{
+  "id": "hells-bent",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hell's Bent",
+    "en": "Hell's Bent"
+  },
+  "subtitle": {
+    "fr": "Un chinense aux fruits très tordus, venu de Diego Drax, en forme jaune et en forme chocolat chez Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits allongés, robustes et très tordus, sur un buisson massif et densément ramifié ; la forme jaune vient de l'atelier de l'ancien cultivateur Diego Drax (Gorol : « Podlouhlé, robustní, výrazně zkroucené », « Masivní a hustě větvený keř », « z dílny bývalého pěstitele Diega Draxe »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hell's Bent Chocolate",
+    "Hell's Bent Yellow"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        150,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1,5 metru », sur les deux pages ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson massif et densément ramifié, de diamètre de couronne semblable à sa hauteur ; les fruits viennent en général par deux, exceptionnellement un par un ou en grappes plus nombreuses (Gorol : « Masivní a hustě větvený keř », « zpravidla ve dvojicích »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, puis jaune foncé soutenu pour la forme jaune, brun dense pour la forme chocolat (Gorol : « tmavě zelené », « syté, tmavě žluté barvy », « hutné hnědé barvy »)"
+      },
+      "tags": [
+        "yellow",
+        "chocolate"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 7,5 cm de long sur 2,5 à 4 cm de diamètre, sur les deux pages (Gorol : « délky okolo 5-7,5 cm a průměru okolo 2.5-4 cm »)"
+      },
+      "range": [
+        5,
+        7.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, commun aux deux pages, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, robustes, très tordus (Gorol : « Podlouhlé, robustní, výrazně zkroucené »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très aromatique et fruité, avec un arôme piquant intense ; le piquant démarre lentement mais dure longtemps (Gorol : « velmi kořeněnou a ovocnou chuť », « Pal nastupuje pomalu, má však dlouhé trvání »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Variété jaune de l'atelier de l'ancien cultivateur Diego Drax ; chez Gorol, un phénotype brun, de mêmes formes de fruits et de même compacité, mais plus fort, s'en est détaché avec le temps (Gorol : « z dílny bývalého pěstitele Diega Draxe », « hnědý phenotyp »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Hell's Bent Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "gorol"
+      ]
+    },
+    {
+      "name": "Hell's Bent Chocolate",
+      "color": "chocolate",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Les chiffres diffèrent d'une forme à l'autre et ne sont pas posés aux champs de la variété. Forme Yellow : 900 000 – 1 200 000 SHU à l'en-tête de Gorol, « okolo 1 milionu SHU » au texte. Forme Chocolate : 1 200 000 – 1 500 000 SHU à l'en-tête, « okolo 1 milionu SHU » au texte, brun, un piquant plus fort que celui de la forme jaune d'après le texte d'origine. Rendement « vysoký » (jaune) et « extrémní » (chocolat) à l'en-tête."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/hell-s-bent-chocolate",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hell's Bent Chocolate (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hell-s-bent-chocolate",
+      "supports": [
+        "highlights",
+        "aliases",
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Hell's Bent Yellow (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/hell-s-bent-yellow",
+      "supports": [
+        "forms",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing"
+      ]
+    }
+  ]
+}

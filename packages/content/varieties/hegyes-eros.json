@@ -1,0 +1,147 @@
+{
+  "id": "hegyes-eros",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hegyes Erős",
+    "en": "Hegyes Erős"
+  },
+  "subtitle": {
+    "fr": "Un annuum traditionnel de Hongrie, aux longs fruits pointus de force douce, bon farci, rôti ou en pickles"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "Une variété traditionnelle de Hongrie, aux longs fruits pointus et à l'arôme doux mais aromatique ; son nom signifie pointu et piquant selon Chilibaron, ce qui décrit parfaitement la forme des fruits (Chilibaron : « traditionelle ungarische Chilisorte », « langen, spitz zulaufenden Früchten », « spitze Scharfe »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hegyes Erös"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "1 500 – 3 000 SHU chez Chilibaron (« ca. 1’500–3’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 3 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        80
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 60–80 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert clair au rouge vif (Chilibaron : « von hellgrün nach leuchtend rot abreifen »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Longs, pointus et lisses (Chilibaron : « länglich, spitz zulaufend, glatt »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Aromatique, légèrement sucré, avec un piquant doux (Chilibaron : « aromatisch, leicht süßlich mit milder Schärfe »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Hongrie (Chilibaron : « Herkunft: Ungarn ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit les plantes vigoureuses et très productives (« wachsen kräftig », « sehr ertragreich »), et qu'en Hongrie on l'aime pour les pickles, le rôti ou la consommation fraîche, un classique de la cuisine hongroise. Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/hegyes-eroes-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        1500,
+        3000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            1500,
+            3000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hegyes Erös Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/hegyes-eroes-chilisamen/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

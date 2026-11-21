@@ -1,0 +1,143 @@
+{
+  "id": "hinkelhatz-chickenheart",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Hinkelhatz / Chickenheart",
+    "en": "Hinkelhatz / Chickenheart"
+  },
+  "subtitle": {
+    "fr": "Un petit piment des Hollandais de Pennsylvanie, cultivé depuis plus de 150 ans, presque exclusivement en pickles (« almost exclusively in pickles »)"
+  },
+  "highlights": [
+    {
+      "icon": "heritage",
+      "text": {
+        "fr": "L'une des plus anciennes variétés de piment fort conservées par les Hollandais de Pennsylvanie, cultivée par eux depuis bien plus de 150 ans, dont le nom veut dire cœur de poulet et décrit la forme et la taille ; elle existe en plusieurs couleurs distinctes, dont les deux plus courantes sont le rouge et le jaune (Mother Earth News : « among the oldest varieties of hot pepper preserved by the Pennsylvania Dutch », « well over 150 years », « red and yellow »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Hinkelhatz",
+    "Chickenheart",
+    "Chicken Heart Pepper"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        45,
+        60
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Mother Earth News : buissons compacts d'environ 1,5 à 2 pieds de haut (« about 1-1/2 to 2 feet tall »), soit 45 à 60 cm ; chiffre d'un seul auteur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des buissons compacts (Mother Earth News : « The bushes are compact »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge selon Bjarne's (« modner fra grøn til rød ») ; les deux couleurs les plus courantes sont le rouge et le jaune, et une variante orange a été trouvée près de Maxatawny, en Pennsylvanie, selon Mother Earth News (« red and yellow », « an orange variant »)"
+      },
+      "tags": [
+        "red",
+        "yellow"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 1¼ pouce de long, soit 3 cm, sur ¾ de pouce de diamètre, côté pédoncule, selon Mother Earth News (« some 1-1/4 inches in length and 3/4 of an inch in diameter ») ; 5 cm de long selon Bjarne's (« 5 cm lange frugter »)"
+      },
+      "range": [
+        3,
+        5
+      ],
+      "estimated": true,
+      "basis": "derived",
+      "why": {
+        "fr": "Mother Earth News (1¼ pouce, environ 3 cm) et Bjarne's (5 cm) réunis ; les deux chiffres diffèrent"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Les gousses s'effilent en une pointe émoussée et sont couvertes de minuscules bosses et rides (Mother Earth News : « taper to a blunt point », « tiny bumps and wrinkles »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Assez fort et une variante curieuse selon Bjarne's (« ret stærk og spøjs variant ») ; Mother Earth News parle de la même chaleur brûlante que l'habanero (« the same smoking heat »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Cultivé par les Hollandais de Pennsylvanie depuis plus de 150 ans ; Charles L'Écluse l'a illustré en 1611, sans lieu d'origine, et l'auteur de Mother Earth News dit qu'il s'agissait vraisemblablement du Mexique (« Presumably, it was Mexico »)"
+    }
+  },
+  "closing": {
+    "fr": "Mother Earth News dit la plante prolifique mais tardive, d'ordinaire mûre en fin de saison (« ripens late in the season »), et le piment rarement mangé cru (« rarely eaten raw »), utilisé presque exclusivement en pickles (« used almost exclusively in pickles ») et cuit en purée pour faire du vinaigre pimenté. L'auteur le croyait descendant du Scotch Bonnet, ce qui est faux : le taxon est Capsicum annuum, confirmé par Jean Andrews (« not a Capsicum chinense but rather a Capsicum armuum », faute de frappe de la page). Bjarne's écrit « ret stærk » tandis que son bloc « Kategorier » la classe en « Chilifrø - Milde » ; aucun chiffre de SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/hinkelhatz-chickenheart-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Hinkelhatz / chickenheart - Chilli Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/hinkelhatz-chickenheart-chilli",
+      "supports": [
+        "aliases",
+        "fruit",
+        "taste",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    },
+    {
+      "title": "Heirloom pepper varieties (Mother Earth News)",
+      "url": "https://www.motherearthnews.com/organic-gardening/heirloom-pepper-varieties-zewz1309zpit/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species"
+      ]
+    }
+  ]
+}

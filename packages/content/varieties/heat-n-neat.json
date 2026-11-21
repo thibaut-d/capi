@@ -1,0 +1,145 @@
+{
+  "id": "heat-n-neat",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Heat n' Neat",
+    "en": "Heat n' Neat"
+  },
+  "subtitle": {
+    "fr": "Un habanero net et ordonné aux petits fruits ovales de 1 sur 2 cm, vert, jaune pâle puis blanc ivoire, extrêmement fort"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un habanero net et ordonné, chargé de petits fruits qui contiennent énormément de chaleur ; en pot de 1 litre, il donne de petits bonsaïs nets et ordonnés, là où la place manque (Sea Spring Seeds : « neat and tidy habanero loaded with small fruit », « neat and tidy bonsais », « space is tight »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4,
+      "label": {
+        "fr": "Brûlant"
+      },
+      "why": {
+        "fr": "225 000 SHU chez Sea Spring Seeds (« 225,000 SHU », « extremely hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; la page écrit « approx. 225,000 SHU » à l'en-tête"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert pâle quand ils sont jeunes, puis jaune pâle, avant de mûrir à un blanc ivoire, un étrange changement de couleur (Sea Spring Seeds : « pale green when young », « pale yellow », « ivory white », « odd colour change »)"
+      },
+      "tags": [
+        "white",
+        "yellow"
+      ],
+      "sequence": [
+        "green",
+        "yellow",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des petits fruits ovales de 1 sur 2 cm (Sea Spring Seeds : « small, oval fruit that measure just 1 x 2cm »)"
+      },
+      "range": [
+        2,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits et ovales (Sea Spring Seeds : « small, oval fruit »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un parfum fort (Sea Spring Seeds : « distinguished by a strong fragrance »)"
+      },
+      "tags": []
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds la range dans « habaneros », la dit « Extremely hot » et donne l'espèce « Capsicum chinense ». Elle dit les plants cultivables en pots de 1 litre pour de petits bonsaïs, et de 7,5 litres pour de plus grandes plantes (« grown in 1-litre pots », « up to 7.5 litres »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/heat-neat-habanero-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        225000,
+        225000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            225000,
+            225000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Heat n' Neat (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/heat-neat-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

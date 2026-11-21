@@ -1,0 +1,177 @@
+{
+  "id": "guampinho-de-veado",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Guampinho de Veado",
+    "en": "Guampinho de Veado"
+  },
+  "subtitle": {
+    "fr": "Un baccatum traditionnel du Brésil, aux fruits minces, pointus et légèrement courbés, dont le nom veut dire petite corne de cerf"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle du Brésil de l'espèce Capsicum baccatum, dont le nom se traduit par petite corne de cerf et fait allusion à la forme mince et légèrement courbée des fruits (Chilibaron : « traditionelle brasilianische Chilisorte », « kleines Hirschhorn », « schlanke, leicht gebogene Form der Früchte »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "25 000 – 50 000 SHU chez Chilibaron (« ca. 25’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 6 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 80–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes qui portent de nombreux fruits (Chilibaron : « wachsen buschig », « zahlreiche »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à l'orange puis à un rouge franc (Chilibaron : « von grün über orange zu kräftig rot abreifen »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 5 à 7 cm de long (Chilibaron : « 5–7 cm lange »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Minces, pointus, légèrement courbés (Chilibaron : « schmal, spitz zulaufend », « leicht gebogene »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité et aromatique, légèrement sucré (Chilibaron : « fruchtig, aromatisch, leicht süsslich »)"
+      },
+      "tags": [
+        "fruity",
+        "sweet"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "En saumure, salsas, plats de viande (Chilibaron : « ideal zum Einlegen, für Salsas, Fleischgerichte »)"
+      },
+      "tags": [
+        "pickles",
+        "sauce",
+        "cooked"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Chilibaron : « Herkunft: Brasilien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron dit qu'au Brésil on l'emploie souvent fraîche ou en pickles (« häufig frisch oder eingelegt »), et la juge idéale pour les salsas, les plats de viande et les spécialités brésiliennes. Sa fiche donne l'espèce « Capsicum baccatum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/guampinho-de-veado-chilisamen/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        25000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            25000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Guampinho de Veado Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/guampinho-de-veado-chilisamen/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "green-pearl",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Green Pearl",
+    "en": "Green Pearl"
+  },
+  "subtitle": {
+    "fr": "Une nouveauté de DiavoloPiccante tirée du Black Pearl, compacte, aux fruits verts comme des olives puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Une nouvelle variété créée par DiavoloPiccante à partir de la plante originale créée en laboratoire en 2006, lauréate du prix AAS Fleur de l'année, le Black Pearl ; elle est compacte et touffue, et se cultive aussi sur un balcon (DiavoloPiccante : « nuova varietà di peperoncino creata da noi », « Black Pearl », « compatta e cespugliosa »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Semi Green Pearl"
+  ],
+  "related": [
+    "black-pearl"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 SHU chez DiavoloPiccante (« 30.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante dit une chaleur dans la moyenne (« nella media »), d'environ 30 000 sur l'échelle de Scoville"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte et touffue, qui se cultive aussi sur un balcon, d'après DiavoloPiccante, avec une bonne lumière, de préférence du soleil, et une température de 18 à 30 degrés (DiavoloPiccante : « compatta e cespugliosa », « 18-30 gradi »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« Si adatta come pianta di arredamento » (DiavoloPiccante)"
+      }
+    },
+    "heightCm": {
+      "range": [
+        35,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "DiavoloPiccante : 35 – 45 cm en massif (« in aiuola »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "D'abord verts, ils rappellent beaucoup une olive, puis virent au rouge, moment où l'on peut les cueillir (DiavoloPiccante : « verdi », « un'oliva », « in rosso »)"
+      },
+      "tags": [
+        "green",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Créée par DiavoloPiccante (« creata da noi ») à partir du Black Pearl, plante originale de 2006, lauréate du prix AAS Fiore dell'anno"
+    }
+  },
+  "closing": {
+    "fr": "DiavoloPiccante dit les fruits comestibles, et, vu leur forme particulière, propose des plats artistiques qui mettent en valeur le rouge du fruit (« piatti artistici »)."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/211-semi-green-pearl.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        30000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            30000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Green Pearl (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/211-semi-green-pearl.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}
