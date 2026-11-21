@@ -1,0 +1,164 @@
+{
+  "id": "ethiopian-peppertree",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Ethiopian Peppertree",
+    "en": "Ethiopian Peppertree"
+  },
+  "subtitle": {
+    "fr": "Un baccatum traditionnel d'Éthiopie, rondelet, légèrement aplati, doux et fruité"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété traditionnelle d'Éthiopie de l'espèce Capsicum baccatum, aux fruits rondelets, légèrement aplatis, qui mûrissent du vert au rouge franc en passant par des tons brunâtres (Chilibaron : « traditionelle Chili-Sorte aus Äthiopien », « rundlich-abgeflachte Früchte », « über bräunliche Zwischentöne »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "5 000 – 10 000 SHU chez Chilibaron (« ca. 5’000–10’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 3 » ; Chilibaron classe aussi la force « mild »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        80,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « ca. 80–100 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante robuste, buissonnante, qui porte de façon fiable beaucoup de fruits (Chilibaron : « besonders robust », « wächst buschig », « trägt zuverlässig viele Früchte »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge franc en passant par un brun-rouge (Chilibaron : « von Grün über bräunliche Zwischentöne bis hin zu einem kräftigen Rot », « reift von grün über braunrot zu rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 3 à 4 cm (Chilibaron : « 3–4 cm groß »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Rondelets à légèrement aplatis (Chilibaron : « rundlich bis leicht abgeflacht »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût doux et fruité, avec un piquant discret (Chilibaron : « mild-fruchtig im Geschmack », « dezenter Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Éthiopie (Chilibaron : « Herkunft: Äthiopien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit bonne pour les applications fraîches et séchées, les sauces, les ragoûts et les plats au wok."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/ethiopian-peppertree-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "baccatum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            5000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Ethiopian Peppertree Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/ethiopian-peppertree-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

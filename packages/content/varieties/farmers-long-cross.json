@@ -1,0 +1,183 @@
+{
+  "id": "farmers-long-cross",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Farmer's Long Cross",
+    "en": "Farmer's Long Cross"
+  },
+  "subtitle": {
+    "fr": "Un hybride apparu chez Gorol parmi des semis de Jalapeno Farmer, aux fruits en cornes de bélier de 20 cm"
+  },
+  "highlights": [
+    {
+      "icon": "shape",
+      "text": {
+        "fr": "Des fruits très longs, dont la forme rappelle de massives cornes de bélier, avec, à maturité, un « kornatění » (rugosité) marqué et cannelé (Gorol : « připomínající masivní beraní rohy », « výrazné vroubkované kornatění »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit un piquant faible, d'environ 15 à 20 mille SHU (« 15-20 tisíc SHU ») ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à plus basse, de 0,7 à 1 m de diamètre de couronne ; les fruits poussent un par un, mais en assez grand nombre (Gorol : « Středně vysoký až nižší keř », « průměru koruny okolo 0,7-1 m », « jednotlivě »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« dekorativní kornatění plodů » (Gorol)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert foncé au rouge (Gorol : « z tmavě zelené do červené barvy »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 20 cm de long sur 3 à 4 cm de large (Gorol : « délky okolo 20 cm a průměru okolo 3-4 cm »)"
+      },
+      "range": [
+        20,
+        20
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Très longs, rappelant de massives cornes de bélier, à maturité, avec un « kornatění » (rugosité) marqué et cannelé (Gorol : « Velmi dlouhé », « beraní rohy », « kornatění »)"
+      },
+      "tags": [
+        "elongated",
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très sucré, aux tons de légume, avec un arôme frais de légume (Gorol : « velmi sladkou chutí se zeleninovými tóny », « svěžím zeleninovým aroma »)"
+      },
+      "tags": [
+        "sweet",
+        "vegetal"
+      ]
+    },
+    "uses": {
+      "text": {
+        "fr": "En saumure, au gril, en épice, en sauces (Gorol : « POUŽITÍ: nakládání / gril / koření / omáčky »)"
+      },
+      "tags": [
+        "pickles",
+        "cooked",
+        "powder",
+        "sauce"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "La plante est apparue chez Gorol parmi ses semis de Jalapeno Farmer, avec de très longs fruits qui ont gardé le rugueux décoratif ; Gorol dit qu'il s'agit à l'évidence d'une variété hybride au grand potentiel (Gorol : « objevila mezi našimi sazenicemi Jalapeno Farmer », « hybridní odrůdu »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol note la page « DRUH: Hybridní odrůdy » (variétés hybrides) : l'espèce n'est pas nommée ; l'usage « nakládání / gril / koření / omáčky » ; un paquet de 5 graines. Rendement « vysoký » à l'en-tête. La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/farmer-s-long-cross",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Farmer's Long Cross (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/farmer-s-long-cross",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

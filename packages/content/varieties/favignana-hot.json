@@ -1,0 +1,164 @@
+{
+  "id": "favignana-hot",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Favignana Hot",
+    "en": "Favignana Hot"
+  },
+  "subtitle": {
+    "fr": "Un annuum traditionnel de l'île de Favignana, à l'ouest de la Sicile, à fruits allongés rouge vif, de chaleur moyenne selon Chilibaron"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Une variété rare et traditionnelle de la petite île méditerranéenne de Favignana, à l'ouest de la Sicile, connue pour son arôme intense et sa chaleur moyenne agréable (Chilibaron : « seltene, traditionelle Chili-Sorte von der kleinen italienischen Mittelmeerinsel Favignana », « intensives Aroma », « mittlere Schärfe »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "30 000 – 50 000 SHU chez Chilibaron (« ca. 30’000–50’000 Scoville »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Chilibaron écrit aussi « Schärfegrad (1–10+++): 6 »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        90
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chilibaron : « etwa 70–90 cm Höhe » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plantes buissonnantes qui portent de nombreux fruits (Chilibaron : « wachsen buschig », « zahlreiche längliche, leuchtend rote Früchte »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron : « reift von grün nach leuchtend rot »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 6 à 8 cm de long (Chilibaron : « 6–8 cm lang »)"
+      },
+      "range": [
+        6,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits allongés (Chilibaron : « länglich »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Fruité et aromatique, avec une chaleur moyenne (Chilibaron : « fruchtig, aromatisch, mittlere Schärfe »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Île de Favignana, en Italie (Chilibaron : « Herkunft: Favignana, Italien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Chilibaron la dit bonne fraîche et séchée, pour les pâtes, la pizza, les antipasti, les sauces, ou conservée dans l'huile d'olive (« zum Einlegen in Olivenöl »). Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chilibaron",
+        "role": "producer",
+        "url": "https://chilibaron.ch/produkt/favignana-hot-chilisamen-2/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chilibaron",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Favignana Hot Chilisamen (Chilibaron)",
+      "url": "https://chilibaron.ch/produkt/favignana-hot-chilisamen-2/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

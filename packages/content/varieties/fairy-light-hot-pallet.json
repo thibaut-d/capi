@@ -1,0 +1,164 @@
+{
+  "id": "fairy-light-hot-pallet",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fairy Light x Hot Pallet",
+    "en": "Fairy Light x Hot Pallet"
+  },
+  "subtitle": {
+    "fr": "Un hybride de Fairy Lights et de Hot Palette, compact, aux gousses qui passent du sombre au rouge vif"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride de deux annuum, Fairy Lights (gousses violettes qui mûrissent au jaune, à l'orange puis au rouge) et Hot Palette (feuillage panaché blanc-vert et gousses étroites) (Red Dragon : « a dazzling hybrid of two beloved Capsicum annuum varieties », « Fairy Lights », « Hot Palette »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Fairy Lights x Hot Palette"
+  ],
+  "related": [
+    "fairy-lights",
+    "hot-palette"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU chez Red Dragon (« SHU: 50,000-100,000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Red Dragon dit la chaleur « in the medium-hot range »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        30,
+        45
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Red Dragon : « reach about 30–45 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Des plants compacts et buissonnants, qui conviennent aux conteneurs, aux bacs surélevés ou aux compositions décoratives (Red Dragon : « compact, bushy plants », « containers, raised beds, or decorative displays »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Gousses multicolores, « ornamental appeal » (Red Dragon)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Des gousses qui commencent sombres et vives, passent par des tons de coucher de soleil et finissent d'un rouge vif, souvent avec une touche de violet persistante sur les piments mûrs (Red Dragon : « start dark and vivid, shift through sunset shades, and finish bright red », « lingering purple blush »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": []
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Des gousses allongées d'environ 5 à 6 cm de long (Red Dragon : « elongated pods around 5–6 cm long »)"
+      },
+      "range": [
+        5,
+        6
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses allongées (Red Dragon : « elongated pods »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Un hybride de Fairy Lights et de Hot Palette (Red Dragon) ; lieu et obtenteur non dits"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon dit les gousses pleines de couleur et de saveur (« bursting with colour and flavour »), bonnes à manger et décoratives. Cette fiche n'est pas fusionnée avec fairy-lights : c'est un hybride de cette variété avec une autre."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/fairy-light-x-hot-pallet-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fairy Light x Hot Pallet Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/fairy-light-x-hot-pallet-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

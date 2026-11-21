@@ -1,0 +1,97 @@
+{
+  "id": "esplendor",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Esplendor",
+    "en": "Esplendor"
+  },
+  "subtitle": {
+    "fr": "Une plante buissonnante et décorative d'Italie, aux fruits qui passent du violet clair à l'orange puis au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "De petites plantes buissonnantes chargées de fruits, qui mûrissent du violet clair à l'orange puis au rouge, une plante dite « rigtig flot og dekorativ », venue d'Italie (Bjarne's : « Små buskede planter med masser af frugter », « fra lys lilla, til orange til rød », « stammer fra Italien »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Petites plantes buissonnantes (Bjarne's : « Små buskede planter »)"
+      },
+      "tag": "bushy"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« En rigtig flot og dekorativ plante » (Bjarne's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet clair à l'orange puis au rouge (Bjarne's : « fra lys lilla, til orange til rød »)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "orange",
+        "red"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie (Bjarne's : « stammer fra Italien ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's note « styrke 7 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; le bloc « Kategorier » classe la plante en « Capsicum annuum » et « Chilifrø - Mellemstærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/esplendor-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Esplendor - Capsicum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/esplendor-chilli",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

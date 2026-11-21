@@ -4545,3 +4545,46 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 968 pages), E2E 122 / 122
 - Progression : 901 fiches publiées (18 de plus)
 - Arrêt : non ; le lot 46 est complet
+
+## Lot 47 — 2026-11-21 — priorité 3
+
+- Fiches écrites (18) : eshbaughii, espanola, esplendor, ethiopian-peppertree, f6-variegated-mutant-brw-yellow-bouquet, faddas-ac-101-b, faddas-reaper-perfume, faddas-white-f7, fairy-light-hot-pallet, fairy-lights, fantomas-multicolor, farmers-long-cross, fat-bird, fatahaba, favignana-hot, fiorentino, flourescent, fluorescent-scarlet. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **fogon-chilliseeds** (seule page : Pepperworld, 403) ; **faddas-darth-maul** (Red Dragon : titre, couleur « Red », catégories « Chinense » et « Very Hot Chilli Seeds » seulement, aucune description)
+- **Fusions : aucune.** Doublons vérifiés : fairy-light-hot-pallet (Red Dragon : hybride de Fairy Lights et de Hot Palette, 50 000 – 100 000 SHU, 30 – 45 cm) distinct de fairy-lights (Sea Spring : violet puis jaune, orange, rouge, environ 47 000 SHU, cône de 12 × 25 mm), `related` fairy-lights, nommé ; flourescent (Bjarne's : « Flourescent Purple », feuilles tachées de blanc et lilas lumineux, 45 – 50 cm) et fluorescent-scarlet (Fatalii : gousses minces, violet-noir, vert, orange, rouge, aucune feuille tachée dite) : pages différentes, deux fiches, dit aux deux closings ; faddas-ac-101-b, faddas-reaper-perfume et faddas-white-f7 : trois créations de Faddas distinctes de faddas-boar-claws, faddas-moruga et faddas-poison-tail ; fatahaba (Fatalii Seeds : croisement Fatalii × Habanero Orange, F3) fiche propre, `related` fatalii et habanero-orange, nommés ; fat-bird (Victoriana : annuum, obtenu à Challock en 2016, « similiar to a Birds Eye ») : aucune page ne la relie aux bird-eye publiés ; ethiopian-peppertree (Chilibaron : baccatum, rond et aplati, 5 000 – 10 000 SHU) distinct de berbere-hot et aji-ethiopian-fire, aucune page ne les relie ; eshbaughii : espèce sauvage, comparée à c-galapagoense, caatingae, capsicum-tovarii et capscium-rhomboideum, pas de doublon
+- Lignées : aucune. `related` : fairy-light-hot-pallet (fairy-lights), fatahaba (fatalii, habanero-orange)
+- Espèce sauvage : **eshbaughii** — `chili.species` « other » (l'énumération du schéma ne la connaît pas) ; Gorol et Wikipedia, dits tour à tour ; hauteur 1 m la première année chez Gorol, 1 à 3 m pour un arbuste vivace chez Wikipedia ; l'année 2019 de la redécouverte écrite sans le mois
+- Récits : faddas-ac-101-b — chronologie de Faddas reprise telle quelle (croisement fait à la saison 2017, cultivé la première fois en 2018, F2 en seconde saison) et contradiction dite entre la première phrase de la page (« a cross with a wild pepper and a unknown pepper ») et le récit (Purple Tiger × White Bhut Jolokia) ; SHU 2 000 – 10 000 chez Red Dragon contre « around 50,000 scovilles at least » dans le récit de Faddas
+- Particularités : champ « color » de Red Dragon non repris (fairy-light-hot-pallet, faddas-ac-101-b) ; « Heat N / 5 » de Fatalii Seeds (fatahaba, fluorescent-scarlet) sur l'échelle FHU du vendeur, aucune force posée ; Peperhof : « Groot (+1 meter) » dit comme rubrique de hauteur ; Chilibaron : « Schärfegrad (1–10+++) » dit ; Ferme de Sainte Marthe (fiorentino) : rubriques de gabarit (« Pourquoi choisir », semis, récolte) et champs de culture à chiffres non étiquetés non repris, titre « Piment Doux » et description « piquant doux à légèrement fort » dits ; « op til » (espanola) non posé comme taille ; Bjarne's : « Styrke 7 » et « Styrke 8 » non pris pour une échelle
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot47/pages ; tmp/lot47/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (aucune faute relevée ; corrections faites avant, au relevé : « masivní », « ustálenou odrůdu ») ; fautes du lot 46 évitées : date posée sur le bon événement, titre et description comparés, aucune espèce tirée d'un type, aucun nom de mois, réserves gardées (« a bit like », « op til », « around », « at least »), champs « color » et de gabarit non repris, « pretty » rendu « jolies » sans glisser « great » en « joli »
+- Pages d'une autre plante ou illisibles : Pepperworld (fogon-chilliseeds : 403) ; page NMSU (espanola) ouverte sans rapport utile
+- Notes d'axe : aucune des 18 fiches n'en a
+- Écarts entre les sources.md et les pages relues : fairy-light-hot-pallet (« Hot Palette » au texte, « Hot Pallet » au titre) ; fiorentino (titre « Piment Doux », description « piquant ») ; faddas-ac-101-b (sauvage + inconnu contre Purple Tiger × White Bhut Jolokia)
+- Forces (toutes `basis` vendor, grade D) : eshbaughii 2,5 (10 000 – 30 000), ethiopian-peppertree 2 (5 000 – 10 000), faddas-ac-101-b 1,5 (2 000 – 10 000), faddas-white-f7 4,5 (700 000 – 900 000), fairy-light-hot-pallet 3 (50 000 – 100 000), fairy-lights 3 (47 000), fantomas-multicolor 2,5 (10 000 – 50 000), farmers-long-cross 2,5 (10 000 – 30 000), fat-bird 3 (estimation 40 000), favignana-hot 3 (30 000 – 50 000). Sans force : espanola, esplendor, f6-variegated-mutant, faddas-reaper-perfume (« mild » sans chiffre), fatahaba (FHU), fiorentino, flourescent, fluorescent-scarlet (FHU)
+- Fiches pauvres : fat-bird, fantomas-multicolor, faddas-reaper-perfume, esplendor, espanola, fiorentino
+- Cas non tranchés : **chili.species « other »** pour eshbaughii (espèce hors énumération) et farmers-long-cross (Gorol : « Hybridní odrůdy ») · **faddas-ac-101-b** — contradiction du récit et SHU, espèce annuum d'après la catégorie · **faddas-white-f7** — F7 d'après le titre, « prakticky ustálenou » (stabilité selection) · **fatahaba** — F3 d'après le titre · **fiorentino** — titre « doux » contre « piquant doux à légèrement fort » · **flourescent / fluorescent-scarlet** — deux fiches faute de pages concordantes
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : eshbaughii, faddas-ac-101-b, fairy-light-hot-pallet, flourescent et fluorescent-scarlet, faddas-white-f7
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 873 sourcées, 1 750 estimées ; 4 581 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (2 006 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation est passée du premier coup
+- Outils : aucune commande interdite lancée dans l'outil Bash (ni heredoc, ni `node -e`, ni `python`, ni `cat >`) ; aucune commande git qui modifie des fichiers ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot47/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot47/merge.mjs et post.mjs
+- Progression : 919 fiches publiées (901 + 18), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 47 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **14 FAITS NON SOURCÉS et 5 ERREURS sur 18 fiches** (lot 46 : 9 et 7). faddas-ac-101-b : deux plantes
+  du récit de Faddas confondues, espèce annuum (catégorie Red Dragon) contre « A/C = Annuum x
+  Chinense » (Faddas), dit ; plage SHU 2 000 – 50 000 (« around 50,000 scovilles at least » compté,
+  force 1,5 inchangée). faddas-white-f7 : texte Gorol « 0,7-1 milionu » ajouté à la plage. Mots
+  ajoutés (« en Sicile » pour « westlich von Sizilien », « ornemental », « excellent », « bille » pour
+  « ball ») ; unité FHU de Fatalii affirmée sans que la page la donne
+- Champs étiquetés de la Ferme de Sainte Marthe (« Hauteur : 70 cm » en infobulle) : valeur propre à la
+  page, reprise pour fiorentino
+- Liens ajoutés que les pages nomment : purple-tiger, trinidad-perfume, hot-palette ; plusieurs
+  plant.decorative à 4
+- flourescent (Bjarne's) et fluorescent-scarlet (Fatalii) : deux fiches, aucune page ne les relie ni ne
+  les distingue, dit aux deux
+- Écartées : fogon-chilliseeds (Pepperworld, 403), faddas-darth-maul (page sans description)
+- Aucune commande interdite chez le rédacteur
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (2 006 pages), E2E 122 / 122
+- Progression : 919 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 47 est complet

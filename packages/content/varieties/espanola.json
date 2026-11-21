@@ -1,0 +1,92 @@
+{
+  "id": "espanola",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Española",
+    "en": "Española"
+  },
+  "subtitle": {
+    "fr": "Un piment du Nouveau-Mexique à paroi mince et de force moyenne, hybride avec le Sandia"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment mis au point au Nouveau-Mexique, hybride entre des types du nord du Mexique et « Sandia », à paroi mince et de force moyenne (Bjarne's : « udviklet i New Mexico », « hybrid mellem de nord mexicanske typer og 'Sandia' », « tyndskallet og mellemstærk »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Utilisables verts, ils mûrissent au rouge (Bjarne's : « Frugterne kan bruges grønne - de modner til rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "uses": {
+      "text": {
+        "fr": "Bonne en sauce, en conserve ou séchée (Bjarne's : « god til sovs eller bruge syltet/tørret »)"
+      },
+      "tags": [
+        "sauce",
+        "pickles",
+        "drying"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Nouveau-Mexique (Bjarne's : « udviklet i New Mexico ») ; hybride entre des types du nord du Mexique et « Sandia » ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit le piment bon en sauce, en pickles ou séché, et les plants hauts « op til ca 60 cm » (un maximum, non posé comme taille) et très chargés. Le bloc « Kategorier » classe la page en « Chilifrø - Milde » tandis que le texte dit « mellemstærk ». Aucun chiffre de SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/espanola-chilli",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Espanola - Chilli - Capiscum annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/espanola-chilli",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

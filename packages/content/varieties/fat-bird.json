@@ -1,0 +1,110 @@
+{
+  "id": "fat-bird",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fat Bird",
+    "en": "Fat Bird"
+  },
+  "subtitle": {
+    "fr": "Un annuum rouge profond obtenu à Challock, semblable à un Birds Eye mais bien plus gros"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Obtenu par Victoriana Nursery à Challock en 2016, un fruit rouge profond semblable à un Birds Eye mais beaucoup, beaucoup plus gros, d'où son nom (Victoriana Nursery : « Bred by us in Challock in 2016 », « similiar to a Birds Eye - but much, much fatter »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "Victoriana Nursery estime environ 40 000 SHU (« We estimate approx 40,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "estimation d'un seul vendeur, jamais mesurée ; Victoriana Nursery dit une chaleur épicée bien équilibrée (« well-balanced spicy heat »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge profond (Victoriana Nursery : « Deep red fruit »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Obtenu par Victoriana Nursery à Challock, en 2016 (Victoriana Nursery : « Bred by us in Challock in 2016 »)"
+    }
+  },
+  "closing": {
+    "fr": "La page de Victoriana Nursery tient en quelques lignes : « Capsicum annuum 'Fat Bird' », paquet d'environ 8 graines. Elle ne relie pas cette variété aux fiches bird-eye publiées : elles ne sont pas fusionnées."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Fat-Bird/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        40000,
+        40000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            40000,
+            40000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Fat Bird (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Fat-Bird/",
+      "supports": [
+        "highlights",
+        "scores.heat",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "market"
+      ]
+    }
+  ]
+}

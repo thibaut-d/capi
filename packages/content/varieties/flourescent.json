@@ -1,0 +1,94 @@
+{
+  "id": "flourescent",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Flourescent Purple",
+    "en": "Flourescent Purple"
+  },
+  "subtitle": {
+    "fr": "Une plante unique et très belle, aux feuilles tachées de blanc et de lilas, aux fruits lilas, vert lime, orange et rouge"
+  },
+  "highlights": [
+    {
+      "icon": "ornamental",
+      "text": {
+        "fr": "Une plante unique, aux fruits très colorés lilas, vert lime, orange et très rouges, sur des feuilles vert très foncé et lilas décorées de taches blanches et lilas lumineux (Bjarne's : « Unik og meget smuk plante », « lilla, lime grønne, orange, og meget røde », « selvlysende lilla »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante qui ne dépasse pas 45 à 50 cm de haut, parfaite en pots dedans comme dehors, selon Bjarne's (« ikke bliver mere end 45-50 cm høj », « helt perfekt til potter både inde og ude »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "Feuilles tachées de blanc et de lilas lumineux (Bjarne's)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Lilas, vert lime, orange et très rouges (Bjarne's : « lilla, lime grønne, orange, og meget røde »)"
+      },
+      "tags": [
+        "purple",
+        "orange",
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's note « Styrke 8 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; le bloc « Kategorier » classe la plante en « Capsicum annuum » et « Chilifrø - Mellemstærke ». Deux fiches avec Fluorescent Scarlet : aucune page ne les relie ni ne les distingue ; Bjarne's dit des feuilles tachées et une plante de 45 – 50 cm au plus, Fatalii des gousses minces."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/flourescent-purple-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Flourescent Purple - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/flourescent-purple-c-annuum",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

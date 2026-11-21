@@ -1,0 +1,171 @@
+{
+  "id": "faddas-white-f7",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fadda's White F7",
+    "en": "Fadda's White F7"
+  },
+  "subtitle": {
+    "fr": "Un chinense blanc de Giancarlo Fadda, croisement de White Ghost et de Ghost Jami Yaki, à production énorme"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété créée par l'Italien Giancarlo Fadda en croisant White Ghost et Ghost Jami Yaki, aux fruits blancs, que Gorol dit pratiquement stabilisée, sans variation apparente (Gorol : « italský pěstitel Giancarlo Fadda », « White Ghost a Ghost Jami Yaki », « prakticky ustálenou odrůdu bez zjevné variace »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Faddas White F7"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 4.5,
+      "label": {
+        "fr": "Extrême"
+      },
+      "why": {
+        "fr": "700 000 – 900 000 SHU à l'en-tête de Gorol (« 700.000 - 900.000 ») ; « odhadem okolo 0,7-1 milionu » au texte"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffres d'un seul vendeur, jamais mesurés ; Gorol parle d'une estimation (« odhadem ») ; l'en-tête 700 000 – 900 000 est une tranche que Gorol reprend sur d'autres fiches"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, de caractère très compact, aux fruits en très grande quantité (Gorol : « Středně vysoký keř », « velmi kompaktní charakter », « v obrovském množství »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair d'abord, puis d'un blanc incroyablement soutenu (Gorol : « světle zelené », « neskutečně sytě bílé barvy »)"
+      },
+      "tags": [
+        "white"
+      ],
+      "sequence": [
+        "green",
+        "white"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 cm de long sur 1,5 cm de large (Gorol : « délky okolo 10 cm a průměru asi 1,5 cm »)"
+      },
+      "range": [
+        10,
+        10
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Allongés, étroits et légèrement ondulés (Gorol : « Podlouhlé, úzké a lehve zvlněné »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité et poivré très intéressant, accompagné d'un arôme brûlant (Gorol : « velmi zajímavou ovocnou a peprnou chuť », « palčivé aroma »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Créée par l'Italien Giancarlo Fadda, croisement de White Ghost et de Ghost Jami Yaki (Gorol : « Odrůdu vytvořil italský pěstitel Giancarlo Fadda », « italský pěstitel »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit l'une des plus hautes productions qu'il ait rencontrées (« Jedna ze špiček výnosnosti »). Rendement noté « extrémní » à l'en-tête. « F7 » est dans le nom ; Gorol la dit « prakticky ustálenou odrůdu bez zjevné variace »."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/faddas-white-f7",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F7"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        700000,
+        1000000
+      ],
+      "basis": "vendor",
+      "why": {
+        "fr": "700 000 – 900 000 à l'en-tête ; « odhadem okolo 0,7-1 milionu » au texte"
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            700000,
+            1000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fadda's White F7 (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/faddas-white-f7",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

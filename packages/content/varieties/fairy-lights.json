@@ -1,0 +1,155 @@
+{
+  "id": "fairy-lights",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fairy Lights",
+    "en": "Fairy Lights"
+  },
+  "subtitle": {
+    "fr": "Un petit piment très coloré, aux fruits violets puis jaunes, orange et rouges, de chaleur vive"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un exemple frappant de piment très coloré : des fruits scintillants violets qui passent au jaune, puis à l'orange et enfin au rouge, sur des feuilles teintées de violet et des fleurs d'un violet profond (Sea Spring Seeds : « A stunning example of chillies at their most colourful », « from purple to yellow, then orange and finally red », « deep purple flowers »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 47 000 SHU chez Sea Spring Seeds (« approx. 47,000 SHU », « hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants droits, de taille moyenne-haute (« medium tall »), qui peuvent se cultiver sans soutien, en pots d'au moins 1 litre, ceux de 2 à 5 litres étant mieux pour de plus grands plants (Sea Spring Seeds : « upright plants are medium tall », « as small as 1 litre », « 2 to 5 litre pots are better »)"
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« A stunning example of chillies at their most colourful » (Sea Spring)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du violet au jaune, puis à l'orange et enfin au rouge (Sea Spring Seeds : « ripen from purple to yellow, then orange and finally red »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 12 sur 25 mm (Sea Spring Seeds : « measuring about 12 x 25mm »)"
+      },
+      "range": [
+        2.5,
+        2.5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits, en forme de cône (Sea Spring Seeds : « cone-shaped and small »)"
+      },
+      "tags": [
+        "cone"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds met en garde : malgré leur taille et leur allure, les fruits ont beaucoup de chaleur et conviennent à tout plat qu'il faut relever (« plenty of heat »). Sa fiche donne l'espèce « Capsicum annuum »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/fairy-lights-chilli-seed/",
+        "seen": "2026-11-21",
+        "bestsellerRank": 9
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        47000,
+        47000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            47000,
+            47000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Fairy Lights (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/spice-type-chilli-seeds/fairy-lights-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

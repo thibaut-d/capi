@@ -1,0 +1,125 @@
+{
+  "id": "fiorentino",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Fiorentino",
+    "en": "Fiorentino"
+  },
+  "subtitle": {
+    "fr": "Un piment productif d'origine italienne, aux petits fruits allongés d'environ 5 cm, au piquant doux à légèrement fort"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Une variété productive d'origine italienne, qui donne en abondance de petits piments allongés, du vert au rouge vif, à la plante compacte et généreuse (La Ferme de Sainte Marthe : « variété productive d'origine italienne », « petits piments allongés », « compacte et généreuse »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Piment Fiorentino AB"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "La Ferme de Sainte Marthe : « Hauteur : 70 cm » (champ étiqueté du site, valeur propre à la page) ; chiffre d'un seul vendeur"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge vif à maturité (La Ferme de Sainte Marthe : « passant du vert au rouge vif à maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 cm (La Ferme de Sainte Marthe : « d'environ 5 cm »)"
+      },
+      "range": [
+        5,
+        5
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "De petits piments allongés (La Ferme de Sainte Marthe : « petits piments allongés »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un piquant doux à légèrement fort, qui relève sans brûler (La Ferme de Sainte Marthe : « doux à légèrement fort », « il relève sans brûler »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine italienne (La Ferme de Sainte Marthe : « d'origine italienne ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "La Ferme de Sainte Marthe dit le piment convenant à la pleine terre comme au pot, et pouvant être séché pour l'hiver ; la page vend des graines bio (« AB »). Le titre de la page dit « Piment Doux Fiorentino Bio » tandis que la description parle d'un piquant « doux à légèrement fort ». Sa page suit un gabarit du site (rubriques « Pourquoi choisir », semis, récolte) dont les conseils ne sont pas repris, et donne l'espèce « Capsicum annuum » sans chiffre de SHU."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "saintemarthe",
+        "role": "producer",
+        "url": "https://www.fermedesaintemarthe.com/products/piment-fiorentino-ab",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Graines de Piment Doux Fiorentino Bio (La Ferme de Sainte Marthe)",
+      "url": "https://www.fermedesaintemarthe.com/products/piment-fiorentino-ab",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

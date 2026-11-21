@@ -1,0 +1,148 @@
+{
+  "id": "faddas-ac-101-b",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Faddas AC 101 B",
+    "en": "Faddas AC 101 B"
+  },
+  "subtitle": {
+    "fr": "Un phénotype F2 interspécifique de Faddas, aux fruits en boules, violets, jaunes puis rouges"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un croisement interspécifique de Faddas (« A/C » pour Annuum x Chinense), né d'un Purple Tiger et d'un White Bhut Jolokia selon Faddas, dont le phénotype « B » a des fruits en forme de boule qui passent du violet au jaune puis au rouge (Red Dragon : « Cross between a Purple tiger and a White Bhut jolokia », « Annuum x Chinense », « from purple to yellow to red that has the shape of a ball »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Faddas A/C 101 B"
+  ],
+  "related": [
+    "purple-tiger"
+  ],
+  "scores": {
+    "heat": {
+      "score": 1.5,
+      "label": {
+        "fr": "À peine piquant"
+      },
+      "why": {
+        "fr": "2 000 – 10 000 SHU à la fiche Red Dragon (« Scoville Heat Units: 2,000 – 10,000 SHU ») ; « around 50,000 scovilles at least » au récit de Faddas"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Faddas traduit de l'italien dit une légère piquance d'au moins environ 50 000 scovilles (« around 50,000 scovilles at least »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante verte au feuillage aux nuances sombres selon Faddas ; « Grows quite tall with thin stems », feuilles « mottled green and purple with some variegation » selon Red Dragon"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Au cours de la maturation, du violet au jaune puis au rouge ; Red Dragon dit aussi des gousses rondes de plusieurs couleurs, marbrées de noir (« Round pods with an array of different colours and black mottling »)"
+      },
+      "tags": [
+        "purple",
+        "yellow",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "yellow",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses rondes (Red Dragon : « Round pods »), en forme de boule (« shape of a ball »), comme de petites billes (« small marbles »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un très bon goût, avec une légère piquance, selon le texte de Faddas traduit de l'italien (« great taste and slight spiciness »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Faddas dit avoir fait ce croisement à la saison 2017 et l'avoir cultivé la première fois en 2018 : un Purple Tiger et un White Bhut Jolokia, qui a donné une première année une plante aux caractères des deux parents, puis, en F2, plusieurs phénotypes, dont un à plante panachée, croisé à son tour avec ce que Faddas écrit « fatal gourmet jig saw » (« currently stabilizing ») ; la plante sortie de F2 à fruits en petites billes est le phénotype « B », plante verte au feuillage aux nuances sombres (Red Dragon : « another cross made by me (Faddas) in the 2017 season and cultivated for the first time in 2018 », « f2 »). La première phrase de la page parle d'un croisement entre un piment sauvage et un piment inconnu (« a cross with a wild pepper and a unknown pepper ») : les deux récits diffèrent"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon la range « Annuum » ; Faddas écrit « A/C = Annuum x Chinense », suivi d'un numéro d'identification. Il la dit à considérer comme une F2 ; vu son jeune âge, il faut en semer beaucoup pour un bon résultat."
+  },
+  "market": {
+    "stability": "selection",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/faddas-a-c-101-b-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F2"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        2000,
+        50000
+      ],
+      "basis": "vendor",
+      "why": {
+        "fr": "2 000 – 10 000 à la fiche Red Dragon ; « around 50,000 scovilles at least » au récit de Faddas"
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            2000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Faddas AC 101 B Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/faddas-a-c-101-b-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
