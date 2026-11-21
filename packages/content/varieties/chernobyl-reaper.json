@@ -1,0 +1,164 @@
+{
+  "id": "chernobyl-reaper",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chernobyl Reaper",
+    "en": "Chernobyl Reaper"
+  },
+  "subtitle": {
+    "fr": "Un chinense italien de Rocco Maltesi, brun clair à caramel, très bosselé, annoncé à 1,5 – 1,8 million de SHU"
+  },
+  "highlights": [
+    {
+      "icon": "breeder",
+      "text": {
+        "fr": "Une variété du cultivateur italien Rocco Maltesi (Sorana pepper), aux fruits robustes en forme de tonnelet, très bosselés, qui mûrissent à un brun clair à caramel (Gorol : « italského pěstitele Rocco Maltesi (Sorana pepper) », « silně krabaté », « světle hnědé až karamelové barvy »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU à l'en-tête de Gorol (« 1.500.000 - 1.800.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; 1 500 000 – 1 800 000 selon l'en-tête de Gorol (tranche reprise sur d'autres fiches) ; 1 000 000 – 1 500 000 selon son texte (« okolo 1-1,5 milionu SHU »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        150
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 1-1,5 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne, à la ramification riche, avec en règle générale 2 à 3 fruits par grappe (Gorol : « Středně vysoký keř », « bohatému větvení », « zpravidla v trsech 2-3 kusech »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Vert clair d'abord, puis brun clair à caramel (Gorol : « světle zelené », « světle hnědé až karamelové barvy »)"
+      },
+      "tags": [
+        "chocolate"
+      ],
+      "sequence": [
+        "green",
+        "chocolate"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 5 à 7 cm de long sur 3 à 4 cm de diamètre (Gorol : « délky okolo 5-7 cm a průměru okolo 3-4 cm »)"
+      },
+      "range": [
+        5,
+        7
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Robustes, en forme de tonnelet et très bosselés (Gorol : « Robustní, soudečkovité a silně krabaté »)"
+      },
+      "tags": [
+        "wrinkled"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût très épicé et terreux, avec un arôme brûlant intense (Gorol : « velmi kořeněnou zemitou chuť », « intenzivní palčivé aroma »)"
+      },
+      "tags": [
+        "earthy"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Italie : une variété du cultivateur Rocco Maltesi (Sorana pepper) (Gorol : « pochází od italského pěstitele Rocco Maltesi »)"
+    }
+  },
+  "closing": {
+    "fr": "Gorol dit les rendements très élevés grâce à la ramification riche (« velmi vysoké výnosy »). Aucune page ne relie cette variété au Carolina Reaper : la fiche n'est pas reliée. La page est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/chernobyl-reaper",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chernobyl Reaper (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/chernobyl-reaper",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

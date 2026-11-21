@@ -1,0 +1,133 @@
+{
+  "id": "carolina-snake",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carolina Snake",
+    "en": "Carolina Snake"
+  },
+  "subtitle": {
+    "fr": "Un hybride F1 né spontanément d'un Carolina Reaper, à la forme ondulée de serpent"
+  },
+  "highlights": [
+    {
+      "icon": "lineage",
+      "text": {
+        "fr": "Un hybride F1 né spontanément du Carolina Reaper, dont la forme ondulée rappelle un serpent (DiavoloPiccante : « Ibrido F1 nato spontaneamente dal Carolina Reaper », « la strana forma ondeggiante ricorda un serpente »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "carolina-reaper"
+  ],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "2 000 000 SHU chez DiavoloPiccante (« 2.000.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; DiavoloPiccante donne le même chiffre sur la page de la forme jaune"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Une forme ondulée étrange qui rappelle un serpent (DiavoloPiccante : « la strana forma ondeggiante ricorda un serpente »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un piquant extrême, une odeur forte et une saveur aromatique marquée (DiavoloPiccante : « piccantezza estrema », « odore pungente », « sapore aromatico deciso »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Né spontanément du Carolina Reaper, que DiavoloPiccante dit « Ibrido F1 » ; la forme jaune a été découverte par hasard dans le terrain de la ferme Diavolo Piccante, parmi des Carolina Snake rouges instables (« Ibrido scoperto casualmente nel terreno dell' azienda agricola Diavolo Piccante tra alcune varietà instabili di Carolina Snake Rosso »)"
+    }
+  },
+  "closing": {
+    "fr": "« Ibrido F1 » né spontanément selon DiavoloPiccante, qui ne garantit ni couleur, ni forme, ni taille (« ibrido F1 instabile »)"
+  },
+  "forms": [
+    {
+      "name": "Carolina Snake Yellow",
+      "color": "yellow",
+      "suppliers": [
+        "diavolopiccante"
+      ]
+    }
+  ],
+  "market": {
+    "stability": "unstable",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/245-semi-carolina-snake.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        2000000,
+        2000000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            2000000,
+            2000000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi Carolina Snake (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/245-semi-carolina-snake.html",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Semi Carolina snake yellow (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1079-semi-carolina-snake-yellow.html",
+      "supports": [
+        "forms",
+        "identity",
+        "scores.heat"
+      ]
+    }
+  ]
+}

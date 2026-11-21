@@ -1,0 +1,193 @@
+{
+  "id": "cheongyang",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheongyang",
+    "en": "Cheongyang"
+  },
+  "subtitle": {
+    "fr": "Le piment coréen plus piquant que les coréens traditionnels, surtout connu pour son emploi dans le kimchi"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment emblématique de Corée du Sud, développé dans les années 1980 à partir de sélections locales de la région de Cheongyang, conçu pour être plus piquant que les piments coréens traditionnels (CoqHot : « développée dans les années 1980 à partir de sélections locales issues de la région de Cheongyang », « plus piquant que les piments coréens traditionnels »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cheongyang Gochu",
+    "Cheongyang chili pepper"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "4 000 – 12 000 SHU chez CoqHot (« Échelle de Scoville : 4 000 à 12 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Wikipedia donne une intensité de 10 000 SHU (« intensity of 10,000 Scoville heat units »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        120
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "CoqHot : « Taille des plants : 70 à 120 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Verts, souvent récoltés verts pour leur fraîcheur et leur piquant plus vif, ou rouges à maturité pour des arômes plus ronds (CoqHot : « récoltés verts », « rouges à maturité »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "De 8 à 12 cm en moyenne (CoqHot : « mesurant en moyenne 8 à 12 cm »)"
+      },
+      "range": [
+        8,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Moyenne annoncée par un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Fruits élancés, lisses et légèrement courbés (CoqHot : « élancés, lisses et légèrement courbés »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une saveur fraîche, végétale et légèrement fruitée (CoqHot : « fraîche, végétale et légèrement fruitée »)"
+      },
+      "tags": [
+        "vegetal",
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Un piquant net et persistant, plus marqué que celui des piments destinés au gochugaru (CoqHot : « net et persistant », « plus marqué que celui des piments destinés au gochugaru »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Corée du Sud, années 1980 ; région de Cheongyang selon CoqHot ; croisement d'un piment local de Jeju et d'un piment thaï selon Wikipedia, qui le dit un cultivar de taille moyenne de Capsicum annuum, qui ressemble aux piments coréens ordinaires mais en bien plus piquant (« look similar to regular Korean chili peppers », « many times spicier »)"
+    },
+    "nameOrigin": {
+      "fr": "Nommé d'après les comtés de Cheongsong et Yeongyang (Wikipedia)"
+    },
+    "breeder": {
+      "fr": "Yoo Il-Woong (Wikipedia)"
+    },
+    "selectedAt": {
+      "breederId": "rda-korea",
+      "refCity": "Andong",
+      "zone": 10,
+      "environment": "unknown"
+    }
+  },
+  "closing": {
+    "fr": "CoqHot dit surtout son emploi dans le kimchi, où il apporte une chaleur franche, une belle couleur et de la profondeur, et dans les soupes, sautés, marinades et plats fermentés ; il le dit aussi « robuste, vigoureuse et très productive ». Droits vendus plus tard à Monsanto selon Wikipedia. Aucune page n'a été trouvée qui relie ce piment à la fiche korean-kimchi : elles ne sont pas fusionnées."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "coqhot",
+        "role": "producer",
+        "url": "https://www.coqhot.com/shop/cheongyang-gochu/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        4000,
+        12000
+      ],
+      "basis": "vendor",
+      "why": {
+        "fr": "Union de tous les chiffres lus : 4 000 à 12 000 SHU chez CoqHot (« Échelle de Scoville : 4 000 à 12 000 SHU »), 10 000 SHU selon Wikipedia (« intensity of 10,000 Scoville heat units »)"
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "coqhot",
+          "range": [
+            4000,
+            12000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheongyang Gochu (CoqHot)",
+      "url": "https://www.coqhot.com/shop/cheongyang-gochu/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Cheongyang chili pepper (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cheongyang_chili_pepper",
+      "supports": [
+        "aliases",
+        "scores.heat",
+        "chili",
+        "closing",
+        "identity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "cheeky",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheeky",
+    "en": "Cheeky"
+  },
+  "subtitle": {
+    "fr": "Un habanero ghanéen issu du kpakpo shito, aux fruits lobés et aplatis de 2 cm"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un habanero ghanéen aux fruits lobés et aplatis, issu de la variété locale kpakpo shito, dont Sea Spring Seeds vend trois sélections (Sea Spring Seeds : « A Ghanaian habanero with lobed, flattened fruit »,« Cheeky comes from the Ghanaian landrace chilli known as kpakpo shito », « three selections »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3.5,
+      "label": {
+        "fr": "Très fort"
+      },
+      "why": {
+        "fr": "environ 70 000 SHU chez Sea Spring Seeds (« approx. 70,000 SHU », « very hot »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des buissons ordonnés et compacts, qui peuvent se cultiver sans tuteur en pots de 1 à 5 litres, couverts de fruits qui pendent des branches comme de minuscules pommes (Sea Spring Seeds : « tidy, compact bushes », « unsupported in 1 to 5 litre pots », « like tiny apples »)"
+      },
+      "tag": "compact"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Utilisés jeunes et verts traditionnellement ; ils mûrissent à l'orange puis au rouge, stade où ils sont très forts (Sea Spring Seeds : « Traditionally used when young and green », « mature to orange and then red »)"
+      },
+      "tags": [
+        "red",
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Seulement 2 cm de diamètre (Sea Spring Seeds : « a mere 2cm in diameter »)"
+      },
+      "range": [
+        2,
+        2
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits lobés et aplatis (Sea Spring Seeds : « lobed, flattened fruit »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Ghana : issu de la variété locale kpakpo shito (Sea Spring Seeds : « Ghanaian landrace chilli known as kpakpo shito ») ; les deux autres sélections de Sea Spring Seeds sont Raindrop et Pettie Belle"
+    }
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/cheeky-habanero-chilli-seed/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        70000,
+        70000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "seaspring",
+          "range": [
+            70000,
+            70000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheeky (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/chilli-seeds/habanero-chilli-seeds/cheeky-habanero-chilli-seed/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

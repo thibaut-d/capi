@@ -1,0 +1,152 @@
+{
+  "id": "chaing-rai",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chiang Rai",
+    "en": "Chiang Rai"
+  },
+  "subtitle": {
+    "fr": "Un annuum thaïlandais à fruits rouges à peau fine, qui mûrit vite, à environ 5 000 SHU"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment de Thaïlande à peau fine, qui mûrit vite du vert au rouge, parfois en 10 semaines si le temps s'y prête (Victoriana Nursery : « originated from Thailand », « thin skinned », « sometimes in 10 weeks if the weather is right »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chaing Rai",
+    "Big Thai Chilli"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2,
+      "label": {
+        "fr": "Piquant léger"
+      },
+      "why": {
+        "fr": "environ 5 000 SHU chez Victoriana Nursery (« Approximately 5,000 SHUs »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; Victoriana Nursery dit une chaleur « Medium »"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        75,
+        75
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Victoriana Nursery : « usually reach around 30\" (75 cm) tall » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge (Victoriana Nursery : « from green to red »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 10 à 12 cm de long (Victoriana Nursery : « approximately 4 - 5\" (10 - 12 cm) long »)"
+      },
+      "range": [
+        10,
+        12
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Des piments longs et à peau fine (Victoriana Nursery : « Long red chillies », « thin skinned »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Thaïlande (Victoriana Nursery : « Origin: Thailand ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Victoriana Nursery dit aussi la variété connue comme « Big Thai Chilli », et la juge assez spectaculaire une fois les fruits enfilés en chapelet (« looks quite impressive if you string them up ») ou ajoutés à un plat. Elle écrit « Capsicum annuum 'Chiang Rai' » et les fruits « Long red chillies »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "victoriana",
+        "role": "producer",
+        "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Chiang-Rai/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        5000,
+        5000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "victoriana",
+          "range": [
+            5000,
+            5000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilli Pepper Seed Chiang Rai (Victoriana Nursery Gardens)",
+      "url": "https://victoriananursery.co.uk/Chilli-Pepper-Seed-Chiang-Rai/",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

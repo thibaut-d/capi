@@ -1,0 +1,136 @@
+{
+  "id": "cheiro-do-laranja",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheiro do Laranja",
+    "en": "Cheiro do Laranja"
+  },
+  "subtitle": {
+    "fr": "Un chinense brésilien dont le nom veut dire odeur d'orange, aux petits fruits en lanterne"
+  },
+  "highlights": [
+    {
+      "icon": "taste",
+      "text": {
+        "fr": "Un piment du Brésil dont le nom se traduit « Orange Scent » en portugais, à la fragrance sucrée, aux notes d'agrumes, selon Red Dragon (« Translating to “Orange Scent” in Portuguese », « sweet, citrusy fragrance »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 et plus selon Red Dragon (« SHU: 50,000 – 100,000+ »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré, avec une borne haute ouverte (« + ») ; Red Dragon dit une chaleur modérée, proche d'un habanero mais souvent un peu moins forte (« similar to a habanero but often a bit milder »)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange éclatant (Red Dragon : « ripen from green to a vibrant orange »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des gousses petites, en forme de lanterne (Red Dragon : « small, lantern-shaped »)"
+      },
+      "tags": [
+        "lantern"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un équilibre de saveur fruitée et de chaleur gérable, une saveur tropicale (Red Dragon : « balance of fruity flavour and manageable heat », « tropical punch of flavour »)"
+      },
+      "tags": [
+        "fruity",
+        "citrus",
+        "tropical"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (Red Dragon : « a stunning and aromatic chilli from Brazil ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Red Dragon la dit bonne en salsas, sauces et plats frais. Son champ « color » indique « Orange »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "reddragon",
+        "role": "producer",
+        "url": "https://www.reddragonseeds.co.uk/shop/cheiro-do-laranja-chilli-seeds/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        50000,
+        50000
+      ],
+      "basis": "vendor",
+      "why": {
+        "fr": "« 50,000 – 100,000+ » : 100 000 est ouvert, seule la borne basse compte"
+      },
+      "vendorRanges": [
+        {
+          "supplierId": "reddragon",
+          "range": [
+            50000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheiro do Laranja Chilli Seeds (Red Dragon Seeds)",
+      "url": "https://www.reddragonseeds.co.uk/shop/cheiro-do-laranja-chilli-seeds/",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

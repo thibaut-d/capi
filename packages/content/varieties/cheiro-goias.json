@@ -1,0 +1,88 @@
+{
+  "id": "cheiro-goias",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cheiro Goias",
+    "en": "Cheiro Goias"
+  },
+  "subtitle": {
+    "fr": "Un chinense sud-américain au goût salé et à la brûlure vive"
+  },
+  "highlights": [
+    {
+      "icon": "pot",
+      "text": {
+        "fr": "Un chinense d'Amérique du Sud qui supporte le temps froid, sans le gel (Bjarne's : « Tåler koldt vejr (ikke frost) »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge profond (Bjarne's : « fra grøn til dyb rød »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un goût salé avec une brûlure vive (Bjarne's : « Smagen er saltet med en skarp brænden »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Amérique du Sud (Bjarne's : « stammer fra Sydamerika ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's note « styrke 9 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; le bloc « Kategorier » classe la plante en « Capsicum chinense » et « Chilifrø - Stærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/cheiro-goias-c-chinense",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cheiro Goias - C. chinense (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/cheiro-goias-c-chinense",
+      "supports": [
+        "highlights",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

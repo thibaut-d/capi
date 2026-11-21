@@ -1,0 +1,180 @@
+{
+  "id": "cherio-roxa",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cherio Roxa",
+    "en": "Cherio Roxa"
+  },
+  "subtitle": {
+    "fr": "Un chinense du Brésil, compact et décoratif, aux petits fruits ronds qui changent de couleur"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Une variété décorative aux petits fruits ronds, qui passent du vert au lila, au rose, puis à l'orange ou au rouge (ChiliLovers : « ovanlig och dekorativ chilivariant », « små, runda frukter », « från grönt till lila, rosa och till sist orange/röd »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "cheiro-roxa"
+  ],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "environ 30 000 – 50 000 SHU chez ChiliLovers (« Ca 30 000 – 50 000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de ChiliLovers dit « En måttligt het chili » (un piment modérément chaud), alors que la variété est rangée dans la catégorie « Mycket Heta » (très chaude)"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "ChiliLovers : « Ca 50–70 cm » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Une plante compacte, qui convient très bien en pot (ChiliLovers : « Växtsätt Kompakt », « passar utmärkt i kruka »)"
+      },
+      "tag": "compact"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« ovanlig och dekorativ chilivariant » (ChiliLovers)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au lila, au rose, puis à l'orange ou au rouge (ChiliLovers : « Grön → Lila → Rosa → Orange/röd »)"
+      },
+      "tags": [
+        "red",
+        "orange",
+        "purple"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "orange",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits petits et ronds, à peu près de la taille de tomates cerises (ChiliLovers : « små, runda frukter », « ungefär som körsbärstomater i storlek »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Légèrement fruité (ChiliLovers : « Milt fruktig »)"
+      },
+      "tags": [
+        "fruity"
+      ]
+    },
+    "sensation": {
+      "text": {
+        "fr": "Une chaleur chaude et équilibrée, facile à utiliser pour qui veut un peu de chaleur, mais pas trop (ChiliLovers : « varm, balanserad hetta », « Lätt att använda för dig som vill ha lite hetta – men inte för mycket »)"
+      }
+    },
+    "uses": {
+      "text": {
+        "fr": "En pickles, frais en salade, séché en flocons colorés (ChiliLovers : « pickles », « färska i sallader », « Torka och gör färgglada chiliflakes »)"
+      },
+      "tags": [
+        "pickles",
+        "fresh",
+        "flakes"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Brésil (ChiliLovers : « härstammar från Brasilien ») ; obtenteur non dit"
+    },
+    "nameOrigin": {
+      "fr": "« Roxa » veut dire « lila » en portugais, d'après la couleur caractéristique (ChiliLovers : « Namnet ”Roxa” betyder lila på portugisiska »)"
+    }
+  },
+  "closing": {
+    "fr": "Nom proche du Cheiro Roxa ; aucune page ne dit que c'est la même plante, et les chiffres diffèrent."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "chililovers",
+        "role": "producer",
+        "url": "https://chililovers.nu/produkt/cherio-roxa/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        30000,
+        50000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "chililovers",
+          "range": [
+            30000,
+            50000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Cherio Roxa chilifrö (ChiliLovers.nu)",
+      "url": "https://chililovers.nu/produkt/cherio-roxa/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "carolina-tiger",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carolina Tiger",
+    "en": "Carolina Tiger"
+  },
+  "subtitle": {
+    "fr": "Un chinense orange et violet, annoncé à 1,5 – 1,8 million de SHU"
+  },
+  "highlights": [
+    {
+      "icon": "flame",
+      "text": {
+        "fr": "Un chinense annoncé « Extreem Heet » par Peperhof, à 1 500 000 – 1 800 000 SHU, classé « Groot (+1 meter) » (Peperhof : « 1.500.000 – 1.800.000 », « Groot (+1 meter) »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 5,
+      "label": {
+        "fr": "Superhot"
+      },
+      "why": {
+        "fr": "1 500 000 – 1 800 000 SHU au tableau de Peperhof (« 1.500.000 – 1.800.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        100,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "« +1 meter » donne 100 cm sans borne haute ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      },
+      "note": {
+        "fr": "Plus d'un mètre (Peperhof : classe « Groot (+1 meter) »)"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Orange et violet, d'après le tableau de Peperhof (« Oranje, Paars »)"
+      },
+      "tags": [
+        "orange",
+        "purple"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Peperhof ; le nom n'est pas expliqué"
+    }
+  },
+  "closing": {
+    "fr": "La page de Peperhof se réduit à un tableau : espèce « Capsicum chinense », couleur « Oranje, Paars », rubrique de chaleur « Extreem Heet », 15 graines."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "peperhof",
+        "role": "producer",
+        "url": "https://peperhof.be/product/zaden-carolina-tiger/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "chinense",
+    "scovilleShu": {
+      "range": [
+        1500000,
+        1800000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "peperhof",
+          "range": [
+            1500000,
+            1800000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Carolina Tiger (Peperhof)",
+      "url": "https://peperhof.be/product/zaden-carolina-tiger/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

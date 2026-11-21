@@ -4367,3 +4367,49 @@ comparés aux fiches publiées (nom, alias, formes, pages du dossier) :
   (1 838 pages), E2E 122 / 122
 - Progression : 836 fiches publiées (20 de plus)
 - Arrêt : non ; le lot 42 est complet
+
+## Lot 43 — 2026-11-21 — priorité 3
+
+- Fiches écrites (17) : cardinal, carolina-snake, carolina-tiger, carrot-bomb, catarina, cayembe, cc-jigsaw-brain-chillichump-exclusive, cc-sahara-blaze, chaing-rai, cheeky, cheiro-do-laranja, cheiro-goias, cheongyang, chernobyl-reaper, chervena-chuska-irish-grown, chicanna, chilito-de-simojovel. Brouillons générés par `node scripts/variety-draft.mjs <slug> --out` (absents au début du lot)
+- **Écartées (2)** : **carrot-ghost-chilliseeds** (seule page : Pepperworld, 403 ; aucune autre) ; **cf-mirabile** (seule page de vente : Gorol, qui ne décrit pas la plante : le semis n'est pas en vente, parce que Gorol y a vu des signes de populations hybrides, et l'en-tête ne donne que 10 000 – 30 000 SHU et « žlutá » ; la page Wikipedia décrit l'espèce, non cette accession ; le dossier `mirabile-serra-da-cantareira` du référentiel reste à traiter à part)
+- **Fusion (1), par `node tmp/merge-duplicates.mjs`** : **cherio-roxa → cheiro-roxa** (ChiliLovers écrit « Cherio Roxa », chinense du Brésil, petits fruits ronds vert, lila, rose, orange ou rouge, plante de 50 à 70 cm ; fusion sur la seule ressemblance des noms, dite au caveat ; ChiliLovers ajouté au marché avec 30 000 – 50 000 SHU, plage de la fiche 60 000 – 80 000 devenue **30 000 – 80 000**, force 3,5 → 3, alias « Cherio Roxa », par tmp/lot43/patch-cheiro.mjs ; ce que dit la page ChiliLovers n'est attribué qu'à elle ; à regarder : la borne basse de 30 000 vient d'un seul vendeur contre 60 000 chez les autres)
+- Doublons vérifiés, aucune autre fusion : carolina-snake (DiavoloPiccante : « Ibrido F1 nato spontaneamente dal Carolina Reaper » ; la forme jaune trouvée dans le terrain de la ferme parmi des Carolina Snake rouges instables) fiche propre avec forme jaune et `related` carolina-reaper, nommé ; carolina-tiger (Peperhof, tableau seul) aucun lien écrit, non relié ; chernobyl-reaper (Gorol : variété de Rocco Maltesi, aucune page ne nomme le Carolina Reaper) non reliée ; bode-roxa et bico-roxa sans rapport avec cheiro-roxa ; cheiro-do-laranja, cheiro-goias distincts des cheiro-do-norte, cheiro-recife, cheiro-roxa publiés (aucune page ne les relie) ; chervena-chuska : aucune autre fiche sous ce nom, le dossier `chervena-chuska-sweet-heirloom-irish-grown` est un alias de celui-ci ; cheongyang (CoqHot, Wikipedia : cultivar coréen développé dans les années 1980, plus piquant que les piments coréens ordinaires) distinct de korean-kimchi, aucune page ne les relie ; cc-jigsaw-brain : `related` 7pot-brainstrain, nommé (le « Jigsaw » de la page n'est pas précisé : aucune fiche jigsaw reliée) ; catarina : `related` cascabel (la page dit « minder de meget om Cascabel chili »)
+- Lignées : aucune. `related` : carolina-snake (carolina-reaper), catarina (cascabel), cc-jigsaw-brain-chillichump-exclusive (7pot-brainstrain)
+- Gabarits et paliers : Sow Diverse (chervena-chuska) : seule la phrase de description est reprise ; les lignes « Plant Life Cycle », « Optimal Germination » et la consigne de semis ne le sont pas ; la ligne « Scientific Name » (annuum, écrite « C apsicum ») donne l'espèce. Peperhof (carolina-tiger) : le tableau est repris tel quel ; la rubrique « Groot (+1 meter) » se retrouve sur la page boldog-whp (lot 41) : dite comme rubrique de hauteur. ChilliChump : blocs « Seeds Quality » non repris ; ce que ChilliChump dit de ses plants lui est attribué. Gorol : tranche d'en-tête 10 000 – 30 000 (carrot-bomb) et 50 000 – 100 000 (chilito-de-simojovel) dite « tranche que Gorol reprend sur d'autres fiches » ; le texte de carrot-bomb dit « jen okolo 20 tisíc SHU ». Bjarne's : « Styrke 5 » (chicanna) et « styrke 9 » (cheiro-goias) non pris pour une échelle. « op til en meter » (cheiro-goias) dit au texte, jamais posé comme taille
+- Méthode : un seul rédacteur ; copies des pages dans tmp/lot43/pages ; tmp/lot43/verify.mjs a vérifié que chaque citation entre « » figure dans la page du semencier nommé juste avant elle (corrections : « chili coccinelle », « odeur d'orange » et « korean-kimchi » sortis des guillemets, traductions) ; fautes du lot 42 évitées : « sladká » rendu « sucré » (jamais « doux »), « pickling » et « nakládání » non rendus « conserve », « trailing » non utilisé, aucune taille tirée d'un « op til », consigne de culture non reprise, aucun chiffre de dossier non relu, aucun mot d'ornement ajouté
+- Pages d'une autre plante ou illisibles : Pepperworld (carrot-ghost-chilliseeds : 403) ; mods.go.kr (cheongyang : statistique coréenne de production de piment, sans rapport avec la variété, non reprise)
+- Notes d'axe : aucune des 17 fiches n'en a
+- Écarts entre les sources.md et les pages relues : cheiro-roxa (la page ChiliLovers dit 30 000 – 50 000 SHU et une plante de 50 à 70 cm) ; catarina (Bjarne's : « grøn til rød » au texte danois, « green to reddish brown » au texte anglais) ; cheongyang (CoqHot : 4 000 – 12 000 SHU ; Wikipedia : 10 000) ; carolina-snake (même 2 000 000 SHU sur les pages rouge et jaune)
+- Forces (toutes `basis` vendor, grade D) : carolina-snake 5 (2 000 000), carolina-tiger 5 (1 500 000 – 1 800 000), carrot-bomb 2,5 (10 000 – 30 000), cayembe 2,5 (10 000), cc-jigsaw-brain 5 (« well above 1.6 million », borne basse 1 600 000, estimation de l'obtenteur), chaing-rai 2 (5 000), cheeky 3,5 (70 000), cheiro-do-laranja 3 (50 000 – 100 000+), cheongyang 2 (4 000 – 12 000), chernobyl-reaper 5 (1 500 000 – 1 800 000), chilito-de-simojovel 3 (50 000 – 100 000). Sans force : cardinal (poivron), catarina, cc-sahara-blaze, cheiro-goias, chervena-chuska-irish-grown (poivron), chicanna
+- Fiches pauvres : chilito-de-simojovel (en-tête seul), carolina-tiger (tableau seul), cayembe, cardinal, cheiro-goias, chicanna, chervena-chuska-irish-grown
+- Cas non tranchés : **cardinal, cc-jigsaw-brain-chillichump-exclusive, cc-sahara-blaze — `chili.species` « other »** (aucune page ne nomme l'espèce ; cardinal est un poivron, `bellPepper` vrai) · **chervena-chuska** — poivron, espèce lue à la ligne « Scientific Name » · **cherio-roxa → cheiro-roxa** — fusion sur le nom et borne basse 30 000 · **cf-mirabile** — écartée, dossier voisin mirabile-serra-da-cantareira à traiter à part · **carolina-snake** — « Ibrido F1 » dit par DiavoloPiccante pour un hybride spontané, `stability` unknown · **cc-jigsaw-brain** — F6 d'après la mise à jour de la page, SHU « au-dessus de 1,6 million » lu 1 600 000 sans borne haute · **catarina** — deux couleurs de maturité selon la langue de la page
+- Contrôle : à faire par la session principale, lot entier. À regarder en premier : cheiro-roxa (fiche publiée modifiée), cc-jigsaw-brain (SHU), carolina-snake (formes), cheongyang, catarina, chilito-de-simojovel
+- Gate : validation de contenu (0 erreur, 0 valeur sans provenance : 834 sourcées, 1 701 estimées ; 4 251 avertissements), lint, typecheck, tests (570 / 570), refs, jetons et build web (1 872 pages) verts ; **E2E : 122 / 122** au premier passage ; port 4321 libre avant le lancement, rien n'écoute après ; aucun Chrome ni serveur de ce lot laissé ouvert. La validation a d'abord refusé chilito-de-simojovel (50 000 SHU donne 3 et non 3,5) : corrigé
+- Outils : **commandes interdites lancées par erreur dans l'outil Bash, toutes inertes** (aucun contenu, aucun effet) : `node -e 1` (une fois seul, puis dans une boucle de lecture qui l'a répété à chaque tour) et `cat > /dev/null </dev/null` (deux fois) ; aucun heredoc écrivant un fichier, aucun `python` ; aucun processus en fond ; toutes les fiches viennent de fichiers écrits avec l'outil Write (tmp/lot43/f/*.json), fusionnées avec le brouillon mécanique par tmp/lot43/merge.mjs et post.mjs ; fusion de dossier par tmp/merge-duplicates.mjs, fiche cheiro-roxa complétée par patch-cheiro.mjs
+- Progression : 853 fiches publiées (836 + 17), inchangée tant que le contrôle n'a pas eu lieu
+- Arrêt : non ; critères du § 3.3 non déclenchés par la rédaction ; décision après contrôle
+
+### Contrôle du lot 43 — 2026-11-21 — lot entier, livré (18 fiches)
+
+- **11 FAITS NON SOURCÉS et 1 ERREUR sur 17 fiches et cheiro-roxa** (lot 42 : 27 et 20). Mots
+  ajoutés ou trop traduits (« citronnée » pour « citrusy », « âcre » pour « pungente », « noueux »
+  pour « krabaté », « poivron » pour « sweet pepper », « chair » pour un goût) ; possibles écrits comme
+  faits (« can be grown unsupported ») ; « 100,000+ » pris pour borne
+- **Fusion annulée** : cherio-roxa → cheiro-roxa reposait sur le nom ; la page ChiliLovers diffère
+  sur le SHU (30 000 – 50 000 contre 60 000 – 100 000), la hauteur (50 – 70 contre 90 cm), les couleurs
+  (vert, lila, rose, orange-rouge contre violet foncé puis rose) et la forme (ronde). Dossier restauré,
+  fiche cherio-roxa à part (related cheiro-roxa) ; cheiro-roxa revient à sa version publiée (force 3,5)
+  avec plant.decorative 4 (PepperScale)
+- ChiliLovers : le paragraphe de culture (« 25–30 grader för bäst grobarhet », « andra bladpar ») est
+  le même sur ses autres pages (Sepia Serpent) : gabarit, non repris en conseils
+- carolina-snake : « Ibrido F1 nato spontaneamente », « ibrido F1 instabile » → stabilité instable,
+  pas f1 ; carrot-bomb : F9 « prakticky plně stabilní » → stable, related cherry-bomb
+- cheongyang : selectedAt recopié (RDA Corée, 1983) ; obtenteur Yoo Il-Woong et nom d'après les comtés
+  de Cheongsong et Yeongyang selon Wikipédia
+- Écartées : carrot-ghost-chilliseeds (Pepperworld, 403), cf-mirabile (Gorol ne la vend plus ni ne la
+  décrit)
+- Commandes interdites inertes chez le rédacteur (node -e 1 en boucle, cat > /dev/null)
+- Gate : validation de contenu (0 erreur), lint, typecheck, tests (570), refs, jetons, build web
+  (1 874 pages), E2E 122 / 122
+- Progression : 854 fiches publiées (18 de plus)
+- Arrêt : non ; le lot 43 est complet

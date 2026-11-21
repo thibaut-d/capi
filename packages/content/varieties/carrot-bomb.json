@@ -1,0 +1,193 @@
+{
+  "id": "carrot-bomb",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Carrot Bomb",
+    "en": "Carrot Bomb"
+  },
+  "subtitle": {
+    "fr": "La variante orange de la Cherry Bomb rouge, aux fruits ronds ou très légèrement coniques, au goût rafraîchissant et légèrement sucré"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "La variante orange d'une Cherry Bomb rouge d'origine inconnue ; la lignée de Gorol vient de Justin White et en serait à la génération F9, pratiquement stable (Gorol : « oranžovou variantu červené Cherry Bomb s neznámým původem », « Justina Whitea », « generaci F9 »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [
+    "cherry-bomb"
+  ],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 – 30 000 SHU à l'en-tête de Gorol (« 10.000 - 30.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; le texte de Gorol dit « jen okolo 20 tisíc SHU » ; l'en-tête 10 000 – 30 000 est une tranche que Gorol reprend sur d'autres fiches ; les deux pages (standard et ISO) donnent les mêmes chiffres"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "heightCm": {
+      "range": [
+        70,
+        100
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « výšky okolo 0,7-1 metru » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "widthCm": {
+      "range": [
+        50,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Gorol : « průměru koruny asi 0,5-0,7 m » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "habit": {
+      "text": {
+        "fr": "Un buisson de hauteur moyenne ; les fruits naissent un par un et se dressent sur un pédoncule épais (Gorol : « Středně vysoký keř », « Plody nasazuje jednotlivě », « vyrůstají vzpřímeně na silné stopce »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert à un orange soutenu (Gorol : « Zrají ze zelené do sytě oranžové barvy »)"
+      },
+      "tags": [
+        "orange"
+      ],
+      "sequence": [
+        "green",
+        "orange"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "Environ 3 à 4 cm de diamètre (Gorol : « dorůstají okolo 3-4 cm v průměru »)"
+      },
+      "range": [
+        3,
+        4
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Ronds ou très légèrement coniques (Gorol : « Kulaté či velmi lehce kónické »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût agréablement rafraîchissant et légèrement sucré, accompagné d'un arôme épicé (Gorol : « příjemně osvěžující nasládlou chuť doprovázenou kořeněným aroma »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine de la Cherry Bomb rouge inconnue ; la lignée de Gorol vient de Justin White (Gorol : « s neznámým původem », « Naše linie pochází od Justina Whitea »)"
+    }
+  },
+  "forms": [
+    {
+      "name": "Carrot Bomb ISO",
+      "suppliers": [
+        "gorol"
+      ]
+    }
+  ],
+  "closing": {
+    "fr": "Gorol conseille de cueillir les fruits aux ciseaux : les pédoncules épais tiennent très fort à la tige, et le fruit arraché risque d'emporter une partie de la tige, ce qui réduit nettement la récolte suivante. Il dit la variété pratiquement entièrement stable d'une plante à l'autre : « by se mělo jednat o generaci F9 », « prakticky plně stabilní » selon Gorol. Rendement « vysoký » à l'en-tête."
+  },
+  "market": {
+    "stability": "stable",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/carrot-bomb",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty",
+    "generation": "F9"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        30000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            10000,
+            30000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Carrot Bomb (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/carrot-bomb",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    },
+    {
+      "title": "Carrot Bomb - ISO (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/carrot-bomb-iso",
+      "supports": [
+        "forms"
+      ]
+    }
+  ]
+}

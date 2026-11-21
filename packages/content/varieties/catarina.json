@@ -1,0 +1,107 @@
+{
+  "id": "catarina",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Catarina",
+    "en": "Catarina"
+  },
+  "subtitle": {
+    "fr": "Un petit piment mexicain de Nayarit, aux petits fruits en forme d'œufs, proche du Cascabel, le plus souvent utilisé séché"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment du centre du Mexique cultivé dans l'État de Nayarit, aux petits fruits en forme d'œufs ovales, proche du Cascabel par le goût et la force (Bjarne's : « stammer fra Central Mexico og dyrket i staten Nayarit », « formet som små ovale æg », « minder de meget om Cascabel chili »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chile Cora",
+    "Ladybug chile"
+  ],
+  "related": [
+    "cascabel"
+  ],
+  "scores": {},
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au rouge selon le texte danois de Bjarne's (« modner fra grøn til rød ») ; du vert au brun rougeâtre selon son texte anglais (« ripen from green to reddish brown »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Formés comme de petits œufs ovales ; séchés, ils font un bruit de crécelle quand on les secoue, comme le Cascabel (Bjarne's : « formet som små ovale æg », « make a sound like a rattle »)"
+      },
+      "tags": [
+        "round"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Un goût fruité, légèrement terreux et fumé (Bjarne's : « en frugtagtig, let jordet og røget smag »)"
+      },
+      "tags": [
+        "fruity",
+        "earthy",
+        "smoky"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Centre du Mexique, État de Nayarit (Bjarne's : « Central Mexico », « staten Nayarit ») ; obtenteur non dit"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit qu'on l'utilise le plus souvent séchée et écrasée, pour des mélanges à frotter sur le bœuf ou l'agneau (« rub »), et en piment polyvalent pour sauces, soupes et ragoûts. Il l'appelle aussi « chili Cora » ou « mariehøne chili » (chili coccinelle). Il note une force moyenne (« mellemstærke »), sans chiffre de SHU ; le bloc « Kategorier » la classe en « Chilifrø - Mellemstærke »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/catarina-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Catarina - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/catarina-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

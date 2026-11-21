@@ -1,0 +1,122 @@
+{
+  "id": "cardinal",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cardinal",
+    "en": "Cardinal"
+  },
+  "subtitle": {
+    "fr": "Un poivron en blocs, à la peau violet foncé sur chair verte avant de rougir"
+  },
+  "highlights": [
+    {
+      "icon": "palette",
+      "text": {
+        "fr": "Un poivron en blocs dont les jeunes fruits ont une peau violet foncé sur une chair verte, puis mûrissent au rouge (Sea Spring Seeds : « blocky pepper », « dark purple skin covering a green flesh », « ripen to a red »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Des plants buissonnants de hauteur moyenne-haute, qui poussent bien, avec un soutien, en pots de 10 litres (Sea Spring Seeds : « The bushy plants are medium tall », « when given some support », « 10 litre pots »)"
+      },
+      "tag": "bushy"
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Surface violette éclatante sur chair verte chez les jeunes fruits, qui mûrissent ensemble au rouge profond (Sea Spring Seeds : « stunning purple surface », « ripen to a deep red »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "purple",
+        "red"
+      ]
+    },
+    "sizeCm": {
+      "text": {
+        "fr": "À pleine taille, environ 8 cm de diamètre en moyenne (Sea Spring Seeds : « average about 8cm in diameter »)"
+      },
+      "range": [
+        8,
+        8
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Diamètre moyen annoncé par un seul vendeur, aucune mesure indépendante"
+      }
+    },
+    "shape": {
+      "text": {
+        "fr": "Un poivron en blocs, à chair épaisse (Sea Spring Seeds : « blocky », « thick flesh »)"
+      },
+      "tags": [
+        "bell"
+      ]
+    }
+  },
+  "taste": {
+    "aromas": {
+      "text": {
+        "fr": "Une chair épaisse, sucrée et juteuse (Sea Spring Seeds : « thick flesh that is sweet and juicy »)"
+      },
+      "tags": [
+        "sweet"
+      ]
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Sea Spring Seeds"
+    }
+  },
+  "closing": {
+    "fr": "Sea Spring Seeds le range parmi les poivrons doux (« Sweet pepper seeds ») et le dit « eye-catching and good-tasting » ; la page ne nomme pas l'espèce."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "seaspring",
+        "role": "producer",
+        "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/cardinal/",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "other",
+    "bellPepper": true
+  },
+  "sources": [
+    {
+      "title": "Cardinal (Sea Spring Seeds)",
+      "url": "https://seaspringseeds.co.uk/shop/vegetable-seeds/sweet-pepper-seeds/cardinal/",
+      "supports": [
+        "highlights",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

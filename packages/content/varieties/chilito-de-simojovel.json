@@ -1,0 +1,110 @@
+{
+  "id": "chilito-de-simojovel",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chilito de Simojovel",
+    "en": "Chilito de Simojovel"
+  },
+  "subtitle": {
+    "fr": "Un annuum rouge annoncé à 50 000 – 100 000 SHU, à la production extrême selon Gorol"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Gorol note un rendement « extrémní » et une couleur rouge à l'en-tête de sa page (« VÝNOS: extrémní », « BARVA: červená »)"
+      }
+    }
+  ],
+  "aliases": [],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 3,
+      "label": {
+        "fr": "Fort"
+      },
+      "why": {
+        "fr": "50 000 – 100 000 SHU à l'en-tête de Gorol (« 50.000 - 100.000 »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré ; tranche d'en-tête que Gorol reprend sur d'autres fiches ; la page n'a pas de texte"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {},
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Rouge, d'après l'en-tête de Gorol (« červená »)"
+      },
+      "tags": [
+        "red"
+      ],
+      "sequence": []
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Gorol"
+    }
+  },
+  "closing": {
+    "fr": "La page de Gorol se réduit à son en-tête : espèce « Capsicum annuum s. l. », 10 graines, 50 000 – 100 000 SHU, rouge, rendement « extrémní ». Elle est « Není skladem »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "gorol",
+        "role": "producer",
+        "url": "https://www.gorolchilli.cz/eshop/chilito-de-simojovel",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        50000,
+        100000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "gorol",
+          "range": [
+            50000,
+            100000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chilito de Simojovel (Gorol Chilli)",
+      "url": "https://www.gorolchilli.cz/eshop/chilito-de-simojovel",
+      "supports": [
+        "highlights",
+        "fruit",
+        "identity",
+        "closing",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}

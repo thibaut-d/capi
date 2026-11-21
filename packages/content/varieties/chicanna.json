@@ -1,0 +1,112 @@
+{
+  "id": "chicanna",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Chicanna",
+    "en": "Chicanna"
+  },
+  "subtitle": {
+    "fr": "Un annuum qui fait énormément de fruits de type cayenne, du vert au violet puis au rouge"
+  },
+  "highlights": [
+    {
+      "icon": "basket",
+      "text": {
+        "fr": "Bjarne's raconte avoir cueilli plus de 250 fruits sur un seul plant cette année-là (Bjarne's : « Jeg plukkede over 250 frugter på én plante i år »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Chicanna Purple"
+  ],
+  "related": [],
+  "scores": {},
+  "plant": {
+    "heightCm": {
+      "range": [
+        60,
+        70
+      ],
+      "estimated": true,
+      "basis": "vendor",
+      "why": {
+        "fr": "Bjarne's : « Planten bliver 60-70 cm høj » ; chiffre d'un seul vendeur, aucune mesure indépendante"
+      }
+    }
+  },
+  "fruit": {
+    "color": {
+      "text": {
+        "fr": "Du vert au violet puis au rouge à maturité (Bjarne's : « fra grøn – lilla til rød »)"
+      },
+      "tags": [
+        "purple",
+        "red"
+      ],
+      "sequence": [
+        "green",
+        "purple",
+        "red"
+      ]
+    },
+    "shape": {
+      "text": {
+        "fr": "Des fruits qui ressemblent à ceux du cayenne (Bjarne's : « cayenne lignende frugter »)"
+      },
+      "tags": []
+    }
+  },
+  "taste": {
+    "sensation": {
+      "text": {
+        "fr": "Un bon goût et une force moyenne (Bjarne's : « en god smag og en mellem styrke »)"
+      }
+    }
+  },
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Origine et obtenteur non dits par Bjarne's"
+    }
+  },
+  "closing": {
+    "fr": "Bjarne's dit la plante « mega mange » fruits (« En plante der sætter mega mange cayenne lignende frugter »), note « Styrke 5 » sans donner l'échelle, donc aucune note de piquant n'en est tirée ; le bloc « Kategorier » classe la plante en « Chilifrø - Mellemstærke ». La page vendue est celle de la forme « Chicanna Purple »."
+  },
+  "market": {
+    "stability": "unknown",
+    "suppliers": [
+      {
+        "id": "bjarnes",
+        "role": "reseller",
+        "url": "https://www.barney.dk/products/chicanna-purple-c-annuum",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Chicanna Purple - C. annuum (Bjarne's frø og planter)",
+      "url": "https://www.barney.dk/products/chicanna-purple-c-annuum",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "taste",
+        "identity",
+        "closing",
+        "chili.species",
+        "market"
+      ]
+    }
+  ]
+}

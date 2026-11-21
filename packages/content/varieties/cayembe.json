@@ -1,0 +1,123 @@
+{
+  "id": "cayembe",
+  "crop": "chili",
+  "kind": "variety",
+  "access": "free",
+  "name": {
+    "fr": "Cayambe",
+    "en": "Cayambe"
+  },
+  "subtitle": {
+    "fr": "Un F1 d'Équateur ou du Pérou, en petit arbre à fruits longs et dressés"
+  },
+  "highlights": [
+    {
+      "icon": "origin",
+      "text": {
+        "fr": "Un piment qui trouve probablement son origine en Équateur, où une ville porte son nom, bien que beaucoup le créditent aussi du Pérou, et probablement déjà cultivé par les Incas (DiavoloPiccante : « trova probabilmente le sue origini in Ecuador », « Varietà probabilmente già coltivata dagli Inca »)"
+      }
+    }
+  ],
+  "aliases": [
+    "Cayembe",
+    "Semi di Cayembe F1"
+  ],
+  "related": [],
+  "scores": {
+    "heat": {
+      "score": 2.5,
+      "label": {
+        "fr": "Piquant"
+      },
+      "why": {
+        "fr": "10 000 SHU chez DiavoloPiccante (« 10.000 SHU »)"
+      },
+      "grade": "D",
+      "caveat": {
+        "fr": "chiffre d'un seul vendeur, jamais mesuré"
+      },
+      "estimated": false
+    }
+  },
+  "plant": {
+    "habit": {
+      "text": {
+        "fr": "Une plante en petit arbre (DiavoloPiccante : « la pianta si presenta ad alberello »)"
+      },
+      "tag": "upright"
+    },
+    "decorative": {
+      "score": 4,
+      "label": {
+        "fr": "« La pianta è considerata decorativa » (DiavoloPiccante)"
+      }
+    }
+  },
+  "fruit": {
+    "shape": {
+      "text": {
+        "fr": "Des fruits longs et dressés (DiavoloPiccante : « i suoi frutti sono lunghi e di portamento eretto »)"
+      },
+      "tags": [
+        "elongated"
+      ]
+    }
+  },
+  "taste": {},
+  "traits": {},
+  "strengths": [],
+  "weaknesses": [],
+  "identity": {
+    "origin": {
+      "fr": "Probablement l'Équateur, le Pérou étant aussi cité ; obtenteur non dit (DiavoloPiccante)"
+    }
+  },
+  "market": {
+    "stability": "f1",
+    "suppliers": [
+      {
+        "id": "diavolopiccante",
+        "role": "producer",
+        "url": "https://diavolopiccante.it/semi-peperoncino/1029-semi-di-cayambe-f1.html",
+        "seen": "2026-11-21"
+      }
+    ],
+    "tier": "specialty"
+  },
+  "chili": {
+    "species": "annuum",
+    "scovilleShu": {
+      "range": [
+        10000,
+        10000
+      ],
+      "basis": "vendor",
+      "vendorRanges": [
+        {
+          "supplierId": "diavolopiccante",
+          "range": [
+            10000,
+            10000
+          ]
+        }
+      ]
+    },
+    "bellPepper": false
+  },
+  "sources": [
+    {
+      "title": "Semi di Cayambe F1 (DiavoloPiccante)",
+      "url": "https://diavolopiccante.it/semi-peperoncino/1029-semi-di-cayambe-f1.html",
+      "supports": [
+        "highlights",
+        "aliases",
+        "plant",
+        "fruit",
+        "identity",
+        "chili",
+        "scores.heat",
+        "market"
+      ]
+    }
+  ]
+}
