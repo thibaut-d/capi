@@ -32,7 +32,8 @@ export type VarietyCardInput = {
   // Les emplacements de photo sont facultatifs (décision du 2026-09-22) : une fiche se publie sans
   // photo héros, et la carte se dessine alors sans vignette.
   images?: { hero?: string | null | undefined } | undefined;
-  highlights: readonly { icon: string; text: CardText; value?: string | undefined }[];
+  // Facultatifs (décision du propriétaire du 2026-11-22) : absents ou vides, la carte n'en porte pas.
+  highlights?: readonly { icon: string; text: CardText; value?: string | undefined }[] | undefined;
   scores?: { taste?: CardScoreInput | undefined; heat?: CardScoreInput | undefined } | undefined;
   taste?: { aromas?: { tags: readonly string[] } | undefined } | undefined;
   // `estimated` : la valeur est un raisonnement, pas une mesure (décision du propriétaire,
@@ -116,7 +117,7 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
     kind: v.kind as V['kind'],
     name: pickText(v.name, lang),
     aromaTags: (v.taste?.aromas?.tags ?? []).slice(0, MAX_AROMAS),
-    highlights: v.highlights.map((h) => ({
+    highlights: (v.highlights ?? []).map((h) => ({
       icon: h.icon, text: pickText(h.text, lang), ...(h.value === undefined ? {} : { value: h.value }),
     })),
     f1: v.market?.stability === 'f1',

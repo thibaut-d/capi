@@ -247,8 +247,10 @@ describe('validateContent', () => {
       const v = { ...base, lineage: { family: 'essai', role: 'variant' as const } };
       expect(errors(withVarieties(v, lineage('parent', 'p')))).toMatch(/variant sans « differs »/);
     });
-    it('refuse 0 ou 3 highlights, et des sections hors de 3 à 5', () => {
-      expect(errors(withVarieties({ ...base, highlights: [] }))).toMatch(/highlights = 1 ou 2/);
+    it('refuse 3 highlights, accepte 0, et refuse des sections hors de 3 à 5', () => {
+      const h = { icon: 'sun', text: { fr: 'Un point' } };
+      expect(errors(withVarieties({ ...base, highlights: [h, h, h] }))).toMatch(/highlights = 0 à 2/);
+      expect(errors(withVarieties({ ...base, highlights: [] }))).not.toMatch(/highlights/);
       expect(errors(withVarieties({ ...base, strengths: base.strengths.slice(0, 2) }))).toMatch(/strengths = 3 à 5/);
       expect(errors(withVarieties({ ...base, tips: [{ icon: 'sun', text: { fr: 'Un seul' } }] }))).toMatch(/tips = 3 à 5/);
     });

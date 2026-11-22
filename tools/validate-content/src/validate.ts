@@ -320,7 +320,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     for (const f of v.forms) for (const s of f.suppliers) if (!supplierIds.has(s)) errors.push(`variété ${v.id} : forme « ${f.name} » — fournisseur ${s} absent de refs/suppliers.json`);
 
     // § 4.1 — bornes de lisibilité (la charte : 3 à 5 informations par section).
-    if (v.highlights.length < 1 || v.highlights.length > 2) errors.push(`variété ${v.id} : highlights = 1 ou 2 (${v.highlights.length})`);
+    if (v.highlights.length > 2) errors.push(`variété ${v.id} : highlights = 0 à 2 (${v.highlights.length})`);
     for (const [k, list] of [['strengths', v.strengths], ['weaknesses', v.weaknesses], ['tips', v.tips ?? []]] as const) {
       if (list.length > 0 && (list.length < 3 || list.length > 5)) errors.push(`variété ${v.id} : ${k} = 3 à 5 quand la section existe (${list.length})`);
     }

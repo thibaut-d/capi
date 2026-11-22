@@ -158,8 +158,11 @@ describe('schéma v4 d’une fiche', () => {
     expect(varietySchema.safeParse({ ...reaper(), images: undefined, annotations: [] }).success).toBe(true);
     expect(varietySchema.safeParse({ ...reaper(), images: { fruit: 'carolina-reaper/fruit.webp' }, annotations: [] }).success).toBe(true);
   });
-  it('exige 1 à 2 highlights et accepte 0 à 4 related', () => {
-    refuse({ highlights: [] }, 'highlights');
+  it('accepte 0 à 2 highlights (facultatifs), refuse 3, et accepte 0 à 4 related', () => {
+    expect(varietySchema.safeParse({ ...reaper(), highlights: [] }).success).toBe(true);
+    expect(varietySchema.safeParse({ ...reaper(), highlights: undefined }).success).toBe(true);
+    const h = { icon: 'trophy', text: { fr: 'x' } };
+    refuse({ highlights: [h, h, h] }, 'highlights');
     expect(varietySchema.safeParse({ ...reaper(), related: ['a'] }).success).toBe(true);
     refuse({ related: ['a', 'b', 'c', 'd', 'e'] }, 'related');
   });

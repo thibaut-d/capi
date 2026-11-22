@@ -50,6 +50,10 @@ describe('toVarietyCard', () => {
     expect(nu.heightEstimated).toBeUndefined();
     expect(nu.maturationDays).toEqual({ range: [100, 120], from: 'transplant' });
   });
+  it('une fiche sans points forts (absents ou vides) porte une liste vide (2026-11-22)', () => {
+    expect(toVarietyCard({ ...reaper, highlights: undefined } as VarietyCardInput).highlights).toEqual([]);
+    expect(toVarietyCard({ ...reaper, highlights: [] } as VarietyCardInput).highlights).toEqual([]);
+  });
   it('n’invente pas de jours à maturité quand la fiche n’en a pas', () => {
     expect(toVarietyCard(sansJours).maturationDays).toBeUndefined();
   });

@@ -413,7 +413,7 @@ const summary = varietySummaryProps(v, { lang, T, crop, images: images.map((i) =
 const hasSummary = !!summary.image || summary.scores.length > 0;
 ---
 
-<Base lang={lang} title={name} description={subtitle ?? p(v.identity.origin)} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
+<Base lang={lang} title={name} description={subtitle ?? (v.identity.origin ? p(v.identity.origin) : name)} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
   <div class="fiche">
     {sections.length > 1 && <TocNav title={T('toc')} items={sections} />}
     {sections.length > 1 && <TocSheet title={T('toc')} items={sections} />}
@@ -442,9 +442,11 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         <BrushBanner tone="red">{T('identity')}</BrushBanner>
         <Card>
           {species && <InfoRow icon="leaf" label={T('species')} value={kicker} />}
-          <InfoRow icon="pin" label={T('origin')} value={p(v.identity.origin)}>
-            {mapHref && <a class="info-row__link" href={mapHref}>{T('mapLink')}</a>}
-          </InfoRow>
+          {v.identity.origin && (
+            <InfoRow icon="pin" label={T('origin')} value={p(v.identity.origin)}>
+              {mapHref && <a class="info-row__link" href={mapHref}>{T('mapLink')}</a>}
+            </InfoRow>
+          )}
           {v.identity.breeder && <InfoRow icon="person" label={T('createdBy')} value={p(v.identity.breeder)} {...(breederLine ? { valueNote: breederLine } : {})} />}
           {v.highlights.map((h) => <InfoRow icon={h.icon} label={T('highlight')} value={p(h.text)} {...(h.value ? { valueNote: h.value } : {})} />)}
         </Card>

@@ -226,8 +226,8 @@ const base = z.object({
     potScale: z.string().nullable().optional(), seedling: z.string().nullable().optional(),
   }).optional(),
   annotations: z.array(z.object({ image: z.string(), text: localizedText })).default([]),
-  // 1 à 2 particularités ; highlights[0] est aussi le badge du héros.
-  highlights: z.array(z.object({ icon: z.string(), text: localizedText, value: z.string().optional() })).min(1).max(2),
+  // 0 à 2 particularités (décision du propriétaire du 2026-11-22) ; highlights[0], s'il existe, est aussi le badge du héros.
+  highlights: z.array(z.object({ icon: z.string(), text: localizedText, value: z.string().optional() })).max(2).default([]),
   // Autres noms du commerce et orthographes, repris de variety-ids.json ; indexés, jamais un titre.
   aliases: z.array(z.string()).default([]),
   // 1 à 4 fiches « à comparer avec », saisies.
@@ -278,7 +278,8 @@ const base = z.object({
 
   // 10 · Mode expert
   identity: z.object({
-    origin: localizedText,
+    // Facultative (décision du propriétaire du 2026-11-22) : une origine inconnue se laisse vide.
+    origin: localizedText.optional(),
     // Un point sur la mini-carte muette (décision 9).
     originPoint: z.object({ lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180) }).optional(),
     // Ce que le nom veut dire, seulement quand c'est documenté ou que ça vaut l'anecdote (v4.1).

@@ -170,19 +170,22 @@ un raisonnement.**
 
 ---
 
-**Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`, `highlights` (1 ou 2),
-`identity.origin`, `sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
+**Obligatoires sur une fiche `kind: "variety"`** : `id`, `crop`, `name`,
+`sources` (au moins une), `plant`, `fruit`, `taste`, `traits`, `market` (avec au
 moins un fournisseur et son `tier`), `chili`. Les blocs `plant`, `fruit` et `taste` peuvent être
 vides : hauteur, port, couleur, taille, forme, arômes, sensation et usages sont chacun facultatifs.
 Une ligne inconnue ne s'affiche pas. **Aucun trait n'est obligatoire**, `maturationDays` compris :
 une fiche peut se passer du nombre de jours à maturité si on ne le connaît pas.
 
 **Qu'on laisse vides sans honte** : `images` (une fiche se publie sans photo), `subtitle`,
-`tagline`, `related`, `aliases`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`, `evidence`,
-`lineage`, `identity.originPoint`, `identity.nameOrigin`, `identity.breeder`, **n'importe quel
-trait**, n'importe quelle note, et `chili.scovilleShu` lui-même.
+`tagline`, `related`, `aliases`, `highlights`, `strengths`, `weaknesses`, `tips`, `closing`, `forms`,
+`evidence`, `lineage`, `identity.origin`, `identity.originPoint`, `identity.nameOrigin`,
+`identity.breeder`, **n'importe quel trait**, n'importe quelle note, et `chili.scovilleShu`
+lui-même. `highlights` et `identity.origin` sont facultatifs depuis la décision du propriétaire du
+2026-11-22 : une rubrique sans information n'apparaît pas sur la fiche. On n'écrit jamais « origine
+non dite » ni « obtenteur non dit » : une origine inconnue se laisse vide.
 
-Attention aux bornes : `highlights` = 1 ou 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
+Attention aux bornes : `highlights` = 0 à 2 · `strengths` et `weaknesses` = 0, ou 3 à 5 · `tips` =
 3 à 5 quand la section existe · `related` = 0 à 4.
 
 Exemples réels, à ouvrir : `packages/content/varieties/bishops-crown.json` (jours à maturité
@@ -402,8 +405,8 @@ propre, champ absent sinon ; un obtenteur public va dans `identity.breeder`. F1 
 **Les textes.** `name` = le nom du commerce bien écrit (« Barker's Hot »), jamais le titre de dossier
 de `variety-ids.json` ; `name.en` = le même nom. Alias = noms sous lesquels un semencier vend cette
 lignée, jamais un nom qui a son propre dossier. Un préfixe trompeur (« NuMex ») reste en alias et
-s'explique dans `identity.nameOrigin`. `highlights` = le fait sourcé le plus distinctif (prix,
-patrimoine, usage), jamais la note ni la taille. `related` = 1 à 4 fiches que les sources relient,
+s'explique dans `identity.nameOrigin`. `highlights` (facultatif, 0 à 2 ; décision du propriétaire du 2026-11-22) = le fait sourcé le plus
+distinctif (prix, patrimoine, usage), jamais la note ni la taille ; sans fait distinctif, on le laisse vide. `related` = 1 à 4 fiches que les sources relient,
 sinon aucune. `plant.decorative` : 5 = prix d'ornement, 4 = trait ornemental décrit, sinon absent.
 Les `aliases` et `forms` d'une fiche nourrissent la recherche : y mettre toutes les graphies vendeurs
 rencontrées.
@@ -670,7 +673,7 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `variété V : scores.X — libellé « … » hors de la liste fermée de l'axe (…)` | Le libellé doit être celui du fichier de notes, ornements `~` ou « (annoncé) » compris |
 | `variété V : fournisseur X absent de refs/suppliers.json` | § 3.7, piège n° 1 |
 | `variété V : market.tier « … » alors que les fournisseurs donnent « … »` | Recopie la valeur donnée |
-| `variété V : highlights = 1 ou 2 (3)` | Coupe |
+| `variété V : highlights = 0 à 2 (3)` | Coupe |
 | `variété V : strengths = 3 à 5 quand la section existe (2)` | Complète ou supprime la section |
 | `variété V : related — tableau trop grand` | Garde au plus quatre comparaisons ; une seule est acceptée |
 | `variété V : une fiche variety porte market` | Un des cinq blocs obligatoires manque : `plant`, `fruit`, `taste`, `traits`, `market` |
