@@ -370,8 +370,9 @@ catalogues comptent d'ordinaire depuis le repiquage » ; vert puis mûr → le m
 large reste entière.
 
 **Les SHU.** Une **mesure** sur la variété → `basis: "measured"`, grade B si une seule accession, A si
-plusieurs concordent. Sinon : `range` = union des sources qui ne vendent pas la graine, ou à défaut
-union des vendeurs ; **chaque vendeur** dans `vendorRanges` ; un « jusqu'à N » sans borne basse va
+plusieurs concordent. Sinon : `range` = **union de tous les chiffres lus**, vendeurs compris
+(décision du propriétaire du 2026-11-22, qui remplace « union des sources non vendeuses » ; une
+source qui ne vend pas la graine est citée dans le `why`) ; **chaque vendeur** dans `vendorRanges` ; un « jusqu'à N » sans borne basse va
 dans le `caveat`, pas dans `vendorRanges`. La force se lit sur la borne basse (§ 3.6).
 
 **L'espèce.** La source de plus haut grade l'emporte sur le nombre de vendeurs (Charapita :
