@@ -90,6 +90,12 @@ prise en conversation est reportée dans le document concerné le jour même, da
   redemander à chaque étape ; on rend compte à la fin. On ne lui délègue aucune manipulation. On ne
   demande que les vraies décisions produit ou l'autorisation indispensable d'un service externe ;
   l'agent effectue ensuite lui-même l'opération avec les outils disponibles.
+- **Les questions au propriétaire se posent une par une, clairement, en rappelant le contexte.**
+  Règle du 2026-11-22. Chaque question dit d'abord de quoi il s'agit (ce qui existe, pourquoi la
+  question se pose, ce qui change selon la réponse), en langage simple, sans jargon interne
+  (pas d'identifiant de champ, de numéro de lot ou d'abréviation non expliquée), puis propose des
+  réponses possibles, la recommandation en premier. On attend la réponse avant de poser la
+  suivante ; jamais une liste de décisions en vrac en fin de compte rendu.
 - **Plusieurs sessions travaillent souvent en parallèle sur `main`** : on ne commite que ses
   propres fichiers (`git add` explicite), on ne touche pas aux fichiers modifiés par une autre
   session, on ne regénère pas un index (`build-guide-tree.mjs`) pendant qu'une autre session y
