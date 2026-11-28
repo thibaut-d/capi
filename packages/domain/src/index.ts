@@ -12,6 +12,7 @@ export { openEnum, isKnown } from './setup/openEnum';
 export type { Open } from './setup/openEnum';
 
 export { toVarietyCard } from './card/variety-card';
+export { splitQuotes, withoutQuotes, type Quote, type SplitText } from './text/quotes';
 export type { CardScore, CardText, VarietyCard, VarietyCardInput, VarietyCardOptions } from './card/variety-card';
 
 export { usablePlantHeightCm, checkHeight } from './recommend/height';

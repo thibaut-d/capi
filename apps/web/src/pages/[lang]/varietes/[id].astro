@@ -11,6 +11,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { InferGetStaticPropsType } from 'astro';
 import { getCollection, getEntry } from 'astro:content';
 import { LANGS, pick, type Lang } from '@capi/content';
+import { splitQuotes } from '@capi/domain';
 import Base from '../../../layouts/Base.astro';
 import BrushBanner from '../../../ui/astro/BrushBanner.astro';
 import Card from '../../../ui/astro/Card.astro';
@@ -22,6 +23,7 @@ import KeyPoints from '../../../ui/astro/KeyPoints.astro';
 import RatingRow from '../../../ui/astro/RatingRow.astro';
 import ScoreWhy from '../../../ui/astro/ScoreWhy.astro';
 import SourceList from '../../../ui/astro/SourceList.astro';
+import QuoteList from '../../../ui/astro/QuoteList.astro';
 import StatCard from '../../../ui/astro/StatCard.astro';
 import StatGrid from '../../../ui/astro/StatGrid.astro';
 import SummaryCard from '../../../ui/astro/SummaryCard.astro';
@@ -52,6 +54,14 @@ const { lang } = Astro.params as { lang: Lang };
 const { variety: v } = Astro.props;
 const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+// Décision du propriétaire du 2026-11-28 (REDACTION.md § 7.9) : un texte visible dit l'idée en
+// français ; la citation exacte d'un vendeur et son auteur ne s'affichent que dans « Sources ».
+const quoted: { field: string; who?: string; text: string }[] = [];
+const vis = (x: Parameters<typeof pick>[0], field: string): string => {
+  const r = splitQuotes(p(x));
+  for (const q of r.quotes) quoted.push({ field, ...q });
+  return r.text;
+};
 const num = (n: number) => new Intl.NumberFormat(lang).format(n);
 const range = ([a, b]: readonly [number, number]) => (a === b ? num(a) : `${num(a)} – ${num(b)}`);
 
@@ -81,7 +91,7 @@ const familyName = family ? p(family.name) : undefined;
 // Dernier mot du nom en accent brossé (« Carolina REAPER »), comme sur la maquette.
 const words = name.split(' ');
 const titleAccent = words.length > 1 ? words[words.length - 1] : undefined;
-const subtitle = v.subtitle ? p(v.subtitle) : undefined;
+const subtitle = v.subtitle ? vis(v.subtitle, name) : undefined;
 const species = v.chili?.species;
 const kicker = speciesKicker(species, T('speciesOther'));
 /**
@@ -156,8 +166,8 @@ const identityFacts: Fact[] = [];
 if (v.market) identityFacts.push({ label: T('stability'), value: T(STABILITY_KEY[v.market.stability]) });
 if (v.market?.generation) identityFacts.push({ label: T('generation'), value: v.market.generation });
 if (v.market?.proprietary !== undefined) identityFacts.push({ label: T('proprietary'), value: v.market.proprietary ? `${T('yes')}${v.market.breeder ? ` — ${v.market.breeder.name}` : ''}` : T('no') });
-if (v.identity.nameOrigin) identityFacts.push({ label: T('nameOrigin'), value: p(v.identity.nameOrigin) });
-if (v.lineage) identityFacts.push({ label: T('family'), value: v.lineage.differs ? `${familyName ?? v.lineage.family} — ${p(v.lineage.differs)}` : familyName ?? v.lineage.family });
+if (v.identity.nameOrigin) identityFacts.push({ label: T('nameOrigin'), value: vis(v.identity.nameOrigin, T('nameOrigin')) });
+if (v.lineage) identityFacts.push({ label: T('family'), value: v.lineage.differs ? `${familyName ?? v.lineage.family} — ${vis(v.lineage.differs, T('family'))}` : familyName ?? v.lineage.family });
 if (v.forms.length > 0) identityFacts.push({ label: T('formsLabel'), value: v.forms.map((f) => f.name).join(' · ') });
 if (v.aliases.length > 0) identityFacts.push({ label: T('otherNames'), value: v.aliases.join(' · ') });
 const repro = v.chili?.reproduction;
@@ -213,7 +223,7 @@ const colorSequence = v.fruit?.color && v.fruit.color.sequence.length > 1
   : undefined;
 const fruitSizeRef = v.fruit?.sizeCm ? scaleReference(crop.scaleReferences.fruitSizeCm, v.fruit.sizeCm.range[1]) : undefined;
 const burn = v.chili?.burn ? `${T(BURN_ONSET_KEY[v.chili.burn.onset])} • ${T(BURN_DURATION_KEY[v.chili.burn.duration])}` : undefined;
-const sensation = v.taste?.sensation ? p(v.taste.sensation.text) : undefined;
+const sensation = v.taste?.sensation ? vis(v.taste.sensation.text, T('burn')) : undefined;
 const hasFruitRows = !!(v.fruit?.color || v.fruit?.sizeCm || v.fruit?.shape || v.taste?.aromas || burn || sensation || v.taste?.uses);
 
 // — Culture (traits universels) —
@@ -254,7 +264,7 @@ if (v.market) {
 type Row = { icon: string; label: string; value: string; verdict: Verdict | undefined; valueNote: string | undefined };
 const plantRows: Row[] = [];
 if (v.plant?.widthCm) plantRows.push({ icon: 'width', label: T('width'), value: range(v.plant.widthCm.range) + ' cm', verdict: undefined, valueNote: undefined });
-if (v.plant?.habit) plantRows.push({ icon: 'tree', label: T('habit'), value: p(v.plant.habit.text), verdict: undefined, valueNote: undefined });
+if (v.plant?.habit) plantRows.push({ icon: 'tree', label: T('habit'), value: vis(v.plant.habit.text, T('habit')), verdict: undefined, valueNote: undefined });
 // Chaque trait est facultatif depuis le 2026-09-23 (un trait sans source ne s'écrit pas) : une
 // ligne n'existe que si la donnée existe, et une section vide ne s'affiche pas du tout.
 if (tr?.perennial) {
@@ -411,9 +421,27 @@ const sections: { id: string; label: string }[] = [
 // seconde liste de champs tenue à la main ici.
 const summary = varietySummaryProps(v, { lang, T, crop, images: images.map((i) => i.data) });
 const hasSummary = !!summary.image || summary.scores.length > 0;
+const shown_ = {
+  tagline: v.tagline ? vis(v.tagline, name) : undefined,
+  annotation: heroAnnotation ? vis(heroAnnotation.text, name) : undefined,
+  badgeText: badge?.value ? vis(badge.text, T('highlight')) : undefined,
+  origin: v.identity.origin ? vis(v.identity.origin, T('origin')) : undefined,
+  breeder: v.identity.breeder ? vis(v.identity.breeder, T('createdBy')) : undefined,
+  highlights: v.highlights.map((h) => vis(h.text, T('highlight'))),
+  differs: v.lineage?.differs ? vis(v.lineage.differs, T('family')) : undefined,
+  color: v.fruit?.color ? vis(v.fruit.color.text, T('color')) : undefined,
+  size: v.fruit?.sizeCm ? vis(v.fruit.sizeCm.text, T('size')) : undefined,
+  shape: v.fruit?.shape ? vis(v.fruit.shape.text, T('shape')) : undefined,
+  aromas: v.taste?.aromas ? vis(v.taste.aromas.text, T('aromas')) : undefined,
+  uses: v.taste?.uses ? vis(v.taste.uses.text, T('uses')) : undefined,
+  strengths: v.strengths.map((x) => vis(x.text, T('strengths'))),
+  weaknesses: v.weaknesses.map((x) => vis(x.text, T('weaknesses'))),
+  tips: (v.tips ?? []).map((x) => vis(x.text, T('tips'))),
+  closing: v.closing ? vis(v.closing, name) : undefined,
+};
 ---
 
-<Base lang={lang} title={name} description={subtitle ?? (v.identity.origin ? p(v.identity.origin) : name)} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
+<Base lang={lang} title={name} description={subtitle ?? shown_.origin ?? name} indexable wide back={{ href: getRelativeLocaleUrl(lang, 'varietes'), label: T('catalogue') }}>
   <div class="fiche">
     {sections.length > 1 && <TocNav title={T('toc')} items={sections} />}
     {sections.length > 1 && <TocSheet title={T('toc')} items={sections} />}
@@ -426,10 +454,10 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         plate={heroPath?.endsWith('hero-illustration.webp') ?? false}
         {...(titleAccent ? { titleAccent } : {})}
         {...(subtitle ? { subtitle } : {})}
-        {...(v.tagline ? { tagline: p(v.tagline) } : {})}
+        {...(shown_.tagline ? { tagline: shown_.tagline } : {})}
         {...(heroImage ? { image: heroImage.src, imageAlt: heroImage.alt, imageWidth: heroImage.width, imageHeight: heroImage.height } : {})}
-        {...(heroAnnotation ? { annotation: p(heroAnnotation.text) } : {})}
-        {...(badge?.value ? { badgeValue: badge.value, badgeText: p(badge.text) } : {})}
+        {...(shown_.annotation ? { annotation: shown_.annotation } : {})}
+        {...(badge?.value ? { badgeValue: badge.value, badgeText: shown_.badgeText ?? '' } : {})}
         {...(heroCredit ? { creditLabel: heroCredit.label, creditHref: heroCredit.href, creditTitle: heroCredit.title } : {})}
       />
       <div class="fiche__actions" data-pagefind-ignore>
@@ -443,12 +471,12 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
         <Card>
           {species && <InfoRow icon="leaf" label={T('species')} value={kicker} />}
           {v.identity.origin && (
-            <InfoRow icon="pin" label={T('origin')} value={p(v.identity.origin)}>
+            <InfoRow icon="pin" label={T('origin')} value={shown_.origin ?? ''}>
               {mapHref && <a class="info-row__link" href={mapHref}>{T('mapLink')}</a>}
             </InfoRow>
           )}
-          {v.identity.breeder && <InfoRow icon="person" label={T('createdBy')} value={p(v.identity.breeder)} {...(breederLine ? { valueNote: breederLine } : {})} />}
-          {v.highlights.map((h) => <InfoRow icon={h.icon} label={T('highlight')} value={p(h.text)} {...(h.value ? { valueNote: h.value } : {})} />)}
+          {v.identity.breeder && <InfoRow icon="person" label={T('createdBy')} value={shown_.breeder ?? ''} {...(breederLine ? { valueNote: breederLine } : {})} />}
+          {v.highlights.map((h, i) => <InfoRow icon={h.icon} label={T('highlight')} value={shown_.highlights[i] ?? ''} {...(h.value ? { valueNote: h.value } : {})} />)}
         </Card>
         <p class="tier">
           <span class={`status status--${v.market?.tier ?? 'none'}`}>{tierKey ? T(tierKey) : T('tierUnavailable')}</span>
@@ -474,7 +502,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
           <BrushBanner tone="red">{T('whatWeKnow')}</BrushBanner>
           <Card>
             <InfoRow icon="fire" label={T('scoville')} value={shuText} {...(shu ? { valueNote: T(BASIS_KEY[shu.basis]) } : {})} />
-            {v.lineage && <InfoRow icon="dna" label={T('family')} value={v.lineage.family} {...(v.lineage.differs ? { valueNote: p(v.lineage.differs) } : {})} />}
+            {v.lineage && <InfoRow icon="dna" label={T('family')} value={v.lineage.family} {...(shown_.differs ? { valueNote: shown_.differs } : {})} />}
           </Card>
         </section>
       )}
@@ -568,12 +596,12 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
             ))}
           </div>
           {hasFruitRows && <Card>
-            {v.fruit?.color && <InfoRow icon="palette" label={T('color')} value={p(v.fruit.color.text)} {...(colorSequence ? { valueNote: colorSequence } : {})} />}
-            {v.fruit?.sizeCm && <InfoRow icon="ruler" label={T('size')} value={p(v.fruit.sizeCm.text)} {...(fruitSizeRef ? { valueNote: p(fruitSizeRef) } : {})} />}
-            {v.fruit?.shape && <InfoRow icon="shape" label={T('shape')} value={p(v.fruit.shape.text)} />}
-            {v.taste?.aromas && <InfoRow icon="nose" label={T('aromas')} value={p(v.taste.aromas.text)} />}
+            {v.fruit?.color && <InfoRow icon="palette" label={T('color')} value={shown_.color ?? ''} {...(colorSequence ? { valueNote: colorSequence } : {})} />}
+            {v.fruit?.sizeCm && <InfoRow icon="ruler" label={T('size')} value={shown_.size ?? ''} {...(fruitSizeRef ? { valueNote: p(fruitSizeRef) } : {})} />}
+            {v.fruit?.shape && <InfoRow icon="shape" label={T('shape')} value={shown_.shape ?? ''} />}
+            {v.taste?.aromas && <InfoRow icon="nose" label={T('aromas')} value={shown_.aromas ?? ''} />}
             {(burn || sensation) && <InfoRow icon="fire" label={T('burn')} value={burn ?? sensation!} {...(burn && sensation ? { valueNote: sensation } : {})} />}
-            {v.taste?.uses && <InfoRow icon="chef" label={T('uses')} value={p(v.taste.uses.text)} />}
+            {v.taste?.uses && <InfoRow icon="chef" label={T('uses')} value={shown_.uses ?? ''} />}
           </Card>}
         </section>
       )}
@@ -635,12 +663,12 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
       {/* 11 · Points forts puis faiblesses */}
       {has.strengths && (
         <section id="points-forts" class="section">
-          <TintedPanel tone="green" title={T('strengths')} mark="check" items={v.strengths.map((s) => p(s.text))} />
+          <TintedPanel tone="green" title={T('strengths')} mark="check" items={shown_.strengths} />
         </section>
       )}
       {has.weaknesses && (
         <section id="faiblesses" class="section">
-          <TintedPanel tone="red" title={T('weaknesses')} mark="cross" items={v.weaknesses.map((s) => p(s.text))} />
+          <TintedPanel tone="red" title={T('weaknesses')} mark="cross" items={shown_.weaknesses} />
         </section>
       )}
 
@@ -648,7 +676,7 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
       {v.tips && v.tips.length > 0 && (
         <section id="conseils" class="section">
           <BrushBanner tone="green">{T('tips')}</BrushBanner>
-          <Card><KeyPoints items={v.tips.map((x) => ({ icon: x.icon, text: p(x.text) }))} /></Card>
+          <Card><KeyPoints items={v.tips.map((x, i) => ({ icon: x.icon, text: shown_.tips[i] ?? '' }))} /></Card>
         </section>
       )}
 
@@ -690,11 +718,12 @@ const hasSummary = !!summary.image || summary.scores.length > 0;
             {flowerCredit && <figcaption><ImageCredit label={flowerCredit.label} href={flowerCredit.href} title={flowerCredit.title} /></figcaption>}
           </figure>
         )}
-        {v.closing && <p class="text-hand closing__phrase">{p(v.closing)}</p>}
+        {shown_.closing && <p class="text-hand closing__phrase">{shown_.closing}</p>}
         <p class="closing__brand">{T('brandLine')}</p>
         <Details label={T('sourcesLink')}>
           {shortCardReasons.length > 0 && <p class="details__note"><b>{T('shortCardWhy')}</b> {shortCardReasons.join(' · ')}</p>}
           <SourceList title={T('sources')} items={v.sources.map((s) => ({ title: s.title, url: s.url, note: `${T('supports')} : ${s.supports.join(', ')}` }))} />
+          {quoted.length > 0 && <QuoteList title={T('vendorQuotes')} items={quoted} />}
           <SourceList
             title={T('imageCredit')}
             items={images.filter((i) => i.data.path.startsWith(`${v.id}/`) && i.data.sourceUrl).map((i) => ({ title: i.data.path, url: i.data.sourceUrl!, note: `${i.data.author} · ${i.data.license}` }))}

@@ -153,3 +153,16 @@ for (const url of ['/fr/varietes/carolina-reaper/', '/fr/varietes/chiltepin/', '
     expect([...new Set(invisible)], 'notes dont les pictos pleins sont invisibles').toEqual([]);
   });
 }
+
+// Décision du 2026-11-28 (REDACTION.md § 7.9) : la citation de vendeur quitte le texte visible et
+// s'affiche, mot pour mot, dans « Sources ».
+test('les citations de vendeurs ne s’affichent que dans Sources', async ({ page }) => {
+  await page.goto('/fr/varietes/7-pot-burgundy/');
+  const quote = 'modnes til en flot bordeaux farve';
+  // innerText ne lit que ce qui est rendu : « Sources » est encore fermé.
+  expect(await page.locator('main').innerText()).not.toContain(quote);
+  const sources = page.locator('.closing details').last();
+  await sources.locator('summary').click();
+  await expect(sources.locator('.quote-list')).toContainText(quote);
+  await expect(sources.locator('.quote-list')).toContainText('Bjarne');
+});

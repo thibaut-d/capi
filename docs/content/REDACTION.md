@@ -727,6 +727,18 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 7. **Deux lecteurs à la fois** : un enfant dyslexique de 11 ans et un adulte expert. Phrases
    courtes, jamais infantilisantes, détail en `related` et dans les notes.
 8. Identifiants, clés et énumérations ne se traduisent jamais.
+9. **Un texte visible dit l'idée en français ; la citation reste dans « Sources ».** Décision du
+   propriétaire du 2026-11-28 (audit de rendu : citations danoises, allemandes, anglaises recopiées
+   dans les cartes et les fiches). Les champs lus par l'enfant — `subtitle`, `tagline`, `highlights`,
+   `strengths`, `weaknesses`, `tips`, `identity.origin`, `identity.nameOrigin`, `identity.breeder`,
+   `fruit.*.text`, `taste.*.text`, `plant.habit.text`, `lineage.differs`, `closing` — portent une
+   phrase française courte, sans citation en langue étrangère et sans nom de vendeur en appui
+   (« Mûrit bordeaux », pas « Bordeaux (Bjarne's : « modnes til en flot bordeaux farve ») »). La
+   citation exacte et son auteur, si tu veux les garder, s'écrivent **en fin de texte, entre
+   parenthèses, sous la forme `(Vendeur : « citation »)`** : le site les retire du texte affiché et
+   les montre, mot pour mot, dans « Ce que disent les vendeurs », sous « Sources ». Une citation prise
+   au milieu de la phrase (« Rendement « velice pěkný » au texte ») reste affichée : c'est une faute.
+   Les champs `why` et `caveat` (les détails repliés) peuvent nommer le vendeur et le citer.
 
 ---
 

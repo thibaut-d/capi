@@ -366,6 +366,8 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .source-list { display: grid; gap: var(--space-xs); }
 .source-list__item { padding: var(--space-xs) 0; }
 .source-list__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.quote-list__field { display: block; font-weight: 700; color: var(--color-ink); }
+.quote-list__text { display: block; font-style: italic; }
 
 /* Clôture */
 .closing { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); }

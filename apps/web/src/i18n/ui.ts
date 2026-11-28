@@ -95,7 +95,7 @@ export const ui = {
     unavailable: 'Pourquoi pas de graines ?', whatWeKnow: 'Ce qu’on sait',
 
     // — Détails (§ 5 : un petit lien gris, jamais un bouton) —
-    details: 'Détails ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Soutient',
+    details: 'Détails ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Soutient', vendorQuotes: 'Ce que disent les vendeurs, mot pour mot',
 
     // — Identité —
     species: 'Espèce', speciesOther: 'Espèce non précisée', origin: 'Origine', mapLink: 'carte',
@@ -259,7 +259,7 @@ export const ui = {
     formsAndRelated: 'Forms and relatives', suppliers: 'Where to find seeds',
     unavailable: 'Why no seeds?', whatWeKnow: 'What we know',
 
-    details: 'Details ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Supports',
+    details: 'Details ›', sourcesLink: 'Sources ›', sources: 'Sources', supports: 'Supports', vendorQuotes: 'What sellers say, word for word',
 
     species: 'Species', speciesOther: 'Species not specified', origin: 'Origin', mapLink: 'map',
     createdBy: 'Bred by', highlight: 'Special feature', nameOrigin: 'Where the name comes from',

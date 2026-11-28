@@ -12,6 +12,8 @@
 // les unions fermées du schéma (`kind`, `market.tier`, `unavailable.reason`) ressortent intactes
 // chez l'appelant — aucune énumération n'est recopiée ici.
 
+import { withoutQuotes } from '../text/quotes';
+
 /** Un texte localisé du contenu, vu du domaine : le français obligatoire, les autres optionnels. */
 export type CardText = {
   fr: string;
@@ -118,7 +120,8 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
     name: pickText(v.name, lang),
     aromaTags: (v.taste?.aromas?.tags ?? []).slice(0, MAX_AROMAS),
     highlights: (v.highlights ?? []).map((h) => ({
-      icon: h.icon, text: pickText(h.text, lang), ...(h.value === undefined ? {} : { value: h.value }),
+      // Décision du 2026-11-28 : la citation de vendeur quitte la carte, elle reste dans « Sources ».
+      icon: h.icon, text: withoutQuotes(pickText(h.text, lang)), ...(h.value === undefined ? {} : { value: h.value }),
     })),
     f1: v.market?.stability === 'f1',
   };

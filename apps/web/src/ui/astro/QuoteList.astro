@@ -1,0 +1,29 @@
+---
+// Les citations de vendeurs, mot pour mot, dans leur langue : l'endroit unique où elles s'affichent
+// (décision du propriétaire du 2026-11-28, REDACTION.md § 7.9). Le texte visible de la fiche dit
+// l'idée en français ; ici, le lecteur expert vérifie ce que le vendeur a écrit et qui l'a écrit.
+type Quote = { field: string; who?: string; text: string };
+type Props = { title: string; items: Quote[] };
+const { title, items } = Astro.props;
+// Une même phrase citée sous plusieurs rubriques ne s'affiche qu'une fois, avec ses rubriques.
+const grouped = [...items.reduce((acc, q) => {
+  const key = `${q.who ?? ''}|${q.text}`;
+  const seen = acc.get(key);
+  if (seen) { if (!seen.fields.includes(q.field)) seen.fields.push(q.field); }
+  else acc.set(key, { ...(q.who ? { who: q.who } : {}), text: q.text, fields: [q.field] });
+  return acc;
+}, new Map<string, { who?: string; text: string; fields: string[] }>()).values()];
+---
+
+<div class="source-list quote-list">
+  <p class="details__head">{title}</p>
+  <ul>
+    {grouped.map((q) => (
+      <li class="source-list__item">
+        <span class="quote-list__field">{q.fields.join(' · ')}</span>
+        <span class="quote-list__text">{`«\u00a0${q.text}\u00a0»`}</span>
+        {q.who && <small class="source-list__note">{q.who}</small>}
+      </li>
+    ))}
+  </ul>
+</div>
