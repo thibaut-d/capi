@@ -47,3 +47,15 @@ describe('splitQuotes, typographie française', () => {
     expect(withoutQuotes('Hybride (Gorol : « hybridní ») ; non fixé')).toBe('Hybride ; non fixé');
   });
 });
+
+describe('splitQuotes, parenthèses dans une citation', () => {
+  it('retire le groupe entier quand la citation contient elle-même des parenthèses', () => {
+    expect(splitQuotes("Du vert au rouge selon la variante (Bjarne's : « grøn til rød (afhængigt af varianten) »)")).toEqual({
+      text: 'Du vert au rouge selon la variante',
+      quotes: [{ who: "Bjarne's", text: 'grøn til rød (afhængigt af varianten)' }],
+    });
+  });
+  it('garde une parenthèse française qui précède la citation', () => {
+    expect(withoutQuotes('Détaché du cultivar Magma (Pimenta Tiger) (Gorol : « Kultivar Magma (Pimenta Tiger) »)')).toBe('Détaché du cultivar Magma (Pimenta Tiger)');
+  });
+});

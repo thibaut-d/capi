@@ -14,15 +14,53 @@ export type SplitText = { text: string; quotes: Quote[] };
 
 const QUOTED = /«\s*[^»]*?\s*»|"[^"]*"|“[^”]*”/g;
 const HAS_QUOTE = /«[^»]*»|"[^"]*"|“[^”]*”/;
-/** Une parenthèse sans parenthèse imbriquée, avec l'espace qui la précède. */
-const PAREN = /\s*\(([^()]*)\)/g;
 /** Un auteur est court : un nom de semencier, pas une phrase. */
 const MAX_WHO = 40;
+const CLOSE: Record<string, string> = { '«': '»', '"': '"', '“': '”' };
 
 const unquote = (q: string): string => q.replace(/^[«"“]\s*/, '').replace(/\s*[»"”]$/, '');
 
+/**
+ * Parcourt `text` hors guillemets : `onChar` reçoit chaque caractère avec sa position, et
+ * seulement ceux qui ne sont pas entre guillemets — une parenthèse ou un point-virgule cité
+ * (« grøn til rød (afhængigt af varianten) ») ne compte pas.
+ */
+function scanOutsideQuotes(text: string, onChar: (c: string, i: number) => void): void {
+  let closing: string | undefined;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i]!;
+    if (closing) { if (c === closing) closing = undefined; continue; }
+    if (CLOSE[c]) { closing = CLOSE[c]; continue; }
+    onChar(c, i);
+  }
+}
+
+/** Les parenthèses de premier niveau : début (espace qui précède comprise), fin, contenu. */
+function topLevelParens(text: string): { from: number; to: number; inside: string }[] {
+  const out: { from: number; to: number; inside: string }[] = [];
+  let depth = 0;
+  let open = -1;
+  scanOutsideQuotes(text, (c, i) => {
+    if (c === '(') { if (depth++ === 0) open = i; }
+    else if (c === ')' && depth > 0 && --depth === 0) {
+      let from = open;
+      while (from > 0 && /\s/.test(text[from - 1]!)) from--;
+      out.push({ from, to: i + 1, inside: text.slice(open + 1, i) });
+    }
+  });
+  return out;
+}
+
+function splitOutsideQuotes(text: string, sep: string): string[] {
+  const parts: string[] = [];
+  let last = 0;
+  scanOutsideQuotes(text, (c, i) => { if (c === sep) { parts.push(text.slice(last, i)); last = i + 1; } });
+  parts.push(text.slice(last));
+  return parts.map((p) => p.trim());
+}
+
 function parseGroup(inside: string): Quote[] {
-  return inside.split(/\s*;\s*/).flatMap((part) => {
+  return splitOutsideQuotes(inside, ';').flatMap((part) => {
     const texts = [...part.matchAll(QUOTED)].map((m) => unquote(m[0]));
     if (texts.length === 0) return [];
     const head = /^([^«"“:]+?)\s*:\s*[«"“]/.exec(part)?.[1]?.trim();
@@ -33,11 +71,15 @@ function parseGroup(inside: string): Quote[] {
 
 export function splitQuotes(text: string): SplitText {
   const quotes: Quote[] = [];
-  const kept = text.replace(PAREN, (whole, inside: string) => {
-    if (!HAS_QUOTE.test(inside)) return whole;
-    quotes.push(...parseGroup(inside));
-    return '';
-  });
+  let kept = '';
+  let at = 0;
+  for (const g of topLevelParens(text)) {
+    if (!HAS_QUOTE.test(g.inside)) continue;
+    quotes.push(...parseGroup(g.inside));
+    kept += text.slice(at, g.from);
+    at = g.to;
+  }
+  kept += text.slice(at);
   if (quotes.length === 0) return { text, quotes };
   const clean = kept
     // Typographie française : l'espace reste avant ; : ! ? — seule celle avant , . … tombe.
