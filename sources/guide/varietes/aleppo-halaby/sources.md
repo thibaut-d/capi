@@ -31,3 +31,8 @@ Arche du goût Slow Food (variété menacée par la guerre en Syrie). *Capsicum 
 - [File:Aleppopepper.jpg](https://commons.wikimedia.org/wiki/File:Aleppopepper.jpg) — Badagnani (2008)
   · **Licence : CC BY 3.0** · Usage : flocons en gros plan.
 - Pas de photo libre du fruit sur pied trouvée (2026-09-19) — à produire par Codex ou à chercher sur Flickr CC.
+
+## Portrait principal — 2026-11-29
+
+- [Truelove Seeds — Aleppo Pepper](https://trueloveseeds.com/products/aleppo-pepper) · droits : **inspiration seule**. Photos du fruit frais consultées pour les épaules, la conicité et la couleur rouge. Aucun portrait de fruit frais à licence compatible retenu.
+- Image publiée : portrait photoréaliste généré. Les photos de référence ont servi à décrire les fruits.

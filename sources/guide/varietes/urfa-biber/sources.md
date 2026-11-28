@@ -32,3 +32,8 @@ raréfié. *Capsicum annuum*, ~7 500 SHU.
 - [File:Flaked Isot Chili.jpg](https://commons.wikimedia.org/wiki/File:Flaked_Isot_Chili.jpg) — Fornax (2019)
   · **Licence : CC BY-SA 3.0** · Usage : flocons en gros plan.
 - Pas de photo libre du fruit frais trouvée (2026-09-19).
+
+## Portrait principal — 2026-11-29
+
+- [Red Dragon Seeds — Urfa Biber Chilli Seeds](https://www.reddragonseeds.co.uk/shop/urfa-biber-seeds/) · droits : **inspiration seule**. Photo du fruit frais consultée pour les plis et la couleur. Le fichier libre de Commons montre des flocons. Aucun portrait du fruit frais à licence compatible retenu.
+- Image publiée : portrait photoréaliste généré. Les photos de référence ont servi à décrire les fruits.

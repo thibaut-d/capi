@@ -33,3 +33,8 @@ Score dérivé **2 D** : seul Fatalii (vendeur-obtenteur, variété « still in 
 **Limite conservée :** Ne pas dériver les caractères d’une espèce, d’une couleur ou d’un homonyme commercial.
 
 <!-- source-reinforcement-2026-10-16:end -->
+
+## Portrait principal — 2026-11-29
+
+- [Fatalii Seeds — Habanero, Mellow](https://fataliiseeds.net/product/habanero-mellow/) · droits : **inspiration seule**. La photo du sélectionneur montre des fruits rouges à épaules larges et pointe courte. La photo libre de Commons montre un habanero orange générique. Aucun portrait de la lignée à licence compatible retenu.
+- Image publiée : portrait photoréaliste généré. Les photos de référence ont servi à décrire les fruits.

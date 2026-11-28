@@ -41,3 +41,8 @@ dulce ≈ 4, frutal ≈ 4, **cítrico ≈ 2,5**. Le panel entraîné ne retrouve
 vendeurs annoncent sur la forme jaune (Fatalii « intense citrusy aroma ») : la fiche doit dire
 « selon la forme », et le descripteur `citrus` reste porté par Wikipédia ES et le vendeur, pas par
 la mesure. Observation `obs-taste-aji-limo-inia` mise à jour (descripteurs `vegetal`, `herbal`).
+
+## Portrait principal — 2026-11-29
+
+- [TummelstaChili — Aji Limo](https://tummelstachili.com/capsicum-chinense/aji-limo/) · droits : **inspiration seule**. La photo de la fiche et la description de la forme orange à orange-rouge ont servi de repères. Le [catalogue INIA](https://repositorio.inia.gob.pe/items/1d9616e9-49b0-4fe7-845c-1b34887cb512/full) indique une licence CC BY-NC-ND 3.0 US. Aucun portrait à licence compatible retenu.
+- Image publiée : portrait photoréaliste généré. Les photos de référence ont servi à décrire les fruits.

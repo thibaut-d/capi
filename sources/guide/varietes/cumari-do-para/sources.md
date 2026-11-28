@@ -29,3 +29,8 @@ dans `../sources.md`. *Capsicum chinense*, fort.
 - [File:Cumaris.jpg](https://commons.wikimedia.org/wiki/File:Cumaris.jpg) — Divinomar Severino (2016)
   · **Licence : CC BY-SA 4.0** — mais légende « Foto da Internet » : provenance douteuse, **ne pas utiliser**.
 - Pas d'autre photo libre identifiée (2026-09-19) — à produire par Codex.
+
+## Portrait principal — 2026-11-29
+
+- [Fatalii Seeds — Cumari do Para](https://fataliiseeds.net/product/cumari-do-para/) et [Embrapa — Circular Técnica 172](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1129544/1/CT-172-25-jan-2021.pdf) · droits : **inspiration seule**. La photo du semencier montre un petit fruit jaune ovoïde et l’Embrapa décrit le port dressé. Le fichier Commons réunit deux types et indique « Foto da Internet ». La [photo nominative de WMathi](https://www.flickr.com/photos/wmathi/1321279968) affiche « tous droits réservés ».
+- Image publiée : portrait photoréaliste généré. Les photos de référence ont servi à décrire les fruits.
