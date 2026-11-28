@@ -562,7 +562,9 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   catalogue » avec les fiches les plus proches, jamais une fiche vide.
 - **`text` / `tags`** : `text` s'affiche, `tags` filtrent et recommandent, jamais affichés tels
   quels.
-- **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system.
+- **`strengths` / `weaknesses`** : 3 à 5 ; **`tips`** : 3 à 5 ; `icon` du jeu du design system : un nom de `ICON_NAMES`
+  (`packages/content/schemas/enums.ts`), seul vocabulaire que Zod accepte depuis le 2026-11-28 — un nom inconnu
+  s'affichait en carré noir. Un nouveau picto s'ajoute à la liste avec sa règle CSS et son SVG (`icons.test.ts`).
 - **`images`** (révisé le 2026-09-22) : les **sept** emplacements — `hero`, `plant`, `fruit`,
   `fruitCut`, `flower`, `potScale`, `seedling` — sont **facultatifs**. Presque aucune variété n'a
   cinq photos libres : une fiche sans photo se publie, le rendu se passe de chaque emplacement

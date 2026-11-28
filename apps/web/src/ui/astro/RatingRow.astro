@@ -14,7 +14,7 @@ const dots = Array.from({ length: max }, (_, i) => i + 1 <= rounded);
   <span class="rating-row__icon icon" aria-hidden="true" data-icon={icon}></span>
   <span class="rating-row__label">{label}</span>
   <span class="rating-row__icons" aria-hidden="true" data-icon={icon}>
-    {dots.map((on) => <span data-testid="rating-icon" data-on={on ? 'true' : 'false'} class="rating-row__dot" style={`--dot-fill: ${on ? 'var(--icon-color)' : 'var(--color-icon-off)'}`}></span>)}
+    {dots.map((on) => <span data-testid="rating-icon" data-on={on ? 'true' : 'false'} class="rating-row__dot" style={`--dot-fill: ${on ? 'var(--icon-color, var(--color-ink))' : 'var(--color-icon-off)'}`}></span>)}
   </span>
   <span class="rating-row__value" aria-hidden="true">{tilde && <span class="rating-row__tilde">~</span>}{shown}{outOf}</span>
   {note && <span class="rating-row__note" aria-hidden="true">{note}</span>}

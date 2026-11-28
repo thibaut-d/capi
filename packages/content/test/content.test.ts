@@ -148,6 +148,10 @@ describe('schéma v4 d’une fiche', () => {
     expect(r.success ? [] : r.error.issues.map((i) => i.path.join('.'))).toContain(path);
   };
   it('accepte la fiche migrée', () => { expect(varietySchema.safeParse(reaper()).success).toBe(true); });
+  // Audit du 2026-11-28 : un nom hors du vocabulaire s'affichait en carré noir plein.
+  it('refuse un picto hors de ICON_NAMES', () => {
+    refuse({ highlights: [{ icon: 'carre-noir', text: { fr: 'Un point' } }] }, 'highlights.0.icon');
+  });
   it('exige le bloc de culture et le marché sur une fiche variety', () => {
     refuse({ chili: undefined }, 'chili');
     refuse({ market: undefined }, 'market');

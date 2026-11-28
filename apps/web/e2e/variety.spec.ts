@@ -136,3 +136,20 @@ test('la fiche Pepper X dit pourquoi la graine est introuvable, sans notes', asy
   await expect(page.locator('#ou-trouver')).toHaveCount(0);
   await expect(page.locator('#ce-quon-sait')).toBeVisible();
 });
+
+// Audit du 2026-11-28 : un picto sans règle CSS s'affichait en carré noir, et la note « Taillé court »
+// perdait ses pictos pleins (couleur non déclarée). Chaque picto rendu doit avoir un masque, et chaque
+// picto plein d'une note une couleur.
+for (const url of ['/fr/varietes/carolina-reaper/', '/fr/varietes/chiltepin/', '/fr/varietes/']) {
+  test(`pictos dessinés et notes pleines visibles : ${url}`, async ({ page }) => {
+    await page.goto(url);
+    const broken = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('.icon[data-icon]:not([data-icon^="aroma-"])')]
+      .filter((el) => getComputedStyle(el, '::before').maskImage === 'none')
+      .map((el) => el.dataset.icon));
+    expect([...new Set(broken)], 'pictos sans masque (carré noir)').toEqual([]);
+    const invisible = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('[data-testid="rating-icon"][data-on="true"]')]
+      .filter((el) => ['rgba(0, 0, 0, 0)', 'transparent', ''].includes(getComputedStyle(el).backgroundColor))
+      .map((el) => el.closest('.rating-row')?.getAttribute('aria-label')));
+    expect([...new Set(invisible)], 'notes dont les pictos pleins sont invisibles').toEqual([]);
+  });
+}

@@ -37,3 +37,22 @@ test('le menu mène aux graines, aux envies et aux lieux de culture', async ({ p
     await expect(page.locator('.site-nav__garden')).toHaveAttribute('aria-current', 'page');
   }
 });
+
+// Audit du 2026-11-28 : une adresse inconnue dans l'application (service worker installé, ou lien
+// interne périmé) affichait le « Not Found » anglais du routeur, sans issue.
+const goInApp = (page: import('@playwright/test').Page, path: string) => page.evaluate((to) => {
+  history.pushState({}, '', to);
+  dispatchEvent(new PopStateEvent('popstate'));
+}, path);
+
+test('une adresse inconnue de Mon jardin dit où l’on est et ramène au jardin', async ({ page }) => {
+  await page.goto('/app/');
+  await expect(page.locator('.app-nav')).toBeVisible();
+  await goInApp(page, '/app/nexiste-pas');
+  await expect(page.getByRole('heading', { level: 1, name: 'Page introuvable' })).toBeVisible();
+  await expect(page.getByText('Not Found')).toHaveCount(0);
+  await page.getByRole('link', { name: 'Retour à Mon jardin' }).click();
+  await expect(page).toHaveURL(/\/app\/?$/);
+  await goInApp(page, '/app/setups');
+  await expect(page).toHaveURL(/\/app\/lieux$/);
+});

@@ -206,6 +206,40 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 [data-icon='magnifier'] { --icon: url('../assets/icons/magnifier.svg'); }
 [data-icon='dna'] { --icon: url('../assets/icons/dna.svg'); }
 [data-icon='glossary'] { --icon: url('../assets/icons/glossary.svg'); }
+/* Vocabulaire du contenu (ICON_NAMES, packages/content/schemas/enums.ts), complété le 2026-11-28 :
+   chaque nom admis par le schéma a sa règle ici, le test icons.test.ts le vérifie. */
+[data-icon='origin'] { --icon: url('../assets/icons/origin.svg'); }
+[data-icon='lineage'] { --icon: url('../assets/icons/lineage.svg'); }
+[data-icon='heritage'] { --icon: url('../assets/icons/heritage.svg'); }
+[data-icon='breeder'] { --icon: url('../assets/icons/breeder.svg'); }
+[data-icon='eye'] { --icon: url('../assets/icons/eye.svg'); }
+[data-icon='kitchen'], [data-icon='snack'], [data-icon='pickles'] { --icon: url('../assets/icons/kitchen.svg'); }
+[data-icon='flag'] { --icon: url('../assets/icons/flag.svg'); }
+[data-icon='flask'], [data-icon='science'] { --icon: url('../assets/icons/flask.svg'); }
+[data-icon='shield'] { --icon: url('../assets/icons/shield.svg'); }
+[data-icon='label'] { --icon: url('../assets/icons/label.svg'); }
+[data-icon='mountain'] { --icon: url('../assets/icons/mountain.svg'); }
+[data-icon='rocket'], [data-icon='space'] { --icon: url('../assets/icons/rocket.svg'); }
+[data-icon='calendar'] { --icon: url('../assets/icons/calendar.svg'); }
+[data-icon='cube'] { --icon: url('../assets/icons/cube.svg'); }
+[data-icon='gift'] { --icon: url('../assets/icons/gift.svg'); }
+[data-icon='scales'] { --icon: url('../assets/icons/scales.svg'); }
+[data-icon='glove'] { --icon: url('../assets/icons/hand.svg'); }
+[data-icon='award'], [data-icon='record'] { --icon: url('../assets/icons/award.svg'); --icon-color: var(--color-accent-sun); }
+[data-icon='crown'] { --icon: url('../assets/icons/crown.svg'); --icon-color: var(--color-accent-sun); }
+[data-icon='early'] { --icon: url('../assets/icons/lightning.svg'); --icon-color: var(--color-accent-sun); }
+[data-icon='heart'] { --icon: url('../assets/icons/heart.svg'); --icon-color: var(--color-brush-red); }
+[data-icon='heat'] { --icon: url('../assets/icons/flame.svg'); --icon-color: var(--color-brush-red); }
+[data-icon='chili'], [data-icon='fruit'] { --icon: url('../assets/icons/pepper.svg'); --icon-color: var(--color-brush-red); }
+[data-icon='plant'], [data-icon='species'] { --icon: url('../assets/icons/plant.svg'); --icon-color: var(--color-leaf-green); }
+[data-icon='easy'] { --icon: url('../assets/icons/thumbs-up.svg'); --icon-color: var(--color-leaf-green); }
+[data-icon='ornamental'] { --icon: url('../assets/icons/flower.svg'); --icon-color: var(--color-accent-sun); }
+[data-icon='container'] { --icon: url('../assets/icons/pot.svg'); --icon-color: var(--color-accent-basket); }
+[data-icon='drop'] { --icon: url('../assets/icons/droplet.svg'); --icon-color: var(--color-stage-seedling); }
+[data-icon='color'], [data-icon='rainbow'] { --icon: url('../assets/icons/palette.svg'); }
+[data-icon='usage'] { --icon: url('../assets/icons/chef.svg'); }
+[data-icon='texture'] { --icon: url('../assets/icons/shape.svg'); }
+[data-icon='size'] { --icon: url('../assets/icons/ruler.svg'); }
 /* Arômes : même silhouette SVG en couleur ou en monochrome recolorable. */
 .icon[data-icon^='aroma-']::before { width: 1.75rem; height: 1.75rem; background: center / contain no-repeat var(--aroma-icon); -webkit-mask: none; mask: none; }
 .icon[data-icon='aroma-fruity'] { --aroma-icon: url('../assets/aromas/fruity-color.svg'); }

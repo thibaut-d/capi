@@ -9,7 +9,7 @@ import { z } from 'zod';
 import { access, crop, grade, id, isoDate, level, localizedText, range, score } from './common';
 import {
   aromaTag, burnDuration, burnOnset, colorTag, diseaseTag, estimateBasis, evidenceEvent, frostLevel, habitTag, heightLever,
-  levelTag, lightLevel, lineageRole, marketTier, maturationFrom, reputedForm, scovilleBasis, shapeTag, species,
+  iconName, levelTag, lightLevel, lineageRole, marketTier, maturationFrom, reputedForm, scovilleBasis, shapeTag, species,
   stability, supplierRole, tasteSignal, unavailableReason, useTag, varietyKind, winterEvidence,
 } from './enums';
 import { selectionEnvironment } from './refs';
@@ -63,7 +63,7 @@ export type ScoreBlock = z.infer<typeof scoreBlock>;
 
 /** `text` s'affiche, `tags` filtrent et recommandent — jamais affichés tels quels (§ 4.1). */
 const textTags = <T extends z.ZodType>(tag: T) => z.object({ text: localizedText, tags: z.array(tag).default([]) });
-const iconText = z.object({ icon: z.string(), text: localizedText });
+const iconText = z.object({ icon: iconName, text: localizedText });
 
 // — 7 bis · Preuves observées par scénario (§ 4.5) : des preuves, jamais des verdicts —
 const windowProduction = z.object({
@@ -227,7 +227,7 @@ const base = z.object({
   }).optional(),
   annotations: z.array(z.object({ image: z.string(), text: localizedText })).default([]),
   // 0 à 2 particularités (décision du propriétaire du 2026-11-22) ; highlights[0], s'il existe, est aussi le badge du héros.
-  highlights: z.array(z.object({ icon: z.string(), text: localizedText, value: z.string().optional() })).max(2).default([]),
+  highlights: z.array(z.object({ icon: iconName, text: localizedText, value: z.string().optional() })).max(2).default([]),
   // Autres noms du commerce et orthographes, repris de variety-ids.json ; indexés, jamais un titre.
   aliases: z.array(z.string()).default([]),
   // 1 à 4 fiches « à comparer avec », saisies.

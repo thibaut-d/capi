@@ -61,3 +61,22 @@ export const heightLever = z.enum(['genetics', 'pot', 'pruning', 'unknown']);
 export const tasteSignal = z.enum(['O', 'S', 'P', 'E', 'G', 'V']);
 /** La réputation vient du produit transformé (null : du fruit frais). */
 export const reputedForm = z.enum(['dried', 'cooked']);
+
+// — Pictogrammes du contenu (charte graphique § 5) —
+/**
+ * Le vocabulaire des pictos qu'une fiche, une page ou un axe peut citer. Chaque nom a sa règle
+ * `[data-icon='…']` dans apps/web/src/styles/global.css (test `icons.test.ts`) : un nom absent
+ * s'affichait en carré noir (audit du 2026-11-28). Les synonymes déjà présents dans le contenu
+ * (color, usage, heat…) restent admis et pointent vers le même glyphe.
+ */
+export const ICON_NAMES = [
+  'award', 'basket', 'book', 'desert', 'fire', 'ice', 'nose', 'package', 'person', 'pin', 'tree', 'width', 'breeder', 'calendar', 'check', 'chef', 'chili', 'clock', 'color', 'container',
+  'crown', 'cube', 'dna', 'drop', 'droplet', 'early', 'easy', 'eye', 'flag', 'flame', 'flask', 'flower',
+  'fruit', 'gift', 'glove', 'heart', 'heat', 'herb', 'heritage', 'hotface', 'hourglass', 'kitchen', 'label',
+  'leaf', 'lineage', 'magnifier', 'mountain', 'origin', 'ornamental', 'palette', 'pepper', 'pickles', 'plant',
+  'pot', 'rainbow', 'record', 'recycle', 'rocket', 'ruler', 'scales', 'science', 'scissors', 'search',
+  'shape', 'shield', 'size', 'snack', 'snowflake', 'space', 'species', 'sun', 'taste', 'texture',
+  'thermometer', 'timer', 'trophy', 'usage', 'window',
+] as const;
+export const iconName = z.enum(ICON_NAMES);
+export type IconName = z.infer<typeof iconName>;

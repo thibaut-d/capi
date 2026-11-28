@@ -3,7 +3,7 @@
 // Tout ce qui est commun à toutes les fiches d'une culture vit ici, jamais dans une fiche.
 import { z } from 'zod';
 import { localizedText, score } from './common';
-import { aromaTag, shapeTag, species, supplierType } from './enums';
+import { aromaTag, iconName, shapeTag, species, supplierType } from './enums';
 
 /**
  * Les deux écrans de notes de § 3 bis : « Le piment » (goût, force) et « La culture » (les cinq
@@ -14,7 +14,7 @@ export const axisScreen = z.enum(['pepper', 'growing']);
 export const cropAxisSchema = z.object({
   key: z.string(),
   label: localizedText,
-  icon: z.string(),
+  icon: iconName,
   screen: axisScreen,
   // Liste fermée : c'est le vocabulaire de l'axe. Cinq entrées quand l'axe ne note qu'en paliers
   // entiers (§ 3.1) ; **neuf** quand il note en demi-paliers — c'est le cas de la force, dont la
@@ -72,7 +72,7 @@ export const engineSchema = z.object({
 export const cropSchema = z.object({
   id: z.literal('chili'),
   name: localizedText,
-  icon: z.string(),
+  icon: iconName,
   axes: z.array(cropAxisSchema).min(1),
   heatScale: z.array(heatScaleStepSchema).min(1),
   // Ancre de comparaison par palier (« 5 » → « 50 × un jalapeño ») : jamais saisie dans une fiche.

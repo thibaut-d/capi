@@ -218,7 +218,7 @@ describe('validateContent', () => {
       const v = info();
       const withScores = { ...v, scores: { taste: { score: 3, label: { fr: 'Bon' } } } };
       expect(errors(withVarieties(withScores))).toMatch(/infoOnly avec des notes/);
-      const withTips = { ...v, tips: [1, 2, 3].map((n) => ({ icon: 'sun', text: { fr: `Conseil ${n}` } })) };
+      const withTips = { ...v, tips: [1, 2, 3].map((n) => ({ icon: 'sun' as const, text: { fr: `Conseil ${n}` } })) };
       expect(errors(withVarieties(withTips))).toMatch(/infoOnly avec des conseils/);
       const withSuppliers = { ...v, market: { stability: 'unknown' as const, proprietary: false, tier: 'rare' as const, suppliers: [{ id: 'fatalii', role: 'producer' as const, url: 'https://example.org/x', seen: '2026-09-20' }] } };
       expect(errors(withVarieties(withSuppliers))).toMatch(/infoOnly avec des fournisseurs/);
@@ -248,7 +248,7 @@ describe('validateContent', () => {
       expect(errors(withVarieties(v, lineage('parent', 'p')))).toMatch(/variant sans « differs »/);
     });
     it('refuse 3 highlights, accepte 0, et refuse des sections hors de 3 à 5', () => {
-      const h = { icon: 'sun', text: { fr: 'Un point' } };
+      const h = { icon: 'sun' as const, text: { fr: 'Un point' } };
       expect(errors(withVarieties({ ...base, highlights: [h, h, h] }))).toMatch(/highlights = 0 à 2/);
       expect(errors(withVarieties({ ...base, highlights: [] }))).not.toMatch(/highlights/);
       expect(errors(withVarieties({ ...base, strengths: base.strengths.slice(0, 2) }))).toMatch(/strengths = 3 à 5/);

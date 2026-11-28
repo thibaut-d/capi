@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { access, crop, grade, id, level, localizedText } from './common';
+import { iconName } from './enums';
 
 /**
  * Le corps d'une page de guide : six blocs, **un rendu distinct par `kind`**, et chaque `kind`
@@ -50,7 +51,7 @@ export const screenSchema = z.strictObject({
   text: localizedText,
   figure: z.strictObject({ value: z.string().min(1), unit: z.string().optional(), label: localizedText }).optional(),
   image: z.string().optional(),
-  icon: z.string().optional(),
+  icon: iconName.optional(),
   block: pageBlockSchema.optional(),
   details: z.strictObject({
     text: localizedText,

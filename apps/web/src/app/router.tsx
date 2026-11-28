@@ -1,4 +1,4 @@
-import { createRootRoute, createRoute, createRouter, Link, Outlet, useNavigate, useParams, useRouterState } from '@tanstack/react-router';
+import { createRootRoute, createRoute, createRouter, Link, Outlet, redirect, useNavigate, useParams, useRouterState } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import { SetupsScreen } from './screens/SetupsScreen';
 import { NewSetupScreen } from './screens/NewSetupScreen';
@@ -10,6 +10,7 @@ import { HomeScreen } from './screens/HomeScreen';
 import { PlantScreen } from './screens/PlantScreen';
 import { PhotoCapture } from './screens/PhotoCapture';
 import { SetupScreen } from './screens/SetupScreen';
+import { NotFoundScreen } from './screens/NotFoundScreen';
 
 function SowRoute() {
   const navigate = useNavigate();
@@ -56,10 +57,12 @@ function Shell() {
   );
 }
 
-const root = createRootRoute({ component: Shell });
+const root = createRootRoute({ component: Shell, notFoundComponent: NotFoundScreen });
 const home = createRoute({ getParentRoute: () => root, path: '/app', component: HomeScreen });
 const setups = createRoute({ getParentRoute: () => root, path: '/app/lieux', component: SetupsScreen });
 const setup = createRoute({ getParentRoute: () => root, path: '/app/lieux/$setupId', component: SetupRoute });
+// Ancienne adresse de la liste des lieux : renvoyée vers /app/lieux plutôt qu'un écran introuvable.
+const oldSetups = createRoute({ getParentRoute: () => root, path: '/app/setups', beforeLoad: () => { throw redirect({ to: '/app/lieux' }); } });
 const newSetup = createRoute({ getParentRoute: () => root, path: '/app/setups/nouveau', component: NewSetupScreen });
 const chezMoi = createRoute({ getParentRoute: () => root, path: '/app/chez-moi', component: ChezMoiScreen });
 const settings = createRoute({ getParentRoute: () => root, path: '/app/reglages', component: SettingsScreen });
@@ -69,5 +72,5 @@ const sowing = createRoute({ getParentRoute: () => root, path: '/app/plantes/$pl
 const photo = createRoute({ getParentRoute: () => root, path: '/app/photo', component: PhotoRoute });
 
 // Astro sert `/app/` (app/index.html) : sans barre finale côté routeur, `/app` et `/app/` mènent au même écran.
-export const router = createRouter({ routeTree: root.addChildren([home, setups, setup, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never' });
+export const router = createRouter({ routeTree: root.addChildren([home, setups, setup, oldSetups, newSetup, chezMoi, settings, seeds, sow, sowing, photo]), trailingSlash: 'never' });
 declare module '@tanstack/react-router' { interface Register { router: typeof router } }

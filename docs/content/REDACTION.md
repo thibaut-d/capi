@@ -469,7 +469,7 @@ Une page de parcours publiée a **3 à 8 écrans**. Chaque écran :
 | `title` | 6 mots au plus, verbe d'action si possible (« Pose la graine à plat ») |
 | `text` | 2 phrases au plus, 45 mots au plus ; tutoiement ; pas de parenthèses |
 | `figure` | facultatif : le chiffre clé, `{ "value": "25", "unit": "°C", "label": { "fr": "dans le terreau" } }` — affiché en très grand quand l'image manque |
-| `icon` | facultatif : le picto de repli (jeu d'icônes existant) |
+| `icon` | facultatif : le picto de repli, un nom de `ICON_NAMES` (`packages/content/schemas/enums.ts`) ; tout autre nom est refusé par `pnpm validate:content` |
 | `image` | facultatif : un chemin du manifeste `images.json` ; l'illustration vient de Codex (entrée dans `TODO-IMAGES.md`) — ne l'écris que quand l'image existe |
 | `block` | facultatif : **un** des six blocs ci-dessous, 5 lignes au plus |
 | `details` | facultatif : « En savoir plus », replié — `text` (les chiffres précis, les exceptions) et `sources` : `[{ "label": "…", "url": "…", "grade": "B" }]`, chaque source déjà lue dans le `sources.md` de la page |
