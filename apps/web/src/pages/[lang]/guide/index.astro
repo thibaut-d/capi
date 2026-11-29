@@ -53,7 +53,7 @@ const loneItems = orphanPages(pages, paths).map((page) => ({
   </div>
 
   <section class="section">
-    <BrushBanner tone="green">{T('paths')}</BrushBanner>
+    <BrushBanner tone="red">{T('paths')}</BrushBanner>
     <Card><LinkList items={pathItems} /></Card>
   </section>
 
@@ -61,7 +61,7 @@ const loneItems = orphanPages(pages, paths).map((page) => ({
     <section class="section">
       {/* Ton vert comme les parcours : ce sont des pages à lire, pas un avertissement (le rouge
           est le ton « à éviter » de la charte). */}
-      <BrushBanner tone="green">{T('otherPages')}</BrushBanner>
+      <BrushBanner tone="red">{T('otherPages')}</BrushBanner>
       <Card><LinkList items={loneItems} /></Card>
     </section>
   )}

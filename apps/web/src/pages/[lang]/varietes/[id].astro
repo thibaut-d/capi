@@ -11,7 +11,7 @@ import { getRelativeLocaleUrl } from 'astro:i18n';
 import type { InferGetStaticPropsType } from 'astro';
 import { getCollection, getEntry } from 'astro:content';
 import { LANGS, pick, type Lang } from '@capi/content';
-import { splitQuotes } from '@capi/domain';
+import { splitQuotes, withoutQuotes } from '@capi/domain';
 import Base from '../../../layouts/Base.astro';
 import BrushBanner from '../../../ui/astro/BrushBanner.astro';
 import Card from '../../../ui/astro/Card.astro';
@@ -57,6 +57,24 @@ const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 // Décision du propriétaire du 2026-11-28 (REDACTION.md § 7.9) : un texte visible dit l'idée en
 // français ; la citation exacte d'un vendeur et son auteur ne s'affichent que dans « Sources ».
 const quoted: { field: string; who?: string; text: string }[] = [];
+// « Soutient : … » en mots du lecteur, pas en clés de données (audit du 2026-11-28) : chaque clé
+// de `supports` devient le nom de la section où l'information s'affiche ; une clé inconnue est tue.
+const SUPPORT_SECTION: [RegExp, string][] = [
+  [/^(identity|aliases|forms|lineage|highlights|subtitle|tagline)\b/, T('identity')],
+  [/^(chili|scores\.(taste|heat))\b/, T('scoresPlant')],
+  [/^scores\b/, T('scoresCulture')],
+  [/^(traits|evidence)\b/, T('growing')],
+  [/^plant\b/, T('plant')],
+  [/^(fruit|taste)\b/, T('fruit')],
+  [/^market\b/, T('suppliers')],
+  [/^(strengths|weaknesses)\b/, `${T('strengths')}, ${T('weaknesses')}`],
+  [/^tips\b/, T('tips')],
+  [/^images\b/, T('imageCredit')],
+];
+const supportsNote = (keys: string[]) => {
+  const labels = [...new Set(keys.flatMap((k) => SUPPORT_SECTION.find(([re]) => re.test(k))?.[1] ?? []))];
+  return labels.length > 0 ? `${T('supports')} : ${labels.join(' · ')}` : undefined;
+};
 const vis = (x: Parameters<typeof pick>[0], field: string): string => {
   const r = splitQuotes(p(x));
   for (const q of r.quotes) quoted.push({ field, ...q });
@@ -178,7 +196,7 @@ if (repro?.selfIncompatible) identityFacts.push({ label: T('selfIncompatible'), 
 /** Les sources d'un bloc : celles qui soutiennent un des champs du bloc (§ 5, « ce qu'elles soutiennent »). */
 const sourcesFor = (prefixes: string[]) =>
   v.sources.filter((s) => s.supports.some((x) => prefixes.some((pre) => x === pre || x.startsWith(`${pre}.`))))
-    .map((s) => ({ title: s.title, url: s.url, note: `${T('supports')} : ${s.supports.join(', ')}` }));
+    .map((s) => ({ title: s.title, url: s.url, ...(supportsNote(s.supports) ? { note: supportsNote(s.supports)! } : {}) }));
 const identitySources = sourcesFor(['identity', 'aliases', 'market', 'chili', 'forms', 'lineage']);
 const scoreSources = sourcesFor(['scores', 'chili.scovilleShu']);
 const traitSources = sourcesFor(['traits', 'evidence']);
@@ -437,6 +455,17 @@ const plantDetails = detailsOf(['plant']);
 const strengthDetails = detailsOf(['strengths']);
 const weaknessDetails = detailsOf(['weaknesses']);
 const tipDetails = detailsOf(['tips']);
+// La note sur les sources reprend parfois, en tête, la phrase de clôture dont elle est issue
+// (« Plus qu'un piment, une légende ! … ») : on ne la dit pas deux fois.
+const plainWords = (x: string) => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const sourcesNote = (() => {
+  if (!v.sourcesNote) return undefined;
+  const note = p(v.sourcesNote);
+  const closing = v.closing ? plainWords(withoutQuotes(p(v.closing))) : '';
+  if (!closing) return note;
+  const m = /^[^.!?]*[.!?]\s*/.exec(note);
+  return m && plainWords(m[0]) === closing && note.length > m[0].length ? note.slice(m[0].length) : note;
+})();
 const shown_ = {
   tagline: v.tagline ? vis(v.tagline, name) : undefined,
   annotation: heroAnnotation ? vis(heroAnnotation.text, name) : undefined,
@@ -696,7 +725,7 @@ const shown_ = {
       {/* 12 · Conseils */}
       {v.tips && v.tips.length > 0 && (
         <section id="conseils" class="section">
-          <BrushBanner tone="green">{T('tips')}</BrushBanner>
+          <BrushBanner tone="red">{T('tips')}</BrushBanner>
           <Card><KeyPoints items={v.tips.map((x, i) => ({ icon: x.icon, text: shown_.tips[i] ?? '' }))} /></Card>
           {tipDetails.length > 0 && <Details label={T('details')}>{tipDetails.map((f) => <p class="details__fact">{f.value}</p>)}</Details>}
         </section>
@@ -743,9 +772,9 @@ const shown_ = {
         {shown_.closing && <p class="text-hand closing__phrase">{shown_.closing}</p>}
         <p class="closing__brand">{T('brandLine')}</p>
         <Details label={T('sourcesLink')}>
-          {v.sourcesNote && <p class="sources-note">{p(v.sourcesNote)}</p>}
+          {sourcesNote && <p class="sources-note">{sourcesNote}</p>}
           {shortCardReasons.length > 0 && <p class="details__note"><b>{T('shortCardWhy')}</b> {shortCardReasons.join(' · ')}</p>}
-          <SourceList title={T('sources')} items={v.sources.map((s) => ({ title: s.title, url: s.url, note: `${T('supports')} : ${s.supports.join(', ')}` }))} />
+          <SourceList title={T('sources')} items={v.sources.map((s) => ({ title: s.title, url: s.url, ...(supportsNote(s.supports) ? { note: supportsNote(s.supports)! } : {}) }))} />
           {quoted.length > 0 && <QuoteList title={T('vendorQuotes')} items={quoted} />}
           <SourceList
             title={T('imageCredit')}

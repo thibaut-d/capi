@@ -76,7 +76,8 @@ export function CompareView({ lang, ids: idsProp, entries: entriesProp }: Props)
   const badgeLabel = (kind: BadgeKind, estimated: boolean) => `${t(`compare.badge.${kind}`)}${estimated ? ` ~ ${t('compare.estimated')}` : ''}`;
 
   if (!loaded) return <p>{t('compare.loading')}</p>;
-  if (entries.length < 2) return <p className="compare-empty">{t('compare.empty')}</p>;
+  // Un état vide qui mène quelque part (audit de rendu du 2026-11-28) : le lien vers le catalogue.
+  if (entries.length < 2) return <div className="compare-empty stack"><p>{t('compare.empty')}</p><a className="button" href={`/${lang}/varietes/`}>{t('compare.toCatalogue')}</a></div>;
 
   return (
     <>

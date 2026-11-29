@@ -6,7 +6,6 @@
 import { getCollection } from 'astro:content';
 import { pick, type Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
-import Card from '../../../ui/astro/Card.astro';
 import LinkList from '../../../ui/astro/LinkList.astro';
 import Text from '../../../ui/astro/Text.astro';
 import { t } from '../../../i18n/ui';
@@ -28,6 +27,7 @@ const terms = glossary.map((term) => ({
   label: p(term.term),
   definition: p(term.definition),
   links: relatedLinks(term.related, { pages, varieties, glossary }, lang),
+  sources: term.sources ?? [],
 }));
 ---
 
@@ -37,13 +37,17 @@ const terms = glossary.map((term) => ({
     <Text variant="body">{T('glossaryLead')}</Text>
   </header>
 
-  {terms.map((term) => (
-    <section class="section" id={term.id}>
-      <Card>
+  {/* Filets plutôt que cartes (charte § 5) : un mot, sa définition, ses liens et sa source. */}
+  <div class="glossary">
+    {terms.map((term) => (
+      <section class="section glossary__term" id={term.id}>
         <Text variant="title" as="h2">{term.label}</Text>
         <Text variant="body">{term.definition}</Text>
         {term.links.length > 0 && <LinkList items={term.links} />}
-      </Card>
-    </section>
-  ))}
+        {term.sources.length > 0 && (
+          <p class="glossary__source">{T('sources')} : {term.sources.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.title}</a></>)}</p>
+        )}
+      </section>
+    ))}
+  </div>
 </Base>

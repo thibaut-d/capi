@@ -89,11 +89,9 @@ listées dans REDACTION § 1. Le gabarit n'a **pas** de bloc `images` : une fich
 | `chili.bellPepper` | non (`false`) | `true` seulement pour un poivron |
 | `chili.burn`, `chili.reproduction` | non | |
 
-Pictogrammes disponibles (`icon`) : `taste flame clock leaf basket pot ruler palette chef trophy
-hourglass sun scissors thermometer droplet book pepper check arrow search pin person herb timer
-width tree recycle shape nose fire snowflake flower hotface desert ice window magnifier dna
-glossary`. Un nom hors liste **passe la validation** et rend une puce vide à l'écran : recopie-les
-d'ici.
+Pictogrammes disponibles (`icon`) : la liste `ICON_NAMES` de `packages/content/schemas/enums.ts`.
+Un nom hors liste est refusé par `pnpm validate:content` depuis le 2026-11-28 (il s'affichait en
+carré noir) ; un nouveau picto s'ajoute à la liste avec sa règle CSS et son SVG.
 
 ## `page.json` — une page de guide
 
@@ -123,6 +121,10 @@ parcours : sinon elle n'a qu'un seul « précédent / suivant », et le validate
 
 `related` accepte l'id d'une fiche, d'une page ou d'un autre terme. Le terme s'affiche sur
 `/fr/glossaire/` sous son ancre `#<id>`.
+
+`definition` tient en une ou deux phrases simples, lisibles par l'enfant comme par l'expert.
+`sources` (2026-11-29) liste les pages **ouvertes et lues** qui soutiennent la définition
+(`{ "title", "url" }`) ; la page du glossaire les affiche sous la définition.
 
 ## `setup.json` — un modèle de lieu de culture
 

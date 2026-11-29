@@ -375,7 +375,7 @@ describe('validateContent', () => {
     });
     it('refuse un related qui n’est ni page, ni fiche, ni terme', () => {
       const variety = fixture('variety-specialty');
-      const term = { id: 'essai-terme', term: { fr: 'Terme' }, definition: { fr: 'Une définition.' }, related: [] };
+      const term = { id: 'essai-terme', term: { fr: 'Terme' }, definition: { fr: 'Une définition.' }, related: [], sources: [] };
       const body = [{ kind: 'text', text: { fr: 'x' } }];
       const resolved = { ...page(body), related: [variety.id, term.id] };
       const parts = { varieties: [variety], glossary: [term], images: manifestFor([variety]) };

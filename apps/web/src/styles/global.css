@@ -271,6 +271,10 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .fiche { display: grid; gap: var(--space-lg); }
 .fiche__column { min-width: 0; }
 .section { scroll-margin-top: var(--space-lg); }
+/* Glossaire (2026-11-29) : des filets, pas des cartes. */
+.glossary__term { display: grid; gap: var(--space-xs); padding: var(--space-md) 0; border-top: 1px solid var(--color-rule); }
+.glossary__source { color: var(--color-ink-muted); margin: 0; }
+.glossary__source a { color: inherit; }
 .section + .section { margin-top: calc(var(--space-lg) * 2); }
 .section-note { margin-bottom: var(--space-sm); }
 
@@ -414,6 +418,9 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 @media (min-width: 64rem) {
   .toc-sheet { display: none; }
   body.is-wide { max-width: 78rem; }
+  /* L'en-tête garde la même largeur sur toutes les pages (audit du 2026-11-28 : la navigation sautait
+     entre le catalogue et le guide) ; 4rem de marge laissent la place de la barre de défilement. */
+  body:not(.is-wide) .site-header { position: relative; left: 50%; transform: translateX(-50%); width: min(calc(78rem - 2 * var(--space-md)), calc(100vw - 4rem)); }
   .fiche { grid-template-columns: 11rem minmax(0, 40rem) 16rem; justify-content: center; align-items: start; gap: var(--space-lg); }
   .hero__media { margin: 0; }
   .rail { display: block; position: sticky; top: var(--space-md); align-self: start; }
