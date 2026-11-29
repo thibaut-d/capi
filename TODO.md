@@ -202,6 +202,8 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   reçoit un seul classement. « Refuges climatiques, survivre sans partir ! » relève de Capi
   et du chapitre sur l’évolution et la génétique. En cas de doute, montrer la fiche entière au
   propriétaire et attendre sa décision avant de la classer.
+- Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
+  Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
   d'origine ni la future longueur d'une page. « Équilibre air/eau dans le substrat » reçoit un seul
   dossier avec toutes ses formulations.
