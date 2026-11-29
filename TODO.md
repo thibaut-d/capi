@@ -210,7 +210,7 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   Capi. La fiche « Doser le sel » relève de la cuisine Capi, avec ses exemples de calcul de
   pourcentage appliqués au dosage du sel.
 - **Cadence confirmée le 2026-11-29.** La revue visuelle se poursuit par lots de 200 images.
-  Le lot suivant a été porté à 500 images à la demande du propriétaire.
+  À la demande du propriétaire, les deux lots suivants ont compté 500, puis 1 000 images.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
