@@ -48,7 +48,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2 – 3 cm de long (Chilibaron)"
+        "fr": "2 – 3 cm de long"
       },
       "range": [
         2,
@@ -70,7 +70,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Note fraîche et légèrement fruitée (Chilibaron, texte) ; « fruchtig, leicht grasig, aromatisch scharf » (Chilibaron, tableau)"
+        "fr": "Note fraîche et légèrement fruitée ; fruitée, un peu herbacée, aromatique et piquante (Chilibaron : « fruchtig, leicht grasig, aromatisch scharf »)"
       },
       "tags": [
         "fruity",
@@ -79,7 +79,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Assaisonner, sécher, mariner ou en ornementale comestible (Chilibaron) ; utilisable à tous les stades (Bjarne's)"
+        "fr": "Assaisonner, sécher, mariner ; utilisable à tous les stades"
       },
       "tags": [
         "drying",
@@ -100,7 +100,7 @@
     {
       "icon": "ornamental",
       "text": {
-        "fr": "Ornementale comestible au feuillage violet-vert (Chilibaron)"
+        "fr": "Ornementale comestible au feuillage violet-vert"
       }
     }
   ],
@@ -128,7 +128,7 @@
     }
   },
   "closing": {
-    "fr": "Chilibaron : « Schärfegrad (1–10+++): 7 »."
+    "fr": "Force notée 7 sur une échelle de 10 et plus (Chilibaron : « Schärfegrad (1–10+++): 7 »)"
   },
   "market": {
     "stability": "unknown",
@@ -186,6 +186,24 @@
       "field": "identity.origin",
       "text": {
         "fr": "Amérique centrale selon Chilibaron (« Mittelamerika ») ; Europe de l'Est selon Bjarne's (« Øst-Europæisk »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 – 3 cm de long (Chilibaron)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Ornementale comestible au feuillage violet-vert (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Assaisonner, sécher, mariner ou en ornementale comestible (Chilibaron) ; utilisable à tous les stades (Bjarne's)"
       }
     }
   ],

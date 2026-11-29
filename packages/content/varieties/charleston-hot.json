@@ -41,7 +41,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Plante compacte, pour jardins familiaux (USDA) ; port compact (PepperScale) ; de taille moyenne (Sea Spring Seeds)"
+        "fr": "Compacte, taille moyenne, pour jardins familiaux"
       },
       "tag": "compact"
     }
@@ -65,7 +65,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 10 cm de long (Sea Spring Seeds) ; environ 9 cm de long sur 2 cm de large (PepperScale)"
+        "fr": "Environ 10 cm de long, ou 9 cm sur 2 cm"
       },
       "range": [
         9,
@@ -89,17 +89,17 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Saveur poivrée de cayenne, plutôt neutre (PepperScale)"
+        "fr": "Saveur poivrée de cayenne, plutôt neutre"
       }
     },
     "sensation": {
       "text": {
-        "fr": "La chaleur domine l'expérience (PepperScale)"
+        "fr": "La chaleur domine l'expérience"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais, mûr, en sauces piquantes et salsas ; séché en poudre ou en flocons (PepperScale) ; sauce « Holy City Heat » (USDA)"
+        "fr": "Frais, mûr, en sauces piquantes et salsas ; séché en poudre ou en flocons ; sauce « Holy City Heat » (USDA)"
       },
       "tags": [
         "fresh",
@@ -122,10 +122,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "États-Unis : créée à Charleston, Caroline du Sud, par l'USDA (USDA) ; par l'USDA à l'université Clemson, Caroline du Sud (Bjarne's)"
+      "fr": "États-Unis : créée à Charleston, Caroline du Sud, par l'USDA (USDA) ; par l'USDA à l'université Clemson, Caroline du Sud"
     },
     "nameOrigin": {
-      "fr": "Nom de la ville de Charleston, Caroline du Sud, et de l'été étouffant qui s'y vit (PepperScale)"
+      "fr": "Nom de la ville de Charleston, Caroline du Sud, et de l'été étouffant qui s'y vit"
     },
     "breeder": {
       "fr": "Philip Dukes et Richard L. Fery, USDA-ARS, U.S. Vegetable Laboratory de Charleston (USDA)"
@@ -193,6 +193,48 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Allongés, fins, profondément sillonnés, à chair mince, au sommet émoussé (Sea Spring Seeds) ; corps mince et allongé de cayenne (PepperScale) ; peau fine, forme un peu courbée (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Saveur poivrée de cayenne, plutôt neutre (PepperScale)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "La chaleur domine l'expérience (PepperScale)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, mûr, en sauces piquantes et salsas ; séché en poudre ou en flocons (PepperScale) ; sauce « Holy City Heat » (USDA)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis : créée à Charleston, Caroline du Sud, par l'USDA (USDA) ; par l'USDA à l'université Clemson, Caroline du Sud (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nom de la ville de Charleston, Caroline du Sud, et de l'été étouffant qui s'y vit (PepperScale)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plante compacte, pour jardins familiaux (USDA) ; port compact (PepperScale) ; de taille moyenne (Sea Spring Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 10 cm de long (Sea Spring Seeds) ; environ 9 cm de long sur 2 cm de large (PepperScale)"
       }
     }
   ],

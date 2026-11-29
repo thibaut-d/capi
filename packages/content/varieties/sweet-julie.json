@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buisson compact (Bjarne's) ; plante de taille moyenne, croissance indéterminée (Tummelsta)"
+        "fr": "Buisson compact, de taille moyenne"
       },
       "tag": "compact"
     }
@@ -80,7 +80,7 @@
         "fr": "Bjarne's : « 6-8 cm lange » ; Tummelsta et Svenskafrön : fruits « medium-sized », sans chiffre ; aucune mesure indépendante"
       },
       "text": {
-        "fr": "6 à 8 cm de long (Bjarne's)"
+        "fr": "6 à 8 cm de long"
       }
     },
     "shape": {
@@ -93,7 +93,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée et fruitée (Bjarne's, Svenskafrön) ; goût sucré, riche et plein, pleinement développé à maturité orange (Tummelsta) ; sucrée (Sativa)"
+        "fr": "Sucrée et fruitée, pleinement développée à maturité orange"
       },
       "tags": [
         "sweet",
@@ -102,7 +102,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Aucune chaleur (Tummelsta) ; chaleur douce (Bjarne's) ; chair juteuse, peau croquante (Tummelsta) ; croquante (ReinSaat)"
+        "fr": "Aucune chaleur ou chaleur douce ; chair juteuse, peau croquante"
       }
     },
     "uses": {
@@ -133,25 +133,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Haut rendement (Sativa, ReinSaat) ; récolte tout au long de la saison (Tummelsta, Svenskafrön)"
+        "fr": "Haut rendement (Sativa, ReinSaat) ; récolte tout au long de la saison"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Précoce (Sativa) ; mi-précoce, longue période de récolte (ReinSaat)"
+        "fr": "Précoce (Sativa) ; mi-précoce, longue période de récolte"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Robuste (ReinSaat) ; facile (Tummelsta ; Svenskafrön : « Lätt »)"
+        "fr": "Robuste ; facile (Tummelsta ; Svenskafrön : « Lätt »)"
       }
     },
     {
       "icon": "eye",
       "text": {
-        "fr": "Fruits dressés, bien visibles au-dessus du feuillage (Tummelsta)"
+        "fr": "Fruits dressés, bien visibles au-dessus du feuillage"
       }
     }
   ],
@@ -159,7 +159,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "En pot ou en serre (Svenskafrön) ; serre, balcon ou rebord de fenêtre (Bjarne's) ; pot possible (ReinSaat)"
+        "fr": "En pot, serre, balcon ou rebord de fenêtre"
       }
     },
     {
@@ -171,19 +171,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Soutiens ou attache la plante quand les fruits s'alourdissent (Tummelsta)"
+        "fr": "Soutiens ou attache la plante quand les fruits s'alourdissent"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Cueille tout orange : la douceur ne se développe pleinement qu'à maturité (Tummelsta)"
+        "fr": "Cueille tout orange : la douceur ne se développe pleinement qu'à maturité"
       }
     }
   ],
   "identity": {
     "breeder": {
-      "fr": "Sativa (Sativa) : « Variety bred by Sativa »"
+      "fr": "Sativa (Sativa : « Variety bred by Sativa »)"
     }
   },
   "closing": {
@@ -260,6 +260,72 @@
       "field": "taste.uses",
       "text": {
         "fr": "Snack frais, salades, sautés, grillades, farcis au feta ou au houmous (Tummelsta) ; salades, accompagnement croquant, salsas fraîches (Svenskafrön) ; snack frais, salsa douce, ragoûts (Bjarne's) ; en-cas (Sativa, ReinSaat)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "6 à 8 cm de long (Bjarne's)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Haut rendement (Sativa, ReinSaat) ; récolte tout au long de la saison (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Précoce (Sativa) ; mi-précoce, longue période de récolte (ReinSaat)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Robuste (ReinSaat) ; facile (Tummelsta ; Svenskafrön : « Lätt »)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Fruits dressés, bien visibles au-dessus du feuillage (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Soutiens ou attache la plante quand les fruits s'alourdissent (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Cueille tout orange : la douceur ne se développe pleinement qu'à maturité (Tummelsta)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buisson compact (Bjarne's) ; plante de taille moyenne, croissance indéterminée (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée et fruitée (Bjarne's, Svenskafrön) ; goût sucré, riche et plein, pleinement développé à maturité orange (Tummelsta) ; sucrée (Sativa)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Aucune chaleur (Tummelsta) ; chaleur douce (Bjarne's) ; chair juteuse, peau croquante (Tummelsta) ; croquante (ReinSaat)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "En pot ou en serre (Svenskafrön) ; serre, balcon ou rebord de fenêtre (Bjarne's) ; pot possible (ReinSaat)"
       }
     }
   ],

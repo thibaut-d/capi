@@ -14,7 +14,7 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Plante très petite et compacte, pour le pot et la décoration (DiavoloPiccante)"
+        "fr": "Plante très petite et compacte, pour le pot et la décoration"
       }
     }
   ],
@@ -39,7 +39,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Très petite et compacte (DiavoloPiccante) ; compacte, petites feuilles (Bjarne's)"
+        "fr": "Très petite et compacte"
       },
       "tag": "compact"
     },
@@ -53,7 +53,7 @@
   "fruit": {
     "sizeCm": {
       "text": {
-        "fr": "2 – 3 cm (Bjarne's)"
+        "fr": "2 – 3 cm"
       },
       "range": [
         2,
@@ -67,7 +67,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Coniques (DiavoloPiccante)"
+        "fr": "Coniques"
       },
       "tags": [
         "cone"
@@ -77,7 +77,7 @@
   "taste": {
     "uses": {
       "text": {
-        "fr": "Adaptée au séchage et à la « syltning », la mise en conserve (Bjarne's)"
+        "fr": "Adaptée au séchage et à la « syltning », la mise en conserve"
       },
       "tags": [
         "drying"
@@ -87,7 +87,7 @@
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "États-Unis (DiavoloPiccante)"
+      "fr": "États-Unis"
     }
   },
   "closing": {
@@ -134,6 +134,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Plante très petite et compacte, pour le pot et la décoration (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 – 3 cm (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Coniques (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Adaptée au séchage et à la « syltning », la mise en conserve (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Très petite et compacte (DiavoloPiccante) ; compacte, petites feuilles (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Semi Fuoco della Prateria (DiavoloPiccante)",

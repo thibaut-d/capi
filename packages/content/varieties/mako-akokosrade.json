@@ -17,7 +17,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact (Spicemad, Gorol) ; touffu et vigoureux (Chilibaron)"
+        "fr": "Compact (Spicemad, Gorol) ; touffu et vigoureux"
       },
       "tag": "compact"
     }
@@ -25,7 +25,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert clair à jaune, puis jaune doré (Spicemad) ; jaune intense (Chilibaron) ; jaune très soutenu (Gorol)"
+        "fr": "De vert clair à jaune doré, très soutenu"
       },
       "tags": [
         "yellow"
@@ -37,7 +37,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 – 7 cm de long (Chilibaron) ; 4 – 6 cm de long et 1 – 1,5 cm de large (Gorol)"
+        "fr": "4 à 7 cm de long, 1 à 1,5 cm de large"
       },
       "range": [
         4,
@@ -51,7 +51,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés, côtelés (Spicemad) ; étroits, légèrement courbés (Chilibaron) ; subtils, très légèrement tordus (Gorol) ; peau jaune ridée (Pepper Diaries)"
+        "fr": "Allongés, étroits, côtelés, légèrement courbés ou tordus, peau ridée"
       },
       "tags": [
         "elongated",
@@ -62,7 +62,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité (Spicemad, Chilibaron, Pepper Diaries) ; citronné (Gorol) ; tropical et légèrement sucré (Chilibaron) ; légèrement floral, avec une pointe d'amertume (Pepper Diaries)"
+        "fr": "Fruitée, tropicale, citronnée, légèrement sucrée ou florale"
       },
       "tags": [
         "fruity",
@@ -74,7 +74,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui monte vite, pic à un niveau de habanero moyen, plateau long (Pepper Diaries) ; chaleur persistante (Chilibaron)"
+        "fr": "Chaleur qui monte vite, pic à un niveau de habanero moyen, plateau long (Pepper Diaries) ; chaleur persistante"
       }
     },
     "uses": {
@@ -175,7 +175,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Ghana (Spicemad, Gorol) ; Afrique de l'Ouest, Ghana (Chilibaron)"
+      "fr": "Ghana (Spicemad, Gorol) ; Afrique de l'Ouest, Ghana"
     },
     "nameOrigin": {
       "fr": "« Mako Akokosrade » veut dire « piment jaune » en twi (Spicemad)"
@@ -267,6 +267,48 @@
       "field": "identity.breeder",
       "text": {
         "fr": "Découvert par Joe Delaney (Spicemad : de Minneapolis, en 2011, au marché du village de Nkrakum près de Koforidua ; Gorol : des États-Unis)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (Spicemad, Gorol) ; touffu et vigoureux (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui monte vite, pic à un niveau de habanero moyen, plateau long (Pepper Diaries) ; chaleur persistante (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Ghana (Spicemad, Gorol) ; Afrique de l'Ouest, Ghana (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert clair à jaune, puis jaune doré (Spicemad) ; jaune intense (Chilibaron) ; jaune très soutenu (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 – 7 cm de long (Chilibaron) ; 4 – 6 cm de long et 1 – 1,5 cm de large (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, côtelés (Spicemad) ; étroits, légèrement courbés (Chilibaron) ; subtils, très légèrement tordus (Gorol) ; peau jaune ridée (Pepper Diaries)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité (Spicemad, Chilibaron, Pepper Diaries) ; citronné (Gorol) ; tropical et légèrement sucré (Chilibaron) ; légèrement floral, avec une pointe d'amertume (Pepper Diaries)"
       }
     }
   ],

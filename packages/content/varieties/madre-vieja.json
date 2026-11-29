@@ -6,7 +6,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Compact mais vigoureux (Fatalii Seeds)"
+        "fr": "Compact mais vigoureux"
       },
       "tag": "compact"
     }
@@ -14,7 +14,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert pâle à un jaune vif ou orange (Fatalii Seeds) ; jaune (Bjarne's)"
+        "fr": "Du vert pâle à jaune vif, parfois orange"
       },
       "tags": [
         "yellow",
@@ -27,7 +27,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 cm de long (Bjarne's)"
+        "fr": "5 cm de long"
       },
       "range": [
         5,
@@ -41,14 +41,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Parois fines, texture juteuse (Fatalii Seeds) ; proche des fruits d'aji, un peu plus pliés (Bjarne's)"
+        "fr": "Parois fines, texture juteuse, proche des fruits d'aji"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Frais et fruité, avec des notes légères d'agrumes et de fleurs (Fatalii Seeds) ; fruité, avec des nuances d'ananas (Bjarne's)"
+        "fr": "Frais et fruité, notes légères d'agrumes, de fleurs, d'ananas"
       },
       "tags": [
         "fruity",
@@ -59,7 +59,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur de niveau moyen, perceptible mais équilibrée (Fatalii Seeds) ; « Styrke 6 » (Bjarne's)"
+        "fr": "Chaleur de niveau moyen, perceptible mais équilibrée"
       }
     }
   },
@@ -75,7 +75,7 @@
     {
       "icon": "origin",
       "text": {
-        "fr": "Baccatum de la région de la rivière Madre Vieja, au sud-ouest du Guatemala (Fatalii Seeds)"
+        "fr": "Baccatum de la région de la rivière Madre Vieja, au sud-ouest du Guatemala"
       }
     }
   ],
@@ -83,7 +83,7 @@
   "related": [],
   "identity": {
     "origin": {
-      "fr": "Guatemala : sud-ouest, région de la rivière Madre Vieja (Fatalii Seeds)"
+      "fr": "Guatemala : sud-ouest, région de la rivière Madre Vieja"
     }
   },
   "closing": {
@@ -114,6 +114,56 @@
     "species": "baccatum",
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact mais vigoureux (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 cm de long (Bjarne's)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Baccatum de la région de la rivière Madre Vieja, au sud-ouest du Guatemala (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Guatemala : sud-ouest, région de la rivière Madre Vieja (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert pâle à un jaune vif ou orange (Fatalii Seeds) ; jaune (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Parois fines, texture juteuse (Fatalii Seeds) ; proche des fruits d'aji, un peu plus pliés (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Frais et fruité, avec des notes légères d'agrumes et de fleurs (Fatalii Seeds) ; fruité, avec des nuances d'ananas (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur de niveau moyen, perceptible mais équilibrée (Fatalii Seeds) ; « Styrke 6 » (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Madre Vieja (Fatalii Seeds)",

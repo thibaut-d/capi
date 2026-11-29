@@ -14,7 +14,7 @@
     {
       "icon": "heritage",
       "text": {
-        "fr": "Variété rare de l'État de Goiás, au Brésil (Tummelsta, Svenskafrön, Reimer Seeds)"
+        "fr": "Variété rare de l'État de Goiás, au Brésil"
       }
     }
   ],
@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis jaune vif (Tummelsta, Reimer Seeds) ; vert, puis jaune doré à orange (Gorol)"
+        "fr": "Vert, puis jaune vif à doré ou orange"
       },
       "tags": [
         "yellow",
@@ -65,7 +65,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 7 cm de long (Tummelsta) ; 3 × 3 pouces, soit environ 7,6 cm (Reimer Seeds) ; de taille moyenne (Gorol)"
+        "fr": "5 à 7 cm de long, selon les sources"
       },
       "range": [
         5,
@@ -89,7 +89,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrumes, citron vert et pamplemousse (Tummelsta) ; agrumes, notes acidulées et fruitées (Svenskafrön) ; arôme tropical fruité avec une pointe d'agrumes (Gorol)"
+        "fr": "Agrumes, citron vert, pamplemousse, notes fruitées tropicales"
       },
       "tags": [
         "citrus",
@@ -99,7 +99,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et nette (Tummelsta, Svenskafrön) ; intense, rapide (Gorol)"
+        "fr": "Chaleur immédiate, nette et intense"
       }
     },
     "uses": {
@@ -141,19 +141,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte très abondante pour un chinense (Tummelsta) ; gros rendement (Reimer Seeds, Gorol)"
+        "fr": "Très gros rendement pour un chinense"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Chair épaisse, peu de graines (Tummelsta)"
+        "fr": "Chair épaisse, peu de graines"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Saveur d'agrumes, citron vert et pamplemousse (Tummelsta)"
+        "fr": "Saveur d'agrumes, citron vert et pamplemousse"
       }
     }
   ],
@@ -161,7 +161,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Tardive : plus de 90 jours (Tummelsta, Svenskafrön, Reimer Seeds)"
+        "fr": "Tardive : plus de 90 jours"
       }
     },
     {
@@ -173,7 +173,7 @@
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+        "fr": "Difficulté moyenne"
       }
     }
   ],
@@ -181,19 +181,19 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Serre conseillée en climat tempéré (Tummelsta)"
+        "fr": "Serre conseillée en climat tempéré"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Pot de 15 L ou plus (Tummelsta)"
+        "fr": "Pot de 15 L ou plus"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Pas de taille ni de palissage poussés (Tummelsta)"
+        "fr": "Pas de taille ni de palissage poussés"
       }
     }
   ],
@@ -202,7 +202,7 @@
       "fr": "État de Goiás, Brésil, cultivée par les paysans depuis des générations ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "« Vieux sac » en portugais, d'après l'aspect ridé des fruits (Tummelsta, Svenskafrön) ; « vieille poche » d'après leur forme (Gorol)"
+      "fr": "Vieux sac en portugais, d'après les fruits ridés"
     }
   },
   "market": {
@@ -287,6 +287,90 @@
       "field": "identity.origin",
       "text": {
         "fr": "État de Goiás, Brésil, cultivée par les paysans depuis des générations (Tummelsta) ; État de Goiás (Svenskafrön, Reimer Seeds) ; variété régionale traditionnelle du Brésil (Gorol) ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Variété rare de l'État de Goiás, au Brésil (Tummelsta, Svenskafrön, Reimer Seeds)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Chair épaisse, peu de graines (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Saveur d'agrumes, citron vert et pamplemousse (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Tardive : plus de 90 jours (Tummelsta, Svenskafrön, Reimer Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Serre conseillée en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Pot de 15 L ou plus (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Pas de taille ni de palissage poussés (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis jaune vif (Tummelsta, Reimer Seeds) ; vert, puis jaune doré à orange (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 7 cm de long (Tummelsta) ; 3 × 3 pouces, soit environ 7,6 cm (Reimer Seeds) ; de taille moyenne (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrumes, citron vert et pamplemousse (Tummelsta) ; agrumes, notes acidulées et fruitées (Svenskafrön) ; arôme tropical fruité avec une pointe d'agrumes (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et nette (Tummelsta, Svenskafrön) ; intense, rapide (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Récolte très abondante pour un chinense (Tummelsta) ; gros rendement (Reimer Seeds, Gorol)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Vieux sac » en portugais, d'après l'aspect ridé des fruits (Tummelsta, Svenskafrön) ; « vieille poche » d'après leur forme (Gorol)"
       }
     }
   ],

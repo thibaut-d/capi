@@ -14,7 +14,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Parois épaisses là où les autres superhots les ont minces (Tummelsta Chili, Svenskafrön)"
+        "fr": "Parois épaisses là où les autres superhots les ont minces"
       }
     }
   ],
@@ -54,7 +54,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert profond à jaune vif (Tummelsta Chili) ; jaune à maturité (Svenskafrön)"
+        "fr": "De vert profond à jaune vif"
       },
       "tags": [
         "yellow"
@@ -66,7 +66,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés et robustes, parois épaisses, pendants (Tummelsta Chili) ; chair épaisse (Svenskafrön)"
+        "fr": "Allongés et robustes, parois épaisses, pendants"
       },
       "tags": [
         "elongated"
@@ -76,7 +76,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et aromatique, notes de fruit tropical et d'agrumes (Tummelsta Chili) ; nettement fruitée (Svenskafrön)"
+        "fr": "Fruitée, notes de fruit tropical et d'agrumes"
       },
       "tags": [
         "fruity",
@@ -86,7 +86,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces fortes (Tummelsta Chili, Svenskafrön) ; frais en sauce, séchée puis moulue en poudre (Tummelsta Chili) ; frais en petite quantité (Svenskafrön)"
+        "fr": "Sauces fortes, séchée en poudre, frais en petite quantité"
       },
       "tags": [
         "sauce",
@@ -122,19 +122,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Gros fruits (Tummelsta Chili, Svenskafrön), lourds à maturité (Tummelsta Chili)"
+        "fr": "Gros fruits, lourds à maturité"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Arôme fruité qui équilibre la chaleur (Tummelsta Chili)"
+        "fr": "Arôme fruité qui équilibre la chaleur"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Jaune stable et attrayant (Tummelsta Chili)"
+        "fr": "Jaune stable et attrayant"
       }
     }
   ],
@@ -142,25 +142,25 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Tolérance au froid faible (Tummelsta Chili)"
+        "fr": "Tolérance au froid faible"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement moyen (Tummelsta Chili)"
+        "fr": "Rendement moyen"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Peut demander un tuteur quand les fruits lourds mûrissent (Tummelsta Chili)"
+        "fr": "Peut demander un tuteur quand les fruits lourds mûrissent"
       }
     }
   ],
   "identity": {
     "nameOrigin": {
-      "fr": "« Fatboy » renvoie à la taille des fruits et à leurs parois épaisses, « Yellow » à leur couleur mûre jaune (Tummelsta Chili)"
+      "fr": "« Fatboy » renvoie à la taille des fruits et à leurs parois épaisses, « Yellow » à leur couleur mûre jaune"
     }
   },
   "sourcesNote": {
@@ -211,6 +211,80 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Parois épaisses là où les autres superhots les ont minces (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Arôme fruité qui équilibre la chaleur (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Jaune stable et attrayant (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Tolérance au froid faible (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Rendement moyen (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Peut demander un tuteur quand les fruits lourds mûrissent (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Fatboy » renvoie à la taille des fruits et à leurs parois épaisses, « Yellow » à leur couleur mûre jaune (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert profond à jaune vif (Tummelsta Chili) ; jaune à maturité (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés et robustes, parois épaisses, pendants (Tummelsta Chili) ; chair épaisse (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et aromatique, notes de fruit tropical et d'agrumes (Tummelsta Chili) ; nettement fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fortes (Tummelsta Chili, Svenskafrön) ; frais en sauce, séchée puis moulue en poudre (Tummelsta Chili) ; frais en petite quantité (Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Gros fruits (Tummelsta Chili, Svenskafrön), lourds à maturité (Tummelsta Chili)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Fatboy Yellow (Tummelsta Chili)",

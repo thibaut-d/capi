@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis blanc jaunâtre ou blanc crème (Tummelsta) ; blanc crème (Svenskafrön) ; blanc laiteux à jaune pâle (Graines de Folie)"
+        "fr": "Vert, puis blanc crème à jaune pâle"
       },
       "tags": [
         "white",
@@ -65,7 +65,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 à 10 cm de long, assez grande pour couvrir une paume (Tummelsta ; Svenskafrön dit aussi une paume)"
+        "fr": "8 à 10 cm de long, assez grande pour couvrir une paume"
       },
       "range": [
         8,
@@ -91,7 +91,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrumes marqués (Tummelsta, Graines de Folie) ; notes d'agrumes et de fruits, complexe (Svenskafrön)"
+        "fr": "Agrumes marqués, notes de fruits, complexe"
       },
       "tags": [
         "citrus",
@@ -100,12 +100,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur sournoise qui monte : pleine force après 30 à 60 secondes (Tummelsta) ; après quelques secondes (Svenskafrön)"
+        "fr": "Chaleur sournoise, pleine force après 30 à 60 secondes"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces extrêmement fortes à la couleur inhabituelle, séchée et moulue en poudre, extraits (Tummelsta) ; sauces fortes (Svenskafrön)"
+        "fr": "Sauces très fortes à la couleur inhabituelle, poudre, extraits"
       },
       "tags": [
         "sauce",
@@ -140,19 +140,19 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Contraste fort avec le feuillage vert (Tummelsta)"
+        "fr": "Contraste fort avec le feuillage vert"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "La couleur blanche se garde au séchage (Tummelsta)"
+        "fr": "La couleur blanche se garde au séchage"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Agrumes malgré la chaleur extrême (Tummelsta)"
+        "fr": "Agrumes malgré la chaleur extrême"
       }
     }
   ],
@@ -160,19 +160,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Difficile (Tummelsta, Svenskafrön) ; exigeante (Graines de Folie)"
+        "fr": "Difficile et exigeante"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre ou tunnel exigé en climat tempéré (Tummelsta)"
+        "fr": "Serre ou tunnel exigé en climat tempéré"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Sensible au froid : nuits au-dessus de 15 °C (Tummelsta)"
+        "fr": "Sensible au froid : nuits au-dessus de 15 °C"
       }
     }
   ],
@@ -180,19 +180,19 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Sème tôt pour mûrir avant le froid d'automne (Tummelsta)"
+        "fr": "Sème tôt pour mûrir avant le froid d'automne"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Tuteure quand les gros fruits mûrissent (Tummelsta)"
+        "fr": "Tuteure quand les gros fruits mûrissent"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Sèche et moule en poudre pour doser (Tummelsta)"
+        "fr": "Sèche et moule en poudre pour doser"
       }
     }
   ],
@@ -201,10 +201,10 @@
       "fr": "Créée par Tom Kleinfelter en Pennsylvanie ; croisement probable Scorpion et Bhut Jolokia blanc"
     },
     "breeder": {
-      "fr": "Tom Kleinfelter, Pennsylvanie (Tummelsta, Svenskafrön)"
+      "fr": "Tom Kleinfelter, Pennsylvanie"
     },
     "nameOrigin": {
-      "fr": "Gros (Giant), blanc (White), à queue de scorpion (Scorpion) (Tummelsta)"
+      "fr": "Giant : gros ; White : blanc ; Scorpion : à queue de scorpion"
     }
   },
   "market": {
@@ -269,6 +269,102 @@
       "field": "identity.origin",
       "text": {
         "fr": "Créée par Tom Kleinfelter en Pennsylvanie, États-Unis (Tummelsta, Svenskafrön) ; croisement probable d'un gros Scorpion et d'un Bhut Jolokia blanc (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 à 10 cm de long, assez grande pour couvrir une paume (Tummelsta ; Svenskafrön dit aussi une paume)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Contraste fort avec le feuillage vert (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "La couleur blanche se garde au séchage (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Agrumes malgré la chaleur extrême (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Serre ou tunnel exigé en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Sensible au froid : nuits au-dessus de 15 °C (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème tôt pour mûrir avant le froid d'automne (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Tuteure quand les gros fruits mûrissent (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Sèche et moule en poudre pour doser (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Tom Kleinfelter, Pennsylvanie (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis blanc jaunâtre ou blanc crème (Tummelsta) ; blanc crème (Svenskafrön) ; blanc laiteux à jaune pâle (Graines de Folie)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrumes marqués (Tummelsta, Graines de Folie) ; notes d'agrumes et de fruits, complexe (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur sournoise qui monte : pleine force après 30 à 60 secondes (Tummelsta) ; après quelques secondes (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces extrêmement fortes à la couleur inhabituelle, séchée et moulue en poudre, extraits (Tummelsta) ; sauces fortes (Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Difficile (Tummelsta, Svenskafrön) ; exigeante (Graines de Folie)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Gros (Giant), blanc (White), à queue de scorpion (Scorpion) (Tummelsta)"
       }
     }
   ],

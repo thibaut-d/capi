@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buisson très ramifié (Gorol) ; petit arbre avec l'âge (The Hippy Seed Company)"
+        "fr": "Buisson très ramifié, petit arbre avec l'âge"
       },
       "tag": "bushy"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange (Gorol)"
+        "fr": "Vert, puis orange"
       },
       "tags": [
         "orange"
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En pomme, à rayures (Bjarne's) ; robuste, en tonnelet (Gorol) ; paroi épaisse, ferme et croquante (The Hippy Seed Company)"
+        "fr": "En pomme à rayures ou en tonnelet, paroi épaisse et croquante"
       },
       "tags": []
     }
@@ -92,7 +92,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Excellent goût fruité, arôme épicé et un peu sucré (Gorol) ; très sucrée et juteuse (South Devon Chilli Farm, ChilliChump)"
+        "fr": "Excellent goût fruité, épicé, un peu sucré, juteux"
       },
       "tags": [
         "fruity",
@@ -101,12 +101,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate, profonde, qui persiste (The Hippy Seed Company)"
+        "fr": "Chaleur immédiate, profonde, qui persiste"
       }
     },
     "uses": {
       "text": {
-        "fr": "Confitures, pâtes, sauces maison (The Hippy Seed Company)"
+        "fr": "Confitures, pâtes, sauces maison"
       },
       "tags": [
         "sauce"
@@ -118,19 +118,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement élevé (Gorol, Bjarne's)"
+        "fr": "Rendement élevé"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Chair très épaisse, sucrée et juteuse (South Devon Chilli Farm, ChilliChump)"
+        "fr": "Chair très épaisse, sucrée et juteuse"
       }
     },
     {
       "icon": "recycle",
       "text": {
-        "fr": "Peut vivre jusqu'à 15 ans (The Hippy Seed Company)"
+        "fr": "Peut vivre jusqu'à 15 ans"
       }
     }
   ],
@@ -138,19 +138,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Prévois beaucoup de place : la plante devient très grande (South Devon Chilli Farm, ChilliChump)"
+        "fr": "Prévois beaucoup de place : la plante devient très grande"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Longue saison pour fructifier et mûrir (South Devon Chilli Farm)"
+        "fr": "Longue saison pour fructifier et mûrir"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Tolère le frais, mais pas le gel (South Devon Chilli Farm)"
+        "fr": "Tolère le frais, mais pas le gel"
       }
     }
   ],
@@ -159,7 +159,7 @@
       "fr": "Pérou ; ou sélection du Dr Marlene Merle, selon une autre source"
     },
     "breeder": {
-      "fr": "Dr Marlene Merle, Semillas La Palma (Gorol)"
+      "fr": "Dr Marlene Merle, Semillas La Palma"
     }
   },
   "closing": {
@@ -233,6 +233,84 @@
       "field": "identity.origin",
       "text": {
         "fr": "Pérou selon The Hippy Seed Company (qui précise qu'elle prospère dans toute l'Amérique du Sud) ; cultivar issu de la sélection du Dr Marlene Merle, Semillas La Palma, selon Gorol"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate, profonde, qui persiste (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Confitures, pâtes, sauces maison (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement élevé (Gorol, Bjarne's)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Chair très épaisse, sucrée et juteuse (South Devon Chilli Farm, ChilliChump)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Peut vivre jusqu'à 15 ans (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Prévois beaucoup de place : la plante devient très grande (South Devon Chilli Farm, ChilliChump)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Longue saison pour fructifier et mûrir (South Devon Chilli Farm)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Tolère le frais, mais pas le gel (South Devon Chilli Farm)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Dr Marlene Merle, Semillas La Palma (Gorol)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buisson très ramifié (Gorol) ; petit arbre avec l'âge (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En pomme, à rayures (Bjarne's) ; robuste, en tonnelet (Gorol) ; paroi épaisse, ferme et croquante (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Excellent goût fruité, arôme épicé et un peu sucré (Gorol) ; très sucrée et juteuse (South Devon Chilli Farm, ChilliChump)"
       }
     }
   ],

@@ -14,7 +14,7 @@
     {
       "icon": "heritage",
       "text": {
-        "fr": "Paprika hongrois d'autrefois, cultivé depuis des générations (Tummelsta, Svenskafrön)"
+        "fr": "Paprika hongrois d'autrefois, cultivé depuis des générations"
       }
     }
   ],
@@ -55,7 +55,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte, croissance déterminée (Tummelsta)"
+        "fr": "Compacte, croissance déterminée"
       },
       "tag": "compact"
     }
@@ -63,7 +63,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert très clair, presque blanc, puis rouge (Svenskafrön) ; puis rouge brillant (Tummelsta) ; blanc-jaune, puis orange (Ferme du Bois Taillis, Engrain'Étoi)"
+        "fr": "Presque blanc, puis rouge ou orange selon les sources"
       },
       "tags": [
         "red",
@@ -101,7 +101,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Douce et aromatique, arômes qui se concentrent au séchage (Tummelsta) ; très sucrée (Ferme du Bois Taillis, Bjarne's) ; excellente saveur (Engrain'Étoi)"
+        "fr": "Douce, très sucrée, arômes concentrés au séchage"
       },
       "tags": [
         "sweet"
@@ -109,7 +109,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Sans piquant (Tummelsta) ; chair croquante et juteuse (Ferme du Bois Taillis)"
+        "fr": "Sans piquant, chair croquante et juteuse"
       }
     },
     "uses": {
@@ -148,13 +148,13 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Parmi les plus rapides à mûrir : 75 à 90 jours (Tummelsta)"
+        "fr": "Parmi les plus rapides à mûrir : 75 à 90 jours"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Chair sucrée, croquante et juteuse (Ferme du Bois Taillis) ; très sucrée (Bjarne's)"
+        "fr": "Chair sucrée, croquante et juteuse"
       }
     }
   ],
@@ -162,19 +162,19 @@
     {
       "icon": "kitchen",
       "text": {
-        "fr": "Sèche les fruits entiers ou en morceaux, puis moule-les (Tummelsta)"
+        "fr": "Sèche les fruits entiers ou en morceaux, puis moule-les"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Fais-la rôtir : le sucre caramélise (Tummelsta)"
+        "fr": "Fais-la rôtir : le sucre caramélise"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Croissance déterminée : la récolte vient d'un coup, pratique pour sécher (Tummelsta)"
+        "fr": "Croissance déterminée : la récolte vient d'un coup, pratique pour sécher"
       }
     }
   ],
@@ -191,7 +191,7 @@
       "environment": "unknown"
     },
     "nameOrigin": {
-      "fr": "« Fehér » : « blanc » en hongrois, le fruit vert très clair, presque blanc, avant maturité (Tummelsta, Svenskafrön)"
+      "fr": "« Fehér » : « blanc » en hongrois, le fruit vert très clair, presque blanc, avant maturité"
     }
   },
   "closing": {
@@ -293,6 +293,72 @@
       "field": "identity.origin",
       "text": {
         "fr": "Hongrie (toutes les pages) ; Tummelsta : une variété ancienne, installée depuis des siècles dans les régions de paprika de Szeged et de Kalocsa"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Paprika hongrois d'autrefois, cultivé depuis des générations (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte, croissance déterminée (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Parmi les plus rapides à mûrir : 75 à 90 jours (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sèche les fruits entiers ou en morceaux, puis moule-les (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Fais-la rôtir : le sucre caramélise (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Croissance déterminée : la récolte vient d'un coup, pratique pour sécher (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Fehér » : « blanc » en hongrois, le fruit vert très clair, presque blanc, avant maturité (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert très clair, presque blanc, puis rouge (Svenskafrön) ; puis rouge brillant (Tummelsta) ; blanc-jaune, puis orange (Ferme du Bois Taillis, Engrain'Étoi)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Douce et aromatique, arômes qui se concentrent au séchage (Tummelsta) ; très sucrée (Ferme du Bois Taillis, Bjarne's) ; excellente saveur (Engrain'Étoi)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Sans piquant (Tummelsta) ; chair croquante et juteuse (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Chair sucrée, croquante et juteuse (Ferme du Bois Taillis) ; très sucrée (Bjarne's)"
       }
     }
   ],

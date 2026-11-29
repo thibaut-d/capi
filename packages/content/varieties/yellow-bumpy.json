@@ -14,7 +14,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Fruits jaunes à la surface bosselée, d'où son nom (Tummelsta, Svenskafrön)"
+        "fr": "Fruits jaunes à la surface bosselée, d'où son nom"
       }
     }
   ],
@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis jaune (Bjarne's, Tummelsta, Sea Spring) ; vert à marques noires, puis jaune à tons brunâtres (Tummelsta)"
+        "fr": "Vert, puis jaune ; tons brunâtres"
       },
       "tags": [
         "yellow"
@@ -88,7 +88,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrume frais (Tummelsta, Sea Spring) ; citron vert et pamplemousse (Svenskafrön) ; goût fruité (Bjarne's)"
+        "fr": "Agrume frais, citron vert, pamplemousse, goût fruité"
       },
       "tags": [
         "citrus",
@@ -97,12 +97,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate (Tummelsta, Svenskafrön), forte et nette, qui s'estompe peu à peu (Tummelsta)"
+        "fr": "Chaleur immédiate, forte et nette, qui s'estompe peu à peu"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces piquantes, séchage (Tummelsta, Svenskafrön) ; mélanges d'épices ou flocons (Tummelsta)"
+        "fr": "Sauces piquantes, séchage, mélanges d'épices, flocons"
       },
       "tags": [
         "sauce",
@@ -140,25 +140,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Beaucoup de fruits (Bjarne's) ; structure robuste qui les porte (Tummelsta)"
+        "fr": "Beaucoup de fruits, structure robuste"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Allure ornementale (Sea Spring, Tummelsta)"
+        "fr": "Allure ornementale"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Agrume frais qui la distingue de beaucoup de piments forts (Tummelsta)"
+        "fr": "Agrume frais qui la distingue de beaucoup de piments forts"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Chaleur forte et nette, qui s'estompe (Tummelsta)"
+        "fr": "Chaleur forte et nette, qui s'estompe"
       }
     }
   ],
@@ -166,25 +166,25 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Difficulté moyenne : un peu d'expérience (Tummelsta)"
+        "fr": "Difficulté moyenne : un peu d'expérience"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Peu tolérant au froid : protéger sous 10 °C (Tummelsta)"
+        "fr": "Peu tolérant au froid : protéger sous 10 °C"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre conseillée en climat tempéré (Tummelsta)"
+        "fr": "Serre conseillée en climat tempéré"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Plant assez net mais à soutenir pour rester droit (Sea Spring)"
+        "fr": "Plant assez net mais à soutenir pour rester droit"
       }
     }
   ],
@@ -192,40 +192,40 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 22-28 °C, 10 à 20 jours, tapis chauffant conseillé (Tummelsta)"
+        "fr": "Germination à 22-28 °C, 10 à 20 jours, tapis chauffant conseillé"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Repique en pots individuels à 2-4 vraies feuilles (Tummelsta)"
+        "fr": "Repique en pots individuels à 2-4 vraies feuilles"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Passe en serre quand les nuits dépassent 12 °C, à l'endroit le plus chaud (Tummelsta)"
+        "fr": "Passe en serre quand les nuits dépassent 12 °C, à l'endroit le plus chaud"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Pot de 5 à 10 L et un tuteur (Sea Spring)"
+        "fr": "Pot de 5 à 10 L et un tuteur"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Bolivie (Tummelsta, Svenskafrön), variation conservée par la culture traditionnelle (Svenskafrön) ; obtenteur non nommé"
+      "fr": "Bolivie, variation conservée par la culture traditionnelle ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "Le nom décrit le fruit : jaune et bosselé (Tummelsta)"
+      "fr": "Le nom décrit le fruit : jaune et bosselé"
     }
   },
   "market": {
@@ -297,6 +297,126 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Forme de lanterne, surface bosselée, fruits dressés (Tummelsta) ; en toupie, surface bosselée, fruits pendus comme des boules de Noël (Sea Spring) ; surface noueuse et irrégulière (Svenskafrön)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruits jaunes à la surface bosselée, d'où son nom (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Allure ornementale (Sea Spring, Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Agrume frais qui la distingue de beaucoup de piments forts (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Chaleur forte et nette, qui s'estompe (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Difficulté moyenne : un peu d'expérience (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Peu tolérant au froid : protéger sous 10 °C (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Serre conseillée en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Plant assez net mais à soutenir pour rester droit (Sea Spring)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 22-28 °C, 10 à 20 jours, tapis chauffant conseillé (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Repique en pots individuels à 2-4 vraies feuilles (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Passe en serre quand les nuits dépassent 12 °C, à l'endroit le plus chaud (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.4",
+      "text": {
+        "fr": "Pot de 5 à 10 L et un tuteur (Sea Spring)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom décrit le fruit : jaune et bosselé (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis jaune (Bjarne's, Tummelsta, Sea Spring) ; vert à marques noires, puis jaune à tons brunâtres (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrume frais (Tummelsta, Sea Spring) ; citron vert et pamplemousse (Svenskafrön) ; goût fruité (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta, Svenskafrön), forte et nette, qui s'estompe peu à peu (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces piquantes, séchage (Tummelsta, Svenskafrön) ; mélanges d'épices ou flocons (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Beaucoup de fruits (Bjarne's) ; structure robuste qui les porte (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Bolivie (Tummelsta, Svenskafrön), variation conservée par la culture traditionnelle (Svenskafrön) ; obtenteur non nommé"
       }
     }
   ],

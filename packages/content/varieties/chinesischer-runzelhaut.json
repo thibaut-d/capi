@@ -14,7 +14,7 @@
     {
       "icon": "heritage",
       "text": {
-        "fr": "Variété traditionnelle chinoise aux fruits très ridés (Chilibaron, ChilliChump)"
+        "fr": "Variété traditionnelle chinoise aux fruits très ridés"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte à moyenne (Chilibaron) ; compacte (ChilliChump)"
+        "fr": "Compacte à moyenne"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge vif en passant par un rouge-brun (Chilibaron) ; rouge riche à maturité (ChilliChump)"
+        "fr": "Du vert au rouge vif, via un rouge-brun"
       },
       "tags": [
         "red"
@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 6 à 8 cm (Chilibaron)"
+        "fr": "Environ 6 à 8 cm"
       },
       "range": [
         6,
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Gousses étroites, pointues, à paroi mince et à surface très ridée (Chilibaron) ; gousses grandes, très ridées et tordues (ChilliChump)"
+        "fr": "Gousses étroites, pointues, très ridées ; ou grandes et tordues"
       },
       "tags": [
         "wrinkled",
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Arôme intense, légèrement fruité (Chilibaron) ; saveur nette, un peu vive (ChilliChump)"
+        "fr": "Arôme intense, légèrement fruité, un peu vif"
       },
       "tags": [
         "fruity"
@@ -105,12 +105,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur modérée (ChilliChump)"
+        "fr": "Chaleur modérée"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, wok, huile pimentée, soupes, frais ou séché (Chilibaron) ; plats frais, pickles, sauces douces (ChilliChump)"
+        "fr": "Sauces, wok, huile pimentée, soupes, pickles, frais ou séché"
       },
       "tags": [
         "fresh",
@@ -125,7 +125,7 @@
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "Chine (Chilibaron, ChilliChump)"
+      "fr": "Chine"
     }
   },
   "closing": {
@@ -172,6 +172,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Variété traditionnelle chinoise aux fruits très ridés (Chilibaron, ChilliChump)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 6 à 8 cm (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur modérée (ChilliChump)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Chine (Chilibaron, ChilliChump)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte à moyenne (Chilibaron) ; compacte (ChilliChump)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge vif en passant par un rouge-brun (Chilibaron) ; rouge riche à maturité (ChilliChump)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Gousses étroites, pointues, à paroi mince et à surface très ridée (Chilibaron) ; gousses grandes, très ridées et tordues (ChilliChump)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Arôme intense, légèrement fruité (Chilibaron) ; saveur nette, un peu vive (ChilliChump)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, wok, huile pimentée, soupes, frais ou séché (Chilibaron) ; plats frais, pickles, sauces douces (ChilliChump)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Chinesischer Runzelhaut Chili Chilisamen (Chilibaron)",

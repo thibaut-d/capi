@@ -14,7 +14,7 @@
     {
       "icon": "breeder",
       "text": {
-        "fr": "Mutation du Bhut Jolokia, créée par Kevin Bane (South Devon, Gorol)"
+        "fr": "Mutation du Bhut Jolokia, créée par Kevin Bane"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Plutôt basse et buissonnante (Gorol)"
+        "fr": "Plutôt basse et buissonnante"
       },
       "tag": "bushy"
     }
@@ -71,7 +71,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 7 cm de long, 2 à 3 cm de large (Gorol) ; 5,5 pouces, soit 14 cm (HR Seeds)"
+        "fr": "5 à 7 cm de long, ou environ 14 cm selon les sources"
       },
       "range": [
         5,
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, notes d'agrumes sucrés et douceur terreuse légère (Gorol) ; odeur fruitée (HR Seeds)"
+        "fr": "Fruitée, agrumes sucrés, douceur terreuse légère"
       },
       "tags": [
         "fruity",
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Passe vite à une chaleur intense et durable (Gorol)"
+        "fr": "Passe vite à une chaleur intense et durable"
       }
     },
     "uses": {
       "text": {
-        "fr": "Séchage (Gorol)"
+        "fr": "Séchage"
       },
       "tags": [
         "drying"
@@ -163,19 +163,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Production énorme de fruits (Gorol)"
+        "fr": "Production énorme de fruits"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Fructifie dès la première année, bien en pot d'un gallon (HR Seeds)"
+        "fr": "Fructifie dès la première année, bien en pot d'un gallon"
       }
     },
     {
       "icon": "recycle",
       "text": {
-        "fr": "Vivace en pot : hivernage possible pendant des années (HR Seeds)"
+        "fr": "Vivace en pot : hivernage possible pendant des années"
       }
     }
   ],
@@ -183,19 +183,19 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Pas entièrement stabilisée : fruits variables (South Devon)"
+        "fr": "Pas entièrement stabilisée : fruits variables"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Bien plus d'un mètre : tuteur nécessaire en pot (South Devon)"
+        "fr": "Bien plus d'un mètre : tuteur nécessaire en pot"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Saison moyenne à tardive (HR Seeds)"
+        "fr": "Saison moyenne à tardive"
       }
     }
   ],
@@ -203,28 +203,28 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte à tout moment, mais mieux bien mûre (South Devon)"
+        "fr": "Récolte à tout moment, mais mieux bien mûre"
       }
     },
     {
       "icon": "scissors",
       "text": {
-        "fr": "Taillée régulièrement en pot, reste vers 18 pouces, soit 46 cm (HR Seeds)"
+        "fr": "Taillée régulièrement en pot, reste vers 18 pouces, soit 46 cm"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Un pot de 10 à 12 L suffit (Gorol)"
+        "fr": "Un pot de 10 à 12 L suffit"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis (Gorol, HR Seeds) ; créée par Kevin Bane (Gorol, South Devon, HR Seeds)"
+      "fr": "États-Unis, créée par Kevin Bane"
     },
     "breeder": {
-      "fr": "Kevin Bane (Gorol, South Devon, HR Seeds)"
+      "fr": "Kevin Bane"
     }
   },
   "sourcesNote": {
@@ -303,6 +303,108 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Long et allongé, fortement tordu et bosselé, queue en griffe, de droit à très courbé (Gorol) ; très noueux, tordu, bosselé (South Devon)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Mutation du Bhut Jolokia, créée par Kevin Bane (South Devon, Gorol)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plutôt basse et buissonnante (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Passe vite à une chaleur intense et durable (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchage (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Production énorme de fruits (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Fructifie dès la première année, bien en pot d'un gallon (HR Seeds)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Vivace en pot : hivernage possible pendant des années (HR Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Pas entièrement stabilisée : fruits variables (South Devon)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Bien plus d'un mètre : tuteur nécessaire en pot (South Devon)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Saison moyenne à tardive (HR Seeds)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Récolte à tout moment, mais mieux bien mûre (South Devon)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Taillée régulièrement en pot, reste vers 18 pouces, soit 46 cm (HR Seeds)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Un pot de 10 à 12 L suffit (Gorol)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Kevin Bane (Gorol, South Devon, HR Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 7 cm de long, 2 à 3 cm de large (Gorol) ; 5,5 pouces, soit 14 cm (HR Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, notes d'agrumes sucrés et douceur terreuse légère (Gorol) ; odeur fruitée (HR Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis (Gorol, HR Seeds) ; créée par Kevin Bane (Gorol, South Devon, HR Seeds)"
       }
     }
   ],

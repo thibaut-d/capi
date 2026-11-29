@@ -14,7 +14,7 @@
     {
       "icon": "ornamental",
       "text": {
-        "fr": "Couronne large couverte de lanternes orange (Bjarne's)"
+        "fr": "Couronne large couverte de lanternes orange"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte et buissonnante (ChiliLovers) ; couronne large (Bjarne's)"
+        "fr": "Compacte et buissonnante, à large couronne"
       },
       "tag": "compact"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Orange franc à maturité (ChiliLovers) ; orange (Bjarne's)"
+        "fr": "Orange franc à maturité"
       },
       "tags": [
         "orange"
@@ -73,7 +73,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 4 cm de long, 3 cm de large (ChiliLovers)"
+        "fr": "Environ 4 cm de long, 3 cm de large"
       },
       "range": [
         4,
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En goutte, pendant comme des lanternes (ChiliLovers) ; petits fruits en forme de lanterne (Bjarne's)"
+        "fr": "En goutte ou en lanterne, pendant"
       },
       "tags": [
         "lantern"
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, fraîche et tropicale (ChiliLovers) ; goût proche de l'habanero (Bjarne's)"
+        "fr": "Fruitée, fraîche et tropicale, proche de l'habanero"
       },
       "tags": [
         "fruity",
@@ -106,7 +106,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces piquantes, chutneys tropicaux, poudre orange après séchage (ChiliLovers)"
+        "fr": "Sauces piquantes, chutneys tropicaux, poudre orange après séchage"
       },
       "tags": [
         "sauce",
@@ -120,28 +120,28 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte riche, plante vigoureuse (ChiliLovers)"
+        "fr": "Récolte riche, plante vigoureuse"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Va en pot ou en serre (ChiliLovers)"
+        "fr": "Va en pot ou en serre"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Belle plante aux lanternes orange (Bjarne's)"
+        "fr": "Belle plante aux lanternes orange"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Pays-Bas, inspirée des habaneros caribéens (ChiliLovers) ; obtenteur non nommé"
+      "fr": "Pays-Bas, inspirée des habaneros caribéens ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "Le nom vient de la forme et de la couleur du fruit, de petites lanternes orange (ChiliLovers)"
+      "fr": "Le nom vient de la forme et de la couleur du fruit, de petites lanternes orange"
     }
   },
   "closing": {
@@ -194,6 +194,80 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Couronne large couverte de lanternes orange (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 4 cm de long, 3 cm de large (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces piquantes, chutneys tropicaux, poudre orange après séchage (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Récolte riche, plante vigoureuse (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Va en pot ou en serre (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Belle plante aux lanternes orange (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pays-Bas, inspirée des habaneros caribéens (ChiliLovers) ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom vient de la forme et de la couleur du fruit, de petites lanternes orange (ChiliLovers)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte et buissonnante (ChiliLovers) ; couronne large (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Orange franc à maturité (ChiliLovers) ; orange (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En goutte, pendant comme des lanternes (ChiliLovers) ; petits fruits en forme de lanterne (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, fraîche et tropicale (ChiliLovers) ; goût proche de l'habanero (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Orange Lantern (ChiliLovers.nu)",

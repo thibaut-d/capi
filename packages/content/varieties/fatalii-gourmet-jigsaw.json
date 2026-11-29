@@ -14,7 +14,7 @@
     {
       "icon": "breeder",
       "text": {
-        "fr": "Développée par Jukka Kilpinen (Fatalii Seeds) à partir de la Moruga Scorpion"
+        "fr": "Développée par Jukka Kilpinen à partir de la Moruga Scorpion"
       }
     }
   ],
@@ -54,7 +54,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buisson plutôt haut, couronne de 1 à 1,5 m (Gorol) ; vigoureux (Bjarne's) ; croissance indéterminée (Tummelsta)"
+        "fr": "Buisson plutôt haut et vigoureux, 1 à 1,5 m"
       },
       "tag": "bushy"
     }
@@ -62,7 +62,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Fatalii Seeds, Tummelsta, Gorol) ; vert clair à rouge vif (Gorol)"
+        "fr": "Vert clair, puis rouge vif"
       },
       "tags": [
         "red"
@@ -83,12 +83,12 @@
         "fr": "Tummelsta : 50 – 75 mm de long ; Gorol : 4 à 6 cm de long sur 2 à 3 cm de diamètre ; Fatalii Seeds : fruit de taille « Medium », sans chiffre ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "50 à 75 mm de long (Tummelsta) ; 4 à 6 cm de long sur 2 à 3 cm (Gorol)"
+        "fr": "4 à 6 cm de long, ou 50 à 75 mm"
       }
     },
     "shape": {
       "text": {
-        "fr": "Allongé, très ridé et irrégulier, pendant (Tummelsta) ; en tonneau, très bosselé (Gorol)"
+        "fr": "Allongé à en tonneau, très ridé et bosselé, pendant"
       },
       "tags": [
         "wrinkled"
@@ -112,7 +112,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces très fortes et poudre, en très petites quantités (Tummelsta, Svenskafrön)"
+        "fr": "Sauces très fortes et poudre, en très petites quantités"
       },
       "tags": [
         "sauce",
@@ -138,19 +138,19 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Saveur fruitée malgré la brûlure (Tummelsta, Svenskafrön)"
+        "fr": "Saveur fruitée malgré la brûlure"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productive : « rigtig mange frugter » (Bjarne's) ; rendement « extrémní » (Gorol)"
+        "fr": "Très productive"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Goût proche de la Naga Morich et de la 7 Pot (Fatalii Seeds)"
+        "fr": "Goût proche de la Naga Morich et de la 7 Pot"
       }
     }
   ],
@@ -158,13 +158,13 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Brûlure extrême : engourdissement dès une petite bouchée (Fatalii Seeds)"
+        "fr": "Brûlure extrême : engourdissement dès une petite bouchée"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Longue saison : 120 à 150 jours (Tummelsta, Svenskafrön)"
+        "fr": "Longue saison : 120 à 150 jours"
       }
     },
     {
@@ -178,25 +178,25 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Porte des gants pour la traiter après la récolte (Fatalii Seeds)"
+        "fr": "Porte des gants pour la traiter après la récolte"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Prévois un tuteur solide quand les fruits mûrissent (Tummelsta)"
+        "fr": "Prévois un tuteur solide quand les fruits mûrissent"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Serre fortement conseillée en climat tempéré (Tummelsta)"
+        "fr": "Serre fortement conseillée en climat tempéré"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Très petites quantités : un fruit assaisonne plusieurs litres de sauce (Tummelsta)"
+        "fr": "Très petites quantités : un fruit assaisonne plusieurs litres de sauce"
       }
     }
   ],
@@ -208,7 +208,7 @@
       "fr": "Jigsaw : puzzle, lignée complexe ou brûlure qui scie ; Gourmet : qualité de saveur"
     },
     "breeder": {
-      "fr": "Jukka Kilpinen (Fatalii Seeds)"
+      "fr": "Jukka Kilpinen"
     },
     "selectedAt": {
       "breederId": "fatalii",
@@ -326,6 +326,102 @@
       "field": "identity.nameOrigin",
       "text": {
         "fr": "« Jigsaw » (puzzle) : sa lignée complexe selon Tummelsta et Svenskafrön, brûlure qui scie la bouche selon Gorol ; « Gourmet » : la qualité de saveur selon Tummelsta"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Développée par Jukka Kilpinen (Fatalii Seeds) à partir de la Moruga Scorpion"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces très fortes et poudre, en très petites quantités (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Saveur fruitée malgré la brûlure (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Goût proche de la Naga Morich et de la 7 Pot (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Brûlure extrême : engourdissement dès une petite bouchée (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Longue saison : 120 à 150 jours (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Porte des gants pour la traiter après la récolte (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Prévois un tuteur solide quand les fruits mûrissent (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Serre fortement conseillée en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Très petites quantités : un fruit assaisonne plusieurs litres de sauce (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Jukka Kilpinen (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buisson plutôt haut, couronne de 1 à 1,5 m (Gorol) ; vigoureux (Bjarne's) ; croissance indéterminée (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Fatalii Seeds, Tummelsta, Gorol) ; vert clair à rouge vif (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "50 à 75 mm de long (Tummelsta) ; 4 à 6 cm de long sur 2 à 3 cm (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongé, très ridé et irrégulier, pendant (Tummelsta) ; en tonneau, très bosselé (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Très productive : « rigtig mange frugter » (Bjarne's) ; rendement « extrémní » (Gorol)"
       }
     }
   ],

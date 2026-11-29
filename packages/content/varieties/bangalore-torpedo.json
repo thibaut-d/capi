@@ -14,7 +14,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Plante large et touffue, très chargée en fruits longs (Bjarne's)"
+        "fr": "Plante large et touffue, très chargée en fruits longs"
       }
     }
   ],
@@ -39,7 +39,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Large et touffue (Bjarne's)"
+        "fr": "Large et touffue"
       },
       "tag": "bushy"
     }
@@ -47,7 +47,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert clair au rouge (Bjarne's) ; cueillis verts ou rouges (Red Dragon Seeds)"
+        "fr": "Du vert clair au rouge ; cueillis verts ou rouges"
       },
       "tags": [
         "red"
@@ -59,7 +59,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "10 à 12 cm (Bjarne's) ; 4 à 6 pouces de long (Red Dragon Seeds)"
+        "fr": "10 à 12 cm ; 4 à 6 pouces de long"
       },
       "range": [
         10,
@@ -73,7 +73,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Mince et allongée, en forme de torpille (Red Dragon Seeds)"
+        "fr": "Mince et allongée, en forme de torpille"
       },
       "tags": [
         "elongated"
@@ -83,12 +83,12 @@
   "taste": {
     "sensation": {
       "text": {
-        "fr": "Chaleur modérée à élevée (Red Dragon Seeds) ; « pas si forte » (Bjarne's)"
+        "fr": "Modérée à élevée ; pas si forte selon une source"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salades (Bjarne's) ; cuisines indienne et d'Asie du Sud-Est (Red Dragon Seeds)"
+        "fr": "Salades ; cuisines indienne et d'Asie du Sud-Est"
       },
       "tags": [
         "fresh"
@@ -138,6 +138,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Plante large et touffue, très chargée en fruits longs (Bjarne's)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Large et touffue (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Mince et allongée, en forme de torpille (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert clair au rouge (Bjarne's) ; cueillis verts ou rouges (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "10 à 12 cm (Bjarne's) ; 4 à 6 pouces de long (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur modérée à élevée (Red Dragon Seeds) ; « pas si forte » (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salades (Bjarne's) ; cuisines indienne et d'Asie du Sud-Est (Red Dragon Seeds)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bangalore Torpedo Chilli Seeds (Red Dragon Seeds)",

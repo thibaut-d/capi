@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante et vigoureuse (Chilibaron) ; compacte, buissonnante (ChiliLovers)"
+        "fr": "Buissonnante et vigoureuse, compacte"
       },
       "tag": "bushy"
     }
@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Chilibaron, ChiliLovers) ; vert, orange, puis rouge (Bjarne's) ; rouge vif (Chilibaron)"
+        "fr": "Vert, puis rouge vif"
       },
       "tags": [
         "red"
@@ -83,12 +83,12 @@
         "fr": "ChiliLovers : environ 10 cm de long ; Chilibaron : 10 à 15 cm ; Roughwood : gousses de « 8- to-10-inch », soit 20 à 25 cm ; fourchette réunie, aucune mesure indépendante"
       },
       "text": {
-        "fr": "Environ 10 cm (ChiliLovers) ; 10 à 15 cm (Chilibaron) ; 8 à 10 pouces (Roughwood)"
+        "fr": "Environ 10 à 15 cm"
       }
     },
     "shape": {
       "text": {
-        "fr": "Allongée, mince, peau fine (ChiliLovers) ; mince, légèrement courbée (Chilibaron)"
+        "fr": "Allongée, mince, peau fine, légèrement courbée"
       },
       "tags": [
         "elongated"
@@ -98,7 +98,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et un peu acidulée (ChiliLovers) ; aromatique, fruitée (Chilibaron)"
+        "fr": "Fruitée, un peu acidulée, aromatique"
       },
       "tags": [
         "fruity"
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Piqûre qui monte vite (ChiliLovers) ; moyennement piquante (Chilibaron)"
+        "fr": "Moyennement piquante, piqûre qui monte vite"
       }
     },
     "uses": {
       "text": {
-        "fr": "Séchage, poudre, sauces, plats frais (Chilibaron) ; sauces, ragoûts, flocons (ChiliLovers) ; sauces et ragoûts comme le chili con carne (Bjarne's)"
+        "fr": "Séchage, poudre, sauces, ragoûts, flocons, plats frais"
       },
       "tags": [
         "drying",
@@ -128,19 +128,19 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "Fais-en tes propres sauces piquantes (ChiliLovers)"
+        "fr": "Fais-en tes propres sauces piquantes"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Sèche-la, puis broie-la en poudre (ChiliLovers)"
+        "fr": "Sèche-la, puis broie-la en poudre"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Ajoute-la au chili con carne ou aux ragoûts (Bjarne's)"
+        "fr": "Ajoute-la au chili con carne ou aux ragoûts"
       }
     }
   ],
@@ -149,10 +149,10 @@
       "fr": "États-Unis : piment afro-américain introduit à Philadelphie par William Henry Maule en 1903"
     },
     "nameOrigin": {
-      "fr": "Le nom vient de son développeur et marchand, la Maule Seed Company (ChiliLovers)"
+      "fr": "Le nom vient de son développeur et marchand, la Maule Seed Company"
     },
     "breeder": {
-      "fr": "Maule Seed Company, développeur et marchand (ChiliLovers)"
+      "fr": "Maule Seed Company, développeur et marchand"
     }
   },
   "closing": {
@@ -217,6 +217,78 @@
       "field": "identity.origin",
       "text": {
         "fr": "États-Unis : piment local afro-américain introduit à Philadelphie par le semencier William Henry Maule en 1903, qui semble une version améliorée de l'Old Pepperpot (Roughwood) ; Maule Seed Company, États-Unis (ChiliLovers) ; États-Unis (Chilibaron)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Fais-en tes propres sauces piquantes (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Sèche-la, puis broie-la en poudre (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Ajoute-la au chili con carne ou aux ragoûts (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom vient de son développeur et marchand, la Maule Seed Company (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Maule Seed Company, développeur et marchand (ChiliLovers)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante et vigoureuse (Chilibaron) ; compacte, buissonnante (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Chilibaron, ChiliLovers) ; vert, orange, puis rouge (Bjarne's) ; rouge vif (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 10 cm (ChiliLovers) ; 10 à 15 cm (Chilibaron) ; 8 à 10 pouces (Roughwood)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, mince, peau fine (ChiliLovers) ; mince, légèrement courbée (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et un peu acidulée (ChiliLovers) ; aromatique, fruitée (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Piqûre qui monte vite (ChiliLovers) ; moyennement piquante (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchage, poudre, sauces, plats frais (Chilibaron) ; sauces, ragoûts, flocons (ChiliLovers) ; sauces et ragoûts comme le chili con carne (Bjarne's)"
       }
     }
   ],

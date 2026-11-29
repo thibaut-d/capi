@@ -79,7 +79,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Massifs, robustes, côtelés sur les côtés (Gorol) ; ronds à légèrement aplatis, parois épaisses (Fatalii)"
+        "fr": "Massifs, robustes, côtelés ; ou ronds à aplatis, parois épaisses"
       },
       "tags": [
         "round"
@@ -89,7 +89,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Tropical profond, notes sucrées et fruitées (Fatalii) ; très fruité, arôme épicé (Gorol)"
+        "fr": "Tropical profond, sucré, fruité, épicé"
       },
       "tags": [
         "tropical",
@@ -99,12 +99,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Texture juteuse, brûlure forte mais équilibrée (Fatalii) ; chaleur relativement douce, parfois nulle (Gorol)"
+        "fr": "Juteux ; force variable : forte et équilibrée, ou douce voire nulle"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, frais, cuisson, farce (Fatalii) ; base des sofritos de l'île (El Estímulo)"
+        "fr": "Sauces, frais, cuisson, farce ; base des sofritos de l'île (El Estímulo)"
       },
       "tags": [
         "sauce",
@@ -118,25 +118,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Gros fruits à parois épaisses pour un chinense (Fatalii)"
+        "fr": "Gros fruits à parois épaisses pour un chinense"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Saveur de habanero sans la chaleur intense (Red Dragon)"
+        "fr": "Saveur de habanero sans la chaleur intense"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Plants vigoureux et productifs (Fatalii) ; rendements très élevés (Red Dragon)"
+        "fr": "Plants vigoureux, rendements très élevés"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Facile : difficulté 1 (Fatalii)"
+        "fr": "Facile : difficulté 1"
       }
     }
   ],
@@ -144,19 +144,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Fruits portés isolément : le rendement vient de leur poids (Gorol)"
+        "fr": "Fruits portés isolément : le rendement vient de leur poids"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Certaines plantes brûlent, surtout après un croisement involontaire (Gorol)"
+        "fr": "Certaines plantes brûlent, surtout après un croisement involontaire"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Chaleur variable : 0-10 000 SHU (Gorol), dans la gamme de l'habanero ou en dessous (Fatalii : « in or below the habanero range »)"
+        "fr": "Chaleur variable : 0-10 000 SHU, dans la gamme de l'habanero ou en dessous (Fatalii : « in or below the habanero range »)"
       }
     }
   ],
@@ -238,6 +238,72 @@
       "field": "identity.origin",
       "text": {
         "fr": "Île de Margarita, Venezuela (Fatalii, El Estímulo) ; culture autochtone de 8 municipalités, plantée depuis 470 ans d'après le premier registre (El Estímulo) ; d'origine sauvage, cultivée d'abord dans de petits jardins familiaux (LexLatin) ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, frais, cuisson, farce (Fatalii) ; base des sofritos de l'île (El Estímulo)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Gros fruits à parois épaisses pour un chinense (Fatalii)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Saveur de habanero sans la chaleur intense (Red Dragon)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Facile : difficulté 1 (Fatalii)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Fruits portés isolément : le rendement vient de leur poids (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Certaines plantes brûlent, surtout après un croisement involontaire (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Chaleur variable : 0-10 000 SHU (Gorol), dans la gamme de l'habanero ou en dessous (Fatalii : « in or below the habanero range »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Massifs, robustes, côtelés sur les côtés (Gorol) ; ronds à légèrement aplatis, parois épaisses (Fatalii)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Tropical profond, notes sucrées et fruitées (Fatalii) ; très fruité, arôme épicé (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Texture juteuse, brûlure forte mais équilibrée (Fatalii) ; chaleur relativement douce, parfois nulle (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Plants vigoureux et productifs (Fatalii) ; rendements très élevés (Red Dragon)"
       }
     }
   ],

@@ -14,7 +14,7 @@
     {
       "icon": "trophy",
       "text": {
-        "fr": "Ses fruits regardent le ciel (Chilibaron, ChiliLovers)"
+        "fr": "Ses fruits regardent le ciel"
       }
     }
   ],
@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte et buissonnante (Chilibaron) ; compacte, bien ramifiée (ChiliLovers)"
+        "fr": "Compacte, buissonnante, bien ramifiée"
       },
       "tag": "compact"
     },
@@ -67,7 +67,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, brun foncé, puis rouge vif (Chilibaron) ; vert, puis rouge (ChiliLovers)"
+        "fr": "Vert, puis rouge vif, avec un stade brun foncé"
       },
       "tags": [
         "red"
@@ -80,7 +80,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long (Chilibaron)"
+        "fr": "4 à 6 cm de long"
       },
       "range": [
         4,
@@ -94,7 +94,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Dressée comme de petites flammes (Chilibaron) ; petite à moyenne, conique, en grappes dressées (ChiliLovers)"
+        "fr": "Petite à moyenne, conique, dressée en grappes"
       },
       "tags": [
         "cone"
@@ -104,7 +104,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et marquée, légèrement fumée (Chilibaron) ; fruitée, sous-note poivrée (ChiliLovers)"
+        "fr": "Fruitée, légèrement fumée ou poivrée"
       },
       "tags": [
         "fruity"
@@ -112,12 +112,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur moyenne à forte (Chilibaron) ; moyenne à forte (ChiliLovers : « medelstark »)"
+        "fr": "Chaleur moyenne à forte ; moyenne à forte (ChiliLovers : « medelstark »)"
       }
     },
     "uses": {
       "text": {
-        "fr": "Pâtes, pizza, antipasti, séchée ; fraîche, séchée ou en huile en Italie (Chilibaron) ; saucisses épicées, sauces, mélanges séchés, pickles, flocons (ChiliLovers)"
+        "fr": "Pâtes, pizza, antipasti, sauces, pickles, séchée, en flocons"
       },
       "tags": [
         "cooked",
@@ -135,28 +135,28 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Très décorative (Chilibaron)"
+        "fr": "Très décorative"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Productive, bien ramifiée (ChiliLovers)"
+        "fr": "Productive, bien ramifiée"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Facile à cultiver (ChiliLovers)"
+        "fr": "Facile à cultiver"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Italie : sorte traditionnelle (Chilibaron), populaire dans le sud du pays (ChiliLovers) ; obtenteur non nommé"
+      "fr": "Italie : sorte traditionnelle, populaire dans le sud ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "« Regarde le ciel » : les fruits sont dressés (Chilibaron, ChiliLovers)"
+      "fr": "« Regarde le ciel » : les fruits sont dressés"
     }
   },
   "market": {
@@ -210,6 +210,86 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Ses fruits regardent le ciel (Chilibaron, ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur moyenne à forte (Chilibaron) ; moyenne à forte (ChiliLovers : « medelstark »)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Très décorative (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Productive, bien ramifiée (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Facile à cultiver (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Regarde le ciel » : les fruits sont dressés (Chilibaron, ChiliLovers)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte et buissonnante (Chilibaron) ; compacte, bien ramifiée (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, brun foncé, puis rouge vif (Chilibaron) ; vert, puis rouge (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Dressée comme de petites flammes (Chilibaron) ; petite à moyenne, conique, en grappes dressées (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et marquée, légèrement fumée (Chilibaron) ; fruitée, sous-note poivrée (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Pâtes, pizza, antipasti, séchée ; fraîche, séchée ou en huile en Italie (Chilibaron) ; saucisses épicées, sauces, mélanges séchés, pickles, flocons (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Italie : sorte traditionnelle (Chilibaron), populaire dans le sud du pays (ChiliLovers) ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Guarda Cielo Chilisamen (Chilibaron)",

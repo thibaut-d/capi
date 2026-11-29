@@ -14,7 +14,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Très appréciée des amateurs de piments forts, malgré son nom provocateur (Chilibaron)"
+        "fr": "Très appréciée des amateurs de piments forts, malgré son nom provocateur"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante (Chilibaron) ; compacte et densément ramifiée, de hauteur moyenne (Gorol)"
+        "fr": "Buissonnante, compacte, densément ramifiée"
       },
       "tag": "bushy"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert à orange puis rouge vif (Chilibaron) ; de vert à rouge vif (Gorol)"
+        "fr": "De vert à orange, puis rouge vif"
       },
       "tags": [
         "red"
@@ -71,7 +71,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 2 – 3 cm de long, 1 cm de large (Gorol)"
+        "fr": "Environ 2 – 3 cm de long, 1 cm de large"
       },
       "range": [
         2,
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et piquante, fort arôme de piment (Chilibaron) ; goût végétal marqué (Gorol)"
+        "fr": "Fruitée et piquante, goût végétal marqué"
       },
       "tags": [
         "fruity",
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur vive et très agressive (Gorol)"
+        "fr": "Chaleur vive et très agressive"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces fortes, huiles de piment, mélanges d'épices, séchage (Chilibaron)"
+        "fr": "Sauces fortes, huiles de piment, mélanges d'épices, séchage"
       },
       "tags": [
         "sauce",
@@ -123,19 +123,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productive, nombreux fruits dressés (Chilibaron) ; fruits en grappes de deux ou trois (Gorol)"
+        "fr": "Très productive, fruits dressés en grappes"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Fort arôme de piment (Chilibaron)"
+        "fr": "Fort arôme de piment"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Fruits à paroi fine qui sèchent d'eux-mêmes sur le plant (Gorol)"
+        "fr": "Fruits à paroi fine qui sèchent d'eux-mêmes sur le plant"
       }
     }
   ],
@@ -212,6 +212,66 @@
       "field": "identity.nameOrigin",
       "text": {
         "fr": "Gorol : le nom serait censé traduire une insulte, mais l'orthographe ne correspond pas, l'expression espagnole étant « hijo de puta » ; Chilibaron parle d'un nom provocateur"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Très appréciée des amateurs de piments forts, malgré son nom provocateur (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 2 – 3 cm de long, 1 cm de large (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur vive et très agressive (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fortes, huiles de piment, mélanges d'épices, séchage (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Fort arôme de piment (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Fruits à paroi fine qui sèchent d'eux-mêmes sur le plant (Gorol)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante (Chilibaron) ; compacte et densément ramifiée, de hauteur moyenne (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert à orange puis rouge vif (Chilibaron) ; de vert à rouge vif (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et piquante, fort arôme de piment (Chilibaron) ; goût végétal marqué (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Très productive, nombreux fruits dressés (Chilibaron) ; fruits en grappes de deux ou trois (Gorol)"
       }
     }
   ],

@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge vif et chaud (Tummelsta) ; vert, orange, puis rouge intense (Chilibaron) ; rouge (Svenskafrön)"
+        "fr": "Vert, puis rouge intense, parfois par l'orange"
       },
       "tags": [
         "red"
@@ -64,7 +64,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 5 cm (Tummelsta)"
+        "fr": "Environ 5 cm"
       },
       "range": [
         5,
@@ -78,7 +78,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, en forme de lanterne, côtés ondulés, peau d'épaisseur moyenne (Tummelsta) ; paroi épaisse et brillante (Chilibaron) ; arrondie, légèrement côtelée (Chilibaron)"
+        "fr": "Conique à arrondie, ondulée ou côtelée, paroi épaisse et brillante"
       },
       "tags": [
         "lantern",
@@ -89,7 +89,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, notes tropicales de mangue, d'abricot et d'agrumes (Tummelsta) ; fruitée, sucrée (Chilibaron) ; fruitée (Svenskafrön)"
+        "fr": "Fruitée et sucrée, notes tropicales de mangue, d'abricot et d'agrumes"
       },
       "tags": [
         "fruity",
@@ -133,19 +133,19 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Facile (Svenskafrön) ; facile pour un chinense (Tummelsta)"
+        "fr": "Facile, pour un chinense"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Mûrit plus vite que bien des habaneros (Tummelsta)"
+        "fr": "Mûrit plus vite que bien des habaneros"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Produit toute la saison (Tummelsta)"
+        "fr": "Produit toute la saison"
       }
     }
   ],
@@ -159,19 +159,19 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre plus fiable en région fraîche (Tummelsta)"
+        "fr": "Serre plus fiable en région fraîche"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Tuteur utile quand le plant est chargé (Tummelsta)"
+        "fr": "Tuteur utile quand le plant est chargé"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Habanero des Caraïbes (Chilibaron) ; variante douce obtenue par sélection d'après Tummelsta et Svenskafrön ; obtenteur et lieu non nommés"
+      "fr": "Habanero des Caraïbes ; variante douce obtenue par sélection d'après Tummelsta et Svenskafrön ; obtenteur et lieu non nommés"
     }
   },
   "market": {
@@ -249,6 +249,66 @@
       "field": "weaknesses.0",
       "text": {
         "fr": "Force contestée : 100 SHU selon deux vendeurs, 300 000 – 400 000 selon Chilibaron"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 5 cm (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Mûrit plus vite que bien des habaneros (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Produit toute la saison (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Serre plus fiable en région fraîche (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Tuteur utile quand le plant est chargé (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Habanero des Caraïbes (Chilibaron) ; variante douce obtenue par sélection d'après Tummelsta et Svenskafrön ; obtenteur et lieu non nommés"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge vif et chaud (Tummelsta) ; vert, orange, puis rouge intense (Chilibaron) ; rouge (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, en forme de lanterne, côtés ondulés, peau d'épaisseur moyenne (Tummelsta) ; paroi épaisse et brillante (Chilibaron) ; arrondie, légèrement côtelée (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, notes tropicales de mangue, d'abricot et d'agrumes (Tummelsta) ; fruitée, sucrée (Chilibaron) ; fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Facile (Svenskafrön) ; facile pour un chinense (Tummelsta)"
       }
     }
   ],

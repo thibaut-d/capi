@@ -17,7 +17,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact (CoqHot)"
+        "fr": "Compact"
       },
       "tag": "compact"
     },
@@ -45,14 +45,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Petits fruits coniques (CoqHot) ; petits fruits ronds à ovales (Bjarne's)"
+        "fr": "Petits fruits coniques, ronds ou ovales ; les sources divergent"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Saveur douce et rafraîchissante, texture croquante (CoqHot) ; croquant et sucré, d'autant plus sucré qu'il est mûr (Bjarne's)"
+        "fr": "Doux et rafraîchissant, croquant, d'autant plus sucré qu'il est mûr"
       },
       "tags": [
         "sweet"
@@ -60,7 +60,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Cru en en-cas, en apéritif, en garniture de salades composées (CoqHot) ; à manger frais directement de la plante (Bjarne's)"
+        "fr": "Cru en en-cas, en apéritif, en salades, frais de la plante"
       },
       "tags": [
         "fresh"
@@ -79,7 +79,7 @@
     {
       "icon": "ornamental",
       "text": {
-        "fr": "Mini-poivron doux, ornemental, développé pour la culture sur balcon (CoqHot)"
+        "fr": "Mini-poivron doux, ornemental, développé pour la culture sur balcon"
       }
     }
   ],
@@ -103,10 +103,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "Autriche : sud-est du pays (CoqHot)"
+      "fr": "Autriche : sud-est du pays"
     },
     "breeder": {
-      "fr": "Projet de coopération entre Culinaris et Philipp Lammer (CoqHot)"
+      "fr": "Projet de coopération entre Culinaris et Philipp Lammer"
     }
   },
   "closing": {
@@ -156,6 +156,48 @@
       "field": "fruit.color",
       "text": {
         "fr": "Striés vert-blanc, puis jaune et orange, enfin rouge à rayures brun-rouge (CoqHot) ; striés de jaune, vert et orange, puis rouge profond à rayures brunes (Bjarne's)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (CoqHot)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Mini-poivron doux, ornemental, développé pour la culture sur balcon (CoqHot)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Autriche : sud-est du pays (CoqHot)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Projet de coopération entre Culinaris et Philipp Lammer (CoqHot)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petits fruits coniques (CoqHot) ; petits fruits ronds à ovales (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Saveur douce et rafraîchissante, texture croquante (CoqHot) ; croquant et sucré, d'autant plus sucré qu'il est mûr (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Cru en en-cas, en apéritif, en garniture de salades composées (CoqHot) ; à manger frais directement de la plante (Bjarne's)"
       }
     }
   ],

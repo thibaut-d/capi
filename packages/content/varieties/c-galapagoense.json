@@ -14,7 +14,7 @@
     {
       "icon": "origin",
       "text": {
-        "fr": "Espèce sauvage endémique des îles Galápagos (Gorol, Bjarne's)"
+        "fr": "Espèce sauvage endémique des îles Galápagos"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buisson de hauteur moyenne (Gorol)"
+        "fr": "Buisson de hauteur moyenne"
       },
       "tag": "bushy"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert très foncé, puis rouge carmin (Gorol) ; du vert foncé au rouge (Bjarne's)"
+        "fr": "Du vert foncé au rouge carmin"
       },
       "tags": [
         "red"
@@ -72,7 +72,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petites billes allant jusqu'à 1 cm de diamètre (Gorol) ; de la taille d'un pois (Bjarne's)"
+        "fr": "Petites billes de la taille d'un pois, jusqu'à 1 cm"
       },
       "tags": [
         "round"
@@ -82,7 +82,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Saveur épicée très agréable ; plutôt rafraîchissante à l'état vert, plutôt sucrée à maturité (Gorol)"
+        "fr": "Saveur épicée très agréable ; plutôt rafraîchissante à l'état vert, plutôt sucrée à maturité"
       },
       "tags": [
         "sweet"
@@ -90,14 +90,14 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur plutôt faible, en net recul à maturité (Gorol)"
+        "fr": "Chaleur plutôt faible, en net recul à maturité"
       }
     }
   },
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "Îles Galápagos : espèce endémique de l'archipel (Gorol) ; îles Isabella et Santa Cruz (Bjarne's)"
+      "fr": "Îles Galápagos : espèce endémique, îles Isabella et Santa Cruz"
     }
   },
   "closing": {
@@ -144,6 +144,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Espèce sauvage endémique des îles Galápagos (Gorol, Bjarne's)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buisson de hauteur moyenne (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Saveur épicée très agréable ; plutôt rafraîchissante à l'état vert, plutôt sucrée à maturité (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur plutôt faible, en net recul à maturité (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert très foncé, puis rouge carmin (Gorol) ; du vert foncé au rouge (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petites billes allant jusqu'à 1 cm de diamètre (Gorol) ; de la taille d'un pois (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Îles Galápagos : espèce endémique de l'archipel (Gorol) ; îles Isabella et Santa Cruz (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "C. galapagoense (Gorol Chilli)",

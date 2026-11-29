@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Robuste et compacte (Tummelsta) ; buissonnante (Chilibaron)"
+        "fr": "Robuste, compacte et buissonnante"
       },
       "tag": "compact"
     }
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Long et courbé, en corne de chèvre (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; fin et pointu (Slow Food) ; pendant (Tummelsta)"
+        "fr": "Long et courbé, en corne de chèvre ; fin et pointu, pendant"
       },
       "tags": [
         "elongated"
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Terreux et fumé (Tummelsta, Svenskafrön) ; fruité et épicé (Chilibaron) ; sucré et fruité, notes d'agrumes, puis fumé et terreux (PepperScale)"
+        "fr": "Fumé et terreux, avec du fruité, des agrumes et de l'épice"
       },
       "tags": [
         "earthy",
@@ -109,7 +109,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et franche, sans montée progressive (Tummelsta) ; assez piquant et aromatique (Slow Food)"
+        "fr": "Chaleur immédiate et franche, sans montée progressive ; assez piquant et aromatique (Slow Food)"
       }
     },
     "uses": {
@@ -150,19 +150,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte abondante (Tummelsta)"
+        "fr": "Récolte abondante"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile (Tummelsta, Svenskafrön) ; bon pour débuter (Tummelsta)"
+        "fr": "Facile, bon pour débuter"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Supporte mieux le froid que le habanero et les types tropicaux (Tummelsta)"
+        "fr": "Supporte mieux le froid que le habanero et les types tropicaux"
       }
     }
   ],
@@ -182,7 +182,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Région d'origine contradictoire : Maule (Tummelsta) ou La Araucanía (Slow Food)"
+        "fr": "Région d'origine contradictoire : Maule ou La Araucanía (Slow Food)"
       }
     }
   ],
@@ -190,25 +190,25 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème à l'intérieur 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème à l'intérieur 8 à 10 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 18-27 °C, sans tapis chauffant (Tummelsta)"
+        "fr": "Germination à 18-27 °C, sans tapis chauffant"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Plante quand les nuits restent au-dessus de 10 °C (Tummelsta)"
+        "fr": "Plante quand les nuits restent au-dessus de 10 °C"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Place ensoleillée et abritée, bien aérée (Tummelsta) ; terre riche et meuble (Chilibaron)"
+        "fr": "Place ensoleillée, abritée ; terre riche, meuble"
       }
     }
   ],
@@ -217,7 +217,7 @@
       "fr": "Chili, cultivé par les Mapuche ; aussi nord du Pérou"
     },
     "nameOrigin": {
-      "fr": "« Corne de chèvre » en espagnol, d'après la forme du fruit (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; « corne de cerf » aussi (Slow Food)"
+      "fr": "« Corne de chèvre » en espagnol, d'après la forme du fruit ; « corne de cerf » aussi (Slow Food)"
     }
   },
   "market": {
@@ -295,6 +295,84 @@
       "field": "identity.origin",
       "text": {
         "fr": "Chili, cultivé par les Mapuche : région du Maule (Tummelsta), La Araucanía (Slow Food) ; aussi côte nord du Pérou, département de Lambayeque (Slow Food)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et franche, sans montée progressive (Tummelsta) ; assez piquant et aromatique (Slow Food)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Récolte abondante (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Supporte mieux le froid que le habanero et les types tropicaux (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Région d'origine contradictoire : Maule (Tummelsta) ou La Araucanía (Slow Food)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème à l'intérieur 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 18-27 °C, sans tapis chauffant (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Plante quand les nuits restent au-dessus de 10 °C (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Corne de chèvre » en espagnol, d'après la forme du fruit (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; « corne de cerf » aussi (Slow Food)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Robuste et compacte (Tummelsta) ; buissonnante (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Long et courbé, en corne de chèvre (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; fin et pointu (Slow Food) ; pendant (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Terreux et fumé (Tummelsta, Svenskafrön) ; fruité et épicé (Chilibaron) ; sucré et fruité, notes d'agrumes, puis fumé et terreux (PepperScale)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Facile (Tummelsta, Svenskafrön) ; bon pour débuter (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Place ensoleillée et abritée, bien aérée (Tummelsta) ; terre riche et meuble (Chilibaron)"
       }
     }
   ],

@@ -14,7 +14,7 @@
     {
       "icon": "heritage",
       "text": {
-        "fr": "Crue éteinte plus de 50 ans, retrouvée en 1991 par Paul W. Bosland (Bjarne's)"
+        "fr": "Crue éteinte plus de 50 ans, retrouvée en 1991 par Paul W. Bosland"
       }
     }
   ],
@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante (Chilibaron, Bjarne's) ; compacte, ramifiée très désordonnément dès le sol (Gorol)"
+        "fr": "Buissonnante, ramifiée très désordonnément dès le sol"
       },
       "tag": "bushy"
     },
@@ -80,7 +80,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 0,5 à 1 cm de diamètre (Gorol) ; taille d'un petit pois (Bjarne's)"
+        "fr": "Environ 0,5 à 1 cm, taille d'un petit pois"
       },
       "range": [
         0.5,
@@ -94,7 +94,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petites boules rondes (Gorol, Chilibaron)"
+        "fr": "Petites boules rondes"
       },
       "tags": [
         "round"
@@ -104,17 +104,17 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Aromatique (Chilibaron) ; plutôt acidulée et âpre (Gorol)"
+        "fr": "Aromatique, plutôt acidulée et âpre"
       }
     },
     "sensation": {
       "text": {
-        "fr": "Sans aucune brûlure (Gorol) ; très douce (Chilibaron)"
+        "fr": "Sans aucune brûlure, très douce"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, poudre ou plante décorative (Chilibaron) ; culture réservée aux collectionneurs (Gorol)"
+        "fr": "Sauces, poudre, plante décorative ; culture de collectionneurs"
       },
       "tags": [
         "sauce",
@@ -137,19 +137,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Culture parfois exigeante (Gorol)"
+        "fr": "Culture parfois exigeante"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Germination lente : 2 à 10 semaines (Gorol)"
+        "fr": "Germination lente : 2 à 10 semaines"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Très sensible aux conditions instables à la germination (Gorol)"
+        "fr": "Très sensible aux conditions instables à la germination"
       }
     },
     {
@@ -163,31 +163,31 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 26-30 °C, sous abri, air humide à 80-100 % (Gorol)"
+        "fr": "Germination à 26-30 °C, sous abri, air humide à 80-100 %"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Endroit abrité, chaud et mi-ombragé (Chilibaron)"
+        "fr": "Endroit abrité, chaud et mi-ombragé"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Terre bien drainée, riche en humus (Chilibaron)"
+        "fr": "Terre bien drainée, riche en humus"
       }
     },
     {
       "icon": "snowflake",
       "text": {
-        "fr": "Hiverne-la hors gel pour la garder plusieurs années (Chilibaron)"
+        "fr": "Hiverne-la hors gel pour la garder plusieurs années"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Espèce sauvage des hautes terres d'Amérique centrale : Guatemala et Honduras (Chilibaron) ; Mexique, Guatemala et Honduras (Gorol, Bjarne's)"
+      "fr": "Espèce sauvage d'Amérique centrale ; Mexique selon certaines"
     }
   },
   "closing": {
@@ -258,6 +258,96 @@
       "field": "weaknesses.3",
       "text": {
         "fr": "Gorol la cultive à l'ombre, ni au soleil ni à mi-ombre : au soleil les plants ne fructifient pas ; Chilibaron dit mi-ombre"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Crue éteinte plus de 50 ans, retrouvée en 1991 par Paul W. Bosland (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petites boules rondes (Gorol, Chilibaron)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Culture parfois exigeante (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Germination lente : 2 à 10 semaines (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Très sensible aux conditions instables à la germination (Gorol)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Germination à 26-30 °C, sous abri, air humide à 80-100 % (Gorol)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Endroit abrité, chaud et mi-ombragé (Chilibaron)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Terre bien drainée, riche en humus (Chilibaron)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Hiverne-la hors gel pour la garder plusieurs années (Chilibaron)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante (Chilibaron, Bjarne's) ; compacte, ramifiée très désordonnément dès le sol (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 0,5 à 1 cm de diamètre (Gorol) ; taille d'un petit pois (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Aromatique (Chilibaron) ; plutôt acidulée et âpre (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Sans aucune brûlure (Gorol) ; très douce (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, poudre ou plante décorative (Chilibaron) ; culture réservée aux collectionneurs (Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Espèce sauvage des hautes terres d'Amérique centrale : Guatemala et Honduras (Chilibaron) ; Mexique, Guatemala et Honduras (Gorol, Bjarne's)"
       }
     }
   ],

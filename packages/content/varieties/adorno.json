@@ -14,7 +14,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Feuilles, tiges et fleurs pourpres sur une plante très compacte (SAIS)"
+        "fr": "Feuilles, tiges et fleurs pourpres sur une plante très compacte"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Déterminée, très compacte (SAIS)"
+        "fr": "Déterminée, très compacte"
       },
       "tag": "compact"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, violet, puis rouge vif (SAIS) ; vert, jaune, violet, bleu, noir, puis rouge (DiavoloPiccante)"
+        "fr": "Vert, violet, puis rouge vif ; parfois jaune, bleu, noir"
       },
       "tags": [
         "red"
@@ -86,12 +86,12 @@
         "fr": "SAIS : 10-20 × 5 mm ; DiavoloPiccante : environ 1 cm de long ; chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "10 à 20 × 5 mm (SAIS) ; environ 1 cm de long (DiavoloPiccante)"
+        "fr": "10 à 20 × 5 mm ; environ 1 cm de long"
       }
     },
     "shape": {
       "text": {
-        "fr": "Conique, dressé (SAIS) ; conique (DiavoloPiccante)"
+        "fr": "Conique, dressé"
       },
       "tags": [
         "cone"
@@ -101,12 +101,12 @@
   "taste": {
     "sensation": {
       "text": {
-        "fr": "Légèrement épicée (Bjarne's) ; piquant faible (DiavoloPiccante)"
+        "fr": "Légèrement épicée, piquant faible"
       }
     },
     "uses": {
       "text": {
-        "fr": "Plante d'ornement (Bjarne's, DiavoloPiccante) ; en pot ou en pleine terre (SAIS)"
+        "fr": "Plante d'ornement, en pot ou en pleine terre"
       },
       "tags": [
         "ornamental"
@@ -118,19 +118,19 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Plante déterminée, très compacte (SAIS)"
+        "fr": "Plante déterminée, très compacte"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Feuilles, tiges et fleurs pourpres (SAIS)"
+        "fr": "Feuilles, tiges et fleurs pourpres"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Convient au pot comme à la pleine terre (SAIS)"
+        "fr": "Convient au pot comme à la pleine terre"
       }
     }
   ],
@@ -179,6 +179,68 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Feuilles, tiges et fleurs pourpres sur une plante très compacte (SAIS)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Déterminée, très compacte (SAIS)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Plante déterminée, très compacte (SAIS)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Feuilles, tiges et fleurs pourpres (SAIS)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Convient au pot comme à la pleine terre (SAIS)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, violet, puis rouge vif (SAIS) ; vert, jaune, violet, bleu, noir, puis rouge (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "10 à 20 × 5 mm (SAIS) ; environ 1 cm de long (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, dressé (SAIS) ; conique (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Légèrement épicée (Bjarne's) ; piquant faible (DiavoloPiccante)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Plante d'ornement (Bjarne's, DiavoloPiccante) ; en pot ou en pleine terre (SAIS)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Adorno - Patio pepper (SAIS Sementi)",

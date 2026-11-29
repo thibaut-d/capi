@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert profond, puis brun chocolat (Tummelsta) ; brun ou chocolat (Svenskafrön) ; vert clair, puis bordeaux clair (Tyler Farms)"
+        "fr": "Vert, puis brun chocolat ; bordeaux clair selon une source"
       },
       "tags": [
         "chocolate"
@@ -73,7 +73,7 @@
         "fr": "Tummelsta : 5 – 8 cm ; Tyler Farms : environ 3 pouces de long (environ 7,6 cm) ; Svenskafrön ne donne aucune taille ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "5 à 8 cm (Tummelsta) ; environ 3 pouces de long (Tyler Farms)"
+        "fr": "5 à 8 cm ; environ 3 pouces de long"
       }
     },
     "shape": {
@@ -104,7 +104,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces, séchage en poudre (Tummelsta, Svenskafrön) ; ragoûts, marinades, rubs (Tummelsta)"
+        "fr": "Sauces, séchage en poudre, ragoûts, marinades, rubs"
       },
       "tags": [
         "sauce",
@@ -132,19 +132,19 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Goût fumé marqué (Tummelsta, Svenskafrön) ; fruité à pointe de fumée (Tyler Farms)"
+        "fr": "Goût fumé marqué ; parfois fruité"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "La couleur brun chocolat est sa signature visuelle (Tummelsta)"
+        "fr": "La couleur brun chocolat est sa signature visuelle"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Peau d'épaisseur moyenne, qui permet de bien sécher le fruit (Tummelsta)"
+        "fr": "Peau d'épaisseur moyenne, qui permet de bien sécher le fruit"
       }
     }
   ],
@@ -158,22 +158,22 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement moyen, que la force de chaque fruit compense (Tummelsta)"
+        "fr": "Rendement moyen, que la force de chaque fruit compense"
       }
     },
     {
       "icon": "drop",
       "text": {
-        "fr": "Sensible à l'excès d'eau : elle préfère un sol qui sèche un peu entre deux arrosages (Tummelsta)"
+        "fr": "Sensible à l'excès d'eau : elle préfère un sol qui sèche un peu entre deux arrosages"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis : créée en 2013 par un cultivateur surnommé Madhatter (Tummelsta, Svenskafrön) ; développée aux États-Unis (Tyler Farms)"
+      "fr": "États-Unis : créée en 2013 par un cultivateur surnommé Madhatter"
     },
     "nameOrigin": {
-      "fr": "« 7 Pot » : un seul fruit suffit à assaisonner sept marmites ; « Madballz » vient du surnom du créateur (Tummelsta, Svenskafrön)"
+      "fr": "« 7 Pot » : un seul fruit suffit à assaisonner sept marmites ; « Madballz » vient du surnom du créateur"
     },
     "breeder": {
       "fr": "Madhatter, cultivateur américain (surnom)"
@@ -258,6 +258,66 @@
       "field": "taste.aromas",
       "text": {
         "fr": "Fumée marquée, notes profondes presque chocolatées, touche de terre (Tummelsta) ; profil fumé (Svenskafrön) ; fruitée, avec une pointe de fumée (Tyler Farms)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "La couleur brun chocolat est sa signature visuelle (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Peau d'épaisseur moyenne, qui permet de bien sécher le fruit (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Rendement moyen, que la force de chaque fruit compense (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Sensible à l'excès d'eau : elle préfère un sol qui sèche un peu entre deux arrosages (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« 7 Pot » : un seul fruit suffit à assaisonner sept marmites ; « Madballz » vient du surnom du créateur (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert profond, puis brun chocolat (Tummelsta) ; brun ou chocolat (Svenskafrön) ; vert clair, puis bordeaux clair (Tyler Farms)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 8 cm (Tummelsta) ; environ 3 pouces de long (Tyler Farms)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, séchage en poudre (Tummelsta, Svenskafrön) ; ragoûts, marinades, rubs (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Goût fumé marqué (Tummelsta, Svenskafrön) ; fruité à pointe de fumée (Tyler Farms)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis : créée en 2013 par un cultivateur surnommé Madhatter (Tummelsta, Svenskafrön) ; développée aux États-Unis (Tyler Farms)"
       }
     }
   ],

@@ -36,7 +36,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge à maturité (Rühlemann's) ; rouge (Bjarne's)"
+        "fr": "Rouge à maturité"
       },
       "tags": [
         "red"
@@ -60,7 +60,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Idéale pour les sauces (Bjarne's)"
+        "fr": "Idéale pour les sauces"
       },
       "tags": [
         "sauce"
@@ -111,6 +111,18 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Petits et ronds, de la taille de groseilles, tombent facilement à maturité (Rühlemann's) ; petits fruits charnus de la taille de groseilles (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Idéale pour les sauces (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Rouge à maturité (Rühlemann's) ; rouge (Bjarne's)"
       }
     }
   ],

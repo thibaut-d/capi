@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange vif (forme Orange : Tummelsta, Johnny's) ; rouge (Kwekerij KWEEK) ; jaune (Pepperworld)"
+        "fr": "Orange vif pour la forme Orange ; rouge ou jaune selon les sources"
       },
       "tags": [
         "orange",
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petit, en bloc, comme un mini-poivron (Tummelsta) ; lisse (Johnny's) ; entre le jalapeño et le mini-poivron (Pepperworld)"
+        "fr": "Petit, en bloc, comme un mini-poivron, lisse"
       },
       "tags": [
         "bell"
@@ -98,7 +98,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Doux et fruité, proche du meilleur poivron (Tummelsta) ; sucré et aromatique (Pepperworld)"
+        "fr": "Doux, fruité, sucré et aromatique"
       },
       "tags": [
         "sweet",
@@ -107,12 +107,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Sans aucun piquant ; chair croquante (Tummelsta, Pepperworld) et juteuse (Tummelsta)"
+        "fr": "Sans aucun piquant, chair croquante et juteuse"
       }
     },
     "uses": {
       "text": {
-        "fr": "À croquer entiers, en salade, farcis (Tummelsta, Pepperworld) ; sautés (Johnny's) ; braisés (Pepperworld)"
+        "fr": "À croquer entiers, en salade, farcis, sautés, braisés"
       },
       "tags": [
         "fresh",
@@ -149,25 +149,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte très abondante, parmi les plus fortes des piments snack (Tummelsta)"
+        "fr": "Récolte très abondante, parmi les plus fortes des piments snack"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile, pour débutants (Tummelsta, Pepperworld)"
+        "fr": "Facile, pour débutants"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Se cultive dehors en climat tempéré, sans serre (Tummelsta, Kwekerij KWEEK)"
+        "fr": "Se cultive dehors en climat tempéré, sans serre"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Croissance déterminée : ni tuteur ni taille (Tummelsta)"
+        "fr": "Croissance déterminée : ni tuteur ni taille"
       }
     }
   ],
@@ -181,7 +181,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Forme variable, du jalapeño au mini-poivron (Pepperworld)"
+        "fr": "Forme variable, du jalapeño au mini-poivron"
       }
     },
     {
@@ -195,34 +195,34 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème 8 à 10 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 22-28 °C : 7 à 14 jours (Tummelsta)"
+        "fr": "Germination à 22-28 °C : 7 à 14 jours"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Endurcis les plants pendant une à deux semaines avant de les sortir (Tummelsta)"
+        "fr": "Endurcis les plants pendant une à deux semaines avant de les sortir"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Arrose régulièrement, donne un maximum de soleil (Tummelsta)"
+        "fr": "Arrose régulièrement, donne un maximum de soleil"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis (Pepperworld) ; obtenue par Janika Eckert, à pollinisation libre (Johnny's) ; hybride moderne selon Tummelsta"
+      "fr": "États-Unis ; obtenue par Janika Eckert, à pollinisation libre (Johnny's) ; hybride moderne selon Tummelsta"
     },
     "nameOrigin": {
-      "fr": "Le nom dit l'usage : la boîte à déjeuner et le snack (Tummelsta, Svenskafrön)"
+      "fr": "Le nom dit l'usage : la boîte à déjeuner et le snack"
     },
     "breeder": {
       "fr": "Janika Eckert (Johnny's Selected Seeds)"
@@ -321,6 +321,102 @@
       "field": "weaknesses.0",
       "text": {
         "fr": "Plants « hauts » selon Johnny's, « bas » selon Kwekerij KWEEK"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Récolte très abondante, parmi les plus fortes des piments snack (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Facile, pour débutants (Tummelsta, Pepperworld)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Se cultive dehors en climat tempéré, sans serre (Tummelsta, Kwekerij KWEEK)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Croissance déterminée : ni tuteur ni taille (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Forme variable, du jalapeño au mini-poivron (Pepperworld)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème 8 à 10 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 22-28 °C : 7 à 14 jours (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Endurcis les plants pendant une à deux semaines avant de les sortir (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Arrose régulièrement, donne un maximum de soleil (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis (Pepperworld) ; obtenue par Janika Eckert, à pollinisation libre (Johnny's) ; hybride moderne selon Tummelsta"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom dit l'usage : la boîte à déjeuner et le snack (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange vif (forme Orange : Tummelsta, Johnny's) ; rouge (Kwekerij KWEEK) ; jaune (Pepperworld)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petit, en bloc, comme un mini-poivron (Tummelsta) ; lisse (Johnny's) ; entre le jalapeño et le mini-poivron (Pepperworld)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Doux et fruité, proche du meilleur poivron (Tummelsta) ; sucré et aromatique (Pepperworld)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Sans aucun piquant ; chair croquante (Tummelsta, Pepperworld) et juteuse (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "À croquer entiers, en salade, farcis (Tummelsta, Pepperworld) ; sautés (Johnny's) ; braisés (Pepperworld)"
       }
     }
   ],

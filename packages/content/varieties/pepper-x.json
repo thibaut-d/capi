@@ -18,7 +18,7 @@
   "identity": {
     "origin": { "fr": "Caroline du Sud, USA" },
     "originPoint": { "lat": 35.0, "lon": -80.9 },
-    "breeder": { "fr": "Ed Currie (PuckerButt Pepper Company)" },
+    "breeder": { "fr": "Ed Currie" },
     "breederYear": 2023,
     "selectedAt": { "breederId": "puckerbutt", "place": { "fr": "Fort Mill, Caroline du Sud" }, "refCity": "Rock Hill", "zone": 2, "environment": "mixed" }
   },
@@ -30,6 +30,14 @@
     "bellPepper": false
   },
 
+  "fieldDetails": [
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Ed Currie (PuckerButt Pepper Company)"
+      }
+    }
+  ],
   "sources": [
     { "title": "Pepper X (Wikipédia, anglais)", "url": "https://en.wikipedia.org/wiki/Pepper_X", "supports": ["identity", "chili.scovilleShu", "unavailable"] },
     { "title": "Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (Guinness World Records)", "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706", "supports": ["highlights", "chili.scovilleShu"] },

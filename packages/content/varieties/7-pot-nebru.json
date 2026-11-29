@@ -14,7 +14,7 @@
     {
       "icon": "breeder",
       "text": {
-        "fr": "Croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Peperhof, Gorol, Pepper Info), créé en Australie (Gorol, Pepper Info)"
+        "fr": "Croisement 7 Pot Jonah et Scotch Bonnet jaune, créé en Australie"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buisson compact de taille moyenne, couronne de diamètre comparable (Gorol)"
+        "fr": "Buisson compact de taille moyenne, couronne de diamètre comparable"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert très foncé, puis jaune néon vif (Gorol) ; jaune (Peperhof)"
+        "fr": "Vert très foncé, puis jaune vif ou néon"
       },
       "tags": [
         "yellow"
@@ -81,12 +81,12 @@
         "fr": "Gorol : 5 – 8 cm de long sur 3 – 4,5 cm de diamètre ; Peperhof ne donne aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
       },
       "text": {
-        "fr": "5 à 8 cm de long, 3 à 4,5 cm de diamètre (Gorol)"
+        "fr": "5 à 8 cm de long, 3 à 4,5 cm de diamètre"
       }
     },
     "shape": {
       "text": {
-        "fr": "Robuste, plutôt en tonneau, surface légèrement bosselée, certains fruits de forme « morugovitý » (Gorol)"
+        "fr": "Robuste, plutôt en tonneau, surface légèrement bosselée, certains fruits de forme « morugovitý »"
       },
       "tags": []
     }
@@ -103,7 +103,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Bien plus forte qu'un scotch bonnet (Pepper Info)"
+        "fr": "Bien plus forte qu'un scotch bonnet"
       }
     }
   },
@@ -112,28 +112,28 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement « extrémní » (extrême), fruits en grappes de 2 à 3 à paroi épaisse (Gorol)"
+        "fr": "Rendement « extrémní » (extrême), fruits en grappes de 2 à 3 à paroi épaisse"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Goût juteux, fruité à citronné (Gorol)"
+        "fr": "Goût juteux, fruité à citronné"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Garde beaucoup des saveurs du scotch bonnet, avec plus de force (Pepper Info)"
+        "fr": "Garde beaucoup des saveurs du scotch bonnet, avec plus de force"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Australie : créée par un certain Brian (Pepper Info), croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Gorol)"
+      "fr": "Australie ; croisement 7 Pot Jonah et Scotch Bonnet jaune"
     },
     "breeder": {
-      "fr": "Brian, Australie (Pepper Info)"
+      "fr": "Brian, Australie"
     }
   },
   "sourcesNote": {
@@ -198,6 +198,72 @@
       "field": "taste.aromas",
       "text": {
         "fr": "Goût juteux, fruité à citronné, arôme épicé et exotique (Gorol) ; saveur fruitée (Pepper Info), qui garde beaucoup des saveurs du scotch bonnet"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buisson compact de taille moyenne, couronne de diamètre comparable (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 8 cm de long, 3 à 4,5 cm de diamètre (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Robuste, plutôt en tonneau, surface légèrement bosselée, certains fruits de forme « morugovitý » (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Bien plus forte qu'un scotch bonnet (Pepper Info)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement « extrémní » (extrême), fruits en grappes de 2 à 3 à paroi épaisse (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Goût juteux, fruité à citronné (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Garde beaucoup des saveurs du scotch bonnet, avec plus de force (Pepper Info)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Brian, Australie (Pepper Info)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Peperhof, Gorol, Pepper Info), créé en Australie (Gorol, Pepper Info)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert très foncé, puis jaune néon vif (Gorol) ; jaune (Peperhof)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Australie : créée par un certain Brian (Pepper Info), croisement d'une 7 Pot Jonah et d'un Scotch Bonnet jaune (Gorol)"
       }
     }
   ],

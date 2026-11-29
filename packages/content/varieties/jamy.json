@@ -14,7 +14,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte exceptionnellement riche (Tummelsta, Svenskafrön)"
+        "fr": "Récolte exceptionnellement riche"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnant, vigoureux (Tummelsta)"
+        "fr": "Buissonnant, vigoureux"
       },
       "tag": "bushy"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange chaud (Tummelsta) ; vert clair, jaune, puis orange vif (Chilibaron)"
+        "fr": "Vert, puis orange vif"
       },
       "tags": [
         "orange"
@@ -71,7 +71,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2 à 3 cm de diamètre (Tummelsta)"
+        "fr": "2 à 3 cm de diamètre"
       },
       "range": [
         2,
@@ -85,14 +85,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Petit et rond, peau épaisse et charnue (Tummelsta) ; long, à paroi lisse (Chilibaron)"
+        "fr": "Petit et rond, ou long : les sources divergent"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, agrumes, fruit tropical, douceur agréable (Tummelsta) ; fruitée, sucrée, légèrement agrumes (Chilibaron) ; fruitée (Svenskafrön)"
+        "fr": "Fruitée, agrumes, fruit tropical, douceur agréable"
       },
       "tags": [
         "fruity",
@@ -103,7 +103,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et nette (Tummelsta) ; chaleur immédiate (Svenskafrön)"
+        "fr": "Chaleur immédiate et nette"
       }
     },
     "uses": {
@@ -135,19 +135,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Facile à cultiver (Tummelsta, Svenskafrön)"
+        "fr": "Facile à cultiver"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Chair épaisse, bonne à farcir (Tummelsta)"
+        "fr": "Chair épaisse, bonne à farcir"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Se garde jusqu'à 3 ou 4 semaines au frais (Tummelsta)"
+        "fr": "Se garde jusqu'à 3 ou 4 semaines au frais"
       }
     }
   ],
@@ -155,25 +155,25 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination en 8 à 15 jours à 22-28 °C (Tummelsta)"
+        "fr": "Germination en 8 à 15 jours à 22-28 °C"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Nourris généreusement : forte production (Tummelsta)"
+        "fr": "Nourris généreusement : forte production"
       }
     },
     {
       "icon": "droplet",
       "text": {
-        "fr": "Arrose régulièrement et paille le sol (Tummelsta)"
+        "fr": "Arrose régulièrement et paille le sol"
       }
     }
   ],
@@ -182,7 +182,7 @@
       "fr": "Jamaïque ou Amérique du Sud, selon les sources ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "Abréviation de Jamaica (Tummelsta) ; nom tiré de l'île d'origine, la Jamaïque (Svenskafrön)"
+      "fr": "Abréviation de Jamaica, l'île d'origine"
     }
   },
   "market": {
@@ -254,6 +254,96 @@
       "field": "identity.origin",
       "text": {
         "fr": "Jamaïque selon Tummelsta et Svenskafrön (Tummelsta ajoute des gènes sud-américains) ; Amérique du Sud selon Chilibaron ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Récolte exceptionnellement riche (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnant, vigoureux (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 3 cm de diamètre (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Facile à cultiver (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Chair épaisse, bonne à farcir (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Se garde jusqu'à 3 ou 4 semaines au frais (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination en 8 à 15 jours à 22-28 °C (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Nourris généreusement : forte production (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Arrose régulièrement et paille le sol (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange chaud (Tummelsta) ; vert clair, jaune, puis orange vif (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petit et rond, peau épaisse et charnue (Tummelsta) ; long, à paroi lisse (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, agrumes, fruit tropical, douceur agréable (Tummelsta) ; fruitée, sucrée, légèrement agrumes (Chilibaron) ; fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et nette (Tummelsta) ; chaleur immédiate (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Abréviation de Jamaica (Tummelsta) ; nom tiré de l'île d'origine, la Jamaïque (Svenskafrön)"
       }
     }
   ],

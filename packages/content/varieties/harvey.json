@@ -14,7 +14,7 @@
     {
       "icon": "shape",
       "text": {
-        "fr": "Type corne de chèvre : long fruit triangulaire à deux lobes, charnu (Baumaux)"
+        "fr": "Type corne de chèvre : long fruit triangulaire à deux lobes, charnu"
       }
     }
   ],
@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Orange à maturité (Baumaux) ; jaune clair tirant sur l'orange à maturité (enGraineToi)"
+        "fr": "Orange à maturité, ou jaune clair tirant sur l'orange"
       },
       "tags": [
         "orange"
@@ -64,7 +64,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "20 – 22 cm (Baumaux)"
+        "fr": "20 – 22 cm"
       },
       "range": [
         20,
@@ -78,7 +78,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Triangulaire à deux lobes, charnu (Baumaux) ; allongé, conique (enGraineToi)"
+        "fr": "Triangulaire charnu ou allongé conique, les sources divergent"
       },
       "tags": [
         "elongated",
@@ -89,7 +89,7 @@
   "taste": {
     "sensation": {
       "text": {
-        "fr": "Agréable piquant (Baumaux) ; piquant sans être extrême (enGraineToi)"
+        "fr": "Piquant agréable, sans être extrême"
       }
     }
   },
@@ -152,6 +152,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Type corne de chèvre : long fruit triangulaire à deux lobes, charnu (Baumaux)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "20 – 22 cm (Baumaux)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Orange à maturité (Baumaux) ; jaune clair tirant sur l'orange à maturité (enGraineToi)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Triangulaire à deux lobes, charnu (Baumaux) ; allongé, conique (enGraineToi)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Agréable piquant (Baumaux) ; piquant sans être extrême (enGraineToi)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Piment Harvey (Graines Baumaux)",

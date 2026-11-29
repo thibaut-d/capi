@@ -14,7 +14,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "L'un des baccatum les plus rapides du marché (Tummelsta) ; maturité précoce (Svenskafrön)"
+        "fr": "L'un des baccatum les plus rapides, maturité précoce"
       }
     }
   ],
@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge vif (Tummelsta) ; vert, jaune, orange, puis rouge profond (Fatalii)"
+        "fr": "Vert, puis rouge vif, par jaune et orange selon une source"
       },
       "tags": [
         "red"
@@ -66,7 +66,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "30 à 40 mm (Tummelsta) ; « palm-sized », de la taille d'une paume (Fatalii)"
+        "fr": "30 à 40 mm ; ou de la taille d'une paume selon une source"
       },
       "range": [
         3,
@@ -80,7 +80,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Compacts et allongés, pendants en grappes denses (Tummelsta) ; en cloche, larges épaules lobées, corps court et évasé (Fatalii)"
+        "fr": "Compacts et allongés, ou en cloche aux larges épaules"
       },
       "tags": [
         "elongated",
@@ -100,7 +100,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur douce et immédiate, peau fine (Tummelsta) ; chair croquante et juteuse, chaleur douce (Fatalii)"
+        "fr": "Chaleur douce et immédiate, peau fine, chair croquante"
       }
     },
     "uses": {
@@ -134,7 +134,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "L'un des baccatum les plus rapides du marché (Tummelsta)"
+        "fr": "L'un des baccatum les plus rapides du marché"
       }
     },
     {
@@ -146,13 +146,13 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Très prolifique (Fatalii)"
+        "fr": "Très prolifique"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Piquant doux : s'utilise en quantité (Tummelsta)"
+        "fr": "Piquant doux : s'utilise en quantité"
       }
     }
   ],
@@ -160,19 +160,19 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Meilleurs résultats en serre ou tunnel (Tummelsta)"
+        "fr": "Meilleurs résultats en serre ou tunnel"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Un tuteur quand le plant se charge (Fatalii)"
+        "fr": "Un tuteur quand le plant se charge"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Deux descriptions du fruit sous ce nom : petit et allongé (Tummelsta) ou gros et en cloche (Fatalii)"
+        "fr": "Deux fruits différents circulent sous ce nom"
       }
     }
   ],
@@ -180,25 +180,25 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 22-28 °C, 10 à 14 jours (Tummelsta)"
+        "fr": "Germination à 22-28 °C, 10 à 14 jours"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Pot moyen ou pleine terre, puis un tuteur ; cueille sans arrêt (Fatalii)"
+        "fr": "Pot moyen ou pleine terre, puis un tuteur ; cueille sans arrêt"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Cueille quand le fruit vire au jaune orangé : sucré, fruité, frais (Fatalii)"
+        "fr": "Cueille quand le fruit vire au jaune orangé : sucré, fruité, frais"
       }
     }
   ],
@@ -207,7 +207,7 @@
       "fr": "Amérique du Sud ; obtenteur non nommé ; cultivé en serre depuis les années 2000"
     },
     "nameOrigin": {
-      "fr": "Un nom qui dit la précocité (Tummelsta) et la fiabilité (Svenskafrön)"
+      "fr": "Nom qui dit la précocité et la fiabilité"
     }
   },
   "market": {
@@ -278,6 +278,102 @@
       "field": "identity.origin",
       "text": {
         "fr": "Amérique du Sud (Svenskafrön) ; Fatalii la tient d'une accession d'une banque de graines de l'USDA et la cultive en serre depuis le début des années 2000 ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "L'un des baccatum les plus rapides du marché (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Très prolifique (Fatalii)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Piquant doux : s'utilise en quantité (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Meilleurs résultats en serre ou tunnel (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Un tuteur quand le plant se charge (Fatalii)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 22-28 °C, 10 à 14 jours (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Pot moyen ou pleine terre, puis un tuteur ; cueille sans arrêt (Fatalii)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Cueille quand le fruit vire au jaune orangé : sucré, fruité, frais (Fatalii)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "L'un des baccatum les plus rapides du marché (Tummelsta) ; maturité précoce (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge vif (Tummelsta) ; vert, jaune, orange, puis rouge profond (Fatalii)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "30 à 40 mm (Tummelsta) ; « palm-sized », de la taille d'une paume (Fatalii)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Compacts et allongés, pendants en grappes denses (Tummelsta) ; en cloche, larges épaules lobées, corps court et évasé (Fatalii)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur douce et immédiate, peau fine (Tummelsta) ; chair croquante et juteuse, chaleur douce (Fatalii)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Deux descriptions du fruit sous ce nom : petit et allongé (Tummelsta) ou gros et en cloche (Fatalii)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Un nom qui dit la précocité (Tummelsta) et la fiabilité (Svenskafrön)"
       }
     }
   ],

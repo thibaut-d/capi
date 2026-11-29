@@ -14,7 +14,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Version douce du wax hongrois, qui existe aussi en version piquante (ChiliLovers)"
+        "fr": "Version douce du wax hongrois, qui existe aussi en version piquante"
       }
     }
   ],
@@ -56,7 +56,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Jaune pâle à rouge (ChiliLovers) ; jaune pâle, orange, puis rouge vif (Chilibaron)"
+        "fr": "Jaune pâle, puis orange et rouge vif"
       },
       "tags": [
         "red"
@@ -78,12 +78,12 @@
         "fr": "ChiliLovers : fruits de 12 à 15 cm de long ; Chilibaron ne donne aucune taille ; chiffre d'un seul vendeur, aucune mesure indépendante"
       },
       "text": {
-        "fr": "12 à 15 cm de long (ChiliLovers)"
+        "fr": "12 à 15 cm de long"
       }
     },
     "shape": {
       "text": {
-        "fr": "Allongé, conique (ChiliLovers) ; allongé, légèrement courbé (Chilibaron)"
+        "fr": "Allongé, conique, légèrement courbé"
       },
       "tags": [
         "elongated",
@@ -103,12 +103,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Rappelle un poivron doux, avec une légère pointe de piquant (Chilibaron) ; chair fine, juteuse, croquante (ChiliLovers)"
+        "fr": "Rappelle un poivron doux, légère pointe de piquant"
       }
     },
     "uses": {
       "text": {
-        "fr": "Farcir, griller, poêler, mariner (Chilibaron) ; frais, mariné, poêlé (ChiliLovers)"
+        "fr": "Farcir, griller, poêler, mariner, frais"
       },
       "tags": [
         "fresh",
@@ -122,25 +122,25 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Populaire pour sa récolte précoce, sa douceur, sa polyvalence (ChiliLovers)"
+        "fr": "Populaire pour sa récolte précoce, sa douceur, sa polyvalence"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Plante vigoureuse, nombreux fruits allongés (Chilibaron)"
+        "fr": "Plante vigoureuse, nombreux fruits allongés"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Polyvalente : farcir, griller, mariner (Chilibaron)"
+        "fr": "Polyvalente : farcir, griller, mariner"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Chair fine, juteuse, croquante (ChiliLovers)"
+        "fr": "Chair fine, juteuse, croquante"
       }
     }
   ],
@@ -148,25 +148,25 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "Farcis-la de fromage et grille-la (ChiliLovers)"
+        "fr": "Farcis-la de fromage et grille-la"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Marine-la entière, ou coupe-la en salade (ChiliLovers)"
+        "fr": "Marine-la entière, ou coupe-la en salade"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Poêle-la dans l'huile d'olive, ail et herbes (ChiliLovers)"
+        "fr": "Poêle-la dans l'huile d'olive, ail et herbes"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Hongrie (Chilibaron) ; ChiliLovers : la variété vient de Hongrie, où le « wax pepper » est un type courant de la cuisine locale"
+      "fr": "Hongrie ; ChiliLovers : la variété vient de Hongrie, où le « wax pepper » est un type courant de la cuisine locale"
     }
   },
   "sourcesNote": {
@@ -210,6 +210,92 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Version douce du wax hongrois, qui existe aussi en version piquante (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "12 à 15 cm de long (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Populaire pour sa récolte précoce, sa douceur, sa polyvalence (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Plante vigoureuse, nombreux fruits allongés (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Polyvalente : farcir, griller, mariner (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Chair fine, juteuse, croquante (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Farcis-la de fromage et grille-la (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Marine-la entière, ou coupe-la en salade (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Poêle-la dans l'huile d'olive, ail et herbes (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hongrie (Chilibaron) ; ChiliLovers : la variété vient de Hongrie, où le « wax pepper » est un type courant de la cuisine locale"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Jaune pâle à rouge (ChiliLovers) ; jaune pâle, orange, puis rouge vif (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongé, conique (ChiliLovers) ; allongé, légèrement courbé (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Rappelle un poivron doux, avec une légère pointe de piquant (Chilibaron) ; chair fine, juteuse, croquante (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Farcir, griller, poêler, mariner (Chilibaron) ; frais, mariné, poêlé (ChiliLovers)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hungarian Sweet Wax Chilisamen (Chilibaron)",

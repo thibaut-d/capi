@@ -14,7 +14,7 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "Le roi de la cuisine réunionnaise, ingrédient du rougail (CoqHot)"
+        "fr": "Le roi de la cuisine réunionnaise, ingrédient du rougail"
       }
     }
   ],
@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert pomme, puis orange, puis rouge vif (Passion Piment, Boutique Végétale)"
+        "fr": "Vert pomme, puis orange, puis rouge vif"
       },
       "tags": [
         "red",
@@ -112,7 +112,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur foudroyante, qui relève un plat sans masquer les arômes si on la dose bien (CoqHot)"
+        "fr": "Chaleur foudroyante, qui relève un plat sans masquer les arômes si on la dose bien"
       }
     },
     "uses": {
@@ -134,25 +134,25 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productive (Ferme du Bois Taillis)"
+        "fr": "Très productive"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile, avec une bonne tolérance à la chaleur (Ferme du Bois Taillis)"
+        "fr": "Facile, avec une bonne tolérance à la chaleur"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Saveur sauvage très appréciée à La Réunion (Passion Piment)"
+        "fr": "Saveur sauvage très appréciée à La Réunion"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Déjà savoureuse mangée verte (Passion Piment)"
+        "fr": "Déjà savoureuse mangée verte"
       }
     }
   ],
@@ -160,13 +160,13 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Très forte : à doser avec soin (CoqHot)"
+        "fr": "Très forte : à doser avec soin"
       }
     },
     {
       "icon": "palette",
       "text": {
-        "fr": "Rouge définitif, la saveur devient agressive (Boutique Végétale)"
+        "fr": "Rouge définitif, la saveur devient agressive"
       }
     },
     {
@@ -178,7 +178,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Sensible à l'anthracnose et au mildiou (Boutique Végétale)"
+        "fr": "Sensible à l'anthracnose et au mildiou"
       }
     }
   ],
@@ -186,19 +186,19 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème en godets chauffés et recouvre les graines de 0,5 cm (Ferme du Bois Taillis)"
+        "fr": "Sème en godets chauffés et recouvre les graines de 0,5 cm"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Sème à 22 °C : la levée prend 10 à 21 jours (Boutique Végétale)"
+        "fr": "Sème à 22 °C : la levée prend 10 à 21 jours"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Rempote à 4 ou 5 feuilles, en pots individuels (Boutique Végétale)"
+        "fr": "Rempote à 4 ou 5 feuilles, en pots individuels"
       }
     },
     {
@@ -210,7 +210,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "La récolte vient 4 à 5 mois après le semis (Boutique Végétale)"
+        "fr": "La récolte vient 4 à 5 mois après le semis"
       }
     }
   ],
@@ -335,6 +335,90 @@
       "field": "identity.nameOrigin",
       "text": {
         "fr": "Du créole réunionnais : le cabri, petit bouc. Son odeur musquée selon CoqHot ; sa forme légèrement recourbée et sa vivacité en bouche, probablement, selon Saveur Tradition Réunion"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Le roi de la cuisine réunionnaise, ingrédient du rougail (CoqHot)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert pomme, puis orange, puis rouge vif (Passion Piment, Boutique Végétale)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur foudroyante, qui relève un plat sans masquer les arômes si on la dose bien (CoqHot)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Très productive (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Facile, avec une bonne tolérance à la chaleur (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Saveur sauvage très appréciée à La Réunion (Passion Piment)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Déjà savoureuse mangée verte (Passion Piment)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Très forte : à doser avec soin (CoqHot)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Rouge définitif, la saveur devient agressive (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Sensible à l'anthracnose et au mildiou (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème en godets chauffés et recouvre les graines de 0,5 cm (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Sème à 22 °C : la levée prend 10 à 21 jours (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Rempote à 4 ou 5 feuilles, en pots individuels (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "tips.4",
+      "text": {
+        "fr": "La récolte vient 4 à 5 mois après le semis (Boutique Végétale)"
       }
     }
   ],

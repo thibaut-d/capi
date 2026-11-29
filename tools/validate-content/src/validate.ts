@@ -8,6 +8,7 @@
 // fiche est publiable, mais plus pauvre qu'elle ne pourrait l'être.
 import type { Content, Crop, LocalizedText, Page, Variety } from '@capi/content';
 import { aromaTag, shapeTag, species } from '@capi/content/schemas';
+import { withoutQuotes } from '@capi/domain';
 import { SCORE_FILES, type Refs, type ScoredAxis } from '@capi/content/node';
 
 export type ImageSize = { width: number; height: number };
@@ -328,7 +329,8 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     // des sources va dans `sourcesNote` (REDACTION.md § 7.10).
     if (v.closing) for (const [lang, text] of Object.entries(v.closing)) {
       // Un mot porte une lettre ou un chiffre : « ; » ou « — » isolés ne comptent pas.
-      const words = (text ?? '').trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+      // Seuls les mots affichés comptent : la parenthèse de citation finale part dans « Sources ».
+      const words = withoutQuotes(text ?? '').trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
       if (words > 12) errors.push(`variété ${v.id} : closing.${lang} = ${words} mots, 12 au plus — une idée sur le piment à la main ; ce qui parle des sources va dans sourcesNote (REDACTION.md § 7.10)`);
     }
     // fieldDetails (2026-11-29) : chaque détail complète un champ visible qui existe, une seule fois.

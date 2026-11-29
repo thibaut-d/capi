@@ -14,7 +14,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Peut vivre plus de 15 ans, hiverne entre 0 et 10 °C (Rühlemann's)"
+        "fr": "Peut vivre plus de 15 ans, hiverne entre 0 et 10 °C"
       }
     }
   ],
@@ -42,7 +42,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Très charnus, semblables à de petits poivrons (Rühlemann's) ; formes variées, bien plus petits que les piments ordinaires (Plantura)"
+        "fr": "Très charnus, semblables à de petits poivrons ; formes variées, bien plus petits que les piments ordinaires (Plantura)"
       },
       "tags": [
         "bell"
@@ -52,7 +52,7 @@
   "taste": {
     "sensation": {
       "text": {
-        "fr": "Force 7 – 8 pour la rouge, 5 – 6 pour la jaune, « mittelscharf » (Rühlemann's), échelle non dite"
+        "fr": "Force 7 – 8 pour la rouge, 5 – 6 pour la jaune, « mittelscharf », échelle non dite"
       }
     },
     "uses": {
@@ -87,19 +87,19 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Ombre, ou lieu très humide, au moins à la floraison (Rühlemann's) ; ombre complète à la floraison (Plantura)"
+        "fr": "Ombre, ou lieu très humide, au moins à la floraison ; ombre complète à la floraison (Plantura)"
       }
     },
     {
       "icon": "droplet",
       "text": {
-        "fr": "Bien plus d'eau que les autres piments (Plantura) ; aime l'humidité mais supporte la sécheresse (Rühlemann's)"
+        "fr": "Bien plus d'eau que les autres piments (Plantura) ; aime l'humidité mais supporte la sécheresse"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Hivernage au chaud, ou au frais (0 – 10 °C) ; au frais, tenir au sec (Rühlemann's)"
+        "fr": "Hivernage au chaud, ou au frais (0 – 10 °C) ; au frais, tenir au sec"
       }
     },
     {
@@ -111,7 +111,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hauts plateaux du Mexique, vers 2 500 m, cultivé par les Indiens zapotèques (Rühlemann's) ; Mexique (Plantura)"
+      "fr": "Hauts plateaux du Mexique, vers 2 500 m, cultivé par les Indiens zapotèques ; Mexique (Plantura)"
     },
     "nameOrigin": {
       "fr": "« Baumchili » : piment-arbre, car le tronc devient ligneux (Plantura)"
@@ -153,6 +153,48 @@
       "field": "fruit.color",
       "text": {
         "fr": "Rouge ; jaune canari pour la forme jaune (Rühlemann's) ; rouge, jaune ou orange selon la variété de baumchili (Plantura)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Peut vivre plus de 15 ans, hiverne entre 0 et 10 °C (Rühlemann's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Très charnus, semblables à de petits poivrons (Rühlemann's) ; formes variées, bien plus petits que les piments ordinaires (Plantura)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Force 7 – 8 pour la rouge, 5 – 6 pour la jaune, « mittelscharf » (Rühlemann's), échelle non dite"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Ombre, ou lieu très humide, au moins à la floraison (Rühlemann's) ; ombre complète à la floraison (Plantura)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Bien plus d'eau que les autres piments (Plantura) ; aime l'humidité mais supporte la sécheresse (Rühlemann's)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Hivernage au chaud, ou au frais (0 – 10 °C) ; au frais, tenir au sec (Rühlemann's)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hauts plateaux du Mexique, vers 2 500 m, cultivé par les Indiens zapotèques (Rühlemann's) ; Mexique (Plantura)"
       }
     }
   ],

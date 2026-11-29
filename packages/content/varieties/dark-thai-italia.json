@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violets, puis rouge profond (Tummelsta) ; verts, puis rouge soutenu à foncé (Gorol) ; rouge mûr (Svenskafrön)"
+        "fr": "Violet ou vert, puis rouge profond"
       },
       "tags": [
         "red"
@@ -70,7 +70,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 8 cm (Gorol)"
+        "fr": "5 à 8 cm"
       },
       "range": [
         5,
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée (Tummelsta, Svenskafrön) ; goût net, frais et vif (Gorol)"
+        "fr": "Fruitée ; goût net, frais et vif"
       },
       "tags": [
         "fruity"
@@ -103,12 +103,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et directe (Tummelsta) ; le goût vif cède vite à une chaleur intense (Gorol)"
+        "fr": "Chaleur immédiate et directe, vite intense"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais dans les plats asiatiques, pickles au vinaigre, séchée, en poudre (Tummelsta) ; sauces fortes, pickles, frais (Svenskafrön) ; cuisine asiatique (Gorol)"
+        "fr": "Frais en cuisine asiatique, pickles, sauces fortes, séchée, poudre"
       },
       "tags": [
         "fresh",
@@ -138,19 +138,19 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Fruits dressés (Tummelsta, Gorol)"
+        "fr": "Fruits dressés"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Peau fine : sèche vite (Tummelsta)"
+        "fr": "Peau fine : sèche vite"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Pot, fenêtre ou serre (Svenskafrön)"
+        "fr": "Pot, fenêtre ou serre"
       }
     }
   ],
@@ -158,19 +158,19 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Ne supporte pas le froid (Tummelsta)"
+        "fr": "Ne supporte pas le froid"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Variation de phénotype par rapport aux graines d'origine (Svenskafrön)"
+        "fr": "Variation de phénotype par rapport aux graines d'origine"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+        "fr": "Difficulté moyenne"
       }
     }
   ],
@@ -178,31 +178,31 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Donne beaucoup de lumière : sinon le feuillage peut devenir plus vert (Tummelsta)"
+        "fr": "Donne beaucoup de lumière : sinon le feuillage peut devenir plus vert"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Garde des nuits au-dessus de 10 °C (Tummelsta)"
+        "fr": "Garde des nuits au-dessus de 10 °C"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre conseillée en climat frais (Tummelsta)"
+        "fr": "Serre conseillée en climat frais"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Italie : Pepperitalia (Tummelsta, Svenskafrön) ; cultivar créé en Europe (Italie) selon Gorol, qui le dit issu de gènes de piments thaïs"
+      "fr": "Italie : Pepperitalia ; cultivar créé en Europe (Italie) selon Gorol, qui le dit issu de gènes de piments thaïs"
     },
     "breeder": {
-      "fr": "Christopher Phillips, Pepperitalia (Tummelsta, Svenskafrön)"
+      "fr": "Christopher Phillips, Pepperitalia"
     },
     "nameOrigin": {
-      "fr": "Variante italienne de la série Dark Thai (Tummelsta, Svenskafrön)"
+      "fr": "Variante italienne de la série Dark Thai"
     }
   },
   "market": {
@@ -268,6 +268,108 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Fine et élancée, dressée sur la plante, peau fine (Tummelsta) ; très fine et conique, surface lisse, paroi mince, dressée au-dessus des feuilles (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 8 cm (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Fruits dressés (Tummelsta, Gorol)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Peau fine : sèche vite (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Pot, fenêtre ou serre (Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Ne supporte pas le froid (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Variation de phénotype par rapport aux graines d'origine (Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Donne beaucoup de lumière : sinon le feuillage peut devenir plus vert (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Garde des nuits au-dessus de 10 °C (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Serre conseillée en climat frais (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Italie : Pepperitalia (Tummelsta, Svenskafrön) ; cultivar créé en Europe (Italie) selon Gorol, qui le dit issu de gènes de piments thaïs"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Christopher Phillips, Pepperitalia (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Variante italienne de la série Dark Thai (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violets, puis rouge profond (Tummelsta) ; verts, puis rouge soutenu à foncé (Gorol) ; rouge mûr (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée (Tummelsta, Svenskafrön) ; goût net, frais et vif (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et directe (Tummelsta) ; le goût vif cède vite à une chaleur intense (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais dans les plats asiatiques, pickles au vinaigre, séchée, en poudre (Tummelsta) ; sauces fortes, pickles, frais (Svenskafrön) ; cuisine asiatique (Gorol)"
       }
     }
   ],

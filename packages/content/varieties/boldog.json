@@ -14,7 +14,7 @@
     {
       "icon": "heritage",
       "text": {
-        "fr": "Paprika traditionnel hongrois, cultivé depuis des générations (Chilibaron, Svenskafrön)"
+        "fr": "Paprika traditionnel hongrois, cultivé depuis des générations"
       }
     }
   ],
@@ -54,7 +54,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge vif (Chilibaron) ; rouge à maturité (Svenskafrön)"
+        "fr": "Du vert au rouge vif"
       },
       "tags": [
         "red"
@@ -66,7 +66,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés, pointus, à paroi fine (Chilibaron)"
+        "fr": "Allongés, pointus, à paroi fine"
       },
       "tags": [
         "elongated"
@@ -76,7 +76,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Arôme doux, légère douceur sucrée (Chilibaron) ; douceur aromatique (Svenskafrön)"
+        "fr": "Arôme doux, légère douceur sucrée"
       },
       "tags": [
         "sweet"
@@ -84,12 +84,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Pratiquement sans chaleur (Svenskafrön)"
+        "fr": "Pratiquement sans chaleur"
       }
     },
     "uses": {
       "text": {
-        "fr": "Séché et moulu en paprika, goulasch, ragoûts (Chilibaron) ; poudre pour goulasch et pörkölt, ou frais pour une saveur douce (Svenskafrön)"
+        "fr": "Séché en paprika, goulasch, pörkölt, ragoûts ; frais, saveur douce"
       },
       "tags": [
         "drying",
@@ -115,10 +115,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "Hongrie, région autour de Boldog (Chilibaron) ; village de Boldog, au nord-est de Budapest, zone réputée du paprika avec Cece (Svenskafrön)"
+      "fr": "Hongrie, village de Boldog au nord-est de Budapest, zone du paprika"
     },
     "nameOrigin": {
-      "fr": "Nommée d'après Boldog : un village (Svenskafrön), une « Stadt » (Chilibaron)"
+      "fr": "Nommée d'après Boldog : village ou petite ville"
     }
   },
   "sourcesNote": {
@@ -169,6 +169,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Paprika traditionnel hongrois, cultivé depuis des générations (Chilibaron, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, pointus, à paroi fine (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Pratiquement sans chaleur (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge vif (Chilibaron) ; rouge à maturité (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Arôme doux, légère douceur sucrée (Chilibaron) ; douceur aromatique (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séché et moulu en paprika, goulasch, ragoûts (Chilibaron) ; poudre pour goulasch et pörkölt, ou frais pour une saveur douce (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hongrie, région autour de Boldog (Chilibaron) ; village de Boldog, au nord-est de Budapest, zone réputée du paprika avec Cece (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nommée d'après Boldog : un village (Svenskafrön), une « Stadt » (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Boldog Chilisamen (Chilibaron)",

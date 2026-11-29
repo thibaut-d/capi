@@ -14,7 +14,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Fruits en forme d'OVNI, productivité extrême sur un plant compact (Tummelsta Chili, Svenskafrön)"
+        "fr": "Fruits en forme d'OVNI, productivité extrême sur un plant compact"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Très compacte (Tummelsta Chili) ; compacte (Svenskafrön)"
+        "fr": "Très compacte"
       },
       "tag": "compact"
     },
@@ -66,7 +66,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert à un beau rouge vif (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+        "fr": "Du vert à un beau rouge vif"
       },
       "tags": [
         "red"
@@ -78,7 +78,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 2 – 3 cm de large (Tummelsta Chili)"
+        "fr": "Environ 2 – 3 cm de large"
       },
       "range": [
         2,
@@ -100,7 +100,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et aromatique (Tummelsta Chili) ; fruitée (Svenskafrön)"
+        "fr": "Fruitée et aromatique"
       },
       "tags": [
         "fruity"
@@ -108,12 +108,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön), sans attendre une montée lente (Tummelsta Chili)"
+        "fr": "Chaleur immédiate, sans montée lente"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais, séché, en sauces (Tummelsta Chili, Svenskafrön) ; séché puis moulu en poudre, salsas et sautés (Tummelsta Chili)"
+        "fr": "Frais, séché, en sauces, poudre, salsas, sautés"
       },
       "tags": [
         "fresh",
@@ -140,7 +140,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Brésil (Tummelsta Chili, Svenskafrön)"
+      "fr": "Brésil"
     }
   },
   "closing": {
@@ -199,6 +199,54 @@
       "field": "fruit.shape",
       "text": {
         "fr": "En forme d'OVNI : corps aplati et bout pointu, dressés sur la plante, peau d'épaisseur moyenne (Tummelsta Chili) ; forme d'OVNI pointue (Svenskafrön)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruits en forme d'OVNI, productivité extrême sur un plant compact (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 2 – 3 cm de large (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Brésil (Tummelsta Chili, Svenskafrön)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Très compacte (Tummelsta Chili) ; compacte (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert à un beau rouge vif (Tummelsta Chili) ; rouge à maturité (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et aromatique (Tummelsta Chili) ; fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön), sans attendre une montée lente (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, séché, en sauces (Tummelsta Chili, Svenskafrön) ; séché puis moulu en poudre, salsas et sautés (Tummelsta Chili)"
       }
     }
   ],

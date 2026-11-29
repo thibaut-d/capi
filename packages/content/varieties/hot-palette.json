@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte (Tummelsta, Svenskafrön) ; basse et buissonnante (Sea Spring)"
+        "fr": "Compacte, basse et buissonnante"
       },
       "tag": "compact"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Jaune teinté de pourpre, puis orange, puis rouge (Sea Spring) ; vert clair, puis orange-rouge chaud (Tummelsta) ; orange-rouge (Svenskafrön)"
+        "fr": "Jaune teinté de pourpre, puis orange, puis rouge"
       },
       "tags": [
         "orange",
@@ -77,7 +77,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long (Tummelsta) ; environ 6 × 55 mm (Sea Spring)"
+        "fr": "Environ 4 à 6 cm de long"
       },
       "range": [
         4,
@@ -91,7 +91,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, effilée vers la pointe, dressée, peau d'épaisseur moyenne (Tummelsta) ; allongée et pointue (Sea Spring)"
+        "fr": "Conique, effilée, pointue, dressée, peau moyenne"
       },
       "tags": [
         "cone",
@@ -102,7 +102,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, une certaine douceur en arrière-plan (Tummelsta) ; fruitée (Svenskafrön)"
+        "fr": "Fruitée, douceur en arrière-plan"
       },
       "tags": [
         "fruity",
@@ -111,12 +111,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur nette et immédiate (Tummelsta) ; chaleur proche du piment thaï (Svenskafrön)"
+        "fr": "Chaleur nette et immédiate, proche du piment thaï"
       }
     },
     "uses": {
       "text": {
-        "fr": "Plats asiatiques, currys, soupes de nouilles, poudre, sauces, huile pimentée (Tummelsta) ; currys, pickles, chutneys (Sea Spring)"
+        "fr": "Plats asiatiques, currys, soupes, sauces, poudre, chutneys, pickles"
       },
       "tags": [
         "fresh",
@@ -158,19 +158,19 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Feuillage décoratif toute la saison (Tummelsta)"
+        "fr": "Feuillage décoratif toute la saison"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Floraison continue : récolte pendant des mois (Tummelsta)"
+        "fr": "Floraison continue : récolte pendant des mois"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Pas de tuteur nécessaire (Tummelsta, Sea Spring)"
+        "fr": "Pas de tuteur nécessaire"
       }
     }
   ],
@@ -184,7 +184,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre conseillée en climat frais (Tummelsta)"
+        "fr": "Serre conseillée en climat frais"
       }
     },
     {
@@ -198,19 +198,19 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Cueille à l'orange-rouge : pic de saveur (Tummelsta)"
+        "fr": "Cueille à l'orange-rouge : pic de saveur"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Frais, pour le plus de goût et de croquant (Tummelsta)"
+        "fr": "Frais, pour le plus de goût et de croquant"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Fenêtre ou lieu exigu : sa taille réduite le permet (Sea Spring)"
+        "fr": "Fenêtre ou lieu exigu : sa taille réduite le permet"
       }
     }
   ],
@@ -273,6 +273,92 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Feuillage décoratif toute la saison (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Floraison continue : récolte pendant des mois (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Pas de tuteur nécessaire (Tummelsta, Sea Spring)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Serre conseillée en climat frais (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Cueille à l'orange-rouge : pic de saveur (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Frais, pour le plus de goût et de croquant (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Fenêtre ou lieu exigu : sa taille réduite le permet (Sea Spring)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte (Tummelsta, Svenskafrön) ; basse et buissonnante (Sea Spring)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Jaune teinté de pourpre, puis orange, puis rouge (Sea Spring) ; vert clair, puis orange-rouge chaud (Tummelsta) ; orange-rouge (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long (Tummelsta) ; environ 6 × 55 mm (Sea Spring)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, effilée vers la pointe, dressée, peau d'épaisseur moyenne (Tummelsta) ; allongée et pointue (Sea Spring)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, une certaine douceur en arrière-plan (Tummelsta) ; fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur nette et immédiate (Tummelsta) ; chaleur proche du piment thaï (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Plats asiatiques, currys, soupes de nouilles, poudre, sauces, huile pimentée (Tummelsta) ; currys, pickles, chutneys (Sea Spring)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hot Palette chilli (Sea Spring Seeds)",

@@ -14,7 +14,7 @@
     {
       "icon": "shape",
       "text": {
-        "fr": "Forme de petite courge butternut ou d'amphore antique (CoqHot) ; amphore romaine (Passion Piment)"
+        "fr": "Forme de petite courge butternut ou d'amphore antique"
       }
     }
   ],
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert à l'orange vif (CoqHot) ; du vert à l'orange moyen (Super Hot Chiles) ; orange (Passion Piment)"
+        "fr": "Du vert à l'orange"
       },
       "tags": [
         "orange"
@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "3 à 5 cm en moyenne, lisses et brillants (CoqHot)"
+        "fr": "3 à 5 cm en moyenne, lisses et brillants"
       },
       "range": [
         3,
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, qui évoque la pêche ou l'abricot (CoqHot) ; fruitée (Passion Piment, Super Hot Chiles)"
+        "fr": "Fruitée, évoque la pêche ou l'abricot"
       },
       "tags": [
         "fruity"
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur modérée et équilibrée (CoqHot) ; force modérée (Passion Piment) ; proche du jalapeño (Super Hot Chiles)"
+        "fr": "Chaleur modérée et équilibrée, proche du jalapeño"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, salades, plats mijotés, séché (CoqHot) ; salsa fraîche, sauces, pickles (Super Hot Chiles)"
+        "fr": "Sauces, salades, plats mijotés, salsa, pickles, séché"
       },
       "tags": [
         "sauce",
@@ -123,10 +123,10 @@
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "Brésil (CoqHot, Super Hot Chiles) ; Amérique du Sud, probablement sauvage (Passion Piment)"
+      "fr": "Brésil, ou Amérique du Sud, probablement sauvage"
     },
     "nameOrigin": {
-      "fr": "Nom tiré de sa forme, qui rappelle une petite courge butternut ou une amphore antique (CoqHot)"
+      "fr": "Nom tiré de sa forme, qui rappelle une petite courge butternut ou une amphore antique"
     }
   },
   "sourcesNote": {
@@ -176,6 +176,54 @@
       "field": "fruit.shape",
       "text": {
         "fr": "Petites clochettes qui rappellent une courge butternut ou une amphore antique (CoqHot) ; amphore romaine (Passion Piment) ; forme de vase (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "3 à 5 cm en moyenne, lisses et brillants (CoqHot)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nom tiré de sa forme, qui rappelle une petite courge butternut ou une amphore antique (CoqHot)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Forme de petite courge butternut ou d'amphore antique (CoqHot) ; amphore romaine (Passion Piment)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert à l'orange vif (CoqHot) ; du vert à l'orange moyen (Super Hot Chiles) ; orange (Passion Piment)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, qui évoque la pêche ou l'abricot (CoqHot) ; fruitée (Passion Piment, Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur modérée et équilibrée (CoqHot) ; force modérée (Passion Piment) ; proche du jalapeño (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, salades, plats mijotés, séché (CoqHot) ; salsa fraîche, sauces, pickles (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Brésil (CoqHot, Super Hot Chiles) ; Amérique du Sud, probablement sauvage (Passion Piment)"
       }
     }
   ],

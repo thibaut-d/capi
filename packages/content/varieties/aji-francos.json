@@ -14,7 +14,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Fruité aux notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; sucré et légèrement amer (Chili-Pepper.de)"
+        "fr": "Fruité, notes tropicales et d'agrumes ; ou sucré et un peu amer"
       }
     }
   ],
@@ -54,7 +54,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert à l'orange chaud (Tummelsta Chili) ; orange à maturité (Svenskafrön, Chili-Pepper.de)"
+        "fr": "Du vert à l'orange à maturité"
       },
       "tags": [
         "orange"
@@ -73,12 +73,12 @@
         "fr": "ca. 3 × 12 cm, fiche d'un cultivateur (Chili-Pepper.de)"
       },
       "text": {
-        "fr": "Environ 3 × 12 cm (Chili-Pepper.de)"
+        "fr": "Environ 3 × 12 cm"
       }
     },
     "shape": {
       "text": {
-        "fr": "Arrondi, en forme de cloche, pendant (Tummelsta Chili) ; allongé (Chili-Pepper.de)"
+        "fr": "Arrondi, en cloche, pendant ; ou allongé selon une source"
       },
       "tags": [
         "bell",
@@ -89,7 +89,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; arôme sucré, un peu amer (Chili-Pepper.de)"
+        "fr": "Fruits tropicaux et agrumes ; ou sucré, un peu amer"
       },
       "tags": [
         "fruity",
@@ -100,12 +100,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui monte peu à peu (Tummelsta Chili) ; douce à modérée (Chili-Pepper.de)"
+        "fr": "Chaleur qui monte peu à peu ; douce à modérée selon les sources"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces maison, salsas, en tranches sur des tacos (Tummelsta Chili) ; salsas fraîches et base de pâtes aux épices (Svenskafrön)"
+        "fr": "Sauces maison, salsas, tacos, base de pâtes d'épices"
       },
       "tags": [
         "sauce",
@@ -129,7 +129,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Pérou (Tummelsta Chili) ; variété régionale péruvienne (Svenskafrön) ; le champ « Herkunft » de Chili-Pepper.de est vide"
+      "fr": "Pérou, variété régionale péruvienne"
     }
   },
   "closing": {
@@ -183,6 +183,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 3 × 12 cm (Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruité aux notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; sucré et légèrement amer (Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert à l'orange chaud (Tummelsta Chili) ; orange à maturité (Svenskafrön, Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Arrondi, en forme de cloche, pendant (Tummelsta Chili) ; allongé (Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Notes de fruits tropicaux et d'agrumes (Tummelsta Chili) ; arôme sucré, un peu amer (Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui monte peu à peu (Tummelsta Chili) ; douce à modérée (Chili-Pepper.de)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces maison, salsas, en tranches sur des tacos (Tummelsta Chili) ; salsas fraîches et base de pâtes aux épices (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou (Tummelsta Chili) ; variété régionale péruvienne (Svenskafrön) ; le champ « Herkunft » de Chili-Pepper.de est vide"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Francos (Tummelsta Chili)",

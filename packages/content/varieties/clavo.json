@@ -14,7 +14,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Fruits anguleux, « forgés », à l'arôme savoureux et à peine tomaté (Fatalii)"
+        "fr": "Fruits anguleux, « forgés », à l'arôme savoureux et à peine tomaté"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact, charpente ligneuse, couvert de fruits (Fatalii) ; très ramifié, vigoureux (Bois Taillis)"
+        "fr": "Compact, ligneux, très ramifié, vigoureux, couvert de fruits"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Forme Red : vert, puis orange, puis rouge (Fatalii) ; forme Peach : vert, puis pêche mêlé de violet (CoqHot, Bois Taillis)"
+        "fr": "Forme Red : vert, orange, rouge ; forme Peach : pêche mêlé de violet"
       },
       "tags": [
         "peach",
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Anguleux, aux arêtes dures et aux flancs bombés (Fatalii) ; très légèrement plissés, en clou, à l'extrémité pointue (Bois Taillis)"
+        "fr": "Anguleux, flancs bombés ; ou plissés, en clou, extrémité pointue"
       },
       "tags": [
         "wrinkled"
@@ -114,7 +114,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais, en salsa, en poudre (Fatalii) ; frais, séché ou fermenté, sauces fruitées, chutneys, marinades (CoqHot)"
+        "fr": "Frais, salsa, poudre ; séché, fermenté, sauces fruitées, chutneys, marinades"
       },
       "tags": [
         "fresh",
@@ -129,25 +129,25 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Facile : difficulté 1 (Fatalii)"
+        "fr": "Facile : difficulté 1"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productif (CoqHot, Bois Taillis) ; plant couvert de fruits (Fatalii)"
+        "fr": "Très productif, plant couvert de fruits"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Arôme savoureux et à peine tomaté, rare chez les habaneros (Fatalii)"
+        "fr": "Arôme savoureux et à peine tomaté, rare chez les habaneros"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Bon sujet pour le bonsaï (Fatalii)"
+        "fr": "Bon sujet pour le bonsaï"
       }
     }
   ],
@@ -156,19 +156,19 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème en godets chauffés, recouvre de 0,5 cm (Bois Taillis)"
+        "fr": "Sème en godets chauffés, recouvre de 0,5 cm"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 22-28 °C, 10 à 20 jours (Bois Taillis)"
+        "fr": "Germination à 22-28 °C, 10 à 20 jours"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Plante en plein soleil, sol chaud, riche et drainé, à 50 × 70 cm (Bois Taillis)"
+        "fr": "Plante en plein soleil, sol chaud, riche et drainé, à 50 × 70 cm"
       }
     }
   ],
@@ -177,7 +177,7 @@
       "fr": "Origine incertaine ; États-Unis, croisement Habanero × Cheiro do Norte selon une source"
     },
     "nameOrigin": {
-      "fr": "« Clavo » veut dire « clou » en espagnol (Fatalii)"
+      "fr": "« Clavo » veut dire « clou » en espagnol"
     }
   },
   "sourcesNote": {
@@ -268,6 +268,84 @@
       "field": "identity.origin",
       "text": {
         "fr": "États-Unis, croisement d'un Habanero et du Cheiro do Norte (CoqHot, forme Peach) ; origine inconnue (Bois Taillis, forme Peach) ; Fatalii ne dit rien"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruits anguleux, « forgés », à l'arôme savoureux et à peine tomaté (Fatalii)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Facile : difficulté 1 (Fatalii)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Arôme savoureux et à peine tomaté, rare chez les habaneros (Fatalii)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Bon sujet pour le bonsaï (Fatalii)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème en godets chauffés, recouvre de 0,5 cm (Bois Taillis)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 22-28 °C, 10 à 20 jours (Bois Taillis)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Plante en plein soleil, sol chaud, riche et drainé, à 50 × 70 cm (Bois Taillis)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Clavo » veut dire « clou » en espagnol (Fatalii)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact, charpente ligneuse, couvert de fruits (Fatalii) ; très ramifié, vigoureux (Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Forme Red : vert, puis orange, puis rouge (Fatalii) ; forme Peach : vert, puis pêche mêlé de violet (CoqHot, Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Anguleux, aux arêtes dures et aux flancs bombés (Fatalii) ; très légèrement plissés, en clou, à l'extrémité pointue (Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, en salsa, en poudre (Fatalii) ; frais, séché ou fermenté, sauces fruitées, chutneys, marinades (CoqHot)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Très productif (CoqHot, Bois Taillis) ; plant couvert de fruits (Fatalii)"
       }
     }
   ],

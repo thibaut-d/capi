@@ -14,7 +14,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Parmi les plus fortes de son espèce (Chilibaron)"
+        "fr": "Parmi les plus fortes de son espèce"
       }
     }
   ],
@@ -66,7 +66,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Haut buisson (Gorol)"
+        "fr": "Haut buisson"
       },
       "tag": "bushy"
     }
@@ -74,7 +74,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge vif (Chilibaron) ; vert, puis rouge (Gorol)"
+        "fr": "Vert, puis rouge vif"
       },
       "tags": [
         "red"
@@ -86,7 +86,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm (Chilibaron) ; 5 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+        "fr": "4 à 6 cm, ou 5 à 7 cm selon les sources"
       },
       "range": [
         4,
@@ -100,7 +100,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Rondelette, à paroi épaisse (Chilibaron) ; robuste, en forme de tonnelet à légèrement allongée (Gorol)"
+        "fr": "Rondelette à robuste, en tonnelet, à paroi épaisse"
       },
       "tags": [
         "round"
@@ -110,7 +110,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et juteux, typique du rocoto ; fruité tropical (Chilibaron) ; goût sucré et fruité, arôme épicé dense (Gorol)"
+        "fr": "Fruité, juteux, tropical, typique du rocoto ; arôme épicé dense"
       },
       "tags": [
         "fruity",
@@ -120,12 +120,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Plus forte qu'un rocoto ou un manzano (Red Dragon) ; parmi les plus fortes de son espèce (Chilibaron)"
+        "fr": "Parmi les plus fortes de son espèce, plus que rocoto ou manzano"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces fortes, salsa rocoto, plats farcis, préparations fraîches (Chilibaron)"
+        "fr": "Sauces fortes, salsa rocoto, plats farcis, préparations fraîches"
       },
       "tags": [
         "sauce",
@@ -139,19 +139,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement extrême (Gorol)"
+        "fr": "Rendement extrême"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Plants robustes (Chilibaron)"
+        "fr": "Plants robustes"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Le frais favorise floraison et nouaison (Chilibaron)"
+        "fr": "Le frais favorise floraison et nouaison"
       }
     }
   ],
@@ -219,6 +219,72 @@
       "field": "identity.origin",
       "text": {
         "fr": "Équateur (Chilibaron, Gorol) ; Amérique du Sud selon Red Dragon ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Parmi les plus fortes de son espèce (Chilibaron)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Haut buisson (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fortes, salsa rocoto, plats farcis, préparations fraîches (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement extrême (Gorol)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Plants robustes (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Le frais favorise floraison et nouaison (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge vif (Chilibaron) ; vert, puis rouge (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm (Chilibaron) ; 5 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Rondelette, à paroi épaisse (Chilibaron) ; robuste, en forme de tonnelet à légèrement allongée (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et juteux, typique du rocoto ; fruité tropical (Chilibaron) ; goût sucré et fruité, arôme épicé dense (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Plus forte qu'un rocoto ou un manzano (Red Dragon) ; parmi les plus fortes de son espèce (Chilibaron)"
       }
     }
   ],

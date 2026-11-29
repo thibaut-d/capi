@@ -14,7 +14,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Un goût de salmiak, rare chez les piments (ChiliLovers)"
+        "fr": "Un goût de salmiak, rare chez les piments"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Robuste et érigée (ChiliLovers, tableau « Upprätt ») ; buissonnante (Chilibaron)"
+        "fr": "Robuste et érigée (ChiliLovers, tableau « Upprätt ») ; buissonnante"
       },
       "tag": "upright"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge profond (Chilibaron) ; rouge clair et brillant (ChiliLovers)"
+        "fr": "Vert, puis rouge, profond ou clair selon les sources"
       },
       "tags": [
         "red"
@@ -70,7 +70,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongé, mince, pointu (Chilibaron) ; grand, à paroi épaisse (ChiliLovers)"
+        "fr": "Allongé, mince, pointu ; ou grand à paroi épaisse"
       },
       "tags": [
         "elongated"
@@ -80,7 +80,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Aromatique, légèrement sucré et piquant (Chilibaron) ; ton de salmiak net et inhabituel pour un piment (ChiliLovers)"
+        "fr": "Aromatique, légèrement sucré et piquant ; ton de salmiak inhabituel"
       },
       "tags": [
         "sweet"
@@ -88,12 +88,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur douce à moyenne (ChiliLovers) ; moyennement forte (Chilibaron)"
+        "fr": "Chaleur douce à moyenne"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais, séché, moulu, mariné ; sauces, plats de viande (Chilibaron) ; marinades, rubs, pickles, sauces, pâtes d'épices (ChiliLovers)"
+        "fr": "Frais, séché, moulu, mariné ; sauces, viandes, rubs, pickles, pâtes d'épices"
       },
       "tags": [
         "fresh",
@@ -109,7 +109,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Ton de salmiak peu courant chez les piments (ChiliLovers)"
+        "fr": "Ton de salmiak peu courant chez les piments"
       }
     },
     {
@@ -121,7 +121,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Productive : « mycket produktiva » (ChiliLovers) ; nombreuses gousses (Chilibaron)"
+        "fr": "Très productive, nombreuses gousses"
       }
     }
   ],
@@ -129,34 +129,34 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Place-la au soleil, dans une terre meuble et riche (Chilibaron)"
+        "fr": "Place-la au soleil, dans une terre meuble et riche"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Moulue, elle parfume marinades et rubs pour viande et poisson (ChiliLovers)"
+        "fr": "Moulue, elle parfume marinades et rubs pour viande et poisson"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "En pickles, elle relève plateaux de fromage et sandwichs (ChiliLovers)"
+        "fr": "En pickles, elle relève plateaux de fromage et sandwichs"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "En petite quantité dans un dessert au chocolat, pour la surprise (ChiliLovers)"
+        "fr": "En petite quantité dans un dessert au chocolat, pour la surprise"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Abkhazie, dans le Caucase (Chilibaron) ; Russie, nommée d'après l'Abkhazie (ChiliLovers)"
+      "fr": "Abkhazie, dans le Caucase ; Russie selon une source"
     },
     "nameOrigin": {
-      "fr": "Nommée d'après la région d'Abkhazie (ChiliLovers)"
+      "fr": "Nommée d'après la région d'Abkhazie"
     }
   },
   "closing": {
@@ -203,6 +203,98 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un goût de salmiak, rare chez les piments (ChiliLovers)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Robuste et érigée (ChiliLovers, tableau « Upprätt ») ; buissonnante (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Ton de salmiak peu courant chez les piments (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Place-la au soleil, dans une terre meuble et riche (Chilibaron)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Moulue, elle parfume marinades et rubs pour viande et poisson (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "En pickles, elle relève plateaux de fromage et sandwichs (ChiliLovers)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "En petite quantité dans un dessert au chocolat, pour la surprise (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nommée d'après la région d'Abkhazie (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge profond (Chilibaron) ; rouge clair et brillant (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongé, mince, pointu (Chilibaron) ; grand, à paroi épaisse (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Aromatique, légèrement sucré et piquant (Chilibaron) ; ton de salmiak net et inhabituel pour un piment (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur douce à moyenne (ChiliLovers) ; moyennement forte (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, séché, moulu, mariné ; sauces, plats de viande (Chilibaron) ; marinades, rubs, pickles, sauces, pâtes d'épices (ChiliLovers)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Productive : « mycket produktiva » (ChiliLovers) ; nombreuses gousses (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Abkhazie, dans le Caucase (Chilibaron) ; Russie, nommée d'après l'Abkhazie (ChiliLovers)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Abchazskij Ostruyi Chilisamen (Chilibaron)",

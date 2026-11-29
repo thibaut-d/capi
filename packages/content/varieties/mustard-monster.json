@@ -14,7 +14,7 @@
     {
       "icon": "color",
       "text": {
-        "fr": "Couleur moutarde, rare chez les superhots (Tummelsta)"
+        "fr": "Couleur moutarde, rare chez les superhots"
       }
     }
   ],
@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert profond, puis jaune-brun, couleur moutarde (Tummelsta) ; brun et jaune (Svenskafrön) ; Red Dragon indique rouge, sans description"
+        "fr": "Vert profond, puis jaune-brun moutarde ; un vendeur dit rouge"
       },
       "tags": [
         "yellow"
@@ -64,7 +64,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long (Tummelsta)"
+        "fr": "4 à 6 cm de long"
       },
       "range": [
         4,
@@ -78,7 +78,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Surface bosselée et irrégulière, avec bosses et plis, peau d'épaisseur moyenne (Tummelsta)"
+        "fr": "Surface bosselée et irrégulière, avec bosses et plis, peau d'épaisseur moyenne"
       },
       "tags": [
         "wrinkled"
@@ -88,7 +88,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Base fruitée, touches de fruit tropical (Tummelsta) ; fruitée (Svenskafrön)"
+        "fr": "Fruitée, avec des touches de fruit tropical"
       },
       "tags": [
         "fruity",
@@ -97,12 +97,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur sournoise, qui monte sur plusieurs secondes (Tummelsta) ; pleine force après quelques secondes (Svenskafrön)"
+        "fr": "Chaleur sournoise, pleine force après quelques secondes"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces très fortes, séchage en poudre (Tummelsta, Svenskafrön)"
+        "fr": "Sauces très fortes, séchage en poudre"
       },
       "tags": [
         "sauce",
@@ -138,19 +138,19 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Saveur fruitée complexe derrière la brûlure (Tummelsta)"
+        "fr": "Saveur fruitée complexe derrière la brûlure"
       }
     },
     {
       "icon": "flame",
       "text": {
-        "fr": "Un fruit relève un ragoût pour beaucoup de monde (Tummelsta)"
+        "fr": "Un fruit relève un ragoût pour beaucoup de monde"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Fruits adaptés au séchage et aux sauces (Tummelsta)"
+        "fr": "Fruits adaptés au séchage et aux sauces"
       }
     }
   ],
@@ -158,19 +158,19 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Culture avancée, difficile (Tummelsta, Svenskafrön)"
+        "fr": "Culture avancée, difficile"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre fortement conseillée en climat tempéré (Tummelsta)"
+        "fr": "Serre fortement conseillée en climat tempéré"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Sensible au froid : climat stable requis (Tummelsta)"
+        "fr": "Sensible au froid : climat stable requis"
       }
     }
   ],
@@ -178,25 +178,25 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 25-30 °C en 7 à 14 jours, tapis chauffant (Tummelsta)"
+        "fr": "Germination à 25-30 °C en 7 à 14 jours, tapis chauffant"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Pose des tuteurs : les branches cassent sous la charge (Tummelsta)"
+        "fr": "Pose des tuteurs : les branches cassent sous la charge"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Éclairage d'appoint les jours courts (Tummelsta)"
+        "fr": "Éclairage d'appoint les jours courts"
       }
     }
   ],
@@ -205,7 +205,7 @@
       "fr": "hybride moderne selon Tummelsta et Svenskafrön."
     },
     "nameOrigin": {
-      "fr": "« Monster » renvoie à la chaleur extrême et « Mustard » à la couleur jaune-brun (Tummelsta) ; le nom évoque la couleur moutarde (Svenskafrön)"
+      "fr": "Monster pour la chaleur extrême, Mustard pour la couleur jaune-brun"
     }
   },
   "market": {
@@ -259,6 +259,116 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Couleur moutarde, rare chez les superhots (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Surface bosselée et irrégulière, avec bosses et plis, peau d'épaisseur moyenne (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces très fortes, séchage en poudre (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Saveur fruitée complexe derrière la brûlure (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Un fruit relève un ragoût pour beaucoup de monde (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Fruits adaptés au séchage et aux sauces (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Culture avancée, difficile (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Serre fortement conseillée en climat tempéré (Tummelsta)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Sensible au froid : climat stable requis (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème 10 à 12 semaines avant la dernière gelée (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 25-30 °C en 7 à 14 jours, tapis chauffant (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Pose des tuteurs : les branches cassent sous la charge (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Éclairage d'appoint les jours courts (Tummelsta)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert profond, puis jaune-brun, couleur moutarde (Tummelsta) ; brun et jaune (Svenskafrön) ; Red Dragon indique rouge, sans description"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Base fruitée, touches de fruit tropical (Tummelsta) ; fruitée (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur sournoise, qui monte sur plusieurs secondes (Tummelsta) ; pleine force après quelques secondes (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Monster » renvoie à la chaleur extrême et « Mustard » à la couleur jaune-brun (Tummelsta) ; le nom évoque la couleur moutarde (Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Mustard Monster (Tummelsta Chili)",

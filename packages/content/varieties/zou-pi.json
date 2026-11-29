@@ -54,7 +54,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Très touffue (HR Seeds) ; buissonnant, très ramifié, abondamment florifère (Ferme du Bois Taillis)"
+        "fr": "Très touffue, buissonnant, très ramifié, abondamment florifère"
       },
       "tag": "bushy"
     }
@@ -115,7 +115,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sautés, sauces, pickles, plats mijotés (CoqHot) ; salades, riz et haricots, salsa (HR Seeds)"
+        "fr": "Sautés, sauces, pickles, plats mijotés, salades, riz et haricots, salsa"
       },
       "tags": [
         "cooked",
@@ -143,19 +143,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Vigoureux et très productif (CoqHot, HR Seeds)"
+        "fr": "Vigoureux et très productif"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile à cultiver en climat nordique (HR Seeds)"
+        "fr": "Facile à cultiver en climat nordique"
       }
     },
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Une des vedettes de la saison pour sa précocité (Sow Diverse)"
+        "fr": "Une des vedettes de la saison pour sa précocité"
       }
     }
   ],
@@ -175,13 +175,13 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Sensible aux variations de température (Sow Diverse)"
+        "fr": "Sensible aux variations de température"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Ne fructifie parfois pas la première année (HR Seeds)"
+        "fr": "Ne fructifie parfois pas la première année"
       }
     },
     {
@@ -195,31 +195,31 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Sème à l'intérieur, sol à 18 °C au moins (Sow Diverse)"
+        "fr": "Sème à l'intérieur, sol à 18 °C au moins"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Serre ou coin ensoleillé abrité : il lui faut de la chaleur (Sow Diverse)"
+        "fr": "Serre ou coin ensoleillé abrité : il lui faut de la chaleur"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Repique dehors quand la dernière chance de gel est passée (Sow Diverse)"
+        "fr": "Repique dehors quand la dernière chance de gel est passée"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Prévois de solides tuteurs : plante très touffue (HR Seeds)"
+        "fr": "Prévois de solides tuteurs : plante très touffue"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Hiverne la plante si elle ne fructifie pas la première année (HR Seeds)"
+        "fr": "Hiverne la plante si elle ne fructifie pas la première année"
       }
     }
   ],
@@ -228,7 +228,7 @@
       "fr": "Sud de la Chine, surtout Sichuan et Guizhou ; ou Asie de l'Est"
     },
     "nameOrigin": {
-      "fr": "Nom complet Zhou Pi La Jiao (皱皮辣椒), « piment à peau ridée » (CoqHot)"
+      "fr": "Nom complet Zhou Pi La Jiao (皱皮辣椒), « piment à peau ridée »"
     }
   },
   "closing": {
@@ -363,6 +363,84 @@
       "field": "identity.origin",
       "text": {
         "fr": "Sud de la Chine (HR Seeds) ; sud rural de la Chine, surtout Sichuan et Guizhou (CoqHot) ; Chine (Peperhof) ; Asie de l'Est (Red Dragon Seeds, Sow Diverse)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Vigoureux et très productif (CoqHot, HR Seeds)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Facile à cultiver en climat nordique (HR Seeds)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Une des vedettes de la saison pour sa précocité (Sow Diverse)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Sensible aux variations de température (Sow Diverse)"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Ne fructifie parfois pas la première année (HR Seeds)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Sème à l'intérieur, sol à 18 °C au moins (Sow Diverse)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Serre ou coin ensoleillé abrité : il lui faut de la chaleur (Sow Diverse)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Repique dehors quand la dernière chance de gel est passée (Sow Diverse)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Prévois de solides tuteurs : plante très touffue (HR Seeds)"
+      }
+    },
+    {
+      "field": "tips.4",
+      "text": {
+        "fr": "Hiverne la plante si elle ne fructifie pas la première année (HR Seeds)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nom complet Zhou Pi La Jiao (皱皮辣椒), « piment à peau ridée » (CoqHot)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Très touffue (HR Seeds) ; buissonnant, très ramifié, abondamment florifère (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sautés, sauces, pickles, plats mijotés (CoqHot) ; salades, riz et haricots, salsa (HR Seeds)"
       }
     }
   ],

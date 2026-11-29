@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Plante compacte (Bjarne's) ; feuillage très touffu (Richters)"
+        "fr": "Plante compacte ; feuillage très touffu (Richters)"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis rouge (Richters) ; vert, puis rouge profond (ChiliLovers.nu) ; vert, puis rouge (Sow True Seed) ; vert foncé brillant (Bjarne's)"
+        "fr": "Vert foncé, puis rouge profond"
       },
       "tags": [
         "red"
@@ -81,12 +81,12 @@
         "fr": "Sow True Seed : « Four inch bell peppers » (environ 10 cm) ; ChiliLovers.nu : gros fruits en bloc, jusqu'à 200 g, sans longueur ; aucune mesure indépendante"
       },
       "text": {
-        "fr": "Poivrons de 4 pouces, environ 10 cm (Sow True Seed) ; jusqu'à 200 g (ChiliLovers.nu)"
+        "fr": "Poivrons de 4 pouces, environ 10 cm (Sow True Seed) ; jusqu'à 200 g"
       }
     },
     "shape": {
       "text": {
-        "fr": "En bloc, à parois épaisses, brillant (ChiliLovers.nu) ; « bell peppers » (Sow True Seed, Richters) ; chair ferme, charnue et épaisse (Bjarne's)"
+        "fr": "En bloc, à parois épaisses, brillant, chair ferme"
       },
       "tags": [
         "bell"
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée (ChiliLovers.nu)"
+        "fr": "Sucrée"
       },
       "tags": [
         "sweet"
@@ -104,7 +104,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Juteuse, croquante, chair charnue (ChiliLovers.nu)"
+        "fr": "Juteuse, croquante, chair charnue"
       }
     },
     "uses": {
@@ -136,13 +136,13 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Fiable et très productive (ChiliLovers.nu)"
+        "fr": "Fiable et très productive"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Meilleure résistance à la mosaïque du tabac (Richters) ; résistance partielle (Sow True Seed) ; résistante aux maladies (Bjarne's)"
+        "fr": "Meilleure résistance à la mosaïque du tabac (Richters) ; résistance partielle (Sow True Seed) ; résistante aux maladies"
       }
     },
     {
@@ -156,25 +156,25 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Soutiens la plante quand les fruits deviennent nombreux et lourds (ChiliLovers.nu)"
+        "fr": "Soutiens la plante quand les fruits deviennent nombreux et lourds"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Farcis-la au fromage et au riz, au four (ChiliLovers.nu)"
+        "fr": "Farcis-la au fromage et au riz, au four"
       }
     },
     {
       "icon": "chef",
       "text": {
-        "fr": "Coupe-la en bâtonnets pour grignoter (ChiliLovers.nu)"
+        "fr": "Coupe-la en bâtonnets pour grignoter"
       }
     },
     {
       "icon": "kitchen",
       "text": {
-        "fr": "Congèle-la en morceaux pour plus tard (ChiliLovers.nu)"
+        "fr": "Congèle-la en morceaux pour plus tard"
       }
     }
   ],
@@ -241,6 +241,78 @@
       "field": "taste.uses",
       "text": {
         "fr": "Cru ou cuit : grillades, farcis, salades, plats chauds (ChiliLovers.nu) ; grill, farcis, salade (Bjarne's) ; base de poudre de paprika ou congelée en morceaux (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plante compacte (Bjarne's) ; feuillage très touffu (Richters)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Poivrons de 4 pouces, environ 10 cm (Sow True Seed) ; jusqu'à 200 g (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Juteuse, croquante, chair charnue (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Fiable et très productive (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Meilleure résistance à la mosaïque du tabac (Richters) ; résistance partielle (Sow True Seed) ; résistante aux maladies (Bjarne's)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Soutiens la plante quand les fruits deviennent nombreux et lourds (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Farcis-la au fromage et au riz, au four (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Coupe-la en bâtonnets pour grignoter (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Congèle-la en morceaux pour plus tard (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, puis rouge (Richters) ; vert, puis rouge profond (ChiliLovers.nu) ; vert, puis rouge (Sow True Seed) ; vert foncé brillant (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En bloc, à parois épaisses, brillant (ChiliLovers.nu) ; « bell peppers » (Sow True Seed, Richters) ; chair ferme, charnue et épaisse (Bjarne's)"
       }
     }
   ],

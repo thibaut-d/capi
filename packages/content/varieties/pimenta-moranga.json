@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir-pourpre, puis rouge-brun à maturité (Tummelsta) ; pourpre, orange, puis rouge (Rebec Valley Farm, Super Hot Chiles) ; forme Peach : pêche (Bjarne's)"
+        "fr": "Noir-pourpre, puis rouge ; pêche pour la forme Peach"
       },
       "tags": [
         "red",
@@ -76,7 +76,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Rond, peau moyenne (Tummelsta) ; en larme à pointe, dressé (Super Hot Chiles)"
+        "fr": "Rond ou en larme à pointe, selon les sources"
       },
       "tags": []
     }
@@ -84,7 +84,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée (Tummelsta, Svenskafrön) ; très fruitée (Super Hot Chiles)"
+        "fr": "Fruitée, voire très fruitée"
       },
       "tags": [
         "fruity"
@@ -92,12 +92,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui monte en 30 à 60 secondes, longue (Tummelsta)"
+        "fr": "Chaleur qui monte en 30 à 60 secondes, longue"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, salsas, marinades, poudre (Tummelsta) ; sauces, épices, plats brésiliens (Svenskafrön) ; sauces, salsa, conserve au vinaigre, sauté (Super Hot Chiles)"
+        "fr": "Sauces, salsas, marinades, poudre, épices, conserve au vinaigre, sauté"
       },
       "tags": [
         "sauce",
@@ -127,19 +127,19 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Forte production (Tummelsta) ; très productive (Super Hot Chiles)"
+        "fr": "Production forte à très forte"
       }
     },
     {
       "icon": "eye",
       "text": {
-        "fr": "Fruits très colorés, décoratifs (Tummelsta)"
+        "fr": "Fruits très colorés, décoratifs"
       }
     },
     {
       "icon": "taste",
       "text": {
-        "fr": "Très fruitée (Super Hot Chiles)"
+        "fr": "Très fruitée"
       }
     }
   ],
@@ -147,7 +147,7 @@
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+        "fr": "Difficulté moyenne"
       }
     },
     {
@@ -167,19 +167,19 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Dose avec soin : un seul fruit peut relever tout un ragoût (Tummelsta)"
+        "fr": "Dose avec soin : un seul fruit peut relever tout un ragoût"
       }
     },
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Serre conseillée en climat frais (Tummelsta)"
+        "fr": "Serre conseillée en climat frais"
       }
     },
     {
       "icon": "pot",
       "text": {
-        "fr": "Pot ou serre (Svenskafrön)"
+        "fr": "Pot ou serre"
       }
     }
   ],
@@ -188,7 +188,7 @@
       "fr": "Brésil (Tummelsta, Svenskafrön, Rebec Valley Farm, Super Hot Chiles, Bjarne's) ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "« Pimenta » est « piment » en portugais (Tummelsta, Svenskafrön) ; « Moranga » peut désigner une courge, peut-être d'après la forme du fruit (Svenskafrön)"
+      "fr": "Pimenta : piment en portugais ; Moranga peut désigner une courge, peut-être d'après la forme"
     }
   },
   "closing": {
@@ -248,6 +248,86 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui monte en 30 à 60 secondes, longue (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Fruits très colorés, décoratifs (Tummelsta)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Très fruitée (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Difficulté moyenne (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Dose avec soin : un seul fruit peut relever tout un ragoût (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Serre conseillée en climat frais (Tummelsta)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Pot ou serre (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noir-pourpre, puis rouge-brun à maturité (Tummelsta) ; pourpre, orange, puis rouge (Rebec Valley Farm, Super Hot Chiles) ; forme Peach : pêche (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Rond, peau moyenne (Tummelsta) ; en larme à pointe, dressé (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée (Tummelsta, Svenskafrön) ; très fruitée (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, salsas, marinades, poudre (Tummelsta) ; sauces, épices, plats brésiliens (Svenskafrön) ; sauces, salsa, conserve au vinaigre, sauté (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Forte production (Tummelsta) ; très productive (Super Hot Chiles)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Pimenta » est « piment » en portugais (Tummelsta, Svenskafrön) ; « Moranga » peut désigner une courge, peut-être d'après la forme du fruit (Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Pimenta Moranga (Tummelsta Chili)",

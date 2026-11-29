@@ -14,7 +14,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Fruits noirs et brillants qui mûrissent en rouge (ChiliLovers, Red Dragon Seeds), feuillage violet foncé (ChiliLovers)"
+        "fr": "Fruits noirs et brillants qui mûrissent en rouge, feuillage violet foncé"
       }
     }
   ],
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noirs puis rouge grenat lustré (Fedco) ; noirs brillants puis rouge foncé (Bjarne's) ; du noir au rouge (ChiliLovers, Red Dragon Seeds)"
+        "fr": "Du noir brillant au rouge foncé"
       },
       "tags": [
         "red",
@@ -73,7 +73,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2½ pouces, soit environ 6,4 cm (Fedco) ; 5 à 6 cm (Bjarne's)"
+        "fr": "2½ pouces, soit environ 6,4 cm (Fedco) ; 5 à 6 cm"
       },
       "range": [
         5,
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Coniques, pointus, à parois épaisses (Fedco) ; petits et minces (ChiliLovers)"
+        "fr": "Coniques, pointus, à parois épaisses (Fedco) ; petits et minces"
       },
       "tags": [
         "cone"
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Noix douce au stade noir ; cassis, mûre et citron vert une fois rouge (Bjarne's) ; légèrement fruité (ChiliLovers)"
+        "fr": "Noix douce au stade noir ; cassis, mûre, citron vert une fois rouge"
       },
       "tags": [
         "nutty",
@@ -108,7 +108,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Un peu moins forte qu'un jalapeño, chaleur dans les côtes et les graines (Fedco) ; douce à moyenne (Bjarne's) ; douce (ChiliLovers)"
+        "fr": "Douce à moyenne, un peu moins forte qu'un jalapeño"
       }
     },
     "uses": {
@@ -205,6 +205,42 @@
       "field": "identity.origin",
       "text": {
         "fr": "Origine exacte floue : cultivée en Europe centrale depuis des décennies, probablement dans l'ancienne Tchécoslovaquie (ChiliLovers) ; Red Dragon Seeds la dit variété ancienne"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2½ pouces, soit environ 6,4 cm (Fedco) ; 5 à 6 cm (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Coniques, pointus, à parois épaisses (Fedco) ; petits et minces (ChiliLovers)"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruits noirs et brillants qui mûrissent en rouge (ChiliLovers, Red Dragon Seeds), feuillage violet foncé (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noirs puis rouge grenat lustré (Fedco) ; noirs brillants puis rouge foncé (Bjarne's) ; du noir au rouge (ChiliLovers, Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Noix douce au stade noir ; cassis, mûre et citron vert une fois rouge (Bjarne's) ; légèrement fruité (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Un peu moins forte qu'un jalapeño, chaleur dans les côtes et les graines (Fedco) ; douce à moyenne (Bjarne's) ; douce (ChiliLovers)"
       }
     }
   ],

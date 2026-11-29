@@ -25,7 +25,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert à rouge vif (Semillas.de : « von grün zu leuchtend rot ») ; rouge vif (Chilibaron)"
+        "fr": "De vert à rouge vif (Semillas.de : « von grün zu leuchtend rot ») ; rouge vif"
       },
       "tags": [
         "red"
@@ -70,7 +70,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais ou cru, sauté, grillé ou farci (Semillas.de) ; griller, rôtir, farcir ou frais en salades (Chilibaron)"
+        "fr": "Frais ou cru, sauté, grillé, rôti, farci, en salade"
       },
       "tags": [
         "fresh",
@@ -168,6 +168,18 @@
       "field": "fruit.sizeCm",
       "text": {
         "fr": "12 – 15 cm de long selon Chilibaron ; fruits petits à moyens selon Semillas.de (Chilibaron : « 12–15 cm lang » ; Semillas.de : « kleine bis mittelgroße »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert à rouge vif (Semillas.de : « von grün zu leuchtend rot ») ; rouge vif (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais ou cru, sauté, grillé ou farci (Semillas.de) ; griller, rôtir, farcir ou frais en salades (Chilibaron)"
       }
     }
   ],
