@@ -209,6 +209,7 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   cognition mathématique et « Le monde de demain » ont une charte distincte de celle de
   Capi. La fiche « Doser le sel » relève de la cuisine Capi, avec ses exemples de calcul de
   pourcentage appliqués au dosage du sel.
+- **Cadence confirmée le 2026-11-29.** La revue visuelle se poursuit par lots de 200 images.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
