@@ -29,10 +29,12 @@ export type SearchBoxLabels = {
   loading: string;
 };
 
-type GuideHitData = { url: string; meta?: { title?: string }; excerpt?: string };
+type GuideHitData = { url: string; meta?: { title?: string; summary?: string }; excerpt?: string };
 type PagefindResult = { data: () => Promise<GuideHitData> };
 export type PagefindModule = { search: (q: string) => Promise<{ results: PagefindResult[] }> };
 type GuideHit = { url: string; title: string; excerpt: string };
+// Le résumé est du texte : il passe dans le même rendu HTML que l'extrait, donc on l'échappe.
+const escapeHtml = (text: string) => text.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
 export type SearchBoxProps = {
   lang: string;
@@ -148,7 +150,8 @@ export function SearchBox({
         .then(async (res) => {
           const top = res.results.slice(0, MAX_GUIDE_HITS);
           const data = await Promise.all(top.map((r) => r.data()));
-          setGuideHits(data.map((d) => ({ url: d.url, title: d.meta?.title ?? d.url, excerpt: d.excerpt ?? '' })));
+          // Le résumé de la page d'abord (sa description), l'extrait de Pagefind seulement à défaut.
+          setGuideHits(data.map((d) => ({ url: d.url, title: d.meta?.title ?? d.url, excerpt: d.meta?.summary ? escapeHtml(d.meta.summary) : d.excerpt ?? '' })));
         })
         .catch(() => setGuideHits([]))
         .finally(() => setGuideLoading(false));

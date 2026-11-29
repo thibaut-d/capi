@@ -76,7 +76,9 @@ const hasTranslation = !inApp && here !== '/404';
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#F8F3E8" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    {/* La description sert aussi de résumé dans la recherche (Pagefind) : plus lisible qu'un extrait
+        découpé au milieu des titres de section (audit du 2026-11-28). */}
+    <meta name="description" content={description} data-pagefind-meta="summary[content]" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={fullTitle} />

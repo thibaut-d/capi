@@ -30,5 +30,16 @@
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.70.0",
     "vitest": "^3.2.7"
+  },
+  "pnpm": {
+    "//": "Correctifs de sécurité des dépendances indirectes (audit du 2026-11-29), même version majeure ; à retirer quand les dépendances directes les embarquent.",
+    "overrides": {
+      "sharp": "^0.35.5",
+      "vite": "^8.3.3",
+      "source-map-js": "^1.2.2",
+      "fast-uri": "^3.1.9",
+      "smol-toml": "^1.9.0",
+      "@emnapi/runtime": "^1.11.1"
+    }
   }
 }
