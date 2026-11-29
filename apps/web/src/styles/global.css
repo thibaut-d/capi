@@ -363,6 +363,8 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .details__head { font-family: var(--font-kicker); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; font-size: var(--font-size-xs); color: var(--color-ink-muted); margin-top: var(--space-sm); }
 .details__fact { font-size: var(--font-size-sm); }
 .details__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+/* Note de la rédaction sur les sources (sourcesNote, 2026-11-29) : texte de lecture, pas une note grise. */
+.sources-note { margin: 0 0 var(--space-sm); }
 .source-list { display: grid; gap: var(--space-xs); }
 .source-list__item { padding: var(--space-xs) 0; }
 .source-list__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }

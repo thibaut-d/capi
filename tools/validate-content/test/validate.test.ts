@@ -254,6 +254,11 @@ describe('validateContent', () => {
       expect(errors(withVarieties({ ...base, strengths: base.strengths.slice(0, 2) }))).toMatch(/strengths = 3 à 5/);
       expect(errors(withVarieties({ ...base, tips: [{ icon: 'sun', text: { fr: 'Un seul' } }] }))).toMatch(/tips = 3 à 5/);
     });
+    it('refuse une clôture de plus de 12 mots et accepte une note sur les sources', () => {
+      const long = { fr: 'Un deux trois quatre cinq six sept huit neuf dix onze douze treize' };
+      expect(errors(withVarieties({ ...base, closing: long }))).toMatch(/closing.fr = 13 mots, 12 au plus/);
+      expect(errors(withVarieties({ ...base, closing: { fr: 'Un piment de cuisine, parfumé, qui sèche bien.' }, sourcesNote: long }))).not.toMatch(/closing/);
+    });
     it('refuse un alias ou une forme en double', () => {
       expect(errors(withVarieties({ ...base, aliases: ['Essai', 'essai'] }))).toMatch(/alias essai en double/);
       expect(errors(withVarieties({ ...base, forms: [{ name: 'Jaune', suppliers: [] }, { name: 'jaune', suppliers: [] }] }))).toMatch(/forme jaune en double/);

@@ -739,6 +739,11 @@ validateur t'avertit). Autant n'en déclarer qu'un.
    les montre, mot pour mot, dans « Ce que disent les vendeurs », sous « Sources ». Une citation prise
    au milieu de la phrase (« Rendement « velice pěkný » au texte ») reste affichée : c'est une faute.
    Les champs `why` et `caveat` (les détails repliés) peuvent nommer le vendeur et le citer.
+10. **`closing` : une phrase à la main, 12 mots au plus.** Décision du propriétaire du 2026-11-29.
+   Une idée sur le piment (« Un piment de cuisine, parfumé, qui sèche bien. »), jamais sur les
+   sources. Ce que tu veux dire des sources (« la page de Bjarne's est la seule qui décrit la
+   plante ») va dans `sourcesNote`, affiché en tête de « Sources ». Rien à dire sur le piment : pas
+   de `closing`.
 
 ---
 

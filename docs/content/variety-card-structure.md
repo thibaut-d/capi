@@ -429,7 +429,8 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
     }
   },
   "lineage": { "family": "aji-fantasy", "role": "variant", "differs": { "fr": "Fruits jaunes" } },   // optionnel : lignée partagée (Aji Fantasy ×5, Sugar Rush ×3, Rocoto ×6)
-  "closing": { "fr": "Plus qu'un piment, une légende !" },   // `summary` retiré en v4 : aucune question de lecteur n'y menait
+  "closing": { "fr": "Plus qu'un piment, une légende !" },   // une phrase à la main, 12 mots au plus ; `summary` retiré en v4
+  "sourcesNote": { "fr": "La page du sélectionneur est la seule qui décrit la plante." },   // optionnel : note sur les sources, affichée dans « Sources »
   "sources": [{ "title": "PuckerButt Pepper Company", "url": "https://…", "supports": ["identity", "scovilleShu"] }],
 
   // 10 bis — Marché : qui la produit, stabilité, variété propre (§ 4.6) ; `tier` est dérivé
@@ -578,6 +579,11 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   ne s'affiche pas. La section Sources calcule ses raisons depuis les données (un seul semencier
   compté, aucune source indépendante, sélection récente) et affiche l'invitation à contribuer ;
   `closing` ne les répète pas.
+- **`closing` et `sourcesNote`** (décision du propriétaire du 2026-11-29, audit de rendu) : la clôture
+  est la seule phrase écrite à la main de la fin de fiche, donc une idée sur le piment en **12 mots au
+  plus** (le validateur refuse au-delà) ; la charte réserve l'écriture manuscrite aux annotations
+  courtes. Ce qui parle des sources (« seule page qui décrit la plante », « aucun chiffre de SHU »)
+  va dans `sourcesNote`, affiché en tête du bloc « Sources ». Pas d'idée sur le piment : pas de clôture.
 - **`access`** : `free` ou `premium` ; le validateur vérifie qu'au moins N fiches sont `free`
   (N fixé par la feature « accès »). **`level`** : 1, 2 ou 3.
 - **Bloc de culture** : obligatoire, sa clé est la valeur de `crop` ; son schéma vient de la

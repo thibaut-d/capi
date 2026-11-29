@@ -298,7 +298,11 @@ const base = z.object({
   // Lignée partagée entre deux fiches qui se justifient toutes les deux (§ 0.3).
   lineage: z.object({ family: id, role: lineageRole, differs: localizedText.optional() }).optional(),
   // `summary` a été retiré en v4 : aucune question de lecteur n'y menait.
+  // Une phrase à la main, une idée sur le piment, 12 mots au plus (décision du 2026-11-29) ;
+  // le validateur compte les mots. Ce qui parle des sources va dans `sourcesNote`.
   closing: localizedText.optional(),
+  // Note de la rédaction sur les sources (ce qu'elles disent, ce qui manque) : affichée dans « Sources ».
+  sourcesNote: localizedText.optional(),
   sources: z.array(z.object({ title: z.string(), url: z.string().url(), supports: z.array(z.string()).default([]) })).min(1),
 
   market: marketSchema.optional(),

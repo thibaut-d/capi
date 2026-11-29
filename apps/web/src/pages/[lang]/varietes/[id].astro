@@ -721,6 +721,7 @@ const shown_ = {
         {shown_.closing && <p class="text-hand closing__phrase">{shown_.closing}</p>}
         <p class="closing__brand">{T('brandLine')}</p>
         <Details label={T('sourcesLink')}>
+          {v.sourcesNote && <p class="sources-note">{p(v.sourcesNote)}</p>}
           {shortCardReasons.length > 0 && <p class="details__note"><b>{T('shortCardWhy')}</b> {shortCardReasons.join(' · ')}</p>}
           <SourceList title={T('sources')} items={v.sources.map((s) => ({ title: s.title, url: s.url, note: `${T('supports')} : ${s.supports.join(', ')}` }))} />
           {quoted.length > 0 && <QuoteList title={T('vendorQuotes')} items={quoted} />}

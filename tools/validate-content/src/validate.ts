@@ -324,6 +324,13 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     for (const [k, list] of [['strengths', v.strengths], ['weaknesses', v.weaknesses], ['tips', v.tips ?? []]] as const) {
       if (list.length > 0 && (list.length < 3 || list.length > 5)) errors.push(`variété ${v.id} : ${k} = 3 à 5 quand la section existe (${list.length})`);
     }
+    // Décision du 2026-11-29 : la clôture est une phrase à la main, 12 mots au plus ; ce qui parle
+    // des sources va dans `sourcesNote` (REDACTION.md § 7.10).
+    if (v.closing) for (const [lang, text] of Object.entries(v.closing)) {
+      // Un mot porte une lettre ou un chiffre : « ; » ou « — » isolés ne comptent pas.
+      const words = (text ?? '').trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+      if (words > 12) errors.push(`variété ${v.id} : closing.${lang} = ${words} mots, 12 au plus — une idée sur le piment à la main ; ce qui parle des sources va dans sourcesNote (REDACTION.md § 7.10)`);
+    }
     const dup = (xs: string[]) => xs.find((x, i) => xs.indexOf(x) !== i);
     const alias = dup(v.aliases.map((a) => a.toLowerCase()));
     if (alias) errors.push(`variété ${v.id} : alias ${alias} en double`);
