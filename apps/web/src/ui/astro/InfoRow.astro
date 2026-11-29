@@ -1,12 +1,13 @@
 ---
 // PICTO + MOT-CLÉ + VALEUR sur une ligne (charte : une information, trois blocs). Une seule ligne
 // pour toute la fiche : `note` précise le mot-clé, `valueNote` précise la valeur (repère d'échelle,
-// provenance « observé · B » / « estimé »), `verdict` ajoute le ✓ / ! / ✕ de la maquette.
-// Le glyphe de verdict est décoratif : la valeur porte toujours le mot (« ✕ non », « ✓ aime »),
+// provenance « observé · B » / « estimé »), `verdict` ajoute le pictogramme de verdict (validé, limite, non).
+// Le glyphe de verdict est décoratif : la valeur porte toujours le mot (« non », « aime »),
 // pour qu'un lecteur d'écran ne perde rien. Le slot reçoit un lien discret (« carte »).
 type Props = { icon: string; label: string; value: string; note?: string; valueNote?: string; verdict?: 'yes' | 'warn' | 'no' };
 const { icon, label, value, note, valueNote, verdict } = Astro.props;
-const glyph = verdict === 'yes' ? '✓' : verdict === 'warn' ? '!' : verdict === 'no' ? '✕' : '';
+// Pictogrammes SVG des verdicts du moteur (charte § 5 : plus de caractère texte, qui collait au mot).
+const mark = verdict === 'yes' ? 'verdict-good' : verdict === 'warn' ? 'verdict-limited' : verdict === 'no' ? 'verdict-no' : undefined;
 ---
 
 <div class="info-row">
@@ -16,8 +17,8 @@ const glyph = verdict === 'yes' ? '✓' : verdict === 'warn' ? '!' : verdict ===
     {note && <small class="info-row__note">{note}</small>}
   </span>{' '}
   <span class="info-row__value">
-    {glyph && <span class="verdict" aria-hidden="true">{glyph}</span>}
-    {value}
+    {mark && <span class="icon icon--inline verdict" aria-hidden="true" data-icon={mark}></span>}
+    {value}{' '}
     <slot />
   </span>
   {/* La précision de la valeur prend **toute la largeur** de la ligne, sous elle : une raison

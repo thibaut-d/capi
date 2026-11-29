@@ -86,7 +86,7 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .text-kicker { font-family: var(--font-kicker); font-weight: 600; font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-ink); }
 .text-title { font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-md); letter-spacing: -0.015em; line-height: 1.15; }
 .text-body { font-family: var(--font-body); font-size: var(--font-size-md); }
-.text-muted { font-family: var(--font-body); font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.text-muted { font-family: var(--font-body); font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 
 /* Carte */
 .card { padding: 0; margin: var(--space-sm) 0 var(--space-lg); display: grid; gap: var(--space-sm); }
@@ -114,10 +114,10 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 /* `min-width: 0` : sans lui, un mot-clé ou une valeur longue déborde sur la colonne voisine. */
 .info-row__label { font-weight: 700; font-size: var(--font-size-md); min-width: 0; overflow-wrap: break-word; }
 .info-row__value { font-weight: 700; font-size: var(--font-size-md); text-align: right; min-width: 0; overflow-wrap: break-word; }
-.info-row__note { display: block; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.info-row__note { display: block; font-weight: 400; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 /* La précision d'une valeur (repère, provenance, raison d'une estimation) occupe la largeur de la
    ligne sous la valeur : dans la colonne de droite, une phrase se hacherait à un mot par ligne. */
-.info-row__valuenote { grid-column: 2 / -1; text-align: right; font-weight: 400; font-size: var(--font-size-xs); color: var(--color-ink-muted); min-width: 0; overflow-wrap: break-word; }
+.info-row__valuenote { grid-column: 2 / -1; text-align: right; font-weight: 400; font-size: var(--font-size-sm); color: var(--color-ink-muted); min-width: 0; overflow-wrap: break-word; }
 .info-row__link { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: var(--font-size-sm); font-weight: 400; }
 /* Verdict ✅ / ⚠️ / ❌ : toujours doublé du mot, jamais seul (voir VerdictRow.astro) */
 .verdict { margin-right: var(--space-xs); }
@@ -130,7 +130,7 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .rating-row__icons { grid-area: dots; display: inline-flex; }
 .rating-row__value { grid-area: value; font-family: var(--font-display); font-weight: 900; font-size: var(--font-size-lg); letter-spacing: -0.02em; line-height: 1; text-align: right; }
 .rating-row__tilde { color: var(--color-ink-muted); }
-.rating-row__note { grid-area: note; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.rating-row__note { grid-area: note; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 /* Téléphone : les pastilles passent sous le mot-clé, la valeur reste en bout de ligne. */
 @media (max-width: 30rem) {
   .rating-row { grid-template-columns: 2.5rem 1fr auto; grid-template-areas: 'icon label value' '. dots value' '. note note'; row-gap: 0; }
@@ -308,6 +308,8 @@ summary, .fiche-engine a, .compare-identical summary, .compare-expert summary { 
    étiré d'une carte, sinon il ne serait plus cliquable. */
 .image-credit { position: absolute; right: var(--space-sm); bottom: var(--space-sm); z-index: 2; max-width: calc(100% - 2 * var(--space-sm)); padding: 1px 6px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-paper) 88%, transparent); color: var(--color-ink); font-size: var(--font-size-xs); font-weight: 700; line-height: 1.4; text-decoration: none; }
 a.image-credit:hover, a.image-credit:focus-visible { text-decoration: underline; }
+/* La pastille reste petite sur l'image ; sa zone de clic fait 44 px de haut (charte § 3). */
+a.image-credit::before { content: ''; position: absolute; inset: -11px -6px; }
 /* Sans lien, le cartouche laisse passer le toucher : sur une carte, la photo mène à la fiche. */
 span.image-credit { pointer-events: none; }
 /* Sur la fiche, le crédit est un lien : sa zone de toucher dépasse le cartouche. */
@@ -330,7 +332,7 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .stat-card__icon { width: 2.75rem; height: 2.75rem; font-size: 2rem; }
 .stat-card__label { font-weight: 700; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .stat-card__value { font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-lg); letter-spacing: -0.02em; line-height: 1.1; }
-.stat-card__note { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.stat-card__note { font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 
 /* Images de section, avec leur pastille CC cliquable */
 .figure { position: relative; margin: 0 0 var(--space-sm); }
@@ -347,14 +349,14 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .chip { border: 1px solid var(--color-rule); border-radius: var(--radius-sm); padding: 3px 10px; font-size: var(--font-size-sm); font-weight: 700; }
 .chip a { color: var(--color-ink); }
 .chip--muted { border-style: solid; color: var(--color-ink-muted); }
-.chip__note { font-weight: 400; margin-left: var(--space-xs); }
+.chip__note { font-weight: 400; font-size: var(--font-size-sm); margin-left: var(--space-xs); }
 
 /* Où trouver des graines */
 .supplier { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-rule); }
 .supplier__badge { flex: none; width: 3rem; height: 3rem; border: 1px solid var(--color-rule); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-sm); }
 .supplier__who { display: grid; min-width: 0; }
 .supplier__name { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; font-size: var(--font-size-lg); text-decoration: none; }
-.supplier__detail { font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.supplier__detail { font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 
 /* Détails (§ 5) : un petit lien gris, jamais un bouton */
 .details { margin-bottom: var(--space-md); }
@@ -362,14 +364,14 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .details__link::-webkit-details-marker { display: none; }
 .details__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 .details__body { display: grid; gap: var(--space-xs); font-size: var(--font-size-sm); padding: var(--space-md) 0; border-block: 1px solid var(--color-rule); }
-.details__head { font-family: var(--font-kicker); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; font-size: var(--font-size-xs); color: var(--color-ink-muted); margin-top: var(--space-sm); }
+.details__head { font-family: var(--font-kicker); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; font-size: var(--font-size-sm); color: var(--color-ink-muted); margin-top: var(--space-sm); }
 .details__fact { font-size: var(--font-size-sm); }
-.details__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.details__note { display: block; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 /* Note de la rédaction sur les sources (sourcesNote, 2026-11-29) : texte de lecture, pas une note grise. */
 .sources-note { margin: 0 0 var(--space-sm); }
 .source-list { display: grid; gap: var(--space-xs); }
 .source-list__item { padding: var(--space-xs) 0; }
-.source-list__note { display: block; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.source-list__note { display: block; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .quote-list__field { display: block; font-weight: 700; color: var(--color-ink); }
 .quote-list__text { display: block; font-style: italic; }
 
@@ -378,20 +380,21 @@ a.image-credit::after { content: ''; position: absolute; inset: -12px -8px; }
 .closing__figure { margin: 0 auto var(--space-sm); max-width: 18rem; }
 .closing__figure img { aspect-ratio: 3 / 2; }
 .closing__phrase { text-align: center; margin: 0; font-size: var(--font-size-xl); }
-.closing__brand { text-align: center; font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.25em; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.closing__brand { text-align: center; font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.25em; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .closing__contact { text-align: center; }
 
 /* Rails d'ordinateur : masqués sur téléphone, collants à partir de 1 024 px (design § 4.3) */
 .rail { display: none; }
 .summary-card { padding: var(--space-md); display: grid; gap: var(--space-xs); border-top: 2px solid var(--color-ink); }
-.summary-card__top { display: flex; gap: var(--space-sm); }
-.summary-card__thumb { flex: none; width: 6rem; height: 6rem; object-fit: cover; border-radius: var(--radius-sm); }
-.summary-card__name { font-family: var(--font-display); font-weight: 900; font-size: var(--font-size-md); letter-spacing: -0.02em; line-height: 1.05; text-transform: uppercase; }
-.summary-card__kicker { font-family: var(--font-kicker); font-weight: 600; font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-ink-muted); margin: var(--space-xs) 0; }
+.summary-card__top { display: flex; flex-direction: column; gap: var(--space-sm); }  /* la vignette au-dessus : le nom a toute la largeur du rail */
+.summary-card__thumb { flex: none; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); }
+.summary-card__top > div { container-type: inline-size; flex: 1; }
+.summary-card__name { font-family: var(--font-display); font-weight: 900; font-size: max(1rem, min(var(--font-size-md), calc(100cqi / (var(--longest, 8) * 0.92)))); letter-spacing: -0.02em; line-height: 1.05; text-transform: uppercase; }
+.summary-card__kicker { font-family: var(--font-kicker); font-weight: 600; font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-ink-muted); margin: var(--space-xs) 0; }
 .summary-card__facts { display: flex; flex-wrap: wrap; gap: var(--space-sm); font-weight: 700; font-size: var(--font-size-sm); margin-top: var(--space-xs); }
 .summary-card__fact { display: inline-flex; align-items: center; }
 .summary-card .icon { width: 1.75rem; height: 1.75rem; font-size: 1.125rem; }
-.summary-card .rating-row { grid-template-columns: 1.75rem minmax(0, 1fr) auto auto; font-size: var(--font-size-sm); }
+.summary-card .rating-row { grid-template-columns: 1.75rem minmax(0, 1fr) auto; grid-template-areas: 'icon label value' '. dots value' '. note note'; row-gap: 2px; font-size: var(--font-size-sm); }  /* colonne étroite : les pictos passent sous le mot-clé, qui ne se coupe plus (« Forc/e », audit 2026-11-28) */
 .summary-card .rating-row__label { font-size: var(--font-size-sm); }
 .summary-card .rating-row__value { font-size: var(--font-size-md); }
 .summary-card .rating-row__dot { width: 0.875rem; height: 0.875rem; margin-right: 2px; }
@@ -414,9 +417,9 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
   .fiche { grid-template-columns: 11rem minmax(0, 40rem) 16rem; justify-content: center; align-items: start; gap: var(--space-lg); }
   .hero__media { margin: 0; }
   .rail { display: block; position: sticky; top: var(--space-md); align-self: start; }
-  .rail__head { font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.2em; font-size: var(--font-size-xs); color: var(--color-ink-muted); margin-bottom: var(--space-sm); }
+  .rail__head { font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: 0.2em; font-size: var(--font-size-sm); color: var(--color-ink-muted); margin-bottom: var(--space-sm); }
   .toc { display: grid; }
-  .toc__item a { display: block; padding: 6px 10px; border-left: 3px solid transparent; color: var(--color-ink); text-decoration: none; font-weight: 700; font-size: var(--font-size-sm); }
+  .toc__item a { display: flex; align-items: center; min-height: 2.75rem; padding: 6px 10px; border-left: 3px solid transparent; color: var(--color-ink); text-decoration: none; font-weight: 700; font-size: var(--font-size-sm); }
   .toc__item a:hover, .toc__item a:focus-visible { border-left-color: var(--color-brush-red); background: var(--color-surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
 }
 
@@ -536,7 +539,7 @@ a.step-card__title::after { content: ''; position: absolute; inset: 0; border-ra
 a.step-card__title:focus-visible { outline: none; }
 a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
 .step-card__summary { font-size: var(--font-size-sm); line-height: 1.5; }
-.step-card__meta { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center; font-size: var(--font-size-xs); color: var(--color-ink-muted); }
+.step-card__meta { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .step-card__read { display: none; color: var(--color-leaf-green); font-weight: 700; }
 .step-card.is-read .step-card__read { display: inline; }
 .step-card.is-read .step-card__num { background: var(--color-leaf-green); }
@@ -587,7 +590,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 /* Précédent / suivant d'une page de guide : on sait toujours d'où l'on vient et où l'on va. */
 .page-nav { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
 .page-nav__steps { display: grid; gap: var(--space-xs); }
-.page-nav a { font-weight: 700; }
+.page-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }  /* charte § 3 : toute commande fait 44 px */
 
 /* Badge « bientôt » */
 .badge { display: inline-block; margin-top: var(--space-xs); font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink-muted); border: 1px solid var(--color-rule); padding: 1px var(--space-xs); border-radius: var(--radius-sm); }
@@ -701,7 +704,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .catalogue-filters__unknown > summary { cursor: pointer; min-height: 2.75rem; padding: var(--space-xs) 0; font-weight: 700; }
 .catalogue-filters__unknown > .card-grid { margin-top: var(--space-sm); }
 .catalogue-rankings-link { margin: 0 0 var(--space-lg); font-weight: 700; }
-.vcard__home:not(:empty) { display: inline-flex; align-items: center; font-size: var(--font-size-xs); font-weight: 700; color: var(--color-ink-muted); }
+.vcard__home:not(:empty) { display: inline-flex; align-items: center; font-size: var(--font-size-sm); font-weight: 700; color: var(--color-ink-muted); }
 @media (min-width: 43.75rem) {
   .catalogue-filters__primary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .catalogue-filters__panel { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
@@ -739,7 +742,7 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .fiche__actions .seed-controls__feedback, .fiche__actions .seed-controls__hint { flex: 1 0 100%; margin: 0; }
 .fiche__actions .seed-controls__feedback { order: 4; }
 .fiche__actions .seed-controls__feedback:empty { display: none; }
-.fiche__actions .seed-controls__hint { order: 5; font-size: var(--font-size-xs); }
+.fiche__actions .seed-controls__hint { order: 5; font-size: var(--font-size-sm); }
 .family-link { margin: var(--space-sm) 0; font-weight: 700; }
 .vcard__seeds, .fiche__seeds { display: block; margin-top: var(--space-xs); }
 .seed-controls { display: block; position: relative; z-index: 2; min-width: 0; }
