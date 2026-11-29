@@ -202,6 +202,9 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   reçoit un seul classement. « Refuges climatiques, survivre sans partir ! » relève de Capi
   et du chapitre sur l’évolution et la génétique. En cas de doute, montrer la fiche entière au
   propriétaire et attendre sa décision avant de la classer.
+- **Périmètre confirmé le 2026-11-29.** Les fiches Capi sur la culture d’autres plantes
+  rejoignent le chapitre consacré aux plantes autres que le piment. La fiche « Cucamelon »
+  en fait partie.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
