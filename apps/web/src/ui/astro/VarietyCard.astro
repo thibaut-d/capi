@@ -46,27 +46,43 @@ const {
   creditLabel, scores = [], aromas = [], facts = [], highlights = [],
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
+// Sans photo, le nom remplit la plaque : sa taille suit le mot le plus long (comme le héros de fiche).
+const longest = Math.max(...name.split(/\s+/).map((word) => word.length), 5);
 ---
 
-<article class="vcard" data-id={dataId}>
+<article class:list={['vcard', { 'vcard--noimage': !image }]} data-id={dataId}>
+  {/* Trois rangées, alignées d'une carte à l'autre sur ordinateur (subgrid) : image, identité, contenu.
+      Sans photo (décision du 2026-11-29, charte § 2), le nom immense prend la place de l'image,
+      entre deux filets — pas une fausse image ; sur téléphone, la carte reste compacte. */}
   <div class="vcard__top">
-    <div class="vcard__media">
-      {image
-        ? <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
-        : <span class="vcard__thumb vcard__thumb--empty"></span>}
-      {image && creditLabel && <ImageCredit label={creditLabel} />}
-    </div>
+    {image ? (
+      <div class="vcard__media">
+        <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
+        {creditLabel && <ImageCredit label={creditLabel} />}
+      </div>
+    ) : (
+      <div class="vcard__media vcard__plate" style={`--longest: ${longest}`}>
+        <Title class="vcard__name">
+          <a class="vcard__link" href={href}>{name}</a>
+          {f1 && <span class="vcard__f1">{f1}</span>}
+        </Title>
+        {kicker && <p class="vcard__kicker">{kicker}</p>}
+      </div>
+    )}
     <div class="vcard__id">
-      <Title class="vcard__name">
-        <a class="vcard__link" href={href}>{name}</a>
-        {f1 && <span class="vcard__f1">{f1}</span>}
-      </Title>
-      {kicker && <p class="vcard__kicker">{kicker}</p>}
+      {image && (
+        <Title class="vcard__name">
+          <a class="vcard__link" href={href}>{name}</a>
+          {f1 && <span class="vcard__f1">{f1}</span>}
+        </Title>
+      )}
+      {image && kicker && <p class="vcard__kicker">{kicker}</p>}
       {tier && <p><span class={tierTag ? `status status--${tierTag}` : 'status'}>{tier}</span></p>}
       <span class="vcard__home" data-slot="home"></span>
     </div>
   </div>
 
+  <div class="vcard__body">
   {scores.map((s) => (
     <RatingRow
       label={s.label} value={s.value} icon={s.icon} outOf={s.outOf} locale={s.locale}
@@ -109,4 +125,5 @@ const Title = level === 3 ? 'h3' : 'h2';
       {dataId && crop && <span class="vcard__seeds" data-slot="seeds" data-variety-id={dataId} data-crop={crop}></span>}
     </div>
   )}
+  </div>
 </article>

@@ -50,6 +50,13 @@ photo réelle est exigée dès qu'elle existe ; une image générée y est marqu
 **Traitement à l'écran.** L'image n'est jamais recouverte d'un voile ni enfermée dans un panneau de
 couleur. Elle touche les bords de l'écran et se fond dans le papier. Peu d'images, mais grandes.
 
+**Sans image.** Décision du propriétaire du 2026-11-29 (audit de rendu) : tant qu'une fiche n'a ni
+photo ni image générée, on assume l'absence par la typographie, jamais par une image de remplacement.
+Sur la fiche, le nom remplit la largeur et l'accroche monte. Sur une grille de cartes, le nom
+immense prend la place de l'image, au même format, entre deux filets, et les cartes d'une même ligne
+alignent leurs noms, leurs notes et leurs actions ; sur téléphone, la carte reste compacte. Les
+portraits continuent d'arriver par lots, en priorité pour les fiches les plus consultées.
+
 ## 3. Typographie
 
 | Rôle | Police | Usage |

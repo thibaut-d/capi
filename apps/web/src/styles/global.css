@@ -283,6 +283,8 @@ mark { background: color-mix(in srgb, var(--color-accent-sun) 35%, transparent);
 .hero__media { position: relative; margin: 0 calc(var(--space-md) * -1); min-width: 0; }
 .hero__image { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; max-height: 36rem; object-fit: cover; object-position: center 40%; border-radius: 0; -webkit-mask-image: linear-gradient(transparent 0, #000 7%, #000 88%, transparent 100%); mask-image: linear-gradient(transparent 0, #000 7%, #000 88%, transparent 100%); }
 .hero__media--plate .hero__image { object-fit: contain; }
+/* Fiche sans image (décision du 2026-11-29, charte § 2) : le nom remplit la largeur. */
+.hero:has(.hero__media--empty) .hero__title { font-size: clamp(2rem, calc(min(100vw - 2rem, 40rem) / (var(--longest) * 0.66)), 6rem); }
 .hero__media--empty { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); margin: var(--space-md) 0 0; }
 .hero__badge {
   position: absolute; right: var(--space-md); top: var(--space-lg); width: 7.5rem; height: 7.5rem; margin: 0; border-radius: 50%;
@@ -439,6 +441,21 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 /* Grande image cadrée, comme dans un catalogue : la hauteur vient du format. */
 .vcard__thumb { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 35%; border-radius: var(--radius-md); }
 .vcard__thumb--empty { display: none; }
+.vcard__body { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; }
+.vcard__body > .vcard__actions { margin-top: auto; }
+/* Carte sans photo (décision du 2026-11-29, charte § 2) : sur téléphone, le nom et l'espèce comme
+   ailleurs ; la plaque reste en position statique pour que le lien couvre toute la carte. */
+.vcard__plate { position: static; line-height: normal; }
+@media (min-width: 43.75rem) {
+  /* Trois rangées partagées par les cartes d'une même ligne : les noms, les notes et les actions
+     s'alignent, une carte sans photo ne décale plus ses voisines. */
+  .card-grid:not(.card-grid--compact) > .vcard { grid-row: span 3; grid-template-rows: subgrid; row-gap: var(--space-sm); }
+  .card-grid:not(.card-grid--compact) > .vcard > .vcard__top { display: contents; }
+  /* Le nom immense tient la place de l'image, entre deux filets, au même format 4/3. */
+  .card-grid:not(.card-grid--compact) .vcard__plate { container-type: inline-size; aspect-ratio: 4 / 3; display: flex; flex-direction: column; justify-content: flex-end; border-top: 2px solid var(--color-ink); border-bottom: 1px solid var(--color-rule); padding-bottom: var(--space-sm); }
+  .card-grid:not(.card-grid--compact) .vcard__plate .vcard__name { font-size: clamp(1.5rem, calc(100cqi / (var(--longest) * 0.92)), 4.5rem); line-height: 0.98; text-wrap: balance; }
+  .card-grid:not(.card-grid--compact) .vcard__plate .vcard__kicker { margin-bottom: 0; }
+}
 .vcard__id { min-width: 0; }
 .vcard__name { font-family: var(--font-display); font-weight: 900; font-size: 1.625rem; letter-spacing: -0.025em; line-height: 1.05; text-transform: uppercase; margin: 0; overflow-wrap: break-word; }
 .vcard__link { display: inline-block; min-height: 1.5rem; color: var(--color-ink); text-decoration: none; }

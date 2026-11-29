@@ -135,7 +135,7 @@ export function toVarietyCard<V extends VarietyCardInput>(v: V, opts: VarietyCar
     card.heightCm = v.plant.heightCm.range;
     if (v.plant.heightCm.estimated === true) card.heightEstimated = true;
   }
-  if (v.plant?.habit) card.habit = pickText(v.plant.habit.text, lang);
+  if (v.plant?.habit) card.habit = withoutQuotes(pickText(v.plant.habit.text, lang));
   // Les jours à maturité sont facultatifs (décision du propriétaire, 2026-09-23) : une fiche peut
   // s'en passer, la carte n'en invente pas.
   const maturation = v.traits?.maturationDays;
