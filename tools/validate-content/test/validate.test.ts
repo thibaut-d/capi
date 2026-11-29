@@ -259,6 +259,11 @@ describe('validateContent', () => {
       expect(errors(withVarieties({ ...base, closing: long }))).toMatch(/closing.fr = 13 mots, 12 au plus/);
       expect(errors(withVarieties({ ...base, closing: { fr: 'Un piment de cuisine, parfumé, qui sèche bien.' }, sourcesNote: long }))).not.toMatch(/closing/);
     });
+    it('refuse un détail de champ qui ne correspond à rien ou qui est en double', () => {
+      const d = { field: 'highlights.0', text: { fr: 'Le texte complet' } };
+      expect(errors(withVarieties({ ...base, fieldDetails: [{ field: 'highlights.9', text: { fr: 'x' } }] }))).toMatch(/fieldDetails « highlights.9 » ne correspond à aucun champ/);
+      expect(errors(withVarieties({ ...base, fieldDetails: [d, d] }))).toMatch(/en double/);
+    });
     it('refuse un alias ou une forme en double', () => {
       expect(errors(withVarieties({ ...base, aliases: ['Essai', 'essai'] }))).toMatch(/alias essai en double/);
       expect(errors(withVarieties({ ...base, forms: [{ name: 'Jaune', suppliers: [] }, { name: 'jaune', suppliers: [] }] }))).toMatch(/forme jaune en double/);

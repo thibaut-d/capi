@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis jaune, orange, rouge foncé (Gorol) ; vert, jaune, orange, rouge vif (PepperScale) ; du vert au rouge (South Devon Chilli Farm) ; rouge à maturité (Baumaux)"
+        "fr": "Vert, jaune, orange puis rouge vif ou foncé"
       },
       "tags": [
         "red"
@@ -98,7 +98,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, avec une pointe de tomate acidulée (PepperScale) ; douce et fruitée (Baumaux) ; goût épicé très riche, arôme exotique dense (Gorol) ; saveur acidulée distincte (South Devon Chilli Farm)"
+        "fr": "Fruitée, douce, pointe de tomate acidulée ; arôme exotique dense"
       },
       "tags": [
         "fruity",
@@ -197,7 +197,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Guyana (South Devon Chilli Farm, Gorol, Baumaux, PepperScale) ; découverte par Rich Blood selon Gorol"
+      "fr": "Guyana ; découverte par Rich Blood selon une source"
     }
   },
   "sourcesNote": {
@@ -261,6 +261,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis jaune, orange, rouge foncé (Gorol) ; vert, jaune, orange, rouge vif (PepperScale) ; du vert au rouge (South Devon Chilli Farm) ; rouge à maturité (Baumaux)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, avec une pointe de tomate acidulée (PepperScale) ; douce et fruitée (Baumaux) ; goût épicé très riche, arôme exotique dense (Gorol) ; saveur acidulée distincte (South Devon Chilli Farm)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Guyana (South Devon Chilli Farm, Gorol, Baumaux, PepperScale) ; découverte par Rich Blood selon Gorol"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Wiri Wiri Chilli Seeds (South Devon Chilli Farm)",

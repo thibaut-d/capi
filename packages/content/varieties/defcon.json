@@ -50,7 +50,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Compacte et robuste selon Red Dragon Seeds ; grande, plus d'un mètre selon Peperhof"
+        "fr": "Compacte, ou grande, plus d'un mètre, selon les sources"
       },
       "tag": "compact"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Brun profond, presque chocolat (Red Dragon Seeds) ; rouge rouille au lieu de brun (Bjarne's) ; rouge (Peperhof)"
+        "fr": "Brun profond, ou rouge rouille, selon les sources"
       },
       "tags": [
         "chocolate",
@@ -152,6 +152,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte et robuste selon Red Dragon Seeds ; grande, plus d'un mètre selon Peperhof"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Brun profond, presque chocolat (Red Dragon Seeds) ; rouge rouille au lieu de brun (Bjarne's) ; rouge (Peperhof)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Defcon Chocolate Chilli Seeds (Red Dragon Seeds)",

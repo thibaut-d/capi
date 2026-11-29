@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert profond, puis rouge intense (Tummelsta Chili) ; rouge feu à maturité selon Bjarne's"
+        "fr": "Vert profond, puis rouge intense"
       },
       "tags": [
         "red"
@@ -64,7 +64,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 à 10 cm de long selon Tummelsta Chili ; 8 pouces de long sur 2 pouces de large (20 × 5 cm) selon Reimer Seeds"
+        "fr": "8 à 10 cm de long, ou 20 × 5 cm selon une source"
       },
       "range": [
         8,
@@ -78,7 +78,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Épaisse et carrée, pendante, aux parois pouvant atteindre 6 à 8 mm (Tummelsta Chili) ; forme pleine et parois épaisses selon Svenskafrön.se"
+        "fr": "Épaisse et carrée, pendante, parois de 6 à 8 mm"
       },
       "tags": [
         "bell"
@@ -88,7 +88,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et sucré (Tummelsta Chili) ; fruité selon Svenskafrön.se"
+        "fr": "Fruité et sucré"
       },
       "tags": [
         "fruity",
@@ -102,7 +102,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Farcie, grillée, en lamelles pour sautés ou antipasti, fraîche en salades ; condiment de table en cuisine géorgienne (Tummelsta Chili, Svenskafrön.se)"
+        "fr": "Farcie, grillée, en lamelles, en salade ; condiment de table géorgien"
       },
       "tags": [
         "cooked",
@@ -148,13 +148,13 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendements abondants (Tummelsta Chili) ; très productive selon Bjarne's"
+        "fr": "Rendements abondants"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Relativement précoce selon Tummelsta Chili (70 à 85 jours) ; tardive selon Reimer Seeds (90 jours)"
+        "fr": "Précoce, 70 à 85 jours, ou 90 jours"
       }
     }
   ],
@@ -192,7 +192,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Géorgie (Caucase) selon Tummelsta Chili, Svenskafrön.se, Reimer Seeds et Bjarne's ; cultivée de longue date comme condiment de table traditionnel selon Tummelsta Chili"
+      "fr": "Géorgie (Caucase) ; condiment de table traditionnel de longue date"
     },
     "nameOrigin": {
       "fr": "Le pays d'origine et la couleur rouge feu des fruits mûrs (Tummelsta Chili)"
@@ -249,6 +249,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert profond, puis rouge intense (Tummelsta Chili) ; rouge feu à maturité selon Bjarne's"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 à 10 cm de long selon Tummelsta Chili ; 8 pouces de long sur 2 pouces de large (20 × 5 cm) selon Reimer Seeds"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Épaisse et carrée, pendante, aux parois pouvant atteindre 6 à 8 mm (Tummelsta Chili) ; forme pleine et parois épaisses selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et sucré (Tummelsta Chili) ; fruité selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Farcie, grillée, en lamelles pour sautés ou antipasti, fraîche en salades ; condiment de table en cuisine géorgienne (Tummelsta Chili, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Rendements abondants (Tummelsta Chili) ; très productive selon Bjarne's"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Relativement précoce selon Tummelsta Chili (70 à 85 jours) ; tardive selon Reimer Seeds (90 jours)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Géorgie (Caucase) selon Tummelsta Chili, Svenskafrön.se, Reimer Seeds et Bjarne's ; cultivée de longue date comme condiment de table traditionnel selon Tummelsta Chili"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Georgia Flame Seeds (Tummelsta Chili)",

@@ -25,7 +25,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Crème-blanc ou jaune clair à l'état immature, puis orange-rouge, puis rouge (ChiliLovers : « krämvit/ljusgul », « orange-röd », « röd ») ; vert pâle, puis blanc, puis orange délicat, enfin rouge mat (Sow Diverse : « pale green », « beautiful white », « delicate orange », « mat red »)"
+        "fr": "Crème-blanc ou jaune clair, puis orange-rouge, puis rouge ; ou vert pâle puis blanc"
       },
       "tags": [
         "white",
@@ -42,7 +42,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Coniques à pointe émoussée, de 100 à 130 g (ChiliLovers : « koniska med trubbig spets », « 100–130 g ») ; coniques, jusqu'à 130 g, à la peau épaisse et ferme, à la chair épaisse (Sow Diverse : « conical-shaped », « thick and firm skin », « thick flesh »)"
+        "fr": "Coniques à pointe émoussée, jusqu'à 130 g, peau épaisse et ferme, chair épaisse"
       },
       "tags": [
         "cone"
@@ -52,7 +52,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Doux, de la douceur classique d'un poivron (ChiliLovers : « klassiskt paprikasöt ») ; plus frais et plus vert au stade crème-jaune clair, plus doux et plus plein à maturité (ChiliLovers : « friskare », « grönare », « mer sötma och fyllighet ») ; chair douce (Sow Diverse : « sweet and thick flesh »)"
+        "fr": "Doux, classique de poivron ; plus frais et vert jeune, plus doux et plein mûr"
       },
       "tags": [
         "sweet"
@@ -65,7 +65,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Farcis (« sortens paradgren »), plats au four et gratins, salades et crudités, plats poêlés, pâtes et sauces tomate, rôtis ou mixés en sauce (ChiliLovers) ; mangeable à tous les stades de maturité (Sow Diverse : « eaten at any stage of ripeness »)"
+        "fr": "Farcis, plats au four, gratins, salades, poêlés, pâtes, sauces tomate ; à tout stade"
       },
       "tags": [
         "cooked",
@@ -146,7 +146,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Ukraine, selon Sow Diverse seul (« said to originate from Ukraine ») ; ChiliLovers ne dit pas l'origine"
+      "fr": "Ukraine, dit une seule source ; l'autre ne donne pas l'origine"
     }
   },
   "sourcesNote": {
@@ -191,6 +191,38 @@
     },
     "bellPepper": true
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Crème-blanc ou jaune clair à l'état immature, puis orange-rouge, puis rouge (ChiliLovers : « krämvit/ljusgul », « orange-röd », « röd ») ; vert pâle, puis blanc, puis orange délicat, enfin rouge mat (Sow Diverse : « pale green », « beautiful white », « delicate orange », « mat red »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Coniques à pointe émoussée, de 100 à 130 g (ChiliLovers : « koniska med trubbig spets », « 100–130 g ») ; coniques, jusqu'à 130 g, à la peau épaisse et ferme, à la chair épaisse (Sow Diverse : « conical-shaped », « thick and firm skin », « thick flesh »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Doux, de la douceur classique d'un poivron (ChiliLovers : « klassiskt paprikasöt ») ; plus frais et plus vert au stade crème-jaune clair, plus doux et plus plein à maturité (ChiliLovers : « friskare », « grönare », « mer sötma och fyllighet ») ; chair douce (Sow Diverse : « sweet and thick flesh »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Farcis (« sortens paradgren »), plats au four et gratins, salades et crudités, plats poêlés, pâtes et sauces tomate, rôtis ou mixés en sauce (ChiliLovers) ; mangeable à tous les stades de maturité (Sow Diverse : « eaten at any stage of ripeness »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Ukraine, selon Sow Diverse seul (« said to originate from Ukraine ») ; ChiliLovers ne dit pas l'origine"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Zorza Paprika (ChiliLovers)",

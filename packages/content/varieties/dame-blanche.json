@@ -14,7 +14,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Fruits d'un blanc ivoire, teinte rare, sucrés et fruités (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Fruits blanc ivoire, teinte rare, sucrés et fruités"
       }
     }
   ],
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert pâle, puis blanc crème à maturité (CoqHot) ; blanc ivoire (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Vert pâle, puis blanc ivoire ou crème à maturité"
       },
       "tags": [
         "white"
@@ -70,7 +70,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "7 à 12 cm (CoqHot, Ferme du Bois Taillis) ; 7 – 8 cm au tableau de Ferme du Bois Taillis"
+        "fr": "7 à 12 cm de long"
       },
       "range": [
         7,
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés, un peu sinueux (CoqHot) ; allongés, peau lisse (Ferme du Bois Taillis)"
+        "fr": "Allongés, un peu sinueux, à peau lisse"
       },
       "tags": [
         "elongated"
@@ -94,7 +94,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée et fruitée, notes de pêche, d'abricot et d'agrumes (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Sucrée et fruitée : pêche, abricot, agrumes"
       },
       "tags": [
         "sweet",
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Piquant progressif : il commence en douceur, puis la chaleur monte (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Piquant progressif : doux au début, puis la chaleur monte"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces et marinades, cru ou cuit (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Sauces et marinades, cru ou cuit"
       },
       "tags": [
         "sauce",
@@ -121,10 +121,10 @@
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "France : croisement créé par Mathieu, semencier chez CoqHot (CoqHot, Ferme du Bois Taillis)"
+      "fr": "France : croisement créé par un semencier nommé Mathieu"
     },
     "nameOrigin": {
-      "fr": "Du nom de la légendaire Dame Blanche, figure mystérieuse dont il faut se méfier, comme de ce piment au piquant modéré sous une apparence délicate (CoqHot)"
+      "fr": "D'après la légendaire Dame Blanche : piquant modéré sous une apparence délicate"
     },
     "breeder": {
       "fr": "Mathieu, semencier chez CoqHot (CoqHot)"
@@ -185,6 +185,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Fruits d'un blanc ivoire, teinte rare, sucrés et fruités (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert pâle, puis blanc crème à maturité (CoqHot) ; blanc ivoire (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "7 à 12 cm (CoqHot, Ferme du Bois Taillis) ; 7 – 8 cm au tableau de Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, un peu sinueux (CoqHot) ; allongés, peau lisse (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée et fruitée, notes de pêche, d'abricot et d'agrumes (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Piquant progressif : il commence en douceur, puis la chaleur monte (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces et marinades, cru ou cuit (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "France : croisement créé par Mathieu, semencier chez CoqHot (CoqHot, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Du nom de la légendaire Dame Blanche, figure mystérieuse dont il faut se méfier, comme de ce piment au piquant modéré sous une apparence délicate (CoqHot)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Dame Blanche (CoqHot)",

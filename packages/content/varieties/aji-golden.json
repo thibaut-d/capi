@@ -114,7 +114,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis jaune doré (Chilibaron, Fatalii) ; vert puis jaune doré (ChiliLovers) ; le tableau de Fatalii liste vert, orange et jaune"
+        "fr": "Vert clair, puis jaune doré"
       },
       "tags": [
         "yellow"
@@ -150,7 +150,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrume vif et floral au stade vert, plus sucré et fruité à l'or (Fatalii) ; fruité et agrume (Chilibaron) ; fruité, frais, légèrement citronné (ChiliLovers)"
+        "fr": "Agrume vif et floral au vert, plus sucré et fruité à l'or"
       },
       "tags": [
         "citrus",
@@ -166,7 +166,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Salsas, marinades, salades fraîches, poudre dorée (Fatalii) ; chutneys, séchée, en poudre ou au vinaigre (Chilibaron) ; salsas, sauces froides, pickles, séchage (ChiliLovers)"
+        "fr": "Salsas, marinades, salades fraîches, poudre dorée, chutneys, pickles, séchage"
       },
       "tags": [
         "fresh",
@@ -258,7 +258,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou (Fatalii) ; Amérique du Sud (Chilibaron), développée à partir d'ajis traditionnels et choisie pour sa couleur dorée et son arôme fruité (Chilibaron) ; obtenteur non nommé"
+      "fr": "Pérou ou Amérique du Sud ; obtenteur non nommé"
     },
     "nameOrigin": {
       "fr": "« Golden » dit la couleur dorée des fruits mûrs (ChiliLovers)"
@@ -316,6 +316,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis jaune doré (Chilibaron, Fatalii) ; vert puis jaune doré (ChiliLovers) ; le tableau de Fatalii liste vert, orange et jaune"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrume vif et floral au stade vert, plus sucré et fruité à l'or (Fatalii) ; fruité et agrume (Chilibaron) ; fruité, frais, légèrement citronné (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsas, marinades, salades fraîches, poudre dorée (Fatalii) ; chutneys, séchée, en poudre ou au vinaigre (Chilibaron) ; salsas, sauces froides, pickles, séchage (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou (Fatalii) ; Amérique du Sud (Chilibaron), développée à partir d'ajis traditionnels et choisie pour sa couleur dorée et son arôme fruité (Chilibaron) ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Golden (Fatalii Seeds)",

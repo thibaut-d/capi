@@ -84,14 +84,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Peau lisse sans liège, bout émoussé, épaules arrondies selon NMSU ; liège fréquent selon Chilibaron"
+        "fr": "Peau lisse, bout émoussé ; liège absent ou fréquent selon les sources"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Goût de jalapeño traditionnel, plus sucré ; vert, notes herbacées ; légèrement fumé et fruité selon Chilibaron"
+        "fr": "Goût de jalapeño traditionnel, plus sucré, herbacé, légèrement fumé et fruité"
       },
       "tags": [
         "sweet",
@@ -155,13 +155,13 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Très facile à cultiver selon Tummelsta Chili"
+        "fr": "Très facile à cultiver, selon une source"
       }
     },
     {
       "icon": "sun",
       "text": {
-        "fr": "Ni tuteur ni abri nécessaires selon Tummelsta Chili"
+        "fr": "Ni tuteur ni abri nécessaires"
       }
     }
   ],
@@ -175,13 +175,13 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Plus piquante qu'un jalapeño ordinaire selon Tummelsta Chili"
+        "fr": "Plus piquante qu'un jalapeño ordinaire"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Liège : absent selon NMSU, fréquent selon Chilibaron"
+        "fr": "Liège absent ou fréquent selon les sources"
       }
     }
   ],
@@ -219,7 +219,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Nouveau-Mexique, États-Unis : université d'État du Nouveau-Mexique, 1997. Issue d'Early Jalapeño, TAM Jalapeño et Criollo de Morelos 334, une variété locale mexicaine résistante à la Phytophthora"
+      "fr": "Nouveau-Mexique, NMSU, 1997 : jalapeños et Criollo de Morelos 334, résistant à la Phytophthora"
     },
     "nameOrigin": {
       "fr": "« Vaquero » : « cowboy » en espagnol, un hommage à la culture d'élevage du Nouveau-Mexique"
@@ -309,6 +309,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Peau lisse sans liège, bout émoussé, épaules arrondies selon NMSU ; liège fréquent selon Chilibaron"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Goût de jalapeño traditionnel, plus sucré ; vert, notes herbacées ; légèrement fumé et fruité selon Chilibaron"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Très facile à cultiver selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Ni tuteur ni abri nécessaires selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Plus piquante qu'un jalapeño ordinaire selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Liège : absent selon NMSU, fréquent selon Chilibaron"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Nouveau-Mexique, États-Unis : université d'État du Nouveau-Mexique, 1997. Issue d'Early Jalapeño, TAM Jalapeño et Criollo de Morelos 334, une variété locale mexicaine résistante à la Phytophthora"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "The Chile Cultivars of New Mexico State University, 1913–2022 (Circular 706)",

@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Étalée (Fatalii Seeds) ; buisson haut, ramifié en désordre, aux branches fines qu'il faut attacher (Gorol Chilli)"
+        "fr": "Étalée ; buisson haut, ramifié en désordre, branches fines à attacher"
       },
       "tag": "spreading"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge intense (Fatalii Seeds) ; du vert foncé au rouge très foncé (Gorol Chilli)"
+        "fr": "Du vert au rouge, intense à très foncé"
       },
       "tags": [
         "red"
@@ -79,12 +79,12 @@
         "fr": "Gorol Chilli : 15 à 20 cm de long, 3 à 4 cm de large, 35 à 45 g ; Fatalii Seeds : environ 20 cm ; chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "15 à 20 cm de long, 3 à 4 cm de large, 35 à 45 g (Gorol Chilli) ; environ 20 cm (Fatalii Seeds)"
+        "fr": "15 à 20 cm de long, 3 à 4 cm de large"
       }
     },
     "shape": {
       "text": {
-        "fr": "Plutôt allongé, robuste (Gorol Chilli) ; parois assez fines mais juteuses (Fatalii Seeds) ; paroi épaisse et charnue (Gorol Chilli)"
+        "fr": "Allongé et robuste, à paroi fine ou épaisse selon les sources"
       },
       "tags": [
         "elongated"
@@ -94,7 +94,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et sucrée, avec une légère acidité que les cultivateurs comparent à la pomme verte (Fatalii Seeds) ; très sucrée, arôme fruité discret (Gorol Chilli)"
+        "fr": "Fruitée et sucrée, légèrement acide, comparée à la pomme verte"
       },
       "tags": [
         "fruity",
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur moyenne, confortable (Fatalii Seeds) ; presque sans piquant (Gorol Chilli)"
+        "fr": "Chaleur moyenne, ou presque sans piquant — les sources divergent"
       }
     },
     "uses": {
       "text": {
-        "fr": "Séchée et moulue pour la couleur et le corps des sauces et ragoûts, flocons, poudre ; fraîche en lamelles croquantes, rôtie, farcie (Fatalii Seeds) ; en poudre « paprika doux », en sauce, crue (Gorol Chilli)"
+        "fr": "Séchée en poudre douce ou flocons ; fraîche en lamelles, rôtie, farcie"
       },
       "tags": [
         "drying",
@@ -138,7 +138,7 @@
     {
       "icon": "kitchen",
       "text": {
-        "fr": "Se sèche et se moud en poudre douce, « paprika doux » (Gorol Chilli) ; en flocons et en poudre (Fatalii Seeds)"
+        "fr": "Se sèche en poudre douce ou en flocons"
       }
     }
   ],
@@ -158,13 +158,13 @@
     {
       "icon": "kitchen",
       "text": {
-        "fr": "Sèche et moud les fruits : poudre douce (Gorol Chilli) ; flocons et poudre (Fatalii Seeds)"
+        "fr": "Sèche et moud : poudre douce ou flocons"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Padilla, département de Chuquisaca, en Bolivie (Fatalii Seeds) ; Andes péruviennes (Gorol Chilli)"
+      "fr": "Bolivie, à Padilla, ou Andes péruviennes — les sources divergent"
     },
     "nameOrigin": {
       "fr": "« Chicotillo » veut dire « petit fouet » (Fatalii Seeds)"
@@ -214,6 +214,68 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Étalée (Fatalii Seeds) ; buisson haut, ramifié en désordre, aux branches fines qu'il faut attacher (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge intense (Fatalii Seeds) ; du vert foncé au rouge très foncé (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "15 à 20 cm de long, 3 à 4 cm de large, 35 à 45 g (Gorol Chilli) ; environ 20 cm (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Plutôt allongé, robuste (Gorol Chilli) ; parois assez fines mais juteuses (Fatalii Seeds) ; paroi épaisse et charnue (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et sucrée, avec une légère acidité que les cultivateurs comparent à la pomme verte (Fatalii Seeds) ; très sucrée, arôme fruité discret (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur moyenne, confortable (Fatalii Seeds) ; presque sans piquant (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchée et moulue pour la couleur et le corps des sauces et ragoûts, flocons, poudre ; fraîche en lamelles croquantes, rôtie, farcie (Fatalii Seeds) ; en poudre « paprika doux », en sauce, crue (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Se sèche et se moud en poudre douce, « paprika doux » (Gorol Chilli) ; en flocons et en poudre (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Sèche et moud les fruits : poudre douce (Gorol Chilli) ; flocons et poudre (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Padilla, département de Chuquisaca, en Bolivie (Fatalii Seeds) ; Andes péruviennes (Gorol Chilli)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Chicotillo (Fatalii Seeds)",

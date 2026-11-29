@@ -42,7 +42,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge foncé pour la forme de base (DiavoloPiccante : « frutti rosso scuro ») ; rouge feu aux nuances noires pour la forme Dark (« frutti rosso fuoco con fantastiche sfumature nere ») ; rouge feu, pendants, pour la forme Purple (« frutti rosso fuoco dal portamento pendulo ») ; jaune intense pour la forme Yellow (« frutti giallo intenso ») ; pêche clair pour la forme Peach (« frutti color pesca chiaro »)"
+        "fr": "Rouge foncé ; rouge feu aux nuances noires, jaune intense ou pêche selon la forme"
       },
       "tags": [
         "red"
@@ -56,7 +56,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Un hybride de Pimenta da Neyde et de Fatalii Red créé par l'exploitation Diavolo Piccante ; la forme Yellow vient de Pimenta da Neyde et de Fatalii Yellow (DiavoloPiccante : « Ibrido creato tra Pimenta da Neyde x fatalii yellow dall'azienda agricola Diavolo Piccante »)"
+      "fr": "Hybride de Pimenta da Neyde et de Fatalii Red ; forme Yellow avec Fatalii Yellow"
     }
   },
   "forms": [
@@ -127,6 +127,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Rouge foncé pour la forme de base (DiavoloPiccante : « frutti rosso scuro ») ; rouge feu aux nuances noires pour la forme Dark (« frutti rosso fuoco con fantastiche sfumature nere ») ; rouge feu, pendants, pour la forme Purple (« frutti rosso fuoco dal portamento pendulo ») ; jaune intense pour la forme Yellow (« frutti giallo intenso ») ; pêche clair pour la forme Peach (« frutti color pesca chiaro »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Un hybride de Pimenta da Neyde et de Fatalii Red créé par l'exploitation Diavolo Piccante ; la forme Yellow vient de Pimenta da Neyde et de Fatalii Yellow (DiavoloPiccante : « Ibrido creato tra Pimenta da Neyde x fatalii yellow dall'azienda agricola Diavolo Piccante »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Semi Black shark (DiavoloPiccante)",

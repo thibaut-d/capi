@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Trapue, de structure compacte (The Hippy Seed Company) ; Tummelsta Chili la dit vigoureuse, à croissance indéterminée"
+        "fr": "Trapue et compacte ; vigoureuse, à croissance indéterminée"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert vif, puis pêche chaud ou crème (Tummelsta Chili, The Hippy Seed Company) ; pêche tirant sur le jaune, d'autant plus jaune qu'il y a de soleil (Red Dragon Seeds) ; orange saumon selon Bjarne's"
+        "fr": "Vert vif, puis pêche, crème ou saumon"
       },
       "tags": [
         "peach",
@@ -84,7 +84,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Nettement fruité et aromatique (Tummelsta Chili) ; légèrement fruité et sucré, avec une pointe de habanero (The Hippy Seed Company)"
+        "fr": "Fruité et aromatique, légèrement sucré, avec une pointe de habanero"
       },
       "tags": [
         "fruity",
@@ -98,7 +98,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Assaisonnement et exhausteur d'arôme, haché en fin de cuisson ; salsas fraîches, marinades de poulet ou de poisson, ragoûts et soupes (Tummelsta Chili) ; salades et poisson (The Hippy Seed Company) ; ajouté au refogado (Instituto Brasil a Gosto)"
+        "fr": "Assaisonnement haché en fin de cuisson, salsas, marinades, ragoûts, salades"
       },
       "tags": [
         "fresh",
@@ -132,13 +132,13 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Extrêmement productive (Tummelsta Chili, The Hippy Seed Company)"
+        "fr": "Extrêmement productive"
       }
     },
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile, bonne pour les débutants (Tummelsta Chili) ; difficulté moyenne selon Svenskafrön.se"
+        "fr": "Facile pour les débutants, ou difficulté moyenne"
       }
     },
     {
@@ -208,10 +208,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Nord du Brésil selon Tummelsta Chili et The Hippy Seed Company, avec l'Amazonie selon Svenskafrön.se. L'Instituto Brasil a Gosto précise que beaucoup de piments portent le nom « pimenta-de-cheiro »"
+      "fr": "Nord du Brésil, avec l'Amazonie selon une source"
     },
     "nameOrigin": {
-      "fr": "Littéralement « piment parfumé du nord » : l'arôme intense des fruits et l'origine dans le nord du Brésil selon Svenskafrön.se ; l'origine nordique seule selon The Hippy Seed Company"
+      "fr": "Piment parfumé du nord : arôme intense et origine nordique"
     }
   },
   "market": {
@@ -284,6 +284,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Trapue, de structure compacte (The Hippy Seed Company) ; Tummelsta Chili la dit vigoureuse, à croissance indéterminée"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert vif, puis pêche chaud ou crème (Tummelsta Chili, The Hippy Seed Company) ; pêche tirant sur le jaune, d'autant plus jaune qu'il y a de soleil (Red Dragon Seeds) ; orange saumon selon Bjarne's"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Nettement fruité et aromatique (Tummelsta Chili) ; légèrement fruité et sucré, avec une pointe de habanero (The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Assaisonnement et exhausteur d'arôme, haché en fin de cuisson ; salsas fraîches, marinades de poulet ou de poisson, ragoûts et soupes (Tummelsta Chili) ; salades et poisson (The Hippy Seed Company) ; ajouté au refogado (Instituto Brasil a Gosto)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Extrêmement productive (Tummelsta Chili, The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Facile, bonne pour les débutants (Tummelsta Chili) ; difficulté moyenne selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Nord du Brésil selon Tummelsta Chili et The Hippy Seed Company, avec l'Amazonie selon Svenskafrön.se. L'Instituto Brasil a Gosto précise que beaucoup de piments portent le nom « pimenta-de-cheiro »"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Littéralement « piment parfumé du nord » : l'arôme intense des fruits et l'origine dans le nord du Brésil selon Svenskafrön.se ; l'origine nordique seule selon The Hippy Seed Company"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Pimenta de Cheiro do Norte Seeds (Tummelsta Chili)",

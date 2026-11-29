@@ -14,7 +14,7 @@
     {
       "icon": "trophy",
       "text": {
-        "fr": "Créé dans le nord du Queensland par Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+        "fr": "Créé dans le nord du Queensland par Rebecca Johnston et Trevor Griffiths"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante, tiges presque violettes (Hippy Seed) ; touffue, tiges violettes, feuilles vert foncé (CoqHot) ; buissons robustes (Red Dragon Seeds)"
+        "fr": "Buissonnante et touffue, tiges presque violettes, feuilles vert foncé, robuste"
       },
       "tag": "bushy"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet profond, puis pêche chaud à reflets violets (Hippy Seed, CoqHot) ; violet, mauve, puis pêche (Alsagarden) ; vert ou violet foncé, puis saumon (Peperhof, forme Peach) ; vert, jaune, orange, puis rouge selon Red Dragon Seeds"
+        "fr": "Violet profond, puis pêche à reflets violets ; ou vert, jaune, orange, rouge"
       },
       "tags": [
         "peach"
@@ -72,7 +72,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En zigzag, comme un éclair (CoqHot) ; bords déchiquetés, bout effilé (Red Dragon Seeds) ; très ridé, tantôt rond et noueux, tantôt allongé et anguleux (Peperhof, forme Peach)"
+        "fr": "En zigzag comme un éclair, bords déchiquetés, très ridé, bout effilé"
       },
       "tags": [
         "wrinkled",
@@ -83,7 +83,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Légèrement fruité (Hippy Seed, CoqHot) ; fruité et légèrement sucré, comme le Ghost (Alsagarden) ; fruité, légèrement floral, pointe d'agrume (Peperhof, forme Peach)"
+        "fr": "Fruité, légèrement sucré ou floral, pointe d'agrume"
       },
       "tags": [
         "fruity",
@@ -94,12 +94,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur proche du Bhut Jolokia (CoqHot, Hippy Seed) ; parfois une courte note amère d'abord, puis la chaleur (Peperhof, forme Peach)"
+        "fr": "Chaleur proche du Bhut Jolokia ; parfois une courte note amère d'abord"
       }
     },
     "uses": {
       "text": {
-        "fr": "Poudre d'épices, sauces, ornement du jardin (CoqHot) ; sauces, salsas, plats épicés (Alsagarden) ; frais en petits morceaux, en sauce ou avec une viande grasse, congelé (Peperhof, forme Peach)"
+        "fr": "Poudre d'épices, sauces, salsas, plats épicés, ornement, congelé"
       },
       "tags": [
         "powder",
@@ -218,13 +218,13 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Nord du Queensland, Australie (Hippy Seed, CoqHot, Peperhof) ; parenté non divulguée selon Hippy Seed et CoqHot, croisement Bhut Jolokia × Pimenta da Neyde selon Peperhof (forme Peach)"
+      "fr": "Nord du Queensland, Australie ; parenté non divulguée, ou Bhut Jolokia × Pimenta da Neyde"
     },
     "nameOrigin": {
       "fr": "Nommé d'après le dieu nordique Thor (Hippy Seed) ; les fruits en zigzag rappellent des éclairs (CoqHot)"
     },
     "breeder": {
-      "fr": "Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+      "fr": "Rebecca Johnston et Trevor Griffiths"
     }
   },
   "forms": [
@@ -309,6 +309,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Créé dans le nord du Queensland par Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante, tiges presque violettes (Hippy Seed) ; touffue, tiges violettes, feuilles vert foncé (CoqHot) ; buissons robustes (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet profond, puis pêche chaud à reflets violets (Hippy Seed, CoqHot) ; violet, mauve, puis pêche (Alsagarden) ; vert ou violet foncé, puis saumon (Peperhof, forme Peach) ; vert, jaune, orange, puis rouge selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En zigzag, comme un éclair (CoqHot) ; bords déchiquetés, bout effilé (Red Dragon Seeds) ; très ridé, tantôt rond et noueux, tantôt allongé et anguleux (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Légèrement fruité (Hippy Seed, CoqHot) ; fruité et légèrement sucré, comme le Ghost (Alsagarden) ; fruité, légèrement floral, pointe d'agrume (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur proche du Bhut Jolokia (CoqHot, Hippy Seed) ; parfois une courte note amère d'abord, puis la chaleur (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Poudre d'épices, sauces, ornement du jardin (CoqHot) ; sauces, salsas, plats épicés (Alsagarden) ; frais en petits morceaux, en sauce ou avec une viande grasse, congelé (Peperhof, forme Peach)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Nord du Queensland, Australie (Hippy Seed, CoqHot, Peperhof) ; parenté non divulguée selon Hippy Seed et CoqHot, croisement Bhut Jolokia × Pimenta da Neyde selon Peperhof (forme Peach)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Rebecca Johnston et Trevor Griffiths (Hippy Seed, CoqHot, Peperhof)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Thor's Thunderbolt (The Hippy Seed Company)",

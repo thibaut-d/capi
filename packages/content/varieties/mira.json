@@ -6,7 +6,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Compact (Sea Spring Seeds, Boutique Végétale)"
+        "fr": "Compact"
       },
       "tag": "compact"
     }
@@ -14,7 +14,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du jaune au rouge (Sea Spring Seeds) ; vert, puis jaune, enfin rouge (Boutique Végétale)"
+        "fr": "Du vert ou du jaune au rouge"
       },
       "tags": [
         "red",
@@ -28,7 +28,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 6 cm de large et un peu plus de 10 cm de long (Sea Spring Seeds) ; 15 à 17 cm (Boutique Végétale)"
+        "fr": "10 à 17 cm de long, selon les sources"
       },
       "range": [
         10,
@@ -42,7 +42,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Gros cônes, fruits à peu près dressés, groupés au sommet de la plante (Sea Spring Seeds) ; coniques (Boutique Végétale)"
+        "fr": "Gros cônes, à peu près dressés, groupés au sommet"
       },
       "tags": [
         "cone"
@@ -52,7 +52,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Chair très épaisse, sucrée et juteuse (Sea Spring Seeds) ; chair épaisse et sucrée (Boutique Végétale)"
+        "fr": "Chair très épaisse, sucrée et juteuse"
       },
       "tags": [
         "sweet"
@@ -112,6 +112,38 @@
     "species": "annuum",
     "bellPepper": true
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (Sea Spring Seeds, Boutique Végétale)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du jaune au rouge (Sea Spring Seeds) ; vert, puis jaune, enfin rouge (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 6 cm de large et un peu plus de 10 cm de long (Sea Spring Seeds) ; 15 à 17 cm (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Gros cônes, fruits à peu près dressés, groupés au sommet de la plante (Sea Spring Seeds) ; coniques (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Chair très épaisse, sucrée et juteuse (Sea Spring Seeds) ; chair épaisse et sucrée (Boutique Végétale)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Mira sweet pepper (Sea Spring Seeds)",

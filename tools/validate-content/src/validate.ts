@@ -331,6 +331,14 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
       const words = (text ?? '').trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
       if (words > 12) errors.push(`variété ${v.id} : closing.${lang} = ${words} mots, 12 au plus — une idée sur le piment à la main ; ce qui parle des sources va dans sourcesNote (REDACTION.md § 7.10)`);
     }
+    // fieldDetails (2026-11-29) : chaque détail complète un champ visible qui existe, une seule fois.
+    const seenDetails = new Set<string>();
+    for (const d of v.fieldDetails ?? []) {
+      const target = d.field.split('.').reduce<unknown>((o, k) => (o && typeof o === 'object' ? (o as Record<string, unknown>)[k] : undefined), v);
+      if (target === undefined) errors.push(`variété ${v.id} : fieldDetails « ${d.field} » ne correspond à aucun champ de la fiche — le détail complète un texte visible existant`);
+      if (seenDetails.has(d.field)) errors.push(`variété ${v.id} : fieldDetails « ${d.field} » en double — un seul détail par champ`);
+      seenDetails.add(d.field);
+    }
     const dup = (xs: string[]) => xs.find((x, i) => xs.indexOf(x) !== i);
     const alias = dup(v.aliases.map((a) => a.toLowerCase()));
     if (alias) errors.push(`variété ${v.id} : alias ${alias} en double`);

@@ -8,13 +8,13 @@
     "en": "Reaper of Death"
   },
   "subtitle": {
-    "fr": "Une variété née aux États-Unis, vendue par Gorol en deux formes, orange et rouge, dont l'orange vient directement de Justin White"
+    "fr": "Variété américaine en formes orange et rouge"
   },
   "highlights": [
     {
       "icon": "origin",
       "text": {
-        "fr": "Une variété née aux États-Unis, vendue par Gorol en forme orange et en forme rouge ; Gorol dit que l'originale devait être rouge et que la version orange vient directement de Justin White, qui dit avoir reçu les graines de B. Retherford, lequel les tenait de J. Mallon, créateur du Star Scream (Gorol : « vznikla původně v USA », « semínka obdržel od B. Retherforda, který je měl od J. Mallon », « Původní Reaper of Death měla být červená, oranžová verze tedy pochází přímo od Justina »)"
+        "fr": "Variété américaine ; l'originale devait être rouge, l'orange vient de Justin White"
       }
     }
   ],
@@ -70,7 +70,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Forme Orange : environ 7 à 10 cm de long pour 3 à 3,5 cm de diamètre (Gorol : « délky okolo 7-10 cm a průměru asi 3-3,5 cm »). Forme Red : environ 6 à 9 cm de long pour 3 à 3,5 cm (Gorol : « na délku okolo 6-9 cm a v průměru asi 3-3,5 cm »)"
+        "fr": "Longueur : orange 7 à 10 cm, rouge 6 à 9 cm"
       },
       "range": [
         6,
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Forme Orange : allongés, étroits, souvent terminés par une queue marquée (Gorol : « Podlouhlé, úzké a často zakončené výrazným ocáskem »). Forme Red : allongés, parfois plutôt en tonnelet, à queue longue très marquée (Gorol : « Podlouhlé, někdy spíše soudečkovité a s velmi výrazným dlouhým ocáskem »)"
+        "fr": "Orange : allongés, étroits, queue marquée ; rouge : parfois en tonnelet, longue queue"
       },
       "tags": [
         "elongated"
@@ -94,7 +94,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Forme Orange : un goût que Gorol dit l'un des plus savoureux des superhots qu'il ait cultivés, fruité, très sucré et riche en notes fraîches d'agrumes, avec une odeur fruitée de miel à la coupe (Gorol : « Jeden z nejchutnějších superhotů », « Chuť je ovocná, velmi sladká a bohatá na svěží citrusové tóny », « medově ovocnou vůni »). Forme Red : une saveur fortement épicée accompagnée de notes un peu sucrées et d'un arôme exotique (Gorol : « silně kořeněnou chuť doprovázenou nasládlými tóny a exotickým aroma »)"
+        "fr": "Orange : fruité, très sucré, agrumes frais, odeur de miel ; rouge : fortement épicé"
       },
       "tags": [
         "fruity",
@@ -108,7 +108,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "États-Unis, sans plus de détails selon Gorol (« vznikla původně v USA, bohužel však nevíme bližší detaily ») ; Justin White dit sur son site avoir reçu les graines de B. Retherford, qui les tenait de J. Mallon (« Justin White na svých stránkách uvádí ») ; l'originale devait être rouge, la forme orange vient directement de Justin (« Původní Reaper of Death měla být červená »)"
+      "fr": "États-Unis, sans plus de détails ; l'originale rouge, l'orange vient de Justin White"
     }
   },
   "forms": [
@@ -169,6 +169,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "subtitle",
+      "text": {
+        "fr": "Une variété née aux États-Unis, vendue par Gorol en deux formes, orange et rouge, dont l'orange vient directement de Justin White"
+      }
+    },
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Une variété née aux États-Unis, vendue par Gorol en forme orange et en forme rouge ; Gorol dit que l'originale devait être rouge et que la version orange vient directement de Justin White, qui dit avoir reçu les graines de B. Retherford, lequel les tenait de J. Mallon, créateur du Star Scream (Gorol : « vznikla původně v USA », « semínka obdržel od B. Retherforda, který je měl od J. Mallon », « Původní Reaper of Death měla být červená, oranžová verze tedy pochází přímo od Justina »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Forme Orange : environ 7 à 10 cm de long pour 3 à 3,5 cm de diamètre (Gorol : « délky okolo 7-10 cm a průměru asi 3-3,5 cm »). Forme Red : environ 6 à 9 cm de long pour 3 à 3,5 cm (Gorol : « na délku okolo 6-9 cm a v průměru asi 3-3,5 cm »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Forme Orange : allongés, étroits, souvent terminés par une queue marquée (Gorol : « Podlouhlé, úzké a často zakončené výrazným ocáskem »). Forme Red : allongés, parfois plutôt en tonnelet, à queue longue très marquée (Gorol : « Podlouhlé, někdy spíše soudečkovité a s velmi výrazným dlouhým ocáskem »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Forme Orange : un goût que Gorol dit l'un des plus savoureux des superhots qu'il ait cultivés, fruité, très sucré et riche en notes fraîches d'agrumes, avec une odeur fruitée de miel à la coupe (Gorol : « Jeden z nejchutnějších superhotů », « Chuť je ovocná, velmi sladká a bohatá na svěží citrusové tóny », « medově ovocnou vůni »). Forme Red : une saveur fortement épicée accompagnée de notes un peu sucrées et d'un arôme exotique (Gorol : « silně kořeněnou chuť doprovázenou nasládlými tóny a exotickým aroma »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis, sans plus de détails selon Gorol (« vznikla původně v USA, bohužel však nevíme bližší detaily ») ; Justin White dit sur son site avoir reçu les graines de B. Retherford, qui les tenait de J. Mallon (« Justin White na svých stránkách uvádí ») ; l'originale devait être rouge, la forme orange vient directement de Justin (« Původní Reaper of Death měla být červená »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Reaper of Death Orange (Gorol Chilli)",

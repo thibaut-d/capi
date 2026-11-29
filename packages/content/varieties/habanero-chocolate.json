@@ -112,7 +112,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Plantes assez compactes selon Fatalii Seeds (« quite compact plants ») ; grandes et vigoureuses, tiges ligneuses selon South Devon Chilli Farm (« large, vigorous plants with strong, woody stems »)"
+        "fr": "Assez compactes ou grandes et vigoureuses à tiges ligneuses, selon les sources"
       },
       "tag": "compact"
     }
@@ -190,7 +190,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile selon Fatalii Seeds (« Challenge: 1 (easy to grow) »)"
+        "fr": "Facile à cultiver"
       }
     }
   ],
@@ -216,7 +216,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Jamaïque selon South Devon Chilli Farm (« Originally from Jamaica ») ; Caraïbes selon PepperScale (« Origin: Caribbean »)"
+      "fr": "Jamaïque ou Caraïbes, selon les sources"
     },
     "selectedAt": {
       "place": {
@@ -286,6 +286,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plantes assez compactes selon Fatalii Seeds (« quite compact plants ») ; grandes et vigoureuses, tiges ligneuses selon South Devon Chilli Farm (« large, vigorous plants with strong, woody stems »)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Facile selon Fatalii Seeds (« Challenge: 1 (easy to grow) »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Jamaïque selon South Devon Chilli Farm (« Originally from Jamaica ») ; Caraïbes selon PepperScale (« Origin: Caribbean »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Chocolate Habanero Guide (PepperScale)",

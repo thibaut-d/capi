@@ -130,7 +130,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Dense et buissonnant (Victoriana : « dense and bushy ») ; buissonnant, très prolifique (CoqHot : « buissonnante, très prolifique ») ; buissonnant, vigoureux (Semillas : « kräftig und buschig ») ; très ramifié (ChiliLovers : « Kraftigt förgrenad » ; Wikipédia : « highly branched ») ; dressé selon Wikipédia (« grows upright ») ; retombant selon South Devon Chilli Farm (« naturally drooping growth habit ») et Graines de Folie (« port pendulaire ») ; un peu dressé selon ChiliLovers (page Hot Lemon : « något upprätt växtsätt ») ; buissonnant, très productif, tuteur recommandé selon la Ferme du Bois Taillis (page Hot Lemon)"
+        "fr": "Dense et buissonnant, vigoureux, très ramifié, dressé ou retombant selon les sources"
       },
       "tag": "bushy"
     },
@@ -156,7 +156,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 – 10 cm de long : « 60–80 mm » sur 12 mm (Wikipédia, anglais) ; « 50-65 mm » (Tummelsta Chili, page Hot Lemon) ; « 6–8 cm » (ChiliLovers, page Hot Lemon) ; « 8 à 10cm » (Ferme du Bois Taillis et La Bonne Graine, pages Hot Lemon), « 6–8 cm » à la fiche technique du Bois Taillis ; « 4-5 cm » (Diavolo Piccante, page Hot Lemon) ; « about 7cm » (Sea Spring Seeds) ; « 6–7 cm » (Chilibaron) ; « 5–7 cm » sur « 1-1,5 cm » (Gorol) ; « 5 à 7 cm » (CoqHot) ; « 5–7 cm » (ChiliLovers) ; « 6–8cm » (South Devon Chilli Farm) ; « 5 à 6 cm » (Alsagarden) ; « 8 cm » (Graines de Folie) ; « 8/10 cm » (Graines Baumaux) ; « up to 3\" (7.5 cm) » sur 1 cm (Victoriana)"
+        "fr": "De 4 à 10 cm de long, le plus souvent 5 à 8 cm"
       },
       "range": [
         4,
@@ -194,7 +194,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Ceviches, sauces fraîches, marinades, poudre (CoqHot : « ceviches », « sauces fraîches », « marinades ») ; poisson, salsas, sauces (Chilibaron : « Saucen, Pulver, Salsas und Fischgerichte » ; Semillas : « Fischgerichte ») ; poisson, ceviche (ChiliLovers : « fisk- och skaldjursrätter, ceviche ») ; poisson, salsas, sauces, marinades, séché (South Devon Chilli Farm : « fish dishes, salsas, sauces and marinades ») ; sautés, sauces tomate, séché et moulu, vodka au piment (Victoriana : « stir fries », « Chilli Vodka ») ; séché en poudre ou en flocons (Red Dragon Seeds : « powder or flakes ») ; cru (Ferme de Sainte Marthe : « se mange cru »)"
+        "fr": "Ceviches, sauces fraîches, marinades, poisson, salsas, poudre ou flocons, sautés ; aussi cru"
       },
       "tags": [
         "fresh",
@@ -260,10 +260,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hautes terres du Pérou selon CoqHot ; Pérou (CoqHot, Chilibaron, Semillas, Victoriana, Bjarne's, Graines de Folie, Ferme de Sainte Marthe, Passion Piment, Wikipédia, anglais) ; Pérou et Équateur selon Tummelsta Chili et Svenskafrön (pages Hot Lemon) ; originaire du Pérou selon la Ferme du Bois Taillis (page Hot Lemon) ; « originaire d'Equateur » selon La Bonne Graine (page Hot Lemon), en contradiction avec les pages qui disent le Pérou ; Panama selon Diavolo Piccante (page Hot Lemon) (Tummelsta Chili : « Peru and Ecuador » ; Svenskafrön : « Peru och Ecuador » ; Diavolo Piccante : « originaria di Panama »)"
+      "fr": "Pérou, selon presque toutes les sources ; Équateur ou Panama selon quelques-unes"
     },
     "nameOrigin": {
-      "fr": "Nom donné par la couleur jaune citron des fruits (Ferme de Sainte Marthe : « jaune citron éclatante », « lui donne son nom ») et le goût d'agrume (ChiliLovers : « Namnet syftar både på fruktens färg och den friska citrustonen ») ; « ají limón » au Pérou, « qillu uchu » en quechua selon Wikipédia (anglais)"
+      "fr": "La couleur jaune citron et le goût d'agrume ; ají limón au Pérou"
     },
     "selectedAt": {
       "place": {
@@ -540,6 +540,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Dense et buissonnant (Victoriana : « dense and bushy ») ; buissonnant, très prolifique (CoqHot : « buissonnante, très prolifique ») ; buissonnant, vigoureux (Semillas : « kräftig und buschig ») ; très ramifié (ChiliLovers : « Kraftigt förgrenad » ; Wikipédia : « highly branched ») ; dressé selon Wikipédia (« grows upright ») ; retombant selon South Devon Chilli Farm (« naturally drooping growth habit ») et Graines de Folie (« port pendulaire ») ; un peu dressé selon ChiliLovers (page Hot Lemon : « något upprätt växtsätt ») ; buissonnant, très productif, tuteur recommandé selon la Ferme du Bois Taillis (page Hot Lemon)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 – 10 cm de long : « 60–80 mm » sur 12 mm (Wikipédia, anglais) ; « 50-65 mm » (Tummelsta Chili, page Hot Lemon) ; « 6–8 cm » (ChiliLovers, page Hot Lemon) ; « 8 à 10cm » (Ferme du Bois Taillis et La Bonne Graine, pages Hot Lemon), « 6–8 cm » à la fiche technique du Bois Taillis ; « 4-5 cm » (Diavolo Piccante, page Hot Lemon) ; « about 7cm » (Sea Spring Seeds) ; « 6–7 cm » (Chilibaron) ; « 5–7 cm » sur « 1-1,5 cm » (Gorol) ; « 5 à 7 cm » (CoqHot) ; « 5–7 cm » (ChiliLovers) ; « 6–8cm » (South Devon Chilli Farm) ; « 5 à 6 cm » (Alsagarden) ; « 8 cm » (Graines de Folie) ; « 8/10 cm » (Graines Baumaux) ; « up to 3\" (7.5 cm) » sur 1 cm (Victoriana)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Ceviches, sauces fraîches, marinades, poudre (CoqHot : « ceviches », « sauces fraîches », « marinades ») ; poisson, salsas, sauces (Chilibaron : « Saucen, Pulver, Salsas und Fischgerichte » ; Semillas : « Fischgerichte ») ; poisson, ceviche (ChiliLovers : « fisk- och skaldjursrätter, ceviche ») ; poisson, salsas, sauces, marinades, séché (South Devon Chilli Farm : « fish dishes, salsas, sauces and marinades ») ; sautés, sauces tomate, séché et moulu, vodka au piment (Victoriana : « stir fries », « Chilli Vodka ») ; séché en poudre ou en flocons (Red Dragon Seeds : « powder or flakes ») ; cru (Ferme de Sainte Marthe : « se mange cru »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hautes terres du Pérou selon CoqHot ; Pérou (CoqHot, Chilibaron, Semillas, Victoriana, Bjarne's, Graines de Folie, Ferme de Sainte Marthe, Passion Piment, Wikipédia, anglais) ; Pérou et Équateur selon Tummelsta Chili et Svenskafrön (pages Hot Lemon) ; originaire du Pérou selon la Ferme du Bois Taillis (page Hot Lemon) ; « originaire d'Equateur » selon La Bonne Graine (page Hot Lemon), en contradiction avec les pages qui disent le Pérou ; Panama selon Diavolo Piccante (page Hot Lemon) (Tummelsta Chili : « Peru and Ecuador » ; Svenskafrön : « Peru och Ecuador » ; Diavolo Piccante : « originaria di Panama »)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nom donné par la couleur jaune citron des fruits (Ferme de Sainte Marthe : « jaune citron éclatante », « lui donne son nom ») et le goût d'agrume (ChiliLovers : « Namnet syftar både på fruktens färg och den friska citrustonen ») ; « ají limón » au Pérou, « qillu uchu » en quechua selon Wikipédia (anglais)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Lemon drop pepper (Wikipédia, anglais)",

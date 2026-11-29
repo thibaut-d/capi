@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis jaune ; rouge vif à maturité selon Chilibaron, jaune citron clair selon ChiliLovers, orange selon Bjarne's"
+        "fr": "Vert, puis jaune ; rouge vif, jaune citron ou orange à maturité"
       },
       "tags": [
         "yellow",
@@ -74,7 +74,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "6 à 8 cm de long selon ChiliLovers ; 5 × 2,5 cm selon la seconde page de Bjarne's"
+        "fr": "6 à 8 cm de long, ou 5 × 2,5 cm"
       },
       "range": [
         5,
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Type jalapeño à paroi épaisse (Chilibaron) ; ronde selon ChiliLovers ; épaisse et charnue selon Bjarne's ; oblongue-ovale selon la seconde page de Bjarne's"
+        "fr": "Type jalapeño, paroi épaisse et charnue, ronde ou oblongue-ovale"
       },
       "tags": [
         "round",
@@ -99,7 +99,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité (Chilibaron, Bjarne's) ; sucré et acidulé, croquant (ChiliLovers) ; sucré (Svenskafrön.se)"
+        "fr": "Fruité, sucré et acidulé, croquant"
       },
       "tags": [
         "fruity",
@@ -113,7 +113,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Au vinaigre, grillée, farcie, en sauces, en salsas ; fraîche en salades et sur des sandwichs (Chilibaron, ChiliLovers, Svenskafrön.se)"
+        "fr": "Au vinaigre, grillée, farcie, en sauces, salsas ; fraîche en salades et sandwichs"
       },
       "tags": [
         "pickles",
@@ -197,7 +197,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis : Floral Gem croisée avec Fresno (type New Mexico), puis ce croisement avec Hungarian Yellow Wax Hot, par le Dr Paul Smith de l'Université de Californie à Davis en 1966 (Fiery Foods Central) ; « aus den USA » selon Chilibaron, « framtagen i USA » selon ChiliLovers"
+      "fr": "États-Unis, université de Californie à Davis, 1966"
     },
     "breeder": {
       "fr": "Dr Paul Smith, Université de Californie à Davis"
@@ -268,6 +268,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis jaune ; rouge vif à maturité selon Chilibaron, jaune citron clair selon ChiliLovers, orange selon Bjarne's"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "6 à 8 cm de long selon ChiliLovers ; 5 × 2,5 cm selon la seconde page de Bjarne's"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Type jalapeño à paroi épaisse (Chilibaron) ; ronde selon ChiliLovers ; épaisse et charnue selon Bjarne's ; oblongue-ovale selon la seconde page de Bjarne's"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité (Chilibaron, Bjarne's) ; sucré et acidulé, croquant (ChiliLovers) ; sucré (Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Au vinaigre, grillée, farcie, en sauces, en salsas ; fraîche en salades et sur des sandwichs (Chilibaron, ChiliLovers, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis : Floral Gem croisée avec Fresno (type New Mexico), puis ce croisement avec Hungarian Yellow Wax Hot, par le Dr Paul Smith de l'Université de Californie à Davis en 1966 (Fiery Foods Central) ; « aus den USA » selon Chilibaron, « framtagen i USA » selon ChiliLovers"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Pepper Profile: Wax Peppers (Fiery Foods Central)",

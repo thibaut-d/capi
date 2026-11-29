@@ -141,7 +141,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante et robuste selon Chilibaron ; compacte et peu vigoureuse selon Pepperfriends"
+        "fr": "Buissonnante et robuste, ou compacte et peu vigoureuse : les sources divergent"
       },
       "tag": "bushy"
     }
@@ -149,7 +149,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert puis jaune selon Pepperfriends, Chilibaron et Bjarne's ; orange selon Tummelsta Chili, orange-jaune selon Svenskafrön.se, orange-rouge selon ChiliLovers"
+        "fr": "Vert puis jaune ; orange ou orange-rouge selon d'autres sources"
       },
       "tags": [
         "yellow"
@@ -259,7 +259,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile et florifère selon un cultivateur de Hot-Pain.de ; fructifie tôt et mûrit assez vite selon lui"
+        "fr": "Facile et florifère, fructifie tôt selon un cultivateur"
       }
     }
   ],
@@ -267,7 +267,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Peu productive selon Pepperfriends, mais rendement grand et stable selon Bjarne's (Bjarne's : « stort og stabilt »)"
+        "fr": "Rendement discuté : peu productive ou grand et stable"
       }
     },
     {
@@ -279,7 +279,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Saison longue : 120 jours selon Tummelsta Chili"
+        "fr": "Saison longue, environ 120 jours"
       }
     },
     {
@@ -323,7 +323,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou et Bolivie selon Tummelsta Chili et Pepperfriends ; Pérou selon Svenskafrön.se ; régions andines d'Amérique du Sud selon Chilibaron"
+      "fr": "Pérou et Bolivie, régions andines d'Amérique du Sud"
     },
     "nameOrigin": {
       "fr": "« Canario » : « canari » en espagnol, d'après la couleur du fruit"
@@ -403,6 +403,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante et robuste selon Chilibaron ; compacte et peu vigoureuse selon Pepperfriends"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert puis jaune selon Pepperfriends, Chilibaron et Bjarne's ; orange selon Tummelsta Chili, orange-jaune selon Svenskafrön.se, orange-rouge selon ChiliLovers"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Facile et florifère selon un cultivateur de Hot-Pain.de ; fructifie tôt et mûrit assez vite selon lui"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Peu productive selon Pepperfriends, mais rendement grand et stable selon Bjarne's (Bjarne's : « stort og stabilt »)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Saison longue : 120 jours selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou et Bolivie selon Tummelsta Chili et Pepperfriends ; Pérou selon Svenskafrön.se ; régions andines d'Amérique du Sud selon Chilibaron"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Rocoto Canario (Pepperfriends)",

@@ -75,7 +75,7 @@
 
   "identity": {
     "origin": { "fr": "Sibérie, selon la tradition des cultivateurs (non documenté)" },
-    "nameOrigin": { "fr": "« Sibérie » dit l'histoire de la graine, pas le froid : c'est un piment d'appartement, pas un piment qui résiste au gel. En allemand : « Sibirischer Hauspaprika »." }
+    "nameOrigin": { "fr": "Sibérie dit l'histoire de la graine, pas le froid ; piment d'appartement" }
   },
   "closing": { "fr": "Piment de fenêtre d’hiver : pour la récolte, pas le goût." },
   "sourcesNote": { "fr": "Le piment de la fenêtre d'hiver : pour la récolte, pas pour le goût." },
@@ -99,6 +99,14 @@
     "bellPepper": false
   },
 
+  "fieldDetails": [
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Sibérie » dit l'histoire de la graine, pas le froid : c'est un piment d'appartement, pas un piment qui résiste au gel. En allemand : « Sibirischer Hauspaprika »."
+      }
+    }
+  ],
   "sources": [
     { "title": "Sibirischer Hauspaprika, Capsicum annuum (Hot-Pain.de, forum, fil 1940)", "url": "https://chiliforum.hot-pain.de/threads/sibirischer-hauspaprika-capsicum-annuum.1940/", "supports": ["evidence.windowProduction", "scores.productivity", "traits.lightNeed", "traits.perennial", "plant.heightCm", "fruit.color", "taste.aromas", "highlights", "strengths", "tips", "weaknesses"] },
     { "title": "Sibirische Hauspaprika (Chili-pepper.de, forum, fil 127)", "url": "https://chili-pepper.de/threads/sibirische-hauspaprika.127/", "supports": ["evidence.windowProduction", "plant.heightCm", "traits.potRecommendedL", "fruit", "chili.scovilleShu"] },

@@ -88,7 +88,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Terreuse, profonde et complexe (Tummelsta Chili) ; terreuse (Svenskafrön) ; douce et fraîche (Pepperseeds) ; frais et un peu amer au stade vert (Tummelsta Chili)"
+        "fr": "Terreuse, profonde et complexe ; un peu amère au stade vert"
       },
       "tags": [
         "earthy"
@@ -101,7 +101,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Vert avec les kebabs et les viandes grillées ; rouge séché en poudre ou frais en sauces (Tummelsta Chili) ; frais au sortir du gril, séché en poudre, mezzés et sauces (Svenskafrön) ; vert mariné avec les kebabs, rouge en poudre de piment (Pepperseeds)"
+        "fr": "Vert grillé avec kebabs, rouge séché en poudre, frais en sauces"
       },
       "tags": [
         "fresh",
@@ -137,7 +137,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Turquie : cultivée depuis des générations dans la région de Demre, dans le sud du pays (Tummelsta Chili) ; variété turque traditionnelle nommée d'après la ville de Demre (Svenskafrön) ; Pepperseeds la dit originaire de Turquie et la nomme parfois « Turkish Hot »"
+      "fr": "Turquie, région de Demre dans le sud, cultivée depuis des générations"
     },
     "nameOrigin": {
       "fr": "Du nom de la ville de Demre, dans le sud de la Turquie (Tummelsta Chili, Svenskafrön)"
@@ -194,6 +194,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Terreuse, profonde et complexe (Tummelsta Chili) ; terreuse (Svenskafrön) ; douce et fraîche (Pepperseeds) ; frais et un peu amer au stade vert (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Vert avec les kebabs et les viandes grillées ; rouge séché en poudre ou frais en sauces (Tummelsta Chili) ; frais au sortir du gril, séché en poudre, mezzés et sauces (Svenskafrön) ; vert mariné avec les kebabs, rouge en poudre de piment (Pepperseeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Turquie : cultivée depuis des générations dans la région de Demre, dans le sud du pays (Tummelsta Chili) ; variété turque traditionnelle nommée d'après la ville de Demre (Svenskafrön) ; Pepperseeds la dit originaire de Turquie et la nomme parfois « Turkish Hot »"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Demre (Tummelsta Chili)",

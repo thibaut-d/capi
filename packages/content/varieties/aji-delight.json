@@ -128,7 +128,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge (Ferme du Bois Taillis, Ferme de Sainte Marthe, Graines de Folie) ; vert, puis rouge vif (Fatalii Seeds)"
+        "fr": "Du vert au rouge, parfois rouge vif"
       },
       "tags": [
         "red"
@@ -149,12 +149,12 @@
         "fr": "Ferme du Bois Taillis : 6 à 10 cm ; Ferme du Bois Taillis, Ferme de Sainte Marthe et Graines de Folie : environ 10 cm ; Kweek : « tot 7cm lang » ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "6 à 10 cm (Ferme du Bois Taillis) ; environ 10 cm (Ferme de Sainte Marthe, Graines de Folie) ; jusqu'à 7 cm (Kweek)"
+        "fr": "Entre 6 et 10 cm, selon les sources"
       }
     },
     "shape": {
       "text": {
-        "fr": "En balle, croquant (Fatalii Seeds) ; allongé, légèrement fripé (Ferme du Bois Taillis) ; paroi mince (Kweek)"
+        "fr": "En balle ou allongé, croquant, à paroi mince, légèrement fripé"
       },
       "tags": [
         "elongated"
@@ -164,7 +164,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée, aromatique, pointe de pomme, caractère aji (Fatalii Seeds) ; très fruitée (Ferme du Bois Taillis) ; notes fruitées et parfumées très prononcées (Graines de Folie)"
+        "fr": "Sucrée, aromatique, très fruitée, pointe de pomme, caractère aji"
       },
       "tags": [
         "sweet",
@@ -179,7 +179,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Crue en salade et en garniture, séchée et moulue en paprika doux (Fatalii Seeds) ; grillée ou sautée (Ferme du Bois Taillis, Ferme de Sainte Marthe) ; à congeler pour l'hiver (Kweek)"
+        "fr": "Crue en salade et garniture, grillée, sautée, séchée en paprika doux"
       },
       "tags": [
         "fresh",
@@ -312,6 +312,38 @@
       ]
     }
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge (Ferme du Bois Taillis, Ferme de Sainte Marthe, Graines de Folie) ; vert, puis rouge vif (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "6 à 10 cm (Ferme du Bois Taillis) ; environ 10 cm (Ferme de Sainte Marthe, Graines de Folie) ; jusqu'à 7 cm (Kweek)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En balle, croquant (Fatalii Seeds) ; allongé, légèrement fripé (Ferme du Bois Taillis) ; paroi mince (Kweek)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée, aromatique, pointe de pomme, caractère aji (Fatalii Seeds) ; très fruitée (Ferme du Bois Taillis) ; notes fruitées et parfumées très prononcées (Graines de Folie)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Crue en salade et en garniture, séchée et moulue en paprika doux (Fatalii Seeds) ; grillée ou sautée (Ferme du Bois Taillis, Ferme de Sainte Marthe) ; à congeler pour l'hiver (Kweek)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Delight (Fatalii Seeds)",

@@ -62,7 +62,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis jaune doré (Tummelsta) ; vert clair, puis jaune franc (ChiliLovers) ; jaune crème, avec parfois du violet ou du rose qui reste (Gorol) ; un peu de noir sur les épaules au soleil (HR Seeds)"
+        "fr": "Vert foncé ou clair, puis jaune doré ; parfois violet ou rose restant"
       },
       "tags": [
         "yellow"
@@ -99,7 +99,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Citron et pamplemousse, fruité tropical (Tummelsta) ; d'agrumes et fruité (Svenskafrön) ; un peu sucré et tropical, nettes notes d'agrumes (ChiliLovers) ; d'agrumes frais, arôme fruité et épicé (Gorol)"
+        "fr": "Agrumes (citron, pamplemousse) et fruité tropical"
       },
       "tags": [
         "citrus",
@@ -110,12 +110,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et nette, sans montée progressive ; peau fine, texture croquante (Tummelsta) ; chaleur immédiate et intense (Svenskafrön) ; marquée sans être écrasante (ChiliLovers)"
+        "fr": "Chaleur immédiate et nette, sans montée progressive ; peau fine, croquante"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salsas et garnitures fraîches, sauces fruitées, conserve au vinaigre ou à l'huile (Tummelsta) ; salsas fraîches, ceviche, sauces (Svenskafrön) ; sauce, huile de piment fermentée, poudre séchée (ChiliLovers) ; salades, riz et haricots, salsa (HR Seeds) ; farcir, épicer, sauces (Gorol)"
+        "fr": "Salsas, sauces fruitées, ceviche, conserves ; aussi farcir et épicer"
       },
       "tags": [
         "fresh",
@@ -316,6 +316,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, puis jaune doré (Tummelsta) ; vert clair, puis jaune franc (ChiliLovers) ; jaune crème, avec parfois du violet ou du rose qui reste (Gorol) ; un peu de noir sur les épaules au soleil (HR Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Citron et pamplemousse, fruité tropical (Tummelsta) ; d'agrumes et fruité (Svenskafrön) ; un peu sucré et tropical, nettes notes d'agrumes (ChiliLovers) ; d'agrumes frais, arôme fruité et épicé (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et nette, sans montée progressive ; peau fine, texture croquante (Tummelsta) ; chaleur immédiate et intense (Svenskafrön) ; marquée sans être écrasante (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsas et garnitures fraîches, sauces fruitées, conserve au vinaigre ou à l'huile (Tummelsta) ; salsas fraîches, ceviche, sauces (Svenskafrön) ; sauce, huile de piment fermentée, poudre séchée (ChiliLovers) ; salades, riz et haricots, salsa (HR Seeds) ; farcir, épicer, sauces (Gorol)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Puerto Rican Yellow (Tummelsta Chili)",

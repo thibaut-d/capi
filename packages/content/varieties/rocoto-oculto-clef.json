@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, orange clair, puis orange soutenu (Chilibaron) ; vert puis orange (Gorol, Fatalii Seeds) ; orange (Svenskafrön) ; Red Dragon Seeds écrit « rouge » dans son texte mais classe la variété en orange"
+        "fr": "Vert foncé puis orange ; rouge selon une source"
       },
       "tags": [
         "orange"
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Rond à légèrement allongé, paroi épaisse (Chilibaron) ; allongé, robuste et très tordu (Gorol) ; pointu, à un ou deux lobes (Planting Justice)"
+        "fr": "Rond à allongé, paroi épaisse, parfois très tordu ou pointu"
       },
       "tags": [
         "round",
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Tropical et fruité (Chilibaron) ; très fruité et sucré, arôme exotique (Gorol) ; fruité avec une pointe d'agrume (Red Dragon Seeds) ; fruité (Svenskafrön)"
+        "fr": "Fruité, tropical et sucré, parfois une pointe d'agrume, arôme exotique"
       },
       "tags": [
         "tropical",
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chair épaisse et croquante, brûlure chaude et pleine (Fatalii Seeds) ; fruits juteux (Gorol, Red Dragon Seeds)"
+        "fr": "Chair épaisse, croquante et juteuse ; brûlure chaude et pleine"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, farcis, chutneys, préparations fraîches (Chilibaron) ; salsas fraîches, ceviche, farcis, grillé (Svenskafrön) ; farci, rôti, en sauce (Red Dragon Seeds)"
+        "fr": "Sauces, farcis, chutneys, salsas fraîches, ceviche, grillé, rôti"
       },
       "tags": [
         "sauce",
@@ -204,7 +204,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Chili, sélectionné par l'initiative chilienne CLEF selon Chilibaron ; origine inconnue, découvert par un membre du forum Clef selon Gorol"
+      "fr": "Chili, initiative CLEF, ou origine inconnue : les sources divergent"
     },
     "nameOrigin": {
       "fr": "« Oculto » veut dire « caché » en espagnol (Chilibaron) ; il renvoie à ses racines mystérieuses (Gorol)"
@@ -281,6 +281,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, orange clair, puis orange soutenu (Chilibaron) ; vert puis orange (Gorol, Fatalii Seeds) ; orange (Svenskafrön) ; Red Dragon Seeds écrit « rouge » dans son texte mais classe la variété en orange"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Rond à légèrement allongé, paroi épaisse (Chilibaron) ; allongé, robuste et très tordu (Gorol) ; pointu, à un ou deux lobes (Planting Justice)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Tropical et fruité (Chilibaron) ; très fruité et sucré, arôme exotique (Gorol) ; fruité avec une pointe d'agrume (Red Dragon Seeds) ; fruité (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chair épaisse et croquante, brûlure chaude et pleine (Fatalii Seeds) ; fruits juteux (Gorol, Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, farcis, chutneys, préparations fraîches (Chilibaron) ; salsas fraîches, ceviche, farcis, grillé (Svenskafrön) ; farci, rôti, en sauce (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Chili, sélectionné par l'initiative chilienne CLEF selon Chilibaron ; origine inconnue, découvert par un membre du forum Clef selon Gorol"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Rocoto Oculto CLEF Chilisamen (Chilibaron)",

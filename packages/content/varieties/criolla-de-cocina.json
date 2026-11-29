@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long (Chilibaron) ; 4 pouces, soit environ 10 cm (Sow True Seed) ; jusqu'à 8-10 cm de large (Gorol)"
+        "fr": "4 à 10 cm, selon les sources"
       },
       "range": [
         4,
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Ridée, comme un habanero surdimensionné, parois minces (EFN) ; très ridée (Sow True Seed) ; formes variées (ChilliChump) ; en bloc, légèrement côtelée (Chilibaron) ; aplatie, à volants et lobes, paroi jusqu'à 5 mm (Gorol)"
+        "fr": "Ridée, aplatie ou en bloc, parois minces à épaisses"
       },
       "tags": [
         "wrinkled"
@@ -110,7 +110,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Salsa criolla campesina, avec poisson ou poulet grillé ou frit (EFN) ; rôtie, farcie, en sauce, frite, fraîche (ChilliChump) ; sauces, ragoûts, pickles (Chilibaron) ; salades (Gorol)"
+        "fr": "Salsa criolla, poisson ou poulet, rôtie, farcie, en sauce, salades"
       },
       "tags": [
         "fresh",
@@ -156,7 +156,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Nicaragua selon EFN, ChilliChump et Sow True Seed ; Bolivie selon Gorol ; obtenteur non nommé"
+      "fr": "Nicaragua selon la majorité ; Bolivie selon une source"
     },
     "nameOrigin": {
       "fr": "Gorol : le nom se traduit « poivron local pour la cuisine »"
@@ -226,6 +226,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron) ; 4 pouces, soit environ 10 cm (Sow True Seed) ; jusqu'à 8-10 cm de large (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Ridée, comme un habanero surdimensionné, parois minces (EFN) ; très ridée (Sow True Seed) ; formes variées (ChilliChump) ; en bloc, légèrement côtelée (Chilibaron) ; aplatie, à volants et lobes, paroi jusqu'à 5 mm (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsa criolla campesina, avec poisson ou poulet grillé ou frit (EFN) ; rôtie, farcie, en sauce, frite, fraîche (ChilliChump) ; sauces, ragoûts, pickles (Chilibaron) ; salades (Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Nicaragua selon EFN, ChilliChump et Sow True Seed ; Bolivie selon Gorol ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "'Criolla de Cocina' Sweet Pepper (Experimental Farm Network)",

@@ -43,7 +43,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Buissonnante selon Red Dragon Seeds ; plante très grande selon Sea Spring Seeds"
+        "fr": "Buissonnante ou très grande selon les sources"
       },
       "tag": "bushy"
     }
@@ -51,7 +51,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge ; rouge vif ou orange selon Red Dragon Seeds ; vert puis jaune-orangé selon ChiliLovers (« Grön → gul-orange »)"
+        "fr": "Vert, puis rouge ; rouge vif, orange ou jaune-orangé selon les sources"
       },
       "tags": [
         "red"
@@ -77,7 +77,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Très longue, fine (environ 7 mm), pointue ; très ridée selon Sea Spring Seeds, légèrement ridée à maturité selon Victoriana et Bjarne's"
+        "fr": "Très longue, fine, environ 7 mm, pointue ; plus ou moins ridée selon les sources"
       },
       "tags": [
         "elongated",
@@ -96,7 +96,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Plutôt douce selon Sea Spring Seeds, un peu piquante selon ChilliChump"
+        "fr": "Plutôt douce ou un peu piquante selon les sources"
       }
     },
     "uses": {
@@ -124,7 +124,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Fruits très nombreux selon Sea Spring Seeds"
+        "fr": "Fruits très nombreux"
       }
     },
     {
@@ -150,7 +150,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Plutôt tardive selon Sea Spring Seeds"
+        "fr": "Plutôt tardive, selon un semencier"
       }
     },
     {
@@ -162,7 +162,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Germination irrégulière selon Sea Spring Seeds, lente selon Victoriana"
+        "fr": "Germination irrégulière ou lente, selon les semenciers"
       }
     }
   ],
@@ -188,7 +188,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Variété de Sea Spring Seeds, selon sa fiche de culture"
+      "fr": "Variété propre à un semencier, selon sa fiche"
     },
     "breeder": {
       "fr": "Sea Spring Seeds"
@@ -301,6 +301,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante selon Red Dragon Seeds ; plante très grande selon Sea Spring Seeds"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge ; rouge vif ou orange selon Red Dragon Seeds ; vert puis jaune-orangé selon ChiliLovers (« Grön → gul-orange »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Très longue, fine (environ 7 mm), pointue ; très ridée selon Sea Spring Seeds, légèrement ridée à maturité selon Victoriana et Bjarne's"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Plutôt douce selon Sea Spring Seeds, un peu piquante selon ChilliChump"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Fruits très nombreux selon Sea Spring Seeds"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Plutôt tardive selon Sea Spring Seeds"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Germination irrégulière selon Sea Spring Seeds, lente selon Victoriana"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Variété de Sea Spring Seeds, selon sa fiche de culture"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Spaghetti chilli seed (Sea Spring Seeds)",

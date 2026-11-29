@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Selon la forme : blanc (Peperhof) ; blanc à ivoire (Red Dragon Seeds), rouge, brun chocolat (Reimer Seeds), pêche, jaune (Bjarne's) ; vert puis rouge-orange selon ChiliLovers"
+        "fr": "Selon la forme : blanc, ivoire, rouge, brun chocolat, pêche, jaune ou vert puis rouge-orange"
       },
       "tags": [
         "white",
@@ -65,7 +65,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 6 cm de long selon ChiliLovers ; 3 pouces de long sur 1 pouce de large (7,6 × 2,5 cm) selon Reimer Seeds"
+        "fr": "5 à 6 cm, ou 7,6 × 2,5 cm selon les sources"
       },
       "range": [
         5,
@@ -79,7 +79,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Bosselée selon ChiliLovers, ridée selon Reimer Seeds ; en pointe, à peau lisse selon Red Dragon Seeds et Semi Strani"
+        "fr": "Bosselée ou ridée, ou en pointe à peau lisse selon les sources"
       },
       "tags": [
         "wrinkled"
@@ -89,7 +89,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et intense (ChiliLovers) ; bon goût fruité (Bjarne's) ; saveur délicate selon Red Dragon Seeds"
+        "fr": "Fruité, intense ou délicat"
       },
       "tags": [
         "fruity"
@@ -102,7 +102,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces, poudre, huile pimentée forte (ChiliLovers) ; plats de poisson et plats végétariens selon Red Dragon Seeds"
+        "fr": "Sauces, poudre, huile pimentée ; plats de poisson et végétariens"
       },
       "tags": [
         "sauce",
@@ -282,6 +282,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Selon la forme : blanc (Peperhof) ; blanc à ivoire (Red Dragon Seeds), rouge, brun chocolat (Reimer Seeds), pêche, jaune (Bjarne's) ; vert puis rouge-orange selon ChiliLovers"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 6 cm de long selon ChiliLovers ; 3 pouces de long sur 1 pouce de large (7,6 × 2,5 cm) selon Reimer Seeds"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Bosselée selon ChiliLovers, ridée selon Reimer Seeds ; en pointe, à peau lisse selon Red Dragon Seeds et Semi Strani"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et intense (ChiliLovers) ; bon goût fruité (Bjarne's) ; saveur délicate selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, poudre, huile pimentée forte (ChiliLovers) ; plats de poisson et plats végétariens selon Red Dragon Seeds"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Habalokia (ChiliLovers)",

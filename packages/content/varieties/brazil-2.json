@@ -39,7 +39,7 @@
   "plant": {
     "habit": {
       "text": {
-        "fr": "Taille très liée aux conditions de culture : un petit buisson dans moins de 2 litres, et dans au moins 10 à 12 litres il peut dépasser 1,5 m ; structure compacte (Gorol : « V menším objemu do 2 litrů », « alespoň 10-12 litrů », « kompaktní stavbě »)"
+        "fr": "Taille liée au pot : petit buisson ou plus de 1,5 m"
       },
       "tag": "compact"
     }
@@ -138,6 +138,14 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Taille très liée aux conditions de culture : un petit buisson dans moins de 2 litres, et dans au moins 10 à 12 litres il peut dépasser 1,5 m ; structure compacte (Gorol : « V menším objemu do 2 litrů », « alespoň 10-12 litrů », « kompaktní stavbě »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Brazil 2 (Gorol Chilli)",

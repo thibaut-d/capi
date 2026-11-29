@@ -64,7 +64,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Port compact à semi-érigé, en buisson chargé de fruits (CoqHot) ; buissonnante (Chilibaron)"
+        "fr": "Compact à semi-érigé, en buisson chargé de fruits"
       },
       "tag": "compact"
     }
@@ -72,7 +72,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet ou crème, puis jaune, orange et rouge vif (CoqHot) ; du vert au violet, jaune, orange et rouge (Chilibaron)"
+        "fr": "Violet ou crème, puis jaune, orange et rouge vif"
       },
       "tags": [
         "red",
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Douce, fruitée, légèrement acidulée (CoqHot) ; fruitée-sucrée, avec une note d'agrume (Chilibaron)"
+        "fr": "Douce, fruitée, légèrement acidulée, avec une note d'agrume"
       },
       "tags": [
         "sweet",
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Piquant modéré, chair juteuse et étonnamment charnue (CoqHot) ; chaleur moyenne (Chilibaron)"
+        "fr": "Piquant modéré à moyen, chair juteuse et charnue"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces fraîches, salsas, marinades, cru (CoqHot) ; salsas, ragoûts, chutneys, séchage (Chilibaron) ; en conserve ou en pâte (Chilibaron)"
+        "fr": "Sauces fraîches, salsas, marinades, cru, ragoûts, chutneys, conserve"
       },
       "tags": [
         "sauce",
@@ -127,7 +127,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Grande productivité (CoqHot) ; sorte « ertragreich » (Chilibaron)"
+        "fr": "Grande productivité"
       }
     },
     {
@@ -145,7 +145,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou selon CoqHot, qui la dit cultivée dans les jardins familiaux sud-américains ; Bolivie / Pérou selon Chilibaron (« Herkunft »), qui la dit des Andes, employée en Bolivie et au Pérou"
+      "fr": "Pérou ou Bolivie, dans les Andes — les sources divergent"
     },
     "selectedAt": {
       "place": {
@@ -213,6 +213,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Port compact à semi-érigé, en buisson chargé de fruits (CoqHot) ; buissonnante (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet ou crème, puis jaune, orange et rouge vif (CoqHot) ; du vert au violet, jaune, orange et rouge (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Douce, fruitée, légèrement acidulée (CoqHot) ; fruitée-sucrée, avec une note d'agrume (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Piquant modéré, chair juteuse et étonnamment charnue (CoqHot) ; chaleur moyenne (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fraîches, salsas, marinades, cru (CoqHot) ; salsas, ragoûts, chutneys, séchage (Chilibaron) ; en conserve ou en pâte (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Grande productivité (CoqHot) ; sorte « ertragreich » (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou selon CoqHot, qui la dit cultivée dans les jardins familiaux sud-américains ; Bolivie / Pérou selon Chilibaron (« Herkunft »), qui la dit des Andes, employée en Bolivie et au Pérou"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Ayuyo (CoqHot)",

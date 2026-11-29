@@ -73,7 +73,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "« Caramel non rougeâtre » selon Gorol (« ze světle zelené do karamelové nečervenalé barvy ») ; « reddish brown » selon Pepper Diaries (« blistered, reddish brown flesh »)"
+        "fr": "Caramel non rougeâtre, ou brun rougeâtre — les sources divergent"
       },
       "tags": [
         "chocolate"
@@ -110,7 +110,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Goût très fruité et épicé, au riche arôme exotique et de noix (Gorol : « velmi ovocnou a kořeněnou chutí », « ořechové aroma ») ; notes florales et fruitées d'abord, les florales s'effaçant vite, avec une pointe d'amertume en fond (Pepper Diaries : « floral and fruity notes right away », « a hint of bitterness »)"
+        "fr": "Fruité, épicé, noix ; floral d'abord, pointe d'amertume en fond"
       },
       "tags": [
         "fruity",
@@ -120,7 +120,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Piquant très agressif (Gorol : « velmi agresivní charakter ») ; la brûlure frappe vite et fort, d'abord au fond de la langue et de la gorge, puis dans toute la bouche, sur un long plateau qui retombe lentement (Pepper Diaries : « the fire hits quickly and hard », « sits atop its plateau for a good long while »)"
+        "fr": "Piquant très agressif ; la brûlure frappe vite et fort, puis dure longtemps"
       }
     }
   },
@@ -129,7 +129,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productif selon Pepper Diaries (plus de 120 fruits sur un plant : « well over 120 fresh pods of the single one ») ; rendement « standardní » selon Gorol"
+        "fr": "Très productif, plus de 120 fruits par plant"
       }
     },
     {
@@ -195,6 +195,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "« Caramel non rougeâtre » selon Gorol (« ze světle zelené do karamelové nečervenalé barvy ») ; « reddish brown » selon Pepper Diaries (« blistered, reddish brown flesh »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Goût très fruité et épicé, au riche arôme exotique et de noix (Gorol : « velmi ovocnou a kořeněnou chutí », « ořechové aroma ») ; notes florales et fruitées d'abord, les florales s'effaçant vite, avec une pointe d'amertume en fond (Pepper Diaries : « floral and fruity notes right away », « a hint of bitterness »)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Piquant très agressif (Gorol : « velmi agresivní charakter ») ; la brûlure frappe vite et fort, d'abord au fond de la langue et de la gorge, puis dans toute la bouche, sur un long plateau qui retombe lentement (Pepper Diaries : « the fire hits quickly and hard », « sits atop its plateau for a good long while »)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Très productif selon Pepper Diaries (plus de 120 fruits sur un plant : « well over 120 fresh pods of the single one ») ; rendement « standardní » selon Gorol"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "7 Pot Cinder (Gorol Chilli)",

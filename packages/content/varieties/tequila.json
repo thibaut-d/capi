@@ -39,7 +39,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact et bas (Kwekerij KWEEK) ; grands plants robustes (Bjarne's) ; de taille moyenne (Sea Spring Seeds)"
+        "fr": "Taille moyenne, entre compact et grands plants robustes selon les sources"
       },
       "tag": "compact"
     }
@@ -47,7 +47,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Lilas violet profond, puis orange, puis rouge (Bjarne's) ; lilas, jaune et orange vifs, puis rouge profond (Sea Spring Seeds) ; vert, lilas, orange rayé de violet, puis rouge vif (Red Dragon Seeds) ; vert à jaune-orangé selon Kwekerij KWEEK"
+        "fr": "Lilas ou violet, puis orange et rouge ; les sources varient"
       },
       "tags": [
         "purple",
@@ -62,7 +62,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 x 10 à 12 cm (Sea Spring Seeds) ; 3,5 x 3,5 pouces (Holmes Seed) ; 11 cm de long sur 10 cm de diamètre (Red Dragon Seeds)"
+        "fr": "8 x 10 à 12 cm, ou 11 sur 10 cm, selon les sources"
       },
       "range": [
         8,
@@ -76,7 +76,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Carré (blocky) à 3 ou 4 lobes, chair épaisse (Holmes Seed, Sea Spring Seeds, Red Dragon Seeds)"
+        "fr": "Carré à 3 ou 4 lobes, à chair épaisse"
       },
       "tags": [
         "bell"
@@ -178,7 +178,7 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "La couleur se perd à la cuisson, le plat peut virer au gris pâle, au bleu ou au violet (Specialty Produce)"
+        "fr": "La couleur se perd à la cuisson"
       }
     },
     {
@@ -249,6 +249,38 @@
     "species": "annuum",
     "bellPepper": true
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact et bas (Kwekerij KWEEK) ; grands plants robustes (Bjarne's) ; de taille moyenne (Sea Spring Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Lilas violet profond, puis orange, puis rouge (Bjarne's) ; lilas, jaune et orange vifs, puis rouge profond (Sea Spring Seeds) ; vert, lilas, orange rayé de violet, puis rouge vif (Red Dragon Seeds) ; vert à jaune-orangé selon Kwekerij KWEEK"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 x 10 à 12 cm (Sea Spring Seeds) ; 3,5 x 3,5 pouces (Holmes Seed) ; 11 cm de long sur 10 cm de diamètre (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Carré (blocky) à 3 ou 4 lobes, chair épaisse (Holmes Seed, Sea Spring Seeds, Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "La couleur se perd à la cuisson, le plat peut virer au gris pâle, au bleu ou au violet (Specialty Produce)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Tequila Bell Pepper Seeds, Tequila F1 (Holmes Seed Company)",

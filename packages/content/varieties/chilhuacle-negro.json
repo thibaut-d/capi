@@ -105,7 +105,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Long et mince, effilé, parois mi-épaisses (Tummelsta Chili : « long and slender », « medium-thick walls ») ; allongé (Chilibaron : « länglich ») ; rond, un peu aplati, peau épaisse et ridée (ChiliLovers : « runda, något tillplattade ») ; rond et dodu, parois épaisses (Gorol : « kulaté a buclaté ») ; en cœur (Graines de Folie : « en forme de cœur ») ; trapézoïdal (Wikipédia : « trapezoidal »)"
+        "fr": "Forme variable : allongé, rond aplati, en cœur ou trapézoïdal ; parois épaisses"
       },
       "tags": [
         "elongated"
@@ -115,7 +115,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Cacao, raisin sec, pruneau, réglisse, tabac (Tummelsta Chili : « cocoa, raisin, dried prune, and subtle hints of licorice and tobacco ») ; raisin sec, cacao (Chilibaron : « Rosinen, Kakao ») ; chocolat, tabac, fumé, fruit sec (ChiliLovers : « choklad, tobak, rök och torkad frukt ») ; fumé et chocolaté (South Devon Chilli Farm : « smoky and chocolately ») ; terreux, fumé, légèrement sucré, chocolaté (Gorol : « zemitý, kouřový, lehce nasládlý a čokoládový »)"
+        "fr": "Cacao, raisin sec, tabac, fumé, parfois réglisse ou pruneau"
       },
       "tags": [
         "chocolate",
@@ -354,6 +354,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Long et mince, effilé, parois mi-épaisses (Tummelsta Chili : « long and slender », « medium-thick walls ») ; allongé (Chilibaron : « länglich ») ; rond, un peu aplati, peau épaisse et ridée (ChiliLovers : « runda, något tillplattade ») ; rond et dodu, parois épaisses (Gorol : « kulaté a buclaté ») ; en cœur (Graines de Folie : « en forme de cœur ») ; trapézoïdal (Wikipédia : « trapezoidal »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Cacao, raisin sec, pruneau, réglisse, tabac (Tummelsta Chili : « cocoa, raisin, dried prune, and subtle hints of licorice and tobacco ») ; raisin sec, cacao (Chilibaron : « Rosinen, Kakao ») ; chocolat, tabac, fumé, fruit sec (ChiliLovers : « choklad, tobak, rök och torkad frukt ») ; fumé et chocolaté (South Devon Chilli Farm : « smoky and chocolately ») ; terreux, fumé, légèrement sucré, chocolaté (Gorol : « zemitý, kouřový, lehce nasládlý a čokoládový »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Chilhuacle (Wikipédia, anglais)",

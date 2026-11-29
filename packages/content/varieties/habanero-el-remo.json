@@ -100,12 +100,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur à peine perceptible selon Tummelsta et Svenskafrön ; fortement piquant et très ardent selon Chilibaron (Chilibaron : « kräftig scharf », « sehr feurig »)"
+        "fr": "Chaleur à peine perceptible ou très ardente, selon les sources"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais en salsas et salades, frite en snack, pickles, guacamole, salsas de fruits, fruits de mer (Tummelsta) ; frais, frite, pickles (Svenskafrön) ; sauces, marinades, chutneys, cuisine caribéenne (Chilibaron)"
+        "fr": "Frais en salsas et salades, frit, pickles, sauces, marinades, fruits de mer"
       },
       "tags": [
         "fresh",
@@ -153,7 +153,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Force contestée : 100 SHU selon deux vendeurs, 300 000 – 400 000 selon Chilibaron"
+        "fr": "Force contestée : 100 contre 300 000 SHU"
       }
     },
     {
@@ -232,6 +232,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur à peine perceptible selon Tummelsta et Svenskafrön ; fortement piquant et très ardent selon Chilibaron (Chilibaron : « kräftig scharf », « sehr feurig »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en salsas et salades, frite en snack, pickles, guacamole, salsas de fruits, fruits de mer (Tummelsta) ; frais, frite, pickles (Svenskafrön) ; sauces, marinades, chutneys, cuisine caribéenne (Chilibaron)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Force contestée : 100 SHU selon deux vendeurs, 300 000 – 400 000 selon Chilibaron"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Habanero El Remo (Tummelsta Chili)",

@@ -25,7 +25,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au violet royal, presque noir, puis rouge (PepperScale) ; du vert à un lila intense, souvent rouge à pleine maturité (ChiliLovers) ; violet foncé, puis rouge-violet (Red Dragon Seeds) ; violet profond, puis rouge (Pepper Geek)"
+        "fr": "Du vert au violet foncé presque noir, puis rouge à maturité"
       },
       "tags": [
         "purple",
@@ -53,7 +53,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Type poivron, aux épaules larges et aux parois épaisses (PepperScale) ; à quatre lobes, parois épaisses (Red Dragon Seeds) ; poivrons « block » de taille moyenne (ChiliLovers : « blockpaprikor »)"
+        "fr": "Type poivron : quatre lobes, épaules larges, parois épaisses"
       },
       "tags": [
         "bell"
@@ -77,7 +77,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Cru en salade (PepperScale, ChiliLovers), farci, rôti ou grillé (PepperScale, Pepper Geek) ; cuit, sauté ou congelé (Pepper Geek) ; en conserve au vinaigre (ChiliLovers : « inläggning med vinäger »)"
+        "fr": "Cru en salade, farci, rôti ou grillé, cuit, sauté, congelé, en conserve"
       },
       "tags": [
         "fresh",
@@ -122,7 +122,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Origine incertaine selon Pepper Geek : peut-être un renommage du poivron Holland (Pays-Bas, début des années 1980) ; Amérique du Sud selon PepperScale (Pepper Geek : « It is unclear exactly where the purple beauty pepper originates »)"
+      "fr": "Origine incertaine : peut-être le poivron Holland, ou Amérique du Sud"
     }
   },
   "closing": {
@@ -163,6 +163,32 @@
     },
     "bellPepper": true
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au violet royal, presque noir, puis rouge (PepperScale) ; du vert à un lila intense, souvent rouge à pleine maturité (ChiliLovers) ; violet foncé, puis rouge-violet (Red Dragon Seeds) ; violet profond, puis rouge (Pepper Geek)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Type poivron, aux épaules larges et aux parois épaisses (PepperScale) ; à quatre lobes, parois épaisses (Red Dragon Seeds) ; poivrons « block » de taille moyenne (ChiliLovers : « blockpaprikor »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Cru en salade (PepperScale, ChiliLovers), farci, rôti ou grillé (PepperScale, Pepper Geek) ; cuit, sauté ou congelé (Pepper Geek) ; en conserve au vinaigre (ChiliLovers : « inläggning med vinäger »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Origine incertaine selon Pepper Geek : peut-être un renommage du poivron Holland (Pays-Bas, début des années 1980) ; Amérique du Sud selon PepperScale (Pepper Geek : « It is unclear exactly where the purple beauty pepper originates »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Purple Beauty Bell Peppers (Pepper Geek)",

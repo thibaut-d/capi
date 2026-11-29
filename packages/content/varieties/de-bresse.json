@@ -132,7 +132,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, à chair ferme (Kokopelli : « conical with firm flesh ») ; petits fruits en pointe (Graines Grelin : « petits fruits en pointe ») ; coniques et allongés (Semailles : « coniques et allongés ») ; plus rond et plus court que le piment d'Espelette (Wikipédia : « Plus rond et plus court ») ; petits fruits ronds (Semailles : « Petits fruits ronds »)"
+        "fr": "Petits fruits coniques ou ronds, à chair ferme"
       },
       "tags": [
         "cone"
@@ -156,7 +156,7 @@
     },
     "uses": {
       "text": {
-        "fr": "En sauce, en coulis, avec de la viande froide (Graines et Bio : « en sauce, en coulis ou en accompagnement de viande froide ») ; autrefois en poudre avec les charcuteries, en sauce et dans le pourri bressan (Wikipédia : « en poudre avec des charcuteries », « pourri bressan ») ; frais, mariné ou séché (Semailles : « frais, mariné ou séché ») ; séché et réduit en poudre, ratatouilles (CoqHot : « réduit en poudre », « ratatouilles »)"
+        "fr": "En sauce, coulis, poudre ; frais, mariné ou séché ; avec viande froide"
       },
       "tags": [
         "sauce",
@@ -203,10 +203,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Bresse, il semble cultivé à Romenay (Saône-et-Loire) depuis le XVIe siècle, origine incertaine (Wikipédia en français) ; Ain, Saône-et-Loire et Jura selon CoqHot (« entre l’Ain, la Saône-et-Loire et le Jura ») ; Ain selon Graines Grelin, Ferme de Sainte Marthe et Semailles ; retrouvé dans le nord de la Bresse, vraisemblablement venu du Doubs (Office de tourisme Bourg-en-Bresse Destinations)"
+      "fr": "Bresse, probablement cultivé à Romenay depuis le XVIe siècle, origine incertaine"
     },
     "nameOrigin": {
-      "fr": "Il est aussi appelé « poivre rouge de Romenay » (Office de tourisme : « poivre rouge de Romenay » ; Wikipédia : « poivre rouge de Romenay »), du nom de la commune d'origine selon l'Office de tourisme ; Wikipédia dit l'origine incertaine"
+      "fr": "Aussi appelé poivre rouge de Romenay, du nom de la commune"
     },
     "selectedAt": {
       "place": {
@@ -280,6 +280,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, à chair ferme (Kokopelli : « conical with firm flesh ») ; petits fruits en pointe (Graines Grelin : « petits fruits en pointe ») ; coniques et allongés (Semailles : « coniques et allongés ») ; plus rond et plus court que le piment d'Espelette (Wikipédia : « Plus rond et plus court ») ; petits fruits ronds (Semailles : « Petits fruits ronds »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "En sauce, en coulis, avec de la viande froide (Graines et Bio : « en sauce, en coulis ou en accompagnement de viande froide ») ; autrefois en poudre avec les charcuteries, en sauce et dans le pourri bressan (Wikipédia : « en poudre avec des charcuteries », « pourri bressan ») ; frais, mariné ou séché (Semailles : « frais, mariné ou séché ») ; séché et réduit en poudre, ratatouilles (CoqHot : « réduit en poudre », « ratatouilles »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Bresse, il semble cultivé à Romenay (Saône-et-Loire) depuis le XVIe siècle, origine incertaine (Wikipédia en français) ; Ain, Saône-et-Loire et Jura selon CoqHot (« entre l’Ain, la Saône-et-Loire et le Jura ») ; Ain selon Graines Grelin, Ferme de Sainte Marthe et Semailles ; retrouvé dans le nord de la Bresse, vraisemblablement venu du Doubs (Office de tourisme Bourg-en-Bresse Destinations)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Il est aussi appelé « poivre rouge de Romenay » (Office de tourisme : « poivre rouge de Romenay » ; Wikipédia : « poivre rouge de Romenay »), du nom de la commune d'origine selon l'Office de tourisme ; Wikipédia dit l'origine incertaine"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Piment de Bresse (Wikipédia, français)",

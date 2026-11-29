@@ -25,7 +25,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert pâle à jaune intense et brillant (Inferno Peppers) ; vert clair puis jaune citron lumineux à maturité (Ferme du Bois Taillis)"
+        "fr": "Vert pâle puis jaune citron intense et brillant à maturité"
       },
       "tags": [
         "yellow"
@@ -37,7 +37,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm chez Inferno Peppers ; environ 7 cm, 6 à 10 cm en fiche technique chez Ferme du Bois Taillis"
+        "fr": "4 à 10 cm de long selon les sources"
       },
       "range": [
         4,
@@ -51,7 +51,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Fins et légèrement recourbés (Inferno Peppers) ; allongés et pointus, coniques et fins (Ferme du Bois Taillis)"
+        "fr": "Fins, allongés et pointus, légèrement recourbés, coniques"
       },
       "tags": [
         "elongated",
@@ -62,7 +62,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Notes dominantes de citron, de poivron vert et d'herbe fraîche ; profil zesté, floral, évoquant subtilement la citronnelle (Inferno Peppers) ; fruité intense et exotique (Ferme du Bois Taillis)"
+        "fr": "Citron dominant, poivron vert, herbe fraîche ; zesté, floral, citronnelle ; fruité exotique"
       },
       "tags": [
         "citrus",
@@ -74,7 +74,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séché et réduit en poudre, ou pour l'arôme qu'il donne aux currys (Ferme du Bois Taillis) ; frais ou en pickles (Ferme du Bois Taillis) ; sauces fraîches, vinaigrettes, légumes grillés ou au wok, huile infusée (Inferno Peppers)"
+        "fr": "Séché en poudre, en currys, frais, pickles ; sauces, vinaigrettes, grillés, huile infusée"
       },
       "tags": [
         "drying",
@@ -123,7 +123,7 @@
   },
   "identity": {
     "origin": {
-      "fr": "Bulgarie (Inferno Peppers : « patrimoine bulgare », « Sélection bulgare (variétés Shipka) ») ; Équateur selon Ferme du Bois Taillis (« originaire d'équateur »)"
+      "fr": "Bulgarie, sélection bulgare ; Équateur selon une source"
     }
   },
   "sourcesNote": {
@@ -174,6 +174,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert pâle à jaune intense et brillant (Inferno Peppers) ; vert clair puis jaune citron lumineux à maturité (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm chez Inferno Peppers ; environ 7 cm, 6 à 10 cm en fiche technique chez Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Fins et légèrement recourbés (Inferno Peppers) ; allongés et pointus, coniques et fins (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Notes dominantes de citron, de poivron vert et d'herbe fraîche ; profil zesté, floral, évoquant subtilement la citronnelle (Inferno Peppers) ; fruité intense et exotique (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séché et réduit en poudre, ou pour l'arôme qu'il donne aux currys (Ferme du Bois Taillis) ; frais ou en pickles (Ferme du Bois Taillis) ; sauces fraîches, vinaigrettes, légumes grillés ou au wok, huile infusée (Inferno Peppers)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Bulgarie (Inferno Peppers : « patrimoine bulgare », « Sélection bulgare (variétés Shipka) ») ; Équateur selon Ferme du Bois Taillis (« originaire d'équateur »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Graines de piment Sipka Zitronen (Inferno Peppers)",

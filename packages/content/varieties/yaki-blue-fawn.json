@@ -55,7 +55,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir ou violet foncé au départ, rouge à maturité (Tummelsta, Svenskafrön) ; bleu-violet à reflets orange foncé (HR Seeds) ; rouge sombre, brun, violet ou bordeaux (Bjarne's) ; brun-rouge, avec deux phénotypes, vert ou sombre au départ (Mojo Pepper) ; crème-pêche ou fauve (Red Dragon Seeds)"
+        "fr": "Noir ou violet foncé au départ, puis rouge ou brun ; variable selon les sources"
       },
       "tags": [
         "black",
@@ -108,7 +108,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces piquantes (Tummelsta, Svenskafrön, Red Dragon Seeds) ; salsas fraîches (Svenskafrön, Red Dragon Seeds) ; fruits frais ou séchés (Tummelsta) ; garniture (Red Dragon Seeds)"
+        "fr": "Sauces piquantes, salsas fraîches, fruits frais ou séchés, garniture"
       },
       "tags": [
         "sauce",
@@ -211,13 +211,13 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "Frais pour le citron, séché pour concentrer la chaleur ; un demi-fruit suffit pour un ragoût ou un pot de chili entier ; gants (Tummelsta)"
+        "fr": "Un demi-fruit suffit pour un ragoût ; gants"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Croisement Bhut Jolokia × Filius Blue (The Mojo Pepper, HR Seeds, Bjarne's) ; chinense × annuum (Tummelsta, Svenskafrön, HR Seeds) ; origine peu claire selon HR Seeds ; obtenteur non nommé"
+      "fr": "Bhut Jolokia × Filius Blue ; chinense × annuum ; origine peu claire ; obtenteur non nommé"
     }
   },
   "market": {
@@ -277,6 +277,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noir ou violet foncé au départ, rouge à maturité (Tummelsta, Svenskafrön) ; bleu-violet à reflets orange foncé (HR Seeds) ; rouge sombre, brun, violet ou bordeaux (Bjarne's) ; brun-rouge, avec deux phénotypes, vert ou sombre au départ (Mojo Pepper) ; crème-pêche ou fauve (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces piquantes (Tummelsta, Svenskafrön, Red Dragon Seeds) ; salsas fraîches (Svenskafrön, Red Dragon Seeds) ; fruits frais ou séchés (Tummelsta) ; garniture (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "tips.4",
+      "text": {
+        "fr": "Frais pour le citron, séché pour concentrer la chaleur ; un demi-fruit suffit pour un ragoût ou un pot de chili entier ; gants (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Croisement Bhut Jolokia × Filius Blue (The Mojo Pepper, HR Seeds, Bjarne's) ; chinense × annuum (Tummelsta, Svenskafrön, HR Seeds) ; origine peu claire selon HR Seeds ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Yaki Blue Fawn (Tummelsta Chili)",

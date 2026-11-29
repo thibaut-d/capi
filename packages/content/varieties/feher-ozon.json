@@ -85,12 +85,12 @@
         "fr": "Tummelsta : 10 à 13 cm ; Ferme du Bois Taillis : 10 à 15 cm ; Bjarne's : 8 à 10 cm ; Engrain'Étoi : 5 à 8 cm ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "10 à 13 cm (Tummelsta) ; 10 à 15 cm (Ferme du Bois Taillis) ; 8 à 10 cm (Bjarne's) ; 5 à 8 cm (Engrain'Étoi)"
+        "fr": "10 à 13 cm, de 5 à 15 selon les sources"
       }
     },
     "shape": {
       "text": {
-        "fr": "Allongé, lisse et brillant (Tummelsta) ; conique, charnu (Ferme du Bois Taillis) ; conique (Bjarne's, Engrain'Étoi) ; peau fine selon Engrain'Étoi ; d'épaisseur moyenne selon Tummelsta"
+        "fr": "Allongé, conique, lisse et brillant, charnu"
       },
       "tags": [
         "elongated",
@@ -114,7 +114,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séchée puis moulue en paprika (Tummelsta, Bjarne's, Engrain'Étoi, Ferme du Bois Taillis) ; crue en salade, farcie, grillée (Tummelsta, Ferme du Bois Taillis) ; goulasch, paprikash, pörkölt (Tummelsta) ; lecsó et piments farcis en Hongrie (Ferme du Bois Taillis)"
+        "fr": "Séchée puis moulue en paprika ; crue, farcie, grillée ; goulasch, lecsó"
       },
       "tags": [
         "fresh",
@@ -180,7 +180,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hongrie (toutes les pages) ; Tummelsta : une variété ancienne, installée depuis des siècles dans les régions de paprika de Szeged et de Kalocsa"
+      "fr": "Hongrie ; variété ancienne des régions de paprika de Szeged et Kalocsa"
     },
     "selectedAt": {
       "place": {
@@ -270,6 +270,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "10 à 13 cm (Tummelsta) ; 10 à 15 cm (Ferme du Bois Taillis) ; 8 à 10 cm (Bjarne's) ; 5 à 8 cm (Engrain'Étoi)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongé, lisse et brillant (Tummelsta) ; conique, charnu (Ferme du Bois Taillis) ; conique (Bjarne's, Engrain'Étoi) ; peau fine selon Engrain'Étoi ; d'épaisseur moyenne selon Tummelsta"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchée puis moulue en paprika (Tummelsta, Bjarne's, Engrain'Étoi, Ferme du Bois Taillis) ; crue en salade, farcie, grillée (Tummelsta, Ferme du Bois Taillis) ; goulasch, paprikash, pörkölt (Tummelsta) ; lecsó et piments farcis en Hongrie (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hongrie (toutes les pages) ; Tummelsta : une variété ancienne, installée depuis des siècles dans les régions de paprika de Szeged et de Kalocsa"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Feher Ozon (Tummelsta Chili)",

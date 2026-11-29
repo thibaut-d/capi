@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet foncé, puis blanc rosé (The Chilli Pepper Company) ; vert ou pourpre, puis crème à rose-pêche (CoqHot) ; vert, violet foncé presque noir, puis blanc crème marbré de violet (UK Chilli Seeds)"
+        "fr": "Violet foncé presque noir ou vert, puis crème à rose pêche"
       },
       "tags": [
         "purple",
@@ -90,7 +90,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et légèrement floral, pointe d'acidité qui évoque certains habaneros (CoqHot) ; fruité-aromatique (The Chilli Pepper Company) ; fruité, avec des notes tropicales et un peu d'agrumes (UK Chilli Seeds)"
+        "fr": "Fruité, légèrement floral, tropical, un peu d'agrumes"
       },
       "tags": [
         "fruity",
@@ -144,7 +144,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pays-Bas (CoqHot, The Chilli Pepper Company, UK Chilli Seeds) ; croisement Pimenta da Neyde × Bhut Jolokia selon Peperhof, Bjarne's et UK Chilli Seeds, Pimenta da Neyde × Habanero selon CoqHot, Pimenta da Neyde × Bhut Jolokia/Habanero selon The Chilli Pepper Company"
+      "fr": "Pays-Bas ; Pimenta da Neyde × Bhut Jolokia, ou × Habanero selon la source"
     },
     "breeder": {
       "fr": "Stefan van Gelder (CoqHot, Bjarne's, The Chilli Pepper Company, UK Chilli Seeds)"
@@ -208,6 +208,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet foncé, puis blanc rosé (The Chilli Pepper Company) ; vert ou pourpre, puis crème à rose-pêche (CoqHot) ; vert, violet foncé presque noir, puis blanc crème marbré de violet (UK Chilli Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et légèrement floral, pointe d'acidité qui évoque certains habaneros (CoqHot) ; fruité-aromatique (The Chilli Pepper Company) ; fruité, avec des notes tropicales et un peu d'agrumes (UK Chilli Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pays-Bas (CoqHot, The Chilli Pepper Company, UK Chilli Seeds) ; croisement Pimenta da Neyde × Bhut Jolokia selon Peperhof, Bjarne's et UK Chilli Seeds, Pimenta da Neyde × Habanero selon CoqHot, Pimenta da Neyde × Bhut Jolokia/Habanero selon The Chilli Pepper Company"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Pimenta Lisa Chilli Seeds (The Chilli Pepper Company)",

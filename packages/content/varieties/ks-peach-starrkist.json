@@ -56,7 +56,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact (CoqHot, Tyler Farms) ; buissonnant, très vigoureux, à ramification dense (Ferme du Bois Taillis)"
+        "fr": "Compact, ou buissonnant, très vigoureux et dense selon les sources"
       },
       "tag": "bushy"
     }
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis orange pêche (Tummelsta, Ferme du Bois Taillis) ; orange pâle (CoqHot) ; pêche pastel (Tyler Farms)"
+        "fr": "Vert clair, puis orange pêche, orange pâle ou pêche pastel"
       },
       "tags": [
         "peach",
@@ -91,7 +91,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, légèrement pliée (CoqHot, Ferme du Bois Taillis) ; ronde (Tummelsta) ; surface lisse, un peu bosselée, parfois un petit « dard » à la pointe (Tyler Farms)"
+        "fr": "Allongée et un peu pliée, ou ronde ; surface lisse, parfois un petit dard"
       },
       "tags": [
         "elongated",
@@ -102,7 +102,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité, notes tropicales de pêche et de mangue (Tummelsta) ; fruité et floral (CoqHot) ; agrumes, pêche, melon et douceur florale (Tyler Farms) ; sucré et fruité (Pepper Info)"
+        "fr": "Fruité, pêche et mangue, agrumes, melon, douceur florale"
       },
       "tags": [
         "fruity",
@@ -181,7 +181,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Tardif selon Ferme du Bois Taillis, 80 à 90 jours après repiquage selon Tummelsta"
+        "fr": "Tardif, 80 à 90 jours après repiquage"
       }
     },
     {
@@ -201,7 +201,7 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination : 7 à 14 jours à 24-29 °C selon Tummelsta, 15 à 30 jours à 26-30 °C selon Ferme du Bois Taillis"
+        "fr": "Germination : 7 à 30 jours à 24-30 °C"
       }
     },
     {
@@ -219,7 +219,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis (CoqHot, Svenskafrön) ; Amérique du Nord selon Ferme du Bois Taillis"
+      "fr": "États-Unis ou Amérique du Nord"
     },
     "nameOrigin": {
       "fr": "« Peach » pour la couleur pêche du fruit (Tummelsta, Svenskafrön) ; CoqHot l'écrit « Khang Starr Peach Starrkist »"
@@ -300,6 +300,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (CoqHot, Tyler Farms) ; buissonnant, très vigoureux, à ramification dense (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis orange pêche (Tummelsta, Ferme du Bois Taillis) ; orange pâle (CoqHot) ; pêche pastel (Tyler Farms)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, légèrement pliée (CoqHot, Ferme du Bois Taillis) ; ronde (Tummelsta) ; surface lisse, un peu bosselée, parfois un petit « dard » à la pointe (Tyler Farms)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité, notes tropicales de pêche et de mangue (Tummelsta) ; fruité et floral (CoqHot) ; agrumes, pêche, melon et douceur florale (Tyler Farms) ; sucré et fruité (Pepper Info)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Tardif selon Ferme du Bois Taillis, 80 à 90 jours après repiquage selon Tummelsta"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination : 7 à 14 jours à 24-29 °C selon Tummelsta, 15 à 30 jours à 26-30 °C selon Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis (CoqHot, Svenskafrön) ; Amérique du Nord selon Ferme du Bois Taillis"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "KS Peach StarrKist (Tummelsta Chili)",

@@ -159,7 +159,7 @@
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Germination faible sans passage par un oiseau selon Florida Wildflower Foundation ; fiable et robuste selon Tummelsta Chili"
+        "fr": "Germination faible sans passage par un oiseau"
       }
     },
     {
@@ -197,7 +197,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Floride, États-Unis : le seul vrai piment indigène de Floride (Florida Wildflower Foundation) ; côtes de Floride et côte sud-ouest des États-Unis selon Tummelsta Chili, côte sud-est selon Svenskafrön"
+      "fr": "Floride, États-Unis : le seul vrai piment indigène de l'État"
     },
     "nameOrigin": {
       "fr": "Les oiseaux sauvages mangent les petits fruits et dispersent les graines (Tummelsta Chili, Svenskafrön)"
@@ -254,6 +254,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Germination faible sans passage par un oiseau selon Florida Wildflower Foundation ; fiable et robuste selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Floride, États-Unis : le seul vrai piment indigène de Floride (Florida Wildflower Foundation) ; côtes de Floride et côte sud-ouest des États-Unis selon Tummelsta Chili, côte sud-est selon Svenskafrön"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Florida Wild Bird (Tummelsta Chili)",

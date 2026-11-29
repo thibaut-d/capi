@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir, puis rouge profond (Red Dragon) ; violet-noir, puis rouge vif (Alsagarden) ; violet, noir, puis rouge (Bjarne's) ; rouge (Pepperfriends)"
+        "fr": "Noir ou violet-noir, puis rouge profond à rouge vif"
       },
       "tags": [
         "red",
@@ -99,7 +99,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Ornemental et comestible (Alsagarden) ; ornemental (Pepperfriends)"
+        "fr": "Ornemental et comestible"
       },
       "tags": [
         "ornamental"
@@ -191,6 +191,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noir, puis rouge profond (Red Dragon) ; violet-noir, puis rouge vif (Alsagarden) ; violet, noir, puis rouge (Bjarne's) ; rouge (Pepperfriends)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Ornemental et comestible (Alsagarden) ; ornemental (Pepperfriends)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Black Namaqualand Chilli Seeds (Red Dragon)",

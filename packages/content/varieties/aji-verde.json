@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Robuste et buissonnante (Tummelsta Chili) ; port compact selon Boutique Végétale"
+        "fr": "Robuste, buissonnante et compacte"
       },
       "tag": "bushy"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Tummelsta Chili, HR Seeds) ; jaune-orangé entre les deux selon Boutique Végétale ; reste vert à maturité selon ChiliLovers"
+        "fr": "Vert, puis rouge ; jaune-orangé entre les deux ; ou reste vert"
       },
       "tags": [
         "green",
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée et pointue, pendante en grappes (Tummelsta Chili) ; un peu courbée, à paroi fine selon ChiliLovers ; légèrement fripée selon Boutique Végétale"
+        "fr": "Allongée et pointue, pendante en grappes, un peu courbée, paroi fine"
       },
       "tags": [
         "elongated"
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité (Tummelsta Chili, Svenskafrön.se, Boutique Végétale) ; frais et légèrement acidulé selon ChiliLovers"
+        "fr": "Fruité, frais et légèrement acidulé"
       },
       "tags": [
         "fruity"
@@ -104,7 +104,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate et franche (Tummelsta Chili) ; plus douce quand le fruit est rouge selon Boutique Végétale"
+        "fr": "Chaleur immédiate et franche, plus douce quand le fruit est rouge"
       }
     },
     "uses": {
@@ -179,7 +179,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement moyen selon Tummelsta Chili ; plusieurs dizaines de fruits par plant selon HR Seeds"
+        "fr": "Rendement moyen à plusieurs dizaines de fruits"
       }
     },
     {
@@ -226,7 +226,7 @@
       "fr": "Pérou : vallées côtières de Lambayeque et de Piura ; aussi Bolivie et Colombie selon HR Seeds"
     },
     "nameOrigin": {
-      "fr": "« Verde » veut dire vert : on la cueille verte selon Tummelsta Chili et Boutique Végétale ; elle reste verte à maturité selon ChiliLovers"
+      "fr": "Verde veut dire vert : on la cueille verte"
     }
   },
   "market": {
@@ -293,6 +293,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Robuste et buissonnante (Tummelsta Chili) ; port compact selon Boutique Végétale"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Tummelsta Chili, HR Seeds) ; jaune-orangé entre les deux selon Boutique Végétale ; reste vert à maturité selon ChiliLovers"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée et pointue, pendante en grappes (Tummelsta Chili) ; un peu courbée, à paroi fine selon ChiliLovers ; légèrement fripée selon Boutique Végétale"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité (Tummelsta Chili, Svenskafrön.se, Boutique Végétale) ; frais et légèrement acidulé selon ChiliLovers"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate et franche (Tummelsta Chili) ; plus douce quand le fruit est rouge selon Boutique Végétale"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Rendement moyen selon Tummelsta Chili ; plusieurs dizaines de fruits par plant selon HR Seeds"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Verde » veut dire vert : on la cueille verte selon Tummelsta Chili et Boutique Végétale ; elle reste verte à maturité selon ChiliLovers"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Verde (Tummelsta Chili)",

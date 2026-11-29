@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact (Tummelsta) ; compact et buissonnant (Chilibaron) ; port dressé selon Red Dragon Seeds"
+        "fr": "Compact, parfois buissonnant ; port dressé selon une source"
       },
       "tag": "compact"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Blanc, puis violet, puis rouge écarlate (Tummelsta, Svenskafrön) ; violet, puis jaune-orange, puis rouge vif (Chilibaron) ; crème ou blanc, puis rouge (HR Seeds)"
+        "fr": "Blanc ou crème, puis violet ou jaune-orange, enfin rouge vif"
       },
       "tags": [
         "red"
@@ -85,7 +85,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En lanterne (Tummelsta, Chilibaron, Svenskafrön) ; allongé selon Red Dragon Seeds"
+        "fr": "En lanterne ; allongé selon une source"
       },
       "tags": [
         "lantern"
@@ -251,7 +251,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Andes du Pérou (Tummelsta, Svenskafrön) ; Pérou selon HR Seeds ; enregistrée dans la banque de gènes américaine ARS/GRIN sous PI 315008 (Tummelsta, Svenskafrön)"
+      "fr": "Andes du Pérou ; banque de gènes américaine ARS/GRIN, PI 315008"
     },
     "nameOrigin": {
       "fr": "Le nom renvoie à la forme de lanterne des fruits et à leur rouge écarlate à pleine maturité (Tummelsta, Svenskafrön)"
@@ -328,6 +328,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (Tummelsta) ; compact et buissonnant (Chilibaron) ; port dressé selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Blanc, puis violet, puis rouge écarlate (Tummelsta, Svenskafrön) ; violet, puis jaune-orange, puis rouge vif (Chilibaron) ; crème ou blanc, puis rouge (HR Seeds)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En lanterne (Tummelsta, Chilibaron, Svenskafrön) ; allongé selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Andes du Pérou (Tummelsta, Svenskafrön) ; Pérou selon HR Seeds ; enregistrée dans la banque de gènes américaine ARS/GRIN sous PI 315008 (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Scarlet Lantern Peru (Tummelsta Chili)",

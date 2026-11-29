@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge (Pepperseeds.eu) ; récolte de fruits verts et/ou rouges (Kweek) ; le plus souvent cueillis verts, ils peuvent mûrir davantage sur le plant (Red Dragon Seeds)"
+        "fr": "Rouge ; le plus souvent cueillis verts, ils peuvent mûrir sur le plant"
       },
       "tags": [
         "red",
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Goût sucré selon Pepperseeds.eu ; selon Kweek, arôme tropical d'agrumes, ni piquant ni sucré, plutôt légèrement amer et fruité"
+        "fr": "Sucré, ou arôme tropical d'agrumes, légèrement amer et fruité"
       },
       "tags": [
         "tropical",
@@ -112,7 +112,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sautés, grillés, cuits entiers (Red Dragon Seeds) ; ohitashi, tempura, yakitori (Chile Pepper Institute) ; salades, soupes, ragoûts (Pepperseeds.eu) ; wok, soupes, ragoûts, crus (Kweek)"
+        "fr": "Sautés, grillés, entiers ; ohitashi, tempura, yakitori ; salades, soupes, ragoûts, crus"
       },
       "tags": [
         "cooked",
@@ -218,6 +218,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Rouge (Pepperseeds.eu) ; récolte de fruits verts et/ou rouges (Kweek) ; le plus souvent cueillis verts, ils peuvent mûrir davantage sur le plant (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Goût sucré selon Pepperseeds.eu ; selon Kweek, arôme tropical d'agrumes, ni piquant ni sucré, plutôt légèrement amer et fruité"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sautés, grillés, cuits entiers (Red Dragon Seeds) ; ohitashi, tempura, yakitori (Chile Pepper Institute) ; salades, soupes, ragoûts (Pepperseeds.eu) ; wok, soupes, ragoûts, crus (Kweek)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Himo Togarashi (Pepperseeds.eu)",

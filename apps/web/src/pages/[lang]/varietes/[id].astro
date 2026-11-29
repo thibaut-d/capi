@@ -421,6 +421,22 @@ const sections: { id: string; label: string }[] = [
 // seconde liste de champs tenue à la main ici.
 const summary = varietySummaryProps(v, { lang, T, crop, images: images.map((i) => i.data) });
 const hasSummary = !!summary.image || summary.scores.length > 0;
+// Détails par champ (fieldDetails, 2026-11-29) : regroupés par section, citations mises de côté pour « Sources ».
+const DETAIL_LABEL: Record<string, string> = {
+  subtitle: name, tagline: name, 'identity.origin': T('origin'), 'identity.nameOrigin': T('nameOrigin'), 'identity.breeder': T('createdBy'),
+  highlights: T('highlight'), strengths: T('strengths'), weaknesses: T('weaknesses'), tips: T('tips'), 'lineage.differs': T('family'),
+  'fruit.color': T('color'), 'fruit.shape': T('shape'), 'fruit.sizeCm': T('size'), 'taste.aromas': T('aromas'), 'taste.uses': T('uses'),
+  'taste.sensation': T('burn'), 'plant.habit': T('habit'),
+};
+const detailsOf = (prefixes: string[]) => (v.fieldDetails ?? [])
+  .filter((d) => prefixes.some((x) => d.field === x || d.field.startsWith(`${x}.`)))
+  .map((d) => { const label = DETAIL_LABEL[d.field] ?? DETAIL_LABEL[d.field.replace(/\.\d+$/, '')] ?? d.field; return { label, value: vis(d.text, label) }; });
+const identityDetails = detailsOf(['subtitle', 'tagline', 'identity', 'highlights', 'lineage']);
+const fruitDetails = detailsOf(['fruit', 'taste']);
+const plantDetails = detailsOf(['plant']);
+const strengthDetails = detailsOf(['strengths']);
+const weaknessDetails = detailsOf(['weaknesses']);
+const tipDetails = detailsOf(['tips']);
 const shown_ = {
   tagline: v.tagline ? vis(v.tagline, name) : undefined,
   annotation: heroAnnotation ? vis(heroAnnotation.text, name) : undefined,
@@ -483,8 +499,9 @@ const shown_ = {
           <span class="text-muted">{v.market ? tierCount : T('noSupplier')}</span>
         </p>
         {family && familyName && <p class="family-link"><a href={`/${lang}/varietes/familles/${family.id}/`}>{fill(T('familyLink'), { name: familyName })}</a></p>}
-        {(identityFacts.length > 0 || identitySources.length > 0) && (
+        {(identityFacts.length > 0 || identitySources.length > 0 || identityDetails.length > 0) && (
           <Details label={T('details')}>
+            {identityDetails.map((f) => <p class="details__fact"><b>{f.label}</b> — {f.value}</p>)}
             {identityFacts.map((f) => <p class="details__fact"><b>{f.label}</b> — {f.value}</p>)}
             {identitySources.length > 0 && <SourceList title={T('sources')} items={identitySources} />}
           </Details>
@@ -579,6 +596,7 @@ const shown_ = {
               <InfoRow icon={r.icon} label={r.label} value={r.value} {...(r.verdict ? { verdict: r.verdict } : {})} {...(r.valueNote ? { valueNote: r.valueNote } : {})} />
             ))}
           </Card>
+          {plantDetails.length > 0 && <Details label={T('details')}>{plantDetails.map((f) => <p class="details__fact"><b>{f.label}</b> — {f.value}</p>)}</Details>}
         </section>
       )}
 
@@ -603,6 +621,7 @@ const shown_ = {
             {(burn || sensation) && <InfoRow icon="fire" label={T('burn')} value={burn ?? sensation!} {...(burn && sensation ? { valueNote: sensation } : {})} />}
             {v.taste?.uses && <InfoRow icon="chef" label={T('uses')} value={shown_.uses ?? ''} />}
           </Card>}
+          {fruitDetails.length > 0 && <Details label={T('details')}>{fruitDetails.map((f) => <p class="details__fact"><b>{f.label}</b> — {f.value}</p>)}</Details>}
         </section>
       )}
 
@@ -664,11 +683,13 @@ const shown_ = {
       {has.strengths && (
         <section id="points-forts" class="section">
           <TintedPanel tone="green" title={T('strengths')} mark="check" items={shown_.strengths} />
+          {strengthDetails.length > 0 && <Details label={T('details')}>{strengthDetails.map((f) => <p class="details__fact">{f.value}</p>)}</Details>}
         </section>
       )}
       {has.weaknesses && (
         <section id="faiblesses" class="section">
           <TintedPanel tone="red" title={T('weaknesses')} mark="cross" items={shown_.weaknesses} />
+          {weaknessDetails.length > 0 && <Details label={T('details')}>{weaknessDetails.map((f) => <p class="details__fact">{f.value}</p>)}</Details>}
         </section>
       )}
 
@@ -677,6 +698,7 @@ const shown_ = {
         <section id="conseils" class="section">
           <BrushBanner tone="green">{T('tips')}</BrushBanner>
           <Card><KeyPoints items={v.tips.map((x, i) => ({ icon: x.icon, text: shown_.tips[i] ?? '' }))} /></Card>
+          {tipDetails.length > 0 && <Details label={T('details')}>{tipDetails.map((f) => <p class="details__fact">{f.value}</p>)}</Details>}
         </section>
       )}
 

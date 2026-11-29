@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir presque ébène, puis rouge (Tummelsta Chili, Red Dragon Seeds) ; vert foncé aux nuances sombres, puis rouge jusque dans le calice selon The Mojo Pepper"
+        "fr": "Noir presque ébène ou vert foncé, puis rouge"
       },
       "tags": [
         "black",
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée et pendante ; ridée et bosselée selon Tummelsta Chili, à peau lisse selon The Mojo Pepper"
+        "fr": "Allongée et pendante ; ridée et bosselée ou lisse selon les sources"
       },
       "tags": [
         "elongated"
@@ -140,7 +140,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement élevé selon Tummelsta Chili ; gousses abondantes selon Red Dragon Seeds"
+        "fr": "Rendement élevé, gousses abondantes"
       }
     },
     {
@@ -172,7 +172,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Hybride F1 selon The Mojo Pepper ; encore en cours de stabilisation selon Tummelsta Chili et Svenskafrön.se"
+        "fr": "Hybride F1, encore en cours de stabilisation"
       }
     },
     {
@@ -216,10 +216,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hybride Bubblegum × PdN issu de graines BBG reçues d'Arne, en Allemagne, selon The Mojo Pepper ; créé par le Britannique Jon Harper, croisement Trinidad Moruga Scorpion × Yellow 7 Pot, selon Tummelsta Chili et Svenskafrön.se"
+      "fr": "Moruga Scorpion × Yellow 7 Pot, par Jon Harper ; autre filiation citée"
     },
     "nameOrigin": {
-      "fr": "« BBG7 » veut dire Bubblegum 7 Pot (Tummelsta Chili) ; « BBG » veut dire Bubblegum (Svenskafrön.se) ; « MAMP » veut dire « Mojo Addicted Mutation Pepper » selon The Mojo Pepper, la lignée de sélection selon Tummelsta Chili"
+      "fr": "BBG7 : Bubblegum 7 Pot ; MAMP : Mojo Addicted Mutation Pepper"
     }
   },
   "forms": [
@@ -303,6 +303,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noir presque ébène, puis rouge (Tummelsta Chili, Red Dragon Seeds) ; vert foncé aux nuances sombres, puis rouge jusque dans le calice selon The Mojo Pepper"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée et pendante ; ridée et bosselée selon Tummelsta Chili, à peau lisse selon The Mojo Pepper"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement élevé selon Tummelsta Chili ; gousses abondantes selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Hybride F1 selon The Mojo Pepper ; encore en cours de stabilisation selon Tummelsta Chili et Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hybride Bubblegum × PdN issu de graines BBG reçues d'Arne, en Allemagne, selon The Mojo Pepper ; créé par le Britannique Jon Harper, croisement Trinidad Moruga Scorpion × Yellow 7 Pot, selon Tummelsta Chili et Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« BBG7 » veut dire Bubblegum 7 Pot (Tummelsta Chili) ; « BBG » veut dire Bubblegum (Svenskafrön.se) ; « MAMP » veut dire « Mojo Addicted Mutation Pepper » selon The Mojo Pepper, la lignée de sélection selon Tummelsta Chili"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "BBG7 MAMP Purple (Tummelsta Chili)",

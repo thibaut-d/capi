@@ -112,7 +112,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Large envergure (ChiliLovers.nu, Victoriana) ; croissance lâche à attacher (Victoriana) ; très ramifiée (Tummelsta) ; structure plutôt clairsemée (Gorol) ; buissonnante (Chilibaron) ; vigoureuse et grimpante (CoqHot)"
+        "fr": "Buissonnante, très ramifiée, de large envergure ; port parfois lâche"
       },
       "tag": "spreading"
     }
@@ -120,7 +120,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange, rouge à maturité (Victoriana, Fatalii Seeds) ; du vert au rouge (Tummelsta, Svenskafrön, Gorol, Bjarne's, ChiliLovers.nu, Ferme du Bois Taillis, Chilibaron)"
+        "fr": "Vert, puis orange, rouge à maturité"
       },
       "tags": [
         "red"
@@ -142,19 +142,19 @@
         "fr": "Tummelsta : 2,5 à 5 cm de diamètre ; Bjarne's : 3 cm ; Gorol : 4 à 5 cm de large sur 2 à 2,5 cm de long ; Victoriana : environ 10 cm de diamètre sur 2,5 cm d'épaisseur ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "2,5 à 5 cm de diamètre (Tummelsta) ; 3 cm (Bjarne's) ; 4 à 5 cm de large (Gorol) ; environ 10 cm de diamètre (Victoriana)"
+        "fr": "De 2,5 à 5 cm de diamètre, une source dit 10 cm"
       }
     },
     "shape": {
       "text": {
-        "fr": "Plat, côtelé, en étoile de mer (Tummelsta, ChiliLovers.nu) ; aplati, à lobes rayonnants (Fatalii Seeds) ; aplati, en béret (Gorol) ; creux (Svenskafrön) ; à paroi épaisse (Chilibaron)"
+        "fr": "Plat, côtelé, en étoile de mer, à lobes rayonnants"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Pomme et agrumes (Tummelsta) ; pomme (Svenskafrön) ; pomme Granny Smith et estragon (Bjarne's) ; pomme douce, très forte (Fatalii Seeds) ; pomme et fraise (Ferme du Bois Taillis) ; fruité, notes tropicales (ChiliLovers.nu, CoqHot) ; douce, légèrement fruitée, arôme exotique (Gorol)"
+        "fr": "Pomme d'abord, avec agrumes, estragon, fraise ou notes tropicales"
       },
       "tags": [
         "fruity",
@@ -166,12 +166,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Bords sans piquant, centre piquant (Fatalii Seeds) ; bords peu piquants (Victoriana) ; peu de chaleur sur l'extérieur, qui monte vers la tige, et fruits très variables (Victoriana) ; chaleur immédiate, pas écrasante (Tummelsta) ; saveur riche et durable (Victoriana)"
+        "fr": "Bords peu piquants, centre piquant ; chaleur immédiate, pas écrasante ; fruits très variables"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salades, salsas, tacos, conserve au vinaigre (Tummelsta) ; ragoûts et tajines, sèche très bien (Victoriana) ; sauces, marinades, salsas, séchage (CoqHot, Ferme du Bois Taillis) ; farcie au fromage frais, en garniture (Svenskafrön) ; frais, en bocal ou à l'huile, pas pour la poudre d'épice (Gorol) ; farcie, grillée, en conserve (Chilibaron)"
+        "fr": "Salades, salsas, farcie, conserve, sauces, séchage ; poudre déconseillée par une source"
       },
       "tags": [
         "fresh",
@@ -264,7 +264,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Brésil selon Tummelsta, ChiliLovers.nu, Gorol, Fatalii Seeds ; Pérou selon Ferme du Bois Taillis, CoqHot et Svenskafrön, qui la disent originaire du Pérou, domestiquée au Brésil"
+      "fr": "Brésil ou Pérou, les sources divergent"
     },
     "nameOrigin": {
       "fr": "« Starfish » : la forme d'étoile de mer du fruit (Tummelsta, ChiliLovers.nu)"
@@ -437,6 +437,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Large envergure (ChiliLovers.nu, Victoriana) ; croissance lâche à attacher (Victoriana) ; très ramifiée (Tummelsta) ; structure plutôt clairsemée (Gorol) ; buissonnante (Chilibaron) ; vigoureuse et grimpante (CoqHot)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange, rouge à maturité (Victoriana, Fatalii Seeds) ; du vert au rouge (Tummelsta, Svenskafrön, Gorol, Bjarne's, ChiliLovers.nu, Ferme du Bois Taillis, Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2,5 à 5 cm de diamètre (Tummelsta) ; 3 cm (Bjarne's) ; 4 à 5 cm de large (Gorol) ; environ 10 cm de diamètre (Victoriana)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Plat, côtelé, en étoile de mer (Tummelsta, ChiliLovers.nu) ; aplati, à lobes rayonnants (Fatalii Seeds) ; aplati, en béret (Gorol) ; creux (Svenskafrön) ; à paroi épaisse (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Pomme et agrumes (Tummelsta) ; pomme (Svenskafrön) ; pomme Granny Smith et estragon (Bjarne's) ; pomme douce, très forte (Fatalii Seeds) ; pomme et fraise (Ferme du Bois Taillis) ; fruité, notes tropicales (ChiliLovers.nu, CoqHot) ; douce, légèrement fruitée, arôme exotique (Gorol)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Bords sans piquant, centre piquant (Fatalii Seeds) ; bords peu piquants (Victoriana) ; peu de chaleur sur l'extérieur, qui monte vers la tige, et fruits très variables (Victoriana) ; chaleur immédiate, pas écrasante (Tummelsta) ; saveur riche et durable (Victoriana)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salades, salsas, tacos, conserve au vinaigre (Tummelsta) ; ragoûts et tajines, sèche très bien (Victoriana) ; sauces, marinades, salsas, séchage (CoqHot, Ferme du Bois Taillis) ; farcie au fromage frais, en garniture (Svenskafrön) ; frais, en bocal ou à l'huile, pas pour la poudre d'épice (Gorol) ; farcie, grillée, en conserve (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Brésil selon Tummelsta, ChiliLovers.nu, Gorol, Fatalii Seeds ; Pérou selon Ferme du Bois Taillis, CoqHot et Svenskafrön, qui la disent originaire du Pérou, domestiquée au Brésil"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Starfish (Fatalii Seeds)",

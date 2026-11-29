@@ -63,7 +63,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Blanc, même à pleine maturité (Tummelsta, Svenskafrön) ; blanc ivoire, jaune pâle, orange puis rouge (CoqHot) ; blanc crème, violet, orange puis rouge (WikiPepper)"
+        "fr": "Blanc même mûr ; ou blanc ivoire, jaune pâle, orange puis rouge, selon les sources"
       },
       "tags": [
         "white",
@@ -112,7 +112,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur directe et vive (Tummelsta, CoqHot) ; persistante selon CoqHot"
+        "fr": "Chaleur directe et vive, persistante selon une source"
       }
     },
     "uses": {
@@ -183,7 +183,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Chair « épaisse » selon Tummelsta et WikiPepper, « fine » selon CoqHot"
+        "fr": "Chair épaisse ou fine, selon les sources"
       }
     }
   ],
@@ -215,7 +215,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Thaïlande selon Tummelsta, Svenskafrön et WikiPepper ; États-Unis selon CoqHot, qui dit qu'il a été sélectionné par Khang Starr à partir de lignées thaïlandaises"
+      "fr": "Thaïlande ; ou États-Unis, sélectionné par Khang Starr à partir de lignées thaïlandaises"
     },
     "nameOrigin": {
       "fr": "« KS » pour les initiales de Khang Starr (Tummelsta, Svenskafrön, CoqHot) ; « White Thai » pour la couleur blanche des fruits (Svenskafrön)"
@@ -283,6 +283,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Blanc, même à pleine maturité (Tummelsta, Svenskafrön) ; blanc ivoire, jaune pâle, orange puis rouge (CoqHot) ; blanc crème, violet, orange puis rouge (WikiPepper)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur directe et vive (Tummelsta, CoqHot) ; persistante selon CoqHot"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Chair « épaisse » selon Tummelsta et WikiPepper, « fine » selon CoqHot"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Thaïlande selon Tummelsta, Svenskafrön et WikiPepper ; États-Unis selon CoqHot, qui dit qu'il a été sélectionné par Khang Starr à partir de lignées thaïlandaises"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "KS White Thai (Tummelsta Chili)",

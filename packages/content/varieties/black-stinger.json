@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis brun olive, puis brun chocolat profond (Chilibaron) ; brun foncé, presque chocolat selon Tummelsta Chili ; presque noir selon Svenskafrön.se"
+        "fr": "Vert, puis brun olive, puis brun chocolat foncé, presque noir"
       },
       "tags": [
         "chocolate"
@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long (Chilibaron) ; taille moyenne selon Tummelsta Chili"
+        "fr": "4 à 6 cm de long, taille moyenne"
       },
       "range": [
         4,
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Fruit pendant, en forme de scorpion, avec une queue pointue (le « dard ») au bout (Tummelsta Chili) ; plissé selon Chilibaron"
+        "fr": "Pendant, en forme de scorpion, avec une queue pointue ; plissé"
       },
       "tags": [
         "scorpionTail",
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Noix, avec des notes de chocolat et de bois fumé (Tummelsta Chili) ; fruité, fumé et légèrement sucré, avec une note de cacao selon Chilibaron ; fumé selon Svenskafrön.se"
+        "fr": "Noix, chocolat, bois fumé ; fruité, fumé, légèrement sucré, cacao"
       },
       "tags": [
         "nutty",
@@ -109,12 +109,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui monte lentement, en 30 à 40 secondes, avec une longue persistance selon Tummelsta Chili ; chaleur immédiate, sans prévenir, selon Svenskafrön.se"
+        "fr": "Chaleur lente, en 30 à 40 secondes, longue ; ou immédiate selon une source"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, marinades, plats mijotés, salsas très fortes ; viande de bœuf et gibier ; frais en petite quantité (Tummelsta Chili, Chilibaron)"
+        "fr": "Sauces, marinades, plats mijotés, salsas très fortes, bœuf et gibier ; frais, en petite quantité"
       },
       "tags": [
         "sauce",
@@ -217,10 +217,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Trinidad selon Tummelsta Chili ; « caribéenne » selon Svenskafrön.se"
+      "fr": "Trinidad ; Caraïbes pour une autre source"
     },
     "nameOrigin": {
-      "fr": "La pointe en « dard » au bout du fruit selon Tummelsta Chili et Chilibaron ; la couleur brun foncé jointe à une chaleur piquante et intense selon Svenskafrön.se"
+      "fr": "La pointe en dard au bout du fruit, ou la couleur brun foncé"
     }
   },
   "market": {
@@ -287,6 +287,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis brun olive, puis brun chocolat profond (Chilibaron) ; brun foncé, presque chocolat selon Tummelsta Chili ; presque noir selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long (Chilibaron) ; taille moyenne selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Fruit pendant, en forme de scorpion, avec une queue pointue (le « dard ») au bout (Tummelsta Chili) ; plissé selon Chilibaron"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Noix, avec des notes de chocolat et de bois fumé (Tummelsta Chili) ; fruité, fumé et légèrement sucré, avec une note de cacao selon Chilibaron ; fumé selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui monte lentement, en 30 à 40 secondes, avec une longue persistance selon Tummelsta Chili ; chaleur immédiate, sans prévenir, selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, marinades, plats mijotés, salsas très fortes ; viande de bœuf et gibier ; frais en petite quantité (Tummelsta Chili, Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Trinidad selon Tummelsta Chili ; « caribéenne » selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "La pointe en « dard » au bout du fruit selon Tummelsta Chili et Chilibaron ; la couleur brun foncé jointe à une chaleur piquante et intense selon Svenskafrön.se"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Black Stinger Seeds (Tummelsta Chili)",

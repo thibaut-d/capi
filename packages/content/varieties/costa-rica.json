@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte (The Hippy Seed Company) ; compacte et vigoureuse (CoqHot)"
+        "fr": "Compacte et vigoureuse"
       },
       "tag": "compact"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Fruits noirs brillants qui mûrissent en orange chaud (The Hippy Seed Company) ; du vert foncé à l'orange éclatant (CoqHot, qui dit aussi « noir » pour les fruits immatures) ; du vert à l'orange clair (Bjarne's)"
+        "fr": "Du vert foncé ou noir à l'orange vif"
       },
       "tags": [
         "orange"
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Légère douceur et note salée (The Hippy Seed Company) ; fruitée, florale, un peu citronnée (CoqHot)"
+        "fr": "Fruitée, florale, un peu citronnée, légère douceur et note salée"
       },
       "tags": [
         "sweet",
@@ -112,7 +112,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces fraîches, salsas maison, plats exotiques (CoqHot) ; sauces piquantes et condiments (The Hippy Seed Company) ; plante d'ornement en pot (Bjarne's)"
+        "fr": "Sauces fraîches, salsas, sauces piquantes, condiments ; ornement en pot"
       },
       "tags": [
         "sauce",
@@ -184,6 +184,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte (The Hippy Seed Company) ; compacte et vigoureuse (CoqHot)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Fruits noirs brillants qui mûrissent en orange chaud (The Hippy Seed Company) ; du vert foncé à l'orange éclatant (CoqHot, qui dit aussi « noir » pour les fruits immatures) ; du vert à l'orange clair (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Légère douceur et note salée (The Hippy Seed Company) ; fruitée, florale, un peu citronnée (CoqHot)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fraîches, salsas maison, plats exotiques (CoqHot) ; sauces piquantes et condiments (The Hippy Seed Company) ; plante d'ornement en pot (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Costa Rica Orange (CoqHot)",

@@ -431,6 +431,7 @@ discriminé par `crop` ([spec §4.6](../superpowers/specs/2026-09-16-capi-founda
   "lineage": { "family": "aji-fantasy", "role": "variant", "differs": { "fr": "Fruits jaunes" } },   // optionnel : lignée partagée (Aji Fantasy ×5, Sugar Rush ×3, Rocoto ×6)
   "closing": { "fr": "Plus qu'un piment, une légende !" },   // une phrase à la main, 12 mots au plus ; `summary` retiré en v4
   "sourcesNote": { "fr": "La page du sélectionneur est la seule qui décrit la plante." },   // optionnel : note sur les sources, affichée dans « Sources »
+  "fieldDetails": [{ "field": "identity.origin", "text": { "fr": "Brésil selon Tummelsta, ChiliLovers ; Pérou selon CoqHot…" } }],   // optionnel : le texte complet d'un champ visible, affiché dans « Détails » de sa section
   "sources": [{ "title": "PuckerButt Pepper Company", "url": "https://…", "supports": ["identity", "scovilleShu"] }],
 
   // 10 bis — Marché : qui la produit, stabilité, variété propre (§ 4.6) ; `tier` est dérivé

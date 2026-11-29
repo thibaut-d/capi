@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Plants assez compacts (Pepperworld) ; petits buissons larges et bas (Kwekerij KWEEK) ; hauts et solides selon Johnny's"
+        "fr": "Compacts, bas et larges, ou hauts et solides, selon les sources"
       },
       "tag": "compact"
     }
@@ -175,7 +175,7 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Plants « hauts » selon Johnny's, « bas » selon Kwekerij KWEEK"
+        "fr": "Plants hauts ou bas, selon les sources"
       }
     },
     {
@@ -310,6 +310,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plants assez compacts (Pepperworld) ; petits buissons larges et bas (Kwekerij KWEEK) ; hauts et solides selon Johnny's"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Plants « hauts » selon Johnny's, « bas » selon Kwekerij KWEEK"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Lunchbox Orange (Tummelsta Chili)",

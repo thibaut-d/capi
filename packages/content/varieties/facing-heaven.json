@@ -105,7 +105,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrumes selon Tummelsta « Facing Heaven » ; terreux, chaud, sans la douceur fruitée des variétés caribéennes selon Tummelsta « Chi-Chien » ; fumé, légèrement fruité selon Red Dragon"
+        "fr": "Agrumes, terreux, fumé et légèrement fruité selon les sources"
       },
       "tags": [
         "citrus",
@@ -167,7 +167,7 @@
     {
       "icon": "chef",
       "text": {
-        "fr": "Sèche vite et garde son rouge : peau fine selon Tummelsta « Chi-Chien », South Devon, Gorol et Trade Winds ; d'épaisseur moyenne selon Tummelsta « Facing Heaven »"
+        "fr": "Sèche vite et garde son rouge : peau fine"
       }
     },
     {
@@ -211,10 +211,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Chine : province du Sichuan selon Tummelsta « Facing Heaven » ; provinces du Sichuan et du Hunan selon Tummelsta « Chi-Chien » ; Asie de l'Est (Chine, Taïwan) selon Chilibaron"
+      "fr": "Chine : Sichuan et Hunan ; Asie de l'Est selon une source"
     },
     "nameOrigin": {
-      "fr": "« Qui pointe vers le ciel » en chinois (朝天椒) ; « Chi-Chien » veut dire « face au ciel » selon Tummelsta : les fruits pointent vers le ciel ; Gorol Chilli en fait une graphie de « Qi Jian », « sept épées »"
+      "fr": "Qui pointe vers le ciel en chinois ; les fruits pointent vers le haut"
     }
   },
   "market": {
@@ -325,6 +325,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrumes selon Tummelsta « Facing Heaven » ; terreux, chaud, sans la douceur fruitée des variétés caribéennes selon Tummelsta « Chi-Chien » ; fumé, légèrement fruité selon Red Dragon"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Sèche vite et garde son rouge : peau fine selon Tummelsta « Chi-Chien », South Devon, Gorol et Trade Winds ; d'épaisseur moyenne selon Tummelsta « Facing Heaven »"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Chine : province du Sichuan selon Tummelsta « Facing Heaven » ; provinces du Sichuan et du Hunan selon Tummelsta « Chi-Chien » ; Asie de l'Est (Chine, Taïwan) selon Chilibaron"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Qui pointe vers le ciel » en chinois (朝天椒) ; « Chi-Chien » veut dire « face au ciel » selon Tummelsta : les fruits pointent vers le ciel ; Gorol Chilli en fait une graphie de « Qi Jian », « sept épées »"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Facing heaven pepper (Wikipédia, anglais)",

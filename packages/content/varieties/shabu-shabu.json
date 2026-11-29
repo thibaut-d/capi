@@ -14,7 +14,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert d'abord, puis mûrit de la base vers la pointe, d'abord orange puis rouge écarlate (Pepperfriends : « iniziando dall'arancio e virando di colore sul rosso scarlatto ») ; orange et rouge (Victoriana : « orange/red ») ; rouge et orange (Bjarne's : « rød/orange »)"
+        "fr": "Vert, puis orange et rouge écarlate, mûrissant de la base vers la pointe"
       },
       "tags": [
         "orange",
@@ -37,7 +37,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Pendants, assez effilés, en forme de coin ; brillants malgré une peau très rugueuse, aux excroissances pointues (Pepperfriends) ; chair à la texture « bumpy » (Victoriana)"
+        "fr": "Pendants, effilés, en coin ; peau très rugueuse, brillante, à pointes"
       },
       "tags": [
         "wrinkled"
@@ -47,7 +47,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Parfum frais et fruité, avec des notes plus ténues de pêche et d'agrumes et des notes sucrées plus marquées de fruits des bois, de myrtille et de groseille (Pepperfriends : « fresco e fruttato »)"
+        "fr": "Frais et fruité ; pêche, agrumes, baies, myrtille, groseille"
       },
       "tags": [
         "fruity",
@@ -109,10 +109,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "Chine, à la limite ouest du comté de Tengchong (Pepperfriends : « nel limite occidentale della Contea di Tengchong » ; Victoriana : « the western edge of Tengchong where it meets Burma », donc à la frontière birmane) ; Victoriana et Pepperfriends évoquent aussi une origine au Nagaland, en Inde ; « gror vildt i kina » (Bjarne's)"
+      "fr": "Chine, ouest du comté de Tengchong près de la Birmanie ; Nagaland selon d'autres sources"
     },
     "nameOrigin": {
-      "fr": "Pepperfriends : méthode traditionnelle chinoise, piments tenus aux baguettes (« bacchette ») et plongés dans la marmite bouillante ; Victoriana : on les tient avec des baguettes (« chopsticks ») dans la marmite, méthode appelée Shabu Shabu au Japon"
+      "fr": "Méthode chinoise : piments tenus aux baguettes dans la marmite, dite shabu shabu au Japon"
     }
   },
   "closing": {
@@ -166,6 +166,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert d'abord, puis mûrit de la base vers la pointe, d'abord orange puis rouge écarlate (Pepperfriends : « iniziando dall'arancio e virando di colore sul rosso scarlatto ») ; orange et rouge (Victoriana : « orange/red ») ; rouge et orange (Bjarne's : « rød/orange »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Pendants, assez effilés, en forme de coin ; brillants malgré une peau très rugueuse, aux excroissances pointues (Pepperfriends) ; chair à la texture « bumpy » (Victoriana)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Parfum frais et fruité, avec des notes plus ténues de pêche et d'agrumes et des notes sucrées plus marquées de fruits des bois, de myrtille et de groseille (Pepperfriends : « fresco e fruttato »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Chine, à la limite ouest du comté de Tengchong (Pepperfriends : « nel limite occidentale della Contea di Tengchong » ; Victoriana : « the western edge of Tengchong where it meets Burma », donc à la frontière birmane) ; Victoriana et Pepperfriends évoquent aussi une origine au Nagaland, en Inde ; « gror vildt i kina » (Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Pepperfriends : méthode traditionnelle chinoise, piments tenus aux baguettes (« bacchette ») et plongés dans la marmite bouillante ; Victoriana : on les tient avec des baguettes (« chopsticks ») dans la marmite, méthode appelée Shabu Shabu au Japon"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Shabu Shabu (Pepperfriends' Capsicum Database)",

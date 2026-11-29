@@ -48,7 +48,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Un arbuste vivace, un port buissonnant élégant selon Red Dragon (Red Dragon : « an elegant, bushy growth habit » ; Wikipedia : « a perennial shrub »), densément couvert de poils (Wikipedia : « densely covered in trichomes ») ; plutôt un buisson dense, ramifié et compact selon Gorol (« Spíše hustě větvený a kompaktní keř »)"
+        "fr": "Arbuste vivace, port buissonnant dense, ramifié et compact, couvert de poils"
       },
       "tag": "bushy"
     }
@@ -56,7 +56,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge brillant selon Red Dragon (Red Dragon : « ripen from green to glossy red ») ; Gorol dit vert clair puis rouge très foncé à maturité (« světle zelené », « velmi tmavě červené ») ; Wikipedia dit du rouge vif au noir quand le fruit est frais (« bright red to black when fresh »)"
+        "fr": "Du vert au rouge brillant, très foncé à maturité, ou rouge vif à noir"
       },
       "tags": [
         "red"
@@ -82,7 +82,7 @@
     },
     "shape": {
       "text": {
-        "fr": "De minuscules baies rondes en grappes selon Red Dragon (« clusters of tiny, round berries ») ; de très petites billes selon Gorol (« drobné kuličky ») ; en forme de pois et de la taille d'un pois, avec 2 à 6 graines par fruit selon Wikipedia (« pea-shaped and sized », « 2-6 seed per fruit »)"
+        "fr": "Minuscules baies rondes en grappes, taille d'un pois, 2 à 6 graines"
       },
       "tags": [
         "round"
@@ -92,13 +92,13 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Un goût plutôt acide et amer selon Gorol (« spíše kyselou a hořkou chuť »), qui note que certaines sources disent les fruits sucrés, au goût de groseille rouge"
+        "fr": "Goût plutôt acide et amer ; sucré, goût de groseille rouge selon d'autres"
       },
       "tags": []
     },
     "sensation": {
       "text": {
-        "fr": "Aucun piquant : Red Dragon la dit « completely non-pungent », Gorol parle d'une « absencí jakéhokoliv palu » et Wikipedia donne 0 sur l'échelle de Scoville (« a 0 on the Scoville Heat Unit scale »)"
+        "fr": "Aucun piquant, 0 sur l'échelle de Scoville"
       }
     }
   },
@@ -107,7 +107,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Mexique, Amérique centrale et région andine d'Amérique du Sud selon Wikipedia ; Red Dragon dit seulement Amérique centrale et du Sud ; Gorol dit une aire immense, du Mexique et de l'Amérique centrale jusqu'au Pérou, aux populations variables, surtout par la couleur des fleurs et des fruits mûrs (Wikipedia : « native to Mexico, Central America, and Andean region of South America » ; Red Dragon : « Central and South America » ; Gorol : « od Mexika a Střední Ameriky až po Peru », « Různé populace se mezi sebou mohou více či méně lišit »)"
+      "fr": "Mexique, Amérique centrale et région andine ; aire immense jusqu'au Pérou"
     }
   },
   "closing": {
@@ -138,6 +138,44 @@
     "species": "other",
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Un arbuste vivace, un port buissonnant élégant selon Red Dragon (Red Dragon : « an elegant, bushy growth habit » ; Wikipedia : « a perennial shrub »), densément couvert de poils (Wikipedia : « densely covered in trichomes ») ; plutôt un buisson dense, ramifié et compact selon Gorol (« Spíše hustě větvený a kompaktní keř »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge brillant selon Red Dragon (Red Dragon : « ripen from green to glossy red ») ; Gorol dit vert clair puis rouge très foncé à maturité (« světle zelené », « velmi tmavě červené ») ; Wikipedia dit du rouge vif au noir quand le fruit est frais (« bright red to black when fresh »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "De minuscules baies rondes en grappes selon Red Dragon (« clusters of tiny, round berries ») ; de très petites billes selon Gorol (« drobné kuličky ») ; en forme de pois et de la taille d'un pois, avec 2 à 6 graines par fruit selon Wikipedia (« pea-shaped and sized », « 2-6 seed per fruit »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Un goût plutôt acide et amer selon Gorol (« spíše kyselou a hořkou chuť »), qui note que certaines sources disent les fruits sucrés, au goût de groseille rouge"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Aucun piquant : Red Dragon la dit « completely non-pungent », Gorol parle d'une « absencí jakéhokoliv palu » et Wikipedia donne 0 sur l'échelle de Scoville (« a 0 on the Scoville Heat Unit scale »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Mexique, Amérique centrale et région andine d'Amérique du Sud selon Wikipedia ; Red Dragon dit seulement Amérique centrale et du Sud ; Gorol dit une aire immense, du Mexique et de l'Amérique centrale jusqu'au Pérou, aux populations variables, surtout par la couleur des fleurs et des fruits mûrs (Wikipedia : « native to Mexico, Central America, and Andean region of South America » ; Red Dragon : « Central and South America » ; Gorol : « od Mexika a Střední Ameriky až po Peru », « Různé populace se mezi sebou mohou více či méně lišit »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Capscium Rhomboideum Seeds (Red Dragon Seeds)",

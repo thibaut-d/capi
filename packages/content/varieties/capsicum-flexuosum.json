@@ -14,7 +14,7 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Six plants sur six ont passé un hiver dans une serre non chauffée sur l'île de Vancouver, jusqu'à −10 °C, avec un sol resté assez sec (forum Open Source Plant Breeding, Michalina Hunter : « All 6 plants survived the winter in mid-Vancouver Island, Canada », « It got down to -10 degrees Celsius last winter »)"
+        "fr": "Six plants sur six ont survécu à −10 °C en serre froide"
       }
     },
     {
@@ -56,7 +56,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Un buisson plutôt haut et peu ramifié pour la forme Monteiro Lobato, aux branches très souples bien qu'elles paraissent fragiles (Gorol : « Spíše vyšší a řídčeji větvený keř », « Větve jsou velmi pružné ») ; plutôt haut et compact pour la forme Rio Grande do Sul, d'un diamètre de couronne d'environ 1 m (« Spíše vyšší a kompaktní keř », « průměru koruny okolo 1 m »)"
+        "fr": "Buisson haut peu ramifié à branches souples, ou compact de 1 m de couronne"
       },
       "tag": "bushy"
     }
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Verts d'abord, puis rouge vif pour la forme Monteiro Lobato (Gorol : « Zprvu jsou zelené », « svítivě červené barvy ») ; verts, parfois comme couverts de petits points blanchâtres, puis orange, puis rouge vif pour la forme Rio Grande do Sul, dont la peau devient transparente au stade orange et laisse voir les graines noires (« přes oranžovou do svítivě červené barvy », « slupka plodů průhledná »)"
+        "fr": "Vert puis rouge vif, parfois par l'orange"
       },
       "tags": [
         "red"
@@ -77,7 +77,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Petites boules d'environ 0,7 cm de diamètre pour la forme Monteiro Lobato (Gorol : « asi 0,7 cm v průměru »), d'environ 1 cm pour la forme Rio Grande do Sul (« okolo 1 cm v průměru »)"
+        "fr": "Petites boules de 0,7 à 1 cm de diamètre"
       },
       "range": [
         0.7,
@@ -101,7 +101,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Mûrs, des fruits très sucrés à la consistance molle, comparée à celle d'une tomate sauvage, qui rappellent des raisins secs piquants une fois séchés, au goût de miel (Gorol, forme Monteiro Lobato : « neskutečně sladké », « měkkou konzistenci podobnou divokému rajčeti », « pikantní rozinky », « sladká medová chuť »). Frais, épicé et citronné pour la forme Rio Grande do Sul (« svěží, kořeněné a citrusové »), que Gorol dit probablement le meilleur goût de toutes les espèces sauvages qu'il ait goûtées (« Pravděpodobně chuťově nejlepší divoký druh, který jsme kdy měli možnost ochutnat ») ; frais et aromatique, au piquant plus vif pour les fruits verts de la forme Monteiro Lobato (« svěží aromatickou chutí a ostřejším palem »)"
+        "fr": "Très sucré, miellé ou frais et citronné selon la forme"
       },
       "tags": [
         "sweet",
@@ -134,14 +134,14 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Une production que Gorol dit énorme pour la forme Rio Grande do Sul : des fleurs en grappes de 3 à 8, dont, semble-t-il, toutes donnent un fruit (« snad ze všech » ;Gorol : « neskutečně výnosné rostliny », « v trsech po 3-8 »)"
+        "fr": "Production énorme, grappes de 3 à 8 fleurs"
       }
     }
   ],
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Brésil, surtout au sud-est : la forme à fleurs violettes n'est connue que de la région de Monteiro Lobato ; la forme Rio Grande do Sul vient de l'État le plus au sud du Brésil (Gorol : « rostou převážně na území Brazílie », « zejména z oblastí jihovýchodní Brazílie », « státu Rio Grande do Sul », « nejjižnější brazilský stát »)"
+      "fr": "Brésil, surtout au sud-est et dans le Rio Grande do Sul"
     }
   },
   "forms": [
@@ -193,6 +193,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Six plants sur six ont passé un hiver dans une serre non chauffée sur l'île de Vancouver, jusqu'à −10 °C, avec un sol resté assez sec (forum Open Source Plant Breeding, Michalina Hunter : « All 6 plants survived the winter in mid-Vancouver Island, Canada », « It got down to -10 degrees Celsius last winter »)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Un buisson plutôt haut et peu ramifié pour la forme Monteiro Lobato, aux branches très souples bien qu'elles paraissent fragiles (Gorol : « Spíše vyšší a řídčeji větvený keř », « Větve jsou velmi pružné ») ; plutôt haut et compact pour la forme Rio Grande do Sul, d'un diamètre de couronne d'environ 1 m (« Spíše vyšší a kompaktní keř », « průměru koruny okolo 1 m »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Verts d'abord, puis rouge vif pour la forme Monteiro Lobato (Gorol : « Zprvu jsou zelené », « svítivě červené barvy ») ; verts, parfois comme couverts de petits points blanchâtres, puis orange, puis rouge vif pour la forme Rio Grande do Sul, dont la peau devient transparente au stade orange et laisse voir les graines noires (« přes oranžovou do svítivě červené barvy », « slupka plodů průhledná »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Petites boules d'environ 0,7 cm de diamètre pour la forme Monteiro Lobato (Gorol : « asi 0,7 cm v průměru »), d'environ 1 cm pour la forme Rio Grande do Sul (« okolo 1 cm v průměru »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Mûrs, des fruits très sucrés à la consistance molle, comparée à celle d'une tomate sauvage, qui rappellent des raisins secs piquants une fois séchés, au goût de miel (Gorol, forme Monteiro Lobato : « neskutečně sladké », « měkkou konzistenci podobnou divokému rajčeti », « pikantní rozinky », « sladká medová chuť »). Frais, épicé et citronné pour la forme Rio Grande do Sul (« svěží, kořeněné a citrusové »), que Gorol dit probablement le meilleur goût de toutes les espèces sauvages qu'il ait goûtées (« Pravděpodobně chuťově nejlepší divoký druh, který jsme kdy měli možnost ochutnat ») ; frais et aromatique, au piquant plus vif pour les fruits verts de la forme Monteiro Lobato (« svěží aromatickou chutí a ostřejším palem »)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Une production que Gorol dit énorme pour la forme Rio Grande do Sul : des fleurs en grappes de 3 à 8, dont, semble-t-il, toutes donnent un fruit (« snad ze všech » ;Gorol : « neskutečně výnosné rostliny », « v trsech po 3-8 »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Brésil, surtout au sud-est : la forme à fleurs violettes n'est connue que de la région de Monteiro Lobato ; la forme Rio Grande do Sul vient de l'État le plus au sud du Brésil (Gorol : « rostou převážně na území Brazílie », « zejména z oblastí jihovýchodní Brazílie », « státu Rio Grande do Sul », « nejjižnější brazilský stát »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Capsicum flexuosum Monteiro Lobato (Gorol Chilli)",

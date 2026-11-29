@@ -14,7 +14,7 @@
     {
       "icon": "trophy",
       "text": {
-        "fr": "Piment de nouveauté très connu : le plus célèbre selon Fatalii Seeds, l'une des variétés de nouveauté les plus célèbres du monde du piment selon Tummelsta Chili (Fatalii Seeds : « The most famous novelty chili there is » ; Tummelsta Chili : « one of the chili world's most famous novelty varieties »)"
+        "fr": "Piment de nouveauté parmi les plus célèbres du monde"
       }
     }
   ],
@@ -73,7 +73,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge brillant à maturité (Fatalii Seeds : « green to a glossy red » ; ChiliLovers : « Grön → Röd » ; Ferme du Bois Taillis : « Vert → rouge vif ») ; orange ou rouge vif (Victoriana : « orange or bright red ») ; formes jaune (Chilibaron, Svenskafrön, Red Dragon Seeds) et orange (Gorol, Red Dragon Seeds)"
+        "fr": "Vert, puis rouge brillant ; orange, jaune selon les formes"
       },
       "tags": [
         "red"
@@ -85,7 +85,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 – 10 cm (Fatalii Seeds : « 8-10 cm ») ; 8 – 12 cm (CoqHot : « entre 8 et 12 cm ») ; 7 – 12 cm (Tummelsta Chili : « 7-12 cm ») ; 7 – 10 cm (ChiliLovers : « 7–10 cm ») ; 5 – 10 cm (Victoriana : « 5 - 10 cm ») ; 6 – 8 cm (Graines Baumaux : « 6/8 cm ») ; 6 – 9 cm (Ferme du Bois Taillis : « 6 à 9cm ») ; jusqu'à 10 cm (Ferme de Sainte Marthe : « jusqu'à 10 centimètres ») ; 3 – 4 pouces de long (Wikipédia : « 3 to 4 inches »)"
+        "fr": "6 à 10 cm de long, selon les sources"
       },
       "range": [
         5,
@@ -121,12 +121,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Piquant de niveau serrano, brûlure nette de type cayenne (Fatalii Seeds : « roughly serrano level », « clean cayenne-like burn ») ; piquant doux selon Victoriana (« mildly hot flavour ») ; extrêmement brûlant selon la Ferme de Sainte Marthe (« extrêmement brûlant »)"
+        "fr": "Niveau serrano, brûlure nette de type cayenne ; doux ou extrême selon la source"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces piquantes, salsas, cuisine tex-mex (CoqHot : « sauces piquantes », « tex-mex ») ; salsa, sauce piquante, poudre (Fatalii Seeds : « salsa or hot sauce », « good powder ») ; salsa, pickles, huile pimentée (ChiliLovers : « salsa, pickles », « chiliolja ») ; mariné, séché et moulu, salsa (Tummelsta Chili : « pickling », « chili powder ») ; frais, séché ou moulu (Graines Baumaux) ; séché ou confit (Ferme du Bois Taillis et Ferme de Sainte Marthe : « séchés ou confits »)"
+        "fr": "Sauces piquantes, salsas, tex-mex, pickles, poudre, huile pimentée, frais ou séché"
       },
       "tags": [
         "sauce",
@@ -173,7 +173,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Origine inconnue (Fatalii Seeds : « the origin is unknown » ; Wikipédia : « its origin is unknown » ; Svenskafrön : « Sortens egentliga ursprung är okänt » ; Gorol : « Původ odrůdy není znám ») ; cultivé surtout dans l'est du Texas et en Louisiane (Wikipédia, Fatalii Seeds, Svenskafrön : « östra Texas, Louisiana ») ; États-Unis (CoqHot : « Sud des États-Unis » ; Chilibaron, Victoriana, Passion Piment) ; Texas selon Graines Baumaux ; Mexique et Texas selon Diavolo Piccante ; Amérique du Sud selon la Ferme du Bois Taillis ; sélectionnée dans le sud des États-Unis selon Chilibaron (page de la forme jaune) ; « nobody bred it that way » selon Fatalii"
+      "fr": "Origine inconnue ; cultivée surtout dans l'est du Texas et en Louisiane"
     },
     "nameOrigin": {
       "fr": "Le nom vient de la forme des fruits (ChiliLovers : « Namnet kommer från dess likhet med manligt könsorgan » ; Ferme du Bois Taillis : « doit son nom à sa forme » ; Ferme de Sainte Marthe : « doit son nom à sa forme équivoque »)"
@@ -391,6 +391,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Piment de nouveauté très connu : le plus célèbre selon Fatalii Seeds, l'une des variétés de nouveauté les plus célèbres du monde du piment selon Tummelsta Chili (Fatalii Seeds : « The most famous novelty chili there is » ; Tummelsta Chili : « one of the chili world's most famous novelty varieties »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge brillant à maturité (Fatalii Seeds : « green to a glossy red » ; ChiliLovers : « Grön → Röd » ; Ferme du Bois Taillis : « Vert → rouge vif ») ; orange ou rouge vif (Victoriana : « orange or bright red ») ; formes jaune (Chilibaron, Svenskafrön, Red Dragon Seeds) et orange (Gorol, Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 – 10 cm (Fatalii Seeds : « 8-10 cm ») ; 8 – 12 cm (CoqHot : « entre 8 et 12 cm ») ; 7 – 12 cm (Tummelsta Chili : « 7-12 cm ») ; 7 – 10 cm (ChiliLovers : « 7–10 cm ») ; 5 – 10 cm (Victoriana : « 5 - 10 cm ») ; 6 – 8 cm (Graines Baumaux : « 6/8 cm ») ; 6 – 9 cm (Ferme du Bois Taillis : « 6 à 9cm ») ; jusqu'à 10 cm (Ferme de Sainte Marthe : « jusqu'à 10 centimètres ») ; 3 – 4 pouces de long (Wikipédia : « 3 to 4 inches »)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Piquant de niveau serrano, brûlure nette de type cayenne (Fatalii Seeds : « roughly serrano level », « clean cayenne-like burn ») ; piquant doux selon Victoriana (« mildly hot flavour ») ; extrêmement brûlant selon la Ferme de Sainte Marthe (« extrêmement brûlant »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces piquantes, salsas, cuisine tex-mex (CoqHot : « sauces piquantes », « tex-mex ») ; salsa, sauce piquante, poudre (Fatalii Seeds : « salsa or hot sauce », « good powder ») ; salsa, pickles, huile pimentée (ChiliLovers : « salsa, pickles », « chiliolja ») ; mariné, séché et moulu, salsa (Tummelsta Chili : « pickling », « chili powder ») ; frais, séché ou moulu (Graines Baumaux) ; séché ou confit (Ferme du Bois Taillis et Ferme de Sainte Marthe : « séchés ou confits »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Origine inconnue (Fatalii Seeds : « the origin is unknown » ; Wikipédia : « its origin is unknown » ; Svenskafrön : « Sortens egentliga ursprung är okänt » ; Gorol : « Původ odrůdy není znám ») ; cultivé surtout dans l'est du Texas et en Louisiane (Wikipédia, Fatalii Seeds, Svenskafrön : « östra Texas, Louisiana ») ; États-Unis (CoqHot : « Sud des États-Unis » ; Chilibaron, Victoriana, Passion Piment) ; Texas selon Graines Baumaux ; Mexique et Texas selon Diavolo Piccante ; Amérique du Sud selon la Ferme du Bois Taillis ; sélectionnée dans le sud des États-Unis selon Chilibaron (page de la forme jaune) ; « nobody bred it that way » selon Fatalii"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Peter pepper (Wikipédia, anglais)",

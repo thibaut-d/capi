@@ -71,7 +71,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, vert-jaune, puis jaune-orange (Tummelsta) ; jaune-orange (Svenskafrön) ; vert, puis jaune moutarde doré pâle (Reimer Seeds) ; vert clair, puis rouge très clair selon Gorol ; l'en-tête de la même page dit moutarde"
+        "fr": "Vert, puis jaune-orange ou jaune moutarde, selon les sources"
       },
       "tags": [
         "yellow",
@@ -85,7 +85,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 7 cm de long (Tummelsta) ; 1 ¾ pouce sur 1 ¼ (Reimer Seeds) ; 4 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+        "fr": "5 à 7 cm de long, selon les sources"
       },
       "range": [
         4,
@@ -99,7 +99,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, avec la queue typique des Reapers, peau d'épaisseur moyenne, surface ridée et bulleuse, fruits pendants (Tummelsta) ; ridée, pointue, chair mi-mince (Reimer Seeds) ; robuste, en tonnelet un peu allongé, très ridée, avec une queue (Gorol)"
+        "fr": "Allongée, ridée et bulleuse, à queue typique des Reapers"
       },
       "tags": [
         "wrinkled"
@@ -109,7 +109,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, aigre-douce, notes de fruits tropicaux (Tummelsta) ; notes de cerise et de chocolat (Svenskafrön) ; fruitée et sucrée (Reimer Seeds) ; goût terreux aux notes fruitées (Gorol)"
+        "fr": "Fruitée, sucrée ou aigre-douce, notes tropicales ; terreuse selon une source"
       },
       "tags": [
         "fruity",
@@ -182,7 +182,7 @@
     {
       "icon": "hourglass",
       "text": {
-        "fr": "Stabilité contestée : pas encore stable selon Reimer Seeds, quasi stable selon Gorol"
+        "fr": "Stabilité contestée selon les sources"
       }
     },
     {
@@ -226,7 +226,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Créée par Ed Currie, PuckerButt Pepper Company, Rock Hill, Caroline du Sud, selon Tummelsta et Svenskafrön ; apparue dans le jardin de Jeff Contoni comme variante hors-type de la Carolina Reaper selon Gorol ; variété de Caroline du Nord, États-Unis, selon Reimer Seeds (Reimer Seeds : « variety from North Carolina, USA »)"
+      "fr": "Variante de la Carolina Reaper ; Caroline du Sud selon la majorité"
     },
     "nameOrigin": {
       "fr": "Le nom dit la couleur jaune doré, qui la distingue de la Carolina Reaper rouge (Tummelsta)"
@@ -290,6 +290,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, vert-jaune, puis jaune-orange (Tummelsta) ; jaune-orange (Svenskafrön) ; vert, puis jaune moutarde doré pâle (Reimer Seeds) ; vert clair, puis rouge très clair selon Gorol ; l'en-tête de la même page dit moutarde"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 7 cm de long (Tummelsta) ; 1 ¾ pouce sur 1 ¼ (Reimer Seeds) ; 4 à 7 cm de long sur 3 à 4,5 cm de large (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, avec la queue typique des Reapers, peau d'épaisseur moyenne, surface ridée et bulleuse, fruits pendants (Tummelsta) ; ridée, pointue, chair mi-mince (Reimer Seeds) ; robuste, en tonnelet un peu allongé, très ridée, avec une queue (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, aigre-douce, notes de fruits tropicaux (Tummelsta) ; notes de cerise et de chocolat (Svenskafrön) ; fruitée et sucrée (Reimer Seeds) ; goût terreux aux notes fruitées (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Stabilité contestée : pas encore stable selon Reimer Seeds, quasi stable selon Gorol"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Créée par Ed Currie, PuckerButt Pepper Company, Rock Hill, Caroline du Sud, selon Tummelsta et Svenskafrön ; apparue dans le jardin de Jeff Contoni comme variante hors-type de la Carolina Reaper selon Gorol ; variété de Caroline du Nord, États-Unis, selon Reimer Seeds (Reimer Seeds : « variety from North Carolina, USA »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Golden Reaper (Tummelsta Chili)",

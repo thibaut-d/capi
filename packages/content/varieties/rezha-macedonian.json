@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Long, effilé, strié de fines lignes liégeuses (CoqHot) ; ridé, allongé, à pointe effilée (Red Dragon) ; peau liégeuse (Sow Diverse)"
+        "fr": "Long et effilé, ridé, strié de fines lignes liégeuses ; peau liégeuse"
       },
       "tags": [
         "elongated",
@@ -110,12 +110,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Texture rugueuse crue, tendre une fois rôtie, chair juteuse mais non croquante (CoqHot) ; peau striée presque coriace (Sow Diverse) ; croquante fraîche selon le stade de récolte (Ferme de Sainte Marthe)"
+        "fr": "Peau liégeuse presque coriace ; chair juteuse, tendre rôtie ; croquante selon une source"
       }
     },
     "uses": {
       "text": {
-        "fr": "Rôtie, en conserves traditionnelles, séchée au soleil (CoqHot) ; séchée et moulue, ou cuite (Sow Diverse) ; salsas, relishes, sauces (Red Dragon) ; fraîche, sautée, séchée au soleil ou au four (Ferme de Sainte Marthe)"
+        "fr": "Rôtie, séchée au soleil ou au four, en conserve ; salsas, sauces, sautée"
       },
       "tags": [
         "cooked",
@@ -156,7 +156,7 @@
     {
       "icon": "eye",
       "text": {
-        "fr": "Peau gravée, valeur esthétique et patrimoniale (CoqHot) ; très ornementale (Sow Diverse)"
+        "fr": "Peau gravée, très ornementale, valeur patrimoniale"
       }
     }
   ],
@@ -164,7 +164,7 @@
     {
       "icon": "shape",
       "text": {
-        "fr": "Peau liégeuse presque coriace : pas idéale crue (Sow Diverse) ; rugueuse crue (CoqHot)"
+        "fr": "Peau liégeuse presque coriace, pas idéale crue"
       }
     },
     {
@@ -176,7 +176,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Force très variable : 1 200 – 5 000 SHU chez CoqHot et Sow Diverse, 8 000 – 15 000 chez Red Dragon"
+        "fr": "Force variable : 1 200 à 15 000 SHU"
       }
     }
   ],
@@ -196,16 +196,16 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Espace les plants de 90 cm selon Sow Diverse, 50 cm selon Ferme de Sainte Marthe"
+        "fr": "Espacer les plants de 50 à 90 cm"
       }
     }
   ],
   "identity": {
     "origin": {
-      "fr": "Macédoine : montagnes de Macédoine selon CoqHot ; République de Macédoine du Nord selon Red Dragon ; Macédoine selon Sow Diverse et Ferme de Sainte Marthe"
+      "fr": "Macédoine, montagnes ; selon une source, Macédoine du Nord"
     },
     "nameOrigin": {
-      "fr": "« Rezha » : « gravé » en macédonien ; « Vezeni Piperki » : « brodé » ; les deux renvoient aux stries liégeuses de la peau (CoqHot, Ferme de Sainte Marthe)"
+      "fr": "Rezha : gravé ; Vezeni Piperki : brodé ; renvoie aux stries liégeuses de la peau"
     },
     "selectedAt": {
       "place": {
@@ -283,6 +283,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Long, effilé, strié de fines lignes liégeuses (CoqHot) ; ridé, allongé, à pointe effilée (Red Dragon) ; peau liégeuse (Sow Diverse)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Texture rugueuse crue, tendre une fois rôtie, chair juteuse mais non croquante (CoqHot) ; peau striée presque coriace (Sow Diverse) ; croquante fraîche selon le stade de récolte (Ferme de Sainte Marthe)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Rôtie, en conserves traditionnelles, séchée au soleil (CoqHot) ; séchée et moulue, ou cuite (Sow Diverse) ; salsas, relishes, sauces (Red Dragon) ; fraîche, sautée, séchée au soleil ou au four (Ferme de Sainte Marthe)"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Peau gravée, valeur esthétique et patrimoniale (CoqHot) ; très ornementale (Sow Diverse)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Peau liégeuse presque coriace : pas idéale crue (Sow Diverse) ; rugueuse crue (CoqHot)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Force très variable : 1 200 – 5 000 SHU chez CoqHot et Sow Diverse, 8 000 – 15 000 chez Red Dragon"
+      }
+    },
+    {
+      "field": "tips.2",
+      "text": {
+        "fr": "Espace les plants de 90 cm selon Sow Diverse, 50 cm selon Ferme de Sainte Marthe"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Macédoine : montagnes de Macédoine selon CoqHot ; République de Macédoine du Nord selon Red Dragon ; Macédoine selon Sow Diverse et Ferme de Sainte Marthe"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Rezha » : « gravé » en macédonien ; « Vezeni Piperki » : « brodé » ; les deux renvoient aux stries liégeuses de la peau (CoqHot, Ferme de Sainte Marthe)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Rezha Macedonian (CoqHot)",

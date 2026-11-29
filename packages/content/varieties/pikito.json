@@ -31,7 +31,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert à un rouge intense, avec des fruits verts, orange et rouges à la fois sur la plante (Tummelsta Chili) ; rouge (Svenskafrön)"
+        "fr": "Du vert au rouge intense, fruits de plusieurs couleurs à la fois"
       },
       "tags": [
         "red",
@@ -80,7 +80,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais en salade, sur pizza ou pâtes, haché au wok ; séché en guirlande sur une ficelle (Tummelsta Chili) ; frais ou comme épice (Svenskafrön)"
+        "fr": "Frais en salade, sur pizza ou pâtes, au wok ; séché en guirlande"
       },
       "tags": [
         "fresh",
@@ -140,10 +140,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "Alternative moderne pour jardiniers amateurs selon Tummelsta Chili, alternative au piment Apache selon Svenskafrön (Tummelsta Chili : « modern alternative for hobby growers »)"
+      "fr": "Alternative moderne au piment Apache pour jardiniers amateurs"
     },
     "nameOrigin": {
-      "fr": "« Pikito » veut dire à peu près « petite lance » (Tummelsta Chili) ; « liten pika » ou « litet spjut » (Svenskafrön), pour les petits fruits pointus"
+      "fr": "Pikito veut dire à peu près petite lance, pour les petits fruits pointus"
     }
   },
   "closing": {
@@ -197,6 +197,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert à un rouge intense, avec des fruits verts, orange et rouges à la fois sur la plante (Tummelsta Chili) ; rouge (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en salade, sur pizza ou pâtes, haché au wok ; séché en guirlande sur une ficelle (Tummelsta Chili) ; frais ou comme épice (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Alternative moderne pour jardiniers amateurs selon Tummelsta Chili, alternative au piment Apache selon Svenskafrön (Tummelsta Chili : « modern alternative for hobby growers »)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Pikito » veut dire à peu près « petite lance » (Tummelsta Chili) ; « liten pika » ou « litet spjut » (Svenskafrön), pour les petits fruits pointus"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Pikito (Tummelsta Chili)",

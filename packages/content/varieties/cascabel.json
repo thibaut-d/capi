@@ -79,7 +79,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge-brun foncé (ChiliLovers.nu) ; rouge-brun à maturité (Alsagarden) ; du vert au rouge, brun châtaigne une fois sec (Chilibaron) ; le fruit sec fonce (Wikipédia) ; du vert profond au rouge foncé, presque rouge vin (Tummelsta Chili) ; rouge ou rouge foncé (Svenskafrön)"
+        "fr": "Du vert au rouge foncé, brun une fois sec"
       },
       "tags": [
         "red"
@@ -100,12 +100,12 @@
         "fr": "Wikipédia et Chilibaron : 2 à 3 cm de diamètre ; ChiliLovers.nu et Tummelsta Chili : 2 à 4 cm ; Alsagarden : 3 à 5 cm ; fourchette réunie, chiffres de vendeurs et d'une encyclopédie, aucune mesure indépendante"
       },
       "text": {
-        "fr": "2 à 3 cm de diamètre (Wikipédia, Chilibaron) ; 2 à 4 cm (ChiliLovers.nu, Tummelsta Chili) ; 3 à 5 cm (Alsagarden)"
+        "fr": "2 à 4 cm de diamètre, selon les sources"
       }
     },
     "shape": {
       "text": {
-        "fr": "Rond, à paroi épaisse (Chilibaron) ; « klotrund », rond comme une bille (ChiliLovers.nu) ; paroi plus mince que celle des piments cerise selon Wikipédia ; globe, rond, pendant en grappes (Tummelsta Chili) ; « klot », boule (Svenskafrön) ; paroi mince et comme du papier selon Tummelsta Chili, épaisse selon Svenskafrön"
+        "fr": "Rond comme une bille, pendant en grappes ; paroi variable selon les sources"
       },
       "tags": [
         "round"
@@ -115,7 +115,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Rôtie, noisette, douceur légère, pointe fumée (ChiliLovers.nu) ; boisée, fumée, noisette et tabac (Alsagarden) ; noisette, fumée, légèrement boisée une fois grillée et moulue (Wikipédia) ; douce et fumée (Chilibaron) ; noisette et terre, évoquant pain grillé et fruits secs, fumée une fois séchée (Tummelsta Chili) ; noisette (Svenskafrön)"
+        "fr": "Noisette, fumée, boisée, avec une douceur légère"
       },
       "tags": [
         "smoky",
@@ -126,12 +126,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Douce à moyenne, comme un jalapeño doux (ChiliLovers.nu) ; relativement douce (Alsagarden) ; moyenne (Chilibaron) ; chaleur immédiate, brève (Tummelsta Chili)"
+        "fr": "Douce à moyenne, chaleur brève"
       }
     },
     "uses": {
       "text": {
-        "fr": "Séchée surtout : salsas, soupes, plats de haricots, marinades, adobo, mole (ChiliLovers.nu) ; rôtir, moudre, sauces et moles (Chilibaron) ; frais ou sec, donne aux sauces une couleur rouge intense (Alsagarden) ; grillée et moulue, ou réhydratée, en salsas, soupes et ragoûts (Wikipédia) ; séchée puis moulue : ragoûts et sauces (Tummelsta Chili, Svenskafrön) ; soupes et mole (Tummelsta Chili) ; marinades (Svenskafrön) ; fraîche : sauces douces (Tummelsta Chili, Svenskafrön), salsas (Tummelsta Chili)"
+        "fr": "Séchée puis grillée ou moulue : salsas, soupes, mole, adobo"
       },
       "tags": [
         "drying",
@@ -204,10 +204,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Mexique selon Wikipédia (cultivée en plusieurs États, dont Coahuila, Durango, Guerrero et Jalisco), ChiliLovers.nu (centre et nord du pays) et Alsagarden (variété ancienne mexicaine) ; Espagne, péninsule ibérique selon Tummelsta Chili et Svenskafrön"
+      "fr": "Mexique, ou Espagne selon deux sources"
     },
     "nameOrigin": {
-      "fr": "« Cascabel » : « petite cloche », grelot en espagnol ; les graines sonnent dans le fruit sec (ChiliLovers.nu, Chilibaron, Wikipédia, Tummelsta Chili, Svenskafrön) ; « Bola » : « boule » en espagnol, nom donné au fruit frais, qui devient « cascabel » une fois séché (Tummelsta Chili, Svenskafrön)"
+      "fr": "Petite cloche en espagnol : les graines sonnent dans le fruit sec"
     },
     "selectedAt": {
       "place": {
@@ -314,6 +314,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge-brun foncé (ChiliLovers.nu) ; rouge-brun à maturité (Alsagarden) ; du vert au rouge, brun châtaigne une fois sec (Chilibaron) ; le fruit sec fonce (Wikipédia) ; du vert profond au rouge foncé, presque rouge vin (Tummelsta Chili) ; rouge ou rouge foncé (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 3 cm de diamètre (Wikipédia, Chilibaron) ; 2 à 4 cm (ChiliLovers.nu, Tummelsta Chili) ; 3 à 5 cm (Alsagarden)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Rond, à paroi épaisse (Chilibaron) ; « klotrund », rond comme une bille (ChiliLovers.nu) ; paroi plus mince que celle des piments cerise selon Wikipédia ; globe, rond, pendant en grappes (Tummelsta Chili) ; « klot », boule (Svenskafrön) ; paroi mince et comme du papier selon Tummelsta Chili, épaisse selon Svenskafrön"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Rôtie, noisette, douceur légère, pointe fumée (ChiliLovers.nu) ; boisée, fumée, noisette et tabac (Alsagarden) ; noisette, fumée, légèrement boisée une fois grillée et moulue (Wikipédia) ; douce et fumée (Chilibaron) ; noisette et terre, évoquant pain grillé et fruits secs, fumée une fois séchée (Tummelsta Chili) ; noisette (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Douce à moyenne, comme un jalapeño doux (ChiliLovers.nu) ; relativement douce (Alsagarden) ; moyenne (Chilibaron) ; chaleur immédiate, brève (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchée surtout : salsas, soupes, plats de haricots, marinades, adobo, mole (ChiliLovers.nu) ; rôtir, moudre, sauces et moles (Chilibaron) ; frais ou sec, donne aux sauces une couleur rouge intense (Alsagarden) ; grillée et moulue, ou réhydratée, en salsas, soupes et ragoûts (Wikipédia) ; séchée puis moulue : ragoûts et sauces (Tummelsta Chili, Svenskafrön) ; soupes et mole (Tummelsta Chili) ; marinades (Svenskafrön) ; fraîche : sauces douces (Tummelsta Chili, Svenskafrön), salsas (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Mexique selon Wikipédia (cultivée en plusieurs États, dont Coahuila, Durango, Guerrero et Jalisco), ChiliLovers.nu (centre et nord du pays) et Alsagarden (variété ancienne mexicaine) ; Espagne, péninsule ibérique selon Tummelsta Chili et Svenskafrön"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Cascabel » : « petite cloche », grelot en espagnol ; les graines sonnent dans le fruit sec (ChiliLovers.nu, Chilibaron, Wikipédia, Tummelsta Chili, Svenskafrön) ; « Bola » : « boule » en espagnol, nom donné au fruit frais, qui devient « cascabel » une fois séché (Tummelsta Chili, Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Cascabel Chilisamen (Chilibaron)",

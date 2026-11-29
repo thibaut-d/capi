@@ -54,7 +54,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert à rouge puis brun profond (Victoriana Nursery) ; de vert à brun chocolat (PepperScale) ; vert, puis brun à maturité (Bjarne's)"
+        "fr": "Vert, puis rouge ou brun profond, jusqu'au brun chocolat"
       },
       "tags": [
         "chocolate"
@@ -99,7 +99,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauce mole, séchée et moulue en poudre, soupes, ragoûts, farcie, verte en salade ou en salsa (PepperScale) ; séchée ou en ragoût (Bjarne's) ; séchage, barbecue (Victoriana Nursery)"
+        "fr": "Sauce mole, séchée en poudre, soupes, ragoûts, farcie, en salade ou salsa verte"
       },
       "tags": [
         "sauce",
@@ -136,7 +136,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Conçue pour être plus précoce et plus productive que le pasilla (PepperScale, Bjarne's) ; récolte plus précoce et plus grosse selon Victoriana Nursery"
+        "fr": "Plus précoce et plus productive que le pasilla"
       }
     },
     {
@@ -211,6 +211,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert à rouge puis brun profond (Victoriana Nursery) ; de vert à brun chocolat (PepperScale) ; vert, puis brun à maturité (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauce mole, séchée et moulue en poudre, soupes, ragoûts, farcie, verte en salade ou en salsa (PepperScale) ; séchée ou en ragoût (Bjarne's) ; séchage, barbecue (Victoriana Nursery)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Conçue pour être plus précoce et plus productive que le pasilla (PepperScale, Bjarne's) ; récolte plus précoce et plus grosse selon Victoriana Nursery"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Holy Mole Pepper Guide (PepperScale)",

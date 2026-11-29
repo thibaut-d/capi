@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Petit buisson dense et vigoureux (CoqHot) ; port buissonnant (Boutique Végétale)"
+        "fr": "Petit buisson dense et vigoureux"
       },
       "tag": "bushy"
     }
@@ -75,7 +75,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "3 à 5 cm (Ferme du Bois Taillis, Boutique Végétale)"
+        "fr": "3 à 5 cm"
       },
       "range": [
         3,
@@ -89,7 +89,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Globuleuse, légèrement aplatie et très plissée, en petites lanternes bosselées (CoqHot) ; ovale, comme une fraise (Wikipédia) ; petite, conique, dressée (Ferme du Bois Taillis) ; ronde (Boutique Végétale) ; galbée (Passion Piment)"
+        "fr": "Petite, globuleuse ou conique, très plissée, en petites lanternes bosselées"
       },
       "tags": [
         "lantern",
@@ -102,7 +102,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Floral et fruité, presque citronné (CoqHot) ; notes fruitées de type habanero et notes de « chèvre », comme le Bahamian Goat (Passion Piment, Ferme du Bois Taillis) ; senteur sauvage (Wikipédia)"
+        "fr": "Floral et fruité, presque citronné ; notes habanero et de chèvre"
       },
       "tags": [
         "floral",
@@ -117,7 +117,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Rougail et pâte de piment pour les carris ; sauces ; séchée ou en poudre ; mangée verte ; entière, écrasée ou confite dans l'huile (CoqHot, Ferme du Bois Taillis, Passion Piment, Saveur Tradition Réunion)"
+        "fr": "Rougail et pâte pour les carris ; sauces ; séchée ; mangée verte ; confite à l'huile"
       },
       "tags": [
         "sauce",
@@ -172,7 +172,7 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Non rustique, rusticité 0 °C selon Boutique Végétale ; Ferme du Bois Taillis la dit « rustique et facile »"
+        "fr": "Rusticité discutée : non rustique, ou rustique et facile"
       }
     },
     {
@@ -204,7 +204,7 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Espace les plants de 40-50 cm sur 60 cm (Ferme du Bois Taillis) ; 50 cm en pleine terre (Boutique Végétale)"
+        "fr": "Espace les plants de 40 à 50 cm"
       }
     },
     {
@@ -216,10 +216,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "La Réunion selon CoqHot, Saveur Tradition Réunion, Ferme du Bois Taillis et Wikipédia ; CoqHot ajoute des régions tropicales d'Amérique centrale et des Caraïbes avant l'île ; Amérique du Sud selon Boutique Végétale"
+      "fr": "La Réunion ; Amérique du Sud pour une source"
     },
     "nameOrigin": {
-      "fr": "Du créole réunionnais : le cabri, petit bouc. Son odeur musquée selon CoqHot ; sa forme légèrement recourbée et sa vivacité en bouche, probablement, selon Saveur Tradition Réunion"
+      "fr": "Du créole réunionnais : cabri, petit bouc, pour son odeur musquée ou sa forme"
     }
   },
   "market": {
@@ -282,6 +282,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Petit buisson dense et vigoureux (CoqHot) ; port buissonnant (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "3 à 5 cm (Ferme du Bois Taillis, Boutique Végétale)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Globuleuse, légèrement aplatie et très plissée, en petites lanternes bosselées (CoqHot) ; ovale, comme une fraise (Wikipédia) ; petite, conique, dressée (Ferme du Bois Taillis) ; ronde (Boutique Végétale) ; galbée (Passion Piment)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Floral et fruité, presque citronné (CoqHot) ; notes fruitées de type habanero et notes de « chèvre », comme le Bahamian Goat (Passion Piment, Ferme du Bois Taillis) ; senteur sauvage (Wikipédia)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Rougail et pâte de piment pour les carris ; sauces ; séchée ou en poudre ; mangée verte ; entière, écrasée ou confite dans l'huile (CoqHot, Ferme du Bois Taillis, Passion Piment, Saveur Tradition Réunion)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Non rustique, rusticité 0 °C selon Boutique Végétale ; Ferme du Bois Taillis la dit « rustique et facile »"
+      }
+    },
+    {
+      "field": "tips.3",
+      "text": {
+        "fr": "Espace les plants de 40-50 cm sur 60 cm (Ferme du Bois Taillis) ; 50 cm en pleine terre (Boutique Végétale)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "La Réunion selon CoqHot, Saveur Tradition Réunion, Ferme du Bois Taillis et Wikipédia ; CoqHot ajoute des régions tropicales d'Amérique centrale et des Caraïbes avant l'île ; Amérique du Sud selon Boutique Végétale"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Du créole réunionnais : le cabri, petit bouc. Son odeur musquée selon CoqHot ; sa forme légèrement recourbée et sa vivacité en bouche, probablement, selon Saveur Tradition Réunion"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Piment cabri (Wikipédia, français)",

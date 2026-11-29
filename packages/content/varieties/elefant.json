@@ -55,7 +55,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge profond (Chilibaron) ; rouge vif à maturité (Graines Baumaux)"
+        "fr": "Du vert au rouge vif ou profond"
       },
       "tags": [
         "red"
@@ -81,7 +81,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Longs et minces, parois fines, peau souvent liégée (Chilibaron) ; « fruit brodé » (Graines Baumaux)"
+        "fr": "Longs et minces, parois fines, peau souvent liégée"
       },
       "tags": [
         "elongated"
@@ -91,13 +91,13 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Aromatique, arôme moyen et épicé (Chilibaron) ; douce saveur (Graines Baumaux)"
+        "fr": "Aromatique, épicé, d'intensité moyenne, saveur douce"
       },
       "tags": []
     },
     "uses": {
       "text": {
-        "fr": "Séché, mariné, fumé, en ragoûts et en sauces (Chilibaron) ; frais, grillé, cuit ou séché (Graines Baumaux)"
+        "fr": "Séché, mariné, fumé, grillé ; frais, en ragoûts et sauces"
       },
       "tags": [
         "drying",
@@ -111,7 +111,7 @@
   "traits": {},
   "identity": {
     "origin": {
-      "fr": "Europe de l'Est (Chilibaron) ; Kosovo (Graines Baumaux)"
+      "fr": "Europe de l'Est ; Kosovo selon une source"
     }
   },
   "sourcesNote": {
@@ -162,6 +162,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge profond (Chilibaron) ; rouge vif à maturité (Graines Baumaux)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longs et minces, parois fines, peau souvent liégée (Chilibaron) ; « fruit brodé » (Graines Baumaux)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Aromatique, arôme moyen et épicé (Chilibaron) ; douce saveur (Graines Baumaux)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séché, mariné, fumé, en ragoûts et en sauces (Chilibaron) ; frais, grillé, cuit ou séché (Graines Baumaux)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Europe de l'Est (Chilibaron) ; Kosovo (Graines Baumaux)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Elefant Chilisamen (Chilibaron)",

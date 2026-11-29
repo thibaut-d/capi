@@ -56,7 +56,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Victoriana) ; rouge vif à maturité (MyGardenLife) ; rouge vif ou rouge sombre à pleine maturité (Red Dragon) ; vert foncé selon Bjarne's"
+        "fr": "Vert, puis rouge vif à maturité"
       },
       "tags": [
         "red"
@@ -82,7 +82,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Longue et courbe (Red Dragon, MyGardenLife) ; peau lisse et brillante, chair mince (Red Dragon) ; peau parfois un peu ridée, chair épaisse (Victoriana) ; parois épaisses (MyGardenLife)"
+        "fr": "Longue et courbe, chair mince ou épaisse selon les sources"
       },
       "tags": [
         "elongated"
@@ -92,7 +92,7 @@
   "taste": {
     "sensation": {
       "text": {
-        "fr": "Chaleur douce selon Victoriana ; moyenne selon MyGardenLife et Bjarne's ; modérée selon Red Dragon"
+        "fr": "Chaleur douce à modérée"
       }
     },
     "uses": {
@@ -143,7 +143,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Nouveau-Mexique selon Victoriana ; Red Dragon la dit « heirloom » sans lieu ; les autres pages ne disent rien de l'origine ; obtenteur non nommé"
+      "fr": "Nouveau-Mexique selon une source ; variété ancienne ; obtenteur non nommé"
     },
     "nameOrigin": {
       "fr": "Le nom dit la forme de corne de vache (Victoriana, MyGardenLife)"
@@ -200,6 +200,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Victoriana) ; rouge vif à maturité (MyGardenLife) ; rouge vif ou rouge sombre à pleine maturité (Red Dragon) ; vert foncé selon Bjarne's"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longue et courbe (Red Dragon, MyGardenLife) ; peau lisse et brillante, chair mince (Red Dragon) ; peau parfois un peu ridée, chair épaisse (Victoriana) ; parois épaisses (MyGardenLife)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur douce selon Victoriana ; moyenne selon MyGardenLife et Bjarne's ; modérée selon Red Dragon"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Nouveau-Mexique selon Victoriana ; Red Dragon la dit « heirloom » sans lieu ; les autres pages ne disent rien de l'origine ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hot Pepper 'Cowhorn' (MyGardenLife)",

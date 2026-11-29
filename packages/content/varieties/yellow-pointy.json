@@ -103,7 +103,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces jaunes, salsa tropicale à la mangue, à l'ananas ou au fruit de la passion, poudre dorée, farcie au fromage ou à la viande (Tummelsta) ; sauces fortes (Svenskafrön)"
+        "fr": "Sauces jaunes ou fortes, salsa tropicale, poudre dorée, farcie au fromage"
       },
       "tags": [
         "sauce",
@@ -163,7 +163,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement modéré, fruits mûrs un à un selon Tummelsta ; beaucoup de fruits selon Bjarne's"
+        "fr": "Rendement modéré, ou élevé selon une source"
       }
     },
     {
@@ -258,6 +258,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces jaunes, salsa tropicale à la mangue, à l'ananas ou au fruit de la passion, poudre dorée, farcie au fromage ou à la viande (Tummelsta) ; sauces fortes (Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Rendement modéré, fruits mûrs un à un selon Tummelsta ; beaucoup de fruits selon Bjarne's"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Yellow Pointy (Tummelsta Chili)",

@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange chaud (Tummelsta) ; orange brillant à maturité (Bjarne's) ; orange mûr (Svenskafrön) ; vert, puis orange vif (ReinSaat) ; jaune à maturité (Sativa)"
+        "fr": "Vert, puis orange ; une source dit jaune à maturité"
       },
       "tags": [
         "orange",
@@ -85,7 +85,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, peau fine (Bjarne's) ; moyen et rond, peau d'épaisseur moyenne, croquante, dressé au-dessus du feuillage (Tummelsta) ; brillant, en cloche (Sativa) ; petit, en bloc, à chair épaisse (ReinSaat)"
+        "fr": "Petit à moyen, rond, conique ou en cloche, peau fine"
       },
       "tags": []
     }
@@ -107,7 +107,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Snack frais, salades, sautés, grillades, farcis au feta ou au houmous (Tummelsta) ; salades, accompagnement croquant, salsas fraîches (Svenskafrön) ; snack frais, salsa douce, ragoûts (Bjarne's) ; en-cas (Sativa, ReinSaat)"
+        "fr": "Snack frais, salades, sautés, grillades, farcis, salsas, ragoûts"
       },
       "tags": [
         "fresh",
@@ -243,6 +243,26 @@
       ]
     }
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange chaud (Tummelsta) ; orange brillant à maturité (Bjarne's) ; orange mûr (Svenskafrön) ; vert, puis orange vif (ReinSaat) ; jaune à maturité (Sativa)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, peau fine (Bjarne's) ; moyen et rond, peau d'épaisseur moyenne, croquante, dressé au-dessus du feuillage (Tummelsta) ; brillant, en cloche (Sativa) ; petit, en bloc, à chair épaisse (ReinSaat)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Snack frais, salades, sautés, grillades, farcis au feta ou au houmous (Tummelsta) ; salades, accompagnement croquant, salsas fraîches (Svenskafrön) ; snack frais, salsa douce, ragoûts (Bjarne's) ; en-cas (Sativa, ReinSaat)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Sweet Julie C.Annuum - Sød snack Peber (Bjarne's frø og planter)",

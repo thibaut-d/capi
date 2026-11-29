@@ -42,7 +42,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis brun à maturité (DiavoloPiccante) ; brun sombre « sepia » (Fatalii Seeds) ; brun-rouge sombre (ChiliLovers.nu)"
+        "fr": "Vert, puis brun sombre ou brun-rouge à maturité"
       },
       "tags": [
         "chocolate"
@@ -54,7 +54,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Noueux et ridés (Fatalii Seeds) ; longs, ridés, parfois tordus (ChiliLovers.nu) ; rugueux au toucher (DiavoloPiccante)"
+        "fr": "Noueux, ridés, longs, parfois tordus, rugueux au toucher"
       },
       "tags": [
         "wrinkled"
@@ -204,6 +204,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis brun à maturité (DiavoloPiccante) ; brun sombre « sepia » (Fatalii Seeds) ; brun-rouge sombre (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Noueux et ridés (Fatalii Seeds) ; longs, ridés, parfois tordus (ChiliLovers.nu) ; rugueux au toucher (DiavoloPiccante)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Sepia Serpent (Fatalii Seeds)",

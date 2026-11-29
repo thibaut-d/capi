@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante, vigoureuse selon CoqHot ; peu ramifiée selon Gorol"
+        "fr": "Buissonnante, vigoureuse ; peu ramifiée selon une autre source"
       },
       "tag": "bushy"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Pêche à maturité (orange selon Tummelsta Chili)"
+        "fr": "Pêche à maturité, ou orange selon une source"
       },
       "tags": [
         "peach"
@@ -87,14 +87,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Longue et conique selon CoqHot, allongée et étroite selon Gorol, ronde à ovale selon Tummelsta Chili, en goutte selon ChiliLovers"
+        "fr": "Forme variable : longue et conique, ronde à ovale ou en goutte"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et sucré : pêche, melon, abricot, miel ; floral selon CoqHot"
+        "fr": "Fruité et sucré : pêche, melon, abricot, miel ; floral"
       },
       "tags": [
         "fruity",
@@ -106,7 +106,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui s'installe peu à peu selon Tummelsta Chili et Svenskafrön.se ; départ rapide selon Gorol"
+        "fr": "Chaleur qui s'installe peu à peu, départ rapide selon une source"
       }
     },
     "uses": {
@@ -158,7 +158,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement moyen selon Tummelsta Chili"
+        "fr": "Rendement moyen"
       }
     },
     {
@@ -202,7 +202,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou selon CoqHot, Gorol et The Hippy Seed Company ; Pérou et Bolivie selon Tummelsta Chili et Svenskafrön.se ; Amérique du Sud selon ChiliLovers"
+      "fr": "Pérou, parfois Bolivie ; Amérique du Sud pour une source"
     },
     "nameOrigin": {
       "fr": "« Melocotón » : « pêche » en espagnol"
@@ -293,6 +293,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante, vigoureuse selon CoqHot ; peu ramifiée selon Gorol"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Pêche à maturité (orange selon Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longue et conique selon CoqHot, allongée et étroite selon Gorol, ronde à ovale selon Tummelsta Chili, en goutte selon ChiliLovers"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et sucré : pêche, melon, abricot, miel ; floral selon CoqHot"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui s'installe peu à peu selon Tummelsta Chili et Svenskafrön.se ; départ rapide selon Gorol"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Rendement moyen selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou selon CoqHot, Gorol et The Hippy Seed Company ; Pérou et Bolivie selon Tummelsta Chili et Svenskafrön.se ; Amérique du Sud selon ChiliLovers"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Melocoton (Tummelsta Chili)",

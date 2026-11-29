@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet clair, puis violet profond, puis rouge (Red Dragon) ; violet-blanc, puis rouge (HR Seeds) ; vert, orange, puis rouge (Chilibaron) ; vert, puis violet clair et rouge (Bjarne's) ; violet clair, puis rouge (Tummelsta, Svenskafrön)"
+        "fr": "Violet clair puis rouge, selon la plupart des sources"
       },
       "tags": [
         "red",
@@ -101,7 +101,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Arôme intense, chaleur agréablement forte (Chilibaron) ; goût d'agrumes (Bjarne's) ; fruité avec des notes d'agrumes et de fruits tropicaux (Tummelsta) ; fruité, sucré, proche de l'habanero (Svenskafrön)"
+        "fr": "Fruité, agrumes, parfois tropical, proche de l'habanero"
       },
       "tags": [
         "fruity",
@@ -110,12 +110,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur agréablement forte (Chilibaron) ; assez piquant (Red Dragon) ; très piquant (HR Seeds) ; chaleur immédiate à la morsure, puis fruité sucré (Tummelsta)"
+        "fr": "Piquant assez fort à très fort, chaleur immédiate à la morsure"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salsas, sauces fortes, séchage, frais (Chilibaron) ; ornemental en pleine terre ou en pot (Red Dragon) ; ornement ou potager (HR Seeds) ; frais en ceviche et en salade, sauces, poudre (Tummelsta)"
+        "fr": "Salsas, sauces fortes, ceviche, salades, poudre ; aussi ornemental"
       },
       "tags": [
         "sauce",
@@ -167,10 +167,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou (Red Dragon), nord du Pérou (HR Seeds), région de Cajamarca, dans les Andes du nord du Pérou (Tummelsta, Svenskafrön) ; Amérique du Sud (Chilibaron) ; Amérique centrale et Caraïbes (Bjarne's) ; obtenteur non nommé"
+      "fr": "Pérou, dans les Andes du nord, région de Cajamarca"
     },
     "nameOrigin": {
-      "fr": "Le nom dit la forme du fruit, un bec de condor (Chilibaron, HR Seeds) ; « Aji Cajamarca » : nommé d'après la région de Cajamarca (Tummelsta, Svenskafrön)"
+      "fr": "Nom d'après le bec de condor ; Aji Cajamarca d'après la région"
     },
     "selectedAt": {
       "place": {
@@ -264,6 +264,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet clair, puis violet profond, puis rouge (Red Dragon) ; violet-blanc, puis rouge (HR Seeds) ; vert, orange, puis rouge (Chilibaron) ; vert, puis violet clair et rouge (Bjarne's) ; violet clair, puis rouge (Tummelsta, Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Arôme intense, chaleur agréablement forte (Chilibaron) ; goût d'agrumes (Bjarne's) ; fruité avec des notes d'agrumes et de fruits tropicaux (Tummelsta) ; fruité, sucré, proche de l'habanero (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur agréablement forte (Chilibaron) ; assez piquant (Red Dragon) ; très piquant (HR Seeds) ; chaleur immédiate à la morsure, puis fruité sucré (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsas, sauces fortes, séchage, frais (Chilibaron) ; ornemental en pleine terre ou en pot (Red Dragon) ; ornement ou potager (HR Seeds) ; frais en ceviche et en salade, sauces, poudre (Tummelsta)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou (Red Dragon), nord du Pérou (HR Seeds), région de Cajamarca, dans les Andes du nord du Pérou (Tummelsta, Svenskafrön) ; Amérique du Sud (Chilibaron) ; Amérique centrale et Caraïbes (Bjarne's) ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom dit la forme du fruit, un bec de condor (Chilibaron, HR Seeds) ; « Aji Cajamarca » : nommé d'après la région de Cajamarca (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Condors Beak Chilisamen (Chilibaron)",

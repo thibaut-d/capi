@@ -66,7 +66,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge vif (Tummelsta Chili) ; du vert au rouge (Chilibaron, Gorol) ; rouge (Svenskafrön)"
+        "fr": "Du vert au rouge vif"
       },
       "tags": [
         "red"
@@ -92,7 +92,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Longs, fins (Tummelsta Chili, Chilibaron, Svenskafrön) ; courbés (Tummelsta Chili) ; légèrement tordus (Chilibaron) ; peau mince (Tummelsta Chili, Svenskafrön) ; dressés sur la plante (Tummelsta Chili) ; très étroits et allongés (Gorol)"
+        "fr": "Longs, fins, courbés ou légèrement tordus, peau mince, dressés"
       },
       "tags": [
         "elongated"
@@ -102,7 +102,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée et nette (Tummelsta Chili) ; fruitée (Svenskafrön, Chilibaron) ; goût sucré (Gorol)"
+        "fr": "Fruitée et nette, au goût sucré"
       },
       "tags": [
         "fruity",
@@ -116,7 +116,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sambal, plats sautés, séchage (Tummelsta Chili, Svenskafrön, Chilibaron) ; curry (Tummelsta Chili, Chilibaron) ; pâte de piment (Tummelsta Chili) ; frais (Tummelsta Chili, Svenskafrön) ; épices séchées (Gorol)"
+        "fr": "Sambal, plats sautés, curry, pâte de piment, frais ou séché"
       },
       "tags": [
         "fresh",
@@ -142,10 +142,10 @@
   },
   "identity": {
     "origin": {
-      "fr": "Indonésie (Chilibaron, Gorol) ; Sumatra occidental, surtout autour de Padang (Svenskafrön) ; Padang, Sumatra occidental (Tummelsta Chili)"
+      "fr": "Indonésie, Sumatra occidental, autour de Padang"
     },
     "nameOrigin": {
-      "fr": "« Piment frisé » en indonésien, d'après la forme courbée (Tummelsta Chili) ou vrillée (Svenskafrön, Chilibaron) des fruits ; Svenskafrön note que « cabe keriting » est l'écriture indonésienne de « cabai kerinting »"
+      "fr": "Piment frisé en indonésien, d'après la forme courbée ou vrillée des fruits"
     }
   },
   "closing": {
@@ -226,6 +226,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge vif (Tummelsta Chili) ; du vert au rouge (Chilibaron, Gorol) ; rouge (Svenskafrön)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longs, fins (Tummelsta Chili, Chilibaron, Svenskafrön) ; courbés (Tummelsta Chili) ; légèrement tordus (Chilibaron) ; peau mince (Tummelsta Chili, Svenskafrön) ; dressés sur la plante (Tummelsta Chili) ; très étroits et allongés (Gorol)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée et nette (Tummelsta Chili) ; fruitée (Svenskafrön, Chilibaron) ; goût sucré (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sambal, plats sautés, séchage (Tummelsta Chili, Svenskafrön, Chilibaron) ; curry (Tummelsta Chili, Chilibaron) ; pâte de piment (Tummelsta Chili) ; frais (Tummelsta Chili, Svenskafrön) ; épices séchées (Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Indonésie (Chilibaron, Gorol) ; Sumatra occidental, surtout autour de Padang (Svenskafrön) ; Padang, Sumatra occidental (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Piment frisé » en indonésien, d'après la forme courbée (Tummelsta Chili) ou vrillée (Svenskafrön, Chilibaron) des fruits ; Svenskafrön note que « cabe keriting » est l'écriture indonésienne de « cabai kerinting »"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Cabai Kerinting (Tummelsta Chili)",

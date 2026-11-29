@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Plante haute, en forme d'arbuste (Sea Spring Seeds) ; arbuste relativement haut aux tiges noires (Gorol Chilli)"
+        "fr": "Arbuste relativement haut, tiges noires"
       },
       "tag": "bushy"
     },
@@ -67,7 +67,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet foncé presque noir puis rouge (Sea Spring Seeds) ; d'abord noirs, puis vert, puis rouge foncé (Gorol Chilli)"
+        "fr": "Violet foncé presque noir, puis rouge foncé"
       },
       "tags": [
         "black",
@@ -80,7 +80,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 × 35 mm (Sea Spring Seeds) ; environ 2 cm de long sur 0,5 cm de large (Gorol Chilli)"
+        "fr": "8 × 35 mm, ou environ 2 cm sur 0,5 cm"
       },
       "range": [
         2,
@@ -94,7 +94,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Coniques, à chair fine (Sea Spring Seeds) ; petits, en forme de haricot et coniques (Gorol Chilli)"
+        "fr": "Coniques, petits, à chair fine, en forme de haricot"
       },
       "tags": [
         "cone"
@@ -156,10 +156,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Inde selon Gorol Chilli, qui dit qu'on l'y utilise surtout pour préparer des épices ; Sea Spring Seeds porte l'étiquette « Bangladesh » et la dit populaire chez les jardiniers bangladais de Grande-Bretagne"
+      "fr": "Inde ou Bangladesh, selon les sources"
     },
     "nameOrigin": {
-      "fr": "« Kala Morich » veut dire piment noir (Sea Spring Seeds, Gorol Chilli)"
+      "fr": "Kala Morich veut dire piment noir"
     }
   },
   "closing": {
@@ -213,6 +213,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plante haute, en forme d'arbuste (Sea Spring Seeds) ; arbuste relativement haut aux tiges noires (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet foncé presque noir puis rouge (Sea Spring Seeds) ; d'abord noirs, puis vert, puis rouge foncé (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 × 35 mm (Sea Spring Seeds) ; environ 2 cm de long sur 0,5 cm de large (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Coniques, à chair fine (Sea Spring Seeds) ; petits, en forme de haricot et coniques (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Inde selon Gorol Chilli, qui dit qu'on l'y utilise surtout pour préparer des épices ; Sea Spring Seeds porte l'étiquette « Bangladesh » et la dit populaire chez les jardiniers bangladais de Grande-Bretagne"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Kala Morich » veut dire piment noir (Sea Spring Seeds, Gorol Chilli)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Kala Morich chilli seed (Sea Spring Seeds)",

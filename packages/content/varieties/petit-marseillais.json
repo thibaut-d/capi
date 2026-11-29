@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair à jaune vif (CoqHot) ; jaune (Sow Diverse) ; jaune-orangé à maturité (Graines et Bio)"
+        "fr": "Vert clair, puis jaune à jaune-orangé"
       },
       "tags": [
         "yellow",
@@ -80,12 +80,12 @@
         "fr": "CoqHot : environ 10 à 15 cm ; Graines et Bio : 5 à 10 cm de long ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "Environ 10 à 15 cm (CoqHot) ; 5 à 10 cm de long (Graines et Bio)"
+        "fr": "5 à 15 cm de long, selon les sources"
       }
     },
     "shape": {
       "text": {
-        "fr": "Allongés, légèrement torsadés (CoqHot) ; légèrement ridés, arrondis à la base (Sow Diverse) ; forme irrégulière caractéristique (Graines et Bio)"
+        "fr": "Allongés, légèrement torsadés ou ridés, forme irrégulière"
       },
       "tags": [
         "elongated",
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Chair douce, sucrée et parfumée (CoqHot) ; chair sucrée, goût fruité à maturité (Sow Diverse)"
+        "fr": "Chair douce, sucrée, parfumée, fruitée à maturité"
       },
       "tags": [
         "sweet",
@@ -110,7 +110,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Cru en salade, grillé, farci, en ratatouille (CoqHot) ; salades, farcis (Sow Diverse) ; cuit ou cru, salades, taboulés, ratatouilles (Graines et Bio)"
+        "fr": "Cru en salade, grillé, farci, en ratatouille, taboulé"
       },
       "tags": [
         "fresh",
@@ -153,7 +153,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Productive (CoqHot, Sow Diverse, Graines et Bio)"
+        "fr": "Productive"
       }
     },
     {
@@ -171,7 +171,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Sud de la France, région méditerranéenne (CoqHot) ; région de Marseille (Sow Diverse) ; Provence (Graines et Bio)"
+      "fr": "Sud de la France : région de Marseille, Provence"
     },
     "selectedAt": {
       "place": {
@@ -234,6 +234,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair à jaune vif (CoqHot) ; jaune (Sow Diverse) ; jaune-orangé à maturité (Graines et Bio)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 10 à 15 cm (CoqHot) ; 5 à 10 cm de long (Graines et Bio)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, légèrement torsadés (CoqHot) ; légèrement ridés, arrondis à la base (Sow Diverse) ; forme irrégulière caractéristique (Graines et Bio)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Chair douce, sucrée et parfumée (CoqHot) ; chair sucrée, goût fruité à maturité (Sow Diverse)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Cru en salade, grillé, farci, en ratatouille (CoqHot) ; salades, farcis (Sow Diverse) ; cuit ou cru, salades, taboulés, ratatouilles (Graines et Bio)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Productive (CoqHot, Sow Diverse, Graines et Bio)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Sud de la France, région méditerranéenne (CoqHot) ; région de Marseille (Sow Diverse) ; Provence (Graines et Bio)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Poivron Petit Marseillais (CoqHot)",

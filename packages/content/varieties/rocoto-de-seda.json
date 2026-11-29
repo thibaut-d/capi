@@ -102,7 +102,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 5 cm de long sur 3 à 4 cm de large (Pepperfriends) ; 4 à 5 cm de long sur 2,5 cm de large (Tummelsta)"
+        "fr": "4 à 5 cm de long, 2,5 à 4 cm de large"
       },
       "range": [
         4,
@@ -124,7 +124,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fraîcheur, fruit bien mûr, ananas, léger côté épicé (Pepperfriends) ; doux et fruité, fruits tropicaux, pomme et poire (Tummelsta) ; fruité, notes douces (Svenskafrön)"
+        "fr": "Fruité : ananas, fruits tropicaux, pomme, poire ; fraîcheur, léger côté épicé"
       },
       "tags": [
         "fruity",
@@ -140,7 +140,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais ; la chair épaisse exclut le séchage (Pepperfriends) ; farci (rocoto relleno), salsas, pickles, ceviche, grillé (Tummelsta) ; rocoto relleno, salsas, ceviche (Svenskafrön)"
+        "fr": "Frais, farci, en salsa, pickles, ceviche, grillé ; trop charnu pour sécher"
       },
       "tags": [
         "fresh",
@@ -201,7 +201,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Chaleur : supportée en pot en Italie selon Pepperfriends ; souffre au-delà de 30 °C selon Tummelsta"
+        "fr": "Chaleur : avis partagés, souffre au-delà de 30 °C"
       }
     }
   ],
@@ -227,7 +227,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Mexique selon Pepperfriends ; Andes selon Tummelsta et Svenskafrön ; obtenteur non nommé"
+      "fr": "Mexique ou Andes selon les sources ; obtenteur non nommé"
     },
     "nameOrigin": {
       "fr": "« de Seda » renvoie à la texture lisse et soyeuse du fruit (Tummelsta)"
@@ -287,6 +287,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 5 cm de long sur 3 à 4 cm de large (Pepperfriends) ; 4 à 5 cm de long sur 2,5 cm de large (Tummelsta)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fraîcheur, fruit bien mûr, ananas, léger côté épicé (Pepperfriends) ; doux et fruité, fruits tropicaux, pomme et poire (Tummelsta) ; fruité, notes douces (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais ; la chair épaisse exclut le séchage (Pepperfriends) ; farci (rocoto relleno), salsas, pickles, ceviche, grillé (Tummelsta) ; rocoto relleno, salsas, ceviche (Svenskafrön)"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Chaleur : supportée en pot en Italie selon Pepperfriends ; souffre au-delà de 30 °C selon Tummelsta"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Mexique selon Pepperfriends ; Andes selon Tummelsta et Svenskafrön ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Rocoto De Seda (Pepperfriends)",

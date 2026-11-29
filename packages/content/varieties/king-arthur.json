@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Saveur pure de poivron doux, douceur naturelle qui s'intensifie grillé ou rôti ; vert : frais, un peu herbacé (Tummelsta Chili) ; nettement doux (Svenskafrön)"
+        "fr": "Saveur pure de poivron doux, plus intense grillé ou rôti ; nettement doux"
       },
       "tags": [
         "sweet",
@@ -105,7 +105,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais en salade et en sandwich, grillé, farci de riz, de viande hachée ou de feta puis cuit, en lanières sautées (Tummelsta Chili) ; frais, grillé, farci de riz et de viande hachée (Svenskafrön)"
+        "fr": "Frais en salade, grillé, farci de riz, de viande ou de feta"
       },
       "tags": [
         "fresh",
@@ -217,6 +217,20 @@
     },
     "bellPepper": true
   },
+  "fieldDetails": [
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Saveur pure de poivron doux, douceur naturelle qui s'intensifie grillé ou rôti ; vert : frais, un peu herbacé (Tummelsta Chili) ; nettement doux (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en salade et en sandwich, grillé, farci de riz, de viande hachée ou de feta puis cuit, en lanières sautées (Tummelsta Chili) ; frais, grillé, farci de riz et de viande hachée (Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "King Arthur (Tummelsta Chili)",

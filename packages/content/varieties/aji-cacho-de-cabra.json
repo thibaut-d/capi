@@ -114,7 +114,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Merkén, la poudre fumée chilienne (Tummelsta, Svenskafrön, PepperScale) ; frais, séché ou fumé, pâtes, sauces, marinades (Chilibaron) ; frais en sauces au Pérou (Slow Food)"
+        "fr": "Merkén, poudre fumée chilienne ; frais, séché ou fumé, en sauces"
       },
       "tags": [
         "drying",
@@ -176,7 +176,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Force annoncée de 1 000 à 5 000 SHU (Tummelsta, Svenskafrön, PepperScale), mais 15 000 à 30 000 selon Chilibaron"
+        "fr": "Force annoncée incertaine selon les sources"
       }
     },
     {
@@ -214,7 +214,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Chili, cultivé par les Mapuche : région du Maule (Tummelsta), La Araucanía (Slow Food) ; aussi côte nord du Pérou, département de Lambayeque (Slow Food)"
+      "fr": "Chili, cultivé par les Mapuche ; aussi nord du Pérou"
     },
     "nameOrigin": {
       "fr": "« Corne de chèvre » en espagnol, d'après la forme du fruit (Tummelsta, Svenskafrön, Chilibaron, PepperScale) ; « corne de cerf » aussi (Slow Food)"
@@ -278,6 +278,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Merkén, la poudre fumée chilienne (Tummelsta, Svenskafrön, PepperScale) ; frais, séché ou fumé, pâtes, sauces, marinades (Chilibaron) ; frais en sauces au Pérou (Slow Food)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Force annoncée de 1 000 à 5 000 SHU (Tummelsta, Svenskafrön, PepperScale), mais 15 000 à 30 000 selon Chilibaron"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Chili, cultivé par les Mapuche : région du Maule (Tummelsta), La Araucanía (Slow Food) ; aussi côte nord du Pérou, département de Lambayeque (Slow Food)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Cacho de Cabra (Tummelsta Chili)",

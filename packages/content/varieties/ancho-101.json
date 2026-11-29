@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis rouge acajou (Tummelsta Chili) ; vert très foncé ou noir au départ, rouge ou rouge-brun à maturité selon Bjarne's"
+        "fr": "Vert foncé, puis rouge acajou ou rouge-brun"
       },
       "tags": [
         "red"
@@ -64,7 +64,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "10 à 12 cm de long sur 5 à 7 cm de large selon Tummelsta Chili ; jusqu'à 10 cm de long selon Bjarne's"
+        "fr": "10 à 12 cm de long sur 5 à 7 cm de large"
       },
       "range": [
         10,
@@ -86,7 +86,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Profond et terreux, avec des notes de raisin sec, de pruneau et de chocolat noir (Tummelsta Chili) ; doux-sucré et fruité selon Chilibaron"
+        "fr": "Profond et terreux, raisin sec, pruneau, chocolat noir ; doux-sucré, fruité"
       },
       "tags": [
         "earthy",
@@ -187,10 +187,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Mexique : région de Puebla, vallée de Tehuacán (Tummelsta Chili, Svenskafrön.se)"
+      "fr": "Mexique, région de Puebla, vallée de Tehuacán"
     },
     "nameOrigin": {
-      "fr": "« Ancho » veut dire « large » en espagnol : la forme large du fruit, en cœur (Tummelsta Chili, Svenskafrön.se)"
+      "fr": "Ancho veut dire large en espagnol : la forme en cœur"
     }
   },
   "market": {
@@ -257,6 +257,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, puis rouge acajou (Tummelsta Chili) ; vert très foncé ou noir au départ, rouge ou rouge-brun à maturité selon Bjarne's"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "10 à 12 cm de long sur 5 à 7 cm de large selon Tummelsta Chili ; jusqu'à 10 cm de long selon Bjarne's"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Profond et terreux, avec des notes de raisin sec, de pruneau et de chocolat noir (Tummelsta Chili) ; doux-sucré et fruité selon Chilibaron"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Mexique : région de Puebla, vallée de Tehuacán (Tummelsta Chili, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Ancho » veut dire « large » en espagnol : la forme large du fruit, en cœur (Tummelsta Chili, Svenskafrön.se)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Ancho 101 (Tummelsta Chili)",

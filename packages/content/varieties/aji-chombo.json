@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante (Chilibaron) ; buisson de hauteur moyenne (Gorol Chilli)"
+        "fr": "Buissonnante, de hauteur moyenne"
       },
       "tag": "bushy"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis jaune-orangé doré, puis rouge ; vert clair à blanchâtre au départ selon Gorol Chilli"
+        "fr": "Vert clair au départ, puis jaune-orangé doré, puis rouge"
       },
       "tags": [
         "red"
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Type habanero, avec 3 à 4 plis (PepperScale) ; en tonneau, côtelée, peau lisse selon Gorol Chilli ; allongée et légèrement pliée selon Chilibaron"
+        "fr": "Type habanero, en tonneau, côtelée, 3 à 4 plis, peau lisse"
       },
       "tags": [
         "wrinkled",
@@ -98,7 +98,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et sucré (PepperScale) ; tropical selon Chilibaron ; notes épicées et arôme exotique frais selon Gorol Chilli"
+        "fr": "Fruité, sucré, tropical, avec notes épicées"
       },
       "tags": [
         "fruity",
@@ -128,7 +128,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement très élevé (Chilibaron, Gorol Chilli, Baumaux)"
+        "fr": "Rendement très élevé"
       }
     },
     {
@@ -148,7 +148,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Beaucoup de variétés vendues sous ce nom n'ont rien à voir avec la vraie, selon Gorol Chilli"
+        "fr": "Beaucoup de fausses variétés vendues sous ce nom"
       }
     },
     {
@@ -186,7 +186,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Panama : variété traditionnelle de la communauté afro-caribéenne du pays (Chilibaron) ; diffusée dans le monde par Rich Blood (Pepper Guru) selon Gorol Chilli"
+      "fr": "Panama, variété traditionnelle afro-caribéenne ; diffusée par Rich Blood"
     }
   },
   "market": {
@@ -256,6 +256,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante (Chilibaron) ; buisson de hauteur moyenne (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis jaune-orangé doré, puis rouge ; vert clair à blanchâtre au départ selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Type habanero, avec 3 à 4 plis (PepperScale) ; en tonneau, côtelée, peau lisse selon Gorol Chilli ; allongée et légèrement pliée selon Chilibaron"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et sucré (PepperScale) ; tropical selon Chilibaron ; notes épicées et arôme exotique frais selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement très élevé (Chilibaron, Gorol Chilli, Baumaux)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Beaucoup de variétés vendues sous ce nom n'ont rien à voir avec la vraie, selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Panama : variété traditionnelle de la communauté afro-caribéenne du pays (Chilibaron) ; diffusée dans le monde par Rich Blood (Pepper Guru) selon Gorol Chilli"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Chombo: The Fiery Panamanian Pepper (PepperScale)",

@@ -14,7 +14,7 @@
     {
       "icon": "origin",
       "text": {
-        "fr": "Un piment emblématique de Corée du Sud, développé dans les années 1980 à partir de sélections locales de la région de Cheongyang, conçu pour être plus piquant que les piments coréens traditionnels (CoqHot : « développée dans les années 1980 à partir de sélections locales issues de la région de Cheongyang », « plus piquant que les piments coréens traditionnels »)"
+        "fr": "Piment emblématique de Corée du Sud, plus piquant que les piments traditionnels"
       }
     }
   ],
@@ -55,7 +55,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Verts, souvent récoltés verts pour leur fraîcheur et leur piquant plus vif, ou rouges à maturité pour des arômes plus ronds (CoqHot : « récoltés verts », « rouges à maturité »)"
+        "fr": "Verts, souvent récoltés verts, ou rouges pour des arômes plus ronds"
       },
       "tags": [
         "red"
@@ -109,7 +109,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Corée du Sud, années 1980 ; région de Cheongyang selon CoqHot ; croisement d'un piment local de Jeju et d'un piment thaï selon Wikipedia, qui le dit un cultivar de taille moyenne de Capsicum annuum, qui ressemble aux piments coréens ordinaires mais en bien plus piquant (« look similar to regular Korean chili peppers », « many times spicier »)"
+      "fr": "Corée du Sud, années 1980 ; croisement Jeju et thaï selon une source"
     },
     "nameOrigin": {
       "fr": "Nommé d'après les comtés de Cheongsong et Yeongyang (Wikipedia)"
@@ -165,6 +165,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un piment emblématique de Corée du Sud, développé dans les années 1980 à partir de sélections locales de la région de Cheongyang, conçu pour être plus piquant que les piments coréens traditionnels (CoqHot : « développée dans les années 1980 à partir de sélections locales issues de la région de Cheongyang », « plus piquant que les piments coréens traditionnels »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Verts, souvent récoltés verts pour leur fraîcheur et leur piquant plus vif, ou rouges à maturité pour des arômes plus ronds (CoqHot : « récoltés verts », « rouges à maturité »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Corée du Sud, années 1980 ; région de Cheongyang selon CoqHot ; croisement d'un piment local de Jeju et d'un piment thaï selon Wikipedia, qui le dit un cultivar de taille moyenne de Capsicum annuum, qui ressemble aux piments coréens ordinaires mais en bien plus piquant (« look similar to regular Korean chili peppers », « many times spicier »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Cheongyang Gochu (CoqHot)",

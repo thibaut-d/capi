@@ -115,7 +115,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnant et vigoureux (CoqHot : « buissonnante et vigoureuse ») ; buissonnant (Graines Grelin : « port buissonnant ») ; buissonnant et compact (ChiliLovers : « Buskig, Kompakt » ; Semillas : « buschig und kompakt ») ; dressé, presque arbustif, ramifié selon La Boîte à Graines"
+        "fr": "Buissonnant, vigoureux et compact ; ou dressé presque arbustif"
       },
       "tag": "bushy"
     }
@@ -135,7 +135,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "7 à 14 cm hors pédoncule, longueur de conformité de l'appellation (cahier des charges) ; 7 – 14 cm (South Devon Chilli Farm : « 7–14cm » ; CoqHot : « 10 à 14 cm » ; Inferno Peppers : « 7 à 14 cm » ; cahier des charges de l'appellation : « entre 7 et 14 cm ») ; 10 – 12 cm (Tummelsta Chili : « 10-12 cm » ; Chilibaron : « 10–12 cm » ; Engrainetoi : « 10/12 cm ») ; 10 – 15 cm (La Boîte à Graines : « 10 à 15 cm » ; Ferme du Bois Taillis : « 10 à 15cm ») ; 10 – 14 cm (Graines Baumaux : « 10/14 cm ») ; 8 – 10 cm (ChiliLovers : « 8–10 cm ») ; 6 – 14 cm (Graines-Semences : « 6 à 14 cm ») ; 5 – 10 cm (Graines de Style : « entre 5 et 10 cm ») ; environ 9 cm sur 3 cm de large, 40 g (Ferme de Sainte Marthe)"
+        "fr": "7 à 14 cm selon l'appellation ; les sources vont de 5 à 15 cm"
       },
       "range": [
         5,
@@ -160,7 +160,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et grillé, parfois foin coupé (cahier des charges de l'appellation : « fruité et/ou grillé », « foin coupé » ; arôme « grillé » du produit séché, selon le cahier des charges) ; fruité, fumé, légèrement sucré (Tummelsta Chili : « smoky, fruity, and slightly sweet ») ; fruité, légèrement fumé (CoqHot : « arômes fruités, légèrement fumés ») ; fruité, légèrement fumé (Chilibaron : « fruchtig, leicht rauchig ») ; tomate mûre et foin coupé (Graine Libre : « la tomate mûre et le foin coupé ») ; tomates séchées, piment doux grillé, poivron rouge mûr, touche fumée (Inferno Peppers)"
+        "fr": "Fruité, grillé ou fumé, légèrement sucré, parfois foin coupé"
       },
       "tags": [
         "fruity",
@@ -172,12 +172,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Modérément piquant, chaleur douce (CoqHot : « Modérément piquant », « chaleur douce ») ; plus aromatique que brûlant (La Bonne Graine : « plus aromatique que brûlante » ; Graines Baumaux : « moins piquante que les types piments de CAYENNE ou JALAPENO ») ; « piquant fort mais non brûlant » pour le Piment d'Espelette de l'appellation (cahier des charges)"
+        "fr": "Modérément piquant, plus aromatique que brûlant"
       }
     },
     "uses": {
       "text": {
-        "fr": "Charcuteries, sauces, finition (CoqHot : « charcuteries », « sauces », « finition ») ; séché en cordes, moulu en poudre, ou frais (cahier des charges de l'appellation : « piment entier frais », « corde », « poudre ») ; séchage en cordes (Inferno Peppers : « séchage en cordes ») ; piperade et jambon de Bayonne (Tummelsta Chili : « piperade », « Bayonne ham ») ; séchage, rôtissage, assaisonnement, mouture (Chilibaron : « Trocknen, Rösten, Würzen oder Mahlen »)"
+        "fr": "Séché en cordes, moulu en poudre, frais ; charcuteries, sauces, piperade"
       },
       "tags": [
         "drying",
@@ -243,10 +243,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pays basque français, autour du village d'Espelette, Pyrénées-Atlantiques (Wikipédia, anglais ; CoqHot : « Pyrénées-Atlantiques » ; Tummelsta Chili : « Espelette in southern France ») ; espèce venue d'Amérique du Sud selon Alsagarden, CoqHot, Graines Baumaux, La Boîte à Graines et Inferno Peppers, d'Amérique centrale selon les Graines Grelin"
+      "fr": "Pays basque français, autour d'Espelette ; espèce venue d'Amérique du Sud"
     },
     "nameOrigin": {
-      "fr": "« Gorria » veut dire « rouge » en basque (La Boîte à Graines) ; « Ezpeletako biperra » : nom basque de la Gorria selon Alsagarden et CoqHot ; du piment d'Espelette selon Wikipédia ; la Ferme du Bois Taillis dit que « Piment d'Espelette » n'est pas le nom de la variété, qui est Gorria, mais celui de la poudre obtenue après séchage ; CoqHot de même (« ce nom désigne la poudre et non une variété distincte »)"
+      "fr": "Gorria veut dire rouge en basque ; Piment d'Espelette désigne la poudre, pas la variété"
     },
     "selectedAt": {
       "place": {
@@ -507,6 +507,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnant et vigoureux (CoqHot : « buissonnante et vigoureuse ») ; buissonnant (Graines Grelin : « port buissonnant ») ; buissonnant et compact (ChiliLovers : « Buskig, Kompakt » ; Semillas : « buschig und kompakt ») ; dressé, presque arbustif, ramifié selon La Boîte à Graines"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "7 à 14 cm hors pédoncule, longueur de conformité de l'appellation (cahier des charges) ; 7 – 14 cm (South Devon Chilli Farm : « 7–14cm » ; CoqHot : « 10 à 14 cm » ; Inferno Peppers : « 7 à 14 cm » ; cahier des charges de l'appellation : « entre 7 et 14 cm ») ; 10 – 12 cm (Tummelsta Chili : « 10-12 cm » ; Chilibaron : « 10–12 cm » ; Engrainetoi : « 10/12 cm ») ; 10 – 15 cm (La Boîte à Graines : « 10 à 15 cm » ; Ferme du Bois Taillis : « 10 à 15cm ») ; 10 – 14 cm (Graines Baumaux : « 10/14 cm ») ; 8 – 10 cm (ChiliLovers : « 8–10 cm ») ; 6 – 14 cm (Graines-Semences : « 6 à 14 cm ») ; 5 – 10 cm (Graines de Style : « entre 5 et 10 cm ») ; environ 9 cm sur 3 cm de large, 40 g (Ferme de Sainte Marthe)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et grillé, parfois foin coupé (cahier des charges de l'appellation : « fruité et/ou grillé », « foin coupé » ; arôme « grillé » du produit séché, selon le cahier des charges) ; fruité, fumé, légèrement sucré (Tummelsta Chili : « smoky, fruity, and slightly sweet ») ; fruité, légèrement fumé (CoqHot : « arômes fruités, légèrement fumés ») ; fruité, légèrement fumé (Chilibaron : « fruchtig, leicht rauchig ») ; tomate mûre et foin coupé (Graine Libre : « la tomate mûre et le foin coupé ») ; tomates séchées, piment doux grillé, poivron rouge mûr, touche fumée (Inferno Peppers)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Modérément piquant, chaleur douce (CoqHot : « Modérément piquant », « chaleur douce ») ; plus aromatique que brûlant (La Bonne Graine : « plus aromatique que brûlante » ; Graines Baumaux : « moins piquante que les types piments de CAYENNE ou JALAPENO ») ; « piquant fort mais non brûlant » pour le Piment d'Espelette de l'appellation (cahier des charges)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Charcuteries, sauces, finition (CoqHot : « charcuteries », « sauces », « finition ») ; séché en cordes, moulu en poudre, ou frais (cahier des charges de l'appellation : « piment entier frais », « corde », « poudre ») ; séchage en cordes (Inferno Peppers : « séchage en cordes ») ; piperade et jambon de Bayonne (Tummelsta Chili : « piperade », « Bayonne ham ») ; séchage, rôtissage, assaisonnement, mouture (Chilibaron : « Trocknen, Rösten, Würzen oder Mahlen »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pays basque français, autour du village d'Espelette, Pyrénées-Atlantiques (Wikipédia, anglais ; CoqHot : « Pyrénées-Atlantiques » ; Tummelsta Chili : « Espelette in southern France ») ; espèce venue d'Amérique du Sud selon Alsagarden, CoqHot, Graines Baumaux, La Boîte à Graines et Inferno Peppers, d'Amérique centrale selon les Graines Grelin"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Gorria » veut dire « rouge » en basque (La Boîte à Graines) ; « Ezpeletako biperra » : nom basque de la Gorria selon Alsagarden et CoqHot ; du piment d'Espelette selon Wikipédia ; la Ferme du Bois Taillis dit que « Piment d'Espelette » n'est pas le nom de la variété, qui est Gorria, mais celui de la poudre obtenue après séchage ; CoqHot de même (« ce nom désigne la poudre et non une variété distincte »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Cahier des charges de l'AOP Piment d'Espelette (INAO)",

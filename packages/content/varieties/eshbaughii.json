@@ -14,7 +14,7 @@
     {
       "icon": "origin",
       "text": {
-        "fr": "Une espèce sauvage endémique du centre de la Bolivie, décrite en 2011 par Gloria Barboza, que l'on croyait éteinte à l'état sauvage (Gorol : « vědci se domnívali, že druh v přírodě vymřel » ; Wikipedia : « thought to be possibly extinct in the wild ») avant que des populations vivantes soient documentées près de Samaipata en 2019 (Wikipedia : « endemic to central Bolivia », « living populations were documented near Samaipata »)"
+        "fr": "Espèce sauvage du centre de la Bolivie, décrite en 2011, crue éteinte"
       }
     }
   ],
@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Un arbuste au branchement très chaotique, densément couvert de poils glanduleux, dont les jeunes feuilles et tiges sont collantes quand on les frotte entre les doigts (Gorol : « Velmi chaoticky větvený keř », « žláznatými trichomy », « lepkavé »)"
+        "fr": "Arbuste très chaotique, couvert de poils glanduleux, feuilles et tiges collantes"
       },
       "tag": "bushy"
     }
@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "De petites baies rondes d'environ 0,5 à 0,8 cm de diamètre selon Gorol (« okolo 0,5-0,8 cm v průměru ») ; de 6 à 8 mm selon Wikipedia (« about 6–8 mm »)"
+        "fr": "Environ 5 à 8 mm de diamètre"
       },
       "range": [
         0.5,
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "De petites baies rondes, à paroi épaisse, dont le calice reste attaché ; les calices à dix longues dents font ressembler les fruits à de petites araignées (Gorol : « 10 dlouhých kališních zubů », « malé pavoučky » ; Wikipedia : « thick-walled »)"
+        "fr": "Petites baies rondes à paroi épaisse, calice à dix dents comme une araignée"
       },
       "tags": [
         "round"
@@ -109,7 +109,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Bolivie : décrite à l'origine comme C. eximium var. tomentosum, puis reconnue comme espèce à part en 2011 d'après des planches d'herbier ; les populations vivantes de la région de Samaipata sont documentées par Rich Blood en 2019 (Gorol : « C. eximium var. tomentosum » ; Wikipedia : « described in 2011 by Gloria E. Barboza »)"
+      "fr": "Bolivie, région de Samaipata : d'abord vue comme une variété de C. eximium"
     }
   },
   "closing": {
@@ -150,6 +150,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Une espèce sauvage endémique du centre de la Bolivie, décrite en 2011 par Gloria Barboza, que l'on croyait éteinte à l'état sauvage (Gorol : « vědci se domnívali, že druh v přírodě vymřel » ; Wikipedia : « thought to be possibly extinct in the wild ») avant que des populations vivantes soient documentées près de Samaipata en 2019 (Wikipedia : « endemic to central Bolivia », « living populations were documented near Samaipata »)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Un arbuste au branchement très chaotique, densément couvert de poils glanduleux, dont les jeunes feuilles et tiges sont collantes quand on les frotte entre les doigts (Gorol : « Velmi chaoticky větvený keř », « žláznatými trichomy », « lepkavé »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "De petites baies rondes d'environ 0,5 à 0,8 cm de diamètre selon Gorol (« okolo 0,5-0,8 cm v průměru ») ; de 6 à 8 mm selon Wikipedia (« about 6–8 mm »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "De petites baies rondes, à paroi épaisse, dont le calice reste attaché ; les calices à dix longues dents font ressembler les fruits à de petites araignées (Gorol : « 10 dlouhých kališních zubů », « malé pavoučky » ; Wikipedia : « thick-walled »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Bolivie : décrite à l'origine comme C. eximium var. tomentosum, puis reconnue comme espèce à part en 2011 d'après des planches d'herbier ; les populations vivantes de la région de Samaipata sont documentées par Rich Blood en 2019 (Gorol : « C. eximium var. tomentosum » ; Wikipedia : « described in 2011 by Gloria E. Barboza »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Capsicum eshbaughii (Gorol Chilli)",

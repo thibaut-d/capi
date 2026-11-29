@@ -52,7 +52,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Forme Chocolate : vert profond, puis brun chocolat (Tummelsta Chili) ; forme Peach : vert clair, puis pêche tendre, parfois avec un liseré rouge au pédoncule (ChiliLovers)"
+        "fr": "Chocolate : vert profond, puis brun chocolat ; Peach : vert clair, puis pêche tendre"
       },
       "tags": [
         "chocolate",
@@ -65,7 +65,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "3 à 5 cm selon Tummelsta Chili (forme Chocolate) ; 4 à 6 cm de long selon ChiliLovers (forme Peach)"
+        "fr": "3 à 6 cm de long, selon la forme"
       },
       "range": [
         3,
@@ -79,7 +79,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En forme de cœur (Tummelsta Chili, Svenskafrön.se), pendante (Tummelsta Chili) ; calice qui semble couler (Tummelsta Chili, Svenskafrön.se) ; forme Peach : bosselée, souvent pointue (ChiliLovers)"
+        "fr": "En cœur, pendante, calice qui semble couler ; forme Peach bosselée, souvent pointue"
       },
       "tags": []
     }
@@ -87,7 +87,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Forme Chocolate : fumé, tons presque terreux, notes de café et de chocolat noir (Tummelsta Chili), chocolat selon Svenskafrön.se ; forme Peach : début fruité et légèrement sucré, pêche, mangue et agrumes (ChiliLovers)"
+        "fr": "Chocolate : fumé, café, chocolat noir ; Peach : fruité, sucré, pêche, mangue, agrumes"
       },
       "tags": [
         "smoky",
@@ -100,12 +100,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Forme Chocolate : chaleur qui monte lentement sur 30 à 60 secondes, par vagues (Tummelsta Chili) ; forme Peach : chaleur forte et durable qui suit vite le début fruité (ChiliLovers)"
+        "fr": "Chocolate : chaleur lente par vagues ; Peach : forte, durable après un début fruité"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces fortes ; séchée (Svenskafrön.se, Tummelsta Chili) et moulue en poudre (Tummelsta Chili)"
+        "fr": "Sauces fortes ; séchée et moulue en poudre"
       },
       "tags": [
         "sauce",
@@ -190,7 +190,7 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Germination à 27-30 °C, avec un tapis chauffant (Tummelsta Chili) ; 25-30 °C selon ChiliLovers"
+        "fr": "Germe à 25-30 °C, sur tapis chauffant"
       }
     },
     {
@@ -214,13 +214,13 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Canada : forme chocolat de la Bleeding Heart F2, développée par Atlantic Pepper Seeds selon Tummelsta Chili et Svenskafrön.se ; ChiliLovers décrit la forme Peach comme un prolongement de la famille Bleeding Heart sans donner d'obtenteur"
+      "fr": "Canada : forme chocolat de la Bleeding Heart F2 ; forme Peach sans obtenteur connu"
     },
     "nameOrigin": {
-      "fr": "Le calice qui semble « saigner » sur le fruit selon Tummelsta Chili et Svenskafrön.se ; un ton rouge sang là où le fruit rejoint la tige selon ChiliLovers"
+      "fr": "Calice qui semble saigner, ton rouge sang près de la tige"
     },
     "breeder": {
-      "fr": "Atlantic Pepper Seeds (APS), selon Tummelsta Chili et Svenskafrön.se"
+      "fr": "Atlantic Pepper Seeds, dit APS"
     }
   },
   "forms": [
@@ -298,6 +298,68 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Forme Chocolate : vert profond, puis brun chocolat (Tummelsta Chili) ; forme Peach : vert clair, puis pêche tendre, parfois avec un liseré rouge au pédoncule (ChiliLovers)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "3 à 5 cm selon Tummelsta Chili (forme Chocolate) ; 4 à 6 cm de long selon ChiliLovers (forme Peach)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En forme de cœur (Tummelsta Chili, Svenskafrön.se), pendante (Tummelsta Chili) ; calice qui semble couler (Tummelsta Chili, Svenskafrön.se) ; forme Peach : bosselée, souvent pointue (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Forme Chocolate : fumé, tons presque terreux, notes de café et de chocolat noir (Tummelsta Chili), chocolat selon Svenskafrön.se ; forme Peach : début fruité et légèrement sucré, pêche, mangue et agrumes (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Forme Chocolate : chaleur qui monte lentement sur 30 à 60 secondes, par vagues (Tummelsta Chili) ; forme Peach : chaleur forte et durable qui suit vite le début fruité (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces fortes ; séchée (Svenskafrön.se, Tummelsta Chili) et moulue en poudre (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Germination à 27-30 °C, avec un tapis chauffant (Tummelsta Chili) ; 25-30 °C selon ChiliLovers"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Canada : forme chocolat de la Bleeding Heart F2, développée par Atlantic Pepper Seeds selon Tummelsta Chili et Svenskafrön.se ; ChiliLovers décrit la forme Peach comme un prolongement de la famille Bleeding Heart sans donner d'obtenteur"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le calice qui semble « saigner » sur le fruit selon Tummelsta Chili et Svenskafrön.se ; un ton rouge sang là où le fruit rejoint la tige selon ChiliLovers"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Atlantic Pepper Seeds (APS), selon Tummelsta Chili et Svenskafrön.se"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bleeding Heart Chocolate Seeds (Tummelsta Chili)",

@@ -66,7 +66,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Mauve, puis jaune, orange et rouge à maturité ; blanc violacé au départ selon La Bonne Graine"
+        "fr": "Mauve, puis jaune, orange et rouge à maturité ; au départ blanc violacé"
       },
       "tags": [
         "red"
@@ -94,7 +94,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique et charnue, dressée, peau brillante selon la Ferme du Bois Taillis ; en forme de larme selon La Bonne Graine"
+        "fr": "Conique et charnue, dressée, peau brillante ; ou en forme de larme"
       },
       "tags": [
         "cone"
@@ -112,7 +112,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaude sans être brûlante selon La Bonne Graine ; plutôt forte selon la Ferme de Sainte Marthe ; modérée selon la Ferme du Bois Taillis"
+        "fr": "Chaude sans être brûlante, plutôt forte ou modérée selon les sources"
       }
     },
     "uses": {
@@ -182,13 +182,13 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Espèce incertaine : annuum selon trois vendeurs, frutescens selon la Ferme du Bois Taillis"
+        "fr": "Espèce incertaine : annuum ou frutescens"
       }
     },
     {
       "icon": "clock",
       "text": {
-        "fr": "Précoce selon Sainte Marthe et Bois Taillis, légèrement tardive selon La Bonne Graine"
+        "fr": "Précoce ou légèrement tardive, selon les sources"
       }
     },
     {
@@ -287,6 +287,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Mauve, puis jaune, orange et rouge à maturité ; blanc violacé au départ selon La Bonne Graine"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique et charnue, dressée, peau brillante selon la Ferme du Bois Taillis ; en forme de larme selon La Bonne Graine"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaude sans être brûlante selon La Bonne Graine ; plutôt forte selon la Ferme de Sainte Marthe ; modérée selon la Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Espèce incertaine : annuum selon trois vendeurs, frutescens selon la Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Précoce selon Sainte Marthe et Bois Taillis, légèrement tardive selon La Bonne Graine"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Chili - Lila Luzi (Bjarne's frø og planter)",

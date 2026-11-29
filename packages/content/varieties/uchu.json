@@ -53,7 +53,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact, plus large que haut (Tomatofifou) ; petit et compact (Red Dragon Seeds) ; très compact (Ferme du Bois Taillis) ; petit buisson bas (Gorol)"
+        "fr": "Compact, petit et bas, plus large que haut"
       },
       "tag": "compact"
     }
@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge à maturité (tous). Départ blanc, os ou crème, puis orange (Tomatofifou, HR Seeds, Victoriana) ; ou vert panaché de blanc ou de vert foncé (Gorol, Red Dragon Seeds) ; reflets violets en plein soleil (HR Seeds)"
+        "fr": "Rouge à maturité ; départ blanc ou crème, puis orange, ou vert panaché"
       },
       "tags": [
         "red",
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, dressé (Tomatofifou) ; long et mince (Red Dragon Seeds) ; de longueur moyenne, mince (Victoriana) ; très mince, tend à se tordre (Gorol) ; allongé, légèrement incurvé (Ferme du Bois Taillis)"
+        "fr": "Mince et long ou moyen, conique, dressé ; tend à se tordre"
       },
       "tags": [
         "cone",
@@ -103,7 +103,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séchage, puis poudre ou épice (Gorol, Ferme du Bois Taillis) ; se sèche facilement (Tomatofifou) ; ornemental, en pot (Tomatofifou, Ferme du Bois Taillis)"
+        "fr": "Séché, puis poudre ou épice ; ornemental en pot"
       },
       "tags": [
         "drying",
@@ -156,7 +156,7 @@
     {
       "icon": "pot",
       "text": {
-        "fr": "Compact : pot, bordures ou petits espaces (Red Dragon Seeds, Ferme du Bois Taillis)"
+        "fr": "Compact : pot, bordures ou petits espaces"
       }
     }
   ],
@@ -254,6 +254,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact, plus large que haut (Tomatofifou) ; petit et compact (Red Dragon Seeds) ; très compact (Ferme du Bois Taillis) ; petit buisson bas (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Rouge à maturité (tous). Départ blanc, os ou crème, puis orange (Tomatofifou, HR Seeds, Victoriana) ; ou vert panaché de blanc ou de vert foncé (Gorol, Red Dragon Seeds) ; reflets violets en plein soleil (HR Seeds)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, dressé (Tomatofifou) ; long et mince (Red Dragon Seeds) ; de longueur moyenne, mince (Victoriana) ; très mince, tend à se tordre (Gorol) ; allongé, légèrement incurvé (Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séchage, puis poudre ou épice (Gorol, Ferme du Bois Taillis) ; se sèche facilement (Tomatofifou) ; ornemental, en pot (Tomatofifou, Ferme du Bois Taillis)"
+      }
+    },
+    {
+      "field": "strengths.3",
+      "text": {
+        "fr": "Compact : pot, bordures ou petits espaces (Red Dragon Seeds, Ferme du Bois Taillis)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Uchu Cream Pepper (HR Seeds)",

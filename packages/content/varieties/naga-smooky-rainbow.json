@@ -67,7 +67,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Presque noir, puis rouge vif tacheté de violet et de noir (Red Dragon) ; violet foncé, puis rouge foncé teinté de noir (Hippy Seed Company) ; noir, puis brun-rouge marron aux taches noires (Gorol)"
+        "fr": "Sombre au départ, puis rouge ou brun-rouge, tacheté de violet ou noir"
       },
       "tags": [
         "black",
@@ -81,7 +81,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 cm de long, 2 à 3 cm de large (Hippy Seed Company) ; 7 à 9 cm de long, 2 à 3 cm de diamètre (Gorol)"
+        "fr": "5 à 9 cm de long, 2 à 3 de large, selon les sources"
       },
       "range": [
         5,
@@ -136,7 +136,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Italie selon Gorol : croisement de Black Naga et de Pink Tiger par un cultivateur italien, qui ne s'occuperait plus de piments (Gorol) ; Red Dragon et Hippy Seed Company ne nomment pas de pays"
+      "fr": "Italie, croisement de Black Naga et Pink Tiger, dit-on ; autres sources sans pays"
     },
     "breeder": {
       "fr": "Drax Diego (Red Dragon, Hippy Seed Company) ; Diego Drag (Gorol)"
@@ -204,6 +204,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Presque noir, puis rouge vif tacheté de violet et de noir (Red Dragon) ; violet foncé, puis rouge foncé teinté de noir (Hippy Seed Company) ; noir, puis brun-rouge marron aux taches noires (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 cm de long, 2 à 3 cm de large (Hippy Seed Company) ; 7 à 9 cm de long, 2 à 3 cm de diamètre (Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Italie selon Gorol : croisement de Black Naga et de Pink Tiger par un cultivateur italien, qui ne s'occuperait plus de piments (Gorol) ; Red Dragon et Hippy Seed Company ne nomment pas de pays"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Naga Smooky Rainbow (Gorol Chilli)",

@@ -74,7 +74,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge profond (CoqHot, Gorol) ; rouge (Peperhof) ; jaune pour la forme jaune (CoqHot) ; du rouge profond à l'orange et au jaune vif (Red Dragon Seeds)"
+        "fr": "Vert puis rouge profond ; jaune pour la forme jaune ; parfois orange"
       },
       "tags": [
         "red",
@@ -102,7 +102,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En forme de cœur, épaules larges, peau lisse et brillante (CoqHot) ; allongé, massif, à pointe marquée, en cœur ou en cône pointu (Gorol)"
+        "fr": "En cœur, épaules larges, peau lisse et brillante ; ou allongée, massive, à pointe marquée"
       },
       "tags": [
         "cone"
@@ -126,7 +126,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Cru, en salade, farci, rôti, sauté (CoqHot) ; grillé (Red Dragon Seeds, Gorol)"
+        "fr": "Cru, en salade, farci, rôti, sauté ou grillé"
       },
       "tags": [
         "fresh",
@@ -163,7 +163,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Ukraine (CoqHot, Peperhof, Gorol)"
+      "fr": "Ukraine"
     }
   },
   "forms": [
@@ -239,6 +239,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge profond (CoqHot, Gorol) ; rouge (Peperhof) ; jaune pour la forme jaune (CoqHot) ; du rouge profond à l'orange et au jaune vif (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En forme de cœur, épaules larges, peau lisse et brillante (CoqHot) ; allongé, massif, à pointe marquée, en cœur ou en cône pointu (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Cru, en salade, farci, rôti, sauté (CoqHot) ; grillé (Red Dragon Seeds, Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Ukraine (CoqHot, Peperhof, Gorol)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Lesya Rouge (CoqHot)",

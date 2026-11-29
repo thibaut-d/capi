@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (ChilliChump) ; vert, orange, puis rouge vif (CoqHot) ; jaune clair, orange, puis rouge intense (Chilibaron)"
+        "fr": "Du vert ou jaune clair au rouge, en passant par l'orange"
       },
       "tags": [
         "red"
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petites gousses dressées (ChilliChump) ; ovoïdes (CoqHot) ; petites, en forme de poire (Chilibaron)"
+        "fr": "Petites gousses dressées, ovoïdes ou en forme de poire"
       },
       "tags": []
     }
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Agrumes, typique des baccatum (ChilliChump) ; très fruitée, agrumes, fruits tropicaux, légèrement florale (CoqHot) ; fruitée, aromatique (Chilibaron)"
+        "fr": "Agrumes, fruité, parfois fruits tropicaux et floral"
       },
       "tags": [
         "fruity",
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur modérée (ChilliChump, CoqHot) ; douce à moyenne (Chilibaron) ; chair ferme et croquante (CoqHot)"
+        "fr": "Chaleur modérée, douce à moyenne ; chair ferme et croquante"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salsas, mariné, séché (ChilliChump) ; salsas fraîches, chutneys, marinades, confitures pimentées (CoqHot) ; mariné, séché, sauces, à grignoter (Chilibaron)"
+        "fr": "Salsas, chutneys, marinades, confitures pimentées, séchée, en en-cas"
       },
       "tags": [
         "fresh",
@@ -177,7 +177,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Régions andines du Pérou, cultivée depuis des siècles (CoqHot) ; Pérou (HR Seeds) ; Andes, Amérique du Sud (ChilliChump) ; Amérique du Sud (Chilibaron)"
+      "fr": "Andes du Pérou, cultivée depuis des siècles"
     },
     "nameOrigin": {
       "fr": "Un nom qui évoque ses racines incas et son parfum de baies (CoqHot)"
@@ -248,6 +248,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (ChilliChump) ; vert, orange, puis rouge vif (CoqHot) ; jaune clair, orange, puis rouge intense (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petites gousses dressées (ChilliChump) ; ovoïdes (CoqHot) ; petites, en forme de poire (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Agrumes, typique des baccatum (ChilliChump) ; très fruitée, agrumes, fruits tropicaux, légèrement florale (CoqHot) ; fruitée, aromatique (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur modérée (ChilliChump, CoqHot) ; douce à moyenne (Chilibaron) ; chair ferme et croquante (CoqHot)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsas, mariné, séché (ChilliChump) ; salsas fraîches, chutneys, marinades, confitures pimentées (CoqHot) ; mariné, séché, sauces, à grignoter (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Régions andines du Pérou, cultivée depuis des siècles (CoqHot) ; Pérou (HR Seeds) ; Andes, Amérique du Sud (ChilliChump) ; Amérique du Sud (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Inca Berry Seeds (ChilliChump Seeds)",

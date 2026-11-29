@@ -75,7 +75,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Blanc crème, jaune, orange, puis rouge profond (Tummelsta) ; blanc, pourpre, orange, puis rouge (ChiliLovers) ; blanc, jaune, orange, pourpre, puis rouge (Svenskafrön) ; crème, jaune, orange, rouge, puis pourpre selon True Leaf Market"
+        "fr": "Crème, jaune, orange, pourpre, puis rouge, selon les sources"
       },
       "tags": [
         "red"
@@ -126,7 +126,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais en fines tranches, sautés, salades, sauces fraîches (Tummelsta) ; pickles, poudre, flocons, cuisine asiatique (ChiliLovers) ; ornement ou cuisine (True Leaf Market)"
+        "fr": "Frais en fines tranches, sautés, salades, sauces, pickles ; aussi ornemental"
       },
       "tags": [
         "fresh",
@@ -214,7 +214,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis et Mexique selon Tummelsta ; États-Unis selon True Leaf Market ; obtenteur non nommé ; issue de piments forts indiens selon True Leaf Market"
+      "fr": "États-Unis, parfois Mexique ; issue de piments forts indiens ; obtenteur non nommé"
     },
     "nameOrigin": {
       "fr": "Les fruits colorés rappellent un feu d'artifice (Tummelsta, Svenskafrön)"
@@ -278,6 +278,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Blanc crème, jaune, orange, puis rouge profond (Tummelsta) ; blanc, pourpre, orange, puis rouge (ChiliLovers) ; blanc, jaune, orange, pourpre, puis rouge (Svenskafrön) ; crème, jaune, orange, rouge, puis pourpre selon True Leaf Market"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en fines tranches, sautés, salades, sauces fraîches (Tummelsta) ; pickles, poudre, flocons, cuisine asiatique (ChiliLovers) ; ornement ou cuisine (True Leaf Market)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis et Mexique selon Tummelsta ; États-Unis selon True Leaf Market ; obtenteur non nommé ; issue de piments forts indiens selon True Leaf Market"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Firecracker (Tummelsta Chili)",

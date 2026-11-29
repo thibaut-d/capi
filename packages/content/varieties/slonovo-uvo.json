@@ -72,7 +72,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge brillant (Bjarne's) ; vert, puis rouge vif (Chilibaron) ; Red Dragon Seeds vend des fruits rouges et orange"
+        "fr": "Vert, puis rouge vif ; rouge et orange selon une source"
       },
       "tags": [
         "red"
@@ -98,7 +98,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Grand, allongé, légèrement aplati, parois épaisses (Bjarne's) ; très grand, « blockig », charnu (Chilibaron) ; large, en oreille d'éléphant (Red Dragon Seeds)"
+        "fr": "Grand, allongé, charnu, parois épaisses ; large, en oreille d'éléphant"
       },
       "tags": [
         "elongated"
@@ -108,7 +108,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée et fraîche (Bjarne's) ; sucrée et juteuse (Red Dragon Seeds, forme orange) ; douce (Chilibaron)"
+        "fr": "Sucrée, fraîche et juteuse, douce"
       },
       "tags": [
         "sweet"
@@ -121,7 +121,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Grill, four, farcis, ajvar, salades (Bjarne's) ; farcir, rôtir ou frire, griller, salades crues (Chilibaron) ; grillades, farcis, salades (Red Dragon Seeds). Bjarne's : grillés entiers puis pelés, ils donnent le goût doux et fumé de l'ajvar maison"
+        "fr": "Grill, four, farcis, salades ; ajvar maison, grillés entiers puis pelés"
       },
       "tags": [
         "fresh",
@@ -134,7 +134,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement stable et important, en serre ou en plein air par un été chaud (Bjarne's) ; à haut rendement (Red Dragon Seeds, forme rouge et orange)"
+        "fr": "Rendement stable et élevé, serre ou plein air"
       }
     },
     {
@@ -152,10 +152,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Balkans selon Bjarne's ; Hongrie selon Chilibaron ; obtenteur non nommé"
+      "fr": "Balkans ou Hongrie selon les sources ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "« Slonovo Uvo » : « oreille d'éléphant » en serbe (Bjarne's) ; nom tiré de la forme large du fruit, en oreille (Chilibaron, Red Dragon Seeds)"
+      "fr": "Slonovo Uvo : oreille d'éléphant en serbe, d'après la forme large du fruit"
     }
   },
   "sourcesNote": {
@@ -205,6 +205,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge brillant (Bjarne's) ; vert, puis rouge vif (Chilibaron) ; Red Dragon Seeds vend des fruits rouges et orange"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Grand, allongé, légèrement aplati, parois épaisses (Bjarne's) ; très grand, « blockig », charnu (Chilibaron) ; large, en oreille d'éléphant (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée et fraîche (Bjarne's) ; sucrée et juteuse (Red Dragon Seeds, forme orange) ; douce (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Grill, four, farcis, ajvar, salades (Bjarne's) ; farcir, rôtir ou frire, griller, salades crues (Chilibaron) ; grillades, farcis, salades (Red Dragon Seeds). Bjarne's : grillés entiers puis pelés, ils donnent le goût doux et fumé de l'ajvar maison"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Rendement stable et important, en serre ou en plein air par un été chaud (Bjarne's) ; à haut rendement (Red Dragon Seeds, forme rouge et orange)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Balkans selon Bjarne's ; Hongrie selon Chilibaron ; obtenteur non nommé"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Slonovo Uvo » : « oreille d'éléphant » en serbe (Bjarne's) ; nom tiré de la forme large du fruit, en oreille (Chilibaron, Red Dragon Seeds)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Elefantøre Peber - Slonovo Uvo (Bjarne's frø og planter)",

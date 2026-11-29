@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compact (Tummelsta, Red Dragon Seeds) ; monticule dressé au port étagé (Fatalii Seeds)"
+        "fr": "Compact, en monticule dressé au port étagé"
       },
       "tag": "compact"
     },
@@ -64,7 +64,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet, puis noir-violet à maturité (Tummelsta, Svenskafrön) ; violet, puis rouge (Red Dragon Seeds) ; rouges plus tard dans la saison (Texas A&M AgriLife Today) ; noir de jais (Fatalii Seeds)"
+        "fr": "Violet puis noir-violet ou rouge ; noir de jais selon une source"
       },
       "tags": [
         "purple",
@@ -111,7 +111,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Garniture décorative, entier en salade ou sur des tapas, séché en poudre sombre (Tummelsta) ; frais en salade ou en garniture (Svenskafrön) ; comestible mais très fort, plante faite pour être regardée (Fatalii Seeds) ; comestible, plutôt piquant, surtout décoratif (Red Dragon Seeds)"
+        "fr": "Surtout décoratif : garniture, entier en salade ; comestible mais fort, séché en poudre"
       },
       "tags": [
         "fresh",
@@ -306,6 +306,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compact (Tummelsta, Red Dragon Seeds) ; monticule dressé au port étagé (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet, puis noir-violet à maturité (Tummelsta, Svenskafrön) ; violet, puis rouge (Red Dragon Seeds) ; rouges plus tard dans la saison (Texas A&M AgriLife Today) ; noir de jais (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Garniture décorative, entier en salade ou sur des tapas, séché en poudre sombre (Tummelsta) ; frais en salade ou en garniture (Svenskafrön) ; comestible mais très fort, plante faite pour être regardée (Fatalii Seeds) ; comestible, plutôt piquant, surtout décoratif (Red Dragon Seeds)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Purple Flash (Tummelsta Chili)",

@@ -14,7 +14,7 @@
     {
       "icon": "origin",
       "text": {
-        "fr": "Une variante du Maule's Red courant, probablement mutée, dont les gens de Molshaven ont sélectionné les plus beaux fruits rayés, originaire du Danemark (Bjarne's : « En variant af den almindelige Maules Red », « sandsynligvis muteret », « de flotteste stribede frugter » ; Gorol : « Odrůda pochází z Dánska »)"
+        "fr": "Variante danoise du Maule's Red, probablement mutée, aux plus beaux fruits rayés"
       }
     }
   ],
@@ -56,7 +56,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert à l'orange puis au rouge selon Bjarne's (« modner fra grøn over orange til rød ») ; rouge selon l'en-tête de Gorol (« červená »)"
+        "fr": "Du vert à l'orange puis au rouge"
       },
       "tags": [
         "red",
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Longs, plutôt robustes, la plupart du temps tordus en spirale, rappelant fortement les types cornes de bélier selon Gorol (« většinou spirálovitě zakroucené », « velmi připomínají kultivary typu beraních rohů ») ; Bjarne's les dit à rayures, les fruits verts étant le plus souvent les plus rayés (« stribede frugter », « de grønne frugter der er mest stribede »)"
+        "fr": "Longs, robustes, souvent tordus en spirale comme des cornes de bélier, parfois rayés"
       },
       "tags": [
         "elongated"
@@ -159,6 +159,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Une variante du Maule's Red courant, probablement mutée, dont les gens de Molshaven ont sélectionné les plus beaux fruits rayés, originaire du Danemark (Bjarne's : « En variant af den almindelige Maules Red », « sandsynligvis muteret », « de flotteste stribede frugter » ; Gorol : « Odrůda pochází z Dánska »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert à l'orange puis au rouge selon Bjarne's (« modner fra grøn over orange til rød ») ; rouge selon l'en-tête de Gorol (« červená »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longs, plutôt robustes, la plupart du temps tordus en spirale, rappelant fortement les types cornes de bélier selon Gorol (« většinou spirálovitě zakroucené », « velmi připomínají kultivary typu beraních rohů ») ; Bjarne's les dit à rayures, les fruits verts étant le plus souvent les plus rayés (« stribede frugter », « de grønne frugter der er mest stribede »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Maules Red Mols Stribet - ISO (Gorol Chilli)",

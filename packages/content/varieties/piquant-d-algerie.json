@@ -43,7 +43,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Rouge vif à maturité (Alsagarden) ; rouge (La Bonne Graine, Baumaux) ; consommé aussi vert (Alsagarden)"
+        "fr": "Rouge vif à maturité ; consommé aussi vert"
       },
       "tags": [
         "red"
@@ -55,7 +55,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 10 cm de long (Alsagarden) ; environ 5 à 7 cm (La Bonne Graine, Baumaux)"
+        "fr": "5 à 10 cm de long, selon les sources"
       },
       "range": [
         5,
@@ -69,7 +69,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongé, en corne de chèvre (Alsagarden, La Bonne Graine) ; pointu (Baumaux)"
+        "fr": "Allongé, en corne de chèvre, pointu"
       },
       "tags": [
         "elongated"
@@ -79,7 +79,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Saveur fruitée (Alsagarden, La Bonne Graine, Baumaux) ; plus sucrée et concentrée une fois mûr (Alsagarden)"
+        "fr": "Fruité, plus sucré et concentré une fois mûr"
       },
       "tags": [
         "fruity",
@@ -88,12 +88,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Peu piquant (Alsagarden, La Bonne Graine) ; saveur peu forte (Baumaux)"
+        "fr": "Peu piquant"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces, soupes, pâtes, harissa ; vert, frais et croquant (Alsagarden) ; cuisine méditerranéenne (La Bonne Graine) ; pâtes (Baumaux)"
+        "fr": "Sauces, soupes, pâtes, harissa ; vert, frais et croquant"
       },
       "tags": [
         "fresh",
@@ -125,7 +125,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Algérie, variété ancienne enracinée dans les traditions du Maghreb (Alsagarden) ; pays d'origine Algérie (La Bonne Graine) ; obtenteur non nommé"
+      "fr": "Algérie, variété ancienne du Maghreb ; obtenteur non nommé"
     }
   },
   "market": {
@@ -172,6 +172,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Rouge vif à maturité (Alsagarden) ; rouge (La Bonne Graine, Baumaux) ; consommé aussi vert (Alsagarden)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 10 cm de long (Alsagarden) ; environ 5 à 7 cm (La Bonne Graine, Baumaux)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongé, en corne de chèvre (Alsagarden, La Bonne Graine) ; pointu (Baumaux)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Saveur fruitée (Alsagarden, La Bonne Graine, Baumaux) ; plus sucrée et concentrée une fois mûr (Alsagarden)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Peu piquant (Alsagarden, La Bonne Graine) ; saveur peu forte (Baumaux)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, soupes, pâtes, harissa ; vert, frais et croquant (Alsagarden) ; cuisine méditerranéenne (La Bonne Graine) ; pâtes (Baumaux)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Algérie, variété ancienne enracinée dans les traditions du Maghreb (Alsagarden) ; pays d'origine Algérie (La Bonne Graine) ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Piment 'Piquant d'Algérie' (Variété ancienne) Graines (Alsagarden)",

@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis brun foncé à brun chocolat (Bjarne's, Gorol) ; brun chocolat à brun rougeâtre (Peperhof) ; rouge/chocolat selon Red Dragon Seeds ; forme rouge vif selon Gorol"
+        "fr": "Vert puis brun foncé à brun chocolat ; la forme rouge, rouge vif"
       },
       "tags": [
         "chocolate",
@@ -71,7 +71,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm de long sur 3 à 4 cm de diamètre (Gorol) ; 4 à 5 cm pour la forme rouge"
+        "fr": "4 à 6 cm de long ; forme rouge : 4 à 5 cm"
       },
       "range": [
         4,
@@ -85,7 +85,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Robuste, en forme de tonneau et très ridée (Gorol) ; ridée et noueuse, tantôt ronde, tantôt plus longue et pointue selon Peperhof"
+        "fr": "Robuste, en tonneau, très ridée et noueuse, ronde ou plus pointue"
       },
       "tags": [
         "wrinkled"
@@ -109,7 +109,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces extra fortes, salsas, marinades, un tout petit morceau dans un ragoût (Gorol) ; sauce épaisse et fruitée, courte fermentation au sel (Peperhof) ; séchée en poudre brune (Peperhof)"
+        "fr": "Sauces extra fortes, salsas, marinades, séchée en poudre brune"
       },
       "tags": [
         "sauce",
@@ -239,13 +239,13 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Croisement de Big Black Mama et de Chocolate Moruga Brain(s) : de Lucas chez Joker Chilli selon Peperhof, par des passionnés de superhots selon Gorol, qui ignore la génération ; Red Dragon Seeds parle de culture hybride"
+      "fr": "Croisement de Big Black Mama et Chocolate Moruga Brain, par des passionnés de superhots"
     },
     "nameOrigin": {
       "fr": "Le personnage de bande dessinée, dont la peau rappelle la couleur rouge et chocolat des fruits (Red Dragon Seeds)"
     },
     "breeder": {
-      "fr": "Lucas, chez Joker Chilli, selon Peperhof"
+      "fr": "Lucas, chez Joker Chilli, dit-on"
     }
   },
   "forms": [
@@ -321,6 +321,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis brun foncé à brun chocolat (Bjarne's, Gorol) ; brun chocolat à brun rougeâtre (Peperhof) ; rouge/chocolat selon Red Dragon Seeds ; forme rouge vif selon Gorol"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm de long sur 3 à 4 cm de diamètre (Gorol) ; 4 à 5 cm pour la forme rouge"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Robuste, en forme de tonneau et très ridée (Gorol) ; ridée et noueuse, tantôt ronde, tantôt plus longue et pointue selon Peperhof"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces extra fortes, salsas, marinades, un tout petit morceau dans un ragoût (Gorol) ; sauce épaisse et fruitée, courte fermentation au sel (Peperhof) ; séchée en poudre brune (Peperhof)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Croisement de Big Black Mama et de Chocolate Moruga Brain(s) : de Lucas chez Joker Chilli selon Peperhof, par des passionnés de superhots selon Gorol, qui ignore la génération ; Red Dragon Seeds parle de culture hybride"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Lucas, chez Joker Chilli, selon Peperhof"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hellboy (Peperhof)",

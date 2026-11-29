@@ -126,7 +126,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Robuste, buissonnante selon Tummelsta Chili ; compacte à haute selon Gorol Chilli"
+        "fr": "Robuste et buissonnante, ou compacte à haute selon les sources"
       },
       "tag": "bushy"
     }
@@ -160,14 +160,14 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée à en cœur selon Tummelsta Chili, ovale selon Chilibaron, en tonnelet selon Gorol Chilli, en forme de pomme selon Red Dragon Seeds ; pendante, à chair épaisse"
+        "fr": "Forme variable : allongée, ovale ou en pomme ; pendante, chair épaisse"
       }
     }
   },
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité ; cerise et notes acidulées selon Gorol Chilli ; fruité et épicé selon Chilibaron"
+        "fr": "Fruité ; cerise, notes acidulées, ou fruité et épicé selon les sources"
       },
       "tags": [
         "fruity"
@@ -175,7 +175,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur nette et immédiate, sans montée lente selon Tummelsta Chili ; moyenne et durable, sans piqûre désagréable selon Gorol Chilli"
+        "fr": "Chaleur nette et immédiate, ou moyenne et durable selon les sources"
       }
     },
     "uses": {
@@ -238,7 +238,7 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Très tolérante au froid selon Tummelsta Chili"
+        "fr": "Très tolérante au froid, selon une source"
       }
     },
     {
@@ -258,13 +258,13 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Saison longue : 110 à 130 jours selon Tummelsta Chili"
+        "fr": "Saison longue : 110 à 130 jours"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Germination capricieuse selon Tummelsta Chili"
+        "fr": "Germination capricieuse, selon une source"
       }
     },
     {
@@ -314,10 +314,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Équateur : canton de Montúfar, au nord du pays, vers 2 700 m d'altitude ; accession USDA PI 585273 selon Gorol Chilli"
+      "fr": "Équateur, canton de Montúfar, au nord, vers 2 700 m ; accession USDA PI 585273"
     },
     "nameOrigin": {
-      "fr": "Le nom honore Carlos de Montúfar y Larrea-Zurbano, figure de l'indépendance (Tummelsta Chili, Svenskafrön.se) ; il renvoie à la région selon Chilibaron et Gorol Chilli"
+      "fr": "Nom en l'honneur de Carlos de Montúfar, figure de l'indépendance, ou de la région"
     }
   },
   "market": {
@@ -405,6 +405,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Robuste, buissonnante selon Tummelsta Chili ; compacte à haute selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée à en cœur selon Tummelsta Chili, ovale selon Chilibaron, en tonnelet selon Gorol Chilli, en forme de pomme selon Red Dragon Seeds ; pendante, à chair épaisse"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité ; cerise et notes acidulées selon Gorol Chilli ; fruité et épicé selon Chilibaron"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur nette et immédiate, sans montée lente selon Tummelsta Chili ; moyenne et durable, sans piqûre désagréable selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Très tolérante au froid selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Saison longue : 110 à 130 jours selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Germination capricieuse selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Équateur : canton de Montúfar, au nord du pays, vers 2 700 m d'altitude ; accession USDA PI 585273 selon Gorol Chilli"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom honore Carlos de Montúfar y Larrea-Zurbano, figure de l'indépendance (Tummelsta Chili, Svenskafrön.se) ; il renvoie à la région selon Chilibaron et Gorol Chilli"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Rocoto Montufar (Tummelsta Chili)",

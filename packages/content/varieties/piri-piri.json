@@ -123,7 +123,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert → rouge vif ; vert, orange puis rouge vif selon la Ferme du Bois Taillis (« Vert → orange → rouge vif »)"
+        "fr": "Vert, puis rouge vif ; parfois orange entre les deux"
       },
       "tags": [
         "red"
@@ -172,7 +172,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces, marinades, poulet piri-piri, flocons ; en huile selon la Ferme du Bois Taillis (« les bouteilles d'huile pour les pizzas ») et Picantes.pt (« óleos, molhos e vinagres ») ; séché, entier ou en poudre selon Picantes.pt (« seco e adicionado inteiro ou em pó »)"
+        "fr": "Sauces, marinades, poulet piri-piri, flocons, huile ; séché, entier ou en poudre"
       },
       "tags": [
         "sauce",
@@ -189,7 +189,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone ; variété répandue dans les régions d'Asie du Sud et très utilisée dans la cuisine thaïlandaise selon la page « African Birds Eye » de Bjarne's. Angola selon la Ferme du Bois Taillis ; Angola et Mozambique selon Picantes.pt."
+      "fr": "Afrique australe : Mozambique, Angola ; cuisine lusophone"
     }
   },
   "sourcesNote": {
@@ -338,6 +338,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert → rouge vif ; vert, orange puis rouge vif selon la Ferme du Bois Taillis (« Vert → orange → rouge vif »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, marinades, poulet piri-piri, flocons ; en huile selon la Ferme du Bois Taillis (« les bouteilles d'huile pour les pizzas ») et Picantes.pt (« óleos, molhos e vinagres ») ; séché, entier ou en poudre selon Picantes.pt (« seco e adicionado inteiro ou em pó »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Afrique australe, notamment Mozambique et Angola, dans l'histoire culinaire lusophone ; variété répandue dans les régions d'Asie du Sud et très utilisée dans la cuisine thaïlandaise selon la page « African Birds Eye » de Bjarne's. Angola selon la Ferme du Bois Taillis ; Angola et Mozambique selon Picantes.pt."
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Tummelsta Chili — fiche semence",

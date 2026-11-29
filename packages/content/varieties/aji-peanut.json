@@ -8,7 +8,7 @@
     "en": "Aji Peanut"
   },
   "subtitle": {
-    "fr": "Un aji sud-américain (péruvien selon Tummelsta et Svenskafrön.se) au goût d'arachide et d'amande, aux fruits en forme de cacahuète"
+    "fr": "Aji goût arachide, fruits en forme de cacahuète"
   },
   "highlights": [
     {
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnante et haute, aux branches étalées (Red Dragon Seeds) ; vigoureuse et très ramifiée (Tummelsta Chili)"
+        "fr": "Buissonnante, haute, vigoureuse et très ramifiée, branches étalées"
       },
       "tag": "bushy"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge intense ; orange-jaune vif à maturité selon Red Dragon Seeds"
+        "fr": "Vert, puis rouge intense ; orange-jaune vif selon une source"
       },
       "tags": [
         "red"
@@ -70,7 +70,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "3 à 4 cm selon Tummelsta Chili ; 5 cm de long sur 1 cm de large selon The Hippy Seed Company"
+        "fr": "3 à 5 cm de long, selon les sources"
       },
       "range": [
         3,
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petite et ronde, comme une cacahuète, en grappes pendantes (Tummelsta Chili) ; en coque de cacahuète, à parois fines selon The Hippy Seed Company ; surface ondulée selon Bjarne's"
+        "fr": "Petite et ronde comme une cacahuète, en grappes pendantes, parois fines"
       },
       "tags": [
         "round",
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Arachide grillée et amande, avec une douceur légère (Tummelsta Chili) ; agrumes selon The Hippy Seed Company et Red Dragon Seeds ; légèrement fumé selon Red Dragon Seeds"
+        "fr": "Arachide grillée et amande, douceur légère ; agrumes ou fumé selon d'autres"
       },
       "tags": [
         "nutty",
@@ -106,7 +106,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur directe et nette (Tummelsta Chili) ; l'une des plus fortes parmi les baccatum essayés par The Hippy Seed Company"
+        "fr": "Chaleur directe et nette, parmi les plus fortes des baccatum"
       }
     },
     "uses": {
@@ -146,7 +146,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productive tout au long de la saison (Tummelsta Chili, The Hippy Seed Company)"
+        "fr": "Très productive tout au long de la saison"
       }
     },
     {
@@ -210,10 +210,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou, cultivée depuis des générations selon Tummelsta Chili ; Andes péruviennes selon Svenskafrön.se ; Amérique du Sud selon The Hippy Seed Company et Red Dragon Seeds"
+      "fr": "Pérou, dans les Andes ; cultivée depuis des générations"
     },
     "nameOrigin": {
-      "fr": "La forme des fruits, comme des cacahuètes, selon Tummelsta Chili ; le goût d'arachide selon Svenskafrön.se ; un goût de fruit à coque selon The Hippy Seed Company"
+      "fr": "La forme en cacahuète, ou le goût d'arachide ou de fruit à coque"
     }
   },
   "market": {
@@ -293,6 +293,68 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "subtitle",
+      "text": {
+        "fr": "Un aji sud-américain (péruvien selon Tummelsta et Svenskafrön.se) au goût d'arachide et d'amande, aux fruits en forme de cacahuète"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnante et haute, aux branches étalées (Red Dragon Seeds) ; vigoureuse et très ramifiée (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge intense ; orange-jaune vif à maturité selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "3 à 4 cm selon Tummelsta Chili ; 5 cm de long sur 1 cm de large selon The Hippy Seed Company"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petite et ronde, comme une cacahuète, en grappes pendantes (Tummelsta Chili) ; en coque de cacahuète, à parois fines selon The Hippy Seed Company ; surface ondulée selon Bjarne's"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Arachide grillée et amande, avec une douceur légère (Tummelsta Chili) ; agrumes selon The Hippy Seed Company et Red Dragon Seeds ; légèrement fumé selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur directe et nette (Tummelsta Chili) ; l'une des plus fortes parmi les baccatum essayés par The Hippy Seed Company"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Très productive tout au long de la saison (Tummelsta Chili, The Hippy Seed Company)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou, cultivée depuis des générations selon Tummelsta Chili ; Andes péruviennes selon Svenskafrön.se ; Amérique du Sud selon The Hippy Seed Company et Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "La forme des fruits, comme des cacahuètes, selon Tummelsta Chili ; le goût d'arachide selon Svenskafrön.se ; un goût de fruit à coque selon The Hippy Seed Company"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Peanut (Tummelsta Chili)",

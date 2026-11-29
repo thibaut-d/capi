@@ -57,7 +57,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge vif (CoqHot) ; vert clair, orange, puis rouge vif (Chilibaron)"
+        "fr": "Du vert clair au rouge vif, en passant par l'orange"
       },
       "tags": [
         "red"
@@ -84,7 +84,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Ronds et aplatis, évoquant une rose (CoqHot) ; en fleur ou en cloche (Chilibaron)"
+        "fr": "Ronds, aplatis, en fleur ou en cloche, évoquant une rose"
       },
       "tags": [
         "round",
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitées et florales, légères et subtiles (CoqHot) ; fruité, légèrement sucré (Chilibaron)"
+        "fr": "Fruité, floral, léger et subtil, légèrement sucré"
       },
       "tags": [
         "fruity",
@@ -105,12 +105,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Douce, sans excès de piquant (CoqHot) ; douce à moyenne (Chilibaron)"
+        "fr": "Douce à moyenne, sans excès de piquant"
       }
     },
     "uses": {
       "text": {
-        "fr": "Crue en salade, en décoration de plats, en sauces douces (CoqHot) ; à farcir, décoration, salsas, sauces douces (Chilibaron)"
+        "fr": "Crue en salade, à farcir, décoration, salsas, sauces douces"
       },
       "tags": [
         "fresh",
@@ -131,7 +131,7 @@
     {
       "icon": "trophy",
       "text": {
-        "fr": "Fruits en forme de fleur, rare effet esthétique (CoqHot) ; plante ornementale comestible (Chilibaron)"
+        "fr": "Fruits en fleur, ornementale et comestible"
       }
     },
     {
@@ -143,7 +143,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Brésil (CoqHot) ; Amérique du Sud (Chilibaron)"
+      "fr": "Brésil ; Amérique du Sud selon une autre source"
     }
   },
   "closing": {
@@ -198,6 +198,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge vif (CoqHot) ; vert clair, orange, puis rouge vif (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Ronds et aplatis, évoquant une rose (CoqHot) ; en fleur ou en cloche (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitées et florales, légères et subtiles (CoqHot) ; fruité, légèrement sucré (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Douce, sans excès de piquant (CoqHot) ; douce à moyenne (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Crue en salade, en décoration de plats, en sauces douces (CoqHot) ; à farcir, décoration, salsas, sauces douces (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Fruits en forme de fleur, rare effet esthétique (CoqHot) ; plante ornementale comestible (Chilibaron)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Brésil (CoqHot) ; Amérique du Sud (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Orchid (CoqHot)",

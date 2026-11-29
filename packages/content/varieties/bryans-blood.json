@@ -14,7 +14,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Des feuilles panachées de blanc et de vert, et des fruits rouges rayés (rayures selon Red Dragon Seeds)"
+        "fr": "Feuilles panachées de blanc et de vert, fruits rouges rayés"
       }
     }
   ],
@@ -66,7 +66,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge, avec des rayures blanches et vertes (Red Dragon Seeds) ; selon Gorol : vert très panaché de blanc ou de jaunâtre, puis rouge panaché de vert ou entièrement rouge"
+        "fr": "Vert panaché de blanc, puis rouge, avec rayures blanches et vertes ou rouge uni"
       },
       "tags": [
         "red"
@@ -78,7 +78,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Longueur : 5 à 7 cm sur 3 à 5 cm de diamètre selon Gorol ; 1 à 2 pouces (2,5 à 5 cm) selon HR Seeds"
+        "fr": "Entre 2,5 et 7 cm de long, selon les sources"
       },
       "range": [
         2.5,
@@ -92,7 +92,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, de forme classique de piment, pendante (Tummelsta Chili) ; robuste, légèrement allongée, comme un petit poivron doux selon Gorol"
+        "fr": "Allongée, classique de piment, pendante ; robuste comme un petit poivron"
       },
       "tags": [
         "elongated"
@@ -102,7 +102,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Terreux et légèrement sucré (Tummelsta Chili, Red Dragon Seeds) ; doux et terreux selon Svenskafrön.se ; goût un peu sucré avec un arôme épicé de légume selon Gorol"
+        "fr": "Terreux et légèrement sucré, avec un arôme épicé de légume"
       },
       "tags": [
         "earthy",
@@ -117,7 +117,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces ; séchée et moulue en poudre ; fraîche en salsas ; revenue avec l'oignon ; fumée comme un chipotle maison (Tummelsta Chili, Svenskafrön.se)"
+        "fr": "Sauces, poudre, salsas, revenue à l'oignon, fumée façon chipotle"
       },
       "tags": [
         "sauce",
@@ -146,7 +146,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Feuilles panachées, ornementales (Svenskafrön.se, Tummelsta Chili) ; blanc et vert selon Svenskafrön.se"
+        "fr": "Feuilles panachées blanc et vert, ornementales"
       }
     },
     {
@@ -222,10 +222,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis selon Tummelsta Chili, Svenskafrön.se et HR Seeds : croisement de Scarlet's Chilli et de Poblano par Eric Knight (Red Dragon Seeds donne le même croisement et le même obtenteur sans dire le pays) ; Gorol écrit « Scarlett's Variegated × Poblano » et dit que Bryan Townsend travaille ce phénotype"
+      "fr": "États-Unis : Scarlet's Chilli × Poblano, par Eric Knight"
     },
     "nameOrigin": {
-      "fr": "Hommage à un ami prénommé Bryan, « Blood » désignant les fruits rouge foncé mûrs, selon Tummelsta Chili ; nommée d'après le sélectionneur Bryan selon Svenskafrön.se ; les noms de deux cultivateurs, Bryan Townsend et Rich Blood, selon Gorol"
+      "fr": "Hommage à un ami Bryan, Blood pour les fruits rouge foncé ; ou deux cultivateurs"
     },
     "breeder": {
       "fr": "Eric Knight"
@@ -310,6 +310,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Des feuilles panachées de blanc et de vert, et des fruits rouges rayés (rayures selon Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge, avec des rayures blanches et vertes (Red Dragon Seeds) ; selon Gorol : vert très panaché de blanc ou de jaunâtre, puis rouge panaché de vert ou entièrement rouge"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Longueur : 5 à 7 cm sur 3 à 5 cm de diamètre selon Gorol ; 1 à 2 pouces (2,5 à 5 cm) selon HR Seeds"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, de forme classique de piment, pendante (Tummelsta Chili) ; robuste, légèrement allongée, comme un petit poivron doux selon Gorol"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Terreux et légèrement sucré (Tummelsta Chili, Red Dragon Seeds) ; doux et terreux selon Svenskafrön.se ; goût un peu sucré avec un arôme épicé de légume selon Gorol"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces ; séchée et moulue en poudre ; fraîche en salsas ; revenue avec l'oignon ; fumée comme un chipotle maison (Tummelsta Chili, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Feuilles panachées, ornementales (Svenskafrön.se, Tummelsta Chili) ; blanc et vert selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis selon Tummelsta Chili, Svenskafrön.se et HR Seeds : croisement de Scarlet's Chilli et de Poblano par Eric Knight (Red Dragon Seeds donne le même croisement et le même obtenteur sans dire le pays) ; Gorol écrit « Scarlett's Variegated × Poblano » et dit que Bryan Townsend travaille ce phénotype"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Hommage à un ami prénommé Bryan, « Blood » désignant les fruits rouge foncé mûrs, selon Tummelsta Chili ; nommée d'après le sélectionneur Bryan selon Svenskafrön.se ; les noms de deux cultivateurs, Bryan Townsend et Rich Blood, selon Gorol"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bryans Blood Seeds (Tummelsta Chili)",

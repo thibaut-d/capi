@@ -49,7 +49,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du jaune pastel à l'orange puis au rouge vif (Sea Spring Seeds) ; du vert aux orange et jaune, puis rouge (PepperScale) ; du vert clair à l'orange (Bjarne's)"
+        "fr": "Du jaune pastel ou vert à l'orange, puis rouge vif"
       },
       "tags": [
         "yellow",
@@ -79,7 +79,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés, fins, profondément sillonnés, à chair mince, au sommet émoussé (Sea Spring Seeds) ; corps mince et allongé de cayenne (PepperScale) ; peau fine, forme un peu courbée (Bjarne's)"
+        "fr": "Allongés, fins, sillonnés, à chair mince, un peu courbés"
       },
       "tags": [
         "elongated"
@@ -182,6 +182,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du jaune pastel à l'orange puis au rouge vif (Sea Spring Seeds) ; du vert aux orange et jaune, puis rouge (PepperScale) ; du vert clair à l'orange (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, fins, profondément sillonnés, à chair mince, au sommet émoussé (Sea Spring Seeds) ; corps mince et allongé de cayenne (PepperScale) ; peau fine, forme un peu courbée (Bjarne's)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Charleston Hot Sizzles to Market (USDA, Agricultural Research)",

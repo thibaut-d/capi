@@ -98,7 +98,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, douceur tropicale au début (Tummelsta) ; fruitée (Svenskafrön) ; fruitée fraîche, arôme exotique (Gorol) ; goût proche de la Naga Morich et de la 7 Pot, « even tastier » (Fatalii Seeds)"
+        "fr": "Fruitée, douceur tropicale, arôme exotique, proche de la Naga Morich"
       },
       "tags": [
         "fruity",
@@ -107,7 +107,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Très long délai, puis la chaleur ne cesse de monter (Fatalii Seeds) ; progressive sur 30 à 60 secondes, brûlure persistante (Tummelsta) ; engourdit la langue dès une petite bouchée (Fatalii Seeds) ; moins piquante que la Moruga selon Gorol"
+        "fr": "Très long délai, puis chaleur qui monte, brûlure persistante"
       }
     },
     "uses": {
@@ -170,7 +170,7 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Culture difficile ; niveau de défi 2 selon Fatalii Seeds (Tummelsta : « Advanced » ; Svenskafrön : « Svår » ; Fatalii Seeds : « Challenge: 2 »)"
+        "fr": "Culture difficile, niveau avancé"
       }
     }
   ],
@@ -202,10 +202,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Finlande : sélectionnée par Jukka Kilpinen (Fatalii Seeds) à partir de la Trinidad Moruga Scorpion selon Fatalii Seeds et Gorol, développement de la Moruga Scorpion selon Bjarne's ; croisement de la Moruga Scorpion avec une variété propriétaire secrète selon Tummelsta, avec d'autres lignées superchaudes selon Svenskafrön"
+      "fr": "Finlande, sélection issue de la Trinidad Moruga Scorpion"
     },
     "nameOrigin": {
-      "fr": "« Jigsaw » (puzzle) : sa lignée complexe selon Tummelsta et Svenskafrön, brûlure qui scie la bouche selon Gorol ; « Gourmet » : la qualité de saveur selon Tummelsta"
+      "fr": "Jigsaw : puzzle, lignée complexe ou brûlure qui scie ; Gourmet : qualité de saveur"
     },
     "breeder": {
       "fr": "Jukka Kilpinen (Fatalii Seeds)"
@@ -297,6 +297,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, douceur tropicale au début (Tummelsta) ; fruitée (Svenskafrön) ; fruitée fraîche, arôme exotique (Gorol) ; goût proche de la Naga Morich et de la 7 Pot, « even tastier » (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Très long délai, puis la chaleur ne cesse de monter (Fatalii Seeds) ; progressive sur 30 à 60 secondes, brûlure persistante (Tummelsta) ; engourdit la langue dès une petite bouchée (Fatalii Seeds) ; moins piquante que la Moruga selon Gorol"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Culture difficile ; niveau de défi 2 selon Fatalii Seeds (Tummelsta : « Advanced » ; Svenskafrön : « Svår » ; Fatalii Seeds : « Challenge: 2 »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Finlande : sélectionnée par Jukka Kilpinen (Fatalii Seeds) à partir de la Trinidad Moruga Scorpion selon Fatalii Seeds et Gorol, développement de la Moruga Scorpion selon Bjarne's ; croisement de la Moruga Scorpion avec une variété propriétaire secrète selon Tummelsta, avec d'autres lignées superchaudes selon Svenskafrön"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Jigsaw » (puzzle) : sa lignée complexe selon Tummelsta et Svenskafrön, brûlure qui scie la bouche selon Gorol ; « Gourmet » : la qualité de saveur selon Tummelsta"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Fatalii Gourmet Jigsaw (Fatalii Seeds)",

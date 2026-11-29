@@ -14,7 +14,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Un feuillage pourpre foncé et des fruits qui passent du noir à l'orange (Tummelsta Chili, CoqHot)"
+        "fr": "Feuillage pourpre foncé, fruits qui passent du noir à l'orange"
       }
     }
   ],
@@ -63,7 +63,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Noir-pourpre profond, puis rouge, orange ou brun selon le stade (Tummelsta Chili) ; marbrage orange ou pêche à pleine maturité selon CoqHot ; orange moucheté de noir selon HR Seeds"
+        "fr": "Noir-pourpre, puis rouge, orange ou brun ; marbrage orange ou pêche à maturité"
       },
       "tags": [
         "purple",
@@ -80,7 +80,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2,5 à 3 cm selon Tummelsta Chili ; environ 4 cm selon CoqHot et Red Dragon Seeds ; jusqu'à 2 pouces (5 cm) selon HR Seeds"
+        "fr": "2,5 à 5 cm, le plus souvent autour de 4 cm"
       },
       "range": [
         2.5,
@@ -94,7 +94,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, bosselée, à la surface ridée, pendante en petites grappes (Tummelsta Chili) ; courte, nervurée et texturée selon CoqHot ; courte ou longue et trapue selon HR Seeds"
+        "fr": "Allongée, bosselée, ridée, pendante en petites grappes ; ou courte et trapue"
       },
       "tags": [
         "wrinkled",
@@ -105,7 +105,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Nettement fumé (Tummelsta Chili, Svenskafrön.se), aux notes profondes (Tummelsta Chili) ; du fruité au citronné, avec parfois une pointe légèrement fumée selon CoqHot"
+        "fr": "Nettement fumé, notes profondes ; ou fruité à citronné"
       },
       "tags": [
         "smoky",
@@ -115,12 +115,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur sournoise qui monte peu à peu (Tummelsta Chili, Svenskafrön.se) et reste plusieurs minutes (Tummelsta Chili) ; fulgurante et persistante selon CoqHot"
+        "fr": "Chaleur sournoise qui monte peu à peu et reste plusieurs minutes"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces artisanales (ail rôti, paprika fumé) ; séchée et moulue en poudre ; marinades ; en frais avec une grande prudence (Tummelsta Chili, CoqHot)"
+        "fr": "Sauces artisanales, poudre, marinades ; en frais avec grande prudence"
       },
       "tags": [
         "sauce",
@@ -226,10 +226,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Croisement de Bhut Jolokia et de Pimenta de Neyde par Joker Chilli Farm (Tummelsta Chili, Svenskafrön.se, CoqHot, HR Seeds) ; Croatie selon CoqHot, Royaume-Uni selon HR Seeds"
+      "fr": "Croisement Bhut Jolokia × Pimenta de Neyde, Joker Chilli Farm ; Croatie ou Royaume-Uni"
     },
     "nameOrigin": {
-      "fr": "Le thème d'Halloween, évoqué par les fruits presque noirs et le feuillage pourpre (Tummelsta Chili, Svenskafrön.se)"
+      "fr": "Thème d'Halloween : fruits presque noirs et feuillage pourpre"
     },
     "breeder": {
       "fr": "Joker Chilli Farm"
@@ -301,6 +301,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un feuillage pourpre foncé et des fruits qui passent du noir à l'orange (Tummelsta Chili, CoqHot)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Noir-pourpre profond, puis rouge, orange ou brun selon le stade (Tummelsta Chili) ; marbrage orange ou pêche à pleine maturité selon CoqHot ; orange moucheté de noir selon HR Seeds"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2,5 à 3 cm selon Tummelsta Chili ; environ 4 cm selon CoqHot et Red Dragon Seeds ; jusqu'à 2 pouces (5 cm) selon HR Seeds"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, bosselée, à la surface ridée, pendante en petites grappes (Tummelsta Chili) ; courte, nervurée et texturée selon CoqHot ; courte ou longue et trapue selon HR Seeds"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Nettement fumé (Tummelsta Chili, Svenskafrön.se), aux notes profondes (Tummelsta Chili) ; du fruité au citronné, avec parfois une pointe légèrement fumée selon CoqHot"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur sournoise qui monte peu à peu (Tummelsta Chili, Svenskafrön.se) et reste plusieurs minutes (Tummelsta Chili) ; fulgurante et persistante selon CoqHot"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces artisanales (ail rôti, paprika fumé) ; séchée et moulue en poudre ; marinades ; en frais avec une grande prudence (Tummelsta Chili, CoqHot)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Croisement de Bhut Jolokia et de Pimenta de Neyde par Joker Chilli Farm (Tummelsta Chili, Svenskafrön.se, CoqHot, HR Seeds) ; Croatie selon CoqHot, Royaume-Uni selon HR Seeds"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le thème d'Halloween, évoqué par les fruits presque noirs et le feuillage pourpre (Tummelsta Chili, Svenskafrön.se)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hallows Eve Seeds (Tummelsta Chili)",

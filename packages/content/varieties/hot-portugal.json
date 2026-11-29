@@ -116,7 +116,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé ridé, puis écarlate brillant (Harris Seeds) ; vert, puis rouge vif (Chilibaron, Red Dragon Seeds)"
+        "fr": "Vert foncé, puis rouge vif ou écarlate brillant"
       },
       "tags": [
         "red"
@@ -128,7 +128,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "12 à 15 cm selon ChiliLovers ; 6 à 7 pouces (15 à 18 cm) selon Harris Seeds, Red Dragon Seeds et True Leaf Market ; jusqu'à 20 cm selon Chilibaron"
+        "fr": "De 12 à 20 cm, la plupart disent 15 à 18 cm"
       },
       "range": [
         12,
@@ -167,7 +167,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Grillé, séché, farci, en flocons, en sauce et en ragoût (Chilibaron) ; cru, cuit, mariné ou congelé entier (ChiliLovers) ; en ristras (Uprising Seeds) ; sauté (True Leaf Market) ; en salsa (Red Dragon Seeds)"
+        "fr": "Grillé, séché, farci, en flocons, sauce, ragoût, cru, mariné, en ristras"
       },
       "tags": [
         "fresh",
@@ -275,7 +275,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Portugal selon Chilibaron et Red Dragon Seeds ; ChiliLovers dit que le nom suggère une origine portugaise, la variété étant aussi courante en Europe du Sud et en Afrique du Nord ; offerte pour la première fois en 1935 selon Uprising Seeds"
+      "fr": "Portugal, peut-être d'après le nom ; offerte dès 1935"
     }
   },
   "market": {
@@ -342,6 +342,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé ridé, puis écarlate brillant (Harris Seeds) ; vert, puis rouge vif (Chilibaron, Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "12 à 15 cm selon ChiliLovers ; 6 à 7 pouces (15 à 18 cm) selon Harris Seeds, Red Dragon Seeds et True Leaf Market ; jusqu'à 20 cm selon Chilibaron"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Grillé, séché, farci, en flocons, en sauce et en ragoût (Chilibaron) ; cru, cuit, mariné ou congelé entier (ChiliLovers) ; en ristras (Uprising Seeds) ; sauté (True Leaf Market) ; en salsa (Red Dragon Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Portugal selon Chilibaron et Red Dragon Seeds ; ChiliLovers dit que le nom suggère une origine portugaise, la variété étant aussi courante en Europe du Sud et en Afrique du Nord ; offerte pour la première fois en 1935 selon Uprising Seeds"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Hot Pepper, 'Hot Portugal' (Uprising Seeds)",

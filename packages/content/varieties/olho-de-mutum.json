@@ -66,7 +66,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet à rouge-jaune, souvent sur le même fruit (Tummelsta) ; violet et rouge-jaune (Svenskafrön) ; vert à rouge-orangé profond, brillant (Red Dragon) ; violet à pêche (Rebec Valley)"
+        "fr": "Violet à rouge-jaune, souvent sur le même fruit ; couleurs variables"
       },
       "tags": [
         "purple",
@@ -112,7 +112,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur sournoise, qui monte sur 30 à 60 secondes (Tummelsta) ; monte peu à peu vers une chaleur intense et durable (Svenskafrön)"
+        "fr": "Chaleur sournoise, qui monte sur 30 à 60 secondes, intense et durable"
       }
     },
     "uses": {
@@ -220,7 +220,7 @@
       "fr": "Amazonie, au Brésil (Tummelsta, Svenskafrön, Rebec Valley) ; Brésil (Red Dragon) ; obtenteur non nommé"
     },
     "nameOrigin": {
-      "fr": "« Œil du mutum », oiseau d'Amérique du Sud (hocco, Crax) : les petits fruits ronds aux couleurs changeantes en rappellent les yeux (Tummelsta, Svenskafrön) ; Red Dragon le traduit par « œil du hocco » (Red Dragon : « Eye of the Curassow »)"
+      "fr": "Œil du mutum, oiseau d'Amérique du Sud : les petits fruits rappellent ses yeux"
     }
   },
   "sourcesNote": {
@@ -284,6 +284,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet à rouge-jaune, souvent sur le même fruit (Tummelsta) ; violet et rouge-jaune (Svenskafrön) ; vert à rouge-orangé profond, brillant (Red Dragon) ; violet à pêche (Rebec Valley)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur sournoise, qui monte sur 30 à 60 secondes (Tummelsta) ; monte peu à peu vers une chaleur intense et durable (Svenskafrön)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Œil du mutum », oiseau d'Amérique du Sud (hocco, Crax) : les petits fruits ronds aux couleurs changeantes en rappellent les yeux (Tummelsta, Svenskafrön) ; Red Dragon le traduit par « œil du hocco » (Red Dragon : « Eye of the Curassow »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Olho De Mutum (Tummelsta Chili)",

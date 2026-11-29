@@ -17,7 +17,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Étalé, au port ouvert, à soutenir (Sea Spring Seeds : « sprawling », « open growth habit », « need support to stay upright ») ; buissonnant et compact selon Chilibaron (« buschig und kompakt »)"
+        "fr": "Étalé et à soutenir, ou buissonnant et compact selon la source"
       },
       "tag": "spreading"
     },
@@ -31,7 +31,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Lilas, puis rouge teinté de violet (Sea Spring Seeds) ; violet profond, puis orange, puis rouge (Chilibaron)"
+        "fr": "Lilas ou violet profond, puis rouge, parfois via l'orange"
       },
       "tags": [
         "purple",
@@ -46,7 +46,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 7,5 cm de long (Sea Spring Seeds) ; 4 – 6 cm de long (Chilibaron)"
+        "fr": "4 à 7,5 cm de long, selon les sources"
       },
       "range": [
         4,
@@ -79,7 +79,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Séché ou frais en currys et sauces (Sea Spring Seeds) ; salsas fraîches, chutneys, plats colorés, décoration (Chilibaron)"
+        "fr": "Séché ou frais en currys, sauces, salsas, chutneys ; décoratif"
       },
       "tags": [
         "drying",
@@ -188,6 +188,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Étalé, au port ouvert, à soutenir (Sea Spring Seeds : « sprawling », « open growth habit », « need support to stay upright ») ; buissonnant et compact selon Chilibaron (« buschig und kompakt »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Lilas, puis rouge teinté de violet (Sea Spring Seeds) ; violet profond, puis orange, puis rouge (Chilibaron)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 7,5 cm de long (Sea Spring Seeds) ; 4 – 6 cm de long (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Séché ou frais en currys et sauces (Sea Spring Seeds) ; salsas fraîches, chutneys, plats colorés, décoration (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Purple Haze chilli (Sea Spring Seeds)",

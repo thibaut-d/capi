@@ -31,7 +31,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au jaune, à l'orange puis au rouge vif, parfois par des teintes intermédiaires marbrées (CoqHot) ; rouge à maturité (CoqHot, à son en-tête) ; petits fruits rouges (Bjarne's : « små røde frugter »)"
+        "fr": "Vert, jaune, orange puis rouge vif, parfois marbré"
       },
       "tags": [
         "red",
@@ -47,7 +47,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 3 à 5 cm selon CoqHot, mais jusqu'à 2 cm seulement selon Bjarne's (CoqHot : « environ 3 à 5 cm » ; Bjarne's : « op til 2 cm »)"
+        "fr": "3 à 5 cm, mais jusqu'à 2 cm seulement selon une source"
       },
       "range": [
         3,
@@ -184,6 +184,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au jaune, à l'orange puis au rouge vif, parfois par des teintes intermédiaires marbrées (CoqHot) ; rouge à maturité (CoqHot, à son en-tête) ; petits fruits rouges (Bjarne's : « små røde frugter »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 3 à 5 cm selon CoqHot, mais jusqu'à 2 cm seulement selon Bjarne's (CoqHot : « environ 3 à 5 cm » ; Bjarne's : « op til 2 cm »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Spinning Tops (CoqHot)",

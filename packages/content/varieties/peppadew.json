@@ -77,7 +77,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis teintes jaune-orange, rouge brillant à maturité (Tummelsta) ; vert clair à rouge vif (Gorol) ; du vert au rouge (Bjarne's) ; rouge brillant (Red Dragon)"
+        "fr": "Vert, puis jaune-orange, rouge brillant à maturité"
       },
       "tags": [
         "red"
@@ -98,12 +98,12 @@
         "fr": "Tummelsta : 1,5 à 2 cm de diamètre ; PepperScale : environ 1 pouce de long ; Gorol : environ 5 cm de long sur 3 à 4,5 cm de diamètre ; fourchette réunie, chiffres de vendeurs et d'un site éditorial, aucune mesure indépendante"
       },
       "text": {
-        "fr": "1,5 à 2 cm de diamètre (Tummelsta) ; environ 1 pouce de long (PepperScale) ; 5 cm de long sur 3 à 4,5 cm (Gorol)"
+        "fr": "1,5 à 2 cm de large, 5 cm de long selon une source"
       }
     },
     "shape": {
       "text": {
-        "fr": "Petit et rond, comme un mini-poivron, fruits dressés (Tummelsta) ; rond, entre tomate cerise et piment (PepperScale) ; arrondi, en gousse, un peu conique vers la pointe (Gorol) ; piquanté « cherry » (Bjarne's)"
+        "fr": "Petit et rond comme un mini-poivron, dressé, un peu conique à la pointe"
       },
       "tags": [
         "round",
@@ -114,7 +114,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée et fruitée (Tummelsta, Svenskafrön) ; douce, légèrement piquante, acidulée en conserve (PepperScale) ; douce, notes fruitées, riche arôme exotique (Gorol) ; douce et acidulée, fruitée (Red Dragon)"
+        "fr": "Sucrée, fruitée, douce, légèrement acidulée"
       },
       "tags": [
         "sweet",
@@ -123,12 +123,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate mais douce, qui s'estompe vite (Tummelsta) ; plus poivron que piment (Svenskafrön) ; chair juteuse à peau fine (Tummelsta) ; brûlure à l'attaque rapide (Gorol)"
+        "fr": "Chaleur immédiate mais douce, plus poivron que piment ; chair juteuse"
       }
     },
     "uses": {
       "text": {
-        "fr": "Conserve en saumure aigre-douce, farcis au fromage, pizza, salades (Tummelsta, Red Dragon) ; croquée crue, farcie, en conserve (Svenskafrön) ; en sauces (Gorol)"
+        "fr": "Conserve aigre-douce, farcis au fromage, pizza, salades, croqué cru"
       },
       "tags": [
         "pickles",
@@ -220,10 +220,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Afrique du Sud selon Tummelsta (découverte en 1993 dans le Limpopo), Svenskafrön (1993), Wikipédia (Cap-Oriental, Johan Steenkamp ; société fondée en 1995) ; Gorol (sélectionnée en 1995), ChilliChump (années 1990) ; trouvée sauvage au Malawi puis cultivée en Afrique du Sud selon Red Dragon"
+      "fr": "Afrique du Sud, années 1990 ; une source dit trouvée au Malawi"
     },
     "nameOrigin": {
-      "fr": "« Peppadew » : marque déposée de Peppadew International, contraction de « Pepper » et « Dew » (Wikipédia, PepperScale) ; nom de la variété d'origine « Pequante / Piquante » selon Gorol, qui dit la marque devenue plus répandue"
+      "fr": "Marque déposée, contraction de Pepper et Dew ; variété d'origine : Pequante"
     },
     "selectedAt": {
       "place": {
@@ -320,6 +320,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis teintes jaune-orange, rouge brillant à maturité (Tummelsta) ; vert clair à rouge vif (Gorol) ; du vert au rouge (Bjarne's) ; rouge brillant (Red Dragon)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "1,5 à 2 cm de diamètre (Tummelsta) ; environ 1 pouce de long (PepperScale) ; 5 cm de long sur 3 à 4,5 cm (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petit et rond, comme un mini-poivron, fruits dressés (Tummelsta) ; rond, entre tomate cerise et piment (PepperScale) ; arrondi, en gousse, un peu conique vers la pointe (Gorol) ; piquanté « cherry » (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée et fruitée (Tummelsta, Svenskafrön) ; douce, légèrement piquante, acidulée en conserve (PepperScale) ; douce, notes fruitées, riche arôme exotique (Gorol) ; douce et acidulée, fruitée (Red Dragon)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate mais douce, qui s'estompe vite (Tummelsta) ; plus poivron que piment (Svenskafrön) ; chair juteuse à peau fine (Tummelsta) ; brûlure à l'attaque rapide (Gorol)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Conserve en saumure aigre-douce, farcis au fromage, pizza, salades (Tummelsta, Red Dragon) ; croquée crue, farcie, en conserve (Svenskafrön) ; en sauces (Gorol)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Afrique du Sud selon Tummelsta (découverte en 1993 dans le Limpopo), Svenskafrön (1993), Wikipédia (Cap-Oriental, Johan Steenkamp ; société fondée en 1995) ; Gorol (sélectionnée en 1995), ChilliChump (années 1990) ; trouvée sauvage au Malawi puis cultivée en Afrique du Sud selon Red Dragon"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Peppadew » : marque déposée de Peppadew International, contraction de « Pepper » et « Dew » (Wikipédia, PepperScale) ; nom de la variété d'origine « Pequante / Piquante » selon Gorol, qui dit la marque devenue plus répandue"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Malawi Peppadew (Tummelsta Chili)",

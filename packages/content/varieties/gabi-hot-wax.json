@@ -14,7 +14,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Un piment de type wax hongrois, extrêmement productif même dehors par temps frais, dont les fruits mûrissent du jaune-vert à l'orange puis au rouge, bons en pickles et qui se gardent très bien une fois cueillis (Carrick Seeds : « Hungarian wax-type pepper », « Great for pickling » ; Pepperseeds.eu : « extremely productive chili pepper, even outdoors in cool conditions », « keep very well once picked »)"
+        "fr": "Type wax hongrois très productif, même par temps frais, bon en pickles"
       }
     }
   ],
@@ -40,7 +40,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert citron au rouge selon Carrick Seeds (« Ripens from lime-green to red ») ; du jaune-vert à l'orange puis au rouge selon Pepperseeds.eu (« ripen from yellow-lime, to orange and then to red »)"
+        "fr": "Du vert citron ou jaune-vert à l'orange puis au rouge"
       },
       "tags": [
         "red",
@@ -69,12 +69,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Relativement douce, avec un peu de chaleur, surtout dans les graines selon Carrick Seeds ; modérément piquante selon Pepperseeds.eu (Carrick Seeds : « relatively mild, but with a bit of heat (mostly in the seeds) » ; Pepperseeds.eu : « mildly hot »)"
+        "fr": "Relativement douce, avec un peu de chaleur, surtout dans les graines"
       }
     },
     "uses": {
       "text": {
-        "fr": "Carrick Seeds : très bon pour les pickles (« Great for pickling ») ; Pepperseeds.eu : au stade vert, sauté en garniture de quesadillas ou presque n'importe quoi, et parfait pour faire de la poudre de paprika (« sautéed as a topping for quesadillas », « paprika powder »)"
+        "fr": "Pickles, sauté en garniture, poudre de paprika"
       },
       "tags": [
         "pickles",
@@ -126,6 +126,32 @@
     "species": "annuum",
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un piment de type wax hongrois, extrêmement productif même dehors par temps frais, dont les fruits mûrissent du jaune-vert à l'orange puis au rouge, bons en pickles et qui se gardent très bien une fois cueillis (Carrick Seeds : « Hungarian wax-type pepper », « Great for pickling » ; Pepperseeds.eu : « extremely productive chili pepper, even outdoors in cool conditions », « keep very well once picked »)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert citron au rouge selon Carrick Seeds (« Ripens from lime-green to red ») ; du jaune-vert à l'orange puis au rouge selon Pepperseeds.eu (« ripen from yellow-lime, to orange and then to red »)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Relativement douce, avec un peu de chaleur, surtout dans les graines selon Carrick Seeds ; modérément piquante selon Pepperseeds.eu (Carrick Seeds : « relatively mild, but with a bit of heat (mostly in the seeds) » ; Pepperseeds.eu : « mildly hot »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Carrick Seeds : très bon pour les pickles (« Great for pickling ») ; Pepperseeds.eu : au stade vert, sauté en garniture de quesadillas ou presque n'importe quoi, et parfait pour faire de la poudre de paprika (« sautéed as a topping for quesadillas », « paprika powder »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Gabi Hot Wax pepper (Carrick Seeds)",

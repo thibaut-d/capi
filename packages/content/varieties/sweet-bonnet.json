@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Aplati, ridé, comme un petit chapeau (Tummelsta) ; aplati et légèrement côtelé, comme un petit bonnet (CoqHot) ; en forme de bonnet (Svenskafrön)"
+        "fr": "Aplati, ridé ou côtelé, en forme de petit bonnet"
       },
       "tags": [
         "wrinkled"
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, notes de fruits tropicaux, de pomme et une touche de cerise (Tummelsta) ; tropicale, fruitée, légèrement fumée (CoqHot) ; arôme fruité du Scotch Bonnet (Svenskafrön)"
+        "fr": "Fruitée et tropicale, avec pomme, cerise ou une touche fumée"
       },
       "tags": [
         "fruity",
@@ -140,7 +140,7 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile, bonne pour débutants selon Tummelsta ; niveau facile selon Svenskafrön (Svenskafrön : « Lätt »)"
+        "fr": "Facile, bonne pour débuter"
       }
     },
     {
@@ -254,6 +254,26 @@
       ]
     }
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Aplati, ridé, comme un petit chapeau (Tummelsta) ; aplati et légèrement côtelé, comme un petit bonnet (CoqHot) ; en forme de bonnet (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, notes de fruits tropicaux, de pomme et une touche de cerise (Tummelsta) ; tropicale, fruitée, légèrement fumée (CoqHot) ; arôme fruité du Scotch Bonnet (Svenskafrön)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Facile, bonne pour débutants selon Tummelsta ; niveau facile selon Svenskafrön (Svenskafrön : « Lätt »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Sweet Bonnet (CoqHot)",

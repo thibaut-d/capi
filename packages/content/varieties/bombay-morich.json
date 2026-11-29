@@ -14,7 +14,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Un type Jolokia au goût fruité aux tons doucereux, là où le Bhut Jolokia et le Naga Morich sont souvent connus pour une saveur légèrement amère (Gorol : « Odrůdy Bhut Jolokia, Naga Morich atd. jsou často známé lehce nahořklou chutí », « ovocnou chutí s bohatými nasládlými tóny »)"
+        "fr": "Type Jolokia au goût fruité aux tons doucereux, sans l'amertume habituelle"
       }
     }
   ],
@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Un buisson de hauteur moyenne à haute pour la forme rouge, aux fruits le plus souvent en grappes de 2 à 4, parfois seuls (Gorol : « Středně vysoký až vyšší keř », « v trsech po 2-4 kusech, občas také jednotlivě ») ; un buisson peu ramifié, étroit et haut pour la forme orange (« řídce větvený, úzký a vysoký keř »)"
+        "fr": "Buisson moyen à haut, fruits en grappes de 2 à 4 ; forme orange étroite"
       },
       "tag": "upright"
     }
@@ -70,7 +70,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Robustes, allongés, rétrécis en une pointe nette, pouvant atteindre 8 à 11 cm de long pour la forme rouge ; environ 10 à 12,5 cm de long, à paroi plus épaisse, pour la forme orange, le plus massif des cultivars de type Jolokia que Gorol ait jamais cultivés (Gorol : « Robustní, podlouhlé a u konce zúžené do nápadné špičky », « Mohou dorůst délky až 8-11 cm », « nejmohutnější kultivar typu Jolokia, který jsme kdy pěstovali »)"
+        "fr": "Robustes, allongés, à pointe nette, de 8 à 12,5 cm de long"
       },
       "tags": [
         "elongated"
@@ -93,7 +93,7 @@
   "weaknesses": [],
   "identity": {
     "origin": {
-      "fr": "Asie : les graines sont d'abord apparues dans la base de données de l'AVRDC, disponibles dès 2000 (Gorol : « Odrůda pochází z Asie », « AVRDC »). La forme orange vient de White Hot Peppers, l'entreprise de Justin White aux États-Unis, qui l'a tirée d'une variété d'abord rouge (« z dílny White Hot Peppers », « Z původně červené odrůdy vypěstoval oranžovou »)"
+      "fr": "Asie, graines vues dès 2000 ; forme orange tirée de la rouge aux États-Unis"
     }
   },
   "forms": [
@@ -143,6 +143,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un type Jolokia au goût fruité aux tons doucereux, là où le Bhut Jolokia et le Naga Morich sont souvent connus pour une saveur légèrement amère (Gorol : « Odrůdy Bhut Jolokia, Naga Morich atd. jsou často známé lehce nahořklou chutí », « ovocnou chutí s bohatými nasládlými tóny »)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Un buisson de hauteur moyenne à haute pour la forme rouge, aux fruits le plus souvent en grappes de 2 à 4, parfois seuls (Gorol : « Středně vysoký až vyšší keř », « v trsech po 2-4 kusech, občas také jednotlivě ») ; un buisson peu ramifié, étroit et haut pour la forme orange (« řídce větvený, úzký a vysoký keř »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Robustes, allongés, rétrécis en une pointe nette, pouvant atteindre 8 à 11 cm de long pour la forme rouge ; environ 10 à 12,5 cm de long, à paroi plus épaisse, pour la forme orange, le plus massif des cultivars de type Jolokia que Gorol ait jamais cultivés (Gorol : « Robustní, podlouhlé a u konce zúžené do nápadné špičky », « Mohou dorůst délky až 8-11 cm », « nejmohutnější kultivar typu Jolokia, který jsme kdy pěstovali »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Asie : les graines sont d'abord apparues dans la base de données de l'AVRDC, disponibles dès 2000 (Gorol : « Odrůda pochází z Asie », « AVRDC »). La forme orange vient de White Hot Peppers, l'entreprise de Justin White aux États-Unis, qui l'a tirée d'une variété d'abord rouge (« z dílny White Hot Peppers », « Z původně červené odrůdy vypěstoval oranžovou »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bombay Morich (Gorol Chilli)",

@@ -52,7 +52,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte et ramifiée (Chilibaron, Inferno Peppers)"
+        "fr": "Compacte et ramifiée"
       },
       "tag": "compact"
     }
@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis jaune citron éclatant (Inferno Peppers, Chilibaron, Bjarne's)"
+        "fr": "Vert clair, puis jaune citron éclatant"
       },
       "tags": [
         "yellow"
@@ -72,7 +72,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2 à 3 cm selon Chilibaron ; 6 à 8 cm de long, fins et effilés, selon Inferno Peppers ; jusqu'à 8 cm selon Peperoncini per hobby"
+        "fr": "2 à 8 cm de long, selon les sources"
       },
       "range": [
         2,
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Arrière-goût de citron net et persistant, fraîcheur acidulée (Inferno Peppers) ; fruité et citronné selon Chilibaron ; arrière-goût d'agrumes, proche du citron, selon Peperoncini per hobby"
+        "fr": "Citron net et persistant, fruité, fraîcheur acidulée"
       },
       "tags": [
         "citrus",
@@ -110,7 +110,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Produits de la mer ; fraîche, séchée ou marinée ; huile pimentée ; poudre ; salsas fraîches, sauces (Inferno Peppers, Chilibaron, Bjarne's)"
+        "fr": "Produits de la mer, salsas, sauces, huile pimentée, séchée ou marinée"
       },
       "tags": [
         "fresh",
@@ -183,13 +183,13 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Italie selon Inferno Peppers (sélection du chercheur Mario Dadomo, à Parme) et Chilibaron (variété traditionnelle) ; originaire de Panama selon Peperoncini per hobby"
+      "fr": "Italie, sélection de Mario Dadomo à Parme ; Panama selon une source"
     },
     "nameOrigin": {
       "fr": "Le cedro, le cédrat, dont les fruits jaune citron rappellent le parfum (Inferno Peppers)"
     },
     "breeder": {
-      "fr": "Mario Dadomo, chercheur à Parme, selon Inferno Peppers"
+      "fr": "Mario Dadomo, chercheur à Parme"
     }
   },
   "market": {
@@ -259,6 +259,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte et ramifiée (Chilibaron, Inferno Peppers)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis jaune citron éclatant (Inferno Peppers, Chilibaron, Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 3 cm selon Chilibaron ; 6 à 8 cm de long, fins et effilés, selon Inferno Peppers ; jusqu'à 8 cm selon Peperoncini per hobby"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Arrière-goût de citron net et persistant, fraîcheur acidulée (Inferno Peppers) ; fruité et citronné selon Chilibaron ; arrière-goût d'agrumes, proche du citron, selon Peperoncini per hobby"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Produits de la mer ; fraîche, séchée ou marinée ; huile pimentée ; poudre ; salsas fraîches, sauces (Inferno Peppers, Chilibaron, Bjarne's)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Italie selon Inferno Peppers (sélection du chercheur Mario Dadomo, à Parme) et Chilibaron (variété traditionnelle) ; originaire de Panama selon Peperoncini per hobby"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Mario Dadomo, chercheur à Parme, selon Inferno Peppers"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Achat graines piment Cedrino (Inferno Peppers)",

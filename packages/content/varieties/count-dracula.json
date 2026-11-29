@@ -157,7 +157,7 @@
     {
       "icon": "taste",
       "text": {
-        "fr": "Goût neutre selon PepperScale, fruité selon Tummelsta"
+        "fr": "Goût neutre ou fruité, selon les sources"
       }
     },
     {
@@ -189,7 +189,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Origine inconnue (États-Unis selon Tummelsta Chili et CoqHot)"
+      "fr": "Origine inconnue, peut-être États-Unis"
     }
   },
   "closing": {
@@ -268,6 +268,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Goût neutre selon PepperScale, fruité selon Tummelsta"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Origine inconnue (États-Unis selon Tummelsta Chili et CoqHot)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Count Dracula Pepper Guide (PepperScale)",

@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis jaune (ChiliLovers : jaune franc ; HR Seeds) ; jaune-orange vif selon Chilibaron"
+        "fr": "Vert, puis jaune franc à jaune-orange vif"
       },
       "tags": [
         "yellow",
@@ -73,7 +73,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "4 à 6 cm selon ChiliLovers ; 0,75 à 1,25 pouce de long (1,9 à 3,2 cm) selon HR Seeds ; taille moyenne selon Chilibaron"
+        "fr": "Entre 2 et 6 cm, selon les sources"
       },
       "range": [
         1.9,
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Surface très irrégulière, bosselée (Chilibaron, ChiliLovers, Svenskafrön.se)"
+        "fr": "Surface très irrégulière, bosselée"
       },
       "tags": []
     }
@@ -95,7 +95,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Très fruité et sucré, avec des notes de fruit de la passion, de mangue et d'agrumes (ChiliLovers) ; fruité-exotique selon Chilibaron ; fruité, avec des notes nettes d'agrumes selon Svenskafrön.se"
+        "fr": "Très fruité et sucré : fruit de la passion, mangue, agrumes"
       },
       "tags": [
         "fruity",
@@ -106,12 +106,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur qui vient peu à peu et reste longtemps selon ChiliLovers ; chaleur immédiate, nette et vive selon Svenskafrön.se"
+        "fr": "Chaleur lente et durable, ou immédiate et vive — les sources divergent"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salsa de fruits, marinades, sauces fortes ; frais, séchée ; poudre, huiles pimentées, ferments (ChiliLovers, Svenskafrön.se, Chilibaron)"
+        "fr": "Salsa de fruits, marinades, sauces fortes, poudre, huiles pimentées, ferments"
       },
       "tags": [
         "fresh",
@@ -153,7 +153,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Aime la chaleur, le soleil et une terre riche (Chilibaron) ; se plaît à la fenêtre ensoleillée, en serre ou dehors en été (ChiliLovers)"
+        "fr": "Aime chaleur, soleil et terre riche"
       }
     },
     {
@@ -197,10 +197,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Bolivie selon Chilibaron, ChiliLovers et Svenskafrön.se ; origine inconnue selon HR Seeds. Croisement entre Bolivian Rainbow et Yellow Bumpy selon HR Seeds et CoqHot, supposé selon Svenskafrön.se"
+      "fr": "Bolivie, origine incertaine ; croisement supposé Bolivian Rainbow × Yellow Bumpy"
     },
     "nameOrigin": {
-      "fr": "La surface irrégulière et bosselée du fruit (Chilibaron, ChiliLovers, Svenskafrön.se)"
+      "fr": "La surface irrégulière et bosselée du fruit"
     }
   },
   "forms": [
@@ -285,6 +285,62 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis jaune (ChiliLovers : jaune franc ; HR Seeds) ; jaune-orange vif selon Chilibaron"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "4 à 6 cm selon ChiliLovers ; 0,75 à 1,25 pouce de long (1,9 à 3,2 cm) selon HR Seeds ; taille moyenne selon Chilibaron"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Surface très irrégulière, bosselée (Chilibaron, ChiliLovers, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Très fruité et sucré, avec des notes de fruit de la passion, de mangue et d'agrumes (ChiliLovers) ; fruité-exotique selon Chilibaron ; fruité, avec des notes nettes d'agrumes selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur qui vient peu à peu et reste longtemps selon ChiliLovers ; chaleur immédiate, nette et vive selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsa de fruits, marinades, sauces fortes ; frais, séchée ; poudre, huiles pimentées, ferments (ChiliLovers, Svenskafrön.se, Chilibaron)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Aime la chaleur, le soleil et une terre riche (Chilibaron) ; se plaît à la fenêtre ensoleillée, en serre ou dehors en été (ChiliLovers)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Bolivie selon Chilibaron, ChiliLovers et Svenskafrön.se ; origine inconnue selon HR Seeds. Croisement entre Bolivian Rainbow et Yellow Bumpy selon HR Seeds et CoqHot, supposé selon Svenskafrön.se"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "La surface irrégulière et bosselée du fruit (Chilibaron, ChiliLovers, Svenskafrön.se)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bolivian Bumpy (Chilibaron)",

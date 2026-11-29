@@ -54,7 +54,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Orange (Peperhof, The Hippy Seed Company) ; orange et jaune (Red Dragon) ; vert clair puis orange chaud (The Hippy Seed Company) ; vert clair, orange puis rouge profond (Chilibaron)"
+        "fr": "Orange, après un départ vert clair ; rouge profond selon une source"
       },
       "tags": [
         "orange"
@@ -93,7 +93,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Dans divers plats, en pickles ou en confiture de piment (The Hippy Seed Company) ; séchée en flocons ou en poudre, avec le poisson façon péruvienne (Fatalii Seeds) ; salsas et sauces (Red Dragon) ; frais, en salsas, sauces ou ragoûts, séchée ou en pickles (Chilibaron)"
+        "fr": "Frais, en salsas, sauces, ragoûts, séchée, pickles, poisson péruvien"
       },
       "tags": [
         "pickles",
@@ -108,7 +108,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Prolifique (The Hippy Seed Company) ; rendements « stunning » (Fatalii Seeds)"
+        "fr": "Prolifique, aux rendements spectaculaires"
       }
     },
     {
@@ -146,7 +146,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "El Salvador (Peperhof, The Hippy Seed Company, Fatalii Seeds, Chilibaron) ; Ahuachapán, au Salvador (Red Dragon) ; ville d'Ahuachapán, au Salvador (Chilibaron)"
+      "fr": "El Salvador, ville d'Ahuachapán"
     }
   },
   "sourcesNote": {
@@ -223,6 +223,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Orange (Peperhof, The Hippy Seed Company) ; orange et jaune (Red Dragon) ; vert clair puis orange chaud (The Hippy Seed Company) ; vert clair, orange puis rouge profond (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Dans divers plats, en pickles ou en confiture de piment (The Hippy Seed Company) ; séchée en flocons ou en poudre, avec le poisson façon péruvienne (Fatalii Seeds) ; salsas et sauces (Red Dragon) ; frais, en salsas, sauces ou ragoûts, séchée ou en pickles (Chilibaron)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Prolifique (The Hippy Seed Company) ; rendements « stunning » (Fatalii Seeds)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "El Salvador (Peperhof, The Hippy Seed Company, Fatalii Seeds, Chilibaron) ; Ahuachapán, au Salvador (Red Dragon) ; ville d'Ahuachapán, au Salvador (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Aji Ahuachapan (Peperhof)",

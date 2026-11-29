@@ -67,7 +67,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Chilibaron, Bjarne's) ; vert, puis jaune, puis orange foncé à rouge très clair, jaune ou orange à basse température (Gorol)"
+        "fr": "Vert puis rouge ; parfois jaune ou orange au frais"
       },
       "tags": [
         "red",
@@ -155,7 +155,7 @@
     {
       "icon": "sun",
       "text": {
-        "fr": "Gorol la cultive à l'ombre, ni au soleil ni à mi-ombre : au soleil les plants ne fructifient pas ; Chilibaron dit mi-ombre"
+        "fr": "Veut l'ombre ou la mi-ombre, pas le soleil"
       }
     }
   ],
@@ -247,6 +247,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Chilibaron, Bjarne's) ; vert, puis jaune, puis orange foncé à rouge très clair, jaune ou orange à basse température (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.3",
+      "text": {
+        "fr": "Gorol la cultive à l'ombre, ni au soleil ni à mi-ombre : au soleil les plants ne fructifient pas ; Chilibaron dit mi-ombre"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Capsicum lanceolatum Chilisamen (Chilibaron)",

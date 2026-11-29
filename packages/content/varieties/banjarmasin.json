@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au rouge (HR Seeds, Chilibaron) ; du vert foncé au rouge carmin (Gorol Chilli)"
+        "fr": "Du vert au rouge, parfois carmin foncé"
       },
       "tags": [
         "red"
@@ -87,7 +87,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Long et mince, semblable au cayenne selon Chilibaron ; cayenne « engraissé » selon HR Seeds, à peau brillante et paroi moyenne ; étroit mais massif, à paroi très épaisse selon Gorol Chilli (Chilibaron : « ähnlich Cayenne »)"
+        "fr": "Long et mince type cayenne, ou étroit et massif à paroi très épaisse"
       },
       "tags": [
         "elongated"
@@ -97,7 +97,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Sucrée, lisse (HR Seeds) ; fruitée et épicée (Chilibaron) ; sucrée, poivrée, arôme épicé (Gorol Chilli)"
+        "fr": "Sucrée, lisse, fruitée et épicée, un peu poivrée"
       },
       "tags": [
         "sweet",
@@ -111,7 +111,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Salades, riz aux haricots, farcie, salsa, séchée (HR Seeds) ; frais en cuisine asiatique, poudre, pâtes (Chilibaron) ; plats et poudre rouge foncé (Gorol Chilli)"
+        "fr": "Salades, riz aux haricots, farcie, salsa, séchée ; cuisine asiatique, poudre"
       },
       "tags": [
         "fresh",
@@ -135,7 +135,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Productive (HR Seeds, Chilibaron, Gorol Chilli)"
+        "fr": "Productive"
       }
     },
     {
@@ -153,7 +153,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Indonésie (HR Seeds, Chilibaron, Gorol Chilli) ; Bornéo, région de Kalimantan (Chilibaron)"
+      "fr": "Indonésie, Bornéo, région de Kalimantan"
     },
     "nameOrigin": {
       "fr": "Nommée d'après la ville de Banjarmasin, place de commerce de Bornéo (Chilibaron)"
@@ -210,6 +210,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au rouge (HR Seeds, Chilibaron) ; du vert foncé au rouge carmin (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Long et mince, semblable au cayenne selon Chilibaron ; cayenne « engraissé » selon HR Seeds, à peau brillante et paroi moyenne ; étroit mais massif, à paroi très épaisse selon Gorol Chilli (Chilibaron : « ähnlich Cayenne »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Sucrée, lisse (HR Seeds) ; fruitée et épicée (Chilibaron) ; sucrée, poivrée, arôme épicé (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salades, riz aux haricots, farcie, salsa, séchée (HR Seeds) ; frais en cuisine asiatique, poudre, pâtes (Chilibaron) ; plats et poudre rouge foncé (Gorol Chilli)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Productive (HR Seeds, Chilibaron, Gorol Chilli)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Indonésie (HR Seeds, Chilibaron, Gorol Chilli) ; Bornéo, région de Kalimantan (Chilibaron)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Banjarmasin Pepper (HR Seeds)",

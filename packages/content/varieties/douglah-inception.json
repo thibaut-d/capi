@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis une couleur mûre qui varie : orange profond, jaune doré ou blanc crème (Tummelsta Chili, Svenskafrön.se) ; orange selon Gorol"
+        "fr": "Vert, puis orange, jaune doré ou blanc crème à maturité"
       },
       "tags": [
         "orange",
@@ -74,7 +74,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Environ 4 cm de diamètre et de longueur, sans la queue (Gorol) ; nettement plus gros que beaucoup d'autres piments extrêmes (Tummelsta Chili)"
+        "fr": "Environ 4 cm de diamètre et de longueur, assez gros"
       },
       "range": [
         4,
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Grand, très noueux, avec une queue typique, de forme irrégulière, pendant (Tummelsta Chili) ; trapu, plutôt arrondi, avec une queue plus ou moins marquée, comme une Moruga orange selon Gorol"
+        "fr": "Grand, noueux, irrégulier, à queue typique, pendant ; ou trapu et arrondi"
       },
       "tags": [
         "scorpionTail",
@@ -99,7 +99,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Très fruité, profond et complexe, proche de la 7 Pot Douglah classique (Tummelsta Chili) ; goût épicé très intense aux notes fruitées et à l'arôme riche selon Gorol"
+        "fr": "Très fruité, profond, riche en arômes, proche de la 7 Pot Douglah"
       },
       "tags": [
         "fruity"
@@ -107,12 +107,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön.se), qui frappe de plein fouet (Tummelsta Chili) ; elle varie d'une plante à l'autre selon Gorol"
+        "fr": "Chaleur immédiate qui frappe de plein fouet ; variable d'une plante à l'autre"
       }
     },
     "uses": {
       "text": {
-        "fr": "Sauces très fortes ; séchée et moulue en poudre (Tummelsta Chili, Svenskafrön.se)"
+        "fr": "Sauces très fortes ; séchée et moulue en poudre"
       },
       "tags": [
         "sauce",
@@ -147,7 +147,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Couleurs variées, de l'orange au blanc crème (Tummelsta Chili, Svenskafrön.se)"
+        "fr": "Couleurs variées, de l'orange au blanc crème"
       }
     },
     {
@@ -173,13 +173,13 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Génétiquement instable : couleur et forme varient (Tummelsta Chili, Svenskafrön.se, Gorol)"
+        "fr": "Génétiquement instable : couleur et forme varient"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Rendement relativement faible selon Tummelsta Chili ; « solide » selon Gorol"
+        "fr": "Rendement relativement faible, selon une source"
       }
     },
     {
@@ -229,10 +229,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Royaume-Uni : développée en 2018 par Bryan chez Towns-End Chili & Spice, par sélection de plants hivernés de 7 Pot Douglah (Tummelsta Chili, Svenskafrön.se) ; hybride involontaire de Mustard Douglah et d'une variété inconnue, découvert par Bryan Townsend selon Gorol ; croisement présumé avec une Douglah Mustard selon Red Dragon Seeds"
+      "fr": "Royaume-Uni, 2018 : sélection de plants hivernés de 7 Pot Douglah, ou hybride involontaire"
     },
     "nameOrigin": {
-      "fr": "« Douglah » vient de Trinidad et Tobago, d'après la 7 Pot brun chocolat d'origine ; « Inception » marque une nouvelle lignée (Svenskafrön.se, Tummelsta Chili)"
+      "fr": "Douglah vient de Trinidad et Tobago ; Inception marque une nouvelle lignée"
     },
     "breeder": {
       "fr": "Bryan, de Towns-End Chili & Spice"
@@ -304,6 +304,74 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis une couleur mûre qui varie : orange profond, jaune doré ou blanc crème (Tummelsta Chili, Svenskafrön.se) ; orange selon Gorol"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Environ 4 cm de diamètre et de longueur, sans la queue (Gorol) ; nettement plus gros que beaucoup d'autres piments extrêmes (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Grand, très noueux, avec une queue typique, de forme irrégulière, pendant (Tummelsta Chili) ; trapu, plutôt arrondi, avec une queue plus ou moins marquée, comme une Moruga orange selon Gorol"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Très fruité, profond et complexe, proche de la 7 Pot Douglah classique (Tummelsta Chili) ; goût épicé très intense aux notes fruitées et à l'arôme riche selon Gorol"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur immédiate (Tummelsta Chili, Svenskafrön.se), qui frappe de plein fouet (Tummelsta Chili) ; elle varie d'une plante à l'autre selon Gorol"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces très fortes ; séchée et moulue en poudre (Tummelsta Chili, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Couleurs variées, de l'orange au blanc crème (Tummelsta Chili, Svenskafrön.se)"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Génétiquement instable : couleur et forme varient (Tummelsta Chili, Svenskafrön.se, Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Rendement relativement faible selon Tummelsta Chili ; « solide » selon Gorol"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Royaume-Uni : développée en 2018 par Bryan chez Towns-End Chili & Spice, par sélection de plants hivernés de 7 Pot Douglah (Tummelsta Chili, Svenskafrön.se) ; hybride involontaire de Mustard Douglah et d'une variété inconnue, découvert par Bryan Townsend selon Gorol ; croisement présumé avec une Douglah Mustard selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Douglah » vient de Trinidad et Tobago, d'après la 7 Pot brun chocolat d'origine ; « Inception » marque une nouvelle lignée (Svenskafrön.se, Tummelsta Chili)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Douglah Inception Seeds (Tummelsta Chili)",

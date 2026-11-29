@@ -51,7 +51,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge (Sea Spring Seeds) ; rouge foncé (Sow Diverse)"
+        "fr": "Vert, puis rouge foncé"
       },
       "tags": [
         "red"
@@ -77,7 +77,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique (Sea Spring Seeds) ; pointu et triangulaire (Sow Diverse)"
+        "fr": "Conique, pointu et triangulaire"
       },
       "tags": [
         "cone"
@@ -87,7 +87,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Goût sucré (Wikipédia anglais, Sea Spring Seeds, Sow Diverse)"
+        "fr": "Goût sucré"
       },
       "tags": [
         "sweet"
@@ -95,12 +95,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chair épaisse à la texture lisse et soyeuse quand le fruit est rouge (Sea Spring Seeds) ; chair fine et douce (Willemse)"
+        "fr": "Chair douce et soyeuse, épaisse ou fine selon les sources"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais, grillé et farci (Bjarne's) ; grillé, pelé, épépiné, farci ou en conserve (Sow Diverse) ; farci de viande, de poisson ou de fromage (Wikipédia anglais) ; grillé, pelé, farci (Willemse)"
+        "fr": "Grillé, pelé, farci de viande, poisson ou fromage, en conserve"
       },
       "tags": [
         "fresh",
@@ -183,13 +183,13 @@
     {
       "icon": "thermometer",
       "text": {
-        "fr": "Levée en 8 à 14 jours à 22-26 °C (Willemse) ; 20 à 30 jours selon Sow Diverse"
+        "fr": "Levée en 8 à 30 jours"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Espace les plants de 60 cm (Willemse) ; de 16 à 24 pouces selon Sow Diverse"
+        "fr": "Espacer les plants de 60 cm environ"
       }
     },
     {
@@ -270,6 +270,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge (Sea Spring Seeds) ; rouge foncé (Sow Diverse)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique (Sea Spring Seeds) ; pointu et triangulaire (Sow Diverse)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Goût sucré (Wikipédia anglais, Sea Spring Seeds, Sow Diverse)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chair épaisse à la texture lisse et soyeuse quand le fruit est rouge (Sea Spring Seeds) ; chair fine et douce (Willemse)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, grillé et farci (Bjarne's) ; grillé, pelé, épépiné, farci ou en conserve (Sow Diverse) ; farci de viande, de poisson ou de fromage (Wikipédia anglais) ; grillé, pelé, farci (Willemse)"
+      }
+    },
+    {
+      "field": "tips.0",
+      "text": {
+        "fr": "Levée en 8 à 14 jours à 22-26 °C (Willemse) ; 20 à 30 jours selon Sow Diverse"
+      }
+    },
+    {
+      "field": "tips.1",
+      "text": {
+        "fr": "Espace les plants de 60 cm (Willemse) ; de 16 à 24 pouces selon Sow Diverse"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Piquillo pepper (Wikipédia, anglais)",

@@ -86,7 +86,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "10 – 12 cm (Chilibaron : « 10–12 cm ») ; 10 – 15 cm sur 7,5 cm (Bjarne's : « 10-15 cm » ; « 7,5 cm ») ; 10 – 15 cm sur 5 – 7 cm (Graines Baumaux : « 10/15 cm », « 5/7 cm ») ; 12 – 18 cm (Tummelsta Chili : « 12–18 cm ») ; « 8 x 15cm » au plus (Sea Spring Seeds : « up to 8 x 15cm ») ; 10 cm sur 5 cm en moyenne (Wikipédia : « 10 cm and 5 cm ») ; « upp till 12 cm » (ChiliLovers)"
+        "fr": "10 à 15 cm de long, selon les sources"
       },
       "range": [
         10,
@@ -122,7 +122,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Mole, sauces, ragoûts (Chilibaron : « Mole, Saucen und Eintöpfe ») ; séché, entier ou moulu (Tummelsta Chili : « Dry the fruits whole », « Ground into powder ») ; mole, enchiladas, chili con carne, poudre (ChiliLovers : « mole-sås », « enchiladas », « chilipulver ») ; rôti, en ragoût, farci, pour le poblano selon Sea Spring Seeds (« roasted », « stews », « stuffed »)"
+        "fr": "Mole, sauces, ragoûts ; séché entier ou moulu ; rôti, farci, enchiladas"
       },
       "tags": [
         "drying",
@@ -312,6 +312,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "10 – 12 cm (Chilibaron : « 10–12 cm ») ; 10 – 15 cm sur 7,5 cm (Bjarne's : « 10-15 cm » ; « 7,5 cm ») ; 10 – 15 cm sur 5 – 7 cm (Graines Baumaux : « 10/15 cm », « 5/7 cm ») ; 12 – 18 cm (Tummelsta Chili : « 12–18 cm ») ; « 8 x 15cm » au plus (Sea Spring Seeds : « up to 8 x 15cm ») ; 10 cm sur 5 cm en moyenne (Wikipédia : « 10 cm and 5 cm ») ; « upp till 12 cm » (ChiliLovers)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Mole, sauces, ragoûts (Chilibaron : « Mole, Saucen und Eintöpfe ») ; séché, entier ou moulu (Tummelsta Chili : « Dry the fruits whole », « Ground into powder ») ; mole, enchiladas, chili con carne, poudre (ChiliLovers : « mole-sås », « enchiladas », « chilipulver ») ; rôti, en ragoût, farci, pour le poblano selon Sea Spring Seeds (« roasted », « stews », « stuffed »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Mulato pepper (Wikipédia, anglais)",

@@ -127,7 +127,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis rouge vif (Baumaux) ; du vert foncé au rouge (Seemnemaailm) ; vert blanchâtre puis rouge carmin (TOG) ; du vert au rouge franc (ChiliLovers.nu)"
+        "fr": "Vert foncé ou blanchâtre, puis rouge vif ou carmin"
       },
       "tags": [
         "red"
@@ -148,12 +148,12 @@
         "fr": "ChiliLovers.nu et Impecta : 2 à 3 cm ; PNOS : 2 à 2,5 cm de diamètre ; Baumaux : 3 cm de diamètre ; Bjarne's : 3 à 4 cm ; Seemnemaailm : 2 à 3 cm de long ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "2 à 2,5 cm de diamètre (PNOS) ; 2 à 3 cm (ChiliLovers.nu, Impecta, Seemnemaailm) ; 3 cm (Baumaux) ; 3 à 4 cm (Bjarne's)"
+        "fr": "2 à 4 cm de diamètre, le plus souvent 2 à 3 cm"
       }
     },
     "shape": {
       "text": {
-        "fr": "Petit, rond, type cerise ; sphérique comme une perle de corail (PNOS, ChiliLovers.nu) ; chair épaisse (Baumaux) ; chair charnue (Impecta) ; parois assez minces (ChiliLovers.nu)"
+        "fr": "Petit, rond, type cerise, comme une perle de corail ; chair épaisse ou mince"
       },
       "tags": [
         "round",
@@ -172,12 +172,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur nette qui vient assez vite sans devenir brutale selon ChiliLovers.nu ; très, très forte selon TOG (TOG : « very very hot »)"
+        "fr": "Chaleur nette, assez vite venue ; très, très forte selon une source"
       }
     },
     "uses": {
       "text": {
-        "fr": "Entière en bocal, farcie au fromage frais, en ragoûts et plats à la tomate, séchée en flocons (ChiliLovers.nu) ; sauces, pâtes, soupes, viandes (PNOS) ; chair épaisse propice au séchage (Baumaux) ; crue ou cuite, verte ou rouge, séchée et moulue (TOG)"
+        "fr": "En bocal, farcie, en ragoûts et sauces, séchée en flocons ou moulue"
       },
       "tags": [
         "pickles",
@@ -315,6 +315,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, puis rouge vif (Baumaux) ; du vert foncé au rouge (Seemnemaailm) ; vert blanchâtre puis rouge carmin (TOG) ; du vert au rouge franc (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 2,5 cm de diamètre (PNOS) ; 2 à 3 cm (ChiliLovers.nu, Impecta, Seemnemaailm) ; 3 cm (Baumaux) ; 3 à 4 cm (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petit, rond, type cerise ; sphérique comme une perle de corail (PNOS, ChiliLovers.nu) ; chair épaisse (Baumaux) ; chair charnue (Impecta) ; parois assez minces (ChiliLovers.nu)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur nette qui vient assez vite sans devenir brutale selon ChiliLovers.nu ; très, très forte selon TOG (TOG : « very very hot »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Entière en bocal, farcie au fromage frais, en ragoûts et plats à la tomate, séchée en flocons (ChiliLovers.nu) ; sauces, pâtes, soupes, viandes (PNOS) ; chair épaisse propice au séchage (Baumaux) ; crue ou cuite, verte ou rouge, séchée et moulue (TOG)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Koral chilifrö (ChiliLovers.nu)",

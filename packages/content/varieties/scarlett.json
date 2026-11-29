@@ -69,7 +69,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, jaune, orange, violet, puis rouge, avec de légers motifs striés (CoqHot : « vert, jaune, orange, violet » ; Ferme du Bois Taillis : « du vert au rouge ») ; mûr rouge, immature violet selon CoqHot (en-tête) ; violet → orange → rouge à la fiche technique de Ferme du Bois Taillis, du vert au rouge à sa description"
+        "fr": "Vert, jaune, orange, violet, puis rouge, avec de légers motifs striés"
       },
       "tags": [
         "red",
@@ -138,7 +138,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Fruits qui changent de couleur : vert, jaune, orange, violet, rouge (CoqHot, Ferme du Bois Taillis)"
+        "fr": "Fruits changeant de couleur en mûrissant"
       }
     },
     {
@@ -224,6 +224,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, jaune, orange, violet, puis rouge, avec de légers motifs striés (CoqHot : « vert, jaune, orange, violet » ; Ferme du Bois Taillis : « du vert au rouge ») ; mûr rouge, immature violet selon CoqHot (en-tête) ; violet → orange → rouge à la fiche technique de Ferme du Bois Taillis, du vert au rouge à sa description"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Fruits qui changent de couleur : vert, jaune, orange, violet, rouge (CoqHot, Ferme du Bois Taillis)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Scarlett Variegated (CoqHot)",

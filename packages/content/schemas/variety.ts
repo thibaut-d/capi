@@ -303,6 +303,13 @@ const base = z.object({
   closing: localizedText.optional(),
   // Note de la rédaction sur les sources (ce qu'elles disent, ce qui manque) : affichée dans « Sources ».
   sourcesNote: localizedText.optional(),
+  // Le texte complet d'un champ visible devenu ligne courte (décision du 2026-11-29) : avis vendeur
+  // par vendeur, désaccords, citations ; affiché dans « Détails » de sa section. `field` nomme le champ
+  // (« identity.origin », « fruit.color », « highlights.0 », « strengths.2 »…).
+  fieldDetails: z.array(z.object({
+    field: z.string().regex(/^(subtitle|tagline|identity\.(origin|nameOrigin|breeder)|(highlights|strengths|weaknesses|tips)\.\d+|fruit\.(color|shape|sizeCm)|taste\.(aromas|uses|sensation)|plant\.habit|lineage\.differs)$/),
+    text: localizedText,
+  })).default([]),
   sources: z.array(z.object({ title: z.string(), url: z.string().url(), supports: z.array(z.string()).default([]) })).min(1),
 
   market: marketSchema.optional(),

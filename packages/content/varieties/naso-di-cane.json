@@ -62,7 +62,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert foncé, puis rouge à pleine maturité (Diavolo Piccante) ; vert, puis rouge (Grelin Graines) ; rouge à maturité (La Bonne Graine)"
+        "fr": "Vert, puis rouge à maturité"
       },
       "tags": [
         "red"
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Petits cônes (La Bonne Graine) ; fruit dressé qui rappelle légèrement un nez de chien (Grelin Graines) ; fruit dense et charnu (Diavolo Piccante)"
+        "fr": "Petits cônes dressés, charnus, rappelant un nez de chien"
       },
       "tags": [
         "cone"
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Peu piquante (Diavolo Piccante) ; pas très piquante (Grelin Graines) ; forte mais pas brûlante (La Bonne Graine)"
+        "fr": "Peu piquante, jamais brûlante"
       }
     },
     "uses": {
       "text": {
-        "fr": "Relever tous les plats sans brûler le palais (Grelin Graines) ; rondelles dans les salades, farci de viande et d'épices (Diavolo Piccante) ; farci comme un poivron (La Bonne Graine)"
+        "fr": "Relever les plats sans brûler ; rondelles en salade, farcie comme un poivron"
       },
       "tags": [
         "fresh",
@@ -160,7 +160,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Cultivée surtout en Calabre, dans le sud de l'Italie et la province de Cosenza (Diavolo Piccante) ; petit piment calabrais (Grelin Graines) ; République tchèque selon La Bonne Graine (« pays d'origine de la variété »)"
+      "fr": "Calabre, sud de l'Italie ; une source dit République tchèque"
     },
     "nameOrigin": {
       "fr": "Grelin Graines : le fruit dressé « rappelle légèrement un nez de chien »"
@@ -230,6 +230,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert foncé, puis rouge à pleine maturité (Diavolo Piccante) ; vert, puis rouge (Grelin Graines) ; rouge à maturité (La Bonne Graine)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Petits cônes (La Bonne Graine) ; fruit dressé qui rappelle légèrement un nez de chien (Grelin Graines) ; fruit dense et charnu (Diavolo Piccante)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Peu piquante (Diavolo Piccante) ; pas très piquante (Grelin Graines) ; forte mais pas brûlante (La Bonne Graine)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Relever tous les plats sans brûler le palais (Grelin Graines) ; rondelles dans les salades, farci de viande et d'épices (Diavolo Piccante) ; farci comme un poivron (La Bonne Graine)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Cultivée surtout en Calabre, dans le sud de l'Italie et la province de Cosenza (Diavolo Piccante) ; petit piment calabrais (Grelin Graines) ; République tchèque selon La Bonne Graine (« pays d'origine de la variété »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Semi Naso di cane (Diavolo Piccante)",

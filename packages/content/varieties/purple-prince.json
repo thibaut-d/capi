@@ -61,7 +61,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet profond presque noir, puis rouge (Tummelsta) ; bleu-violet, puis rouge en passant par le jaune et l'orange (South Devon Chilli Farm) ; violet foncé, puis orange (HR Seeds)"
+        "fr": "Violet foncé, puis rouge ou orange selon les sources"
       },
       "tags": [
         "red",
@@ -76,7 +76,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "2 à 2,5 cm de long (Tummelsta) ; environ 2 cm de long (South Devon Chilli Farm) ; environ 0,75 pouce, rond (HR Seeds)"
+        "fr": "Environ 2 à 2,5 cm, rond"
       },
       "range": [
         1.9,
@@ -111,7 +111,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais, en salade ou plats asiatiques, sauce ou huile violette, séché, vinaigre ou huile infusés (Tummelsta) ; frais ou en accompagnement coloré (Svenskafrön) ; piment de cuisine (South Devon Chilli Farm) ; ornemental (HR Seeds)"
+        "fr": "Frais en salade, sauce ou huile violette, séché ; piment de cuisine ou ornemental"
       },
       "tags": [
         "fresh",
@@ -161,13 +161,13 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Force : 10 000 – 25 000 SHU selon Tummelsta, 100 – 3 000 selon HR Seeds"
+        "fr": "Force variable : 100 à 25 000 SHU"
       }
     },
     {
       "icon": "eye",
       "text": {
-        "fr": "Fruit mûr rouge selon Tummelsta, orange selon HR Seeds"
+        "fr": "Fruit mûr rouge ou orange selon les sources"
       }
     },
     {
@@ -199,7 +199,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Pérou selon Tummelsta et Svenskafrön ; origine inconnue selon HR Seeds ; obtenteur non nommé"
+      "fr": "Pérou selon deux sources, inconnue selon une autre ; obtenteur non nommé"
     },
     "nameOrigin": {
       "fr": "« Purple Prince » renvoie à la couleur pourpre de toute la plante (Tummelsta)"
@@ -256,6 +256,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet profond presque noir, puis rouge (Tummelsta) ; bleu-violet, puis rouge en passant par le jaune et l'orange (South Devon Chilli Farm) ; violet foncé, puis orange (HR Seeds)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 2,5 cm de long (Tummelsta) ; environ 2 cm de long (South Devon Chilli Farm) ; environ 0,75 pouce, rond (HR Seeds)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, en salade ou plats asiatiques, sauce ou huile violette, séché, vinaigre ou huile infusés (Tummelsta) ; frais ou en accompagnement coloré (Svenskafrön) ; piment de cuisine (South Devon Chilli Farm) ; ornemental (HR Seeds)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Force : 10 000 – 25 000 SHU selon Tummelsta, 100 – 3 000 selon HR Seeds"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Fruit mûr rouge selon Tummelsta, orange selon HR Seeds"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pérou selon Tummelsta et Svenskafrön ; origine inconnue selon HR Seeds ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Purple Prince (Tummelsta Chili)",

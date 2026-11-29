@@ -17,7 +17,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Buissonnant, avec beaucoup de pousses latérales (Hot-Pain.de : « richtig buschig mit vielen seitentrieben ») ; très ramifié, buissonnant selon Ferme du Bois Taillis ; dressé, presque arbustif selon La Boîte à Graines"
+        "fr": "Buissonnant, très ramifié, nombreuses pousses latérales ; dressé selon une source"
       },
       "tag": "bushy"
     },
@@ -31,7 +31,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "De vert pâle à pêche orangé (CoqHot : « Vert pâle », « pêche orangée » ; Ferme du Bois Taillis : « vert pâle à la couleur pêche ») ; de vert clair à un pêche doux en passant par l'abricot, saumon à pêche à maturité (Chilibaron : « hellgrün über apricotfarben zu einem sanften Pfirsichton », « lachsfarben bis pfirsichfarben ») ; jaune pâle avant maturité, orange et pêche à maturité (Tummelsta Chili : « pale yellow », « orange and peach tones »)"
+        "fr": "De vert pâle à pêche orangé, parfois abricot ou saumon"
       },
       "tags": [
         "peach"
@@ -43,7 +43,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "8 – 10 cm de long selon Tummelsta Chili et Chilibaron ; 10 – 13 cm sur environ 2 cm de diamètre selon Gorol ; 6 – 10 cm selon la Ferme du Bois Taillis ; 10 cm selon La Boîte à Graines ; 8 cm et 10 g selon Hot-Pain.de ; très grand, sans chiffre, selon Pepper Geek (Tummelsta Chili : « 8-10 cm long » ; Chilibaron : « 8–10 cm langen » ; Gorol : « 10-13 cm », « 2 cm » ; Ferme du Bois Taillis : « 6–10 cm » ; La Boîte à Graines : « 10 centimètres » ; Hot-Pain.de : « Frucht: 8 cm, 10 g » ; Pepper Geek : « very large »)"
+        "fr": "8 à 10 cm de long ; 6 à 13 cm selon les sources"
       },
       "range": [
         6,
@@ -57,7 +57,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongés, pointus, légèrement ridés (Tummelsta Chili : « cylindrical shape and slightly wrinkled surface » ; CoqHot : « allongés, légèrement ridés » ; Gorol : « Podlouhlé, úzké a zakončené nápadnou špičkou » ; Chilibaron : « leicht spitz zulaufend ») ; dressés selon Tummelsta Chili (« grow upright ») ; pendants sous le feuillage selon La Boîte à Graines (« pendants (sous le feuillage) »), irréguliers (« irréguliers »)"
+        "fr": "Allongés, pointus, légèrement ridés ; dressés ou pendants selon les sources"
       },
       "tags": [
         "elongated",
@@ -85,7 +85,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais, sauces de piment fruitées, fruits séchés, plats caribéens et latino-américains, salsa à la mangue et au citron vert (Tummelsta Chili) ; sauces, salsas, marinades, ceviche (Svenskafrön : « fruktiga chilisåser, salsas och marinader », « ceviche ») ; salsas fraîches, sauces, fermentations, desserts (Chilibaron : « frische Salsas, Chilisaucen, Fermentationen und Desserts ») ; sauce piquante, chutney, frais, fermenté ou mariné (ChiliLovers : « het sås, chutney eller att ätas färsk ») ; salsa, chili aux haricots, omelettes (Pepper Geek : « fruity salsa », « bean chili dish », « omelets »)"
+        "fr": "Frais, sauces fruitées, séché, salsas, ceviche, plats caribéens, chutney, fermenté"
       },
       "tags": [
         "fresh",
@@ -291,13 +291,13 @@
   },
   "identity": {
     "origin": {
-      "fr": "Pays de Galles selon Tummelsta Chili (créée en 2012), Svenskafrön (créée en 2012 par Chris Fowler chez Welsh Dragon Chilli), CoqHot, la Ferme du Bois Taillis, Chilibaron (sélection de Chris Fowler), La Boîte à Graines, ChiliLovers, Gorol et Pepper Geek (producteur gallois) ; Royaume-Uni selon Peperhof ; Pérou selon Passion Piment et deux fiches de forum (Hot-Pain.de, Chili-Pepper.de) (Tummelsta Chili : « created in 2012 in Wales » ; Svenskafrön : « skapades 2012 av Chris Fowler vid Welsh Dragon Chilli i Wales » ; CoqHot : « Pays de Galles » ; Ferme du Bois Taillis : « Pays de Galles » ; Chilibaron : « Wales (Züchtung von Chris Fowler) » ; La Boîte à Graines : « Pays de Galles » ; ChiliLovers : « Pays de Galles » ; Gorol : « z Walesu » ; Pepper Geek : « Wales-based pepper grower » ; Peperhof : « Verenigd Koninkrijk » ; Passion Piment : « originaire du Pérou » ; Hot-Pain.de : « Herkunft: Peru » ; Chili-Pepper.de : « Herkunft: Peru »)"
+      "fr": "Pays de Galles, selon la plupart ; Royaume-Uni ou Pérou selon d'autres"
     },
     "nameOrigin": {
       "fr": "« Sugar Rush » pour la saveur sucrée, « Peach » pour la couleur pêche (Tummelsta Chili : « refers to the exceptionally sweet flavor » ; Svenskafrön : « för den söta smaken », « för den unika persikofärgade frukten » ; ChiliLovers : « syftar både på den söta smaken »)"
     },
     "breeder": {
-      "fr": "Chris Fowler, Welsh Dragon Chilli (Tummelsta Chili, Svenskafrön, Pepper Geek)"
+      "fr": "Chris Fowler, Welsh Dragon Chilli"
     },
     "selectedAt": {
       "breederId": "welsh-dragon",
@@ -464,6 +464,50 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Buissonnant, avec beaucoup de pousses latérales (Hot-Pain.de : « richtig buschig mit vielen seitentrieben ») ; très ramifié, buissonnant selon Ferme du Bois Taillis ; dressé, presque arbustif selon La Boîte à Graines"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "De vert pâle à pêche orangé (CoqHot : « Vert pâle », « pêche orangée » ; Ferme du Bois Taillis : « vert pâle à la couleur pêche ») ; de vert clair à un pêche doux en passant par l'abricot, saumon à pêche à maturité (Chilibaron : « hellgrün über apricotfarben zu einem sanften Pfirsichton », « lachsfarben bis pfirsichfarben ») ; jaune pâle avant maturité, orange et pêche à maturité (Tummelsta Chili : « pale yellow », « orange and peach tones »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "8 – 10 cm de long selon Tummelsta Chili et Chilibaron ; 10 – 13 cm sur environ 2 cm de diamètre selon Gorol ; 6 – 10 cm selon la Ferme du Bois Taillis ; 10 cm selon La Boîte à Graines ; 8 cm et 10 g selon Hot-Pain.de ; très grand, sans chiffre, selon Pepper Geek (Tummelsta Chili : « 8-10 cm long » ; Chilibaron : « 8–10 cm langen » ; Gorol : « 10-13 cm », « 2 cm » ; Ferme du Bois Taillis : « 6–10 cm » ; La Boîte à Graines : « 10 centimètres » ; Hot-Pain.de : « Frucht: 8 cm, 10 g » ; Pepper Geek : « very large »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongés, pointus, légèrement ridés (Tummelsta Chili : « cylindrical shape and slightly wrinkled surface » ; CoqHot : « allongés, légèrement ridés » ; Gorol : « Podlouhlé, úzké a zakončené nápadnou špičkou » ; Chilibaron : « leicht spitz zulaufend ») ; dressés selon Tummelsta Chili (« grow upright ») ; pendants sous le feuillage selon La Boîte à Graines (« pendants (sous le feuillage) »), irréguliers (« irréguliers »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais, sauces de piment fruitées, fruits séchés, plats caribéens et latino-américains, salsa à la mangue et au citron vert (Tummelsta Chili) ; sauces, salsas, marinades, ceviche (Svenskafrön : « fruktiga chilisåser, salsas och marinader », « ceviche ») ; salsas fraîches, sauces, fermentations, desserts (Chilibaron : « frische Salsas, Chilisaucen, Fermentationen und Desserts ») ; sauce piquante, chutney, frais, fermenté ou mariné (ChiliLovers : « het sås, chutney eller att ätas färsk ») ; salsa, chili aux haricots, omelettes (Pepper Geek : « fruity salsa », « bean chili dish », « omelets »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Pays de Galles selon Tummelsta Chili (créée en 2012), Svenskafrön (créée en 2012 par Chris Fowler chez Welsh Dragon Chilli), CoqHot, la Ferme du Bois Taillis, Chilibaron (sélection de Chris Fowler), La Boîte à Graines, ChiliLovers, Gorol et Pepper Geek (producteur gallois) ; Royaume-Uni selon Peperhof ; Pérou selon Passion Piment et deux fiches de forum (Hot-Pain.de, Chili-Pepper.de) (Tummelsta Chili : « created in 2012 in Wales » ; Svenskafrön : « skapades 2012 av Chris Fowler vid Welsh Dragon Chilli i Wales » ; CoqHot : « Pays de Galles » ; Ferme du Bois Taillis : « Pays de Galles » ; Chilibaron : « Wales (Züchtung von Chris Fowler) » ; La Boîte à Graines : « Pays de Galles » ; ChiliLovers : « Pays de Galles » ; Gorol : « z Walesu » ; Pepper Geek : « Wales-based pepper grower » ; Peperhof : « Verenigd Koninkrijk » ; Passion Piment : « originaire du Pérou » ; Hot-Pain.de : « Herkunft: Peru » ; Chili-Pepper.de : « Herkunft: Peru »)"
+      }
+    },
+    {
+      "field": "identity.breeder",
+      "text": {
+        "fr": "Chris Fowler, Welsh Dragon Chilli (Tummelsta Chili, Svenskafrön, Pepper Geek)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Sugar Rush, Peach (Fatalii Seeds)",

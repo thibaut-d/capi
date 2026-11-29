@@ -62,7 +62,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "5 à 8 cm, longs fruits (CoqHot) ; 1,5 à 2 cm (Chilibaron) ; beaucoup de petits fruits (Bjarne's)"
+        "fr": "De 1,5 à 8 cm, selon les sources"
       },
       "range": [
         1.5,
@@ -76,7 +76,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Longs et coniques (CoqHot) ; petits, rondelets, lisses (Chilibaron)"
+        "fr": "Longs et coniques, ou petits, rondelets et lisses : les sources divergent"
       },
       "tags": []
     }
@@ -84,7 +84,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Douce, sucrée, légèrement acidulée, fruits exotiques, pointe florale (CoqHot) ; tropicale et fruitée (Chilibaron) ; très aromatique, arôme d'agrumes (Bjarne's)"
+        "fr": "Douce, sucrée, fruitée tropicale ou exotique, parfois florale ou d'agrumes"
       },
       "tags": [
         "sweet",
@@ -96,12 +96,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Peu piquant (CoqHot) ; agréablement piquant, moyennement fort (Chilibaron)"
+        "fr": "Peu piquant à moyennement fort, selon les sources"
       }
     },
     "uses": {
       "text": {
-        "fr": "Salsas fraîches, marinades, poêlées, sauces douces (CoqHot) ; sauces fruitées, salsas, huiles pimentées, plats exotiques, pot décoratif (Chilibaron) ; salades, ragoûts, pickles (Bjarne's)"
+        "fr": "Salsas, sauces fruitées ou douces, marinades, poêlées, salades, ragoûts, pot décoratif"
       },
       "tags": [
         "fresh",
@@ -138,13 +138,13 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Force : 500 – 2 000 SHU selon CoqHot, 50 000 – 75 000 selon Chilibaron ; 5 000 – 30 000 selon Bjarne's"
+        "fr": "Force très variable : 500 à 75 000 SHU"
       }
     },
     {
       "icon": "ruler",
       "text": {
-        "fr": "Hauteur, taille et forme du fruit : CoqHot et Chilibaron divergent ; couleur : rouge selon CoqHot, jaune ou doré selon Chilibaron et Bjarne's"
+        "fr": "Taille, forme, couleur du fruit : sources divergentes"
       }
     },
     {
@@ -156,7 +156,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hautes terres andines de Bolivie, cultivée depuis des siècles par les populations autochtones selon CoqHot ; Bolivie selon Bjarne's ; Amérique du Sud selon Chilibaron ; obtenteur non nommé"
+      "fr": "Bolivie, hautes terres andines, cultivée dit-on depuis des siècles ; obtenteur non nommé"
     }
   },
   "sourcesNote": {
@@ -221,6 +221,56 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "5 à 8 cm, longs fruits (CoqHot) ; 1,5 à 2 cm (Chilibaron) ; beaucoup de petits fruits (Bjarne's)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Longs et coniques (CoqHot) ; petits, rondelets, lisses (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Douce, sucrée, légèrement acidulée, fruits exotiques, pointe florale (CoqHot) ; tropicale et fruitée (Chilibaron) ; très aromatique, arôme d'agrumes (Bjarne's)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Peu piquant (CoqHot) ; agréablement piquant, moyennement fort (Chilibaron)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Salsas fraîches, marinades, poêlées, sauces douces (CoqHot) ; sauces fruitées, salsas, huiles pimentées, plats exotiques, pot décoratif (Chilibaron) ; salades, ragoûts, pickles (Bjarne's)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Force : 500 – 2 000 SHU selon CoqHot, 50 000 – 75 000 selon Chilibaron ; 5 000 – 30 000 selon Bjarne's"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Hauteur, taille et forme du fruit : CoqHot et Chilibaron divergent ; couleur : rouge selon CoqHot, jaune ou doré selon Chilibaron et Bjarne's"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hautes terres andines de Bolivie, cultivée depuis des siècles par les populations autochtones selon CoqHot ; Bolivie selon Bjarne's ; Amérique du Sud selon Chilibaron ; obtenteur non nommé"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Quintisho (CoqHot)",

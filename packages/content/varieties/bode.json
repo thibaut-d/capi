@@ -56,7 +56,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert vif au rouge profond (Bode Red, Tummelsta Chili) ; du jaune clair à l'orange-rouge (Bode Amarela, Tummelsta Chili) ; avant maturité vert, violet ou noir, puis jaune, rouge, orange clair ou rose saumon (O Blog do Mestre)"
+        "fr": "Bode Red : vert puis rouge profond ; Amarela : jaune clair à orange-rouge"
       },
       "tags": [
         "red",
@@ -81,7 +81,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En cerise (Tummelsta Chili, Svenskafrön) ; ronds, peau fine (Tummelsta Chili) ; ronds ou aplatis (O Blog do Mestre) ; dressés pour la Red, pendants pour l'Amarela (Tummelsta Chili)"
+        "fr": "En cerise, ronds ou aplatis, peau fine ; dressés ou pendants selon la forme"
       },
       "tags": [
         "cherry",
@@ -92,7 +92,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruitée, notes fumées et sucrées légères (Bode Red, Tummelsta Chili) ; fruitée, légèrement fumée (Bode Red, Svenskafrön) ; fruitée, notes tropicales (Bode Amarela, Tummelsta Chili) ; très aromatique (O Blog do Mestre)"
+        "fr": "Fruitée, très aromatique, notes fumées, sucrées ou tropicales"
       },
       "tags": [
         "fruity",
@@ -108,7 +108,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces, salsas fraîches, pickles au vinaigre (Tummelsta Chili, Svenskafrön) ; ragoûts, marinades, pickles à l'huile, séchée, fermentée (Tummelsta Chili) ; forme Amarela : frais, poudre séchée, fermentée (Svenskafrön) ; conserves à l'huile ou au vinaigre, plats de volaille et de haricots (O Blog do Mestre)"
+        "fr": "Sauces, salsas, pickles, ragoûts, marinades, séchée, fermentée, conserves, volaille"
       },
       "tags": [
         "sauce",
@@ -156,10 +156,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Région de Recife, Pernambuco, nord-est du Brésil (Bode Red, Tummelsta Chili et Svenskafrön) ; Brésil (Bode Amarela) ; région Nord du Brésil, dont elle est originaire (O Blog do Mestre)"
+      "fr": "Brésil, région de Recife dans le Pernambuco, nord-est"
     },
     "nameOrigin": {
-      "fr": "« Bode » : région de Bodó où elle se cultive (Bode Red, Tummelsta Chili) ; région du Brésil (Bode Red, Svenskafrön) ; « chèvre » en portugais, pour la forme du fruit (Bode Amarela, Svenskafrön et Tummelsta Chili) ; odeur forte du bouc (O Blog do Mestre)"
+      "fr": "Bode veut dire chèvre en portugais, ou vient de la région de Bodó"
     }
   },
   "closing": {
@@ -238,6 +238,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert vif au rouge profond (Bode Red, Tummelsta Chili) ; du jaune clair à l'orange-rouge (Bode Amarela, Tummelsta Chili) ; avant maturité vert, violet ou noir, puis jaune, rouge, orange clair ou rose saumon (O Blog do Mestre)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En cerise (Tummelsta Chili, Svenskafrön) ; ronds, peau fine (Tummelsta Chili) ; ronds ou aplatis (O Blog do Mestre) ; dressés pour la Red, pendants pour l'Amarela (Tummelsta Chili)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruitée, notes fumées et sucrées légères (Bode Red, Tummelsta Chili) ; fruitée, légèrement fumée (Bode Red, Svenskafrön) ; fruitée, notes tropicales (Bode Amarela, Tummelsta Chili) ; très aromatique (O Blog do Mestre)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces, salsas fraîches, pickles au vinaigre (Tummelsta Chili, Svenskafrön) ; ragoûts, marinades, pickles à l'huile, séchée, fermentée (Tummelsta Chili) ; forme Amarela : frais, poudre séchée, fermentée (Svenskafrön) ; conserves à l'huile ou au vinaigre, plats de volaille et de haricots (O Blog do Mestre)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Région de Recife, Pernambuco, nord-est du Brésil (Bode Red, Tummelsta Chili et Svenskafrön) ; Brésil (Bode Amarela) ; région Nord du Brésil, dont elle est originaire (O Blog do Mestre)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Bode » : région de Bodó où elle se cultive (Bode Red, Tummelsta Chili) ; région du Brésil (Bode Red, Svenskafrön) ; « chèvre » en portugais, pour la forme du fruit (Bode Amarela, Svenskafrön et Tummelsta Chili) ; odeur forte du bouc (O Blog do Mestre)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Bode Red (Tummelsta Chili)",

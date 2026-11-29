@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis rouge intense ; brun entre les deux selon Graines de Folie"
+        "fr": "Vert, puis rouge intense ; brun entre les deux selon une source"
       },
       "tags": [
         "red"
@@ -141,13 +141,13 @@
     {
       "icon": "leaf",
       "text": {
-        "fr": "Facile selon Tummelsta Chili : bonnes récoltes même pour débuter"
+        "fr": "Facile : bonnes récoltes même pour débuter"
       }
     },
     {
       "icon": "basket",
       "text": {
-        "fr": "Très productive : 150 à 200 fruits par plant selon Bjarne's, des centaines par saison selon Tummelsta Chili"
+        "fr": "Très productive : des centaines de fruits par saison"
       }
     },
     {
@@ -194,7 +194,7 @@
       "fr": "Thaïlande"
     },
     "nameOrigin": {
-      "fr": "Le nom évoque les fruits dressés, comme des flammes de dragon (Tummelsta Chili, Svenskafrön.se)"
+      "fr": "Les fruits dressés évoquent des flammes de dragon"
     }
   },
   "market": {
@@ -261,6 +261,32 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis rouge intense ; brun entre les deux selon Graines de Folie"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Facile selon Tummelsta Chili : bonnes récoltes même pour débuter"
+      }
+    },
+    {
+      "field": "strengths.1",
+      "text": {
+        "fr": "Très productive : 150 à 200 fruits par plant selon Bjarne's, des centaines par saison selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Le nom évoque les fruits dressés, comme des flammes de dragon (Tummelsta Chili, Svenskafrön.se)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Thai Dragon (Tummelsta Chili)",

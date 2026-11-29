@@ -75,7 +75,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet profond, jaune, orange, puis rouge intense (Tummelsta) ; pourpre, jaune, orange, rouge (Svenskafrön) ; vert, violet, orange, rouge (Bjarne's) ; vert, violet, jaune, orange, rouge (Chalet Nursery)"
+        "fr": "Violet profond ou vert, puis jaune, orange et rouge intense"
       },
       "tags": [
         "purple",
@@ -106,7 +106,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Conique, effilé, dressé en grappes denses (Tummelsta) ; coniques, dressés (Svenskafrön) ; allongés, dressés, en grappes (Bjarne's) ; en forme de flamme (Chalet Nursery)"
+        "fr": "Conique, effilé, dressé en grappes denses ; ou en forme de flamme"
       },
       "tags": [
         "cone"
@@ -233,7 +233,7 @@
   ],
   "identity": {
     "nameOrigin": {
-      "fr": "Nom tiré du bal masqué, où les invités portent des déguisements colorés ; les couleurs du fruit en sont l'écho (Tummelsta, Svenskafrön)"
+      "fr": "Nom tiré du bal masqué : les couleurs du fruit en sont l'écho"
     }
   },
   "market": {
@@ -287,6 +287,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet profond, jaune, orange, puis rouge intense (Tummelsta) ; pourpre, jaune, orange, rouge (Svenskafrön) ; vert, violet, orange, rouge (Bjarne's) ; vert, violet, jaune, orange, rouge (Chalet Nursery)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Conique, effilé, dressé en grappes denses (Tummelsta) ; coniques, dressés (Svenskafrön) ; allongés, dressés, en grappes (Bjarne's) ; en forme de flamme (Chalet Nursery)"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "Nom tiré du bal masqué, où les invités portent des déguisements colorés ; les couleurs du fruit en sont l'écho (Tummelsta, Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Masquerade (Tummelsta Chili)",

@@ -744,6 +744,13 @@ validateur t'avertit). Autant n'en déclarer qu'un.
    sources. Ce que tu veux dire des sources (« la page de Bjarne's est la seule qui décrit la
    plante ») va dans `sourcesNote`, affiché en tête de « Sources ». Rien à dire sur le piment : pas
    de `closing`.
+11. **Une ligne visible courte ; le détail vendeur par vendeur dans `fieldDetails`.** Décision du
+   propriétaire du 2026-11-29. Quand les sources se contredisent ou que le texte s'allonge, le champ
+   visible donne la réponse d'abord, sans nom de vendeur, et signale le désaccord en deux ou trois mots
+   (« Brésil ou Pérou — les sources divergent »). Le texte complet, avec les vendeurs et leurs
+   citations, s'écrit dans `fieldDetails` (`{ "field": "identity.origin", "text": {…} }`), affiché dans
+   « Détails » de la section. Longueurs : `subtitle`, `strengths`, `weaknesses`, `tips` 8 mots,
+   `highlights` 12, les autres champs 14.
 
 ---
 

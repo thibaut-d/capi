@@ -38,7 +38,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Plante érigée (Sow Diverse, Graines de Folie) ; reste compacte (Diavolo Piccante) ; feuillage vert foncé (Sow Diverse)"
+        "fr": "Érigée et compacte, feuillage vert foncé"
       },
       "tag": "upright"
     }
@@ -46,7 +46,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis rouge vif (Sow Diverse) ; vert, puis rouge (Graines de Folie) ; vert clair, puis jaune brillant à pleine maturité (Diavolo Piccante)"
+        "fr": "Vert clair, puis rouge vif ; jaune brillant selon une source"
       },
       "tags": [
         "red"
@@ -67,7 +67,7 @@
         "fr": "Sow Diverse : 2 à 3 pouces de long (environ 5 à 7,6 cm) et 1/3 de pouce de large ; Diavolo Piccante : 6 à 8 cm de long ; fourchette réunie, chiffres de vendeurs, aucune mesure indépendante"
       },
       "text": {
-        "fr": "2 à 3 pouces de long, 1/3 de pouce de large (Sow Diverse) ; 6 à 8 cm de long (Diavolo Piccante)"
+        "fr": "2 à 3 pouces de long, ou 6 à 8 cm"
       }
     },
     "shape": {
@@ -89,7 +89,7 @@
     },
     "sensation": {
       "text": {
-        "fr": "Chaleur modérée (Sow Diverse) ; plus forte quand le fruit est rouge (Graines de Folie)"
+        "fr": "Chaleur modérée, plus forte quand le fruit est rouge"
       }
     },
     "uses": {
@@ -159,7 +159,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Japon (Sow Diverse, Diavolo Piccante, Graines de Folie)"
+      "fr": "Japon"
     }
   },
   "closing": {
@@ -196,6 +196,38 @@
     "species": "annuum",
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Plante érigée (Sow Diverse, Graines de Folie) ; reste compacte (Diavolo Piccante) ; feuillage vert foncé (Sow Diverse)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis rouge vif (Sow Diverse) ; vert, puis rouge (Graines de Folie) ; vert clair, puis jaune brillant à pleine maturité (Diavolo Piccante)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "2 à 3 pouces de long, 1/3 de pouce de large (Sow Diverse) ; 6 à 8 cm de long (Diavolo Piccante)"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Chaleur modérée (Sow Diverse) ; plus forte quand le fruit est rouge (Graines de Folie)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Japon (Sow Diverse, Diavolo Piccante, Graines de Folie)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Yatsufusa Japanese Chilli Pepper (Sow Diverse)",

@@ -50,7 +50,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Compacte (Tummelsta Chili, Chilibaron, Runåbergs fröer)"
+        "fr": "Compacte"
       },
       "tag": "compact"
     }
@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Jaune pâle, puis rouge profond (Tummelsta Chili) ; vert puis rouge vif selon Chilibaron ; récoltable jaune clair, orange ou rouge mûr selon Runåbergs fröer"
+        "fr": "Jaune pâle ou vert, puis rouge profond"
       },
       "tags": [
         "yellow",
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, dressée sur la plante (Tummelsta Chili) ; effilée en pointe selon Chilibaron, un peu pointue selon Runåbergs fröer"
+        "fr": "Allongée, effilée en pointe, dressée sur la plante"
       },
       "tags": [
         "elongated"
@@ -96,7 +96,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Nettement sucré, avec un riche goût de poivron ; la douceur ressort quand le fruit mûrit jusqu'au rouge (Tummelsta Chili) ; sucré et frais selon Bjarne's"
+        "fr": "Nettement sucré, riche goût de poivron, frais"
       },
       "tags": [
         "sweet"
@@ -104,12 +104,12 @@
     },
     "sensation": {
       "text": {
-        "fr": "Aucune chaleur ; peau d'épaisseur moyenne, agréable sous la dent sans être dure (Tummelsta Chili) ; chair charnue et juteuse selon Runåbergs fröer"
+        "fr": "Aucune chaleur ; peau moyenne, agréable sous la dent, chair juteuse"
       }
     },
     "uses": {
       "text": {
-        "fr": "Frais en salades, rôtie ou grillée, farcie, en sauce, au vinaigre ; séchée et broyée en paprika doux (Tummelsta Chili, Chilibaron, Bjarne's)"
+        "fr": "Frais en salades, rôtie, grillée, farcie, au vinaigre, ou paprika doux"
       },
       "tags": [
         "fresh",
@@ -139,7 +139,7 @@
     {
       "icon": "clock",
       "text": {
-        "fr": "Très précoce et « hardy » selon Runåbergs fröer"
+        "fr": "Très précoce et rustique"
       }
     },
     {
@@ -151,7 +151,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Grosse récolte (Tummelsta Chili, Runåbergs fröer)"
+        "fr": "Grosse récolte"
       }
     },
     {
@@ -195,10 +195,10 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Hongrie (Tummelsta Chili, Svenskafrön.se, Chilibaron, Bjarne's, Runåbergs fröer) ; Chilibaron la dit variété traditionnelle"
+      "fr": "Hongrie ; variété traditionnelle"
     },
     "nameOrigin": {
-      "fr": "« Ferenc » est la forme hongroise de Francis selon Tummelsta Chili, de Frans ou Fredrik selon Svenskafrön.se ; « Tender » renvoie à la chair tendre et charnue"
+      "fr": "Ferenc : Francis en hongrois ; Tender : chair tendre et charnue"
     }
   },
   "market": {
@@ -264,6 +264,68 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Compacte (Tummelsta Chili, Chilibaron, Runåbergs fröer)"
+      }
+    },
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Jaune pâle, puis rouge profond (Tummelsta Chili) ; vert puis rouge vif selon Chilibaron ; récoltable jaune clair, orange ou rouge mûr selon Runåbergs fröer"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, dressée sur la plante (Tummelsta Chili) ; effilée en pointe selon Chilibaron, un peu pointue selon Runåbergs fröer"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Nettement sucré, avec un riche goût de poivron ; la douceur ressort quand le fruit mûrit jusqu'au rouge (Tummelsta Chili) ; sucré et frais selon Bjarne's"
+      }
+    },
+    {
+      "field": "taste.sensation",
+      "text": {
+        "fr": "Aucune chaleur ; peau d'épaisseur moyenne, agréable sous la dent sans être dure (Tummelsta Chili) ; chair charnue et juteuse selon Runåbergs fröer"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en salades, rôtie ou grillée, farcie, en sauce, au vinaigre ; séchée et broyée en paprika doux (Tummelsta Chili, Chilibaron, Bjarne's)"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Très précoce et « hardy » selon Runåbergs fröer"
+      }
+    },
+    {
+      "field": "strengths.2",
+      "text": {
+        "fr": "Grosse récolte (Tummelsta Chili, Runåbergs fröer)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Hongrie (Tummelsta Chili, Svenskafrön.se, Chilibaron, Bjarne's, Runåbergs fröer) ; Chilibaron la dit variété traditionnelle"
+      }
+    },
+    {
+      "field": "identity.nameOrigin",
+      "text": {
+        "fr": "« Ferenc » est la forme hongroise de Francis selon Tummelsta Chili, de Frans ou Fredrik selon Svenskafrön.se ; « Tender » renvoie à la chair tendre et charnue"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Ferenc Tender (Tummelsta Chili)",

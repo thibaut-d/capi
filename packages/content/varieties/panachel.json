@@ -31,7 +31,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Du vert au jaune, à l'orange, enfin rouge ou orange profond à pleine maturité (Tummelsta Chili) ; nuances de vert, d'orange et de rouge, souvent plusieurs à la fois (Svenskafrön)"
+        "fr": "Du vert à l'orange puis rouge ; souvent plusieurs teintes à la fois"
       },
       "tags": [
         "green",
@@ -80,7 +80,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Frais en salade ou sur un sandwich, en pickles entiers, en garniture, en lamelles sur pizza ou pâtes, séché vite au déshydrateur (Tummelsta Chili) ; frais en salade, en garniture, au vinaigre (Svenskafrön)"
+        "fr": "Frais en salade, pickles entiers, garniture, séché au déshydrateur, au vinaigre"
       },
       "tags": [
         "fresh",
@@ -217,6 +217,20 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Du vert au jaune, à l'orange, enfin rouge ou orange profond à pleine maturité (Tummelsta Chili) ; nuances de vert, d'orange et de rouge, souvent plusieurs à la fois (Svenskafrön)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Frais en salade ou sur un sandwich, en pickles entiers, en garniture, en lamelles sur pizza ou pâtes, séché vite au déshydrateur (Tummelsta Chili) ; frais en salade, en garniture, au vinaigre (Svenskafrön)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Chili Panachel (Tummelsta Chili)",

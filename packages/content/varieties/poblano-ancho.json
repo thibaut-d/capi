@@ -14,7 +14,7 @@
     {
       "icon": "trophy",
       "text": {
-        "fr": "Pilier de la cuisine mexicaine : l'une de ses variétés de piment les plus importantes, et probablement le piment le plus cultivé au Mexique (Tummelsta Chili : « one of the most significant chili varieties in Mexican cuisine » ; Victoriana : « probably the most popular Chilli Pepper grown in Mexico »)"
+        "fr": "Pilier de la cuisine mexicaine, probablement le plus cultivé au Mexique"
       }
     }
   ],
@@ -150,7 +150,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "De 5 à 15 cm de long, sur 5 à 7,5 cm de large selon Victoriana ; les sources se partagent entre environ 8 cm et 15 cm : 7,6 à 15 cm (Wikipédia, anglais), 8 à 10 cm (Tummelsta Chili), 10 à 15 cm (CoqHot), environ 10 cm (Chile Pepper Institute), jusqu'à 15 cm (South Devon Chilli Farm), jusqu'à 10 cm (Bjarne's) (Wikipédia : « 3 to 6 in (7.6 to 15 cm) » ; Victoriana : « 2\" - 6\" (5 - 15 cm) » ; Tummelsta Chili : « 8-10 cm » ; CoqHot : « entre 10 et 15 cm » ; Chile Pepper Institute : « about 4\" long » ; South Devon Chilli Farm : « up to 15cm long » ; Bjarne's : « op til 10 cm »)"
+        "fr": "De 8 à 15 cm de long, selon les sources"
       },
       "range": [
         5,
@@ -174,7 +174,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Légèrement sucré, terreux et végétal (CoqHot : « légèrement sucré, terreux et végétal ») ; séché : pruneau, cacao, tabac doux (CoqHot : « pruneau, de cacao et de tabac doux ») ; terreux et profond, légèrement fumé (Tummelsta Chili : « earthy and deep with a slightly smoky undertone ») ; terreux (Svenskafrön : « jordiga smakprofilen ») ; légèrement sucré (Inferno Peppers : « légèrement sucrée ») ; doux et sucré, fruité (Chilibaron : « mild-süsslich », « fruchtig-süsses Aroma ») ; fumé au barbecue (Victoriana : « smoky flavour »)"
+        "fr": "Légèrement sucré, terreux, végétal ; séché : pruneau, cacao, tabac doux"
       },
       "tags": [
         "earthy",
@@ -445,6 +445,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Pilier de la cuisine mexicaine : l'une de ses variétés de piment les plus importantes, et probablement le piment le plus cultivé au Mexique (Tummelsta Chili : « one of the most significant chili varieties in Mexican cuisine » ; Victoriana : « probably the most popular Chilli Pepper grown in Mexico »)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "De 5 à 15 cm de long, sur 5 à 7,5 cm de large selon Victoriana ; les sources se partagent entre environ 8 cm et 15 cm : 7,6 à 15 cm (Wikipédia, anglais), 8 à 10 cm (Tummelsta Chili), 10 à 15 cm (CoqHot), environ 10 cm (Chile Pepper Institute), jusqu'à 15 cm (South Devon Chilli Farm), jusqu'à 10 cm (Bjarne's) (Wikipédia : « 3 to 6 in (7.6 to 15 cm) » ; Victoriana : « 2\" - 6\" (5 - 15 cm) » ; Tummelsta Chili : « 8-10 cm » ; CoqHot : « entre 10 et 15 cm » ; Chile Pepper Institute : « about 4\" long » ; South Devon Chilli Farm : « up to 15cm long » ; Bjarne's : « op til 10 cm »)"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Légèrement sucré, terreux et végétal (CoqHot : « légèrement sucré, terreux et végétal ») ; séché : pruneau, cacao, tabac doux (CoqHot : « pruneau, de cacao et de tabac doux ») ; terreux et profond, légèrement fumé (Tummelsta Chili : « earthy and deep with a slightly smoky undertone ») ; terreux (Svenskafrön : « jordiga smakprofilen ») ; légèrement sucré (Inferno Peppers : « légèrement sucrée ») ; doux et sucré, fruité (Chilibaron : « mild-süsslich », « fruchtig-süsses Aroma ») ; fumé au barbecue (Victoriana : « smoky flavour »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Poblano (Wikipédia, anglais)",

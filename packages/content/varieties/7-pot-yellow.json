@@ -136,7 +136,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Fruité et tropical, avec une douceur qui équilibre le piquant (Tummelsta Chili : « fruity and tropical with a sweetness ») ; un peu plus fruité et léger que les variétés plus sombres (Tummelsta Chili : « somewhat fruitier and lighter ») ; profil un peu plus clair et plus citronné que le 7 Pot rouge (Svenskafrön : « något ljusare och mer citrusartad smakprofil ») ; tropical et citronné (Chilibaron : « tropisch-zitrusartigem Aroma »)"
+        "fr": "Fruité, tropical et citronné, plus clair que le 7 Pot rouge"
       },
       "tags": [
         "fruity",
@@ -152,7 +152,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Sauces jaunes, poudre dorée, frais pour les plats qui demandent un piquant extrême (Tummelsta Chili : « yellow premium chili sauces », « golden chili powder », « use them fresh ») ; sauces, poudre, marinades (Svenskafrön : « såser, pulver och marinader ») ; sauces, huiles pimentées, ferments, poudre (Chilibaron : « Hot Sauces, Chili-Öle, Fermente und Pulver »)"
+        "fr": "Sauces, poudre, marinades, huiles pimentées, ferments ; frais pour piquant extrême"
       },
       "tags": [
         "sauce",
@@ -199,7 +199,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "Trinidad et Tobago ; Trinidad, aux Caraïbes ; famille des 7 Pot aux racines caribéennes ; variante jaune sélectionnée pour un arôme tropical et fruité et une chaleur extrême, selon Chilibaron (Tummelsta Chili : « Trinidad and Tobago » ; Svenskafrön : « Trinidad och Tobago » ; Chilibaron : « Trinidad (Karibik) », « selektiert für tropisch-fruchtiges Aroma und extreme Schärfe » ; PepperScale : « Caribbean roots »)"
+      "fr": "Trinidad et Tobago, famille des 7 Pot aux racines caribéennes"
     }
   },
   "closing": {
@@ -267,6 +267,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Fruité et tropical, avec une douceur qui équilibre le piquant (Tummelsta Chili : « fruity and tropical with a sweetness ») ; un peu plus fruité et léger que les variétés plus sombres (Tummelsta Chili : « somewhat fruitier and lighter ») ; profil un peu plus clair et plus citronné que le 7 Pot rouge (Svenskafrön : « något ljusare och mer citrusartad smakprofil ») ; tropical et citronné (Chilibaron : « tropisch-zitrusartigem Aroma »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Sauces jaunes, poudre dorée, frais pour les plats qui demandent un piquant extrême (Tummelsta Chili : « yellow premium chili sauces », « golden chili powder », « use them fresh ») ; sauces, poudre, marinades (Svenskafrön : « såser, pulver och marinader ») ; sauces, huiles pimentées, ferments, poudre (Chilibaron : « Hot Sauces, Chili-Öle, Fermente und Pulver »)"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "Trinidad et Tobago ; Trinidad, aux Caraïbes ; famille des 7 Pot aux racines caribéennes ; variante jaune sélectionnée pour un arôme tropical et fruité et une chaleur extrême, selon Chilibaron (Tummelsta Chili : « Trinidad and Tobago » ; Svenskafrön : « Trinidad och Tobago » ; Chilibaron : « Trinidad (Karibik) », « selektiert für tropisch-fruchtiges Aroma und extreme Schärfe » ; PepperScale : « Caribbean roots »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "7 Pot Yellow (Tummelsta Chili)",

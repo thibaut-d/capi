@@ -14,7 +14,7 @@
     {
       "icon": "color",
       "text": {
-        "fr": "Un habanero rare originaire du Pérou, dont les fruits passent du vert clair au blanc crème, ivoire, d'une saveur fruitée et citronnée, bons pour les sauces claires et les ferments, sur un buisson productif qui peut vivre en pot ou derrière une fenêtre (Chilibaron : « seltene, hellcremefarbene Habanero », « fruchtig-zitronig » ; Gorol : « zrají do slonovinové bílé barvy », « hodí i pro pěstování v menších nádobách » ; ChiliLovers.nu : « sällsynt vit habanerosort » ; Ferme du Bois Taillis : « peu commune, originaire du Pérou »)"
+        "fr": "Habanero rare du Pérou, blanc crème, fruité et citronné, productif"
       }
     }
   ],
@@ -92,7 +92,7 @@
     },
     "habit": {
       "text": {
-        "fr": "Un buisson compact selon ChiliLovers.nu (« Buskig, Kompakt »), qui porte ses fruits en bouquets nombreux selon Gorol (« Plody nasazuje v bohatých trsech ») ; Chilibaron : « buschig »"
+        "fr": "Buisson compact, fruits en bouquets nombreux"
       },
       "tag": "bushy"
     }
@@ -114,7 +114,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "Selon Gorol de 2,5 à 3,5 cm de long et 1,5 cm de diamètre (« délky okolo 2,5-3,5 cm »), de 2 à 3 cm selon ChiliLovers.nu et la Ferme du Bois Taillis, mais 4 à 6 cm dans la fiche technique de celle-ci (« 4–6 cm »)"
+        "fr": "2 à 3,5 cm de long ; 4 à 6 cm selon une fiche"
       },
       "range": [
         2,
@@ -128,7 +128,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Selon Gorol, des fruits ovoïdes à la surface lisse (« Vejčité, drobné a s hladkým povrchem ») ; selon ChiliLovers.nu, coniques, de forme pointue (« koniska », « spetsiga form ») ; selon Chilibaron, étroits et lisses (« schmal, glatt ») ; la Ferme du Bois Taillis écrit « ovales » dans le texte et « trapus, légèrement lobés » en fiche technique"
+        "fr": "Ovoïdes ou coniques, pointus, lisses ; les sources divergent"
       },
       "tags": []
     }
@@ -136,7 +136,7 @@
   "taste": {
     "aromas": {
       "text": {
-        "fr": "Chilibaron : fruité et citronné, légèrement sucré (« fruchtig-zitronig, leicht süßlich ») ; Gorol : une saveur délicate aux tons fruités à citronnés et un arôme épicé (« ovocnými až citrusovými tóny a kořeněným aroma ») ; Ferme du Bois Taillis : une saveur fumée (« saveur fumée »)"
+        "fr": "Fruité, citronné, légèrement sucré, épicé ; une source dit fumé"
       },
       "tags": [
         "fruity",
@@ -147,7 +147,7 @@
     },
     "uses": {
       "text": {
-        "fr": "Chilibaron : idéal pour les sauces claires, les ferments, les dips et les chutneys (« ideal für helle Hot Saucen, Fermente, Dips und Chutneys ») ; Gorol : épices et sauces (« koření / omáčky ») ; Ferme du Bois Taillis : sauces claires et cuisine créative (« idéal pour sauces claires et cuisine créative »)"
+        "fr": "Sauces claires, ferments, dips, chutneys, épices"
       },
       "tags": [
         "sauce",
@@ -249,6 +249,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "highlights.0",
+      "text": {
+        "fr": "Un habanero rare originaire du Pérou, dont les fruits passent du vert clair au blanc crème, ivoire, d'une saveur fruitée et citronnée, bons pour les sauces claires et les ferments, sur un buisson productif qui peut vivre en pot ou derrière une fenêtre (Chilibaron : « seltene, hellcremefarbene Habanero », « fruchtig-zitronig » ; Gorol : « zrají do slonovinové bílé barvy », « hodí i pro pěstování v menších nádobách » ; ChiliLovers.nu : « sällsynt vit habanerosort » ; Ferme du Bois Taillis : « peu commune, originaire du Pérou »)"
+      }
+    },
+    {
+      "field": "plant.habit",
+      "text": {
+        "fr": "Un buisson compact selon ChiliLovers.nu (« Buskig, Kompakt »), qui porte ses fruits en bouquets nombreux selon Gorol (« Plody nasazuje v bohatých trsech ») ; Chilibaron : « buschig »"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "Selon Gorol de 2,5 à 3,5 cm de long et 1,5 cm de diamètre (« délky okolo 2,5-3,5 cm »), de 2 à 3 cm selon ChiliLovers.nu et la Ferme du Bois Taillis, mais 4 à 6 cm dans la fiche technique de celle-ci (« 4–6 cm »)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Selon Gorol, des fruits ovoïdes à la surface lisse (« Vejčité, drobné a s hladkým povrchem ») ; selon ChiliLovers.nu, coniques, de forme pointue (« koniska », « spetsiga form ») ; selon Chilibaron, étroits et lisses (« schmal, glatt ») ; la Ferme du Bois Taillis écrit « ovales » dans le texte et « trapus, légèrement lobés » en fiche technique"
+      }
+    },
+    {
+      "field": "taste.aromas",
+      "text": {
+        "fr": "Chilibaron : fruité et citronné, légèrement sucré (« fruchtig-zitronig, leicht süßlich ») ; Gorol : une saveur délicate aux tons fruités à citronnés et un arôme épicé (« ovocnými až citrusovými tóny a kořeněným aroma ») ; Ferme du Bois Taillis : une saveur fumée (« saveur fumée »)"
+      }
+    },
+    {
+      "field": "taste.uses",
+      "text": {
+        "fr": "Chilibaron : idéal pour les sauces claires, les ferments, les dips et les chutneys (« ideal für helle Hot Saucen, Fermente, Dips und Chutneys ») ; Gorol : épices et sauces (« koření / omáčky ») ; Ferme du Bois Taillis : sauces claires et cuisine créative (« idéal pour sauces claires et cuisine créative »)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Habanero Peruvian White Chilisamen (Chilibaron)",

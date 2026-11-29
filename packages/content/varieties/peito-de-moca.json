@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Blanc pâle ou jaunâtre, puis rouge profond (Tummelsta) ; presque blanc, jaune, orange, puis rouge (Victoriana Nursery) ; vert puis rouge vif (Gorol)"
+        "fr": "Blanc pâle ou jaunâtre, puis rouge ; vert au départ selon une source"
       },
       "tags": [
         "red"
@@ -88,7 +88,7 @@
     },
     "shape": {
       "text": {
-        "fr": "En poire (Tummelsta) avec une pointe en mamelon (Tummelsta, HR Seeds), fruits pendants (Tummelsta) ; en goutte inversée, à long pédoncule (Gorol)"
+        "fr": "En poire, pointe en mamelon, pendants ; ou en goutte inversée"
       },
       "tags": []
     }
@@ -167,7 +167,7 @@
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Espèce : baccatum selon Tummelsta, Svenskafrön et HR Seeds, chinense selon Gorol et Victoriana Nursery"
+        "fr": "Espèce : baccatum ou chinense selon les sources"
       }
     },
     {
@@ -294,6 +294,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Blanc pâle ou jaunâtre, puis rouge profond (Tummelsta) ; presque blanc, jaune, orange, puis rouge (Victoriana Nursery) ; vert puis rouge vif (Gorol)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "En poire (Tummelsta) avec une pointe en mamelon (Tummelsta, HR Seeds), fruits pendants (Tummelsta) ; en goutte inversée, à long pédoncule (Gorol)"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Espèce : baccatum selon Tummelsta, Svenskafrön et HR Seeds, chinense selon Gorol et Victoriana Nursery"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Peito de Moça (Tummelsta Chili)",

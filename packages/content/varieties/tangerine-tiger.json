@@ -60,7 +60,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert, puis orange rayé de rouge ; rayé d'orange et de jaune selon la Ferme du Bois Taillis"
+        "fr": "Vert, puis orange rayé de rouge ou de jaune"
       },
       "tags": [
         "orange"
@@ -86,7 +86,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Allongée, légèrement courbée selon CoqHot, dressée selon Tummelsta Chili ; conique selon la Ferme du Bois Taillis"
+        "fr": "Allongée, légèrement courbée, dressée ; conique selon une source"
       },
       "tags": [
         "elongated"
@@ -139,7 +139,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Récolte très abondante selon Tummelsta Chili"
+        "fr": "Récolte très abondante"
       }
     },
     {
@@ -171,13 +171,13 @@
     {
       "icon": "ruler",
       "text": {
-        "fr": "Un support solide est nécessaire selon Tummelsta Chili et CoqHot"
+        "fr": "Demande un support solide"
       }
     },
     {
       "icon": "magnifier",
       "text": {
-        "fr": "Espèce et hauteur contestées : baccatum selon quatre pages, 100-150 cm selon Tummelsta et CoqHot ; annuum, 50-70 cm selon la Ferme du Bois Taillis"
+        "fr": "Espèce et taille contestées : baccatum ou annuum"
       }
     }
   ],
@@ -215,7 +215,7 @@
   ],
   "identity": {
     "origin": {
-      "fr": "États-Unis : croisement d'Aji Tangerine et de Sugar Rush Stripey ; croisement accidentel de Paula Thomas selon CoqHot ; créée en 2020 par Susan Garza et Elena Kadomtseva selon Tummelsta Chili et Svenskafrön.se"
+      "fr": "États-Unis, croisement Aji Tangerine × Sugar Rush Stripey, créé en 2020, auteur incertain"
     },
     "nameOrigin": {
       "fr": "« Tangerine » : la couleur orange de base ; « Tiger » : les rayures de tigre (Svenskafrön.se)"
@@ -301,6 +301,44 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert, puis orange rayé de rouge ; rayé d'orange et de jaune selon la Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Allongée, légèrement courbée selon CoqHot, dressée selon Tummelsta Chili ; conique selon la Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Récolte très abondante selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.1",
+      "text": {
+        "fr": "Un support solide est nécessaire selon Tummelsta Chili et CoqHot"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Espèce et hauteur contestées : baccatum selon quatre pages, 100-150 cm selon Tummelsta et CoqHot ; annuum, 50-70 cm selon la Ferme du Bois Taillis"
+      }
+    },
+    {
+      "field": "identity.origin",
+      "text": {
+        "fr": "États-Unis : croisement d'Aji Tangerine et de Sugar Rush Stripey ; croisement accidentel de Paula Thomas selon CoqHot ; créée en 2020 par Susan Garza et Elena Kadomtseva selon Tummelsta Chili et Svenskafrön.se"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Tangerine Tiger Pepper Seeds (Trade Winds Fruit)",

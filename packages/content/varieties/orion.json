@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Violet foncé, brun clair puis rouge violacé selon ChilliChump et Red Dragon ; noir puis rouge-violet selon Tummelsta Chili ; rouge selon Peperhof"
+        "fr": "Violet foncé ou noir, puis rouge violacé ; selon les sources"
       },
       "tags": [
         "red"
@@ -80,7 +80,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Rugueuse et noueuse ; dressée selon Tummelsta Chili"
+        "fr": "Rugueuse, noueuse, dressée"
       },
       "tags": []
     }
@@ -137,7 +137,7 @@
     {
       "icon": "basket",
       "text": {
-        "fr": "Productivité remarquable selon Red Dragon Seeds"
+        "fr": "Productivité remarquable"
       }
     },
     {
@@ -163,7 +163,7 @@
     {
       "icon": "flame",
       "text": {
-        "fr": "Niveau avancé selon Tummelsta Chili"
+        "fr": "Niveau avancé"
       }
     },
     {
@@ -175,7 +175,7 @@
     {
       "icon": "palette",
       "text": {
-        "fr": "Couleur et forme variables selon Red Dragon Seeds"
+        "fr": "Couleur et forme variables"
       }
     },
     {
@@ -298,6 +298,38 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Violet foncé, brun clair puis rouge violacé selon ChilliChump et Red Dragon ; noir puis rouge-violet selon Tummelsta Chili ; rouge selon Peperhof"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Rugueuse et noueuse ; dressée selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "strengths.0",
+      "text": {
+        "fr": "Productivité remarquable selon Red Dragon Seeds"
+      }
+    },
+    {
+      "field": "weaknesses.0",
+      "text": {
+        "fr": "Niveau avancé selon Tummelsta Chili"
+      }
+    },
+    {
+      "field": "weaknesses.2",
+      "text": {
+        "fr": "Couleur et forme variables selon Red Dragon Seeds"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Orion Seeds (ChilliChump Seeds)",

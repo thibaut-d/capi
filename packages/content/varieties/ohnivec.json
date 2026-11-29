@@ -58,7 +58,7 @@
   "fruit": {
     "color": {
       "text": {
-        "fr": "Vert clair, puis rouge (SEMO) ; vert clair ou jaunâtre, puis rouge profond (Tummelsta) ; vert clair, jaune, puis rouge (Svenskafrön) ; jaune, orange, puis rouge (Sea Spring)"
+        "fr": "Vert clair puis rouge ; jaune ou orange avant, selon les sources"
       },
       "tags": [
         "red"
@@ -71,7 +71,7 @@
     },
     "sizeCm": {
       "text": {
-        "fr": "25 à 30 cm de long, 5 cm de large (Tummelsta) ; 25 à 30 cm (Svenskafrön) ; 15 à 20 cm de long, en moyenne 3 × 18,5 cm (Sea Spring)"
+        "fr": "15 à 30 cm de long, selon les sources"
       },
       "range": [
         15,
@@ -85,7 +85,7 @@
     },
     "shape": {
       "text": {
-        "fr": "Corne de bélier (SEMO, Tummelsta, Svenskafrön) ; allongé et courbe (Tummelsta) ; charnu (Tummelsta, Svenskafrön) ; long et pointu (Sea Spring) ; dressé sur le plant (Tummelsta)"
+        "fr": "Corne de bélier, allongé, charnu, pointu, dressé sur le plant"
       },
       "tags": [
         "elongated"
@@ -243,6 +243,26 @@
     },
     "bellPepper": false
   },
+  "fieldDetails": [
+    {
+      "field": "fruit.color",
+      "text": {
+        "fr": "Vert clair, puis rouge (SEMO) ; vert clair ou jaunâtre, puis rouge profond (Tummelsta) ; vert clair, jaune, puis rouge (Svenskafrön) ; jaune, orange, puis rouge (Sea Spring)"
+      }
+    },
+    {
+      "field": "fruit.sizeCm",
+      "text": {
+        "fr": "25 à 30 cm de long, 5 cm de large (Tummelsta) ; 25 à 30 cm (Svenskafrön) ; 15 à 20 cm de long, en moyenne 3 × 18,5 cm (Sea Spring)"
+      }
+    },
+    {
+      "field": "fruit.shape",
+      "text": {
+        "fr": "Corne de bélier (SEMO, Tummelsta, Svenskafrön) ; allongé et courbe (Tummelsta) ; charnu (Tummelsta, Svenskafrön) ; long et pointu (Sea Spring) ; dressé sur le plant (Tummelsta)"
+      }
+    }
+  ],
   "sources": [
     {
       "title": "Ohnivec (Tummelsta Chili)",
