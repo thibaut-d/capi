@@ -198,6 +198,10 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
 
 **Décisions de classement.**
 
+- **Lot de novembre, décision du 2026-11-29.** Pour le tri entre Capi et les cours, une fiche
+  reçoit un seul classement. « Refuges climatiques, survivre sans partir ! » relève de Capi
+  et du chapitre sur l’évolution et la génétique. En cas de doute, montrer la fiche entière au
+  propriétaire et attendre sa décision avant de la classer.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
   d'origine ni la future longueur d'une page. « Équilibre air/eau dans le substrat » reçoit un seul
   dossier avec toutes ses formulations.
