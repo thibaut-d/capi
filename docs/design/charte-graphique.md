@@ -105,6 +105,10 @@ Pas de grands aplats de couleur, pas de dégradés décoratifs. La couleur vient
 - **Motif végétal gravé**, très pâle, à la manière des feuilles en marge des exemples : seulement s'il est
   fin. Une forme grossière est pire que rien.
 - **Pas de bouton jaune criard ni de pastille en sucre d'orge** : un seul accent par écran.
+- **L'accueil oriente, il ne répète pas le catalogue** (décision du propriétaire du 2026-11-29,
+  audit de rendu) : trois portes, une idée à la fois. D'abord « Commencer », le parcours débutant,
+  en grand avec sa photo ; puis six variétés notées faciles qui ont une vraie photo, et le lien vers
+  tout le catalogue ; puis le guide et Mon jardin.
 
 ## 6. Ce qui reste
 

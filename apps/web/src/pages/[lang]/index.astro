@@ -1,21 +1,24 @@
 ---
-// L'accueil est la vitrine du produit, pas une liste de liens : un héros court, trois entrées en
-// cartes (catalogue, guide, recherche), les variétés en cartes pleines, puis les parcours du guide.
-// La phrase d'accroche dit ce qui existe aujourd'hui — des fiches et un guide ; rien de ce que le
-// moteur de recommandation fera un jour (SPEC.md, features 2 et 6 : non spécifiées).
+// L'accueil oriente, il ne répète pas le catalogue (décision du propriétaire du 2026-11-29, audit de
+// rendu) : trois portes, une idée à la fois. D'abord « Commencer », le parcours débutant, en grand
+// avec sa photo ; puis six variétés faciles qui ont une vraie photo, avec le lien vers tout le
+// catalogue ; puis le guide et Mon jardin. La phrase d'accroche dit ce qui existe aujourd'hui — des
+// fiches et un guide ; rien de ce que le moteur de recommandation fera un jour.
 import { getCollection } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { pick, type Lang, type Variety } from '@capi/content';
+import { pick, type ImageEntry, type Lang, type Variety } from '@capi/content';
 import Base from '../../layouts/Base.astro';
 import BrushBanner from '../../ui/astro/BrushBanner.astro';
-import Card from '../../ui/astro/Card.astro';
 import CardGrid from '../../ui/astro/CardGrid.astro';
 import EntryCard from '../../ui/astro/EntryCard.astro';
+import ImageCredit from '../../ui/astro/ImageCredit.astro';
 import Text from '../../ui/astro/Text.astro';
 import VarietyCard from '../../ui/astro/VarietyCard.astro';
-import VarietyCardCompact from '../../ui/astro/VarietyCardCompact.astro';
 import { t } from '../../i18n/ui';
-import { varietyCardCompactProps, varietyCardProps, type CardContext } from '../../lib/variety-card';
+import { fill } from '../../lib/fiche';
+import { isPublished } from '../../lib/guide';
+import { pageScreenViews } from '../../lib/page-screens';
+import { varietyCardProps, type CardContext } from '../../lib/variety-card';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -26,19 +29,32 @@ const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 
 const crops = new Map((await getCollection('crops')).map((c) => [c.data.id, c.data]));
 const images = (await getCollection('images')).map((i) => i.data);
-const all = (await getCollection('varieties'))
-  .map((e) => e.data)
-  .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
+const manifest = new Map<string, ImageEntry>(images.map((i) => [i.path, i]));
 const ctx = (v: Variety): CardContext => ({ lang, T, crop: crops.get(v.crop)!, images, level: 3 });
-const paths = await getCollection('paths');
-
 const catalogue = getRelativeLocaleUrl(lang, 'varietes');
-// L'accueil montre les variétés, pas tout le catalogue : au-delà de six, on renvoie au catalogue.
+
+// 1 · Commencer : le parcours débutant, sa photo est celle de sa première page publiée.
+const pages = await getCollection('pages');
+const start = (await getCollection('paths')).find((path) => path.id === 'commencer')?.data;
+const firstPage = start?.pages.map((id) => pages.find((entry) => entry.id === id)?.data).find((page) => page && isPublished(page));
+const startView = firstPage ? pageScreenViews(firstPage, lang, T, images)[0] : undefined;
+const startImage = startView?.image;
+
+// 2 · Six variétés faciles, avec une vraie photo (pas une image générée) : la porte d'entrée du
+// catalogue se montre par ses plus belles fiches. Tri : facilité, puis goût, puis nom.
 const HOME_MAX = 6;
-const varieties = all.filter((v) => v.kind === 'variety');
-const shown = varieties.slice(0, HOME_MAX);
-// Les fiches « information seulement » restent en compacte, avec leur mention : elles ne se vendent pas.
-const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
+const realPhoto = (v: Variety) => {
+  const hero = v.images?.hero;
+  const entry = hero ? manifest.get(hero) : undefined;
+  return !!entry && entry.license !== 'generated';
+};
+const easy = (await getCollection('varieties'))
+  .map((e) => e.data)
+  .filter((v) => v.kind === 'variety' && (v.scores?.ease?.score ?? 0) >= 4 && realPhoto(v))
+  .sort((a, b) => (b.scores?.ease?.score ?? 0) - (a.scores?.ease?.score ?? 0)
+    || (b.scores?.taste?.score ?? 0) - (a.scores?.taste?.score ?? 0)
+    || pick(a.name, lang).localeCompare(pick(b.name, lang), lang))
+  .slice(0, HOME_MAX);
 ---
 
 <Base lang={lang} title={T('siteName')} description={T('homeTagline')} wide>
@@ -54,41 +70,38 @@ const notSold = all.filter((v) => v.kind === 'infoOnly').slice(0, HOME_MAX);
     </figure>
   </header>
 
-  <div class="home__entries">
-    <EntryCard href={catalogue} icon="pepper" title={T('catalogue')} lead={T('varietiesLead')} />
-    <EntryCard href={getRelativeLocaleUrl(lang, 'guide')} icon="book" title={T('guide')} lead={T('guideLead')} />
-    <EntryCard href={getRelativeLocaleUrl(lang, 'glossaire')} icon="glossary" title={T('glossary')} lead={T('glossaryLead')} />
-    <EntryCard href={getRelativeLocaleUrl(lang, 'recherche')} icon="search" title={T('search')} lead={T('searchPlaceholder')} />
-  </div>
+  {start && firstPage && (
+    <section class="home__section home-start">
+      {startImage && (
+        <figure class="home-start__figure">
+          <img class="home-start__picture" src={startImage.src} alt={startImage.alt} width={startImage.width} height={startImage.height} loading="lazy" />
+          <ImageCredit label={startImage.credit} {...(startImage.creditUrl ? { href: startImage.creditUrl, title: startImage.creditTitle } : {})} />
+        </figure>
+      )}
+      <div class="home-start__text">
+        <BrushBanner tone="red">{p(start.title)}</BrushBanner>
+        <p class="home-start__intro">{p(start.intro)}</p>
+        <p class="home-start__actions">
+          <a class="button" href={`/${lang}/guide/page/${firstPage.id}/`}>{T('startPath')}</a>
+          <a class="home-start__path" href={getRelativeLocaleUrl(lang, 'guide/commencer')}>{fill(T('homeStartSteps'), { n: start.pages.length })}</a>
+        </p>
+      </div>
+    </section>
+  )}
 
-  <section class="home__section">
-    <BrushBanner tone="red">{T('varieties')}</BrushBanner>
-    <CardGrid>
-      {shown.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v))} />)}
-    </CardGrid>
-    {notSold.length > 0 && (
-      <CardGrid variant="compact">
-        {notSold.map((v) => <VarietyCardCompact {...varietyCardCompactProps(v, ctx(v))} />)}
+  {easy.length > 0 && (
+    <section class="home__section">
+      <BrushBanner tone="red">{T('homeEasyTitle')}</BrushBanner>
+      <p class="home__lead">{T('homeEasyLead')}</p>
+      <CardGrid>
+        {easy.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v))} />)}
       </CardGrid>
-    )}
-    {varieties.length > HOME_MAX && <p class="home__more"><a href={catalogue}>{T('allCatalogue')}</a></p>}
-  </section>
+      <p class="home__more"><a href={catalogue}>{T('allCatalogue')}</a></p>
+    </section>
+  )}
 
-  <section class="home__section home__section--narrow">
-    {/* « Parcours » et non « Commencer » : le seul parcours du guide s'appelle déjà Commencer. */}
-    <BrushBanner tone="green">{T('paths')}</BrushBanner>
-    <Card>
-      <ul class="link-list">
-        {paths.map((path) => (
-          <li>
-            <a href={getRelativeLocaleUrl(lang, `guide/${path.id}`)}>
-              <span class="icon" aria-hidden="true" data-icon="book"></span>
-              <span>{p(path.data.title)}</span>
-            </a>
-            <p class="text-body">{p(path.data.intro)}</p>
-          </li>
-        ))}
-      </ul>
-    </Card>
-  </section>
+  <div class="home__entries home__entries--end">
+    <EntryCard href={getRelativeLocaleUrl(lang, 'guide')} icon="book" title={T('guide')} lead={T('guideLead')} />
+    <EntryCard href="/app/" icon="herb" title={T('app')} lead={T('homeGardenLead')} />
+  </div>
 </Base>

@@ -195,22 +195,29 @@ test('le chargement du catalogue ne fait ni disparaître ni sauter les cartes', 
   expect(await page.evaluate(() => (window as unknown as { cls: number }).cls)).toBeLessThan(0.1);
 });
 
-// L'accueil est une vitrine : les entrées et les variétés sont des cartes, plus une liste de liens.
-test('l’accueil montre ses entrées et une carte de variété', async ({ page }) => {
+// L'accueil oriente (décision du 2026-11-29) : « Commencer » d'abord, six variétés faciles en vraie
+// photo et le lien vers tout le catalogue, puis le guide et Mon jardin.
+test('l’accueil : Commencer, des variétés faciles en vraie photo, le guide et Mon jardin', async ({ page }) => {
   await page.goto('/fr/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Brindilo');
   await expect(page).toHaveTitle('Brindilo');
   await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', 'Brindilo');
   const manifest = await page.request.get('/manifest.webmanifest');
   expect(await manifest.json()).toMatchObject({ name: 'Brindilo', short_name: 'Brindilo' });
-  for (const entry of ['Catalogue', 'Guide', 'Glossaire', 'Recherche']) {
+  const start = page.locator('.home-start');
+  await expect(start.getByRole('heading', { name: 'Commencer' })).toBeVisible();
+  await expect(start.getByRole('link', { name: 'Commencer' })).toHaveAttribute('href', /\/fr\/guide\/page\/[^/]+\/$/);
+  const cards = page.locator(full);
+  const count = await cards.count();
+  expect(count).toBeGreaterThanOrEqual(1);
+  expect(count).toBeLessThanOrEqual(6);
+  // Une vraie photo : jamais la mention « Générée » sur ces cartes.
+  await expect(cards.locator('.image-credit', { hasText: 'Générée' })).toHaveCount(0);
+  await expect(cards.first().getByRole('link')).toHaveAttribute('href', /\/fr\/varietes\/[^/]+\/$/);
+  for (const entry of ['Guide', 'Mon jardin']) {
     await expect(page.locator('.entry-card').filter({ hasText: entry })).toHaveCount(1);
   }
-  expect(await page.locator(full).count()).toBeGreaterThanOrEqual(1);
-  const firstVariety = page.locator(full).first();
-  await expect(firstVariety.getByRole('heading')).toHaveCount(1);
-  await expect(firstVariety.getByRole('link')).toHaveAttribute('href', /\/fr\/varietes\/[^/]+\/$/);
-  await page.locator('.entry-card').filter({ hasText: 'Catalogue' }).getByRole('link').click();
+  await page.getByRole('link', { name: 'Tout le catalogue ›' }).click();
   await expect(page).toHaveURL(/\/fr\/varietes\/?$/);
 });
 

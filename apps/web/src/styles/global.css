@@ -508,6 +508,21 @@ body:has(.compare-bar) .toc-sheet { bottom: calc(var(--dock-bottom) + 3.5rem); }
 .home__section + .home__section { margin-top: calc(var(--space-lg) * 2); }
 .home__section > .card-grid + .card-grid { margin-top: var(--space-lg); }
 .home__more { text-align: right; font-weight: 700; margin-top: var(--space-sm); }
+/* Accueil (décision du 2026-11-29) : « Commencer » en grand avec sa photo, une idée à la fois. */
+.home__lead { font-size: var(--font-size-md); margin: 0 0 var(--space-md); }
+.home-start { display: grid; gap: var(--space-md); }
+.home-start__figure { position: relative; margin: 0 calc(var(--space-md) * -1); min-width: 0; }
+.home-start__picture { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0; }
+.home-start__text { display: grid; gap: var(--space-sm); align-content: center; }
+.home-start__intro { font-size: var(--font-size-lg); line-height: 1.4; margin: 0; }
+.home-start__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); margin: var(--space-sm) 0 0; }
+.home-start__path { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+@media (min-width: 43.75rem) {
+  .home-start { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: var(--space-xl); }
+  .home-start__figure { margin: 0; }
+  .home-start__picture { border-radius: var(--radius-md); }
+}
+.home__entries--end { margin-top: calc(var(--space-lg) * 2); }
 .entry-card { position: relative; padding: var(--space-md) 0; border-top: 1px solid var(--color-rule); display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: var(--space-xs) var(--space-md); justify-items: start; align-content: start; }
 .entry-card .icon { width: 2.5rem; height: 2.5rem; font-size: 2rem; }
 .entry-card > .icon { grid-row: 1 / 3; }
