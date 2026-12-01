@@ -42,3 +42,7 @@ Fiches produit reportées :
   · Droits : **inspiration seule** (© Bjarne's frø og planter)
   · Pages : « Identité », « Où trouver des graines »
   · Ce qu'on y prend : prix 18.00 · espèce annoncée *C. annuum* (lu par script le 2026-09-20).
+
+## Identification des fiches de novembre (2026-12-01)
+
+- [Reimer Seeds](https://www.reimerseeds.com/golden-greek-pepperoncini-pepper-seeds) — D, semencier. Droits **inspiration seule**. La graphie Golden Greek Pepperoncini est attestée. Elle rejoint le groupe de graphies déjà documenté par Capi.

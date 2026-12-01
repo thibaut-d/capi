@@ -40,3 +40,7 @@ Observations dans `docs/content/taste-reputation-evidence.json` ; score dérivé
 Observations entrées dans les axes goût, productivité, facilité, précocité (`docs/content/*-evidence.json`).
 - [2018: Welche Sorten waren top und welche ein Flop?](https://chili-pepper.de/threads/2018-welche-sorten-waren-top-und-welche-ein-flop.783/) — Chili-Pepper.de (inspiration seule) : Lauser (flop) « total anfällig für Blütenendfäule ».
 - [Entdeckung des Jahres / Flop des Jahres 2019](https://chiliforum.hot-pain.de/threads/entdeckung-des-jahres-flop-des-jahres-2019.37320/) — Hot-Pain.de (inspiration seule) : Chirpy (découverte) « guter Ertrag an beiden Pflanzen ~ 15 große Früchte ».
+
+## Identification des fiches de novembre (2026-12-01)
+
+- [New Mexico State University](https://pubs.nmsu.edu/_circulars/CR706/index.html) — B, université obtentrice. Droits **inspiration seule**. Le document distingue le cultivar californien Anaheim du type New Mexican et de la sélection NuMex Joe E. Parker. Le titre combiné de l'ancienne fiche est à corriger lors de la reprise du contenu publié.

@@ -231,10 +231,18 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
 - **Versement du corpus Capi de novembre, 2026-12-01.** Les 6 912 fichiers Capi restants ont
   été rangés par sujet, dont 6 planches dans la bibliothèque d'illustrations. L'[inventaire par
   domaine](sources/inventaires/novembre-2026/readme.md) indique la destination, la méthode de
-  classement, la description de repérage et l'empreinte de chaque original. Les 42 fiches de
-  variétés au nom à confirmer sont réunies dans le dossier botanique `varietes-a-identifier`.
+  classement, la description de repérage et l'empreinte de chaque original. Le premier classement
+  avait réuni 42 fiches de variétés dans le dossier botanique `varietes-a-identifier`.
   Les copies dans les sources et dans la sauvegarde hors Git ont été vérifiées par SHA-256 avant
   le retrait des exemplaires de Téléchargements.
+- **Identité des variétés, revue du 2026-12-01.** L'[arbitrage des 42 images et des 17 dossiers](docs/content/arbitrage-varietes-novembre-2026.md)
+  rattache 41 images aux noms confirmés, avec 24 nouveaux dossiers de sources. Le visuel
+  « Peperoncino calabrese » reste dans le dossier botanique. Pour les 17 dossiers anciens, huit
+  identifiants sont enregistrés, trois séries rejoignent des identifiants existants et six
+  rejoignent les sources à identifier ou les lignées expérimentales. Les copies sauvegardées
+  et les destinations ont été vérifiées par SHA-256. Le contrôle du référentiel passe.
+  Les sources séparent Anaheim de NuMex Joe E. Parker. La fiche publiée qui regroupe
+  ces noms doit être reprise avec les preuves propres à chaque lignée.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation

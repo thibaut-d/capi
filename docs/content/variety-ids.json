@@ -3,7 +3,7 @@
     "fr": "Référentiel unique des identifiants de fiches variété"
   },
   "version": 1,
-  "updated": "2026-09-22",
+  "updated": "2026-12-01",
   "rules": [
     "Un identifiant = le slug du dossier sources/guide/varietes/<slug>/ ; c'est la clé de toutes les preuves, de tous les scores et, demain, des fichiers content/varieties/<id>.json.",
     "Toute autre écriture rencontrée (autre session, autre axe) est un alias déclaré ici ; les moteurs d'axes canonicalisent les alias à la lecture ; un identifiant absent du référentiel fait échouer scripts/check-variety-ids.mjs.",
@@ -367,7 +367,7 @@
       "priority": 1
     },
     "anaheim": {
-      "name": "Anaheim (NuMex Joe E. Parker)",
+      "name": "Anaheim",
       "aliases": [],
       "folder": true,
       "priority": 1
@@ -1136,7 +1136,8 @@
       "name": "Pepperoncini (Golden Greek)",
       "aliases": [
         "golden-greek-peperoncini",
-        "peperoncini-golden-greek"
+        "peperoncini-golden-greek",
+        "golden-greek-pepperoncini"
       ],
       "folder": true,
       "priority": 1
@@ -1354,7 +1355,10 @@
     },
     "rocoto-orange-cap-867": {
       "name": "Rocoto Orange CAP 867",
-      "aliases": [],
+      "aliases": [
+        "rocoto-orange-andes",
+        "rocoto-cap-867-orange"
+      ],
       "folder": true
     },
     "rocoto-peru": {
@@ -4703,7 +4707,9 @@
     "chervena-chuska-irish-grown": {
       "name": "Chervena Chuska Irish Grown",
       "aliases": [
-        "chervena-chuska-sweet-heirloom-irish-grown"
+        "chervena-chuska-sweet-heirloom-irish-grown",
+        "chervena-chushka",
+        "chervena-chuska"
       ],
       "folder": true,
       "priority": 3
@@ -8583,7 +8589,9 @@
     },
     "rocoto-gelbe-riesen": {
       "name": "Rocoto Gelbe Riesen",
-      "aliases": [],
+      "aliases": [
+        "rocoto-giant-yellow"
+      ],
       "folder": true,
       "priority": 3
     },
@@ -8679,7 +8687,8 @@
     "rocoto-sukanya-white-flower": {
       "name": "Rocoto Sukanya White Flower",
       "aliases": [
-        "rocoto-sukanya-flower"
+        "rocoto-sukanya-flower",
+        "rocoto-sukanya"
       ],
       "folder": true,
       "priority": 3
@@ -10181,6 +10190,204 @@
       ],
       "folder": true,
       "priority": 3
+    },
+    "bonita-ipb": {
+      "name": "Bonita IPB",
+      "aliases": [],
+      "folder": true
+    },
+    "f7-321290-5-2-2-1-4b": {
+      "name": "F7.321290-5-2-2-1-4B",
+      "aliases": [
+        "f7-321290"
+      ],
+      "folder": true
+    },
+    "moa-scotch-bonnet-yellow": {
+      "name": "MOA Scotch Bonnet Yellow",
+      "aliases": [
+        "scotch-bonnet-moa-yellow"
+      ],
+      "folder": true
+    },
+    "numex-suave-red": {
+      "name": "NuMex Suave Red",
+      "aliases": [],
+      "folder": true
+    },
+    "pulaipila-putih": {
+      "name": "Pulaipila Putih",
+      "aliases": [],
+      "folder": true
+    },
+    "rocoto-big-brown": {
+      "name": "Rocoto Big Brown",
+      "aliases": [],
+      "folder": true
+    },
+    "rocoto-brown": {
+      "name": "Rocoto Brown",
+      "aliases": [
+        "rocoto-brun"
+      ],
+      "folder": true
+    },
+    "rocoto-giant": {
+      "name": "Rocoto Giant",
+      "aliases": [],
+      "folder": true
+    },
+    "mountaineer": {
+      "name": "Mountaineer",
+      "aliases": [
+        "mountaineer-sweet-bell-pepper"
+      ],
+      "folder": true
+    },
+    "ashe-county-pimento": {
+      "name": "Ashe County Pimento",
+      "aliases": [
+        "ashe-county-pimiento"
+      ],
+      "folder": true
+    },
+    "corazon-de-paloma-amarillo": {
+      "name": "Corazón de Paloma Amarillo",
+      "aliases": [],
+      "folder": true
+    },
+    "santa-lucia-yellow-seasoning": {
+      "name": "Santa Lucia Yellow Seasoning",
+      "aliases": [
+        "santa-lucia-yellow"
+      ],
+      "folder": true
+    },
+    "orange-blaze-f1": {
+      "name": "Orange Blaze F1",
+      "aliases": [
+        "orange-blaze"
+      ],
+      "folder": true
+    },
+    "cornito-giallo-f1": {
+      "name": "Cornito Giallo F1",
+      "aliases": [
+        "cornito-giallo"
+      ],
+      "folder": true
+    },
+    "aji-mono": {
+      "name": "Ají Mono",
+      "aliases": [],
+      "folder": true
+    },
+    "giant-marconi-f1": {
+      "name": "Giant Marconi F1",
+      "aliases": [
+        "giant-marconi"
+      ],
+      "folder": true
+    },
+    "cajun-belle": {
+      "name": "Cajun Belle",
+      "aliases": [],
+      "folder": true
+    },
+    "melrose": {
+      "name": "Melrose",
+      "aliases": [
+        "melrose-pepper"
+      ],
+      "folder": true
+    },
+    "roulette-f1": {
+      "name": "Roulette F1",
+      "aliases": [
+        "roulette-habanero"
+      ],
+      "folder": true
+    },
+    "erjingtiao": {
+      "name": "Erjingtiao",
+      "aliases": [
+        "er-jing-tiao",
+        "erjintiao",
+        "sichuan-erjingtiao"
+      ],
+      "folder": true
+    },
+    "ajvarski": {
+      "name": "Ajvarski",
+      "aliases": [],
+      "folder": true
+    },
+    "carmen-f1": {
+      "name": "Carmen F1",
+      "aliases": [],
+      "folder": true
+    },
+    "sweet-chocolate": {
+      "name": "Sweet Chocolate",
+      "aliases": [
+        "sweet-chocolate-bell-pepper"
+      ],
+      "folder": true
+    },
+    "doe-hill-golden-bell": {
+      "name": "Doe Hill Golden Bell",
+      "aliases": [],
+      "folder": true
+    },
+    "ace-f1": {
+      "name": "Ace F1",
+      "aliases": [],
+      "folder": true
+    },
+    "trinidad-scorpion-chocolate": {
+      "name": "Trinidad Scorpion Chocolate",
+      "aliases": [
+        "chocolate-scorpion"
+      ],
+      "folder": true
+    },
+    "sweet-heat-f1": {
+      "name": "Sweet Heat F1",
+      "aliases": [
+        "sweet-heat"
+      ],
+      "folder": true
+    },
+    "numex-joe-e-parker": {
+      "name": "NuMex Joe E. Parker",
+      "aliases": [
+        "joe-e-parker"
+      ],
+      "folder": true
+    },
+    "banana-early-sweet": {
+      "name": "Banana Early Sweet",
+      "aliases": [],
+      "folder": true
+    },
+    "escamillo-f1": {
+      "name": "Escamillo F1",
+      "aliases": [],
+      "folder": true
+    },
+    "north-star-f1": {
+      "name": "North Star F1",
+      "aliases": [
+        "north-star"
+      ],
+      "folder": true
+    },
+    "maamouri": {
+      "name": "Maâmouri",
+      "aliases": [
+        "piment-maamouri"
+      ],
+      "folder": true
     }
   }
 }

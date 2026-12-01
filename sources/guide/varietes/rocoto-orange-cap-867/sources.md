@@ -34,3 +34,7 @@ fiche, avec la valeur proposée pour `traits.frostTolerance` et le bloc `evidenc
 tuent ; le « −5 °C » est une affirmation de publication, Pikantista mesure −0,8 °C ; Gao 2022 confirme
 la tolérance au froid non gélif à 4 °C). Aucune source ne distingue ce cultivar des autres rocotos
 face au gel.
+
+## Identification des fiches de novembre (2026-12-01)
+
+- [Référence d'identité](https://www.pepperfriends.org/dbpf/lista.asp) — C, collection de référence. Droits **inspiration seule**. Le titre imprimé donne la forme orange et le numéro CAP 867, déjà référencés. « Orange Andes » est un ancien nom de rangement de ce document.

@@ -20,3 +20,7 @@ Espèce annoncée : *C. chinense* (1) — à confirmer. SHU annoncés : aucun (c
 ## À compléter
 - Une source B/C (institut, Pepperfriends, page de l'obtenteur) pour confirmer espèce, origine et chiffres quand les sources ci-dessus sont de niveau D/E.
 - Observations pour les fichiers de preuves (goût, précocité, petit pot, taillé court).
+
+## Identification des fiches de novembre (2026-12-01)
+
+- [Sand Hill Preservation Center](https://www.sandhillpreservation.com/pepper) — D, conservateur et semencier. Droits **inspiration seule**. Le titre complet de l’image, Tobago Seasoning, correspond à l’entrée existante. Le catalogue du conservateur distingue Tobago Seasoning et Trinidad Seasoning.

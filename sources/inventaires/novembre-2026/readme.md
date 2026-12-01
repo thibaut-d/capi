@@ -35,11 +35,11 @@ Les descriptions éditoriales et la vérification des affirmations se font lors 
 | Reproduction, génétique et hybridation | 222 | [Ouvrir le registre](26-reproduction-bouturage-hybridation.json) |
 | Science du piquant | 81 | [Ouvrir le registre](27-science-du-piquant.json) |
 | Biologie de la plante | 70 | [Ouvrir le registre](28-biologie-de-la-plante.json) |
-| Botanique | 144 | [Ouvrir le registre](29-botanique.json) |
+| Botanique | 103 | [Ouvrir le registre](29-botanique.json) |
 | Histoire | 18 | [Ouvrir le registre](30-histoire.json) |
 | À propos de ce guide | 29 | [Ouvrir le registre](31-a-propos-de-ce-guide.json) |
 | Glossaire | 9 | [Ouvrir le registre](32-glossaire.json) |
 | Superhots | 3 | [Ouvrir le registre](33-superhots.json) |
 | Collections | 52 | [Ouvrir le registre](collections.json) |
 | Illustrations | 6 | [Ouvrir le registre](illustrations.json) |
-| Variétés | 257 | [Ouvrir le registre](varietes.json) |
+| Variétés | 298 | [Ouvrir le registre](varietes.json) |
