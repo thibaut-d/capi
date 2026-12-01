@@ -1,25 +1,32 @@
 # Tri des fiches selon les questions du lecteur
 
-Tableau de travail du 2026-12-01 ([TODO.md](../../TODO.md), chantier 8, étape 1). Chaque groupe de fiches visuelles est rangé selon la question que se pose le lecteur, et non plus selon son dossier d'origine. Les gros groupes fourre-tout sont découpés en sous-sujets. Aucun fichier n'est déplacé. Données complètes : [referentiel-notions.json](referentiel-notions.json). Grille de tri provisoire : les chapitres seront arrêtés avec le propriétaire.
+Tableau de travail du 2026-12-01, mis à jour le 2026-12-02 avec la liste des chapitres arrêtée ([guide-plan.md](guide-plan.md) § 1 bis ; [TODO.md](../../TODO.md), chantier 8, étape 1). Chaque groupe de fiches visuelles est rangé selon la question que se pose le lecteur, et non plus selon son dossier d'origine. Les gros groupes fourre-tout sont découpés en sous-sujets. Aucun fichier n'est déplacé. Données complètes : [referentiel-notions.json](referentiel-notions.json). Les chapitres sont ceux arrêtés par le propriétaire le 2026-12-02.
 
 Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots ont été triés en parallèle par des agents à partir des titres et descriptions des fiches, avec un contrôle automatique (chaque groupe trié, chaque fiche des gros groupes attribuée une seule fois), puis fusionnés et harmonisés. Limite : les groupes de 40 fiches ou moins sont triés en bloc ; quand ils contiennent une fiche intruse, elle est seulement signalée (`note`, `autres_themes` dans le JSON) et sera reprise au rangement final.
 
-**9 214 notices**, 1 416 groupes, 2 025 lignes après découpage. 1 683 notices changent de chapitre.
+**9 214 notices**, 1 416 groupes, 2 025 lignes après découpage. 1 902 notices changent de chapitre.
 
-## Volume par chapitre provisoire
+## Volume par chapitre
 
 | Chapitre | Thèmes | Notices | Venues d'ailleurs |
 | --- | ---: | ---: | ---: |
-| Démarrer et planifier | 5 | 212 | 95 |
+| Démarrer et planifier | 6 | 267 | 138 |
 | Semer et lancer les plants | 5 | 282 | 21 |
 | Installer et équiper | 4 | 322 | 83 |
 | Lumière, température et climat | 5 | 412 | 89 |
-| Arroser et nourrir | 6 | 2 004 | 668 |
-| Racines, substrats et sols | 11 | 2 298 | 183 |
+| Arroser | 3 | 523 | 107 |
+| Nourrir | 3 | 1 481 | 561 |
+| Fiches communes aux chapitres de culture (racines) | 1 | 107 | 11 |
+| Terreau et coco | 2 | 469 | 31 |
+| Sol vivant et pleine terre | 4 | 842 | 52 |
+| Hydroponie et aquaponie | 2 | 296 | 9 |
 | Conduire la plante et faire mûrir les fruits | 5 | 331 | 71 |
-| Diagnostiquer et protéger | 6 | 1 686 | 152 |
+| Mon plant a un problème | 4 | 674 | 78 |
+| Les bêtes du jardin | 3 | 1 207 | 267 |
+| La vie invisible du sol | 1 | 334 | 63 |
 | Récolter, conserver et cuisiner | 5 | 464 | 9 |
-| Comprendre et multiplier les plantes | 7 | 847 | 224 |
+| Comprendre le piment | 5 | 518 | 208 |
+| Graines, boutures et croisements | 2 | 329 | 16 |
 | Autres cultures (en attente du sélecteur de cultures) | 1 | 252 | 60 |
 | Méthode, sources et glossaire | 2 | 78 | 2 |
 | Hors guide | 2 | 26 | 26 |
@@ -32,6 +39,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | --- | ---: | --- | --- |
 | `cycle-et-stades` | 70 | 01, 28, 07, 20 | cycle du piment et ses stades (41) · De la graine au fruit en images (9) · Les besoins essentiels d'une plante (6) · conditions-culture (5) · cycle-vie-piment (3) · climat-par-stade (2) |
 | `choisir-son-installation` | 60 | 16, 01, 15, 04, 05 | Choisir son mode de culture (18) · Choisir où et comment cultiver : lieu, s (16) · installer-piments (9) · Culture verticale hydroponique (3) · espacement-plants (3) · anticiper-espace (2) |
+| `choisir-son-milieu` | 55 | 13, 01, 11, 12, 16 | terreau-coco-hydro (25) · Quel substrat pour mon piment ? (compare (7) · comparaison-milieux (6) · comparer des substrats sans se tromper (6) · coco-ou-terreau (3) · Pourquoi choisir le sol vivant (3) |
 | `calendrier` | 24 | 07, 01, 02, 15, 16 | Quand semer ? (8) · suivi-saisonnier-culture (5) · Quand planter ? (3) · Planifier sa saison (1) · semis-echelonnes (1) · automne-piment (1) |
 | `observer-et-noter` | 35 | 01, 13, 27, 08, 20 | La routine : que regarder chaque jour, c (21) · inspection-quotidienne (2) · Étiqueter ses plants (2) · Déguster et noter un piment (1) · carnet de culture (1) · Photographier ses plantes (1) |
 | `choisir-sa-variete` | 23 | 01, 07, 08, 17, 20 | Petit espace, petites plantes, grande ré (7) · profils-saveur (5) · Quels piments supportent chaleur ou humi (4) · taille-plants (3) · Un premier piment facile (2) · Piments résistants à la sécheresse (1) |
@@ -65,30 +73,48 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | `proteger-du-climat` | 41 | 07, 15, 16, 20 | Canicule : protéger ses piments (6) · Protéger du vent (5) · Créer un microclimat (3) · Vent (3) · paillage-temperature-sol (3) · Protéger du froid (3) |
 | `zones-et-saisons` | 72 | 07, 15, 16, 20 | cultiver-par-climat-et-region (26) · Climats de pays et régions (un pays, un  (14) · Contraintes du climat tempéré (10) · Saison courte (6) · Été court : récolter à temps (6) · climat-oceanique-frais (2) |
 
-### Arroser et nourrir
+### Arroser
 
 | Thème | Notices | Dossiers d'origine | Exemples de sujets |
 | --- | ---: | --- | --- |
 | `arroser` | 225 | 08, 13, 23, 04, 07 | drainage-pot (18) · Reconnaître un stress hydrique (14) · Quand arroser ? (13) · Eau et air dans le sol vivant (11) · decision-arrosage (9) · Drainage, excès d'eau, débordement (8) |
 | `systemes-arrosage` | 221 | 08, 25, 13, 12, 07 | Goutte-à-goutte (30) · Réserve d'eau, mèches et ollas (16) · automatisation-arrosage (10) · trop-plein-reservoir (9) · Entretenir et nettoyer l'irrigation : fi (8) · autopot (7) |
 | `eau` | 77 | 08, 09, 10 | alcalinite-eau (20) · qualite-eau (10) · Eau osmosée et filtrée (8) · durete-eau (6) · Eau douce, eau dure (5) · sodium-chlorures (5) |
-| `ph-ec` | 317 | 09, 10, 12, 23, 11 | Comprendre le pH (32) · Accumulation de sels (25) · Ce que mesure l'EC (sels dissous, ions) (22) · ph-disponibilite (14) · pH et EC ensemble : deux mesures, quatre (13) · Lire le drainage et le run-off (10) |
+
+### Nourrir
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `elements-nutritifs` | 568 | 10, 23, 13, 04, 15 | Macroéléments (27) · Phosphore (19) · atlas-carences (18) · carence-azote (18) · Azote (16) · Calcium (16) |
 | `engrais-et-fertilisation` | 596 | 10, 13, 23, 11, 01 | Comprendre les engrais (30) · nutrition-par-stade (24) · Choisir, doser et fertiliser ses piments (18) · Extrait d'algues (18) · types-fertilisation (18) · Plantes et algues pour nourrir le sol :  (18) |
+| `ph-ec` | 317 | 09, 10, 12, 23, 11 | Comprendre le pH (32) · Accumulation de sels (25) · Ce que mesure l'EC (sels dissous, ions) (22) · ph-disponibilite (14) · pH et EC ensemble : deux mesures, quatre (13) · Lire le drainage et le run-off (10) |
 
-### Racines, substrats et sols
+### Fiches communes aux chapitres de culture (racines)
 
 | Thème | Notices | Dossiers d'origine | Exemples de sujets |
 | --- | ---: | --- | --- |
 | `racines` | 107 | 04, 13, 23, 05, 08 | comprendre les racines (16) · l air et l oxygène pour les racines (13) · equilibre-air-eau-racines (13) · Rhizosphère (10) · racines saines, repères visuels (8) · diagnostic-systeme-pot (8) |
-| `choisir-son-milieu` | 55 | 13, 01, 11, 12, 16 | terreau-coco-hydro (25) · Quel substrat pour mon piment ? (compare (7) · comparaison-milieux (6) · comparer des substrats sans se tromper (6) · coco-ou-terreau (3) · Pourquoi choisir le sol vivant (3) |
+
+### Terreau et coco
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `terreau-et-melanges` | 359 | 11, 08, 04, 13, 01 | biochar (33) · porosite-substrat (20) · Recettes de mélange avec proportions (50 (17) · Améliorer un terreau (15) · Choisir son terreau (14) · composition-substrat (14) |
 | `coco` | 110 | 12, 11, 01, 04, 08 | Comprendre la fibre de coco (14) · Préparer la coco (10) · Tamponner la coco (9) · fibre-coco (8) · culture-coco (7) · Arroser le coco : humide et aéré, nourri (5) |
+
+### Sol vivant et pleine terre
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `sol-vivant` | 371 | 13, 01, 04, 08, 11 | Qu'est-ce que le living soil ? (33) · Écosystème et résilience du sol vivant (24) · No-till (24) · Recettes de mélange de sol vivant (23) · Nourrir le sol plutôt que la plante (23) · Reconnaître un sol en bonne santé (18) |
 | `compost-et-lombricompost` | 127 | 13, 10 | Vermicompost (26) · lombricompostage (21) · Lombricompost (14) · Compost : à quoi ça sert et ce qu'il con (8) · compost-mur (7) · Méthodes de compostage (chaud, froid, su (5) |
 | `paillage-et-couverts` | 111 | 13, 15, 04, 08, 10 | Pourquoi couvrir le sol : rôle du pailla (19) · Choisir son paillage (14) · Pailler : épaisseur, moment et entretien (11) · Pourquoi pailler ? (6) · Broyat de bois, BRF et sciure (4) · Chènevotte de chanvre (4) |
-| `vie-du-sol` | 529 | 13, 04, 10, 15, 05 | mycorhizes (36) · microorganismes-du-sol (29) · faune-sol (22) · Vie biologique du sol (22) · rhizosphere (21) · Cycle microbien de l'azote (fixation, ni (20) |
 | `pleine-terre-et-sol` | 233 | 15, 13, 10, 01, 04 | proprietes-et-travail-du-sol (31) · amendements-du-sol (16) · Mémoire nutritive du sol, vue d'ensemble (14) · CEC, argiles et réserve de nutriments du (10) · CEC, anions et cations (10) · Cultiver en pleine terre (9) |
+
+### Hydroponie et aquaponie
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `hydroponie` | 237 | 14, 04, 08, 10, 11 | Aéroponie (18) · Les systèmes hydroponiques (13) · Cultiver en hydroponie (12) · aéroponie, brumisation et hydro (11) · Kratky (10) · Compléter un réservoir (9) |
 | `aquaponie-bioponie` | 59 | 14, 09, 10 | aquaponie (28) · Aquaponie : cultiver avec des poissons (16) · bioponie (10) · Choisir ses poissons pour une aquaponie (3) · ph-aquaponie (1) · Équilibre carbone-azote en bioponie (1) |
 
@@ -102,16 +128,28 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | `fleurs-et-pollinisation` | 104 | 18, 23, 01, 07, 16 | floraison-progressive (24) · pollinisation (20) · Fleur fécondée ou fleur perdue ? (13) · pollinisation-croisement (6) · Chute des fleurs (5) · pollinisation-nouaison (4) |
 | `fruits-et-maturation` | 92 | 19, 20, 23, 18 | De la fleur au fruit (23) · Maturation (21) · Changement de couleur (12) · fructification-besoins (11) · Petits fruits qui s'arrêtent de grossir (4) · Croissance du fruit (3) |
 
-### Diagnostiquer et protéger
+### Mon plant a un problème
 
 | Thème | Notices | Dossiers d'origine | Exemples de sujets |
 | --- | ---: | --- | --- |
 | `lire-la-plante` | 149 | 23, 24, 04, 08, 11 | diagnostic-nutritif (27) · Par où commencer : couvertures et sommai (25) · Lire les feuilles d'un piment (17) · lire les racines pour diagnostiquer (16) · _sans-page (11) · lecture-feuilles (8) |
 | `symptomes` | 295 | 23, 11, 07, 24, 08 | diagnostic-des-symptomes (33) · Taches sur les feuilles (21) · Feuilles molles ou tombantes (15) · Feuilles jaunes (13) · Vieilles feuilles jaunes (13) · Feuilles qui changent de couleur (10) |
 | `maladies` | 148 | 24, 23, 01, 04, 11 | Reconnaître une virose (8) · Oïdium : poudre blanche, plaques jaunes (7) · familles-maladies (7) · pourriture-molle (7) · Reconnaître une maladie (7) · Virus précis du piment (6) |
+| `prevenir-et-traiter` | 82 | 24, 16, 23, 13, 21 | quarantaine-plantes (10) · prevention-ravageurs (8) · Prévenir plutôt que guérir (6) · surveillance-ravageurs (6) · Traiter les thrips, plan intégré (6) · Prévenir les maladies (air, eau, gestes, (5) |
+
+### Les bêtes du jardin
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `ravageurs` | 478 | 24, 23, 13, 04, 11 | Pucerons (38) · Moucherons du terreau (sciarides) (27) · nematodes-galles (26) · aleurodes (25) · Quel ravageur ? Reconnaître en un coup d (25) · Nématodes ravageurs des racines, par esp (20) |
 | `auxiliaires-et-lutte-bio` | 534 | 24, 13, 04, 11, 15 | Auxiliaires : acariens prédateurs et par (36) · Nématodes (33) · araignees-et-grands-predateurs (16) · Punaises prédatrices alliées (12) · Nématodes auxiliaires, vue d'ensemble (12) · amblyseius-swirskii (11) |
-| `prevenir-et-traiter` | 82 | 24, 16, 23, 13, 21 | quarantaine-plantes (10) · prevention-ravageurs (8) · Prévenir plutôt que guérir (6) · surveillance-ravageurs (6) · Traiter les thrips, plan intégré (6) · Prévenir les maladies (air, eau, gestes, (5) |
+| `faune-du-sol` | 195 | 13, 24 | faune-sol (22) · Les collemboles : à quoi servent-ils (15) · Vers de terre anéciques et ingénieurs du (14) · Familles de collemboles (globulaires, tr (10) · Cloportes : alliés ou ravageurs ? (9) · Vers de terre en sol vivant (7) |
+
+### La vie invisible du sol
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
+| `vie-invisible-du-sol` | 334 | 13, 04, 10, 15, 05 | mycorhizes (36) · microorganismes-du-sol (29) · Vie biologique du sol (22) · rhizosphere (21) · Cycle microbien de l'azote (fixation, ni (20) · Bacillus, Pseudomonas, Streptomyces : ba (19) |
 
 ### Récolter, conserver et cuisiner
 
@@ -123,7 +161,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | `cuisiner-doser` | 68 | 21, 27 | Doser le piment dans un plat (8) · Manger un piment frais (6) · melange-piments (6) · Piment rôti (4) · techniques-cuisson (4) · coupe-piment-cuisine (3) |
 | `securite-piquant` | 49 | 22, 01, 21, 27 | securite-piment (16) · degustation-prudente (6) · Manipuler un superhot (5) · Que faire après avoir mangé trop fort ? (5) · tri-fruits (5) · Adoucir un plat trop piquant (4) |
 
-### Comprendre et multiplier les plantes
+### Comprendre le piment
 
 | Thème | Notices | Dossiers d'origine | Exemples de sujets |
 | --- | ---: | --- | --- |
@@ -132,6 +170,11 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | `biologie-de-la-plante` | 177 | 28, 29, 08, 10, 23 | biologie-vegetale (22) · Stomates (20) · anatomie-feuille (15) · photosynthese (11) · anatomie-fleur (10) · La sève (9) |
 | `botanique-et-especes` | 127 | 29, 05, 07, 27 | identifier-rocoto (18) · diversite-fruits (17) · Le monde des Capsicum (17) · capsicum-sauvages (13) · identifier-baccatum (8) · Capsicum frutescens (6) |
 | `histoire` | 42 | 30, 29 | origines-et-diversite (12) · Diffusion mondiale du piment (8) · _sans-page (5) · Origine des piments (5) · domestication (2) · dispersion-sauvage-piments (2) |
+
+### Graines, boutures et croisements
+
+| Thème | Notices | Dossiers d'origine | Exemples de sujets |
+| --- | ---: | --- | --- |
 | `graines-et-selection` | 320 | 26, 18, 20, 01, 07 | evolution-et-genetique (35) · Croiser deux variétés (25) · selection-massale-ou-lignees (17) · genetique (16) · croisement-manuel (12) · Génération F1 (12) |
 | `bouturer-greffer` | 9 | 11, 20, 26 | Bouturer un piment (7) · Bouturer dans l'eau ou en substrat (1) · Garder une plante exceptionnelle par clo (1) |
 
@@ -202,13 +245,13 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 01-bases/le-cycle-complet-du-piment | piments qui ne fructifient pas | 1 | `fleurs-et-pollinisation` |
 | 01-bases/le-cycle-complet-du-piment | l eau n apaise pas la brûlure | 1 | `securite-piquant` |
 | 01-bases/le-cycle-complet-du-piment | grand bac plus stable | 1 | `pots-et-rempotage` |
-| 04-racines/comprendre-les-racines | microbes alliés des racines | 17 | `vie-du-sol` |
+| 04-racines/comprendre-les-racines | microbes alliés des racines | 17 | `vie-invisible-du-sol` |
 | 04-racines/comprendre-les-racines | comprendre les racines | 16 | `racines` |
 | 04-racines/comprendre-les-racines | lire les racines pour diagnostiquer | 16 | `lire-la-plante` |
 | 04-racines/comprendre-les-racines | l air et l oxygène pour les racines | 13 | `racines` |
 | 04-racines/comprendre-les-racines | aéroponie, brumisation et hydro | 11 | `hydroponie` |
 | 04-racines/comprendre-les-racines | racines saines, repères visuels | 8 | `racines` |
-| 04-racines/comprendre-les-racines | mycorhizes | 8 | `vie-du-sol` |
+| 04-racines/comprendre-les-racines | mycorhizes | 8 | `vie-invisible-du-sol` |
 | 04-racines/comprendre-les-racines | stimulants racinaires, algues, acides aminés | 8 | `engrais-et-fertilisation` |
 | 04-racines/comprendre-les-racines | autres plantes (ginseng, betterave, panais, rhodiole…) | 8 | `autres-plantes` |
 | 04-racines/comprendre-les-racines | absorption des ions et de l eau | 7 | `racines` |
@@ -301,7 +344,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 09-ph-et-ec/comprendre-l-ec | Suivre l'EC en hydroponie | 2 | `ph-ec` |
 | 09-ph-et-ec/comprendre-l-ec | Deux échelles de conductivité (ppm 500 ou 700) | 1 | `ph-ec` |
 | 09-ph-et-ec/comprendre-l-ec | EC du runoff (drainage) | 1 | `ph-ec` |
-| 10-nutrition/engrais-et-nutrition | Cycle microbien de l'azote (fixation, nitrification, dénitrification, minéralisation) | 20 | `vie-du-sol` |
+| 10-nutrition/engrais-et-nutrition | Cycle microbien de l'azote (fixation, nitrification, dénitrification, minéralisation) | 20 | `vie-invisible-du-sol` |
 | 10-nutrition/engrais-et-nutrition | Choisir, doser et fertiliser ses piments (conseils pratiques, produits) | 18 | `engrais-et-fertilisation` |
 | 10-nutrition/engrais-et-nutrition | L'azote pour la plante : formes, pertes, trop d'azote | 14 | `elements-nutritifs` |
 | 10-nutrition/engrais-et-nutrition | Mélanger les engrais A+B et préparer la solution nutritive (ordre, précipitation) | 13 | `engrais-et-fertilisation` |
@@ -315,7 +358,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 10-nutrition/engrais-et-nutrition | pH et accès aux nutriments | 7 | `ph-ec` |
 | 10-nutrition/engrais-et-nutrition | Pas assez d'engrais : diagnostiquer avant de fertiliser | 6 | `engrais-et-fertilisation` |
 | 10-nutrition/engrais-et-nutrition | Sève, eau et voyage des nutriments dans la plante | 6 | `biologie-de-la-plante` |
-| 10-nutrition/engrais-et-nutrition | Microbes, animaux et cycle des nutriments du sol | 5 | `vie-du-sol` |
+| 10-nutrition/engrais-et-nutrition | Microbes, animaux et cycle des nutriments du sol | 5 | `vie-invisible-du-sol` |
 | 10-nutrition/engrais-et-nutrition | Mobilité des nutriments (vieilles ou jeunes feuilles) et où ils se trouvent | 5 | `elements-nutritifs` |
 | 10-nutrition/engrais-et-nutrition | Potentiel redox, fer et oxygène du sol | 4 | `pleine-terre-et-sol` |
 | 10-nutrition/engrais-et-nutrition | Coco tamponnée et échanges nutritifs | 3 | `coco` |
@@ -369,13 +412,13 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 11-terreau/choix-substrat | Pailler un pot | 1 | `paillage-et-couverts` |
 | 11-terreau/choix-substrat | Bouturer dans l'eau ou en substrat | 1 | `bouturer-greffer` |
 | 11-terreau/choix-substrat | Sols naturels tropicaux (Jamaïque) | 1 | `pleine-terre-et-sol` |
-| 13-living-soil-et-no-till/bacteries-sol | Bacillus, Pseudomonas, Streptomyces : bactéries alliées des racines | 19 | `vie-du-sol` |
-| 13-living-soil-et-no-till/bacteries-sol | Microbes du sol : qui sont-ils (vue d'ensemble) | 16 | `vie-du-sol` |
-| 13-living-soil-et-no-till/bacteries-sol | Comment les microbes digèrent cellulose, lignine, chitine | 11 | `vie-du-sol` |
-| 13-living-soil-et-no-till/bacteries-sol | Microbes et cycles de l'azote, du soufre, du potassium | 8 | `vie-du-sol` |
-| 13-living-soil-et-no-till/bacteries-sol | Actinomycètes, archées, microalgues du sol | 7 | `vie-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Bacillus, Pseudomonas, Streptomyces : bactéries alliées des racines | 19 | `vie-invisible-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Microbes du sol : qui sont-ils (vue d'ensemble) | 16 | `vie-invisible-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Comment les microbes digèrent cellulose, lignine, chitine | 11 | `vie-invisible-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Microbes et cycles de l'azote, du soufre, du potassium | 8 | `vie-invisible-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Actinomycètes, archées, microalgues du sol | 7 | `vie-invisible-du-sol` |
 | 13-living-soil-et-no-till/bacteries-sol | Biocontrôle : Bt, Beauveria, Trichoderma, Bacillus QST 713 | 7 | `auxiliaires-et-lutte-bio` |
-| 13-living-soil-et-no-till/bacteries-sol | Bactéries décomposeuses | 4 | `vie-du-sol` |
+| 13-living-soil-et-no-till/bacteries-sol | Bactéries décomposeuses | 4 | `vie-invisible-du-sol` |
 | 13-living-soil-et-no-till/bacteries-sol | Échanges entre racines et microbes (rhizosphère) | 1 | `racines` |
 | 13-living-soil-et-no-till/bacteries-sol | Chancre bactérien du piment | 1 | `maladies` |
 | 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Plantes et algues pour nourrir le sol : consoude, prêle, ortie, luzerne, kelp, purins | 18 | `engrais-et-fertilisation` |
@@ -396,7 +439,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Prélever un échantillon de sol | 1 | `pleine-terre-et-sol` |
 | 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Carnet botanique des apports au sol (journal) | 1 | `observer-et-noter` |
 | 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Modèle vierge de fiche matière première | 1 | `methode-et-sources` |
-| 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Acariens blancs des matières organiques | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/catalogue-des-amendements-ce-que-chaque-matiere-apporte | Acariens blancs des matières organiques | 1 | `faune-du-sol` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Pourquoi couvrir le sol : rôle du paillage | 19 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Choisir son paillage | 14 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Pailler : épaisseur, moment et entretien | 11 | `paillage-et-couverts` |
@@ -412,7 +455,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/choisir-son-paillage | Anas de lin | 2 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Miscanthus | 2 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Feuilles mortes | 2 | `paillage-et-couverts` |
-| 13-living-soil-et-no-till/choisir-son-paillage | Vers et petite faune sous le paillage | 2 | `vie-du-sol` |
+| 13-living-soil-et-no-till/choisir-son-paillage | Vers et petite faune sous le paillage | 2 | `faune-du-sol` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Moisissures blanches sous le paillage | 2 | `symptomes` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Paillage et chats | 2 | `securite-installation` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Bac surélevé paillé | 2 | `lieux-de-culture` |
@@ -420,11 +463,11 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/choisir-son-paillage | Paillis verts : trèfle et aromatiques | 1 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Arroser sous le paillage | 1 | `arroser` |
 | 13-living-soil-et-no-till/choisir-son-paillage | Avoine de printemps (couvert) | 1 | `paillage-et-couverts` |
-| 13-living-soil-et-no-till/collemboles | Les collemboles : à quoi servent-ils | 15 | `vie-du-sol` |
-| 13-living-soil-et-no-till/collemboles | Familles de collemboles (globulaires, trapus, élancés…) | 10 | `vie-du-sol` |
-| 13-living-soil-et-no-till/collemboles | Folsomia candida (collembole blanc du compost) | 5 | `vie-du-sol` |
-| 13-living-soil-et-no-till/collemboles | Élever et introduire des collemboles | 5 | `vie-du-sol` |
-| 13-living-soil-et-no-till/collemboles | Portraits d'espèces de collemboles | 4 | `vie-du-sol` |
+| 13-living-soil-et-no-till/collemboles | Les collemboles : à quoi servent-ils | 15 | `faune-du-sol` |
+| 13-living-soil-et-no-till/collemboles | Familles de collemboles (globulaires, trapus, élancés…) | 10 | `faune-du-sol` |
+| 13-living-soil-et-no-till/collemboles | Folsomia candida (collembole blanc du compost) | 5 | `faune-du-sol` |
+| 13-living-soil-et-no-till/collemboles | Élever et introduire des collemboles | 5 | `faune-du-sol` |
+| 13-living-soil-et-no-till/collemboles | Portraits d'espèces de collemboles | 4 | `faune-du-sol` |
 | 13-living-soil-et-no-till/collemboles | Collemboles sur les feuilles : phytophages ? | 2 | `ravageurs` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Écosystème et résilience du sol vivant | 24 | `sol-vivant` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Recettes de mélange de sol vivant | 23 | `sol-vivant` |
@@ -435,7 +478,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/composer-sol-vivant | Réutiliser, reconstruire et faire durer son sol | 11 | `sol-vivant` |
 | 13-living-soil-et-no-till/composer-sol-vivant | CEC, anions et cations | 10 | `pleine-terre-et-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Rhizosphère | 10 | `racines` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Vers de terre en sol vivant | 7 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Vers de terre en sol vivant | 7 | `faune-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Guides généraux : le piment en sol vivant | 7 | `sol-vivant` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Planche no-till sans bêcher | 6 | `pleine-terre-et-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Super Soil | 5 | `sol-vivant` |
@@ -449,7 +492,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/composer-sol-vivant | Sol vivant au jardin dehors | 4 | `sol-vivant` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Comprendre le pH en sol vivant | 3 | `ph-ec` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Argiles et agrégats : structure du sol | 3 | `pleine-terre-et-sol` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Habitants du sol vivant : vue d'ensemble | 3 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Habitants du sol vivant : vue d'ensemble | 3 | `faune-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Planter ou replanter un piment dans un sol vivant | 3 | `repiquer-et-endurcir` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Pourquoi choisir le sol vivant | 3 | `choisir-son-milieu` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Santé du sol et indicateurs | 3 | `sol-vivant` |
@@ -457,18 +500,18 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/composer-sol-vivant | Zéolithes (analcime, heulandite) | 2 | `pleine-terre-et-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Poches sèches dans le sol | 2 | `arroser` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Olla et Blumat | 2 | `systemes-arrosage` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Enchytréides (petits vers blancs) | 2 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Enchytréides (petits vers blancs) | 2 | `faune-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Steinernema feltiae (nématode auxiliaire) | 2 | `auxiliaires-et-lutte-bio` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Garder des racines vivantes | 2 | `paillage-et-couverts` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Ortie | 2 | `engrais-et-fertilisation` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Ne pas stériliser : cibler le problème | 2 | `prevenir-et-traiter` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Sol qui sent mauvais | 2 | `symptomes` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Acariens du sol | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Collemboles Orchesellidae | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Acariens du sol | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Collemboles Orchesellidae | 1 | `faune-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Bti contre les larves du sol | 1 | `auxiliaires-et-lutte-bio` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Bacillus | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Bacillus | 1 | `vie-invisible-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Trichoderma | 1 | `auxiliaires-et-lutte-bio` |
-| 13-living-soil-et-no-till/composer-sol-vivant | Bactéries nitrifiantes | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/composer-sol-vivant | Bactéries nitrifiantes | 1 | `vie-invisible-du-sol` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Trop d'amendements | 1 | `engrais-et-fertilisation` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Biotabs | 1 | `engrais-et-fertilisation` |
 | 13-living-soil-et-no-till/composer-sol-vivant | Neem et karanja (tourteaux) | 1 | `engrais-et-fertilisation` |
@@ -492,55 +535,55 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 13-living-soil-et-no-till/compost | Vers de compost (Dendrobaena, Eisenia) | 5 | `compost-et-lombricompost` |
 | 13-living-soil-et-no-till/compost | Composts du commerce et spécialisés | 4 | `compost-et-lombricompost` |
 | 13-living-soil-et-no-till/compost | Reconnaître, tamiser et tester un compost mûr | 4 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/compost | Drosophiles et phorides (moucherons du compost) | 3 | `vie-du-sol` |
+| 13-living-soil-et-no-till/compost | Drosophiles et phorides (moucherons du compost) | 3 | `faune-du-sol` |
 | 13-living-soil-et-no-till/compost | Lombricomposteur : récolter, humidité, équilibre | 3 | `compost-et-lombricompost` |
 | 13-living-soil-et-no-till/compost | Thé, extrait et lixiviat de compost | 3 | `compost-et-lombricompost` |
 | 13-living-soil-et-no-till/compost | Compost de feuilles et marc de café | 2 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/compost | Humus : mémoire du sol | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Cétoines du compost | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Mouches domestiques et mouches à viande | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Habitants du compost : vue d'ensemble | 2 | `vie-du-sol` |
+| 13-living-soil-et-no-till/compost | Humus : mémoire du sol | 2 | `vie-invisible-du-sol` |
+| 13-living-soil-et-no-till/compost | Cétoines du compost | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Mouches domestiques et mouches à viande | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Habitants du compost : vue d'ensemble | 2 | `faune-du-sol` |
 | 13-living-soil-et-no-till/compost | Compost répété : phosphore accumulé | 1 | `elements-nutritifs` |
 | 13-living-soil-et-no-till/compost | Ce qu'on met ou non au compost | 1 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/compost | Cloportes du compost | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Éristales (asticots à queue de rat) | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Mouche soldat noire | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Mille-pattes du compost | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Vers plats terrestres du compost | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/compost | Cloportes du compost | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Éristales (asticots à queue de rat) | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Mouche soldat noire | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Mille-pattes du compost | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Vers plats terrestres du compost | 1 | `faune-du-sol` |
 | 13-living-soil-et-no-till/compost | Rongeurs du compost | 1 | `ravageurs` |
-| 13-living-soil-et-no-till/compost | Coléoptères prédateurs du compost | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/compost | Petits vers blancs du compost (enchytréides) | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/compost | Coléoptères prédateurs du compost | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/compost | Petits vers blancs du compost (enchytréides) | 1 | `faune-du-sol` |
 | 13-living-soil-et-no-till/compost | Bokashi | 1 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/faune-du-sol | Vers de terre anéciques et ingénieurs du sol | 14 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Cloportes : alliés ou ravageurs ? | 9 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Vers endogés et vers gris, verdâtres, bleu-gris | 7 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Diplopodes (mille-pattes détritivores) | 6 | `vie-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Vers de terre anéciques et ingénieurs du sol | 14 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Cloportes : alliés ou ravageurs ? | 9 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Vers endogés et vers gris, verdâtres, bleu-gris | 7 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Diplopodes (mille-pattes détritivores) | 6 | `faune-du-sol` |
 | 13-living-soil-et-no-till/faune-du-sol | Scutigérelles et symphyles | 6 | `ravageurs` |
-| 13-living-soil-et-no-till/faune-du-sol | Enchytréides et vers Grindal | 5 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Larves de cétoine et larves de la litière | 5 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Autres cloportes (boule, poudreux, brillant, Porcellio laevis) | 4 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Acariens oribates | 4 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Microfaune : le réseau invisible | 4 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Faune du sol : vue d'ensemble | 3 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Cloportes nains blancs | 3 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Cloporte rugueux (Porcellio scaber) | 3 | `vie-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Enchytréides et vers Grindal | 5 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Larves de cétoine et larves de la litière | 5 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Autres cloportes (boule, poudreux, brillant, Porcellio laevis) | 4 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Acariens oribates | 4 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Microfaune : le réseau invisible | 4 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Faune du sol : vue d'ensemble | 3 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Cloportes nains blancs | 3 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Cloporte rugueux (Porcellio scaber) | 3 | `faune-du-sol` |
 | 13-living-soil-et-no-till/faune-du-sol | Ver rouge de Californie (Eisenia) | 3 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/faune-du-sol | Tardigrades | 3 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Rotifères | 3 | `vie-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Tardigrades | 3 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Rotifères | 3 | `faune-du-sol` |
 | 13-living-soil-et-no-till/faune-du-sol | Ver rouge africain (Eudrilus) | 2 | `compost-et-lombricompost` |
-| 13-living-soil-et-no-till/faune-du-sol | Pontoscolex corethrurus (ver des sols tropicaux) | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Vers sauteurs et vers invasifs | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Gloméris | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Petits coléoptères détritivores | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Mouche soldat noire | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Protoures | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Pauropodes | 2 | `vie-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Pontoscolex corethrurus (ver des sols tropicaux) | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Vers sauteurs et vers invasifs | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Gloméris | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Petits coléoptères détritivores | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Mouche soldat noire | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Protoures | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Pauropodes | 2 | `faune-du-sol` |
 | 13-living-soil-et-no-till/faune-du-sol | Le gendarme (punaise inoffensive) | 2 | `ravageurs` |
-| 13-living-soil-et-no-till/faune-du-sol | Collemboles Sinella | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Élever la petite faune : terrarium et vivarium | 2 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Centipèdes (mille-pattes prédateurs) | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Diploures | 1 | `vie-du-sol` |
-| 13-living-soil-et-no-till/faune-du-sol | Vers plats du sol (planaires) | 1 | `vie-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Collemboles Sinella | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Élever la petite faune : terrarium et vivarium | 2 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Centipèdes (mille-pattes prédateurs) | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Diploures | 1 | `faune-du-sol` |
+| 13-living-soil-et-no-till/faune-du-sol | Vers plats du sol (planaires) | 1 | `faune-du-sol` |
 | 13-living-soil-et-no-till/faune-du-sol | Petites bêtes du sol : message ou ravageur ? | 1 | `ravageurs` |
 | 14-hydroponie/systemes-hydroponiques | Systèmes précis : DWC, NFT, aéroponie, laine de roche | 7 | `hydroponie` |
 | 14-hydroponie/systemes-hydroponiques | Réservoir : volume, niveau, solution propre | 7 | `hydroponie` |
@@ -557,10 +600,10 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 15-pleine-terre-et-sol/cec-sol | CEC : capacité d'échange cationique, garde-manger du sol | 8 | `pleine-terre-et-sol` |
 | 15-pleine-terre-et-sol/cec-sol | CEA : échange anionique | 8 | `pleine-terre-et-sol` |
 | 15-pleine-terre-et-sol/cec-sol | Comparer la CEC et la CEA des matières premières | 4 | `pleine-terre-et-sol` |
-| 15-pleine-terre-et-sol/cec-sol | Enzymes du sol | 4 | `vie-du-sol` |
+| 15-pleine-terre-et-sol/cec-sol | Enzymes du sol | 4 | `vie-invisible-du-sol` |
 | 15-pleine-terre-et-sol/cec-sol | Phosphore, chélates, dissolution des minéraux | 3 | `elements-nutritifs` |
 | 15-pleine-terre-et-sol/cec-sol | Le pH change les charges du sol | 2 | `pleine-terre-et-sol` |
-| 15-pleine-terre-et-sol/cec-sol | Microbes, carbone et azote | 2 | `vie-du-sol` |
+| 15-pleine-terre-et-sol/cec-sol | Microbes, carbone et azote | 2 | `vie-invisible-du-sol` |
 | 15-pleine-terre-et-sol/cec-sol | Racine et rhizosphère | 2 | `racines` |
 | 15-pleine-terre-et-sol/cec-sol | Porosité du sol | 1 | `pleine-terre-et-sol` |
 | 15-pleine-terre-et-sol/cec-sol | Laumontite, zéolithe à forte CEC | 1 | `pleine-terre-et-sol` |
@@ -653,7 +696,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Fruits percés, feuilles liées : chenilles | 7 | `ravageurs` |
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Oïdium : poudre blanche, plaques jaunes | 7 | `maladies` |
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Toiles et points pâles : tétranyques | 6 | `ravageurs` |
-| 23-diagnostic-lire-la-plante/diagnostic-systematique | Champignons, mycélium et surface verte dans le terreau | 6 | `vie-du-sol` |
+| 23-diagnostic-lire-la-plante/diagnostic-systematique | Champignons, mycélium et surface verte dans le terreau | 6 | `vie-invisible-du-sol` |
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Tiges longues et fines (étiolement) | 6 | `lumiere` |
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Moucherons et petites bêtes du terreau | 5 | `ravageurs` |
 | 23-diagnostic-lire-la-plante/diagnostic-systematique | Tiges blessées, creuses ou cassantes | 5 | `symptomes` |
@@ -789,7 +832,7 @@ Méthode : la grille de thèmes est tirée des questions du lecteur ; dix lots o
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Appliquer les nématodes au bon moment | 4 | `auxiliaires-et-lutte-bio` |
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Steinernema, chasseur de larves | 3 | `auxiliaires-et-lutte-bio` |
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Multiplier ses nématodes | 2 | `auxiliaires-et-lutte-bio` |
-| 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Nématodes libres, recycleurs du sol | 2 | `vie-du-sol` |
+| 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Nématodes libres, recycleurs du sol | 2 | `faune-du-sol` |
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Couvertures de chapitre | 2 | `a-verifier` |
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Pasteuria, bactérie contre les nématodes | 1 | `auxiliaires-et-lutte-bio` |
 | 24-maladies-ravageurs-lutte/nematodes-auxiliaires | Prévenir les nématodes | 1 | `prevenir-et-traiter` |
