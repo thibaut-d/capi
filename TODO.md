@@ -1192,3 +1192,31 @@ Starfish, Bode, Cheiro, Testanera, Jay's…).
 
 **Livrables.** `variety-families.json` (candidats + tri), section « fiche de famille » dans
 `variety-card-structure.md`, deux fiches de famille pilotes, bloc « Famille » sur la fiche variété.
+
+---
+
+## Chantier 7 — Au-delà du piment : un sélecteur de cultures
+
+**But.** Capi ne restera pas un site sur le seul piment. Décision du propriétaire du 2026-12-01 :
+la base de connaissances reste orientée piment, plante d'exemple choisie parce qu'elle est
+difficile à cultiver ; à terme, un **sélecteur** permet de choisir ce qu'on cultive (piments,
+tomates, potagères classiques, aromatiques, médicinales, petits fruits…).
+
+**Décisions prises.**
+- **Deux niveaux de détail.** Catalogue complet de variétés là où il y a des passionnés (piment,
+  tomate). Cultures **regroupées**, sans lister toutes les variétés au début, pour le reste : par
+  exemple un chapitre des plantes médicinales, un chapitre des petits arbustes à fruits (de la
+  framboise à la baie de goji).
+- **L'organisation suit la demande.** Le kiwi tient aujourd'hui en deux ou trois planches (jaune,
+  vert, mini-kiwi), pas cinquante ; si les gens veulent toutes ses variétés, on les proposera.
+- Le Guide visuel reste lisible sans sélecteur ; voir [guide-plan.md](docs/content/guide-plan.md)
+  § 1 bis.
+
+**Étapes.**
+1. [ ] Inventorier les fiches déjà construites hors piment (environ 200 notices, dont un groupe de
+   132 dans `15-pleine-terre-et-sol/culture-des-plantes-autres-que-le-piment`, d'après
+   [inventaire-base-connaissances.md](docs/content/inventaire-base-connaissances.md)).
+2. [ ] Relever les intérêts des jardiniers : quelles cultures ont des passionnés qui veulent
+   toutes les variétés, lesquelles se regroupent.
+3. [ ] Proposer la liste des cultures du sélecteur et leur niveau de détail, à valider par le
+   propriétaire question par question.

@@ -45,6 +45,42 @@ qu'une page soit écrite. On n'invente pas de contenu pour remplir.
 
 Légende des listes : `Titre · niveau · portée`.
 
+### 1 bis. Guide visuel — décisions du propriétaire du 2026-12-01
+
+Prises en relisant la [proposition du Guide visuel](proposition-guide-visuel.md) ; détail et
+exemples dans la [relecture](relecture-guide-visuel-claude.md). Elles complètent les règles
+ci-dessus et **amendent** celle qui dit « le domaine est un tag, pas un conteneur » : les chapitres
+deviennent aussi une porte d'entrée, à côté des parcours.
+
+- **Un guide qu'on picore, pas un cours.** Le lecteur lit ce qui l'intéresse, selon sa
+  préoccupation du moment, son envie et son attention ; il ouvre le guide par besoin ou par
+  plaisir, une petite chose à la fois. Aucune organisation n'oblige à tout lire dans l'ordre.
+- **Accueil : quatre boutons.** « Suivre un parcours », « Mon plant a un problème », « Chercher »,
+  « Explorer ». « Explorer » ouvre les chapitres.
+- **Les chapitres restent** (la proposition en compte 12). Ils peuvent mettre en avant ce qui
+  concerne le mode de culture de l'utilisateur, sans rien cacher. Leur liste exacte reste à
+  arrêter après le re-tri du Référentiel des notions : chaque sujet est rangé selon la question
+  à laquelle il répond, pas selon son dossier d'origine.
+- **Le mode de culture d'abord** (terreau, coco, sol vivant, hydroponie, pleine terre), connu par
+  les setups ou demandé une fois, pour choisir les fiches proposées. Une même personne peut en
+  avoir plusieurs (étagère en coco et grand bac de sol vivant) : on passe de l'un à l'autre en un
+  geste, jamais verrouillé.
+- **Une fiche peut apparaître à plusieurs endroits** quand elle y est utile (le sol vivant et la
+  coco sont deux parcours distincts), mais on ne disperse pas les morceaux d'un même sujet : une
+  page par sujet, montrée là où le parcours de l'utilisateur en a besoin.
+- **Catalogues = fiches de choses nommables** : matières du pot, produits, organismes, matériel,
+  plantes, recettes. L'atlas des symptômes rejoint « Mon plant a un problème » ; les climats
+  rejoignent le chapitre Climat.
+- **Sécurité transversale.** Un pictogramme de sécurité sur chaque page où il y a un risque
+  (semis de superhot, GA₃, KNO₃, poudre, cuisine), qui ouvre le geste utile ; le parcours
+  « Superhots en sécurité » est proposé dans « Suivre un parcours ».
+- **Petites bêtes du substrat.** Avant tout traitement, une étape « Est-ce vraiment un
+  ravageur ? » compare en photos larves de sciarides, collemboles et enchytréides et dit
+  lesquels laisser tranquilles.
+- **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
+  plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
+  [TODO.md](../../TODO.md), chantier 7.
+
 ## 2. Inventaire des pages par domaine
 
 ### 2.1 Bases
