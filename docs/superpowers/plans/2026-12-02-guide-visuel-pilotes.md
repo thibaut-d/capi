@@ -35,7 +35,7 @@
 
 ---
 
-### Tâche 1 : types de contenu `thing` et `organism`
+### Task 1: types de contenu `thing` et `organism`
 
 **Files :**
 - Create : `packages/content/schemas/thing.ts`, `packages/content/schemas/organism.ts`
@@ -61,7 +61,7 @@
 - [ ] **Step 8 : gate** `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm validate:content` → 0.
 - [ ] **Step 9 : commit et push** (« Ajouter les types de contenu chose et organisme »).
 
-### Tâche 2 : bloc de page `lookalikes` (comparer les sosies en photos)
+### Task 2: bloc de page `lookalikes` (comparer les sosies en photos)
 
 **Files :**
 - Modify : `packages/content/schemas/page.ts` (nouveau membre de `pageBlockSchema`), `apps/web/src/lib/page-body.ts`, `tools/validate-content/src/validate.ts` (`blockTexts`, références), `docs/content/REDACTION.md`, `packages/content/__templates__/page.json` (exemple commenté dans le readme)
@@ -79,7 +79,7 @@
 - [ ] **Step 4 : lancer les tests** → PASS ; gate complet → 0.
 - [ ] **Step 5 : commit et push** (« Ajouter le bloc de comparaison des sosies »).
 
-### Tâche 3 : les 9 fiches « Ce qu'on met dans le pot » et le comparatif
+### Task 3: les 9 fiches « Ce qu'on met dans le pot » et le comparatif
 
 **Files :**
 - Create : `packages/content/things/{perlite,vermiculite,pouzzolane,pierre-ponce,fibre-de-coco,billes-d-argile,biochar,lombricompost,bti}.json`
@@ -99,7 +99,7 @@
 - [ ] **Step 6 : `pnpm validate:content`** → 0, puis gate complet → 0.
 - [ ] **Step 7 : commit et push** (« Écrire les premières fiches de Ce qu'on met dans le pot »).
 
-### Tâche 4 : les 5 fiches des bêtes
+### Task 4: les 5 fiches des bêtes
 
 **Files :**
 - Create : `packages/content/organisms/{sciaride,collembole,enchytreide,stratiolaelaps-scimitus,steinernema-feltiae}.json`
@@ -116,7 +116,7 @@
 - [ ] **Step 4 : images** réelles libres permettant la reconnaissance ; licence lue par fichier.
 - [ ] **Step 5 : gate** → 0 ; **commit et push** (« Écrire les fiches des bêtes du terreau »).
 
-### Tâche 5 : catalogue « Ce qu'on met dans le pot » (liste, filtres, fiche)
+### Task 5: catalogue « Ce qu'on met dans le pot » (liste, filtres, fiche)
 
 **Files :**
 - Create : `packages/domain/src/guide/things.ts`, `packages/domain/src/guide/things.test.ts`
@@ -133,7 +133,7 @@
 - [ ] **Step 4 : pages** — liste : grille de photos et noms ; îlot de puces (usages, milieux) qui masque les cartes non retenues et affiche « Aucune fiche pour ces choix » + « Tout afficher » quand la liste est vide ; sans JavaScript, toutes les cartes restent visibles. Fiche : § 2.4 de la spec (photo, microphrase, trois repères, `SafetyNote` si `safety`, « En savoir plus » replié avec mesures, comparaison, sources gradées, « Autres noms » pour la recherche Pagefind). Seules les fiches `published` sont routées.
 - [ ] **Step 5 : gate complet** → 0 ; **commit et push** (« Ouvrir le catalogue Ce qu'on met dans le pot »).
 
-### Tâche 6 : les bêtes du jardin (liste et fiche)
+### Task 6: les bêtes du jardin (liste et fiche)
 
 **Files :**
 - Create : `apps/web/src/pages/[lang]/guide/betes/index.astro`, `apps/web/src/pages/[lang]/guide/betes/[id].astro`, `apps/web/src/ui/astro/VerdictBadge.astro`
@@ -146,7 +146,7 @@
 - [ ] **Step 1 : pages** — liste : photos, nom courant, `VerdictBadge` (couleur + mot) du premier rôle ; fiche : § 2.6 de la spec ; nom latin et « Autres noms » rendus dans la page (recherche Pagefind) ; sosies affichés par `LookalikeGrid` ; produits liés vers `/guide/pot-et-sol/<id>/`. Plusieurs rôles → tous affichés côte à côte.
 - [ ] **Step 2 : gate complet** → 0 ; **commit et push** (« Ouvrir les fiches des bêtes du jardin »).
 
-### Tâche 7 : accueil du guide à cinq boutons, Explorer et suggestion
+### Task 7: accueil du guide à cinq boutons, Explorer et suggestion
 
 **Files :**
 - Create : `packages/domain/src/guide/families.ts` (+ test), `packages/domain/src/guide/suggest.ts` (+ test)
@@ -164,7 +164,7 @@
 - [ ] **Step 5 : `TODO.md`** — ajouter : milieu de culture absent du setup ; lien provisoire de « Mon plant a un problème ».
 - [ ] **Step 6 : gate complet** → 0 ; **commit et push** (« Refaire l'accueil du guide et ouvrir Explorer »).
 
-### Tâche 8 : parcours « Des moucherons au-dessus du terreau »
+### Task 8: parcours « Des moucherons au-dessus du terreau »
 
 **Files :**
 - Create : `packages/content/paths/des-moucherons-au-dessus-du-terreau.json`
@@ -178,7 +178,7 @@
 - [ ] **Step 2 : compléter la page sciarides** (sosies, liens vers les fiches).
 - [ ] **Step 3 : gate complet** → 0 ; **commit et push** (« Écrire le parcours des moucherons du terreau »).
 
-### Tâche 9 : captures, accessibilité et validation
+### Task 9: captures, accessibilité et validation
 
 **Files :**
 - Create : `apps/web/e2e/guide-pilotes.spec.ts` (+ `guide-pilotes.spec.ts-snapshots/`)
