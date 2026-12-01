@@ -12,7 +12,11 @@
     { "kind": "infoRow", "items": [{ "fr": "<Information>" }, { "fr": "<Information>" }] },
     { "kind": "stepFlow", "items": [{ "fr": "<Première étape>" }, { "fr": "<Deuxième étape>" }] },
     { "kind": "doDont", "do": [{ "fr": "<Ce qu'il faut faire>" }], "dont": [{ "fr": "<Ce qu'il ne faut pas faire>" }] },
-    { "kind": "callout", "text": { "fr": "<L'avertissement à retenir.>" } }
+    { "kind": "callout", "text": { "fr": "<L'avertissement à retenir.>" } },
+    { "kind": "lookalikes", "items": [
+      { "organism": "<id-organisme>", "verdict": "watch", "sign": { "fr": "<Le repère qui le distingue>" } },
+      { "organism": "<id-autre-organisme>", "verdict": "harmless", "sign": { "fr": "<Le repère qui le distingue>" } }
+    ] }
   ],
   "related": [],
   "tags": []

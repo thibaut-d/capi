@@ -14,6 +14,7 @@ import Callout from '../../../../ui/astro/Callout.astro';
 import Card from '../../../../ui/astro/Card.astro';
 import GuideScreen from '../../../../ui/astro/GuideScreen.astro';
 import KeyPoints from '../../../../ui/astro/KeyPoints.astro';
+import LookalikeGrid from '../../../../ui/astro/LookalikeGrid.astro';
 import LinkList from '../../../../ui/astro/LinkList.astro';
 import NumberedSteps from '../../../../ui/astro/NumberedSteps.astro';
 import PageHeader from '../../../../ui/astro/PageHeader.astro';
@@ -39,8 +40,9 @@ const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{
 // Page sans contenu publié (`planned` ou `draft`) : hors Pagefind, hors moteurs, hors plan du site.
 const unpublished = !isPublished(page);
 const images = (await getCollection('images')).map((i) => i.data);
-const screens = pageScreenViews(page, lang, T, images);
-const blocks = pageBlockViews(page.body, lang, T);
+const organisms = (await getCollection('organisms')).map((i) => i.data);
+const screens = pageScreenViews(page, lang, T, images, organisms);
+const blocks = pageBlockViews(page.body, lang, T, organisms);
 
 const paths = (await getCollection('paths')).map((entry) => entry.data);
 const pages = (await getCollection('pages')).map((entry) => entry.data);
@@ -101,6 +103,7 @@ const asScreens = !unpublished && screens.length > 0;
           <TintedPanel tone={panel.tone} mark={panel.mark} title={panel.title} items={panel.items} />
         ))}
         {block.kind === 'callout' && <Callout text={block.text} />}
+        {block.kind === 'lookalikes' && <LookalikeGrid items={block.items} />}
         {block.kind === 'text' && <Card><Text variant="body">{block.text}</Text></Card>}
       </>
     ))

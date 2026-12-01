@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pageSchema } from '@capi/content/schemas';
+import { organismSchema, pageSchema } from '@capi/content/schemas';
 import { t } from '../i18n/ui';
 import { pageBlockViews } from './page-body';
 import fixture from './__fixtures__/page-six-kinds.json';
@@ -18,7 +18,8 @@ describe('corps d’une page de guide', () => {
     for (const v of views) {
       const texts = v.kind === 'doDont' ? v.panels.flatMap((p) => p.items)
         : v.kind === 'stepFlow' ? v.steps
-          : v.kind === 'callout' || v.kind === 'text' ? [v.text] : v.items.map((i) => i.text);
+          : v.kind === 'callout' || v.kind === 'text' ? [v.text]
+            : v.kind === 'lookalikes' ? v.items.map((i) => i.sign) : v.items.map((i) => i.text);
       expect(texts.length).toBeGreaterThan(0);
       expect(texts.every((x) => x.trim().length > 0)).toBe(true);
     }
@@ -74,5 +75,59 @@ describe('schéma du corps de page', () => {
   it('refuse un kind inconnu et une clé inconnue', () => {
     expect(body({ kind: 'carousel', items: [{ fr: 'x' }] }).success).toBe(false);
     expect(body({ kind: 'text', text: { fr: 'x' }, items: [{ fr: 'y' }] }).success).toBe(false);
+  });
+});
+
+describe('bloc lookalikes — comparer les sosies en photos', () => {
+  const organism = (id: string, title: string, sizeMm: [number, number]) => organismSchema.parse({
+    id, title: { fr: title, en: `${title} (en)` }, latinName: 'Essai', image: `organisms/${id}.webp`, sizeMm,
+    roles: [{ verdict: 'watch', when: { fr: 'Larves sur les racines.' } }], recognize: [{ fr: 'Petite mouche' }],
+    where: { fr: 'Sur le terreau' }, action: { fr: 'Laisse sécher.' }, sources: [{ label: 'Une page', grade: 'C' }],
+  });
+  const organisms = [organism('sciaride', 'Sciaride', [3, 4]), organism('drosophile', 'Drosophile', [2, 2]), organism('phoride', 'Phoride', [1, 3])];
+  const item = (organismId: string, verdict: string) => ({ organism: organismId, verdict, sign: { fr: `Signe ${organismId}`, en: `Sign ${organismId}` } });
+  const block = (items: unknown[]) => ({ kind: 'lookalikes', items });
+  const body = (items: unknown[]) => pageSchema.safeParse({ ...page, body: [block(items)] });
+
+  it('résout chaque item : titre, photo, alt, taille, verdict en mot, repère et lien vers la fiche', () => {
+    const parsed = body([item('sciaride', 'watch'), item('drosophile', 'harmless'), item('phoride', 'useful')]);
+    expect(parsed.success).toBe(true);
+    if (!parsed.success) return;
+    const view = pageBlockViews(parsed.data.body, 'fr', t('fr'), organisms)[0];
+    expect(view?.kind).toBe('lookalikes');
+    if (view?.kind !== 'lookalikes') return;
+    expect(view.items).toEqual([
+      { title: 'Sciaride', image: '/images/organisms/sciaride.webp', alt: 'Sciaride', sizeLabel: '3 à 4 mm', verdict: 'watch', verdictLabel: 'À surveiller', sign: 'Signe sciaride', href: '/fr/guide/betes/sciaride/', openLabel: 'Voir la fiche' },
+      { title: 'Drosophile', image: '/images/organisms/drosophile.webp', alt: 'Drosophile', sizeLabel: '2 mm', verdict: 'harmless', verdictLabel: 'Sans danger', sign: 'Signe drosophile', href: '/fr/guide/betes/drosophile/', openLabel: 'Voir la fiche' },
+      { title: 'Phoride', image: '/images/organisms/phoride.webp', alt: 'Phoride', sizeLabel: '1 à 3 mm', verdict: 'useful', verdictLabel: 'Utile', sign: 'Signe phoride', href: '/fr/guide/betes/phoride/', openLabel: 'Voir la fiche' },
+    ]);
+  });
+
+  it('suit la langue : titre, verdict, repère, taille et lien en anglais', () => {
+    const parsed = body([item('sciaride', 'watch'), item('drosophile', 'useful')]);
+    if (!parsed.success) throw new Error('fixture invalide');
+    const view = pageBlockViews(parsed.data.body, 'en', t('en'), organisms)[0];
+    if (view?.kind !== 'lookalikes') throw new Error('mauvais kind');
+    expect(view.items[0]).toMatchObject({ title: 'Sciaride (en)', alt: 'Sciaride (en)', sizeLabel: '3 to 4 mm', verdictLabel: 'To watch', sign: 'Sign sciaride', href: '/en/guide/betes/sciaride/', openLabel: 'See the card' });
+  });
+
+  it('refuse un seul item et sept items, accepte de deux à six', () => {
+    const many = (n: number) => Array.from({ length: n }, () => item('sciaride', 'watch'));
+    expect(body(many(1)).success).toBe(false);
+    expect(body(many(2)).success).toBe(true);
+    expect(body(many(6)).success).toBe(true);
+    expect(body(many(7)).success).toBe(false);
+  });
+
+  it('refuse un verdict inconnu, un repère vide et une clé en trop', () => {
+    expect(body([item('sciaride', 'dangerous'), item('drosophile', 'watch')]).success).toBe(false);
+    expect(body([{ ...item('sciaride', 'watch'), sign: { fr: '' } }, item('drosophile', 'watch')]).success).toBe(false);
+    expect(body([{ ...item('sciaride', 'watch'), extra: 1 }, item('drosophile', 'watch')]).success).toBe(false);
+  });
+
+  it('échoue avec le nom de l’id si l’organisme manque (le validateur l’attrape avant)', () => {
+    const parsed = body([item('fantome', 'watch'), item('sciaride', 'watch')]);
+    if (!parsed.success) throw new Error('fixture invalide');
+    expect(() => pageBlockViews(parsed.data.body, 'fr', t('fr'), organisms)).toThrow(/fantome/);
   });
 });

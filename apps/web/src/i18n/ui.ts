@@ -63,6 +63,8 @@ export const ui = {
 
     // — Guide : corps de page, parcours, pages hors parcours —
     doTitle: 'À faire', dontTitle: 'À éviter', seeAlso: 'À lire aussi',
+    verdictWatch: 'À surveiller', verdictHarmless: 'Sans danger', verdictUseful: 'Utile', lookalikesOpen: 'Voir la fiche',
+    sizeMmRange: '{min} à {max} mm', sizeMmOne: '{min} mm',
     otherPages: 'Pages hors parcours', inThisPath: 'Dans ce parcours',
     previousPage: '‹ Précédent', nextPage: 'Suivant ›', backToPath: 'Revenir au parcours',
     stepOf: 'Étape {n} sur {m}', stepDone: 'Étape {n} terminée', nextStep: 'Étape suivante : {title}', nextStepSoon: 'Étape suivante, bientôt : {title}', pathDone: 'Parcours terminé !', learnMore: 'En savoir plus', goFurther: 'Pour aller plus loin', readingTime: '{n} min de lecture', startPath: 'Commencer', resumePath: "Reprendre à l'étape {n}", stepRead: 'déjà lue',
@@ -234,6 +236,8 @@ export const ui = {
     rankingBestSuperhot: 'Best superhots', rankingBestSuperhotLead: 'Flavour even at the top of the heat scale.',
 
     doTitle: 'Do', dontTitle: 'Avoid', seeAlso: 'Read next',
+    verdictWatch: 'To watch', verdictHarmless: 'Harmless', verdictUseful: 'Useful', lookalikesOpen: 'See the card',
+    sizeMmRange: '{min} to {max} mm', sizeMmOne: '{min} mm',
     otherPages: 'Pages outside a path', inThisPath: 'In this path',
     previousPage: '‹ Previous', nextPage: 'Next ›', backToPath: 'Back to the path',
     stepOf: 'Step {n} of {m}', stepDone: 'Step {n} done', nextStep: 'Next step: {title}', nextStepSoon: 'Next step, coming soon: {title}', pathDone: 'Path complete!', learnMore: 'Learn more', goFurther: 'Go further', readingTime: '{n} min read', startPath: 'Start', resumePath: 'Resume at step {n}', stepRead: 'already read',

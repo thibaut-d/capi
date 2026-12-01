@@ -591,6 +591,20 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .screen__title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 1.625rem; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
 .screen__text { margin: 0; font-size: 1.1875rem; line-height: 1.5; max-width: 45ch; }
 .screen__block { display: grid; gap: var(--space-sm); }
+/* Les sosies : même échelle d'image (carré), repère de taille sous la photo, verdict couleur + glyphe + mot. */
+.lookalikes { list-style: none; margin: var(--space-lg) 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--space-md); }
+.lookalike { --verdict-tone: var(--color-ink-muted); display: grid; align-content: start; gap: var(--space-xs); padding: var(--space-sm); background: var(--color-surface); border: 1px solid var(--color-rule); border-top: 4px solid var(--verdict-tone); border-radius: var(--radius-md); }
+.lookalike--watch { --verdict-tone: var(--color-brush-red); }
+.lookalike--harmless { --verdict-tone: var(--color-ink-muted); }
+.lookalike--useful { --verdict-tone: var(--color-leaf-green); }
+.lookalike__photo { margin: 0; display: grid; gap: var(--space-xs); }
+.lookalike__photo img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.lookalike__size { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-ink-muted); text-align: center; }
+.lookalike__title { margin: 0; font-size: var(--font-size-md); font-weight: 800; }
+.lookalike__verdict { margin: 0; display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 800; color: var(--verdict-tone); }
+.lookalike__glyph { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--verdict-tone); color: var(--color-surface); font-size: var(--font-size-sm); line-height: 1; }
+.lookalike__sign { margin: 0; font-size: var(--font-size-md); }
+.lookalike__link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
 .screen .details { margin: 0; }
 .path-end { display: grid; gap: var(--space-md); justify-items: start; margin-top: var(--space-xl); padding: var(--space-lg) 0; border-top: 2px solid var(--color-ink); }
 .path-end__done { margin: 0; font-weight: 700; font-size: var(--font-size-md); }

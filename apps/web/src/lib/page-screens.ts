@@ -2,7 +2,7 @@
 // `page-body.ts` : traduire et mettre en forme ; les composants de `src/ui/**` reçoivent ces objets
 // tels quels (AGENTS.md § 6, règle 5). Le `brief` d'une page n'est jamais lu ici.
 import { imageCreditOf } from './fiche';
-import { pick, type ImageEntry, type Lang, type Page } from '@capi/content';
+import { pick, type ImageEntry, type Lang, type Organism, type Page } from '@capi/content';
 import type { UiKey } from '../i18n/ui';
 import { pageBlockViews, type PageBlockView } from './page-body';
 
@@ -25,7 +25,7 @@ export type ScreenView = {
  * (charte graphique § 2). Une image `retired` n'est pas affichée : l'écran garde son chiffre ou son pictogramme. */
 const imageSrc = (path: string) => `/images/${path}`;
 
-export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[]): ScreenView[] {
+export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: ImageEntry[], organisms: readonly Organism[] = []): ScreenView[] {
   const credit = (entry: ImageEntry) => {
     const source = imageCreditOf(entry, T as never);
     return { credit: source.label, ...(source.href ? { creditUrl: source.href, creditTitle: source.title! } : {}) };
@@ -42,7 +42,7 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
       ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
       ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...credit(entry) } } : {}),
       ...(s.icon ? { icon: s.icon } : {}),
-      ...(s.block ? { block: pageBlockViews([s.block], lang, T)[0]! } : {}),
+      ...(s.block ? { block: pageBlockViews([s.block], lang, T, organisms)[0]! } : {}),
       ...(s.details ? {
         details: {
           text: p(s.details.text),
@@ -61,7 +61,7 @@ export function readingMinutes(page: Page): number {
     n += words(s.title.fr) + words(s.text.fr);
     if (s.block) {
       const b = s.block;
-      const lines = b.kind === 'doDont' ? [...b.do, ...b.dont] : 'items' in b ? b.items : [b.text];
+      const lines = b.kind === 'doDont' ? [...b.do, ...b.dont] : b.kind === 'lookalikes' ? b.items.map((i) => i.sign) : 'items' in b ? b.items : [b.text];
       for (const l of lines) n += words(l.fr);
     }
   }

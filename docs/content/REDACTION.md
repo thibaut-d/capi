@@ -473,7 +473,7 @@ Une page de parcours publiée a **3 à 8 écrans**. Chaque écran :
 | `figure` | facultatif : le chiffre clé, `{ "value": "25", "unit": "°C", "label": { "fr": "dans le terreau" } }` — affiché en très grand quand l'image manque |
 | `icon` | facultatif : le picto de repli, un nom de `ICON_NAMES` (`packages/content/schemas/enums.ts`) ; tout autre nom est refusé par `pnpm validate:content` |
 | `image` | facultatif : un chemin du manifeste `images.json` ; l'illustration vient de Codex (entrée dans `TODO-IMAGES.md`) — ne l'écris que quand l'image existe |
-| `block` | facultatif : **un** des six blocs ci-dessous, 5 lignes au plus |
+| `block` | facultatif : **un** des sept blocs ci-dessous, 5 lignes au plus (6 sosies pour `lookalikes`) |
 | `details` | facultatif : « En savoir plus », replié — `text` (les chiffres précis, les exceptions) et `sources` : `[{ "label": "…", "url": "…", "grade": "B" }]`, chaque source déjà lue dans le `sources.md` de la page |
 
 Un chiffre d'écran vient d'une source du `sources.md` ; **un fait sans source ne s'écrit pas**.
@@ -481,7 +481,7 @@ Un chiffre d'écran vient d'une source du `sources.md` ; **un fait sans source n
 Une page n'a **pas** de champ `sources`. Les sources restent dans
 `sources/guide/<domaine>/<page>/sources.md` : ajoute-les-y si tu en ouvres de nouvelles.
 
-### 4.2 Les six blocs de corps
+### 4.2 Les sept blocs de corps
 
 `body` est une liste. Chaque bloc a un `kind` et **ce que ce `kind` réclame, rien d'autre** : une
 clé en trop est refusée.
@@ -528,6 +528,25 @@ clé en trop est refusée.
 ```
 
 Un interdit va toujours dans `dont`. Jamais dans `do`, jamais dans `keyPoints`.
+
+**`lookalikes`** — de 2 à 6 sosies comparés **en photos**, côte à côte, à la même échelle. Chaque
+item cite un organisme (le nom de son fichier dans `packages/content/organisms/`, sans `.json`),
+son verdict dans la page (`watch` à surveiller, `harmless` sans danger, `useful` utile ; affiché
+en couleur **et** en mot) et un repère court qui le distingue des autres. La photo, le titre, la
+taille et le lien vers la fiche viennent de l'organisme : tu ne les recopies pas.
+
+```json
+{
+  "kind": "lookalikes",
+  "items": [
+    { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Vole mal, reste près du terreau." } },
+    { "organism": "drosophile", "verdict": "harmless", "sign": { "fr": "Yeux rouges, attirée par le fruit." } }
+  ]
+}
+```
+
+Un organisme qui n'existe pas est refusé avec le numéro de l'item
+(`page P : body.0 lookalikes.1 : organism x introuvable`).
 
 ### 4.3 `status` : planned, draft, published
 

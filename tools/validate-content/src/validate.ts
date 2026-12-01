@@ -208,7 +208,7 @@ export function screenPageErrors(p: Page, inPath: boolean, manifest: Map<string,
     if (s.block) {
       const lines = blockTexts(s.block).length;
       if (lines === 0) out.push(`${at} : bloc « ${s.block.kind} » vide — retire-le ou remplis-le`);
-      if (lines > 5) out.push(`${at} : bloc de ${lines} lignes, 5 lignes au plus — coupe l'écran en deux`);
+      if (lines > 5 && s.block.kind !== 'lookalikes') out.push(`${at} : bloc de ${lines} lignes, 5 lignes au plus — coupe l'écran en deux`);
     }
     if (s.image && !manifest.has(s.image)) out.push(`${at} : image ${s.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image » (l'écran montre alors le picto et le chiffre)`);
   }
@@ -230,7 +230,17 @@ export function blockTexts(block: Page['body'][number]): LocalizedText[] {
     case 'callout':
     case 'text':
       return [block.text];
+    case 'lookalikes':
+      return block.items.map((item) => item.sign);
   }
+}
+
+/** Les organismes qu'un bloc `lookalikes` cite et qui n'existent pas : « lookalikes.1 : organism x introuvable… ». */
+function lookalikeErrors(block: Page['body'][number], organismIds: Set<string>): string[] {
+  if (block.kind !== 'lookalikes') return [];
+  return block.items.flatMap((item, i) => organismIds.has(item.organism) ? [] : [
+    `lookalikes.${i} : organism ${item.organism} introuvable — attendu le nom d'un fichier de packages/content/organisms/ (sans .json)`,
+  ]);
 }
 
 export function validateContent(c: Content, opts: ValidateOptions): ValidateResult {
@@ -462,8 +472,14 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     p.body.forEach((block, i) => {
       if (blockTexts(block).length === 0) errors.push(`${where} : body.${i} de type « ${block.kind} » ne rend rien — un bloc sans texte affiche une carte vide en production`);
     });
+    p.body.forEach((block, i) => {
+      for (const e of lookalikeErrors(block, organismIds)) errors.push(`${where} : body.${i} ${e}`);
+    });
+    for (const s of p.screens) {
+      if (s.block) for (const e of lookalikeErrors(s.block, organismIds)) errors.push(`${where}, écran ${s.id} : ${e}`);
+    }
     if (p.status === 'published' && p.body.length === 0 && p.screens.length === 0) {
-      errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout ou text) ou des écrans (screens), ou repasse status à « planned »`);
+      errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout, text ou lookalikes) ou des écrans (screens), ou repasse status à « planned »`);
     }
     for (const r of p.related) {
       if (!pageIds.has(r) && !varietyIds.has(r) && !glossaryIds.has(r) && !thingIds.has(r) && !organismIds.has(r)) {

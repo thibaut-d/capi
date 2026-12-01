@@ -90,3 +90,23 @@ describe('choses et organismes — textes', () => {
     expect(r.coverage.texts).toBeGreaterThan(0);
   });
 });
+
+describe('bloc lookalikes — organismes cités', () => {
+  const lookalikes = (...ids: string[]) => ({ kind: 'lookalikes', items: ids.map((o) => ({ organism: o, verdict: 'watch', sign: { fr: 'Un repère' } })) });
+  const page = (block: unknown, where: 'body' | 'screen' = 'body') => pageSchema.parse({
+    id: 'une-page', domain: '01', title: { fr: 'Une page' }, level: 1, summary: { fr: 'Résumé.' },
+    ...(where === 'body' ? { body: [block] } : { screens: [{ id: 'e1', title: { fr: 'Titre' }, text: { fr: 'Texte.' }, block }] }),
+  });
+  const two = { organisms: [organism(), organism({ id: 'drosophile', title: { fr: 'Drosophile' }, image: 'organisms/drosophile.webp' })] };
+  it('accepte des organismes existants, dans le corps comme dans un écran, à six items', () => {
+    expect(errors(content({ ...two, pages: [page(lookalikes('sciaride', 'drosophile'))] }))).toBe('');
+    expect(errors(content({ ...two, pages: [page(lookalikes('sciaride', 'drosophile'), 'screen')] }))).toBe('');
+    expect(errors(content({ ...two, pages: [page(lookalikes('sciaride', 'drosophile', 'sciaride', 'drosophile', 'sciaride', 'drosophile'), 'screen')] }))).toBe('');
+  });
+  it('refuse un organisme absent, en nommant la page, le bloc et l’id', () => {
+    expect(errors(content({ ...two, pages: [page(lookalikes('sciaride', 'fantome'))] })))
+      .toMatch(/page une-page : body\.0 lookalikes\.1 : organism fantome introuvable — attendu le nom d'un fichier de packages\/content\/organisms\//);
+    expect(errors(content({ ...two, pages: [page(lookalikes('fantome', 'sciaride'), 'screen')] })))
+      .toMatch(/page une-page, écran e1 : lookalikes\.0 : organism fantome introuvable/);
+  });
+});

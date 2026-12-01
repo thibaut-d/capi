@@ -106,7 +106,7 @@ carré noir) ; un nouveau picto s'ajoute à la liste avec sa règle CSS et son S
 | `scope` | non (`universel`) | `universel` ou `piment` |
 | `access` | non (`free`) | `free` ou `premium` |
 | `status` | non (`planned`) | `planned`, `draft` ou `published` — **seul `published` affiche le corps** |
-| `body` | vide autorisé sauf si `published` | la liste des blocs, voir REDACTION.md § 4 |
+| `body` | vide autorisé sauf si `published` | la liste des blocs, voir REDACTION.md § 4 ; le bloc `lookalikes` (2 à 6 sosies : `organism` = id d'un fichier de `organisms/`, `verdict` = `watch`, `harmless` ou `useful`, `sign` = le repère) est dans le gabarit, à retirer si la page ne compare pas de bêtes |
 | `related` | non | ids de pages, de fiches ou de termes ; rendus en « À lire aussi » |
 | `tags` | non | chaînes libres, non affichées |
 

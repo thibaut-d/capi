@@ -1,9 +1,9 @@
 import { z } from 'zod';
 import { access, crop, grade, id, level, localizedText } from './common';
-import { iconName } from './enums';
+import { iconName, organismVerdict } from './enums';
 
 /**
- * Le corps d'une page de guide : six blocs, **un rendu distinct par `kind`**, et chaque `kind`
+ * Le corps d'une page de guide : sept blocs, **un rendu distinct par `kind`**, et chaque `kind`
  * déclare ce qu'il veut. Objets stricts : écrire `items` sur un `callout` n'est pas ignoré en
  * silence (la page rendait alors une carte vide en production), c'est refusé avec le nom de la clé.
  *
@@ -14,6 +14,8 @@ import { iconName } from './enums';
  *   rouge ✗. Au moins l'un des deux est rempli ; un interdit ne s'affiche jamais coché en vert.
  * - `callout` : un encadré à part (fond teinté, picto), un seul texte, jamais une liste.
  * - `text` : un paragraphe.
+ * - `lookalikes` : 2 à 6 sosies comparés en photos, même échelle ; chacun cite un organisme
+ *   (`packages/content/organisms/`), son verdict (couleur ET mot) et un repère qui le distingue.
  */
 const items = z.array(localizedText).min(1, 'au moins une ligne (exemple : "items": [{ "fr": "…" }])');
 
@@ -28,6 +30,11 @@ export const pageBlockSchema = z.discriminatedUnion('kind', [
   }),
   z.strictObject({ kind: z.literal('callout'), text: localizedText }),
   z.strictObject({ kind: z.literal('text'), text: localizedText }),
+  z.strictObject({
+    kind: z.literal('lookalikes'),
+    items: z.array(z.strictObject({ organism: id, verdict: organismVerdict, sign: localizedText }))
+      .min(2, 'au moins deux sosies à comparer').max(6, 'six sosies au plus — au-delà, coupe en deux comparaisons'),
+  }),
 ]).superRefine((block, ctx) => {
   if (block.kind === 'doDont' && block.do.length + block.dont.length === 0) {
     ctx.addIssue({
