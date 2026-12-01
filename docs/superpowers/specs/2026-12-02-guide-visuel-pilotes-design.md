@@ -1,6 +1,6 @@
 # Guide visuel : les deux essais pilotes (design)
 
-Spec du 2026-12-02, **brouillon à valider par le propriétaire**. Elle applique les décisions du
+Spec du 2026-12-02, **validée par le propriétaire le 2026-12-02** (§ 7). Elle applique les décisions du
 [plan du guide § 1 bis](../../content/guide-plan.md) (2026-12-01 et 2026-12-02) à deux tranches
 complètes, avant d'étendre au reste du guide. Matériau : [referentiel-tri.md](../../content/referentiel-tri.md),
 [relecture](../../content/relecture-guide-visuel-claude.md). Ordre AGENTS.md § 1 : ce que voit le
@@ -152,8 +152,10 @@ section, images grandes. Maquettes vérifiées par captures Playwright à 390 px
 Sélecteur de cultures (TODO chantier 7), rangement physique des fiches et grand PDF (chantier 8),
 autres chapitres et catalogues, Plant Doctor complet.
 
-## 7. À trancher avec le propriétaire (une question à la fois)
+## 7. Décisions du propriétaire (2026-12-02)
 
-1. Le contenu pilote du § 3.1 convient-il ?
-2. Le verdict des sosies en trois mots (à surveiller · sans danger · utile) convient-il ?
-3. La ligne « Pour ton étagère en coco : 3 fiches utiles » sous l'accueil est-elle souhaitée ?
+1. Le contenu pilote du § 3.1 est retenu tel quel.
+2. Les trois verdicts des sosies sont retenus : **à surveiller** · **sans danger** · **utile**
+   (« à surveiller » plutôt que « nuisible » : un peu de moucherons n'est pas grave).
+3. La ligne discrète « Pour ton étagère en coco : 3 fiches utiles » sous l'accueil est retenue ;
+   elle n'apparaît que si l'utilisateur a décrit ses installations.
