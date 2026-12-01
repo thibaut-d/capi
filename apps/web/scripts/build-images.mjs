@@ -11,6 +11,9 @@ import sharp from 'sharp';
 const here = dirname(fileURLToPath(import.meta.url));
 const manifestPath = resolve(here, '../../../packages/content/images.json');
 const outRoot = resolve(here, '../public/images/varieties');
+// Les images du guide (`guide/…` au manifeste) vivent sous public/images/, pas sous varieties/ :
+// sans ce partage, la commande les recopiait dans images/varieties/guide/ (2026-12-01).
+const outOf = (path) => (path.startsWith('guide/') ? resolve(here, '../public/images', path) : resolve(outRoot, path));
 const force = process.argv.includes('--force');
 const userAgent = 'capi-build-images/0.1 (https://github.com/thibautdeveraux/capi)';
 const MAX_SIDE = 1200;
@@ -36,8 +39,11 @@ const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
 const originals = new Map(); // sourceUrl → Buffer
 let failures = 0;
 for (const entry of manifest) {
-  const out = resolve(outRoot, entry.path);
+  const out = outOf(entry.path);
   if (existsSync(out) && !force) { console.log(`= ${entry.path} (présent)`); continue; }
+  // Une image du guide conservée dans le paquet de contenu est servie par src/pages/images/guide/ :
+  // la recopier dans public/ créerait un doublon que la construction écarte.
+  if (entry.path.startsWith('guide/') && existsSync(resolve(here, '../../../packages/content/images', entry.path))) { console.log(`= ${entry.path} (paquet de contenu)`); continue; }
   if (entry.license === 'generated' || !entry.sourceUrl) { console.log(`- ${entry.path} : image générée, rien à télécharger`); continue; }
   try {
     if (!originals.has(entry.sourceUrl)) {
