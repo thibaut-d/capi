@@ -1231,7 +1231,7 @@ sont rangées selon l'organisation du guide ([guide-plan.md](docs/content/guide-
 puis réunies dans un grand PDF où l'on cherche l'unité graphique.
 
 **Étapes.**
-1. [ ] Dans le Référentiel des notions, attribuer chaque groupe de fiches au chapitre où le
+1. [x] *(2026-12-01 : [referentiel-tri.md](docs/content/referentiel-tri.md) et [referentiel-notions.json](docs/content/referentiel-notions.json) — 9 214 notices, 2 025 lignes après découpage des 28 gros groupes, 1 683 notices changent de chapitre)* Dans le Référentiel des notions, attribuer chaque groupe de fiches au chapitre où le
    lecteur le chercherait, le dossier d'origine restant noté comme provenance. Un simple tableau :
    aucun fichier déplacé à ce stade.
 2. [ ] Proposer au propriétaire la liste des chapitres qui en sort, une question à la fois.
