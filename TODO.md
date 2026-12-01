@@ -223,13 +223,12 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   corpus restent à verser.
 - **Illustrations de novembre, décision du 2026-12-01.** Récupérer aussi les illustrations utiles
   et les ranger à part, par thème et par projet. Le [registre Capi](sources/illustrations/novembre-2026.json)
-  recense 258 originaux sauvegardés. Dans Cours, 113 illustrations et 127 aperçus de fiches
-  sont rangés dans des dossiers distincts sous `sources/a_trier/`. Les 498 transferts ont été
+  recense 263 originaux sauvegardés. Dans Cours, 113 illustrations et 127 aperçus de fiches
+  sont rangés dans des dossiers distincts sous `sources/a_trier/`. Les 503 transferts ont été
   contrôlés par SHA-256 avant le retrait des exemplaires de Téléchargements.
-  Quatre cas restent à attribuer entre Capi et Cours dans ce lot de contre-revue. Il s'agit du plan
-  du jardin intérieur, de deux versions du haricot arrosé en coupe, de deux vues du thermomètre
-  dans la serre de tomates et de l'entrée du musée à l'ammonite. Les originaux restent disponibles
-  dans Téléchargements et sont présentés en entier dans la galerie locale.
+  Après arbitrage, les cinq illustrations du haricot, de la serre et du musée rejoignent Capi
+  dans « Autres plantes » et « Évolution et génétique ». Le plan personnel vu du dessus a été
+  mis à la Corbeille sur demande du propriétaire et retiré de la galerie.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
