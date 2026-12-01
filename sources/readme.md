@@ -7,6 +7,8 @@ Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sourc
 `pnpm sources:restore` ; configuration et garde-fous sont décrits dans le
 [README du dépôt](../README.md#sauvegarder-les-sources-hors-git).
 
+- [`illustrations/`](illustrations/readme.md) — illustrations de travail rangées par thème,
+  avec leurs originaux entiers et un registre d'empreintes.
 - `guide/` — arborescence du [plan du guide](../docs/content/guide-plan.md) : un dossier par
   domaine, par page, par collection, par variété ; chaque dossier a un `readme.md` (ce que la page
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches
