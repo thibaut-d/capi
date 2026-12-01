@@ -1,0 +1,25 @@
+{
+  "id": "<slug-de-la-chose>",
+  "title": { "fr": "<Nom courant>" },
+  "synonyms": ["<autre nom>"],
+  "status": "draft",
+  "image": "<things/slug/hero.webp>",
+  "lead": { "fr": "<Microphrase d'usage : ce que ça fait dans le pot.>" },
+  "uses": ["aerate"],
+  "media": ["pottingMix", "coco"],
+  "limit": { "fr": "<La limite à connaître, en une phrase.>" },
+  "safety": { "fr": "<Précaution, si elle existe.>" },
+  "measures": [
+    {
+      "label": { "fr": "<Ce qui est mesuré>" },
+      "value": "<10>",
+      "unit": "<%>",
+      "conditions": { "fr": "<Dans quelles conditions>" },
+      "source": { "label": "<Titre de la page lue>", "url": "<https://… ouverte et lue>", "grade": "B" }
+    }
+  ],
+  "details": { "fr": "<Pour l'expert : le détail, replié.>" },
+  "compareWith": [],
+  "organisms": [],
+  "sources": [{ "label": "<Titre de la page lue>", "url": "<https://… ouverte et lue>", "grade": "B" }]
+}

@@ -14,7 +14,7 @@ pas à pas).
 
 Ce dossier n'est **pas** chargé par le site : les collections Astro
 (`apps/web/src/content.config.ts`) et le chargeur Node (`packages/content/src/node.ts`) lisent
-`crops/`, `varieties/`, `pages/`, `paths/`, `glossary/`, `setups/` et `images.json`, jamais
+`crops/`, `varieties/`, `pages/`, `paths/`, `glossary/`, `setups/`, `things/`, `organisms/` et `images.json`, jamais
 `__templates__/`. Un gabarit à moitié rempli ne casse donc rien tant qu'il reste ici.
 
 | Gabarit | À copier vers | Rendu à l'écran |
@@ -23,6 +23,8 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 | `page.json` | `packages/content/pages/<id>.json` | `/fr/guide/page/<id>/` |
 | `path.json` | `packages/content/paths/<id>.json` | `/fr/guide/` et `/fr/guide/<id>/` |
 | `glossary.json` | `packages/content/glossary/<id>.json` | `/fr/glossaire/#<id>` |
+| `thing.json` | `packages/content/things/<id>.json` | fiche visuelle « pot et sol » |
+| `organism.json` | `packages/content/organisms/<id>.json` | fiche visuelle « bêtes » |
 | `setup.json` | `packages/content/setups/<id>.json` | `/app/models.json` → « Partir d'un modèle » |
 
 **Le nom du fichier sans `.json` doit être égal au champ `id`.** Sinon le chargement échoue.
@@ -119,12 +121,18 @@ parcours : sinon elle n'a qu'un seul « précédent / suivant », et le validate
 
 ## `glossary.json` — un terme
 
-`related` accepte l'id d'une fiche, d'une page ou d'un autre terme. Le terme s'affiche sur
+`related` accepte l'id d'une fiche, d'une page, d'un autre terme, d'une chose ou d'un organisme. Le terme s'affiche sur
 `/fr/glossaire/` sous son ancre `#<id>`.
 
 `definition` tient en une ou deux phrases simples, lisibles par l'enfant comme par l'expert.
 `sources` (2026-11-29) liste les pages **ouvertes et lues** qui soutiennent la définition
 (`{ "title", "url" }`) ; la page du glossaire les affiche sous la définition.
+
+## `thing.json` et `organism.json` — les fiches du Guide visuel
+
+Champs, valeurs autorisées et messages d'erreur : [REDACTION.md § 4 bis](../../../docs/content/REDACTION.md).
+Les deux gabarits sont valides une fois les chevrons remplacés ; `status` reste `draft` tant que la
+fiche n'a pas de source lue.
 
 ## `setup.json` — un modèle de lieu de culture
 

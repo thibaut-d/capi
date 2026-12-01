@@ -8,10 +8,12 @@ import type { Page } from '../schemas/page';
 import type { Path } from '../schemas/path';
 import type { GlossaryTerm } from '../schemas/glossary';
 import type { ImageEntry } from '../schemas/images';
+import type { Thing } from '../schemas/thing';
+import type { Organism } from '../schemas/organism';
 import type { SetupModel } from '../schemas/setup-model';
 
-export type Content = { crops: Crop[]; varieties: Variety[]; pages: Page[]; paths: Path[]; glossary: GlossaryTerm[]; images: ImageEntry[]; setups: SetupModel[] };
+export type Content = { crops: Crop[]; varieties: Variety[]; pages: Page[]; paths: Path[]; glossary: GlossaryTerm[]; images: ImageEntry[]; setups: SetupModel[]; things: Thing[]; organisms: Organism[] };
 export const pick = (text: LocalizedText, lang: Lang): string => text[lang] ?? text.fr;
-export type { Lang, LocalizedText, Variety, Page, Path, GlossaryTerm, Crop, ImageEntry, SetupModel };
+export type { Lang, LocalizedText, Variety, Page, Path, GlossaryTerm, Crop, ImageEntry, SetupModel, Thing, Organism };
 export { LANGS, localizedText } from '../schemas/common';
 export { buildVarietyIndex, type Family, type VarietyIndexEntry } from './index-light';

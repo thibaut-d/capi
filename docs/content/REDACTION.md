@@ -17,6 +17,8 @@ Un fichier JSON par chose écrite. **Le nom du fichier sans `.json` est l'`id` d
 | Une **page de guide** | `packages/content/pages/<id>.json` | `packages/content/__templates__/page.json` | `/fr/guide/page/<id>/` |
 | Un **parcours** | `packages/content/paths/<id>.json` | `packages/content/__templates__/path.json` | `/fr/guide/` et `/fr/guide/<id>/` |
 | Un **terme de glossaire** | `packages/content/glossary/<id>.json` | `packages/content/__templates__/glossary.json` | `/fr/glossaire/#<id>` |
+| Une **chose** du pot et du sol (perlite, marc de café…) | `packages/content/things/<id>.json` | `packages/content/__templates__/thing.json` | fiche visuelle du Guide « pot et sol » (rendu : tâches suivantes) |
+| Un **organisme** (bête du jardin) | `packages/content/organisms/<id>.json` | `packages/content/__templates__/organism.json` | fiche visuelle du Guide « bêtes » (rendu : tâches suivantes) |
 | Un **modèle de setup** | `packages/content/setups/<id>.json` | `packages/content/__templates__/setup.json` | `/app/models.json`, écran « Partir d'un modèle » |
 | Une **entrée d'image** | une ligne du tableau `packages/content/images.json` | `packages/content/__templates__/readme.md`, dernier § | la figure et sa pastille CC |
 
@@ -574,6 +576,55 @@ Pour envoyer vers une autre page, une fiche ou un terme, préfère `related` : i
 
 ---
 
+## 4 bis. Une chose ou un organisme du Guide visuel
+
+Deux types de fiche **visuelle** : une image, une microphrase, des pictos, le détail replié pour
+l'expert. Une fiche se publie sans tout savoir : `status` vaut `draft` (défaut, rien n'est rendu)
+ou `published` ; une fiche `published` porte au moins une source.
+
+### 4 bis.1 Une chose — `packages/content/things/<id>.json`
+
+Gabarit : `packages/content/__templates__/thing.json`. Le nom du fichier est l'`id`.
+
+| Champ | Obligatoire | Ce que tu écris |
+| --- | --- | --- |
+| `title`, `synonyms` | `title` oui | le nom courant ; les autres noms (liste, vide par défaut) |
+| `status` | non (`draft`) | `draft` ou `published` |
+| `image` | oui | un chemin du manifeste `images.json` (photo libre, sinon photoréaliste signalé ; § 5) |
+| `lead` | oui | **la microphrase d'usage** : ce que ça fait dans le pot, en une phrase courante |
+| `uses` | oui, 1 au moins | `aerate` (aérer), `retain` (retenir l'eau), `feed` (nourrir), `topdress` (nourrir en surface), `correctPh` (corriger le pH), `protect` (protéger) |
+| `media` | non (vide = tous) | `pottingMix` (terreau), `coco`, `livingSoil` (sol vivant), `hydro`, `ground` (pleine terre) |
+| `limit` | oui | la limite à connaître, en une phrase |
+| `safety` | non | la précaution, quand elle existe |
+| `measures` | non | des mesures sourcées : `label`, `value` (texte), `unit`, `conditions`, `source` (`label`, `url` lue, `grade` A à E) ; un chiffre vendeur est grade D |
+| `details` | non | le détail pour l'expert, replié |
+| `compareWith` | non | ids d'**autres choses** à comparer |
+| `organisms` | non | ids d'**organismes** liés (une chose qui les combat ou les nourrit) |
+| `sources` | oui si `published` | `label`, `url` (facultative : livre), `grade` A à E |
+
+### 4 bis.2 Un organisme — `packages/content/organisms/<id>.json`
+
+Gabarit : `packages/content/__templates__/organism.json`.
+
+| Champ | Obligatoire | Ce que tu écris |
+| --- | --- | --- |
+| `title`, `latinName`, `synonyms` | `title`, `latinName` oui | nom courant, nom latin, autres noms |
+| `status`, `image`, `sources` | comme une chose | l'image doit **aider à reconnaître la bête** |
+| `sizeMm` | oui | `[min, max]` en millimètres, `min` ≤ `max` |
+| `roles` | oui, 1 au moins | `{ "verdict", "when" }` ; `verdict` vaut `watch` (à surveiller), `harmless` (sans danger) ou `useful` (utile) ; `when` dit dans quel cas |
+| `recognize` | oui, 1 à 3 | des repères visibles, un par ligne |
+| `where` | oui | où la chercher |
+| `action` | oui | que faire |
+| `lookalikes`, `related` | non | ids d'**autres organismes** (sosies ; à lire ensuite) |
+| `products` | non | ids de **choses** qui aident (un produit, un matériau) |
+| `details`, `limits` | non | le détail pour l'expert ; ce que les sources ne disent pas |
+
+Règles communes : jamais un nom de mois, jamais « adapté à <région> » (§ 7) ; les ids de verdict,
+d'usage et de milieu ne se traduisent pas. `related` d'une page ou d'un terme de glossaire accepte
+aussi l'id d'une chose ou d'un organisme.
+
+---
+
 ## 5. Les images
 
 ### 5.1 Le manifeste
@@ -683,7 +734,11 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `parcours P : page X introuvable — attendu le nom d'un fichier de packages/content/pages/` | Écris la page d'abord, ou corrige l'id |
 | `page P : publiée avec un corps vide` | Écris le corps, ou repasse `status` à `"planned"` |
 | `page P : body.2 de type « doDont » ne rend rien` | Un bloc vide : remplis-le ou supprime-le |
-| `page P : related X introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire` | Corrige l'id |
+| `page P : related X introuvable — attendu l'id d'une page de guide, d'une fiche de variété, d'un terme de glossaire, d'une chose (…) ou d'un organisme (…)` | Corrige l'id |
+| `chose T : compareWith X introuvable — attendu le nom d'un fichier de packages/content/things/` | Corrige l'id, ou écris d'abord la chose citée (même règle pour `organisms`, vers `organisms/`) |
+| `organisme O : lookalikes X introuvable — attendu le nom d'un fichier de packages/content/organisms/` | Corrige l'id, ou écris l'organisme cité (même règle pour `related` ; `products` vise `things/`) |
+| `chose T : publiée sans source` (ou `organisme O`) | Ajoute une source lue à `sources`, ou repasse `status` à `"draft"` |
+| `chose T : image X absente du manifeste` (ou `sans licence`) | Ajoute l'entrée à `packages/content/images.json` (§ 5), licence comprise |
 | `… : lien interne cassé « /fr/guide/page/xxx » dans closing` | § 4.5 |
 
 ### 6.2 Avertissements — ça passe, tu les lis quand même

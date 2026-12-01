@@ -5,6 +5,8 @@ export * from './variety';
 export * from './page';
 export * from './path';
 export * from './glossary';
+export * from './thing';
+export * from './organism';
 export * from './images';
 export * from './refs';
 export * from './supplier';

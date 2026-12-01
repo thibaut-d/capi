@@ -238,6 +238,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   const provenance: Provenance = { sourced: 0, estimated: 0, unsourced: 0 };
   const pageIds = new Set(c.pages.map((p) => p.id)); const varietyIds = new Set(c.varieties.map((v) => v.id));
   const glossaryIds = new Set(c.glossary.map((g) => g.id));
+  const thingIds = new Set(c.things.map((t) => t.id)); const organismIds = new Set(c.organisms.map((o) => o.id));
   const breederIds = new Set(opts.refs.breeders.map((b) => b.id));
   const supplierIds = new Set(opts.refs.suppliers.map((s) => s.id));
   const manifest = new Map(c.images.map((i) => [i.path, i]));
@@ -465,8 +466,8 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
       errors.push(`${where} : publiée avec un corps vide — écris au moins un bloc (kind : keyPoints, infoRow, stepFlow, doDont, callout ou text) ou des écrans (screens), ou repasse status à « planned »`);
     }
     for (const r of p.related) {
-      if (!pageIds.has(r) && !varietyIds.has(r) && !glossaryIds.has(r)) {
-        errors.push(`${where} : related ${r} introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire`);
+      if (!pageIds.has(r) && !varietyIds.has(r) && !glossaryIds.has(r) && !thingIds.has(r) && !organismIds.has(r)) {
+        errors.push(`${where} : related ${r} introuvable — attendu l'id d'une page de guide, d'une fiche de variété, d'un terme de glossaire, d'une chose (packages/content/things/) ou d'un organisme (packages/content/organisms/)`);
       }
     }
     errors.push(...screenPageErrors(p, pagesInPaths.has(p.id), manifest));
@@ -474,10 +475,33 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   // Un terme de glossaire renvoie à une page, une fiche ou un autre terme : la page le rend en lien.
   for (const g of c.glossary) {
     for (const r of g.related) {
-      if (!varietyIds.has(r) && !pageIds.has(r) && !glossaryIds.has(r)) {
-        errors.push(`glossaire ${g.id} : related ${r} introuvable — attendu l'id d'une fiche de variété, d'une page de guide ou d'un autre terme`);
+      if (!varietyIds.has(r) && !pageIds.has(r) && !glossaryIds.has(r) && !thingIds.has(r) && !organismIds.has(r)) {
+        errors.push(`glossaire ${g.id} : related ${r} introuvable — attendu l'id d'une fiche de variété, d'une page de guide, d'un autre terme, d'une chose (packages/content/things/) ou d'un organisme (packages/content/organisms/)`);
       }
     }
+  }
+
+  // — Choses et organismes du Guide visuel : références croisées, image au manifeste, sources —
+  const guideCard = (kind: 'chose' | 'organisme', card: { id: string; status: string; image: string; sources: unknown[] }): void => {
+    const where = `${kind} ${card.id}`;
+    const entry = manifest.get(card.image);
+    if (!entry) errors.push(`${where} : image ${card.image} absente du manifeste — ajoute son entrée (licence, auteur, URL ou prompt) à packages/content/images.json`);
+    else if (!entry.license) errors.push(`${where} : image ${card.image} sans licence au manifeste — renseigne « license » dans packages/content/images.json`);
+    if (card.status === 'published' && card.sources.length === 0) errors.push(`${where} : publiée sans source — ajoute au moins une source lue (label, url, grade A à E) à « sources », ou repasse status à « draft »`);
+  };
+  const crossRefs = (where: string, field: string, ids: string[], known: Set<string>, dir: string): void => {
+    for (const r of ids) if (!known.has(r)) errors.push(`${where} : ${field} ${r} introuvable — attendu le nom d'un fichier de packages/content/${dir}/ (sans .json)`);
+  };
+  for (const t of c.things) {
+    guideCard('chose', t);
+    crossRefs(`chose ${t.id}`, 'compareWith', t.compareWith, thingIds, 'things');
+    crossRefs(`chose ${t.id}`, 'organisms', t.organisms, organismIds, 'organisms');
+  }
+  for (const o of c.organisms) {
+    guideCard('organisme', o);
+    crossRefs(`organisme ${o.id}`, 'lookalikes', o.lookalikes, organismIds, 'organisms');
+    crossRefs(`organisme ${o.id}`, 'related', o.related, organismIds, 'organisms');
+    crossRefs(`organisme ${o.id}`, 'products', o.products, thingIds, 'things');
   }
 
   // — Textes : liens internes, mois nommés, couverture anglaise —
@@ -487,6 +511,8 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     ...c.pages.map((p) => ({ where: `page ${p.id}`, value: p as unknown, title: p.title, titlePath: 'title' })),
     ...c.paths.map((p) => ({ where: `parcours ${p.id}`, value: p as unknown, title: p.title, titlePath: 'title' })),
     ...c.glossary.map((g) => ({ where: `glossaire ${g.id}`, value: g as unknown, title: g.term, titlePath: 'term' })),
+    ...c.things.map((t) => ({ where: `chose ${t.id}`, value: t as unknown, title: t.title, titlePath: 'title' })),
+    ...c.organisms.map((o) => ({ where: `organisme ${o.id}`, value: o as unknown, title: o.title, titlePath: 'title' })),
     ...c.crops.map((x) => ({ where: `culture ${x.id}`, value: x as unknown, title: x.name, titlePath: 'name' })),
   ];
   for (const doc of documents) {

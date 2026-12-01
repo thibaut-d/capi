@@ -52,6 +52,8 @@ const content = (parts: Partial<Content> = {}): Content => {
     paths: parts.paths ?? [],
     glossary: parts.glossary ?? [],
     setups: parts.setups ?? [],
+    things: parts.things ?? [],
+    organisms: parts.organisms ?? [],
     images: parts.images ?? manifestFor(varieties),
   };
 };
@@ -381,7 +383,7 @@ describe('validateContent', () => {
       const parts = { varieties: [variety], glossary: [term], images: manifestFor([variety]) };
       expect(errors(content({ ...parts, pages: [resolved] }))).toBe('');
       expect(errors(content({ ...parts, pages: [{ ...resolved, related: [variety.id, 'fantome'] }] })))
-        .toMatch(/related fantome introuvable — attendu l'id d'une page de guide, d'une fiche de variété ou d'un terme de glossaire/);
+        .toMatch(/related fantome introuvable — attendu l'id d'une page de guide, d'une fiche de variété, d'un terme de glossaire, d'une chose .*d'un organisme/);
     });
     // Revue de M1 : un simple fichier de contenu ne doit jamais rendre `pnpm test` rouge alors que
     // `pnpm validate:content` est vert. C'était le cas quand les helpers empruntaient les pages,

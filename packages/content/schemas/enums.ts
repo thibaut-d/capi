@@ -80,3 +80,11 @@ export const ICON_NAMES = [
 ] as const;
 export const iconName = z.enum(ICON_NAMES);
 export type IconName = z.infer<typeof iconName>;
+
+// — Guide visuel : choses du pot et du sol, bêtes du jardin (ids figés, jamais localisés) —
+/** À quoi sert une chose dans le pot : aérer, retenir l'eau, nourrir, nourrir en surface, corriger le pH, protéger. */
+export const thingUse = z.enum(['aerate', 'retain', 'feed', 'topdress', 'correctPh', 'protect']);
+/** Le milieu de culture : terreau, coco, sol vivant, hydro, pleine terre. */
+export const growingMedium = z.enum(['pottingMix', 'coco', 'livingSoil', 'hydro', 'ground']);
+/** Le rôle d'une bête : à surveiller, sans danger, utile. */
+export const organismVerdict = z.enum(['watch', 'harmless', 'useful']);
