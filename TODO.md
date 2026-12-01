@@ -243,6 +243,11 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   et les destinations ont été vérifiées par SHA-256. Le contrôle du référentiel passe.
   Les sources séparent Anaheim de NuMex Joe E. Parker. La fiche publiée qui regroupe
   ces noms doit être reprise avec les preuves propres à chaque lignée.
+- **Référentiel des notions du guide, 2026-12-01.** Le fonds couvre des explications visuelles,
+  des gestes, des chapitres et des catalogues de référence, dont les matières premières et les
+  organismes du jardin. L'[inventaire documentaire](docs/content/inventaire-base-connaissances.md)
+  relie les sujets aux fiches sources. La [proposition pour le Guide visuel](docs/content/proposition-guide-visuel.md)
+  présente les chapitres, les parcours et les catalogues à examiner avant une révision du plan.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
