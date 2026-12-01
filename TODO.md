@@ -214,6 +214,13 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
   sont restés dans Téléchargements. Les empreintes SHA-256 du corpus ont été vérifiées.
   Le registre local et l'inventaire Capi sont dans `tmp/corpus-novembre-2026/`. Les originaux Capi
   restent dans Téléchargements en préparation du versement par sujet dans `sources/guide/`.
+- **Contre-revue confirmée le 2026-12-01.** Le propriétaire confirme que les 28 fichiers
+  proposés relèvent de Capi. Les collections d'images sont versées comme ressources visuelles,
+  en planches complètes avec leurs légendes. Les assemblages de fiches gardent eux aussi un seul
+  emplacement principal, avec des renvois dans leur description. Les 28 originaux et leurs
+  descriptions sont rangés dans 19 dossiers de sujet sous `sources/guide/`. Les originaux sont
+  sauvegardés hors Git et leurs empreintes SHA-256 vérifiées. Les 6 912 autres fiches Capi du
+  corpus restent à verser.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
