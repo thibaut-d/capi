@@ -1220,3 +1220,22 @@ tomates, potagères classiques, aromatiques, médicinales, petits fruits…).
    toutes les variétés, lesquelles se regroupent.
 3. [ ] Proposer la liste des cultures du sélecteur et leur niveau de détail, à valider par le
    propriétaire question par question.
+
+---
+
+## Chantier 8 — Trier les fiches visuelles selon le guide, puis le grand PDF
+
+**But.** Décision du propriétaire du 2026-12-01 : les fiches visuelles servent de source
+d'inspiration et d'information pour le site (complétées par nos recherches). À la fin, elles
+sont rangées selon l'organisation du guide ([guide-plan.md](docs/content/guide-plan.md) § 1 bis),
+puis réunies dans un grand PDF où l'on cherche l'unité graphique.
+
+**Étapes.**
+1. [ ] Dans le Référentiel des notions, attribuer chaque groupe de fiches au chapitre où le
+   lecteur le chercherait, le dossier d'origine restant noté comme provenance. Un simple tableau :
+   aucun fichier déplacé à ce stade.
+2. [ ] Proposer au propriétaire la liste des chapitres qui en sort, une question à la fois.
+3. [ ] Une fois les chapitres arrêtés, ranger les fiches selon cette organisation (sans gêner
+   les sessions qui travaillent dans `sources/`).
+4. [ ] Chantier à part : le grand PDF des fiches, ordonné comme le guide, avec une unité
+   graphique conforme à la [charte](docs/design/charte-graphique.md).

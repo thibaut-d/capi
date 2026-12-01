@@ -93,6 +93,11 @@ deviennent aussi une porte d'entrée, à côté des parcours.
   suppose jamais qu'il a lu les autres. Un même élément (le calcium) revient donc dans plusieurs
   chapitres (CEC, rôle dans la plante, circulation des nutriments), avec un peu de répétition
   acceptée, et renvoie à sa fiche principale.
+- **Les fiches suivent l'organisation du guide.** Les fiches visuelles sont une source
+  d'inspiration et d'information pour le site, complétée par nos propres recherches. À la fin,
+  elles sont triées selon l'organisation des chapitres et des cours du guide, et non plus selon
+  leurs dossiers de travail. Elles seront aussi réunies dans un grand PDF à l'unité graphique
+  soignée : chantier à part ([TODO.md](../../TODO.md), chantier 8).
 - **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
   plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
   [TODO.md](../../TODO.md), chantier 7.
