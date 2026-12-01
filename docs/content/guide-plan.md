@@ -98,6 +98,35 @@ deviennent aussi une porte d'entrée, à côté des parcours.
   elles sont triées selon l'organisation des chapitres et des cours du guide, et non plus selon
   leurs dossiers de travail. Elles seront aussi réunies dans un grand PDF à l'unité graphique
   soignée : chantier à part ([TODO.md](../../TODO.md), chantier 8).
+- **Liste des chapitres** (arrêtée question par question à partir de
+  [referentiel-tri.md](referentiel-tri.md), commencé le 2026-12-02) :
+  - « Arroser » et « Nourrir » sont deux chapitres distincts : l'eau (quand, combien, arroseurs,
+    qualité de l'eau) d'un côté ; engrais, éléments nutritifs, pH et EC de l'autre.
+  - Un chapitre par façon de cultiver : « Terreau et coco », « Sol vivant et pleine terre »,
+    « Hydroponie et aquaponie ». Les fiches sur les racines s'affichent en tête de chacun
+    (une fiche peut apparaître à plusieurs endroits) ; « Quel milieu choisir ? » va dans Démarrer,
+    avec le choix de l'installation.
+  - « Les bêtes du jardin » réunit ravageurs, alliés et bêtes du sol, chacune avec son rôle selon
+    la situation (nuisible, utile, sans danger). « Mon plant a un problème » garde les symptômes,
+    les maladies et la prévention.
+  - « La vie invisible du sol » est un chapitre à part : bactéries, champignons, mycorhizes,
+    Trichoderma. Un organisme vendu comme allié garde un lien depuis « Les bêtes du jardin » ;
+    un agent de maladie, depuis « Mon plant a un problème ».
+  - « Comprendre le piment » (la plante, le piquant, les espèces, l'histoire) et « Graines,
+    boutures et croisements » (garder ses graines, bouturer, croiser, créer une variété) sont deux
+    chapitres distincts.
+  - **« Explorer » range les chapitres en cinq familles**, une image chacune ; les chapitres du
+    mode de culture de l'utilisateur passent en premier ; « Méthode, sources et glossaire »
+    devient un lien en bas de page. Répartition proposée par l'agent, à confirmer à l'usage :
+    - **Bien démarrer** : Démarrer et planifier · Semer et lancer les plants · Installer et équiper.
+    - **Faire pousser** : Lumière, température et climat · Arroser · Nourrir · Terreau et coco ·
+      Sol vivant et pleine terre · Hydroponie et aquaponie · Conduire la plante et faire mûrir
+      les fruits.
+    - **Soigner** : Mon plant a un problème · Les bêtes du jardin.
+    - **Récolter** : Récolter, conserver et cuisiner.
+    - **Comprendre** : Comprendre le piment · La vie invisible du sol · Graines, boutures et
+      croisements.
+  - Les autres cultures attendent le sélecteur de cultures (chantier 7 de TODO.md).
 - **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
   plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
   [TODO.md](../../TODO.md), chantier 7.
