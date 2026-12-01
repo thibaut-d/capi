@@ -253,7 +253,8 @@ volumes de notices pèseront sur l'ordre de rédaction, ce que la conclusion veu
 - **Accueil du guide** : quatre boutons, « Suivre un parcours », « Mon plant a un problème »,
   « Chercher » et « Explorer ». « Explorer » ouvre les 12 chapitres, ceux qui concernent le mode
   de culture de l'utilisateur en premier. Les catalogues sont un geste plus loin. (D'abord trois
-  boutons, complété par le quatrième dans la même conversation.)
+  boutons, complété par le quatrième dans la même conversation.) Un cinquième bouton, « Quel
+  piment choisir ? », ouvre l'écran « Choisir son premier piment » et le catalogue des variétés.
 - **Sécurité** : un pictogramme de sécurité sur chaque page où il y a un risque (semis de
   superhot, produits de germination, poudre, cuisine), qui ouvre le geste utile. Le parcours
   « Superhots en sécurité » est proposé dans « Suivre un parcours ».
@@ -279,6 +280,13 @@ volumes de notices pèseront sur l'ordre de rédaction, ce que la conclusion veu
 - **Catalogues = fiches de choses** : on ne garde que les catalogues où chaque fiche décrit une
   chose nommable (matières du pot, produits, organismes, matériel, autres plantes, recettes).
   L'atlas des symptômes rejoint « Mon plant a un problème » et les climats le chapitre Climat.
+- **Matières et produits** : un seul catalogue à entrées multiples. Un engrais biologique solide
+  s'apporte en surface ou se mélange au substrat ; une chose a une fiche, retrouvée par plusieurs
+  critères d'usage. Plus largement, réfléchir à une exploration multicritère du guide.
+- **Éléments nutritifs** : une fiche principale par élément (savoir : rôle, manque, excès, apport,
+  réaction avec le sol ; le phosphore est un cas à part). Plant Doctor suit l'approche inverse,
+  du symptôme à la cause et au remède. Chaque chapitre se lit seul : un élément revient dans
+  plusieurs chapitres avec un peu de répétition acceptée, et renvoie à sa fiche principale.
 - **Capi ne restera pas un site sur le seul piment** : la base de connaissances reste orientée
   piment, plante d'exemple choisie parce qu'elle est difficile à cultiver. À terme, un
   **sélecteur** permettra de choisir ce qu'on cultive : piments, tomates, potagères classiques,

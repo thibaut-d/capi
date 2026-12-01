@@ -34,6 +34,11 @@ que ce qui est propre à Claude Code sur ce dépôt.
   403/404 dans la section « tentés sans succès » du `sources.md` concerné plutôt que de deviner.
   **Jamais** de « à lire / à visionner à la main », de journal à tenir ou de mesure à produire par
   le propriétaire : on fait avec ce qu'on atteint, on grade honnêtement, on continue (AGENTS.md § 5).
+- Questions au propriétaire : **une par une**, avec l'outil AskUserQuestion, une seule question par
+  appel, contexte en langage simple et recommandation en premier (AGENTS.md § 5 ; confirmé le
+  2026-12-01, « bien mieux »). Après une relecture ou une analyse, ne pas lui résumer le rapport :
+  lui poser les décisions qui en sortent. Il dicte souvent et répond hors des options proposées :
+  lire sa réponse libre, la reporter, et en tirer la question suivante.
 - Mémoire de session : les décisions du propriétaire vont dans le document d'autorité concerné le
   jour même (voir AGENTS.md § 2), pas seulement dans la mémoire de l'agent.
 - Sessions parallèles fréquentes : `git status` avant de commiter, `git add` explicite de ses

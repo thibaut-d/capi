@@ -95,7 +95,10 @@ prise en conversation est reportée dans le document concerné le jour même, da
   question se pose, ce qui change selon la réponse), en langage simple, sans jargon interne
   (pas d'identifiant de champ, de numéro de lot ou d'abréviation non expliquée), puis propose des
   réponses possibles, la recommandation en premier. On attend la réponse avant de poser la
-  suivante ; jamais une liste de décisions en vrac en fin de compte rendu.
+  suivante ; jamais une liste de décisions en vrac en fin de compte rendu. Confirmé par le
+  propriétaire le 2026-12-01 : c'est **bien mieux** ainsi. Après une relecture ou une analyse, on
+  ne lui livre pas un rapport dense : on lui pose les décisions qui en sortent, une par une, en
+  langage simple ; le détail technique reste dans le fichier écrit pour les agents.
 - **Plusieurs sessions travaillent souvent en parallèle sur `main`** : on ne commite que ses
   propres fichiers (`git add` explicite), on ne touche pas aux fichiers modifiés par une autre
   session, on ne regénère pas un index (`build-guide-tree.mjs`) pendant qu'une autre session y

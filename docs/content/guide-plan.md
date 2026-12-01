@@ -55,8 +55,10 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - **Un guide qu'on picore, pas un cours.** Le lecteur lit ce qui l'intéresse, selon sa
   préoccupation du moment, son envie et son attention ; il ouvre le guide par besoin ou par
   plaisir, une petite chose à la fois. Aucune organisation n'oblige à tout lire dans l'ordre.
-- **Accueil : quatre boutons.** « Suivre un parcours », « Mon plant a un problème », « Chercher »,
-  « Explorer ». « Explorer » ouvre les chapitres.
+- **Accueil : cinq boutons.** « Suivre un parcours », « Mon plant a un problème », « Chercher »,
+  « Explorer », « Quel piment choisir ? ». « Explorer » ouvre les chapitres ; « Quel piment
+  choisir ? » ouvre l'écran « Choisir son premier piment » et le catalogue des variétés (avec le
+  sélecteur de cultures, ce bouton suivra la culture choisie).
 - **Les chapitres restent** (la proposition en compte 12). Ils peuvent mettre en avant ce qui
   concerne le mode de culture de l'utilisateur, sans rien cacher. Leur liste exacte reste à
   arrêter après le re-tri du Référentiel des notions : chaque sujet est rangé selon la question
@@ -68,8 +70,13 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - **Une fiche peut apparaître à plusieurs endroits** quand elle y est utile (le sol vivant et la
   coco sont deux parcours distincts), mais on ne disperse pas les morceaux d'un même sujet : une
   page par sujet, montrée là où le parcours de l'utilisateur en a besoin.
-- **Catalogues = fiches de choses nommables** : matières du pot, produits, organismes, matériel,
-  plantes, recettes. L'atlas des symptômes rejoint « Mon plant a un problème » ; les climats
+- **Catalogues = fiches de choses nommables** : ce qu'on met dans le pot ou au sol, organismes,
+  matériel, plantes, recettes.
+- **Un seul catalogue pour les matières et les produits**, à entrées multiples. Une même chose a
+  plusieurs usages : un engrais biologique solide s'apporte en surface (top-dressing) ou se
+  mélange au substrat ; le neem existe en tourteau et en huile. Une chose = une fiche, retrouvée
+  par plusieurs critères (mélanger, nourrir en surface, corriger, protéger…) plutôt que rangée
+  dans une seule case. L'atlas des symptômes rejoint « Mon plant a un problème » ; les climats
   rejoignent le chapitre Climat.
 - **Sécurité transversale.** Un pictogramme de sécurité sur chaque page où il y a un risque
   (semis de superhot, GA₃, KNO₃, poudre, cuisine), qui ouvre le geste utile ; le parcours
@@ -77,6 +84,15 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - **Petites bêtes du substrat.** Avant tout traitement, une étape « Est-ce vraiment un
   ravageur ? » compare en photos larves de sciarides, collemboles et enchytréides et dit
   lesquels laisser tranquilles.
+- **Deux approches des problèmes de la plante.** Le **savoir** : une fiche principale par élément
+  nutritif (calcium, azote, phosphore…) dit ce qu'il apporte, ce que provoquent un manque et un
+  excès (selon l'élément, l'un compte plus que l'autre), comment on l'apporte et comment il réagit
+  avec le sol (le phosphore est un cas à part). L'**action** : Plant Doctor part du symptôme
+  observé et guide vers la cause et le remède.
+- **Chaque chapitre se lit seul.** On ne sait pas par quel chapitre le lecteur commence : on ne
+  suppose jamais qu'il a lu les autres. Un même élément (le calcium) revient donc dans plusieurs
+  chapitres (CEC, rôle dans la plante, circulation des nutriments), avec un peu de répétition
+  acceptée, et renvoie à sa fiche principale.
 - **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
   plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
   [TODO.md](../../TODO.md), chantier 7.
