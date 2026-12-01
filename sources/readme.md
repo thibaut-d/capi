@@ -9,11 +9,13 @@ Les fichiers lourds hors Git se sauvegardent et se récupèrent avec `pnpm sourc
 
 - [`illustrations/`](illustrations/readme.md) — illustrations de travail rangées par thème,
   avec leurs originaux entiers et un registre d'empreintes.
+- [Inventaire de novembre 2026](inventaires/novembre-2026/readme.md) — accès par thème aux 6 912
+  originaux du versement de décembre, avec leur sujet et une description de repérage.
 - `guide/` — arborescence du [plan du guide](../docs/content/guide-plan.md) : un dossier par
   domaine, par page, par collection, par variété ; chaque dossier a un `readme.md` (ce que la page
   doit contenir, fiches brouillon présentes). Généré par `scripts/build-guide-tree.mjs` ; les fiches
-  brouillon ChatGPT y ont été rangées par `scripts/sort-draft-cards.mjs`. Les images (1,5 Go) restent
-  hors git, seuls les readmes et les descriptions JSON sont versionnés. Les 826 références retenues
+  brouillon ChatGPT y ont été rangées par `scripts/sort-draft-cards.mjs`. Les images restent hors Git.
+  Les readmes, descriptions et inventaires JSON sont versionnés. Les 826 références retenues
   et leur usage sûr sont indexés dans
   [draft-card-exploitation.md](../docs/content/draft-card-exploitation.md) : structure visuelle,
   couverture ou comparaison, jamais preuve factuelle ni image publiable par défaut. Son premier lot

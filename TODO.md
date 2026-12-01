@@ -212,23 +212,29 @@ encore la « meilleure » fiche et ne transforme pas le texte des images en cont
 - **Corpus de novembre, tri terminé le 2026-11-29.** Sur 10 443 images, 6 912 fiches Capi sont
   recensées, 2 801 supports de cours ont été déplacés, 625 visuels seuls et 105 autres documents
   sont restés dans Téléchargements. Les empreintes SHA-256 du corpus ont été vérifiées.
-  Le registre local et l'inventaire Capi sont dans `tmp/corpus-novembre-2026/`. Les originaux Capi
-  restent dans Téléchargements en préparation du versement par sujet dans `sources/guide/`.
+  Le registre local et l'inventaire de tri sont dans `tmp/corpus-novembre-2026/`. Le versement par
+  sujet de ces originaux est consigné ci-dessous.
 - **Contre-revue confirmée le 2026-12-01.** Le propriétaire confirme que les 28 fichiers
   proposés relèvent de Capi. Les collections d'images sont versées comme ressources visuelles,
   en planches complètes avec leurs légendes. Les assemblages de fiches gardent eux aussi un seul
   emplacement principal, avec des renvois dans leur description. Les 28 originaux et leurs
   descriptions sont rangés dans 19 dossiers de sujet sous `sources/guide/`. Les originaux sont
-  sauvegardés hors Git et leurs empreintes SHA-256 vérifiées. Les 6 912 autres fiches Capi du
-  corpus restent à verser.
+  sauvegardés hors Git et leurs empreintes SHA-256 vérifiées.
 - **Illustrations de novembre, décision du 2026-12-01.** Récupérer aussi les illustrations utiles
   et les ranger à part, par thème et par projet. Le [registre Capi](sources/illustrations/novembre-2026.json)
-  recense 263 originaux sauvegardés. Dans Cours, 113 illustrations et 127 aperçus de fiches
+  recense les originaux sauvegardés. Dans Cours, 113 illustrations et 127 aperçus de fiches
   sont rangés dans des dossiers distincts sous `sources/a_trier/`. Les 503 transferts ont été
   contrôlés par SHA-256 avant le retrait des exemplaires de Téléchargements.
   Après arbitrage, les cinq illustrations du haricot, de la serre et du musée rejoignent Capi
   dans « Autres plantes » et « Évolution et génétique ». Le plan personnel vu du dessus a été
   mis à la Corbeille sur demande du propriétaire et retiré de la galerie.
+- **Versement du corpus Capi de novembre, 2026-12-01.** Les 6 912 fichiers Capi restants ont
+  été rangés par sujet, dont 6 planches dans la bibliothèque d'illustrations. L'[inventaire par
+  domaine](sources/inventaires/novembre-2026/readme.md) indique la destination, la méthode de
+  classement, la description de repérage et l'empreinte de chaque original. Les 42 fiches de
+  variétés au nom à confirmer sont réunies dans le dossier botanique `varietes-a-identifier`.
+  Les copies dans les sources et dans la sauvegarde hors Git ont été vérifiées par SHA-256 avant
+  le retrait des exemplaires de Téléchargements.
 - Les fiches confirmées comme supports de cours rejoignent `sources/a_trier/` dans le projet
   Cours. Le registre de tri garde leur destination et leur empreinte.
 - L'unité de rangement est le **sujet utilisateur**, pas le nom du fichier, la conversation
