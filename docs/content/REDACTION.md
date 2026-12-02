@@ -644,6 +644,27 @@ aussi l'id d'une chose ou d'un organisme.
 
 ---
 
+## 4 ter. L'écran d'entrée de Plant Doctor — `packages/content/doctor/entry.json`
+
+« Mon plant a un problème » ouvre `/fr/guide/mon-plant-a-un-probleme/`, titre « Qu'est-ce que tu
+vois ? » : une grande carte par partie du plant, et sous chacune les symptômes courants. **Un seul
+fichier**, `entry.json`, d'`id` « entry ». Gabarit : `packages/content/__templates__/doctor.json`.
+
+| Champ | Obligatoire | Ce que tu écris |
+| --- | --- | --- |
+| `groups` | oui, 1 au moins | les cartes, **dans l'ordre d'affichage** : Feuilles, Tiges, Fleurs et fruits, Racines et terreau, Petites bêtes |
+| `groups[].id`, `title` | oui | un slug unique ; le nom de la partie du plant |
+| `groups[].image` | non | un chemin du manifeste `images.json` (photo libre qui montre vraiment la partie ; sans image, la carte n'a que son titre) |
+| `groups[].symptoms` | oui, 1 au moins | les symptômes de ce groupe |
+| `symptoms[].id`, `label` | oui | un slug unique **dans tout le fichier** ; ce que le lecteur voit, **avec ses mots** (« Feuilles jaunes », « Fruit noir au bout »), jamais le terme savant |
+| `symptoms[].target` | non | l'id d'un **parcours** (`paths/`) ou d'une **page** (`pages/`) qui répond à ce symptôme. Sans `target`, l'écran affiche « En préparation » (ni lien, ni promesse) |
+
+Règles : 3 à 6 symptômes par groupe ; les titres du plan (§ 2.23) et le référentiel de notions
+(thème `symptomes`) donnent les symptômes à écrire ; un symptôme reçoit son `target` le jour où sa
+page existe, dans le même commit. Jamais un nom de mois (§ 7).
+
+---
+
 ## 5. Les images
 
 ### 5.1 Le manifeste
@@ -757,6 +778,8 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `chose T : compareWith X introuvable — attendu le nom d'un fichier de packages/content/things/` | Corrige l'id, ou écris d'abord la chose citée (même règle pour `organisms`, vers `organisms/`) |
 | `organisme O : lookalikes X introuvable — attendu le nom d'un fichier de packages/content/organisms/` | Corrige l'id, ou écris l'organisme cité (même règle pour `related` ; `products` vise `things/`) |
 | `chose T : publiée sans source` (ou `organisme O`) | Ajoute une source lue à `sources`, ou repasse `status` à `"draft"` |
+| `doctor entry, symptôme S : target X introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/` | Corrige l'id, écris d'abord le parcours ou la page, ou retire `target` (« En préparation ») |
+| `doctor entry, groupe G : image X absente du manifeste` | Ajoute l'entrée à `images.json` (§ 5), ou retire `image` |
 | `chose T : image X absente du manifeste` (ou `sans licence`) | Ajoute l'entrée à `packages/content/images.json` (§ 5), licence comprise |
 | `… : lien interne cassé « /fr/guide/page/xxx » dans closing` | § 4.5 |
 

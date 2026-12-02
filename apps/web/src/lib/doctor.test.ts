@@ -1,0 +1,37 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { doctorEntrySchema } from '@capi/content/schemas';
+import { chapterHref, HOME_ACTIONS, homeActionHref } from './guide-explore';
+import { doctorGroups, doctorTargetHref } from './doctor';
+
+const entry = doctorEntrySchema.parse(JSON.parse(readFileSync(resolve(__dirname, '../../../../packages/content/doctor/entry.json'), 'utf8')));
+const paths = new Set(['des-moucherons-au-dessus-du-terreau']);
+
+describe('Plant Doctor : écran d’entrée', () => {
+  it('rend cinq groupes dans l’ordre voulu', () => {
+    expect(doctorGroups(entry, 'fr', paths).map((g) => g.title)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
+  });
+
+  it('chaque groupe a de trois à six symptômes', () => {
+    for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeGreaterThanOrEqual(3);
+    for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
+  });
+
+  it('seul « Petites mouches au-dessus du terreau » est un lien, vers le parcours des moucherons', () => {
+    const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
+    expect(linked).toEqual([{ id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' }]);
+  });
+
+  it('une cible est un parcours ou une page, avec la barre finale', () => {
+    expect(doctorTargetHref('des-moucherons-au-dessus-du-terreau', 'en', paths)).toBe('/en/guide/des-moucherons-au-dessus-du-terreau/');
+    expect(doctorTargetHref('une-page', 'fr', paths)).toBe('/fr/guide/page/une-page/');
+  });
+
+  it('l’accueil et le chapitre « Mon plant a un problème » ouvrent cet écran', () => {
+    const problem = HOME_ACTIONS.find((a) => a.id === 'problem');
+    expect(homeActionHref(problem?.to ?? '', 'fr')).toBe('/fr/guide/mon-plant-a-un-probleme/');
+    expect(chapterHref('probleme', 'fr')).toBe('/fr/guide/mon-plant-a-un-probleme/');
+    expect(chapterHref('probleme', 'en')).toBe('/en/guide/mon-plant-a-un-probleme/');
+  });
+});

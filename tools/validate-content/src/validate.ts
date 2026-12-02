@@ -170,7 +170,7 @@ export function internalLinks(text: LocalizedText): string[] {
 export function knownRoutes(c: Content): Set<string> {
   const routes = new Set<string>();
   for (const lang of ['fr', 'en']) {
-    for (const r of ['', '/varietes', '/recherche', '/glossaire', '/guide']) routes.add(`/${lang}${r}`);
+    for (const r of ['', '/varietes', '/recherche', '/glossaire', '/guide', '/guide/mon-plant-a-un-probleme']) routes.add(`/${lang}${r}`);
     for (const v of c.varieties) routes.add(`/${lang}/varietes/${v.id}`);
     for (const p of c.paths) routes.add(`/${lang}/guide/${p.id}`);
     for (const p of c.pages) routes.add(`/${lang}/guide/page/${p.id}`);
@@ -271,6 +271,21 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
   for (const p of c.paths) {
     for (const id of p.pages) {
       if (!pageIds.has(id)) errors.push(`parcours ${p.id} : page ${id} introuvable — attendu le nom d'un fichier de packages/content/pages/ (sans .json)`);
+    }
+  }
+
+  // Plant Doctor, écran d'entrée : une cible est un parcours ou une page qui existent, une image est au manifeste.
+  const pathIds = new Set(c.paths.map((p) => p.id));
+  for (const entry of c.doctor) {
+    for (const group of entry.groups) {
+      if (group.image !== undefined && !manifest.has(group.image)) {
+        errors.push(`doctor ${entry.id}, groupe ${group.id} : image ${group.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
+      }
+      for (const s of group.symptoms) {
+        if (s.target !== undefined && !pathIds.has(s.target) && !pageIds.has(s.target)) {
+          errors.push(`doctor ${entry.id}, symptôme ${s.id} : target ${s.target} introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/ (sans .json), ou retire « target » (l'écran dit « En préparation »)`);
+        }
+      }
     }
   }
 
@@ -533,6 +548,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     ...c.things.map((t) => ({ where: `chose ${t.id}`, value: t as unknown, title: t.title, titlePath: 'title' })),
     ...c.organisms.map((o) => ({ where: `organisme ${o.id}`, value: o as unknown, title: o.title, titlePath: 'title' })),
     ...c.crops.map((x) => ({ where: `culture ${x.id}`, value: x as unknown, title: x.name, titlePath: 'name' })),
+    ...c.doctor.flatMap((e) => e.groups.map((g) => ({ where: `doctor ${e.id}, groupe ${g.id}`, value: g as unknown, title: g.title, titlePath: 'title' }))),
   ];
   for (const doc of documents) {
     for (const { path, text } of localizedTexts(doc.value)) {

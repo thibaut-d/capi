@@ -1,0 +1,57 @@
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { doctorEntrySchema, doctorGroupSchema, doctorSymptomSchema } from '../schemas';
+import { loadContent } from '../src/node';
+
+const template = (): Record<string, unknown> =>
+  JSON.parse(readFileSync(new URL('../__templates__/doctor.json', import.meta.url), 'utf8')) as Record<string, unknown>;
+
+const entry = (): Record<string, unknown> => ({
+  id: 'entry',
+  groups: [
+    { id: 'feuilles', title: { fr: 'Feuilles' }, symptoms: [{ id: 'feuilles-jaunes', label: { fr: 'Feuilles jaunes' } }, { id: 'mouches', label: { fr: 'Mouches' }, target: 'un-parcours' }] },
+    { id: 'tiges', title: { fr: 'Tiges' }, image: 'guide/x.webp', symptoms: [{ id: 'tige-noire', label: { fr: 'Tige noire' } }] },
+  ],
+});
+
+describe('doctorEntrySchema', () => {
+  it('accepte un écran avec et sans cible, avec et sans image', () => {
+    expect(doctorEntrySchema.safeParse(entry()).success).toBe(true);
+  });
+  it('refuse un groupe sans symptôme et un écran sans groupe', () => {
+    const e = entry();
+    expect(doctorEntrySchema.safeParse({ ...e, groups: [] }).success).toBe(false);
+    expect(doctorEntrySchema.safeParse({ ...e, groups: [{ id: 'feuilles', title: { fr: 'Feuilles' }, symptoms: [] }] }).success).toBe(false);
+  });
+  it('refuse deux symptômes de même id, même dans deux groupes', () => {
+    const e = entry() as { groups: { symptoms: { id: string; label: { fr: string } }[] }[] };
+    e.groups[1]?.symptoms.push({ id: 'feuilles-jaunes', label: { fr: 'Encore' } });
+    const r = doctorEntrySchema.safeParse(e);
+    expect(r.success).toBe(false);
+    expect(JSON.stringify(r.error?.issues)).toContain('même id');
+  });
+  it('refuse un libellé vide, un id hors kebab-case et une clé inconnue', () => {
+    const bad = (symptom: unknown) => doctorEntrySchema.safeParse({ id: 'entry', groups: [{ id: 'g', title: { fr: 'G' }, symptoms: [symptom] }] }).success;
+    expect(bad({ id: 's', label: { fr: '  ' } })).toBe(false);
+    expect(bad({ id: 'Feuilles Jaunes', label: { fr: 'x' } })).toBe(false);
+    expect(bad({ id: 's', label: { fr: 'x' }, _a_relire: 1 })).toBe(false);
+  });
+  it('le gabarit ne porte que des clés du schéma', () => {
+    const t = template() as { groups: Record<string, unknown>[] };
+    for (const k of Object.keys(t)) expect(['id', 'groups'], k).toContain(k);
+    for (const g of t.groups) for (const k of Object.keys(g)) expect(Object.keys(doctorGroupSchema.shape), k).toContain(k);
+    for (const s of t.groups.flatMap((g) => g.symptoms as Record<string, unknown>[])) for (const k of Object.keys(s)) expect(Object.keys(doctorSymptomSchema.shape), k).toContain(k);
+  });
+});
+
+describe('contenu réel de Plant Doctor', () => {
+  const { doctor } = loadContent();
+  it('un seul fichier, cinq groupes dans l’ordre voulu', () => {
+    expect(doctor.map((d) => d.id)).toEqual(['entry']);
+    expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
+  });
+  it('seul « Petites mouches au-dessus du terreau » a une cible', () => {
+    const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
+    expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([['Petites mouches au-dessus du terreau', 'des-moucherons-au-dessus-du-terreau']]);
+  });
+});

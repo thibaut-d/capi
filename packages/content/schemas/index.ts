@@ -7,6 +7,7 @@ export * from './path';
 export * from './glossary';
 export * from './thing';
 export * from './organism';
+export * from './doctor';
 export * from './images';
 export * from './refs';
 export * from './supplier';

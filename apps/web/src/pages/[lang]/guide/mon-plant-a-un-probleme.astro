@@ -1,0 +1,53 @@
+---
+// Plant Doctor, écran d'entrée « Qu'est-ce que tu vois ? » (décision du 2026-12-02, plan § 1 bis) : une grande
+// carte par partie du plant, et sous chacune les symptômes courants en grandes lignes à toucher. Un symptôme
+// qui a une page ou un parcours est un lien ; les autres disent « En préparation » (ni lien, ni promesse).
+// Tout le texte vient de `packages/content/doctor/entry.json` ; la page ne fait que du rendu.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import type { Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import PageHeader from '../../../ui/astro/PageHeader.astro';
+import ImageCredit from '../../../ui/astro/ImageCredit.astro';
+import { t } from '../../../i18n/ui';
+import { doctorGroups } from '../../../lib/doctor';
+import { imageCreditOf } from '../../../lib/fiche';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const pathIds = new Set((await getCollection('paths')).map((entry) => entry.data.id));
+const entry = (await getCollection('doctor')).map((e) => e.data)[0];
+const groups = entry ? doctorGroups(entry, lang, pathIds).map((group) => {
+  const image = images.find((candidate) => candidate.path === group.image);
+  return { ...group, picture: image ? { src: `/images/${image.path}`, width: image.width, height: image.height, credit: imageCreditOf(image, T as never) } : undefined };
+}) : [];
+---
+
+<Base lang={lang} title={T('doctorTitle')} description={T('doctorLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+  <PageHeader kicker={T('guide')} title={T('doctorTitle')} subtitle={T('doctorLead')} />
+
+  {groups.map((group) => (
+    <section class="doctor-group" aria-labelledby={`doctor-${group.id}`} data-doctor-group={group.id}>
+      {group.picture && (
+        <figure class="doctor-group__media">
+          <img class="doctor-group__picture" src={group.picture.src} alt="" width={group.picture.width} height={group.picture.height} loading="lazy" decoding="async" />
+          <ImageCredit label={group.picture.credit.label} href={group.picture.credit.href} title={group.picture.credit.title} />
+        </figure>
+      )}
+      <h2 class="doctor-group__title" id={`doctor-${group.id}`}>{group.title}</h2>
+      <ul class="doctor-list">
+        {group.symptoms.map((symptom) => (
+          symptom.href ? (
+            <li class="doctor-symptom" data-symptom={symptom.id}><a class="doctor-symptom__link" href={symptom.href}>{symptom.label}</a></li>
+          ) : (
+            <li class="doctor-symptom doctor-symptom--soon" data-symptom={symptom.id}><span>{symptom.label}</span><span class="doctor-symptom__soon">{T('inPreparation')}</span></li>
+          )
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

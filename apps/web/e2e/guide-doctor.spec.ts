@@ -1,0 +1,63 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+// Plant Doctor, écran d'entrée « Qu'est-ce que tu vois ? » (décision du 2026-12-02), à 390 px
+// (playwright.config.ts). La barre de navigation fixe est masquée pour les captures pleine page.
+const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
+const CAPTURES = 'C:/code/capsicum/tmp/captures-guide-pilotes';
+
+test('le bouton « Mon plant a un problème » de l’accueil mène à l’écran, cinq groupes dans l’ordre', async ({ page }) => {
+  await page.goto('/fr/guide/');
+  await page.getByRole('link', { name: 'Mon plant a un problème' }).click();
+  await expect(page).toHaveURL(/\/fr\/guide\/mon-plant-a-un-probleme\/$/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText("Qu'est-ce que tu vois ?");
+  await expect(page.locator('.doctor-group__title')).toHaveText(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
+});
+
+test('« Petites mouches au-dessus du terreau » ouvre le parcours ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
+  await page.goto('/fr/guide/mon-plant-a-un-probleme/');
+  const gnats = page.getByRole('link', { name: 'Petites mouches au-dessus du terreau' });
+  await expect(gnats).toHaveAttribute('href', '/fr/guide/des-moucherons-au-dessus-du-terreau/');
+  await expect(page.locator('.doctor-symptom__link')).toHaveCount(1);
+
+  const soon = page.locator('.doctor-symptom', { hasText: 'Feuilles jaunes' });
+  await expect(soon.getByRole('link')).toHaveCount(0);
+  await expect(soon.getByText('En préparation')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Feuilles jaunes' })).toHaveCount(0);
+
+  await gnats.click();
+  await expect(page).toHaveURL(/\/fr\/guide\/des-moucherons-au-dessus-du-terreau\/$/);
+});
+
+test('le chapitre « Mon plant a un problème » d’Explorer ouvre le même écran', async ({ page }) => {
+  await page.goto('/fr/guide/explorer/');
+  for (const family of await page.locator('details.family').all()) await family.locator('summary').click();
+  await page.getByRole('link', { name: 'Mon plant a un problème' }).last().click();
+  await expect(page).toHaveURL(/\/fr\/guide\/mon-plant-a-un-probleme\/$/);
+});
+
+for (const url of ['/fr/guide/mon-plant-a-un-probleme/', '/en/guide/mon-plant-a-un-probleme/']) {
+  test(`axe : ${url}`, async ({ page }) => {
+    await page.goto(url);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    expect(results.violations).toEqual([]);
+  });
+}
+
+test('capture de l’écran, à 390 px', async ({ page }) => {
+  await page.goto('/fr/guide/mon-plant-a-un-probleme/');
+  await page.addStyleTag({ content: HIDE_FIXED });
+  await page.locator('.doctor-group__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode().catch(() => undefined); })));
+  await expect(page).toHaveScreenshot('guide-plant-doctor.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
+});
+
+test.describe('capture 390 × 844, échelle 2', () => {
+  test.use({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+  test('11-plant-doctor.png', async ({ page }) => {
+    await page.goto('/fr/guide/mon-plant-a-un-probleme/');
+    await page.addStyleTag({ content: HIDE_FIXED });
+    await page.locator('.doctor-group__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode().catch(() => undefined); })));
+    await page.screenshot({ path: `${CAPTURES}/11-plant-doctor.png`, fullPage: true });
+  });
+});

@@ -22,7 +22,7 @@ test('l’accueil du guide : cinq boutons dans l’ordre, rien d’autre au-dess
   const hrefs = await buttons.evaluateAll((links) => links.map((link) => link.getAttribute('href')));
   expect(hrefs).toEqual([
     '/fr/guide/parcours/',
-    '/fr/guide/des-moucherons-au-dessus-du-terreau/',
+    '/fr/guide/mon-plant-a-un-probleme/',
     '/fr/recherche/?portee=guide',
     '/fr/guide/explorer/',
     '/fr/guide/page/un-premier-piment-facile/',
@@ -55,7 +55,7 @@ test('Explorer : cinq familles, les chapitres qui ont du contenu en lien, les au
   await expect(page.locator('.chapter')).toHaveCount(16);
   await expect(page.getByRole('link', { name: 'Les bêtes du jardin' })).toHaveAttribute('href', '/fr/guide/betes/');
   await expect(page.getByRole('link', { name: 'Terreau et coco' })).toHaveAttribute('href', '/fr/guide/pot-et-sol/');
-  await expect(page.getByRole('link', { name: 'Mon plant a un problème' }).last()).toHaveAttribute('href', '/fr/guide/des-moucherons-au-dessus-du-terreau/');
+  await expect(page.getByRole('link', { name: 'Mon plant a un problème' }).last()).toHaveAttribute('href', '/fr/guide/mon-plant-a-un-probleme/');
   await expect(page.locator('.chapter--soon')).toHaveCount(13);
   await expect(page.locator('.chapter--soon').first().getByText('En préparation')).toBeVisible();
   await expect(page.getByRole('link', { name: 'Méthode et glossaire' })).toHaveAttribute('href', '/fr/glossaire/');

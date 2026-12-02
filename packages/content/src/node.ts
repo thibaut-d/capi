@@ -11,6 +11,7 @@ import { pathSchema } from '../schemas/path';
 import { glossarySchema } from '../schemas/glossary';
 import { thingSchema } from '../schemas/thing';
 import { organismSchema } from '../schemas/organism';
+import { doctorEntrySchema } from '../schemas/doctor';
 import { imagesManifestSchema } from '../schemas/images';
 import { setupModelSchema } from '../schemas/setup-model';
 import { breedersGeographySchema, referenceCitySchema, scoresFileSchema, varietySelectedAtFileSchema, type Breeder, type ReferenceCity, type ScoresFile, type VarietySelectedAt } from '../schemas/refs';
@@ -77,6 +78,7 @@ export function loadContent(): Content {
     crops: loadDir('crops', cropSchema), varieties: loadDir('varieties', varietySchema), pages: loadDir('pages', pageSchema),
     paths: loadDir('paths', pathSchema), glossary: loadDir('glossary', glossarySchema), setups: loadDir('setups', setupModelSchema),
     things: loadDir('things', thingSchema), organisms: loadDir('organisms', organismSchema),
+    doctor: loadDir('doctor', doctorEntrySchema),
     images: loadImages(),
   };
   cache = content; return content;

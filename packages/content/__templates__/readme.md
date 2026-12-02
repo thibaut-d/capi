@@ -14,7 +14,7 @@ pas à pas).
 
 Ce dossier n'est **pas** chargé par le site : les collections Astro
 (`apps/web/src/content.config.ts`) et le chargeur Node (`packages/content/src/node.ts`) lisent
-`crops/`, `varieties/`, `pages/`, `paths/`, `glossary/`, `setups/`, `things/`, `organisms/` et `images.json`, jamais
+`crops/`, `varieties/`, `pages/`, `paths/`, `glossary/`, `setups/`, `things/`, `organisms/`, `doctor/` et `images.json`, jamais
 `__templates__/`. Un gabarit à moitié rempli ne casse donc rien tant qu'il reste ici.
 
 | Gabarit | À copier vers | Rendu à l'écran |
@@ -25,6 +25,7 @@ Ce dossier n'est **pas** chargé par le site : les collections Astro
 | `glossary.json` | `packages/content/glossary/<id>.json` | `/fr/glossaire/#<id>` |
 | `thing.json` | `packages/content/things/<id>.json` | fiche visuelle « pot et sol » |
 | `organism.json` | `packages/content/organisms/<id>.json` | fiche visuelle « bêtes » |
+| `doctor.json` | `packages/content/doctor/entry.json` (un seul fichier) | `/fr/guide/mon-plant-a-un-probleme/` « Qu'est-ce que tu vois ? » |
 | `setup.json` | `packages/content/setups/<id>.json` | `/app/models.json` → « Partir d'un modèle » |
 
 **Le nom du fichier sans `.json` doit être égal au champ `id`.** Sinon le chargement échoue.

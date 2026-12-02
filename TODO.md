@@ -1241,9 +1241,8 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
    graphique conforme à la [charte](docs/design/charte-graphique.md).
 
 **Notes du pilote « Guide visuel » (2026-12-02).**
-- « Mon plant a un problème » (accueil du guide) et le chapitre « Mon plant a un problème »
-  d'Explorer ouvrent provisoirement le parcours `des-moucherons-au-dessus-du-terreau` ; à remplacer
-  par Plant Doctor (`HOME_ACTIONS` et `OPEN_CHAPTERS` dans `apps/web/src/lib/guide-explore.ts`).
+- Plant Doctor : écran d'entrée en place ; symptômes à écrire (`packages/content/doctor/entry.json`,
+  « Qu'est-ce que tu vois ? » ; un symptôme reçoit son `target` quand sa page existe).
 - Suites des essais pilotes décidées le 2026-12-02 ([guide-plan.md](docs/content/guide-plan.md) § 1 bis) :
   source pour « sable » et « arrosage par le dessous », fiche drosophile, question « Dans quoi
   poussent tes plants ? » dans le lieu de culture, licences CC BY-SA 2.0 et 3.0 DE avec deux

@@ -1,0 +1,14 @@
+{
+  "id": "entry",
+  "groups": [
+    {
+      "id": "<slug-du-groupe>",
+      "title": { "fr": "<Une partie du plant>" },
+      "image": "<chemin d'une entrée de images.json, facultatif>",
+      "symptoms": [
+        { "id": "<slug-du-symptome>", "label": { "fr": "<Ce que le lecteur voit, avec ses mots>" }, "target": "<id d'un parcours ou d'une page, facultatif>" },
+        { "id": "<autre-symptome>", "label": { "fr": "<Un symptôme sans page : l'écran dit « En préparation »>" } }
+      ]
+    }
+  ]
+}

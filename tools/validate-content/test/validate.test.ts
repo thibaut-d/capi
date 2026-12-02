@@ -54,6 +54,7 @@ const content = (parts: Partial<Content> = {}): Content => {
     setups: parts.setups ?? [],
     things: parts.things ?? [],
     organisms: parts.organisms ?? [],
+    doctor: parts.doctor ?? [],
     images: parts.images ?? manifestFor(varieties),
   };
 };
