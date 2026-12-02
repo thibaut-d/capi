@@ -178,6 +178,17 @@ export const ui = {
     brandLine: 'CULTIVER · GOÛTER · EXPLORER', contactInvite: 'Tu la cultives ? Dis-nous ce que tu as vu',
     contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@brindilo.com',
 
+    // — Guide visuel : « Ce qu'on met dans le pot » —
+    thingsTitle: "Ce qu'on met dans le pot", thingsKicker: 'Guide',
+    thingsLead: "Ce qu'on mélange à la terre, ce qu'on y apporte, ce qu'on y met pour protéger.",
+    thingUseAerate: 'Aérer', thingUseRetain: "Retenir l'eau", thingUseFeed: 'Nourrir', thingUseTopdress: 'Nourrir en surface',
+    thingUseCorrectPh: 'Corriger le pH', thingUseProtect: 'Protéger',
+    mediumPottingMix: 'Terreau', mediumCoco: 'Coco', mediumLivingSoil: 'Sol vivant', mediumHydro: 'Hydro', mediumGround: 'Pleine terre',
+    thingsEmpty: 'Aucune fiche pour ces choix', thingsShowAll: 'Tout afficher',
+    thingWhatFor: 'À quoi ça sert', thingWhichMedium: 'Dans quel milieu', thingLimit: 'Limite', allMedia: 'Tous les milieux',
+    compareThings: 'Comparer avec', thingSafety: 'Sécurité', thingMeasures: 'Valeurs mesurées',
+    thingConditions: 'Conditions', thingsCount: '{n} fiches', thingsCountOne: '1 fiche', thingsBack: "Ce qu'on met dans le pot",
+
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
     imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Générée',
@@ -335,6 +346,17 @@ export const ui = {
     shortCardNoIndependentSource: 'no independent source found', shortCardRecentSelection: 'recent selection',
     brandLine: 'GROW · TASTE · EXPLORE', contactInvite: 'Growing it? Tell us what you saw',
     contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@brindilo.com',
+
+    // — Visual guide: "What goes in the pot" —
+    thingsTitle: 'What goes in the pot', thingsKicker: 'Guide',
+    thingsLead: 'What you mix into the soil, what you add to it, and what you put there to protect it.',
+    thingUseAerate: 'Aerate', thingUseRetain: 'Hold water', thingUseFeed: 'Feed', thingUseTopdress: 'Feed from the top',
+    thingUseCorrectPh: 'Correct the pH', thingUseProtect: 'Protect',
+    mediumPottingMix: 'Potting mix', mediumCoco: 'Coco', mediumLivingSoil: 'Living soil', mediumHydro: 'Hydro', mediumGround: 'In the ground',
+    thingsEmpty: 'No card for these choices', thingsShowAll: 'Show all',
+    thingWhatFor: 'What it is for', thingWhichMedium: 'In which medium', thingLimit: 'Limit', allMedia: 'All media',
+    compareThings: 'Compare with', thingSafety: 'Safety', thingMeasures: 'Measured values',
+    thingConditions: 'Conditions', thingsCount: '{n} cards', thingsCountOne: '1 card', thingsBack: 'What goes in the pot',
 
     toc: 'Contents',
     imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated',

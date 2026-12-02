@@ -1,0 +1,23 @@
+---
+// Valeurs mesurées d'une fiche : chaque valeur garde son unité, ses conditions de mesure et sa source
+// gradée. Aucune valeur sans ses conditions (REDACTION.md). Ne connaît ni le contenu ni l'i18n : il
+// reçoit des lignes déjà résolues, avec le libellé « Conditions » et le mot du grade.
+// Réutilisé par les fiches de choses et, plus tard, celles de bêtes.
+type Measure = {
+  label: string; value: string; unit?: string; conditions: string;
+  source: { title: string; url: string; grade: string };
+};
+type Props = { items: Measure[]; conditionsLabel: string; gradeLabel: string };
+const { items, conditionsLabel, gradeLabel } = Astro.props;
+---
+
+<ul class="measure-list">
+  {items.map((m) => (
+    <li class="measure">
+      <p class="measure__label">{m.label}</p>
+      <p class="measure__value">{m.value}{m.unit && <span class="measure__unit"> {m.unit}</span>}</p>
+      <p class="measure__conditions"><span class="measure__conditions-label">{conditionsLabel} : </span>{m.conditions}</p>
+      <p class="measure__source"><a href={m.source.url}>{m.source.title}</a> · {gradeLabel} {m.source.grade}</p>
+    </li>
+  ))}
+</ul>

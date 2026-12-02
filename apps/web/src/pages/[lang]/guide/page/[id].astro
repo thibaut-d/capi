@@ -67,7 +67,8 @@ const isLastStep = neighbours ? stepIndex === stepCount : false;
 const soonLabel = followingId ? fill(T('nextStepSoon'), { title: titleOf(followingId) }) : '';
 const varieties = (await getCollection('varieties')).map((entry) => entry.data);
 const glossary = (await getCollection('glossary')).map((entry) => entry.data);
-const related = relatedLinks(page.related, { pages, varieties, glossary }, lang);
+const things = (await getCollection('things')).map((entry) => entry.data);
+const related = relatedLinks(page.related, { pages, varieties, glossary, things }, lang);
 const asScreens = !unpublished && screens.length > 0;
 ---
 

@@ -1,0 +1,53 @@
+---
+// Catalogue « Ce qu'on met dans le pot » (spec « guide visuel », § 2.3) : une grille de photos en gros
+// plan, un nom court sous chacune. Les puces (usage, milieu) sont un îlot qui ne fait que cacher les
+// cartes non retenues : sans JavaScript, toutes restent visibles. Seules les fiches publiées sont listées.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import PageHeader from '../../../../ui/astro/PageHeader.astro';
+import { ThingFilters } from '../../../../app/islands/ThingFilters';
+import { t } from '../../../../i18n/ui';
+import { thingFilterLabels } from '../../../../lib/things';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const things = (await getCollection('things'))
+  .map((entry) => entry.data)
+  .filter((thing) => thing.status === 'published')
+  .sort((a, b) => p(a.title).localeCompare(p(b.title), lang));
+const cards = things.map((thing) => {
+  const image = images.find((entry) => entry.path === thing.image);
+  return {
+    id: thing.id,
+    title: p(thing.title),
+    href: `/${lang}/guide/pot-et-sol/${thing.id}/`,
+    uses: thing.uses.join(' '),
+    media: thing.media.join(' '),
+    ...(image ? { src: `/images/${image.path}`, width: image.width, height: image.height } : {}),
+  };
+});
+---
+
+<Base lang={lang} title={T('thingsTitle')} description={T('thingsLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+  <PageHeader kicker={T('thingsKicker')} title={T('thingsTitle')} subtitle={T('thingsLead')} />
+
+  <ThingFilters client:only="react" labels={thingFilterLabels(T)} />
+
+  <ul class="thing-grid">
+    {cards.map((card) => (
+      <li class="thing-card" data-thing-card data-id={card.id} data-uses={card.uses} data-media={card.media}>
+        <a class="thing-card__link" href={card.href}>
+          {card.src && <img class="thing-card__photo" src={card.src} alt="" width={card.width} height={card.height} loading="lazy" decoding="async" />}
+          <span class="thing-card__name">{card.title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

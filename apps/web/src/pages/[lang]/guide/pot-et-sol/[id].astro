@@ -1,0 +1,116 @@
+---
+// La fiche d'une chose (spec « guide visuel », § 2.4). Visible tout de suite : photo en gros plan, nom,
+// une microphrase d'usage, trois repères PICTO + MOT-CLÉ + VALEUR (à quoi ça sert, dans quel milieu,
+// limite), le repère de sécurité si la chose en porte un. Au second geste (« En savoir plus ») :
+// détails, valeurs mesurées avec leurs conditions et leur source, comparaison, autres noms, sources
+// gradées. Seules les fiches `published` sont routées.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import Card from '../../../../ui/astro/Card.astro';
+import Chips from '../../../../ui/astro/Chips.astro';
+import Details from '../../../../ui/astro/Details.astro';
+import ImageCredit from '../../../../ui/astro/ImageCredit.astro';
+import LinkList from '../../../../ui/astro/LinkList.astro';
+import MeasureList from '../../../../ui/astro/MeasureList.astro';
+import PageHeader from '../../../../ui/astro/PageHeader.astro';
+import SafetyNote from '../../../../ui/astro/SafetyNote.astro';
+import SourceList from '../../../../ui/astro/SourceList.astro';
+import { t } from '../../../../i18n/ui';
+import { imageCreditOf } from '../../../../lib/fiche';
+import { isPublished } from '../../../../lib/guide';
+import { THING_USE_ICON, THING_USE_KEY, mediaLabel } from '../../../../lib/things';
+
+export async function getStaticPaths() {
+  const things = (await getCollection('things')).filter((entry) => entry.data.status === 'published');
+  return ['fr', 'en'].flatMap((lang) => things.map((entry) => ({ params: { lang, id: entry.id }, props: { thing: entry.data } })));
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
+
+const { lang } = Astro.params as { lang: Lang };
+const { thing } = Astro.props as Props;
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const image = images.find((entry) => entry.path === thing.image);
+const credit = image ? imageCreditOf(image, T as never) : undefined;
+const allThings = (await getCollection('things')).map((entry) => entry.data).filter((entry) => entry.status === 'published');
+const pages = (await getCollection('pages')).map((entry) => entry.data);
+
+const thingHref = (id: string) => `/${lang}/guide/pot-et-sol/${id}/`;
+// Les choses à comparer : seulement celles qui ont une fiche publiée (jamais un lien mort).
+const compared = thing.compareWith.flatMap((id) => {
+  const other = allThings.find((entry) => entry.id === id);
+  return other ? [{ text: p(other.title), href: thingHref(id) }] : [];
+});
+// Les pages de comparaison qui citent cette chose (`related`), publiées seulement.
+const comparisons = pages
+  .filter((page) => isPublished(page) && page.related.includes(thing.id))
+  .map((page) => ({ href: `/${lang}/guide/page/${page.id}/`, icon: 'scales', label: p(page.title) }));
+
+const usesText = thing.uses.map((use) => T(THING_USE_KEY[use])).join(', ');
+const marks = [
+  { icon: THING_USE_ICON[thing.uses[0]!], label: T('thingWhatFor'), value: usesText },
+  { icon: 'pot', label: T('thingWhichMedium'), value: mediaLabel(thing.media, T) },
+  { icon: 'warning', label: T('thingLimit'), value: p(thing.limit) },
+];
+const measures = thing.measures.map((m) => ({
+  label: p(m.label), value: m.value, ...(m.unit ? { unit: m.unit } : {}), conditions: p(m.conditions),
+  source: { title: m.source.label, url: m.source.url, grade: m.source.grade },
+}));
+const sources = thing.sources.map((source) => ({
+  title: source.label, ...(source.url ? { url: source.url } : {}), note: `${T('gradeLabel')} ${source.grade}`,
+}));
+const hasMore = Boolean(thing.details) || measures.length > 0 || thing.synonyms.length > 0 || compared.length > 0 || comparisons.length > 0 || sources.length > 0;
+---
+
+<Base lang={lang} title={p(thing.title)} description={p(thing.lead)} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide/pot-et-sol'), label: T('thingsBack') }}>
+  {image && (
+    <figure class="thing-hero">
+      <img src={`/images/${image.path}`} alt={p(image.alt)} width={image.width} height={image.height} decoding="async" fetchpriority="high" />
+      {credit && <figcaption><ImageCredit label={credit.label} href={credit.href} title={credit.title} /></figcaption>}
+    </figure>
+  )}
+
+  <PageHeader kicker={T('thingsTitle')} title={p(thing.title)} subtitle={p(thing.lead)} />
+
+  <Card>
+    <dl class="thing-marks">
+      {marks.map((mark) => (
+        <div class="thing-mark">
+          <span class="icon" aria-hidden="true" data-icon={mark.icon}></span>
+          <dt class="thing-mark__label">{mark.label}</dt>
+          <dd class="thing-mark__value">{mark.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </Card>
+
+  {thing.safety && <SafetyNote label={T('thingSafety')} text={p(thing.safety)} />}
+
+  {hasMore && (
+    <Details label={T('learnMore')}>
+      {thing.details && <p class="thing-details">{p(thing.details)}</p>}
+      {measures.length > 0 && (
+        <>
+          <p class="details__head">{T('thingMeasures')}</p>
+          <MeasureList items={measures} conditionsLabel={T('thingConditions')} gradeLabel={T('gradeLabel')} />
+        </>
+      )}
+      {(compared.length > 0 || comparisons.length > 0) && (
+        <>
+          {compared.length > 0 && <Chips icon="scales" label={T('compareThings')} items={compared} />}
+          {comparisons.length > 0 && <LinkList items={comparisons} />}
+        </>
+      )}
+      {thing.synonyms.length > 0 && (
+        <>
+          <p class="details__head">{T('otherNames')}</p>
+          <p class="thing-details">{thing.synonyms.join(', ')}</p>
+        </>
+      )}
+      {sources.length > 0 && <SourceList title={T('sources')} items={sources} />}
+    </Details>
+  )}
+</Base>

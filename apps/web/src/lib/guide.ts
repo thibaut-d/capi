@@ -1,7 +1,7 @@
 // Atteignabilité du guide (audit du 2026-09-22, § 2.3 et § 6) : aucune page publiée ne doit rester
 // orpheline, et une page d'un parcours sait d'où elle vient et où l'on va ensuite.
 // Fonctions pures, testées : les pages Astro ne font que les appeler avec leurs collections.
-import { pick, type GlossaryTerm, type Lang, type Page, type Path, type Variety } from '@capi/content';
+import { pick, type GlossaryTerm, type Lang, type Page, type Path, type Thing, type Variety } from '@capi/content';
 
 /** Une page de guide se lit quand son `status` vaut `published` : `draft` n'est pas publié. */
 export const isPublished = (page: Pick<Page, 'status'>): boolean => page.status === 'published';
@@ -44,13 +44,13 @@ export function pathNeighbours(pageId: string, paths: Path[], pages: Pick<Page, 
 
 export type RelatedLink = { href: string; icon: string; label: string };
 /**
- * Un `related` de page (ou de terme) résolu en lien : une page de guide, une fiche de variété ou
- * un terme du glossaire, dans cet ordre. Le validateur refuse un id qui n'est aucun des trois —
- * ici, on ne rend jamais un lien mort.
+ * Un `related` de page (ou de terme) résolu en lien : une page de guide, une fiche de variété, une
+ * chose du pot (`/guide/pot-et-sol/<id>/`, publiée seulement) ou un terme du glossaire, dans cet
+ * ordre. Le validateur refuse un id qui n'est aucun des quatre — ici, on ne rend jamais un lien mort.
  */
 export function relatedLinks(
   ids: string[],
-  content: { pages: Pick<Page, 'id' | 'title'>[]; varieties: Pick<Variety, 'id' | 'name'>[]; glossary: Pick<GlossaryTerm, 'id' | 'term'>[] },
+  content: { pages: Pick<Page, 'id' | 'title'>[]; varieties: Pick<Variety, 'id' | 'name'>[]; glossary: Pick<GlossaryTerm, 'id' | 'term'>[]; things?: Pick<Thing, 'id' | 'title' | 'status'>[] },
   lang: Lang,
 ): RelatedLink[] {
   return ids.flatMap((id): RelatedLink[] => {
@@ -58,6 +58,8 @@ export function relatedLinks(
     if (page) return [{ href: `/${lang}/guide/page/${id}/`, icon: 'book', label: pick(page.title, lang) }];
     const variety = content.varieties.find((x) => x.id === id);
     if (variety) return [{ href: `/${lang}/varietes/${id}/`, icon: 'pepper', label: pick(variety.name, lang) }];
+    const thing = content.things?.find((x) => x.id === id && x.status === 'published');
+    if (thing) return [{ href: `/${lang}/guide/pot-et-sol/${id}/`, icon: 'pot', label: pick(thing.title, lang) }];
     const term = content.glossary.find((x) => x.id === id);
     if (term) return [{ href: `/${lang}/glossaire/#${id}`, icon: 'glossary', label: pick(term.term, lang) }];
     return [];

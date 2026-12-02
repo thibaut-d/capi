@@ -1,0 +1,16 @@
+---
+// Repère de sécurité (spec « guide visuel », § 2.7) : un pictogramme discret mais constant, sur toute
+// fiche qui présente un risque ; un appui ouvre le geste utile (masque, gants, rangement). `<details>`
+// natif : fonctionne sans JavaScript. Ne connaît ni le contenu ni l'i18n : il reçoit un texte déjà résolu.
+// Réutilisé par les fiches de choses et, plus tard, celles de bêtes.
+type Props = { label: string; text: string; icon?: string };
+const { label, text, icon = 'warning' } = Astro.props;
+---
+
+<details class="safety-note">
+  <summary class="safety-note__summary">
+    <span class="icon" aria-hidden="true" data-icon={icon}></span>
+    <span class="safety-note__label">{label}</span>
+  </summary>
+  <p class="safety-note__text">{text}</p>
+</details>

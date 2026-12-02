@@ -63,3 +63,6 @@ export type { Seed, Plant, Phase, GardenEvent, Photo, Slot, Candidate } from './
 export { plantAgeDays, reminderLine, slotState, splitSowing, timelineOf } from './garden/logic';
 export type { GardenCalendar, Reminder, SlotState } from './garden/logic';
 export type { PhotoRepo, SeedRepo, PlantRepo, SlotRepo } from './repo/gardenRepo';
+
+export { filterThings, THING_USES, GROWING_MEDIA } from './guide/things';
+export type { ThingCard, ThingFilter, ThingUse, GrowingMedium } from './guide/things';
