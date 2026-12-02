@@ -49,6 +49,37 @@ test('sans milieu, Explorer garde l’ordre du plan et aucune marque', async ({ 
   await expect(page.locator('details.family').nth(1).locator('.chapter').first()).toContainText('Lumière, température et climat');
 });
 
+test('aucun mot des cartes du milieu n’est coupé, à 360 et 390 px', async ({ page }) => {
+  for (const width of [360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/app/setups/nouveau');
+    await expect(page.locator('.check-card__label').first()).toBeVisible();
+    // Un mot coupé en fin de ligne occuperait deux rectangles : chaque mot doit n’en avoir qu’un.
+    const broken = await page.locator('.check-card__label').evaluateAll((labels) => {
+      const out: string[] = [];
+      for (const label of labels) {
+        const node = label.firstChild as Text;
+        for (const m of (node.textContent ?? '').matchAll(/\S+/g)) {
+          const range = document.createRange();
+          range.setStart(node, m.index ?? 0);
+          range.setEnd(node, (m.index ?? 0) + m[0].length);
+          if (range.getClientRects().length > 1) out.push(m[0]);
+        }
+      }
+      return out;
+    });
+    expect(broken, `largeur ${width}`).toEqual([]);
+  }
+});
+
+test('les crédits des photos s’ouvrent sous la question', async ({ page }) => {
+  await page.goto('/app/setups/nouveau');
+  const credits = page.locator('details.photo-credits');
+  await credits.getByText('Photos : crédits').click();
+  await expect(credits.getByRole('listitem')).toHaveCount(5);
+  await expect(credits.getByRole('link', { name: 'Voir la photo' }).first()).toHaveAttribute('href', /commons\.wikimedia\.org/);
+});
+
 test.describe('captures pour relecture', () => {
   test.use({ deviceScaleFactor: 2 });
   test('la question du milieu, puis Explorer avec « pour toi »', async ({ page }) => {

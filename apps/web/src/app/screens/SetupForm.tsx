@@ -5,16 +5,8 @@ import { z } from 'zod';
 import { useTranslation } from 'react-i18next';
 import { CONTAINER_KINDS, ENVIRONMENT_KINDS, GROWING_MEDIA, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
 import { Button, CheckCardGroup, Select, TextField } from '../../ui/react';
+import { licenseLabel, MEDIUM_PHOTOS, mediumPhotoSrc } from './medium-photos';
 
-// Une photo par milieu, servie depuis le paquet de contenu (pages/images/things) : les fiches « fibre de coco »
-// et « lombricompost » du catalogue, et trois photos libres propres à cette question (voir images.json).
-const MEDIUM_IMAGES: Record<(typeof GROWING_MEDIA)[number], string> = {
-  pottingMix: '/images/things/terreau/hero.webp',
-  coco: '/images/things/fibre-de-coco/hero.webp',
-  livingSoil: '/images/things/lombricompost/hero.webp',
-  hydro: '/images/things/hydroponie/hero.webp',
-  ground: '/images/things/pleine-terre/hero.webp',
-};
 const UNKNOWN_MEDIUM = 'unknown';
 const knownMedia = (initial: Setup | undefined): string[] => (initial?.growingMedia ?? []).filter((m) => (GROWING_MEDIA as readonly string[]).includes(m));
 
@@ -118,11 +110,19 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         legend={t('setupForm.growingMedia')}
         hint={t('setupForm.growingMediaHint')}
         options={[
-          ...GROWING_MEDIA.map((m) => ({ value: m, label: t(`media.${m}`), checked: media.includes(m), imageSrc: MEDIUM_IMAGES[m] })),
+          ...GROWING_MEDIA.map((m) => ({ value: m, label: t(`media.${m}`), checked: media.includes(m), imageSrc: mediumPhotoSrc(MEDIUM_PHOTOS[m]) })),
           { value: UNKNOWN_MEDIUM, label: t('setupForm.growingMediaUnknown'), checked: unsure, iconName: 'question' },
         ]}
         onChange={toggleMedium}
       />
+      <details className="photo-credits">
+        <summary>{t('setupForm.photoCredits')}</summary>
+        <ul>
+          {GROWING_MEDIA.map((m) => (
+            <li key={m}>{t('setupForm.photoCreditLine', { medium: t(`media.${m}`), author: MEDIUM_PHOTOS[m].author, license: licenseLabel(MEDIUM_PHOTOS[m].license) })} <a href={MEDIUM_PHOTOS[m].sourceUrl} target="_blank" rel="noopener noreferrer">{t('setupForm.photoCreditSource')}</a></li>
+          ))}
+        </ul>
+      </details>
       {errors.root?.message ? <p className="field__error" role="alert">{errorText(errors.root.message)}</p> : null}
       <Button type="submit" disabled={isSubmitting}>{t('setupForm.submit')}</Button>
       {initial ? <p className="text-muted">{t('setupForm.fromModelKept')}</p> : null}

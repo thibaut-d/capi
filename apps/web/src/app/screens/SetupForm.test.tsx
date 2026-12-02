@@ -166,4 +166,12 @@ describe('SetupForm', () => {
       expect(record.blocks.container).toEqual({ kind: 'fabricPot', volumeL: 15, heightCm: 25 });
     });
   });
+  it('donne les crédits des cinq photos de la question du milieu', () => {
+    render(<I18nextProvider i18n={i18n}><SetupForm onSubmit={vi.fn()} /></I18nextProvider>);
+    const credits = screen.getByText('Photos : crédits').closest('details') as HTMLElement;
+    expect(credits).not.toBeNull();
+    expect(credits.querySelectorAll('li')).toHaveLength(5);
+    expect(credits).toHaveTextContent("Banana patrol, CC BY-SA 3.0");
+    expect(credits.querySelectorAll('a[href^="https://commons.wikimedia.org/wiki/File:"]')).toHaveLength(5);
+  });
 });

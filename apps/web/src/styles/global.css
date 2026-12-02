@@ -704,7 +704,19 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 /* Le pictogramme de « Je ne sais pas » tient la même place que les photos : même carré de 3 rem. */
 .check-card__icon { color: var(--color-ink-muted); }
 .check-card__icon::before { width: 60%; height: 60%; }
-.check-card__label { min-width: 0; text-wrap: balance; hyphens: auto; }
+.check-card__label { min-width: 0; text-wrap: balance; hyphens: none; overflow-wrap: normal; word-break: normal; }
+/* Étroit : jamais de mot coupé (lecteur dyslexique) ; on rend de la place au mot en réduisant carré et marges. */
+@media (max-width: 26rem) {
+  .check-card { gap: 0.375rem; padding: 0.375rem; font-size: 0.8125rem; }
+  .check-card__input { width: 1.125rem; height: 1.125rem; }
+  .check-card__photo { width: 2.5rem; height: 2.5rem; }
+}
+/* Très étroit (320 px) : une carte par ligne, le mot le plus long y tient entier. */
+@media (max-width: 21rem) { .check-cards__grid { grid-template-columns: minmax(0, 1fr); } }
+.photo-credits { font-size: var(--font-size-sm); color: var(--color-ink-muted); }
+.photo-credits summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; width: fit-content; }
+.photo-credits ul { margin: 0 0 var(--space-xs); padding-left: var(--space-md); display: grid; gap: var(--space-xs); }
+.photo-credits a { color: inherit; text-decoration: underline; }
 /* Groupe de boutons radio (réglages) : cases larges, faciles à toucher */
 .choice-group { border: 0; padding: 0; margin: 0; min-width: 0; }
 .choice-group legend { padding: 0; margin-bottom: var(--space-xs); }
