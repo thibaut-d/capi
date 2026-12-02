@@ -1247,7 +1247,9 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
 - « Mon plant a un problème » (accueil du guide) et le chapitre « Mon plant a un problème »
   d'Explorer ouvrent provisoirement le parcours `des-moucherons-au-dessus-du-terreau` ; à remplacer
   par Plant Doctor (`HOME_ACTIONS` et `OPEN_CHAPTERS` dans `apps/web/src/lib/guide-explore.ts`).
-- Reliquat du pilote (revue finale, 2026-12-02) : le récapitulatif « Ce que j'ai appris » en fin de
-  parcours n'est pas écrit ; à ajouter à la fin du parcours des moucherons.
+- Suites des essais pilotes décidées le 2026-12-02 ([guide-plan.md](docs/content/guide-plan.md) § 1 bis) :
+  source pour « sable » et « arrosage par le dessous », fiche drosophile, question « Dans quoi
+  poussent tes plants ? » dans le lieu de culture, licences CC BY-SA 2.0 et 3.0 DE avec deux
+  photos à remplacer. Pas de récapitulatif à cocher en fin de parcours (abandonné).
 - Page à écrire : « Sol vivant en intérieur : moucherons, humidité, odeurs ». Le parcours des
   moucherons n'y renvoie plus ; il dit seulement qu'en sol vivant ces petites bêtes sont normales.

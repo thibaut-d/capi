@@ -127,6 +127,18 @@ deviennent aussi une porte d'entrée, à côté des parcours.
     - **Comprendre** : Comprendre le piment · La vie invisible du sol · Graines, boutures et
       croisements.
   - Les autres cultures attendent le sélecteur de cultures (chantier 7 de TODO.md).
+- **Retours du propriétaire sur les essais pilotes (2026-12-02)** :
+  - « Couvrir le terreau de sable » et « arroser par le dessous » : chercher une source fiable ; si
+    elle existe, les ajouter au parcours des moucherons avec elle, sinon ils restent absents.
+  - Ajouter une fiche « drosophile » (moucheron des fruits et du compost, sans danger pour la
+    plante) et l'ajouter à la comparaison des sosies.
+  - Ajouter au lieu de culture de l'app une question facultative « Dans quoi poussent tes
+    plants ? » (terreau, coco, sol vivant, hydro, pleine terre) ; le guide s'en sert pour « pour
+    toi » dans Explorer et pour la suggestion de l'accueil.
+  - Accepter les licences libres CC BY-SA 2.0 et CC BY-SA 3.0 DE (crédit affiché comme les
+    autres) et remplacer les photos du collembole et de l'enchytréide par les meilleures écartées.
+  - Le crédit d'une photo reste sur la fiche, pas sur la vignette de liste.
+  - Pas de récapitulatif à cocher en fin de parcours.
 - **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
   plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
   [TODO.md](../../TODO.md), chantier 7.
@@ -1029,8 +1041,9 @@ Comment sont calculées les notes des variétés ? → Le piment n'est pas une n
 recommandation ? → Ce que « très adaptée » veut dire → Survivre ou produire → Quel volume de pot ? →
 Saison courte → D'où viennent nos données ? → Unités et conversions → Crédits des images.
 
-Chaque parcours curaté se termine par une page récapitulative « Ce que j'ai appris » ◈ : une
-liste à cocher d'une ligne par page lue, générée depuis le parcours (pas rédigée).
+~~Chaque parcours curaté se termine par une page récapitulative « Ce que j'ai appris » ◈ : une
+liste à cocher d'une ligne par page lue, générée depuis le parcours (pas rédigée).~~ Abandonné
+le 2026-12-02 par le propriétaire : faire cocher au lecteur ce qu'il a appris n'a pas d'intérêt.
 
 **Superhots en sécurité** ♨ (niveau 1 — le parcours de celui qui a vu une vidéo)
 Qu'est-ce qu'un superhot ? → Le piquant n'est pas tout : les autres intérêts du piment → Les

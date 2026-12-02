@@ -77,7 +77,7 @@ Une suite courte d'écrans, l'étape suivante toujours visible :
    sable ou de gravier fin, pièges jaunes pour suivre (pas pour régler).
 5. **Si ça continue** : auxiliaires et Bti, avec ce que chacun cible (les larves), quand et
    combien. Chaque solution ouvre sa fiche.
-6. **Ce que j'ai appris** : liste à cocher générée.
+6. ~~**Ce que j'ai appris** : liste à cocher générée.~~ Abandonné le 2026-12-02 par le propriétaire.
 
 ### 2.6 Fiche d'une bête (exemples : sciaride, collembole)
 
