@@ -1,0 +1,12 @@
+---
+// Le rôle d'une bête en couleur ET en mot, jamais la couleur seule : pastille ronde à signe (!, –, ✓)
+// et mot. Même vocabulaire visuel que `LookalikeGrid`. Reçoit un libellé déjà traduit (AGENTS.md § 6).
+type Verdict = 'watch' | 'harmless' | 'useful';
+type Props = { verdict: Verdict; label: string };
+const { verdict, label } = Astro.props;
+const glyph: Record<Verdict, string> = { watch: '!', harmless: '–', useful: '✓' };
+---
+
+<span class={`verdict-badge verdict-badge--${verdict}`}>
+  <span class="verdict-badge__glyph" aria-hidden="true">{glyph[verdict]}</span>{label}
+</span>

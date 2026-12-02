@@ -21,13 +21,14 @@ const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const pages = (await getCollection('pages')).map((entry) => entry.data);
 const varieties = (await getCollection('varieties')).map((entry) => entry.data);
 const things = (await getCollection('things')).map((entry) => entry.data);
+const organisms = (await getCollection('organisms')).map((entry) => entry.data);
 const glossary = (await getCollection('glossary')).map((entry) => entry.data)
   .sort((a, b) => pick(a.term, lang).localeCompare(pick(b.term, lang), lang));
 const terms = glossary.map((term) => ({
   id: term.id,
   label: p(term.term),
   definition: p(term.definition),
-  links: relatedLinks(term.related, { pages, varieties, glossary, things }, lang),
+  links: relatedLinks(term.related, { pages, varieties, glossary, things, organisms }, lang),
   sources: term.sources ?? [],
 }));
 ---

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { GlossaryTerm, Page, Path, Thing, Variety } from '@capi/content';
+import type { GlossaryTerm, Organism, Page, Path, Thing, Variety } from '@capi/content';
 import { isPublished, orphanPages, pathNeighbours, relatedLinks } from './guide';
 
 // Atteignabilité : une page publiée hors parcours doit apparaître quelque part, une page d'un
@@ -73,6 +73,15 @@ describe('« à lire aussi »', () => {
     ] as Pick<Thing, 'id' | 'title' | 'status'>[];
     expect(relatedLinks(['perlite', 'brouillon'], { ...content, things }, 'fr')).toEqual([
       { href: '/fr/guide/pot-et-sol/perlite/', icon: 'pot', label: 'Perlite' },
+    ]);
+  });
+  it('résout une bête vers /guide/betes/<id>/, publiée seulement', () => {
+    const organisms = [
+      { id: 'sciaride', title: { fr: 'Sciaride', en: 'Fungus gnat' }, status: 'published' },
+      { id: 'brouillon', title: { fr: 'Brouillon' }, status: 'draft' },
+    ] as Pick<Organism, 'id' | 'title' | 'status'>[];
+    expect(relatedLinks(['sciaride', 'brouillon'], { ...content, organisms }, 'en')).toEqual([
+      { href: '/en/guide/betes/sciaride/', icon: 'eye', label: 'Fungus gnat' },
     ]);
   });
   it('ne rend aucun lien pour un id inconnu (le validateur, lui, le refuse)', () => {

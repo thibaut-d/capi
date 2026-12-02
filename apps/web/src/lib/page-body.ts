@@ -26,7 +26,19 @@ export type LookalikeView = {
   verdict: 'watch' | 'harmless' | 'useful'; verdictLabel: string; sign: string; href: string; openLabel: string;
 };
 
-const verdictKey = { watch: 'verdictWatch', harmless: 'verdictHarmless', useful: 'verdictUseful' } as const;
+export const verdictKey = { watch: 'verdictWatch', harmless: 'verdictHarmless', useful: 'verdictUseful' } as const;
+
+/** Un organisme en carte de sosie : l'échelle, le verdict et le repère sont fournis par l'appelant. */
+export function lookalikeView(organism: Organism, { verdict, sign }: { verdict: LookalikeView['verdict']; sign: string }, lang: Lang, T: Translate): LookalikeView {
+  const [min, max] = organism.sizeMm;
+  const title = pick(organism.title, lang);
+  return {
+    title, image: `/images/${organism.image}`, alt: title,
+    sizeLabel: (min === max ? T('sizeMmOne') : T('sizeMmRange')).replace('{min}', String(min)).replace('{max}', String(max)),
+    verdict, verdictLabel: T(verdictKey[verdict]), sign,
+    href: `/${lang}/guide/betes/${organism.id}/`, openLabel: T('lookalikesOpen'),
+  };
+}
 
 /**
  * Les blocs d'une page, prêts à rendre. Le schéma garantit déjà qu'aucun bloc n'est vide : ce qui
@@ -61,14 +73,7 @@ export function pageBlockViews(body: Page['body'], lang: Lang, T: Translate, org
           items: block.items.map((item) => {
             const organism = organisms.find((o) => o.id === item.organism);
             if (!organism) throw new Error(`lookalikes : organisme « ${item.organism} » introuvable (le validateur de contenu aurait dû le refuser)`);
-            const [min, max] = organism.sizeMm;
-            const title = p(organism.title);
-            return {
-              title, image: `/images/${organism.image}`, alt: title,
-              sizeLabel: (min === max ? T('sizeMmOne') : T('sizeMmRange')).replace('{min}', String(min)).replace('{max}', String(max)),
-              verdict: item.verdict, verdictLabel: T(verdictKey[item.verdict]), sign: p(item.sign),
-              href: `/${lang}/guide/betes/${organism.id}/`, openLabel: T('lookalikesOpen'),
-            };
+            return lookalikeView(organism, { verdict: item.verdict, sign: p(item.sign) }, lang, T);
           }),
         };
     }

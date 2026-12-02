@@ -1,0 +1,133 @@
+---
+// La fiche d'une bête (spec « guide visuel », § 2.6). Visible tout de suite : photo avec son repère de
+// taille, nom courant, le rôle en couleur ET en mot (tous les rôles, côte à côte), Reconnaître,
+// Où on le trouve, Que faire. Au second geste (« En savoir plus ») : nom latin, autres noms, détails,
+// sosies, bêtes liées, produits, limites, sources. Nom latin et autres noms sont dans la page (le
+// `<details>` est dans le DOM) : la recherche les trouve.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import AccentTitle from '../../../../ui/astro/AccentTitle.astro';
+import Card from '../../../../ui/astro/Card.astro';
+import Details from '../../../../ui/astro/Details.astro';
+import ImageCredit from '../../../../ui/astro/ImageCredit.astro';
+import LinkList from '../../../../ui/astro/LinkList.astro';
+import LookalikeGrid from '../../../../ui/astro/LookalikeGrid.astro';
+import SourceList from '../../../../ui/astro/SourceList.astro';
+import Text from '../../../../ui/astro/Text.astro';
+import VerdictBadge from '../../../../ui/astro/VerdictBadge.astro';
+import { t } from '../../../../i18n/ui';
+import { imageCreditOf } from '../../../../lib/fiche';
+import { relatedLinks } from '../../../../lib/guide';
+import { lookalikeView, verdictKey } from '../../../../lib/page-body';
+
+export async function getStaticPaths() {
+  const organisms = (await getCollection('organisms')).filter((entry) => entry.data.status === 'published');
+  return ['fr', 'en'].flatMap((lang) => organisms.map((entry) => ({ params: { lang, id: entry.id }, props: { organism: entry.data } })));
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
+
+const { lang } = Astro.params as { lang: Lang };
+const { organism } = Astro.props as Props;
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const image = images.find((entry) => entry.path === organism.image);
+const credit = image ? imageCreditOf(image, T as never) : undefined;
+const organisms = (await getCollection('organisms')).map((entry) => entry.data).filter((entry) => entry.status === 'published');
+const things = (await getCollection('things')).map((entry) => entry.data);
+const content = { pages: [], varieties: [], glossary: [], things, organisms };
+
+const title = p(organism.title);
+const [min, max] = organism.sizeMm;
+const sizeLabel = (min === max ? T('sizeMmOne') : T('sizeMmRange')).replace('{min}', String(min)).replace('{max}', String(max));
+const roles = organism.roles.map((role) => ({ verdict: role.verdict, label: T(verdictKey[role.verdict]), when: p(role.when) }));
+const recognize = organism.recognize.map((line) => p(line));
+// Un sosie se rend comme dans la comparaison du guide : son premier rôle, et son premier signe pour le reconnaître.
+const lookalikes = organism.lookalikes.flatMap((id) => {
+  const other = organisms.find((entry) => entry.id === id);
+  return other ? [lookalikeView(other, { verdict: other.roles[0]!.verdict, sign: p(other.recognize[0]!) }, lang, T)] : [];
+});
+const related = relatedLinks(organism.related, content, lang);
+const products = relatedLinks(organism.products, content, lang);
+const sources = organism.sources.map((source) => ({
+  title: source.label, ...(source.url ? { url: source.url } : {}), note: `${T('gradeLabel')} ${source.grade}`,
+}));
+---
+
+<Base lang={lang} title={title} description={p(organism.roles[0]!.when)} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide/betes'), label: T('beastsBack') }}>
+  {image && (
+    <figure class="beast-hero">
+      <img src={`/images/${image.path}`} alt={p(image.alt)} width={image.width} height={image.height} decoding="async" fetchpriority="high" />
+      <figcaption class="beast-hero__size"><span class="icon" aria-hidden="true" data-icon="ruler"></span>{sizeLabel}</figcaption>
+      {credit && <figcaption><ImageCredit label={credit.label} href={credit.href} title={credit.title} /></figcaption>}
+    </figure>
+  )}
+
+  <header class="page-header">
+    <Text variant="kicker" as="p">{T('beastsTitle')}</Text>
+    <AccentTitle title={title} class="text-display page-header__title" />
+  </header>
+
+  <ul class="beast-roles" aria-label={T('beastRole')}>
+    {roles.map((role) => (
+      <li class="beast-role">
+        <VerdictBadge verdict={role.verdict} label={role.label} />
+        <p class="beast-role__when">{role.when}</p>
+      </li>
+    ))}
+  </ul>
+
+  <Card>
+    <section class="beast-section">
+      <h2 class="beast-section__head"><span class="icon" aria-hidden="true" data-icon="eye"></span>{T('beastRecognize')}</h2>
+      <ul class="beast-section__list">{recognize.map((line) => <li>{line}</li>)}</ul>
+    </section>
+    <section class="beast-section">
+      <h2 class="beast-section__head"><span class="icon" aria-hidden="true" data-icon="pin"></span>{T('beastWhere')}</h2>
+      <p class="beast-section__text">{p(organism.where)}</p>
+    </section>
+    <section class="beast-section">
+      <h2 class="beast-section__head"><span class="icon" aria-hidden="true" data-icon="check"></span>{T('beastAction')}</h2>
+      <p class="beast-section__text">{p(organism.action)}</p>
+    </section>
+  </Card>
+
+  <Details label={T('learnMore')}>
+    <p class="details__head">{T('beastLatinName')}</p>
+    <p class="beast-latin">{organism.latinName}</p>
+    {organism.synonyms.length > 0 && (
+      <>
+        <p class="details__head">{T('otherNames')}</p>
+        <p class="beast-details">{organism.synonyms.join(', ')}</p>
+      </>
+    )}
+    {organism.details && <p class="beast-details">{p(organism.details)}</p>}
+    {lookalikes.length > 0 && (
+      <>
+        <p class="details__head">{T('beastLookalikes')}</p>
+        <LookalikeGrid items={lookalikes} />
+      </>
+    )}
+    {related.length > 0 && (
+      <>
+        <p class="details__head">{T('beastRelated')}</p>
+        <LinkList items={related} />
+      </>
+    )}
+    {products.length > 0 && (
+      <>
+        <p class="details__head">{T('beastProducts')}</p>
+        <LinkList items={products} />
+      </>
+    )}
+    {organism.limits && (
+      <>
+        <p class="details__head">{T('beastLimits')}</p>
+        <p class="beast-details">{p(organism.limits)}</p>
+      </>
+    )}
+    {sources.length > 0 && <SourceList title={T('sources')} items={sources} />}
+  </Details>
+</Base>

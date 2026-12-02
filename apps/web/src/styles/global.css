@@ -958,3 +958,25 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
   .step-card { grid-template-columns: 3rem minmax(0, 1fr); gap: var(--space-sm); }
   .step-card__thumb { width: 3rem; height: 3rem; }
 }
+
+/* Les bêtes du jardin : rôle en couleur ET en mot, photo avec son repère de taille. */
+.verdict-badge { --verdict-tone: var(--color-ink-muted); display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 800; color: var(--verdict-tone); }
+.verdict-badge--watch { --verdict-tone: var(--color-brush-red); }
+.verdict-badge--harmless { --verdict-tone: var(--color-ink-muted); }
+.verdict-badge--useful { --verdict-tone: var(--color-leaf-green); }
+.verdict-badge__glyph { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--verdict-tone); color: var(--color-surface); font-size: var(--font-size-sm); line-height: 1; }
+.beast-card { display: grid; gap: var(--space-xs); align-content: start; }
+.beast-card__roles { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-sm); }
+.beast-hero { position: relative; margin: 0 0 var(--space-md); }
+.beast-hero img { width: 100%; height: auto; border-radius: var(--radius-md); background: var(--color-surface); }
+.beast-hero__size { display: flex; align-items: center; gap: var(--space-xs); margin-top: var(--space-xs); font-weight: 700; color: var(--color-ink-muted); }
+.beast-roles { list-style: none; margin: 0 0 var(--space-md); padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.beast-role { flex: 1 1 11rem; display: grid; gap: var(--space-xs); align-content: start; padding: var(--space-sm); background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-md); }
+.beast-role__when { margin: 0; font-size: var(--font-size-md); }
+.beast-section { display: grid; gap: var(--space-xs); padding: var(--space-sm) 0; }
+.beast-section + .beast-section { border-top: 1px solid var(--color-rule); }
+.beast-section__head { display: flex; align-items: center; gap: var(--space-sm); margin: 0; font-family: var(--font-kicker); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
+.beast-section__list { margin: 0; padding-left: 1.25rem; font-weight: 700; font-size: var(--font-size-md); }
+.beast-section__text { margin: 0; font-weight: 700; font-size: var(--font-size-md); }
+.beast-details { margin: 0; }
+.beast-latin { margin: 0; font-style: italic; }

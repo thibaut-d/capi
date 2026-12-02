@@ -189,6 +189,13 @@ export const ui = {
     compareThings: 'Comparer avec', thingSafety: 'Sécurité', thingMeasures: 'Valeurs mesurées',
     thingConditions: 'Conditions', thingsCount: '{n} fiches', thingsCountOne: '1 fiche', thingsBack: "Ce qu'on met dans le pot",
 
+    // — Guide visuel : « Les bêtes du jardin » —
+    beastsTitle: 'Les bêtes du jardin', beastsKicker: 'Guide',
+    beastsLead: "Celles qu'on croise près des plants : lesquelles surveiller, lesquelles laisser, lesquelles aider.",
+    beastsBack: 'Les bêtes du jardin', beastRecognize: 'Reconnaître', beastWhere: 'Où on le trouve', beastAction: 'Que faire',
+    beastLookalikes: 'Ça lui ressemble', beastProducts: 'Produits qui le contiennent', beastLimits: "Limites de l'identification",
+    beastRelated: 'Bêtes liées', beastLatinName: 'Nom latin', beastRole: 'Son rôle',
+
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
     imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Générée',
@@ -357,6 +364,13 @@ export const ui = {
     thingWhatFor: 'What it is for', thingWhichMedium: 'In which medium', thingLimit: 'Limit', allMedia: 'All media',
     compareThings: 'Compare with', thingSafety: 'Safety', thingMeasures: 'Measured values',
     thingConditions: 'Conditions', thingsCount: '{n} cards', thingsCountOne: '1 card', thingsBack: 'What goes in the pot',
+
+    // — Visual guide: "Garden critters" —
+    beastsTitle: 'Garden critters', beastsKicker: 'Guide',
+    beastsLead: 'The ones you meet near your plants: which to stop, which to leave, which to help.',
+    beastsBack: 'Garden critters', beastRecognize: 'How to recognise it', beastWhere: 'Where to find it', beastAction: 'What to do',
+    beastLookalikes: 'Looks like it', beastProducts: 'Products that contain it', beastLimits: 'Limits of identification',
+    beastRelated: 'Related critters', beastLatinName: 'Latin name', beastRole: 'Its role',
 
     toc: 'Contents',
     imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated',

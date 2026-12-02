@@ -1,0 +1,53 @@
+---
+// Catalogue « Les bêtes du jardin » (spec « guide visuel », § 2.6) : une grille de photos, le nom
+// courant sous chacune, le rôle en couleur ET en mot (tous les rôles, côte à côte). Seules les fiches
+// publiées sont listées.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { pick, type Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import PageHeader from '../../../../ui/astro/PageHeader.astro';
+import VerdictBadge from '../../../../ui/astro/VerdictBadge.astro';
+import { t } from '../../../../i18n/ui';
+import { verdictKey } from '../../../../lib/page-body';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const cards = (await getCollection('organisms'))
+  .map((entry) => entry.data)
+  .filter((organism) => organism.status === 'published')
+  .sort((a, b) => p(a.title).localeCompare(p(b.title), lang))
+  .map((organism) => {
+    const image = images.find((entry) => entry.path === organism.image);
+    return {
+      id: organism.id,
+      title: p(organism.title),
+      href: `/${lang}/guide/betes/${organism.id}/`,
+      roles: [...new Set(organism.roles.map((role) => role.verdict))].map((verdict) => ({ verdict, label: T(verdictKey[verdict]) })),
+      ...(image ? { src: `/images/${image.path}`, width: image.width, height: image.height } : {}),
+    };
+  });
+---
+
+<Base lang={lang} title={T('beastsTitle')} description={T('beastsLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+  <PageHeader kicker={T('beastsKicker')} title={T('beastsTitle')} subtitle={T('beastsLead')} />
+
+  <ul class="thing-grid">
+    {cards.map((card) => (
+      <li class="thing-card beast-card">
+        <a class="thing-card__link" href={card.href}>
+          {card.src && <img class="thing-card__photo" src={card.src} alt="" width={card.width} height={card.height} loading="lazy" decoding="async" />}
+          <span class="thing-card__name">{card.title}</span>
+        </a>
+        <span class="beast-card__roles">
+          {card.roles.map((role) => <VerdictBadge verdict={role.verdict} label={role.label} />)}
+        </span>
+      </li>
+    ))}
+  </ul>
+</Base>
