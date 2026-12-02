@@ -147,6 +147,12 @@ deviennent aussi une porte d'entrée, à côté des parcours.
     autres) et remplacer les photos du collembole et de l'enchytréide par les meilleures écartées.
   - Le crédit d'une photo reste sur la fiche, pas sur la vignette de liste.
   - Pas de récapitulatif à cocher en fin de parcours.
+  - « Mon plant a un problème » ne renvoie plus au parcours des moucherons : il ouvre un premier
+    écran de Plant Doctor, « Qu'est-ce que tu vois ? », en grandes cartes à photo par partie du
+    plant (feuilles, tiges, fleurs et fruits, racines et terreau, petites bêtes), chacune listant
+    les symptômes courants. « Petites mouches au-dessus du terreau » ouvre le parcours des
+    moucherons ; les autres symptômes affichent « En préparation » jusqu'à ce que leur fiche soit
+    écrite.
 - **Au-delà du piment.** Capi ne restera pas un site sur le seul piment : le piment reste la
   plante d'exemple de la base de connaissances, et un sélecteur de cultures viendra. Voir
   [TODO.md](../../TODO.md), chantier 7.
