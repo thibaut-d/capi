@@ -16,7 +16,7 @@
       "icon": "leaf",
       "image": "guide/plant-doctor/feuilles-jaunes/feuille-pale.webp",
       "title": { "fr": "Ce que tu vois" },
-      "text": { "fr": "Des feuilles pâles ou jaunes, sur le bas, le haut ou toute la plante. Le jaune est un signal, pas une maladie : il cache plusieurs causes." },
+      "text": { "fr": "Des feuilles pâles ou jaunes, sur le bas, le haut ou toute la plante : le jaune dit que quelque chose ne va pas. Plusieurs choses peuvent le causer." },
       "details": {
         "text": { "fr": "La photo montre un jaunissement entre les nervures sur Capsicum annuum, à gauche, à côté d'une feuille saine, à droite. Elle illustre le symptôme, pas une cause précise : une feuille qui jaunit peut venir d'un excès ou d'un manque d'eau, de racines abîmées, d'un manque d'azote, de fer ou de magnésium, ou de petites bêtes." },
         "sources": [
@@ -29,11 +29,11 @@
       "id": "ou-ca-jaunit",
       "icon": "magnifier",
       "title": { "fr": "Regarde où ça jaunit" },
-      "text": { "fr": "L'endroit du jaune est l'indice qui départage les causes. Regarde le bas, le haut, les nervures et le dessous des feuilles." },
+      "text": { "fr": "L'endroit du jaune aide à trouver la cause. Regarde le bas, le haut, les nervures, c'est-à-dire les petits traits de la feuille, et le dessous." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Les feuilles du bas, les plus vieilles : eau en trop ou azote qui manque" },
+          { "fr": "Les feuilles du bas, les plus vieilles : eau en trop ou en manque, ou azote qui manque" },
           { "fr": "Les jeunes feuilles du haut : le fer manque" },
           { "fr": "Jaune entre les nervures vertes : fer ou magnésium" },
           { "fr": "Fins points clairs, parfois des fils dessous : petites bêtes" }
@@ -53,11 +53,11 @@
       "id": "les-causes",
       "icon": "search",
       "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Du plus simple à contrôler au plus rare. N'ajoute aucun engrais avant d'avoir fait les points 1 et 2." },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute aucun engrais avant d'avoir fait les points 1 et 2." },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Eau et racines. Soupèse le pot : lourd et le terreau reste mouillé ?" },
+          { "fr": "Eau et racines. Soupèse le pot : très lourd et mouillé, ou très léger et sec ?" },
           { "fr": "Azote. Seules les feuilles du bas jaunissent, le pot n'est ni sec ni trempé ?" },
           { "fr": "Fer ou magnésium. Les nervures restent vertes ?" },
           { "fr": "Petites bêtes. Regarde le dessous avec une loupe." }
@@ -78,7 +78,7 @@
       "title": { "fr": "Si c'est l'eau ou les racines" },
       "text": { "fr": "Arrose seulement quand le terreau a séché, puis fais couler l'eau jusqu'en bas. Vide la soucoupe." },
       "details": {
-        "text": { "fr": "Université du Maryland : le signe principal d'un excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur ; l'eau en trop prive d'oxygène les racines fines, qui n'absorbent plus l'eau. Pour savoir quand arroser : soupeser le pot, un terreau sec est plus léger, ou plonger un bâton jusqu'au fond d'un grand pot. Laisser le terreau sécher avant l'arrosage suivant, et améliorer le drainage si l'eau stagne. Une réponse d'extension note que le jaunissement vient aussi d'un manque d'eau." },
+        "text": { "fr": "Université du Maryland, dans une page sur les plantes d'intérieur : le signe principal d'un excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur ; l'eau en trop prive d'oxygène les racines fines, qui n'absorbent plus l'eau. Pour savoir quand arroser : soupeser le pot, un terreau sec est plus léger, ou plonger un bâton jusqu'au fond d'un grand pot. Laisser le terreau sécher avant l'arrosage suivant, et améliorer le drainage si l'eau stagne. Une réponse d'extension note que le jaunissement vient aussi d'un manque d'eau." },
         "sources": [
           { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
           { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
@@ -91,7 +91,7 @@
       "title": { "fr": "Si c'est l'azote" },
       "text": { "fr": "Quand l'eau est bonne et que seul le bas jaunit, un engrais peut aider. Donne-le à la dose de l'étiquette, au pied du plant." },
       "details": {
-        "text": { "fr": "Une réponse d'extension décrit le manque d'azote comme des feuilles du bas qui jaunissent puis une progression vers le haut. Cornell le classe parmi les éléments mobiles, visibles d'abord sur les vieilles feuilles, et recommande un test de sol pour confirmer. L'Université du Maryland cite un engrais liquide appliqué au pied. Aucune source lue ne donne de dose : suis l'étiquette du produit." },
+        "text": { "fr": "Une réponse d'extension décrit le manque d'azote comme des feuilles du bas qui jaunissent puis une progression vers le haut. Cornell le classe parmi les éléments mobiles, visibles d'abord sur les vieilles feuilles, et recommande un test de sol pour confirmer. L'Université du Maryland cite un engrais liquide appliqué au pied, pour les manques en général et non pour l'azote seul. Aucune source lue ne donne de dose : suis l'étiquette du produit." },
         "sources": [
           { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" },
           { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
@@ -103,7 +103,7 @@
       "id": "regle-le-ph",
       "icon": "flask",
       "title": { "fr": "Si c'est le fer" },
-      "text": { "fr": "Mesure le pH du terreau avant tout ajout. Au-dessus de 7, le fer devient difficile à prendre pour les racines." },
+      "text": { "fr": "Demande un test de pH, la mesure de l'acidité du terreau, avant tout ajout. Au-dessus de 7, le fer devient difficile à prendre pour les racines." },
       "details": {
         "text": { "fr": "Université du Maryland : la chlorose du fer est un jaunissement avec les nervures qui restent vertes, causée en général par un manque de fer dû à un pH du sol supérieur à 7,0 ; la page montre un piment atteint. Elle conseille de tester le pH et les éléments du sol. Pour le magnésium, une réponse d'extension décrit un jaunissement entre les nervures sur les vieilles feuilles." },
         "sources": [

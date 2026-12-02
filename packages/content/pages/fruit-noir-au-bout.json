@@ -16,7 +16,7 @@
       "icon": "fruit",
       "image": "guide/plant-doctor/fruit-noir-au-bout/bout-noir.webp",
       "title": { "fr": "Ce que tu vois" },
-      "text": { "fr": "Une tache brune, creuse, qui noircit au bout du fruit, à l'opposé de la tige. Elle s'appelle la pourriture apicale." },
+      "text": { "fr": "Une tache brune, creuse, noircit au bout du fruit, à l'opposé de la tige : c'est la pourriture apicale. La photo montre une tomate : le même trouble existe sur le piment." },
       "details": {
         "text": { "fr": "La photo montre le même trouble sur une tomate : aucune photo libre sur un piment n'a été trouvée. UF/IFAS décrit sur le poivron une tache vert clair ou jaune qui s'enfonce, puis un creux qui noircit sous des champignons qui vivent sur les tissus morts ; les fruits atteints peuvent aussi mûrir trop tôt. Les fruits les plus précoces du plant sont les plus touchés." },
         "sources": [
@@ -48,10 +48,12 @@
       "id": "la-vraie-cause",
       "icon": "drop",
       "title": { "fr": "Le calcium arrive mal" },
-      "text": { "fr": "Ce n'est presque jamais un manque de calcium dans la terre. Le calcium voyage avec l'eau : quand l'eau manque ou varie, le fruit n'en reçoit pas assez." },
+      "text": { "fr": "Le plus souvent, ce n'est pas un manque de calcium dans la terre. Le calcium voyage avec l'eau : quand l'eau manque ou varie, le fruit n'en reçoit pas assez." },
       "details": {
-        "text": { "fr": "UF/IFAS : la pourriture apicale vient d'un manque de calcium dans les tissus du jeune fruit qui grossit vite. Les sols de culture contiennent en général assez de calcium ; d'autres facteurs sont le plus souvent en cause. Le calcium monte surtout avec l'eau qui s'évapore par les feuilles, et les feuilles en reçoivent plus que les fruits. Un manque d'eau réduit donc ce qui arrive au fruit. Marcelis et Ho : les fruits qui ont eu la pourriture poussaient plus vite au départ, et la teneur en calcium du fruit mûr était plus basse chez les gros fruits et les fruits atteints ; la page lue ne traite pas du calcium du sol." },
+        "text": { "fr": "UF/IFAS : la pourriture apicale vient d'un manque de calcium dans les tissus du jeune fruit qui grossit vite. Les sols de culture contiennent en général assez de calcium ; d'autres facteurs sont le plus souvent en cause. Le calcium monte surtout avec l'eau qui s'évapore par les feuilles, et les feuilles en reçoivent plus que les fruits. Un manque d'eau réduit donc ce qui arrive au fruit. Marcelis et Ho : les fruits qui ont eu la pourriture poussaient plus vite au départ, et la teneur en calcium du fruit mûr était plus basse chez les gros fruits et les fruits atteints ; la page lue ne traite pas du calcium du sol. Université du Maryland : un arrosage irrégulier limite l'absorption du calcium même quand le sol en contient assez. Clemson : la pourriture apicale peut survenir alors que le calcium du sol est suffisant, et le calcium suit l'eau dans la plante." },
         "sources": [
+          { "label": "Université du Maryland, Blossom end rot (vegetables)", "url": "https://extension.umd.edu/resource/blossom-end-rot-vegetables", "grade": "B" },
+          { "label": "Clemson HGIC, Gardening myths: fix blossom end rot with calcium sprays", "url": "https://hgic.clemson.edu/gardening-myths-fix-blossom-end-rot-with-calcium-sprays/", "grade": "B" },
           { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
           { "label": "Marcelis et Ho 1999, Blossom-end rot in relation to growth rate and calcium content in fruits of sweet pepper, J. Exp. Bot. 50 : 357-363", "url": "https://academic.oup.com/jxb/article/50/332/357/600787", "grade": "A" },
           { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" }
@@ -62,7 +64,7 @@
       "id": "les-causes",
       "icon": "search",
       "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Du plus simple à contrôler au plus rare. Ne verse pas de calcium avant les points 1 à 3." },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne verse pas de calcium avant les points 1 à 3." },
       "block": {
         "kind": "stepFlow",
         "items": [
@@ -83,7 +85,7 @@
       "id": "regle-l-eau",
       "icon": "droplet",
       "title": { "fr": "Si c'est l'eau" },
-      "text": { "fr": "Garde le terreau humide en continu, jour et nuit. Arrose avant que le pot sèche complètement, surtout quand les fruits grossissent." },
+      "text": { "fr": "Garde le terreau un peu humide, jamais trempé, jamais sec. Arrose avant que le pot sèche complètement, surtout quand les fruits grossissent." },
       "details": {
         "text": { "fr": "UF/IFAS : viser une humidité du sol uniforme de jour comme de nuit, plus d'irrigation aux heures chaudes pendant la nouaison ; garder de l'eau la nuit car la pression des racines pousse aussi le calcium vers les fruits quand l'air est humide. NMSU H-240 relie la pourriture apicale à un arrosage insuffisant. Le fruit déjà atteint n'est pas traité par la page : l'effort porte sur les fruits suivants." },
         "sources": [
@@ -111,8 +113,10 @@
       "title": { "fr": "Si le calcium manque vraiment" },
       "text": { "fr": "Fais d'abord un test de terreau. Les sprays de calcium sur les feuilles ne corrigent en général pas le problème." },
       "details": {
-        "text": { "fr": "UF/IFAS : un test de sol confirme un calcium insuffisant ; un indice Mehlich-1 de 300 ppm ou plus indique assez de calcium. Les engrais de calcium solubles coûtent cher, et le calcium appliqué sur les feuilles ne redescend pas vers les fruits, donc il ne corrige ni ne prévient en général la pourriture apicale." },
+        "text": { "fr": "UF/IFAS : un test de sol confirme un calcium insuffisant ; un indice Mehlich-1 de 300 ppm ou plus indique assez de calcium. Les engrais de calcium solubles coûtent cher, et le calcium appliqué sur les feuilles ne redescend pas vers les fruits, donc il ne corrige ni ne prévient en général la pourriture apicale. Clemson conclut que les sprays foliaires de calcium ne sont pas efficaces ; l'Université du Maryland leur accorde au mieux un soulagement temporaire." },
         "sources": [
+          { "label": "Clemson HGIC, Gardening myths: fix blossom end rot with calcium sprays", "url": "https://hgic.clemson.edu/gardening-myths-fix-blossom-end-rot-with-calcium-sprays/", "grade": "B" },
+          { "label": "Université du Maryland, Blossom end rot (vegetables)", "url": "https://extension.umd.edu/resource/blossom-end-rot-vegetables", "grade": "B" },
           { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" }
         ]
       }

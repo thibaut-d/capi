@@ -27,11 +27,11 @@
       "id": "le-depart",
       "icon": "thermometer",
       "title": { "fr": "Chaud, sec, sombre, chargé ?" },
-      "text": { "fr": "Repense à la semaine passée. Une chaleur, un pot resté sec, peu de lumière ou beaucoup de fruits en route : voilà ce qui départage." },
+      "text": { "fr": "Repense à la semaine passée. Une chaleur, un pot resté sec, peu de lumière ou beaucoup de fruits en route : voilà ce qui aide à trouver la cause." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Jour à 32 °C ou plus, nuit au-dessus de 24 °C : trop chaud" },
+          { "fr": "Jour 32 à 35 °C ou plus, nuit au-dessus de 24 °C : trop chaud" },
           { "fr": "Nuit sous 13 à 16 °C : trop froid" },
           { "fr": "Terreau sec ou trempé par périodes : eau irrégulière" },
           { "fr": "Plant à l'ombre, ou déjà plein de fruits : manque d'énergie" }
@@ -51,7 +51,7 @@
       "id": "les-causes",
       "icon": "search",
       "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Cinq causes, de la plus citée à la moins citée. Un engrais ne répare aucune des quatre premières." },
+      "text": { "fr": "Dans l'ordre pour vérifier. N'ajoute pas d'engrais pour ça avant d'avoir regardé les quatre premières." },
       "block": {
         "kind": "stepFlow",
         "items": [
@@ -63,7 +63,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit les causes citées par les fiches d'extension, la chaleur et l'eau d'abord. NC State précise que la chute n'est pas causée par un manque d'engrais et que l'azote en excès peut y contribuer. NMSU liste aussi le vent fort, l'humidité de l'air élevée et les insectes." },
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit les causes citées par les fiches d'extension, la chaleur et l'eau d'abord. NC State précise que la chute n'est pas causée par un manque d'engrais et que l'azote en excès peut y contribuer. NMSU liste aussi le vent fort, l'humidité de l'air élevée et les insectes, et recommande de bien arroser et fertiliser pendant la floraison : un engrais équilibré n'est donc pas interdit, mais il ne règle pas à lui seul la chute." },
         "sources": [
           { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
           { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
@@ -101,7 +101,7 @@
       "id": "regle-la-lumiere",
       "icon": "sun",
       "title": { "fr": "Si c'est la lumière" },
-      "text": { "fr": "Rapproche le plant d'une fenêtre ou d'une lampe. Un plant qui reste dans l'ombre perd ses fleurs." },
+      "text": { "fr": "Rapproche le plant d'une fenêtre ou d'une lampe. Ombre trop épaisse toute la journée, pas juste l'après-midi, et il perd ses fleurs." },
       "details": {
         "text": { "fr": "Marcelis et collègues : un ombrage à 33 % de la lumière pendant 7 jours, au moment sensible, a augmenté la chute des fleurs et des fruits ; ce moment va de peu avant l'ouverture de la fleur à environ deux semaines après. L'Université du Maryland liste l'ombre excessive, mais conseille quand même l'ombre de fin d'après-midi pour les poivrons : l'ombre légère contre la chaleur n'est pas le problème." },
         "sources": [
