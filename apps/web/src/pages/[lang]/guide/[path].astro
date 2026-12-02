@@ -24,10 +24,11 @@ const T = t(lang);
 const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
 const pages = await getCollection('pages');
 const images = (await getCollection('images')).map((i) => i.data);
+const organisms = (await getCollection('organisms')).map((i) => i.data);
 const steps = path.pages
   .map((id) => pages.find((entry) => entry.id === id)!.data)
   .map((page) => {
-    const first = pageScreenViews(page, lang, T, images)[0];
+    const first = pageScreenViews(page, lang, T, images, organisms)[0];
     const planned = !isPublished(page);
     return {
       id: page.id,

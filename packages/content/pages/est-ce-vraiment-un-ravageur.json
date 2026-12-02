@@ -1,0 +1,71 @@
+{
+  "id": "est-ce-vraiment-un-ravageur",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Est-ce vraiment un ravageur ?" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras distinguer la larve de sciaride de ses sosies sans danger ou utiles." },
+  "brief": { "fr": "Étape de tri du parcours des moucherons : comparer en photos la larve de sciaride, le collembole, l'enchytréide et l'acarien prédateur, donner un verdict par bête ; si ce n'est pas un sciaride, laisser faire et finir le parcours." },
+  "body": [],
+  "related": ["sciaride", "collembole", "enchytreide", "stratiolaelaps-scimitus"],
+  "tags": ["sciarides", "sosies", "identification", "parcours"],
+  "screens": [
+    {
+      "id": "compare",
+      "icon": "magnifier",
+      "title": { "fr": "Compare les quatre" },
+      "text": { "fr": "Regarde la tête et la façon de bouger. Un seul de ces quatre est à surveiller." },
+      "block": {
+        "kind": "lookalikes",
+        "items": [
+          { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Larve claire, tête noire brillante." } },
+          { "organism": "collembole", "verdict": "harmless", "sign": { "fr": "Saute quand on arrose, sans tête noire." } },
+          { "organism": "enchytreide", "verdict": "harmless", "sign": { "fr": "Petit ver blanc, sans tête noire." } },
+          { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } }
+        ]
+      },
+      "details": {
+        "text": { "fr": "La larve de sciaride a une tête noire brillante et un corps blanchâtre à transparent, sans pattes (UC IPM). Le collembole saute grâce à un appendice en fourche et ne pique pas. L'enchytréide est un petit ver clair, sans tête noire. L'acarien prédateur Stratiolaelaps scimitus se vend comme auxiliaire : il mange les larves de sciaride. Les photos ne sont pas à la même échelle : regarde les tailles sur chaque fiche." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "UC IPM, Springtails", "url": "https://ipm.ucanr.edu/home-and-landscape/springtails/", "grade": "B" },
+          { "label": "University at Buffalo, Soil wiki : Enchytraeidae", "url": "https://soil.evs.buffalo.edu/index.php/Enchytraeidae", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "tete-noire",
+      "icon": "flag",
+      "title": { "fr": "Tête noire ? Continue" },
+      "text": { "fr": "Un ver clair avec une tête noire brillante, c'est une larve de sciaride. Passe à l'étape suivante." },
+      "details": {
+        "text": { "fr": "La taille de la larve atteint environ 6 mm à maturité (UNH). Pour distinguer l'adulte de la mouche des rivages : ses antennes sont plus longues que la tête, et la nervure en Y de l'aile se voit sur un carton collant (UConn). L'identification de l'espèce exacte demande un spécialiste." },
+        "sources": [
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "laisse-les",
+      "icon": "recycle",
+      "title": { "fr": "Sans tête noire ? Laisse-les" },
+      "text": { "fr": "Collemboles et petits vers blancs recyclent la matière. Ne fais rien, et laisse sécher un peu le dessus du terreau." },
+      "details": {
+        "text": { "fr": "Le collembole mange des débris morts et des micro-organismes, avec peu ou pas de dégâts dans un pot d'intérieur (CSU) ; UC IPM note que certaines espèces rongent des semis. Pour l'enchytréide, « sans danger » s'appuie sur son rôle de décomposeur : aucune page lue ne traite d'un dégât éventuel." },
+        "sources": [
+          { "label": "Colorado State University Extension, Springtails", "url": "https://extension.colostate.edu/resource/springtails/", "grade": "B" },
+          { "label": "UC IPM, Springtails", "url": "https://ipm.ucanr.edu/home-and-landscape/springtails/", "grade": "B" },
+          { "label": "University at Buffalo, Soil wiki : Enchytraeidae", "url": "https://soil.evs.buffalo.edu/index.php/Enchytraeidae", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "sol-vivant",
+      "icon": "leaf",
+      "title": { "fr": "Un pot en sol vivant ?" },
+      "text": { "fr": "Lis aussi « Sol vivant en intérieur : moucherons, humidité, odeurs »." }
+    }
+  ]
+}

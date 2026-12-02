@@ -1,0 +1,71 @@
+{
+  "id": "agir-sur-le-terreau",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Agir sur le terreau" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras rendre ton terreau moins accueillant avant de traiter." },
+  "brief": { "fr": "Étape d'action du parcours des moucherons : agir d'abord sur le milieu (laisser sécher la surface, drainer, éviter le compost jeune), pièges jaunes pour suivre. Le sable en couverture et l'arrosage par le dessous ne sont pas écrits : aucune source lue ne les donne." },
+  "body": [],
+  "related": ["sciaride", "perlite", "moucherons-du-terreau-sciarides"],
+  "tags": ["sciarides", "arrosage", "pièges jaunes", "parcours"],
+  "screens": [
+    {
+      "id": "laisse-secher",
+      "icon": "droplet",
+      "title": { "fr": "Laisse sécher la surface" },
+      "text": { "fr": "Arrose, puis attends que le dessus du terreau sèche avant d'arroser encore." },
+      "details": {
+        "text": { "fr": "UC IPM : laisser sécher la surface du terreau entre deux arrosages, et éviter l'excès d'eau avant tout traitement. Le cycle complet du sciaride dure environ 17 jours en conditions favorables." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "allege-le-melange",
+      "icon": "pot",
+      "title": { "fr": "Allège le mélange" },
+      "text": { "fr": "Un terreau plus aéré draine mieux. Ajoute de la perlite ou du sable au mélange." },
+      "details": {
+        "text": { "fr": "UC IPM conseille d'augmenter la part de perlite ou de sable dans le mélange pour améliorer le drainage. La fiche de la perlite donne ses limites." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "evite-compost-jeune",
+      "icon": "recycle",
+      "title": { "fr": "Évite le compost jeune" },
+      "text": { "fr": "Pour un nouveau pot, choisis un terreau sans compost de moins d'un an." },
+      "details": {
+        "text": { "fr": "UNH : éviter les terreaux faits de compost de moins d'un an. UC IPM : éviter la matière organique mal compostée, sauf pasteurisée." },
+        "sources": [
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "carton-jaune",
+      "icon": "eye",
+      "title": { "fr": "Pose un carton jaune" },
+      "text": { "fr": "Il attrape les adultes et te montre s'ils sont nombreux. Il ne règle pas le problème des larves." },
+      "block": {
+        "kind": "doDont",
+        "do": [{ "fr": "Pose-le à plat sur le terreau." }, { "fr": "Compte les mouches chaque semaine." }],
+        "dont": [{ "fr": "Ne compte pas sur lui pour supprimer les larves." }]
+      },
+      "details": {
+        "text": { "fr": "UNH et UConn : cartons jaunes face vers le haut sur le terreau, à relever chaque semaine pour suivre la population. UC IPM : les cartons attrapent des adultes mais ne règlent pas seuls la population de larves." },
+        "sources": [
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "si-les-moucherons-continuent",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Si ça continue" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quoi utiliser contre les larves si le terreau sec ne suffit pas." },
+  "brief": { "fr": "Dernière étape du parcours des moucherons : Bti et deux auxiliaires, avec leur cible (les larves). Doses renvoyées au fournisseur. Chaque solution ouvre sa fiche." },
+  "body": [],
+  "related": ["bti", "stratiolaelaps-scimitus", "steinernema-feltiae", "sciaride", "moucherons-du-terreau-sciarides"],
+  "tags": ["sciarides", "bti", "auxiliaires", "parcours"],
+  "screens": [
+    {
+      "id": "viser-les-larves",
+      "icon": "search",
+      "title": { "fr": "Vise les larves" },
+      "text": { "fr": "Les larves vivent dans le terreau. Les trois aides de cette page agissent sur elles, pas sur les adultes." },
+      "details": {
+        "text": { "fr": "UC IPM présente Bti, nématodes et acariens prédateurs comme des traitements après les mesures culturales. Aucune source lue ne les compare dans un pot de plante isolé." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "bti",
+      "icon": "shield",
+      "figure": { "value": "5", "unit": "jours", "label": { "fr": "entre deux applications" } },
+      "title": { "fr": "Bti : une bactérie" },
+      "text": { "fr": "Elle tue les larves qui la mangent. Renouvelle-la souvent : elle ne dure pas." },
+      "details": {
+        "text": { "fr": "En terreau d'intérieur, UC IPM indique des applications répétées à environ cinq jours d'intervalle. Le contrôle est temporaire. Suis l'étiquette du produit pour la dose." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "NPIC (Oregon State University), Bacillus thuringiensis (Bt) general fact sheet", "url": "https://www.npic.orst.edu/factsheets/BTgen.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "acarien-predateur",
+      "icon": "plant",
+      "title": { "fr": "Un acarien qui mange les larves" },
+      "text": { "fr": "Verse-le sur le terreau humide tôt, avant que les larves soient nombreuses. Seul, il suffit rarement." },
+      "details": {
+        "text": { "fr": "K-State : Stratiolaelaps scimitus mange jusqu'à 30 proies par jour, mais utilisé seul il suffit rarement ; UC IPM estime qu'il fonctionne probablement mal dans un pot isolé. Les doses dépendent du fournisseur." },
+        "sources": [
+          { "label": "Kansas State University, Stratiolaelaps scimitus : biological control agent of fungus gnats and the western flower thrips (MF3632)", "url": "https://bookstore.ksre.ksu.edu/download/stratiolaelaps-scimitus-biological-control-agent-of-fungus-gnats-and-the-western-flower-thrips_MF3632", "grade": "B" },
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "nematodes",
+      "icon": "thermometer",
+      "figure": { "value": "15 à 26", "unit": "°C", "label": { "fr": "pour qu'ils agissent le mieux" } },
+      "title": { "fr": "Des nématodes dans l'eau" },
+      "text": { "fr": "Ces vers minuscules entrent dans les larves et les tuent. Arrose avec eux, puis garde le terreau humide." },
+      "details": {
+        "text": { "fr": "K-State : Steinernema feltiae tue la larve en 24 à 48 heures, agit de 8 à 30 °C, au mieux de 15 à 26 °C ; il noie dans un terreau détrempé et se dessèche dans un terreau sec. UConn : actifs 10 à 14 jours ; prévois plusieurs applications au départ. Les doses dépendent du fournisseur." },
+        "sources": [
+          { "label": "Kansas State University, Steinernema feltiae : biological control agent of fungus gnat larvae (MF3649)", "url": "https://bookstore.ksre.ksu.edu/download/steinernema-feltiae-biological-control-agent-of-fungus-gnat-larvae_MF3649", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

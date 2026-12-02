@@ -50,9 +50,18 @@
       "text": {
         "fr": "Les pièges jaunes capturent des adultes mais ne règlent pas seuls la population de larves dans le substrat."
       }
+    },
+    {
+      "kind": "lookalikes",
+      "items": [
+        { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Larve claire, tête noire brillante." } },
+        { "organism": "collembole", "verdict": "harmless", "sign": { "fr": "Saute quand on arrose, sans tête noire." } },
+        { "organism": "enchytreide", "verdict": "harmless", "sign": { "fr": "Petit ver blanc, sans tête noire." } },
+        { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } }
+      ]
     }
   ],
-  "related": [],
+  "related": ["sciaride", "collembole", "enchytreide", "bti", "stratiolaelaps-scimitus", "steinernema-feltiae"],
   "tags": [
     "sciarides",
     "ravageurs",

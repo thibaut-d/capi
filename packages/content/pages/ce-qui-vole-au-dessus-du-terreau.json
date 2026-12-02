@@ -1,0 +1,66 @@
+{
+  "id": "ce-qui-vole-au-dessus-du-terreau",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Ce que tu vois" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras décrire ce qui vole au-dessus de ton terreau avant de décider d'agir." },
+  "brief": { "fr": "Première étape du parcours des moucherons : décrire ce que le lecteur voit (petites mouches sombres près du pot), dire que l'adulte ne fait pas de dégâts, que le souci vient des larves, et donner un test simple pour les trouver." },
+  "body": [],
+  "related": ["sciaride", "moucherons-du-terreau-sciarides"],
+  "tags": ["sciarides", "ravageurs", "parcours"],
+  "screens": [
+    {
+      "id": "petites-mouches",
+      "icon": "eye",
+      "figure": { "value": "2", "unit": "mm", "label": { "fr": "de long, environ" } },
+      "title": { "fr": "De petites mouches sombres" },
+      "text": { "fr": "Ce sont de minuscules moucherons noirs. Ils volent mal et restent près du pot." },
+      "details": {
+        "text": { "fr": "L'adulte du sciaride mesure 1/16 à 1/8 de pouce, soit 1,6 à 3,2 mm : une mouche sombre aux ailes gris clair, dont les antennes sont plus longues que la tête." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "adultes-sans-danger",
+      "icon": "check",
+      "title": { "fr": "L'adulte ne fait pas de dégâts" },
+      "text": { "fr": "Il ne mord pas et n'abîme pas la plante. Il gêne, c'est tout." },
+      "details": {
+        "text": { "fr": "UC IPM : les adultes ne détériorent pas les plantes et ne piquent pas les personnes ; leur présence est avant tout une gêne. Ce sont les larves qui s'attaquent aux racines." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-larves",
+      "icon": "search",
+      "title": { "fr": "Le souci, ce sont les larves" },
+      "text": { "fr": "Elles vivent dans le terreau humide, là où tu ne les vois pas. Elles abîment surtout les racines des semis et des jeunes plants." },
+      "details": {
+        "text": { "fr": "Les larves se nourrissent de matière organique, de poils racinaires et de champignons. Une plante qui flétrit vient plus souvent d'un arrosage excessif ou d'un mauvais drainage que des larves. Aucune source lue ne donne le nombre de larves à partir duquel le dégât devient visible." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "test-pomme-de-terre",
+      "icon": "magnifier",
+      "figure": { "value": "2", "unit": "jours", "label": { "fr": "avant de relever le morceau" } },
+      "title": { "fr": "Cherche les larves" },
+      "text": { "fr": "Pose un morceau de pomme de terre sur le terreau. Relève-le après deux jours : regarde dessous." },
+      "details": {
+        "text": { "fr": "UNH et UConn décrivent ce test : un morceau de pomme de terre posé sur le terreau, relevé après deux jours, pour y repérer les larves. Un carton jaune collant posé à plat sur le terreau attrape les adultes." },
+        "sources": [
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" },
+          { "label": "UConn IPM, Biological control of fungus gnats", "url": "https://ipm.cahnr.uconn.edu/ipm-biological-control-of-fungus-gnats/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

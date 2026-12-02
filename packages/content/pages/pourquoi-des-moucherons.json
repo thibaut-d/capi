@@ -1,0 +1,54 @@
+{
+  "id": "pourquoi-des-moucherons",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Pourquoi ils sont là" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras ce qui attire les sciarides dans un pot." },
+  "brief": { "fr": "Étape de cause du parcours des moucherons : terreau humide, matière organique jeune, drainage faible. Seulement des causes sourcées." },
+  "body": [],
+  "related": ["sciaride", "moucherons-du-terreau-sciarides"],
+  "tags": ["sciarides", "humidité", "parcours"],
+  "screens": [
+    {
+      "id": "surface-humide",
+      "icon": "droplet",
+      "title": { "fr": "Un terreau toujours humide" },
+      "text": { "fr": "Les sciarides aiment l'humidité. Un terreau qui ne sèche jamais leur plaît." },
+      "details": {
+        "text": { "fr": "UC IPM : les sciarides prospèrent en milieu humide, surtout là où se trouvent beaucoup de végétaux en décomposition et de champignons. UNH : ils préfèrent les milieux humides, donc il ne faut pas surarroser." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "terreau-riche",
+      "icon": "pot",
+      "title": { "fr": "Un terreau riche en compost" },
+      "text": { "fr": "Le compost jeune, les paillis et les engrais organiques en décomposition les attirent aussi." },
+      "details": {
+        "text": { "fr": "UC IPM cite l'herbe de tonte, le compost, les engrais organiques et les paillis humides en décomposition comme lieux de ponte favoris, et conseille d'éviter la matière organique mal compostée dans un terreau, sauf si elle est pasteurisée. UNH conseille d'éviter les terreaux faits d'un compost de moins d'un an." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pot-qui-draine-mal",
+      "icon": "flask",
+      "title": { "fr": "Un pot qui draine mal" },
+      "text": { "fr": "L'eau qui reste au fond garde le terreau mouillé longtemps. C'est un coin idéal pour les larves." },
+      "details": {
+        "text": { "fr": "UC IPM recommande d'éviter l'excès d'arrosage et d'améliorer le drainage avant tout traitement. UNH ajoute d'éliminer les zones mouillées sous les tablettes, qui peuvent devenir des lieux de ponte. Les sources lues décrivent surtout la culture sous serre, pas le pot isolé à la maison." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Fungus gnats (fact sheet)", "url": "https://extension.unh.edu/resource/fungus-gnats-fact-sheet", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
