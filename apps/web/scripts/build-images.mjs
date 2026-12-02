@@ -44,7 +44,7 @@ for (const entry of manifest) {
   // Les photos des choses du pot (`things/…`) sont conservées de la même façon dans le paquet de contenu.
   // Une image du guide conservée dans le paquet de contenu est servie par src/pages/images/guide/ :
   // la recopier dans public/ créerait un doublon que la construction écarte.
-  if (/^(guide|things)\//.test(entry.path) && existsSync(resolve(here, '../../../packages/content/images', entry.path))) { console.log(`= ${entry.path} (paquet de contenu)`); continue; }
+  if (/^(guide|things|organisms)\//.test(entry.path) && existsSync(resolve(here, '../../../packages/content/images', entry.path))) { console.log(`= ${entry.path} (paquet de contenu)`); continue; }
   if (entry.license === 'generated' || !entry.sourceUrl) { console.log(`- ${entry.path} : image générée, rien à télécharger`); continue; }
   try {
     if (!originals.has(entry.sourceUrl)) {
