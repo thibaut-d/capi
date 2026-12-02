@@ -35,6 +35,47 @@ les faits sont repris, reformulés.
 - [Wikimedia Commons, File:Capsicum annuum clorosis.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg) — Dacnoh · **CC BY-SA 3.0** (page du fichier lue) · photo de l'écran « Ce que tu vois » de `feuilles-jaunes`.
 - [Wikimedia Commons, File:Blossom end rot tomato 2017 A.jpg](https://commons.wikimedia.org/wiki/File:Blossom_end_rot_tomato_2017_A.jpg) — Fructibus · **CC0** (page du fichier lue) · photo de `fruit-noir-au-bout`, **sur une tomate** (aucune photo libre de piment trouvée sur Commons : recherches « blossom end rot », « pepper blossom end rot », « bell pepper blossom end » ; toutes les photos sont sur tomate). L'alt le dit.
 
+## Pages 4 à 6 (2026-12-02) : `taches-sur-les-feuilles`, `feuilles-tordues`, `petites-betes-sous-les-feuilles`
+
+Droits : inspiration seule, faits reformulés. « WebFetch » = page ouverte par l'outil, qui renvoie un résumé fidèle du texte ; « pypdf » = PDF enregistré puis texte extrait et lu en entier.
+
+- [Université du Maryland, Bacterial leaf spots on pepper leaves](https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : petites taches mouillées dessus, boutons sous les vieilles feuilles, puis centre gris à brun clair au bord plus foncé ; propagation par éclaboussures et manipulation de plants mouillés, aussi par graine et plants ; éviter l'arrosage par-dessus, pailler, retirer les parties très atteintes, variétés résistantes, graines et plants sains ; cuivre fixe tous les 10 à 14 jours sans produit ni dose ; la page ne compare pas avec d'autres taches et ne donne pas de consigne de sécurité (page non reprise pour l'eau de Javel de la graine).
+- [NC State Extension, Cercospora leaf spot (frogeye leaf spot) on pepper](https://content.ces.ncsu.edu/cercospora-leaf-spot-frogeye-leaf-spot-on-pepper) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : taches rondes mouillées puis claires au bord foncé, centre qui sèche et se fend ; temps chaud et humide ; survit sur les débris ; au jardin retirer tôt les feuilles atteintes ; enterrer les débris, alterner, variétés résistantes ; fongicides cités pour les producteurs conventionnels, sans dose (pas repris) ; bio : gestes de culture seulement.
+- [Université du Minnesota, Pepper: leaf spots (outil de diagnostic)](https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesspots.html) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : tache bactérienne (taches brunes à bord foncé, d'abord sur les feuilles du bas) ; phytophthora (taches mouillées à beiges, blanchies, propagation très rapide par temps frais et mouillé) ; le virus donne mosaïque et déformation plutôt que des taches ; aucun traitement donné.
+- [NMSU, Guide H-249](https://pubs.nmsu.edu/_h/H249.pdf) — relue en entier (pypdf) pour cette page : coup de soleil possible sur le feuillage quand soleil intense et chaleur s'ajoutent, feuilles déjà affaiblies par une maladie plus exposées ; vent chargé de sable : taches mortes ; brise-vent ; grêle : feuillage déchiré ; sels : bords de feuilles brûlés.
+- [Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?](https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf) — Masabni, Anciso et Wallace, 2012 · **B** · PDF lu en entier (pypdf) ; **porte sur la tomate** (photos de tomate, haricot, aubergine, piment), dit dans les pages
+  · Ce qu'on y prend : cinq causes (vent et chaleur sèche, dérive d'herbicide, résidu d'herbicide dans foin, fumier ou compost à l'aminopyralide, tarsonèmes, virus) ; enroulement physiologique par temps chaud et sec ; pas de remède pour les feuilles touchées par le 2,4-D, la pousse nouvelle dit si le plant s'en remet (4 à 6 semaines de saison restantes) ; tarsonèmes 0,10 à 0,30 mm, œufs en « boules de Noël », dessous bronzé ; soufre sous conditions (variété tolérante, pas au-dessus de 90 °F, pas de plante en manque d'eau), huiles, savons, acariens prédateurs ; virus : marbrures jaune-vert, géminivirus par l'aleurode, arracher et jeter.
+- [UC IPM, Aphids](https://ipm.ucanr.edu/home-and-landscape/aphids/) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : cornicules, groupes qui bougent peu ; certaines espèces enroulent les feuilles et les feuilles enroulées abritent les pucerons ; miellat, fourmis ; jet d'eau fort tôt dans la journée, retrait des feuilles atteintes, éviter l'excès d'azote ; savons et huiles « meilleurs choix » si un produit est nécessaire, couverture du dessous, pas sur une plante en manque d'eau ni au-dessus de 90 °F, essai sur une petite zone ; huile à 1 à 2 % ; pas de dose pour le savon ; systémiques déconseillés sur plante en fleur.
+- [UC IPM, Whiteflies](https://ipm.ucanr.edu/home-and-landscape/whiteflies/) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : adultes qui s'envolent, larves aplaties sous les feuilles qui causent l'essentiel des dégâts ; miellat ; jets d'eau et retrait des feuilles ; savons et huiles réduisent sans supprimer, pas de plante en manque d'eau ni plus de 90 °F ; panneaux jaunes pour surveiller ; transmission de virus ; la page ne parle pas d'enroulement.
+- [UC IPM, Thrips](https://ipm.ucanr.edu/home-and-landscape/thrips/) — **B** · lue (WebFetch)
+  · Ce qu'on y prend : taches argentées, points noirs, déformation possible ; papier blanc, panneaux bleus ou jaunes ; confirmer avant d'agir ; arroser, éviter l'excès d'azote, voiles ; produits de contact en dernier recours, spinosad toxique pour abeilles et ennemis naturels environ un jour, pas sur plante en fleur ; un traitement ne répare pas les tissus abîmés.
+- [UC IPM, Spider mites](https://ipm.ucanr.edu/home-and-landscape/spider-mites/) — **B** · déjà lue (voir plus haut)
+- [Cornell, Soil Health, nutrient deficiencies](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — relue pour cette page : cinq types de symptômes (croissance freinée, chlorose, chlorose entre nervures, rouge-violet, nécrose), aucune forme de feuille décrite. D'où la phrase « aucune source lue ne relie l'enroulement à un manque d'engrais ».
+- [Wikimedia Commons, File:Bacterial leaf spot of pepper (Capsicum sp.) (43614805831).jpg](https://commons.wikimedia.org/wiki/File:Bacterial_leaf_spot_of_pepper_(Capsicum_sp.)_(43614805831).jpg) — Scot Nelson · **CC0** (page du fichier lue) · photo de `taches-sur-les-feuilles` ; vue à l'écran : feuille de piment aux petites taches brunes à bord jaune. Écartées après vue : File:Bacterial leaf spot on pepper.jpg (Netty4299, CC0, vue d'un champ où l'on ne voit pas les taches).
+- [Wikimedia Commons, File:Yellow curl leaf disease Pj IMG 3163.jpg](https://commons.wikimedia.org/wiki/File:Yellow_curl_leaf_disease_Pj_IMG_3163.jpg) — Kembangraps · **CC0** (page du fichier lue) · photo de `feuilles-tordues` : jeunes feuilles de piment pâles, marbrées, un peu recroquevillées ; l'auteur la classe en maladie à virus (bégomovirus), à Java. Dit comme un cas.
+- [Wikimedia Commons, File:Myzus persicae 75370975.jpg](https://commons.wikimedia.org/wiki/File:Myzus_persicae_75370975.jpg) — Alexis (Alexis Tinker-Tsavalas, iNaturalist) · **CC BY 4.0** (page du fichier lue) · photo de `petites-betes-sous-les-feuilles` : un puceron de près sur une feuille ; la page ne dit pas la plante ni la face de la feuille, l'alt le dit.
+
+### Tentés sans succès (pages 4 à 6)
+
+- `https://extension.umn.edu/yard-and-garden-news/noticing-herbicide-drift-your-garden` — 403 (WebFetch) ; `fetch-with-chrome.mjs` : « not captured » en mode PDF, DOM sans corps d'article en mode DUMP. Non citée ; la dérive d'herbicide repose sur Texas A&M E-626.
+- `https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/solanaceous-bacterial-spot` — 403 (WebFetch). Non citée.
+- `https://extension.unl.edu/statewide/platte/Horticulture/23%20July%203%20Curled%20Tomato%20and%20Pepper%20Leaves.pdf` — 404. Non citée.
+- `https://ask.extension.org/kb/faq.php?id=870584` — question privée, « Access Denied ». Non citée.
+- `https://ucanr.edu/blog/pests-urban-landscape/article/curling-leaves-plants` — 403. Non citée.
+- `https://ipm.cahnr.uconn.edu/bacterial-leaf-spot-in-peppers` — lue, mais elle ne donne ni test au mouchoir ni anneaux concentriques (affirmations vues seulement dans un résumé de moteur de recherche, non lues) ; non citée. Un lecteur des deux maladies à l'œil n'a donc aucune règle de départage sourcée : la page le dit.
+
+### Limites (pages 4 à 6)
+
+- Aucune source lue ne chiffre la fréquence des causes, ni des bêtes : les ordres de vérification suivent la facilité du contrôle.
+- Aucune source lue ne relie l'enroulement des feuilles à un manque d'engrais, ni à la lumière : la page `feuilles-tordues` le dit au lieu de l'affirmer.
+- Texas A&M E-626 porte sur la tomate ; les conseils sont repris pour le piment avec la mention « la page porte sur la tomate » dans « En savoir plus ». Les sources UC IPM portent sur les plantes de jardin en général, pas sur le piment seul.
+- Les seuils de température des savons et huiles sont en °F dans les sources (90 °F, environ 32 °C).
+
 ## Pas de photo libre
 
 - `fleurs-qui-tombent` : recherches Commons « Capsicum flower dropped petals », « flower abscission pepper », « Capsicum annuum flower plant » : aucune photo d'une fleur de piment qui tombe. Écran avec picto de repli.

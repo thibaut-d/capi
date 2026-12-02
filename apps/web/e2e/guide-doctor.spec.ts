@@ -14,14 +14,17 @@ test('le bouton « Mon plant a un problème » de l’accueil mène à l’écra
   await expect(page.locator('.doctor-group__title')).toHaveText(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
 });
 
-test('quatre symptômes ouvrent une page ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
+test('sept symptômes ouvrent une page ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
   await page.goto('/fr/guide/mon-plant-a-un-probleme/');
   const gnats = page.getByRole('link', { name: 'Petites mouches au-dessus du terreau' });
   await expect(gnats).toHaveAttribute('href', '/fr/guide/des-moucherons-au-dessus-du-terreau/');
   await expect(page.getByRole('link', { name: 'Feuilles jaunes' })).toHaveAttribute('href', '/fr/guide/page/feuilles-jaunes/');
   await expect(page.getByRole('link', { name: 'Fleurs qui tombent' })).toHaveAttribute('href', '/fr/guide/page/fleurs-qui-tombent/');
   await expect(page.getByRole('link', { name: 'Fruit noir au bout' })).toHaveAttribute('href', '/fr/guide/page/fruit-noir-au-bout/');
-  await expect(page.locator('.doctor-symptom__link')).toHaveCount(4);
+  await expect(page.getByRole('link', { name: 'Taches sur les feuilles' })).toHaveAttribute('href', '/fr/guide/page/taches-sur-les-feuilles/');
+  await expect(page.getByRole('link', { name: 'Feuilles tordues' })).toHaveAttribute('href', '/fr/guide/page/feuilles-tordues/');
+  await expect(page.getByRole('link', { name: 'Petites bêtes sous les feuilles' })).toHaveAttribute('href', '/fr/guide/page/petites-betes-sous-les-feuilles/');
+  await expect(page.locator('.doctor-symptom__link')).toHaveCount(7);
 
   const soon = page.locator('.doctor-symptom', { hasText: 'Tige violette' });
   await expect(soon.getByRole('link')).toHaveCount(0);
@@ -32,7 +35,7 @@ test('quatre symptômes ouvrent une page ; un symptôme sans fiche n’est pas u
   await expect(page).toHaveURL(/\/fr\/guide\/des-moucherons-au-dessus-du-terreau\/$/);
 });
 
-for (const id of ['feuilles-jaunes', 'fleurs-qui-tombent', 'fruit-noir-au-bout']) {
+for (const id of ['feuilles-jaunes', 'fleurs-qui-tombent', 'fruit-noir-au-bout', 'taches-sur-les-feuilles', 'feuilles-tordues', 'petites-betes-sous-les-feuilles']) {
   test(`la page ${id} s’ouvre depuis l’écran d’entrée et passe axe`, async ({ page }) => {
     await page.goto('/fr/guide/mon-plant-a-un-probleme/');
     await page.locator(`a[href="/fr/guide/page/${id}/"]`).click();

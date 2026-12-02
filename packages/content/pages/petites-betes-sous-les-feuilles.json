@@ -1,0 +1,140 @@
+{
+  "id": "petites-betes-sous-les-feuilles",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Petites bêtes sous les feuilles" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître les petites bêtes sous les feuilles et commencer par les gestes les plus doux." },
+  "brief": { "fr": "Page de Plant Doctor (action). Quatre bêtes courantes sous les feuilles : pucerons, aleurodes (mouches blanches), acariens, thrips. Départage par ce qu'on voit : corps mou en groupe avec deux petits tuyaux, insectes blancs qui s'envolent, points qui courent et fils, insectes fins avec taches argentées. Ordre de contrôle du plus simple au plus compliqué ; aucune source lue ne chiffre la fréquence des bêtes. Confirmer la bête avant d'agir ; gestes sans produit d'abord (jet d'eau, retrait des feuilles) ; savons et huiles seulement en second, avec les limites de la source (plante en manque d'eau, plus de 90 °F, essai sur une petite zone) ; aucune dose inventée. Pas de fiche organisme créée ici : renvois vers les pages Pucerons et Thrips. La photo est un puceron de près sur une feuille : la source ne dit pas la plante." },
+  "body": [],
+  "related": ["pucerons", "thrips", "est-ce-vraiment-un-ravageur", "la-routine-que-regarder-chaque-jour-chaque-semaine"],
+  "tags": ["diagnostic", "petites bêtes", "pucerons", "acariens", "thrips", "aleurodes", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "magnifier",
+      "image": "guide/plant-doctor/petites-betes-sous-les-feuilles/puceron.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "De très petites bêtes sous les feuilles, ou leurs traces : une loupe aide. Trouve laquelle c'est avant de traiter." },
+      "details": {
+        "text": { "fr": "La photo montre un puceron de près sur une feuille verte ; la source de la photo ne dit pas sur quelle plante. UC IPM conseille de confirmer l'identité du ravageur avant de choisir un moyen de lutte : le temps, d'autres bêtes, des maladies ou des acariens peuvent causer des symptômes semblables. Cette page traite quatre bêtes courantes sous les feuilles ; d'autres existent." },
+        "sources": [
+          { "label": "Wikimedia Commons, Myzus persicae 75370975.jpg (Alexis, CC BY 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Myzus_persicae_75370975.jpg", "grade": "C" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-bete",
+      "icon": "eye",
+      "title": { "fr": "Regarde la bête" },
+      "text": { "fr": "Sa forme et sa façon de bouger aident à la reconnaître. Regarde de près, sous une feuille." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Corps mou en groupe, qui bouge peu, deux petits tuyaux à l'arrière : pucerons" },
+          { "fr": "Petits insectes blancs qui s'envolent quand on touche le plant : aleurodes, ou mouches blanches" },
+          { "fr": "Points minuscules qui courent, fins fils : acariens, de toutes petites araignées" },
+          { "fr": "Insectes très fins, taches argentées et points noirs : thrips" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM, pucerons : insectes mous aux longues pattes et antennes, souvent en groupe ; la plupart ont deux tuyaux à l'arrière, les cornicules, qui les distinguent des autres insectes, et ne bougent pas vite quand on les dérange. Aleurodes : adultes jaunâtres aux quatre ailes blanches couvertes de cire, qui s'envolent quand on dérange le plant ; les larves sont ovales, aplaties et presque immobiles, sous les feuilles. Acariens : fins points clairs, fils sous les feuilles, repérés à la loupe ou en secouant sur du papier blanc. Thrips : insectes fins aux ailes frangées, qui laissent des taches argentées et des points noirs d'excréments ; leur couleur ne permet pas de les distinguer, il faut un spécialiste pour l'espèce." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir confirmé la bête." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Regarde le dessous des feuilles avec une loupe. Forme, couleur, bouge-t-elle ?" },
+          { "fr": "Touche le plant. De petits insectes blancs s'envolent ? Aleurodes." },
+          { "fr": "Secoue une feuille sur du papier blanc. Des points qui courent ? Acariens ou thrips." },
+          { "fr": "Cherche du collant et des fourmis. Pucerons, parfois aleurodes." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces bêtes : l'ordre suit la facilité du contrôle. UC IPM : le miellat, un liquide collant, vient des pucerons et des aleurodes et peut noircir sous un champignon, la fumagine ; les fourmis le mangent et protègent souvent les pucerons de leurs ennemis. Papier blanc : valable pour les acariens et pour les thrips. La présence de thrips ne veut pas toujours dire qu'il y aura des dégâts." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-jet",
+      "icon": "droplet",
+      "title": { "fr": "D'abord, un jet d'eau" },
+      "text": { "fr": "Un jet d'eau fort sous les feuilles décolle beaucoup de bêtes. Fais-le tôt dans la journée, et retire les feuilles très abîmées." },
+      "details": {
+        "text": { "fr": "UC IPM : un jet d'eau fort décolle les pucerons d'un plant solide ; arroser tôt dans la journée laisse le plant sécher vite, ce qui peut limiter les maladies à champignon. Pour les aleurodes, des jets d'eau peuvent décoller les adultes, et on peut retirer tôt les feuilles infestées. Pour les acariens, un jet fort au moins une fois par jour sur le dessous des feuilles est une première mesure. Thrips : garder les plants bien arrosés et retirer les parties abîmées ou infestées." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-pucerons",
+      "icon": "plant",
+      "title": { "fr": "Si ce sont des pucerons" },
+      "text": { "fr": "Retire les feuilles enroulées, où ils se cachent, et évite trop d'engrais azoté. Regarde si des fourmis montent sur le plant." },
+      "details": {
+        "text": { "fr": "UC IPM : regarder les plants au moins deux fois par semaine en pleine croissance, dessous des feuilles compris ; éviter l'excès d'azote ; gérer les fourmis, qui protègent les pucerons ; coccinelles, chrysopes et petites guêpes aident. Si un produit est nécessaire, la page présente savons et huiles comme les meilleurs choix dans la plupart des cas : ils étouffent les pucerons touchés, il faut bien couvrir le dessous des feuilles, et il faut parfois recommencer. Ne pas les utiliser sur une plante qui manque d'eau ni au-dessus de 90 °F, soit environ 32 °C ; essayer d'abord sur une petite zone, quelques jours avant. Les huiles sont citées à 1 à 2 % dans l'eau ; aucune dose n'est donnée pour les savons : lis l'étiquette. Les insecticides systémiques peuvent nuire aux pollinisateurs et ne s'appliquent pas sur une plante en fleur. Page Pucerons du guide : pour aller plus loin." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-acariens",
+      "icon": "science",
+      "title": { "fr": "Si ce sont des acariens" },
+      "text": { "fr": "Rince le dessous des feuilles avec un jet d'eau, chaque jour. Ne laisse pas la plante manquer d'eau : elle est alors plus abîmée." },
+      "details": {
+        "text": { "fr": "UC IPM : les acariens vivent surtout sous les feuilles, souvent avec de fins fils, et piquent les cellules : fins points clairs, puis feuilles bronze ou jaunes. Un jet d'eau fort, au moins une fois par jour, sur le dessous des feuilles est une première mesure ; une plante manquant d'eau est plus abîmée. Confirmer leur présence avant tout traitement." },
+        "sources": [
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-thrips",
+      "icon": "eye",
+      "title": { "fr": "Si ce sont des thrips" },
+      "text": { "fr": "Confirme-les sur du papier blanc ou avec un panneau collant bleu ou jaune, et évite l'excès d'engrais azoté. Un voile fin protège les jeunes plants." },
+      "details": {
+        "text": { "fr": "UC IPM : confirmer d'abord que les thrips sont présents et causent les dégâts ; les panneaux collants bleus ou jaune vif servent à repérer les adultes ; garder les plants bien arrosés, éviter l'excès d'azote, retirer les parties abîmées ; voiles ou petites cages protègent les jeunes plants. Un traitement ne répare pas les tissus abîmés et les thrips sont difficiles à maîtriser. La page cite en dernier recours des produits de contact (savon, huile, neem, pyréthrines) à bien appliquer sur bourgeons et bouts de pousses, et un spinosad plus efficace mais toxique pour les abeilles et les ennemis naturels environ un jour : pas de traitement sur une plante en fleur. Aucune dose n'est donnée : lis l'étiquette. Page Thrips du guide : pour aller plus loin." },
+        "sources": [
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-aleurodes",
+      "icon": "eye",
+      "title": { "fr": "Si ce sont des aleurodes" },
+      "text": { "fr": "Rince les adultes avec un jet d'eau et retire les feuilles très touchées. Les panneaux jaunes servent à les repérer, pas à les supprimer." },
+      "details": {
+        "text": { "fr": "UC IPM : les larves, sous les feuilles, causent l'essentiel des dégâts ; les adultes seuls comptent peu sauf s'ils transmettent un microbe ou un virus. Les panneaux collants jaunes servent surtout à surveiller, pas à lutter. Savons et huiles peuvent réduire mais non supprimer les aleurodes : bien couvrir le dessous des feuilles, recommencer parfois, et les utiliser quand la plante ne manque pas d'eau et qu'il fait moins de 90 °F, soit environ 32 °C, car ils peuvent brûler la plante. Éviter les insecticides qui tuent les ennemis naturels. Aucune dose n'est donnée : lis l'étiquette." },
+        "sources": [
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

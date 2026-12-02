@@ -1,0 +1,127 @@
+{
+  "id": "taches-sur-les-feuilles",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Taches sur les feuilles" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras regarder des taches sur les feuilles, penser à la bonne cause et agir sans traiter trop vite." },
+  "brief": { "fr": "Page de Plant Doctor (action : du symptôme à la cause et au remède). Départage par l'aspect des taches : petites taches brunes à bord foncé, taches claires au centre qui se craquelle, fins points clairs avec fils, taches mouillées qui s'étendent vite, brûlure de soleil ou de vent. Cinq causes dans l'ordre de contrôle : petites bêtes, soleil ou vent, tache bactérienne, champignon (cercosporiose), phytophthora. Aucune source lue ne chiffre la fréquence des causes, et les descriptions lues de la tache bactérienne et de la cercosporiose se ressemblent : la page le dit et ne promet pas de départage à l'œil. Pas de dose ni de produit chimique mis en avant : gestes sans produit d'abord, produits seulement dans le détail, avec la consigne de lire l'étiquette. La photo est un vrai piment atteint de tache bactérienne : elle illustre un cas, pas toutes les taches." },
+  "body": [],
+  "related": ["feuilles-jaunes", "petites-betes-sous-les-feuilles", "la-routine-que-regarder-chaque-jour-chaque-semaine"],
+  "tags": ["diagnostic", "taches", "feuilles", "tache bactérienne", "cercosporiose", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/taches-sur-les-feuilles/taches-bacteriennes.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Des taches brunes, claires ou noires sur les feuilles. Elles n'ont pas toutes la même cause : regarde-les de près avant de traiter." },
+      "details": {
+        "text": { "fr": "La photo montre une feuille de piment avec de petites taches brunes à bord jaune, attribuées à une tache bactérienne (Xanthomonas) par l'auteur de la photo. Elle illustre un cas : des taches sur une feuille peuvent aussi venir d'un champignon, de petites bêtes, d'un coup de soleil ou du vent." },
+        "sources": [
+          { "label": "Wikimedia Commons, Bacterial leaf spot of pepper (Capsicum sp.) (Scot Nelson, CC0)", "url": "https://commons.wikimedia.org/wiki/File:Bacterial_leaf_spot_of_pepper_(Capsicum_sp.)_(43614805831).jpg", "grade": "C" },
+          { "label": "Université du Maryland, Bacterial leaf spots on pepper leaves", "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-taches",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde les taches" },
+      "text": { "fr": "Leur forme, leur couleur et l'endroit où elles sont aident à trouver la cause. Regarde aussi le dessous des feuilles." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Petites taches brunes au bord foncé, d'abord sur les feuilles du bas : maladie à bactérie" },
+          { "fr": "Taches rondes claires au centre, qui se craquelle : champignon" },
+          { "fr": "Fins points clairs, parfois des fils dessous : acariens, de toutes petites araignées" },
+          { "fr": "Taches mouillées qui s'étendent vite par temps frais et humide : maladie du phytophthora" },
+          { "fr": "Taches sèches après un soleil très chaud ou un vent fort : brûlure" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : les taches de la tache bactérienne commencent par de petites taches mouillées en dessus et des boutons sous les vieilles feuilles, puis un centre gris à brun clair au bord plus foncé. Université du Minnesota : ces taches brunes à bord foncé commencent et sont les plus graves sur les feuilles du bas. NC State : la cercosporiose donne d'abord de petites taches rondes mouillées, puis claires à bord foncé, dont le centre sèche et se fend. Les deux descriptions se ressemblent : aucune source lue ne donne de règle simple pour les départager à l'œil. Université du Minnesota décrit aussi le phytophthora : des taches mouillées à beiges, blanchies, qui s'étendent très vite par temps frais et mouillé. UC IPM : les acariens font de fins points clairs. NMSU : le coup de soleil peut atteindre le feuillage quand un soleil intense s'ajoute à la chaleur, et le vent chargé de sable fait des taches mortes sur les feuilles." },
+        "sources": [
+          { "label": "Université du Maryland, Bacterial leaf spots on pepper leaves", "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: leaf spots (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesspots.html", "grade": "B" },
+          { "label": "NC State Extension, Cercospora leaf spot (frogeye leaf spot) on pepper", "url": "https://content.ces.ncsu.edu/cercospora-leaf-spot-frogeye-leaf-spot-on-pepper", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 et 2." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Petites bêtes. Regarde le dessous des feuilles avec une loupe." },
+          { "fr": "Soleil ou vent. Il y a eu une grosse chaleur, du soleil direct ou un vent fort ?" },
+          { "fr": "Bactérie. Les taches sont-elles brunes, au bord foncé, plutôt en bas ?" },
+          { "fr": "Champignon. Les taches sont-elles claires au centre, qui se craquelle ?" },
+          { "fr": "Phytophthora. Les taches sont-elles mouillées et gagnent-elles vite ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle, la loupe et le souvenir du temps d'abord. Les causes de maladie ne se confirment pas toujours à l'œil : l'Université du Minnesota ne donne pas de traitement et renvoie vers des fiches pour chacune. Une analyse de laboratoire est la façon sûre de savoir de quelle maladie il s'agit." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: leaf spots (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesspots.html", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-betes",
+      "icon": "magnifier",
+      "title": { "fr": "Si ce sont des petites bêtes" },
+      "text": { "fr": "Secoue une feuille sur une feuille de papier blanc. Si de minuscules points bougent vite, ce sont des acariens : lis la page « Petites bêtes sous les feuilles »." },
+      "details": {
+        "text": { "fr": "UC IPM : les acariens vivent surtout sous les feuilles, souvent avec de fins fils ; on les repère à la loupe ou en les secouant sur du papier blanc. Ils piquent les feuilles et laissent de fins points clairs, puis les feuilles virent au bronze ou au jaune. Un jet d'eau fort, au moins une fois par jour, sur le dessous des feuilles est une première mesure. Confirmer leur présence avant tout traitement." },
+        "sources": [
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-soleil",
+      "icon": "sun",
+      "title": { "fr": "Si c'est le soleil" },
+      "text": { "fr": "Repère ce qui a changé : chaleur forte, soleil direct, vent qui lance du sable. Mets le plant à l'abri d'un vent fort." },
+      "details": {
+        "text": { "fr": "NMSU : le coup de soleil peut toucher le feuillage quand un soleil intense s'ajoute à de fortes chaleurs, et les feuilles déjà affaiblies par une maladie y sont plus exposées. Un vent chargé de sable fait des taches mortes sur les feuilles ; des brise-vent autour des plants les protègent. Une grêle forte déchire le feuillage. Aucune source lue ne dit si les taches déjà faites disparaissent : surveille les feuilles nouvelles." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-bacterie",
+      "icon": "plant",
+      "title": { "fr": "Si c'est une bactérie" },
+      "text": { "fr": "Retire les feuilles très tachées et jette-les. Arrose au pied, pas sur les feuilles, et ne touche pas aux plants quand ils sont mouillés." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la maladie se propage surtout par les éclaboussures de pluie et quand on manipule des plants mouillés ; elle peut aussi arriver par la graine ou les plants achetés. Gestes cités : éviter l'arrosage par-dessus, pailler épais, retirer et jeter les parties très atteintes et les débris, choisir des variétés résistantes et des graines et plants sains. Pour freiner la maladie, la page cite aussi un cuivre dit fixe, pulvérisé tous les 10 à 14 jours, sans nommer de produit ni de dose : lis l'étiquette du produit avant tout usage, et protège-toi comme elle le demande. Aucune source lue ne dit que ces gestes guérissent une feuille déjà tachée." },
+        "sources": [
+          { "label": "Université du Maryland, Bacterial leaf spots on pepper leaves", "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-champignon",
+      "icon": "leaf",
+      "title": { "fr": "Si c'est un champignon" },
+      "text": { "fr": "Retire tôt les feuilles atteintes. Ne laisse pas de feuilles tachées sur le terreau, et ne replante pas de piment au même endroit." },
+      "details": {
+        "text": { "fr": "NC State, pour la cercosporiose : au jardin, retirer tôt les feuilles atteintes ; l'agent survit d'une saison à l'autre sur les débris, d'où enterrer ou retirer les débris, alterner les cultures et choisir des variétés résistantes. La maladie préfère le temps chaud et humide. La page liste aussi des fongicides pour les producteurs conventionnels, dont un cuivre fixe, sans donner de dose : lis l'étiquette et la réglementation locale avant tout produit. Pour les producteurs biologiques, elle ne liste que des gestes de culture." },
+        "sources": [
+          { "label": "NC State Extension, Cercospora leaf spot (frogeye leaf spot) on pepper", "url": "https://content.ces.ncsu.edu/cercospora-leaf-spot-frogeye-leaf-spot-on-pepper", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

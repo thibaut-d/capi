@@ -1,0 +1,139 @@
+{
+  "id": "feuilles-tordues",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Feuilles tordues" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi des feuilles se tordent ou s'enroulent, et quoi faire sans traiter à l'aveugle." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : temps (chaleur sèche, vent, manque d'eau), petites bêtes (pucerons, thrips, aleurodes), herbicide (dérive ou résidu dans foin, fumier, compost), tarsonèmes (broad mites), virus. Aucune source lue ne chiffre la fréquence des causes. La source principale (Texas A&M, E-626) porte sur la tomate, avec une photo de piment : on le dit. Aucune source lue ne relie l'enroulement à un manque d'engrais ni à un excès de lumière : la page le dit au lieu de l'affirmer. Herbicide : pas de remède pour les feuilles touchées ; on regarde la pousse nouvelle. Aucune dose donnée ; produits (soufre, huiles, savons) seulement dans le détail, avec la consigne de lire l'étiquette. La photo est un vrai piment à feuilles pâles et un peu recroquevillées, rattaché par l'auteur à un virus : elle illustre un cas." },
+  "body": [],
+  "related": ["petites-betes-sous-les-feuilles", "pucerons", "thrips", "feuilles-jaunes"],
+  "tags": ["diagnostic", "feuilles tordues", "feuilles enroulées", "herbicide", "virus", "tarsonèmes", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/feuilles-tordues/feuilles-enroulees.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Des feuilles qui se tordent, s'enroulent ou se déforment, surtout en haut. Plusieurs causes peuvent faire ça : cherche d'abord la plus simple." },
+      "details": {
+        "text": { "fr": "La photo montre de jeunes feuilles de piment pâles, marbrées de jaune et un peu recroquevillées, que l'auteur rattache à une maladie à virus de la famille des bégomovirus, à Java. Elle illustre un cas, pas toutes les causes. Texas A&M : des feuilles tordues ou enroulées peuvent venir de causes du temps, de produits chimiques ou d'êtres vivants ; parfois toute la plante est touchée, parfois seulement la pousse nouvelle. La source principale de cette page porte sur la tomate, avec des photos de tomate, haricot, aubergine et piment." },
+        "sources": [
+          { "label": "Wikimedia Commons, Yellow curl leaf disease Pj IMG 3163.jpg (Kembangraps, CC0)", "url": "https://commons.wikimedia.org/wiki/File:Yellow_curl_leaf_disease_Pj_IMG_3163.jpg", "grade": "C" },
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-et-quoi",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde ce qui accompagne" },
+      "text": { "fr": "Les feuilles de toute la plante, ou seulement celles du haut ? Regarde aussi la couleur et le dessous des feuilles." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Enroulement léger après chaleur sèche ou vent : le temps" },
+          { "fr": "Pousse du haut tordue, déformée : herbicide, tarsonèmes ou virus possibles" },
+          { "fr": "Petites bêtes ou collant dessous : pucerons, thrips ou aleurodes" },
+          { "fr": "Dessous bronzé ou roussi : tarsonèmes, de minuscules acariens" },
+          { "fr": "Marbrures jaune-vert qui s'ajoutent : virus possible" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Texas A&M : par temps chaud et sec, les feuilles s'enroulent légèrement pour perdre moins d'eau, ce qu'on appelle l'enroulement physiologique ; chaleur et manque d'eau peuvent aussi faire mourir les bords des feuilles, qui se tordent ensuite. Les tarsonèmes, ou broad mites, visent les jeunes feuilles et les fleurs ; les cas graves bronzent le dessous des feuilles. Les virus commencent parfois comme un dégât d'herbicide, mais la maladie ajoute souvent des marbrures jaune-vert. UC IPM : des pucerons de certaines espèces, des thrips, qui peuvent aussi tordre ou enrouler les feuilles et les pousses, et des aleurodes laissent du miellat collant, un liquide sucré, que les fourmis aiment ; les thrips laissent des petites taches noires." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" },
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 et 2." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Le temps. Chaleur sèche, vent fort, pot qui a manqué d'eau ?" },
+          { "fr": "Petites bêtes. Regarde les jeunes feuilles et le dessous avec une loupe." },
+          { "fr": "Herbicide. Un voisin a-t-il traité ? Du foin, du fumier ou du compost sont-ils dans le terreau ?" },
+          { "fr": "Tarsonèmes. Dessous bronzé, jeunes feuilles très déformées, sans bête visible ?" },
+          { "fr": "Virus. Des marbrures jaune-vert se sont-elles ajoutées ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle. Texas A&M écrit que l'herbicide, par dérive ou par résidu dans un paillis ou un compost, est la cause la plus difficile à repérer, et que les tarsonèmes et les virus se confirment par une analyse de laboratoire. Aucune source lue ne relie l'enroulement des feuilles à un manque d'engrais : Cornell, sur les carences, décrit couleur, croissance et nécroses mais aucune forme de feuille. Aucune source lue ne relie non plus l'enroulement à la lumière." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-temps",
+      "icon": "thermometer",
+      "title": { "fr": "Si c'est le temps" },
+      "text": { "fr": "Ne laisse pas le pot sécher à fond et mets le plant à l'abri du vent. Un enroulement léger est une défense contre la chaleur." },
+      "details": {
+        "text": { "fr": "Texas A&M : l'enroulement léger par temps chaud et sec est une défense contre la perte d'eau et ne baisse en général ni le rendement ni la qualité, bien qu'un enroulement fort puisse faire tomber des fleurs. Si le vent est la seule cause, la plante retrouve en général sa santé quand le temps s'améliore. La page porte sur la tomate." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-betes",
+      "icon": "magnifier",
+      "title": { "fr": "Si ce sont des bêtes" },
+      "text": { "fr": "Un jet d'eau fort peut décoller pucerons et aleurodes, et tu peux retirer les feuilles très enroulées. Lis aussi la page « Petites bêtes sous les feuilles »." },
+      "details": {
+        "text": { "fr": "UC IPM, pucerons : certaines espèces injectent des toxines qui enroulent les feuilles, et les feuilles enroulées abritent les pucerons des traitements et de leurs ennemis naturels ; un jet d'eau fort décolle les pucerons d'un plant solide, et on peut retirer les feuilles très atteintes ou enroulées. Aleurodes : des jets d'eau peuvent décoller les adultes. Thrips : confirmer qu'ils sont là avant d'agir ; un traitement ne répare pas les tissus déjà abîmés." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" },
+          { "label": "UC IPM, Thrips", "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-herbicide",
+      "icon": "flask",
+      "title": { "fr": "Si c'est un herbicide" },
+      "text": { "fr": "Aucun remède pour les feuilles déjà touchées : regarde si les feuilles nouvelles poussent droites. N'utilise pas de foin, de fumier ou de compost dont tu ignores l'origine." },
+      "details": {
+        "text": { "fr": "Texas A&M : des herbicides, ceux des champs voisins, des pelouses ou des jardins, dérivent sur les légumes sensibles ; ceux qui miment des hormones végétales, comme le 2,4-D et le dicamba, sont en cause ; le vent peut les porter loin. Il n'y a pas de remède pour les feuilles déjà touchées. Si la pousse nouvelle est normale et qu'il reste 4 à 6 semaines de saison de culture, la plante peut s'en remettre : de nouvelles feuilles et de nouveaux boutons devraient repartir dans la semaine ; sinon la page conseille d'arracher et de replanter. Un résidu d'herbicide peut aussi venir de foin ou de fumier traité à l'aminopyralide, qui persiste 18 mois : l'étiquette interdit d'en faire du compost ou du paillis, et il faut demander à l'acheteur d'un foin ou d'un fumier s'il en contient. La page porte sur la tomate." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-tarsonemes",
+      "icon": "science",
+      "title": { "fr": "Si ce sont des tarsonèmes" },
+      "text": { "fr": "Ce sont de minuscules acariens, des araignées très petites, presque invisibles. Cherche leurs œufs blancs à petites bosses avant de traiter." },
+      "details": {
+        "text": { "fr": "Texas A&M : les tarsonèmes (Polyphagotarsonemus latus) mesurent 0,10 à 0,30 mm, évitent la lumière et se repèrent mal, même à la loupe ; leurs œufs blancs, ovales et bosselés sont plus faciles à voir. Ils peuvent arriver par des plants de serre ou sur les pattes des aleurodes. Avant tout traitement, confirmer qu'ils sont bien la cause (un laboratoire peut analyser une feuille). Dégât grave : arracher et jeter le plant. Dégât modéré : la page cite des produits à base de soufre, à n'utiliser que si la variété les supporte, pas au-dessus de 90 °F (environ 32 °C) ni sur une plante qui manque d'eau, avec d'autres applications probables ; huiles horticoles, savons insecticides et acariens prédateurs sont aussi cités. Aucune dose n'est donnée : lis l'étiquette. La page porte sur la tomate." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-virus",
+      "icon": "shield",
+      "title": { "fr": "Si c'est un virus" },
+      "text": { "fr": "La source lue ne propose aucun soin contre un virus : si un virus est confirmé, elle conseille d'arracher le plant et de le jeter. Les aleurodes en transmettent certains." },
+      "details": {
+        "text": { "fr": "Texas A&M : des centaines de virus peuvent enrouler les feuilles et freiner la croissance ; les premiers signes ressemblent parfois à un dégât d'herbicide, puis des marbrures jaune-vert apparaissent. Les géminivirus, parmi lesquels des virus du piment, passent aux plantes par l'aleurode Bemisia tabaci ; réduire les aleurodes limite leur propagation. Pour confirmer un virus, envoyer un échantillon à un laboratoire ; la page conseille d'arracher et jeter les plants malades. La page porte sur la tomate." },
+        "sources": [
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
