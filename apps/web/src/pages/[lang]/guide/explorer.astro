@@ -1,0 +1,49 @@
+---
+// « Explorer » (spec « guide visuel », § 2.2) : cinq familles, une image chacune ; un geste ouvre la
+// famille et ses chapitres. Un chapitre qui a du contenu est un lien, les autres disent « En préparation ».
+// « Méthode et glossaire » est le lien de bas de page. Le classement « pour toi » attend un milieu de
+// culture dans le setup (TODO.md) : aucun chapitre n'est caché ni réordonné en attendant.
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import type { Lang } from '@capi/content';
+import Base from '../../../layouts/Base.astro';
+import PageHeader from '../../../ui/astro/PageHeader.astro';
+import { t } from '../../../i18n/ui';
+import { exploreFamilies } from '../../../lib/guide-explore';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
+}
+const { lang } = Astro.params as { lang: Lang };
+const T = t(lang);
+const images = (await getCollection('images')).map((entry) => entry.data);
+const families = exploreFamilies(lang).map((family) => {
+  const image = images.find((entry) => entry.path === family.image);
+  return { ...family, src: `/images/${family.image}`, width: image?.width ?? 1200, height: image?.height ?? 900 };
+});
+---
+
+<Base lang={lang} title={T('exploreTitle')} description={T('exploreLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
+  <PageHeader kicker={T('guide')} title={T('exploreTitle')} subtitle={T('exploreLead')} />
+
+  {families.map((family) => (
+    <details class="family">
+      <summary class="family__summary">
+        <img class="family__picture" src={family.src} alt="" width={family.width} height={family.height} loading="lazy" decoding="async" />
+        <h2 class="family__title">{T(family.titleKey)}</h2>
+      </summary>
+      <ul class="chapter-list">
+        {family.chapters.map((chapter) => (
+          chapter.href ? (
+            <li class="chapter"><a href={chapter.href}>{T(chapter.titleKey)}</a></li>
+          ) : (
+            <li class="chapter chapter--soon"><span>{T(chapter.titleKey)}</span><span class="chapter__soon">{T('inPreparation')}</span></li>
+          )
+        ))}
+      </ul>
+    </details>
+  ))}
+
+  <p class="explore-foot"><a href={getRelativeLocaleUrl(lang, 'glossaire')}>{T('methodAndGlossary')}</a></p>
+  <p class="guide-note">{T('guideImagesGenerated')}</p>
+</Base>

@@ -66,3 +66,7 @@ export type { PhotoRepo, SeedRepo, PlantRepo, SlotRepo } from './repo/gardenRepo
 
 export { filterThings, THING_USES, GROWING_MEDIA } from './guide/things';
 export type { ThingCard, ThingFilter, ThingUse, GrowingMedium } from './guide/things';
+export { GUIDE_FAMILIES, CHAPTER_IDS, FAMILY_IDS } from './guide/families';
+export type { ChapterId, FamilyId, GuideFamily } from './guide/families';
+export { guideSuggestion } from './guide/suggest';
+export type { GuideSuggestion } from './guide/suggest';

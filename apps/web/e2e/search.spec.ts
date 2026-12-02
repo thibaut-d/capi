@@ -67,14 +67,13 @@ test('une recherche sans résultat sur les Variétés dit « pas encore dans le 
   await expect(page).toHaveScreenshot('varietes-sans-resultat.png', { maxDiffPixelRatio: 0.02, mask: [page.locator('.search-box__closest'), page.locator('.catalogue-filters__count')] });
 });
 
-test('la barre de recherche est visible en haut de l’index du guide, portée Guide présélectionnée', async ({ page }) => {
+// L'accueil du guide n'a plus de barre : le bouton « Chercher » ouvre la recherche, portée Guide présélectionnée.
+test('« Chercher » ouvre la recherche, portée Guide présélectionnée', async ({ page }) => {
   await page.goto('/fr/guide/');
-  const bar = page.locator('[data-search-wrap]');
-  await expect(bar).toBeInViewport();
-  const fallback = page.locator('.search-fallback');
-  await expect(fallback).toHaveAttribute('action', '/fr/recherche');
-  await expect(fallback.locator('input[name="portee"]')).toHaveAttribute('value', 'guide');
-  await expect(page).toHaveScreenshot('guide-barre.png', { maxDiffPixelRatio: 0.02 });
+  await page.getByRole('link', { name: 'Chercher' }).click();
+  await expect(page).toHaveURL(/\/fr\/recherche\/\?portee=guide$/);
+  await expect(page.getByTestId('search-input')).toBeVisible();
+  await expect(page.locator('[data-search-wrap]')).toBeInViewport();
 });
 
 test('la page /recherche : une requête avec résultats et une sans résultat', async ({ page }) => {
@@ -87,15 +86,15 @@ test('la page /recherche : une requête avec résultats et une sans résultat', 
   await expect(page.getByText('Pas encore dans le catalogue')).toBeVisible();
 });
 
-// Sans JavaScript, le champ de l'index du guide reste un vrai formulaire GET.
-test('le formulaire de secours du guide fonctionne sans JavaScript', async ({ browser }) => {
+// Sans JavaScript, le champ de la page Recherche reste un vrai formulaire GET.
+test('le formulaire de secours de la recherche fonctionne sans JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
-  await page.goto('/fr/guide/');
+  await page.goto('/fr/recherche/');
   const form = page.locator('.search-fallback');
   await form.locator('input[name="q"]').fill('semer');
   await Promise.all([page.waitForURL(/\/fr\/recherche\?/), form.locator('input[name="q"]').press('Enter')]);
   expect(page.url()).toContain('q=semer');
-  expect(page.url()).toContain('portee=guide');
+  expect(page.url()).toContain('portee=tout');
   await context.close();
 });

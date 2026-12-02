@@ -196,6 +196,22 @@ export const ui = {
     beastLookalikes: 'Ça lui ressemble', beastProducts: 'Produits qui le contiennent', beastLimits: "Limites de l'identification",
     beastRelated: 'Bêtes liées', beastLatinName: 'Nom latin', beastRole: 'Son rôle',
 
+    // — Guide visuel : accueil à cinq boutons et « Explorer » —
+    guideActionPath: 'Suivre un parcours', guideActionProblem: 'Mon plant a un problème', guideActionSearch: 'Chercher',
+    guideActionExplore: 'Explorer', guideActionChoose: 'Quel piment choisir ?',
+    guidePathsTitle: 'Suivre un parcours', guidePathsLead: 'Une suite de pages courtes, dans l’ordre.',
+    exploreTitle: 'Explorer', exploreLead: 'Cinq familles, chacune avec ses chapitres.',
+    familyStart: 'Bien démarrer', familyGrow: 'Faire pousser', familyCare: 'Soigner', familyHarvest: 'Récolter', familyUnderstand: 'Comprendre',
+    chapterDemarrer: 'Démarrer et planifier', chapterSemer: 'Semer et lancer les plants', chapterInstaller: 'Installer et équiper',
+    chapterClimat: 'Lumière, température et climat', chapterArroser: 'Arroser', chapterNourrir: 'Nourrir',
+    chapterTerreauCoco: 'Terreau et coco', chapterSolVivantPleineTerre: 'Sol vivant et pleine terre', chapterHydroAquaponie: 'Hydroponie et aquaponie',
+    chapterConduire: 'Conduire la plante et faire mûrir les fruits', chapterProbleme: 'Mon plant a un problème', chapterBetes: 'Les bêtes du jardin',
+    chapterRecolterCuisiner: 'Récolter, conserver et cuisiner', chapterComprendrePiment: 'Comprendre le piment',
+    chapterVieInvisible: 'La vie invisible du sol', chapterGraines: 'Graines, boutures et croisements',
+    forYou: 'pour toi', inPreparation: 'En préparation', methodAndGlossary: 'Méthode et glossaire',
+    guideImagesGenerated: 'Images générées',
+    guideSuggestionGnats: 'Pour tes plants en pot, à l’intérieur : des moucherons au-dessus du terreau ?',
+
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
     imageCredit: 'Image', licensePublicDomain: 'Domaine public', licenseGenerated: 'Générée',
@@ -371,6 +387,22 @@ export const ui = {
     beastsBack: 'Garden critters', beastRecognize: 'How to recognise it', beastWhere: 'Where to find it', beastAction: 'What to do',
     beastLookalikes: 'Looks like it', beastProducts: 'Products that contain it', beastLimits: 'Limits of identification',
     beastRelated: 'Related critters', beastLatinName: 'Latin name', beastRole: 'Its role',
+
+    // — Visual guide: five-button home and "Explore" —
+    guideActionPath: 'Follow a path', guideActionProblem: 'My plant has a problem', guideActionSearch: 'Search',
+    guideActionExplore: 'Explore', guideActionChoose: 'Which pepper to choose?',
+    guidePathsTitle: 'Follow a path', guidePathsLead: 'A series of short pages, in order.',
+    exploreTitle: 'Explore', exploreLead: 'Five families, each with its chapters.',
+    familyStart: 'Getting started', familyGrow: 'Growing', familyCare: 'Caring', familyHarvest: 'Harvesting', familyUnderstand: 'Understanding',
+    chapterDemarrer: 'Starting and planning', chapterSemer: 'Sowing and starting seedlings', chapterInstaller: 'Setting up and equipping',
+    chapterClimat: 'Light, temperature and climate', chapterArroser: 'Watering', chapterNourrir: 'Feeding',
+    chapterTerreauCoco: 'Potting mix and coco', chapterSolVivantPleineTerre: 'Living soil and open ground', chapterHydroAquaponie: 'Hydroponics and aquaponics',
+    chapterConduire: 'Training the plant and ripening the fruit', chapterProbleme: 'My plant has a problem', chapterBetes: 'Garden critters',
+    chapterRecolterCuisiner: 'Harvesting, storing and cooking', chapterComprendrePiment: 'Understanding the pepper',
+    chapterVieInvisible: 'The invisible life of the soil', chapterGraines: 'Seeds, cuttings and crosses',
+    forYou: 'for you', inPreparation: 'In preparation', methodAndGlossary: 'Method and glossary',
+    guideImagesGenerated: 'Generated images',
+    guideSuggestionGnats: 'For your potted plants indoors: gnats above the potting mix?',
 
     toc: 'Contents',
     imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated',

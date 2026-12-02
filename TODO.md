@@ -1239,3 +1239,11 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
    les sessions qui travaillent dans `sources/`).
 4. [ ] Chantier à part : le grand PDF des fiches, ordonné comme le guide, avec une unité
    graphique conforme à la [charte](docs/design/charte-graphique.md).
+
+**Notes du pilote « Guide visuel » (2026-12-02).**
+- Le setup ne porte pas de milieu de culture (terreau, coco, sol vivant, hydro, pleine terre) : la
+  suggestion de l'accueil du guide s'appuie sur le lieu et le contenant, et « pour toi » dans
+  Explorer attend ce champ.
+- « Mon plant a un problème » (accueil du guide) ouvre provisoirement la page
+  `moucherons-du-terreau-sciarides` ; à remplacer par Plant Doctor (`HOME_ACTIONS` dans
+  `apps/web/src/lib/guide-explore.ts`).

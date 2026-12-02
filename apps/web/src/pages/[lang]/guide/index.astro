@@ -1,68 +1,39 @@
 ---
-// L'entrée du guide : les parcours, **puis** les pages publiées qu'aucun parcours ne cite. Sans
-// cette seconde liste, une page publiée hors parcours est routée et indexée mais aucun lien du site
-// n'y mène : le rédacteur croit publier, personne ne trouve la page (audit du 2026-09-22, § 2.3).
+// L'accueil du guide (spec « guide visuel », § 2.1) : cinq grands boutons à image, rien d'autre au-dessus
+// de la ligne de flottaison, puis, si les setups de l'utilisateur le justifient, une ligne discrète
+// (îlot `GuideSuggestion`). Les parcours et les pages publiées qu'aucun parcours ne cite sont derrière
+// « Suivre un parcours » (`/guide/parcours/`) : la garantie d'atteignabilité reste celle de l'audit du
+// 2026-09-22 (§ 2.3), elle a seulement changé de page.
 import { getCollection } from 'astro:content';
-import { getRelativeLocaleUrl } from 'astro:i18n';
-import { pick, type Lang } from '@capi/content';
+import type { Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
-import BrushBanner from '../../../ui/astro/BrushBanner.astro';
-import Card from '../../../ui/astro/Card.astro';
-import LinkList from '../../../ui/astro/LinkList.astro';
+import ImageButton from '../../../ui/astro/ImageButton.astro';
 import Text from '../../../ui/astro/Text.astro';
-import { SearchBox } from '../../../app/islands/SearchBox';
+import { GuideSuggestion } from '../../../app/islands/GuideSuggestion';
 import { t } from '../../../i18n/ui';
-import { orphanPages } from '../../../lib/guide';
-import { searchLabels, searchPlaceholderKey } from '../../../lib/search-labels';
+import { HOME_ACTIONS, homeActionHref } from '../../../lib/guide-explore';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
 }
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
-const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
-const paths = (await getCollection('paths')).map((entry) => entry.data);
-const pages = (await getCollection('pages')).map((entry) => entry.data);
-
-const pathItems = paths.map((path) => ({
-  href: getRelativeLocaleUrl(lang, `guide/${path.id}`),
-  icon: 'book',
-  label: p(path.title),
-  lead: p(path.intro),
-}));
-const loneItems = orphanPages(pages, paths).map((page) => ({
-  href: getRelativeLocaleUrl(lang, `guide/page/${page.id}`),
-  icon: 'book',
-  label: p(page.title),
-  lead: p(page.summary),
-}));
+const images = (await getCollection('images')).map((entry) => entry.data);
+const buttons = HOME_ACTIONS.map((action) => {
+  const image = images.find((entry) => entry.path === action.image);
+  return { href: homeActionHref(action.to, lang), label: T(action.labelKey), src: `/images/${action.image}`, width: image?.width ?? 1200, height: image?.height ?? 900 };
+});
 ---
 
 <Base lang={lang} title={T('guide')} description={T('guideLead')} indexable>
   <header class="page-header">
     <Text variant="display" as="h1">{T('guide')}</Text>
-    <Text variant="body">{T('guideLead')}</Text>
   </header>
 
-  <div class="search-bar" data-search-wrap>
-    <form class="search-fallback" action={`/${lang}/recherche`} method="get">
-      <input type="hidden" name="portee" value="guide" />
-      <input type="search" name="q" placeholder={T(searchPlaceholderKey('guide'))} aria-label={T(searchPlaceholderKey('guide'))} />
-    </form>
-    <SearchBox client:only="react" lang={lang} labels={searchLabels(T, 'guide')} scope="guide" inline />
-  </div>
+  <nav class="image-buttons" aria-label={T('guide')}>
+    {buttons.map((button) => <ImageButton {...button} />)}
+  </nav>
 
-  <section class="section">
-    <BrushBanner tone="red">{T('paths')}</BrushBanner>
-    <Card><LinkList items={pathItems} /></Card>
-  </section>
-
-  {loneItems.length > 0 && (
-    <section class="section">
-      {/* Ton vert comme les parcours : ce sont des pages à lire, pas un avertissement (le rouge
-          est le ton « à éviter » de la charte). */}
-      <BrushBanner tone="red">{T('otherPages')}</BrushBanner>
-      <Card><LinkList items={loneItems} /></Card>
-    </section>
-  )}
+  <GuideSuggestion client:only="react" lang={lang} label={T('guideSuggestionGnats')} />
+  <p class="guide-note">{T('guideImagesGenerated')}</p>
 </Base>

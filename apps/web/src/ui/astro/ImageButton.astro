@@ -1,0 +1,12 @@
+---
+// Un grand bouton à image (accueil du guide) : la photo à gauche, le libellé en gros à droite, toute
+// la ligne est le lien. Props résolues : la page décide du texte, de l'adresse et de l'image.
+type Props = { href: string; label: string; src: string; width: number; height: number; level?: 2 | 3 };
+const { href, label, src, width, height, level = 2 } = Astro.props;
+const Title = level === 3 ? 'h3' : 'h2';
+---
+
+<a class="image-button" href={href}>
+  <img class="image-button__picture" src={src} alt="" width={width} height={height} decoding="async" />
+  <Title class="image-button__label">{label}</Title>
+</a>

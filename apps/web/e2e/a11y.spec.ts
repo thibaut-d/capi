@@ -13,6 +13,8 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/en/varietes/carolina-reaper/', ready: 'heading' },
   { url: '/fr/varietes/pepper-x/', ready: 'heading' },
   { url: '/fr/guide/', ready: 'heading' },
+  { url: '/fr/guide/explorer/', ready: 'heading' },
+  { url: '/fr/guide/parcours/', ready: 'heading' },
   { url: '/fr/guide/commencer/', ready: 'heading' },
   { url: '/fr/glossaire/', ready: 'heading' },
   { url: '/app', ready: 'heading' },
