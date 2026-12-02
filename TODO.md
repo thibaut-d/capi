@@ -1241,9 +1241,6 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
    graphique conforme à la [charte](docs/design/charte-graphique.md).
 
 **Notes du pilote « Guide visuel » (2026-12-02).**
-- Le setup ne porte pas de milieu de culture (terreau, coco, sol vivant, hydro, pleine terre) : la
-  suggestion de l'accueil du guide s'appuie sur le lieu et le contenant, et « pour toi » dans
-  Explorer attend ce champ.
 - « Mon plant a un problème » (accueil du guide) et le chapitre « Mon plant a un problème »
   d'Explorer ouvrent provisoirement le parcours `des-moucherons-au-dessus-du-terreau` ; à remplacer
   par Plant Doctor (`HOME_ACTIONS` et `OPEN_CHAPTERS` dans `apps/web/src/lib/guide-explore.ts`).

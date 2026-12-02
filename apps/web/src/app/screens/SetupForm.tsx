@@ -1,10 +1,18 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslation } from 'react-i18next';
-import { CONTAINER_KINDS, ENVIRONMENT_KINDS, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
-import { Button, Select, TextField } from '../../ui/react';
+import { CONTAINER_KINDS, ENVIRONMENT_KINDS, GROWING_MEDIA, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
+import { Button, CheckCardGroup, Select, TextField } from '../../ui/react';
+
+// Les seules photos des milieux qu'on a : celles des fiches « fibre de coco » et « lombricompost » du catalogue.
+const MEDIUM_IMAGES: Partial<Record<(typeof GROWING_MEDIA)[number], string>> = {
+  coco: '/images/things/fibre-de-coco/hero.webp',
+  livingSoil: '/images/things/lombricompost/hero.webp',
+};
+const UNKNOWN_MEDIUM = 'unknown';
+const knownMedia = (initial: Setup | undefined): string[] => (initial?.growingMedia ?? []).filter((m) => (GROWING_MEDIA as readonly string[]).includes(m));
 
 // Mise en forme des saisies seulement (chaînes, volume vide ou nombre) ; la validation du document
 // est celle du domaine, setupRecordSchema, appliquée à la soumission et rapportée champ par champ.
@@ -49,9 +57,17 @@ function fieldFor(issue: { path: PropertyKey[]; code: string }): { field: 'name'
 export type SetupFormProps = { onSubmit: (record: SetupRecord) => void | Promise<void>; initial?: Setup | undefined };
 export function SetupForm({ onSubmit, initial }: SetupFormProps) {
   const { t } = useTranslation();
+  // Plusieurs milieux possibles ; « Je ne sais pas » les vide et reste coché tant qu'on n'en choisit pas un autre.
+  const [media, setMedia] = useState<string[]>(() => knownMedia(initial));
+  const [unsure, setUnsure] = useState(false);
+  const toggleMedium = (value: string, checked: boolean) => {
+    if (value === UNKNOWN_MEDIUM) { setUnsure(checked); if (checked) setMedia([]); return; }
+    setUnsure(false);
+    setMedia((current) => (checked ? GROWING_MEDIA.filter((m) => m === value || current.includes(m)) : current.filter((m) => m !== value)));
+  };
   const { register, handleSubmit, reset, getValues, setError, formState: { errors, isSubmitting } } = useForm<FormInput, unknown, FormValues>({ resolver: zodResolver(formSchema), defaultValues: valuesFrom(initial) });
   // Changer de modèle re-remplit les champs dérivés des blocs, sans effacer le nom déjà tapé.
-  useEffect(() => { reset({ ...valuesFrom(initial), name: getValues('name') }); }, [initial, reset, getValues]);
+  useEffect(() => { reset({ ...valuesFrom(initial), name: getValues('name') }); setMedia(knownMedia(initial)); setUnsure(false); }, [initial, reset, getValues]);
 
   const submit = async (f: FormValues) => {
     const firstLight = initial?.light?.sources[0];
@@ -67,6 +83,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         environment: { ...keepIfSameKind(initial?.environment, f.environment), kind: f.environment },
         light: { sources: [{ ...keepIfSameKind(firstLight, f.light), kind: f.light }] },
         container,
+        ...(media.length > 0 ? { growingMedia: media } : {}),
       },
       archived: false,
       createdAt: now,
@@ -93,6 +110,15 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
       <Select label={t('setupForm.light')} options={options('light', LIGHT_KINDS)} {...register('light')} />
       <Select label={t('setupForm.container')} options={options('container', CONTAINER_KINDS)} {...register('container')} />
       <TextField label={t('setupForm.volumeL')} type="number" inputMode="decimal" min={0} step="any" error={errorText(errors.volumeL?.message)} {...register('volumeL')} />
+      <CheckCardGroup
+        legend={t('setupForm.growingMedia')}
+        hint={t('setupForm.growingMediaHint')}
+        options={[
+          ...GROWING_MEDIA.map((m) => ({ value: m, label: t(`media.${m}`), checked: media.includes(m), imageSrc: MEDIUM_IMAGES[m] })),
+          { value: UNKNOWN_MEDIUM, label: t('setupForm.growingMediaUnknown'), checked: unsure },
+        ]}
+        onChange={toggleMedium}
+      />
       {errors.root?.message ? <p className="field__error" role="alert">{errorText(errors.root.message)}</p> : null}
       <Button type="submit" disabled={isSubmitting}>{t('setupForm.submit')}</Button>
       {initial ? <p className="text-muted">{t('setupForm.fromModelKept')}</p> : null}

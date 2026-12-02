@@ -69,4 +69,6 @@ export type { ThingCard, ThingFilter, ThingUse, GrowingMedium } from './guide/th
 export { GUIDE_FAMILIES, CHAPTER_IDS, FAMILY_IDS } from './guide/families';
 export type { ChapterId, FamilyId, GuideFamily } from './guide/families';
 export { guideSuggestion } from './guide/suggest';
+export { CHAPTER_FOR_MEDIUM, chaptersForMedia, orderChaptersForMedia, setupsMedia } from './guide/media';
+export type { OrderedChapter } from './guide/media';
 export type { GuideSuggestion } from './guide/suggest';

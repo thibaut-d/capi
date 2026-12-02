@@ -49,4 +49,30 @@ describe('guideSuggestion', () => {
   it('suffit d’un setup parmi plusieurs', () => {
     expect(guideSuggestion([setup('garden', 'ground'), setup('kitchen', 'planter')], 'fr')).not.toBeNull();
   });
+
+  describe('avec un milieu de culture', () => {
+    const withMedia = (media: string[], location?: string, container?: string): Setup => ({ ...setup(location, container), growingMedia: media });
+
+    it('mène au catalogue pour le milieu, avant le parcours des moucherons', () => {
+      expect(guideSuggestion([withMedia(['coco'], 'indoor', 'pot')], 'fr')).toEqual({ kind: 'medium', medium: 'coco', href: '/fr/guide/pot-et-sol/' });
+      expect(guideSuggestion([withMedia(['hydro'])], 'en')).toEqual({ kind: 'medium', medium: 'hydro', href: '/en/guide/pot-et-sol/' });
+    });
+
+    it('prend le premier milieu dans l’ordre fixe quand il y en a plusieurs, tous setups confondus', () => {
+      expect(guideSuggestion([withMedia(['coco', 'pottingMix'])], 'fr')).toMatchObject({ medium: 'pottingMix' });
+      expect(guideSuggestion([withMedia(['ground']), withMedia(['livingSoil'])], 'fr')).toMatchObject({ medium: 'livingSoil' });
+    });
+
+    it('saute un milieu sans fiche dans le catalogue', () => {
+      expect(guideSuggestion([withMedia(['hydro', 'coco'])], 'fr', ['coco'])).toMatchObject({ medium: 'coco' });
+      expect(guideSuggestion([withMedia(['hydro'], 'indoor', 'pot')], 'fr', ['coco'])).toMatchObject({ kind: 'gnats' });
+      expect(guideSuggestion([withMedia(['hydro'])], 'fr', [])).toBeNull();
+    });
+
+    it('revient à la règle des moucherons sans milieu, liste vide ou valeur inconnue', () => {
+      expect(guideSuggestion([withMedia([], 'indoor', 'pot')], 'fr')).toMatchObject({ kind: 'gnats' });
+      expect(guideSuggestion([withMedia(['aquaponie'], 'indoor', 'pot')], 'fr')).toMatchObject({ kind: 'gnats' });
+      expect(guideSuggestion([withMedia([])], 'fr')).toBeNull();
+    });
+  });
 });

@@ -211,6 +211,11 @@ export const ui = {
     forYou: 'pour toi', inPreparation: 'En préparation', methodAndGlossary: 'Méthode et glossaire',
     guideImagesGenerated: 'Images générées',
     guideSuggestionGnats: 'Pour tes plants en pot, à l’intérieur : des moucherons au-dessus du terreau ?',
+    guideSuggestionPottingMix: 'Pour ton lieu en terreau : ce qu’on met dans le pot',
+    guideSuggestionCoco: 'Pour ton lieu en coco : ce qu’on met dans le pot',
+    guideSuggestionLivingSoil: 'Pour ton lieu en sol vivant : ce qu’on met dans le pot',
+    guideSuggestionHydro: 'Pour ton lieu en hydro : ce qu’on met dans le pot',
+    guideSuggestionGround: 'Pour ton lieu en pleine terre : ce qu’on met dans le pot',
 
     // — Rails d'ordinateur, images —
     toc: 'Sommaire',
@@ -403,6 +408,11 @@ export const ui = {
     forYou: 'for you', inPreparation: 'In preparation', methodAndGlossary: 'Method and glossary',
     guideImagesGenerated: 'Generated images',
     guideSuggestionGnats: 'For your potted plants indoors: gnats above the potting mix?',
+    guideSuggestionPottingMix: 'For your place with potting mix: what goes in the pot',
+    guideSuggestionCoco: 'For your place with coco: what goes in the pot',
+    guideSuggestionLivingSoil: 'For your place with living soil: what goes in the pot',
+    guideSuggestionHydro: 'For your place with hydro: what goes in the pot',
+    guideSuggestionGround: 'For your place in the ground: what goes in the pot',
 
     toc: 'Contents',
     imageCredit: 'Image', licensePublicDomain: 'Public domain', licenseGenerated: 'Generated',

@@ -45,6 +45,60 @@ describe('SetupForm', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent("Impossible d'enregistrer");
     expect(onSubmit).toHaveBeenCalledTimes(1);
   });
+  describe('milieu de culture', () => {
+    const renderForm = (onSubmit = vi.fn(), initial?: Setup) => render(<I18nextProvider i18n={i18n}><SetupForm onSubmit={onSubmit} initial={initial} /></I18nextProvider>);
+    const submitted = async (onSubmit: ReturnType<typeof vi.fn>) => {
+      await userEvent.type(screen.getByLabelText('Nom'), 'Tente');
+      await userEvent.click(screen.getByRole('button', { name: 'Enregistrer' }));
+      return (onSubmit.mock.calls[0]?.[0] as { blocks: Setup }).blocks;
+    };
+    it('pose la question en groupe de cases, avec son aide et « Je ne sais pas »', () => {
+      renderForm();
+      const group = screen.getByRole('group', { name: 'Dans quoi poussent tes plants ?' });
+      expect(group).toHaveAccessibleDescription('Un mélange coco + perlite compte comme coco.');
+      const labels = [...group.querySelectorAll('label')].map((l) => l.textContent);
+      expect(labels).toEqual(['Terreau', 'Fibre de coco', 'Sol vivant', "Hydroponie (dans l'eau)", 'Pleine terre', 'Je ne sais pas']);
+      for (const box of screen.getAllByRole('checkbox')) expect(box).not.toBeChecked();
+    });
+    it('n’enregistre aucun champ quand on ne répond pas', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit);
+      expect((await submitted(onSubmit)).growingMedia).toBeUndefined();
+    });
+    it('accepte plusieurs réponses, dans l’ordre fixe des milieux', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit);
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Fibre de coco' }));
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Terreau' }));
+      expect(screen.getByRole('checkbox', { name: 'Terreau' })).toBeChecked();
+      expect((await submitted(onSubmit)).growingMedia).toEqual(['pottingMix', 'coco']);
+    });
+    it('« Je ne sais pas » vide les autres, et choisir un milieu le décoche', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit);
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Terreau' }));
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Je ne sais pas' }));
+      expect(screen.getByRole('checkbox', { name: 'Terreau' })).not.toBeChecked();
+      expect(screen.getByRole('checkbox', { name: 'Je ne sais pas' })).toBeChecked();
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Sol vivant' }));
+      expect(screen.getByRole('checkbox', { name: 'Je ne sais pas' })).not.toBeChecked();
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Je ne sais pas' }));
+      expect((await submitted(onSubmit)).growingMedia).toBeUndefined();
+    });
+    it('se coche au clavier (espace)', async () => {
+      renderForm();
+      screen.getByRole('checkbox', { name: "Hydroponie (dans l'eau)" }).focus();
+      await userEvent.keyboard(' ');
+      expect(screen.getByRole('checkbox', { name: "Hydroponie (dans l'eau)" })).toBeChecked();
+    });
+    it('reprend les milieux d’un modèle et les enregistre', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit, { schemaVersion: 1, growingMedia: ['coco', 'hydro'] });
+      expect(screen.getByRole('checkbox', { name: 'Fibre de coco' })).toBeChecked();
+      expect(screen.getByRole('checkbox', { name: "Hydroponie (dans l'eau)" })).toBeChecked();
+      expect((await submitted(onSubmit)).growingMedia).toEqual(['coco', 'hydro']);
+    });
+  });
   describe('avec un modèle', () => {
     const model: Setup = {
       schemaVersion: 1,

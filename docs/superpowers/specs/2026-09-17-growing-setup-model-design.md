@@ -112,6 +112,7 @@ type Setup = {
     shared?: boolean;                        // volume partagé entre plusieurs plants
     material?: Open<'plastic'|'fabric'|'terracotta'|'wood'|'concrete'|'metal'>;
   };
+  growingMedia?: Array<Open<'pottingMix'|'coco'|'livingSoil'|'hydro'|'ground'>>;  // décision du 2026-12-02 : « Dans quoi poussent tes plants ? », plusieurs possibles ; absent ou vide = « je ne sais pas » ; coco + perlite compte comme coco. Implémenté (schemaVersion 1, facultatif, sans migration) ; le bloc `medium` ci-dessous reste le modèle riche, non saisi.
   medium?: {
     kind: Open<'pottingMix'|'nativeSoil'|'coco'|'cocoPerlite'|'livingSoil'|'noTill'|'hugelkultur'|'lasagna'|'straw'|'hydro'|'dwc'|'kratky'|'nft'|'ebbFlow'|'aeroponics'|'semiHydro'|'clayPebbles'|'rockwool'|'perlite'|'sponge'|'custom'>;
     components?: string[];                   // « coco », « perlite 25 % », « pierre volcanique »

@@ -3,6 +3,7 @@
   "setupForm": {
     "name": "Nom", "location": "Lieu", "environment": "Environnement", "light": "Lumière", "container": "Contenant", "volumeL": "Volume (L)", "submit": "Enregistrer",
     "fromModel": "Partir d'un modèle", "noModel": "Aucun", "fromModelKept": "Les détails du modèle (hauteurs, lampe) sont conservés",
+    "growingMedia": "Dans quoi poussent tes plants ?", "growingMediaHint": "Un mélange coco + perlite compte comme coco.", "growingMediaUnknown": "Je ne sais pas",
     "errors": { "name": "Donne un nom", "nameLong": "80 caractères maximum", "volumeGround": "Pas de volume en pleine terre", "invalid": "Valeur invalide", "save": "Impossible d'enregistrer" }
   },
   "kinds": {
@@ -11,6 +12,7 @@
     "light": { "sun": "Soleil", "window": "Fenêtre", "led": "LED", "fluorescent": "Néon", "hps": "HPS" },
     "container": { "pot": "Pot", "fabricPot": "Pot tissu", "airPot": "Pot à air", "selfWatering": "Réserve d'eau", "trough": "Jardinière longue", "planter": "Jardinière", "raisedBed": "Bac", "ground": "Pleine terre", "strawBale": "Botte de paille", "soilBag": "Sac de terreau", "reservoir": "Réservoir", "dutchBucket": "Seau hollandais", "tray": "Plateau", "bonsaiPot": "Pot à bonsaï", "bottle": "Bouteille" }
   },
+  "media": { "pottingMix": "Terreau", "coco": "Fibre de coco", "livingSoil": "Sol vivant", "hydro": "Hydroponie (dans l'eau)", "ground": "Pleine terre" },
   "settings": { "language": "Langue", "fr": "Français", "en": "English" },
   "seeds": { "title": "Mes graines", "interested": "Envies", "owned": "J’ai les graines", "toOwned": "Je les ai", "toInterested": "Garder en envie", "empty": "Aucune variété ici.", "browse": "Choisir dans le catalogue" },
   "sow": { "title": "J’ai semé", "chooseVariety": "Choisir la variété", "tabs": { "owned": "Mes graines", "interested": "Envies", "catalogue": "Catalogue" }, "search": "Chercher dans le catalogue", "empty": "Aucune variété ici.", "other": "Autre variété", "count": "Nombre de graines", "less": "Moins", "more": "Plus", "minusIcon": "−", "plusIcon": "+", "date": "Date du semis", "save": "Enregistrer le semis", "loading": "Chargement du semis…", "sowingTitle": "Mon semis", "sownCount_one": "1 graine semée", "sownCount_other": "{{count}} graines semées", "keep": "Combien en gardes-tu ?", "plantNumber": "Plant {{count}}", "later": "Plus tard", "split": "Repiquer" },

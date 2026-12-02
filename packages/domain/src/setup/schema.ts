@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { openEnum } from './openEnum';
+import { GROWING_MEDIA } from '../guide/things';
 
 export const LOCATION_KINDS = [
   'indoor',
@@ -107,6 +108,8 @@ export const setupSchema = z.object({
       path: ['volumeL'],
     })
     .optional(),
+  // Dans quoi poussent les plants du lieu (plusieurs possibles) ; absent ou vide = « je ne sais pas ».
+  growingMedia: z.array(openEnum(GROWING_MEDIA)).optional(),
   management: z.object({ pruningAccepted: z.boolean().optional() }).optional(),
 });
 

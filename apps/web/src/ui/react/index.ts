@@ -6,3 +6,5 @@ export { Select } from './Select';
 export type { SelectOption, SelectProps } from './Select';
 export { RatingRow } from './RatingRow';
 export type { RatingRowProps } from './RatingRow';
+export { CheckCardGroup } from './CheckCardGroup';
+export type { CheckCardGroupProps, CheckCardOption } from './CheckCardGroup';

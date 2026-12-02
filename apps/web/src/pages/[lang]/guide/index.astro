@@ -6,12 +6,13 @@
 // 2026-09-22 (§ 2.3), elle a seulement changé de page.
 import { getCollection } from 'astro:content';
 import type { Lang } from '@capi/content';
+import { GROWING_MEDIA, filterThings, type GrowingMedium } from '@capi/domain';
 import Base from '../../../layouts/Base.astro';
 import ImageButton from '../../../ui/astro/ImageButton.astro';
 import Text from '../../../ui/astro/Text.astro';
 import { GuideSuggestion } from '../../../app/islands/GuideSuggestion';
 import { t } from '../../../i18n/ui';
-import { HOME_ACTIONS, homeActionHref } from '../../../lib/guide-explore';
+import { HOME_ACTIONS, homeActionHref, mediumSuggestionKey } from '../../../lib/guide-explore';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -23,6 +24,10 @@ const buttons = HOME_ACTIONS.map((action) => {
   const image = images.find((entry) => entry.path === action.image);
   return { href: homeActionHref(action.to, lang), label: T(action.labelKey), src: `/images/${action.image}`, width: image?.width ?? 1200, height: image?.height ?? 900 };
 });
+// La ligne « pour ton milieu » ne promet que des milieux qui ont des fiches publiées au catalogue.
+const published = (await getCollection('things')).map((entry) => entry.data).filter((thing) => thing.status === 'published');
+const mediaWithThings = GROWING_MEDIA.filter((medium) => filterThings(published, { uses: [], media: [medium] }).length > 0);
+const mediumLabels = Object.fromEntries(GROWING_MEDIA.map((medium) => [medium, T(mediumSuggestionKey[medium])])) as Record<GrowingMedium, string>;
 ---
 
 <Base lang={lang} title={T('guide')} description={T('guideLead')} indexable>
@@ -34,6 +39,6 @@ const buttons = HOME_ACTIONS.map((action) => {
     {buttons.map((button) => <ImageButton {...button} />)}
   </nav>
 
-  <GuideSuggestion client:only="react" lang={lang} label={T('guideSuggestionGnats')} />
+  <GuideSuggestion client:only="react" lang={lang} label={T('guideSuggestionGnats')} mediumLabels={mediumLabels} mediaWithThings={mediaWithThings} />
   <p class="guide-note">{T('guideImagesGenerated')}</p>
 </Base>

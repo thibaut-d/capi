@@ -1,7 +1,7 @@
 // « Explorer » (spec « guide visuel », § 2.2) : de quoi rendre les cinq familles et leurs chapitres.
 // La répartition vient du domaine ; ici, les titres (clés de `ui.ts`), les liens des chapitres qui ont
 // du contenu et l'image de chaque famille. Fonctions pures, testées.
-import { GUIDE_FAMILIES, type ChapterId, type FamilyId } from '@capi/domain';
+import { GUIDE_FAMILIES, type ChapterId, type FamilyId, type GrowingMedium } from '@capi/domain';
 import type { UiKey } from '../i18n/ui';
 
 export const familyTitleKey: Record<FamilyId, UiKey> = {
@@ -65,3 +65,9 @@ export function exploreFamilies(lang: string): ExploreFamily[] {
     }),
   }));
 }
+
+/** La ligne de suggestion de l'accueil du guide, par milieu de culture (le texte nomme le milieu). */
+export const mediumSuggestionKey: Record<GrowingMedium, UiKey> = {
+  pottingMix: 'guideSuggestionPottingMix', coco: 'guideSuggestionCoco', livingSoil: 'guideSuggestionLivingSoil',
+  hydro: 'guideSuggestionHydro', ground: 'guideSuggestionGround',
+};
