@@ -108,8 +108,11 @@ export const setupSchema = z.object({
       path: ['volumeL'],
     })
     .optional(),
-  // Dans quoi poussent les plants du lieu (plusieurs possibles) ; absent ou vide = « je ne sais pas ».
+  // Dans quoi poussent les plants du lieu (plusieurs possibles) ; absent ou vide = pas de réponse.
   growingMedia: z.array(openEnum(GROWING_MEDIA)).optional(),
+  // « Je ne sais pas », répondu exprès : distinct de l'absence de réponse. Vrai seulement, jamais faux
+  // (décocher retire le champ) ; exclusif des milieux, règle tenue par le formulaire.
+  growingMediaUnknown: z.literal(true).optional(),
   management: z.object({ pruningAccepted: z.boolean().optional() }).optional(),
 });
 

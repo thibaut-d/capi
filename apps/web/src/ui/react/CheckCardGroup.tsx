@@ -1,6 +1,6 @@
 import { useId } from 'react';
 
-export type CheckCardOption = { value: string; label: string; checked: boolean; imageSrc?: string | undefined };
+export type CheckCardOption = { value: string; label: string; checked: boolean; imageSrc?: string | undefined; iconName?: string | undefined };
 export type CheckCardGroupProps = {
   legend: string;
   hint?: string | undefined;
@@ -23,7 +23,7 @@ export function CheckCardGroup({ legend, hint, options, onChange }: CheckCardGro
         {options.map((option) => (
           <label key={option.value} className="check-card">
             <input className="check-card__input" type="checkbox" value={option.value} checked={option.checked} onChange={(event) => onChange(option.value, event.target.checked)} />
-            {option.imageSrc ? <img className="check-card__photo" src={option.imageSrc} alt="" width={48} height={48} loading="lazy" decoding="async" /> : null}
+            {option.imageSrc ? <img className="check-card__photo" src={option.imageSrc} alt="" width={48} height={48} loading="lazy" decoding="async" /> : option.iconName ? <span className="icon check-card__photo check-card__icon" data-icon={option.iconName} aria-hidden="true" /> : null}
             <span className="check-card__label">{option.label}</span>
           </label>
         ))}

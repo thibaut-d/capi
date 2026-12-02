@@ -20,6 +20,17 @@ describe('growingMedia dans le setup', () => {
   });
 });
 
+describe('growingMediaUnknown dans le setup', () => {
+  it('enregistre « Je ne sais pas » à part : vrai seulement, jamais faux', () => {
+    expect(setupSchema.safeParse({ schemaVersion: 1, growingMediaUnknown: true }).success).toBe(true);
+    expect(setupSchema.safeParse({ schemaVersion: 1, growingMediaUnknown: false }).success).toBe(false);
+    expect(setupSchema.safeParse({ schemaVersion: 1, growingMediaUnknown: 'oui' }).success).toBe(false);
+  });
+  it('ne désigne aucun chapitre : traité comme aucune réponse', () => {
+    expect(setupsMedia([{ schemaVersion: 1, growingMediaUnknown: true }])).toEqual([]);
+  });
+});
+
 describe('CHAPTER_FOR_MEDIUM', () => {
   it('désigne un chapitre pour chaque milieu, et ce chapitre existe dans Explorer', () => {
     const placed = GUIDE_FAMILIES.flatMap((family) => family.chapters);

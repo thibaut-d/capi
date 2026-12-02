@@ -6,10 +6,14 @@ import { useTranslation } from 'react-i18next';
 import { CONTAINER_KINDS, ENVIRONMENT_KINDS, GROWING_MEDIA, LIGHT_KINDS, LOCATION_KINDS, setupRecordSchema, type Setup, type SetupRecord } from '@capi/domain';
 import { Button, CheckCardGroup, Select, TextField } from '../../ui/react';
 
-// Les seules photos des milieux qu'on a : celles des fiches « fibre de coco » et « lombricompost » du catalogue.
-const MEDIUM_IMAGES: Partial<Record<(typeof GROWING_MEDIA)[number], string>> = {
+// Une photo par milieu, servie depuis le paquet de contenu (pages/images/things) : les fiches « fibre de coco »
+// et « lombricompost » du catalogue, et trois photos libres propres à cette question (voir images.json).
+const MEDIUM_IMAGES: Record<(typeof GROWING_MEDIA)[number], string> = {
+  pottingMix: '/images/things/terreau/hero.webp',
   coco: '/images/things/fibre-de-coco/hero.webp',
   livingSoil: '/images/things/lombricompost/hero.webp',
+  hydro: '/images/things/hydroponie/hero.webp',
+  ground: '/images/things/pleine-terre/hero.webp',
 };
 const UNKNOWN_MEDIUM = 'unknown';
 const knownMedia = (initial: Setup | undefined): string[] => (initial?.growingMedia ?? []).filter((m) => (GROWING_MEDIA as readonly string[]).includes(m));
@@ -59,7 +63,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
   const { t } = useTranslation();
   // Plusieurs milieux possibles ; « Je ne sais pas » les vide et reste coché tant qu'on n'en choisit pas un autre.
   const [media, setMedia] = useState<string[]>(() => knownMedia(initial));
-  const [unsure, setUnsure] = useState(false);
+  const [unsure, setUnsure] = useState(() => initial?.growingMediaUnknown === true);
   const toggleMedium = (value: string, checked: boolean) => {
     if (value === UNKNOWN_MEDIUM) { setUnsure(checked); if (checked) setMedia([]); return; }
     setUnsure(false);
@@ -67,7 +71,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
   };
   const { register, handleSubmit, reset, getValues, setError, formState: { errors, isSubmitting } } = useForm<FormInput, unknown, FormValues>({ resolver: zodResolver(formSchema), defaultValues: valuesFrom(initial) });
   // Changer de modèle re-remplit les champs dérivés des blocs, sans effacer le nom déjà tapé.
-  useEffect(() => { reset({ ...valuesFrom(initial), name: getValues('name') }); setMedia(knownMedia(initial)); setUnsure(false); }, [initial, reset, getValues]);
+  useEffect(() => { reset({ ...valuesFrom(initial), name: getValues('name') }); setMedia(knownMedia(initial)); setUnsure(initial?.growingMediaUnknown === true); }, [initial, reset, getValues]);
 
   const submit = async (f: FormValues) => {
     const firstLight = initial?.light?.sources[0];
@@ -83,7 +87,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         environment: { ...keepIfSameKind(initial?.environment, f.environment), kind: f.environment },
         light: { sources: [{ ...keepIfSameKind(firstLight, f.light), kind: f.light }] },
         container,
-        ...(media.length > 0 ? { growingMedia: media } : {}),
+        ...(media.length > 0 ? { growingMedia: media } : unsure ? { growingMediaUnknown: true } : {}),
       },
       archived: false,
       createdAt: now,
@@ -115,7 +119,7 @@ export function SetupForm({ onSubmit, initial }: SetupFormProps) {
         hint={t('setupForm.growingMediaHint')}
         options={[
           ...GROWING_MEDIA.map((m) => ({ value: m, label: t(`media.${m}`), checked: media.includes(m), imageSrc: MEDIUM_IMAGES[m] })),
-          { value: UNKNOWN_MEDIUM, label: t('setupForm.growingMediaUnknown'), checked: unsure },
+          { value: UNKNOWN_MEDIUM, label: t('setupForm.growingMediaUnknown'), checked: unsure, iconName: 'question' },
         ]}
         onChange={toggleMedium}
       />

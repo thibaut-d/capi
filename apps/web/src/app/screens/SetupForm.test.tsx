@@ -85,6 +85,37 @@ describe('SetupForm', () => {
       await userEvent.click(screen.getByRole('checkbox', { name: 'Je ne sais pas' }));
       expect((await submitted(onSubmit)).growingMedia).toBeUndefined();
     });
+    it('« Je ne sais pas » est enregistré à part, sans milieu', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit);
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Terreau' }));
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Je ne sais pas' }));
+      const blocks = await submitted(onSubmit);
+      expect(blocks.growingMediaUnknown).toBe(true);
+      expect(blocks.growingMedia).toBeUndefined();
+    });
+    it('choisir un milieu efface « Je ne sais pas » de l’enregistrement', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit);
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Je ne sais pas' }));
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Fibre de coco' }));
+      const blocks = await submitted(onSubmit);
+      expect(blocks.growingMediaUnknown).toBeUndefined();
+      expect(blocks.growingMedia).toEqual(['coco']);
+    });
+    it('reprend « Je ne sais pas » d’un setup déjà enregistré', async () => {
+      const onSubmit = vi.fn();
+      renderForm(onSubmit, { schemaVersion: 1, growingMediaUnknown: true });
+      expect(screen.getByRole('checkbox', { name: 'Je ne sais pas' })).toBeChecked();
+      expect((await submitted(onSubmit)).growingMediaUnknown).toBe(true);
+    });
+    it('met une image sur chaque carte, photo ou pictogramme, décorative', () => {
+      renderForm();
+      const cards = [...screen.getByRole('group', { name: 'Dans quoi poussent tes plants ?' }).querySelectorAll('label.check-card')];
+      expect(cards).toHaveLength(6);
+      for (const card of cards) expect(card.querySelector('img[alt=""], [aria-hidden="true"].check-card__photo')).not.toBeNull();
+      expect(cards.filter((card) => card.querySelector('img')).length).toBe(5);
+    });
     it('se coche au clavier (espace)', async () => {
       renderForm();
       screen.getByRole('checkbox', { name: "Hydroponie (dans l'eau)" }).focus();
