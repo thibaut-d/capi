@@ -135,6 +135,10 @@ deviennent aussi une porte d'entrée, à côté des parcours.
   - Ajouter au lieu de culture de l'app une question facultative « Dans quoi poussent tes
     plants ? » (terreau, coco, sol vivant, hydro, pleine terre) ; le guide s'en sert pour « pour
     toi » dans Explorer et pour la suggestion de l'accueil.
+    Précisé le même jour : placée juste après le contenant, cartes à photo (Terreau · Fibre de
+    coco · Sol vivant · Hydroponie (dans l'eau) · Pleine terre · Je ne sais pas), **plusieurs
+    réponses possibles par lieu** (une tente peut mêler terreau et coco) ; « Je ne sais pas »
+    exclut les autres ; coco + perlite compte comme coco.
   - Accepter les licences libres CC BY-SA 2.0 et CC BY-SA 3.0 DE (crédit affiché comme les
     autres) et remplacer les photos du collembole et de l'enchytréide par les meilleures écartées.
   - Le crédit d'une photo reste sur la fiche, pas sur la vignette de liste.
