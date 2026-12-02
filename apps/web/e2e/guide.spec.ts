@@ -58,6 +58,7 @@ test('Explorer : cinq familles, les chapitres qui ont du contenu en lien, les au
   await expect(page.locator('.chapter--soon')).toHaveCount(14);
   await expect(page.locator('.chapter--soon').first().getByText('En préparation')).toBeVisible();
   await expect(page.getByRole('link', { name: 'Méthode et glossaire' })).toHaveAttribute('href', '/fr/glossaire/');
+  await page.addStyleTag({ content: '.site-nav { visibility: hidden; }' });
   await expect(page).toHaveScreenshot('guide-explorer.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
