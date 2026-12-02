@@ -179,7 +179,7 @@ export const ui = {
     contactInviteInfoOnly: 'Tu as une information ?', contactEmail: 'bonjour@brindilo.com',
 
     // — Guide visuel : « Ce qu'on met dans le pot » —
-    thingsTitle: "Ce qu'on met dans le pot", thingsKicker: 'Guide',
+    thingsTitle: "Ce qu'on met dans le pot",
     thingsLead: "Ce qu'on mélange à la terre, ce qu'on y apporte, ce qu'on y met pour protéger.",
     thingUseAerate: 'Aérer', thingUseRetain: "Retenir l'eau", thingUseFeed: 'Nourrir', thingUseTopdress: 'Nourrir en surface',
     thingUseCorrectPh: 'Corriger le pH', thingUseProtect: 'Protéger',
@@ -187,13 +187,13 @@ export const ui = {
     thingsEmpty: 'Aucune fiche pour ces choix', thingsShowAll: 'Tout afficher',
     thingWhatFor: 'À quoi ça sert', thingWhichMedium: 'Dans quel milieu', thingLimit: 'Limite', allMedia: 'Tous les milieux',
     compareThings: 'Comparer avec', thingSafety: 'Sécurité', thingMeasures: 'Valeurs mesurées',
-    thingConditions: 'Conditions', thingsCount: '{n} fiches', thingsCountOne: '1 fiche', thingsBack: "Ce qu'on met dans le pot",
+    thingActsOn: 'Agit sur', thingConditions: 'Conditions', thingsCount: '{n} fiches', thingsCountOne: '1 fiche', thingsBack: "Ce qu'on met dans le pot",
 
     // — Guide visuel : « Les bêtes du jardin » —
-    beastsTitle: 'Les bêtes du jardin', beastsKicker: 'Guide',
+    beastsTitle: 'Les bêtes du jardin',
     beastsLead: "Celles qu'on croise près des plants : lesquelles surveiller, lesquelles laisser, lesquelles aider.",
     beastsBack: 'Les bêtes du jardin', beastRecognize: 'Reconnaître', beastWhere: 'Où on le trouve', beastAction: 'Que faire',
-    beastLookalikes: 'Ça lui ressemble', beastProducts: 'Produits qui le contiennent', beastLimits: "Limites de l'identification",
+    beastLookalikes: 'Ça lui ressemble', beastProducts: 'Produits contre cette bête', beastLimits: "Limites de l'identification",
     beastRelated: 'Bêtes liées', beastLatinName: 'Nom latin', beastRole: 'Son rôle',
 
     // — Guide visuel : accueil à cinq boutons et « Explorer » —
@@ -371,7 +371,7 @@ export const ui = {
     contactInviteInfoOnly: 'Do you know something we don’t?', contactEmail: 'bonjour@brindilo.com',
 
     // — Visual guide: "What goes in the pot" —
-    thingsTitle: 'What goes in the pot', thingsKicker: 'Guide',
+    thingsTitle: 'What goes in the pot',
     thingsLead: 'What you mix into the soil, what you add to it, and what you put there to protect it.',
     thingUseAerate: 'Aerate', thingUseRetain: 'Hold water', thingUseFeed: 'Feed', thingUseTopdress: 'Feed from the top',
     thingUseCorrectPh: 'Correct the pH', thingUseProtect: 'Protect',
@@ -379,13 +379,13 @@ export const ui = {
     thingsEmpty: 'No card for these choices', thingsShowAll: 'Show all',
     thingWhatFor: 'What it is for', thingWhichMedium: 'In which medium', thingLimit: 'Limit', allMedia: 'All media',
     compareThings: 'Compare with', thingSafety: 'Safety', thingMeasures: 'Measured values',
-    thingConditions: 'Conditions', thingsCount: '{n} cards', thingsCountOne: '1 card', thingsBack: 'What goes in the pot',
+    thingActsOn: 'Acts on', thingConditions: 'Conditions', thingsCount: '{n} cards', thingsCountOne: '1 card', thingsBack: 'What goes in the pot',
 
     // — Visual guide: "Garden critters" —
-    beastsTitle: 'Garden critters', beastsKicker: 'Guide',
-    beastsLead: 'The ones you meet near your plants: which to stop, which to leave, which to help.',
+    beastsTitle: 'Garden critters',
+    beastsLead: 'The ones you meet near your plants: which to watch, which to leave, which to help.',
     beastsBack: 'Garden critters', beastRecognize: 'How to recognise it', beastWhere: 'Where to find it', beastAction: 'What to do',
-    beastLookalikes: 'Looks like it', beastProducts: 'Products that contain it', beastLimits: 'Limits of identification',
+    beastLookalikes: 'Looks like it', beastProducts: 'Products against it', beastLimits: 'Limits of identification',
     beastRelated: 'Related critters', beastLatinName: 'Latin name', beastRole: 'Its role',
 
     // — Visual guide: five-button home and "Explore" —

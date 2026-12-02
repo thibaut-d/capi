@@ -56,6 +56,13 @@ describe('choses et organismes — références croisées', () => {
 });
 
 describe('choses et organismes — publication et images', () => {
+  it('refuse une image de chose ou d’organisme sans fichier sous packages/content/images/', () => {
+    const c = content({ things: [thing()], organisms: [organism()] });
+    const missing = validateContent(c, { ...ok, guideImageExists: () => false }).errors.join('\n');
+    expect(missing).toMatch(/chose perlite : image things\/perlite\.webp sans fichier — attendu packages\/content\/images\/things\/perlite\.webp/);
+    expect(missing).toMatch(/organisme sciaride : image organisms\/sciaride\.webp sans fichier/);
+    expect(validateContent(c, { ...ok, guideImageExists: () => true }).errors).toEqual([]);
+  });
   it('refuse une fiche publiée sans source, accepte un brouillon sans source', () => {
     expect(errors(content({ things: [thing({ status: 'published', sources: [] })] }))).toMatch(/chose perlite : publiée sans source/);
     expect(errors(content({ organisms: [organism({ status: 'published', sources: [] })] }))).toMatch(/organisme sciaride : publiée sans source/);

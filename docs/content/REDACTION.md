@@ -635,7 +635,7 @@ Gabarit : `packages/content/__templates__/organism.json`.
 | `where` | oui | où la chercher |
 | `action` | oui | que faire |
 | `lookalikes`, `related` | non | ids d'**autres organismes** (sosies ; à lire ensuite) |
-| `products` | non | ids de **choses** qui aident (un produit, un matériau) |
+| `products` | non | ids de **choses qui agissent sur cet organisme** (un produit, un auxiliaire) : jamais ce que l'organisme « contient ». La fiche affiche « Produits contre cette bête ». Le sens inverse se lit sur la chose : `organisms` de la chose = les bêtes sur lesquelles elle agit (« Agit sur ») |
 | `details`, `limits` | non | le détail pour l'expert ; ce que les sources ne disent pas |
 
 Règles communes : jamais un nom de mois, jamais « adapté à <région> » (§ 7) ; les ids de verdict,

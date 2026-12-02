@@ -14,6 +14,8 @@ import { SCORE_FILES, type Refs, type ScoredAxis } from '@capi/content/node';
 export type ImageSize = { width: number; height: number };
 export type ValidateOptions = {
   imageExists: (path: string) => boolean;
+  /** Le fichier d'une chose ou d'un organisme, sous `packages/content/images/` : absent = pas de contrôle (tests). */
+  guideImageExists?: (path: string) => boolean;
   /** Dimensions réelles du fichier, quand l'outil sait les lire : sert à rattraper un manifeste faux (CLS). */
   imageSize?: (path: string) => ImageSize | undefined;
   refs: Pick<Refs, 'breeders' | 'suppliers' | 'scores'>;
@@ -503,6 +505,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     const entry = manifest.get(card.image);
     if (!entry) errors.push(`${where} : image ${card.image} absente du manifeste — ajoute son entrée (licence, auteur, URL ou prompt) à packages/content/images.json`);
     else if (!entry.license) errors.push(`${where} : image ${card.image} sans licence au manifeste — renseigne « license » dans packages/content/images.json`);
+    if (opts.guideImageExists && !opts.guideImageExists(card.image)) errors.push(`${where} : image ${card.image} sans fichier — attendu packages/content/images/${card.image} (dépose le .webp à cet endroit, ou corrige le chemin de « image »)`);
     if (card.status === 'published' && card.sources.length === 0) errors.push(`${where} : publiée sans source — ajoute au moins une source lue (label, url, grade A à E) à « sources », ou repasse status à « draft »`);
   };
   const crossRefs = (where: string, field: string, ids: string[], known: Set<string>, dir: string): void => {

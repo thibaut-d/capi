@@ -97,9 +97,9 @@ describe('bloc lookalikes — comparer les sosies en photos', () => {
     expect(view?.kind).toBe('lookalikes');
     if (view?.kind !== 'lookalikes') return;
     expect(view.items).toEqual([
-      { title: 'Sciaride', image: '/images/organisms/sciaride.webp', alt: 'Sciaride', sizeLabel: '3 à 4 mm', verdict: 'watch', verdictLabel: 'À surveiller', sign: 'Signe sciaride', href: '/fr/guide/betes/sciaride/', openLabel: 'Voir la fiche' },
-      { title: 'Drosophile', image: '/images/organisms/drosophile.webp', alt: 'Drosophile', sizeLabel: '2 mm', verdict: 'harmless', verdictLabel: 'Sans danger', sign: 'Signe drosophile', href: '/fr/guide/betes/drosophile/', openLabel: 'Voir la fiche' },
-      { title: 'Phoride', image: '/images/organisms/phoride.webp', alt: 'Phoride', sizeLabel: '1 à 3 mm', verdict: 'useful', verdictLabel: 'Utile', sign: 'Signe phoride', href: '/fr/guide/betes/phoride/', openLabel: 'Voir la fiche' },
+      { title: 'Sciaride', image: '/images/organisms/sciaride.webp', alt: 'Sciaride', sizeLabel: '3 à 4 mm', scale: 1, verdict: 'watch', verdictLabel: 'À surveiller', sign: 'Signe sciaride', href: '/fr/guide/betes/sciaride/', openLabel: 'Voir la fiche' },
+      { title: 'Drosophile', image: '/images/organisms/drosophile.webp', alt: 'Drosophile', sizeLabel: '2 mm', scale: 0.5, verdict: 'harmless', verdictLabel: 'Sans danger', sign: 'Signe drosophile', href: '/fr/guide/betes/drosophile/', openLabel: 'Voir la fiche' },
+      { title: 'Phoride', image: '/images/organisms/phoride.webp', alt: 'Phoride', sizeLabel: '1 à 3 mm', scale: 0.75, verdict: 'useful', verdictLabel: 'Utile', sign: 'Signe phoride', href: '/fr/guide/betes/phoride/', openLabel: 'Voir la fiche' },
     ]);
   });
 

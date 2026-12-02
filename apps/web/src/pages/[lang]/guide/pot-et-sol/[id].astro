@@ -19,8 +19,8 @@ import SafetyNote from '../../../../ui/astro/SafetyNote.astro';
 import SourceList from '../../../../ui/astro/SourceList.astro';
 import { t } from '../../../../i18n/ui';
 import { imageCreditOf } from '../../../../lib/fiche';
-import { isPublished } from '../../../../lib/guide';
-import { THING_USE_ICON, THING_USE_KEY, mediaLabel } from '../../../../lib/things';
+import { isPublished, relatedLinks } from '../../../../lib/guide';
+import { THING_USE_KEY, mediaLabel, usesIcon } from '../../../../lib/things';
 
 export async function getStaticPaths() {
   const things = (await getCollection('things')).filter((entry) => entry.data.status === 'published');
@@ -37,6 +37,7 @@ const image = images.find((entry) => entry.path === thing.image);
 const credit = image ? imageCreditOf(image, T as never) : undefined;
 const allThings = (await getCollection('things')).map((entry) => entry.data).filter((entry) => entry.status === 'published');
 const pages = (await getCollection('pages')).map((entry) => entry.data);
+const organisms = (await getCollection('organisms')).map((entry) => entry.data);
 
 const thingHref = (id: string) => `/${lang}/guide/pot-et-sol/${id}/`;
 // Les choses à comparer : seulement celles qui ont une fiche publiée (jamais un lien mort).
@@ -51,10 +52,12 @@ const comparisons = pages
 
 const usesText = thing.uses.map((use) => T(THING_USE_KEY[use])).join(', ');
 const marks = [
-  { icon: THING_USE_ICON[thing.uses[0]!], label: T('thingWhatFor'), value: usesText },
+  { icon: usesIcon(thing.uses), label: T('thingWhatFor'), value: usesText },
   { icon: 'pot', label: T('thingWhichMedium'), value: mediaLabel(thing.media, T) },
-  { icon: 'warning', label: T('thingLimit'), value: p(thing.limit) },
+  { icon: 'ruler', label: T('thingLimit'), value: p(thing.limit) },
 ];
+// Les bêtes sur lesquelles la chose agit (« Agit sur : Sciaride »), liées à leur fiche.
+const actsOn = relatedLinks(thing.organisms, { pages: [], varieties: [], glossary: [], organisms }, lang);
 const measures = thing.measures.map((m) => ({
   label: p(m.label), value: m.value, ...(m.unit ? { unit: m.unit } : {}), conditions: p(m.conditions),
   source: { title: m.source.label, url: m.source.url, grade: m.source.grade },
@@ -86,6 +89,13 @@ const hasMore = Boolean(thing.details) || measures.length > 0 || thing.synonyms.
       ))}
     </dl>
   </Card>
+
+  {actsOn.length > 0 && (
+    <section class="thing-acts-on">
+      <h2 class="thing-acts-on__head"><span class="icon" aria-hidden="true" data-icon="eye"></span>{T('thingActsOn')}</h2>
+      <LinkList items={actsOn} />
+    </section>
+  )}
 
   {thing.safety && <SafetyNote label={T('thingSafety')} text={p(thing.safety)} />}
 

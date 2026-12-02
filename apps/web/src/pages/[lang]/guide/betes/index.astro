@@ -35,7 +35,7 @@ const cards = (await getCollection('organisms'))
 ---
 
 <Base lang={lang} title={T('beastsTitle')} description={T('beastsLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
-  <PageHeader kicker={T('beastsKicker')} title={T('beastsTitle')} subtitle={T('beastsLead')} />
+  <PageHeader kicker={T('guide')} title={T('beastsTitle')} subtitle={T('beastsLead')} />
 
   <ul class="thing-grid">
     {cards.map((card) => (

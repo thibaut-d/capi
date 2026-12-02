@@ -1,22 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { GROWING_MEDIA, THING_USES, filterThings, type GrowingMedium, type ThingCard, type ThingUse } from '@capi/domain';
+import type { ThingFiltersLabels } from '../../lib/things';
 
 // Les puces du catalogue « Ce qu'on met dans le pot » (spec « guide visuel », § 2.3). Les cartes sont
 // rendues par Astro, toutes visibles : sans JavaScript, rien n'est caché. Ici l'îlot ne fait que
 // cacher les cartes non retenues (`hidden`) et montrer « Aucune fiche pour ces choix » quand il ne
 // reste rien. Aucune chaîne en dur : tout vient de `labels` (AGENTS.md § 7).
-export type ThingFiltersLabels = {
-  usesLegend: string;
-  mediaLegend: string;
-  empty: string;
-  showAll: string;
-  /** « {n} fiches » : annoncé aux lecteurs d'écran à chaque changement. */
-  count: string;
-  countOne: string;
-  uses: Record<ThingUse, string>;
-  media: Record<GrowingMedium, string>;
-};
-
 type Props = { labels: ThingFiltersLabels };
 
 const toggle = <T,>(values: T[], value: T): T[] => (values.includes(value) ? values.filter((entry) => entry !== value) : [...values, value]);

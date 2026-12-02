@@ -18,7 +18,7 @@ export const chapterTitleKey: Record<ChapterId, UiKey> = {
 };
 
 /** Les chapitres qui ont du contenu : leur segment sous `/<lang>/guide/`. Les autres sont « en préparation ». */
-const OPEN_CHAPTERS: Partial<Record<ChapterId, string>> = { betes: 'betes', 'terreau-coco': 'pot-et-sol' };
+const OPEN_CHAPTERS: Partial<Record<ChapterId, string>> = { betes: 'betes', 'terreau-coco': 'pot-et-sol', probleme: 'des-moucherons-au-dessus-du-terreau' };
 
 /** Le lien d'un chapitre (convention du site : barre finale), ou `undefined` s'il n'a pas encore de contenu. */
 export const chapterHref = (id: ChapterId, lang: string): string | undefined => {
@@ -38,8 +38,8 @@ export const familyImage: Record<FamilyId, string> = {
 /** Les cinq boutons de l'accueil du guide, dans l'ordre : clé de libellé, segment sous `/<lang>/` et image. */
 export const HOME_ACTIONS = [
   { id: 'path', labelKey: 'guideActionPath', to: 'guide/parcours', image: 'guide/le-cycle-complet-du-piment/le-voyage.webp' },
-  // Provisoire : la page des moucherons tient lieu de « Mon plant a un problème » jusqu'à Plant Doctor (TODO.md).
-  { id: 'problem', labelKey: 'guideActionProblem', to: 'guide/page/moucherons-du-terreau-sciarides', image: 'guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp' },
+  // Provisoire : le parcours des moucherons tient lieu de « Mon plant a un problème » jusqu'à Plant Doctor (TODO.md).
+  { id: 'problem', labelKey: 'guideActionProblem', to: 'guide/des-moucherons-au-dessus-du-terreau', image: 'guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp' },
   { id: 'search', labelKey: 'guideActionSearch', to: 'recherche?portee=guide', image: 'guide/un-premier-piment-facile/le-catalogue.webp' },
   { id: 'explore', labelKey: 'guideActionExplore', to: 'guide/explorer', image: 'guide/quand-planter/ou-dedans.webp' },
   { id: 'choose', labelKey: 'guideActionChoose', to: 'guide/page/un-premier-piment-facile', image: 'guide/un-premier-piment-facile/un-piment-qui-pardonne.webp' },

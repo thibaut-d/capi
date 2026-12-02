@@ -43,7 +43,7 @@ const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
       <p class="screen__value">{s.figure.value}{s.figure.unit && <span class="screen__unit">{s.figure.unit}</span>}</p>
       <p class="screen__figure-label">{s.figure.label}</p>
     </div>
-  ) : s.icon ? (
+  ) : s.icon && s.block?.kind !== 'lookalikes' ? (
     <div class="screen__figure screen__figure--icon"><span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span></div>
   ) : null}
 

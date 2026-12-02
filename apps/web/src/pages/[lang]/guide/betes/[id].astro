@@ -21,6 +21,7 @@ import { t } from '../../../../i18n/ui';
 import { imageCreditOf } from '../../../../lib/fiche';
 import { relatedLinks } from '../../../../lib/guide';
 import { lookalikeView, verdictKey } from '../../../../lib/page-body';
+import { sizeLabel, sizeScales } from '../../../../lib/size-label';
 
 export async function getStaticPaths() {
   const organisms = (await getCollection('organisms')).filter((entry) => entry.data.status === 'published');
@@ -40,15 +41,13 @@ const things = (await getCollection('things')).map((entry) => entry.data);
 const content = { pages: [], varieties: [], glossary: [], things, organisms };
 
 const title = p(organism.title);
-const [min, max] = organism.sizeMm;
-const sizeLabel = (min === max ? T('sizeMmOne') : T('sizeMmRange')).replace('{min}', String(min)).replace('{max}', String(max));
+const size = sizeLabel(organism.sizeMm, lang, T);
 const roles = organism.roles.map((role) => ({ verdict: role.verdict, label: T(verdictKey[role.verdict]), when: p(role.when) }));
 const recognize = organism.recognize.map((line) => p(line));
 // Un sosie se rend comme dans la comparaison du guide : son premier rôle, et son premier signe pour le reconnaître.
-const lookalikes = organism.lookalikes.flatMap((id) => {
-  const other = organisms.find((entry) => entry.id === id);
-  return other ? [lookalikeView(other, { verdict: other.roles[0]!.verdict, sign: p(other.recognize[0]!) }, lang, T)] : [];
-});
+const lookalikeOrganisms = organism.lookalikes.flatMap((id) => organisms.find((entry) => entry.id === id) ?? []);
+const lookalikeScales = sizeScales(lookalikeOrganisms.map((other) => other.sizeMm));
+const lookalikes = lookalikeOrganisms.map((other, i) => lookalikeView(other, { verdict: other.roles[0]!.verdict, sign: p(other.recognize[0]!), scale: lookalikeScales[i]! }, lang, T));
 const related = relatedLinks(organism.related, content, lang);
 const products = relatedLinks(organism.products, content, lang);
 const sources = organism.sources.map((source) => ({
@@ -60,8 +59,10 @@ const sources = organism.sources.map((source) => ({
   {image && (
     <figure class="beast-hero">
       <img src={`/images/${image.path}`} alt={p(image.alt)} width={image.width} height={image.height} decoding="async" fetchpriority="high" />
-      <figcaption class="beast-hero__size"><span class="icon" aria-hidden="true" data-icon="ruler"></span>{sizeLabel}</figcaption>
-      {credit && <figcaption><ImageCredit label={credit.label} href={credit.href} title={credit.title} /></figcaption>}
+      <figcaption>
+        <span class="beast-hero__size"><span class="icon" aria-hidden="true" data-icon="ruler"></span>{size}</span>
+        {credit && <ImageCredit label={credit.label} href={credit.href} title={credit.title} />}
+      </figcaption>
     </figure>
   )}
 

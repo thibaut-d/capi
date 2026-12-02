@@ -23,7 +23,8 @@ describe('Explorer', () => {
     expect(chapterHref('betes', 'fr')).toBe('/fr/guide/betes/');
     expect(chapterHref('terreau-coco', 'en')).toBe('/en/guide/pot-et-sol/');
     const linked = CHAPTER_IDS.filter((id) => chapterHref(id, 'fr'));
-    expect(linked).toEqual(['terreau-coco', 'betes']);
+    expect(chapterHref('probleme', 'fr')).toBe('/fr/guide/des-moucherons-au-dessus-du-terreau/');
+    expect(linked).toEqual(['terreau-coco', 'probleme', 'betes']);
   });
 
   it('rend cinq familles, seize chapitres, dans l’ordre du plan', () => {
@@ -50,7 +51,7 @@ describe('boutons de l’accueil', () => {
   it('ouvrent les routes du site, avec la barre finale', () => {
     expect(HOME_ACTIONS.map((a) => homeActionHref(a.to, 'fr'))).toEqual([
       '/fr/guide/parcours/',
-      '/fr/guide/page/moucherons-du-terreau-sciarides/',
+      '/fr/guide/des-moucherons-au-dessus-du-terreau/',
       '/fr/recherche/?portee=guide',
       '/fr/guide/explorer/',
       '/fr/guide/page/un-premier-piment-facile/',

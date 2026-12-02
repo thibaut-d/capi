@@ -10,7 +10,10 @@ const imageExists = (p: string) => existsSync(fileUrl(p));
 // dépendance (l'en-tête RIFF suffit) ; un format inconnu ne dit rien plutôt que de mentir.
 const imageSize = (p: string) => (imageExists(p) ? webpSize(readFileSync(fileUrl(p))) : undefined);
 
-const { errors, warnings, coverage, provenance } = validateContent(loadContent(), { imageExists, imageSize, refs: loadRefs() });
+const guideImagesRoot = new URL('../../../packages/content/images/', import.meta.url);
+const guideImageExists = (p: string) => existsSync(new URL(p, guideImagesRoot));
+
+const { errors, warnings, coverage, provenance } = validateContent(loadContent(), { imageExists, guideImageExists, imageSize, refs: loadRefs() });
 for (const w of warnings) console.warn('avertissement :', w);
 for (const e of errors) console.error('erreur :', e);
 console.log(`couverture i18n : ${coverage.texts} textes, ${coverage.withoutEnglish} sans anglais`);

@@ -7,6 +7,7 @@
 // `doDont` sépare les deux polarités — un interdit ne s'affiche jamais coché en vert.
 import { pick, type Lang, type Organism, type Page } from '@capi/content';
 import type { UiKey } from '../i18n/ui';
+import { sizeLabel, sizeScales } from './size-label';
 
 type Translate = (key: UiKey) => string;
 export type Panel = { tone: 'green' | 'red'; mark: 'check' | 'cross'; title: string; items: string[] };
@@ -23,18 +24,19 @@ export type PageBlockView =
 /** Un sosie prêt à rendre : tout est déjà traduit, `LookalikeGrid` n'a rien à résoudre. */
 export type LookalikeView = {
   title: string; image: string; alt: string; sizeLabel: string;
+  /** Taille maximale rapportée à la plus grande du lot (0 à 1) : longueur de la barre d'échelle sous la photo. */
+  scale: number;
   verdict: 'watch' | 'harmless' | 'useful'; verdictLabel: string; sign: string; href: string; openLabel: string;
 };
 
 export const verdictKey = { watch: 'verdictWatch', harmless: 'verdictHarmless', useful: 'verdictUseful' } as const;
 
 /** Un organisme en carte de sosie : l'échelle, le verdict et le repère sont fournis par l'appelant. */
-export function lookalikeView(organism: Organism, { verdict, sign }: { verdict: LookalikeView['verdict']; sign: string }, lang: Lang, T: Translate): LookalikeView {
-  const [min, max] = organism.sizeMm;
+export function lookalikeView(organism: Organism, { verdict, sign, scale }: { verdict: LookalikeView['verdict']; sign: string; scale: number }, lang: Lang, T: Translate): LookalikeView {
   const title = pick(organism.title, lang);
   return {
     title, image: `/images/${organism.image}`, alt: title,
-    sizeLabel: (min === max ? T('sizeMmOne') : T('sizeMmRange')).replace('{min}', String(min)).replace('{max}', String(max)),
+    sizeLabel: sizeLabel(organism.sizeMm, lang, T), scale,
     verdict, verdictLabel: T(verdictKey[verdict]), sign,
     href: `/${lang}/guide/betes/${organism.id}/`, openLabel: T('lookalikesOpen'),
   };
@@ -70,11 +72,15 @@ export function pageBlockViews(body: Page['body'], lang: Lang, T: Translate, org
       case 'lookalikes':
         return {
           kind: 'lookalikes',
-          items: block.items.map((item) => {
-            const organism = organisms.find((o) => o.id === item.organism);
-            if (!organism) throw new Error(`lookalikes : organisme « ${item.organism} » introuvable (le validateur de contenu aurait dû le refuser)`);
-            return lookalikeView(organism, { verdict: item.verdict, sign: p(item.sign) }, lang, T);
-          }),
+          items: (() => {
+            const found = block.items.map((item) => {
+              const organism = organisms.find((o) => o.id === item.organism);
+              if (!organism) throw new Error(`lookalikes : organisme « ${item.organism} » introuvable (le validateur de contenu aurait dû le refuser)`);
+              return { item, organism };
+            });
+            const scales = sizeScales(found.map(({ organism }) => organism.sizeMm));
+            return found.map(({ item, organism }, i) => lookalikeView(organism, { verdict: item.verdict, sign: p(item.sign), scale: scales[i]! }, lang, T));
+          })(),
         };
     }
   });

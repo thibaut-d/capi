@@ -25,6 +25,7 @@ import { t } from '../../../../i18n/ui';
 import { isPublished, pathNeighbours, relatedLinks } from '../../../../lib/guide';
 import { pageBlockViews } from '../../../../lib/page-body';
 import { pageScreenViews } from '../../../../lib/page-screens';
+import { frenchSpacing } from '../../../../lib/typography';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -48,7 +49,7 @@ const paths = (await getCollection('paths')).map((entry) => entry.data);
 const pages = (await getCollection('pages')).map((entry) => entry.data);
 // Les voisines sont filtrées sur leur statut : « Suivant » n'ouvre jamais un badge « Bientôt ».
 const neighbours = pathNeighbours(page.id, paths, pages);
-const titleOf = (id: string) => { const found = pages.find((x) => x.id === id); return found ? p(found.title) : id; };
+const titleOf = (id: string) => { const found = pages.find((x) => x.id === id); return found ? frenchSpacing(p(found.title), lang) : id; };
 // La liste complète des pages du parcours (le voisinage ne porte que l'id et le titre du parcours).
 const pathPages = neighbours ? paths.find((x) => x.id === neighbours.path.id)?.pages ?? [] : [];
 const stepIndex = pathPages.indexOf(page.id) + 1;
@@ -86,7 +87,7 @@ const asScreens = !unpublished && screens.length > 0;
     </div>
   ) : null}
 
-  <PageHeader kicker={neighbours ? p(neighbours.path.title) : T('guide')} title={p(page.title)} subtitle={p(page.summary)} />
+  <PageHeader kicker={neighbours ? p(neighbours.path.title) : T('guide')} title={frenchSpacing(p(page.title), lang)} subtitle={p(page.summary)} />
 
   {unpublished ? (
     <span class="badge">{T('soon')}</span>

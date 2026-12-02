@@ -5,6 +5,7 @@ import { imageCreditOf } from './fiche';
 import { pick, type ImageEntry, type Lang, type Organism, type Page } from '@capi/content';
 import type { UiKey } from '../i18n/ui';
 import { pageBlockViews, type PageBlockView } from './page-body';
+import { frenchSpacing } from './typography';
 
 type Translate = (key: UiKey) => string;
 
@@ -37,7 +38,7 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
     const entry = found?.retired ? undefined : found;
     return {
       id: s.id,
-      title: p(s.title),
+      title: frenchSpacing(p(s.title), lang),
       text: p(s.text),
       ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
       ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...credit(entry) } } : {}),

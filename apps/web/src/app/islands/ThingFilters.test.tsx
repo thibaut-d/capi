@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
-import { ThingFilters, type ThingFiltersLabels } from './ThingFilters';
+import { ThingFilters } from './ThingFilters';
+import type { ThingFiltersLabels } from '../../lib/things';
 
 const labels: ThingFiltersLabels = {
   usesLegend: 'À quoi ça sert', mediaLegend: 'Dans quel milieu', empty: 'Aucune fiche pour ces choix', showAll: 'Tout afficher',

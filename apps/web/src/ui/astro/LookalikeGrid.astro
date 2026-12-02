@@ -5,7 +5,7 @@
 type Verdict = 'watch' | 'harmless' | 'useful';
 type Props = {
   items: {
-    title: string; image: string; alt: string; sizeLabel: string;
+    title: string; image: string; alt: string; sizeLabel: string; scale: number;
     verdict: Verdict; verdictLabel: string; sign: string; href: string; openLabel: string;
   }[];
 };
@@ -18,7 +18,10 @@ const glyph: Record<Verdict, string> = { watch: '!', harmless: 'â€“', useful: 'â
     <li class={`lookalike lookalike--${item.verdict}`}>
       <figure class="lookalike__photo">
         <img src={item.image} alt={item.alt} width="320" height="320" loading="lazy" decoding="async" />
-        <figcaption class="lookalike__size">{item.sizeLabel}</figcaption>
+        <figcaption class="lookalike__size">
+          <span class="lookalike__scale" style={`--scale: ${item.scale}`} aria-hidden="true"></span>
+          {item.sizeLabel}
+        </figcaption>
       </figure>
       <h3 class="lookalike__title">{item.title}</h3>
       <p class="lookalike__verdict"><span class="lookalike__glyph" aria-hidden="true">{glyph[item.verdict]}</span>{item.verdictLabel}</p>
