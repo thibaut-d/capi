@@ -50,8 +50,13 @@ describe('contenu réel de Plant Doctor', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
   });
-  it('seul « Petites mouches au-dessus du terreau » a une cible', () => {
+  it('quatre symptômes ont une cible : trois pages de Plant Doctor et les moucherons', () => {
     const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
-    expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([['Petites mouches au-dessus du terreau', 'des-moucherons-au-dessus-du-terreau']]);
+    expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([
+      ['Feuilles jaunes', 'feuilles-jaunes'],
+      ['Fleurs qui tombent', 'fleurs-qui-tombent'],
+      ['Fruit noir au bout', 'fruit-noir-au-bout'],
+      ['Petites mouches au-dessus du terreau', 'des-moucherons-au-dessus-du-terreau'],
+    ]);
   });
 });

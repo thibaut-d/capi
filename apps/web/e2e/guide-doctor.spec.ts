@@ -14,20 +14,34 @@ test('le bouton « Mon plant a un problème » de l’accueil mène à l’écra
   await expect(page.locator('.doctor-group__title')).toHaveText(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
 });
 
-test('« Petites mouches au-dessus du terreau » ouvre le parcours ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
+test('quatre symptômes ouvrent une page ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
   await page.goto('/fr/guide/mon-plant-a-un-probleme/');
   const gnats = page.getByRole('link', { name: 'Petites mouches au-dessus du terreau' });
   await expect(gnats).toHaveAttribute('href', '/fr/guide/des-moucherons-au-dessus-du-terreau/');
-  await expect(page.locator('.doctor-symptom__link')).toHaveCount(1);
+  await expect(page.getByRole('link', { name: 'Feuilles jaunes' })).toHaveAttribute('href', '/fr/guide/page/feuilles-jaunes/');
+  await expect(page.getByRole('link', { name: 'Fleurs qui tombent' })).toHaveAttribute('href', '/fr/guide/page/fleurs-qui-tombent/');
+  await expect(page.getByRole('link', { name: 'Fruit noir au bout' })).toHaveAttribute('href', '/fr/guide/page/fruit-noir-au-bout/');
+  await expect(page.locator('.doctor-symptom__link')).toHaveCount(4);
 
-  const soon = page.locator('.doctor-symptom', { hasText: 'Feuilles jaunes' });
+  const soon = page.locator('.doctor-symptom', { hasText: 'Tige violette' });
   await expect(soon.getByRole('link')).toHaveCount(0);
   await expect(soon.getByText('En préparation')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Feuilles jaunes' })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Tige violette' })).toHaveCount(0);
 
   await gnats.click();
   await expect(page).toHaveURL(/\/fr\/guide\/des-moucherons-au-dessus-du-terreau\/$/);
 });
+
+for (const id of ['feuilles-jaunes', 'fleurs-qui-tombent', 'fruit-noir-au-bout']) {
+  test(`la page ${id} s’ouvre depuis l’écran d’entrée et passe axe`, async ({ page }) => {
+    await page.goto('/fr/guide/mon-plant-a-un-probleme/');
+    await page.locator(`a[href="/fr/guide/page/${id}/"]`).click();
+    await expect(page).toHaveURL(new RegExp(`/fr/guide/page/${id}/$`));
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    expect(results.violations).toEqual([]);
+  });
+}
 
 test('le chapitre « Mon plant a un problème » d’Explorer ouvre le même écran', async ({ page }) => {
   await page.goto('/fr/guide/explorer/');

@@ -1,0 +1,141 @@
+{
+  "id": "fleurs-qui-tombent",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Fleurs qui tombent" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi tes fleurs tombent avant de faire un fruit et comment les garder." },
+  "brief": { "fr": "Page de Plant Doctor (action). Départage : la chaleur, la sécheresse, l'ombre ou la charge en fruits de la semaine passée ; sans l'un d'eux, regarder l'engrais en trop. Cinq causes dans l'ordre de contrôle : chaleur ou nuits hors fenêtre, eau irrégulière, manque de lumière, fruits déjà nombreux, excès d'azote. Aucune source lue ne chiffre la fréquence : l'ordre suit les sources d'extension. Les seuils de température diffèrent selon les sources : on donne la fourchette. Pas de photo libre trouvée d'une fleur de piment qui tombe : picto de repli." },
+  "body": [],
+  "related": ["de-la-fleur-au-fruit", "nouaison", "pollinisation", "la-routine-que-regarder-chaque-jour-chaque-semaine"],
+  "tags": ["diagnostic", "fleurs", "chute des fleurs", "chaleur", "nouaison", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "flower",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Les fleurs ou les petits boutons tombent avant de donner un fruit. Le plant a décidé d'en lâcher : cherche ce qui l'a stressé cette dernière semaine." },
+      "details": {
+        "text": { "fr": "NMSU (guide H-249) : la chute des boutons, fleurs et jeunes fruits peut venir de plusieurs stress ; tout ce qui gêne la pollinisation peut la provoquer. Aucune photo libre d'une fleur de piment qui tombe n'a été trouvée : l'écran montre un picto." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-depart",
+      "icon": "thermometer",
+      "title": { "fr": "Chaud, sec, sombre, chargé ?" },
+      "text": { "fr": "Repense à la semaine passée. Une chaleur, un pot resté sec, peu de lumière ou beaucoup de fruits en route : voilà ce qui départage." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Jour à 32 °C ou plus, nuit au-dessus de 24 °C : trop chaud" },
+          { "fr": "Nuit sous 13 à 16 °C : trop froid" },
+          { "fr": "Terreau sec ou trempé par périodes : eau irrégulière" },
+          { "fr": "Plant à l'ombre, ou déjà plein de fruits : manque d'énergie" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les seuils varient selon les sources. Université du Maryland : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ou au-dessus de 75 °F (24 °C), ou quand le jour dépasse 95 °F (35 °C). NC State (Burke County) : nuit au-dessus de 75 °F (24 °C) ou sous 55 °F (13 °C), jour à partir de 90 °F (32 °C). NMSU H-240 : pas de nouaison sous 60 °F ou au-dessus de 90 °F. Marcelis et collègues : 4 jours à 33 °C pendant la période sensible ont fait tomber des fleurs de poivron." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Cinq causes, de la plus citée à la moins citée. Un engrais ne répare aucune des quatre premières." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Chaleur. Note la température de jour et de nuit près du plant." },
+          { "fr": "Eau. Enfonce un doigt : le terreau est-il resté sec ou trempé ?" },
+          { "fr": "Lumière. Le plant reçoit-il le soleil une bonne partie de la journée ?" },
+          { "fr": "Fruits. Y a-t-il déjà plusieurs fruits en croissance ?" },
+          { "fr": "Engrais. Beaucoup de feuilles vertes et très peu de fleurs ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit les causes citées par les fiches d'extension, la chaleur et l'eau d'abord. NC State précise que la chute n'est pas causée par un manque d'engrais et que l'azote en excès peut y contribuer. NMSU liste aussi le vent fort, l'humidité de l'air élevée et les insectes." },
+        "sources": [
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-chaleur",
+      "icon": "sun",
+      "title": { "fr": "Si c'est la chaleur" },
+      "text": { "fr": "Mets de l'ombre en fin d'après-midi et garde le terreau frais. Le plant refleurit quand il fait moins chaud." },
+      "details": {
+        "text": { "fr": "Université du Maryland : pour poivrons et tomates, une ombre de fin d'après-midi protège les plants ; mouiller le feuillage pendant les épisodes chauds et secs réduit le stress ; en pleine chaleur les plants cessent souvent de fleurir et la production reprend quand les températures baissent. NC State : un paillis garde l'humidité du sol, un brise-vent protège du vent. Si la nuit est trop fraîche, rentre ou abrite le pot : NC State place le seuil bas vers 13 °C." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est l'eau" },
+      "text": { "fr": "Garde l'humidité stable : ni sec, ni trempé. Touche le terreau avant chaque arrosage." },
+      "details": {
+        "text": { "fr": "Université du Maryland : une terre longtemps sèche ou longtemps mouillée réduit la nouaison ; garder l'humidité stable, sans sécheresse ni engorgement. NMSU H-249 : le manque d'eau fait partie des stress les plus associés à la chute, et la meilleure pratique est de bien arroser et fertiliser pendant la floraison." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Si c'est la lumière" },
+      "text": { "fr": "Rapproche le plant d'une fenêtre ou d'une lampe. Un plant qui reste dans l'ombre perd ses fleurs." },
+      "details": {
+        "text": { "fr": "Marcelis et collègues : un ombrage à 33 % de la lumière pendant 7 jours, au moment sensible, a augmenté la chute des fleurs et des fruits ; ce moment va de peu avant l'ouverture de la fleur à environ deux semaines après. L'Université du Maryland liste l'ombre excessive, mais conseille quand même l'ombre de fin d'après-midi pour les poivrons : l'ombre légère contre la chaleur n'est pas le problème." },
+        "sources": [
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-fruits",
+      "icon": "pepper",
+      "title": { "fr": "Si le plant est chargé" },
+      "text": { "fr": "Récolte les fruits mûrs dès qu'ils le sont. Un plant qui porte déjà beaucoup de fruits lâche ses nouvelles fleurs." },
+      "details": {
+        "text": { "fr": "Marcelis et collègues, sur le poivron : avec 0, 1, 2 ou 4 fruits plus âgés gardés, la chute des fleurs et fruits suivants était de 8, 58, 88 et 100 %, sans changement de la croissance totale. Université du Maryland : ne pas récolter régulièrement signale à la plante de ralentir. Ces chiffres viennent d'une expérience en serre sur le poivron ; ils montrent le sens de l'effet, pas un seuil pour un autre piment." },
+        "sources": [
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-engrais",
+      "icon": "plant",
+      "title": { "fr": "Si l'engrais est trop fort" },
+      "text": { "fr": "Beaucoup de feuilles et peu de fleurs ? Espace les engrais, car l'azote en trop pousse les feuilles au lieu des fleurs." },
+      "details": {
+        "text": { "fr": "NC State : la chute des fleurs n'est pas due à un manque de nutriments et ajouter de l'engrais ne la règle pas ; l'azote en excès peut y contribuer. Université du Maryland : éviter de trop fertiliser en azote. NMSU H-240 : trop d'azote donne une croissance de feuillage excessive au détriment des fruits." },
+        "sources": [
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

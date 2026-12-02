@@ -1,0 +1,128 @@
+{
+  "id": "feuilles-jaunes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Feuilles jaunes" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras trouver pourquoi tes feuilles jaunissent et quoi faire, sans ajouter d'engrais trop vite." },
+  "brief": { "fr": "Page de Plant Doctor (action : du symptôme à la cause et au remède). Départage par la place du jaune : feuilles du bas, du haut, entre les nervures, avec points dessous. Quatre causes dans l'ordre de contrôle : eau et racines, azote, fer ou magnésium et pH, acariens. Vérifier l'eau et les racines avant tout engrais (plan § 2.23). Aucune source lue ne chiffre la fréquence des causes : l'ordre suit les causes citées en premier par les réponses d'extension et la facilité du contrôle. La photo est un vrai piment, mais montre un jaunissement entre les nervures : elle illustre le symptôme, pas une cause." },
+  "body": [],
+  "related": ["comprendre-les-racines", "les-racines-ont-besoin-d-oxygene", "macroelements", "comprendre-npk", "lombricompost"],
+  "tags": ["diagnostic", "feuilles jaunes", "chlorose", "arrosage", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/feuilles-jaunes/feuille-pale.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Des feuilles pâles ou jaunes, sur le bas, le haut ou toute la plante. Le jaune est un signal, pas une maladie : il cache plusieurs causes." },
+      "details": {
+        "text": { "fr": "La photo montre un jaunissement entre les nervures sur Capsicum annuum, à gauche, à côté d'une feuille saine, à droite. Elle illustre le symptôme, pas une cause précise : une feuille qui jaunit peut venir d'un excès ou d'un manque d'eau, de racines abîmées, d'un manque d'azote, de fer ou de magnésium, ou de petites bêtes." },
+        "sources": [
+          { "label": "Wikimedia Commons, Capsicum annuum clorosis.jpg (Dacnoh, CC BY-SA 3.0)", "url": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg", "grade": "C" },
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "ou-ca-jaunit",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde où ça jaunit" },
+      "text": { "fr": "L'endroit du jaune est l'indice qui départage les causes. Regarde le bas, le haut, les nervures et le dessous des feuilles." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les feuilles du bas, les plus vieilles : eau en trop ou azote qui manque" },
+          { "fr": "Les jeunes feuilles du haut : le fer manque" },
+          { "fr": "Jaune entre les nervures vertes : fer ou magnésium" },
+          { "fr": "Fins points clairs, parfois des fils dessous : petites bêtes" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Un élément mobile dans la plante, comme l'azote, est repris dans les vieilles feuilles pour nourrir les jeunes : le manque se voit d'abord en bas (Cornell). Un élément peu mobile, comme le fer, ne se reprend pas : le manque se voit d'abord en haut. Le magnésium apparaît dans les deux listes de Cornell ; une réponse d'extension le place sur les vieilles feuilles, entre les nervures. Un excès d'eau jaunit aussi les feuilles du bas et de l'intérieur (Université du Maryland). Les acariens font d'abord de fins points clairs, puis les feuilles virent au bronze ou au jaune (UC IPM)." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" },
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus rare. N'ajoute aucun engrais avant d'avoir fait les points 1 et 2." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau et racines. Soupèse le pot : lourd et le terreau reste mouillé ?" },
+          { "fr": "Azote. Seules les feuilles du bas jaunissent, le pot n'est ni sec ni trempé ?" },
+          { "fr": "Fer ou magnésium. Les nervures restent vertes ?" },
+          { "fr": "Petites bêtes. Regarde le dessous avec une loupe." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes. L'ordre suit ce que les réponses d'extension citent en premier, l'azote et l'eau, et la facilité du contrôle. Cornell rappelle que l'humidité, la température et le pH du substrat décident de ce que la plante peut prendre : un problème d'eau ou de pH imite un manque d'engrais. Un test de sol est la façon de confirmer un manque. L'Université du Maryland note aussi que les feuilles jaunissent quand les racines n'ont pas assez d'éléments à leur portée." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Université du Maryland, Nutrient deficiency in vegetable plants", "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants", "grade": "B" },
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est l'eau ou les racines" },
+      "text": { "fr": "Arrose seulement quand le terreau a séché, puis fais couler l'eau jusqu'en bas. Vide la soucoupe." },
+      "details": {
+        "text": { "fr": "Université du Maryland : le signe principal d'un excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur ; l'eau en trop prive d'oxygène les racines fines, qui n'absorbent plus l'eau. Pour savoir quand arroser : soupeser le pot, un terreau sec est plus léger, ou plonger un bâton jusqu'au fond d'un grand pot. Laisser le terreau sécher avant l'arrosage suivant, et améliorer le drainage si l'eau stagne. Une réponse d'extension note que le jaunissement vient aussi d'un manque d'eau." },
+        "sources": [
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-azote",
+      "icon": "plant",
+      "title": { "fr": "Si c'est l'azote" },
+      "text": { "fr": "Quand l'eau est bonne et que seul le bas jaunit, un engrais peut aider. Donne-le à la dose de l'étiquette, au pied du plant." },
+      "details": {
+        "text": { "fr": "Une réponse d'extension décrit le manque d'azote comme des feuilles du bas qui jaunissent puis une progression vers le haut. Cornell le classe parmi les éléments mobiles, visibles d'abord sur les vieilles feuilles, et recommande un test de sol pour confirmer. L'Université du Maryland cite un engrais liquide appliqué au pied. Aucune source lue ne donne de dose : suis l'étiquette du produit." },
+        "sources": [
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Université du Maryland, Nutrient deficiency in vegetable plants", "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-ph",
+      "icon": "flask",
+      "title": { "fr": "Si c'est le fer" },
+      "text": { "fr": "Mesure le pH du terreau avant tout ajout. Au-dessus de 7, le fer devient difficile à prendre pour les racines." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la chlorose du fer est un jaunissement avec les nervures qui restent vertes, causée en général par un manque de fer dû à un pH du sol supérieur à 7,0 ; la page montre un piment atteint. Elle conseille de tester le pH et les éléments du sol. Pour le magnésium, une réponse d'extension décrit un jaunissement entre les nervures sur les vieilles feuilles." },
+        "sources": [
+          { "label": "Université du Maryland, Nutrient deficiency in vegetable plants", "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants", "grade": "B" },
+          { "label": "Ask Extension (eXtension), Pepper leaves turning yellow", "url": "https://ask.extension.org/kb/faq.php?id=743568", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-betes",
+      "icon": "magnifier",
+      "title": { "fr": "Si ce sont des petites bêtes" },
+      "text": { "fr": "Secoue une feuille sur une feuille de papier blanc. Si de minuscules points bougent vite, ce sont des acariens : rince le dessous des feuilles à l'eau, chaque jour." },
+      "details": {
+        "text": { "fr": "UC IPM : les acariens vivent surtout sous les feuilles, souvent avec de fins fils ; on les repère à la loupe ou en les secouant sur du papier blanc. Un jet d'eau fort, au moins une fois par jour, sur le dessous des feuilles est une première mesure. Une plante manquant d'eau est plus abîmée. Confirmer leur présence avant tout traitement." },
+        "sources": [
+          { "label": "UC IPM, Spider mites", "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

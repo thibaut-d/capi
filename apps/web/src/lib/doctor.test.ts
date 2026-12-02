@@ -18,9 +18,14 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
   });
 
-  it('seul « Petites mouches au-dessus du terreau » est un lien, vers le parcours des moucherons', () => {
+  it('quatre symptômes sont des liens : trois pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
-    expect(linked).toEqual([{ id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' }]);
+    expect(linked).toEqual([
+      { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
+      { id: 'fleurs-qui-tombent', label: 'Fleurs qui tombent', href: '/fr/guide/page/fleurs-qui-tombent/' },
+      { id: 'fruit-noir-au-bout', label: 'Fruit noir au bout', href: '/fr/guide/page/fruit-noir-au-bout/' },
+      { id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' },
+    ]);
   });
 
   it('une cible est un parcours ou une page, avec la barre finale', () => {
