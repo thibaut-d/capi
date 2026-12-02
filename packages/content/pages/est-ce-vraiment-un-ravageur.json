@@ -6,30 +6,33 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras distinguer la larve de sciaride de ses sosies sans danger ou utiles." },
-  "brief": { "fr": "Étape de tri du parcours des moucherons : comparer en photos la larve de sciaride, le collembole, l'enchytréide et l'acarien prédateur, donner un verdict par bête ; si ce n'est pas un sciaride, laisser faire et finir le parcours." },
+  "brief": { "fr": "Étape de tri du parcours des moucherons : comparer en photos la larve de sciaride, le collembole, l'enchytréide, l'acarien prédateur et la drosophile, donner un verdict par bête ; si ce n'est pas un sciaride, laisser faire et finir le parcours." },
   "body": [],
-  "related": ["sciaride", "collembole", "enchytreide", "stratiolaelaps-scimitus"],
+  "related": ["sciaride", "collembole", "enchytreide", "stratiolaelaps-scimitus", "drosophile"],
   "tags": ["sciarides", "sosies", "identification", "parcours"],
   "screens": [
     {
       "id": "compare",
-      "title": { "fr": "Compare les quatre" },
-      "text": { "fr": "Regarde la tête et la façon de bouger. Un seul de ces quatre est à surveiller." },
+      "title": { "fr": "Compare les cinq" },
+      "text": { "fr": "Regarde la tête et la façon de bouger. Un seul de ces cinq est à surveiller." },
       "block": {
         "kind": "lookalikes",
         "items": [
           { "organism": "sciaride", "verdict": "watch", "sign": { "fr": "Larve claire, tête noire brillante." } },
           { "organism": "collembole", "verdict": "harmless", "sign": { "fr": "Saute quand on arrose, sans tête noire." } },
           { "organism": "enchytreide", "verdict": "harmless", "sign": { "fr": "Petit ver blanc, sans tête noire." } },
-          { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } }
+          { "organism": "stratiolaelaps-scimitus", "verdict": "useful", "sign": { "fr": "Acarien brun, huit pattes, court vite." } },
+          { "organism": "drosophile", "verdict": "harmless", "sign": { "fr": "Œil rouge, vole autour des fruits mûrs et du compost." } }
         ]
       },
       "details": {
-        "text": { "fr": "La larve de sciaride a une tête noire brillante et un corps blanchâtre à transparent, sans pattes (UC IPM). Le collembole saute grâce à un appendice en fourche et ne pique pas. L'enchytréide est un petit ver clair, sans tête noire. L'acarien prédateur Stratiolaelaps scimitus se vend comme auxiliaire : il mange les larves de sciaride. Les photos ne sont pas à la même échelle : regarde les tailles sur chaque fiche." },
+        "text": { "fr": "La larve de sciaride a une tête noire brillante et un corps blanchâtre à transparent, sans pattes (UC IPM). Le collembole saute grâce à un appendice en fourche et ne pique pas. L'enchytréide est un petit ver clair, sans tête noire. L'acarien prédateur Stratiolaelaps scimitus se vend comme auxiliaire : il mange les larves de sciaride. La drosophile est une petite mouche aux yeux rouges, qui tourne autour des fruits mûrs et des restes qui fermentent (Université du Maryland, Colorado State). Les photos ne sont pas à la même échelle : regarde les tailles sur chaque fiche." },
         "sources": [
           { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" },
           { "label": "UC IPM, Springtails", "url": "https://ipm.ucanr.edu/home-and-landscape/springtails/", "grade": "B" },
-          { "label": "University at Buffalo, Soil wiki : Enchytraeidae", "url": "https://soil.evs.buffalo.edu/index.php/Enchytraeidae", "grade": "C" }
+          { "label": "University at Buffalo, Soil wiki : Enchytraeidae", "url": "https://soil.evs.buffalo.edu/index.php/Enchytraeidae", "grade": "C" },
+          { "label": "University of Maryland Extension, Fruit flies", "url": "https://extension.umd.edu/resource/fruit-flies", "grade": "B" },
+          { "label": "Colorado State University, Drosophilid flies", "url": "https://agsci.colostate.edu/agbio/ipm-pests/drosophilid-flies/", "grade": "B" }
         ]
       }
     },

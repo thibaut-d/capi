@@ -102,9 +102,9 @@ test('fiche perlite : repère de sécurité visible, « En savoir plus » repli�
   await expect(page).toHaveScreenshot('pilotes-perlite-ouverte.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
-test('liste des bêtes : cinq fiches', async ({ page }) => {
+test('liste des bêtes : six fiches', async ({ page }) => {
   await stable(page, '/fr/guide/betes/');
-  await expect(page.locator('main a[href^="/fr/guide/betes/"]')).toHaveCount(5);
+  await expect(page.locator('main a[href^="/fr/guide/betes/"]')).toHaveCount(6);
   await expect(page).toHaveScreenshot('pilotes-betes.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
@@ -114,11 +114,11 @@ test('fiche sciaride : verdict « À surveiller » en texte', async ({ page }) =
   await expect(page).toHaveScreenshot('pilotes-sciaride.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
-test('étape des sosies : quatre cartes, quatre verdicts en texte', async ({ page }) => {
+test('étape des sosies : cinq cartes, cinq verdicts en texte', async ({ page }) => {
   await stable(page, '/fr/guide/page/est-ce-vraiment-un-ravageur/');
   const cards = page.locator('#compare .lookalike');
-  await expect(cards).toHaveCount(4);
-  await expect(cards.locator('.lookalike__verdict')).toHaveText([/À surveiller/, /Sans danger/, /Sans danger/, /Utile/]);
+  await expect(cards).toHaveCount(5);
+  await expect(cards.locator('.lookalike__verdict')).toHaveText([/À surveiller/, /Sans danger/, /Sans danger/, /Utile/, /Sans danger/]);
   await expect(page).toHaveScreenshot('pilotes-sosies.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 

@@ -187,6 +187,8 @@ describe('petites dérivations', () => {
     expect(ccLabel('CC-BY-4.0')).toBe('CC BY');
     expect(ccLabel('CC-BY-2.0')).toBe('CC BY');
     expect(ccLabel('CC-BY-2.5')).toBe('CC BY');
+    expect(ccLabel('CC-BY-SA-2.0')).toBe('CC BY-SA');
+    expect(ccLabel('CC-BY-SA-3.0-DE')).toBe('CC BY-SA');
     expect(ccLabel('CC0')).toBe('CC0');
     expect(ccLabel('public-domain')).toBe('');
   });

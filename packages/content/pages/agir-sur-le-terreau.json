@@ -6,7 +6,7 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras rendre ton terreau moins accueillant avant de traiter." },
-  "brief": { "fr": "Étape d'action du parcours des moucherons : agir d'abord sur le milieu (laisser sécher la surface, drainer, éviter le compost jeune), pièges jaunes pour suivre. Le sable en couverture et l'arrosage par le dessous ne sont pas écrits : aucune source lue ne les donne." },
+  "brief": { "fr": "Étape d'action du parcours des moucherons : agir d'abord sur le milieu (laisser sécher la surface, drainer, éviter le compost jeune), pièges jaunes pour suivre. L'arrosage par le dessous est écrit (une seule source lue, grade C). Le sable en couverture n'est pas écrit : les sources lues se contredisent et les deux plus solides disent qu'il n'empêche pas la ponte." },
   "body": [],
   "related": ["sciaride", "perlite", "moucherons-du-terreau-sciarides"],
   "tags": ["sciarides", "arrosage", "pièges jaunes", "parcours"],
@@ -20,6 +20,20 @@
         "text": { "fr": "UC IPM : laisser sécher la surface du terreau entre deux arrosages, et éviter l'excès d'eau avant tout traitement. Le cycle complet du sciaride dure environ 17 jours en conditions favorables." },
         "sources": [
           { "label": "UC IPM, Pest Notes : Fungus gnats", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "arrose-par-le-dessous",
+      "icon": "droplet",
+      "title": { "fr": "Arrose par le dessous" },
+      "text": { "fr": "Verse l'eau dans la soucoupe, pas sur le terreau. Le dessus reste sec." },
+      "details": {
+        "text": { "fr": "NC State Extension (Beaufort County, texte d'une bénévole Master Gardener) conseille d'arroser par le dessous plutôt que par le dessus, pour ne pas laisser d'humidité là où les moucherons pondent. C'est la seule source lue qui le dise : grade C. Elle va dans le sens de K-State, pour qui une surface sèche attire moins les femelles. Le sable ou le gravier en couverture n'est pas conseillé ici : K-State (MF2937, d'après des essais de Cloyd et collègues) et UConn écrivent qu'une couche de sable ne les empêche pas de pondre, alors que NC State la recommande ; les deux sources les plus solides la déconseillent." },
+        "sources": [
+          { "label": "NC State Extension (Beaufort County), Fungus gnats in houseplants", "url": "https://beaufort.ces.ncsu.edu/2025/04/fungus-gnats-tiny-pests-in-houseplants-and-how-to-control-them", "grade": "C" },
+          { "label": "Kansas State University, MF2937 Fungus gnat management in greenhouses and nurseries", "url": "https://bookstore.ksre.ksu.edu/download/fungus-gnat-management-in-greenhouses-and-nurseries_MF2937", "grade": "B" },
+          { "label": "UConn IPM, Managing Fungus Gnats in the Greenhouse", "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/10/2023fungusgnatsfinal.pdf", "grade": "B" }
         ]
       }
     },

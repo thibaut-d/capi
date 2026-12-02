@@ -1,7 +1,7 @@
 import { z } from 'zod';
 export const imageEntrySchema = z.object({
   path: z.string(), alt: z.object({ fr: z.string(), en: z.string().optional() }),
-  license: z.enum(['CC0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'CC-BY-2.0', 'CC-BY-2.5', 'CC-BY-3.0', 'CC-BY-SA-3.0', 'public-domain', 'generated']),
+  license: z.enum(['CC0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'CC-BY-2.0', 'CC-BY-2.5', 'CC-BY-3.0', 'CC-BY-SA-3.0', 'CC-BY-SA-2.0', 'CC-BY-SA-3.0-DE', 'public-domain', 'generated']),
   author: z.string(), sourceUrl: z.string().url().optional(), prompt: z.string().optional(),
   /** Image hors charte en attente de remplacement : gardée au manifeste, jamais affichée. */
   retired: z.boolean().optional(),
