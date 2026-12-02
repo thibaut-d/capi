@@ -139,6 +139,10 @@ deviennent aussi une porte d'entrée, à côté des parcours.
     coco · Sol vivant · Hydroponie (dans l'eau) · Pleine terre · Je ne sais pas), **plusieurs
     réponses possibles par lieu** (une tente peut mêler terreau et coco) ; « Je ne sais pas »
     exclut les autres ; coco + perlite compte comme coco.
+    Complété le même jour : la question reste après le volume du contenant ; chaque case a une
+    image (photo libre pour Terreau, Hydroponie, Pleine terre ; picto pour « Je ne sais pas ») ;
+    l'app enregistre « Je ne sais pas » à part de « pas de réponse », pour proposer plus tard une
+    page « Comment savoir dans quoi poussent tes plants ? ».
   - Accepter les licences libres CC BY-SA 2.0 et CC BY-SA 3.0 DE (crédit affiché comme les
     autres) et remplacer les photos du collembole et de l'enchytréide par les meilleures écartées.
   - Le crédit d'une photo reste sur la fiche, pas sur la vignette de liste.
