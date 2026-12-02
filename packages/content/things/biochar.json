@@ -1,0 +1,87 @@
+{
+  "id": "biochar",
+  "title": {
+    "fr": "Biochar"
+  },
+  "synonyms": [
+    "charbon végétal"
+  ],
+  "status": "published",
+  "image": "things/biochar/hero.webp",
+  "lead": {
+    "fr": "Du charbon végétal très poreux, ajouté en petite part au mélange pour aider à garder l'eau."
+  },
+  "uses": [
+    "retain"
+  ],
+  "media": [
+    "pottingMix",
+    "livingSoil"
+  ],
+  "limit": {
+    "fr": "Son pH va de 5,9 à 12,3 selon la matière et la fabrication : lis l'analyse avant d'en mélanger."
+  },
+  "measures": [
+    {
+      "label": {
+        "fr": "pH du biochar"
+      },
+      "value": "5,9–12,3",
+      "conditions": {
+        "fr": "Moyenne 8,9 ; il monte avec la température de fabrication. Synthèse de la littérature (revue)."
+      },
+      "source": {
+        "label": "Zulfiqar et al., Biochar : an emerging recipe for designing sustainable horticulture under climate change scenarios, Frontiers in Plant Science, 2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9760838",
+        "grade": "A"
+      }
+    },
+    {
+      "label": {
+        "fr": "Porosité"
+      },
+      "value": "50–70",
+      "unit": "%",
+      "conditions": {
+        "fr": "Le biochar a une surface de 100 à 800 m²/g et une densité inférieure à 0,6 g/cm³. Synthèse de la littérature (revue)."
+      },
+      "source": {
+        "label": "Zulfiqar et al., Biochar : an emerging recipe for designing sustainable horticulture under climate change scenarios, Frontiers in Plant Science, 2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9760838",
+        "grade": "A"
+      }
+    },
+    {
+      "label": {
+        "fr": "Biochar de déchets verts à la place de la tourbe"
+      },
+      "value": "50",
+      "unit": "% du volume",
+      "conditions": {
+        "fr": "Mélange à base de tourbe : porosité totale et capacité en eau du pot inchangées, air réduit mais resté dans la plage de 15 à 30 %. Culture non précisée par la source."
+      },
+      "source": {
+        "label": "University of Georgia Extension, circulaire C1292-04 : biochar et propriétés physiques des substrats",
+        "url": "https://fieldreport.caes.uga.edu/publications/C1292-04/",
+        "grade": "B"
+      }
+    }
+  ],
+  "details": {
+    "fr": "L'effet dépend de la matière de départ, de la température de fabrication et des traitements. Un biochar de pH élevé n'est pas un biochar de pH bas. Les sources lues ne donnent aucun essai sur le piment : n'en mets pas beaucoup d'un coup, et vérifie le pH du mélange."
+  },
+  "compareWith": [],
+  "organisms": [],
+  "sources": [
+    {
+      "label": "Zulfiqar et al., Biochar : an emerging recipe for designing sustainable horticulture under climate change scenarios, Frontiers in Plant Science, 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9760838",
+      "grade": "A"
+    },
+    {
+      "label": "University of Georgia Extension, circulaire C1292-04 : biochar et propriétés physiques des substrats",
+      "url": "https://fieldreport.caes.uga.edu/publications/C1292-04/",
+      "grade": "B"
+    }
+  ]
+}

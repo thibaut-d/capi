@@ -1,0 +1,195 @@
+{
+  "id": "perlite-pouzzolane-ou-pierre-ponce",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Perlite, pouzzolane ou pierre ponce ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras choisir entre perlite, pouzzolane et pierre ponce pour aérer ton terreau."
+  },
+  "body": [],
+  "related": [
+    "perlite",
+    "pouzzolane",
+    "pierre-ponce"
+  ],
+  "tags": [
+    "terreau",
+    "aération"
+  ],
+  "screens": [
+    {
+      "id": "trois-matieres",
+      "icon": "mountain",
+      "title": {
+        "fr": "Trois roches pour aérer"
+      },
+      "text": {
+        "fr": "Perlite, pouzzolane et pierre ponce viennent de roches volcaniques. Dans un pot, elles servent à laisser passer l'air."
+      }
+    },
+    {
+      "id": "la-perlite",
+      "icon": "scales",
+      "title": {
+        "fr": "La perlite, très légère"
+      },
+      "text": {
+        "fr": "C'est la plus légère et la moins chère des trois. Mais elle remonte à la surface et sa poussière irrite."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Légère, bon marché"
+          },
+          {
+            "fr": "Remonte à l'arrosage"
+          },
+          {
+            "fr": "Masque si tu en verses beaucoup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Selon l'extension d'Oklahoma, la perlite coûte peu et se réutilise ; la ponce coûte cher. La perlite vendue en grains gros retient 20 à 40 % d'eau, en grains très fins 60 à 90 % (association des producteurs)."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "CDC NIOSH, Pocket Guide to Chemical Hazards : perlite",
+            "url": "https://www.cdc.gov/niosh/npg/npgd0491.html",
+            "grade": "B"
+          },
+          {
+            "label": "Perlite Institute, Water-Holding Capacity of Perlite",
+            "url": "https://www.perlite.org/wp-content/uploads/2019/06/Perlite-Water-Holding-Capacity.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pouzzolane",
+      "icon": "drop",
+      "figure": {
+        "value": "43",
+        "unit": "%",
+        "label": {
+          "fr": "d'air dans les gros grains"
+        }
+      },
+      "title": {
+        "fr": "La pouzzolane, de l'air en grand"
+      },
+      "text": {
+        "fr": "Les gros grains aèrent beaucoup mais laissent filer l'eau. Les grains fins gardent plus d'eau et aèrent moins."
+      },
+      "details": {
+        "text": {
+          "fr": "Sur un tuf des Canaries : grains gros, 43,0 % d'air et 3,1 % d'eau facilement disponible ; grains fins, 17,9 % d'air et 17,5 % d'eau facilement disponible."
+        },
+        "sources": [
+          {
+            "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+            "url": "https://www.mdpi.com/2311-7524/9/4/414",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pierre-ponce",
+      "icon": "pot",
+      "figure": {
+        "value": "19,7",
+        "unit": "%",
+        "label": {
+          "fr": "d'air dans la ponce 0 à 8 mm"
+        }
+      },
+      "title": {
+        "fr": "La pierre ponce, chère et sobre"
+      },
+      "text": {
+        "fr": "Elle aère moins que les gros grains de pouzzolane et retient peu d'eau utile. Elle coûte plus cher que la perlite."
+      },
+      "details": {
+        "text": {
+          "fr": "Ponce 0 à 8 mm : 53,0 % de porosité totale, 19,7 % d'air, 4,8 % d'eau facilement disponible. Ces valeurs sont reprises d'autres études par l'article des Canaries : ordre de grandeur, pas mesure sur ton lot."
+        },
+        "sources": [
+          {
+            "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+            "url": "https://www.mdpi.com/2311-7524/9/4/414",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-taille",
+      "icon": "size",
+      "title": {
+        "fr": "La taille compte autant"
+      },
+      "text": {
+        "fr": "Pour la perlite comme pour la pouzzolane, les gros grains aèrent et les grains fins gardent l'eau. Regarde la taille avant le nom."
+      },
+      "details": {
+        "text": {
+          "fr": "Perlite : 20 à 40 % d'eau retenue pour les grains gros, jusqu'à 60 à 90 % pour les très fins. Tuf des Canaries : l'air passe de 43,0 % à 17,9 % entre grains gros et fins."
+        },
+        "sources": [
+          {
+            "label": "Perlite Institute, Water-Holding Capacity of Perlite",
+            "url": "https://www.perlite.org/wp-content/uploads/2019/06/Perlite-Water-Holding-Capacity.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+            "url": "https://www.mdpi.com/2311-7524/9/4/414",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ton-choix",
+      "icon": "check",
+      "title": {
+        "fr": "Pour choisir"
+      },
+      "text": {
+        "fr": "Un terreau trop dense ou trop humide a besoin d'air. Prends des grains moyens ou gros, et compare les prix."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Perlite : alléger à petit prix"
+          },
+          {
+            "fr": "Pouzzolane : de l'air, grains moyens"
+          },
+          {
+            "fr": "Pierre ponce : même rôle, plus chère"
+          }
+        ]
+      }
+    }
+  ]
+}

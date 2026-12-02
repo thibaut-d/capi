@@ -1,0 +1,100 @@
+{
+  "id": "perlite",
+  "title": {
+    "fr": "Perlite"
+  },
+  "synonyms": [
+    "perlite expansée"
+  ],
+  "status": "published",
+  "image": "things/perlite/hero.webp",
+  "lead": {
+    "fr": "Des grains de roche volcanique gonflée par la chaleur : ils allègent le terreau et laissent passer l'air."
+  },
+  "uses": [
+    "aerate"
+  ],
+  "media": [
+    "pottingMix",
+    "coco",
+    "hydro"
+  ],
+  "limit": {
+    "fr": "Très légère, elle remonte à la surface et part à l'arrosage. Seule, elle retient mal l'eau en goutte-à-goutte."
+  },
+  "safety": {
+    "fr": "La poussière irrite les yeux, la peau et la gorge. Porte un masque et des lunettes quand tu en verses beaucoup."
+  },
+  "measures": [
+    {
+      "label": {
+        "fr": "Eau retenue selon la taille des grains"
+      },
+      "value": "20–40 · 30–50 · 40–60 · 60–90",
+      "unit": "% du volume",
+      "conditions": {
+        "fr": "Perlite saturée d'eau puis égouttée par gravité ; dans l'ordre : grains gros, moyens, fins, très fins. Chiffres de l'association des producteurs de perlite."
+      },
+      "source": {
+        "label": "Perlite Institute, Water-Holding Capacity of Perlite",
+        "url": "https://www.perlite.org/wp-content/uploads/2019/06/Perlite-Water-Holding-Capacity.pdf",
+        "grade": "D"
+      }
+    },
+    {
+      "label": {
+        "fr": "Eau absorbée"
+      },
+      "value": "3 à 4",
+      "unit": "fois son poids",
+      "conditions": {
+        "fr": "Perlite horticole, selon la fiche de l'extension d'Oklahoma."
+      },
+      "source": {
+        "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+        "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+        "grade": "B"
+      }
+    },
+    {
+      "label": {
+        "fr": "Poussière totale : limite d'exposition recommandée"
+      },
+      "value": "10",
+      "unit": "mg/m³",
+      "conditions": {
+        "fr": "Moyenne pondérée dans le temps, pour des travailleurs exposés ; 5 mg/m³ pour la fraction respirable. Valeur du NIOSH, pas une règle de jardin."
+      },
+      "source": {
+        "label": "CDC NIOSH, Pocket Guide to Chemical Hazards : perlite",
+        "url": "https://www.cdc.gov/niosh/npg/npgd0491.html",
+        "grade": "B"
+      }
+    }
+  ],
+  "details": {
+    "fr": "Roche volcanique qui gonfle quand on la chauffe très fort. Calibres courants : 0 à 2 mm et 1,5 à 3 mm. Stérile : peu de risque de pourriture ou de fonte des semis. Réutilisable. Elle peut se couvrir d'algues, ce qui attire des moucherons. Les grains gros drainent vite, les grains fins gardent l'eau plus longtemps."
+  },
+  "compareWith": [
+    "pouzzolane",
+    "pierre-ponce"
+  ],
+  "organisms": [],
+  "sources": [
+    {
+      "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+      "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+      "grade": "B"
+    },
+    {
+      "label": "CDC NIOSH, Pocket Guide to Chemical Hazards : perlite",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0491.html",
+      "grade": "B"
+    },
+    {
+      "label": "Perlite Institute, Water-Holding Capacity of Perlite",
+      "url": "https://www.perlite.org/wp-content/uploads/2019/06/Perlite-Water-Holding-Capacity.pdf",
+      "grade": "D"
+    }
+  ]
+}

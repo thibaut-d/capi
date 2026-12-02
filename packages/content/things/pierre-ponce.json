@@ -1,0 +1,92 @@
+{
+  "id": "pierre-ponce",
+  "title": {
+    "fr": "Pierre ponce"
+  },
+  "synonyms": [
+    "ponce",
+    "pumice"
+  ],
+  "status": "published",
+  "image": "things/pierre-ponce/hero.webp",
+  "lead": {
+    "fr": "Une roche volcanique très légère : elle aère le mélange et se réutilise."
+  },
+  "uses": [
+    "aerate"
+  ],
+  "media": [
+    "pottingMix",
+    "hydro"
+  ],
+  "limit": {
+    "fr": "Elle retient peu d'eau utile et coûte plus cher que la perlite."
+  },
+  "measures": [
+    {
+      "label": {
+        "fr": "Porosité totale"
+      },
+      "value": "53,0",
+      "unit": "% du volume",
+      "conditions": {
+        "fr": "Ponce 0 à 8 mm ; valeur reprise de la littérature par l'étude des Canaries."
+      },
+      "source": {
+        "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+        "url": "https://www.mdpi.com/2311-7524/9/4/414",
+        "grade": "A"
+      }
+    },
+    {
+      "label": {
+        "fr": "Air"
+      },
+      "value": "19,7",
+      "unit": "% du volume",
+      "conditions": {
+        "fr": "Ponce 0 à 8 mm ; porosité totale moins l'eau retenue à 1 kPa."
+      },
+      "source": {
+        "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+        "url": "https://www.mdpi.com/2311-7524/9/4/414",
+        "grade": "A"
+      }
+    },
+    {
+      "label": {
+        "fr": "Eau facilement disponible"
+      },
+      "value": "4,8",
+      "unit": "% du volume",
+      "conditions": {
+        "fr": "Ponce 0 à 8 mm ; eau libérée entre 1 et 5 kPa."
+      },
+      "source": {
+        "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+        "url": "https://www.mdpi.com/2311-7524/9/4/414",
+        "grade": "A"
+      }
+    }
+  ],
+  "details": {
+    "fr": "Pour l'extension d'Oklahoma, la ponce est neutre, réutilisable et d'un coût élevé, comparée à la perlite d'un coût bas. Les valeurs ci-dessus ne viennent pas d'une mesure faite sur un même lot que la pouzzolane : elles sont reprises d'autres études, avec d'autres tailles de grains. Compare-les comme un ordre de grandeur."
+  },
+  "compareWith": [
+    "perlite",
+    "pouzzolane"
+  ],
+  "organisms": [],
+  "sources": [
+    {
+      "label": "Santos Coello et Ríos Mesa, Physical Properties of the Canary Islands' Volcanic Pyroclastic Materials as Horticultural Substrates, Horticulturae 9(4), 2023",
+      "url": "https://www.mdpi.com/2311-7524/9/4/414",
+      "grade": "A"
+    },
+    {
+      "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+      "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+      "grade": "B"
+    }
+  ]
+}
