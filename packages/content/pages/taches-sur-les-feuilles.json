@@ -29,14 +29,14 @@
       "id": "regarde-les-taches",
       "icon": "magnifier",
       "title": { "fr": "Regarde les taches" },
-      "text": { "fr": "Leur forme, leur couleur et l'endroit où elles sont aident à trouver la cause. Regarde aussi le dessous des feuilles." },
+      "text": { "fr": "Leur forme, leur couleur et leur place aident à trouver la cause, mais la bactérie et le champignon se ressemblent : à l'œil, tu ne peux pas être sûr. Ne traite pas à l'aveugle." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Petites taches brunes au bord foncé, d'abord sur les feuilles du bas : maladie à bactérie" },
+          { "fr": "Petites taches brunes au bord foncé, d'abord sur les feuilles du bas : maladie à bactérie, un minuscule être vivant" },
           { "fr": "Taches rondes claires au centre, qui se craquelle : champignon" },
           { "fr": "Fins points clairs, parfois des fils dessous : acariens, de toutes petites araignées" },
-          { "fr": "Taches mouillées qui s'étendent vite par temps frais et humide : maladie du phytophthora" },
+          { "fr": "Taches mouillées qui s'étendent vite par temps frais et humide : phytophthora, une maladie qui fait pourrir" },
           { "fr": "Taches sèches après un soleil très chaud ou un vent fort : brûlure" }
         ]
       },
@@ -103,11 +103,23 @@
       "id": "regle-la-bacterie",
       "icon": "plant",
       "title": { "fr": "Si c'est une bactérie" },
-      "text": { "fr": "Retire les feuilles très tachées et jette-les. Arrose au pied, pas sur les feuilles, et ne touche pas aux plants quand ils sont mouillés." },
+      "text": { "fr": "Si une feuille est très tachée, tu peux la retirer et la jeter. Arrose au pied, pas sur les feuilles, et ne touche pas aux plants quand ils sont mouillés." },
       "details": {
-        "text": { "fr": "Université du Maryland : la maladie se propage surtout par les éclaboussures de pluie et quand on manipule des plants mouillés ; elle peut aussi arriver par la graine ou les plants achetés. Gestes cités : éviter l'arrosage par-dessus, pailler épais, retirer et jeter les parties très atteintes et les débris, choisir des variétés résistantes et des graines et plants sains. Pour freiner la maladie, la page cite aussi un cuivre dit fixe, pulvérisé tous les 10 à 14 jours, sans nommer de produit ni de dose : lis l'étiquette du produit avant tout usage, et protège-toi comme elle le demande. Aucune source lue ne dit que ces gestes guérissent une feuille déjà tachée." },
+        "text": { "fr": "Université du Maryland : la maladie se propage surtout par les éclaboussures de pluie et quand on manipule des plants mouillés ; elle peut aussi arriver par la graine ou les plants achetés. Gestes cités : éviter l'arrosage par-dessus, pailler épais, retirer et jeter les parties très atteintes et les débris (la page place ce nettoyage en fin de saison de culture, pas pendant), choisir des variétés résistantes et des graines et plants sains. Pour freiner la maladie, la page cite aussi un cuivre dit fixe, pulvérisé tous les 10 à 14 jours, sans nommer de produit ni de dose : lis l'étiquette du produit avant tout usage, et protège-toi comme l'étiquette le demande. Aucune source lue ne dit que ces gestes guérissent une feuille déjà tachée." },
         "sources": [
           { "label": "Université du Maryland, Bacterial leaf spots on pepper leaves", "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-phytophthora",
+      "icon": "flask",
+      "title": { "fr": "Si c'est le phytophthora" },
+      "text": { "fr": "Les sources lues ne donnent aucun traitement pour des taches de phytophthora. Pour être sûr, il faut une analyse de laboratoire." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : le phytophthora peut former sur les feuilles des taches mouillées à beiges, blanchies, et la maladie se propage très vite par temps frais et mouillé. La page ne donne aucun traitement et renvoie vers une fiche de Cornell, que nous n'avons pas lue. Aucune source lue ne donne donc de geste pour cette cause : ne traite pas à l'aveugle, et fais confirmer la maladie par un laboratoire ou ton service d'extension agricole." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: leaf spots (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesspots.html", "grade": "B" }
         ]
       }
     },
