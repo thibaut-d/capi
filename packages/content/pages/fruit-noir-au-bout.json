@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras reconnaître la pourriture apicale et corriger l'eau avant d'ajouter du calcium." },
-  "brief": { "fr": "Page de Plant Doctor (action) pour la pourriture apicale. Dit clairement : le calcium arrive mal au fruit, souvent à cause d'une eau qui manque ou varie ; la terre en contient en général assez (IFAS). Départage : tache au bout opposé à la tige, contre un coup de soleil d'un seul côté (NMSU). Quatre causes dans l'ordre de contrôle : eau et racines, azote en excès, sels, calcium réellement absent (rare, à confirmer par un test de sol). Photo : la seule photo libre trouvée est sur une tomate, même trouble sur un fruit de la même famille ; l'alt le dit. Aucune photo de piment sous licence libre trouvée." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour la pourriture apicale. Dit clairement : le calcium arrive mal au fruit, souvent à cause d'une eau qui manque ou varie ; la terre en contient en général assez (IFAS). Départage : tache au bout opposé à la tige, contre un coup de soleil d'un seul côté (NMSU). Quatre causes dans l'ordre de contrôle : eau et racines, azote en excès, sels, calcium réellement absent (rare, à confirmer par un test de sol). La photo montre une pourriture apicale sur un poivron encore sur le plant (Kabir et Díaz-Pérez, figure 4)." },
   "body": [],
   "related": ["comment-les-racines-absorbent-l-eau", "accumulation-de-sels", "macroelements", "reserve-d-eau-meches-et-ollas", "goutte-a-goutte"],
   "tags": ["diagnostic", "fruit", "pourriture apicale", "calcium", "arrosage", "plant doctor"],
@@ -14,14 +14,14 @@
     {
       "id": "ce-que-tu-vois",
       "icon": "fruit",
-      "image": "guide/plant-doctor/fruit-noir-au-bout/bout-noir.webp",
+      "image": "guide/plant-doctor/fruit-noir-au-bout/poivron-pourriture-apicale.webp",
       "title": { "fr": "Ce que tu vois" },
-      "text": { "fr": "Une tache brune, creuse, noircit au bout du fruit, à l'opposé de la tige : c'est la pourriture apicale. La photo montre une tomate : le même trouble existe sur le piment." },
+      "text": { "fr": "Une tache brune, creuse, noircit au bout du fruit, à l'opposé de la tige : c'est la pourriture apicale." },
       "details": {
-        "text": { "fr": "La photo montre le même trouble sur une tomate : aucune photo libre sur un piment n'a été trouvée. UF/IFAS décrit sur le poivron une tache vert clair ou jaune qui s'enfonce, puis un creux qui noircit sous des champignons qui vivent sur les tissus morts ; les fruits atteints peuvent aussi mûrir trop tôt. Les fruits les plus précoces du plant sont les plus touchés." },
+        "text": { "fr": "La tache peut être beige ou brune au début, comme sur ce poivron encore sur le plant. UF/IFAS décrit sur le poivron une tache vert clair ou jaune qui s'enfonce, puis un creux qui noircit sous des champignons qui vivent sur les tissus morts ; les fruits atteints peuvent aussi mûrir trop tôt. Les fruits les plus précoces du plant sont les plus touchés." },
         "sources": [
           { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
-          { "label": "Wikimedia Commons, Blossom end rot tomato 2017 A.jpg (Fructibus, CC0)", "url": "https://commons.wikimedia.org/wiki/File:Blossom_end_rot_tomato_2017_A.jpg", "grade": "C" }
+          { "label": "Kabir et Díaz-Pérez, Calcium Route in the Plant and Blossom-End Rot Incidence (2025), figure 4 (photo recadrée, CC BY 4.0)", "url": "https://www.mdpi.com/2311-7524/11/7/807", "grade": "A" }
         ]
       }
     },

@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras pourquoi le terreau de ton pot reste mouillé, et comment l'aider à sécher." },
-  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : arrosage trop souvent, trous et soucoupe, pot trop grand pour le plant, matière du pot, mélange tassé. Aucune source lue ne chiffre la fréquence des causes, ni un intervalle d'arrosage, ni un rapport de taille de pot au-delà de « une taille au-dessus » ; aucune dose de perlite. Les sources sont des pages d'extension sur les plantes en pots et d'intérieur, pas sur le piment seul : dit dans « En savoir plus ». Le gravier au fond du pot n'aide guère : limite visible. Aucune photo libre d'un terreau qui reste mouillé trouvée : picto de repli. Un lien vers « Perlite, pouzzolane ou pierre ponce ? » pour aérer le mélange." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : arrosage trop souvent, trous et soucoupe, pot trop grand pour le plant, matière du pot, mélange tassé. Aucune source lue ne chiffre la fréquence des causes, ni un intervalle d'arrosage, ni un rapport de taille de pot au-delà de « une taille au-dessus » ; aucune dose de perlite. Les sources sont des pages d'extension sur les plantes en pots et d'intérieur, pas sur le piment seul : dit dans « En savoir plus ». Le gravier au fond du pot n'aide guère : limite visible. Illustration générée d’un pot qui baigne dans sa soucoupe, après recherche de photo libre. Un lien vers « Perlite, pouzzolane ou pierre ponce ? » pour aérer le mélange." },
   "body": [],
   "related": ["feuilles-molles-qui-tombent", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "perlite-pouzzolane-ou-pierre-ponce", "drainage", "pourquoi-des-moucherons", "terre-cuite-plastique-bois-quel-contenant"],
   "tags": ["diagnostic", "terreau mouillé", "drainage", "arrosage", "pot", "plant doctor"],
@@ -14,10 +14,11 @@
     {
       "id": "ce-que-tu-vois",
       "icon": "droplet",
+      "image": "guide/plant-doctor/terreau-qui-reste-mouille/pot-dans-leau.webp",
       "title": { "fr": "Ce que tu vois" },
       "text": { "fr": "Le terreau reste mouillé longtemps après l'arrosage, et le pot reste lourd. Les racines ont besoin d'air autant que d'eau, et ces conseils valent pour les plantes en pot en général." },
       "details": {
-        "text": { "fr": "Illinois Extension : un sol gorgé d'eau prive les racines d'oxygène, ce qui freine la croissance et peut tuer la plante ; les sols mouillés favorisent la pourriture des racines. Purdue : les racines étouffent si le sol qui les entoure est plein d'eau pendant longtemps ; des racines qui pourrissent donnent à la plante l'air d'avoir soif, et ajouter de l'eau aggrave le problème. Ces pages portent sur les plantes en pots et d'intérieur en général, pas sur le piment seul. Aucune photo libre d'un terreau qui reste mouillé n'a été trouvée (recherches Commons « waterlogged potted plant », « overwatered plant », « pot saucer water plant ») : l'écran montre un picto." },
+        "text": { "fr": "Illinois Extension : un sol gorgé d'eau prive les racines d'oxygène, ce qui freine la croissance et peut tuer la plante ; les sols mouillés favorisent la pourriture des racines. Purdue : les racines étouffent si le sol qui les entoure est plein d'eau pendant longtemps ; des racines qui pourrissent donnent à la plante l'air d'avoir soif, et ajouter de l'eau aggrave le problème. Ces pages portent sur les plantes en pots et d'intérieur en général, pas sur le piment seul. L’image générée montre un cas à vérifier : de l’eau reste dans la soucoupe du pot." },
         "sources": [
           { "label": "Illinois Extension, Container gardens: watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
           { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },

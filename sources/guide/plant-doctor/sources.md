@@ -33,7 +33,7 @@ les faits sont repris, reformulés.
 - [Ask Extension (eXtension), Pepper leaves turning yellow](https://ask.extension.org/kb/faq.php?id=743568) — réponse d'expert · **C**
   · Ce qu'on y prend : azote = feuilles du bas qui jaunissent puis progression vers le haut ; manque ou excès d'eau ; racines abîmées par l'eau en excès ; magnésium entre les nervures sur les vieilles feuilles.
 - [Wikimedia Commons, File:Capsicum annuum clorosis.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_clorosis.jpg) — Dacnoh · **CC BY-SA 3.0** (page du fichier lue) · photo de l'écran « Ce que tu vois » de `feuilles-jaunes`.
-- [Wikimedia Commons, File:Blossom end rot tomato 2017 A.jpg](https://commons.wikimedia.org/wiki/File:Blossom_end_rot_tomato_2017_A.jpg) — Fructibus · **CC0** (page du fichier lue) · photo de `fruit-noir-au-bout`, **sur une tomate** (aucune photo libre de piment trouvée sur Commons : recherches « blossom end rot », « pepper blossom end rot », « bell pepper blossom end » ; toutes les photos sont sur tomate). L'alt le dit.
+- [Kabir et Díaz-Pérez (2025), Calcium Route in the Plant and Blossom-End Rot Incidence](https://www.mdpi.com/2311-7524/11/7/807) · **CC BY 4.0**, licence et légende lues sur l'article. La figure 4 regroupe des photos des essais de l'auteur principal. Recadrage sur un poivron vert encore sur le plant, avec une tache beige et brune au bout du fruit. La photo remplace la tomate de Fructibus (Commons, CC0).
 
 ## Pages 4 à 6 (2026-12-02) : `taches-sur-les-feuilles`, `feuilles-tordues`, `petites-betes-sous-les-feuilles`
 
@@ -78,7 +78,7 @@ Droits : inspiration seule, faits reformulés. « WebFetch » = page ouverte par
 
 ## Pas de photo libre
 
-- `fleurs-qui-tombent` : recherches Commons « Capsicum flower dropped petals », « flower abscission pepper », « Capsicum annuum flower plant » : aucune photo d'une fleur de piment qui tombe. Écran avec picto de repli.
+- `fleurs-qui-tombent` : recherches Commons « Capsicum flower dropped petals », « flower abscission pepper », « Capsicum annuum flower plant » : aucune photo d'une fleur de piment qui tombe. Illustration générée du signe visible avec deux fleurs au sol ; prompt au manifeste.
 
 ## Tentés sans succès
 
@@ -111,14 +111,14 @@ Droits : inspiration seule, faits reformulés. Toutes les pages ci-dessous ont �
 - [Illinois Extension, Container gardens: watering](https://extension.illinois.edu/container-gardens/watering) — **B** · toucher le terreau (2,5 cm sec), arroser jusqu'au goutte-à-goutte, pas de flétrissement sévère, terreau décollé : tremper le pot dans un seau ; terreau sec trop longtemps : chute de fleurs et de fruits.
 - [Purdue (Indiana Yard and Garden), Match plant to proper container](https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/) — Lerner, mise à jour 2017 · **B** · racines qui étouffent dans un sol gorgé ; racines qui pourrissent donnent l'air d'avoir soif, plus d'eau aggrave ; argile non vernie ; pot trop grand ; pot d'une taille au-dessus ; double pot.
 - [Nebraska Extension (Lancaster), Choosing a container for houseplants](https://lancaster.unl.edu/choosing-container-houseplants/) — Browning, 2006 · **B** · petite plante dans un grand pot : excès d'eau possible ; pots poreux (argile) sèchent plus vite que verre, céramique vernie, plastique ; plante flétrie peut avoir besoin de moins d'eau ; soucoupe à vider.
-- [Wikimedia Commons, File:Photo-of-a-real-wilting-cucumber-in-greenhouse.jpg](https://commons.wikimedia.org/wiki/File:Photo-of-a-real-wilting-cucumber-in-greenhouse.jpg) — Shenglian Lu, Chunjiang Zhao, Xinyu Guo, 2009 (Int. J. Comput. Games Technol.) · **CC BY 4.0** (licence lue dans les métadonnées de la page du fichier via l'API Commons) · photo de `feuilles-molles-qui-tombent`, **sur un concombre** en serre (aucune photo libre de piment qui flétrit : Commons « wilted pepper plant », « wilting Capsicum plant », « drought stressed pepper », « Capsicum wilt » ne donnent que des photos de maladies précises). L'alt et le texte visible le disent.
+- [Wikimedia Commons, Bacterial wilt 1](https://commons.wikimedia.org/wiki/File:Bacterial_wilt_1_(5684778520).jpg) — Scot Nelson · **CC0**, page et licence lues. Photo recadrée sur les feuilles pendantes d'un poivron. La source identifie un flétrissement bactérien sur ce plant ; la page explique que le signe visible peut avoir plusieurs causes. La photo remplace celle d'un concombre flétri.
 
 ### Lues, `terreau-qui-reste-mouille`
 
 - [Illinois Extension, Container drainage options](https://extension.illinois.edu/container-gardens/container-drainage-options) — **B** · trou au fond indispensable, sols mouillés = pourriture des racines, soucoupe fixée à éviter, soucoupe amovible à vider, couche de gravier = mythe (l'eau reste en suspens au-dessus), pot décoratif sans trou : double pot ; pas d'information sur le terreau.
 - [Penn State Extension, Repotting houseplants](https://extension.psu.edu/repotting-houseplants) — **B** · contenant légèrement plus grand ; mélange sans terre pour pots (perlite, vermiculite, tourbe, coco), terre de jardin déconseillée ; terreau non tassé au point de gêner eau et air ; terre cuite : arroser plus souvent, plastique pour plantes qui aiment l'humidité ; pas de chiffre de perlite.
 - Reprises de la liste précédente : Université du Maryland (Houseplant dieback), Illinois (watering), Purdue, Nebraska (voir plus haut).
-- Aucune photo libre trouvée d'un terreau qui reste mouillé (Commons « waterlogged potted plant », « overwatered plant », « pot saucer water plant » : rien d'utilisable). Écran avec picto.
+- Aucune photo libre trouvée d'un terreau qui reste mouillé (Commons « waterlogged potted plant », « overwatered plant », « pot saucer water plant » : rien d'utilisable). Illustration générée d'un pot qui baigne dans sa soucoupe ; prompt au manifeste.
 
 ### Lues, `des-fleurs-mais-pas-de-fruits`
 
