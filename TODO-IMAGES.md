@@ -1745,3 +1745,37 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : tuteurage / écran attache-sans-serrer
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : la tige d'un plant de piment attachée à un tuteur en bambou planté à 5 cm de la tige, par un ruban souple et plat noué en boucle lâche juste au-dessus d'un nœud de la tige ; on voit de la place entre la tige et le lien ; la tige n'est ni pincée ni marquée. Paysage 4:3, cible 1200 × 900.
+
+## Chapitre Graines — pages du 2026-12-03
+
+### guide/choisir-les-fruits-porte-graines/bien-mur.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : choisir-les-fruits-porte-graines / écran bien-mur
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un plant de piment en pot avec un seul fruit allongé entièrement rouge vif et brillant, bien mûr, en gros plan, resté accroché à la plante ; à côté, un fruit encore vert plus petit, flou à l'arrière-plan ; feuillage sain. Paysage 4:3, cible 1200 × 900.
+
+### guide/extraire-les-graines/ouvre-le-fruit.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : extraire-les-graines / écran ouvre-le-fruit
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : sur une planche en bois clair, un piment rouge coupé en deux dans la longueur, le cœur clair couvert de graines ivoire bien visibles ; une main gantée de caoutchouc bleu tient une petite cuillère et gratte les graines vers une assiette blanche. Paysage 4:3, cible 1200 × 900.
+
+### guide/conserver-ses-graines/etiquette.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : conserver-ses-graines / écran etiquette
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte lisible, aucune flèche. Sujet : sur une table en bois, une petite enveloppe en papier kraft ouverte d'où une étiquette en papier blanc dépasse, à côté d'un bocal en verre à couvercle serré contenant quelques enveloppes ; quelques graines de piment ivoire posées devant. Paysage 4:3, cible 1200 × 900.
+
+### guide/isoler-une-fleur/sachet-sur-bouton.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : isoler-une-fleur / écran avant-louverture
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : gros plan sur un bouton de fleur de piment encore fermé, entouré d'un petit sachet de voile blanc léger et transparent, attaché sans serrer à la tige avec un fil ; une petite étiquette en papier pend à la tige ; feuillage vert net autour. Paysage 4:3, cible 1200 × 900.

@@ -153,3 +153,47 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Eur
 
 Avec Aleemullah 2000 (lot 4) et Gyalai 2026, la page « Hybridation accidentelle » a maintenant ses trois chiffres : réceptivité −5 à +3 j, allogamie 42 % (91 % max), abeilles sauvages en cause. Distance d'isolement chiffrée en mètres : toujours pas de source primaire piment — les 150-500 m des semenciers restent grade D.
 
+
+## Pages du chapitre Graines (2026-12-03)
+
+Pages écrites : « Choisir les fruits porte-graines » (`choisir-les-fruits-porte-graines`), « Extraire les
+graines » (`extraire-les-graines`), « Conserver ses graines » (`conserver-ses-graines`), « Isoler une fleur »
+(`isoler-une-fleur`). Mode de lecture : chaque URL a été ouverte le 2026-12-03 (Node `fetch` direct, balises
+retirées, ou PDF téléchargé puis lu avec `pdftotext`) ; le texte est gardé dans `tmp/graines/` et
+`tmp/ucdavis-save-pepper-seeds.txt`. Les pages donnent des fourchettes quand les guides divergent (durée de
+conservation, distance d'isolement) sans choisir. Aucune source lue ne traite le piment en pot ; les guides
+parlent de plein champ ou de jardin, ce que les écrans disent dans « En savoir plus ».
+
+### Lues et citées
+
+- [Saving Pepper Seeds](https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf) — UC Davis Asian Seed Institute (financé par l'USDA NIFA) · B · PDF lu en entier (`tmp/ucdavis-save-pepper-seeds.txt`)
+  · Pages : les quatre
+  · Pris : fleur parfaite, autofécondation et croisements fréquents ; hybrides F1 non gardés ; quatre isolements (serre, filet, 400 pieds, sac sur le bouton avec étiquette sur le fruit) ; fruit mûr, graines d'un fruit vert non viables, séchage du fruit 1 à 4 mois « suggéré par certaines études » ; lunettes, gants et masque pour les très forts, capsaïcinoïdes moins dispersés dans un fruit sec ; fruit déchiré et graines frottées sur tamis ; rinçage et séchage (sous l'ongle, ou 100 °F environ 6 h) ; étiquette date et variété ; 2-5 ans en général, plus de 25 ans en conditions idéales ; test de flottaison et de germination (10-15 graines, 2 semaines).
+- [Vegetable Seed Saving for Home Gardeners and Small-scale Farmers, Guide H-262](https://pubs.nmsu.edu/_h/H262.pdf) — NMSU Cooperative Extension (Walker et coll.) · B · PDF lu (`tmp/graines/nmsu-h262p.txt`)
+  · Pages : les quatre
+  · Pris : hybride F1 et F2 variée ; piment annuum fécondation spontanée, croisements par insectes selon leur nombre ; jalapeño × poivron oui, × habanero très peu probable ; sachets en polyester léger (Reemay) attachés à la tige avant l'ouverture, jamais plastique ni papier ; cages ; récolter à pleine maturité, couleurs variables ; moisissure dans les fruits charnus ; gants pour les forts ; graines ivoire, jaunes ou orange, foncées jetées ; flottantes jetées ; séchage à température ambiante, test du pli ; stockage moins de 50 °F et 50 % d'humidité, bocal de verre, étiquette dedans, 3-5 ans pour des graines de qualité bien rangées ; laisser revenir à température avant d'ouvrir.
+- [Producing high quality pepper seed, publication 25-1099](https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf) — World Vegetable Center, 2025 (CC BY-SA 3.0) · B · PDF lu (`tmp/graines/worldveg.txt`)
+  · Pages : « Isoler une fleur », « Extraire les graines », « Conserver ses graines »
+  · Pris : « facultativement allogame », croisements jusqu'à 91 % en plein champ d'après des études de 1941-1984 (non relues directement), 98 % des visites par des abeilles, autofécondation jusqu'à 100 % sans abeilles ; distances de certification jusqu'à 1,6 km ; séchage à l'ombre 20-30 °C et moins de 60 % ; 8 % d'humidité ; stockage 4-15 °C ; au moins 3 ans, souvent 10 ans et plus en emballage étanche à 7 %.
+- [Saving seeds of pepper](https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf) — AVRDC, fiche 06-667 (Sukprakarn et coll., 2006) · B · PDF lu (`tmp/graines/avrdc.txt`)
+  · Pages : « Choisir les fruits porte-graines », « Extraire les graines », « Conserver ses graines », « Isoler une fleur »
+  · Pris : plantes précoces et belles marquées ; fruits mûrs, rouges pour la plupart ; 20 m ou filet ; bouton fermé au coton ; séchage à l'ombre 2-3 jours sur tamis ; stockage au moins 3 ans, sous 15 °C idéal, contenants étanches.
+- [Collecting and storing seeds from your garden](https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden) — OSU Extension (Mansour et Hatch, 2003, revu 2024) · B · page lue (`tmp/graines/osu-collecting.txt`)
+  · Pages : « Choisir les fruits porte-graines », « Conserver ses graines »
+  · Pris : pas de graines d'hybrides marqués ; piment laissé rougir ; étiquette ; piment « courte durée » 1-2 ans ; test sur essuie-tout, 10 à 14 jours pour le piment. Le conseil de lait en poudre n'est pas repris (aucune dose vérifiée pour le piment).
+- [Sweet Pepper Breeding and Seed Saving Guide](https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/) — Organic Seed Alliance (Lordon, 2022) · C (association spécialisée ; le guide traite le poivron) · page lue (`tmp/graines/osa-sweetpepper.txt`)
+  · Pages : les quatre
+  · Pris : compatibilité de tout le genre, hybrides interspécifiques pas toujours viables ; ¼ de mille ; fruit à pleine couleur avant pourriture ; couper et gratter, flottaison ; séchage en couche mince, test du pli ; contenant qui respire (papier, tissu) 1-2 ans, fermé seulement si sec ; froid.
+- [Isolation Methods](https://seedsavers.org/learn/isolation-methods/) — Seed Savers Exchange · C · page lue (`tmp/graines/sse-isolation.txt`)
+  · Pages : « Isoler une fleur »
+  · Pris : isolement par distance le plus fiable, par confinement avec sachets sur les piments ; aucune distance ne garantit ; matière perméable à séchage rapide.
+- [Capsaicin: when the chili is too hot](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) — Poison Control (États-Unis) · B · page lue (`tmp/graines/poison-capsaicin.txt`)
+  · Page : « Extraire les graines »
+  · Pris : gants caoutchouc, latex ou nitrile ; air frais ; ne pas toucher visage et yeux ; œil rincé 15 minutes à l'eau tiède ; difficultés respiratoires : urgence.
+
+### Tentées sans succès, ou lues et non citées
+
+- Seed Savers Exchange (pages piment, conservation), Cornell, OSU (« saving vegetable seeds »), UMD, Clemson, UConn, WSU : les adresses essayées donnent 404 le 2026-12-03 ; University of Minnesota (`extension.umn.edu/vegetables/saving-vegetable-seeds`) et UC ANR répondent 403 aux requêtes automatiques ; rien n'en est cité.
+- UF/IFAS « Should pepper seeds be saved » : l'adresse renvoie une autre page ; non lue, non citée. Les affirmations de sa liste (tailles de graines, durée de séchage d'un mois) ne sont reprises que par UC Davis ci-dessus.
+- Études citées par le World Vegetable Center (Odland et Porter 1941, Franceschetti 1971, Tanksley 1984) : non relues directement ; leurs chiffres ne sont dits que « d'après » le guide.
+- Sources de vendeurs ou de blogueurs sur les sachets (organza, collants, colle sur le bouton) : non retenues ; aucune n'est de grade A à C.

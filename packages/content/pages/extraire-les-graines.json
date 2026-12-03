@@ -1,0 +1,106 @@
+{
+  "id": "extraire-les-graines",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Extraire les graines" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras sortir les graines d'un piment mûr, les nettoyer et les sécher sans te brûler." },
+  "brief": { "fr": "Page d'action en six écrans : gants pour les piments forts (UC Davis ASI, NMSU, Poison Control), ouvrir le fruit et gratter le cœur (NMSU, OSA, UC Davis), reconnaître les graines mûres claires (NMSU), rincer et jeter celles qui flottent (NMSU, UC Davis, OSA), sécher à plat sans chaleur forte (OSA, NMSU, AVRDC, UC Davis, WorldVeg), test du pli (NMSU, OSA, UC Davis). Aucune durée de séchage donnée en jours : les guides ne s'accordent pas. Pas de photo libre : picto, entrée TODO-IMAGES." },
+  "body": [],
+  "related": ["choisir-les-fruits-porte-graines", "conserver-ses-graines", "recolter", "capsaicine", "placenta", "ou-se-trouve-la-capsaicine"],
+  "tags": ["graine", "semences", "reproduction", "sécurité", "séchage"],
+  "screens": [
+    {
+      "id": "gants",
+      "icon": "glove",
+      "title": { "fr": "Mets des gants pour les forts" },
+      "text": { "fr": "Pour un piment fort, enfile des gants en plastique ou en caoutchouc avant de l'ouvrir. Ne touche ni tes yeux ni ton visage, et lave-toi les mains ensuite." },
+      "details": {
+        "text": { "fr": "Sécurité. UC Davis : pour les variétés très fortes, prévoir lunettes de protection, gants et masque anti-poussière ; les capsaïcinoïdes irritent les yeux, le nez, la peau et la gorge, et se répandent moins quand le fruit a séché. NMSU : gants pour ouvrir des piments forts. Poison Control (États-Unis) : gants en caoutchouc, latex ou nitrile, fenêtres ouvertes ou air frais, ne pas toucher le visage ; si l'œil est touché, rincer longuement à l'eau tiède, environ 15 minutes ; si la respiration devient difficile, appeler les secours. UC Davis conseille de laisser les fruits sécher environ un mois hors de la plante avant d'en sortir les graines, ce qui limite la dispersion. Se laver les mains ensuite est une prudence de bon sens, non tirée de ces pages. Voir aussi la page Récolter." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ouvre-le-fruit",
+      "icon": "scissors",
+      "title": { "fr": "Ouvre le fruit, gratte le cœur" },
+      "text": { "fr": "Coupe le fruit en deux avec un petit couteau. Gratte les graines depuis le cœur, à la main ou avec une cuillère." },
+      "details": {
+        "text": { "fr": "NMSU : ouvrir avec précaution le fruit mûr et racler les graines du cœur. OSA : pour un poivron, couper les parois charnues au couteau et gratter le cœur à la main ou avec un ustensile. UC Davis, pour un fruit séché : déchirer la peau et frotter ou secouer les graines hors du cône central, sur un tamis fin. OSA précise que sortir les graines d'un fruit sec n'est courant que pour les fruits à paroi fine cultivés au chaud et au sec. Pour les gros lots, des guides cités mixent le fruit avec de l'eau : sans objet pour quelques fruits." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "graines-claires",
+      "icon": "color",
+      "title": { "fr": "Garde les graines claires" },
+      "text": { "fr": "Une graine mûre est ivoire, ou teintée de jaune ou d'orange. Jette les graines foncées." },
+      "details": {
+        "text": { "fr": "NMSU : les graines mûres sont ivoire, jaunes ou orangées selon la variété ; les graines de couleur foncée sont à jeter. UC Davis : l'enveloppe brun clair de la graine doit être entière." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "rince",
+      "icon": "droplet",
+      "title": { "fr": "Rince et trie dans l'eau" },
+      "text": { "fr": "Si les graines sont collantes, rince-les à l'eau claire. Celles qui flottent sont à jeter, celles qui coulent sont bonnes." },
+      "details": {
+        "text": { "fr": "NMSU : on peut sécher les graines sans autre traitement, ou les tremper 8 à 12 heures, les rincer et décanter la pulpe ; les graines qui flottent ne sont pas viables. OSA : les graines mûres coulent, la pulpe et les graines immatures flottent ; rincer à l'eau claire puis mettre vite à sécher. UC Davis : un fruit bien séché donne parfois des graines assez propres pour sauter le rinçage ; les graines qui flottent sont abîmées ou n'ont pas d'embryon développé ; il faut les resécher avant de les ranger." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "seche-a-plat",
+      "icon": "sun",
+      "title": { "fr": "Fais sécher à plat, à l'ombre" },
+      "text": { "fr": "Étale les graines en couche mince sur une surface qui ne colle pas, dans un endroit sec et aéré, loin du soleil direct. Remue-les de temps en temps." },
+      "block": {
+        "kind": "doDont",
+        "do": [{ "fr": "Une assiette, un plateau, une moustiquaire" }],
+        "dont": [{ "fr": "Pas de chaleur forte, pas d'essuie-tout où elles collent" }]
+      },
+      "details": {
+        "text": { "fr": "OSA : couche mince sur grille de fenêtre, plaque, assiette ou filtre à café, endroit chaud et sec bien ventilé, à l'écart du soleil direct, en remuant de temps en temps. NMSU : surface dure antiadhésive à température ambiante ; les graines collent au papier absorbant. AVRDC : sécher à l'ombre sur un tamis 2 à 3 jours en les rentrant chaque soir. UC Davis : sécher au frais jusqu'à ce que la graine casse sous l'ongle, ou 6 heures environ à 100 °F (38 °C) sur une plaque. World Vegetable Center : le séchage à l'ombre se fait à 20-30 °C et moins de 60 % d'humidité de l'air ; un séchage trop rapide à très haute température abîme les graines. Aucune durée ne vaut pour tous : le test du pli décide." },
+        "sources": [
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "test-du-pli",
+      "icon": "check",
+      "title": { "fr": "Plie une graine pour tester" },
+      "text": { "fr": "Plie une graine entre deux doigts. Si elle casse net au lieu de se courber, elle est assez sèche pour être rangée." },
+      "details": {
+        "text": { "fr": "NMSU : une graine assez sèche casse en deux quand on la plie. OSA : des graines bien séchées pour le stockage ne sont pas souples et cassent au lieu de plier. UC Davis : assez sèches pour casser sous l'ongle. Le World Vegetable Center vise environ 8 % d'humidité pour la conservation : une mesure de laboratoire, que le test du pli remplace à la maison. Prochaine étape : Conserver ses graines." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

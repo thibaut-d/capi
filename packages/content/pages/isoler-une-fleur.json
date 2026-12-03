@@ -1,0 +1,132 @@
+{
+  "id": "isoler-une-fleur",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Isoler une fleur" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi des piments se croisent, et comment protéger une fleur pour garder des graines fidèles." },
+  "brief": { "fr": "Page d'action en sept écrans : pourquoi un piment se croise (fleur parfaite, insectes : UC Davis, NMSU, WorldVeg), même espèce ou espèces différentes (NMSU contre OSA, désaccord dit), trois façons d'isoler (UC Davis, NMSU, SSE, AVRDC, OSA), sachet qui respire jamais plastique ni papier (NMSU), pose avant l'ouverture (NMSU, UC Davis, AVRDC), étiquette sur le fruit (UC Davis), retrait du sachet (UC Davis ; durée non donnée). Distances d'isolement citées dans le détail seulement, car elles divergent de 20 m à 1,6 km. Rien sur le croisement volontaire : autre page. Pas de photo libre : picto, entrée TODO-IMAGES." },
+  "body": [],
+  "related": ["choisir-les-fruits-porte-graines", "generation-f1", "pollinisation", "croisement", "pollinisation-libre"],
+  "tags": ["croisement", "pollinisation", "graine", "isolement", "reproduction"],
+  "screens": [
+    {
+      "id": "pourquoi-croise",
+      "icon": "flower",
+      "title": { "fr": "Pourquoi un piment se croise" },
+      "text": { "fr": "Une fleur de piment peut se féconder toute seule. Mais des abeilles et d'autres insectes peuvent lui apporter le pollen d'une autre plante." },
+      "details": {
+        "text": { "fr": "UC Davis : chaque fleur de piment porte les organes mâles et femelles et peut se féconder seule, mais les piments se croisent souvent aussi. NMSU : la part de pollinisation croisée dépend du nombre d'insectes pollinisateurs actifs autour. World Vegetable Center : le piment est dit « allogame facultatif » ; des études anciennes (1941, 1971, 1984) ont mesuré en plein champ des croisements allant jusqu'à 91 % ; les abeilles font environ 98 % des visites de fleurs ; quand elles sont exclues, l'autofécondation est courante et peut atteindre 100 %. Le pistil dépasse parfois les anthères selon la variété et le milieu, ce qui favorise le croisement. Ces chiffres viennent de cultures au champ, pas de pots sur un balcon." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quelles-plantes",
+      "icon": "species",
+      "title": { "fr": "Entre quelles plantes ?" },
+      "text": { "fr": "Deux variétés de la même espèce se croisent facilement, comme un jalapeño et un poivron. Entre espèces différentes c'est plus rare, mais pas exclu." },
+      "details": {
+        "text": { "fr": "NMSU : un jalapeño et un poivron, tous deux Capsicum annuum, se croisent ; un jalapeño et un habanero, d'espèces différentes, très peu probablement. OSA : le poivron est compatible avec toutes les plantes du genre Capsicum, y compris les piments forts, même si les hybrides entre espèces ne sont pas toujours viables. UC Davis : certains piments d'espèces différentes peuvent échanger du pollen et donner des fruits et des graines viables. Les guides ne s'accordent donc pas sur la fréquence : aucun ne la chiffre pour des espèces différentes." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "trois-facons",
+      "icon": "shield",
+      "title": { "fr": "Trois façons d'isoler" },
+      "text": { "fr": "On peut éloigner les variétés, couvrir toute la plante d'un filet, ou protéger seulement la fleur. Pour quelques fruits, le sachet sur la fleur est le plus simple." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Distance entre les variétés" },
+          { "fr": "Filet fin sur la plante, ou serre fermée" },
+          { "fr": "Sachet sur une fleur" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : plantes cultivées en serre protégée des insectes, filet sur les plantes d'une même variété, au moins 400 pieds (120 m) entre variétés, ou petit sac sur un bouton. NMSU : pour une petite quantité de graines, des fleurs isolées au sachet ; pour plus, une cage. Seed Savers Exchange : le sachet convient aux piments ; l'éloignement est la méthode la plus fiable, aucune distance ne garantit l'absence de croisement. Les distances varient beaucoup : AVRDC juge 20 m satisfaisants pour la plupart des cultivateurs, OSA dit ¼ de mille (environ 400 m) pour la production de semences, et plus pour des semences de référence, le World Vegetable Center cite jusqu'à 1,6 km pour la certification. Aucune de ces distances n'est réaliste en pot ou sur un balcon." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" },
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-bon-sachet",
+      "icon": "package",
+      "title": { "fr": "Prends un sachet qui respire" },
+      "text": { "fr": "Prends un sachet en voile léger, qui laisse passer l'air. Jamais de sac en plastique ni d'enveloppe en papier : la fleur pourrait cuire." },
+      "block": {
+        "kind": "doDont",
+        "do": [{ "fr": "Un voile léger, ou un sachet vendu pour les fleurs" }],
+        "dont": [{ "fr": "Pas de plastique, pas d'enveloppe en papier" }]
+      },
+      "details": {
+        "text": { "fr": "NMSU : du tissu polyester léger et respirant, de marque Reemay, coupé en petits morceaux, ou des sachets du commerce ; sacs plastique et enveloppes en papier à éviter parce qu'ils peuvent faire cuire la fleur par forte chaleur. Seed Savers Exchange : une matière perméable qui sèche vite. La page ne prescrit pas de maille précise." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "avant-louverture",
+      "icon": "flower",
+      "title": { "fr": "Ensache avant l'ouverture" },
+      "text": { "fr": "Choisis un bouton encore fermé. Le sachet doit être posé avant que la fleur s'ouvre, sinon un insecte a déjà pu passer." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Trouve un bouton de fleur encore fermé." },
+          { "fr": "Entoure-le du voile." },
+          { "fr": "Attache le voile autour de la tige." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU : placer le tissu autour de la fleur et l'attacher à la tige avant que la fleur s'ouvre ou noue un fruit. UC Davis : petit sac sur un bouton en train d'apparaître. AVRDC propose aussi de fermer le bouton avec un morceau de coton quand la distance d'isolement ne suffit pas. Ces guides ne décrivent pas la force du nœud ni la taille du voile ; la phrase « un insecte a déjà pu passer » est une conséquence de bon sens, pas une mesure." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "marque-le-fruit",
+      "icon": "label",
+      "title": { "fr": "Marque le fruit protégé" },
+      "text": { "fr": "Attache une étiquette à la tige, avec la date de pose. Plus tard, tu sauras quel fruit porte les graines protégées." },
+      "details": {
+        "text": { "fr": "UC Davis : étiqueter le fruit qui se développe pour savoir quel piment contient la graine pure et protégée. La date de pose sur l'étiquette est une prudence de bon sens, non tirée des pages lues." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "retire-le-sachet",
+      "icon": "clock",
+      "title": { "fr": "Retire le sachet ensuite" },
+      "text": { "fr": "Laisse le sachet jusqu'à ce que la fleur se soit fécondée seule. Puis enlève-le, pour que le fruit puisse grossir librement." },
+      "details": {
+        "text": { "fr": "UC Davis : laisser le sac jusqu'à ce que la fleur se soit autofécondée. Aucune page lue ne donne un nombre de jours : surveille la fleur, et enlève le sachet quand un petit fruit commence à se former, signe qu'elle est fécondée. Ce signe est une déduction de bon sens, pas une mesure sourcée. Retirer le sachet pour laisser grossir le fruit est aussi une déduction : les guides lus ne disent pas si le fruit peut finir dans le voile. La suite se trouve dans « Extraire les graines »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
