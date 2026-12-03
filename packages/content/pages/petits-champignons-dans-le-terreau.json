@@ -1,0 +1,157 @@
+{
+  "id": "petits-champignons-dans-le-terreau",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Petits champignons dans le terreau" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si ces champignons gênent le plant, et comment les garder loin des enfants et des animaux." },
+  "brief": { "fr": "Page de Plant Doctor (action). Message central : ces champignons se nourrissent de matière morte et ne font pas de mal au plant vivant (Iowa State, UW, Penn State) ; les champignons du sol sont en grande majorité utiles (RHS, pour les jardins) ; sécurité : jamais mangés, enfants et animaux écartés, cueillir dès la sortie ; les toucher ne fait pas de mal. Sol vivant : les sources lues parlent de jardins et de terreaux du commerce, pas du sol vivant en pot : limite visible, et « n'enlève pas les fils blancs d'office ». Causes dans l'ordre de contrôle : eau, air chaud et humide, terreau riche en matière à manger, fils serrés qui repoussent l'eau. Aucun produit antichampignon (inefficace selon Iowa State et Penn State). Aucune source lue ne dit quoi faire après ingestion : l'écran de sécurité dit seulement de prévenir un adulte, qui appelle un médecin ou un vétérinaire (limite dite dans « En savoir plus »). Photo : pot de plante à fruits (pas un piment), champignons jaunes, dit dans le texte visible. UF/IFAS PP377 n'a pas pu être lue : non citée." },
+  "body": [],
+  "related": ["est-ce-vraiment-un-ravageur", "collembole", "pourquoi-des-moucherons", "terreau-qui-reste-mouille", "compost", "croute-dure-ou-blanche-sur-le-terreau"],
+  "tags": ["diagnostic", "champignon", "terreau", "sol vivant", "sécurité", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "image": "guide/plant-doctor/petits-champignons-dans-le-terreau/champignons-jaunes.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Des champignons sortent du terreau ; ils vivent de matière morte et ne font pas de mal au plant, mais ne les mange jamais. La photo montre un pot de plante à fruits, pas un piment." },
+      "details": {
+        "text": { "fr": "Iowa State : le champignon jaune des pots, probablement Leucocoprinus birnbaumii, se nourrit de matière morte du terreau, pas de la plante vivante ; il n'est pas nécessaire de l'enlever pour la plante ; il est considéré comme toxique pour les personnes et les animaux. Université de Washington : il ne fait pas de mal à la plante ; « probablement toxique », ne pas le manger ; le toucher ne fait pas de mal. Penn State Extension (Adams County) : champignon saprotrophe qui pousse sur matière morte, compost et terreaux du commerce, sans menace pour les plantes d'intérieur. La photo (Wikimedia Commons, Iorek85, CC BY 2.5) montre des champignons jaunes dans un pot où pousse un petit arbre à fruits : aucune photo libre sur un pot de piment n'a été trouvée. Ces pages portent sur les plantes en pot en général, pas sur le piment seul." },
+        "sources": [
+          { "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?", "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant", "grade": "B" },
+          { "label": "Université de Washington, Plant Answer Line, Yellow houseplant mushroom called Leucoprinus", "url": "https://depts.washington.edu/hortlib/pal/yellow-houseplant-mushroom-called-leucoprinus/", "grade": "B" },
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" },
+          { "label": "Wikimedia Commons, Yellowmushrooms.jpg (Iorek85, CC BY 2.5)", "url": "https://commons.wikimedia.org/wiki/File:Yellowmushrooms.jpg", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "sol-vivant",
+      "icon": "heart",
+      "title": { "fr": "Dans un sol vivant" },
+      "text": { "fr": "Dans un jardin, presque tous les champignons aident le sol en mangeant la matière morte. Pour un pot en sol vivant aucune source lue ne le dit : n'enlève pas les fils blancs d'office." },
+      "details": {
+        "text": { "fr": "Royal Horticultural Society, pour les jardins : la grande majorité des champignons d'un jardin sont des saprotrophes utiles, qui décomposent la matière morte et rendent des éléments au sol ; leur blanc sur le sol, l'écorce ou le compost est le mycélium, des fils ; en général il n'y a pas à les combattre ; éviter les fongicides. Aucune source lue ne parle du sol vivant en pot : l'extension aux pots en sol vivant est une prudence de la page, pas un fait lu. La fiche du guide sur les collemboles et la page sur les petites bêtes du terreau disent quels habitants de surface sont sans danger." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-champignon",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde ce qui pousse" },
+      "text": { "fr": "Un champignon a un pied et un chapeau ; un voile de fils blancs est son corps. Aucune source lue ne permet de reconnaître l'espèce à l'œil : on ne mange rien." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Chapeau jaune pâle, pied fin : le champignon jaune des pots, très courant" },
+          { "fr": "Des fils blancs serrés, comme un voile : le corps du champignon" },
+          { "fr": "Des petits sauteurs blancs quand on arrose : des collemboles, sans danger" },
+          { "fr": "Du blanc dur, sans fils, aussi sur le pot : plutôt des sels (voir la page sur la croûte)" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State : le champignon des pots est le plus souvent trouvé toute l'année sur les plantes en pot ou en serre. Royal Horticultural Society : le blanc du champignon est fait de fils (mycélium) ; une petite partie des espèces ont un champignon toxique pour les personnes et les animaux qui le mangent ; aucun champignon ne fait de mal au toucher. Colorado State : la croûte de sels se voit aussi sur le bord du pot et autour des trous. Collembole : fiche du guide, sans danger dans un pot. Aucune source lue ne propose de moyen sûr de reconnaître à l'œil un champignon sans danger." },
+        "sources": [
+          { "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?", "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant", "grade": "B" },
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Aucun produit antichampignon n'est utile." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau. Le terreau reste-t-il mouillé ?" },
+          { "fr": "Air. La pièce est-elle chaude, humide, avec un air calme ?" },
+          { "fr": "Terreau. Contient-il beaucoup de matière à manger : compost, écorce, terreau riche ?" },
+          { "fr": "Fils serrés. L'eau glisse-t-elle sur le dessus sans entrer ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Penn State (Adams County) : le champignon aime la matière morte, le compost et les terreaux du commerce, les conditions chaudes et humides ; le conseil de prévention est de ne pas trop arroser ; les fongicides sont en général inefficaces contre les champignons. Iowa State : même constat sur les fongicides. Université du Maryland (page sur les algues et champignons du terreau) : surface qui sèche entre les arrosages, air qui circule." },
+        "sources": [
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" },
+          { "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?", "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-securite",
+      "icon": "shield",
+      "title": { "fr": "Enfants ou animaux dans la maison" },
+      "text": { "fr": "Cueille les champignons dès qu'ils sortent, jette-les, et garde le pot hors de portée ; les toucher ne fait pas de mal. Si quelqu'un en a mangé, préviens vite un adulte, qui appellera un médecin ou un vétérinaire." },
+      "details": {
+        "text": { "fr": "Iowa State : s'il y a des animaux ou de jeunes enfants, enlever les champignons dès qu'ils apparaissent ; ils sont considérés comme toxiques pour les personnes et les animaux. Penn State (Adams County) : enlever les champignons dès qu'on les voit si des enfants ou des animaux sont là ; signes possibles d'une ingestion de cette espèce : troubles digestifs (diarrhée, vomissements, nausées). Université de Washington : manipuler le champignon ne fait pas de mal, mais ne pas le manger ; apprendre aux enfants à ne pas le manger. RHS : aucun champignon ne fait de mal au toucher. Aucune source lue ne dit quoi faire après une ingestion : le conseil de prévenir un adulte, qui appelle un médecin ou un vétérinaire, est une prudence du guide, pas un fait lu." },
+        "sources": [
+          { "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?", "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant", "grade": "B" },
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" },
+          { "label": "Université de Washington, Plant Answer Line, Yellow houseplant mushroom called Leucoprinus", "url": "https://depts.washington.edu/hortlib/pal/yellow-houseplant-mushroom-called-leucoprinus/", "grade": "B" },
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si le terreau reste mouillé" },
+      "text": { "fr": "Laisse le dessus sécher entre deux arrosages. N'achète pas de produit antichampignon : il ne marche pas." },
+      "details": {
+        "text": { "fr": "Penn State (Adams County) : éviter l'excès d'arrosage ; les fongicides sont en général inefficaces contre les champignons. Iowa State : même constat. Université du Maryland : laisser la surface sécher entre les arrosages. Aucune source lue ne donne d'intervalle en jours ; la page du guide « Terreau qui reste mouillé » dit comment juger le moment d'arroser." },
+        "sources": [
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" },
+          { "label": "Iowa State University Extension, Will yellow mushrooms harm my houseplant?", "url": "https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-air",
+      "icon": "thermometer",
+      "title": { "fr": "Si l'air est chaud et humide" },
+      "text": { "fr": "Aère la pièce et laisse l'air circuler entre les pots." },
+      "details": {
+        "text": { "fr": "Penn State (Adams County) : le champignon préfère les conditions chaudes et humides. Université du Maryland : bien aérer entre les pots pour baisser l'humidité (page sur les algues et champignons du terreau). Aucune source lue ne chiffre une température ou un taux d'humidité à viser." },
+        "sources": [
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-matiere",
+      "icon": "recycle",
+      "title": { "fr": "Si le terreau est très riche" },
+      "text": { "fr": "Rien à corriger : c'est ce que ces champignons mangent. Pour ne plus les voir, cueille-les ; seul un terreau entièrement changé les fait partir, et ils peuvent revenir." },
+      "details": {
+        "text": { "fr": "Université de Washington : on ne s'en débarrasse pas, sauf en remplaçant tout le terreau du pot, et même alors le champignon peut revenir ; la page conseille de s'y habituer et d'apprendre aux enfants à ne pas le manger. Penn State (Adams County) : le champignon pousse sur la matière morte, le compost et les terreaux du commerce, et peut aider à décomposer la matière. Aucune source lue ne dit qu'un terreau neuf réduit le risque." },
+        "sources": [
+          { "label": "Université de Washington, Plant Answer Line, Yellow houseplant mushroom called Leucoprinus", "url": "https://depts.washington.edu/hortlib/pal/yellow-houseplant-mushroom-called-leucoprinus/", "grade": "B" },
+          { "label": "Penn State Extension (Adams County), The invasion of the flower pot parasol", "url": "https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-fils",
+      "icon": "texture",
+      "title": { "fr": "Si l'eau glisse sur le dessus" },
+      "text": { "fr": "Remue le dessus avec une fourchette pour casser le tapis de fils. Laisse ensuite le dessus sécher un peu." },
+      "details": {
+        "text": { "fr": "Royal Horticultural Society : quand les fils d'un champignon rendent un sol repoussant l'eau (cas d'une pelouse), le fourcher les casse ; la page parle de jardins, pas de pots. Université du Maryland : pour un tapis sur le terreau d'une plante d'intérieur, le briser avec un petit outil comme une fourche, ou retirer la couche de terreau. Aucune source lue ne traite d'un tapis de fils dans un pot de piment." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

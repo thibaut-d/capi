@@ -137,3 +137,45 @@ Droits : inspiration seule, faits reformulés. Toutes les pages ci-dessous ont �
 - `https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/drainage-containers` — 403 (WebFetch) ; `fetch-with-chrome.mjs` : « not captured ». Non citée (le gravier au fond repose sur Illinois ; l'ajout de roches légères sur Penn State et la fiche perlite du guide).
 - `https://blogs.ifas.ufl.edu/sarasotaco/2021/02/05/growing-in-your-lanai-pollination/` (et variante `-2`) — page d'erreur 404. Non citée : aucune source d'extension lue ne donne de fréquence pour secouer les plants ; le texte reste « sans garantie ».
 - Les billets de blogs de jardinage et vendeurs (PepperGeek, Gardening Know How, Sandia Seed, Pepper Joe) vus dans les résultats de recherche n'ont pas été ouverts ni cités.
+
+## Pages 10 à 12 (2026-12-03) : `croute-dure-ou-blanche-sur-le-terreau`, `du-vert-sur-le-terreau`, `petits-champignons-dans-le-terreau`
+
+Droits : inspiration seule, faits reformulés. Toutes les pages ci-dessous ont été ouvertes avec WebFetch (résumé fidèle du texte) ce jour, sauf mention contraire. Aucun chiffre de fréquence des causes dans aucune source lue : les ordres de vérification suivent la facilité du contrôle. Aucune de ces sources ne traite du piment seul : plantes d'intérieur, plantes en pot, jardins.
+
+### Lues, `croute-dure-ou-blanche-sur-le-terreau`
+
+- [Colorado State University, PlantTalk 1338, Whitish crust on potting mixes](https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/) — **B** · croûte blanche ou beige = sels solubles ; aussi sur l'extérieur des pots, autour des trous, sur les tiges ; vient du terreau, des engrais ou d'une eau salée ; remontée par capillarité, surtout si la soucoupe garde l'eau ; brûle les feuilles, abîme les racines. La page ne parle pas de moisissure.
+- [Colorado State University, PlantTalk 1339, Leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/) — **B** · gratter la croûte et 1/2 à 1 pouce de terreau ; pot dans un évier, trous dégagés ; remplir d'eau tiède « plusieurs fois » avec écoulement entre les rinçages ; nettoyer pot et soucoupe ; terreau frais ; arroser quand la motte est sèche. Aucun volume ni fréquence chiffrés.
+- [Université du Maryland, Mineral and fertilizer salt deposits on indoor plants](https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) — **B** · dépôts = eau dure et engrais solubles ; rincer par le haut, au moins 3 fois le volume du pot, tous les 4 à 6 mois (plantes d'intérieur) ; cas grave : rempoter ; éviter pots sans trou et arrosage par le bas ; suivre l'étiquette de l'engrais ; la page ne parle pas de moisissure.
+- [Université du Maryland, Algae and fungal growth on the soil of indoor plants](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants) — **B** · algues = couche verdâtre, champignons = couche blanche à grisâtre sur terreau humide, « en général pas nuisibles » ; un tapis épais sèche en croûte qui gêne l'eau et attire des moucherons ; laisser sécher la surface, aérer entre les pots, briser le tapis à la fourche ou retirer la couche. Ne parle ni de champignons à chapeau ni de moisissures.
+- [Illinois Extension, Container drainage options](https://extension.illinois.edu/container-gardens/container-drainage-options) — reprise (lue le même jour pour `terreau-qui-reste-mouille`).
+
+### Lues, `du-vert-sur-le-terreau`
+
+- [Royal Horticultural Society, Algae, liverworts and mosses on borders and containers](https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers) — **B** · algues (couche verte poudreuse à sec), Nostoc (gélatineux mouillé), hépatiques, mousses ; peuvent freiner la croissance et empêcher l'eau d'entrer dans un pot ; causes en pot : terreau vieux et tassé, pot trop serré, arrosage excessif, ombre ; gestes sans produit : retirer, couvrir de gravillons ou d'écorce fine, ne pas saturer, trous dégagés, rempoter en terreau drainant, lieu plus ensoleillé ; pas de produit ménager (vinaigre, bicarbonate, sel, eau de Javel).
+- [UC IPM, Algae, lichens and mosses](https://ipm.ucanr.edu/home-and-landscape/algae-lichens-and-mosses/) — **B** · beaucoup d'algues et de mousses signalent parfois un sol qui draine mal ou un arrosage excessif ; espacer les arrosages ; la page ne traite pas des pots (écorce, sols, sols durs).
+- Reprises : Université du Maryland (Algae and fungal growth), Penn State (Repotting houseplants), Illinois (Container drainage options).
+- Aucune photo libre trouvée (Commons : « algae potting soil », « green film soil flowerpot », « moss pot soil surface », « Marchantia container nursery », « white mold potting soil » — résultats hors sujet, ou limite de requêtes de l'API). Écrans avec picto, pour les deux premières pages.
+
+### Lues, `petits-champignons-dans-le-terreau`
+
+- [Iowa State University Extension, Will yellow mushrooms harm my houseplant?](https://yardandgarden.extension.iastate.edu/faq/will-yellow-mushrooms-harm-my-houseplant) — **B** · champignon jaune des pots, probablement *Leucocoprinus birnbaumii* ; se nourrit de matière morte, ne fait pas de mal à la plante vivante, pas besoin de l'enlever pour elle ; considéré comme toxique pour personnes et animaux ; l'enlever dès qu'il sort si enfants ou animaux ; fongicides en général inefficaces.
+- [Penn State Extension (Adams County), The invasion of the flower pot parasol](https://extension.psu.edu/programs/master-gardener/counties/adams/news/the-invasion-of-the-flower-pot-parasol) — **B** · saprotrophe, pousse sur matière morte, compost, terreaux du commerce ; conditions chaudes et humides ; sans menace pour les plantes d'intérieur ; toxicité « moyenne », signes digestifs ; enlever si enfants ou animaux ; éviter l'excès d'arrosage ; fongicides généralement inefficaces ; peut aider à décomposer la matière.
+- [Université de Washington, Plant Answer Line, Yellow houseplant mushroom called Leucoprinus](https://depts.washington.edu/hortlib/pal/yellow-houseplant-mushroom-called-leucoprinus/) — **B** · ne fait pas de mal à la plante ; « probablement toxique », ne pas le manger ; le toucher ne fait pas de mal ; impossible à éliminer sauf en changeant tout le terreau, et même alors il peut revenir.
+- [Royal Horticultural Society, Saprotrophic fungi](https://www.rhs.org.uk/biodiversity/saprotrophic-fungi) — **B** · la grande majorité des champignons d'un jardin sont des saprotrophes utiles ; leur blanc sur sol, écorce, compost est du mycélium (fils) ; en général pas à combattre ; fourcher un sol rendu repoussant à l'eau par le mycélium (pelouse) ; une petite partie des espèces ont un champignon toxique ; aucun champignon ne fait de mal au toucher. Page sur les jardins, pas sur les pots ni le sol vivant : limite visible dans l'écran « Dans un sol vivant ».
+- [Wikimedia Commons, File:Yellowmushrooms.jpg](https://commons.wikimedia.org/wiki/File:Yellowmushrooms.jpg) — Iorek85 · **CC BY 2.5** (licence lue dans les métadonnées de la page du fichier via l'API Commons) · photo de `petits-champignons-dans-le-terreau` : champignons jaunes (*L. birnbaumii*) dans un pot où pousse un petit arbre à fruits, **pas un piment** (dit dans le texte visible et l'alt).
+- Reprises : Colorado State 1338 (le blanc dur aussi sur le pot : sels), Université du Maryland (Algae and fungal growth).
+
+### Tentés sans succès (pages 10 à 12)
+
+- `https://ask.ifas.ufl.edu/publication/PP377` et `https://edis.ifas.ufl.edu/publication/PP377` (UF/IFAS, champignons des plantes en pot) — WebFetch : « Too many redirects » ; `fetch-with-chrome.mjs` : « not captured ». Non citée ; le résumé de moteur de recherche (mycélium pouvant former un tapis hydrophobe) n'est pas repris comme fait lu : le seul geste de « tapis » repose sur le Maryland et la RHS.
+- `https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-updates-september-3-2021` (UMass, champignons en pot) — 403. Non citée.
+- `https://extension.psu.edu/over-fertilization-of-potted-plants` — la page lue ne traite pas du sujet (liste d'articles). Non citée.
+- Pages vues seulement dans les résultats de recherche, ni ouvertes ni citées : Tom's Guide (sol blanc et duveteux), Chicago Botanic Garden, Nebraska Extension, UC Master Gardeners, billets de blogs de jardinage (Black Gold, Gardening Mentor, HouseDigest).
+
+### Limites (pages 10 à 12)
+
+- Aucune source lue ne donne un test pour distinguer un dépôt de sels d'une moisissure ou d'un champignon : la page n'offre qu'un indice de lieu et d'aspect (blanc sur le bord du pot : sels ; fils : champignon).
+- Deux volumes de rinçage différents (Colorado State, Maryland) : dits tous les deux.
+- Aucune source lue sur le sol vivant en pot : écran « Dans un sol vivant » le dit et ne conseille que de ne pas enlever d'office les fils blancs.
+- Aucune source lue ne dit quoi faire après ingestion d'un champignon : le conseil « prévenir un adulte, qui appelle un médecin ou un vétérinaire » est une prudence du guide, dite comme telle dans « En savoir plus ».

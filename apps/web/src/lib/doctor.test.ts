@@ -18,7 +18,7 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
   });
 
-  it('dix symptômes sont des liens : neuf pages de Plant Doctor et le parcours des moucherons', () => {
+  it('treize symptômes sont des liens : douze pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
     expect(linked).toEqual([
       { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
@@ -29,6 +29,9 @@ describe('Plant Doctor : écran d’entrée', () => {
       { id: 'pas-de-fruits', label: 'Des fleurs, mais pas de fruits', href: '/fr/guide/page/des-fleurs-mais-pas-de-fruits/' },
       { id: 'fruit-noir-au-bout', label: 'Fruit noir au bout', href: '/fr/guide/page/fruit-noir-au-bout/' },
       { id: 'terreau-mouille', label: 'Terreau qui reste mouillé', href: '/fr/guide/page/terreau-qui-reste-mouille/' },
+      { id: 'croute-sur-le-terreau', label: 'Croûte dure ou blanche sur le terreau', href: '/fr/guide/page/croute-dure-ou-blanche-sur-le-terreau/' },
+      { id: 'vert-sur-le-terreau', label: 'Du vert sur le terreau', href: '/fr/guide/page/du-vert-sur-le-terreau/' },
+      { id: 'champignons-dans-le-terreau', label: 'Petits champignons dans le terreau', href: '/fr/guide/page/petits-champignons-dans-le-terreau/' },
       { id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' },
       { id: 'betes-sous-les-feuilles', label: 'Petites bêtes sous les feuilles', href: '/fr/guide/page/petites-betes-sous-les-feuilles/' },
     ]);

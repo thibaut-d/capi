@@ -50,7 +50,7 @@ describe('contenu réel de Plant Doctor', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
   });
-  it('dix symptômes ont une cible : neuf pages de Plant Doctor et les moucherons', () => {
+  it('treize symptômes ont une cible : douze pages de Plant Doctor et les moucherons', () => {
     const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
     expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([
       ['Feuilles jaunes', 'feuilles-jaunes'],
@@ -61,6 +61,9 @@ describe('contenu réel de Plant Doctor', () => {
       ['Des fleurs, mais pas de fruits', 'des-fleurs-mais-pas-de-fruits'],
       ['Fruit noir au bout', 'fruit-noir-au-bout'],
       ['Terreau qui reste mouillé', 'terreau-qui-reste-mouille'],
+      ['Croûte dure ou blanche sur le terreau', 'croute-dure-ou-blanche-sur-le-terreau'],
+      ['Du vert sur le terreau', 'du-vert-sur-le-terreau'],
+      ['Petits champignons dans le terreau', 'petits-champignons-dans-le-terreau'],
       ['Petites mouches au-dessus du terreau', 'des-moucherons-au-dessus-du-terreau'],
       ['Petites bêtes sous les feuilles', 'petites-betes-sous-les-feuilles'],
     ]);

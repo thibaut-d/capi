@@ -1,0 +1,110 @@
+{
+  "id": "croute-dure-ou-blanche-sur-le-terreau",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Croûte dure ou blanche sur le terreau" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras regarder une croûte sur le terreau, trouver ce qui la forme, et la défaire sans abîmer les racines." },
+  "brief": { "fr": "Page de Plant Doctor (action). Trois causes dans l'ordre de contrôle : eau qui reste dans la soucoupe ou pot sans trou, sels (engrais ou eau dure), peau sèche d'algues ou de champignon. Les sources lues décrivent la croûte blanche comme des sels solubles, et la croûte dure comme un tapis sec d'algues ou de champignon ; aucune ne donne de test pour les départager : l'indice visible est où se trouve le blanc (extérieur du pot, trous, tige : sels ; fils : champignon). Deux méthodes de rinçage lues (Colorado State : remplir le pot deux fois ; Maryland : au moins trois fois le volume du pot) : dites toutes deux. Aucune dose d'engrais, aucune fréquence de rinçage chiffrée dans le texte visible. Pages d'extension sur plantes d'intérieur et en pot, pas sur le piment : dit. Aucune photo libre trouvée : picto de repli. Renvoi vers « Accumulation de sels » pour la mesure d'EC, et vers les pages sur le vert et sur les champignons." },
+  "body": [],
+  "related": ["accumulation-de-sels", "terreau-qui-reste-mouille", "du-vert-sur-le-terreau", "petits-champignons-dans-le-terreau", "drainage", "mesurer-l-ec"],
+  "tags": ["diagnostic", "croûte", "sels", "dépôt blanc", "terreau", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "texture",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le dessus du terreau est blanc, ou dur comme une croûte, et l'eau n'y entre plus bien. Ce sont des sels (de petits grains que l'eau laisse en séchant) ou une peau sèche d'algues ou de champignon." },
+      "details": {
+        "text": { "fr": "Colorado State : la croûte blanche ou beige sur le terreau d'une plante d'intérieur est un dépôt de sels solubles ; on la voit aussi sur l'extérieur des pots en terre cuite, autour des trous de drainage et sur les tiges ; les sels viennent du terreau, des engrais ou d'une eau riche en sels. Université du Maryland (dépôts de sels) : les dépôts blancs viennent d'une eau dure et des engrais solubles. Université du Maryland (algues et champignons) : algues et champignons forment une couche sur le terreau humide ; un tapis épais peut sécher en croûte qui gêne l'entrée de l'eau. Ces pages portent sur les plantes d'intérieur et en pot en général, pas sur le piment seul. Aucune photo libre d'une croûte sur le terreau n'a été trouvée (recherches Commons) : l'écran montre un picto." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-est-le-blanc",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde où est le blanc" },
+      "text": { "fr": "L'endroit et l'aspect du blanc aident à trouver la cause. Aucun test sûr n'a été lu pour les départager : regarde bien, et vérifie avant d'agir." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Du blanc aussi sur le bord du pot, autour des trous, ou sur la tige : des sels" },
+          { "fr": "Un voile blanc ou gris, fait de petits fils : un champignon (voir la page sur les champignons)" },
+          { "fr": "Une peau verte qui sèche en croûte : des algues (voir la page sur le vert)" },
+          { "fr": "L'eau reste sur le dessus ou glisse sur le côté : la croûte l'empêche d'entrer" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Colorado State : la croûte de sels se montre aussi sur l'extérieur du pot, autour des trous et sur les tiges. Royal Horticultural Society : le blanc d'un champignon qui vit sur de la matière morte est fait de fils, le mycélium, qui peut couvrir le terreau, l'écorce ou le compost. Université du Maryland : les champignons forment une couche blanche à grisâtre, les algues une couche verdâtre ; un tapis sec fait une croûte qui bloque l'eau. Aucune des pages lues ne propose de test pour distinguer un dépôt de sels d'un champignon : la page ne donne donc qu'un indice de lieu et d'aspect." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" },
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne mets aucun produit avant d'avoir regardé." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Soucoupe et trous. Y a-t-il de l'eau dans la soucoupe ? Le pot a-t-il des trous ?" },
+          { "fr": "Sels. Y a-t-il du blanc sur le pot ? Donnes-tu de l'engrais ?" },
+          { "fr": "Peau sèche. La croûte est-elle verte, grise ou faite de fils, et l'eau n'y entre-t-elle plus ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle (les deux premières se voient sans toucher au terreau)." },
+        "sources": []
+      }
+    },
+    {
+      "id": "regle-la-soucoupe",
+      "icon": "droplet",
+      "title": { "fr": "Si l'eau reste dans la soucoupe" },
+      "text": { "fr": "Vide la soucoupe après l'arrosage. N'utilise pas un pot sans trou." },
+      "details": {
+        "text": { "fr": "Colorado State : les sels ne peuvent pas sortir du pot quand une soucoupe garde l'eau sous le pot, car l'eau est réabsorbée ; ils montent alors vers la surface. Université du Maryland : éviter les pots sans trou de drainage et l'arrosage par le bas. Illinois Extension : une soucoupe amovible se vide ; un trou au fond du pot est indispensable. La page du guide « Terreau qui reste mouillé » détaille le pot et ses trous." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" },
+          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-sels",
+      "icon": "flask",
+      "title": { "fr": "Si ce sont des sels" },
+      "text": { "fr": "Gratte la croûte et un peu de terreau dessous, sans toucher les racines. Puis rince : remplis le pot d'eau deux fois, en laissant bien couler, et suis l'étiquette de l'engrais." },
+      "details": {
+        "text": { "fr": "Colorado State (fiche « Leaching salt »), pour une plante en pot : gratter la croûte et 1,3 à 2,5 cm de terreau en surface sans abîmer les racines ; poser le pot dans un évier, trous dégagés ; le remplir d'eau tiède plusieurs fois (« deux fois » environ), en laissant bien couler entre les rinçages ; nettoyer le pot et la soucoupe ; remettre du terreau frais ; n'arroser ensuite que quand la motte est sèche au toucher. Université du Maryland : verser en surface plusieurs volumes d'eau pure ; au moins trois fois le volume du pot, en laissant bien couler, tous les quatre à six mois pour des plantes d'intérieur ; cas grave : rempoter dans un terreau neuf ; suivre le mode d'emploi de l'engrais, et préférer une eau pauvre en minéraux. Les deux sources ne donnent pas le même volume d'eau : aucune ne parle du piment. Aucune source lue ne donne de dose d'engrais. La page du guide « Accumulation de sels » explique comment vérifier le problème en mesurant l'EC avant de rincer." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/", "grade": "B" },
+          { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-peau-seche",
+      "icon": "texture",
+      "title": { "fr": "Si c'est une peau sèche" },
+      "text": { "fr": "Casse-la avec une fourchette, ou retire-la avec le terreau du dessus, et laisse sécher le dessus entre deux arrosages. Pas de vinaigre ni d'eau de Javel." },
+      "details": {
+        "text": { "fr": "Université du Maryland : laisser la surface sécher entre les arrosages, bien aérer entre les pots ; si un tapis se forme, le briser avec un petit outil comme une fourche, ou retirer et jeter la couche de terreau avec le tapis ; le tapis peut attirer des moucherons, dont les larves mangent les racines (voir la page « Pourquoi des moucherons ? »). Royal Horticultural Society : ne pas utiliser de produits ménagers (vinaigre, bicarbonate, sel, eau de Javel, produit vaisselle), qui abîment souvent les plantes, le sol et ses habitants. La RHS parle d'algues et de mousses sur les pots ; la page du Maryland, d'algues et de champignons." },
+        "sources": [
+          { "label": "Université du Maryland, Algae and fungal growth on the soil of indoor plants", "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants", "grade": "B" },
+          { "label": "Royal Horticultural Society, Algae, liverworts and mosses on borders and containers", "url": "https://www.rhs.org.uk/biodiversity/algae-liverworts-moss-on-borders-containers", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
