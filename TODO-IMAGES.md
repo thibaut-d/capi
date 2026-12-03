@@ -1727,3 +1727,21 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : partir-en-vacances / écran meche
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un seau d'eau posé près d'un pot de piment ; une bande de tissu de coton plonge dans l'eau et son autre bout est enfoncé dans la terre du pot, à environ 7 cm. Paysage 4:3, cible 1200 × 900.
+
+## Chapitre Conduire — pages du 2026-12-03
+
+### guide/pincement/ou-couper.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : pincement / écran ou-couper
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : gros plan sur la pointe d'un jeune plant de piment d'environ 15 cm ; une paire de petits ciseaux propres est posée juste au-dessus d'un étage de feuilles, prête à couper la toute petite pointe tendre ; plusieurs étages de feuilles restent visibles sous la coupe ; le plant est encore sans fleur ni bouton. Paysage 4:3, cible 1200 × 900.
+
+### guide/tuteurage/lien-lache.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : tuteurage / écran attache-sans-serrer
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : la tige d'un plant de piment attachée à un tuteur en bambou planté à 5 cm de la tige, par un ruban souple et plat noué en boucle lâche juste au-dessus d'un nœud de la tige ; on voit de la place entre la tige et le lien ; la tige n'est ni pincée ni marquée. Paysage 4:3, cible 1200 × 900.

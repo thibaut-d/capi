@@ -1,0 +1,119 @@
+{
+  "id": "pincement",
+  "domain": "17-taille-et-conduite",
+  "title": { "fr": "Pincement" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras où et quand pincer un jeune piment, pour qui c'est utile, et ce que ça coûte en temps." },
+  "brief": { "fr": "Page d'action (geste). Pincer = retirer la pointe de la tige principale d'un jeune plant. Où : juste au-dessus d'une feuille, en gardant plusieurs feuilles ; trois repères de praticiens qui diffèrent (le centimètre du haut, le dessus du 3e ou 4e nœud, la 2e ou 3e série de feuilles : Chilli King, Epic Gardening, Pepper Geek). Quand : vers 15-20 cm, avant les boutons (Chilli King, Epic, Pepper Geek, Sandia Seed) ; l'essai de plein champ d'Aryal et coll. 2023 (C. annuum, Népal) préfère 30 jours après le repiquage à 20 ou 40. Coût : une à trois semaines (Pepper Geek, Chilli King, Epic). Pour qui : petits fruits annuum et plants de fenêtre oui ; superchauds lents, naines, poivrons, semis tardifs non (Chilli King, Epic). Désaccord sur les doigts (Pepper Geek les déconseille). Pincer les toutes premières fleurs : variante sourcée (Pepper Geek, Sandia Seed, Epic, Chilli King), sa page propre est planifiée. Rien de mesuré en pot sous lampe. Pas d'image : picto, entrée TODO-IMAGES pour le point de coupe." },
+  "body": [],
+  "related": ["pourquoi-tailler", "tuteurage", "pas-assez-de-lumiere", "eviter-les-plantules-qui-filent", "de-la-fleur-au-fruit", "annuum", "chinense"],
+  "tags": ["pincement", "taille", "conduite", "fleurs", "ramification"],
+  "screens": [
+    {
+      "id": "le-geste",
+      "icon": "scissors",
+      "title": { "fr": "Enlever la pointe" },
+      "text": { "fr": "Pincer, c'est enlever la toute petite pousse tout en haut de la tige. Le plant ne peut plus monter tout droit : il pousse des branches sur les côtés." },
+      "details": {
+        "text": { "fr": "Chilli King : pincer (« pinching out », aussi appelé étêtage) retire la pointe de croissance, la partie tendre au sommet de la tige principale ; sans elle, le plant redirige sa croissance vers les pousses latérales plus bas, ce qui donne un plant plus large, plus touffu, avec plus de points de croissance et, en théorie, plus de fruits. Epic Gardening : on retire environ 2,5 cm de pointe, juste au-dessus d'un étage de feuilles ; de nouvelles branches partent des nœuds où les feuilles restantes rejoignent la tige. Ce sont les explications des guides ; elles ne sont pas mesurées sur un piment en pot." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "ou-couper",
+      "icon": "magnifier",
+      "title": { "fr": "Où couper" },
+      "text": { "fr": "Coupe net, juste au-dessus d'une feuille. Garde plusieurs feuilles sur la tige : elles nourrissent les nouvelles pousses." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Repère la pointe, tout en haut de la tige." },
+          { "fr": "Choisis un endroit juste au-dessus d'une feuille." },
+          { "fr": "Coupe net avec des ciseaux propres." },
+          { "fr": "Garde plusieurs étages de feuilles sous la coupe." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les repères varient d'un guide à l'autre. Chilli King : pincement léger, le centimètre du haut, juste au-dessus de l'étage de feuilles le plus haut (le moins de retard) ; pincement plus fort, jusqu'à la 2e ou 3e série de vraies feuilles (plus de branches, plus de temps pour se remettre) ; couper net au-dessus d'un nœud, c'est-à-dire là où une feuille part de la tige ; essuyer les lames avec de l'alcool ou de l'eau savonneuse pour ne pas passer une maladie d'un plant à l'autre. Epic Gardening : environ 2,5 cm, au-dessus d'un étage de feuilles ; toujours laisser plusieurs étages, car couper trop bas enlève trop de surface de feuilles et peut bloquer le plant. Pepper Geek : un seul trait au-dessus du 3e ou du 4e nœud en comptant du bas, sur un plant qui n'a pas encore de fourche (un Y). Chilli King et Epic acceptent les doigts ; Pepper Geek les déconseille (la tige risque de se casser ou de se déchirer) : par prudence, les ciseaux propres suffisent. Les vraies feuilles sont celles qui suivent les deux premières feuilles rondes de la plantule." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "quand-pincer",
+      "icon": "ruler",
+      "title": { "fr": "Quand pincer" },
+      "text": { "fr": "Vise un plant de 15 à 20 cm, avant les premiers boutons de fleurs. Plus jeune, il est trop fragile ; plus tard, tu coupes des fleurs." },
+      "details": {
+        "text": { "fr": "Chilli King : le bon moment est quand le plant a 3 à 5 séries de vraies feuilles, environ 15 à 20 cm, et pas encore de bouton visible ; trop tôt, la plantule est trop fragile ; trop tard, on coupe des boutons déjà en route. Epic Gardening : un plant de 15 à 20 cm (6 à 8 pouces), souvent quelques jours à une semaine après la plantation en plein air, une fois la reprise passée. Pepper Geek : 4 à 6 semaines après la levée sous lampe, vers 15 à 20 cm. Sandia Seed : 15 à 20 cm, avec 6 à 8 séries de vraies feuilles, sous lampe en intérieur, plusieurs semaines avant l'endurcissement, pour laisser le plant se remettre. Aryal et coll. (2023, C. annuum, plein champ au Népal) : meilleur résultat avec un pincement 30 jours après le repiquage, comparé à 20 ou 40 jours ; ces jours sont ceux d'un champ, pas ceux d'un pot. Chilli King : un second pincement des nouvelles pousses est possible, mais une seule fois de plus ; pincer sans cesse retarde beaucoup la fructification." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
+          { "label": "Sandia Seed, When to top pepper plants (2025)", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "C" },
+          { "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci. (résumé)", "url": "https://doi.org/10.53663/turjfas.1359572", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-coute",
+      "icon": "hourglass",
+      "title": { "fr": "Un retard à prévoir" },
+      "text": { "fr": "Après la coupe, le plant a l'air de s'arrêter pendant une à trois semaines, c'est normal. Les fruits arrivent un peu plus tard." },
+      "details": {
+        "text": { "fr": "Chilli King : le plant paraît calé de quelques jours à une ou deux semaines ; de nouvelles pousses apparaissent aux nœuds sous la coupe ; le retard total va de une à trois semaines. Pepper Geek : 1 à 2 semaines. Epic Gardening : récolte retardée d'environ deux semaines ; en région fraîche, on peut finir avec un rendement réduit ; si on hésite, pincer la moitié des plants et laisser l'autre moitié pour comparer. Aucune de ces pages ne mesure ce délai en pot sous une lampe." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "qui-pincer",
+      "icon": "plant",
+      "title": { "fr": "Qui pincer, qui laisser" },
+      "text": { "fr": "Pince plutôt un petit piment qui file. Laisse tranquilles les variétés lentes à mûrir, les poivrons et les plants déjà touffus." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pince : petits piments rapides (cayenne, Hungarian Hot Wax)" },
+          { "fr": "Pince : plant à garder compact sur une fenêtre, ou plant filé" },
+          { "fr": "Laisse : variétés lentes (habanero, naga, Carolina Reaper)" },
+          { "fr": "Laisse : poivrons à gros fruits, variétés naines, plants déjà touffus" },
+          { "fr": "Laisse : semis tardif, saison courte" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Chilli King : oui pour les annuum rapides (Cayenne, Hungarian Hot Wax, Apache, Ring of Fire) surtout semés tôt, et pour les plants de fenêtre à garder compacts ; non pour les superchauds lents (habanero, naga, Reaper), les semis tardifs, les nains ornementaux (Prairie Fire, Apache, NuMex Twilight, qui forment seuls un plant touffu) ; les annuum se ramifient souvent bien sans intervention, et un plant déjà touffu et symétrique se laisse tel quel ; les rocotos (pubescens) ont un port naturellement compact et ont rarement besoin d'être pincés. Le même guide cite Apache à la fois parmi les rapides à pincer et parmi les ornementaux à laisser : sur cette variété, il se contredit. Epic Gardening : oui pour jalapeño, shishito, habanero ; poivron, poblano et cubanelle se ramifient en général bien sans pincement ; saison courte : déconseillé. Pour savoir si un plant est un annuum ou un chinense, voir la fiche de la variété." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "premieres-fleurs",
+      "icon": "flower",
+      "title": { "fr": "Les premières fleurs" },
+      "text": { "fr": "On peut aussi pincer les toutes premières fleurs d'un jeune plant. Il grandit d'abord, puis il fait ses fruits." },
+      "details": {
+        "text": { "fr": "Pepper Geek : si les plants sont encore en petits pots, retirer les fleurs jusqu'au rempotage dans leur emplacement final, puis 2 à 3 semaines de plus, avant de les laisser nouer ; cela retarde la production et encourage feuilles et branches ; avec un départ tardif ou une saison courte, laisser le plant fleurir. Epic Gardening : retirer les fleurs d'un plant de moins de 20 cm environ, et pendant 2 à 3 semaines après la plantation en plein air ; en fin de saison, retirer les fleurs tardives qui n'auront pas le temps de mûrir. Sandia Seed : ils pincent les premières fleurs, surtout sur les jeunes plants avant le repiquage, pour que le plant mette son énergie dans ses feuilles et ses racines. Chilli King : si des fleurs apparaissent tôt sur un petit plant en reprise, envisager de les retirer. Ce sont des pratiques de cultivateurs ; aucune de ces pages ne les mesure." },
+        "sources": [
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" },
+          { "label": "Sandia Seed, When to top pepper plants (2025)", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "C" },
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

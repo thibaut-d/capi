@@ -475,3 +475,54 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
 
 Ce qui manque encore : un essai « plante hivernée vs semis de l'année » en climat tempéré (précocité, rendement de la deuxième année) — la littérature traite le rabattage en serre, pas l'hivernage en appartement ; les témoignages des créateurs (catalogue) restent la seule source pour la pratique amateur.
 
+## Pages du chapitre Conduire (2026-12-03)
+
+Pages écrites : « Pourquoi tailler ? » (`pourquoi-tailler`), « Pincement » (`pincement`), « Tuteurage »
+(`tuteurage`), « Hiverner un piment » (`hiverner-un-piment`). Mode de lecture : chaque URL ci-dessous a été
+ouverte le 2026-12-03 par une requête HTTP directe (Node `fetch`, page entière, balises retirées) et le texte
+lu est gardé dans `tmp/conduire/<nom>.txt`. Pour la hauteur et la taille limitée, la synthèse
+[compact-pruning-notes.md](../../../docs/content/compact-pruning-notes.md) a servi de guide, mais aucune de ses
+affirmations n'est reprise sans une page relue ici. Tous les guides sont des avis de praticiens (grade C) ;
+une seule étude chiffrée est citée (Aryal et coll., grade A, résumé relu), en plein champ, sur une variété.
+
+### Lues et citées
+
+- [Pruning Pepper Plants](https://peppergeek.com/pruning-pepper-plants/) — Pepper Geek, mis à jour 2024-11-19 · C · `tmp/conduire/pg-pruning.txt`
+  · Pages : « Pourquoi tailler ? », « Pincement »
+  · Pris : taille facultative ; étêtage plus bas et plus touffu à court terme, sans garantie de rendement ; retard d'une à deux semaines ; l'équipe n'étête plus (zone 6b), à éviter en climat froid ; au-dessus du 3e ou 4e nœud, ciseaux et pas les doigts ; feuilles du bas sur 15-20 cm, feuilles malades ; pincer les premières fleurs jusqu'à 2-3 semaines après le rempotage final.
+- [When to Top Pepper Plants](https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants) — Sandia Seed, 2025-04-21 · C · `tmp/conduire/sandia.txt`
+  · Pages : « Pourquoi tailler ? », « Pincement »
+  · Pris : pas de gain de fruits garanti, ralentit au départ et peut retarder en saison courte ; utile en saison longue, au vent, en petit pot ou sous lampe pour limiter la hauteur ; 15-20 cm et 6-8 séries de feuilles ; pincer les premières fleurs.
+- [How to Pinch Your Pepper Plants for a Better Crop](https://www.epicgardening.com/pinch-pepper-plants/) — Epic Gardening, mis à jour 2026-04-10 · C · `tmp/conduire/epic-pinch.txt`
+  · Pages : « Pourquoi tailler ? », « Pincement »
+  · Pris : environ 2,5 cm au-dessus d'un étage de feuilles, plant de 15-20 cm ; retard d'environ deux semaines ; oui pour jalapeño, shishito, habanero, non pour poivron, poblano, cubanelle ; fleurs retirées 2-3 semaines après la plantation.
+- [How to Pinch Out Chilli Plants](https://www.thechilliking.com/how-to-pinch-out-chilli-plants/) — The Chilli King (Royaume-Uni) · C · `tmp/conduire/chilliking-pinch.txt`
+  · Pages : « Pourquoi tailler ? », « Pincement »
+  · Pris : 3-5 séries de vraies feuilles, 15-20 cm, pas de bouton ; pincement léger ou fort ; retard d'une à trois semaines ; second pincement une seule fois ; oui pour annuum rapides et plants de fenêtre, non pour superchauds lents, semis tardifs, nains. Incohérence relevée : Apache est cité dans les deux colonnes.
+- [Effect of pinching on the growth and yield of chili](https://doi.org/10.53663/turjfas.1359572) — Aryal et coll., 2023, *Turkish J. Agric. For. Sci.* · A · résumé relu (`tmp/conduire/aryal.txt`)
+  · Pages : « Pourquoi tailler ? », « Pincement »
+  · Pris : *C. annuum* NS-1701, Népal, plein champ, cinq répétitions ; pincement à 20, 30, 40 jours après repiquage ou aucun ; plant le plus haut sans pincement ; plus de branches, feuilles, fruits et rendement à 30 jours. Un essai, pas de pot, pas de lampe.
+- [How To Stake Pepper Plants (The Right Way)](https://peppergeek.com/staking-pepper-plants/) — Pepper Geek, mis à jour 2024-11-19 · C · `tmp/conduire/pg-staking.txt`
+  · Page : « Tuteurage »
+  · Pris : qui en a besoin (poivrons, chinense, jalapeño, banane oui ; thaï, tabasco, cayenne, shishito non) ; tuteur à 2-3 pouces du pied, enfoncé de 6 pouces, avant la plantation, côté opposé à l'inclinaison ; lien lâche au-dessus d'un nœud, contrôle après un ou deux jours ; cage à tomate ; capuchon contre les blessures aux yeux.
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · B · `tmp/conduire/rhs.txt`
+  · Pages : « Tuteurage », « Pincement »
+  · Pris : « stems can be brittle » ; plusieurs cannes pour les grands plants et les sacs de culture ; le pincement n'est en général pas nécessaire, possible vers 30 cm.
+- [Piment : semis, culture et récolte](https://www.gerbeaud.com/jardin/fiches/piment-semis-culture-recolte,1072.html) — Gerbeaud · C · `tmp/conduire/gerbeaud-piment.txt`
+  · Page : « Tuteurage »
+  · Pris : « contrairement aux tomates, aucun tuteurage ni aucune taille ne sont nécessaires à la culture du piment » — contrepoint, sans distinction de variété.
+- [Overwintering Pepper Plants](https://peppergeek.com/overwintering-pepper-plants/) — Pepper Geek, mis à jour 2024-07-06 · C · `tmp/conduire/pg-overwinter.txt`
+  · Page : « Hiverner un piment »
+  · Pris : mi-40 °F de nuit pour commencer ; 13-15 °C ; eau toutes les 3-4 semaines ; pas d'engrais ; lumière de fenêtre ou lampe 2-3 h ; quelques nœuds, feuilles retirées, racines lavées, terreau neuf ; pucerons, acariens, moucherons ; neem ou savon insecticide ; reprise comme un semis.
+- [How to Overwinter Chilli Plants — The Complete Guide](https://www.thechilliking.com/growing/over-wintering/) — The Chilli King · C · `tmp/conduire/chilliking-over.txt`
+  · Pages : « Hiverner un piment », « Pincement » (première floraison de reprise)
+  · Pris : 10-15 °C ; 10-15 cm de tige ou aucune taille ; eau toutes les 2-3 semaines ; pas d'engrais ; fruits 2-4 semaines plus tôt ; variétés lentes, pubescens ; reprise : engrais à moitié dose, endurcir 1-2 semaines. Le guide dit à deux endroits à la fois de laisser sécher tout à fait et de ne pas laisser sécher tout à fait.
+- [Chilipflanzen überwintern (Crash-Kurs Teil 6)](https://pepperworld.com/chilipflanzen-ueberwintern/) — Günter Schaub, Pepperworld (Allemagne), mis à jour 2025-10 · C · `tmp/conduire/pepperworld.txt`
+  · Page : « Hiverner un piment »
+  · Pris : sous 10 °C durablement ; deux méthodes (chaude 12-20 °C, branches raccourcies de 5-10 cm ; froide vers 10 °C, rabattue en Y) ; peu d'eau, pas d'engrais ; pucerons actifs en hiver ; moins de nuisibles au frais ; resemer pour les variétés rapides ; baisse après 2-3 ans.
+
+### Tentées sans succès, ou lues et non citées
+
+- [Overwintering Pepper Plants](https://chilepeppers.com/p/growing/second-year-pepper-plants/) — ChilePeppers.com : la requête a échoué le 2026-12-03 (échec de connexion) ; non citée sur ces pages (sa fiche de 2026-09-19 reste valable pour l'ancien usage).
+- [Pruning of pinching, Acharya et coll. 2022](https://doi.org/10.18551/rjoas.2022-09.12) : le DOI renvoie 404 le 2026-12-03 ; ses chiffres (+ 69 %, deux pincements) ne sont pas repris sur ces pages.
+- [Paprika und Chili richtig ausgeizen](https://www.selbstversorger.de/paprika-chili-ausgeizen/) et [Improve Your Harvest by Overwintering Peppers](https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/) : téléchargées mais non relues pour cette tâche ; aucune de leurs affirmations n'est reprise sur ces pages.
