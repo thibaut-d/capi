@@ -1665,3 +1665,13 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un petit carton collant jaune vif, fiché sur un bâtonnet dans le terreau d'un pot de piment ; sur le carton, quelques dizaines de minuscules moucherons noirs pris au piège. Le carton est vierge de toute inscription.
 
+
+## Chapitre Semer — pages du 2026-12-03
+
+### guide/comment-germe-une-graine/la-racine-sort.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : comment-germe-une-graine / écran la-racine-sort
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Sur un essuie-tout blanc humide, une graine de piment jaune pâle de 3 à 4 mm dont une petite racine blanche d'environ 2 mm vient de sortir ; à côté, une graine voisine encore intacte pour comparer. Pas de règle, pas de flèche.

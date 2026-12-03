@@ -1,0 +1,126 @@
+{
+  "id": "pourquoi-une-graine-ne-germe-pas",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Pourquoi une graine ne germe pas ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi tes graines de piment ne lèvent pas : patience, froid, eau, profondeur, âge." },
+  "brief": { "fr": "Page d'action : compter les jours d'abord (INRAE 13 j à 20 °C, 25 j à 15 °C), puis quatre contrôles dans l'ordre de facilité, jamais de fréquence (UF Seeds, grade D, dit que le terreau frais est la cause la plus courante : un chiffre vendeur, non repris). Froid (INRAE, UMN), eau (UMN, PSU, ChilliChump D), profondeur (INRAE 6-8 mm, UMN, UF D), âge (Purdue 2 ans pour le piment dans des conditions favorables, ACES test à l'essuie-tout, UMN deux graines par godet). Renvois vers Plant Doctor : terreau mouillé, tige molle, vert sur le terreau. Le dire pour la capsaïcine (Barchenger et Bosland 2016) : étude lue au niveau du résumé seulement, non reprise. Pas de photo libre : picto." },
+  "body": [],
+  "related": ["le-germoir-ideal", "semer-une-graine-de-piment", "terreau-qui-reste-mouille", "tige-noire-ou-molle", "du-vert-sur-le-terreau"],
+  "tags": ["germination", "graine", "diagnostic", "semis"],
+  "screens": [
+    {
+      "id": "compte-les-jours",
+      "icon": "hourglass",
+      "title": { "fr": "Compte d'abord les jours" },
+      "text": { "fr": "Une graine de piment peut mettre deux semaines, ou plus au frais. Avant de t'inquiéter, regarde depuis combien de jours tu as semé." },
+      "details": {
+        "text": { "fr": "INRAE ePhytia (Capsicum annuum) : 8 jours à 25 ou 30 °C, 13 jours à 20 °C, 25 jours à 15 °C. ChilliChump (grade D) : les chinense peuvent mettre jusqu'à six semaines et les piments très forts sont plus lents. Aucune page lue ne dit à partir de quel jour une graine est perdue : le jour de semis, la température du terreau et la variété décident." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne change qu'une chose à la fois, pour savoir ce qui marche." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Chaleur. Le terreau est-il tiède, autour de 25 °C ?" },
+          { "fr": "Eau. Est-il humide partout, sans être détrempé ?" },
+          { "fr": "Profondeur. La graine est-elle sous un demi-centimètre de terreau environ ?" },
+          { "fr": "Âge. Les graines sont-elles vieilles ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "L'ordre suit la facilité du contrôle, pas la fréquence des causes : aucune source lue ne classe ces causes. Un semencier (UF Seeds, grade D) écrit que le terreau trop frais est la cause la plus courante et que graine vieille, semis profond et terreau tassé retardent aussi la levée : c'est une affirmation de vendeur, citée sans en faire une règle. ChilliChump (grade D) nomme trois causes : l'âge et la viabilité des graines, l'équilibre d'humidité du terreau et la température." },
+        "sources": [
+          { "label": "UF Seeds, Seed to harvest growing guide, peppers", "url": "https://www.ufseeds.com/pages/how-to-grow-peppers", "grade": "D" },
+          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "snowflake",
+      "figure": { "value": "25", "unit": "jours", "label": { "fr": "à 15 °C" } },
+      "title": { "fr": "Si le terreau est froid" },
+      "text": { "fr": "À 15 °C, une graine met environ 25 jours : trois fois plus qu'au chaud. Mets les godets sur un tapis chauffant, puis attends." },
+      "details": {
+        "text": { "fr": "INRAE ePhytia : 25 jours à 15 °C, 8 jours à 25 °C. Watkins et Cantliffe 1983 (résumé lu) : la résistance du tissu devant la racine baisse plus vite à 25 °C qu'à 15 °C. Université du Minnesota : tapis chauffant à 80-90 °F (27 à 32 °C) jusqu'à la levée ; le terreau peut être plus frais que l'air de la pièce, donc mesure dans le terreau. Voir Le germoir idéal." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si l'eau est mal réglée" },
+      "text": { "fr": "Un terreau sec empêche la graine de germer, un terreau détrempé peut la faire pourrir. Vise humide partout, jamais mouillé à fond." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Terreau qui reste mouillé : voir « Terreau qui reste mouillé »" },
+          { "fr": "Pousse qui noircit au ras du terreau : voir « Tige noire ou molle »" },
+          { "fr": "Vert sur le terreau : voir « Du vert sur le terreau »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "ChilliChump (grade D) : les graines peuvent pourrir si le terreau est trop mouillé, et un terreau sec freine la germination. Université du Minnesota : garder le terreau humide pendant la germination et vérifier que le fond du godet ne sèche pas. Penn State Extension : la fonte des semis (la mort des plantules par des champignons du sol) est la plus grave avec un terreau très humide et un air très humide. Si tu déterres une graine molle ou moisie, ressème dans un godet propre : conseil de bon sens, dit par prudence, non tiré d'une source." },
+        "sources": [
+          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Penn State Extension, Safeguard your seedlings from damping-off", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-profondeur",
+      "icon": "ruler",
+      "figure": { "value": "6 à 8", "unit": "mm", "label": { "fr": "de terreau au-dessus" } },
+      "title": { "fr": "Si la graine est trop profonde" },
+      "text": { "fr": "Recouvre la graine d'un demi-centimètre environ. Plus profond, la pousse met plus de temps à sortir." },
+      "details": {
+        "text": { "fr": "INRAE ePhytia : profondeur de semis 6 à 8 mm. Université du Minnesota (piment) : un quart de pouce, soit environ 6 mm ; règle générale pour les graines, deux fois leur largeur. UF Seeds (grade D) : un semis profond retarde la levée. Aucune page lue ne donne une profondeur au-delà de laquelle une graine de piment ne lève plus." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "UF Seeds, Seed to harvest growing guide, peppers", "url": "https://www.ufseeds.com/pages/how-to-grow-peppers", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-age",
+      "icon": "clock",
+      "title": { "fr": "Si la graine est vieille" },
+      "text": { "fr": "Plus une graine attend, moins elle germe. Avec un vieux sachet, sème deux graines par godet, ou teste d'abord quelques graines sur un essuie-tout humide." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Pose les graines sur un essuie-tout humide et roule-le." },
+          { "fr": "Mets-le dans un bocal avec un peu d'eau au fond." },
+          { "fr": "Garde-le humide, et regarde au bout de sept à dix jours." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Purdue Extension : durée de conservation attendue du piment, 2 ans dans de bonnes conditions ; certaines graines durent 1 à 2 ans, d'autres 3 à 5 ans, et les conditions de stockage changent beaucoup le résultat. Alabama Extension : le taux de germination baisse avec la durée de stockage ; test en essuie-tout humide roulé dans un bocal avec un peu d'eau, lecture après 7 à 10 jours ; si le taux est bas, racheter des graines. Université du Minnesota : avec des graines plus vieilles et moins germantes, semer deux graines ou plus par godet, puis ne garder que la plus saine. Ces pages ne sont pas propres au piment, sauf la durée de Purdue ; le test est général. ChilliChump (grade D) dit que la coque durcit avec l'âge ; l'étude de Watkins et Cantliffe sur le piment ne la trouve pas freinante, donc non reprise." },
+        "sources": [
+          { "label": "Purdue Extension, Storing leftover garden seed", "url": "https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/", "grade": "B" },
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "le-germoir-ideal",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Le germoir idéal" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras régler chaleur, humidité, air et lumière pour que tes graines de piment lèvent bien." },
+  "brief": { "fr": "Quatre réglages : chaleur (INRAE 25-30 °C, UMN tapis à 27-32 °C jusqu'à la levée, terreau plus frais que l'air), humidité (UMN, PSU : humide partout, jamais détrempé, dôme), air (godets percés, plateau vidé, graines espacées), propreté (terreau stérile), lumière (sous terre la graine n'en a pas besoin ; dès la levée beaucoup). Aucune source lue ne donne un seuil de température maximal de sécurité : dit tel quel. Image existante : au-chaud de la page Semer." },
+  "body": [],
+  "related": ["semer-une-graine-de-piment", "comment-germe-une-graine", "les-premieres-semaines", "tige-noire-ou-molle"],
+  "tags": ["germoir", "germination", "chaleur", "humidité"],
+  "screens": [
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "figure": { "value": "25 à 30", "unit": "°C", "label": { "fr": "dans le terreau" } },
+      "title": { "fr": "Chauffe par en dessous" },
+      "text": { "fr": "Un tapis chauffant garde le terreau chaud, jour et nuit. Mesure la chaleur dans le terreau, pas dans la pièce : le terreau peut être plus frais que l'air." },
+      "image": "guide/semer-une-graine-de-piment/au-chaud.webp",
+      "details": {
+        "text": { "fr": "INRAE ePhytia : la graine de poivron germe en 8 jours à 25 ou 30 °C, 9 jours à 35 °C, 13 jours à 20 °C, 25 jours à 15 °C. Université du Minnesota (piment) : un tapis chauffant garde le plateau à 80-90 °F (27 à 32 °C) jusqu'à la levée ; le terreau des contenants intérieurs peut être jusqu'à 5 °F (environ 3 °C) plus frais que l'air ; un fond chaud aide aussi à prévenir la fonte des semis. ChilliChump (grade D) : 26 à 30 °C pour les chinense, 20 à 24 °C pour jalapeño et poblano. Aucune page lue ne donne de température maximale de sécurité : les valeurs viennent des essais et conseils cités." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "l-humidite",
+      "icon": "droplet",
+      "title": { "fr": "Garde le terreau humide" },
+      "text": { "fr": "Il doit être humide partout, du dessus jusqu'au fond du godet, mais jamais détrempé. Un dôme transparent garde l'humidité, et le tapis assèche le terreau plus vite." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Brumise en douceur, ou verse l'eau dans le plateau pour qu'elle monte." },
+          { "fr": "Vide l'eau qui reste dans le plateau." }
+        ],
+        "dont": [
+          { "fr": "Ne mouille pas que le dessus : le fond du godet peut rester sec." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota : garder le terreau humide pendant la germination, arroser la surface avec un vaporisateur sans le laver, et attention : il est facile de brumiser le dessus et de laisser le reste sécher ; on peut aussi mettre l'eau dans le plateau et la laisser monter, puis vider l'excédent. Un dôme garde l'humidité et la chaleur ; les tapis assèchent le terreau plus vite. Penn State Extension : la fonte des semis est la plus grave quand le terreau est très humide et l'air très humide." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Penn State Extension, Safeguard your seedlings from damping-off", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-air",
+      "icon": "leaf",
+      "title": { "fr": "Laisse l'air passer" },
+      "text": { "fr": "Des godets percés au fond, un plateau vidé de son eau en trop, des graines pas serrées : ainsi l'air circule et les racines ne baignent pas." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : tous les contenants doivent avoir des trous de drainage au fond ; vider l'eau en trop du plateau pour garder les racines saines. Penn State Extension : éviter de semer trop dense et espacer pour améliorer la circulation d'air et baisser l'humidité. Le rôle de l'oxygène dans la graine elle-même n'est pas un réglage de germoir : en laboratoire, un air très riche en oxygène hâte la levée du piment à 25 °C et la ralentit à 15 °C (Watkins et Cantliffe 1983, résumé lu)." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Penn State Extension, Safeguard your seedlings from damping-off", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" },
+          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-proprete",
+      "icon": "shield",
+      "title": { "fr": "Pars de propre" },
+      "text": { "fr": "Prends un terreau de semis neuf, léger, et des godets nettoyés. Des maladies du sol tuent les plantules quand le terreau ou les pots sont sales." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : les mélanges de semis du commerce, à base de tourbe et de vermiculite, sans vraie terre, sont recommandés : stériles, légers, sans graines d'herbes. Penn State Extension : utiliser un milieu stérile et des pots, plateaux et bacs désinfectés ; les microbes passent par le terreau, l'eau d'arrosage, les outils et les pots. Aucune dose de désinfectant n'est donnée dans ces pages : laver à l'eau et au savon est un conseil de bon sens, dit par prudence, non tiré d'une source." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Penn State Extension, Safeguard your seedlings from damping-off", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "La lumière vient après" },
+      "text": { "fr": "Sous terre, la graine n'a pas besoin de lumière. Allume la lampe dès que la pousse sort : il lui en faut alors beaucoup, tout près." },
+      "details": {
+        "text": { "fr": "Des graines de piment hydratées dans le noir à 25 °C ont sorti leur racine, suivie de 48 à 96 heures (Zaghdoud et al. 2023). Dans cette étude, une lumière rouge de laboratoire la fait sortir un peu plus vite : ce n'est pas une raison de laisser la lampe sur le terreau avant la levée, et l'article rappelle aussi que la lumière peut agir sur la germination de petites graines comme celles du piment. Université du Minnesota : une lumière vive au-dessus des plantules, sinon les tiges s'allongent et se penchent ; lampes à 10 cm au plus du haut des plantules, 5 cm idéal, 12 à 16 heures par jour (voir Les premières semaines)." },
+        "sources": [
+          { "label": "Zaghdoud et al. 2023, Red LED light improves pepper seed radicle emergence and growth (IJMS 24:4779)", "url": "https://doi.org/10.3390/ijms24054779", "grade": "A" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

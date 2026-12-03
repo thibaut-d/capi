@@ -1,0 +1,89 @@
+{
+  "id": "quand-commencer-l-engrais",
+  "domain": "03-jeunes-plants",
+  "title": { "fr": "Quand commencer l'engrais ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quand donner le premier engrais à un jeune plant de piment, et comment, sans le brûler." },
+  "brief": { "fr": "Les sources divergent et la page le dit dans les détails : UMN (B) pas d'engrais avant plusieurs vraies feuilles, mélange sans sol : un quart de force, une fois par semaine, eau claire le reste ; Pepper Geek (E) environ une semaine après la levée / première vraie feuille, sauf terreau riche, puis 2-3 semaines entre deux apports, étiquette. Pas de chiffre de dose de produit : jamais sans source. Brûlure : taches brunes au bord (Pepper Geek), rinçage ; renvoi vers bords des feuilles bruns. Réserve de la graine : UMN, PSU. Pas de photo libre : picto." },
+  "body": [],
+  "related": ["les-premieres-semaines", "comprendre-les-engrais", "comprendre-npk", "bords-des-feuilles-bruns", "accumulation-de-sels"],
+  "tags": ["engrais", "jeune plant", "semis", "vraies feuilles"],
+  "screens": [
+    {
+      "id": "la-reserve",
+      "icon": "basket",
+      "title": { "fr": "La graine a prévu à manger" },
+      "text": { "fr": "Au début, la plantule vit sur la réserve de nourriture de sa graine. Elle n'a pas besoin d'engrais tout de suite." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : les plantules tirent leur énergie, pour germer, des nutriments rangés dans la graine ; elles n'ont pas besoin d'engrais avant plusieurs vraies feuilles. Penn State Extension : une graine contient une réserve de nourriture qu'elle utilise en germant." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "attends-les-vraies-feuilles",
+      "icon": "leaf",
+      "title": { "fr": "Attends les vraies feuilles" },
+      "text": { "fr": "Les vraies feuilles ressemblent à celles d'un grand piment et sortent après les deux premières. Commence l'engrais quand elles sont là, ou un peu plus tard par prudence." },
+      "details": {
+        "text": { "fr": "Les sources ne donnent pas le même moment. Université du Minnesota (grade B) : pas d'engrais avant plusieurs vraies feuilles. Pepper Geek (grade E, site de passionné) : commencer environ une semaine après la levée et, une fois la première série de vraies feuilles sortie, la plante a besoin de nutriments du terreau. Aucune étude lue ne tranche entre les deux : le texte garde le plus tardif comme prudence. Seul Pepper Geek parle du piment ; l'Université du Minnesota parle des plantules en général." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-ton-terreau",
+      "icon": "pot",
+      "title": { "fr": "Regarde ton terreau" },
+      "text": { "fr": "Un terreau de semis ne contient souvent pas de nourriture. S'il est déjà riche en engrais, attends encore avant d'en ajouter." },
+      "details": {
+        "text": { "fr": "Pepper Geek : un mélange de semis ne contient probablement aucun nutriment ; si les graines sont dans un milieu riche, ne pas fertiliser tout de suite. Université du Minnesota : en mélange sans terre, un engrais faible est utile. L'étiquette du sac de terreau dit s'il contient un engrais : à lire avant d'en ajouter (conseil de bon sens, par prudence)." },
+        "sources": [
+          { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "donne-le-faible",
+      "icon": "flask",
+      "figure": { "value": "1/4", "label": { "fr": "de la force de l'engrais" } },
+      "title": { "fr": "Donne-le faible et dilué" },
+      "text": { "fr": "Prends un engrais liquide général, dilué au quart de sa force, une fois par semaine. Le reste de la semaine, arrose à l'eau claire." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Lis l'étiquette de ton engrais et range-le hors de portée des enfants." }
+        ],
+        "dont": [
+          { "fr": "Ne donne pas plus fort pour aller plus vite." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota : engrais général soluble dans l'eau, à un quart de force, une fois par semaine, de l'eau claire le reste de la semaine, pour des plantules en mélange sans terre. Pepper Geek : pas de dilution chiffrée, suivre l'emballage ; après un premier apport, attendre environ deux à trois semaines avant le suivant, car la croissance est lente au début, et un apport régulier plutôt qu'un gros apport. Les deux rythmes diffèrent : la page garde le plus doux, un quart de force, et ne donne aucune dose en grammes, faute de source. Sécurité : ranger les engrais hors de portée est un conseil de bon sens, dit par prudence." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "si-les-bords-brunissent",
+      "icon": "magnifier",
+      "title": { "fr": "Si les bords brunissent" },
+      "text": { "fr": "Des taches brunes au bord des feuilles peuvent venir d'un excès d'engrais. Mais d'autres causes existent : regarde d'abord la page sur les bords bruns." },
+      "details": {
+        "text": { "fr": "Pepper Geek : les feuilles brûlées par l'engrais ont des taches brunes, souvent vers le bord ; écarter d'abord une maladie ; si c'est un excès, arroser abondamment à l'eau claire peut aider, en pot. La page Bords des feuilles bruns de ce site détaille les causes (eau, vent, soleil, sels, racines) et le rinçage." },
+        "sources": [
+          { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" }
+        ]
+      }
+    }
+  ]
+}

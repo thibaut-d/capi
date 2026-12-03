@@ -1,0 +1,87 @@
+{
+  "id": "comment-germe-une-graine",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Comment germe une graine ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qui se passe dans une graine de piment entre l'arrosage et la première pousse." },
+  "brief": { "fr": "Explique la germination en étapes : la graine boit (imbibition), se réveille, la racine sort la première en perçant l'endosperme (Watkins et Cantliffe 1983, piment), puis la tige sort. Bloc piment : durée selon la température (INRAE). Message : germer est un processus en étapes, pas un instant. Pas de photo libre trouvée d'une graine de piment qui germe : picto, entrée dans TODO-IMAGES. Aucune source pour dire que la coque reste accrochée ou combien de temps dure chaque phase chez le piment." },
+  "body": [],
+  "related": ["le-cycle-complet-du-piment", "semer-une-graine-de-piment", "germination", "cotyledon"],
+  "tags": ["germination", "graine", "semis"],
+  "screens": [
+    {
+      "id": "l-eau-entre",
+      "icon": "droplet",
+      "title": { "fr": "L'eau entre dans la graine" },
+      "text": { "fr": "Une graine sèche dort. Dès qu'elle touche l'eau du terreau, elle en boit beaucoup, gonfle, et sa coque s'amollit." },
+      "details": {
+        "text": { "fr": "Penn State Extension : la graine absorbe l'eau vite, sa coque gonfle et s'amollit (imbibition). Chez des graines de piment étudiées en laboratoire, l'absorption d'eau suit trois phases : une absorption rapide, un palier où l'eau entre peu pendant que la graine se prépare, puis une seconde absorption quand la racine sort (Zaghdoud et al. 2023, graines hydratées dans le noir à 25 °C). Ces phases ont été mesurées sur des graines posées sur de l'eau, pas dans un terreau." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" },
+          { "label": "Zaghdoud et al. 2023, Red LED light improves pepper seed radicle emergence and growth (IJMS 24:4779)", "url": "https://doi.org/10.3390/ijms24054779", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "elle-se-reveille",
+      "icon": "timer",
+      "title": { "fr": "La graine se réveille" },
+      "text": { "fr": "Dedans, la future plante se met au travail, en puisant dans la réserve de nourriture de la graine. Pendant ce temps, rien ne se voit." },
+      "details": {
+        "text": { "fr": "Penn State Extension : une graine contient une réserve de nourriture entourée d'une coque ; pendant la phase de latence, la graine fabrique des protéines et utilise ses réserves. Les durées de ces phases ne sont pas données pour le piment dans les pages lues." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-racine-sort",
+      "icon": "herb",
+      "title": { "fr": "La racine sort la première" },
+      "text": { "fr": "La petite racine perce la graine et part vers le bas. C'est le premier signe que la graine a germé, même si tu ne le vois pas sous le terreau." },
+      "details": {
+        "text": { "fr": "Penn State Extension : les cellules s'allongent et se divisent, et la racine sort de la graine. Chez le piment (Capsicum annuum), ce n'est pas la coque mais l'endosperme, le tissu de réserve devant la racine, qui résiste : la racine sort quand sa force de perforation tombe vers 0,3 à 0,4 newton, et cette force baisse plus vite à 25 °C qu'à 15 °C (Watkins et Cantliffe 1983, résumé lu ; texte intégral en PDF seulement). C'est une des raisons pour lesquelles le froid ralentit la levée." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" },
+          { "label": "Watkins et Cantliffe 1983, Mechanical resistance of the seed coat and endosperm during germination of Capsicum annuum at low temperature (Plant Physiology 72)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-tige-sort",
+      "icon": "plant",
+      "title": { "fr": "Puis la tige sort de terre" },
+      "text": { "fr": "Chez beaucoup de plantes, la tige sort en crochet et tire les deux premières feuilles hors du terreau. Là, enfin, tu vois ta pousse." },
+      "details": {
+        "text": { "fr": "Penn State Extension décrit ce crochet pour la germination dite épigée, où les cotylédons sont tirés hors du sol, et la distingue de la germination hypogée, où ils restent sous terre. La page lue ne dit pas à quelle espèce s'applique chaque cas : pour le piment, le fait que les deux premières feuilles sortent de terre est celui du cycle complet du piment sur ce site ; aucune source lue ne décrit le crochet chez le piment lui-même." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chez-le-piment",
+      "icon": "thermometer",
+      "title": { "fr": "Chez le piment, patience" },
+      "text": { "fr": "Plus le terreau est chaud, plus la graine va vite. Au froid, chaque étape ralentit : regarde combien de jours il faut." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "À 15 °C : environ 25 jours" },
+          { "fr": "À 20 °C : environ 13 jours" },
+          { "fr": "À 25 ou 30 °C : environ 8 jours" },
+          { "fr": "À 35 °C : environ 9 jours, pas plus vite" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Fiche Poivron (Capsicum annuum) d'INRAE ePhytia / Tropilég, lue en ligne : durée de germination des graines 25 jours à 15 °C, 13 jours à 20 °C, 8 jours à 25 °C, 8 jours à 30 °C, 9 jours à 35 °C. Ce sont des durées de fiche technique, pas des garanties : un lot ancien ou une variété lente peut être plus long (voir la page sur les graines qui ne germent pas). Poivron et piment sont la même espèce ici ; pour les piments forts d'autres espèces, ChilliChump (grade D) parle de graines de chinense qui peuvent prendre jusqu'à six semaines." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" }
+        ]
+      }
+    }
+  ]
+}

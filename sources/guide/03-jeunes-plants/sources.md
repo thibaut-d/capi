@@ -68,3 +68,13 @@ renvoie 403 à WebFetch : lue via `scripts/fetch-with-chrome.mjs` (DOM rendu).
   · Ce qu'on y prend : après les cotylédons viennent des **vraies feuilles qui ressemblent aux feuilles de la plante adulte** (citant Miles & Brown 2007). La même phrase affirme que les cotylédons ne font pas de photosynthèse : faux pour les plantules épigées comme le piment, **non repris**.
 
 Relues le même jour pour cette page, déjà listées ci-dessus : Penn State *Safeguard your seedlings from damping-off* (causes et prévention confirmées ; aucun chiffre), University of Maine *True leaves* (10-14 jours sur tomate ; « rapprocher la lampe » si le plant file), Johnny's (rempotage aux premières vraies feuilles en godet 2″ ou pot 4″ ; 21 °C le jour et 16 °C la nuit), [UMN Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) (via Chrome : sans lumière vive juste au-dessus, les tiges s'allongent et penchent ; tapis chauffant jusqu'à la levée puis sol à 21 °C).
+
+## Pages du chapitre Semer (2026-12-03)
+
+Page écrite : `quand-commencer-l-engrais`. Sources lues le 2026-12-03.
+
+- [University of Minnesota Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — fiche (B), via Chrome. Lu : « les plantules tirent leur énergie, pour germer, des nutriments rangés dans la graine ; pas d'engrais avant plusieurs vraies feuilles ; en mélange sans terre, engrais général soluble à un quart de force, une fois par semaine, eau claire le reste de la semaine ».
+- [Pepper Geek, Fertilizer for pepper plants](https://peppergeek.com/fertilizer-for-pepper-plants/) — guide (E), relu en WebFetch. Lu : commencer environ une semaine après la levée ; première série de vraies feuilles, besoin de nutriments du terreau ; mélange de semis probablement sans nutriments, terreau riche : attendre ; pas de dilution chiffrée, suivre l'emballage ; 2-3 semaines entre deux apports ; brûlure : taches brunes vers le bord, écarter d'abord une maladie, rinçage à l'eau claire.
+- [Penn State Extension, Seed and seedling biology](https://extension.psu.edu/seed-and-seedling-biology) — (B), réserve de la graine.
+
+Les sources divergent sur le moment (UMN plus tardif, Pepper Geek plus précoce) : dit dans la page.

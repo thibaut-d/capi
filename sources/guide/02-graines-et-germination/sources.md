@@ -113,3 +113,42 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Sem
 
 Déjà cités pour ce thème : Watkins & Cantliffe 1983 (endosperme et froid), Korkmaz 2009 (priming ALA à basse température), Karaca 2026 (priming proline), Cavero 1995 (maturité du fruit à l'extraction, § 3 ter). Manque encore : une courbe piment « température × jours de levée » de 15 à 35 °C dans une revue ouverte — le chiffre INRAE (25 j à 15 °C, 8 j à 25 °C) reste la référence.
 
+
+## Pages du chapitre Semer (2026-12-03)
+
+Pages ouvertes et lues le 2026-12-03 pour écrire `comment-germe-une-graine`, `le-germoir-ideal` et `pourquoi-une-graine-ne-germe-pas`. Textes gardés dans `tmp/semer/`.
+
+- [University of Minnesota Extension, Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — fiche pratique, anglais ★★★ (niveau B). Lue via `scripts/fetch-with-chrome.mjs` (WebFetch : 403).
+  · Droits : **inspiration seule** (© Regents of the University of Minnesota)
+  · Pages : « Le germoir idéal », « Pourquoi une graine ne germe pas ? »
+  · Lu : semer à un quart de pouce de profondeur dans un mélange de semis stérile sans terre ; tapis chauffant pour garder le plateau à 80-90 °F jusqu'à la levée, il assèche le mélange plus vite ; lumière vive au-dessus des plantules, sinon les tiges s'allongent et se penchent.
+- [University of Minnesota Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — fiche pratique ★★★ (B), via Chrome.
+  · Droits : **inspiration seule**
+  · Pages : « Le germoir idéal », « Pourquoi une graine ne germe pas ? », « Quand commencer l'engrais ? »
+  · Lu : chaleur de fond (mélange jusqu'à 5 °F plus frais que l'air ; aide contre la fonte des semis) ; dôme qui garde l'humidité ; trous de drainage, vider l'eau en trop ; mélange de semis stérile ; lampes à 10 cm au plus, 12-16 h ; règle « deux fois la largeur de la graine » (générale) ; deux graines ou plus par godet avec des graines vieilles ; pas d'engrais avant plusieurs vraies feuilles, engrais général à un quart de force, une fois par semaine.
+- [Penn State Extension, Seed and seedling biology](https://extension.psu.edu/seed-and-seedling-biology) — fiche pédagogique ★★ (B). WebFetch.
+  · Pages : « Comment germe une graine ? », « Quand commencer l'engrais ? »
+  · Lu : la graine boit, sa coque gonfle et s'amollit ; phase de latence (protéines, réserves) ; la racine sort ; germination épigée (crochet qui tire les cotylédons) et hypogée. L'espèce de chaque cas n'est pas dite ; erreur déjà notée plus haut sur la photosynthèse des cotylédons, non reprise.
+- [Penn State Extension, Safeguard your seedlings from damping-off](https://extension.psu.edu/safeguard-your-seedlings-from-damping-off) — fiche ★★ (B). WebFetch.
+  · Pages : « Le germoir idéal », « Pourquoi une graine ne germe pas ? »
+  · Lu : fonte des semis la plus grave avec terreau et air très humides ; milieu stérile, pots désinfectés ; éviter de semer trop dense, espacer pour l'air.
+- [Watkins & Cantliffe 1983, PMC1066184](https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/) — étude (A). WebFetch : **résumé seulement** (texte intégral en PDF, non lu).
+  · Pages : « Comment germe une graine ? », « Le germoir idéal », « Pourquoi une graine ne germe pas ? »
+  · Lu : la coque ne freine pas ; l'endosperme devant la racine résiste ; la racine sort vers 0,3-0,4 N ; force qui baisse plus vite à 25 °C qu'à 15 °C ; oxygène élevé hâte à 25 °C, ralentit à 15 °C. Aucun nombre de jours lu dans la page.
+- [INRAE ePhytia / Tropilég, Poivron](https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron) — fiche technique ★★★ (B). Relue par curl (l'ancienne adresse ephytia.inra.fr redirige ici).
+  · Pages : les quatre du lot sauf l'engrais
+  · Lu : profondeur de semis 6-8 mm ; durée de germination 25 j à 15 °C, 13 j à 20 °C, 8 j à 25 °C, 8 j à 30 °C, 9 j à 35 °C. C. annuum (poivron).
+- [Zaghdoud et al. 2023, IJMS 24:4779](https://doi.org/10.3390/ijms24054779) — étude (A), CC BY 4.0. Texte intégral lu via Europe PMC (PMC10002511).
+  · Pages : « Comment germe une graine ? », « Le germoir idéal »
+  · Lu : trois phases d'absorption d'eau chez des graines de piment ; graines hydratées dans le noir à 25 °C, racines suivies de 48 à 96 h ; la lumière rouge accélère ; l'introduction dit que la germination de petites graines, piment compris, est sous contrôle de phytochrome. Graines hors terreau.
+- [ChilliChump, Germinate chilli pepper seeds like a pro](https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/) — guide (D), WebFetch.
+  · Lu : 20-24 °C jalapeño et poblano, 26-30 °C chinense ; graines qui peuvent pourrir si trop mouillé, sec freine ; dôme ; chinense jusqu'à six semaines ; trois causes d'échec (âge, humidité, température) ; « la coque durcit avec l'âge » : non repris, contredit par Watkins et Cantliffe.
+- [UF Seeds, Seed to harvest growing guide, peppers](https://www.ufseeds.com/pages/how-to-grow-peppers) — semencier (D), WebFetch.
+  · Lu : 1/4 pouce ; mélange vers 80 °F, humide pas saturé ; « mélange frais, cause la plus courante » ; vieille graine, semis profond, mélange tassé retardent. Chiffre vendeur, grade D, non repris en règle.
+- [Purdue Extension, Storing leftover garden seed](https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/) — fiche (B), WebFetch.
+  · Pages : « Pourquoi une graine ne germe pas ? »
+  · Lu : tableau de durée attendue, piment 2 ans dans de bonnes conditions ; certaines graines 1-2 ans, d'autres 3-5 ans ; le stockage change beaucoup le résultat.
+- [Alabama Cooperative Extension, Test seed germination rate](https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/) — fiche (B), WebFetch.
+  · Lu : essuie-tout humide roulé dans un bocal avec un peu d'eau, lecture à 7-10 jours ; taux qui baisse avec la durée de stockage ; taux bas : racheter.
+
+Tentés sans succès : Université du Maryland, Care of vegetable seedlings (WebFetch 403 ; via Chrome, aucun passage utile sur l'engrais) ; Illinois Extension, infosheet seed viability (PDF illisible via WebFetch) ; MDPI de Zaghdoud (403, lu via Europe PMC) ; Université de l'Idaho BUL 974 (page d'accueil seulement) ; UC Master Gardeners Santa Clara (403). Non citées.
