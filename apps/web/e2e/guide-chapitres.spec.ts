@@ -7,12 +7,12 @@ import { expect, test } from '@playwright/test';
 const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
 const CAPTURES = 'C:/code/capsicum/tmp/captures-guide-pilotes';
 
-test('Explorer : tous les chapitres ont une page ou une cible, sauf un « En préparation »', async ({ page }) => {
+test('Explorer : tous les chapitres ont une page ou une cible, aucun « En préparation »', async ({ page }) => {
   await page.goto('/fr/guide/explorer/');
   for (const family of await page.locator('details.family').all()) await family.locator('summary').click();
   await expect(page.locator('.chapter')).toHaveCount(16);
-  await expect(page.locator('.chapter--soon')).toHaveCount(1);
-  await expect(page.locator('.chapter--soon')).toContainText('La vie invisible du sol');
+  await expect(page.locator('.chapter--soon')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'La vie invisible du sol' })).toHaveAttribute('href', '/fr/guide/chapitre/vie-invisible/');
   await expect(page.getByRole('link', { name: 'Semer et lancer les plants' })).toHaveAttribute('href', '/fr/guide/chapitre/semer/');
   await page.getByRole('link', { name: 'Semer et lancer les plants' }).click();
   await expect(page).toHaveURL(/\/fr\/guide\/chapitre\/semer\/$/);
@@ -30,8 +30,8 @@ test('le chapitre Semer : sa question, ses sections dans l’ordre, des cartes q
   await expect(page).toHaveScreenshot('chapitre-semer.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
-test('un chapitre sans élément publié n’est pas routé', async ({ request }) => {
-  const response = await request.get('/fr/guide/chapitre/vie-invisible/');
+test('un chapitre inconnu n’est pas routé', async ({ request }) => {
+  const response = await request.get('/fr/guide/chapitre/chapitre-inexistant/');
   expect(response.status()).toBe(404);
 });
 

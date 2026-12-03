@@ -47,7 +47,7 @@ test('« Suivre un parcours » mène aux parcours', async ({ page }) => {
   await expect(page).toHaveURL(/\/fr\/guide\/commencer\/?$/);
 });
 
-test('Explorer : cinq familles, les chapitres qui ont du contenu en lien (page de chapitre ou cible directe), les autres « En préparation »', async ({ page }) => {
+test('Explorer : cinq familles, chaque chapitre a du contenu en lien (page de chapitre ou cible directe), aucun « En préparation »', async ({ page }) => {
   await page.goto('/fr/guide/explorer/');
   const families = page.locator('details.family');
   await expect(families).toHaveCount(5);
@@ -57,8 +57,7 @@ test('Explorer : cinq familles, les chapitres qui ont du contenu en lien (page d
   await expect(page.getByRole('link', { name: 'Les bêtes du jardin' })).toHaveAttribute('href', '/fr/guide/betes/');
   await expect(page.getByRole('link', { name: 'Terreau et coco' })).toHaveAttribute('href', '/fr/guide/chapitre/terreau-coco/');
   await expect(page.getByRole('link', { name: 'Mon plant a un problème' }).last()).toHaveAttribute('href', '/fr/guide/mon-plant-a-un-probleme/');
-  await expect(page.locator('.chapter--soon')).toHaveCount(1);
-  await expect(page.locator('.chapter--soon').first().getByText('En préparation')).toBeVisible();
+  await expect(page.locator('.chapter--soon')).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'Méthode et glossaire' })).toHaveAttribute('href', '/fr/glossaire/');
   await page.addStyleTag({ content: '.site-nav { visibility: hidden; }' });
   await settle(page);

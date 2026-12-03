@@ -1,0 +1,130 @@
+{
+  "id": "qui-vit-dans-le-sol",
+  "domain": "13-living-soil-et-no-till",
+  "title": { "fr": "Qui vit dans le sol ?" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras qui vit dans la terre, ce que chacun y fait, et pourquoi on parle d'un réseau." },
+  "brief": { "fr": "Page d'entrée du chapitre La vie invisible du sol (décision du propriétaire du 2026-12-01 : chapitre à part pour bactéries, champignons, mycorhizes, Trichoderma). Message central : la terre est pleine d'êtres vivants trop petits pour être vus (bactéries, champignons, protozoaires, nématodes) qui se mangent entre eux (réseau alimentaire du sol), libèrent des nutriments que la plante prend, et tiennent les grains de terre ensemble. Sources : WSU Extension Master Gardeners (2021), UF/IFAS Extension Leon County (2026). Limite à dire : ces sources parlent de terre de jardin ; WSU dit que la terre d'un pot n'a pas la même vie ; aucune source lue ne compte la vie d'un pot de piment. Aucun classement ni chiffre de fréquence au-delà des chiffres cités par WSU. Pas d'image : picto ; une image (schéma du réseau) serait utile, à faire par Codex." },
+  "body": [],
+  "related": ["les-mycorhizes", "les-bacteries-du-sol", "les-champignons-du-sol", "collembole", "compost", "vermicompost", "rapport-carbone-azote"],
+  "tags": ["sol", "vie du sol", "bactéries", "champignons", "nématodes", "réseau alimentaire"],
+  "screens": [
+    {
+      "id": "une-cuillere-de-terre",
+      "icon": "eye",
+      "title": { "fr": "Une cuillère de terre vivante" },
+      "text": { "fr": "Dans une cuillère de bonne terre, il peut y avoir plus d'êtres vivants que d'humains sur Terre. Ils sont trop petits pour qu'on les voie." },
+      "details": {
+        "text": { "fr": "UF/IFAS Extension Leon County : une cuillère à soupe de sol sain peut contenir plus d'organismes vivants que la Terre n'a d'habitants ; on pense qu'environ un pour cent seulement des espèces de micro-organismes du sol ont été identifiées. WSU Extension Master Gardeners : dans un gramme de sol sain, un milliard de bactéries, cent millions de champignons, 10 à 100 000 protozoaires et nématodes. Ces ordres de grandeur décrivent la terre de jardin, pas un terreau de pot." },
+        "sources": [
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" },
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quatre-familles",
+      "icon": "search",
+      "title": { "fr": "Quatre familles d'habitants" },
+      "text": { "fr": "Quatre familles se partagent la terre : les bactéries, les champignons, les protozoaires et les nématodes. Chacune a son travail." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Bactéries : une seule cellule, très nombreuses" },
+          { "fr": "Champignons : de longs fils fins qui passent entre les grains de terre" },
+          { "fr": "Protozoaires : une seule cellule, ils mangent surtout des bactéries" },
+          { "fr": "Nématodes : de minuscules vers, la plupart ne s'attaquent pas aux plantes" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF/IFAS Extension Leon County : les bactéries sont unicellulaires et très prolifiques, les plus abondantes sont des décomposeurs ; les champignons poussent en hyphes, de longs fils entre les particules de terre et les racines ; les protozoaires sont des animaux unicellulaires qui mangent surtout des bactéries ; la plupart des nématodes vivent librement, se nourrissent de bactéries, de champignons, de protozoaires ou d'autres nématodes, et beaucoup sont utiles ; les nématodes parasites des plantes, comme ceux qui forment des galles sur les racines, ne sont qu'une petite part de ceux du sol. La page cite aussi les vers de terre et les arthropodes, hors du cadre de cette page." },
+        "sources": [
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "qui-mange-qui",
+      "icon": "recycle",
+      "title": { "fr": "Qui mange qui ?" },
+      "text": { "fr": "Si on dessine qui mange qui, on obtient un réseau : le réseau alimentaire du sol. Rien ne se perd, tout se mange." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Une feuille morte tombe dans la terre." },
+          { "fr": "Bactéries et champignons la mangent." },
+          { "fr": "Protozoaires et nématodes mangent les bactéries." },
+          { "fr": "Insectes minuscules et araignées mangent ceux-là, et ainsi de suite." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "WSU Extension Master Gardeners : un diagramme de qui mange qui donne un réseau alimentaire du sol ; les bactéries sont mangées par les nématodes et les protozoaires, ceux-ci par les arthropodes (insectes et araignées), qui se mangent entre eux et sont mangés par des serpents, oiseaux, taupes ; « rien ne se perd ». UF/IFAS Leon : les nématodes peuvent aussi manger des champignons, des protozoaires ou d'autres nématodes. La chaîne en quatre temps est une simplification : les sources décrivent un réseau, pas une file. Fiche du guide : collembole, un petit habitant du terreau." },
+        "sources": [
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" },
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ils-nourrissent",
+      "icon": "plant",
+      "title": { "fr": "Ce qu'ils donnent à la plante" },
+      "text": { "fr": "Quand un protozoaire mange des bactéries, il rejette de l'azote en trop. L'azote est un aliment de la plante : ses racines peuvent le prendre." },
+      "details": {
+        "text": { "fr": "UF/IFAS Leon : les protozoaires, dont les cellules contiennent moins d'azote que les bactéries qu'ils mangent, rejettent l'excès sous forme d'ammonium, que les plantes absorbent directement ; les nématodes qui mangent des bactéries font de même. WSU : quand des organismes sont mangés, de grandes quantités d'azote sont libérées sous forme d'ammonium ; la quantité de champignons et de bactéries détermine surtout l'azote disponible pour la plante. Aucune de ces sources ne mesure la part de l'azote d'un piment qui vient de ce circuit." },
+        "sources": [
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" },
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ils-tiennent-la-terre",
+      "icon": "cube",
+      "title": { "fr": "Ils tiennent la terre ensemble" },
+      "text": { "fr": "Les bactéries fabriquent une colle, et les fils des champignons attachent les grains de terre. Cela laisse des trous pour l'air et l'eau." },
+      "details": {
+        "text": { "fr": "WSU : les bactéries produisent un mucus qui colle les particules et crée des pores où passent l'air et l'eau ; les hyphes des champignons lient les particules en agrégats et créent aussi des pores ; vers de terre et larves ouvrent des passages. UF/IFAS Leon : en décomposant la matière, les champignons la lient en agrégats stables, ce qui améliore la tenue de l'eau et son infiltration. Les pores d'air comptent pour les racines : voir « Les racines ont besoin d'oxygène »." },
+        "sources": [
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" },
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "et-dans-un-pot",
+      "icon": "pot",
+      "title": { "fr": "Et dans un pot ?" },
+      "text": { "fr": "Une source de jardinage dit que la terre d'un pot a moins de vie que celle d'un jardin. Aucune source lue n'a compté la vie d'un pot de piment." },
+      "details": {
+        "text": { "fr": "WSU : pour les plantes en conteneur, il faut apporter de l'azote et d'autres nutriments, car le terreau ne contient pas le monde microbien de la terre du jardin et les nutriments sont lavés à chaque arrosage ; suivre l'étiquette du produit. C'est une affirmation de la source, sans mesure citée : on ne peut pas la chiffrer, ni dire ce qu'il en est d'un pot en sol vivant ou en compost. Aucune source lue ne traite d'un pot de piment." },
+        "sources": [
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-les-aide",
+      "icon": "leaf",
+      "title": { "fr": "Ce qui les aide ou gêne" },
+      "text": { "fr": "Les habitants du sol se nourrissent de matière morte, comme le compost. Leur travail dépend aussi de l'humidité et de la chaleur." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Plus de matière morte (compost, feuilles) : plus d'habitants" },
+          { "fr": "Humidité et température : elles règlent leur activité" },
+          { "fr": "Labour, engrais, pesticides, fongicides : peuvent les déranger" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "WSU : l'activité des organismes dépend de l'humidité, de la température et de la matière organique ; les sols plus riches en matière organique en abritent en général plus ; travail du sol, engrais, fumiers, pesticides et rotations influent sur leur nombre et leur diversité ; les engrais, pesticides et fongicides peuvent être toxiques pour certains membres du réseau ou changer le milieu. UF/IFAS Leon : compost, couverts végétaux, travail du sol réduit, sol couvert et arrosé, peu de pesticides. Ces conseils viennent de jardins et de champs. Pages du guide : compost, vermicompost, rapport carbone-azote." },
+        "sources": [
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" },
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -965,3 +965,54 @@ Ce qu'on retient (cinq points pour les pages) :
   · Droits : **inspiration seule** (© UC Regents)
   · Pages : 15-plantes compagnes, 15-biodiversité et auxiliaires, 24-auxiliaires : coccinelles, chrysopes, « Living soil en bac extérieur »
   · Ce qu'on y prend : définition — « plantes cultivées pour attirer, nourrir et abriter parasitoïdes et prédateurs » (nectar et pollen pour les adultes) ; en bordure ou en touffes intercalées ; **l'alysse (*Lobularia maritima*) attire syrphes, coccinelles, chrysopes et micro-guêpes**, avec l'essai californien laitue-alysse-syrphes contre pucerons comme preuve de terrain ; « laissez-la retomber d'une jardinière ou d'un panier suspendu » ; précaution : éviter les espèces qui hébergent les ravageurs ou maladies de la culture. Le compagnon de bac le plus simple à recommander.
+
+
+## Pages du chapitre La vie invisible du sol (2026-12-03)
+
+Quatre pages : « Qui vit dans le sol ? », « Les mycorhizes », « Les bactéries du sol », « Les champignons du sol » (`packages/content/pages/`). Mode de lecture : WebFetch (texte résumé par l'outil, extraits gardés dans `tmp/vie-invisible/`) sauf mention ; aucune source de vendeur (grade D) utilisée. Aucune source lue ne traite du piment en pot, sauf le résumé de la revue de Pereira.
+
+### Lues
+
+- [Earnst 2021 — What's in your Soil?](https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf) — WSU Extension Master Gardeners (Skagit), anglais, fiche ★★ (B) · lue en entier (PDF, texte extrait avec pdftotext : `tmp/vie-invisible/wsu-what-is-in-your-soil.txt`)
+  · Pages : qui-vit-dans-le-sol, les-bacteries-du-sol, les-champignons-du-sol
+  · Ce qu'on y prend : un milliard de bactéries, 100 millions de champignons, 10 à 100 000 protozoaires et nématodes par gramme de sol sain ; réseau alimentaire ; mucus des bactéries et hyphes qui font les agrégats ; ammonium libéré quand des organismes sont mangés ; activité selon humidité, température, matière organique ; en conteneur, le terreau n'a pas le monde microbien de la terre de jardin (affirmation sans mesure) ; un réseau sain concurrence les mauvais organismes.
+- [Jameson — Meet the Crew Beneath Your Crops](https://blogs.ifas.ufl.edu/leonco/?p=28675) — UF/IFAS Extension Leon County, anglais, billet ★★ (B) · WebFetch (daté août 2026)
+  · Pages : qui-vit-dans-le-sol, les-bacteries-du-sol, les-champignons-du-sol, les-mycorhizes
+  · Ce qu'on y prend : bactéries décomposeurs, hyphes, protozoaires qui rejettent l'ammonium, nématodes (la plupart libres, parasites des plantes = petite part), environ 1 % des espèces identifiées, champignons en partenariat avec les racines.
+- [Nevins, Strauss & Inglett 2020 — An Overview of Key Soil Nitrogen Cycling Transformations (SL471)](https://ask.ifas.ufl.edu/publication/SS684) — UF/IFAS, anglais, fiche ★★ (B) · DOI 10.32473/EDIS-ss684-2020 · lue en entier (PDF, `tmp/vie-invisible/ss684.txt`)
+  · Pages : les-bacteries-du-sol
+  · Ce qu'on y prend : minéralisation (peu spécialisée), immobilisation (C:N > 100 : presque tout l'azote disponible retiré ; risque croissant au-dessus de 20 à 30, règle empirique), nitrification (bactéries et archées, oxygène, sols acides freinent), dénitrification (sans oxygène, sols mal drainés, Pseudomonas), rhizobia et légumineuses. Données de Floride.
+- [Klopp 2024 — The Nitrogen Biochemical Cycle in Soil](https://extension.sdstate.edu/nitrogen-biochemical-cycle-soil) — SDSU Extension, anglais, fiche ★★ (B) · WebFetch (mis à jour le 5 mars 2024)
+  · Pages : les-bacteries-du-sol
+  · Ce qu'on y prend : minéralisation en ammonium, nitrification (oxygène requis), dénitrification (anaérobie), immobilisation ; aucun seuil C:N chiffré.
+- [Do Home Gardens Need Mycorrhizal Inoculants?](https://homegarden.cahnr.uconn.edu/2026/08/09/mycorrhizae/) — UConn Extension (Home & Garden), anglais, fiche ★★ (B) · WebFetch
+  · Pages : les-mycorhizes
+  · Ce qu'on y prend : définition, type arbusculaire, tomates et piments partenaires, non-hôtes (chou, betterave, épinard…), phosphore élevé réduit la colonisation, environ 80 % des traitements du commerce sans effet (méta-analyse New Phytologist citée, non lue directement), Zurich 2025 : aucun des sept produits grand public (cité, non lu directement), terreaux sans terre : cas le plus plausible, lire l'étiquette.
+- [Is it a good idea to use a mycorrhizae additive…?](https://libanswers.nybg.org/faq/399231) — New York Botanical Garden, LuEsther T. Mertz Library (17 février 2024), anglais, réponse de bibliothèque ★ (C) · WebFetch
+  · Pages : les-mycorhizes
+  · Ce qu'on y prend : terreaux enrichis et inoculants du commerce en général inefficaces ; compost, peu de perturbation, éviter fongicides et produits riches en phosphate ; choisir un produit fait pour l'espèce.
+- [Pereira et coll. 2016 — Effects of arbuscular mycorrhizal fungi on Capsicum spp.](https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/effects-of-arbuscular-mycorrhizal-fungi-on-capsicum-spp/F88051BB050F4FA3DFEABEDBAA9399E8) — J. Agric. Sci. 154(5):828-849, DOI 10.1017/S0021859615000714, revue ★★★ (A) · WebFetch : **résumé seul** (texte complet « temporairement indisponible » sur la page) ; aucune conclusion chiffrée reprise
+  · Pages : les-mycorhizes
+  · Ce qu'on y prend : l'usage des mycorhizes sur piments et poivrons est encore rarement exploité ; la revue couvre nutrition, croissance, rendement, pathogènes, stress.
+- [Saprotrophic fungi](https://www.rhs.org.uk/biodiversity/saprotrophic-fungi) — Royal Horticultural Society, anglais, fiche ★★ (B) · WebFetch (déjà citée par « Petits champignons dans le terreau »)
+  · Pages : les-champignons-du-sol
+  · Ce qu'on y prend : la grande majorité des champignons de jardin sont saprotrophes ; mycélium blanc visible ; inoffensifs au toucher ; pas de fongicides ; mycélium excessif peut rendre le sol hydrofuge en sol mal drainé.
+- [Foster 2024 — white growth in seedling soil](https://extension.umaine.edu/gardening/?p=23826) — UMaine Cooperative Extension, anglais, réponse ★★ (B) · WebFetch (24 mai 2024)
+  · Pages : les-champignons-du-sol
+  · Ce qu'on y prend : croissance argentée = signe courant de milieu trop mouillé, risque de fonte des semis. La page n'identifie pas la croissance comme un champignon.
+- [Bjorkman — Trichoderma for Control of Soil Pathogens](https://ipm.cahnr.uconn.edu/trichoderma-for-control-of-soil-pathogens/) — UConn IPM (texte Cornell 1999, relu 2012), anglais, fiche ★★ (B) · WebFetch
+  · Pages : les-champignons-du-sol
+  · Ce qu'on y prend : T-22 colonise les racines, parasite Pythium, Rhizoctonia, Fusarium ; gain surtout sur plantes affaiblies ; échoue en sol inondé ou croûté ; mal en dessous de 55 °F ; Nord-Est américain, maïs doux ; ni dose pour pot ni sécurité.
+- [Harman — Trichoderma](https://biocontrol.entomology.cornell.edu/pathogens/trichoderma.php) — Cornell, ressource de biocontrôle (vers 2000), anglais, fiche ★★ (B) · WebFetch
+  · Pages : les-champignons-du-sol
+  · Ce qu'on y prend : présent dans presque tous les sols ; mécanismes ; efficacité selon la souche et le pathogène ; nombreux produits non homologués ; chiffres de rendement et d'azote issus des travaux de l'auteur (non repris).
+- [UC IPM — Peppers: root and crown rots and damping-off diseases](https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/) — UC IPM, anglais, fiche ★★★ (B) · WebFetch (déjà citée par « Tige violette »)
+  · Pages : les-champignons-du-sol
+  · Ce qu'on y prend : Phytophthora capsici, Pythium ; sol saturé 5 à 6 h ; terreau contaminé en serre. La page ne classe pas ces organismes parmi les champignons.
+
+### Tentés sans succès
+
+- UC ANR, Mycorrhizal inoculants (https://ucanr.edu/blog/topics-subtropics/article/mycorrhizal-inoculants) : 403 par WebFetch, vide par `scripts/fetch-with-chrome.mjs` ; non citée. Une recherche la dit à l'origine d'un chiffre « plus de 50 % des produits non viables » : non repris.
+- UMass Extension, Biofungicides et Biological control of plant diseases : 403 ; non citées.
+- NRCS Soil Biology Primer (PDF Berkeley : erreur de certificat ; PDF NRCS 2.3, 3.0 et Rangeland : délai dépassé ; PDF ARS : trop lourd) : non lue, non citée. Le primer reste à lire pour un enrichissement futur.
+- Pages de NRCS et de UF/IFAS SS664 : 410 ou redirections ; non citées.

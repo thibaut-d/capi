@@ -1,0 +1,115 @@
+{
+  "id": "les-champignons-du-sol",
+  "domain": "13-living-soil-et-no-till",
+  "title": { "fr": "Les champignons du sol" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître les fils blancs du sol, les champignons utiles, et ceux qui font pourrir les racines." },
+  "brief": { "fr": "Page du chapitre La vie invisible du sol. Message central : un champignon du sol est surtout un réseau de fils (hyphes, mycélium) ; la grande majorité des champignons d'un jardin décomposent la matière morte et sont sans danger au toucher (RHS) ; le blanc sur le terreau est souvent du mycélium (RHS) ; une page d'extension de l'Université du Maine y voit, pour des semis, un signe de milieu trop mouillé (elle ne dit pas que c'est un champignon) ; certains champignons s'associent aux racines (mycorhizes, page à part) ; Trichoderma : présent dans presque tous les sols, certaines souches mangent d'autres champignons des racines (UConn IPM, Cornell), efficacité selon la souche et le pathogène, aucun essai lu sur piment en pot, aucune dose ; des ennemis du sol, Pythium et Phytophthora capsici, font pourrir racines et tige en sol saturé (UC IPM) — la page UC IPM ne les classe pas comme champignons, le texte visible les appelle « habitants du sol ». Liens : petits-champignons-dans-le-terreau, tige-noire-ou-molle, feuilles-molles-qui-tombent. Vendeurs (grade D) non cités ; UMass (produits Trichoderma) : 403, tenté sans succès. Pas d'image : picto." },
+  "body": [],
+  "related": ["qui-vit-dans-le-sol", "les-mycorhizes", "petits-champignons-dans-le-terreau", "tige-noire-ou-molle", "feuilles-molles-qui-tombent", "terreau-qui-reste-mouille", "du-vert-sur-le-terreau", "compost"],
+  "tags": ["champignons", "mycélium", "trichoderma", "décomposition", "pourriture des racines"],
+  "screens": [
+    {
+      "id": "des-fils",
+      "icon": "magnifier",
+      "title": { "fr": "Des fils, pas des chapeaux" },
+      "text": { "fr": "Un champignon du sol est surtout fait de fils très fins, les hyphes. Tous ensemble, ils forment le mycélium." },
+      "details": {
+        "text": { "fr": "RHS : la plus grande partie du champignon est cachée sous forme d'un réseau d'hyphes en fils ; il peut se montrer comme une croissance blanche à la surface du sol, dans l'écorce, les paillis et le compost ; les champignons visibles (chapeaux, etc.) sont les organes qui portent les spores et peuvent apparaître longtemps après l'installation du champignon. UF/IFAS Leon : les hyphes sont de longs fils qui passent entre les particules de terre et les racines." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" },
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "decomposeurs",
+      "icon": "recycle",
+      "title": { "fr": "Ils mangent la matière morte" },
+      "text": { "fr": "La grande majorité des champignons d'un jardin mangent des feuilles, du bois et des racines morts. Ils rendent au sol des éléments que les plantes utilisent." },
+      "details": {
+        "text": { "fr": "RHS : la grande majorité des champignons de jardin sont saprotrophes ; ils décomposent la matière morte en humus, minéraux et nutriments utilisables par les plantes ; sans eux, feuilles et bois morts s'empileraient. Dans la plupart des cas, il n'y a pas à les combattre, et il faut éviter les fongicides chimiques. Source pour les jardins, pas pour des pots." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "fils-blancs-dans-le-pot",
+      "icon": "pot",
+      "title": { "fr": "Du blanc sur le terreau ?" },
+      "text": { "fr": "Un voile blanc sur le terreau est souvent du mycélium. Il peut montrer un terreau trop mouillé : laisse-le sécher avant d'arroser." },
+      "details": {
+        "text": { "fr": "RHS : le blanc sur le sol, dans les paillis et le compost est du mycélium ; aucun champignon ne fait de mal au toucher ; dans un sol mal drainé, trop de mycélium peut rendre le sol hydrofuge. Université du Maine (Extension) : une croissance argentée à la surface du terreau de semis est un signe courant de milieu trop mouillé ; ce n'est pas un problème en soi mais les semis risquent la fonte ; laisser sécher davantage, aérer, ventiler. Cette page ne dit pas que la croissance est du mycélium : le lien entre voile blanc et excès d'eau est donc une prudence de la page, pas un fait lu pour le piment. Un champignon jaune à chapeau, toxique si on le mange, est traité dans « Petits champignons dans le terreau »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, Saprotrophic fungi", "url": "https://www.rhs.org.uk/biodiversity/saprotrophic-fungi", "grade": "B" },
+          { "label": "UMaine Cooperative Extension, white growth in seedling soil (Foster, 2024)", "url": "https://extension.umaine.edu/gardening/?p=23826", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "des-allies",
+      "icon": "heart",
+      "title": { "fr": "Des champignons alliés" },
+      "text": { "fr": "Certains champignons s'associent aux racines : ce sont les mycorhizes. D'autres, comme Trichoderma, vivent sur les racines et attaquent d'autres champignons." },
+      "details": {
+        "text": { "fr": "UF/IFAS Leon : certains champignons forment des partenariats avec les racines et échangent du phosphore et d'autres nutriments contre du carbone de la plante ; page du guide « Les mycorhizes ». UConn IPM (Bjorkman, Cornell) : Trichoderma harzianum souche T-22 pousse à la surface des racines. Cornell, ressource sur le biocontrôle : genre de champignons présents dans presque tous les sols, souvent le champignon cultivable le plus fréquent." },
+        "sources": [
+          { "label": "UF/IFAS Extension Leon County, Meet the Crew Beneath Your Crops (Jameson)", "url": "https://blogs.ifas.ufl.edu/leonco/?p=28675", "grade": "B" },
+          { "label": "UConn IPM, Trichoderma for Control of Soil Pathogens (Bjorkman, Cornell, 1999, relu en 2012)", "url": "https://ipm.cahnr.uconn.edu/trichoderma-for-control-of-soil-pathogens/", "grade": "B" },
+          { "label": "Cornell, Biocontrol of Plant Diseases : Trichoderma (Harman)", "url": "https://biocontrol.entomology.cornell.edu/pathogens/trichoderma.php", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "trichoderma",
+      "icon": "shield",
+      "title": { "fr": "Trichoderma, un défenseur des racines" },
+      "text": { "fr": "Certaines souches mangent des champignons qui font pourrir les racines, mais cela dépend de la souche ; on n'a pas lu d'essai sur un piment en pot." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Présent dans presque tous les sols" },
+          { "fr": "Il peut manger Pythium, Rhizoctonia et Fusarium" },
+          { "fr": "Effet variable selon la souche et la maladie" },
+          { "fr": "Aide surtout des plantes déjà affaiblies" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell (Harman) : Trichoderma est présent dans presque tous les sols ; mécanismes : parasitisme d'autres champignons, substances qui inhibent, concurrence pour la place et la nourriture, croissance racinaire, et défense de la plante pour certaines souches ; l'efficacité dépend de la souche et du pathogène, la plupart des souches ne colonisent pas bien les racines ; page d'environ 2000, dont les gains de rendement et d'azote viennent des propres travaux de l'auteur. UConn IPM (Bjorkman, 1999) : la souche T-22 tue Pythium, Rhizoctonia et Fusarium en les parasitant ; le gain de rendement apparaît surtout quand les plantes sont affaiblies ; testée surtout sur le maïs doux, aussi pommes de terre, radis, concombres, tomates de serre ; l'auteur juge qu'elle doit marcher sur la plupart des légumes (jugement, non essai) ; Nord-Est des États-Unis. Aucune source lue ne teste Trichoderma sur piment en pot." },
+        "sources": [
+          { "label": "Cornell, Biocontrol of Plant Diseases : Trichoderma (Harman)", "url": "https://biocontrol.entomology.cornell.edu/pathogens/trichoderma.php", "grade": "B" },
+          { "label": "UConn IPM, Trichoderma for Control of Soil Pathogens (Bjorkman, Cornell, 1999, relu en 2012)", "url": "https://ipm.cahnr.uconn.edu/trichoderma-for-control-of-soil-pathogens/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "acheter-trichoderma",
+      "icon": "package",
+      "title": { "fr": "Un produit à acheter ?" },
+      "text": { "fr": "Des produits à base de Trichoderma existent et marchent mal dans une terre détrempée. Suis l'étiquette : aucune dose n'est donnée ici." },
+      "details": {
+        "text": { "fr": "UConn IPM : la souche T-22 est vendue ; méthode préférée : traitement des graines au semoir (cas des cultures de plein champ) ; la colonisation est bonne à 60 °F (environ 16 °C) et plus, réduite à 55 °F ; elle échoue en sol inondé ou croûté, car racines et champignon ont besoin d'air ; elle ne soigne pas la fonte des graines ; les informations sont pour le Nord-Est américain et peuvent ne pas convenir ailleurs. Cornell : beaucoup de produits du marché ne sont pas homologués. Aucune des deux sources ne parle de sécurité d'emploi ni de dose pour un pot : suivre l'étiquette est une prudence de la page. Les sites de vendeurs (grade D) ne sont pas utilisés ; une fiche d'extension de l'Université du Massachusetts sur les produits a renvoyé une erreur 403 : tentée sans succès, non citée." },
+        "sources": [
+          { "label": "UConn IPM, Trichoderma for Control of Soil Pathogens (Bjorkman, Cornell, 1999, relu en 2012)", "url": "https://ipm.cahnr.uconn.edu/trichoderma-for-control-of-soil-pathogens/", "grade": "B" },
+          { "label": "Cornell, Biocontrol of Plant Diseases : Trichoderma (Harman)", "url": "https://biocontrol.entomology.cornell.edu/pathogens/trichoderma.php", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-ennemis",
+      "icon": "search",
+      "title": { "fr": "Quand un habitant est un ennemi" },
+      "text": { "fr": "Des habitants du sol, comme Pythium et Phytophthora, font pourrir racines et tige quand la terre est détrempée. Lis « Tige noire ou molle »." },
+      "details": {
+        "text": { "fr": "UC IPM (piments) : Phytophthora capsici cause la pourriture des racines et du collet et peut causer la fonte des semis ; Pythium aphanidermatum et d'autres Pythium causent la fonte des semis et parfois la pourriture des racines ; un sol saturé 5 à 6 heures peut suffire à une infection ; les maladies sont plus graves dans les sols lourds et tassés ; en serre, un terreau contaminé ou un arrosage excessif la favorisent ; ils survivent longtemps dans le sol. La page ne classe pas ces organismes parmi les champignons : le texte visible ne le dit donc pas. WSU : tous les organismes du sol ne sont pas utiles, et un réseau sain concurrence les mauvais pour la place autour des racines. Aucune source lue ne dit quelle part des champignons du sol est nuisible. Pages du guide : « Tige noire ou molle », « Feuilles molles qui tombent »." },
+        "sources": [
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
+          { "label": "WSU Extension Master Gardeners, What's in your Soil? (Earnst, 2021)", "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2021/09/What-Is-in-Your-Soil-1.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

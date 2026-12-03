@@ -61,12 +61,11 @@ test('accueil : cinq boutons, aucun autre lien dans la page au-dessus de la lign
   await expect(buttons.nth(4)).toBeInViewport();
 });
 
-test('Explorer : cinq familles, « En préparation » sur un chapitre vide', async ({ page }) => {
+test('Explorer : cinq familles, plus aucun chapitre « En préparation »', async ({ page }) => {
   await stable(page, '/fr/guide/explorer/');
   await expect(page.locator('details.family')).toHaveCount(5);
   for (const family of await page.locator('details.family').all()) await family.locator('summary').click();
-  const soon = page.locator('.chapter--soon').first();
-  await expect(soon.getByText('En préparation')).toBeVisible();
+  await expect(page.locator('.chapter--soon')).toHaveCount(0);
 });
 
 test('catalogue : neuf fiches, le filtre « Aérer » masque le lombricompost', async ({ page }) => {
