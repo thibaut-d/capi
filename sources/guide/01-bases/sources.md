@@ -131,3 +131,39 @@
 - [Category:Capsicum annuum](https://commons.wikimedia.org/wiki/Category:Capsicum_annuum) — Wikimedia Commons, plusieurs auteurs · **Licence : variable par fichier** (à vérifier fichier par fichier sur Commons ; la catégorie regroupe plantes entières, fleurs, fruits à différents stades, semis (sous-catégorie « Seedlings », 42 fichiers), graines, planches d'herbier)
   · Pages : « De la graine au fruit en images », « Les stades de développement en images »
   · Usage : point d'entrée pour choisir des photos de stades (semis, floraison, fructification) — ouvrir chaque fichier retenu pour vérifier sa licence exacte avant usage.
+
+
+## Pages des chapitres Démarrer et Installer (2026-12-03)
+
+Pages concernées : « Les besoins essentiels d'une plante », « Choisir son emplacement ». Lecture des textes complets le 2026-12-03 (copies dans `tmp/gp/`, hors git). Droits de toutes les entrées : **inspiration seule** (texte réécrit, aucune citation longue) sauf mention contraire.
+
+- [Growing peppers (University of Minnesota Extension, relue 2026)](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension, anglais, fiche · Niveau B · Lecture : Chrome piloté (curl : 403), texte complet
+  · Ce qu'on y prend : humidité régulière = meilleurs fruits ; trop d'azote = plants touffus lents à fructifier ; plantation dehors quand les nuits restent au-dessus de 50 °F (10 °C).
+
+- [Starting seeds indoors (University of Minnesota Extension, 2026)](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — UMN Extension, anglais, fiche · Niveau B · Lecture : Chrome piloté (curl : 403), texte complet
+  · Ce qu'on y prend : rebord de fenêtre déconseillé pour les semis (froid la nuit, chaud le jour, tiges qui filent), une fenêtre plein sud peut suffire pour quelques plants ; lampes à 4 pouces (10 cm) au plus, 2 pouces dans l'idéal, 12 à 16 h par jour ; trous au fond de tout contenant de semis. Page de semis : aucun chiffre pour un piment adulte.
+
+- [Growing Peppers in a Home Garden (University of Maryland Extension, 2024)](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : plein soleil = au moins 6 h de lumière directe, 8-10 h préférées ; besoins en nutriments moyens ; humidité régulière ; soirées au-dessus de 75 °F (24 °C) ralentissent les fruits, ombre en fin d'après-midi ; écartements 12-24 in ; pot minimum 5 gallons (rapporté ≈ 19 L).
+
+- [How to grow chilli peppers (Royal Horticultural Society)](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS, anglais, guide (UK, hémisphère nord) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : nuits à 12 °C tolérées, mieux au-dessus de 15 °C, plus de 30 °C réduit la fructification ; engrais liquide riche en potassium chaque semaine dès la floraison pour les pots ; boutons qui tombent si trop sec ; fenêtre ensoleillée pour variétés compactes ; coin abrité et chaud, mur exposé au sud, patio ou balcon ; sol drainé et fertile, 38-45 cm entre plants.
+
+- [H-230 Growing chiles in New Mexico (NMSU)](https://pubs.nmsu.edu/_h/H230/) — NMSU, anglais, fiche pour la culture de champ au Nouveau-Mexique · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : ne se plaisent pas sous 60 °F (≈ 16 °C), tués par le gel ; fleurs qui tombent avec des nuits au-dessus de 75 °F (24 °C). Culture de champ : repères d'ordre de grandeur seulement.
+
+- [Overwatered Indoor Plants (University of Maryland Extension, 2023)](https://extension.umd.edu/resource/overwatered-indoor-plants) — UMD Extension, anglais, fiche (plantes d'intérieur) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : un excès d'eau réduit l'oxygène du sol, abîme les racines fines, la plante ne peut plus boire ; symptômes confondus avec un manque d'eau. Plantes en général.
+
+- [Container Drainage Options (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/container-drainage-options) — Illinois Extension, anglais, fiche (plantes en pot en général) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : trou au fond essentiel (eau part, air arrive aux racines), sols mouillés favorisent la pourriture.
+
+- [Container gardens: Watering (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/watering) — Illinois Extension, anglais, fiche (plantes en pot en général) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : toucher le sol : arroser si le premier pouce est sec ; arroser jusqu'à ce que l'eau sorte par les trous ; trop sec = chute de fleurs et de fruits.
+
+- [Choosing containers for houseplants (UNL Extension, comté de Lancaster)](https://lancaster.unl.edu/choosing-container-houseplants/) — UNL Extension, anglais, fiche (plantes d'intérieur) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : les racines ont besoin d'air autant que d'eau ; vider la soucoupe.
+
+### Tentés sans succès
+
+- Aucune page de ce lot n'est restée illisible côté chapitres Démarrer et Installer ; les échecs sont dans la section du domaine 05 ci-dessous. Aucun chiffre de lampe pour un piment adulte n'est publié : aucune source lue ici ne le donne.

@@ -91,3 +91,45 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
 
 Déjà cités pour ce thème (§ 3 ter du catalogue) : Zakaria 2020 (restriction racinaire, photosynthèse, source/puits), Wen et al. 2026 (revue restriction du volume racinaire, Heuvelink), Dodd 2000 (racines chaudes) — le thème n'est plus vide, mais l'essai « même variété, cinq volumes de pot, rendement » reste à trouver.
 
+
+
+## Pages des chapitres Démarrer et Installer (2026-12-03)
+
+Pages concernées : « Choisir son pot », « Quand rempoter ? ». Lecture des textes complets le 2026-12-03 (copies dans `tmp/gp/`, hors git). Droits de toutes les entrées : **inspiration seule** (texte réécrit, aucune citation longue) sauf mention contraire.
+
+- [How to grow chilli peppers (Royal Horticultural Society)](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS, anglais, guide · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : plantules de 2-3 cm en module ou petit pot ; pot de 13 cm quand les racines sortent par les trous ; un plant par pot de 22 cm (variétés compactes de 20-30 cm).
+
+- [Growing Peppers in a Home Garden (University of Maryland Extension, 2024)](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : conteneurs de 5 gallons au minimum (≈ 19 L) ; plants de 3-4 ft.
+
+- [Starting seeds indoors (University of Minnesota Extension, 2026)](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — UMN Extension, anglais, fiche · Niveau B · Lecture : Chrome piloté, texte complet
+  · Ce qu'on y prend : contenants plus larges de 1-2 pouces (2,5-5 cm) que l'alvéole ; trous au fond de tout contenant.
+
+- [Container Drainage Options (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/container-drainage-options) — Illinois Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : trou au fond, soucoupe amovible à vider ; le gravier au fond est un mythe (l'eau « perche » au-dessus).
+
+- [Container Size (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/container-size) — Illinois Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : les grandes plantes demandent plus de place pour les racines ; stabilité du pot. Aucun chiffre pour le piment.
+
+- [Container Material Choices (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/container-material-choices) — Illinois Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : les couleurs sombres absorbent plus de chaleur que les claires ; l'argile absorbe l'eau.
+
+- [Repotting Houseplants (Penn State Extension)](https://extension.psu.edu/repotting-houseplants) — Penn State Extension, anglais, fiche (plantes d'intérieur) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : signes d'une plante à l'étroit : terreau qui sèche très vite, racines par les trous, croissance arrêtée malgré l'engrais ; sortir la plante, racines qui tournent ou tiers inférieur de la motte sans terreau visible = rempoter ; meilleur moment : reprise de croissance de saison ; pot légèrement plus grand ; terre cuite plus poreuse, plastique léger et durable. Plantes d'intérieur, pas piment.
+
+- [Choosing containers for houseplants (UNL Extension, comté de Lancaster)](https://lancaster.unl.edu/choosing-container-houseplants/) — UNL Extension, anglais, fiche (plantes d'intérieur) · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : grande plante dans un pot trop petit : sèche vite, signe à rempoter ; petite plante dans un pot immense : terre saturée longtemps ; argile poreuse, plastique non ; racines pourries = plante qui s'affaisse comme si elle avait soif.
+
+- [Overwatered Indoor Plants (University of Maryland Extension, 2023)](https://extension.umd.edu/resource/overwatered-indoor-plants) — UMD Extension, anglais, fiche · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : excès d'eau = moins d'oxygène, ressemble à un manque d'eau.
+
+- [Zakaria et al. 2020 — Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli (Capsicum annuum L.) grown in soilless culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — BioMed Research International, anglais, étude (CC BY) · Niveau A · Lecture : texte intégral via Europe PMC (PMC : page de contrôle anti-robot, abstract et corps lus par le service Europe PMC)
+  · Ce qu'on y prend : colonnes de 2 392 cm³ (racines restreintes) contre 9 570 cm³ (témoin) en culture hors sol : croissance, photosynthèse réduites, rendement par plant −23 % environ, indice de récolte légèrement plus élevé. Un seul essai, deux volumes, hors sol : pas un seuil.
+
+### Tentés sans succès
+
+- [Types of Containers for Growing Vegetables](https://extension.umd.edu/resource/types-containers-growing-vegetables) — UMD Extension : 403 par curl et WebFetch, « You are not authorized to access this page » par Chrome piloté ; **non lue, non citée** dans ces pages (le repère « 30-38 L » de l'entrée précédente du domaine n'est donc pas repris).
+- [Match plant to proper container](https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/) — Purdue : défi anti-robot (captcha), non lue, non citée.
+- RHS, pages « potting on » et « repotting houseplants » : 404 aux adresses essayées.
+- Aucun repère « 10-15 L pour un piment adulte » (fiches brouillon du dossier) : aucune source lue ne le donne, il n'est pas écrit.

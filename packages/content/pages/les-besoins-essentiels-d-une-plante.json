@@ -1,0 +1,249 @@
+{
+  "id": "les-besoins-essentiels-d-une-plante",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Les besoins essentiels d'une plante"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce dont ton piment a besoin pour pousser : lumière, eau, air, chaleur et nourriture."
+  },
+  "brief": {
+    "fr": "Cinq besoins, un écran chacun : lumière, eau, air (racines), chaleur, nourriture. Repères propres au piment seulement quand une source les donne ; pas de dose. Sources : sources/guide/01-bases/sources.md, section Pages des chapitres Démarrer et Installer (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "figure": {
+        "value": "6 à 10",
+        "unit": "h",
+        "label": {
+          "fr": "de soleil direct par jour"
+        }
+      },
+      "title": {
+        "fr": "Donne-lui du soleil"
+      },
+      "text": {
+        "fr": "Un piment veut du soleil direct, au moins 6 heures par jour. Il est encore mieux avec 8 à 10 heures."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Maryland écrit : plein soleil, c'est au moins 6 heures de lumière directe par jour, et le piment préfère 8 à 10 heures. La RHS dit qu'il lui faut beaucoup de soleil pour bien fructifier. Ces repères parlent de soleil direct ; pour une lampe, regarde la page sur le choix de l'emplacement."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Garde l'eau régulière"
+      },
+      "text": {
+        "fr": "Un piment aime une terre qui reste un peu humide, ni sèche ni détrempée. Si la terre sèche trop, des boutons de fleurs peuvent tomber."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche la terre : arrose si les premiers centimètres sont secs."
+          },
+          {
+            "fr": "Arrose jusqu'à ce que l'eau sorte par le bas."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas la terre sécher complètement entre deux arrosages."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS conseille de garder le terreau régulièrement humide : les boutons peuvent tomber si la plante manque d'eau, et un pot sèche très vite en été, parfois chaque jour. L'université du Maryland relie les périodes sèches à la chute des fleurs, aux petits fruits et au cul noir ; l'université du Minnesota dit qu'une humidité régulière donne les meilleurs fruits. Le geste du doigt, les premiers centimètres secs (un pouce, soit 2,5 cm environ) et l'eau qui sort par le bas viennent de l'université de l'Illinois, qui parle des plantes en pot en général, pas du piment seul. La page sur l'eau détaillera le reste."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-air",
+      "icon": "leaf",
+      "title": {
+        "fr": "Laisse respirer les racines"
+      },
+      "text": {
+        "fr": "Les racines respirent. Dans une terre gorgée d'eau, l'air ne passe plus : elles s'abîment et ne boivent plus."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un trou au fond du pot."
+          },
+          {
+            "fr": "Vide la soucoupe après l'arrosage."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Maryland explique qu'un excès d'eau réduit l'oxygène du sol, abîme les racines fines et empêche la plante de boire ; l'université de l'Illinois dit qu'un trou au fond permet à l'eau de partir pour que l'air arrive aux racines, et que les sols très mouillés favorisent la pourriture. Ces trois sources parlent des plantes en pot en général. Le conseil de la soucoupe vient de l'université du Nebraska (plantes d'intérieur)."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Overwatered indoor plants (2023)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "figure": {
+        "value": "15",
+        "unit": "°C",
+        "label": {
+          "fr": "la nuit : il pousse mieux au-dessus"
+        }
+      },
+      "title": {
+        "fr": "Garde-le au chaud"
+      },
+      "text": {
+        "fr": "Le piment est une plante de chaleur : il aime les nuits douces. Une chaleur forte, au-dessus de 30 °C, lui fait donner moins de fruits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Autour de 12 °C la nuit : il tient."
+          },
+          {
+            "fr": "Au-dessus de 15 °C la nuit : il pousse mieux."
+          },
+          {
+            "fr": "Au-dessus de 30 °C : moins de fruits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS dit qu'un piment supporte en général des nuits à environ 12 °C, pousse mieux au-dessus de 15 °C, et que plus de 30 °C peut réduire la fructification. D'autres guides placent la barre ailleurs : l'université du Minnesota plante dehors quand les nuits restent au-dessus de 10 °C ; l'université d'État du Nouveau-Mexique, pour des piments de champ, dit qu'ils ne se plaisent pas sous 16 °C environ et meurent au gel, et que les fleurs tombent quand les nuits dépassent 24 °C environ. L'université du Maryland ajoute que des soirées au-dessus de 24 °C environ ralentissent ou arrêtent les fruits. Ces chiffres varient selon la source : prends-les comme des ordres de grandeur."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, H-230 Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-nourriture",
+      "icon": "herb",
+      "title": {
+        "fr": "Nourris-le au bon moment"
+      },
+      "text": {
+        "fr": "Dès les premières fleurs, un piment en pot reçoit un engrais liquide riche en potassium, un des aliments de la plante, chaque semaine. Trop d'azote fait un plant tout en feuilles, lent à faire des fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS conseille, pour les piments en pot, un engrais liquide organique riche en potassium chaque semaine dès le début de la floraison ; une terre déjà enrichie peut s'en passer, mais en donner peut aider le rendement. L'université du Minnesota dit qu'un excès d'azote donne des plants touffus et feuillus, lents à fructifier ; l'université du Maryland classe le piment parmi les cultures aux besoins moyens. Aucune dose ici : par prudence, suis l'étiquette du produit. Pour les jeunes plants, lis la page sur le premier engrais."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers (2026)",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "les-racines-ont-besoin-d-oxygene",
+    "quand-commencer-l-engrais",
+    "comprendre-npk",
+    "choisir-son-emplacement"
+  ],
+  "tags": [
+    "bases",
+    "besoins"
+  ]
+}

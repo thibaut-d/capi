@@ -1675,3 +1675,29 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : comment-germe-une-graine / écran la-racine-sort
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Sur un essuie-tout blanc humide, une graine de piment jaune pâle de 3 à 4 mm dont une petite racine blanche d'environ 2 mm vient de sortir ; à côté, une graine voisine encore intacte pour comparer. Pas de règle, pas de flèche.
+
+## Chapitres Démarrer et Installer — pages du 2026-12-03
+
+### guide/choisir-son-emplacement/la-fenetre.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : choisir-son-emplacement / écran la-fenetre
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un petit plant de piment compact de 25 cm en pot sur le rebord d'une grande fenêtre très ensoleillée, soleil direct sur les feuilles, quelques fruits verts et rouges, vitre propre, intérieur clair.
+
+### guide/choisir-son-pot/les-trous.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : choisir-son-pot / écran les-trous
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un pot en plastique noir de 13 cm retourné, fond tourné vers l'objectif : quatre trous de drainage nets au fond, un peu de terreau humide sur le bord ; fond de plan de travail clair.
+
+### guide/quand-rempoter/sous-le-pot.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : quand-rempoter / écran sous-le-pot
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le fond d'un pot de piment de 13 cm vu de dessous : plusieurs racines blanc crème de 2 à 3 cm sortent par les trous de drainage ; terreau sombre visible entre elles.

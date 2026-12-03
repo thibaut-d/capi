@@ -1,0 +1,221 @@
+{
+  "id": "choisir-son-pot",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Choisir son pot"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras choisir un pot pour ton piment : trous au fond, taille selon le stade, matière."
+  },
+  "brief": {
+    "fr": "Trous de drainage, mythe du gravier, taille par stade (RHS 13 cm puis 22 cm ; UMD 5 gallons ; Zakaria 2020 petit pot -23 %), matière (renvoi terre-cuite-plastique-bois). Pas de repère 10-15 L : aucune source lue. Sources : sources/guide/05-contenants-et-rempotage/sources.md, section Pages des chapitres Démarrer et Installer (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "les-trous",
+      "icon": "pot",
+      "title": {
+        "fr": "Vérifie les trous au fond"
+      },
+      "text": {
+        "fr": "Un pot doit avoir des trous au fond pour laisser sortir l'eau. Sans eux, l'eau reste et les racines manquent d'air."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Perce le fond si le pot n'a pas de trou."
+          },
+          {
+            "fr": "Vide la soucoupe après l'arrosage."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas l'eau stagner au fond du pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'université de l'Illinois dit qu'un trou au fond est essentiel : l'eau part et l'air arrive aux racines ; un pot sans trou doit être percé, et une soucoupe fixe est à éviter car on ne peut pas la vider. Penn State confirme : sans trou, le terreau se gorge d'eau et les maladies guettent ; pour un pot décoratif sans trou, on y glisse un pot troué. L'université du Minnesota exige des trous dans tous les contenants de semis. Sources sur les plantes en pot en général, pas sur le piment seul."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-cailloux",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Pas de cailloux au fond"
+      },
+      "text": {
+        "fr": "On croit qu'une couche de cailloux aide l'eau à partir. C'est un mythe : l'eau s'arrête au-dessus des cailloux et la terre reste détrempée."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université de l'Illinois appelle cela un mythe : l'eau « perche » dans le terreau juste au-dessus du gravier, jusqu'à remplir tout l'espace d'air, avant de s'écouler. Le gravier au fond ne protège donc pas d'un excès d'arrosage. Du gravier humide dans la soucoupe, lui, peut seulement augmenter un peu l'humidité de l'air autour."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-taille",
+      "icon": "ruler",
+      "title": {
+        "fr": "Monte par étapes"
+      },
+      "text": {
+        "fr": "Ton piment change de pot en grandissant : un godet pour le jeune plant, un pot moyen, puis un grand pot. Les guides ne donnent pas tous la même taille finale : de 22 cm de large à 19 litres."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un godet ou un petit pot pour le jeune plant."
+          },
+          {
+            "fr": "Un pot de 13 cm quand les racines sortent par les trous."
+          },
+          {
+            "fr": "Un grand pot pour la plante adulte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS : quand les plantules ont 2 à 3 cm, chacune dans un module ou un petit pot ; quand les racines sortent par les trous, un pot de 13 cm ; pour la culture, un seul plant par pot de 22 cm. Pour des variétés compactes de 20 à 30 cm. L'université du Maryland recommande un minimum de 5 gallons, soit environ 19 litres, pour des plants qui peuvent atteindre 90 à 120 cm. Deux guides, deux ordres de grandeur : plus la variété grandit, plus le pot doit être grand, mais aucune source lue ne donne un volume par variété."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ni-trop-ni-trop",
+      "icon": "size",
+      "figure": {
+        "value": "−23",
+        "unit": "%",
+        "label": {
+          "fr": "de fruits par plant avec 2,4 L au lieu de 9,6 L, dans un essai"
+        }
+      },
+      "title": {
+        "fr": "Ni trop petit, ni trop grand"
+      },
+      "text": {
+        "fr": "Un pot trop petit freine le plant : dans un essai, des piments en petit pot ont donné moins de fruits. Un pot trop grand garde longtemps la terre mouillée autour d'un petit plant."
+      },
+      "details": {
+        "text": {
+          "fr": "Zakaria et al. (2020) ont cultivé du piment Capsicum annuum hors sol dans des colonnes de 2,4 L ou 9,6 L : la croissance, la photosynthèse et le rendement baissent avec les racines à l'étroit, de 23 % environ par plant ; la part de fruits dans la plante augmente un peu. Essai sans terre, avec deux volumes seulement : ce n'est pas un seuil à retenir. Pour le pot trop grand, l'université du Nebraska dit qu'un petit plant dans un pot immense peut souffrir d'un excès d'eau, car la terre y reste saturée. Source sur plantes d'intérieur en général."
+        },
+        "sources": [
+          {
+            "label": "Zakaria et al., Effect of root restriction on the growth of chilli grown in soilless culture (2020)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/",
+            "grade": "A"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-matiere",
+      "icon": "container",
+      "title": {
+        "fr": "Terre cuite, plastique…"
+      },
+      "text": {
+        "fr": "La terre cuite laisse l'eau sortir par ses parois : la terre y sèche plus vite. Le plastique est léger et dure longtemps."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terre cuite : sèche plus vite, plus lourde."
+          },
+          {
+            "fr": "Plastique : léger, durable."
+          },
+          {
+            "fr": "Une couleur sombre absorbe plus de chaleur."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la terre cuite non vernie est poreuse, elle tire l'eau du terreau, d'où des arrosages plus fréquents qu'en plastique ; le plastique est léger et durable. L'université du Nebraska dit la même chose de l'argile. L'université de l'Illinois, à propos des contenants en général, note que les couleurs sombres absorbent plus de chaleur que les claires. Aucune de ces sources ne compare des piments selon la matière du pot. Détails dans la page sur les matières."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container material choices",
+            "url": "https://extension.illinois.edu/container-gardens/container-material-choices",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "terre-cuite-plastique-bois-quel-contenant",
+    "quand-rempoter",
+    "terreau-qui-reste-mouille",
+    "drainage",
+    "godet"
+  ],
+  "tags": [
+    "pot",
+    "contenant"
+  ]
+}

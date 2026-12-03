@@ -1,0 +1,202 @@
+{
+  "id": "choisir-son-emplacement",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Choisir son emplacement"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras où installer ton piment : fenêtre, étagère avec lampe, balcon ou jardin."
+  },
+  "brief": {
+    "fr": "Où installer ses plants : combien de soleil (6 h direct minimum, 8-10 h de préférence, UMD), fenêtre, étagère LED (semis seulement : source UMN), balcon, chaleur excessive, jardin. Aucun chiffre de lampe pour plant adulte : aucune source lue. Sources : sources/guide/01-bases/sources.md, section Pages des chapitres Démarrer et Installer (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-soleil",
+      "icon": "sun",
+      "figure": {
+        "value": "6 à 10",
+        "unit": "h",
+        "label": {
+          "fr": "de soleil direct par jour"
+        }
+      },
+      "title": {
+        "fr": "Cherche le coin le plus lumineux"
+      },
+      "text": {
+        "fr": "Un piment veut au moins 6 heures de soleil direct par jour, et 8 à 10 heures de préférence. C'est le premier critère pour choisir sa place."
+      },
+      "details": {
+        "text": {
+          "fr": "Repère de l'université du Maryland : plein soleil veut dire au moins 6 heures de lumière directe par jour, avec une préférence pour 8 à 10 heures. La RHS demande le coin le plus chaud et le plus ensoleillé pour un piment dehors. Le mot « premier critère » est notre lecture : les sources ne classent pas les critères entre eux."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fenetre",
+      "icon": "window",
+      "title": {
+        "fr": "Une fenêtre très ensoleillée"
+      },
+      "text": {
+        "fr": "Un piment qui reste petit peut vivre derrière une fenêtre très ensoleillée. Pour les semis, le rebord est un mauvais endroit : froid la nuit, chaud le jour, et les tiges s'allongent."
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS dit que les variétés compactes, de 20 à 30 cm, peuvent pousser sur un rebord de fenêtre ensoleillé. L'université du Minnesota déconseille le rebord pour démarrer des graines : c'est l'endroit le plus froid la nuit, très chaud le jour, et les plantules y filent ; pour quelques plants, une fenêtre plein sud peut suffire. Cette source est américaine, donc de l'hémisphère nord : dans l'hémisphère sud, la bonne fenêtre est celle qui reçoit le plus de soleil. La RHS parle de rebord, pas de la lumière réelle derrière une vitre, que ni elle ni l'université ne chiffrent."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-etagere",
+      "icon": "size",
+      "figure": {
+        "value": "12 à 16",
+        "unit": "h",
+        "label": {
+          "fr": "de lampe par jour, pour les jeunes plants"
+        }
+      },
+      "title": {
+        "fr": "Une étagère avec une lampe"
+      },
+      "text": {
+        "fr": "Pour les jeunes plants, une lampe vaut mieux que la lumière d'une fenêtre. Place-la tout près des plants, allumée 12 à 16 heures par jour."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota conseille pour les plantules des tubes fluorescents ou des LED à 10 cm au plus au-dessus des plants (5 cm dans l'idéal), de 12 à 16 heures par jour, avec une nuit sans lumière : le manque de lumière est la grande cause des tiges longues et maigres. Cette page ne donne aucune puissance ni durée pour un piment adulte sous LED : aucune source lue ne les chiffre pour la maison."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-balcon",
+      "icon": "pin",
+      "title": {
+        "fr": "Dehors, un coin chaud"
+      },
+      "text": {
+        "fr": "Sur un balcon ou une terrasse, prends l'endroit le plus chaud et le plus ensoleillé, à l'abri du vent. Un mur bien exposé au soleil aide."
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS conseille un endroit abrité et chauffé par le soleil, idéalement contre un mur exposé au sud ou sur un patio ou un balcon ensoleillé, et précise que le piment dehors a besoin de votre coin le plus chaud et le plus ensoleillé. Guide britannique, donc de l'hémisphère nord : « exposé au sud » veut dire « celui qui reçoit le plus de soleil ». La RHS ne plante dehors qu'à partir de nuits d'au moins 12 °C ; voir la page « Quand planter ? »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-chaud",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Et s'il fait trop chaud ?"
+      },
+      "text": {
+        "fr": "Quand il fait très chaud, un piment fait moins de fruits. Une ombre en fin de journée peut l'aider."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Maryland dit que des températures très élevées, surtout des soirées au-dessus de 24 °C environ, ralentissent ou arrêtent la production, et conseille un endroit avec un peu d'ombre en fin d'après-midi. La RHS relève que plus de 30 °C peut réduire la fructification et recommande, en serre, d'aérer et d'ombrer."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-jardin",
+      "icon": "plant",
+      "figure": {
+        "value": "38 à 45",
+        "unit": "cm",
+        "label": {
+          "fr": "entre deux plants, selon la variété"
+        }
+      },
+      "title": {
+        "fr": "Au jardin, un sol drainant"
+      },
+      "text": {
+        "fr": "En pleine terre, choisis un sol riche, qui draine bien et garde un peu d'humidité. Laisse 38 à 45 centimètres entre deux plants."
+      },
+      "details": {
+        "text": {
+          "fr": "La RHS conseille un sol bien drainé, fertile et qui retient l'humidité, des plants espacés de 38 à 45 cm selon la variété, 30 cm pour les nains ; l'université du Maryland donne 30 à 60 cm entre plants dans le rang, 75 à 90 cm entre rangs. Les plants se mettent dehors quand les nuits sont douces : voir « Quand planter ? »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "un-premier-piment-facile",
+    "quand-planter",
+    "les-premieres-semaines",
+    "choisir-son-pot"
+  ],
+  "tags": [
+    "bases",
+    "emplacement"
+  ]
+}
