@@ -1,0 +1,150 @@
+{
+  "id": "des-fleurs-mais-pas-de-fruits",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Des fleurs, mais pas de fruits" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi ton piment fleurit sans faire de fruits, et quoi vérifier avant d'agir." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : trop tôt (le fruit n'est pas encore visible), température, pollen qui bouge peu, eau et lumière, engrais. Aucune source lue ne chiffre la fréquence des causes. Les seuils de température diffèrent selon les sources (nuit 58 à 60 °F, jour 85 à 95 °F) : on donne des fourchettes. Azote : les sources se contredisent (Maryland, NC State, NMSU listent l'excès ; Illinois dit que les recommandations universitaires ne le confirment pas) : la page le dit et ne conseille aucun engrais. Pollinisation à la main : seule source, CSU Pueblo, écrite surtout pour la tomate, avec un horaire propre au piment ; effet non garanti, dit dans le texte visible. Pas de remède hormonal repris (spray de nouaison, mentionné par le Missouri Botanical Garden pour la tomate). Lien vers « Fleurs qui tombent » pour les fleurs qui chutent. La photo est un vrai piment (Capsicum annuum) en fleurs." },
+  "body": [],
+  "related": ["fleurs-qui-tombent", "de-la-fleur-au-fruit", "nouaison", "pollinisation", "feuilles-molles-qui-tombent", "la-routine-que-regarder-chaque-jour-chaque-semaine"],
+  "tags": ["diagnostic", "fleurs", "pas de fruits", "pollinisation", "nouaison", "chaleur", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "flower",
+      "image": "guide/plant-doctor/des-fleurs-mais-pas-de-fruits/fleurs-de-piment.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le plant fleurit, mais aucun fruit ne se forme. Si les fleurs tombent, lis aussi la page « Fleurs qui tombent »." },
+      "details": {
+        "text": { "fr": "Photo : deux fleurs de Capsicum annuum (piment doux) ouvertes, étamines visibles au centre. Illinois Extension : des plants verts et vigoureux avec peu ou pas de fruits demandent un travail de détective, plusieurs causes étant possibles. UC IPM : des fruits mal pollinisés restent petits et plats, avec peu ou pas de graines ; dans certains cas, la plante ne fait aucun fruit." },
+        "sources": [
+          { "label": "Wikimedia Commons, Flores de Capsicum annuum (Pimiento morrón) 001.jpg (Isra Rulowsinsky, CC0)", "url": "https://commons.wikimedia.org/wiki/File:Flores_de_Capsicum_annuum_(Pimiento_morr%C3%B3n)_001.jpg", "grade": "C" },
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" },
+          { "label": "UC IPM, Lack of pollination", "url": "https://ipm.ucanr.edu/home-and-landscape/lack-of-pollination/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-et-quand",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde ce qui accompagne" },
+      "text": { "fr": "Depuis quand le plant fleurit-il ? Quel temps a-t-il fait pendant la floraison, et où est le plant ?" },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Fleurs ouvertes depuis peu : le fruit n'est peut-être pas encore visible" },
+          { "fr": "Jours très chauds ou nuits fraîches pendant la floraison : la température" },
+          { "fr": "Plant à l'abri, sans vent ni insectes : le pollen, la poudre jaune de la fleur, est peu aidé" },
+          { "fr": "Fruits petits, plats, sans graines : le pollen a mal atteint la fleur" },
+          { "fr": "Plant très feuillu, peu de fleurs : l'engrais est discuté" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Illinois Extension : les piments mettent souvent plus de 45 jours entre pollinisation et maturité, selon la variété ; un plant sans fruit aujourd'hui a pu perdre ses fleurs lors d'un épisode chaud plus tôt ; on peut chercher de tout petits fruits déjà en route. UC IPM : la pluie, le manque de lumière, le froid et la chaleur peuvent limiter l'activité des abeilles ; des fruits de piment déformés ou presque sans graines sont attribués à des températures basses ou hautes pendant la pollinisation. Colorado State (Pueblo) : une fleur de piment a ses parties mâle et femelle, et il lui suffit d'un peu d'air pour s'autopolliniser ; vent et abeilles aident à libérer le pollen. Aucune source lue ne chiffre la fréquence de ces causes." },
+        "sources": [
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" },
+          { "label": "UC IPM, Lack of pollination", "url": "https://ipm.ucanr.edu/home-and-landscape/lack-of-pollination/", "grade": "B" },
+          { "label": "Colorado State Extension (Pueblo), flowers without fruit and hand pollination", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute pas d'engrais avant d'avoir regardé les quatre premiers points." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Le temps qui passe. Cherche de tout petits fruits derrière les fleurs." },
+          { "fr": "La température. Note le jour et la nuit près du plant pendant la floraison." },
+          { "fr": "Le pollen. Le plant est-il à l'abri du vent et des insectes ?" },
+          { "fr": "L'eau et la lumière. Terreau tantôt sec, tantôt trempé ? Plant dans l'ombre ?" },
+          { "fr": "L'engrais. Beaucoup de feuilles vertes, très peu de fleurs ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle. Engrais : l'Université du Maryland, NC State et NMSU (H-240) citent un excès d'azote ; Illinois Extension écrit que les recommandations et recherches universitaires ne confirment pas qu'un excès d'engrais soit la cause, et qu'un plant qui dépense peu d'énergie en fruits la met dans ses feuilles et ses tiges ; Purdue, devant un cas de poivrons feuillus sans fruits, ne soupçonne pas l'engrais et penche pour la pollinisation et la température. Les sources ne s'accordent donc pas, d'où cette place en dernier." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Question and Answer (poivrons sans fruits)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/?p=3939", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-temps-qui-passe",
+      "icon": "hourglass",
+      "title": { "fr": "Si c'est trop tôt" },
+      "text": { "fr": "Cherche de tout petits fruits derrière les fleurs, et attends un peu. Un piment met souvent plus de 45 jours à mûrir après que la fleur a reçu son pollen." },
+      "details": {
+        "text": { "fr": "Illinois Extension : on peut regarder si de minuscules fleurs ou fruits sont en route, même si aucun fruit n'est encore visible ; les piments mettent souvent plus de 45 jours entre pollinisation et maturité, selon la variété ; l'auteur pense, avec prudence, qu'un temps plus frais a pu faire repartir une nouvelle vague de fleurs. Il s'agit d'un billet d'un éducateur d'extension, sur le poivron." },
+        "sources": [
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-temperature",
+      "icon": "thermometer",
+      "title": { "fr": "Si c'est la température" },
+      "text": { "fr": "Mets de l'ombre en fin d'après-midi quand il fait très chaud, et abrite le pot si la nuit est fraîche. Une source dit que la production reprend quand il fait moins chaud." },
+      "details": {
+        "text": { "fr": "Les seuils diffèrent selon les sources. Université du Maryland (piment) : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ou au-dessus de 75 °F (24 °C), ou le jour au-dessus de 95 °F (35 °C) ; en pleine chaleur les plants cessent souvent de nouer, et la production reprend quand les températures baissent ; une ombre de fin d'après-midi aide. Purdue : les poivrons doux ont une plage étroite pour nouer, les fleurs tombent probablement au-dessus de 85 °F (29 °C) ou sous 60 °F ; les piments forts supportent 70 à 85 °F. UC IPM (piment) : pas de pollinisation ni de nouaison normales sous 58 °F (14 °C) la nuit ni au-dessus de 85 °F le jour. Illinois Extension : une étude citée trouve la nouaison nettement touchée au-dessus de 91 °F (33 °C). Le Missouri Botanical Garden cite, pour la tomate et des conditions « très proches » pour le piment, des hormones de nouaison en spray à utiliser avec prudence selon l'étiquette ; elles ne sont pas reprises ici." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Question and Answer (poivrons sans fruits)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/?p=3939", "grade": "B" },
+          { "label": "UC IPM Pest Management Guidelines, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" },
+          { "label": "Missouri Botanical Garden, Pollination problems", "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/environmental/pollination", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-pollen",
+      "icon": "flower",
+      "title": { "fr": "Si le pollen bouge peu" },
+      "text": { "fr": "Tapote doucement les fleurs ouvertes, ou touche-les avec un petit pinceau, entre midi et 15 h. Ça peut aider, sans garantie." },
+      "details": {
+        "text": { "fr": "Colorado State (Pueblo), article écrit surtout pour la tomate : les fleurs de piment ont les deux sexes et ont besoin d'un peu de mouvement d'air ; pour polliniser à la main, on tapote la fleur, ou on utilise un petit pinceau ou un coton-tige, une brosse à dents électrique imitant la vibration d'une abeille ; pour le piment, l'horaire donné est entre midi et 15 h ; l'auteur dit que la méthode peut ne pas marcher par air très sec ou très humide, mais augmente les chances. Il note aussi que l'air trop humide empêche le pollen de se détacher et l'air sec de coller, et que le pollen devient peu fertile par forte chaleur (chiffres donnés pour la tomate). Missouri Botanical Garden : le vent est le moyen principal d'autopollinisation dehors ; l'humidité élevée rend le pollen collant, ce qui gêne surtout les cucurbitacées. Aucune source lue ne dit comment régler l'humidité de l'air pour un piment, ni à quelle fréquence tapoter." },
+        "sources": [
+          { "label": "Colorado State Extension (Pueblo), flowers without fruit and hand pollination", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" },
+          { "label": "Missouri Botanical Garden, Pollination problems", "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/environmental/pollination", "grade": "C" },
+          { "label": "UC IPM, Lack of pollination", "url": "https://ipm.ucanr.edu/home-and-landscape/lack-of-pollination/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau-et-la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Si c'est l'eau ou l'ombre" },
+      "text": { "fr": "Garde le terreau ni sec ni trempé. Place le plant au soleil, avec un peu d'ombre en fin d'après-midi quand il fait très chaud." },
+      "details": {
+        "text": { "fr": "Université du Maryland : un sol longtemps sec ou longtemps mouillé, et l'ombre excessive, réduisent la nouaison ; la page conseille de donner assez de soleil, d'eau et de nutriments, et une ombre de fin d'après-midi aux poivrons. UC IPM (piment) : seule consigne, planter en plein soleil, la pollinisation se faisant mal par manque de lumière ou à basse température. Les deux pages ne disent pas combien d'heures de soleil." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "UC IPM Pest Management Guidelines, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-engrais",
+      "icon": "plant",
+      "title": { "fr": "Si c'est l'engrais" },
+      "text": { "fr": "Les sources ne s'accordent pas sur l'azote en trop. Dans le doute, n'ajoute pas d'engrais et suis l'étiquette de celui que tu utilises." },
+      "details": {
+        "text": { "fr": "Université du Maryland : éviter l'excès d'azote, donner assez de nutriments sans excès. NMSU H-240 : trop d'azote donne trop de feuillage au détriment des fruits. NC State : l'azote en excès peut contribuer à la chute des fleurs ; un manque d'engrais n'en est pas la cause. Illinois Extension : ce n'est pas démontré par les recommandations ni par la recherche ; suivre l'étiquette ou les doses universitaires. Aucune source lue ne donne de dose." },
+        "sources": [
+          { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "Illinois Extension, The Garden Scoop, Pepper production problems", "url": "https://extension.illinois.edu/blogs/garden-scoop/2025-08-18-pepper-production-problems", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

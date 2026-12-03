@@ -1,0 +1,141 @@
+{
+  "id": "terreau-qui-reste-mouille",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Terreau qui reste mouillé" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi le terreau de ton pot reste mouillé, et comment l'aider à sécher." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : arrosage trop souvent, trous et soucoupe, pot trop grand pour le plant, matière du pot, mélange tassé. Aucune source lue ne chiffre la fréquence des causes, ni un intervalle d'arrosage, ni un rapport de taille de pot au-delà de « une taille au-dessus » ; aucune dose de perlite. Les sources sont des pages d'extension sur les plantes en pots et d'intérieur, pas sur le piment seul : dit dans « En savoir plus ». Le gravier au fond du pot n'aide guère : limite visible. Aucune photo libre d'un terreau qui reste mouillé trouvée : picto de repli. Un lien vers « Perlite, pouzzolane ou pierre ponce ? » pour aérer le mélange." },
+  "body": [],
+  "related": ["feuilles-molles-qui-tombent", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "perlite-pouzzolane-ou-pierre-ponce", "drainage", "pourquoi-des-moucherons", "terre-cuite-plastique-bois-quel-contenant"],
+  "tags": ["diagnostic", "terreau mouillé", "drainage", "arrosage", "pot", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "droplet",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le terreau reste mouillé longtemps après l'arrosage, et le pot reste lourd. Les racines ont besoin d'air autant que d'eau." },
+      "details": {
+        "text": { "fr": "Illinois Extension : un sol gorgé d'eau prive les racines d'oxygène, ce qui freine la croissance et peut tuer la plante ; les sols mouillés favorisent la pourriture des racines. Purdue : les racines étouffent si le sol qui les entoure est plein d'eau pendant longtemps ; des racines qui pourrissent donnent à la plante l'air d'avoir soif, et ajouter de l'eau aggrave le problème. Ces pages portent sur les plantes en pots et d'intérieur en général, pas sur le piment seul. Aucune photo libre d'un terreau qui reste mouillé n'a été trouvée (recherches Commons « waterlogged potted plant », « overwatered plant », « pot saucer water plant ») : l'écran montre un picto." },
+        "sources": [
+          { "label": "Illinois Extension, Container gardens: watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-et-quoi",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde le pot" },
+      "text": { "fr": "Où va l'eau après l'arrosage ? Regarde le fond du pot, sa taille, sa matière et le terreau." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Eau dans la soucoupe, ou pot sans trou : l'eau ne part pas" },
+          { "fr": "Petit plant dans un grand pot : beaucoup de terreau mouillé pour peu de racines" },
+          { "fr": "Pot en plastique ou vernissé : l'eau part moins par les côtés" },
+          { "fr": "Terreau tassé, serré : l'eau et l'air passent mal" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Illinois Extension : un trou au fond du pot est indispensable ; une soucoupe fixée au pot est difficile ou impossible à vider (l'auteur y a vu du basilic noircir, racines noyées) ; une soucoupe amovible se vide pour que le terreau puisse sécher un peu. Nebraska Extension : une petite plante dans un pot trop grand peut souffrir d'un excès d'eau, car le gros volume de terreau reste saturé longtemps ; les pots poreux, comme la terre cuite, laissent sécher le terreau plus vite que le verre, la céramique vernie ou le plastique. Pennsylvanie : un terreau ne doit pas être tassé au point de gêner le passage de l'eau et de l'air. Université du Maryland : on verse l'eau qui s'accumule dans les soucoupes, ce qui réduit aussi les moucherons (voir la page « Pourquoi des moucherons ? »)." },
+        "sources": [
+          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },
+          { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit pour ça : c'est l'eau et le pot qu'on regarde." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "L'arrosage. Arroses-tu à jours fixes, sans toucher le terreau avant ?" },
+          { "fr": "Trous et soucoupe. L'eau sort-elle par le bas ? Reste-t-elle dans la soucoupe ?" },
+          { "fr": "Taille du pot. Le plant est-il petit dans un pot bien plus grand ?" },
+          { "fr": "Matière du pot. Est-il en plastique ou vernissé, plutôt qu'en terre cuite ?" },
+          { "fr": "Le mélange. Le terreau est-il tassé, serré ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle (les trois premières se voient sans toucher aux racines, les deux dernières demandent de changer de pot ou de terreau). Aucune source lue ne donne d'intervalle d'arrosage en jours. Université du Maryland : l'arrosage doit suivre le besoin et non un calendrier, car il varie avec le terreau, le stade de la plante, la matière du pot, l'humidité et la température." },
+        "sources": [
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-arrosage",
+      "icon": "droplet",
+      "title": { "fr": "Si tu arroses trop" },
+      "text": { "fr": "Enfonce un doigt dans le terreau, ou soupèse le pot, avant d'arroser. N'arrose que si le haut est sec, ou si le pot est devenu léger." },
+      "details": {
+        "text": { "fr": "Illinois Extension : on touche le terreau et on arrose si le haut, environ 2,5 cm, est sec ; le doigt est préféré aux testeurs d'humidité, qui ne remplacent pas l'observation de la plante ; on arrose assez pour que l'eau goutte par les trous. Université du Maryland : soupeser le pot de temps en temps, il s'allège en séchant ; bâton jusqu'au fond dans un grand pot. Ces pages portent sur les plantes en pots en général ; aucune ne donne de rythme propre au piment." },
+        "sources": [
+          { "label": "Illinois Extension, Container gardens: watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-trous",
+      "icon": "pot",
+      "title": { "fr": "Si l'eau ne part pas" },
+      "text": { "fr": "Vérifie que l'eau sort par le bas et vide la soucoupe. Perce un trou s'il n'y en a pas : des cailloux au fond n'aident guère." },
+      "details": {
+        "text": { "fr": "Illinois Extension : un trou au fond est critique ; on peut en percer un ; on évite les pots à soucoupe fixée et on vide l'eau d'une soucoupe amovible. La couche de gravier au fond est un mythe pour le drainage : l'eau reste en suspens dans le terreau au-dessus du gravier et ne s'y écoule qu'une fois les vides du terreau remplis, donc le gravier fait peu contre la saturation. Purdue : pour un pot décoratif sans trou, mettre le plant dans un pot à trous, posé dans le pot décoratif, et vider l'eau après l'arrosage." },
+        "sources": [
+          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-pot-trop-grand",
+      "icon": "size",
+      "title": { "fr": "Si le pot est trop grand" },
+      "text": { "fr": "Au prochain rempotage, prends un pot d'une taille au-dessus, pas plus. Dans un pot déjà trop grand, touche le terreau avant chaque arrosage." },
+      "details": {
+        "text": { "fr": "Purdue : un pot trop grand garde trop d'eau et trop peu d'air ; pour savoir s'il faut rempoter, on sort le plant et on regarde les racines : peu de racines visibles sur la motte, pas de rempotage ; beaucoup, on prend un pot d'une taille au-dessus, pour que le terreau ne reste pas mouillé longtemps. Penn State : un contenant légèrement plus grand que l'actuel. Nebraska : une petite plante dans un pot trop grand peut souffrir d'un excès d'eau. Aucune source lue ne donne de rapport de taille chiffré, ni de conseil pour réduire un pot déjà trop grand." },
+        "sources": [
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-matiere",
+      "icon": "container",
+      "title": { "fr": "Si c'est la matière du pot" },
+      "text": { "fr": "La terre cuite non vernie laisse l'eau partir par ses parois : le terreau y sèche plus vite. Dans un pot en plastique, touche le terreau avant chaque arrosage." },
+      "details": {
+        "text": { "fr": "Nebraska Extension : les pots poreux laissent sécher le terreau plus vite ; l'argile est poreuse, pas le verre, la céramique vernie ni le plastique ; l'argile est conseillée aux plantes qui ne supportent pas un sol mouillé longtemps. Purdue : l'argile non vernie laisse l'eau sortir et l'air entrer, on y risque moins l'excès d'eau, mais elle garde des dépôts de sel. Penn State : la terre cuite pompe l'eau et les sels du terreau, il faut y arroser plus souvent ; le plastique convient aux plantes qui aiment rester humides. Aucune source lue ne dit quelle matière convient le mieux au piment ; pour la comparaison complète, voir la page « Terre cuite, plastique, bois : quel contenant ? »." },
+        "sources": [
+          { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-melange",
+      "icon": "texture",
+      "title": { "fr": "Si le terreau est tassé" },
+      "text": { "fr": "Au rempotage, remplis sans tasser : l'eau et l'air doivent passer. Pour aérer, regarde la perlite et ses cousines, dans la page sur les trois roches légères." },
+      "details": {
+        "text": { "fr": "Penn State : le terreau ne doit pas être assez tassé pour limiter le passage de l'eau et de l'air ; au rempotage, on tasse légèrement sans compacter, avec un mélange sans terre fait pour les pots (qui peut contenir de la perlite, de la vermiculite, de la tourbe ou de la coco) ; de la terre de jardin en pot d'intérieur peut causer des maladies et des insectes. Aucune source lue ici ne dit quelle part de perlite ajouter : aucune dose. La page du guide sur la perlite, la pouzzolane et la pierre ponce traite le choix. Une source de plus sur les mélanges de pots (UC Master Gardeners) n'a pas pu être lue, elle n'est pas citée." },
+        "sources": [
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

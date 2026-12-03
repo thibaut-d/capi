@@ -1,0 +1,128 @@
+{
+  "id": "feuilles-molles-qui-tombent",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Feuilles molles qui tombent" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi les feuilles de ton piment pendent, et vérifier l'eau avant d'agir." },
+  "brief": { "fr": "Page de Plant Doctor (action). Quatre causes dans l'ordre de contrôle : temps (chaleur, vent), manque d'eau, trop d'eau, racines ou maladie (verticilliose, phytophthora). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de départager manque et excès d'eau : l'Université du Maryland dit que ses indices sont l'humidité du sol, le temps et le type de sol. Une plante qui flétrit n'a pas toujours soif : trop d'eau et racines abîmées donnent le même aspect (Purdue, Nebraska). Aucun remède sourcé pour les maladies : prévention seulement, avis demandé. Le flétrissement bactérien n'est pas traité : la fiche lue de l'Université de Floride était introuvable. La photo est un concombre en serre (seule photo libre trouvée d'une plante molle dans un pot) : le texte visible le dit." },
+  "body": [],
+  "related": ["terreau-qui-reste-mouille", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "comment-les-racines-absorbent-l-eau", "petites-betes-sous-les-feuilles", "la-routine-que-regarder-chaque-jour-chaque-semaine"],
+  "tags": ["diagnostic", "feuilles molles", "flétrissement", "arrosage", "racines", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "image": "guide/plant-doctor/feuilles-molles-qui-tombent/concombre-fane.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Les feuilles pendent, molles, ou elles tombent. La photo montre un concombre, pas un piment : un plant mou n'a pas toujours soif." },
+      "details": {
+        "text": { "fr": "Photo : un concombre de serre en pot dont plusieurs feuilles flétrissent, publié avec un article sur la modélisation du flétrissement ; aucune photo libre d'un piment qui flétrit n'a été trouvée. Université du Maryland : une plante flétrit quand les racines n'arrivent pas à fournir assez d'eau aux tiges et aux feuilles ; trois causes sont décrites, la sécheresse, un sol gorgé d'eau (les racines y manquent d'oxygène) et les vents chauds et secs. Purdue et Nebraska : des racines qui pourrissent peuvent donner à la plante l'air d'avoir soif, et ajouter de l'eau aggrave alors le problème ; une plante flétrie peut avoir besoin de moins d'eau, pas de plus." },
+        "sources": [
+          { "label": "Wikimedia Commons, Photo-of-a-real-wilting-cucumber-in-greenhouse.jpg (Shenglian Lu, Chunjiang Zhao, Xinyu Guo, CC BY 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Photo-of-a-real-wilting-cucumber-in-greenhouse.jpg", "grade": "C" },
+          { "label": "Université du Maryland, Wilting can be caused by drought or waterlogged soil", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou-et-quand",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde ce qui accompagne" },
+      "text": { "fr": "Quand les feuilles sont-elles molles ? Et le terreau, comment est-il : sec ou mouillé ?" },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Molles l'après-midi chaud, droites le soir, terreau humide : le temps" },
+          { "fr": "Terreau sec, pot léger : le plant a soif" },
+          { "fr": "Terreau mouillé, feuilles du bas jaunes : trop d'eau, les racines manquent d'air" },
+          { "fr": "Molles longtemps malgré un terreau humide : racines abîmées possibles" },
+          { "fr": "Tache foncée sur la tige, plant qui brunit vite : maladie possible" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : par temps chaud les feuilles perdent l'eau plus vite que les racines ne la remplacent ; si le sol contient assez d'eau, la plante en reprend le soir et se redresse, et un flétrissement de courte durée ne lui fait pas de mal. Un flétrissement qui dure, avec jaunissement, brunissement ou chute des feuilles, suggère un problème plus long, sécheresse ou excès d'eau, que la page ne sait pas départager de façon sûre : ses indices sont l'humidité du sol, le temps et le type de sol. Université du Maryland (plantes d'intérieur) : le signe principal d'un excès d'eau est le jaunissement ou le flétrissement des feuilles du bas et de l'intérieur. Université du Minnesota (piment) : le phytophthora flétrit toute la plante, avec des taches foncées et enfoncées sur la tige ; la verticilliose commence par les feuilles du bas, souvent d'un seul côté. Ces pages sont des fiches de diagnostic, pas des tests : aucune ne chiffre la fréquence des causes." },
+        "sources": [
+          { "label": "Université du Maryland, Wilting can be caused by drought or waterlogged soil", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: wilted leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 à 3." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Le temps. Les feuilles se redressent-elles le soir, avec un terreau humide ?" },
+          { "fr": "Le manque d'eau. Enfonce un doigt, soupèse le pot : sec et léger ?" },
+          { "fr": "Trop d'eau. Pot lourd, terreau mouillé, eau dans la soucoupe ?" },
+          { "fr": "Racines ou maladie. Sors le plant du pot : peu de racines, brun foncé ? Tache sombre sur la tige ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle. Université du Maryland : pour savoir si un pot a besoin d'eau, on le soupèse (un terreau sec est plus léger) ou on plonge un bâton jusqu'au fond d'un grand pot ; l'arrosage dépend du besoin, pas d'un calendrier fixe, car il varie avec le terreau, le stade de la plante, la matière du pot, l'humidité et la température. Université du Minnesota : elle cite aussi les pucerons en grand nombre (jaunissement et flétrissement) et le froid ou le gel ; voir la page « Petites bêtes sous les feuilles ». Le flétrissement bactérien (Ralstonia) n'est pas traité : la fiche de l'Université de Floride qui en parle est introuvable." },
+        "sources": [
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: wilted leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-temps",
+      "icon": "thermometer",
+      "title": { "fr": "Si c'est le temps" },
+      "text": { "fr": "Si les feuilles se redressent le soir, laisse faire : être mou un court moment ne lui fait pas de mal. Vérifie seulement que le terreau n'est pas sec avant la prochaine chaude journée." },
+      "details": {
+        "text": { "fr": "Université du Maryland : par temps chaud et sec, ou par vent chaud, une plante peut flétrir même si le sol contient assez d'eau ; elle reprend l'eau le soir et se redresse. Si elle ne se redresse pas le soir alors que le terreau est humide, la page parle d'un problème plus long : passe aux points suivants. La page porte sur les légumes de jardin en général, et sa seule photo de piment montre une plante en manque d'eau ; aucune consigne propre au pot n'y est donnée." },
+        "sources": [
+          { "label": "Université du Maryland, Wilting can be caused by drought or waterlogged soil", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-manque-d-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si le plant a soif" },
+      "text": { "fr": "Arrose à fond, jusqu'à ce que l'eau sorte par le bas du pot. Si le terreau s'est décollé du bord, l'eau file sur le côté : plonge le pot dans un seau d'eau." },
+      "details": {
+        "text": { "fr": "Illinois Extension (jardins en pots) : arroser jusqu'à ce que l'eau goutte par les trous ; ne pas attendre que les plantes flétrissent fort, car un flétrissement sévère abîme leur qualité et leur santé ; un terreau sec peut se décoller du bord du pot, l'eau passe alors dans l'écart et rate le terreau, et la solution est de tremper le pot dans un seau ou un évier pour que l'eau monte par les trous. Université du Maryland : un terreau décollé des bords peut demander plusieurs arrosages pour se réhumidifier. Aucune de ces pages ne donne de quantité d'eau ni d'intervalle en jours." },
+        "sources": [
+          { "label": "Illinois Extension, Container gardens: watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-trop-d-eau",
+      "icon": "pot",
+      "title": { "fr": "Si c'est trop d'eau" },
+      "text": { "fr": "N'arrose plus tant que le pot n'est pas redevenu léger, et vide la soucoupe. Lis aussi la page « Terreau qui reste mouillé »." },
+      "details": {
+        "text": { "fr": "Université du Maryland : un excès d'eau réduit l'oxygène du sol, abîme les racines fines, et la plante ne peut plus prendre d'eau ; il ressemble à une pourriture des racines ou à un manque d'eau. L'arrosage doit suivre le besoin (poids du pot), et l'eau qui s'accumule dans la soucoupe se vide. Purdue : si les racines se mettent à pourrir, la plante paraît avoir soif et on est tenté d'arroser davantage, ce qui aggrave le problème. Aucune source lue ne donne de durée avant l'arrosage suivant." },
+        "sources": [
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-racines-ou-la-maladie",
+      "icon": "shield",
+      "title": { "fr": "Si ce sont les racines" },
+      "text": { "fr": "Les sources lues ne donnent aucun soin pour ces maladies, seulement de la prévention. Demande un avis avec une photo du plant et de ses racines." },
+      "details": {
+        "text": { "fr": "UC IPM (pourriture des racines et du collet du piment) : le phytophthora fait faner et mourir les plants vite ; les racines sont brun très foncé, d'aspect détrempé, et il en reste peu ; la différence la plus nette entre un plant sain et un plant malade est la quantité de racines ; il faut examiner de près racines et tiges pour confirmer. Une saturation du sol de 5 à 6 heures peut suffire à l'infection ; la page cite en prévention des plants sains, un sol moins tassé, une irrigation bien conduite et la rotation des cultures. Elle liste des fongicides pour les champs, sans les reprendre ici. Université du Minnesota : verticilliose (feuilles du bas d'abord, souvent d'un côté ; nervures brun clair et centre vert quand on coupe la tige près du sol) et phytophthora (taches foncées enfoncées sur la tige) ; aucun traitement donné, et la page renvoie à un avis d'experts. Ces fiches portent sur des cultures de champ : pour un pot, on en garde le principe, un terreau qui n'est pas détrempé." },
+        "sources": [
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: wilted leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

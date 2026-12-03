@@ -18,14 +18,17 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
   });
 
-  it('sept symptômes sont des liens : six pages de Plant Doctor et le parcours des moucherons', () => {
+  it('dix symptômes sont des liens : neuf pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
     expect(linked).toEqual([
       { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
       { id: 'taches-sur-les-feuilles', label: 'Taches sur les feuilles', href: '/fr/guide/page/taches-sur-les-feuilles/' },
       { id: 'feuilles-tordues', label: 'Feuilles tordues', href: '/fr/guide/page/feuilles-tordues/' },
+      { id: 'feuilles-molles', label: 'Feuilles molles qui tombent', href: '/fr/guide/page/feuilles-molles-qui-tombent/' },
       { id: 'fleurs-qui-tombent', label: 'Fleurs qui tombent', href: '/fr/guide/page/fleurs-qui-tombent/' },
+      { id: 'pas-de-fruits', label: 'Des fleurs, mais pas de fruits', href: '/fr/guide/page/des-fleurs-mais-pas-de-fruits/' },
       { id: 'fruit-noir-au-bout', label: 'Fruit noir au bout', href: '/fr/guide/page/fruit-noir-au-bout/' },
+      { id: 'terreau-mouille', label: 'Terreau qui reste mouillé', href: '/fr/guide/page/terreau-qui-reste-mouille/' },
       { id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' },
       { id: 'betes-sous-les-feuilles', label: 'Petites bêtes sous les feuilles', href: '/fr/guide/page/petites-betes-sous-les-feuilles/' },
     ]);

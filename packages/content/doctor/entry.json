@@ -9,7 +9,7 @@
         { "id": "feuilles-jaunes", "label": { "fr": "Feuilles jaunes", "en": "Yellow leaves" }, "target": "feuilles-jaunes" },
         { "id": "taches-sur-les-feuilles", "label": { "fr": "Taches sur les feuilles", "en": "Spots on the leaves" }, "target": "taches-sur-les-feuilles" },
         { "id": "feuilles-tordues", "label": { "fr": "Feuilles tordues", "en": "Twisted leaves" }, "target": "feuilles-tordues" },
-        { "id": "feuilles-molles", "label": { "fr": "Feuilles molles qui tombent", "en": "Limp, drooping leaves" } },
+        { "id": "feuilles-molles", "label": { "fr": "Feuilles molles qui tombent", "en": "Limp, drooping leaves" }, "target": "feuilles-molles-qui-tombent" },
         { "id": "trous-dans-les-feuilles", "label": { "fr": "Trous dans les feuilles", "en": "Holes in the leaves" } },
         { "id": "bords-bruns", "label": { "fr": "Bords des feuilles bruns", "en": "Brown leaf edges" } }
       ]
@@ -29,7 +29,7 @@
       "image": "guide/le-cycle-complet-du-piment/les-fleurs.webp",
       "symptoms": [
         { "id": "fleurs-qui-tombent", "label": { "fr": "Fleurs qui tombent", "en": "Flowers falling off" }, "target": "fleurs-qui-tombent" },
-        { "id": "pas-de-fruits", "label": { "fr": "Des fleurs, mais pas de fruits", "en": "Flowers, but no fruit" } },
+        { "id": "pas-de-fruits", "label": { "fr": "Des fleurs, mais pas de fruits", "en": "Flowers, but no fruit" }, "target": "des-fleurs-mais-pas-de-fruits" },
         { "id": "fruit-noir-au-bout", "label": { "fr": "Fruit noir au bout", "en": "Fruit black at the tip" }, "target": "fruit-noir-au-bout" },
         { "id": "fruits-fendus", "label": { "fr": "Fruits fendus", "en": "Split fruit" } },
         { "id": "fruits-qui-ne-murissent-pas", "label": { "fr": "Fruits qui ne mûrissent pas", "en": "Fruit that will not ripen" } }
@@ -40,7 +40,7 @@
       "title": { "fr": "Racines et terreau", "en": "Roots and potting mix" },
       "image": "things/terreau/hero.webp",
       "symptoms": [
-        { "id": "terreau-mouille", "label": { "fr": "Terreau qui reste mouillé", "en": "Potting mix that stays wet" } },
+        { "id": "terreau-mouille", "label": { "fr": "Terreau qui reste mouillé", "en": "Potting mix that stays wet" }, "target": "terreau-qui-reste-mouille" },
         { "id": "croute-sur-le-terreau", "label": { "fr": "Croûte dure ou blanche sur le terreau", "en": "Hard or white crust on the potting mix" } },
         { "id": "vert-sur-le-terreau", "label": { "fr": "Du vert sur le terreau", "en": "Green on the potting mix" } },
         { "id": "champignons-dans-le-terreau", "label": { "fr": "Petits champignons dans le terreau", "en": "Small mushrooms in the potting mix" } },
