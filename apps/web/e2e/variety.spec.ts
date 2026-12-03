@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { settle } from './settle';
 
 test("la fiche Carolina Reaper s'affiche en fr et en en", async ({ page }) => {
   await page.goto('/fr/varietes/carolina-reaper/');
@@ -13,6 +14,7 @@ test("la fiche Carolina Reaper s'affiche en fr et en en", async ({ page }) => {
   await expect(page.locator('#chez-toi')).toBeVisible();
   // Les onglets et le sommaire sont fixes : ils tomberaient au milieu d'une capture du contenu.
   await page.addStyleTag({ content: '.site-nav, .toc-sheet { visibility: hidden; }' });
+  await settle(page);
   await expect(page).toHaveScreenshot('variety-fr.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 

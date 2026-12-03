@@ -5,6 +5,10 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: 'e2e',
   retries: process.env.CI ? 1 : 0,
+  // Quatre processus : le serveur de préversion (un seul processus Node) est le goulot, huit navigateurs
+  // ne vont pas plus vite (2,3 min dans les deux cas) mais font dépasser les délais du service worker
+  // (installation du pré-cache) et des captures pleine page d'un test à l'autre.
+  workers: 4,
   reporter: [['list'], ['html', { open: 'never' }]],
   // Les captures de référence sont propres à la plateforme (suffixe -win32 / -linux) : pas de
   // référence Linux encore — la comparaison visuelle tourne en local.

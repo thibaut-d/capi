@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { settle } from './settle';
 
 // Le guide grossit page par page : aucun comptage en dur ici non plus (audit du 2026-09-22, § 2.6).
 // Ce qui doit rester vrai quel que soit le volume : le parcours liste ses pages dans l'ordre, une
@@ -40,7 +41,7 @@ test('« Suivre un parcours » mène aux parcours', async ({ page }) => {
   await page.goto('/fr/guide/');
   await page.getByRole('link', { name: 'Suivre un parcours' }).click();
   await expect(page).toHaveURL(/\/fr\/guide\/parcours\/?$/);
-  const link = page.getByRole('link', { name: 'Commencer' });
+  const link = page.getByRole('link', { name: 'Commencer', exact: true });
   await expect(link).toBeVisible();
   await link.click();
   await expect(page).toHaveURL(/\/fr\/guide\/commencer\/?$/);
@@ -60,6 +61,7 @@ test('Explorer : cinq familles, les chapitres qui ont du contenu en lien (page d
   await expect(page.locator('.chapter--soon').first().getByText('En préparation')).toBeVisible();
   await expect(page.getByRole('link', { name: 'Méthode et glossaire' })).toHaveAttribute('href', '/fr/glossaire/');
   await page.addStyleTag({ content: '.site-nav { visibility: hidden; }' });
+  await settle(page);
   await expect(page).toHaveScreenshot('guide-explorer.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 

@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { settle } from './settle';
 
 // Les écrans des pilotes du guide visuel (spec « guide visuel pilotes », § 2 et § 4), à 390 px
 // (playwright.config.ts). La barre de navigation fixe est masquée pour les captures pleine page :
@@ -24,6 +25,7 @@ const PAGES = [
 async function stable(page: Page, url: string) {
   await page.goto(url);
   await page.addStyleTag({ content: HIDE_FIXED });
+  await settle(page);
 }
 
 for (const url of PAGES) {
