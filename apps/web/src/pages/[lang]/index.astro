@@ -58,26 +58,20 @@ const easy = (await getCollection('varieties'))
 ---
 
 <Base lang={lang} title={T('siteName')} description={T('homeTagline')} wide>
-  <header class="home__hero">
-    <div class="home__intro">
+  {/* Le premier écran porte l'action (décision du 2026-12-03) : le nom, l'accroche, la photo du
+      parcours « Commencer » et son bouton, sans photo décorative avant. */}
+  <header class="home-start">
+    <div class="home-start__intro-block">
       <Text variant="display" as="h1">{T('siteName')}</Text>
       <p class="home__tagline">{T('homeTagline')}</p>
     </div>
-    {/* Décorative : la phrase d'accroche dit déjà tout, d'où l'alt vide. */}
-    <figure class="home__figure">
-      <img class="home__picture" src="/images/varieties/quickfire/fruit.webp" alt="" width="960" height="1200" fetchpriority="high" />
-      <figcaption><span class="image-credit">{T('licenseGenerated')}</span></figcaption>
-    </figure>
-  </header>
-
-  {start && firstPage && (
-    <section class="home__section home-start">
-      {startImage && (
-        <figure class="home-start__figure">
-          <img class="home-start__picture" src={startImage.src} alt={startImage.alt} width={startImage.width} height={startImage.height} loading="lazy" />
-          <ImageCredit label={startImage.credit} {...(startImage.creditUrl ? { href: startImage.creditUrl, title: startImage.creditTitle } : {})} />
-        </figure>
-      )}
+    {start && firstPage && startImage && (
+      <figure class="home-start__figure">
+        <img class="home-start__picture" src={startImage.src} alt={startImage.alt} width={startImage.width} height={startImage.height} fetchpriority="high" />
+        <ImageCredit label={startImage.credit} {...(startImage.creditUrl ? { href: startImage.creditUrl, title: startImage.creditTitle } : {})} />
+      </figure>
+    )}
+    {start && firstPage && (
       <div class="home-start__text">
         <BrushBanner tone="red">{p(start.title)}</BrushBanner>
         <p class="home-start__intro">{p(start.intro)}</p>
@@ -86,8 +80,8 @@ const easy = (await getCollection('varieties'))
           <a class="home-start__path" href={getRelativeLocaleUrl(lang, 'guide/commencer')}>{fill(T('homeStartSteps'), { n: start.pages.length })}</a>
         </p>
       </div>
-    </section>
-  )}
+    )}
+  </header>
 
   {easy.length > 0 && (
     <section class="home__section">

@@ -38,7 +38,7 @@ test('les portraits générés chargent et leur provenance reste visible sur les
 test('la provenance est au même endroit sur toutes les images : en bas à droite, dans l’image', async ({ page }) => {
   for (const [url, selector] of [
     ['/fr/varietes/7-pot-primo/', '.hero__media'], ['/fr/varietes/carolina-reaper/', '.hero__media'], ['/fr/varietes/carolina-reaper/', '#le-fruit .figure'],
-    ['/fr/varietes/', '.vcard__media'], ['/fr/guide/page/semer-une-graine-de-piment/', '.screen__media'], ['/fr/', '.home__figure'],
+    ['/fr/varietes/', '.vcard__media'], ['/fr/guide/page/semer-une-graine-de-piment/', '.screen__media'], ['/fr/', '.home-start__figure'],
   ] as const) {
     await page.goto(url);
     const holder = page.locator(selector).first();

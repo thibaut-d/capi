@@ -109,6 +109,14 @@ Pas de grands aplats de couleur, pas de dégradés décoratifs. La couleur vient
   audit de rendu) : trois portes, une idée à la fois. D'abord « Commencer », le parcours débutant,
   en grand avec sa photo ; puis six variétés notées faciles qui ont une vraie photo, et le lien vers
   tout le catalogue ; puis le guide et Mon jardin.
+- **Le premier écran de l'accueil porte l'action** (décision du propriétaire du 2026-12-03, revue sur
+  téléphone) : le nom, l'accroche, la photo du parcours « Commencer » et son bouton, sans photo décorative
+  avant. Une seule grande image par écran, jamais deux images empilées.
+- **Provenance discrète** (même décision) : « Générée » ou la licence reste au coin bas droit de l'image,
+  en 14 px, graisse normale, sur un voile semi-transparent ; elle ne doit pas se lire avant l'image.
+- **Barre d'onglets au ton du papier** (même décision) : fond ivoire, filet fin en haut ; un libellé trop
+  long pour sa colonne passe à la ligne au lieu de déborder ou de descendre sous 14 px, même quand le
+  téléphone agrandit le texte.
 
 ## 6. Ce qui reste
 
