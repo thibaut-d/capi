@@ -1,0 +1,140 @@
+{
+  "id": "fruits-qui-ne-murissent-pas",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Fruits qui ne mûrissent pas" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si ton fruit est normal, et par où commencer s'il tarde à changer de couleur." },
+  "brief": { "fr": "Page de Plant Doctor (action). Message central : une couleur sombre (violette, brune, presque noire) ou des rayures violettes ne sont pas forcément un problème : la couleur finale dépend de la variété (UConn : jaune, orange, rouge, violet ou brun chocolat ; Antioxidants 2022 : fruits jeunes d'ivoire à vert, parfois violet, lignées qui mûrissent du violet au rouge, du lilas au rouge, du violet au jaune, une lignée violette de bout en bout), des nuits fraîches font apparaître des rayures violettes sur un poivron vert sans effet sur le goût (MSU), le violet est la couleur du fruit jeune qui passe souvent au rouge (MSU), un jalapeño passe du vert et noir au rouge (Maryland). Si le fruit reste vraiment vert : variété lente, chaleur forte ou manque d'eau, manque de lumière ou plants serrés, charge en fruits (Maryland, réponse d'expert) ; un manque d'engrais est possible mais sans doute pas en cause si le plant pousse bien. Aucune source lue ne chiffre la fréquence ni la température de maturation. Fin de saison : un poivron vert cueilli ne rougit en général pas (Maryland, NMSU : non climactérique, des travaux récents le nuancent) ; les piments forts peuvent un peu mûrir ; piment sensible au gel (NMSU H-240) ; l'astuce du sac avec une banane n'est étayée par aucune source lue. Photo : trois jalapeños cueillis (Commons, CC BY-SA 4.0), du vert au rouge séché, dit dans l'alt. Pas de page « Reconnaître un piment mûr » publiée : lien vers « Récolter »." },
+  "body": [],
+  "related": ["recolter", "que-faire-de-ma-recolte-vue-d-ensemble", "croissance-du-fruit", "de-la-fleur-au-fruit", "fruit-noir-au-bout", "fruits-fendus", "des-fleurs-mais-pas-de-fruits", "le-cycle-complet-du-piment"],
+  "tags": ["diagnostic", "fruit", "maturation", "couleur", "récolte", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "image": "guide/plant-doctor/fruits-qui-ne-murissent-pas/jalapenos-maturation.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le fruit a sa taille mais reste vert, ou change de couleur très lentement. Un piment passe par plusieurs couleurs avant la couleur finale." },
+      "details": {
+        "text": { "fr": "UConn : un fruit laissé sur le plant mûrit vers le jaune, l'orange, le rouge, le violet ou le brun chocolat. Antioxidants (2022, lignées de Capsicum annuum et une lignée de C. chinense) : les fruits jeunes vont de l'ivoire au vert, parfois au violet ; les fruits mûrs du blanc au jaune, à l'orange, au rouge, voire à une teinte brune. Photo : Conrads (Commons, CC BY-SA 4.0), trois jalapeños côte à côte, du vert au rouge séché ; la page du fichier dit que le fruit de gauche ressemblait à celui de droite environ deux mois avant la photo. Ils sont cueillis, sur une serviette : la photo ne montre pas la maturation sur le plant." },
+        "sources": [
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" },
+          { "label": "Ripening-Induced Changes in the Nutraceutical Compounds of Differently Coloured Pepper (Capsicum annuum L.) Breeding Lines, Antioxidants 2022 (CC BY 4.0)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027134/", "grade": "A" },
+          { "label": "Wikimedia Commons, Jalapeño Peppers - levels of ripening.JPG (Conrads, CC BY-SA 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Jalape%C3%B1o_Peppers_-_levels_of_ripening.JPG", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-couleur",
+      "icon": "color",
+      "title": { "fr": "Une couleur sombre est-elle grave ?" },
+      "text": { "fr": "Violet, brun ou presque noir : ce n'est pas forcément un problème. Regarde la couleur et l'endroit." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Fruit violet ou très sombre, puis rouge : peut être normal pour la variété" },
+          { "fr": "Rayures violettes sur un fruit vert quand les nuits fraîchissent : sans effet sur le goût" },
+          { "fr": "Lignes brunes et sèches sur la peau : le liège, lis « Fruits fendus »" },
+          { "fr": "Une variété dont la couleur mûre est jaune, violette ou brune : ce n'est pas du rouge raté" },
+          { "fr": "Noir au bout du fruit, creux : autre chose, lis « Fruit noir au bout »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "MSU (poivron) : les pigments violets se forment mieux au frais ; le violet est la couleur du fruit jeune, qui devient souvent rouge ; des variétés vertes prennent des rayures violettes quand les nuits fraîchissent, sans effet sur le goût. Université du Maryland (jalapeño) : les fissures apparaissent quand le fruit passe du vert et noir au rouge. Antioxidants 2022 : lignées qui mûrissent du lilas au rouge, du violet au rouge, du violet au jaune ; une lignée de C. chinense reste violette à tous les stades. UConn : la couleur mûre peut être jaune, orange, rouge, violette ou brun chocolat. Aucune source lue ne dit comment reconnaître à l'œil un fruit sombre sain d'un fruit malade, hors le bout creux et noir de la pourriture apicale, traitée dans sa page. Sur « Fruit noir au bout » : UF/IFAS note que les fruits atteints peuvent mûrir trop tôt." },
+        "sources": [
+          { "label": "Michigan State University Extension, Green bell pepper showing purple striping due to cool temperatures in September", "url": "https://www.canr.msu.edu/news/green_bell_pepper_showing_purple_striping_due_to_cool_temperatures_in_septe", "grade": "B" },
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" },
+          { "label": "Ripening-Induced Changes in the Nutraceutical Compounds of Differently Coloured Pepper (Capsicum annuum L.) Breeding Lines, Antioxidants 2022 (CC BY 4.0)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027134/", "grade": "A" },
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute pas d'engrais : un plant qui pousse bien n'en manque sans doute pas." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "La variété. Quelle est sa couleur mûre ? Met-elle longtemps à mûrir ?" },
+          { "fr": "La chaleur et l'eau. Journées très chaudes, ou plant qui a soif ?" },
+          { "fr": "La lumière et la place. Plant à l'ombre, ou serré contre ses voisins ?" },
+          { "fr": "Le nombre de fruits. Le plant en porte-t-il beaucoup à la fois ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'un expert de la ligne d'information de jardinage, janvier 2026) : le manque de lumière ou la plantation serrée, les stress comme la chaleur et la sécheresse, les variétés longues ou lentes à mûrir, un manque de fertilité (probablement pas en cause si les plants poussent bien), la charge en fruits. Aucune source lue ne chiffre la fréquence de ces causes ni la température qui retarde la maturation : l'ordre suit la facilité du contrôle. Le conseil porte sur les piments doux et forts d'un jardin du Maryland." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-variete",
+      "icon": "heritage",
+      "title": { "fr": "Si c'est la variété" },
+      "text": { "fr": "Attends : certaines variétés mettent longtemps à mûrir. L'an prochain, tu peux en choisir une qui mûrit plus vite." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert) : certaines variétés ont une longue durée avant la récolte ou mûrissent lentement ; choisir des variétés qui mûrissent plus vite. Aucune source lue ne donne de durée type pour une variété : la fiche ou le sachet de la variété peut en donner une, sans valeur de source ici." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Chaleur ou manque d'eau" },
+      "text": { "fr": "Arrose avant que le pot sèche complètement. Pendant les fortes chaleurs, le piment peut mûrir plus tard, et on ne connaît pas d'astuce pour l'accélérer." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert) : la chaleur et la sécheresse sont des stress qui retardent la maturation ; la fructification est freinée en plein été par les fortes températures de jour et de soirée, et la plus grande part de la récolte arrive plus tard (observation de jardiniers du Maryland, qui ne vaut pas pour tous les climats). Arroser avant que le pot sèche est une déduction du manque d'eau cité, aucune source lue n'en teste l'effet sur la maturation. Aucun seuil de température lu." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Lumière et place" },
+      "text": { "fr": "Mets le plant dans un endroit plus lumineux, ou écarte-le de ses voisins. On ne sait pas combien de lumière il faut pour mûrir." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert) : une lumière insuffisante ou une plantation serrée sont citées parmi les causes d'un fruit qui reste vert. Aucune source lue ne chiffre la lumière ni l'écartement nécessaires. Déplacer ou écarter le plant est la conséquence directe de la cause citée, pas une consigne lue." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-charge",
+      "icon": "basket",
+      "title": { "fr": "Si le plant porte trop" },
+      "text": { "fr": "Retire quelques fruits verts : le plant en aura moins à nourrir, et les autres peuvent mûrir plus vite. On ne sait pas combien en enlever." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert) : retirer une partie des fruits peut accélérer la maturation ; aucune quantité donnée. Marcelis et al. 2004 (poivron doux, serre, une variété) : plus on garde de fruits âgés sur le plant, plus les fleurs et les fruits suivants avortent (0, 1, 2 ou 4 fruits gardés : 8, 58, 88 puis 100 % d'avortement) ; ce résultat porte sur la chute des fleurs, pas sur la couleur du fruit." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "regle-fin-de-saison",
+      "icon": "hourglass",
+      "title": { "fr": "Si la saison se termine" },
+      "text": { "fr": "Cueille les fruits de pleine taille avant le gel, car le piment craint le gel. Un fruit tout vert cueilli rougit en général peu, sauf parfois un piment fort ; l'astuce de la banane n'est pas prouvée." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert) : les piments ne changent en général pas de couleur après la récolte ; les piments forts ramollissent et mûrissent un peu s'ils sont cueillis au stade vert pleinement mûr. NMSU (blog horticole, 2021) : le poivron est classé non climactérique, donc ne pas attendre qu'un poivron vert devienne jaune après cueillette ; des travaux récents classent certains types de piment comme climactériques ou semi-climactériques. Aucune source lue ne montre qu'une banane dans un sac fait mûrir un piment. NMSU H-240 : le piment est très sensible au gel ; planter après le dernier gel. UConn (poivron) : le poivron vert est un fruit immature qui peut se cueillir quand il est ferme. Aucune source lue ne dit combien de temps un piment cueilli met à mûrir." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "NMSU, Southwest Yard and Garden, Green to Red but Not Green to Yellow? Final Harvest Questions (Thompson, 2021)", "url": "https://swyg.nmsu.edu/2021/112721.html", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

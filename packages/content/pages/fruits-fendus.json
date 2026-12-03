@@ -1,0 +1,123 @@
+{
+  "id": "fruits-fendus",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Fruits fendus" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras distinguer de fines lignes brunes sans gravité d'une vraie fente, et par où commencer." },
+  "brief": { "fr": "Page de Plant Doctor (action). Message central : de fines lignes brunes, en long ou en rayons (le liège, corking), ne gâtent pas un piment (Iowa State : « fine to use »), et un jalapeño peut avoir de fines fissures quel que soit le temps, qui cicatrisent sans toucher à la qualité (Maryland). Une vraie fente vient plutôt d'une croissance rapide du fruit après un arrosage ou une pluie qui suit un long sec (Iowa State, Maryland), de la rosée sur le haut du fruit (Maryland), d'un engrais très riche en azote sur un plant déjà chargé de fruits mûrs (Maryland, plusieurs légumes) ; un fruit couvert de feuilles se fend moins (Maryland). Quatre causes, de la plus facile à contrôler à la plus compliquée, sans classement par fréquence : eau, abri, variété, engrais. Les conseils viennent des légumes du jardin en général (tomate, melon, jalapeño) : le texte visible le dit là où il change l'action. Aucune photo libre d'un piment fendu ou à liège trouvée : picto. Aucun chiffre, aucune dose." },
+  "body": [],
+  "related": ["fruit-noir-au-bout", "fruits-qui-ne-murissent-pas", "reserve-d-eau-meches-et-ollas", "goutte-a-goutte", "choisir-son-paillage", "croissance-du-fruit", "recolter"],
+  "tags": ["diagnostic", "fruit", "fente", "liège", "corking", "arrosage", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "La peau du fruit s'ouvre, ou de fines lignes brunes la marquent. Des lignes sèches et brunes, comme du bouchon, ne gâtent pas le fruit." },
+      "details": {
+        "text": { "fr": "Iowa State (légumes et météo) : sur le piment, des lignes ou fentes brunes, en long ou en rayons, souvent appelées « corking » (liège) ; elles viennent de variations d'humidité et de température ; certaines variétés, comme de vieux jalapeños, y sont plus sujettes ; « les piments avec du liège sont bons à utiliser ». Université du Maryland : les jalapeños portent des fissures très superficielles quel que soit le temps, qui commencent quand le fruit passe du vert et noir au rouge ; la peau fendue devient calleuse et la qualité à table n'est pas touchée. Aucune photo libre d'un piment fendu ou à liège n'a été trouvée : l'écran montre un picto." },
+        "sources": [
+          { "label": "Iowa State University Extension, Weather-related problems in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/weather-related-problems-vegetable-garden", "grade": "B" },
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-fente",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde la forme de la fente" },
+      "text": { "fr": "Note si ce sont de fines lignes ou une vraie fente, et ce qui s'est passé avant : pluie, arrosage, rosée." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Fines lignes brunes, en long ou en rayons (le liège) : le fruit se mange" },
+          { "fr": "Fines fissures sur un jalapeño qui passe du vert foncé au rouge : possible quel que soit le temps" },
+          { "fr": "Fente après une grosse pluie ou un arrosage qui suit une longue sécheresse : le fruit a grossi trop vite" },
+          { "fr": "Fines fentes en anneau près de la queue : la rosée peut en être la cause" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State : la fente vient d'une pluie forte ou d'une irrigation après une longue période sèche, qui provoque une croissance rapide pendant la maturation. Université du Maryland : la rosée qui se pose sur le haut du fruit, là où il s'attache à la tige, peut le fendre en fins anneaux ; les peaux mûres manquent de souplesse et se fendent sous la pression de l'eau absorbée. Les pages lues portent sur plusieurs légumes (tomate, melon, jalapeño) : le piment n'y est pas traité seul. Aucune source lue ne donne la fréquence de ces causes." },
+        "sources": [
+          { "label": "Iowa State University Extension, Weather-related problems in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/weather-related-problems-vegetable-garden", "grade": "B" },
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne change pas d'engrais avant d'avoir fait les points 1 à 3." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "L'eau. La terre sèche-t-elle beaucoup, puis reçoit-elle d'un coup beaucoup d'eau ?" },
+          { "fr": "L'abri. Le fruit est-il à nu, sous la pluie ou la rosée, sans feuilles autour ?" },
+          { "fr": "La variété. Est-ce un jalapeño, avec de fines lignes brunes seulement ?" },
+          { "fr": "L'engrais. As-tu donné un engrais riche en azote (il fait pousser les feuilles) à un plant déjà chargé de fruits mûrs ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Université du Maryland : l'humidité du sol irrégulière, la rosée, l'engrais azoté sur des plants mûrs, la génétique et l'absence de feuilles autour du fruit sont citées pour les tomates, melons, concombres, aubergines, poivrons et choux. Les conseils sur l'engrais et la rosée ne sont pas testés sur le piment en pot." },
+        "sources": [
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est l'eau" },
+      "text": { "fr": "Arrose à fond, à intervalles réguliers : ni très sec, ni trempé. Pour limiter les écarts, couvre la terre d'une couche de feuilles ou de paille, le paillage." },
+      "details": {
+        "text": { "fr": "Université du Maryland : arroser profondément et régulièrement pendant la saison ; pailler avec des matières organiques pour garder une humidité égale ; éviter les sols mal drainés ; pour le piment, un arrosage profond constant aide à limiter le problème. Iowa State : fournir une humidité régulière, pailler et arroser par temps sec. Les pages portent sur les légumes du jardin ; aucune ne parle du piment en pot. Les pages du guide sur la réserve d'eau et le goutte-à-goutte disent comment lisser l'arrosage." },
+        "sources": [
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" },
+          { "label": "Iowa State University Extension, Weather-related problems in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/weather-related-problems-vegetable-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-abri",
+      "icon": "leaf",
+      "title": { "fr": "Si le fruit est à nu" },
+      "text": { "fr": "Laisse les feuilles couvrir les fruits : à l'abri, ils se fendent moins. Dehors, quand la pluie ou la rosée est forte, cueille un peu avant la pleine maturité." },
+      "details": {
+        "text": { "fr": "Université du Maryland : les fruits couverts de feuilles résistent mieux aux fentes ; envisager de cueillir avant la pleine maturité quand les pluies ou la rosée sont fréquentes ; pour les piments et les melons, un arrosage profond constant et une récolte avant la pleine maturité sur la plante limitent le problème. Ne pas dégarnir le plant autour des fruits est une déduction de la page : aucune source lue ne teste l'effeuillage sur le piment. Pluie et rosée ne concernent que la culture dehors." },
+        "sources": [
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-variete",
+      "icon": "heritage",
+      "title": { "fr": "Si c'est le liège" },
+      "text": { "fr": "Rien à soigner : un fruit à fines lignes brunes se mange. L'an prochain, tu peux choisir une variété décrite comme résistante aux fentes." },
+      "details": {
+        "text": { "fr": "Iowa State : les piments avec du liège sont bons à utiliser ; de vieux jalapeños y sont plus sujets. Université du Maryland : les fissures superficielles du jalapeño cicatrisent et la qualité à table n'est pas touchée. UConn : la variété de jalapeño Colima est décrite aux fruits à paroi mince et résistants aux fentes (description d'une variété, pas un essai). Une fente profonde n'est pas le liège : reprends les points 1, 2 et 4." },
+        "sources": [
+          { "label": "Iowa State University Extension, Weather-related problems in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/weather-related-problems-vegetable-garden", "grade": "B" },
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" },
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-engrais",
+      "icon": "flask",
+      "title": { "fr": "Si c'est l'engrais" },
+      "text": { "fr": "N'apporte pas d'engrais riche en azote à un plant qui porte déjà des fruits mûrs. L'azote est l'élément qui fait pousser les feuilles." },
+      "details": {
+        "text": { "fr": "Université du Maryland : fertiliser des plants mûrs avec des engrais très riches en azote (nitrate d'ammonium, urée) peut fendre les fruits et les rendre immangeables ; la page parle des légumes en général, sans dose pour le piment ni pour le pot. UConn : trop d'azote fait pousser les feuilles au détriment des fruits. Aucune dose n'est donnée ici." },
+        "sources": [
+          { "label": "Université du Maryland, Cracking in vegetables", "url": "https://extension.umd.edu/resource/cracking-vegetables", "grade": "B" },
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

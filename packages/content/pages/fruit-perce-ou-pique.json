@@ -1,0 +1,130 @@
+{
+  "id": "fruit-perce-ou-pique",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Fruit percé ou piqué" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître qui a percé le fruit avant de traiter, et commencer par les gestes simples." },
+  "brief": { "fr": "Page de Plant Doctor (action). Quatre bêtes décrites par les sources lues : sphinx de la tomate (grosse chenille verte à pointe arrière, trous dans le fruit, Minnesota), limaces (trous irréguliers dans feuilles, fleurs et fruits, la nuit ; bave séchée, Minnesota), ver gris (bête grise ou brune cachée dans le sol le jour, enroulée en C ; certaines espèces montent manger feuilles et fruits du piment, Minnesota), larve dans le fruit (ver de la tomate : galerie près du calice, fruit qui pourrit, rougit et tombe tôt ; charançon du piment : larves à l'intérieur, jeunes fruits qui tombent, Californie, UC IPM). Départage par ce qu'on voit sur le plant, le soir et dans le sol ; ordre de contrôle du plus simple au plus compliqué, sans classement par fréquence (aucune source lue). Gestes sans produit d'abord (ramassage à la main, eau savonneuse, arrosage au pied le matin, retrait des fruits tombés) ; produits cités seulement dans les détails, sans dose. Les fruits « piqués » par des punaises ou d'autres bêtes : UConn les liste comme ravageurs sans décrire leurs piqûres, le texte visible le dit. Photo : larves du charançon du piment (Bugwood, CC BY 3.0), insecte cité pour la Californie, dit dans le texte visible et l'alt, placée sur l'écran de la larve et pas sur l'écran d'entrée." },
+  "body": [],
+  "related": ["petites-betes-sous-les-feuilles", "est-ce-vraiment-un-ravageur", "la-routine-que-regarder-chaque-jour-chaque-semaine", "fruit-noir-au-bout", "fleurs-qui-tombent", "des-fleurs-mais-pas-de-fruits"],
+  "tags": ["diagnostic", "fruit", "chenille", "limace", "ver gris", "charançon", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Un trou dans le fruit, une morsure, ou un fruit qui pourrit près de la queue. Trouve qui l'a fait avant d'agir." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (page de diagnostic du piment, « trous dans le fruit ») : trois causes, le sphinx de la tomate, les limaces et les vers gris. UC IPM (Californie) : le ver de la tomate perce le fruit près du calice, le fruit pourrit, rougit et tombe tôt ; les larves du charançon du piment vivent dans les fruits et font tomber les jeunes fruits. UConn cite aussi parmi les ravageurs du piment la punaise terne, les punaises, la pyrale du maïs et la mouche du piment, sans décrire ce que chacune fait au fruit : les fruits piqués sans trou net ne sont donc pas traités ici. Aucune source lue ne classe ces causes par fréquence." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: holes in fruit", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitholes.html", "grade": "B" },
+          { "label": "UC IPM, Tomato fruitworm (peppers)", "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-fruitworm/", "grade": "B" },
+          { "label": "UC IPM, Pepper weevil (peppers)", "url": "https://ipm.ucanr.edu/agriculture/peppers/pepper-weevil/", "grade": "B" },
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-trou",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde le trou et le plant" },
+      "text": { "fr": "Compare ce que tu vois avec ces cas. Une loupe aide beaucoup." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Gros trous, feuilles mangées, grosse chenille verte (jusqu'à 10 cm) avec une pointe à l'arrière : sphinx" },
+          { "fr": "Trous irréguliers, traînées de bave séchée, rien le jour : limaces" },
+          { "fr": "Fruit mangé, bête grise ou brune qui s'enroule en « C » dans la terre : ver gris" },
+          { "fr": "Fruit qui pourrit près de la queue, rougit trop tôt ou tombe : peut-être une larve (le bébé de l'insecte, un petit ver) dedans" },
+          { "fr": "Fines piqûres sans trou net : d'autres bêtes existent, cherche à la loupe" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota, sphinx : chenille verte à marques blanches, jusqu'à 4 pouces (10 cm), avec une saillie en forme de queue ; elle mange aussi les feuilles et peut dégarnir le plant. Minnesota, limaces : mangent la nuit, 1/4 à 2 pouces, mous, bruns ou gris ; une traînée de bave séchée montre qu'elles sont passées ; elles font des trous irréguliers dans feuilles, fleurs et fruits. Minnesota, vers gris : gris ou bruns, jusqu'à 2 pouces, cachés dans la terre le jour, enroulés en C quand on les dérange ; certaines espèces montent sur piments et tomates et mangent feuilles et fruits en fin de saison. UC IPM : larve du ver de la tomate blanc crème à tête noire puis jaune-vert à presque noir à lignes blanches ; larves du charançon : blanc cassé à tête brune, 6 mm. Aucune source lue ne décrit à quoi ressemble la piqûre d'une punaise sur un fruit de piment." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: holes in fruit", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitholes.html", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Tomato hornworms", "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Cutworms", "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms", "grade": "B" },
+          { "label": "UC IPM, Tomato fruitworm (peppers)", "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-fruitworm/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne traite rien avant d'avoir trouvé la bête." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Le jour. Y a-t-il une grosse chenille verte sur les feuilles ou les fruits ?" },
+          { "fr": "Le soir, à la lampe. Vois-tu des limaces ou leur bave ?" },
+          { "fr": "La terre. Une bête grise qui s'enroule en « C » près du pied ?" },
+          { "fr": "Le fruit. Une larve dedans, ou un trou près de la queue ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "L'ordre suit la facilité du contrôle : aucune source lue n'en donne la fréquence. Minnesota (limaces) : chercher le soir avec une lampe ; (vers gris) : confirmer en passant la main dans la terre, dans un pied de rayon autour des dégâts ; ils se cachent le jour. Si rien n'est trouvé, la page « Petites bêtes sous les feuilles » aide à reconnaître d'autres bêtes." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Cutworms", "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-sphinx",
+      "icon": "eye",
+      "title": { "fr": "Si c'est un sphinx" },
+      "text": { "fr": "Ramasse les chenilles à la main et jette-les dans de l'eau savonneuse. Si tu vois des cocons blancs comme du riz sur une chenille, laisse-la : ce sont des guêpes qui la tuent." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : cueillir les sphinx à la main est le moyen le plus efficace ; les jeter dans de l'eau savonneuse ; les cocons blancs d'un petit parasite (la guêpe braconide) sur la chenille signalent qu'elle va mourir, laisser les chenilles pour que les guêpes sortent ; retirer les mauvaises herbes où les femelles pondent. La page dit que les produits sont rarement nécessaires et cite des produits peu risqués (Bt, spinosad, savon insecticide), sans les reprendre ici ni donner de dose. La page porte d'abord sur la tomate : le piment est cité comme plante hôte." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Tomato hornworms", "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: holes in fruit", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitholes.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-limaces",
+      "icon": "drop",
+      "title": { "fr": "Si ce sont des limaces" },
+      "text": { "fr": "Ramasse-les le soir à la lampe et mets-les dans de l'eau savonneuse. Arrose le matin, au pied, sans mouiller les fruits." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : ramasser les limaces à la main et les noyer dans de l'eau savonneuse ou les écraser ; arroser le matin, à la base de la plante, sans mouiller feuilles, fleurs ni fruits ; l'excès d'ombre et d'humidité en augmente le nombre ; en général, elles ne gênent pas les plantes en plein soleil. La page cite aussi des pièges et des barrières, sans effet assuré (le cuivre dissuaderait, la terre de diatomée est en général inefficace) : non repris. Les appâts ne viennent qu'en dernier recours." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-ver-gris",
+      "icon": "search",
+      "title": { "fr": "Si c'est un ver gris" },
+      "text": { "fr": "Retourne la terre près du pied : le ver gris s'y cache le jour, enroulé en « C ». Retire-le à la main et jette-le dans de l'eau savonneuse." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : confirmer en passant la main dans la terre près des dégâts ; retirer à la main et noyer dans de l'eau savonneuse ; un collier de carton ou de papier d'aluminium autour d'un jeune plant, enfoncé de quelques centimètres, arrête la plupart des espèces ; retirer les restes de plantes et les mauvaises herbes ; les produits sont rarement nécessaires au jardin. La page dit que les vers gris sont surtout un problème des jeunes plants au début de la saison : sur un fruit déjà gros, ils viennent d'espèces qui montent sur la plante." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Cutworms", "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-larve",
+      "icon": "shield",
+      "image": "guide/plant-doctor/fruit-perce-ou-pique/charancon-larves.webp",
+      "title": { "fr": "Une larve dans le fruit" },
+      "text": { "fr": "Retire et jette les fruits percés ou tombés. La photo montre des larves du charançon du piment, un insecte cité pour la Californie : on ne sait pas s'il vit chez toi." },
+      "details": {
+        "text": { "fr": "UC IPM, charançon du piment : coléoptère de 3 mm, corps sombre à reflet cuivré ; les femelles pondent dans des trous des boutons ou à la base des jeunes fruits ; les larves vivent dans les fruits et font tomber les jeunes fruits ; les gros fruits restent souvent sur le plant malgré les larves ; gestes non chimiques : retirer les fruits tombés ou écartés pendant la saison et à la récolte, détruire les fruits après la récolte, inspecter les plants achetés, retirer les morelles sauvages (solanacées) autour, ne pas replanter de solanacées derrière. UC IPM, ver de la tomate : les larves entrent près du calice ; surveiller le haut des plants, désherber, ne pas planter près du maïs. Ces pages portent sur des cultures en plein champ de Californie ; aucune source lue ne dit si le charançon vit en Europe. Photo : Alton N. Sparks Jr., Université de Géorgie, Bugwood.org (Commons, CC BY 3.0) : larves et pupes blanches, la page du fichier dit que tous les stades vivent dans les boutons et les fruits." },
+        "sources": [
+          { "label": "UC IPM, Pepper weevil (peppers)", "url": "https://ipm.ucanr.edu/agriculture/peppers/pepper-weevil/", "grade": "B" },
+          { "label": "UC IPM, Tomato fruitworm (peppers)", "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-fruitworm/", "grade": "B" },
+          { "label": "Wikimedia Commons, Anthonomus eugenii 1327141.jpg (Alton N. Sparks Jr., Bugwood.org, CC BY 3.0)", "url": "https://commons.wikimedia.org/wiki/File:Anthonomus_eugenii_1327141.jpg", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}
