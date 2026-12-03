@@ -7,8 +7,10 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   // Quatre processus : le serveur de préversion (un seul processus Node) est le goulot, huit navigateurs
   // ne vont pas plus vite (2,3 min dans les deux cas) mais font dépasser les délais du service worker
-  // (installation du pré-cache) et des captures pleine page d'un test à l'autre.
-  workers: 4,
+  // (installation du pré-cache) et des captures pleine page d'un test à l'autre. En CI, le réglage par
+  // défaut de Playwright (la moitié des cœurs du runner) : forcer quatre processus sur le runner GitHub
+  // faisait échouer captures.spec et chez-moi.spec par délai dépassé depuis le 2026-12-03 (3c7c9ffd).
+  ...(process.env.CI ? {} : { workers: 4 }),
   reporter: [['list'], ['html', { open: 'never' }]],
   // Les captures de référence sont propres à la plateforme (suffixe -win32 / -linux) : pas de
   // référence Linux encore — la comparaison visuelle tourne en local.
