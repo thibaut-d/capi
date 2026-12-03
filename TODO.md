@@ -1241,8 +1241,10 @@ puis réunies dans un grand PDF où l'on cherche l'unité graphique.
    graphique conforme à la [charte](docs/design/charte-graphique.md).
 
 **Notes du pilote « Guide visuel » (2026-12-02).**
-- Plant Doctor : écran d'entrée en place ; symptômes à écrire (`packages/content/doctor/entry.json`,
-  « Qu'est-ce que tu vois ? » ; un symptôme reçoit son `target` quand sa page existe).
+- [x] *(2026-12-03)* Plant Doctor : écran « Qu'est-ce que tu vois ? » et les 23 pages de symptômes
+  écrites, chacune relue par un agent indépendant puis corrigée (sources dans
+  `sources/guide/plant-doctor/sources.md`). Reste : validation à l'écran par le propriétaire ;
+  photos manquantes (pictos) ; fiches d'éléments nutritifs vers lesquelles renvoyer.
 - Suites des essais pilotes décidées le 2026-12-02 ([guide-plan.md](docs/content/guide-plan.md) § 1 bis) :
   source pour « sable » et « arrosage par le dessous », fiche drosophile, question « Dans quoi
   poussent tes plants ? » dans le lieu de culture, licences CC BY-SA 2.0 et 3.0 DE avec deux
