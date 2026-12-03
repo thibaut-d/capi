@@ -1,0 +1,24 @@
+---
+// Une entrée d'un chapitre : une vignette (image, sinon picto), un titre, une ligne. Toute la ligne est
+// cliquable (le lien du titre s'étire). Reçoit des valeurs résolues, jamais une page ni une fiche.
+type Props = {
+  href: string;
+  title: string;
+  lead: string;
+  icon: string;
+  tag?: string | undefined;
+  image?: { src: string; width: number; height: number } | undefined;
+};
+const { href, title, lead, icon, tag, image } = Astro.props;
+---
+
+<li class="chapter-card" data-chapter-card>
+  {image
+    ? <img class="chapter-card__picture" src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />
+    : <span class="chapter-card__picture chapter-card__picture--icon"><span class="icon" aria-hidden="true" data-icon={icon}></span></span>}
+  <div class="chapter-card__text">
+    {tag && <p class="chapter-card__tag">{tag}</p>}
+    <h3 class="chapter-card__title"><a href={href}>{title}</a></h3>
+    {lead && <p class="chapter-card__lead">{lead}</p>}
+  </div>
+</li>

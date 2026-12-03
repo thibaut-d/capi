@@ -4,6 +4,7 @@ export * from './crop';
 export * from './variety';
 export * from './page';
 export * from './path';
+export * from './chapter';
 export * from './glossary';
 export * from './thing';
 export * from './organism';

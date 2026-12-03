@@ -22,7 +22,7 @@ const organism = (over: Record<string, unknown> = {}): Organism => organismSchem
 const content = (parts: { things?: Thing[]; organisms?: Organism[]; images?: ImageEntry[] } & Partial<Content> = {}): Content => {
   const things = parts.things ?? []; const organisms = parts.organisms ?? [];
   return {
-    crops: [], varieties: [], pages: [], paths: [], glossary: [], setups: [], doctor: [], ...parts, things, organisms,
+    crops: [], varieties: [], pages: [], paths: [], glossary: [], setups: [], doctor: [], chapters: [], ...parts, things, organisms,
     images: parts.images ?? [...things, ...organisms].map((x) => image(x.image)),
   };
 };

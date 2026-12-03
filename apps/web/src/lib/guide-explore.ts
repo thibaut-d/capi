@@ -17,13 +17,23 @@ export const chapterTitleKey: Record<ChapterId, UiKey> = {
   'vie-invisible': 'chapterVieInvisible', graines: 'chapterGraines',
 };
 
-/** Les chapitres qui ont du contenu : leur segment sous `/<lang>/guide/`. Les autres sont « en préparation ». */
-const OPEN_CHAPTERS: Partial<Record<ChapterId, string>> = { betes: 'betes', 'terreau-coco': 'pot-et-sol', probleme: 'mon-plant-a-un-probleme' };
+/**
+ * Deux chapitres gardent leur cible directe, plus riche qu'une liste de cartes : « Mon plant a un
+ * problème » ouvre Plant Doctor (l'écran « Qu'est-ce que tu vois ? »), « Les bêtes du jardin » le
+ * catalogue en photos. Leur fichier de chapitre place pourtant leurs pages (validateur) et leur page
+ * de chapitre existe, avec ces deux entrées en tête de section.
+ */
+const DIRECT_TARGETS: Partial<Record<ChapterId, string>> = { betes: 'betes', probleme: 'mon-plant-a-un-probleme' };
 
-/** Le lien d'un chapitre (convention du site : barre finale), ou `undefined` s'il n'a pas encore de contenu. */
-export const chapterHref = (id: ChapterId, lang: string): string | undefined => {
-  const segment = OPEN_CHAPTERS[id];
-  return segment ? `/${lang}/guide/${segment}/` : undefined;
+/**
+ * Le lien d'un chapitre (convention du site : barre finale) : sa cible directe, sinon sa page de
+ * chapitre quand elle a au moins un élément publié (`open`, calculé sur le contenu), sinon rien — le
+ * chapitre est « en préparation ».
+ */
+export const chapterHref = (id: ChapterId, lang: string, open: ReadonlySet<ChapterId>): string | undefined => {
+  const direct = DIRECT_TARGETS[id];
+  if (direct) return `/${lang}/guide/${direct}/`;
+  return open.has(id) ? `/${lang}/guide/chapitre/${id}/` : undefined;
 };
 
 /** Une image par famille (chemins du manifeste `images.json`, photoréalistes générés). */
@@ -54,13 +64,13 @@ export const homeActionHref = (to: string, lang: string): string => {
 export type ExploreFamily = { id: FamilyId; titleKey: UiKey; image: string; chapters: { id: ChapterId; titleKey: UiKey; href?: string }[] };
 
 /** Les familles prêtes à rendre, dans l'ordre du plan. */
-export function exploreFamilies(lang: string): ExploreFamily[] {
+export function exploreFamilies(lang: string, open: ReadonlySet<ChapterId>): ExploreFamily[] {
   return GUIDE_FAMILIES.map((family) => ({
     id: family.id,
     titleKey: familyTitleKey[family.id],
     image: familyImage[family.id],
     chapters: family.chapters.map((id) => {
-      const href = chapterHref(id, lang);
+      const href = chapterHref(id, lang, open);
       return { id, titleKey: chapterTitleKey[id], ...(href ? { href } : {}) };
     }),
   }));

@@ -19,6 +19,7 @@ Un fichier JSON par chose écrite. **Le nom du fichier sans `.json` est l'`id` d
 | Un **terme de glossaire** | `packages/content/glossary/<id>.json` | `packages/content/__templates__/glossary.json` | `/fr/glossaire/#<id>` |
 | Une **chose** du pot et du sol (perlite, marc de café…) | `packages/content/things/<id>.json` | `packages/content/__templates__/thing.json` | fiche visuelle du Guide « pot et sol » (rendu : tâches suivantes) |
 | Un **organisme** (bête du jardin) | `packages/content/organisms/<id>.json` | `packages/content/__templates__/organism.json` | fiche visuelle du Guide « bêtes » (rendu : tâches suivantes) |
+| Un **chapitre** du guide (seize, ids figés) | `packages/content/chapters/<id>.json` | `packages/content/__templates__/chapter.json` | `/fr/guide/chapitre/<id>/`, lien d'Explorer |
 | Un **modèle de setup** | `packages/content/setups/<id>.json` | `packages/content/__templates__/setup.json` | `/app/models.json`, écran « Partir d'un modèle » |
 | Une **entrée d'image** | une ligne du tableau `packages/content/images.json` | `packages/content/__templates__/readme.md`, dernier § | la figure et sa pastille CC |
 
@@ -581,6 +582,7 @@ existent :
 /fr/varietes              /fr/varietes/<id d'une fiche>
 /fr/guide                 /fr/guide/<id d'un parcours>
 /fr/guide/page/<id d'une page>
+/fr/guide/chapitre/<id d'un chapitre>
 /fr/glossaire             /fr/recherche
 ```
 
@@ -662,6 +664,32 @@ fichier**, `entry.json`, d'`id` « entry ». Gabarit : `packages/content/__templ
 Règles : 3 à 6 symptômes par groupe ; les titres du plan (§ 2.23) et le référentiel de notions
 (thème `symptomes`) donnent les symptômes à écrire ; un symptôme reçoit son `target` le jour où sa
 page existe, dans le même commit. Jamais un nom de mois (§ 7).
+
+---
+
+## 4 quater. Un chapitre du guide — `packages/content/chapters/<id>.json`
+
+Explorer range le guide en seize chapitres (guide-plan.md § 1 bis). **Un fichier par chapitre**, dont
+le nom est l'id du domaine (`demarrer`, `semer`, `installer`, `climat`, `arroser`, `nourrir`,
+`terreau-coco`, `sol-vivant-pleine-terre`, `hydro-aquaponie`, `conduire`, `probleme`, `betes`,
+`vie-invisible`, `recolter-cuisiner`, `comprendre-piment`, `graines`) : un test compare les deux
+listes. Gabarit : `packages/content/__templates__/chapter.json`. Rendu : `/fr/guide/chapitre/<id>/`.
+
+| Champ | Obligatoire | Ce que tu écris |
+| --- | --- | --- |
+| `id`, `title` | oui | l'id du chapitre ; son titre (le même que celui d'Explorer, `en` conseillé) |
+| `question` | oui | la question d'entrée du lecteur (« Comment réussir le départ ? ») |
+| `image` | non | un chemin du manifeste `images.json` |
+| `sections` | non (vide = chapitre « En préparation ») | des sections dans l'ordre de lecture, calées sur les thèmes de `docs/content/referentiel-tri.md` ; **une section vide ne s'écrit pas** |
+| `sections[].id`, `title` | oui | un slug unique dans le chapitre ; le titre de la section |
+| `sections[].items` | oui, 1 au moins | des **ids** : une page (`pages/`), un parcours (`paths/`), une chose (`things/`), un organisme (`organisms/`) ou une clé de catalogue (`pot-et-sol`, `betes`, `plant-doctor`) |
+
+Règles : chaque chapitre se lit seul, donc une page peut figurer dans **plusieurs** chapitres (les
+fiches sur les racines ouvrent les trois chapitres de culture). Seuls les éléments **publiés** sont
+rendus ; un chapitre sans élément publié n'est pas routé et Explorer dit « En préparation ». Un
+identifiant ne doit désigner qu'une seule chose (page, parcours, chose, organisme ou clé). Citer un
+parcours place toutes ses pages. Le validateur refuse un id introuvable ou ambigu (erreur) et
+avertit d'une page publiée qui ne figure dans aucun chapitre.
 
 ---
 
@@ -779,6 +807,8 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | `organisme O : lookalikes X introuvable — attendu le nom d'un fichier de packages/content/organisms/` | Corrige l'id, ou écris l'organisme cité (même règle pour `related` ; `products` vise `things/`) |
 | `chose T : publiée sans source` (ou `organisme O`) | Ajoute une source lue à `sources`, ou repasse `status` à `"draft"` |
 | `doctor entry, symptôme S : target X introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/` | Corrige l'id, écris d'abord le parcours ou la page, ou retire `target` (« En préparation ») |
+| `chapitre C, section S : « X » introuvable — attendu l'id d'une page …` | Corrige l'id, ou écris d'abord la page, le parcours, la chose ou l'organisme cité |
+| `chapitre C, section S : « X » est à la fois page et chose …` | Un id désigne deux fiches : renomme l'une |
 | `doctor entry, groupe G : image X absente du manifeste` | Ajoute l'entrée à `images.json` (§ 5), ou retire `image` |
 | `chose T : image X absente du manifeste` (ou `sans licence`) | Ajoute l'entrée à `packages/content/images.json` (§ 5), licence comprise |
 | `… : lien interne cassé « /fr/guide/page/xxx » dans closing` | § 4.5 |
@@ -788,6 +818,7 @@ validateur t'avertit). Autant n'en déclarer qu'un.
 | Message (extrait) | Ce que ça veut dire |
 | --- | --- |
 | `variété V : traits.lightNeed — valeur sans provenance : source-la … ou marque-la estimée` | La valeur s'affiche comme un fait sans que rien ne la soutienne. Trois issues (§ 3.4) : cite le champ dans les `supports` d'une source, marque-la estimée, ou retire-la |
+| `page P : publiée mais dans aucun chapitre …` | Ajoute l'id de la page à une section de `packages/content/chapters/` |
 | `variété V : pas de photo « hero » — la fiche est publiable, mais pauvre` | Normal quand tu n'as pas d'image (§ 5.3) |
 | `variété V : emplacements hero, fruit — même fichier source (…)` | La fiche ne l'affichera qu'une fois |
 | `images.json : X déclare 1200 × 1200 alors que le fichier fait 1096 × 1200` | Recopie les vraies dimensions (§ 5.2) |

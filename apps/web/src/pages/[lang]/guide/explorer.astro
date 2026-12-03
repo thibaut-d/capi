@@ -1,6 +1,7 @@
 ---
 // « Explorer » (spec « guide visuel », § 2.2) : cinq familles, une image chacune ; un geste ouvre la
-// famille et ses chapitres. Un chapitre qui a du contenu est un lien, les autres disent « En préparation ».
+// famille et ses chapitres. Un chapitre qui a du contenu publié est un lien (sa page de chapitre, ou sa cible
+// directe pour Plant Doctor et les bêtes), les autres disent « En préparation ».
 // « Méthode et glossaire » est le lien de bas de page. Le classement « pour toi » attend un milieu de
 // culture dans le setup : l'îlot `ExplorerForYou` remonte alors le chapitre du milieu de l'utilisateur en
 // tête de sa famille ; sans JavaScript ni milieu, l'ordre du plan reste et rien n'est caché.
@@ -12,6 +13,7 @@ import PageHeader from '../../../ui/astro/PageHeader.astro';
 import { t } from '../../../i18n/ui';
 import { ExplorerForYou } from '../../../app/islands/ExplorerForYou';
 import { exploreFamilies } from '../../../lib/guide-explore';
+import { openChapterIds } from '../../../lib/chapters';
 
 export function getStaticPaths() {
   return [{ params: { lang: 'fr' } }, { params: { lang: 'en' } }];
@@ -19,7 +21,20 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
 const images = (await getCollection('images')).map((entry) => entry.data);
-const families = exploreFamilies(lang).map((family) => {
+// Un chapitre est un lien quand il a au moins un élément publié (les mêmes cartes que sa page).
+const open = openChapterIds(
+  (await getCollection('chapters')).map((entry) => entry.data),
+  {
+    pages: (await getCollection('pages')).map((entry) => entry.data),
+    paths: (await getCollection('paths')).map((entry) => entry.data),
+    things: (await getCollection('things')).map((entry) => entry.data),
+    organisms: (await getCollection('organisms')).map((entry) => entry.data),
+    images: [],
+  },
+  lang,
+  T,
+);
+const families = exploreFamilies(lang, open).map((family) => {
   const image = images.find((entry) => entry.path === family.image);
   return { ...family, src: `/images/${family.image}`, width: image?.width ?? 1200, height: image?.height ?? 900 };
 });

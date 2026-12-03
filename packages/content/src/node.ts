@@ -8,6 +8,7 @@ import { cropSchema } from '../schemas/crop';
 import { varietySchema, type Variety } from '../schemas/variety';
 import { pageSchema } from '../schemas/page';
 import { pathSchema } from '../schemas/path';
+import { chapterSchema } from '../schemas/chapter';
 import { glossarySchema } from '../schemas/glossary';
 import { thingSchema } from '../schemas/thing';
 import { organismSchema } from '../schemas/organism';
@@ -78,7 +79,7 @@ export function loadContent(): Content {
     crops: loadDir('crops', cropSchema), varieties: loadDir('varieties', varietySchema), pages: loadDir('pages', pageSchema),
     paths: loadDir('paths', pathSchema), glossary: loadDir('glossary', glossarySchema), setups: loadDir('setups', setupModelSchema),
     things: loadDir('things', thingSchema), organisms: loadDir('organisms', organismSchema),
-    doctor: loadDir('doctor', doctorEntrySchema),
+    doctor: loadDir('doctor', doctorEntrySchema), chapters: loadDir('chapters', chapterSchema),
     images: loadImages(),
   };
   cache = content; return content;

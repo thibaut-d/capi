@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { file, glob } from 'astro/loaders';
-import { cropSchema, doctorEntrySchema, engineCitySchema, glossarySchema, imageEntrySchema, organismSchema, pageSchema, pathSchema, setupModelSchema, supplierSchema, thingSchema, varietySchema } from '@capi/content/schemas';
+import { cropSchema, doctorEntrySchema, engineCitySchema, glossarySchema, imageEntrySchema, organismSchema, pageSchema, pathSchema, chapterSchema, setupModelSchema, supplierSchema, thingSchema, varietySchema } from '@capi/content/schemas';
 
 const base = '../../packages/content';
 // Le manifeste d'images est un tableau sans champ `id` : le chemin de l'image sert d'identifiant.
@@ -19,6 +19,7 @@ const withIndexAsId = (text: string): Array<Record<string, unknown>> =>
 export const collections = {
   varieties: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/varieties` }), schema: varietySchema }),
   pages: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/pages` }), schema: pageSchema }),
+  chapters: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/chapters` }), schema: chapterSchema }),
   paths: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/paths` }), schema: pathSchema }),
   glossary: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/glossary` }), schema: glossarySchema }),
   crops: defineCollection({ loader: glob({ pattern: '*.json', base: `${base}/crops` }), schema: cropSchema }),

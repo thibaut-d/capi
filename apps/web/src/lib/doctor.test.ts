@@ -55,7 +55,7 @@ describe('Plant Doctor : écran d’entrée', () => {
   it('l’accueil et le chapitre « Mon plant a un problème » ouvrent cet écran', () => {
     const problem = HOME_ACTIONS.find((a) => a.id === 'problem');
     expect(homeActionHref(problem?.to ?? '', 'fr')).toBe('/fr/guide/mon-plant-a-un-probleme/');
-    expect(chapterHref('probleme', 'fr')).toBe('/fr/guide/mon-plant-a-un-probleme/');
-    expect(chapterHref('probleme', 'en')).toBe('/en/guide/mon-plant-a-un-probleme/');
+    expect(chapterHref('probleme', 'fr', new Set())).toBe('/fr/guide/mon-plant-a-un-probleme/');
+    expect(chapterHref('probleme', 'en', new Set())).toBe('/en/guide/mon-plant-a-un-probleme/');
   });
 });

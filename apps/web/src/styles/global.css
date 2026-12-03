@@ -1040,6 +1040,22 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .chapter__foryou { font-size: var(--font-size-sm); color: var(--color-ink); font-weight: 800; padding: 0 var(--space-xs); border: 1px solid var(--color-ink); border-radius: var(--radius-sm); }
 .chapter__soon { font-size: var(--font-size-sm); color: var(--color-ink-muted); font-weight: 700; }
 .chapter--soon { color: var(--color-ink-muted); }
+/* Page d'un chapitre : des sections, dans chacune des lignes à vignette (même grammaire que l'accueil du guide). */
+.chapter-section { margin: var(--space-lg) 0 0; }
+.chapter-section__title { margin: 0 0 var(--space-xs); font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.chapter-cards { list-style: none; margin: 0; padding: 0; display: grid; border-bottom: 1px solid var(--color-rule); }
+.chapter-card { position: relative; display: grid; grid-template-columns: 5rem minmax(0, 1fr); align-items: center; gap: var(--space-md); min-height: 5rem; padding: var(--space-sm) 0; border-top: 1px solid var(--color-rule); }
+.chapter-card__picture { width: 5rem; height: 5rem; aspect-ratio: 1; object-fit: cover; background: var(--color-surface); }
+.chapter-card__picture--icon { display: grid; place-items: center; border: 1px solid var(--color-rule); }
+.chapter-card__picture--icon .icon { width: 2rem; height: 2rem; font-size: 1.75rem; }
+.chapter-card__text { display: grid; gap: 2px; min-width: 0; }
+.chapter-card__tag { margin: 0; font-size: var(--font-size-sm); font-weight: 800; color: var(--color-ink-muted); }
+.chapter-card__title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: var(--font-size-md); line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.chapter-card__title a { color: var(--color-ink); text-decoration: none; }
+.chapter-card__title a::after { content: ''; position: absolute; inset: 0; }
+.chapter-card__title a:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
+.chapter-card:hover .chapter-card__title a { text-decoration: underline; }
+.chapter-card__lead { margin: 0; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .explore-foot { margin: var(--space-lg) 0 0; }
 .explore-foot a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
 /* Plant Doctor, « Qu'est-ce que tu vois ? » : une carte par partie du plant, ses symptômes en grandes lignes. */

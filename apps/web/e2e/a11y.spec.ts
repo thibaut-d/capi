@@ -14,6 +14,7 @@ const PAGES: { url: string; ready: 'heading' | 'button' | 'comparison' }[] = [
   { url: '/fr/varietes/pepper-x/', ready: 'heading' },
   { url: '/fr/guide/', ready: 'heading' },
   { url: '/fr/guide/explorer/', ready: 'heading' },
+  { url: '/fr/guide/chapitre/semer/', ready: 'heading' },
   { url: '/fr/guide/mon-plant-a-un-probleme/', ready: 'heading' },
   { url: '/fr/guide/parcours/', ready: 'heading' },
   { url: '/fr/guide/commencer/', ready: 'heading' },

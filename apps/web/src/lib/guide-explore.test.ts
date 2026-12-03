@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { CHAPTER_IDS, FAMILY_IDS } from '@capi/domain';
+import { CHAPTER_IDS, FAMILY_IDS, type ChapterId } from '@capi/domain';
 import { ui } from '../i18n/ui';
 import { chapterHref, chapterTitleKey, exploreFamilies, familyImage, familyTitleKey, HOME_ACTIONS, homeActionHref } from './guide-explore';
 
@@ -19,16 +19,18 @@ describe('Explorer', () => {
     }
   });
 
-  it('seuls les chapitres qui ont du contenu sont des liens, avec la barre finale du site', () => {
-    expect(chapterHref('betes', 'fr')).toBe('/fr/guide/betes/');
-    expect(chapterHref('terreau-coco', 'en')).toBe('/en/guide/pot-et-sol/');
-    const linked = CHAPTER_IDS.filter((id) => chapterHref(id, 'fr'));
-    expect(chapterHref('probleme', 'fr')).toBe('/fr/guide/mon-plant-a-un-probleme/');
-    expect(linked).toEqual(['terreau-coco', 'probleme', 'betes']);
+  it('un chapitre ouvert mène à sa page, Plant Doctor et les bêtes gardent leur cible, les autres restent fermés', () => {
+    const open = new Set<ChapterId>(['semer', 'terreau-coco']);
+    expect(chapterHref('semer', 'fr', open)).toBe('/fr/guide/chapitre/semer/');
+    expect(chapterHref('terreau-coco', 'en', open)).toBe('/en/guide/chapitre/terreau-coco/');
+    expect(chapterHref('betes', 'fr', open)).toBe('/fr/guide/betes/');
+    expect(chapterHref('probleme', 'fr', open)).toBe('/fr/guide/mon-plant-a-un-probleme/');
+    expect(CHAPTER_IDS.filter((id) => chapterHref(id, 'fr', open))).toEqual(['semer', 'terreau-coco', 'probleme', 'betes']);
+    expect(chapterHref('graines', 'fr', new Set())).toBeUndefined();
   });
 
   it('rend cinq familles, seize chapitres, dans l’ordre du plan', () => {
-    const families = exploreFamilies('fr');
+    const families = exploreFamilies('fr', new Set());
     expect(families.map((f) => f.id)).toEqual([...FAMILY_IDS]);
     expect(families.flatMap((f) => f.chapters)).toHaveLength(16);
   });

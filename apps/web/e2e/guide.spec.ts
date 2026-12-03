@@ -46,7 +46,7 @@ test('« Suivre un parcours » mène aux parcours', async ({ page }) => {
   await expect(page).toHaveURL(/\/fr\/guide\/commencer\/?$/);
 });
 
-test('Explorer : cinq familles, les chapitres qui ont du contenu en lien, les autres « En préparation »', async ({ page }) => {
+test('Explorer : cinq familles, les chapitres qui ont du contenu en lien (page de chapitre ou cible directe), les autres « En préparation »', async ({ page }) => {
   await page.goto('/fr/guide/explorer/');
   const families = page.locator('details.family');
   await expect(families).toHaveCount(5);
@@ -54,9 +54,9 @@ test('Explorer : cinq familles, les chapitres qui ont du contenu en lien, les au
   for (const family of await families.all()) await family.locator('summary').click();
   await expect(page.locator('.chapter')).toHaveCount(16);
   await expect(page.getByRole('link', { name: 'Les bêtes du jardin' })).toHaveAttribute('href', '/fr/guide/betes/');
-  await expect(page.getByRole('link', { name: 'Terreau et coco' })).toHaveAttribute('href', '/fr/guide/pot-et-sol/');
+  await expect(page.getByRole('link', { name: 'Terreau et coco' })).toHaveAttribute('href', '/fr/guide/chapitre/terreau-coco/');
   await expect(page.getByRole('link', { name: 'Mon plant a un problème' }).last()).toHaveAttribute('href', '/fr/guide/mon-plant-a-un-probleme/');
-  await expect(page.locator('.chapter--soon')).toHaveCount(13);
+  await expect(page.locator('.chapter--soon')).toHaveCount(1);
   await expect(page.locator('.chapter--soon').first().getByText('En préparation')).toBeVisible();
   await expect(page.getByRole('link', { name: 'Méthode et glossaire' })).toHaveAttribute('href', '/fr/glossaire/');
   await page.addStyleTag({ content: '.site-nav { visibility: hidden; }' });

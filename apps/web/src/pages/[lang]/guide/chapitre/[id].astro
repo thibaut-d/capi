@@ -1,0 +1,47 @@
+---
+// Un chapitre du guide (guide-plan.md § 1 bis) : son titre, la question d'entrée du lecteur, puis des
+// sections de cartes (pages, parcours, fiches, catalogues). Les données viennent de
+// `packages/content/chapters/<id>.json` ; seul le publié se montre, et un chapitre sans élément publié
+// n'est pas routé (Explorer l'annonce « En préparation »).
+import { getCollection } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import type { Lang } from '@capi/content';
+import Base from '../../../../layouts/Base.astro';
+import ChapterCard from '../../../../ui/astro/ChapterCard.astro';
+import PageHeader from '../../../../ui/astro/PageHeader.astro';
+import { t } from '../../../../i18n/ui';
+import { chapterView } from '../../../../lib/chapters';
+
+export async function getStaticPaths() {
+  const chapters = (await getCollection('chapters')).map((entry) => entry.data);
+  const content = {
+    pages: (await getCollection('pages')).map((entry) => entry.data),
+    paths: (await getCollection('paths')).map((entry) => entry.data),
+    things: (await getCollection('things')).map((entry) => entry.data),
+    organisms: (await getCollection('organisms')).map((entry) => entry.data),
+    images: (await getCollection('images')).map((entry) => entry.data),
+  };
+  return ['fr', 'en'].flatMap((lang) => chapters.flatMap((chapter) => {
+    const view = chapterView(chapter, content, lang as Lang, t(lang as Lang));
+    return view.sections.length > 0 ? [{ params: { lang, id: chapter.id }, props: { view } }] : [];
+  }));
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props'];
+
+const { lang } = Astro.params as { lang: Lang };
+const { view } = Astro.props as Props;
+const T = t(lang);
+---
+
+<Base lang={lang} title={view.title} description={view.question} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide/explorer'), label: T('exploreTitle') }}>
+  <PageHeader kicker={T('guide')} title={view.title} subtitle={view.question} />
+
+  {view.sections.map((section) => (
+    <section class="chapter-section" aria-labelledby={`section-${section.id}`} data-chapter-section={section.id}>
+      <h2 class="chapter-section__title" id={`section-${section.id}`}>{section.title}</h2>
+      <ul class="chapter-cards">
+        {section.cards.map((card) => <ChapterCard {...card} />)}
+      </ul>
+    </section>
+  ))}
+</Base>

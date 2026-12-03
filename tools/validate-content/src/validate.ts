@@ -7,7 +7,7 @@
 // 2026-09-22, § 2.6). Une erreur = la page ou la fiche est fausse à l'écran ; un avertissement = la
 // fiche est publiable, mais plus pauvre qu'elle ne pourrait l'être.
 import type { Content, Crop, LocalizedText, Page, Variety } from '@capi/content';
-import { aromaTag, shapeTag, species } from '@capi/content/schemas';
+import { CHAPTER_ROUTE_KEYS, aromaTag, shapeTag, species } from '@capi/content/schemas';
 import { withoutQuotes } from '@capi/domain';
 import { SCORE_FILES, type Refs, type ScoredAxis } from '@capi/content/node';
 
@@ -174,6 +174,7 @@ export function knownRoutes(c: Content): Set<string> {
     for (const v of c.varieties) routes.add(`/${lang}/varietes/${v.id}`);
     for (const p of c.paths) routes.add(`/${lang}/guide/${p.id}`);
     for (const p of c.pages) routes.add(`/${lang}/guide/page/${p.id}`);
+    for (const ch of c.chapters) if (ch.sections.length > 0) routes.add(`/${lang}/guide/chapitre/${ch.id}`);
   }
   return routes;
 }
@@ -286,6 +287,43 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
           errors.push(`doctor ${entry.id}, symptôme ${s.id} : target ${s.target} introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/ (sans .json), ou retire « target » (l'écran dit « En préparation »)`);
         }
       }
+    }
+  }
+
+  // Chapitres : chaque entrée est une page, un parcours, une chose, un organisme ou une clé de catalogue,
+  // et une seule de ces cinq (sinon le site ne saurait pas laquelle ouvrir).
+  const routeKeys = new Set<string>(CHAPTER_ROUTE_KEYS);
+  const chapterPlaced = new Set<string>();
+  for (const chapter of c.chapters) {
+    if (chapter.image !== undefined && !manifest.has(chapter.image)) {
+      errors.push(`chapitre ${chapter.id} : image ${chapter.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
+    }
+    const sectionIds = new Set<string>();
+    for (const section of chapter.sections) {
+      if (sectionIds.has(section.id)) errors.push(`chapitre ${chapter.id} : section ${section.id} en double — un identifiant par section`);
+      sectionIds.add(section.id);
+      const inSection = new Set<string>();
+      for (const item of section.items) {
+        const kinds = [
+          pageIds.has(item) && 'page', pathIds.has(item) && 'parcours', thingIds.has(item) && 'chose',
+          organismIds.has(item) && 'organisme', routeKeys.has(item) && 'catalogue',
+        ].filter(Boolean);
+        if (kinds.length === 0) {
+          errors.push(`chapitre ${chapter.id}, section ${section.id} : « ${item} » introuvable — attendu l'id d'une page (pages/), d'un parcours (paths/), d'une chose (things/), d'un organisme (organisms/) ou une clé de catalogue (${CHAPTER_ROUTE_KEYS.join(', ')})`);
+        } else if (kinds.length > 1) {
+          errors.push(`chapitre ${chapter.id}, section ${section.id} : « ${item} » est à la fois ${kinds.join(' et ')} — renomme l'une des deux fiches, le chapitre ne saurait pas laquelle ouvrir`);
+        }
+        if (inSection.has(item)) errors.push(`chapitre ${chapter.id}, section ${section.id} : « ${item} » cité deux fois dans la même section`);
+        inSection.add(item);
+        chapterPlaced.add(item);
+        // Un parcours cité place toutes ses pages : on y entre par lui.
+        for (const p of c.paths) if (p.id === item) for (const pageId of p.pages) chapterPlaced.add(pageId);
+      }
+    }
+  }
+  for (const p of c.pages) {
+    if (p.status === 'published' && !chapterPlaced.has(p.id)) {
+      warnings.push(`page ${p.id} : publiée mais dans aucun chapitre — ajoute son id à une section de packages/content/chapters/<chapitre>.json (le lecteur la cherche par chapitre dans Explorer)`);
     }
   }
 
@@ -547,6 +585,7 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
     ...c.glossary.map((g) => ({ where: `glossaire ${g.id}`, value: g as unknown, title: g.term, titlePath: 'term' })),
     ...c.things.map((t) => ({ where: `chose ${t.id}`, value: t as unknown, title: t.title, titlePath: 'title' })),
     ...c.organisms.map((o) => ({ where: `organisme ${o.id}`, value: o as unknown, title: o.title, titlePath: 'title' })),
+    ...c.chapters.map((x) => ({ where: `chapitre ${x.id}`, value: x as unknown, title: x.title, titlePath: 'title' })),
     ...c.crops.map((x) => ({ where: `culture ${x.id}`, value: x as unknown, title: x.name, titlePath: 'name' })),
     ...c.doctor.flatMap((e) => e.groups.map((g) => ({ where: `doctor ${e.id}, groupe ${g.id}`, value: g as unknown, title: g.title, titlePath: 'title' }))),
   ];

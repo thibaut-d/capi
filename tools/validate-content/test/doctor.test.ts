@@ -11,7 +11,7 @@ const entry = (symptom: Record<string, unknown>, group: Record<string, unknown> 
 const page = pageSchema.parse({ id: 'une-page', domain: '01', title: { fr: 'Une page' }, level: 1, summary: { fr: 'Résumé.' } });
 const path = pathSchema.parse({ id: 'un-parcours', title: { fr: 'Un parcours' }, intro: { fr: 'Intro.' }, pages: ['une-page'] });
 const content = (doctor: Content['doctor']): Content => ({
-  crops: [], varieties: [], pages: [page], paths: [path], glossary: [], setups: [], things: [], organisms: [], images: [], doctor,
+  crops: [], varieties: [], pages: [page], paths: [path], glossary: [], setups: [], things: [], organisms: [], images: [], doctor, chapters: [],
 });
 const errors = (c: Content) => validateContent(c, ok).errors.join('\n');
 
