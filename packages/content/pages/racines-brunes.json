@@ -29,18 +29,18 @@
       "id": "regarde-les-racines",
       "icon": "magnifier",
       "title": { "fr": "Regarde les racines" },
-      "text": { "fr": "Touche d'abord le terreau, puis sors le plant du pot avec douceur. Appuie doucement sur les racines : une racine pourrie est molle." },
+      "text": { "fr": "Touche d'abord le terreau, puis sors le plant du pot avec douceur. Regarde si les racines sont fermes ou molles, et ne les laisse pas longtemps à l'air." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Blanches ou claires, fermes, beaucoup de fines racines : racines saines" },
           { "fr": "Brunes, molles, qui se défont sous le doigt : pourriture possible" },
-          { "fr": "Brunes mais fermes, avec des bouts blancs : peut être juste de la couleur" },
+          { "fr": "Brunes mais fermes, avec des bouts blancs : on ne peut pas trancher (constaté sur des arbres, pas sur le piment)" },
           { "fr": "Peu de fines racines, brunes, plant qui flétrit : racines malades possibles" }
         ]
       },
       "details": {
-        "text": { "fr": "Iowa State : examiner le système racinaire et l'humidité du terreau avant d'ajouter de l'eau, car les symptômes ressemblent à un manque d'eau. Penn State (repotter une plante d'intérieur) : sortir le plant, démêler doucement les racines ; elle conseille d'arroser une heure avant, mais cette étape sert au rempotage. Aucune source lue ne décrit comment remettre un plant dans son pot après l'avoir regardé : c'est le geste évident, pas une consigne lue. Penn State (plantes ligneuses) : laver la terre pour juger ; les racines saines sont fermes avec des bouts blancs, les racines mortes sont foncées, molles, sans bouts blancs ; ces conseils concernent des arbres et arbustes. Colorado State (hydroponie) : racines malades brunes, avec peu de poils, parfois molles ou peu développées. Wisconsin : tissu mou et brun. Le vendeur d'hydroponie (niveau D) ajoute que des racines tachées restent fermes et gardent des bouts blancs, et qu'une pourriture est molle, visqueuse et sent fort : l'odeur n'est pas reprise dans le texte visible, car cette source seule ne suffit pas à fonder une règle." },
+        "text": { "fr": "Iowa State : examiner le système racinaire et l'humidité du terreau avant d'ajouter de l'eau, car les symptômes ressemblent à un manque d'eau. Penn State (repotter une plante d'intérieur) : sortir le plant, démêler doucement les racines ; elle conseille d'arroser une heure avant, mais cette étape sert au rempotage. Aucune source lue ne décrit comment remettre un plant dans son pot après l'avoir regardé, ni combien de temps les racines peuvent rester à l'air : « ne les laisse pas longtemps à l'air » est une prudence, pas une consigne lue. Penn State (plantes ligneuses) : laver la terre pour juger ; les racines saines sont fermes avec des bouts blancs, les racines mortes sont foncées, molles, sans bouts blancs ; ces conseils concernent des arbres et arbustes. Colorado State (hydroponie) : racines malades brunes, avec peu de poils, parfois molles ou peu développées. Wisconsin : tissu mou et brun. Le vendeur d'hydroponie (niveau D) ajoute que des racines tachées restent fermes et gardent des bouts blancs, et qu'une pourriture est molle, visqueuse et sent fort : l'odeur n'est pas reprise dans le texte visible, car cette source seule ne suffit pas à fonder une règle." },
         "sources": [
           { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
           { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
@@ -61,7 +61,7 @@
         "items": [
           { "fr": "Eau. Le terreau reste-t-il mouillé des jours ? Le pot a-t-il un trou, la soucoupe garde-t-elle l'eau ?" },
           { "fr": "Fermeté. Les racines brunes sont-elles molles, ou fermes avec des bouts blancs ?" },
-          { "fr": "Plant en eau (hydroponie). L'eau est-elle chaude, sans bulles ? Les racines sont-elles tachées de la couleur de l'engrais ?" },
+          { "fr": "Plant dans l'eau (culture hydroponique). L'eau est-elle chaude, sans bulles d'air ?" },
           { "fr": "Sels. Une croûte blanche sur le terreau, de l'engrais très souvent ?" }
         ]
       },
@@ -81,7 +81,7 @@
       "id": "regle-la-pourriture",
       "icon": "droplet",
       "title": { "fr": "Si les racines pourrissent" },
-      "text": { "fr": "Arrose seulement quand le dessus du terreau est sec, et laisse l'eau couler hors du pot. Des racines pourries ne reviennent pas : pas de produit sans connaître la maladie, demande un avis à une pépinière." },
+      "text": { "fr": "Arrose selon le besoin du plant, sans excès, et laisse l'eau couler hors du pot. Des racines pourries ne reviennent pas : pas de produit sans connaître la maladie, demande un avis à une pépinière." },
       "details": {
         "text": { "fr": "Iowa State : la prévention passe par un mélange drainant, pas d'excès d'eau, et un arrosage selon le besoin de chaque plante plutôt qu'un calendrier ; la page ne décrit pas comment retirer des racines pourries. NC State : une fois les racines en train de pourrir, le dégât est irréversible ; on peut parfois sauver des racines, c'est rare. Wisconsin : réduire l'humidité du sol ; ne pas appliquer de fongicide ni de produit biologique sans savoir quel agent est en cause (Phytophthora, Pythium, Rhizoctonia, Fusarium) ; la page renvoie à une clinique de diagnostic. UC IPM (piment) : la maladie du collet et des racines à Phytophthora demande un sol saturé ; elle est plus grave dans les sols argileux ou tassés. Pages Terreau qui reste mouillé et Les racines ont besoin d'oxygène pour aller plus loin." },
         "sources": [
