@@ -1,0 +1,129 @@
+{
+  "id": "trous-dans-les-feuilles",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Trous dans les feuilles" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître qui a troué les feuilles avant d'agir, et commencer par les gestes simples." },
+  "brief": { "fr": "Page de Plant Doctor (action). Quatre causes décrites par les sources lues : altises (minuscules coléoptères qui sautent, petits trous ronds comme des plombs, surtout sur les jeunes plants ; Minnesota), limaces (trous irréguliers, la nuit, bave séchée ; Minnesota), sphinx de la tomate (grosse chenille verte à pointe à l'arrière ; Minnesota ; piment cité après la tomate), grêle (trous et déchirures ; SDSU, Maryland Grows). Départage par la forme du trou et la bête ; ordre de contrôle du plus simple au plus compliqué, sans fréquence lue. Gestes sans produit d'abord ; aucun insecticide ni appât nommé ; aucune dose. Renvoi vers Fruit percé ou piqué (ver gris, sphinx et limaces y sont aussi) et Petites bêtes sous les feuilles. La photo est une feuille de betterave avec une altise : dit dans le texte visible et dans l'alt." },
+  "body": [],
+  "related": ["fruit-perce-ou-pique", "petites-betes-sous-les-feuilles", "est-ce-vraiment-un-ravageur", "la-routine-que-regarder-chaque-jour-chaque-semaine", "bords-des-feuilles-bruns", "taches-sur-les-feuilles"],
+  "tags": ["diagnostic", "feuille", "trous", "altises", "limaces", "chenille", "grêle", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Des trous dans les feuilles : petits et ronds, grands et irréguliers, ou des feuilles déchirées. Trouve qui les a faits avant d'agir." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (page de diagnostic du piment, « holes in leaves ») : trois causes, l'altise, le sphinx de la tomate et les limaces. La grêle est ajoutée d'après SDSU et l'Université du Maryland. Les vers gris, qui coupent les plantules et mangent parfois les feuilles et les fruits plus tard, sont traités dans la page Fruit percé ou piqué. Aucune source lue ne classe ces causes par fréquence. Aucune photo libre d'une feuille de piment trouée n'a été trouvée : picto ici, et la photo d'une altise sur une feuille de betterave plus bas." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: holes in leaves", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesholes.html", "grade": "B" },
+          { "label": "SDSU Extension, Preventing and dealing with hail damage in the garden", "url": "https://extension.sdstate.edu/preventing-and-dealing-hail-damage-garden", "grade": "B" },
+          { "label": "Université du Maryland, Maryland Grows, Hail damage in vegetable (and other) gardens", "url": "https://marylandgrows.umd.edu/2019/06/07/hail-damage-in-vegetable-and-other-gardens/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-trou",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde le trou" },
+      "text": { "fr": "La forme du trou et la bête qui traîne donnent la réponse. Regarde de près, dessus et dessous la feuille." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Petits trous ronds, comme des plombs, et un minuscule coléoptère qui saute : altises" },
+          { "fr": "Trous irréguliers, plus grands, bave séchée, dégâts surtout la nuit : limaces" },
+          { "fr": "Feuilles mangées en grand, crottes noires, grosse chenille verte à pointe à l'arrière : sphinx de la tomate" },
+          { "fr": "Trous et feuilles déchirées juste après un orage de grêle : grêle" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota, altises : creux peu profonds et petits trous ronds ou irréguliers, de 1,5 à 3 mm (moins de 1/8 pouce), un aspect de plomb de chasse ; coléoptères de 1/16 à 1/8 pouce (1,5 à 3 mm), de couleur variable, aux grosses pattes arrière pour sauter. Limaces : trous irréguliers dans les feuilles, bave séchée, actives surtout la nuit, 1/4 à 2 pouces ; elles ne dérangent en général pas les plantes en plein soleil. Sphinx de la tomate : jusqu'à 4 pouces, soit environ 10 cm, huit marques blanches en V et une corne noire à l'arrière sur la grande chenille ; ses crottes vert foncé ou noires se voient bien ; la tomate est sa plante préférée, le piment et l'aubergine sont aussi cités. SDSU : un dégât de grêle léger est fait de trous, un dégât grave de feuilles déchirées ou arrachées." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: holes in leaves", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesholes.html", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Flea beetles", "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Tomato hornworms", "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms", "grade": "B" },
+          { "label": "SDSU Extension, Preventing and dealing with hail damage in the garden", "url": "https://extension.sdstate.edu/preventing-and-dealing-hail-damage-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne traite rien avant d'avoir trouvé la bête." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Orage récent ? Des feuilles déchirées en même temps que les trous : grêle." },
+          { "fr": "Approche doucement : un tout petit coléoptère saute ? Petits trous ronds : altises." },
+          { "fr": "Le soir, avec une lampe : des limaces, de la bave séchée sur les feuilles ou autour du pot ?" },
+          { "fr": "Cherche une grosse chenille verte sur les feuilles mangées, et ses crottes noires." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la fréquence de ces causes : l'ordre suit la facilité du contrôle. Minnesota : une lampe le soir sert à repérer les limaces ; la grosse chenille se confond avec les feuilles et peut n'être vue qu'une fois la plupart des dégâts faits, mais ses crottes sont bien visibles. Les panneaux collants jaunes servent à repérer les altises dans la page du Minnesota ; non repris ici." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Tomato hornworms", "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms", "grade": "B" },
+          { "label": "Université du Minnesota Extension, Flea beetles", "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-altises",
+      "icon": "shield",
+      "image": "guide/plant-doctor/trous-dans-les-feuilles/feuille-trouee-altises.webp",
+      "title": { "fr": "Si ce sont des altises" },
+      "text": { "fr": "Un voile protège les jeunes plants ; enlève les mauvaises herbes autour du pot. La photo montre une feuille de betterave, pas de piment." },
+      "details": {
+        "text": { "fr": "La photo montre une altise de la betterave sur une feuille de betterave trouée (Wikimedia Commons, Josef Schlaghecken, CC BY 4.0) : les trous ressemblent à ceux décrits pour le piment, mais ce n'est pas une feuille de piment. Université du Minnesota : le piment est cité parmi les plantes touchées ; les adultes causent l'essentiel des dégâts, surtout sur les jeunes plants ; des voiles ou des filets les tiennent à distance pendant la levée des plants (à retirer avant les fleurs pour laisser passer les pollinisateurs) ; désherber les alentours et retirer les vieux débris de culture ; planter le plus tard possible, car les plants poussent plus vite au chaud ; sur les semis, la page conseille de traiter à plus de cinq altises par plant ; plus tard, quand les plants ont quatre ou cinq feuilles, ils survivent en général aux morsures et il n'est en général pas nécessaire de traiter. Des insecticides existent ; aucun n'est repris ici et aucune dose n'est donnée : le Minnesota rappelle que la plante doit figurer sur l'étiquette du produit." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Flea beetles", "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles", "grade": "B" },
+          { "label": "Wikimedia Commons, Beta vulgaris Rübenerdfloh-Chaetocnema-3-Josef Schlaghecken.jpg (CC BY 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Beta_vulgaris_R%C3%BCbenerdfloh-Chaetocnema-3-Josef_Schlaghecken.jpg", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-limaces",
+      "icon": "drop",
+      "title": { "fr": "Si ce sont des limaces" },
+      "text": { "fr": "Ramasse-les le soir avec une lampe et mets-les dans de l'eau savonneuse. Arrose le matin, au pied du plant, pas sur les feuilles." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : lampe le soir pour les repérer ; les ramasser sur et sous les feuilles, sous les pierres et les débris, et les noyer dans l'eau savonneuse ; des planches ou du papier journal humide posés comme abris se vérifient le matin ; arroser le matin, au pied, sans mouiller les feuilles ; l'excès d'ombre et d'humidité augmente leur nombre ; le cuivre est décrit comme dissuasif, et la terre de diatomée comme en général inefficace. Les appâts sont réservés au dernier recours ; aucun n'est repris et aucune dose n'est donnée. Un essai de la Royal Horticultural Society cité dans le plan du guide n'a pas vu d'effet des barrières de cuivre : non repris dans le texte visible." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Slugs in home gardens", "url": "https://extension.umn.edu/yard-and-garden-insects/slugs", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-sphinx",
+      "icon": "eye",
+      "title": { "fr": "Si c'est une grosse chenille" },
+      "text": { "fr": "Cueille-la à la main et mets-la dans de l'eau savonneuse. Si des petits cocons blancs sont posés sur son dos, laisse-la : ils tuent la chenille." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (sphinx de la tomate) : cueillir à la main est le moyen le plus efficace ; les jeter dans l'eau savonneuse ; des cocons qui ressemblent à du riz blanc sur le corps sont ceux d'une petite guêpe parasite : laisser la chenille pour que les guêpes adultes sortent. Contrôler les plants au moins deux fois par semaine ; retirer les mauvaises herbes où les papillons pondent. Les produits peu risqués de la page (Bt, spinosad, savon insecticide) ne sont pas repris et aucune dose n'est donnée. Cette chenille a la tomate pour plante préférée ; le piment est cité comme plante hôte. D'autres chenilles existent : la page n'en traite qu'une. Voir aussi la page Fruit percé ou piqué." },
+        "sources": [
+          { "label": "Université du Minnesota Extension, Tomato hornworms", "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-grele",
+      "icon": "snowflake",
+      "title": { "fr": "Si c'est la grêle" },
+      "text": { "fr": "Quelques trous : arrose bien, c'est tout. Beaucoup de feuilles déchirées : laisse-les jusqu'aux nouvelles pousses, sans engrais avant la reprise." },
+      "details": {
+        "text": { "fr": "SDSU : un dégât léger demande de bons soins et un arrosage profond ; un dégât grave (environ la moitié du feuillage arraché) : retirer les débris et les tiges cassées, garder les feuilles déchirées jusqu'à la repousse, car enlever tout le feuillage abîmé réduit la photosynthèse dont le plant a besoin ; les plants survivent souvent. Université du Maryland (Maryland Grows) : ôter aussi les tiges cassées, les feuilles en lambeaux et les fruits troués, qui attirent des insectes ; arroser régulièrement sans excès, pailler, et ne pas fertiliser avant la reprise. Les deux pages divergent sur les feuilles très abîmées : le texte garde le conseil de SDSU et la règle commune de ne retirer que ce qui est cassé. NMSU H-249 (piment) : une grêle forte laisse un feuillage en lambeaux et des fruits marqués ; le tissu blessé peut jaunir ou brunir, et les blessures laissent entrer champignons et bactéries, ce qui fait pourrir des fruits. Exemples de SDSU : une courge ; du Maryland : aubergine, blette, tomate." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "SDSU Extension, Preventing and dealing with hail damage in the garden", "url": "https://extension.sdstate.edu/preventing-and-dealing-hail-damage-garden", "grade": "B" },
+          { "label": "Université du Maryland, Maryland Grows, Hail damage in vegetable (and other) gardens", "url": "https://marylandgrows.umd.edu/2019/06/07/hail-damage-in-vegetable-and-other-gardens/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -18,13 +18,15 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
   });
 
-  it('dix-neuf symptômes sont des liens : dix-huit pages de Plant Doctor et le parcours des moucherons', () => {
+  it('vingt-trois symptômes sont des liens : vingt-deux pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
     expect(linked).toEqual([
       { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
       { id: 'taches-sur-les-feuilles', label: 'Taches sur les feuilles', href: '/fr/guide/page/taches-sur-les-feuilles/' },
       { id: 'feuilles-tordues', label: 'Feuilles tordues', href: '/fr/guide/page/feuilles-tordues/' },
       { id: 'feuilles-molles', label: 'Feuilles molles qui tombent', href: '/fr/guide/page/feuilles-molles-qui-tombent/' },
+      { id: 'trous-dans-les-feuilles', label: 'Trous dans les feuilles', href: '/fr/guide/page/trous-dans-les-feuilles/' },
+      { id: 'bords-bruns', label: 'Bords des feuilles bruns', href: '/fr/guide/page/bords-des-feuilles-bruns/' },
       { id: 'tige-noire-ou-molle', label: 'Tige noire ou molle', href: '/fr/guide/page/tige-noire-ou-molle/' },
       { id: 'plant-qui-ne-grandit-plus', label: 'Plant qui ne grandit plus', href: '/fr/guide/page/plant-qui-ne-grandit-plus/' },
       { id: 'tige-violette', label: 'Tige violette', href: '/fr/guide/page/tige-violette/' },
@@ -37,8 +39,10 @@ describe('Plant Doctor : écran d’entrée', () => {
       { id: 'croute-sur-le-terreau', label: 'Croûte dure ou blanche sur le terreau', href: '/fr/guide/page/croute-dure-ou-blanche-sur-le-terreau/' },
       { id: 'vert-sur-le-terreau', label: 'Du vert sur le terreau', href: '/fr/guide/page/du-vert-sur-le-terreau/' },
       { id: 'champignons-dans-le-terreau', label: 'Petits champignons dans le terreau', href: '/fr/guide/page/petits-champignons-dans-le-terreau/' },
+      { id: 'racines-brunes', label: 'Racines brunes', href: '/fr/guide/page/racines-brunes/' },
       { id: 'mouches-au-dessus-du-terreau', label: 'Petites mouches au-dessus du terreau', href: '/fr/guide/des-moucherons-au-dessus-du-terreau/' },
       { id: 'betes-sous-les-feuilles', label: 'Petites bêtes sous les feuilles', href: '/fr/guide/page/petites-betes-sous-les-feuilles/' },
+      { id: 'feuilles-collantes', label: 'Feuilles collantes', href: '/fr/guide/page/feuilles-collantes/' },
       { id: 'fruit-pique', label: 'Fruit percé ou piqué', href: '/fr/guide/page/fruit-perce-ou-pique/' },
     ]);
   });

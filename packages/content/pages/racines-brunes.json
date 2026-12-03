@@ -1,0 +1,136 @@
+{
+  "id": "racines-brunes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Racines brunes" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras regarder les racines sans abîmer le plant, et distinguer des racines qui pourrissent de simples racines brunes." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour les racines brunes, vues en sortant le plant du pot ou en eau. Dit clairement : les sources lues décrivent des racines saines fermes, blanches, avec beaucoup de fines racines (Iowa State), des racines qui pourrissent molles et brunes ou rougeâtres (Iowa State, Wisconsin) ; la couleur seule ne tranche pas : texture, bouts blancs, odeur (Penn State pour les plantes ligneuses ; vendeur d'hydroponie, niveau D, pour l'eau). NC State dit « les racines saines sont toujours blanches » : la page garde la fermeté comme second contrôle. Aucune source lue ne dit si les racines d'un vieux piment brunissent normalement : dit sans détour. Quatre causes dans l'ordre de contrôle : trop d'eau et peu d'air, brun sans maladie, racines en eau (hydroponie), sels. Pas de fongicide sans connaître l'agent (Wisconsin). Pas de photo libre : picto." },
+  "body": [],
+  "related": ["terreau-qui-reste-mouille", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "tige-noire-ou-molle", "feuilles-molles-qui-tombent", "accumulation-de-sels", "drainage"],
+  "tags": ["diagnostic", "racines", "pourriture", "pythium", "phytophthora", "hydroponie", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Les racines sont brunes, vues par le trou du pot ou quand tu sors le plant. Brun ne veut pas toujours dire pourri : regarde aussi leur fermeté." },
+      "details": {
+        "text": { "fr": "Iowa State : des racines saines sont fermes, blanches et portent beaucoup de fines racines ; des racines pourries sont molles et brunes ou rougeâtres. NC State : « les racines saines sont toujours blanches » ; le brun peut annoncer un phytophthora. Penn State (plantes ligneuses) : des racines mortes sont foncées avec peu ou pas de bouts blancs et molles ; certaines plantes, comme l'azalée, ont des racines sombres en bonne santé. Aucune source lue ne dit si les racines d'un vieux piment brunissent normalement : d'où le conseil de juger aussi la fermeté et les bouts. Aucune photo libre de racines de piment pourries n'a été trouvée : picto." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" },
+          { "label": "Penn State Extension, Diagnosing root death in woody ornamentals", "url": "https://extension.psu.edu/diagnosing-root-death-in-woody-ornamentals", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-racines",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde les racines" },
+      "text": { "fr": "Touche d'abord le terreau, puis sors le plant du pot avec douceur. Appuie doucement sur les racines : une racine pourrie est molle." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Blanches ou claires, fermes, beaucoup de fines racines : racines saines" },
+          { "fr": "Brunes, molles, qui se défont sous le doigt : pourriture possible" },
+          { "fr": "Brunes mais fermes, avec des bouts blancs : peut être juste de la couleur" },
+          { "fr": "Peu de fines racines, brunes, plant qui flétrit : racines malades possibles" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State : examiner le système racinaire et l'humidité du terreau avant d'ajouter de l'eau, car les symptômes ressemblent à un manque d'eau. Penn State (repotter une plante d'intérieur) : sortir le plant, démêler doucement les racines ; elle conseille d'arroser une heure avant, mais cette étape sert au rempotage. Aucune source lue ne décrit comment remettre un plant dans son pot après l'avoir regardé : c'est le geste évident, pas une consigne lue. Penn State (plantes ligneuses) : laver la terre pour juger ; les racines saines sont fermes avec des bouts blancs, les racines mortes sont foncées, molles, sans bouts blancs ; ces conseils concernent des arbres et arbustes. Colorado State (hydroponie) : racines malades brunes, avec peu de poils, parfois molles ou peu développées. Wisconsin : tissu mou et brun. Le vendeur d'hydroponie (niveau D) ajoute que des racines tachées restent fermes et gardent des bouts blancs, et qu'une pourriture est molle, visqueuse et sent fort : l'odeur n'est pas reprise dans le texte visible, car cette source seule ne suffit pas à fonder une règle." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "Penn State Extension, Diagnosing root death in woody ornamentals", "url": "https://extension.psu.edu/diagnosing-root-death-in-woody-ornamentals", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
+          { "label": "Université du Wisconsin, Plant Disease Diagnostics Clinic, Root rots in the garden", "url": "https://pddc.wisc.edu/?p=4532", "grade": "B" },
+          { "label": "Rise Gardens, Hydroponic roots turning brown, not root rot (vendeur d'hydroponie)", "url": "https://risegardens.com/blogs/communitygarden/hydroponic-roots-turning-brown-not-root-rot", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Ne mets ni engrais ni produit avant d'avoir regardé le terreau et les racines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau. Le terreau reste-t-il mouillé des jours ? Le pot a-t-il un trou, la soucoupe garde-t-elle l'eau ?" },
+          { "fr": "Fermeté. Les racines brunes sont-elles molles, ou fermes avec des bouts blancs ?" },
+          { "fr": "Plant en eau (hydroponie). L'eau est-elle chaude, sans bulles ? Les racines sont-elles tachées de la couleur de l'engrais ?" },
+          { "fr": "Sels. Une croûte blanche sur le terreau, de l'engrais très souvent ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Iowa State : ces maladies prospèrent dans les sols et terreaux mouillés et mal drainés, et la cause majeure des plantes d'intérieur est l'excès d'arrosage. NC State : racines serrées dans un milieu très mouillé et chaud. Illinois Extension : sols mouillés = pourriture des racines ; un trou au fond est indispensable. Colorado State (hydroponie) : manque d'oxygène dans l'eau et surfertilisation favorisent les maladies. Colorado State (PlantTalk 1338) : les sels abîment les racines. NMSU H-249 : sur les plants de piment adultes, l'excès de sels se montre par des bouts de racines brûlés, des bords de feuilles nécrosés, un flétrissement et une chute des feuilles." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" },
+          { "label": "Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-pourriture",
+      "icon": "droplet",
+      "title": { "fr": "Si les racines pourrissent" },
+      "text": { "fr": "Arrose seulement quand le dessus du terreau est sec, et laisse l'eau couler hors du pot. Des racines pourries ne reviennent pas : pas de produit sans connaître la maladie, demande un avis à une pépinière." },
+      "details": {
+        "text": { "fr": "Iowa State : la prévention passe par un mélange drainant, pas d'excès d'eau, et un arrosage selon le besoin de chaque plante plutôt qu'un calendrier ; la page ne décrit pas comment retirer des racines pourries. NC State : une fois les racines en train de pourrir, le dégât est irréversible ; on peut parfois sauver des racines, c'est rare. Wisconsin : réduire l'humidité du sol ; ne pas appliquer de fongicide ni de produit biologique sans savoir quel agent est en cause (Phytophthora, Pythium, Rhizoctonia, Fusarium) ; la page renvoie à une clinique de diagnostic. UC IPM (piment) : la maladie du collet et des racines à Phytophthora demande un sol saturé ; elle est plus grave dans les sols argileux ou tassés. Pages Terreau qui reste mouillé et Les racines ont besoin d'oxygène pour aller plus loin." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" },
+          { "label": "Université du Wisconsin, Plant Disease Diagnostics Clinic, Root rots in the garden", "url": "https://pddc.wisc.edu/?p=4532", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-couleur",
+      "icon": "eye",
+      "title": { "fr": "Si elles sont brunes mais fermes" },
+      "text": { "fr": "Ne traite pas pour la couleur seule. Regarde si le plant pousse bien et si le terreau sèche entre deux arrosages." },
+      "details": {
+        "text": { "fr": "Penn State (plantes ligneuses) : la couleur seule n'est pas fiable, la fermeté et les bouts blancs comptent ; ce conseil vient d'arbres et d'arbustes, pas du piment. Wisconsin : pas de fongicide sans connaître l'agent. Aucune source lue ne dit combien de temps surveiller. Rise Gardens (vendeur d'hydroponie, niveau D) : en hydroponie, l'engrais, la lumière ou le substrat peuvent colorer des racines saines, fermes, aux bouts blancs ; cette page est promotionnelle et ses chiffres sont incohérents : seule l'idée générale est rapportée, et elle ne suffit pas à fonder une règle." },
+        "sources": [
+          { "label": "Penn State Extension, Diagnosing root death in woody ornamentals", "url": "https://extension.psu.edu/diagnosing-root-death-in-woody-ornamentals", "grade": "B" },
+          { "label": "Université du Wisconsin, Plant Disease Diagnostics Clinic, Root rots in the garden", "url": "https://pddc.wisc.edu/?p=4532", "grade": "B" },
+          { "label": "Rise Gardens, Hydroponic roots turning brown, not root rot (vendeur d'hydroponie)", "url": "https://risegardens.com/blogs/communitygarden/hydroponic-roots-turning-brown-not-root-rot", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau-en-hydro",
+      "icon": "thermometer",
+      "title": { "fr": "Si les racines sont dans l'eau" },
+      "text": { "fr": "Garde l'eau fraîche, autour de 20 à 22 °C, et bien aérée. Nettoie le système avant de replanter ; ces conseils viennent de la culture en eau en général." },
+      "details": {
+        "text": { "fr": "Colorado State (hydroponie, cultures de feuilles et de légumes en général) : la pourriture à Pythium est le problème le plus courant ; l'oxygène dissous bas la favorise ; la température idéale de la zone racinaire est de 68 à 72 °F, soit 20 à 22 °C ; démarrer avec un système propre, désinfecté avec une eau de Javel à 10 % ou un produit à base de peroxyde d'hydrogène fait pour l'hydroponie, en suivant l'étiquette ; garder une solution équilibrée et contrôler les sels et le pH. La plupart des agents des racines sont des opportunistes qui attaquent surtout des plants déjà stressés. Un diagnosticien peut être nécessaire pour savoir quel champignon est en cause." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-sels",
+      "icon": "flask",
+      "title": { "fr": "Si ce sont les sels" },
+      "text": { "fr": "Les sels sont des restes d'engrais qui s'accumulent et abîment les racines. Arrête l'engrais le temps de rincer le terreau à l'eau claire." },
+      "details": {
+        "text": { "fr": "Colorado State (PlantTalk 1338) : le sel qui s'accumule brûle les feuilles et abîme les racines ; PlantTalk 1339 : gratter la croûte, remplir le pot d'eau plusieurs fois avec un écoulement entre chaque rinçage. Université du Maryland : arrêter l'engrais en cas d'excès de sels. Aucun volume n'est donné pour le piment. Page Accumulation de sels pour aller plus loin." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/", "grade": "B" },
+          { "label": "Université du Maryland, Soluble salt damage on peppers in a high tunnel (Brust, 2021)", "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

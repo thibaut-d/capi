@@ -1,0 +1,127 @@
+{
+  "id": "bords-des-feuilles-bruns",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Bords des feuilles bruns" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi le bord des feuilles brunit : sec, vent, soleil, sels ou racines." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour les bords bruns. Dit clairement : la forme du brun (bord, bout) ne désigne pas une seule cause ; UC IPM liste gel, eau (sécheresse, drainage), soleil et chaleur, carences, sel ou bore, vent, blessure, sans les classer. Quatre contrôles dans l'ordre de facilité : eau et sec, vent et soleil, sels, racines. Sels : les marges brunes des vieilles feuilles chez des piments en tunnel (Université du Maryland), croûte blanche sur le terreau (CSU, déjà lue) ; rincer à l'eau claire après arrêt de l'engrais. Brûlure par le sec : conseils de SDSU lus sur d'autres plantes (haricot, hosta), dit dans les détails. Une tache ronde à bord foncé n'est pas un bord brun : renvoi vers Taches sur les feuilles. Pas de photo libre trouvée d'un bord brun sur piment : picto. Aucune source lue ne classe les causes par fréquence." },
+  "body": [],
+  "related": ["taches-sur-les-feuilles", "accumulation-de-sels", "croute-dure-ou-blanche-sur-le-terreau", "feuilles-molles-qui-tombent", "racines-brunes", "mesurer-l-ec"],
+  "tags": ["diagnostic", "feuille", "bords bruns", "sels", "vent", "coup de soleil", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le bord des feuilles devient brun et sec. Regarde sur quelles feuilles ça commence : les vieilles, les jeunes, toutes." },
+      "details": {
+        "text": { "fr": "UC IPM (page « Leaf burn or scorch ») : les feuilles jaunissent ou brunissent surtout le long des bords et au bout ; elles peuvent s'enrouler, noircir ou tomber tôt. Causes citées sans détail ni classement : gel, irrigation inadaptée, mauvais drainage ou sécheresse, coup de soleil, excès de lumière ou chaleur, carences minérales, toxicité du sel ou du bore, vent, blessure. Aucune photo libre d'un bord brun sur piment n'a été trouvée : picto." },
+        "sources": [
+          { "label": "UC IPM, Leaf burn or scorch", "url": "https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-brun",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde où est le brun" },
+      "text": { "fr": "Où le brun commence et sur quelles feuilles aide à trouver. Une tache ronde au milieu de la feuille est un autre problème." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Bord brun sur les vieilles feuilles, parfois enroulées, et une croûte blanche sur le terreau : sels possibles" },
+          { "fr": "Bord brun et froissé après du vent, de la chaleur ou un terreau resté sec : brûlure par le sec possible" },
+          { "fr": "Zone brune surtout sur la face tournée vers un soleil fort : coup de soleil possible" },
+          { "fr": "Tache ronde, avec un bord foncé, au milieu de la feuille : ce n'est pas un bord brun, voir « Taches sur les feuilles »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (piments sous tunnel) : les marges brunes ou nécrosées, surtout sur les vieilles feuilles qui peuvent s'enrouler, sont l'étape au-dessus d'un stress salin plus général (croissance faible, canopée clairsemée, chute de feuilles). SDSU : la brûlure des feuilles est un brunissement et un froissement qui part du bord, causé par la chaleur, le vent et un sol sec. NMSU H-249 : sur les plants adultes, l'excès de sels se montre par des bouts de racines brûlés, des bords de feuilles nécrosés, un flétrissement et une chute des feuilles ; le vent peut dessécher vite le feuillage ; sur le feuillage du piment, le coup de soleil peut apparaître quand soleil intense et chaleur s'ajoutent. Les taches rondes à bord foncé sont décrites par l'Université du Maryland (taches bactériennes) : voir la page Taches sur les feuilles. Les exemples de SDSU sont le haricot et le hosta, pas le piment." },
+        "sources": [
+          { "label": "Université du Maryland, Soluble salt damage on peppers in a high tunnel (Brust, 2021)", "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels", "grade": "B" },
+          { "label": "SDSU Extension, Leaf scorch and sunscald in the garden", "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "Université du Maryland, Bacterial leaf spots on pepper leaves", "url": "https://extension.umd.edu/resource/bacterial-leaf-spot-peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute pas d'engrais avant d'avoir fait les quatre contrôles." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau. Le terreau est-il sec à fond par moments, ou reste-t-il trempé ?" },
+          { "fr": "Vent, chaleur, soleil. Le plant a-t-il passé un jour très chaud, très venteux ou plein soleil ?" },
+          { "fr": "Sels. Une croûte blanche sur le terreau, de l'engrais très souvent, des vieilles feuilles brunes ?" },
+          { "fr": "Racines. Sont-elles brunes et molles ? Voir « Racines brunes »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. UC IPM cite aussi le gel, le bore, la blessure et les carences minérales, sans moyen de les départager. Une carence est possible ; l'action est alors de vérifier avant d'ajouter de l'engrais, pas d'en ajouter. Colorado State (PlantTalk) : le sel des engrais et de l'eau brûle les feuilles et abîme les racines. Colorado State (hydroponie) : une racine malade se voit d'abord, au-dessus du sol ou de l'eau, par un flétrissement ou un bout de feuille brûlé." },
+        "sources": [
+          { "label": "UC IPM, Leaf burn or scorch", "url": "https://ipm.ucanr.edu/home-and-landscape/leaf-burn-or-scorch/", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est le sec" },
+      "text": { "fr": "Arrose à fond quand le dessus du terreau est sec, surtout les jours chauds et venteux. Le brun ne redevient pas vert : laisse la feuille tant qu'une partie reste verte." },
+      "details": {
+        "text": { "fr": "SDSU : la brûlure des feuilles est causée par la chaleur, le vent et un sol sec ; arroser suffisamment, surtout les jours chauds et venteux, est « critique » ; les parties brûlées ne récupèrent pas, mais le reste de la feuille nourrit encore le plant : retirer les feuilles brûlées seulement quand de nouvelles pousses apparaissent. Illinois Extension (pots) : toucher le terreau sur environ 2,5 cm, arroser jusqu'à ce que l'eau coule en bas, éviter qu'il sèche au point de faire flétrir le plant. Ces conseils viennent du jardin et des pots en général, pas d'essais sur le piment." },
+        "sources": [
+          { "label": "SDSU Extension, Leaf scorch and sunscald in the garden", "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden", "grade": "B" },
+          { "label": "Illinois Extension, Container gardens: watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-vent-et-le-soleil",
+      "icon": "sun",
+      "title": { "fr": "Si c'est le vent, le soleil" },
+      "text": { "fr": "Mets le plant à l'abri du vent fort. Donne-lui de l'ombre les jours très chauds." },
+      "details": {
+        "text": { "fr": "NMSU H-249 : un vent chargé de sable laisse des taches mortes sur les feuilles ; un brise-vent protège ; le coup de soleil sur le feuillage apparaît quand le soleil et la chaleur sont intenses, et les feuilles déjà affaiblies par une maladie y sont plus exposées. SDSU (coup de soleil des fruits, dont le poivron) : une ombre temporaire les jours extrêmes, un paillage organique pour garder l'eau et rafraîchir les racines. Le brise-vent de NMSU concerne la culture au champ ; en pot, déplacer le pot est le geste équivalent, pas une consigne lue." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "SDSU Extension, Leaf scorch and sunscald in the garden", "url": "https://extension.sdstate.edu/leaf-scorch-and-sunscald-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-sels",
+      "icon": "flask",
+      "title": { "fr": "Si ce sont les sels" },
+      "text": { "fr": "Les sels sont des restes d'engrais qui s'accumulent. Arrête l'engrais le temps de rincer : verse de l'eau claire par le haut, plusieurs fois, jusqu'à ce qu'elle coule en bas." },
+      "details": {
+        "text": { "fr": "Université du Maryland (piments sous tunnel) : l'excès de sels vient des engrais de synthèse appliqués souvent sans assez d'eau pour les lessiver, du fumier et du compost ; elle conseille d'arrêter tout engrais, d'assurer le drainage et de rincer le sol avec beaucoup d'eau, versée lentement, pendant plusieurs jours ; son diagnostic est présomptif. Colorado State (PlantTalk 1339, plantes de pot) : gratter la croûte, remplir le pot d'eau plusieurs fois avec un écoulement entre chaque. Université du Maryland (plantes d'intérieur) : au moins trois fois le volume du pot ; ce chiffre vient des plantes d'intérieur. Page Accumulation de sels pour aller plus loin." },
+        "sources": [
+          { "label": "Université du Maryland, Soluble salt damage on peppers in a high tunnel (Brust, 2021)", "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels", "grade": "B" },
+          { "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/", "grade": "B" },
+          { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-racines",
+      "icon": "plant",
+      "title": { "fr": "Si ce sont les racines" },
+      "text": { "fr": "Des racines abîmées peuvent brunir les bouts de feuilles. Regarde-les avant de rien ajouter : la page « Racines brunes » dit comment." },
+      "details": {
+        "text": { "fr": "Colorado State (hydroponie) : les problèmes de racines apparaissent d'abord en flétrissement ou en bout de feuille brûlé. Iowa State : un plant qui flétrit à cause de racines pourries ressemble à un plant qui manque d'eau ; il faut examiner les racines et l'humidité du terreau avant d'arroser davantage. Aucune source lue ne dit quelle part des bords bruns vient des racines." },
+        "sources": [
+          { "label": "Colorado State University, PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

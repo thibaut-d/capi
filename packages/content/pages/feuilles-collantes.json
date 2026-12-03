@@ -1,0 +1,124 @@
+{
+  "id": "feuilles-collantes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Feuilles collantes" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras d'où vient le collant des feuilles, et pourquoi il faut chercher les insectes avant de nettoyer." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour les feuilles collantes. Dit clairement : le collant est du miellat, un liquide sucré que rejettent des insectes qui sucent la sève (pucerons, aleurodes, cochenilles molles ; UC IPM) ; il peut noircir sous un champignon, la fumagine, qui n'infecte pas la plante mais la prive de lumière. Quatre causes dans l'ordre de contrôle : pucerons, aleurodes, cochenilles, fumagine (avec les fourmis qui protègent les insectes). Gestes sans produit d'abord : jet d'eau, retrait des feuilles, lavage de la fumagine ; les savons et huiles ne sont donnés que dans la page Petites bêtes sous les feuilles, avec leurs limites ; cochenilles : aucun geste simple lu pour un pot, demander un avis. Renvois vers Pucerons et Petites bêtes sous les feuilles. La photo est un schefflera (plante d'intérieur) couvert de fumagine : dit dans le texte visible. Aucune source lue ne décrit un collant sans insecte : dit dans les détails." },
+  "body": [],
+  "related": ["petites-betes-sous-les-feuilles", "pucerons", "thrips", "est-ce-vraiment-un-ravageur", "la-routine-que-regarder-chaque-jour-chaque-semaine", "fruit-perce-ou-pique"],
+  "tags": ["diagnostic", "feuille", "miellat", "fumagine", "pucerons", "aleurodes", "cochenilles", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "drop",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Les feuilles collent au doigt ou brillent, parfois avec une poussière noire. Ce collant vient presque toujours de petits insectes : cherche-les." },
+      "details": {
+        "text": { "fr": "UC IPM (fumagine) : le miellat est un liquide collant rejeté par des insectes qui sucent la sève ; il se dépose sur les feuilles, les fruits et d'autres surfaces. Insectes cités : pucerons, cicadelles, cochenilles farineuses, psylles, cochenilles molles et aleurodes, aux stades jeunes et adultes. « Presque toujours » résume ces pages : aucune source lue ne décrit de feuilles collantes sans insecte ; si tu n'en vois aucun, regarde de nouveau avec une loupe, dessous des feuilles et sur les jeunes pousses, que ces insectes préfèrent." },
+        "sources": [
+          { "label": "UC IPM, Sooty mold", "url": "https://ipm.ucanr.edu/home-and-landscape/sooty-mold/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-collant",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde de près" },
+      "text": { "fr": "Passe le doigt sur la feuille, puis regarde dessous avec une loupe. La bête qui est là donne la réponse." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Collant, petites bêtes molles en groupe, deux petits tuyaux à l'arrière : pucerons" },
+          { "fr": "Collant, petits insectes blancs qui s'envolent quand on touche le plant : aleurodes" },
+          { "fr": "Collant, petites bosses rondes ou ovales, sans pattes visibles, collées aux tiges et aux feuilles : cochenilles" },
+          { "fr": "Collant avec une poussière noire dessus : fumagine, un champignon qui vit sur le collant" },
+          { "fr": "Des fourmis qui montent sur le plant : elles viennent manger le collant" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM, pucerons : insectes mous, souvent en groupe, dotés de deux tuyaux à l'arrière (les cornicules) ; les fourmis mangent le miellat et protègent souvent les pucerons de leurs ennemis. Aleurodes : adultes blancs qui s'envolent quand on dérange le plant, larves aplaties presque immobiles sous les feuilles. Cochenilles (Pest Notes) : adultes sans tête ni pattes apparentes, qui ressemblent à des bosses rondes ou ovales ; les cochenilles molles rejettent du miellat et souvent de la fumagine, les cochenilles à bouclier (cuirassées) n'en produisent pas : des bosses sans collant ne sont donc pas forcément la cause. Fumagine : couche sombre en fils, qui ressemble à de la suie." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" },
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes, Scales (PN 7408)", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7408.html", "grade": "B" },
+          { "label": "UC IPM, Sooty mold", "url": "https://ipm.ucanr.edu/home-and-landscape/sooty-mold/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Nettoyer le collant sans trouver la bête ne sert à rien : il revient." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Regarde les jeunes pousses et le dessous des feuilles. Des bêtes molles en groupe ? Pucerons." },
+          { "fr": "Touche le plant. De petits insectes blancs s'envolent ? Aleurodes." },
+          { "fr": "Cherche des bosses rondes ou ovales sur les tiges et les feuilles : cochenilles." },
+          { "fr": "Une poussière noire sur le collant ? Fumagine : cherche aussi la bête qui fait le collant." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. UC IPM : ces insectes préfèrent la pousse neuve et tendre ; contrôler la bête est la première étape contre la fumagine ; une fois les fourmis maîtrisées, les ennemis naturels peuvent réduire les populations. Un arbre au-dessus du plant peut aussi laisser tomber du miellat ; la page cochenilles dit que le miellat goutte sur les feuilles, le sol et les voitures : l'application à un pot sous un arbre est une déduction, pas un cas décrit." },
+        "sources": [
+          { "label": "UC IPM, Sooty mold", "url": "https://ipm.ucanr.edu/home-and-landscape/sooty-mold/", "grade": "B" },
+          { "label": "UC IPM, Pest Notes, Scales (PN 7408)", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7408.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-pucerons",
+      "icon": "plant",
+      "title": { "fr": "Si ce sont des pucerons" },
+      "text": { "fr": "Un jet d'eau fort décolle beaucoup de pucerons. Retire les feuilles enroulées où ils se cachent, évite trop d'engrais azoté, écarte les fourmis." },
+      "details": {
+        "text": { "fr": "UC IPM : un jet d'eau fort décolle les pucerons d'un plant solide ; éviter l'excès d'azote ; gérer les fourmis, qui protègent les pucerons ; coccinelles, chrysopes et petites guêpes aident. Savons et huiles sont présentés comme les meilleurs produits dans la plupart des cas, avec des limites (pas sur une plante qui manque d'eau, ni au-dessus de 90 °F, soit environ 32 °C) : voir la page Petites bêtes sous les feuilles, qui les détaille. Aucune dose n'est donnée ici. Page Pucerons du guide : pour aller plus loin." },
+        "sources": [
+          { "label": "UC IPM, Aphids", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-aleurodes",
+      "icon": "eye",
+      "title": { "fr": "Si ce sont des aleurodes" },
+      "text": { "fr": "Rince les adultes avec un jet d'eau et retire les feuilles très touchées. Les panneaux jaunes servent à les repérer, pas à les supprimer." },
+      "details": {
+        "text": { "fr": "UC IPM : des jets d'eau peuvent décoller les adultes ; retirer tôt les feuilles infestées ; les larves, sous les feuilles, causent l'essentiel des dégâts ; les panneaux collants jaunes servent surtout à surveiller. Savons et huiles réduisent mais ne suppriment pas les aleurodes, avec les mêmes limites de chaleur et de manque d'eau : voir Petites bêtes sous les feuilles. Aucune dose n'est donnée." },
+        "sources": [
+          { "label": "UC IPM, Whiteflies", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-cochenilles",
+      "icon": "shield",
+      "title": { "fr": "Si ce sont des cochenilles" },
+      "text": { "fr": "La plupart des plants supportent quelques cochenilles ; soigne l'arrosage. Si elles sont nombreuses, demande un avis à une pépinière : le produit dépend de la cochenille." },
+      "details": {
+        "text": { "fr": "UC IPM (Pest Notes, cochenilles des arbres, arbustes et plantes d'intérieur) : les insecticides sont en général inutiles tant que les dégâts restent supportables ; la plupart des plantes tolèrent des nombres faibles à moyens ; les premiers moyens sont de bons soins, surtout l'irrigation, et de protéger les ennemis naturels (coccinelles, chrysopes, guêpes parasites) ; les sprays à large spectre sont déconseillés car ils tuent ces ennemis ; l'huile horticole agit bien appliquée à fond au bon stade (jeunes mobiles ou saison de repos) ; remplacer une plante qui subit de façon répétée peut être la meilleure option. La page ne décrit pas de geste simple sans produit pour un pot de piment : aucun n'est inventé ici. Aucun produit ni dose n'est repris." },
+        "sources": [
+          { "label": "UC IPM, Pest Notes, Scales (PN 7408)", "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7408.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-fumagine",
+      "icon": "droplet",
+      "image": "guide/plant-doctor/feuilles-collantes/fumagine-schefflera.webp",
+      "title": { "fr": "Si c'est la fumagine" },
+      "text": { "fr": "Lave-la à l'eau forte ou à l'eau savonneuse, après avoir soigné les insectes. La photo montre un schefflera, une plante d'intérieur, pas un piment." },
+      "details": {
+        "text": { "fr": "La photo montre des feuilles de schefflera (Schefflera arboricola) couvertes de fumagine (Wikimedia Commons, Amnon Shavit, CC BY-SA 3.0) : le même dépôt noir se voit sur d'autres plantes, mais ce n'est pas une feuille de piment. UC IPM : la fumagine n'infecte pas la plante ; elle peut la gêner indirectement en bloquant la lumière, ce qui réduit la photosynthèse, peut freiner la croissance et faire vieillir et tomber les feuilles tôt ; elle se lave à l'eau forte ou à l'eau savonneuse ; les fruits et légumes couverts de fumagine se mangent après lavage ; elle diminue peu à peu une fois les insectes réduits, mais peut être difficile à éliminer tout à fait. Les fourmis protègent les insectes qui font le miellat : sur des arbres, la page conseille des barrières collantes autour du tronc et des appâts près des arbres ; ces gestes ne sont pas adaptés à un pot et ne sont pas repris." },
+        "sources": [
+          { "label": "UC IPM, Sooty mold", "url": "https://ipm.ucanr.edu/home-and-landscape/sooty-mold/", "grade": "B" },
+          { "label": "Wikimedia Commons, Sooty mold Schefflera 1.JPG (CC BY-SA 3.0)", "url": "https://commons.wikimedia.org/wiki/File:Sooty_mold_Schefflera_1.JPG", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

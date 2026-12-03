@@ -14,7 +14,7 @@ test('le bouton « Mon plant a un problème » de l’accueil mène à l’écra
   await expect(page.locator('.doctor-group__title')).toHaveText(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
 });
 
-test('dix-neuf symptômes ouvrent une page ; un symptôme sans fiche n’est pas un lien', async ({ page }) => {
+test('vingt-trois symptômes ouvrent une page ; aucun n’est encore « en préparation »', async ({ page }) => {
   await page.goto('/fr/guide/mon-plant-a-un-probleme/');
   const gnats = page.getByRole('link', { name: 'Petites mouches au-dessus du terreau' });
   await expect(gnats).toHaveAttribute('href', '/fr/guide/des-moucherons-au-dessus-du-terreau/');
@@ -24,18 +24,17 @@ test('dix-neuf symptômes ouvrent une page ; un symptôme sans fiche n’est pas
   await expect(page.getByRole('link', { name: 'Taches sur les feuilles' })).toHaveAttribute('href', '/fr/guide/page/taches-sur-les-feuilles/');
   await expect(page.getByRole('link', { name: 'Feuilles tordues' })).toHaveAttribute('href', '/fr/guide/page/feuilles-tordues/');
   await expect(page.getByRole('link', { name: 'Petites bêtes sous les feuilles' })).toHaveAttribute('href', '/fr/guide/page/petites-betes-sous-les-feuilles/');
-  await expect(page.locator('.doctor-symptom__link')).toHaveCount(19);
+  await expect(page.locator('.doctor-symptom__link')).toHaveCount(23);
 
-  const soon = page.locator('.doctor-symptom', { hasText: 'Racines brunes' });
-  await expect(soon.getByRole('link')).toHaveCount(0);
-  await expect(soon.getByText('En préparation')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Racines brunes' })).toHaveCount(0);
+  await expect(page.locator('.doctor-symptom')).toHaveCount(23);
+  await expect(page.getByText('En préparation')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Racines brunes' })).toHaveAttribute('href', '/fr/guide/page/racines-brunes/');
 
   await gnats.click();
   await expect(page).toHaveURL(/\/fr\/guide\/des-moucherons-au-dessus-du-terreau\/$/);
 });
 
-for (const id of ['feuilles-jaunes', 'fleurs-qui-tombent', 'fruit-noir-au-bout', 'taches-sur-les-feuilles', 'feuilles-tordues', 'petites-betes-sous-les-feuilles', 'feuilles-molles-qui-tombent', 'terreau-qui-reste-mouille', 'des-fleurs-mais-pas-de-fruits', 'croute-dure-ou-blanche-sur-le-terreau', 'du-vert-sur-le-terreau', 'petits-champignons-dans-le-terreau', 'tige-noire-ou-molle', 'plant-qui-ne-grandit-plus', 'tige-violette', 'fruits-fendus', 'fruits-qui-ne-murissent-pas', 'fruit-perce-ou-pique']) {
+for (const id of ['feuilles-jaunes', 'fleurs-qui-tombent', 'fruit-noir-au-bout', 'taches-sur-les-feuilles', 'feuilles-tordues', 'petites-betes-sous-les-feuilles', 'feuilles-molles-qui-tombent', 'terreau-qui-reste-mouille', 'des-fleurs-mais-pas-de-fruits', 'croute-dure-ou-blanche-sur-le-terreau', 'du-vert-sur-le-terreau', 'petits-champignons-dans-le-terreau', 'tige-noire-ou-molle', 'plant-qui-ne-grandit-plus', 'tige-violette', 'fruits-fendus', 'fruits-qui-ne-murissent-pas', 'fruit-perce-ou-pique', 'trous-dans-les-feuilles', 'bords-des-feuilles-bruns', 'racines-brunes', 'feuilles-collantes']) {
   test(`la page ${id} s’ouvre depuis l’écran d’entrée et passe axe`, async ({ page }) => {
     await page.goto('/fr/guide/mon-plant-a-un-probleme/');
     await page.locator(`a[href="/fr/guide/page/${id}/"]`).click();

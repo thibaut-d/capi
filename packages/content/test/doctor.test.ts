@@ -50,13 +50,15 @@ describe('contenu réel de Plant Doctor', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
   });
-  it('dix-neuf symptômes ont une cible : dix-huit pages de Plant Doctor et les moucherons', () => {
+  it('vingt-trois symptômes ont une cible : vingt-deux pages de Plant Doctor et les moucherons', () => {
     const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
     expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([
       ['Feuilles jaunes', 'feuilles-jaunes'],
       ['Taches sur les feuilles', 'taches-sur-les-feuilles'],
       ['Feuilles tordues', 'feuilles-tordues'],
       ['Feuilles molles qui tombent', 'feuilles-molles-qui-tombent'],
+      ['Trous dans les feuilles', 'trous-dans-les-feuilles'],
+      ['Bords des feuilles bruns', 'bords-des-feuilles-bruns'],
       ['Tige noire ou molle', 'tige-noire-ou-molle'],
       ['Plant qui ne grandit plus', 'plant-qui-ne-grandit-plus'],
       ['Tige violette', 'tige-violette'],
@@ -69,8 +71,10 @@ describe('contenu réel de Plant Doctor', () => {
       ['Croûte dure ou blanche sur le terreau', 'croute-dure-ou-blanche-sur-le-terreau'],
       ['Du vert sur le terreau', 'du-vert-sur-le-terreau'],
       ['Petits champignons dans le terreau', 'petits-champignons-dans-le-terreau'],
+      ['Racines brunes', 'racines-brunes'],
       ['Petites mouches au-dessus du terreau', 'des-moucherons-au-dessus-du-terreau'],
       ['Petites bêtes sous les feuilles', 'petites-betes-sous-les-feuilles'],
+      ['Feuilles collantes', 'feuilles-collantes'],
       ['Fruit percé ou piqué', 'fruit-perce-ou-pique'],
     ]);
   });
