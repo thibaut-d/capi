@@ -34,7 +34,7 @@
         "items": [
           { "fr": "Chaleur. Le terreau est-il tiède, autour de 25 °C ?" },
           { "fr": "Eau. Est-il humide partout, sans être détrempé ?" },
-          { "fr": "Profondeur. La graine est-elle sous un demi-centimètre de terreau environ ?" },
+          { "fr": "Profondeur. La graine est-elle sous 6 à 8 millimètres de terreau, moins d'un centimètre ?" },
           { "fr": "Âge. Les graines sont-elles vieilles ?" }
         ]
       },
@@ -65,7 +65,7 @@
       "id": "regle-l-eau",
       "icon": "droplet",
       "title": { "fr": "Si l'eau est mal réglée" },
-      "text": { "fr": "Un terreau sec empêche la graine de germer, un terreau détrempé peut la faire pourrir. Vise humide partout, jamais mouillé à fond." },
+      "text": { "fr": "Un terreau sec ralentit la graine. Par prudence, évite aussi le terreau détrempé, qui peut la faire pourrir : vise humide partout, jamais mouillé à fond." },
       "block": {
         "kind": "infoRow",
         "items": [
@@ -75,7 +75,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "ChilliChump (grade D) : les graines peuvent pourrir si le terreau est trop mouillé, et un terreau sec freine la germination. Université du Minnesota : garder le terreau humide pendant la germination et vérifier que le fond du godet ne sèche pas. Penn State Extension : la fonte des semis (la mort des plantules par des champignons du sol) est la plus grave avec un terreau très humide et un air très humide. Si tu déterres une graine molle ou moisie, ressème dans un godet propre : conseil de bon sens, dit par prudence, non tiré d'une source." },
+        "text": { "fr": "ChilliChump (grade D) : les graines peuvent pourrir si le terreau est trop mouillé, et un terreau sec freine la germination ; seule cette source parle de graines qui pourrissent, donc le texte le dit par prudence. Penn State parle de plantules, pas de graines, avec un terreau très humide. Université du Minnesota : garder le terreau humide pendant la germination et vérifier que le fond du godet ne sèche pas. Penn State Extension : la fonte des semis (la mort des plantules par des champignons du sol) est la plus grave avec un terreau très humide et un air très humide. Si tu déterres une graine molle ou moisie, ressème dans un godet propre : conseil de bon sens, dit par prudence, non tiré d'une source." },
         "sources": [
           { "label": "ChilliChump, Germinate chilli pepper seeds like a pro", "url": "https://chillichump.com/germinate-chilli-pepper-seeds-like-a-pro/", "grade": "D" },
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
@@ -88,7 +88,7 @@
       "icon": "ruler",
       "figure": { "value": "6 à 8", "unit": "mm", "label": { "fr": "de terreau au-dessus" } },
       "title": { "fr": "Si la graine est trop profonde" },
-      "text": { "fr": "Recouvre la graine d'un demi-centimètre environ. Plus profond, la pousse met plus de temps à sortir." },
+      "text": { "fr": "Recouvre la graine de 6 à 8 millimètres, moins d'un centimètre. Trop profond, la pousse peut avoir du mal à sortir : aucune source lue ne dit à partir de quelle profondeur." },
       "details": {
         "text": { "fr": "INRAE ePhytia : profondeur de semis 6 à 8 mm. Université du Minnesota (piment) : un quart de pouce, soit environ 6 mm ; règle générale pour les graines, deux fois leur largeur. UF Seeds (grade D) : un semis profond retarde la levée. Aucune page lue ne donne une profondeur au-delà de laquelle une graine de piment ne lève plus." },
         "sources": [
@@ -103,17 +103,17 @@
       "id": "regle-l-age",
       "icon": "clock",
       "title": { "fr": "Si la graine est vieille" },
-      "text": { "fr": "Plus une graine attend, moins elle germe. Avec un vieux sachet, sème deux graines par godet, ou teste d'abord quelques graines sur un essuie-tout humide." },
+      "text": { "fr": "Plus une graine attend, moins elle germe. Avec un vieux sachet, sème deux graines par godet : garde la plus belle, coupe l'autre au ras du terreau avec des ciseaux, ne l'arrache pas." },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Pose les graines sur un essuie-tout humide et roule-le." },
+          { "fr": "Ou teste le lot : pose, par exemple, dix graines sur un essuie-tout humide, par prudence, et roule-le." },
           { "fr": "Mets-le dans un bocal avec un peu d'eau au fond." },
-          { "fr": "Garde-le humide, et regarde au bout de sept à dix jours." }
+          { "fr": "Garde-le humide, et regarde au bout de sept à dix jours : si presque aucune n'a germé, rachète des graines." }
         ]
       },
       "details": {
-        "text": { "fr": "Purdue Extension : durée de conservation attendue du piment, 2 ans dans de bonnes conditions ; certaines graines durent 1 à 2 ans, d'autres 3 à 5 ans, et les conditions de stockage changent beaucoup le résultat. Alabama Extension : le taux de germination baisse avec la durée de stockage ; test en essuie-tout humide roulé dans un bocal avec un peu d'eau, lecture après 7 à 10 jours ; si le taux est bas, racheter des graines. Université du Minnesota : avec des graines plus vieilles et moins germantes, semer deux graines ou plus par godet, puis ne garder que la plus saine. Ces pages ne sont pas propres au piment, sauf la durée de Purdue ; le test est général. ChilliChump (grade D) dit que la coque durcit avec l'âge ; l'étude de Watkins et Cantliffe sur le piment ne la trouve pas freinante, donc non reprise." },
+        "text": { "fr": "Purdue Extension : durée de conservation attendue du piment, 2 ans dans de bonnes conditions ; certaines graines durent 1 à 2 ans, d'autres 3 à 5 ans, et les conditions de stockage changent beaucoup le résultat. Alabama Extension : le taux de germination baisse avec la durée de stockage ; test en essuie-tout humide roulé dans un bocal avec un peu d'eau, lecture après 7 à 10 jours ; si le taux est bas, racheter des graines. Université du Minnesota : avec des graines plus vieilles et moins germantes, semer deux graines ou plus par godet ; une fois les vraies feuilles sorties, couper au ciseau, au ras du sol, toutes sauf la plus saine, sans arracher les autres (pour ne pas abîmer les racines de celle qu'on garde). Alabama ne donne ni nombre de graines à tester ni seuil : « dix graines » et « presque aucune » sont des repères de bon sens, dits par prudence. Ces pages ne sont pas propres au piment, sauf la durée de Purdue ; le test est général. ChilliChump (grade D) dit que la coque durcit avec l'âge ; l'étude de Watkins et Cantliffe sur le piment ne la trouve pas freinante, donc non reprise." },
         "sources": [
           { "label": "Purdue Extension, Storing leftover garden seed", "url": "https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/", "grade": "B" },
           { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },

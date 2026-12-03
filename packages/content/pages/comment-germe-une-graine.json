@@ -28,7 +28,7 @@
       "id": "elle-se-reveille",
       "icon": "timer",
       "title": { "fr": "La graine se réveille" },
-      "text": { "fr": "Dedans, la future plante se met au travail, en puisant dans la réserve de nourriture de la graine. Pendant ce temps, rien ne se voit." },
+      "text": { "fr": "Dedans, la future plante se met au travail. Elle mange la réserve de la graine, et rien ne se voit encore." },
       "details": {
         "text": { "fr": "Penn State Extension : une graine contient une réserve de nourriture entourée d'une coque ; pendant la phase de latence, la graine fabrique des protéines et utilise ses réserves. Les durées de ces phases ne sont pas données pour le piment dans les pages lues." },
         "sources": [
@@ -40,7 +40,7 @@
       "id": "la-racine-sort",
       "icon": "herb",
       "title": { "fr": "La racine sort la première" },
-      "text": { "fr": "La petite racine perce la graine et part vers le bas. C'est le premier signe que la graine a germé, même si tu ne le vois pas sous le terreau." },
+      "text": { "fr": "La petite racine perce la graine et part vers le bas. C'est le premier signe que la graine germe, c'est-à-dire qu'elle se met à pousser, même sous le terreau." },
       "details": {
         "text": { "fr": "Penn State Extension : les cellules s'allongent et se divisent, et la racine sort de la graine. Chez le piment (Capsicum annuum), ce n'est pas la coque mais l'endosperme, le tissu de réserve devant la racine, qui résiste : la racine sort quand sa force de perforation tombe vers 0,3 à 0,4 newton, et cette force baisse plus vite à 25 °C qu'à 15 °C (Watkins et Cantliffe 1983, résumé lu ; texte intégral en PDF seulement). C'est une des raisons pour lesquelles le froid ralentit la levée." },
         "sources": [
@@ -65,14 +65,15 @@
       "id": "chez-le-piment",
       "icon": "thermometer",
       "title": { "fr": "Chez le piment, patience" },
-      "text": { "fr": "Plus le terreau est chaud, plus la graine va vite. Au froid, chaque étape ralentit : regarde combien de jours il faut." },
+      "text": { "fr": "Entre 15 et 25 °C, plus le terreau est chaud, plus la graine va vite. Au-dessus de 30 °C, ça ne va plus vite." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "À 15 °C : environ 25 jours" },
           { "fr": "À 20 °C : environ 13 jours" },
           { "fr": "À 25 ou 30 °C : environ 8 jours" },
-          { "fr": "À 35 °C : environ 9 jours, pas plus vite" }
+          { "fr": "À 35 °C : environ 9 jours, pas plus vite" },
+          { "fr": "Ces chiffres viennent du poivron ; certains piments forts sont plus lents." }
         ]
       },
       "details": {

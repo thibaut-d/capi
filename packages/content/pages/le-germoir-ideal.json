@@ -16,10 +16,10 @@
       "icon": "thermometer",
       "figure": { "value": "25 à 30", "unit": "°C", "label": { "fr": "dans le terreau" } },
       "title": { "fr": "Chauffe par en dessous" },
-      "text": { "fr": "Un tapis chauffant garde le terreau chaud, jour et nuit. Mesure la chaleur dans le terreau, pas dans la pièce : le terreau peut être plus frais que l'air." },
+      "text": { "fr": "Un tapis chauffant garde le terreau chaud jusqu'à la levée, sans le brancher sur la minuterie de la lampe. Mesure dans le terreau : il peut être plus frais que l'air." },
       "image": "guide/semer-une-graine-de-piment/au-chaud.webp",
       "details": {
-        "text": { "fr": "INRAE ePhytia : la graine de poivron germe en 8 jours à 25 ou 30 °C, 9 jours à 35 °C, 13 jours à 20 °C, 25 jours à 15 °C. Université du Minnesota (piment) : un tapis chauffant garde le plateau à 80-90 °F (27 à 32 °C) jusqu'à la levée ; le terreau des contenants intérieurs peut être jusqu'à 5 °F (environ 3 °C) plus frais que l'air ; un fond chaud aide aussi à prévenir la fonte des semis. ChilliChump (grade D) : 26 à 30 °C pour les chinense, 20 à 24 °C pour jalapeño et poblano. Aucune page lue ne donne de température maximale de sécurité : les valeurs viennent des essais et conseils cités." },
+        "text": { "fr": "INRAE ePhytia : la graine de poivron germe en 8 jours à 25 ou 30 °C, 9 jours à 35 °C, 13 jours à 20 °C, 25 jours à 15 °C. Université du Minnesota (page sur les poivrons doux) : un tapis chauffant garde le plateau à 80-90 °F (27 à 32 °C) jusqu'à la levée, puis un sol à 70 °F (environ 21 °C) est dit idéal ; ne pas brancher le tapis sur la minuterie de la lampe ; le terreau des contenants intérieurs peut être jusqu'à 5 °F (environ 3 °C) plus frais que l'air ; un fond chaud aide aussi à prévenir la fonte des semis. ChilliChump (grade D) : 26 à 30 °C pour les chinense, 20 à 24 °C pour jalapeño et poblano. Aucune page lue ne donne de température maximale de sécurité : les valeurs viennent des essais et conseils cités." },
         "sources": [
           { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
           { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
@@ -32,11 +32,11 @@
       "id": "l-humidite",
       "icon": "droplet",
       "title": { "fr": "Garde le terreau humide" },
-      "text": { "fr": "Il doit être humide partout, du dessus jusqu'au fond du godet, mais jamais détrempé. Un dôme transparent garde l'humidité, et le tapis assèche le terreau plus vite." },
+      "text": { "fr": "Il doit être humide partout, du dessus jusqu'au fond du godet, mais jamais détrempé. Un dôme, un couvercle transparent, garde l'humidité, et le tapis assèche le terreau plus vite." },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Brumise en douceur, ou verse l'eau dans le plateau pour qu'elle monte." },
+          { "fr": "Vaporise de petites gouttes d'eau, ou verse l'eau dans le plateau pour qu'elle monte." },
           { "fr": "Vide l'eau qui reste dans le plateau." }
         ],
         "dont": [
@@ -70,7 +70,7 @@
       "id": "la-proprete",
       "icon": "shield",
       "title": { "fr": "Pars de propre" },
-      "text": { "fr": "Prends un terreau de semis neuf, léger, et des godets nettoyés. Des maladies du sol tuent les plantules quand le terreau ou les pots sont sales." },
+      "text": { "fr": "Prends un terreau de semis neuf, léger, et des godets nettoyés. Des maladies du sol tuent les petites pousses quand le terreau ou les pots sont sales." },
       "details": {
         "text": { "fr": "Université du Minnesota : les mélanges de semis du commerce, à base de tourbe et de vermiculite, sans vraie terre, sont recommandés : stériles, légers, sans graines d'herbes. Penn State Extension : utiliser un milieu stérile et des pots, plateaux et bacs désinfectés ; les microbes passent par le terreau, l'eau d'arrosage, les outils et les pots. Aucune dose de désinfectant n'est donnée dans ces pages : laver à l'eau et au savon est un conseil de bon sens, dit par prudence, non tiré d'une source." },
         "sources": [
@@ -83,9 +83,9 @@
       "id": "la-lumiere",
       "icon": "sun",
       "title": { "fr": "La lumière vient après" },
-      "text": { "fr": "Sous terre, la graine n'a pas besoin de lumière. Allume la lampe dès que la pousse sort : il lui en faut alors beaucoup, tout près." },
+      "text": { "fr": "Les graines lèvent dans le noir sous le terreau. Allume la lampe dès que la pousse sort : il lui en faut alors beaucoup, tout près." },
       "details": {
-        "text": { "fr": "Des graines de piment hydratées dans le noir à 25 °C ont sorti leur racine, suivie de 48 à 96 heures (Zaghdoud et al. 2023). Dans cette étude, une lumière rouge de laboratoire la fait sortir un peu plus vite : ce n'est pas une raison de laisser la lampe sur le terreau avant la levée, et l'article rappelle aussi que la lumière peut agir sur la germination de petites graines comme celles du piment. Université du Minnesota : une lumière vive au-dessus des plantules, sinon les tiges s'allongent et se penchent ; lampes à 10 cm au plus du haut des plantules, 5 cm idéal, 12 à 16 heures par jour (voir Les premières semaines)." },
+        "text": { "fr": "Des graines de piment hydratées dans le noir à 25 °C ont sorti leur racine, suivie de 48 à 96 heures (Zaghdoud et al. 2023). Dans cette étude, une lumière rouge de laboratoire la fait sortir un peu plus vite : ce n'est pas une raison de laisser la lampe sur le terreau avant la levée, et l'article rappelle aussi que la lumière peut agir sur la germination de petites graines comme celles du piment. Université du Minnesota : une lumière vive au-dessus des plantules, sinon les tiges s'allongent et se penchent ; lampes à 10 cm au plus du haut des plantules, 5 cm idéal, 12 à 16 heures par jour (voir Les premières semaines). Allumer la lampe dès la sortie de la pousse est dit par prudence : l'Université du Minnesota demande une lumière vive au-dessus des plantules sans fixer le jour exact." },
         "sources": [
           { "label": "Zaghdoud et al. 2023, Red LED light improves pepper seed radicle emergence and growth (IJMS 24:4779)", "url": "https://doi.org/10.3390/ijms24054779", "grade": "A" },
           { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },

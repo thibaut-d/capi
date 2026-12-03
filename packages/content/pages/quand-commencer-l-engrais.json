@@ -15,7 +15,7 @@
       "id": "la-reserve",
       "icon": "basket",
       "title": { "fr": "La graine a prévu à manger" },
-      "text": { "fr": "Au début, la plantule vit sur la réserve de nourriture de sa graine. Elle n'a pas besoin d'engrais tout de suite." },
+      "text": { "fr": "Au début, la petite pousse vit sur la réserve de nourriture de sa graine. Elle n'a pas besoin d'engrais tout de suite." },
       "details": {
         "text": { "fr": "Université du Minnesota : les plantules tirent leur énergie, pour germer, des nutriments rangés dans la graine ; elles n'ont pas besoin d'engrais avant plusieurs vraies feuilles. Penn State Extension : une graine contient une réserve de nourriture qu'elle utilise en germant." },
         "sources": [
@@ -27,10 +27,10 @@
     {
       "id": "attends-les-vraies-feuilles",
       "icon": "leaf",
-      "title": { "fr": "Attends les vraies feuilles" },
-      "text": { "fr": "Les vraies feuilles ressemblent à celles d'un grand piment et sortent après les deux premières. Commence l'engrais quand elles sont là, ou un peu plus tard par prudence." },
+      "title": { "fr": "Attends plusieurs paires de feuilles" },
+      "text": { "fr": "Attends plusieurs paires de vraies feuilles avant le premier engrais. Ce sont celles qui ressemblent à celles d'un grand piment, après les deux premières." },
       "details": {
-        "text": { "fr": "Les sources ne donnent pas le même moment. Université du Minnesota (grade B) : pas d'engrais avant plusieurs vraies feuilles. Pepper Geek (grade E, site de passionné) : commencer environ une semaine après la levée et, une fois la première série de vraies feuilles sortie, la plante a besoin de nutriments du terreau. Aucune étude lue ne tranche entre les deux : le texte garde le plus tardif comme prudence. Seul Pepper Geek parle du piment ; l'Université du Minnesota parle des plantules en général." },
+        "text": { "fr": "Université du Minnesota (grade B, fiche sur les plantules en général) : pas d'engrais avant plusieurs séries de vraies feuilles ; la page ne dit pas combien. Pepper Geek (grade E, site de passionné) donne un moment plus précoce, environ une semaine après la levée ou à la première série de vraies feuilles : ce moment n'est pas repris, car un site de grade E ne crée pas seul une règle. Aucune étude lue ne tranche ; 'plusieurs paires' suit la source de grade B." },
         "sources": [
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
           { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" }
@@ -41,9 +41,9 @@
       "id": "regarde-ton-terreau",
       "icon": "pot",
       "title": { "fr": "Regarde ton terreau" },
-      "text": { "fr": "Un terreau de semis ne contient souvent pas de nourriture. S'il est déjà riche en engrais, attends encore avant d'en ajouter." },
+      "text": { "fr": "Par prudence, lis l'étiquette du sac de terreau : s'il contient de l'engrais, n'en ajoute pas." },
       "details": {
-        "text": { "fr": "Pepper Geek : un mélange de semis ne contient probablement aucun nutriment ; si les graines sont dans un milieu riche, ne pas fertiliser tout de suite. Université du Minnesota : en mélange sans terre, un engrais faible est utile. L'étiquette du sac de terreau dit s'il contient un engrais : à lire avant d'en ajouter (conseil de bon sens, par prudence)." },
+        "text": { "fr": "Lire l'étiquette du sac et ne pas ajouter d'engrais à un terreau qui en contient déjà est un conseil de bon sens, dit par prudence. Pepper Geek (grade E) va dans le même sens : si les graines sont dans un milieu riche, ne pas fertiliser tout de suite. Université du Minnesota : un engrais faible est utile en mélange sans terre." },
         "sources": [
           { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" },
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
@@ -53,9 +53,9 @@
     {
       "id": "donne-le-faible",
       "icon": "flask",
-      "figure": { "value": "1/4", "label": { "fr": "de la force de l'engrais" } },
+      "figure": { "value": "1/4", "label": { "fr": "de ce que dit l'étiquette" } },
       "title": { "fr": "Donne-le faible et dilué" },
-      "text": { "fr": "Prends un engrais liquide général, dilué au quart de sa force, une fois par semaine. Le reste de la semaine, arrose à l'eau claire." },
+      "text": { "fr": "Avec un terreau de semis sans vraie terre : engrais liquide pour plantes, mélangé à un quart de ce que dit l'étiquette, une fois par semaine. Le reste du temps, de l'eau claire." },
       "block": {
         "kind": "doDont",
         "do": [
@@ -66,7 +66,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Université du Minnesota : engrais général soluble dans l'eau, à un quart de force, une fois par semaine, de l'eau claire le reste de la semaine, pour des plantules en mélange sans terre. Pepper Geek : pas de dilution chiffrée, suivre l'emballage ; après un premier apport, attendre environ deux à trois semaines avant le suivant, car la croissance est lente au début, et un apport régulier plutôt qu'un gros apport. Les deux rythmes diffèrent : la page garde le plus doux, un quart de force, et ne donne aucune dose en grammes, faute de source. Sécurité : ranger les engrais hors de portée est un conseil de bon sens, dit par prudence." },
+        "text": { "fr": "Université du Minnesota : pour des plantules en mélange sans terre, engrais général soluble dans l'eau à un quart de force ('1/4 strength'), une fois par semaine, de l'eau claire le reste de la semaine. 'Un quart de ce que dit l'étiquette' est une lecture prudente de ce 'quart de force' : la page ne précise pas la référence. Le rythme vient d'une fiche générale sur les plantules, pas d'un essai sur le piment. Pepper Geek (grade E) : pas de dilution chiffrée, suivre l'emballage ; environ deux à trois semaines entre les premiers apports. Les deux rythmes diffèrent : la page garde le plus doux et ne donne aucune dose en grammes, faute de source. Ranger les engrais hors de portée des enfants est un conseil de bon sens, dit par prudence." },
         "sources": [
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
           { "label": "Pepper Geek, Fertilizer for pepper plants", "url": "https://peppergeek.com/fertilizer-for-pepper-plants/", "grade": "E" }
