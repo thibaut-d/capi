@@ -1,0 +1,115 @@
+{
+  "id": "temperature-ideale-du-piment",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": { "fr": "Température idéale du piment" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quelle chaleur le piment aime, le jour comme la nuit, pour pousser et faire des fruits." },
+  "brief": { "fr": "Page de température (repères). Message central : le piment aime la chaleur, mais pas l'excès ni le froid ; jour et nuit comptent. Chiffres (°F convertis en °C, arrondis) : NMSU H-240 jour 65-85 °F (18-29 °C), nuit 60-70 °F (16-21 °C), pas de nouaison sous 60 °F (16 °C) ou au-dessus de 90 °F (32 °C) ; Oregon State EC1227 jour 70-80 °F (21-27 °C), nuit 60-70 °F, certains cultivars ne fleurissent pas sous 60 °F ; UMN piment nuit 60-70 °F, plus de 90 °F de jour ou nuit hors de 60-70 °F affaiblissent la pousse, plantation après nuits à 50 °F (10 °C) ; RHS nuit mini environ 12 °C, mieux au-dessus de 15 °C, plus de 30 °C peut réduire la fructification ; UC IPM pas de pollinisation normale sous 58 °F (14 °C) la nuit ni au-dessus de 85 °F (29 °C) le jour ; UMD nuit sous 60 °F ou au-dessus de 75 °F, jour au-dessus de 95 °F ; NC State nuit sous 55 °F ou au-dessus de 75 °F, jour à 90 °F et plus ; Nguyen et Lantzke 2022 (poivron, Australie) croissance 20-25 °C, chute au-dessus de 34 °C pendant longtemps. Les sources ne s'accordent pas à quelques degrés : on donne des fourchettes et on le dit. Sources écrites surtout pour poivron et piment des États-Unis ; aucune ne distingue les espèces (annuum, chinense…) : le texte visible le dit. Pas de nom de mois, pas de conseil régional. Pas d'image : picto." },
+  "body": [],
+  "related": ["fleurs-qui-tombent", "des-fleurs-mais-pas-de-fruits", "quand-planter", "plant-qui-ne-grandit-plus", "stress-du-a-la-chaleur", "premieres-gelees"],
+  "tags": ["température", "chaleur", "nuit", "floraison", "nouaison"],
+  "screens": [
+    {
+      "id": "le-jour",
+      "icon": "thermometer",
+      "title": { "fr": "Le jour : chaud, sans excès" },
+      "text": { "fr": "Un piment pousse et fait des fruits le mieux quand il fait environ 18 à 29 °C le jour. Les sources donnent des fourchettes un peu différentes." },
+      "figure": { "value": "18-29", "unit": "°C", "label": { "fr": "le jour, d'après une université" } },
+      "details": {
+        "text": { "fr": "NMSU (guide H-240) : la croissance et la nouaison sont les meilleures avec des températures de jour de 65 à 85 °F, soit environ 18 à 29 °C. Oregon State (guide piment) : 70 à 80 °F le jour, soit environ 21 à 27 °C. Nguyen et Lantzke 2022 (poivron, Australie-Occidentale) : environ 20 à 25 °C pour la croissance végétative et le développement du fruit. Les trois fourchettes se recouvrent mais ne coïncident pas : on garde la plus large, 18 à 29 °C, en disant que les sources diffèrent. Elles portent sur le piment et le poivron cultivés aux États-Unis et en Australie ; aucune ne distingue les espèces (annuum, chinense, baccatum…). Aucune ne dit si ces valeurs valent pour l'air, le terreau ou la feuille." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-nuit",
+      "icon": "clock",
+      "title": { "fr": "La nuit, un peu moins chaud" },
+      "text": { "fr": "La nuit, vise environ 16 à 21 °C. En dessous, le plant pousse mal ; il supporte à peu près 12 °C au minimum." },
+      "figure": { "value": "16-21", "unit": "°C", "label": { "fr": "la nuit, d'après une université" } },
+      "details": {
+        "text": { "fr": "NMSU H-240 : nuits de 60 à 70 °F, soit environ 16 à 21 °C ; Oregon State : la même fourchette de 60 à 70 °F. Université du Minnesota : une pousse affaiblie par des nuits sous 60 °F ou au-dessus de 70 °F. La RHS (guide britannique du piment) : un piment supporte en général une nuit minimale d'environ 12 °C, et pousse mieux quand les nuits restent au-dessus de 15 °C. L'université du Maryland cite, en plus, qu'une soirée très chaude, au-dessus de 75 °F (24 °C), ralentit ou arrête la production de fruits. Aucune source lue ne dit pendant combien de nuits un piment supporte une température hors de ces fourchettes." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-fleurs",
+      "icon": "flower",
+      "title": { "fr": "Pour les fleurs, le juste milieu" },
+      "text": { "fr": "Les fleurs risquent de ne pas donner de fruit si la nuit descend sous environ 15 °C, ou si le jour dépasse environ 30 °C. Les sources diffèrent de quelques degrés." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Trop frais : nuit sous 13 à 16 °C" },
+          { "fr": "Trop chaud : jour au-dessus de 29 à 35 °C" },
+          { "fr": "Soirée très chaude : au-dessus de 24 °C" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU H-240 : les fleurs peuvent ne pas nouer sous 60 °F (16 °C) ou au-dessus de 90 °F (32 °C). UC IPM (piment) : pas de pollinisation ni de nouaison normales sous 58 °F (14 °C) la nuit ni au-dessus de 85 °F (29 °C) le jour. Université du Maryland (piment) : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ou au-dessus de 75 °F (24 °C), ou le jour au-dessus de 95 °F (35 °C). NC State (plantes de jardin, tomate et piment cités) : chute possible si la nuit est sous 55 °F (13 °C) ou au-dessus de 75 °F (24 °C), et pour un jour à 90 °F (32 °C) et plus. RHS : plus de 30 °C peut réduire la fructification. Les écarts viennent d'études et de climats différents ; aucune source ne dit laquelle est la plus juste pour un piment en pot. Oregon State : certains cultivars ne fleurissent pas du tout sous 60 °F ; NMSU H-249 : certains cultivars chutent moins que d'autres. Pour comprendre une chute de fleurs chez soi, voir « Fleurs qui tombent » et « Des fleurs, mais pas de fruits »." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-frais",
+      "icon": "snowflake",
+      "title": { "fr": "S'il fait frais, tout ralentit" },
+      "text": { "fr": "Par temps frais, le piment grandit lentement et mûrit plus tard. Dans un sol froid, il reste à la traîne." },
+      "details": {
+        "text": { "fr": "NMSU H-240 : un temps frais retarde la maturité ; un sol frais retarde la levée et ralentit la croissance. Université du Maryland : le piment a une longue saison et pousse lentement pendant les périodes fraîches ; planté avant que le sol atteigne 65 °F (18 °C), il « reste assis » sans avancer. Oregon State : certains cultivars ne fleurissent pas sous 60 °F. Ces chiffres de sol viennent d'une page de jardin du Maryland ; une autre page de ce guide donne le repère de sol pour planter (voir « Dehors ou dedans ? »). Aucune source lue ne dit de combien un temps frais retarde la maturité." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-tres-chaud",
+      "icon": "heat",
+      "title": { "fr": "S'il fait très chaud, aussi" },
+      "text": { "fr": "Des soirées très chaudes, ou de longues journées au-dessus d'environ 34 °C, ralentissent ou arrêtent les fleurs et les fruits. Lis la page sur la chaleur pour savoir quoi faire." },
+      "details": {
+        "text": { "fr": "Université du Maryland : les soirées très chaudes, au-dessus de 75 °F (24 °C), ralentissent ou arrêtent la production ; en été chaud, les plants cessent souvent de fleurir. Nguyen et Lantzke 2022 (poivron, climat semi-aride) : des températures de jour trop élevées, au-dessus de 34 °C, pendant de longues périodes augmentent la chute des fleurs et des fruits ; sous 10 °C, davantage de fleurs deviennent stériles côté mâle. Aloni et collègues 2001 (poivron doux, résumé lu) : huit jours à 32/26 °C jour/nuit avant l'ouverture des fleurs n'ont pas changé la quantité de pollen mais ont fortement réduit sa germination et le nombre de graines par fruit, comparé à 28/22 °C. Ces études portent sur le poivron. Les gestes sont dans « Stress dû à la chaleur »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/", "grade": "A" },
+          { "label": "Aloni et al. 2001, Physiologia Plantarum 112 (résumé lu via Europe PMC)", "url": "https://doi.org/10.1034/j.1399-3054.2001.1120407.x", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "des-reperes",
+      "icon": "magnifier",
+      "title": { "fr": "Des repères, pas des règles" },
+      "text": { "fr": "Chaque variété réagit un peu à sa façon, et les chiffres changent d'une source à l'autre. Un thermomètre près du plant te dit ce qu'il vit vraiment." },
+      "details": {
+        "text": { "fr": "NMSU H-249 : certains cultivars semblent moins sujets à la chute des fleurs que d'autres. Oregon State : certains cultivars ne fleurissent pas du tout sous 60 °F. Université du Minnesota : en général, les piments à petits fruits supportent mieux les températures fraîches comme chaudes. Aucune source lue ne classe les espèces entre elles pour la température. Le thermomètre près du plant est une suggestion de bon sens, pas une consigne tirée d'une source : aucune page lue ne dit où le placer. Les repères viennent de piments et de poivrons cultivés aux États-Unis, en Grande-Bretagne et en Australie : ils ne disent rien d'une région précise." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

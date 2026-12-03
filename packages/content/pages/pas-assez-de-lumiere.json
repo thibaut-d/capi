@@ -1,0 +1,107 @@
+{
+  "id": "pas-assez-de-lumiere",
+  "domain": "06-lumiere",
+  "title": { "fr": "Pas assez de lumière" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître un plant qui manque de lumière et lui en donner davantage." },
+  "brief": { "fr": "Page de lumière (signes + gestes). Message central : un manque de lumière allonge les tiges, pâlit les feuilles et réduit les fleurs ; on corrige en rapprochant le plant de la source (fenêtre, lampe). Sources : UMN (plantes d'intérieur en général : tiges longues, feuilles pâles, boutons absents ; fenêtre sud la plus lumineuse ; lampes, distances pour plantules et fleurs), Maryland Grows (vitre et moustiquaire retiennent de la lumière ; éclairage de la maison insuffisant), UMN Growing peppers (plantules sans lumière vive au-dessus : tiges longues qui se penchent), UMD (6 h de soleil direct au moins), UC IPM et Marcelis 2004 (poivron : moins de lumière, plus de chute et pollinisation faible), OSU EC1227 (transplants non endurcis brûlent). Aucune source lue ne chiffre la lumière d'un piment adulte derrière une vitre ni sous une lampe (distance, durée, puissance) : le texte visible le dit. Aucune source ne chiffre la fréquence des causes ni ne départage à l'œil manque de lumière et autres causes. Pas d'image : picto (aucune photo libre vérifiée)." },
+  "body": [],
+  "related": ["eviter-les-plantules-qui-filent", "choisir-son-emplacement", "fleurs-qui-tombent", "endurcir-un-plant", "plant-qui-ne-grandit-plus"],
+  "tags": ["lumière", "étiolement", "fenêtre", "lampe", "diagnostic"],
+  "screens": [
+    {
+      "id": "les-signes",
+      "icon": "plant",
+      "title": { "fr": "Un plant qui s'allonge" },
+      "text": { "fr": "Sans assez de lumière, la tige devient longue et fine, et le plant se penche vers la lumière. Il y a de grands écarts entre les feuilles, et elles peuvent pâlir." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (plantes d'intérieur en général, pas le piment) : sans assez de lumière, les tiges deviennent longues et minces et semblent tendre vers la source ; de longs espaces apparaissent entre les nœuds, là où naît une feuille ; la plante fabrique moins de chlorophylle et peut passer du vert pâle au jaune, voire au blanc ; elle peut perdre ses feuilles, surtout les plus vieilles. Maryland Grows : l'allongement des entre-nœuds s'appelle l'étiolement ; la croissance ralentit ou devient clairsemée. Pour le piment : la même université écrit, pour de jeunes plants, que sans lumière vive au-dessus d'eux les tiges s'allongent et se penchent, et que les plants de tomate et de piment gardés longtemps à l'intérieur peuvent filer sans lumière en plus. Aucune source lue ne décrit le manque de lumière d'un piment adulte, ni ne dit comment le distinguer à l'œil d'une autre cause (chaleur, engrais, froid) : ces signes ne suffisent donc pas à eux seuls." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "peu-de-fleurs",
+      "icon": "flower",
+      "title": { "fr": "Peu de fleurs, fleurs qui tombent" },
+      "text": { "fr": "Un plant qui manque de lumière fleurit moins et nourrit mal ses fleurs. Chez le poivron doux, quand la lumière baisse, plus de fleurs et de petits fruits tombent." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : les plantes à fleurs peuvent ne pas former de boutons faute de lumière ; Maryland Grows : en lumière faible, les plantes peuvent refuser de fleurir. UC IPM (piment) : la pollinisation se fait mal à faible lumière ou à basse température. Marcelis et collègues 2004 (poivron doux, étude en conditions contrôlées) : quand la lumière reçue baissait, par ombrage, plantes trop serrées ou feuilles taillées, la chute des fleurs et des fruits augmentait de façon linéaire ; les fleurs et les jeunes fruits étaient les plus fragiles pendant la première semaine après l'ouverture de la fleur. Le résumé lu ne donne pas de seuil de lumière utilisable chez soi, et porte sur le poivron doux, pas sur les piments forts. D'autres causes font tomber les fleurs : voir « Fleurs qui tombent »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268 (résumé lu via Europe PMC)", "url": "https://doi.org/10.1093/jxb/erh245", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "les-heures-de-soleil",
+      "icon": "sun",
+      "title": { "fr": "Compte les heures de soleil" },
+      "text": { "fr": "Un piment veut au moins 6 heures de soleil direct par jour, et 8 à 10 heures de préférence. Regarde pendant une journée combien d'heures le soleil touche vraiment le plant." },
+      "details": {
+        "text": { "fr": "Université du Maryland : plein soleil veut dire au moins 6 heures de lumière directe par jour, avec une préférence pour 8 à 10 heures. UC IPM : planter en plein soleil. Compter les heures sur une journée est notre suggestion de bon sens, pas un test publié. Université du Minnesota (plantes d'intérieur) : un toit en surplomb peut bloquer la lumière une partie de la journée, même devant une fenêtre bien orientée. Aucune source lue ne dit combien d'heures de soleil direct suffisent pour un piment gardé derrière une vitre." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-fenetre",
+      "icon": "window",
+      "title": { "fr": "Une vitre retient de la lumière" },
+      "text": { "fr": "Derrière une vitre, il y a moins de lumière que dehors, et une moustiquaire en retient encore. Prends la fenêtre la mieux ensoleillée et dégage-la." },
+      "details": {
+        "text": { "fr": "Maryland Grows : les vitres bloquent une part étonnante de l'intensité du soleil, comparé au même endroit juste dehors ; une moustiquaire à l'extérieur la réduit encore. Université du Minnesota : une fenêtre sud sans obstacle donne le plus de lumière naturelle, une fenêtre est ou ouest moins ; ces pages sont américaines, donc de l'hémisphère nord : dans l'hémisphère sud, la fenêtre qui reçoit le plus de soleil est celle qui regarde l'autre côté. La même université précise que les tomates et les piments gardés longtemps à l'intérieur peuvent filer même devant une fenêtre bien orientée. Aucune source lue ne chiffre la lumière qui traverse une vitre pour un piment." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-lampe",
+      "icon": "sun",
+      "title": { "fr": "Une lampe pour plantes aide" },
+      "text": { "fr": "Les lampes de la maison ne suffisent pas à un plant. Une lampe faite pour les plantes peut compléter la fenêtre, mais personne ne donne de distance sûre pour un piment adulte." },
+      "details": {
+        "text": { "fr": "Maryland Grows : la plupart des lampes de maison ou de bureau ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps ; l'éclairage artificiel peut compléter la lumière du jour ou être la seule source. Université du Minnesota : l'intensité baisse quand on s'éloigne de la lampe ; elle donne 10 à 15 cm (4 à 6 pouces) pour des plantules, à remonter à mesure qu'elles grandissent, et 15 à 30 cm (6 à 12 pouces) pour des plantes d'intérieur à fleurs ; même en LED ou fluorescent, une bonne distance compte, surtout avec des ampoules qui chauffent. Aucune de ces pages ne donne la distance, la durée ou la puissance pour un piment adulte : elles portent sur des plantules ou des plantes d'intérieur. Demande un avis à la jardinerie ou au vendeur de la lampe, en disant que c'est pour un piment." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "check",
+      "title": { "fr": "Plus de lumière, peu à peu" },
+      "text": { "fr": "Rapproche le plant de la lumière, puis regarde la nouvelle pousse : est-elle plus courte et plus solide ? Si le plant passe dehors ou en plein soleil, fais-le peu à peu." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Mets le plant à la fenêtre la plus lumineuse, ou rapproche la lampe." },
+          { "fr": "Tourne le pot de temps en temps, par prudence." },
+          { "fr": "Regarde la nouvelle pousse, pas les vieilles tiges." },
+          { "fr": "Habitue-le au plein soleil sur plusieurs jours." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Rapprocher le plant de la source est le geste donné par les sources lues pour les plantes d'intérieur en général (Minnesota, Maryland Grows). Tourner le pot : prudence de bon sens, non tirée d'une source lue, pour que chaque côté reçoive la lumière. Regarder la nouvelle pousse : notre suggestion, non un test publié ; aucune source lue ne dit combien de temps il faut pour voir un changement. Oregon State (guide piment) : des plants non endurcis peuvent attraper des coups de soleil sur les feuilles à leur première sortie ; voir « Endurcir un plant ». Rapprocher une lampe trop vite d'un plant est un risque de brûlure : aucune source lue ne donne le rythme." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

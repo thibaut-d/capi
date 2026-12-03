@@ -1239,3 +1239,51 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
   · Pages : « Vibrer les fleurs », « Polliniser à la main », « Comment une fleur devient un fruit »
   · Ce qu'on y prend : l'anthèse a lieu surtout le matin (second pic l'après-midi), son heure de départ dépend de la longueur du jour ; les anthères s'ouvrent **1 h après** l'ouverture d'une fleur ouverte avant 17 h, sinon le lendemain matin ; le pistil est réceptif de 5 jours avant à 3 jours après l'anthèse, maximum le jour même ; la taille du bouton prédit le nombre de jours avant ouverture. Règle : vibrer ou polliniser le matin, sur fleur ouverte du jour.
 
+
+## Pages du chapitre Climat (2026-12-03)
+
+Pages concernées : « Température idéale du piment », « Stress dû à la chaleur », « Premières gelées ». Droits de toutes les entrées : **inspiration seule** (texte réécrit, aucune citation longue). Lecture : WebFetch (phrases demandées de la page, pas le texte intégral) sauf mention ; extraits gardés dans `tmp/climat/` (hors git). Températures en °F converties en °C et arrondies dans les pages. Les sources portent sur le piment et le poivron cultivés aux États-Unis, en Grande-Bretagne et en Australie ; aucune ne distingue les espèces ni ne donne la température exacte de mort par le gel. Les fiches brouillon (« thermomètre du piment », « évolution face à la chaleur ») ne sont pas des sources.
+
+### Température idéale
+- [Guide H-240, Growing chile peppers in gardens (NMSU)](https://pubs.nmsu.edu/_h/H240/index.html) — NMSU, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : croissance et nouaison maximales avec jour 65-85 °F, nuit 60-70 °F ; nouaison absente sous 60 °F ou au-dessus de 90 °F ; temps frais retarde la maturité ; sol frais ralentit ; paillis organique refroidit le sol ; très sensible au gel.
+- [Grow your own peppers (Oregon State University Extension, EC 1227)](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf) — OSU, anglais, guide PDF · Niveau B · Lecture : texte du PDF extrait (pypdf), `tmp/climat/osu-ec1227.txt`
+  · Ce qu'on y prend : jour 70-80 °F, nuit 60-70 °F ; certains cultivars ne fleurissent pas sous 60 °F ; coup de soleil des fruits (plus fréquent si feuillage mince ; ombre l'après-midi ; endurcir) ; canicule : plus d'eau et d'ombre, surtout en pot ; ventiler les couvertures au-dessus de 90 °F.
+- [Growing peppers (University of Minnesota Extension)](https://extension.umn.edu/vegetables/growing-peppers) — UMN, anglais · Niveau B · Lecture : Chrome piloté, `tmp/climat/umn-peppers.txt`
+  · Ce qu'on y prend : plantation après nuits à 50 °F ; sol sec, plus de 90 °F ou nuits hors de 60-70 °F affaiblissent la pousse ; petits fruits plus tolérants au froid et à la chaleur ; fruits brûlés par le soleil par temps chaud et sec ; arrosage de surface = racines peu profondes ; rentrer les jeunes plants en endurcissement si la nuit passe sous 55 °F.
+- [How to grow chilli peppers (Royal Horticultural Society)](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS, anglais · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : nuit minimale environ 12 °C, mieux au-dessus de 15 °C ; plus de 30 °C peut réduire la fructification ; rentrer les plants en fin de saison pour finir les fruits ; hivernage au chaud et lumineux.
+- [Growing peppers in a home garden (University of Maryland Extension, 2024)](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : soirées au-dessus de 75 °F ralentissent ou arrêtent les fruits ; saison longue, pousse lente par temps frais, plant « assis » si planté avant sol à 65 °F ; gel blesse les parties hautes ; ombre de fin d'après-midi ; pulvérisation d'eau par temps chaud et sec ; plants entiers arrachés avant un gel mortel et pendus dans un garage (une seule page).
+- [Poor blossom and fruit set in vegetables (University of Maryland Extension)](https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables) — UMD · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : piment : fleurs et petits fruits tombent si nuit sous 60 °F ou au-dessus de 75 °F, ou jour au-dessus de 95 °F ; production cesse en pleine chaleur et reprend quand ça baisse ; ombre de fin d'après-midi ; mouiller le feuillage réduit le stress.
+- [Poor pollination (peppers) (UC IPM)](https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html) — UC IPM · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : pas de pollinisation normale sous 58 °F la nuit ni au-dessus de 85 °F le jour ; fruits petits ou aplatis, peu de graines.
+- [Blossom drop in the garden (NC State Extension, Burke County)](https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/) — NC State · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : chute possible si nuit sous 55 °F ou au-dessus de 75 °F, jour à 90 °F et plus ; paillis garde l'humidité.
+- [Nguyen & Lantzke 2022 — retractable roof, capsicum, semi-arid climate](https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/) — *Plants* 11(20) : 2794, étude (poivron, Australie-Occidentale) · Niveau A · Droits : CC BY 4.0 · Lecture : WebFetch (phrases demandées de la page PMC)
+  · Ce qu'on y prend : optimum 20-25 °C ; plus de 34 °C longtemps augmente la chute ; sous 10 °C stérilité mâle accrue ; fruit sensible à la forte lumière dès le stade vert ; filets d'ombrage −26 à −36 % de lumière réduisent le coup de soleil.
+- [Aloni et al. 2001, Physiologia Plantarum 112](https://doi.org/10.1034/j.1399-3054.2001.1120407.x) — étude (poivron doux) · Niveau A · Lecture : résumé via Europe PMC (PMID 11473710)
+  · Ce qu'on y prend : 8 jours à 32/26 °C avant l'anthèse : pollen aussi nombreux mais germination très réduite et moins de graines par fruit (témoin 28/22 °C).
+
+### Stress dû à la chaleur (en plus)
+- [Guide H-249, Chile pepper disorders caused by environmental stress (NMSU)](https://pubs.nmsu.edu/_h/H249.pdf) — NMSU, anglais, PDF · Niveau B · Lecture : texte du PDF extrait (pypdf), `tmp/climat/nmsu-h249.txt` (deux pages)
+  · Ce qu'on y prend : chute de fleurs (température élevée, manque d'eau, vent, humidité, insectes, nutriments) ; coup de soleil du fruit exposé, souvent après exposition soudaine ; aspect clair, creux, mou ; feuille touchée si soleil intense et chaleur ; différence avec la pourriture apicale ; certains cultivars moins sujets à la chute.
+- [Watering to beat the summer heat (Penn State Extension)](https://extension.psu.edu/watering-to-beat-the-summer-heat) — Penn State, anglais · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : arroser à heure régulière, surtout en pot ; pots de moins de 10 pouces arrosés souvent ; arroser lentement ; paillis ralentit l'évaporation ; plant déshydraté : d'abord hors du soleil, petit apport d'abord.
+- [Vegetable garden weather and pest protection (University of Maryland Extension)](https://extension.umd.edu/resource/vegetable-garden-weather-and-pest-protection) — UMD · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : couvertures légère, moyenne, lourde = 2, 4-6, jusqu'à 8 °F de protection ; sous couverture, 5-15 °F de plus l'été (stress de chaleur) ; toile d'ombrage efficace à 1-3 pieds du sol.
+- [Using row covers in the garden (University of New Hampshire Extension, 2020)](https://extension.unh.edu/blog/2020/10/using-row-covers-garden) — UNH · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : couverture épaisse 6-10 °F ; bâches et plastiques la nuit seulement, retirés le jour ; double couche sous 28 °F ; toile d'ombrage trop proche : brûlure par contact ; fleurs et fruits de piment peuvent chuter au-dessus de 90 °F.
+
+### Premières gelées (en plus)
+- [Frost and freeze protection for vegetable crops (NC State Extension)](https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/) — NC State · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : gel à 32 °F, usuel 31-33 °F, gelée forte sous 26-31 °F ; eau qui gèle dans ou entre les cellules ; température et durée ; ciel dégagé et vent faible ; piment parmi les cultures de saison chaude abîmées ; terre humide garde la chaleur ; couvertures.
+- [Fall frost tolerance of common vegetables (SDSU Extension)](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables) — SDSU · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : piment sans tolérance au gel ; couvrir ou récolter avant même un gel léger ; le chiffre de température du palier « sans tolérance » n'est pas donné par la page.
+- [Northeastern Illinois: Frost is near! (University of Illinois Extension, 2025)](https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2025-11-04-northeastern-illinois-st-charles-frost-near) — Illinois Extension, blog · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : sous couverture haute, tomates et piments peuvent durer quelques semaines après un gel.
+- [Five plants local gardeners are overwintering (Oregon State University Extension, 2020)](https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf) — OSU, PDF (agent d'extension, Klamath Basin) · Niveau B · Lecture : texte du PDF extrait (pypdf), `tmp/climat/osu5.txt`
+  · Ce qu'on y prend : piments en pot : veille à 40-55 °F, taillés, garage sous lampe, ressortis au printemps ; but : rester en vie.
+
+Tentés sans succès : University of Missouri Extension, « Leaf the cold behind » (403, Chrome aussi) ; page OSU « Five home-garden plants… » (archivée) ; MSU, « How to plant vegetables tip sheet » (page vide) ; UMN, « A Minnesota guide to garden timing » (403) ; non citées.

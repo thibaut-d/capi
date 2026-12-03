@@ -1,0 +1,100 @@
+{
+  "id": "stress-du-a-la-chaleur",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": { "fr": "Stress dû à la chaleur" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître un piment qui a trop chaud et ce que tu peux faire pour l'aider." },
+  "brief": { "fr": "Page de chaleur (signes + gestes). Signes sourcés : fleurs et petits fruits qui tombent, plant qui cesse de fleurir (UMD, NMSU H-249, NMSU H-240, UMN), fruit et feuilles brûlés par le soleil (NMSU H-249, OSU EC1227, UMN), fruits aplatis et peu de graines (UC IPM). Aucune source lue ne décrit des feuilles molles ou enroulées comme signe de chaleur chez le piment : la fiche brouillon (évolution en quatre étapes, arroser le matin, aérer) n'est pas une source et n'est pas reprise ; le texte visible ne le dit pas, « En savoir plus » le dit. Gestes sourcés : ombre de fin d'après-midi (UMD), ombrage à distance des feuilles (UMD weather protection : toile à 1-3 pieds du sol, risque de brûlure au contact ; couverture flottante 5-15 °F de plus l'été), arrosage supplémentaire et ombre pour piments en pot en canicule (OSU), pot déshydraté à sortir du soleil et arrosage de secours (Penn State), paillis (NMSU H-240, NC State, Penn State), eau pulvérisée sur le feuillage (UMD, une page chacune ; une seule note d'UMN contre les arrosages de surface). Aucune dose, aucun produit. Aucune source ne chiffre le délai de reprise ; Aloni 2001 (poivron) : effet de la chaleur sur le pollen huit jours avant l'ouverture de la fleur. Pas d'image : picto." },
+  "body": [],
+  "related": ["temperature-ideale-du-piment", "fleurs-qui-tombent", "des-fleurs-mais-pas-de-fruits", "quand-arroser", "choisir-son-emplacement"],
+  "tags": ["chaleur", "coup de soleil", "ombre", "arrosage", "fleurs qui tombent"],
+  "screens": [
+    {
+      "id": "les-signes",
+      "icon": "heat",
+      "title": { "fr": "Ce que fait la chaleur" },
+      "text": { "fr": "Quand il fait très chaud, le plant peut lâcher ses fleurs et ses petits fruits, et cesser de fleurir. Les fruits aussi peuvent souffrir du soleil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Des fleurs et de petits fruits tombent" },
+          { "fr": "Le plant ne fleurit plus pendant les fortes chaleurs" },
+          { "fr": "Des taches claires sur un fruit exposé au soleil" },
+          { "fr": "Des fruits petits ou plats, presque sans graines" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : des fleurs et de petits fruits tombent quand le jour dépasse 95 °F (35 °C) ou la nuit 75 °F (24 °C) ; en pleine chaleur, les plants cessent souvent de produire. NMSU H-249 : la chute de fleurs, de boutons et de jeunes fruits est liée à plusieurs stress, dont la température élevée ; le coup de soleil touche le fruit directement exposé à une lumière intense ; la feuille peut en avoir quand une lumière forte s'ajoute à une température élevée. UC IPM : un manque de pollinisation par température trop haute, au-dessus de 85 °F (29 °C) le jour, donne des fruits petits ou aplatis, avec peu ou pas de graines. Aucune source lue ne décrit des feuilles molles ou enroulées comme signe de chaleur chez le piment, et aucune ne dit comment distinguer ces signes de ceux d'un manque d'eau ou d'une autre cause : ne pars pas d'un seul signe. Pour les seuils de température, voir « Température idéale du piment »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-coup-de-soleil",
+      "icon": "sun",
+      "title": { "fr": "Un fruit brûlé par le soleil" },
+      "text": { "fr": "Un fruit en plein soleil peut avoir une tache claire, creuse et molle, d'un seul côté. Des feuilles bien fournies le protègent." },
+      "details": {
+        "text": { "fr": "NMSU H-249 : le coup de soleil frappe le fruit directement exposé à un soleil intense, souvent quand un fruit à l'ombre se retrouve soudain exposé ; la zone touchée est claire, creuse, molle et ridée, puis devient beige blanchâtre et comme du papier ; seul le côté exposé est touché, à la différence de la pourriture apicale, toujours près du bout de la fleur ; la feuille peut en avoir quand un soleil intense s'ajoute à de la chaleur. Oregon State : plus fréquent quand les fruits poussent au-dessus des feuilles ou que le feuillage est mince ; bien endurcir les plants, ombrer les fruits en maturation aux heures les plus chaudes de l'après-midi, et nourrir assez pour que les feuilles protègent les fruits, avec prudence car trop d'azote peut favoriser la pourriture apicale. Université du Minnesota : les fruits d'un petit plant au feuillage clairsemé sont exposés, avec des taches blanches par temps chaud et sec. Nguyen et Lantzke 2022 : le fruit devient sensible à la forte lumière à partir du stade vert mûr ; des filets d'ombrage réduisent la lumière de 26 à 36 % environ et le coup de soleil. Les sources ne donnent ni dose d'engrais ni délai." },
+        "sources": [
+          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "de-l-ombre",
+      "icon": "shield",
+      "title": { "fr": "De l'ombre en fin de journée" },
+      "text": { "fr": "Une ombre en fin d'après-midi aide les piments à passer les grosses chaleurs. Si tu ajoutes un tissu d'ombrage, garde-le à distance des feuilles." },
+      "details": {
+        "text": { "fr": "Université du Maryland : placer poivrons et tomates où ils reçoivent l'ombre de fin d'après-midi améliore le rendement sur la saison ; une autre page de la même université conseille la même ombre contre le stress de chaleur. Université du New Hampshire : une toile d'ombrage trop près du plant peut le blesser par transfert direct de chaleur. Université du Maryland (protection du jardin) : la toile d'ombrage est efficace quand ses côtés sont à 30 cm à 1 m du sol ; sous une couverture flottante, il peut faire de 3 à 8 °C de plus qu'à l'extérieur l'été, ce qui peut causer du stress de chaleur, donc la surveiller ou la retirer. Oregon State : retirer ou aérer une couverture quand il fait plus de 90 °F (32 °C) dessous ; en canicule, ajouter de l'ombre, surtout pour les piments en pot. Penn State : devant un plant déshydraté, sortir d'abord le pot du soleil si c'est possible. Aucune source lue ne dit quelle part de lumière retirer pour un piment en pot, ni quelle toile choisir." },
+        "sources": [
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Using row covers in the garden (2020)", "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden", "grade": "B" },
+          { "label": "University of Maryland Extension, Vegetable garden weather and pest protection", "url": "https://extension.umd.edu/resource/vegetable-garden-weather-and-pest-protection", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "de-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Arrose bien, à heure régulière" },
+      "text": { "fr": "Un pot chauffe et sèche vite par grande chaleur. Arrose en profondeur plutôt qu'un peu de surface, et un paillis aide à garder l'humidité." },
+      "details": {
+        "text": { "fr": "Oregon State : pendant les canicules, donner plus d'eau, surtout aux piments en pot. Penn State : arroser à peu près à la même heure chaque jour, surtout en pot ; les pots de moins de 25 cm de diamètre veulent de l'eau souvent ; arroser lentement pour que l'eau descende ; un paillis ralentit l'évaporation ; un plant déshydraté se réhydrate avec un petit apport d'abord, car une terre très sèche absorbe mal au début. Université du Minnesota : un simple arrosage de surface favorise des racines peu profondes et rend le plant plus fragile à la chaleur et à la sécheresse. Université du Maryland (page piment) : mouiller le plant avec une pulvérisation d'eau par temps chaud et sec, et une page voisine dit que mouiller le feuillage pendant les périodes chaudes et sèches peut réduire le stress ; chaque affirmation vient d'une page, sans chiffre sur la fréquence. NMSU H-240 et NC State : un paillis organique refroidit le sol et garde l'humidité ; ces pages portent sur le sol du jardin, pas sur un pot : y mettre un paillis est une prudence, non un test lu. Pour la fréquence et le test du doigt, voir « Quand arroser ? »." },
+        "sources": [
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ca-repart",
+      "icon": "hourglass",
+      "title": { "fr": "Ça peut repartir, mais plus tard" },
+      "text": { "fr": "Quand il fait moins chaud, le plant fleurit de nouveau. Les fleurs déjà tombées ne reviennent pas : sois patient." },
+      "details": {
+        "text": { "fr": "Université du Maryland : en pleine chaleur les plants cessent souvent de produire, et la production reprend quand les températures baissent. Aloni et collègues 2001 (poivron doux, résumé lu) : huit jours à 32/26 °C avant l'ouverture des fleurs ont fortement réduit la germination du pollen et le nombre de graines par fruit, sans changer la quantité de pollen : un coup de chaleur se paie donc quelques jours plus tard, quand les fleurs s'ouvrent. Cette étude porte sur le poivron, en conditions contrôlées. Aucune source lue ne dit en combien de temps un piment repart ni si les fruits déjà brûlés se rétablissent." },
+        "sources": [
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "Aloni et al. 2001, Physiologia Plantarum 112 (résumé lu via Europe PMC)", "url": "https://doi.org/10.1034/j.1399-3054.2001.1120407.x", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

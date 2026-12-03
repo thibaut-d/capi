@@ -134,3 +134,24 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
   · Pages : « Durée d'éclairage », « Quelle puissance de LED ? », « Lumière en fructification »
   · Ce qu'on y prend : sous 14 h/10 h, spectre complet ou lumière pulsée : plants plus trapus et fruits plus riches en phénols ; mais **rendement et antioxydants plus élevés sous bleu + rouge simple** ; la lumière pulsée réduit l'énergie. À citer avec la réserve « Padrón, intérieur, une variété ».
 
+
+## Pages du chapitre Climat (2026-12-03)
+
+Page concernée : « Pas assez de lumière ». Droits de toutes les entrées : **inspiration seule** (texte réécrit, aucune citation longue). Lecture : voir chaque entrée ; textes gardés dans `tmp/climat/` (hors git). Aucune de ces sources ne chiffre la lumière d'un piment adulte derrière une vitre ni sous une lampe (distance, durée, puissance) : la page le dit dans « En savoir plus ». La fiche brouillon « évolution d'un manque de lumière » n'est pas une source.
+
+- [Lighting for indoor plants and starting seeds (University of Minnesota Extension)](https://extension.umn.edu/houseplants/light-requirements-houseplants) — UMN Extension, anglais, fiche (plantes d'intérieur) · Niveau B · Lecture : Chrome piloté (`scripts/fetch-with-chrome.mjs`), texte complet, `tmp/climat/umn-light.txt` (WebFetch : 403)
+  · Ce qu'on y prend : manque de lumière = tiges longues et minces vers la source, longs espaces entre les nœuds, feuilles pâles à jaunes à blanches, chute des vieilles feuilles, boutons absents ; fenêtre sud sans obstacle la plus lumineuse ; toit en surplomb qui bloque ; tomates et piments gardés longtemps dedans peuvent filer sans lumière en plus ; distances de lampe : plantules 4-6 pouces, plantes à fleurs 6-12 pouces ; distance utile même en LED et fluorescent.
+- [Why light levels are important for indoor plant growth (Maryland Grows, University of Maryland Extension, 2021)](https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/) — blog d'extension, anglais · Niveau B · Lecture : WebFetch (phrases demandées)
+  · Ce qu'on y prend : étiolement = entre-nœuds plus longs ; croissance clairsemée, plantes qui refusent de fleurir ; vitre qui bloque une part étonnante de l'intensité, moustiquaire qui la réduit ; lampes de maison insuffisantes ; éclairage artificiel en complément ou seul.
+- [Growing peppers (University of Minnesota Extension)](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension, anglais, fiche piment · Niveau B · Lecture : Chrome piloté, texte complet, `tmp/climat/umn-peppers.txt`
+  · Ce qu'on y prend : plantules sans lumière vive au-dessus : tiges qui s'allongent et se penchent.
+- [Growing peppers in a home garden (University of Maryland Extension, 2024)](https://extension.umd.edu/resource/growing-peppers-home-garden) — UMD Extension, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : plein soleil = au moins 6 h de lumière directe, 8-10 h de préférence.
+- [Poor pollination (peppers) (UC IPM Pest Management Guidelines)](https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html) — UC IPM, anglais, fiche piment · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : pollinisation médiocre à faible lumière ou basse température ; planter en plein soleil.
+- [Marcelis et al. 2004 — Flower and fruit abortion in sweet pepper in relation to source and sink strength](https://doi.org/10.1093/jxb/erh245) — *J. Exp. Bot.* 55 : 2261-2268, anglais, étude (poivron doux) · Niveau A · Lecture : résumé via Europe PMC (PMID 15333643) ; texte intégral non relu
+  · Ce qu'on y prend : moins de lumière (ombrage, densité, taille des feuilles) = chute des fleurs et fruits qui augmente de façon linéaire ; stade le plus fragile : première semaine après l'ouverture de la fleur. Chiffres de l'ombrage (33 %, 7 jours) non repris (non relus dans le résumé).
+- [Grow your own peppers (Oregon State University Extension, EC 1227)](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf) — OSU Extension, anglais, guide PDF · Niveau B · Lecture : texte du PDF extrait (pypdf), `tmp/climat/osu-ec1227.txt`
+  · Ce qu'on y prend : plants non endurcis : coup de soleil sur les feuilles à la première sortie.
+
+Tentés sans succès : UMN Extension, « Lighting indoor plants » (adresse /planting-and-growing-guides/lighting-indoor-plants : 403 en WebFetch, contenu lu par l'autre adresse) ; Wien, Turner et Yang 1989 (PDF ASHS : non obtenu par Chrome ; résumé non lu, donc non cité).
