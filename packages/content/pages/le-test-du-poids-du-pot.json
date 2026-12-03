@@ -1,0 +1,166 @@
+{
+  "id": "le-test-du-poids-du-pot",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Le test du poids du pot"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras dire si ton pot a besoin d'eau en le soulevant, sans balance."
+  },
+  "brief": {
+    "fr": "Soulever le pot, repère après arrosage, limites. Aucun poids ni pourcentage lu pour le piment : ne pas en inventer. Sources générales sur les plantes en pot. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages du chapitre Arroser (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "leger-sec",
+      "icon": "scales",
+      "title": {
+        "fr": "Un pot sec est léger"
+      },
+      "text": {
+        "fr": "Quand la terre sèche, le pot devient plus léger. Ton bras peut le sentir."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : le contenant devient plus léger en séchant. Missouri Botanical Garden : une plante en terreau sans terre, dans un pot en plastique, est très légère quand elle est sèche."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, 6 tips for watering container gardens (2020)",
+            "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2020-06-22-6-tips-watering-container-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "repere",
+      "icon": "pot",
+      "title": {
+        "fr": "Soulève-le après l'arrosage"
+      },
+      "text": {
+        "fr": "Arrose, puis soulève le pot. Retiens son poids : c'est celui d'un pot bien mouillé."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : soulever les plantes avant et après l'arrosage donne une idée de leur poids quand elles ont besoin d'eau. Le repère reste personnel : aucune source lue ne donne de poids chiffré."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Watering plants in containers and plug trays (2025)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant-d-arroser",
+      "icon": "check",
+      "title": {
+        "fr": "Soulève-le avant d'arroser"
+      },
+      "text": {
+        "fr": "Avant d'arroser, soulève le pot. S'il est bien plus léger qu'après l'arrosage, arrose ; s'il est encore lourd, attends."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pot nettement plus léger qu'après l'arrosage : arrose."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pot encore lourd : n'arrose pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : un pot plus léger est une indication supplémentaire qu'il faut de l'eau. Missouri : un pot lourd indique que la terre est encore humide, et arroser alors peut faire pourrir les racines. Le texte ne dit pas de combien le pot doit s'alléger."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Watering plants in containers and plug trays (2025)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          },
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plante-grossit",
+      "icon": "plant",
+      "title": {
+        "fr": "La plante grossit, le repère aussi"
+      },
+      "text": {
+        "fr": "En grandissant, la plante pèse plus. Refais ton repère de temps en temps."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : le poids est une façon assez subjective de juger, car en grandissant les plantes pèsent plus. Le rythme « de temps en temps » est une prudence, pas une durée sourcée."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Watering plants in containers and plug trays (2025)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avec-le-doigt",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Vérifie une fois avec le doigt"
+      },
+      "text": {
+        "fr": "Un pot léger veut dire « sec » pour ce pot-là, pas pour tous. Vérifie une fois avec le doigt que ton repère est bon."
+      },
+      "details": {
+        "text": {
+          "fr": "Missouri : un pot très léger peut convenir à un cactus mais être fatal à une plante qui veut rester humide. Iowa State recommande de combiner plusieurs indices. Aucune source lue ne dit quel poids convient à un piment."
+        },
+        "sources": [
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Watering plants in containers and plug trays (2025)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-test-du-doigt",
+    "quand-arroser",
+    "terreau-qui-reste-mouille"
+  ],
+  "tags": [
+    "arrosage",
+    "test-du-poids"
+  ]
+}

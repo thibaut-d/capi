@@ -1,0 +1,218 @@
+{
+  "id": "partir-en-vacances",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Partir en vacances"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras préparer tes piments en pot pour quelques jours d'absence, puis pour plus longtemps."
+  },
+  "brief": {
+    "fr": "Options du plus simple au plus équipé, durée d'absence. Les durées des systèmes sont celles des sources, à essayer avant le départ ; sources générales sur les plantes en pot, aucune ne teste le piment. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages du chapitre Arroser (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "avant-de-partir",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un week-end : arrose à fond"
+      },
+      "text": {
+        "fr": "Pour un court départ, arrose à fond juste avant de partir. L'eau doit mouiller toute la motte, jusqu'au centre."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU : pour un week-end, un arrosage supplémentaire la veille suffit en principe ; pour dix jours ou plus, il faut une vraie stratégie, et tremper les pots dans un seau d'eau assure que l'humidité atteint le centre. RHS : arroser en profondeur juste avant de partir. Ces sources parlent de plantes en pot en général, sans tenir compte d'une canicule."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to look after your garden on holiday",
+            "url": "https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-l-ombre",
+      "icon": "sun",
+      "title": {
+        "fr": "Mets les pots à l'ombre"
+      },
+      "text": {
+        "fr": "Pendant ton absence, déplace les pots dans un coin ombragé et abrité du vent. Serre-les les uns contre les autres."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS, UF et WSU : un endroit ombragé pour ralentir la perte d'eau, les pots groupés pour garder l'air plus humide. UF : pour les plantes d'intérieur, loin des fenêtres chaudes. Aucune de ces sources ne parle du piment, qui aime la lumière : l'ombre vaut pour la durée de l'absence."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to look after your garden on holiday",
+            "url": "https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meche",
+      "icon": "container",
+      "title": {
+        "fr": "Une mèche dans un seau"
+      },
+      "text": {
+        "fr": "Plonge un bout d'une bande de tissu dans un seau d'eau, l'autre à environ 7 cm dans la terre. L'eau monte quand la terre sèche."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Remplis un seau d'eau près du pot."
+          },
+          {
+            "fr": "Plonge un bout de la mèche dans l'eau."
+          },
+          {
+            "fr": "Enfonce l'autre bout à 7 cm dans la terre."
+          },
+          {
+            "fr": "Teste plusieurs semaines avant de partir."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "WSU : bande de coton ou de tee-shirt, un récipient d'eau à côté de la plante, l'autre bout à environ 3 pouces, soit 7,5 cm, dans la terre humide ; vérifier que le système marche plusieurs semaines avant le départ. UF : une mèche garde la terre humide une ou deux semaines de plus, pour des plantes d'intérieur. Lis aussi la page sur les mèches et les ollas."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pot-a-reserve",
+      "icon": "pot",
+      "title": {
+        "fr": "Un pot à réserve d'eau"
+      },
+      "text": {
+        "fr": "Un pot à réserve d'eau donne à boire plus longtemps. Plus le pot est petit, plus vite il se vide : essaie-le avant de partir."
+      },
+      "details": {
+        "text": {
+          "fr": "UF : les pots ou soucoupes à réserve tiennent environ une à deux semaines, une soucoupe ajoutant à peu près une semaine ; ce chiffre vient de plantes en général, pas du piment. WSU : plus le pot est petit, plus il faut arroser souvent ; des kits transforment un pot ordinaire."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "goutte-a-goutte",
+      "icon": "timer",
+      "title": {
+        "fr": "Goutte-à-goutte avec minuteur"
+      },
+      "text": {
+        "fr": "Pour plusieurs pots et une longue absence, un goutte-à-goutte avec minuteur arrose seul. Installe-le et teste-le au moins une semaine avant de partir."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU : avec beaucoup de pots, un goutte-à-goutte à minuteur est efficace, mais c'est l'option la plus chère. UF : minuteur sur le robinet extérieur, installation environ une semaine à l'avance pour tester. RHS : régler « des rations de survie » seulement, pour ne pas faire pourrir après une forte pluie."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to look after your garden on holiday",
+            "url": "https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quelqu-un",
+      "icon": "person",
+      "title": {
+        "fr": "Demande à quelqu'un"
+      },
+      "text": {
+        "fr": "Pour plus de quelques jours, la solution la plus sûre est une personne de confiance. Montre-lui le test du doigt."
+      },
+      "details": {
+        "text": {
+          "fr": "UF : une personne de confiance est probablement la meilleure solution ; au-delà de quatre semaines, confier les plantes à son domicile ; pour une plante trop grande pour être déplacée, une visite au moins une fois par semaine. RHS : faire arroser si l'absence dépasse quelques jours, sans donner de nombre de jours exact."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Vacation plant care",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to look after your garden on holiday",
+            "url": "https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "reserve-d-eau-meches-et-ollas",
+    "goutte-a-goutte",
+    "le-test-du-doigt",
+    "quand-arroser"
+  ],
+  "tags": [
+    "arrosage",
+    "vacances"
+  ]
+}

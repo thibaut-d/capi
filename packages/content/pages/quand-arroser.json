@@ -1,0 +1,240 @@
+{
+  "id": "quand-arroser",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Quand arroser ?"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand arroser ton piment, sans calendrier : la terre, la chaleur, le pot et la plante décident."
+  },
+  "brief": {
+    "fr": "Jamais un calendrier : le besoin change avec la météo, le pot, la plante. Les sources sont des fiches d'extension sur les plantes en pot en général, une seule parle du piment (RHS) ; aucun chiffre d'eau par stade pour le piment en pot n'a été lu : le dire. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages du chapitre Arroser (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "pas-de-calendrier",
+      "icon": "clock",
+      "title": {
+        "fr": "Pas de jour fixe"
+      },
+      "text": {
+        "fr": "Ton piment ne boit pas selon le calendrier. Il boit selon la chaleur, le vent, le pot et la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université de l'Illinois : « il n'y a pas de règle absolue » ; la fréquence varie avec la saison, l'emplacement, l'ancienneté de la plantation, le type de pot et la plante. La RHS : « pas de calendrier fixe ». Ces deux sources parlent des plantes en pot en général."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to water containers",
+            "url": "https://rhs.org.uk/container-gardening/how-to-water-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-terre",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde la terre d'abord"
+      },
+      "text": {
+        "fr": "Arrose quand le haut de la terre est sec. Pour le savoir, touche la terre avec le doigt, ou soupèse le pot."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Test du doigt : la terre est-elle sèche en dessous ?"
+          },
+          {
+            "fr": "Test du poids : le pot est-il léger ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : si le premier pouce, environ 2,5 cm, est sec, arroser. Oregon State : environ 5 cm, près de la tige. Penn State : jusqu'à la première articulation. RHS : environ le tiers de la hauteur du pot. Les profondeurs varient d'une source à l'autre ; la page du test du doigt les détaille."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Watering basics",
+            "url": "https://extension.oregonstate.edu/node/250046",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Watering to beat the summer heat",
+            "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to water containers",
+            "url": "https://rhs.org.uk/container-gardening/how-to-water-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-meteo",
+      "icon": "sun",
+      "title": {
+        "fr": "Chaud et venteux : regarde plus"
+      },
+      "text": {
+        "fr": "Par temps chaud et venteux, le pot sèche plus vite : regarde-le plus souvent, parfois chaque jour. Après une petite pluie, touche quand même la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les plantes utilisent et perdent plus d'eau par temps chaud et venteux ; une averse légère mouille rarement le terreau au-delà de quelques centimètres ; en été sec, arroser tous les jours ou un jour sur deux. RHS piments : en pot, « soyez prêt à arroser tous les jours » par temps chaud et sec. Oregon State : par jours chauds, regarder les pots deux fois par jour. Ces conseils valent pour des pots dehors."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to water containers",
+            "url": "https://rhs.org.uk/container-gardening/how-to-water-containers",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Watering basics",
+            "url": "https://extension.oregonstate.edu/node/250046",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Un petit pot sèche plus vite"
+      },
+      "text": {
+        "fr": "Un petit pot garde moins d'eau qu'un grand. Plus le pot est petit, plus tu le regardes souvent."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : les contenants de moins de 10 pouces, environ 25 cm, demandent de l'eau plus souvent ; Illinois : la fréquence dépend du type de pot. WSU : plus le pot est petit, plus il faut arroser souvent. Aucune de ces sources ne donne un rythme pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Watering to beat the summer heat",
+            "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Vacation time and watering containers (2019)",
+            "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jeune-plant",
+      "icon": "plant",
+      "title": {
+        "fr": "Jeune plant : humide, pas détrempé"
+      },
+      "text": {
+        "fr": "Un jeune plant aime une terre régulièrement humide. Regarde-la avant d'arroser, et n'arrose pas une terre encore mouillée."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS piments : pour les semis, arroser pour garder le terreau « régulièrement humide » ; plus tard, « les piments ont besoin d'un apport d'eau régulier ». Aucune source lue ne chiffre l'eau d'un jeune plant de piment en pot, ni ne distingue les stades au-delà de ces deux phrases."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "floraison",
+      "icon": "flower",
+      "title": {
+        "fr": "Pendant la floraison, évite le sec"
+      },
+      "text": {
+        "fr": "Quand ton piment fleurit, ne laisse pas la terre sécher complètement : les fleurs peuvent tomber."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS piments : les boutons peuvent tomber si les plants sont trop secs. Illinois, pour les plantes en pot en général : un pot qui sèche complètement entre deux arrosages fait tomber fleurs et fruits. Ni l'une ni l'autre ne dit à partir de quelle sécheresse."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant-la-soif",
+      "icon": "check",
+      "title": {
+        "fr": "Avant qu'il s'affaisse"
+      },
+      "text": {
+        "fr": "Arrose avant que les feuilles pendent franchement. Mais un plant mou n'a pas toujours soif : touche d'abord la terre."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : arroser de préférence avant que les plantes ne flétrissent sévèrement. Les pages « Feuilles molles qui tombent » et « Terreau qui reste mouillé » détaillent l'autre cause, l'excès d'eau."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "la-routine-que-regarder-chaque-jour-chaque-semaine",
+    "feuilles-molles-qui-tombent",
+    "terreau-qui-reste-mouille"
+  ],
+  "tags": [
+    "arrosage",
+    "quand-arroser"
+  ]
+}

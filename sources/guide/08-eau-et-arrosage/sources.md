@@ -121,3 +121,33 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Sem
 
 Déjà cités : Zamljen 2020, Jeeatid 2018, Ricardez-Miranda 2021 (eau × piquant), Báez 2002 (tensiomètre), Goto 2021 (lot 4). Manque : le coefficient cultural Kc du piment par stade (FAO-56) — source grade B à ajouter depuis la FAO.
 
+
+
+## Pages du chapitre Arroser (2026-12-03)
+
+Pages concernées : « Quand arroser ? », « Le test du doigt », « Le test du poids du pot », « Partir en vacances ». Droits de toutes les entrées : **inspiration seule** (texte réécrit, aucune citation longue). Lecture : WebFetch, qui renvoie les phrases demandées de la page (pas le texte intégral), sauf mention ; extraits gardés dans `tmp/arroser/` (hors git). Aucune de ces sources ne chiffre l'arrosage du piment en pot par stade ni ne donne un poids de pot : les pages le disent dans « En savoir plus ».
+
+- [Container gardens: watering (University of Illinois Extension)](https://extension.illinois.edu/container-gardens/watering) — Illinois Extension, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : toucher la terre ; si le premier pouce (≈ 2,5 cm) est sec, arroser ; « pas de règle absolue », fréquence selon saison, emplacement, ancienneté, pot, plante ; arroser avant le flétrissement sévère ; arroser jusqu'à mouiller toute la motte et que l'eau sorte par les trous ; ne pas laisser sécher complètement (chute de fleurs et de fruits) ; les sondes ne remplacent pas le doigt.
+- [6 tips for watering container gardens (University of Illinois Extension, 2020)](https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2020-06-22-6-tips-watering-container-gardens) — blog d'extension, anglais · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : le contenant devient plus léger en séchant ; vérifier les pots chaque jour. Ne recommande pas explicitement de soulever.
+- [Watering to beat the summer heat (Penn State Extension)](https://extension.psu.edu/watering-to-beat-the-summer-heat) — Penn State Extension, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : doigt dans la terre jusqu'à la première articulation ; la terre peut sembler humide ou mouillée sans l'être ; pots de moins de 10 pouces (≈ 25 cm) arrosés plus souvent. Jardin et pots mêlés.
+- [How to water containers (Royal Horticultural Society)](https://rhs.org.uk/container-gardening/how-to-water-containers) — RHS, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : doigt au tiers de la hauteur du pot ; plantes qui consomment plus par temps chaud et venteux ; averse légère qui mouille peu ; pas de calendrier fixe, tous les jours ou un jour sur deux en été sec ; pour les vacances, un système à réserve d'eau.
+- [How to grow chilli peppers (Royal Horticultural Society)](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS, anglais, guide · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : semis au terreau régulièrement humide ; « apport d'eau régulier » ; pots qui sèchent très vite en été, arroser tous les jours par temps chaud et sec ; boutons qui tombent si trop sec. Seule source de ce lot sur le piment.
+- [Watering basics (Oregon State University Extension)](https://extension.oregonstate.edu/node/250046) — OSU Extension, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : doigt à environ 2 pouces (5 cm) près de la tige ; pots regardés deux fois par jour les jours chauds ; arroser lentement jusqu'à l'écoulement par les trous.
+- [How to water indoor plants (Missouri Botanical Garden)](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx) — MBG, anglais, guide visuel (plantes d'intérieur) · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : terre humide à environ un pouce, la plupart des plantes peuvent attendre ; pot en plastique très léger quand il est sec ; pot lourd = terre encore humide, risque de pourriture ; un pot très léger convient à un cactus, pas à une plante qui veut rester humide. Plantes d'intérieur.
+- [Watering plants in containers and plug trays (Iowa State University Extension, 2025)](https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays) — ISU Extension, anglais, article · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : soulever avant et après l'arrosage donne un repère de poids ; un pot plus léger est un indice de plus ; le poids est subjectif car la plante pèse plus en grandissant ; combiner plusieurs indices.
+- [Vacation plant care (University of Florida IFAS)](https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/) — UF/IFAS, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : grouper les pots, ombre ; mèche : une ou deux semaines de plus (plantes d'intérieur) ; pots ou soucoupes à réserve : environ une à deux semaines, soucoupe + une semaine ; minuteur sur le robinet, installé environ une semaine avant ; personne de confiance, plus de quatre semaines : chez elle, plante trop grande : visite hebdomadaire.
+- [Vacation time and watering containers (Washington State University Extension, 2019)](https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/09/Vacation-Time-Watering-Containers.pdf) — WSU Extension (Master Gardeners), anglais, fiche PDF · Niveau B · Lecture : texte du PDF extrait (pypdf), texte complet, `tmp/arroser/wsu-vacation.txt`
+  · Ce qu'on y prend : un week-end : un arrosage de plus la veille ; dix jours et plus : stratégie ; tremper les pots dans un seau avant de partir ; options du gratuit au cher ; mèche (bande de tissu, ≈ 3 pouces dans la terre, à tester plusieurs semaines avant) ; pot à réserve ; goutte-à-goutte à minuteur ; plus le pot est petit, plus il faut arroser.
+- [How to look after your garden on holiday (Royal Horticultural Society)](https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday) — RHS, anglais, fiche · Niveau B · Lecture : WebFetch
+  · Ce qu'on y prend : arroser en profondeur avant de partir ; ombre abritée, pots groupés ; régler l'arrosage automatique en « rations de survie » ; demander à quelqu'un si l'absence dépasse quelques jours.
+
+Tentés sans succès : University of Maryland Extension, « Maintaining container-grown vegetables » (403) ; University of Minnesota Extension, « Growing peppers » (403 et Chrome piloté, page vide) ; UC Nursery and Flower Grower, pesée des pots (connexion refusée) ; non citées.

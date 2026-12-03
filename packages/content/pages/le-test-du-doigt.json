@@ -1,0 +1,189 @@
+{
+  "id": "le-test-du-doigt",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Le test du doigt"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras sentir avec ton doigt si la terre de ton pot a besoin d'eau."
+  },
+  "brief": {
+    "fr": "Geste, profondeur, ce qu'on sent, quoi faire. Les profondeurs varient d'une source à l'autre : le dire. Sources générales sur les plantes en pot, aucune ne donne le test pour le piment seul. Sources : sources/guide/08-eau-et-arrosage/sources.md, section Pages du chapitre Arroser (2026-12-03)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "l-oeil-ne-suffit-pas",
+      "icon": "eye",
+      "title": {
+        "fr": "L'œil ne suffit pas"
+      },
+      "text": {
+        "fr": "La surface peut tromper l'œil. Pour savoir si la terre a soif, enfonce un doigt dedans."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la terre peut sembler humide ou mouillée sans l'être. Illinois : le meilleur moyen de savoir est de toucher la terre ; les sondes d'humidité ne remplacent pas le doigt et le regard sur la plante."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Watering to beat the summer heat",
+            "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "enfonce",
+      "icon": "ruler",
+      "figure": {
+        "value": "2,5 à 5",
+        "unit": "cm",
+        "label": {
+          "fr": "de profondeur, selon les sources"
+        }
+      },
+      "title": {
+        "fr": "Enfonce ton doigt"
+      },
+      "text": {
+        "fr": "Enfonce un doigt dans la terre, près de la tige, jusqu'à la première articulation. Pour un grand pot, va plus bas."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : jusqu'à la première articulation. Oregon State : environ 5 cm, près de la tige. Illinois et Missouri : environ 2,5 cm. RHS : environ le tiers de la hauteur du pot. Aucune source ne tranche : la profondeur exacte dépend du pot, et une partie de ces sources parle de plantes d'intérieur."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Watering to beat the summer heat",
+            "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Watering basics",
+            "url": "https://extension.oregonstate.edu/node/250046",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to water containers",
+            "url": "https://rhs.org.uk/container-gardening/how-to-water-containers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec",
+      "icon": "droplet",
+      "title": {
+        "fr": "Sec au doigt : arrose"
+      },
+      "text": {
+        "fr": "Si le bout de ton doigt ressort sec, arrose. Arrose à fond."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : si le premier pouce de terre est sec, arroser ; arroser assez pour que toute la motte devienne humide et que l'eau sorte par les trous. Oregon State : si la terre est sèche au bout du doigt, il est temps d'arroser."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Watering basics",
+            "url": "https://extension.oregonstate.edu/node/250046",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "humide",
+      "icon": "check",
+      "title": {
+        "fr": "Humide au doigt : attends"
+      },
+      "text": {
+        "fr": "Si le bout de ton doigt ressort humide, n'arrose pas. Reviens toucher demain."
+      },
+      "block": {
+        "kind": "doDont",
+        "dont": [
+          {
+            "fr": "N'arrose pas une terre encore humide."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Missouri Botanical Garden : si la terre est humide à environ 2,5 cm, la plupart des plantes peuvent attendre. Illinois : vérifier les pots chaque jour. Le « demain » est un rythme de prudence, pas une durée donnée par une source pour le piment."
+        },
+        "sources": [
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ni-l-un-ni-l-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Le doigt et la plante, ensemble"
+      },
+      "text": {
+        "fr": "Regarde aussi les feuilles. Pour un pot lourd à soulever ou très grand, soupèse-le aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : les sondes d'humidité ne remplacent pas l'observation de la plante et le doigt. Le test du poids est décrit dans sa propre page. Aucune source lue ne chiffre le test du doigt pour le piment en particulier."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container gardens: watering",
+            "url": "https://extension.illinois.edu/container-gardens/watering",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "le-test-du-poids-du-pot",
+    "quand-arroser",
+    "terreau-qui-reste-mouille",
+    "feuilles-molles-qui-tombent"
+  ],
+  "tags": [
+    "arrosage",
+    "test-du-doigt"
+  ]
+}

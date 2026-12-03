@@ -1701,3 +1701,29 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : quand-rempoter / écran sous-le-pot
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le fond d'un pot de piment de 13 cm vu de dessous : plusieurs racines blanc crème de 2 à 3 cm sortent par les trous de drainage ; terreau sombre visible entre elles.
+
+## Chapitre Arroser — pages du 2026-12-03
+
+### guide/le-test-du-doigt/enfonce.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : le-test-du-doigt / écran enfonce
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, macro, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : l'index d'une main d'adulte enfoncé dans le terreau d'un pot de piment, près de la tige, jusqu'à la première articulation ; la terre autour du doigt est visible et un peu plus sombre en profondeur. Paysage 4:3, cible 1200 × 900.
+
+### guide/le-test-du-poids-du-pot/soulever.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : le-test-du-poids-du-pot / écran repere
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : deux mains d'adulte soulèvent un pot en plastique contenant un plant de piment, sur un rebord de fenêtre ; le geste de soupeser se lit immédiatement. Paysage 4:3, cible 1200 × 900.
+
+### guide/partir-en-vacances/meche.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : partir-en-vacances / écran meche
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un seau d'eau posé près d'un pot de piment ; une bande de tissu de coton plonge dans l'eau et son autre bout est enfoncé dans la terre du pot, à environ 7 cm. Paysage 4:3, cible 1200 × 900.
