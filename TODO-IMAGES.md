@@ -1548,3 +1548,120 @@ n'est pas assez précise pour une image fidèle. Liste régénérée par
 `node scripts/build-common-variety-prompts.mjs` : 0 variétés restent à illustrer.
 
 <!-- prompts-courantes:fin -->
+
+## Plant Doctor — illustrations manquantes (2026-12-03)
+
+Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces écrans : le symptôme est soit absent des banques, soit sur une autre plante et trop ambigu. Cibles dans `packages/content/images/guide/plant-doctor/` (comme les autres images du guide) ; `pnpm validate:content` puis build. Une fois l'image livrée, ajouter l'entrée au manifeste (`generated` + prompt) **et poser `image` sur l'écran indiqué**.
+
+### guide/plant-doctor/trous-dans-les-feuilles/trous-varies.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : trous-dans-les-feuilles / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Une feuille de piment Capsicum annuum verte, de près, trouée de plusieurs petits trous ronds de la taille d'une tête d'épingle et de deux trous plus grands aux bords irréguliers, éclairée par transparence ; une autre feuille intacte à côté pour comparer. Les trous sont nets, on voit le jour à travers. Aucun insecte visible.
+
+### guide/plant-doctor/bords-des-feuilles-bruns/bords-bruns.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : bords-des-feuilles-bruns / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plant de piment Capsicum annuum en pot dont plusieurs feuilles ont le bord brun, sec et un peu cassant, sur une bande de 3 à 5 mm, alors que le centre de la feuille reste vert ; les feuilles du bas sont les plus touchées, les jeunes feuilles du haut sont saines. Terreau normal, pot de 3 litres.
+
+### guide/plant-doctor/plant-qui-ne-grandit-plus/plant-nain.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : plant-qui-ne-grandit-plus / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Deux plants de piment du même âge côte à côte, dans des pots identiques sur un rebord de fenêtre lumineux : à gauche un plant normal d'environ 35 cm, bien feuillu ; à droite un plant resté petit, d'environ 10 cm, aux feuilles petites et rapprochées. La différence de taille est évidente au premier regard.
+
+### guide/plant-doctor/fruits-fendus/fruit-fendu.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : fruits-fendus / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment vert-rouge sur le plant, avec une vraie fente de 2 cm dans la peau, du côté de l'épaule, qui laisse voir la chair claire et quelques graines, sur fond de feuillage flou. Le reste du fruit est lisse et brillant.
+
+### guide/plant-doctor/fruits-fendus/fruit-liege.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : fruits-fendus / écran regarde-la-fente
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment mûr, rouge, dont la peau est marquée de fines lignes brunes sèches, horizontales et serrées, comme du liège, sans aucune ouverture ni pourriture ; fruit sain, brillant, pris de près.
+
+### guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : croute-dure-ou-blanche-sur-le-terreau / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le dessus du terreau d'un pot en plastique noir où pousse un petit plant de piment : une croûte blanche et dure, fine et farineuse, forme une couronne le long du bord du pot et par plaques sur le terreau brun foncé ; lumière rasante qui montre le relief de la croûte.
+
+### guide/plant-doctor/racines-brunes/racines-pourries.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : racines-brunes / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Une motte de piment tout juste sortie de son pot, tenue au-dessus du pot : au centre des racines brunes, molles et sombres, d'aspect pourri, en bas ; quelques racines blanches et fermes encore visibles sur le haut. La main qui tient la motte est gantée de gris neutre.
+
+### guide/plant-doctor/racines-brunes/racines-saines-et-pourries.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : racines-brunes / écran regarde-les-racines
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Deux racines de piment posées côte à côte sur une table claire : à gauche une racine ferme, brun clair uniforme, avec un cœur blanc visible à la cassure ; à droite une racine brun foncé, molle et visqueuse, dont la peau se détache comme un doigt de gant. Le contraste ferme / mou est lisible.
+
+### guide/plant-doctor/fruit-perce-ou-pique/fruit-troue.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : fruit-perce-ou-pique / écran ce-que-tu-vois
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment vert sur le plant avec un petit trou rond de 4 mm près du calice et une zone brune molle autour ; un second fruit sain, intact, juste derrière. Pas d'insecte visible, feuillage flou.
+
+### guide/plant-doctor/petites-betes-sous-les-feuilles/aleurodes.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : petites-betes-sous-les-feuilles / écran regle-les-aleurodes
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le dessous d'une feuille de piment, en macro : une vingtaine de minuscules mouches blanches aux ailes pâles posées sur les nervures, et quelques larves plates et translucides ; un nuage blanc s'envole d'un coin de la feuille.
+
+### guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : tige-noire-ou-molle / écran regle-la-fonte
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plateau de semis de piment en godets : au premier plan une plantule de 4 cm effondrée, couchée sur le terreau, la tige amincie, brune et translucide au ras du sol ; les plantules voisines sont droites et saines. Terreau fin, lumière douce.
+
+### guide/plant-doctor/feuilles-jaunes/vieilles-feuilles-jaunes.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : feuilles-jaunes / écran ou-ca-jaunit
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plant de piment Capsicum annuum de 40 cm en pot, vu de côté en entier : les deux ou trois feuilles les plus basses sont jaune clair, les feuilles du milieu et du haut sont d'un vert franc. Le contraste bas jaune / haut vert est net, fond de mur clair.
+
+### guide/plant-doctor/des-moucherons-au-dessus-du-terreau/test-pomme-de-terre.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : ce-qui-vole-au-dessus-du-terreau (parcours des moucherons) / écran test-pomme-de-terre
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Sur le terreau sombre et humide d'un pot, un morceau de pomme de terre crue de 3 cm, face coupée contre le terreau ; à côté, un second morceau retourné laisse voir sur sa face coupée quelques minuscules larves blanc translucide à tête noire. Macro, lumière douce.
+
+### guide/plant-doctor/des-moucherons-au-dessus-du-terreau/carton-jaune.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : agir-sur-le-terreau (parcours des moucherons) / écran carton-jaune
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un petit carton collant jaune vif, fiché sur un bâtonnet dans le terreau d'un pot de piment ; sur le carton, quelques dizaines de minuscules moucherons noirs pris au piège. Le carton est vierge de toute inscription.
+
