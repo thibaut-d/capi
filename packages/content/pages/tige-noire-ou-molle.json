@@ -35,10 +35,10 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Toute jeune plantule, tige fine comme un fil au ras du terreau : fonte des semis possible, la plantule s'effondre" },
+          { "fr": "Toute jeune plantule, une petite plante qui vient de lever, tige fine comme un fil au ras du terreau : fonte des semis possible, la plantule s'effondre" },
           { "fr": "Fins fils blancs, comme une toile, sur la plantule : signe vu avec la fonte des semis" },
           { "fr": "Plant plus grand, tache foncée au bas de la tige, feuilles molles au-dessus : pourriture du collet possible, le collet est le bas de la tige" },
-          { "fr": "Tige mâchée ou coupée près du sol : une bête, pas une pourriture" },
+          { "fr": "Tige mâchée près du sol : peut être un ver gris, une bête" },
           { "fr": "Tout le plant décoloré et flétri : froid ou gel possible" }
         ]
       },
@@ -80,7 +80,7 @@
       "id": "regle-l-eau",
       "icon": "droplet",
       "title": { "fr": "Si le terreau est détrempé" },
-      "text": { "fr": "Laisse le dessus sécher avant d'arroser et vide la soucoupe : un terreau détrempé aide ces maladies, mais ne guérit pas une tige déjà noire. Lis « Terreau qui reste mouillé »." },
+      "text": { "fr": "Laisse le dessus sécher avant d'arroser et vide la soucoupe : un terreau détrempé aide ces maladies. Laisser sécher ne guérit pas une tige déjà noire ; lis « Terreau qui reste mouillé »." },
       "details": {
         "text": { "fr": "Université du Minnesota : le sur-arrosage est associé à plus de fonte des semis ; terreau humide mais pas détrempé, pots à trous. UC IPM : une saturation du sol de 5 à 6 heures peut suffire à l'infection par le phytophthora ; plus d'irrigation, plus de maladie. Université du Maryland : arroser selon le besoin, vider l'eau de la soucoupe. Aucune source lue ne dit qu'une tige molle vient d'un excès d'eau seul, ni qu'un terreau qui sèche guérit une tige atteinte." },
         "sources": [
@@ -94,7 +94,7 @@
       "id": "regle-le-froid",
       "icon": "snowflake",
       "title": { "fr": "Si c'est le froid" },
-      "text": { "fr": "Protège le plant du vent et du froid avec un voile ou une cloche, et attends que le sol soit chaud pour le planter. On ne connaît pas de soin pour une tige déjà abîmée par le froid." },
+      "text": { "fr": "Protège le plant du vent et du froid avec un voile de protection, un tissu léger, ou une cloche, et attends que le sol soit chaud pour le planter. On ne connaît pas de soin pour une tige déjà abîmée par le froid." },
       "details": {
         "text": { "fr": "Université du Minnesota (fiche de diagnostic) : le froid ou le gel peut décolorer et flétrir des feuilles entières, des jeunes pousses ou tout le plant ; aucun soin donné. Université du Maryland (plants de légumes qui n'avancent pas) : protéger du vent et du froid avec un voile, un châssis ou une cloche, par exemple un bidon en plastique d'un gallon, environ 4 litres, sans fond. NMSU : le piment est très sensible au gel, la plantation attend la fin des gelées et un sol réchauffé ; un sol frais retarde la levée et ralentit la pousse. Ces pages portent sur le jardin ; aucune ne parle d'un plant en pot." },
         "sources": [
@@ -108,9 +108,9 @@
       "id": "regle-la-bete",
       "icon": "magnifier",
       "title": { "fr": "Si la tige est mâchée" },
-      "text": { "fr": "Les vers gris, des chenilles grises ou brunes de 5 cm au plus, se cachent dans le terreau le jour : regarde-y de près. On ne connaît pas de soin sûr ; demande un avis à une pépinière." },
+      "text": { "fr": "Les vers gris, des chenilles grises ou brunes de 5 cm au plus, se cachent dans le terreau le jour : cherche-les dans le terreau, près de la tige. On ne connaît pas de soin ; demande un avis à une pépinière." },
       "details": {
-        "text": { "fr": "Université du Minnesota (fiche « plant coupé à la base ») : tige mâchée à moins de 2,5 cm du pied, causée par des vers gris (Agrotis ipsilon, Peridroma saucia), gris ou bruns, jusqu'à 5 cm, cachés dans le sol le jour ; la fiche ne donne aucun traitement. L'avis d'une pépinière est une prudence de la page, pas un fait lu." },
+        "text": { "fr": "Université du Minnesota (fiche « plant coupé à la base ») : tige mâchée à moins de 2,5 cm du pied, causée par des vers gris (Agrotis ipsilon, Peridroma saucia), gris ou bruns, jusqu'à 5 cm, cachés dans le sol le jour ; la fiche ne donne aucun traitement. Chercher les vers dans le terreau près de la tige est une déduction de la page, pas une consigne lue ; l'avis d'une pépinière est une prudence de la page, pas un fait lu." },
         "sources": [
           { "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html", "grade": "B" }
         ]
@@ -124,13 +124,13 @@
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Lave pots et plateaux déjà servis, et prends un terreau neuf" },
-          { "fr": "Pots à trous, terreau humide mais pas détrempé, tiède, autour de 21 à 24 °C" }
+          { "fr": "Lave et désinfecte pots et plateaux déjà servis (le produit et la dose ne sont pas donnés ici), prends un terreau neuf" },
+          { "fr": "Pots à trous, terreau humide mais pas détrempé, tiède, 21 à 24 °C" },
+          { "fr": "12 à 16 heures de lampe de culture : la lumière d'une fenêtre ne suffit pas" }
         ],
         "dont": [
           { "fr": "Pas de terre de jardin ni de compost dans les semis" },
-          { "fr": "Pas d'engrais avant les vraies feuilles" },
-          { "fr": "Pas d'eau froide sur les plantules" }
+          { "fr": "Pas d'engrais avant les vraies feuilles" }
         ]
       },
       "details": {
