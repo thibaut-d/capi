@@ -15,9 +15,9 @@
       "id": "une-plante-saine",
       "icon": "plant",
       "title": { "fr": "Choisis une plante en forme" },
-      "text": { "fr": "Prends tes graines sur une plante vigoureuse et en bonne santé. Ses fruits doivent ressembler à ceux que la variété donne d'habitude." },
+      "text": { "fr": "Prends tes graines sur une plante en forme et en bonne santé. Ses fruits doivent ressembler à ceux que la variété donne d'habitude." },
       "details": {
-        "text": { "fr": "Centre mondial des légumes (AVRDC) : on garde des fruits sains et beaux, et les graines d'une plante ou d'un fruit qui ne ressemble pas à la variété ne se gardent pas. NMSU : choisir des plantes saines aux fruits voulus, et récolter sur autant de plantes de la variété que possible plutôt que sur le seul plus beau fruit d'une plante, pour ne pas perdre de diversité. Organic Seed Alliance : toujours garder des graines de plantes saines et robustes. Ces guides parlent surtout de plein champ ; en pot avec une ou deux plantes, rien n'est dit sur le nombre minimal." },
+        "text": { "fr": "Centre mondial des légumes (AVRDC) : on garde des fruits sains et beaux, et les graines d'une plante ou d'un fruit qui ne ressemble pas à la variété ne se gardent pas. NMSU : choisir des plantes saines aux fruits voulus, et récolter sur autant de plantes de la variété que possible plutôt que sur le seul plus beau fruit d'une plante, pour ne pas perdre de diversité. Organic Seed Alliance, dont le guide parle du poivron : toujours garder des graines de plantes saines et robustes. Ces guides parlent surtout de plein champ ; en pot avec une ou deux plantes, rien n'est dit sur le nombre minimal." },
         "sources": [
           { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
           { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
@@ -30,10 +30,10 @@
       "id": "pas-un-f1",
       "icon": "dna",
       "title": { "fr": "Évite les sachets F1" },
-      "text": { "fr": "Un piment marqué F1 est un hybride : ses graines ne redonnent en général pas la même plante. Pour garder une variété, prends une variété à pollinisation libre." },
+      "text": { "fr": "Un piment marqué F1 est un hybride, né du croisement de deux parents choisis : ses graines ne redonnent en général pas la même plante. Prends plutôt une variété qu'on peut ressemer, dite à pollinisation libre." },
       "block": {
         "kind": "doDont",
-        "do": [{ "fr": "Garde les graines d'une variété non hybride" }],
+        "do": [{ "fr": "Garde les graines d'une variété qu'on peut ressemer" }],
         "dont": [{ "fr": "Ne compte pas sur un F1 pour refaire le même fruit" }]
       },
       "details": {
@@ -51,7 +51,7 @@
       "title": { "fr": "Attends un fruit bien mûr" },
       "text": { "fr": "Cueille le fruit quand il a pris sa couleur de maturité sur la plante, avant qu'il pourrisse. Le rouge est la couleur la plus courante, mais pas la seule." },
       "details": {
-        "text": { "fr": "OSU : choisir un piment mûr, de préférence qui rougit, et le laisser devenir tout rouge avant d'en extraire les graines. NMSU : la plupart des piments deviennent entièrement rouges, mais selon la variété le fruit mûr peut être jaune, vert, orange, violet ou brun. UC Davis : la plupart des graines d'un fruit pas mûr ne germent pas ; certaines études suggèrent que des graines de fruits mûrs précoces, laissés sécher un à quatre mois hors de la plante, germent mieux que celles d'un fruit tout juste cueilli : une piste, pas une règle. OSA : cueillir quand la couleur a fini de changer sur la plante mais avant que le fruit pourrisse ; on peut le garder à température ambiante pour finir de mûrir les graines, au risque de le voir pourrir. NMSU : s'il gèle, arracher la plante entière et la suspendre à l'abri pour laisser mûrir les fruits." },
+        "text": { "fr": "OSU : choisir un piment mûr, de préférence qui rougit, et le laisser devenir tout rouge avant d'en extraire les graines. NMSU : la plupart des piments deviennent entièrement rouges, mais selon la variété le fruit mûr peut être jaune, vert, orange, violet ou brun. UC Davis : la plupart des graines d'un fruit pas mûr ne germent pas ; certaines études suggèrent que des graines de fruits mûrs précoces, laissés sécher un à quatre mois hors de la plante, germent mieux que celles d'un fruit tout juste cueilli : une piste, pas une règle. OSA, dont le guide parle du poivron : cueillir quand la couleur a fini de changer sur la plante mais avant que le fruit pourrisse ; on peut le garder à température ambiante pour finir de mûrir les graines, au risque de le voir pourrir. NMSU : s'il gèle, arracher la plante entière et la suspendre à l'abri pour laisser mûrir les fruits." },
         "sources": [
           { "label": "OSU Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" },
           { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
@@ -91,7 +91,7 @@
       "id": "protege-la-fleur",
       "icon": "shield",
       "title": { "fr": "Protège la fleur du pollen voisin" },
-      "text": { "fr": "Même une variété non hybride peut se croiser avec ses voisines, par les insectes. Pour des graines fidèles, protège la fleur avant qu'elle s'ouvre." },
+      "text": { "fr": "Même une variété qu'on peut ressemer peut se croiser avec ses voisines, par les insectes. Pour des graines fidèles, protège la fleur avant qu'elle s'ouvre." },
       "details": {
         "text": { "fr": "UC Davis : les piments se fécondent seuls, mais se croisent souvent aussi ; les graines issues d'un croisement donnent des plantes très variées, d'où l'isolement. NMSU : la part de pollinisation croisée dépend du nombre d'insectes pollinisateurs actifs autour. Le geste est détaillé dans « Isoler une fleur »." },
         "sources": [
