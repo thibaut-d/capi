@@ -18,13 +18,16 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(6);
   });
 
-  it('treize symptômes sont des liens : douze pages de Plant Doctor et le parcours des moucherons', () => {
+  it('seize symptômes sont des liens : quinze pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
     expect(linked).toEqual([
       { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
       { id: 'taches-sur-les-feuilles', label: 'Taches sur les feuilles', href: '/fr/guide/page/taches-sur-les-feuilles/' },
       { id: 'feuilles-tordues', label: 'Feuilles tordues', href: '/fr/guide/page/feuilles-tordues/' },
       { id: 'feuilles-molles', label: 'Feuilles molles qui tombent', href: '/fr/guide/page/feuilles-molles-qui-tombent/' },
+      { id: 'tige-noire-ou-molle', label: 'Tige noire ou molle', href: '/fr/guide/page/tige-noire-ou-molle/' },
+      { id: 'plant-qui-ne-grandit-plus', label: 'Plant qui ne grandit plus', href: '/fr/guide/page/plant-qui-ne-grandit-plus/' },
+      { id: 'tige-violette', label: 'Tige violette', href: '/fr/guide/page/tige-violette/' },
       { id: 'fleurs-qui-tombent', label: 'Fleurs qui tombent', href: '/fr/guide/page/fleurs-qui-tombent/' },
       { id: 'pas-de-fruits', label: 'Des fleurs, mais pas de fruits', href: '/fr/guide/page/des-fleurs-mais-pas-de-fruits/' },
       { id: 'fruit-noir-au-bout', label: 'Fruit noir au bout', href: '/fr/guide/page/fruit-noir-au-bout/' },

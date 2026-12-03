@@ -1,0 +1,129 @@
+{
+  "id": "tige-violette",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Tige violette" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si une tige violette est un trait de la variété ou un signe de froid, avant de soigner." },
+  "brief": { "fr": "Page de Plant Doctor (action). Message central : la couleur violette de la tige ou des nœuds est une façon d'être de certains piments (liste officielle des caractères du piment, IPGRI, AVRDC et CATIE 1995 : couleur de la tige verte, verte à rayures violettes ou violette, anthocyane des nœuds du vert au violet foncé, hypocotyle blanc, vert ou violet) ; MSU : des variétés à feuilles violettes (piment d'ornement cité). Ne pas « soigner » un plant qui n'est pas malade. Aucune source lue ne dit comment distinguer à l'œil un trait de variété d'un violet de froid ou de phosphore, ni ne donne la fréquence des causes : le texte visible le dit. Froid et phosphore (MSU, plantes de serre en général ; UConn, tomate) : un froid peut faire violetter des feuilles qui devraient rester vertes ; un phosphore mal absorbé (racines abîmées, terreau trop mouillé, sol froid, pH bas) peut violetter les feuilles du bas ; test de sol ou de feuille pour confirmer ; aucune dose. Ordre : variété, froid, racines et eau, phosphore. Pas d'engrais avant d'avoir vérifié 1 à 3. Photo : fruit vert d'un piment sur un plant aux tiges violettes (Commons, CC0), variété non nommée, dit dans l'alt." },
+  "body": [],
+  "related": ["feuilles-jaunes", "terreau-qui-reste-mouille", "feuilles-molles-qui-tombent", "plant-qui-ne-grandit-plus", "macroelements", "comprendre-npk"],
+  "tags": ["diagnostic", "tige violette", "anthocyane", "froid", "phosphore", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "image": "guide/plant-doctor/tige-violette/tiges-violettes.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "La tige, ou les nœuds où naissent les feuilles, sont violets. Chez certains piments, c'est un trait de la plante : la photo en montre un." },
+      "details": {
+        "text": { "fr": "Liste officielle des caractères du piment (IPGRI, AVRDC et CATIE, 1995) : la couleur de la tige se note sur de jeunes plants avant la plantation, verte, verte à rayures violettes ou violette ; l'anthocyane des nœuds se note sur la plante adulte, du vert au violet foncé ; la couleur de l'hypocotyle, la tige de la plantule sous les premières feuilles, peut être blanche, verte ou violette. Ces listes servent à décrire des plantes : la couleur de la tige y est donc un caractère qui varie d'une plante à l'autre ; elles ne disent pas que le violet est « normal » ni ne parlent de maladie. L'anthocyane est le pigment qui colore en rouge ou en violet. MSU (plantes de serre) : des variétés ont des feuilles violettes, comme le piment d'ornement, et ne le sont que si la lumière et le temps s'y prêtent. Photo : Wilfredo Rodríguez (Commons, CC0), un fruit vert de piment sur un plant à tiges violettes au Jardin botanique Roger-Van den Hende, Québec ; la page du fichier ne nomme ni l'espèce ni la variété." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "Wikimedia Commons, Green pepper on a purple-stemmed plant (Wilfredo Rodríguez, CC0)", "url": "https://commons.wikimedia.org/wiki/File:Green_pepper_on_a_purple-stemmed_plant_in_the_Jardin_botanique_Roger-Van_den_Hende.jpg", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-violet",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde où est le violet" },
+      "text": { "fr": "Note où est le violet et depuis quand. Le violet seul ne dit pas la cause : compare avec les autres plants." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Tige ou nœuds violets, feuilles vertes, plant qui pousse : peut être un trait de la variété" },
+          { "fr": "Violet dès la plantule, sous les premières feuilles : peut aussi être un trait" },
+          { "fr": "Feuilles du bas violettes, surtout au bord, et pousse lente : froid ou phosphore possibles" },
+          { "fr": "Violet apparu après un changement de lieu ou de temps : froid ou choc possibles" },
+          { "fr": "Terreau mouillé, peu de racines : les racines prennent mal les éléments" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Liste des caractères du piment : l'hypocotyle et la tige peuvent être violets, les nœuds aussi. MSU : les feuilles du bas violettes, surtout au bord, peuvent signaler un manque de phosphore ; un phosphore mal absorbé vient aussi d'un pH bas, de racines abîmées, d'un terreau trop mouillé ou froid ; le froid fait violetter les plantes sensibles. UConn (tomate) : feuilles du bas et tiges vert foncé ou rouge-violet, surtout dessous et sur les nervures ; un sol froid est le sosie le plus courant ; un choc de transplantation, avec un brusque changement de température, peut aussi violetter. Aucune de ces sources ne donne de moyen sûr de distinguer à l'œil un trait de variété d'un violet de froid ou de phosphore, ni la fréquence de ces causes." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "UConn Extension (IPM), Tomato phosphorus deficiency", "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute aucun engrais avant d'avoir fait les points 1 à 3." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "La variété. Les autres plants de la même variété sont-ils violets aussi ? Le vendeur en parle-t-il ?" },
+          { "fr": "Le froid. Nuits fraîches, sol froid, plant sorti tôt ?" },
+          { "fr": "Les racines et l'eau. Terreau détrempé ? Peu de racines, ou brun foncé ?" },
+          { "fr": "Le phosphore. Violet surtout en bas, pousse lente, malgré les points 1 à 3 ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Le vendeur d'une variété peut en décrire la couleur : c'est un contrôle simple, pas un test lu. MSU et UConn : le froid d'abord, puis le phosphore, qui demande un test pour être confirmé. Les pages lues portent sur des plantes de serre en général (MSU) et sur la tomate (UConn), pas sur le piment seul." },
+        "sources": [
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "UConn Extension (IPM), Tomato phosphorus deficiency", "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-variete",
+      "icon": "heritage",
+      "title": { "fr": "Si c'est la variété" },
+      "text": { "fr": "Rien à corriger : ne traite pas un plant qui n'est pas malade. Si tu doutes, passe aux points suivants." },
+      "details": {
+        "text": { "fr": "Liste officielle des caractères du piment : une tige verte, verte à rayures violettes ou violette est une simple donnée de description d'une plante ; les nœuds violets aussi. Aucune source lue ne dit quelle part des piments a une tige violette, ni comment le confirmer à l'œil : d'où « si tu doutes ». MSU : une variété à feuilles violettes n'est violette que si les conditions s'y prêtent, ce qui peut brouiller la comparaison." },
+        "sources": [
+          { "label": "IPGRI, AVRDC et CATIE (1995), Descriptors for Capsicum (Capsicum spp.)", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/bf9e057f-3ed5-4677-8d4a-9be190ed021c/content", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "snowflake",
+      "title": { "fr": "Si c'est le froid" },
+      "text": { "fr": "Mets le plant là où il fait plus chaud, ou protège-le du froid avec un voile ou une cloche. Des températures trop basses peuvent faire violetter des feuilles qui devraient rester vertes." },
+      "details": {
+        "text": { "fr": "MSU : un environnement frais augmente l'anthocyane ; le froid et une forte lumière ensemble donnent souvent les violets les plus foncés ; pour des feuilles qui ne devraient pas être violettes, s'assurer que les racines sont saines, qu'il y a assez de phosphore dans le terreau, que la lumière n'est pas trop forte et que la température n'est pas trop basse ; dans les cultures de serre, la couleur peut être provoquée en cinq à sept jours. Université du Maryland : protéger du vent et du froid avec un voile, un châssis ou une cloche. Aucune source lue ne chiffre la température en dessous de laquelle le piment violette, ni ne dit en combien de temps le violet s'efface." },
+        "sources": [
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-racines",
+      "icon": "droplet",
+      "title": { "fr": "Si ce sont les racines" },
+      "text": { "fr": "Laisse le dessus du terreau sécher avant d'arroser, et vide la soucoupe. Sors le plant du pot : peu de racines, ou brunes et détrempées, lis alors « Feuilles molles qui tombent »." },
+      "details": {
+        "text": { "fr": "MSU : un phosphore mal absorbé vient d'un pH bas, de racines pauvres, d'un terreau trop mouillé ou d'une température basse du terreau, même s'il y en a assez dans le terreau. Université du Maryland : arroser selon le besoin, vider la soucoupe. UC IPM : une différence nette entre un plant sain et un plant atteint de phytophthora est la quantité de racines. Aucune source lue ne relie le violet de la tige à ces maladies des racines." },
+        "sources": [
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-phosphore",
+      "icon": "flask",
+      "title": { "fr": "Si c'est le phosphore" },
+      "text": { "fr": "Le phosphore est un élément de l'engrais qui aide les racines et les fleurs. Avant d'en ajouter, fais tester le terreau ou une feuille : le violet seul ne prouve rien." },
+      "details": {
+        "text": { "fr": "UConn (tomate) : le phosphore sert au transfert d'énergie, au développement des racines, à la floraison et à la fruiction ; le manque ralentit les racines et retarde la floraison ; un test de sol, de feuille ou les deux est nécessaire pour confirmer ; tester le pH et le phosphore, puis corriger selon les résultats ; un pH de 6,5 à 6,8 améliore la disponibilité des éléments ; la page cite le phosphate naturel et le phosphate d'ammonium, qui se dégradent lentement ; aucun taux d'application. MSU : la plupart des engrais apportent plus qu'assez de phosphore, et un manque vient en général d'un apport volontairement limité ; d'autres conditions limitent l'absorption (voir « Si ce sont les racines ») ; aucune dose. Aucune source lue ne traite du phosphore du piment seul ni ne dit où faire tester un terreau." },
+        "sources": [
+          { "label": "UConn Extension (IPM), Tomato phosphorus deficiency", "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

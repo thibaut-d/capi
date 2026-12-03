@@ -1,0 +1,158 @@
+{
+  "id": "tige-noire-ou-molle",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Tige noire ou molle" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi une tige noircit ou ramollit, et protéger tes autres plants." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : eau, froid ou gel, bête qui mâche la tige (ver gris), fonte des semis (plantule), pourriture du collet (plant plus grand). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de les départager à l'œil : le texte visible le dit (« On ne peut pas être sûr de la cause à l'œil »). Fonte des semis : Université du Minnesota (symptômes, causes, prévention : pots et plateaux propres, terreau neuf sans terre de jardin ni compost, terreau humide mais pas détrempé, tiède, pas d'engrais avant les vraies feuilles) et UC IPM (Pythium, sensibilité jusqu'aux deux ou trois premières feuilles). Pourriture du collet : UC IPM (Phytophthora capsici ; tache au ras du sol, d'abord vert foncé et mouillée puis brune ; saturation de 5 à 6 heures ; prévention seulement) ; aucun remède lu, avis demandé à une pépinière. Non-chimique d'abord, aucun produit ni dose. Froid : Université du Minnesota (fiche de diagnostic) et Université du Maryland (voile, cloche), aucun soin lu pour une tige déjà abîmée. Ver gris : fiche de diagnostic du Minnesota, aucun soin donné. Photo : poivron adulte mort de phytophthora, au champ, dite dans le texte visible ; le brun de la tige n'est pas le noir de la fonte. Pas de photo libre d'une plantule qui fond (Commons : seulement des conifères)." },
+  "body": [],
+  "related": ["terreau-qui-reste-mouille", "feuilles-molles-qui-tombent", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "les-premieres-semaines", "cotyledon"],
+  "tags": ["diagnostic", "tige", "fonte des semis", "pourriture du collet", "phytophthora", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "image": "guide/plant-doctor/tige-noire-ou-molle/poivron-phytophthora.webp",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Une tige noircit, ramollit ou s'amincit près du terreau : cherche la cause pour protéger les autres plants. La photo montre un poivron adulte malade, dans un champ." },
+      "details": {
+        "text": { "fr": "Photo : Don Ferrin (Louisiana State University AgCenter, Bugwood.org) montre un poivron doux au champ, dont la page du fichier dit que les tiges brunes ont été détruites par la pourriture à Phytophthora : tiges brun foncé, feuilles fanées, fruits ridés ; ce n'est pas le noir mouillé d'une plantule, et la plante n'est pas un piment en pot. Université du Minnesota (outil de diagnostic) : sur un plantule, la tige noircit au ras du sol et la plantule peut tomber ; sur un plant plus grand, des taches foncées et enfoncées sur la tige font faner toutes les feuilles au-dessus. UC IPM : sur un plant atteint de phytophthora, la tache commence au ras du sol, d'abord vert foncé et mouillée, puis sèche et devient brune ; elle peut faire le tour de la tige et tuer la plante au-dessus. Ces pages portent sur les piments en général, souvent de champ." },
+        "sources": [
+          { "label": "Wikimedia Commons, 5411484-PPT-Phytophthora blight (Don Ferrin, CC BY 3.0)", "url": "https://commons.wikimedia.org/wiki/File:5411484-PPT-Phytophthora_blight_(Phytophthora_capsici).jpg", "grade": "C" },
+          { "label": "Université du Minnesota, Pepper: collapsed seedling (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingcollapsed.html", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: discolored or spotted stems (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-tige",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde où et quand" },
+      "text": { "fr": "Note l'âge du plant et l'endroit exact de la tache. On ne peut pas être sûr de la cause à l'œil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Toute jeune plantule, tige fine comme un fil au ras du terreau : fonte des semis possible, la plantule s'effondre" },
+          { "fr": "Fins fils blancs, comme une toile, sur la plantule : signe vu avec la fonte des semis" },
+          { "fr": "Plant plus grand, tache foncée au bas de la tige, feuilles molles au-dessus : pourriture du collet possible, le collet est le bas de la tige" },
+          { "fr": "Tige mâchée ou coupée près du sol : une bête, pas une pourriture" },
+          { "fr": "Tout le plant décoloré et flétri : froid ou gel possible" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota, plantule effondrée : tige foncée au ras du sol, graine qui peut pourrir, plant qui flétrit et noircit, fils blancs comme une toile ou du coton sur la plantule ou le terreau. Université du Minnesota, page sur la prévention de la fonte : tiges mouillées, molles, grises à brunes, puis minces comme un fil là où elles sont atteintes, racines absentes ou à taches brun-gris enfoncées. Phytophthora : taches foncées et enfoncées, toutes les feuilles au-dessus se fanent ; la fiche ne parle ni de noir ni de mou. Plant coupé à la base : la fiche attribue une tige mâchée à moins de 2,5 cm du pied à des vers gris. Froid : feuilles entières, jeunes pousses ou plant entier décolorés et flétris. Coup de soleil : la tige blanchit seulement du côté exposé, à ne pas prendre pour un des cas ci-dessus. Aucune de ces fiches ne chiffre la fréquence des causes ni ne donne un test pour les départager à l'œil." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: collapsed seedling (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingcollapsed.html", "grade": "B" },
+          { "label": "Université du Minnesota, How to prevent seedling damping off", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: discolored or spotted stems (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Commence par ce qui ne coûte rien : l'eau, la chaleur, la propreté." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "L'eau. Le terreau est-il détrempé, le pot sans trou ou la soucoupe pleine ?" },
+          { "fr": "Le froid. Le plant a-t-il passé une nuit dehors par temps froid ?" },
+          { "fr": "Une bête. La tige est-elle mâchée ou coupée près du sol ?" },
+          { "fr": "La fonte des semis. Est-ce une toute jeune plantule, au ras du terreau ?" },
+          { "fr": "Le collet. Plant plus grand, tache foncée au bas de la tige, feuilles molles au-dessus ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Université du Minnesota : les microbes de la fonte des semis (Rhizoctonia, Fusarium, Pythium) aiment les conditions fraîches et mouillées ; manque de lumière, excès d'eau, excès d'engrais et sol frais sont associés à plus de fonte. UC IPM : le Pythium cause surtout des pertes en sol frais et mouillé ; dans une serre, le risque monte avec un terreau contaminé ou trop arrosé. Ces fiches portent sur les piments en général, souvent de champ ; aucune ne traite d'un pot." },
+        "sources": [
+          { "label": "Université du Minnesota, How to prevent seedling damping off", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si le terreau est détrempé" },
+      "text": { "fr": "Laisse le dessus sécher avant d'arroser et vide la soucoupe : un terreau détrempé aide ces maladies, mais ne guérit pas une tige déjà noire. Lis « Terreau qui reste mouillé »." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : le sur-arrosage est associé à plus de fonte des semis ; terreau humide mais pas détrempé, pots à trous. UC IPM : une saturation du sol de 5 à 6 heures peut suffire à l'infection par le phytophthora ; plus d'irrigation, plus de maladie. Université du Maryland : arroser selon le besoin, vider l'eau de la soucoupe. Aucune source lue ne dit qu'une tige molle vient d'un excès d'eau seul, ni qu'un terreau qui sèche guérit une tige atteinte." },
+        "sources": [
+          { "label": "Université du Minnesota, How to prevent seedling damping off", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "snowflake",
+      "title": { "fr": "Si c'est le froid" },
+      "text": { "fr": "Protège le plant du vent et du froid avec un voile ou une cloche, et attends que le sol soit chaud pour le planter. On ne connaît pas de soin pour une tige déjà abîmée par le froid." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (fiche de diagnostic) : le froid ou le gel peut décolorer et flétrir des feuilles entières, des jeunes pousses ou tout le plant ; aucun soin donné. Université du Maryland (plants de légumes qui n'avancent pas) : protéger du vent et du froid avec un voile, un châssis ou une cloche, par exemple un bidon en plastique d'un gallon, environ 4 litres, sans fond. NMSU : le piment est très sensible au gel, la plantation attend la fin des gelées et un sol réchauffé ; un sol frais retarde la levée et ralentit la pousse. Ces pages portent sur le jardin ; aucune ne parle d'un plant en pot." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: discolored leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leavesdiscolored.html", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-bete",
+      "icon": "magnifier",
+      "title": { "fr": "Si la tige est mâchée" },
+      "text": { "fr": "Les vers gris, des chenilles grises ou brunes de 5 cm au plus, se cachent dans le terreau le jour : regarde-y de près. On ne connaît pas de soin sûr ; demande un avis à une pépinière." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (fiche « plant coupé à la base ») : tige mâchée à moins de 2,5 cm du pied, causée par des vers gris (Agrotis ipsilon, Peridroma saucia), gris ou bruns, jusqu'à 5 cm, cachés dans le sol le jour ; la fiche ne donne aucun traitement. L'avis d'une pépinière est une prudence de la page, pas un fait lu." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-fonte",
+      "icon": "pot",
+      "title": { "fr": "Si la plantule s'effondre" },
+      "text": { "fr": "Une plantule atteinte survit rarement : protège les prochaines. Les deux premières feuilles sont celles de la graine, les cotylédons ; les vraies feuilles viennent après." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Lave pots et plateaux déjà servis, et prends un terreau neuf" },
+          { "fr": "Pots à trous, terreau humide mais pas détrempé, tiède, autour de 21 à 24 °C" }
+        ],
+        "dont": [
+          { "fr": "Pas de terre de jardin ni de compost dans les semis" },
+          { "fr": "Pas d'engrais avant les vraies feuilles" },
+          { "fr": "Pas d'eau froide sur les plantules" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota : les plantules atteintes survivent rarement ; stériliser les pots et plateaux déjà servis (la page cite une trempe dans de l'eau de Javel diluée, dose non reprise ici), terreau neuf, pas de terre de jardin ni de compost, outils propres ; plateau sur un tapis chauffant pour un terreau à 21-24 °C (70-75 °F) en intérieur ; terreau drainant, humide sans excès, pots à trous ; eau tiède (20 à 25 °C, 68-77 °F) : une eau à 10 °C ralentit la pousse et favorise l'infection ; pas d'engrais avant plusieurs vraies feuilles, puis un quart de la dose d'un engrais soluble ; 12 à 16 heures de lumière d'une lampe de culture, la lumière d'une fenêtre ne suffit pas. Le Pythium atteint peu les plantules passé deux ou trois feuilles (UC IPM). Aucune source lue ne dit si retirer la plantule atteinte protège ses voisines : les pathogènes passent d'une plantule à l'autre par le terreau et l'eau d'arrosage partagée." },
+        "sources": [
+          { "label": "Université du Minnesota, How to prevent seedling damping off", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off", "grade": "B" },
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-collet",
+      "icon": "shield",
+      "title": { "fr": "Si c'est le collet" },
+      "text": { "fr": "On ne connaît pas de soin pour un plant déjà atteint : demande un avis à une pépinière, avec une photo du plant et de ses racines. Pour les prochains : plants sains, terreau pas tassé, jamais détrempé." },
+      "details": {
+        "text": { "fr": "UC IPM (pourriture des racines et du collet du piment, Phytophthora capsici) : mort rapide, racines brun très foncé et détrempées, très peu de racines ; la tache du collet peut faire le tour de la tige ; pas de graine porteuse, mais des plants ou un sol contaminés ; prévention non chimique : plants sains, éviter de tasser le sol, éviter les sols frais, conduire l'irrigation, rotation de deux ans ; les variétés du commerce sont en général très sensibles. La page liste des produits de champ, non repris. Université du Minnesota (fiche de diagnostic) : aucun traitement donné. L'avis demandé à une pépinière est une prudence de la page, pas un fait lu. Ces fiches portent sur des cultures de champ : pour un pot, on garde le principe, un terreau non tassé qui n'est jamais détrempé." },
+        "sources": [
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: discolored or spotted stems (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/stemdiscolored.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

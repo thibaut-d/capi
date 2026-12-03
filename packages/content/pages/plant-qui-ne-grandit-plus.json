@@ -1,0 +1,144 @@
+{
+  "id": "plant-qui-ne-grandit-plus",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Plant qui ne grandit plus" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras chercher pourquoi ton piment ne pousse plus, en vérifiant le froid, l'eau et le pot." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : froid, eau, pot et racines, manque de nourriture, maladie (virus). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de les départager à l'œil : le texte visible le dit. Sources : Université du Maryland (plants de légumes qui n'avancent pas : sécheresse, vent, sol gorgé d'eau, mauvais plants, températures extrêmes, sol tassé ; photo de piment non libre), Université du Minnesota (fiche de diagnostic : un seul plant petit alors que les voisins vont bien, avec marbrures : virus ; aucun traitement), NMSU H-240 (sol frais ralentit la pousse ; plage de température de pousse maximale), Purdue (pot trop petit : sèche vite ; beaucoup de racines visibles : rempoter d'une taille au-dessus ; pot trop grand : trop d'eau), Cornell et Université du Maryland (carences : l'humidité, la température et le pH peuvent imiter un manque ; tester avant d'ajouter). Aucune source lue ne lie une lumière faible à une pousse lente du piment : la lumière n'est donc pas une cause de la page. Virus : aucun soin lu, avis demandé à une pépinière (prudence de la page). Pas de photo libre d'un piment qui ne pousse plus : picto." },
+  "body": [],
+  "related": ["feuilles-molles-qui-tombent", "terreau-qui-reste-mouille", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "rempotage"],
+  "tags": ["diagnostic", "croissance bloquée", "froid", "racines", "pot", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Le plant reste petit, ou pousse très lentement. Plusieurs causes sont possibles : cherche d'abord la plus simple, avant d'ajouter de l'engrais." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plants de légumes qui n'avancent pas) : les causes citées sont la sécheresse, les vents soutenus, un sol gorgé d'eau, de mauvais plants, les températures extrêmes et un sol tassé, argileux ; un plant dont la pousse est freinée à un stade donne moins de feuillage et de fruits, et de moins bonne qualité. Cornell : une pousse freinée est l'un des cinq types de signes d'une carence en éléments nutritifs, que l'humidité, la température et le pH peuvent imiter. La photo de piment de la page du Maryland n'est pas sous licence libre : cet écran n'a qu'un picto. Ces pages portent sur les légumes en général." },
+        "sources": [
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-autour",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde autour du plant" },
+      "text": { "fr": "Regarde ce plant et ceux d'à côté. On ne peut pas être sûr de la cause à l'œil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un seul plant est petit, avec des taches jaune clair et vert : virus possible, une maladie qui passe d'une plante à l'autre" },
+          { "fr": "Tous les plants sont petits, sol et nuits frais : le froid peut freiner la pousse" },
+          { "fr": "Le terreau sèche en un jour, des racines se voient : pot trop petit possible" },
+          { "fr": "Le terreau reste mouillé : les racines manquent d'air" },
+          { "fr": "Feuilles pâles ou violettes : voir les pages « Feuilles jaunes » et « Tige violette »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota (fiche de diagnostic, piment) : un virus donne des marbrures jaune et vert clair, parfois des feuilles longues et fines ou enroulées, et le plant reste petit alors que ses voisins sont sains et hauts ; aucun traitement donné. NMSU H-240 : un sol frais retarde la levée et ralentit la pousse. Purdue : un pot trop petit sèche vite, et si l'on voit beaucoup de racines, il est temps de rempoter ; un pot trop grand garde trop d'eau pour trop peu d'air. Université du Maryland : sol gorgé d'eau cité parmi les causes. Aucune de ces fiches ne chiffre la fréquence des causes ni ne donne de test pour les départager à l'œil." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: stunted plant (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/plantstunted.html", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 à 3." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Le froid. Le sol et l'air sont-ils frais, le plant est-il sorti tôt ?" },
+          { "fr": "L'eau. Enfonce un doigt, soupèse le pot : trop sec ou trop mouillé ?" },
+          { "fr": "Le pot. Sèche-t-il en un jour ? Sors le plant : beaucoup de racines ?" },
+          { "fr": "La nourriture. Le plant est-il petit et pâle, malgré les points 1 à 3 ?" },
+          { "fr": "La maladie. Un seul plant est-il petit et marbré, alors que les voisins vont bien ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Université du Maryland : pour savoir si un pot a besoin d'eau, on le soupèse ou on plonge un bâton ; un terreau sec est plus léger. Cornell et Université du Maryland (carences) : l'humidité, la température et le pH peuvent imiter une carence, d'où l'ordre." },
+        "sources": [
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Université du Maryland, Nutrient deficiency in vegetable plants", "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "thermometer",
+      "title": { "fr": "Si c'est le froid" },
+      "text": { "fr": "Attends que le sol soit chaud pour sortir ou planter le plant, et protège-le du vent et du froid avec un voile ou une cloche. Un sol frais ralentit la pousse." },
+      "details": {
+        "text": { "fr": "NMSU H-240 : un sol frais retarde la levée et ralentit la pousse ; planter après la dernière gelée ; la pousse et la nouaison sont les meilleures avec 65 à 85 °F le jour (environ 18 à 29 °C) et 60 à 70 °F la nuit (environ 16 à 21 °C) ; le temps frais retarde la maturité. Université du Maryland : protéger du vent et du froid avec un voile, un châssis ou une cloche. Ces pages portent sur le jardin ; aucune ne dit quoi faire pour un plant en pot dans une pièce fraîche." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si l'eau est en cause" },
+      "text": { "fr": "Garde le terreau humide, jamais détrempé : trop sec comme trop mouillé freine la pousse. Arrose quand le pot est léger, et lis « Terreau qui reste mouillé » si l'eau reste." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plants qui n'avancent pas) : la sécheresse et un sol gorgé d'eau freinent la pousse ; garder le sol régulièrement humide. Université du Maryland (excès d'eau) : arroser selon le besoin, en soupesant le pot, et vider la soucoupe. Aucune source lue ne donne de quantité d'eau ni d'intervalle en jours." },
+        "sources": [
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-pot",
+      "icon": "pot",
+      "title": { "fr": "Si le pot est trop petit" },
+      "text": { "fr": "Sors le plant du pot : si beaucoup de racines se voient, passe au pot juste au-dessus, pas à un pot beaucoup plus grand. Des racines brunes qui tournent au fond d'un plant acheté disent que le plant était de mauvaise qualité." },
+      "details": {
+        "text": { "fr": "Purdue : une plante dans un pot trop petit manque de place et sèche vite ; si beaucoup de racines se voient, il est temps de rempoter ; prendre un pot de la taille juste au-dessus pour que le terreau ne reste pas mouillé trop longtemps ; un pot surdimensionné garde trop d'eau et manque d'air. Université du Maryland : à l'achat, refuser les plants aux racines brunes qui tournent au fond du godet ; la page ne dit pas si un tel plant repart une fois rempoté. Nebraska : un grand plant dans un pot trop petit sèche vite." },
+        "sources": [
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "Nebraska Extension (Lancaster), Choosing a container for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-nourriture",
+      "icon": "flask",
+      "title": { "fr": "Si le plant manque de nourriture" },
+      "text": { "fr": "Avant d'ajouter de l'engrais, vérifie le froid, l'eau et les racines : ils imitent un manque. Fais tester le pH et les éléments du terreau, puis ajoute seulement ce qui manque." },
+      "details": {
+        "text": { "fr": "Cornell : l'humidité, la température et le pH peuvent imiter une carence ; un test de sol confirme. Université du Maryland (carences) : tester le pH et les éléments ; les feuilles jaunissent si les racines manquent d'éléments. Université du Maryland (plants qui n'avancent pas) : un engrais soluble équilibré après la levée ou le repiquage ; aucune dose ni fréquence n'y est donnée." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Université du Maryland, Nutrient deficiency in vegetable plants", "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants", "grade": "B" },
+          { "label": "Université du Maryland, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-maladie",
+      "icon": "shield",
+      "title": { "fr": "Si un seul plant est petit" },
+      "text": { "fr": "Un virus peut garder un plant petit, avec des marbrures jaune et vert clair. On ne connaît pas de soin : demande un avis à une pépinière, avec une photo des feuilles et du plant." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (fiche de diagnostic, piment) : virus (de la mosaïque du concombre, Y de la pomme de terre, de la maladie bronzée de la tomate) ; marbrures, feuilles déformées, fruits tachés ; aucun traitement donné. Texas A&M (page sur la tomate) : des centaines de virus peuvent causer l'enroulement et le rabougrissement ; les premiers signes se confondent avec un dégât d'herbicide, puis les marbrures jaune-vert apparaissent ; pour la tomate, la page conseille d'arracher et de jeter les plants malades et d'envoyer des échantillons à un laboratoire de diagnostic. L'avis d'une pépinière est une prudence de la page, pas un fait lu ; arracher n'est pas conseillé ici, car aucune source lue ne le dit pour le piment." },
+        "sources": [
+          { "label": "Université du Minnesota, Pepper: stunted plant (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/plantstunted.html", "grade": "B" },
+          { "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?", "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
