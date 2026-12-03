@@ -118,3 +118,59 @@ Trois fiches d'extension ouvertes et lues le 2026-09-27 pour la page de parcours
   · Pages : « Récolter » (parcours Commencer), « Reconnaître un piment mûr », « Récolter sans abîmer la plante »
   · Ce qu'on y prend : « Both sweet and hot pepper fruit can be harvested and eaten at all stages of growth, but are most flavorful when mature and fully ripe. Color and size give you the best indication of ripeness. Fully ripe colors include yellow, orange, purple, red, or chocolate brown depending on the cultivar. Once peppers turn their final color, they deteriorate quickly and should be picked. Mature peppers will break easily from the plant. However, less damage is done to the plants when the fruits are cut off » ; gants en plastique ou en caoutchouc pour les piments forts, ne pas se toucher le visage, se laver les mains au savon avant de toucher les yeux.
 
+## Pages du chapitre Récolter (2026-12-04)
+
+Pages « Reconnaître un piment mûr » et « Congeler des piments », sources ouvertes et lues le 2026-12-04, texte gardé dans `tmp/rec/` quand lu par Chrome. Les entrées plus anciennes de ce fichier sur la congélation (NCHFP, Penn State) sont relues ici.
+
+- [UConn Home and Garden Education Center — Peppers](https://homegarden.cahnr.uconn.edu/peppers/) — UConn, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : reconnaitre-un-piment-mur
+  · Ce qu'on y prend : un fruit laissé sur le plant mûrit vers le jaune, l'orange, le rouge, le violet ou le brun chocolat.
+- [OSU Extension — EC 1227, Grow your own peppers](https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers) — Oregon State, anglais, publication ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : reconnaitre-un-piment-mur
+  · Ce qu'on y prend : piments forts en général récoltés rouges, jalapeño et ancho verts ; fruits mûrs se cassent facilement de la plante ; casser ou couper la queue sans arracher de branches.
+- [NMSU — H-240, Growing chile peppers in New Mexico gardens](https://pubs.nmsu.edu/_h/H240/) — NMSU, anglais, publication ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : reconnaitre-un-piment-mur
+  · Ce qu'on y prend : fruit « bien développé, ferme et croquant quand on le serre » ; récolte verte mature ou rouge mature ; 45-55 jours après pollinisation, temps frais retarde. Aucun conseil de gants ni de mode de cueillette.
+- [NMSU — H-235, Postharvest handling of fresh chiles](https://pubs.nmsu.edu/_h/H235/) — NMSU, anglais, publication ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : reconnaitre-un-piment-mur
+  · Ce qu'on y prend : fermeté = premier indice de fraîcheur ; fruits immatures cèdent à la pression ; ne doit pas virer au rouge sauf si vendu rouge. Contexte de récolte commerciale ; ne dit pas que les fruits « cassent facilement ».
+- [University of Minnesota Extension — Growing peppers in home gardens](https://extension.umn.edu/vegetables/growing-peppers) — UMN, anglais, fiche ★★★ (B) · lue via scripts/fetch-with-chrome.mjs (403 par WebFetch), 2026-12-04
+  · Droits : **inspiration seule**
+  · Pages : reconnaitre-un-piment-mur, congeler-des-piments (gants)
+  · Ce qu'on y prend : pas besoin d'attendre le rouge (jalapeño vert, Hungarian wax jaune) ; couper la queue avec des cisailles ; la plante continue de fleurir ; gants pour les piments forts.
+- [NCHFP — Freezing hot peppers](https://nchfp.uga.edu/how/freeze/vegetable/freezing-hot-peppers/) — NCHFP (Université de Géorgie), anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : « Wash and stem peppers. Package, leaving no headspace. Seal and freeze. » Rien sur la durée, la texture, les gants ni le blanchiment des piments forts.
+- [Penn State Extension — Let's Preserve: Peppers](https://extension.psu.edu/lets-preserve-peppers) — Penn State, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : piments forts : lavés, équeutés, emballés sans espace d'air, sans blanchiment ; gants en plastique, lavage des mains avant le visage. Blanchiment (3 et 2 min) pour le poivron doux seulement. Aucune durée.
+- [Penn State Extension — Preserving those colorful garden peppers](https://extension.psu.edu/preserving-those-colorful-garden-peppers) — Penn State, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments, huile-pimentee
+  · Ce qu'on y prend : piments forts entiers congelables crus ; poivron non blanchi plus croquant, pour plats non cuits ; gants. Aucune durée de congélation.
+- [OSU Extension — Can jalapeño peppers be frozen?](https://extension.oregonstate.edu/ask-extension/featured/can-jalapeno-peppers-be-frozen) — Oregon State, anglais, réponse d'expert ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : pas de traitement préalable ; retirer les graines avant ; plus mous décongelés ; bien emballer (odeur, brûlure de congélation) ; gants. Pas de durée.
+- [OSU Extension — SP 50-454, Preserving peppers](https://extension.oregonstate.edu/catalog/sp-50-454-preserving-peppers) — Oregon State, anglais, publication ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : section sur le poivron doux : perd son croquant, pour plats cuits ; blanchiment facultatif. Aucune durée ; ne traite pas le piment fort dans la section de congélation.
+- [University of Illinois Extension — Preparing peppers](https://extension.illinois.edu/gardening/preparing-peppers) — Illinois, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : piments hachés congelés sans blanchiment gardent un peu de croquant ; rien sur l'entier, la durée ni les piments forts.
+- [USDA FSIS — Freezing and food safety](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety) — USDA FSIS, anglais, fiche ★★★ (B) · lue via scripts/fetch-with-chrome.mjs (403 par WebFetch), 2026-12-04
+  · Droits : **inspiration seule**
+  · Pages : congeler-des-piments
+  · Ce qu'on y prend : aliment conservé à 0 °F toujours sûr, seule la qualité baisse ; brûlure de congélation sans danger. Rien de propre au piment.
+
+### Tentés sans succès
+
+- Aucune fiche lue ne donne de durée de congélation du piment en mois : non écrite. WSU (Growing peppers in home gardens, brouillon) citée par la page « Récolter » mais non relue ici : non citée dans les nouvelles pages.

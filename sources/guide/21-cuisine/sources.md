@@ -127,3 +127,37 @@
   · **Licence : CC BY-SA 2.0** (réutilisable avec attribution, partage à l'identique)
   · Pages : « Sauce fermentée »
   · Usage : illustration d'une sauce fermentée maison en bocal / référence de style pour Codex.
+
+## Pages du chapitre Récolter (2026-12-04)
+
+Page « Huile pimentée », sources ouvertes et lues le 2026-12-04 ; ces entrées complètent la fiche Oregon State plus ancienne de ce fichier.
+
+- [University of Minnesota Extension — Minnesota cottage food law: Chili oil and oil-based products (2026)](https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products) — UMN, anglais, article ★★★ (B) · lue via scripts/fetch-with-chrome.mjs (403 par WebFetch), 2026-12-04
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : chili oil et huiles exigent le frigo ; ail, herbes ou piments peu acides sous huile à température ambiante : botulisme ; spores sur l'ail, les herbes et les flocons de piment secs ; symptômes. Aucun chiffre de durée.
+- [OSU Extension — SP 50-701, Herbs and vegetables in oil](https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil) — Oregon State, anglais, publication ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : piments cités parmi les aliments peu acides ; légumes frais en huile : 4 jours au frigo ou congelés ; ail ou herbes séchés : frigo, 4 jours ; température ambiante seulement avec une procédure acidifiée (PNW 664).
+- [Penn State Extension — How to safely make infused oils](https://extension.psu.edu/how-to-safely-make-infused-oils) — Penn State, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : herbes fraîches : frigo, 2 à 4 jours ; herbes séchées : frigo, jusqu'à trois mois ; trempage à l'acide citrique à 3 % pour ail et herbes. Ne mentionne pas les piments.
+- [Penn State Extension — Canning and freezing questions and answers](https://extension.psu.edu/canning-and-freezing-questions-and-answers) — Penn State, anglais, questions-réponses ★★ (B) — passage lu à partir du caractère 100 000 · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : piments en huile : on ne peut pas être sûr que l'humidité soit assez basse, à traiter comme l'ail en huile ; mieux vaut le vinaigre ou le jus de citron ; botulisme grave.
+- [CDC — Botulism, home-canned foods](https://www.cdc.gov/botulism/prevention/home-canned-foods.html) — CDC, anglais, page de prévention ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : garder au frigo les huiles maison à l'ail ou aux herbes ; jeter après 4 jours.
+- [University of Maine Cooperative Extension — Bulletin 4385, Safe homemade flavored and infused oils](https://extension.umaine.edu/publications/4385e/) — UMaine, anglais, bulletin ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : huile-pimentee
+  · Ce qu'on y prend : ail et herbes séchés : la voie la plus sûre ; jeter l'huile non utilisée après trois mois ; huiles à ingrédients frais à faire tester. Ne mentionne pas les piments.
+
+### Tentés sans succès
+
+- OSU PNW 664, Making garlic- and herb-infused oils at home (page du catalogue) : seul le résumé s'affiche, texte intégral sur un autre site, non lu ; non citée.
+- Aucune source lue ne donne de proportions, de température d'infusion ni de durée au frigo pour une huile de piment séché : non écrites.

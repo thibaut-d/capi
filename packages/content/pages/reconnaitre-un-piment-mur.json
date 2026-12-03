@@ -1,0 +1,202 @@
+{
+  "id": "reconnaitre-un-piment-mur",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Reconnaître un piment mûr"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras juger si un piment est prêt : sa couleur, sa fermeté, la facilité de le cueillir."
+  },
+  "brief": {
+    "fr": "Page d'action. Trois repères (couleur finale, fermeté, détachement facile) puis vert ou mûr. Repères tirés d'UConn, OSU EC 1227, NMSU H-240 et H-235, UMN. Aucune source lue ne chiffre une couleur seuil ni ne dit si un piment fort mûr est plus piquant en pot ; le texte ne le dit pas (la page Récolter le dit déjà, d'une source différente). Pas de photo libre lue : picto, entrée TODO-IMAGES."
+  },
+  "body": [],
+  "related": [
+    "recolter",
+    "fruits-qui-ne-murissent-pas",
+    "que-faire-de-ma-recolte-vue-d-ensemble",
+    "croissance-du-fruit",
+    "fruit-noir-au-bout",
+    "secher-des-piments"
+  ],
+  "tags": [
+    "recolte",
+    "maturite",
+    "couleur",
+    "fermete"
+  ],
+  "screens": [
+    {
+      "id": "la-couleur-finale",
+      "icon": "palette",
+      "title": {
+        "fr": "Cherche sa couleur finale"
+      },
+      "text": {
+        "fr": "Un piment mûr a pris sa couleur finale, qui dépend de la variété : jaune, orange, rouge, violet ou brun. Regarde la fiche de ta variété."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : un fruit laissé sur le plant mûrit vers le jaune, l'orange, le rouge, le violet ou le brun chocolat. OSU : les piments forts se récoltent en général au stade rouge mûr, sauf le jalapeño et l'ancho, en général cueillis verts. NMSU H-235 (récolte commerciale) : un chile vert mature ne doit pas virer à l'orange ou au rouge, sauf s'il est vendu rouge, comme le pimiento. Aucune source lue ne donne de teinte précise à viser pour chaque variété : d'où « regarde la fiche »."
+        },
+        "sources": [
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fermete",
+      "icon": "check",
+      "title": {
+        "fr": "Serre doucement : ferme"
+      },
+      "text": {
+        "fr": "Un fruit prêt est ferme et croquant sous les doigts. Un fruit qui cède facilement est plutôt trop jeune ou abîmé : serre sans écraser."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-240 : le fruit doit être bien développé, ferme et croquant quand on le serre. NMSU H-235 : la fermeté, ou le degré de dessèchement, est le premier indice de fraîcheur d'un chile ; les fruits immatures cèdent facilement à la pression, et les fruits abîmés ou meurtris ramollissent facilement. OSU (poivron) : fruit plein, ferme, de la couleur voulue. Aucune source lue ne donne de mesure de fermeté : « sans écraser » est une prudence de bon sens."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-se-detache",
+      "icon": "scissors",
+      "title": {
+        "fr": "Il se détache sans effort"
+      },
+      "text": {
+        "fr": "Un fruit mûr se détache en général facilement de la plante. Ne tire pas pour autant : coupe la queue avec des ciseaux propres."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : quand les fruits sont mûrs, ils se cassent facilement de la plante ; ne pas casser de branches entières ; certains jardiniers préfèrent couper les fruits pour ne pas abîmer le plant. NMSU H-240 : la plupart des fruits se prennent facilement sur la plante quand ils sont mûrs. UMN : la plupart des piments se récoltent en coupant la queue avec des cisailles bien coupantes ; en récoltant, la plante continue de fleurir et de nouer des fruits. Une résistance à la cueillette n'est donc pas, à elle seule, une preuve que le fruit n'est pas mûr : aucune source ne le dit."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vert-ou-mur",
+      "icon": "pepper",
+      "title": {
+        "fr": "Vert, c'est parfois voulu"
+      },
+      "text": {
+        "fr": "Beaucoup de piments se mangent bons à l'état vert, le jalapeño par exemple. D'autres se cueillent plutôt à leur couleur finale : c'est le cas de la plupart des piments forts."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Jalapeño : souvent cueilli vert"
+          },
+          {
+            "fr": "Piment fort : souvent cueilli rouge"
+          },
+          {
+            "fr": "Dans le doute, lis la fiche de ta variété"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : il n'est pas nécessaire d'attendre que les piments rougissent ; beaucoup de variétés ont une bonne qualité vertes comme mûres ; exemples : jalapeño vert, piment Hungarian wax jaune. OSU : piments forts en général récoltés rouges, sauf jalapeño et ancho. NMSU H-240 : la récolte « verte » se fait avant tout changement de couleur, fruit bien développé, ferme et croquant ; sur les types du Nouveau-Mexique, on récolte au stade vert mature ou au stade rouge mature. Les sources ne disent pas laquelle de ces deux couleurs pique le plus : la page Récolter donne une indication d'une autre source."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-reste-vert",
+      "icon": "search",
+      "title": {
+        "fr": "Il reste vert ? Pas grave"
+      },
+      "text": {
+        "fr": "Un fruit qui garde sa couleur longtemps n'est pas forcément malade. Va voir la page « Fruits qui ne mûrissent pas » pour chercher pourquoi."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-240 : sous des conditions idéales, un fruit vert mature est prêt environ 45 à 55 jours après la pollinisation ; un temps frais retarde la maturité. UConn : un fruit laissé sur le plant finit par jaunir, orangir, rougir, violetter ou brunir selon la variété. Le diagnostic complet (variété lente, chaleur, lumière, charge en fruits) est sur la page « Fruits qui ne mûrissent pas »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

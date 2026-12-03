@@ -1,0 +1,181 @@
+{
+  "id": "manipuler-un-piment-tres-fort",
+  "domain": "22-securite",
+  "title": {
+    "fr": "Manipuler un piment très fort"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras protéger tes mains, tes yeux et ta respiration quand tu travailles un piment très fort."
+  },
+  "brief": {
+    "fr": "Page de sécurité (picto gant). Sources : Poison Control (gants caoutchouc, latex ou nitrile ; fenêtres ouvertes ; ne pas toucher visage ni yeux ; eau tiède 15 min ; peau : eau tiède, huile végétale, vinaigre dilué, antiacide), UMN (gants, lavage des mains, même les doux irritent), Penn State (gants plastique, savon). Cohérence : extraire-les-graines (gants, fenêtre, 15 min) et que-faire-apres-avoir-mange-trop-fort (bouche). Aucune source lue pour les enfants : prudence dite. Aucun seuil « très fort » dans les sources : dit."
+  },
+  "body": [],
+  "related": [
+    "que-faire-apres-avoir-mange-trop-fort",
+    "extraire-les-graines",
+    "recolter",
+    "capsaicine",
+    "ou-se-trouve-la-capsaicine",
+    "le-recepteur-trpv1",
+    "congeler-des-piments"
+  ],
+  "tags": [
+    "securite",
+    "gants",
+    "yeux",
+    "capsaicine"
+  ],
+  "screens": [
+    {
+      "id": "des-gants",
+      "icon": "glove",
+      "title": {
+        "fr": "Mets des gants"
+      },
+      "text": {
+        "fr": "Avant de couper ou de gratter un piment très fort, enfile des gants en caoutchouc, en latex ou en nitrile. Ta peau peut brûler longtemps."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : porter des gants en caoutchouc, latex ou nitrile pour travailler des piments forts. UMN : porter des gants pour cueillir les piments forts ; même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Aucune source lue ne fixe un seuil de piquant à partir duquel les gants s'imposent : par prudence, on les met pour tout piment fort. La phrase « ta peau peut brûler longtemps » est de bon sens, non tirée de ces pages."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-le-visage",
+      "icon": "eye",
+      "title": {
+        "fr": "Ne touche pas ton visage"
+      },
+      "text": {
+        "fr": "Pendant et après, ne touche ni les yeux ni le visage. Lave-toi ensuite les mains à l'eau et au savon, avant les toilettes aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ne pas toucher le visage ni les yeux après avoir préparé des piments forts. UMN : se laver les mains après avoir touché des piments forts, avant d'aller aux toilettes ou de se toucher les yeux. Penn State : gants en plastique et lavage soigneux à l'eau et au savon avant de toucher le visage. Par prudence, retire les gants sans toucher leur face extérieure ; aucune des sources lues ne le dit."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Preserving those colorful garden peppers",
+            "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fenetre-ouverte",
+      "icon": "window",
+      "title": {
+        "fr": "Ouvre la fenêtre"
+      },
+      "text": {
+        "fr": "Coupe et cuis les piments très forts près d'une fenêtre ouverte. Les vapeurs gênent la respiration, surtout chez les personnes sensibles."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ouvrir les fenêtres ou travailler à l'air frais pour préparer ou cuire des piments forts ; inhalée, la capsaïcine peut déclencher une crise d'asthme ou une gêne respiratoire chez des personnes sensibles. Même consigne de gants et de fenêtre sur la page « Extraire les graines ». Si la respiration devient difficile, appelle les secours."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-les-yeux",
+      "icon": "drop",
+      "title": {
+        "fr": "Si ça brûle dans l'œil"
+      },
+      "text": {
+        "fr": "Rince l'œil à l'eau tiède pendant 15 minutes, sans frotter. Si la douleur reste forte, demande un avis médical."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : en cas d'éclaboussure de jus de piment dans l'œil, le premier geste est de rincer abondamment à l'eau tiède pendant 15 minutes. « Sans frotter » et « avis médical si la douleur reste forte » sont des prudences de bon sens, non tirées de cette page. Pour un piment avalé, voir « Que faire après avoir mangé trop fort ? »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-la-peau",
+      "icon": "glove",
+      "title": {
+        "fr": "Si ça brûle sur la peau"
+      },
+      "text": {
+        "fr": "Rince la peau à l'eau tiède. De l'huile végétale peut aider à enlever le piquant, puis lave-toi au savon."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : si la peau est touchée, des rinçages à l'eau tiède, de l'huile végétale, des bains de vinaigre dilué dans l'eau et un antiacide (type Maalox) peuvent aider ; la page dit « peut aider », sans garantie, et ne donne ni durée ni dose. Le lavage au savon après l'huile est une prudence de bon sens, non tirée de cette page."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-enfants",
+      "icon": "person",
+      "title": {
+        "fr": "Tiens-les hors de portée des petits"
+      },
+      "text": {
+        "fr": "Range les piments très forts hors de portée des petits. Ne les laisse pas les couper, et tiens-les loin de leurs yeux."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne de consigne propre aux enfants : la page de Poison Control ne les traite pas. Ce conseil est une prudence de bon sens : les risques décrits (yeux, peau, respiration) sont les mêmes, et un enfant se frotte facilement les yeux."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

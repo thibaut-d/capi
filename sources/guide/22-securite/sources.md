@@ -100,3 +100,25 @@
   · **Licence : variable par fichier** (schémas comme « Capsaicin.svg » ou « Capsaicin-3D-vdW.png », à vérifier individuellement)
   · Pages : « Produits de culture et sécurité (engrais, KNO₃, GA₃) » (bloc explicatif sur la molécule)
   · Usage : illustration scientifique de la molécule de capsaïcine si un schéma est utile pour expliquer pourquoi elle irrite peau et yeux.
+
+## Pages du chapitre Récolter (2026-12-04)
+
+Page « Manipuler un piment très fort », sources ouvertes et lues le 2026-12-04.
+
+- [Poison Control — Capsaicin: when the chili is too hot](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) — Poison Control (centres antipoison, États-Unis), anglais, article ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : manipuler-un-piment-tres-fort
+  · Ce qu'on y prend : gants caoutchouc, latex ou nitrile ; fenêtres ouvertes, la capsaïcine inhalée peut déclencher asthme ou gêne respiratoire ; ne pas toucher visage ni yeux ; œil : eau tiède 15 minutes ; peau : eau tiède, huile végétale, vinaigre dilué, antiacide « peut aider ». Ne traite pas les enfants ni le lavage au savon.
+- [University of Minnesota Extension — Growing peppers in home gardens](https://extension.umn.edu/vegetables/growing-peppers) — UMN, anglais, fiche ★★★ (B) · lue via scripts/fetch-with-chrome.mjs (403 par WebFetch), 2026-12-04
+  · Droits : **inspiration seule**
+  · Pages : manipuler-un-piment-tres-fort
+  · Ce qu'on y prend : gants pour cueillir les piments forts ; se laver les mains avant les toilettes ou de se toucher les yeux ; même un piment doux peut irriter la peau.
+- [Penn State Extension — Preserving those colorful garden peppers](https://extension.psu.edu/preserving-those-colorful-garden-peppers) — Penn State, anglais, fiche ★★★ (B) · WebFetch (2026-12-04)
+  · Droits : **inspiration seule**
+  · Pages : manipuler-un-piment-tres-fort
+  · Ce qu'on y prend : gants en plastique et lavage soigneux à l'eau et au savon avant de toucher le visage.
+
+### Tentés sans succès
+
+- UC Davis Asian Seed Institute, Saving pepper seeds (PDF, cité par « Extraire les graines ») : illisible par WebFetch (flux binaire) ; lunettes et masque non repris, la page dit seulement « par prudence ».
+- Aucune source lue ne donne de consigne propre aux enfants ni de seuil de piquant pour les gants : dits comme tels dans la page.

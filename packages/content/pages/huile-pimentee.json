@@ -1,0 +1,246 @@
+{
+  "id": "huile-pimentee",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Huile pimentée"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras faire une huile pimentée simple en respectant les règles contre le botulisme : piments secs, frigo, petites quantités."
+  },
+  "brief": {
+    "fr": "Page de cuisine sous règle de sécurité alimentaire. Fond : UMN 2026 (chili oil, botulisme, frigo obligatoire), OSU SP 50-701 (piment cité parmi les aliments peu acides, 4 jours au frigo pour du frais), Penn State (herbes séchées au frigo jusqu'à trois mois, piments en huile traités comme l'ail en huile, vinaigre préféré), CDC (4 jours), UMaine (séché le plus sûr). Aucune source lue ne donne de durée pour une huile de piment séché, ni de température d'infusion, ni de proportions : le texte n'en donne aucune. Un risque n'est pas nul même avec du séché (UMN : spores sur les flocons). Piments secs plutôt que frais, sinon sécher (lien)."
+  },
+  "body": [],
+  "related": [
+    "secher-des-piments",
+    "congeler-des-piments",
+    "que-faire-de-ma-recolte-vue-d-ensemble",
+    "recolter",
+    "manipuler-un-piment-tres-fort"
+  ],
+  "tags": [
+    "cuisine",
+    "huile",
+    "botulisme",
+    "securite alimentaire"
+  ],
+  "screens": [
+    {
+      "id": "le-risque",
+      "icon": "shield",
+      "title": {
+        "fr": "Pourquoi l'huile est délicate"
+      },
+      "text": {
+        "fr": "Des piments frais ou de l'ail plongés dans l'huile créent le terrain d'une bactérie dangereuse, celle du botulisme. Cette maladie est grave : suis les règles de cette page."
+      },
+      "details": {
+        "text": {
+          "fr": "UMN (2026) : dans l'huile, un aliment peu acide comme l'ail, les herbes ou les piments se retrouve sans oxygène et sans acidité ; à température ambiante, ces conditions favorisent Clostridium botulinum, qui produit une toxine dangereuse ; les symptômes incluent vue trouble ou double, paupières tombantes, difficulté à avaler et à respirer. OSU SP 50-701 : l'ail, les champignons et les piments sont cités parmi les aliments peu acides ; les légumes frais en huile doivent être conservés correctement pour prévenir le botulisme. Penn State : « le botulisme est une maladie grave, souvent mortelle »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
+            "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, SP 50-701, Herbs and vegetables in oil",
+            "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Canning and freezing questions and answers",
+            "url": "https://extension.psu.edu/canning-and-freezing-questions-and-answers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piments-secs",
+      "icon": "chili",
+      "title": {
+        "fr": "Choisis des piments secs"
+      },
+      "text": {
+        "fr": "Prends des piments secs ou des flocons, jamais des piments frais ni de l'ail frais. C'est plus sûr, mais le risque n'est pas nul."
+      },
+      "details": {
+        "text": {
+          "fr": "UMaine : utiliser de l'ail et des herbes séchés est la façon la plus sûre de faire une huile infusée. Penn State : préparer l'huile avec des herbes séchées et la garder au frigo. UMN : les spores de la bactérie se trouvent dans le sol et sur des produits agricoles comme l'ail, les herbes et les flocons de piment séchés ; l'huile de piment exige donc le frigo même avec du séché. OSU : l'ail ou les herbes séchés en huile doivent être réfrigérés. Les sources parlent d'herbes et d'ail séchés plus que de piment sec : pour le piment, seul UMN le dit."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 4385, Safe homemade flavored and infused oils",
+            "url": "https://extension.umaine.edu/publications/4385e/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, How to safely make infused oils",
+            "url": "https://extension.psu.edu/how-to-safely-make-infused-oils",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
+            "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, SP 50-701, Herbs and vegetables in oil",
+            "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-recette",
+      "icon": "kitchen",
+      "title": {
+        "fr": "La recette, sans fantaisie"
+      },
+      "text": {
+        "fr": "Quelques gestes suffisent, et le frigo fait partie de la recette."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets des piments secs, ou des flocons, dans un bocal propre."
+          },
+          {
+            "fr": "Couvre d'huile."
+          },
+          {
+            "fr": "Ferme le bocal et mets-le au frigo."
+          },
+          {
+            "fr": "Écris la date sur le bocal."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches lues décrivent le principe (UMN : verser de l'huile chaude sur des flocons de piment et des épices) mais ne donnent ni proportions, ni température, ni durée d'infusion pour le piment : aucun chiffre n'est donc écrit ici. Le bocal propre est une prudence de bon sens, non tirée de ces pages. Gants et fenêtre ouverte pour les piments très forts : voir « Manipuler un piment très fort »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
+            "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 4385, Safe homemade flavored and infused oils",
+            "url": "https://extension.umaine.edu/publications/4385e/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "au-frigo",
+      "icon": "ice",
+      "title": {
+        "fr": "Au frigo, et vite fini"
+      },
+      "text": {
+        "fr": "Garde l'huile pimentée au frigo, toujours. Fais-en peu à la fois, finis-la vite, et jette ce qui reste au moindre doute."
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : l'huile de piment et les produits à base d'huile exigent le frigo pour la sécurité alimentaire. CDC : garder au frigo les huiles maison à l'ail ou aux herbes, et jeter après 4 jours celles qui restent. OSU SP 50-701 : légumes frais en huile, 4 jours au frigo ou congelés ; ail ou herbes séchés en huile, réfrigérés et utilisés sous 4 jours ou congelés. Penn State : huile aux herbes séchées, jusqu'à trois mois au frigo. UMaine : jeter l'huile non utilisée après trois mois. Aucune source ne donne de durée pour une huile de piment séché : ces chiffres valent pour l'ail et les herbes. « Peu à la fois, jette au moindre doute » est une prudence de bon sens."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
+            "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          },
+          {
+            "label": "CDC, Botulism : home-canned foods",
+            "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, SP 50-701, Herbs and vegetables in oil",
+            "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, How to safely make infused oils",
+            "url": "https://extension.psu.edu/how-to-safely-make-infused-oils",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 4385, Safe homemade flavored and infused oils",
+            "url": "https://extension.umaine.edu/publications/4385e/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-au-placard",
+      "icon": "package",
+      "title": {
+        "fr": "Jamais au placard"
+      },
+      "text": {
+        "fr": "Une huile pimentée maison ne se garde pas sur l'étagère. Les méthodes à l'acide, testées, existent pour l'ail et les herbes, pas pour le piment."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU SP 50-701 : seule une huile maison acidifiée selon une procédure précise (PNW 664) peut rester à température ambiante ; les produits du commerce sont décrits comme sûrs. Penn State : méthode testée avec une solution d'acide citrique à 3 % pour l'ail ou les tiges d'herbes ; une solution plus faible ou un trempage plus court peut rendre le produit dangereux. Penn State, à propos des piments en huile : ils peuvent être assez secs après cuisson, mais on ne peut pas être sûr que l'humidité, décisive contre le botulisme, soit assez basse ; il faut les traiter comme l'ail en huile. Aucune méthode acidifiée pour le piment n'a été lue : aucune n'est proposée."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, SP 50-701, Herbs and vegetables in oil",
+            "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, How to safely make infused oils",
+            "url": "https://extension.psu.edu/how-to-safely-make-infused-oils",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Canning and freezing questions and answers",
+            "url": "https://extension.psu.edu/canning-and-freezing-questions-and-answers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "garder-longtemps",
+      "icon": "clock",
+      "title": {
+        "fr": "Pour garder longtemps"
+      },
+      "text": {
+        "fr": "Pour garder tes piments longtemps, sèche-les ou congèle-les : ce sont deux pages de ce guide. Le vinaigre est aussi plus sûr que l'huile."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : plutôt que l'huile, mieux vaut conserver ces aliments dans du vinaigre ou du jus de citron. Les recettes de vinaigre ou de conserve doivent être des méthodes testées ; la page « Que faire de ma récolte ? » le rappelle. Séchage : page « Sécher des piments » ; congélation : page « Congeler des piments »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Canning and freezing questions and answers",
+            "url": "https://extension.psu.edu/canning-and-freezing-questions-and-answers",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Preserving those colorful garden peppers",
+            "url": "https://extension.psu.edu/preserving-those-colorful-garden-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

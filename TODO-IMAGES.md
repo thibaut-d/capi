@@ -1779,3 +1779,22 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : isoler-une-fleur / écran avant-louverture
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : gros plan sur un bouton de fleur de piment encore fermé, entouré d'un petit sachet de voile blanc léger et transparent, attaché sans serrer à la tige avec un fil ; une petite étiquette en papier pend à la tige ; feuillage vert net autour. Paysage 4:3, cible 1200 × 900.
+
+## Chapitre Récolter — pages du 2026-12-04
+
+### guide/reconnaitre-un-piment-mur/la-couleur-finale.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : reconnaitre-un-piment-mur / écran la-couleur-finale
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : trois piments d'une même variété sur une planche en bois clair, du fruit vert au fruit orange puis au fruit rouge vif et brillant, en gros plan, chaque fruit bien net, la queue encore attachée.
+
+### guide/manipuler-un-piment-tres-fort/des-gants.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : manipuler-un-piment-tres-fort / écran des-gants
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : une main gantée de nitrile bleu qui tient un petit piment rouge très fort au-dessus d'une planche en bois clair, une fenêtre ouverte floue à l'arrière-plan, couteau posé à côté.
+
