@@ -6,7 +6,7 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras à quoi sert le potassium, ce que montre son manque, et quoi vérifier avant d'en ajouter." },
-  "brief": { "fr": "Fiche d'élément (approche connaissance) : potassium. Rôle : eau et stomates, enzymes (Wikipedia C ; la page Macroéléments dit « équilibre de l'eau »). Manque : vieilles feuilles d'abord, jaune puis brun aux bouts, bords et entre les nervures, feuilles qui s'enroulent (UC IPM, Cornell). Cause : rarement le sol ; sol sableux, plantes en pot, pH haut, racines abîmées, eau mal gérée (UC IPM). Excès : réduit le magnésium disponible (UC IPM), sels (CSU). Sources : engrais de potasse chlorure/sulfate/nitrate avec précautions (UC IPM, CSU), cendre de bois seulement en sol acide (Auburn), paillage organique (UC IPM). Les sources lues viennent de plantes de jardin et d'arbres, pas du piment en pot : dit dans les détails. Aucune dose. Pas de photo libre : picto." },
+  "brief": { "fr": "Fiche d'élément (approche connaissance) : potassium. Rôle : régulation de l'eau, enzymes (Texas A&M AgriLife B ; la page Macroéléments dit « équilibre de l'eau »). Manque : vieilles feuilles d'abord, jaune puis brun aux bouts, bords et entre les nervures, feuilles qui s'enroulent (UC IPM, Cornell). Cause : rarement le sol ; sol sableux, plantes en pot, pH haut, racines abîmées, eau mal gérée (UC IPM). Excès : réduit le magnésium disponible (UC IPM), sels (CSU). Sources : engrais de potasse chlorure/sulfate/nitrate avec précautions (UC IPM, CSU), cendre de bois seulement en sol acide (Auburn), paillage organique (UC IPM). Les sources lues viennent de plantes de jardin et d'arbres, pas du piment en pot : dit dans les détails. Aucune dose. Pas de photo libre : picto." },
   "body": [],
   "related": ["bords-des-feuilles-bruns", "feuilles-jaunes", "comprendre-npk", "comprendre-les-engrais", "accumulation-de-sels", "macroelements", "comment-la-plante-absorbe-les-nutriments", "magnesium", "compost"],
   "tags": ["nutrition", "potassium", "carence", "excès", "élément nutritif"],
@@ -15,11 +15,12 @@
       "id": "ce-qu-il-fait",
       "icon": "droplet",
       "title": { "fr": "À quoi sert le potassium" },
-      "text": { "fr": "Le potassium aide la plante à gérer son eau : il commande l'ouverture des petites bouches des feuilles, les stomates. Il fait aussi marcher beaucoup des réactions de la plante." },
+      "text": { "fr": "Le potassium aide la plante à gérer son eau. Il fait aussi marcher des réactions de la plante, grâce à des enzymes, des petits outils qui accélèrent ces réactions." },
       "details": {
-        "text": { "fr": "Wikipedia (Plant nutrition) : le potassium n'entre pas dans les grosses molécules de la plante mais il est essentiel à l'activité des enzymes et au réglage de la pression dans les cellules ; il commande l'ouverture et la fermeture des stomates, donc la perte d'eau et la tolérance à la sécheresse. La page Macroéléments du guide dit : équilibre de l'eau et activité cellulaire." },
+        "text": { "fr": "Texas A&M AgriLife (tableau 1) : le potassium est associé à la régulation de l'eau et à l'activité des enzymes ; la plante le prend sous forme d'ion K+. Wikipedia (grade E, ne fonde rien seule) ajoute qu'il commande l'ouverture des stomates, les pores des feuilles : non repris dans le texte visible. La page Macroéléments du guide dit : équilibre de l'eau et activité cellulaire." },
         "sources": [
-          { "label": "Wikipedia, Plant nutrition", "url": "https://en.wikipedia.org/wiki/Plant_nutrition", "grade": "C" }
+          { "label": "Texas A&M AgriLife Extension, Essential nutrients for plants", "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants", "grade": "B" },
+          { "label": "Wikipedia, Plant nutrition", "url": "https://en.wikipedia.org/wiki/Plant_nutrition", "grade": "E" }
         ]
       }
     },
@@ -27,7 +28,7 @@
       "id": "quand-il-manque",
       "icon": "leaf",
       "title": { "fr": "Quand il manque" },
-      "text": { "fr": "Les vieilles feuilles jaunissent, puis brunissent au bout, sur les bords et entre les nervures, et peuvent s'enrouler. Le plant grandit moins." },
+      "text": { "fr": "Les vieilles feuilles jaunissent, puis brunissent au bout, sur les bords et entre les petits traits de la feuille, et peuvent s'enrouler. Le plant grandit moins." },
       "block": {
         "kind": "infoRow",
         "items": [
@@ -48,10 +49,10 @@
     {
       "id": "pas-toujours-le-sol",
       "icon": "pot",
-      "title": { "fr": "Pas toujours un manque du sol" },
-      "text": { "fr": "Souvent, la terre en a assez, mais les racines ne le prennent pas bien. Un pot, un sol sableux qui se vide vite ou des racines abîmées font exception." },
+      "title": { "fr": "En pot, il peut manquer" },
+      "text": { "fr": "En pot, le terreau peut vraiment manquer de potassium ; en pleine terre, c'est rare. Dehors, un sol sableux qui se vide vite ou des racines abîmées peuvent aussi poser problème." },
       "details": {
-        "text": { "fr": "UC IPM : les signes ne viennent en général pas d'un manque de potassium dans le sol, sauf pour les arbres fruitiers en sol sableux, les palmiers et les plantes en conteneur. Favorisent le manque : sol sableux et lessivé, pH élevé, arrosage inadapté, sol tassé, mal drainé ou noyé, racines blessées, malades ou attaquées par des nématodes. CSU (Colorado) : le potassium est naturellement suffisant à abondant dans la plupart des sols de la région ; manque occasionnel dans les jardins neufs pauvres en matière organique et les sols sableux." },
+        "text": { "fr": "UC IPM : les signes ne viennent en général pas d'un manque de potassium dans le sol, sauf pour les arbres fruitiers en sol sableux, les palmiers et les plantes en conteneur. Favorisent le manque : sol sableux et lessivé, pH élevé, arrosage inadapté, sol tassé, mal drainé ou noyé, racines blessées, malades ou attaquées par des nématodes. CSU : le potassium est naturellement suffisant à abondant dans la plupart des sols du Colorado (constat régional, pas valable partout) ; manque occasionnel dans les jardins neufs pauvres en matière organique et les sols sableux." },
         "sources": [
           { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
           { "label": "Colorado State, Vegetable gardens: soil management and fertilization", "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/", "grade": "B" }
@@ -75,9 +76,9 @@
       "id": "d-ou-il-vient",
       "icon": "recycle",
       "title": { "fr": "D'où il vient" },
-      "text": { "fr": "De la terre elle-même, d'un paillage de matière organique qui se décompose, ou d'un engrais de potasse. La cendre de bois en contient aussi, mais elle ne convient qu'à certains sols." },
+      "text": { "fr": "De la terre elle-même, d'un paillage de matière organique qui se décompose, ou d'un engrais de potasse. La cendre de bois en contient aussi, mais elle ne convient qu'à certains sols : pas de cendre dans un pot sans test." },
       "details": {
-        "text": { "fr": "UC IPM : étaler un paillage organique ; si un apport est utile, préférer des formes à libération lente (silicate de potassium, produits enrobés) ; éviter les sources très lessivées, nitrate et sulfate de potassium, surtout en sol sableux (la page dit aussi que le sulfate « peut être utilisé » : consigne nuancée) ; pas de chlorure de potassium là où le chlore ou le sel posent problème. CSU : chlorure ou sulfate de potassium sont cités comme sources pour le jardin, avec une dose de pleine terre non reprise ici ; le test de sol reste le meilleur guide pour la potasse. Auburn : la cendre de bois contient 1 à 10 % de potasse ; elle est très alcaline, n'est à utiliser que si le sol a un pH inférieur à 6,0, et le test vient avant. Aucune de ces pages ne traite du terreau en pot : par prudence, ne mets pas de cendre dans un pot sans test." },
+        "text": { "fr": "UC IPM : étaler un paillage organique ; si un apport est utile, préférer des formes à libération lente (silicate de potassium, produits enrobés) ; éviter les sources très lessivées, nitrate et sulfate de potassium, surtout en sol sableux (la page dit aussi que le sulfate « peut être utilisé » : consigne nuancée) ; pas de chlorure de potassium là où le chlore ou le sel posent problème. CSU : chlorure ou sulfate de potassium sont cités comme sources pour le jardin, avec une dose de pleine terre non reprise ici ; le test de sol reste le meilleur guide pour la potasse. Auburn : la cendre de bois contient 1 à 10 % de potasse ; elle est très alcaline, n'est à utiliser que si le sol a un pH inférieur à 6,0, et le test vient avant. Aucune de ces pages ne traite du terreau en pot : par prudence (conseil de bon sens, non lu), pas de cendre dans un pot sans test." },
         "sources": [
           { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
           { "label": "Colorado State, Vegetable gardens: soil management and fertilization", "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/", "grade": "B" },
