@@ -1,119 +1,318 @@
 {
   "id": "hiverner-un-piment",
   "domain": "17-taille-et-conduite",
-  "title": { "fr": "Hiverner un piment" },
+  "title": {
+    "fr": "Hiverner un piment"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras comment garder un piment vivant à l'abri du gel : au frais, avec peu d'eau, rabattu." },
-  "brief": { "fr": "Page d'action (saison). Hiverner = garder le plant à l'abri du gel pour qu'il reparte. Sources : Pepper Geek (plant vivace dans son pays d'origine, pas de gel dur, 13-15 °C, eau toutes les 3-4 semaines, pas d'engrais, lumière de fenêtre ou lampe 2-3 h, quelques nœuds, terreau neuf, pucerons à surveiller), The Chilli King (10-15 °C, 15 cm de tige ou aucune taille, eau toutes les 2-3 semaines, reprise progressive, deux écoles de taille), Pepperworld (variétés rares ou lentes, deux méthodes chaude et froide, 12-20 °C ou 10 °C, pucerons, baisse après 2-3 ans). Les gestes détaillés (taille d'hivernage, préparation, ravageurs d'hiver, reprise) ont leurs pages propres planifiées ; cette page est l'entrée. Les avis diffèrent (feuilles toutes retirées ou gardées, racines lavées ou non) : le texte visible garde le commun, les détails nomment le désaccord. Aucun nom de mois : repères de température et de gel. Traitements : non chimiques d'abord ; pas de dose, sécurité dite. Pas d'image : picto, entrée TODO-IMAGES." },
+  "summary": {
+    "fr": "Tu sauras comment garder un piment vivant à l'abri du gel : au frais, avec peu d'eau, rabattu."
+  },
+  "brief": {
+    "fr": "Page d'action (saison). Hiverner = garder le plant à l'abri du gel pour qu'il reparte. Sources : Pepper Geek (plant vivace dans son pays d'origine, pas de gel dur, 13-15 °C, eau toutes les 3-4 semaines, pas d'engrais, lumière de fenêtre ou lampe 2-3 h, quelques nœuds, terreau neuf, pucerons à surveiller), The Chilli King (10-15 °C, 15 cm de tige ou aucune taille, eau toutes les 2-3 semaines, reprise progressive, deux écoles de taille), Pepperworld (variétés rares ou lentes, deux méthodes chaude et froide, 12-20 °C ou 10 °C, pucerons, baisse après 2-3 ans). Les gestes détaillés (taille d'hivernage, préparation, ravageurs d'hiver, reprise) ont leurs pages propres planifiées ; cette page est l'entrée. Les avis diffèrent (feuilles toutes retirées ou gardées, racines lavées ou non) : le texte visible garde le commun, les détails nomment le désaccord. Aucun nom de mois : repères de température et de gel. Traitements : non chimiques d'abord ; pas de dose, sécurité dite. Pas d'image : picto, entrée TODO-IMAGES."
+  },
   "body": [],
-  "related": ["premieres-gelees", "quand-arroser", "le-test-du-doigt", "pas-assez-de-lumiere", "temperature-ideale-du-piment", "pucerons", "petites-betes-sous-les-feuilles", "moucherons-du-terreau-sciarides", "endurcir-un-plant", "hivernage", "plante-vivace", "pourquoi-tailler"],
-  "tags": ["hivernage", "froid", "gel", "taille", "arrosage", "pucerons"],
+  "related": [
+    "premieres-gelees",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "pas-assez-de-lumiere",
+    "temperature-ideale-du-piment",
+    "pucerons",
+    "petites-betes-sous-les-feuilles",
+    "moucherons-du-terreau-sciarides",
+    "endurcir-un-plant",
+    "hivernage",
+    "plante-vivace",
+    "pourquoi-tailler"
+  ],
+  "tags": [
+    "hivernage",
+    "froid",
+    "gel",
+    "taille",
+    "arrosage",
+    "pucerons"
+  ],
   "screens": [
     {
       "id": "pour-quoi",
       "icon": "snowflake",
-      "title": { "fr": "Un an de plus" },
-      "text": { "fr": "Un piment craint le gel, mais il peut vivre plusieurs années à l'abri. Il repart souvent plus vite qu'un semis, sauf une variété rapide : resemer est alors plus simple." },
+      "title": {
+        "fr": "Un an de plus"
+      },
+      "text": {
+        "fr": "Un piment craint le gel, mais il peut vivre plusieurs années à l'abri ; il repart souvent plus vite qu'un semis (un jeune plant né d'une graine). Pour une variété rapide, beaucoup de cultivateurs préfèrent resemer ; d'autres l'hivernent quand même."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : le piment est vivace dans son pays d'origine, tropical, sans hiver ; il ne supporte pas un gel dur. Les avantages cités : une reprise plus rapide au printemps grâce aux racines déjà formées, un rendement plus grand que celui d'un semis, la conservation d'une plante spéciale ; les inconvénients : les nuisibles (pucerons, acariens, moucherons du terreau) et le travail en plus. The Chilli King : les plants hivernés fleurissent et fructifient en général de 2 à 4 semaines plus tôt qu'un jeune plant, selon son expérience ; il conseille d'hiverner de préférence les variétés lentes (habaneros, nagas) plutôt que les rapides (cayenne, jalapeño) ; les pubescens (rocoto) s'en sortent mieux d'après lui. Pepperworld : l'hivernage vaut surtout pour une variété rare, difficile ou non fixée ; pour les variétés rapides (serrano, jalapeño), semer chaque année est plus simple ; la plupart des variétés donnent souvent plus de fruits la deuxième année, et perdent de la force après 2 à 3 ans. Ce sont des avis de praticiens, sans mesure." },
+        "text": {
+          "fr": "Pepper Geek : le piment est vivace dans son pays d'origine, tropical, sans hiver ; il ne supporte pas un gel dur. Les avantages cités : une reprise plus rapide au printemps grâce aux racines déjà formées, un rendement plus grand que celui d'un semis, la conservation d'une plante spéciale ; les inconvénients : les nuisibles (pucerons, acariens, moucherons du terreau) et le travail en plus. The Chilli King : les plants hivernés fleurissent et fructifient en général de 2 à 4 semaines plus tôt qu'un jeune plant, selon son expérience ; il conseille d'hiverner de préférence les variétés lentes (habaneros, nagas) plutôt que les rapides (cayenne, jalapeño) ; les pubescens (rocoto) s'en sortent mieux d'après lui. Pepperworld : l'hivernage vaut surtout pour une variété rare, difficile ou non fixée ; pour les variétés rapides (serrano, jalapeño), semer chaque année est plus simple ; la plupart des variétés donnent souvent plus de fruits la deuxième année, et perdent de la force après 2 à 3 ans. Ce sont des avis de praticiens, sans mesure. Preuve : Riga (2008) a rabattu des poivrons cultivés hors sol tous les six mois pendant deux ans ; les plants rabattus ont donné jusqu'à 27 % de production commercialisable en plus que de jeunes plants replantés, avec des limites (virus transmis mécaniquement, santé des racines). C'est un essai sur le poivron, hors sol, pas en appartement, et il ne parle pas d'hiver. OSU Extension : plusieurs jardiniers du comté de Klamath hivernent des piments en les gardant vivants, sans vraie croissance. Le reste de la page repose sur des guides de cultivateurs, sans mesure."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "Riga 2008, Ratoon cropping technique combined with pluriannual character improves soilless pepper fruit yield, Span. J. Agric. Res. 6 : 430-433 (résumé)",
+            "url": "https://sjar.revistas.csic.es/index.php/sjar/article/view/343",
+            "grade": "A"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "quand-rentrer",
       "icon": "thermometer",
-      "title": { "fr": "Quand rentrer le plant" },
-      "text": { "fr": "Rentre-le avant le gel, quand les nuits restent fraîches, autour de 7 à 10 °C. Attends le plus tard possible, pour finir de mûrir les derniers fruits." },
+      "title": {
+        "fr": "Quand rentrer le plant"
+      },
+      "text": {
+        "fr": "Beaucoup de cultivateurs rentrent leur plant quand les nuits tombent vers 7 à 10 °C. Ils attendent le plus tard possible, avant le gel."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : commencer quand les nuits descendent vers 7 °C (milieu des 40 °F), le plant montre alors des signes de stress, perd des feuilles, grandit moins ; commencer le plus tard possible pour finir de mûrir les derniers fruits ; s'il reste quelques fruits, rentrer les pots dans un garage ou une remise les nuits froides. The Chilli King : après la récolte, avant le premier gel dur, quand les températures du jour restent sous environ 10 °C et les nuits vers 10 °C ; trop tôt, le plant repart en croissance et dépense son énergie en feuilles. Pepperworld : quand les températures d'automne restent durablement sous 10 °C. Les trois guides donnent des seuils proches mais pas identiques. Aucune des pages lues ne donne la température exacte où un piment meurt : voir la page des premières gelées." },
+        "text": {
+          "fr": "Pepper Geek : commencer quand les nuits descendent vers 7 °C (milieu des 40 °F), le plant montre alors des signes de stress, perd des feuilles, grandit moins ; commencer le plus tard possible pour finir de mûrir les derniers fruits ; s'il reste quelques fruits, rentrer les pots dans un garage ou une remise les nuits froides. The Chilli King : après la récolte, avant le premier gel dur, quand les températures du jour restent sous environ 10 °C et les nuits vers 10 °C ; trop tôt, le plant repart en croissance et dépense son énergie en feuilles. Pepperworld : quand les températures d'automne restent durablement sous 10 °C. Les trois guides donnent des seuils proches mais pas identiques. Aucune des pages lues ne donne la température exacte où un piment meurt : voir la page des premières gelées."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "prepare-le-plant",
       "icon": "scissors",
-      "title": { "fr": "Prépare le plant" },
-      "text": { "fr": "Choisis tes plants les plus sains, cueille tous les fruits et rabats les branches. Garde au moins quelques nœuds sur la tige : c'est de là que le plant repartira." },
+      "title": {
+        "fr": "Prépare le plant"
+      },
+      "text": {
+        "fr": "Les cultivateurs rabattent le plant en gardant quelques nœuds. Il repart de là, comme le montre une étude en serre sur le poivron (pas en appartement) ; une taille sévère peut aussi le faire mourir."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Choisis les plants les plus sains, sans petites bêtes." },
-          { "fr": "Cueille tous les fruits." },
-          { "fr": "Cherche pucerons et acariens sur tout le plant." },
-          { "fr": "Rabats les branches, en gardant quelques nœuds." },
-          { "fr": "Mets le plant dans un pot propre, avec du terreau neuf." }
+          {
+            "fr": "Beaucoup de cultivateurs choisissent les plants les plus sains."
+          },
+          {
+            "fr": "Ils cueillent les fruits."
+          },
+          {
+            "fr": "Ils cherchent pucerons et acariens sur tout le plant."
+          },
+          {
+            "fr": "Ils rabattent les branches, en gardant quelques nœuds."
+          },
+          {
+            "fr": "Ils replantent dans un pot propre, avec du terreau neuf."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Taille : les guides diffèrent. Pepper Geek : laisser plusieurs nœuds sur la tige principale, certains cultivateurs rabattant jusqu'à une souche de 8 à 10 cm ; tant qu'il reste quelques nœuds, le plant peut repartir ; retirer toutes les feuilles, car les pucerons s'y cachent ; laver les racines au jet pour enlever la terre (un autre piège à nuisibles), tailler les racines à la taille du pot, replanter dans du terreau neuf en sac fermé. The Chilli King : rabattre à 10-15 cm de tige en gardant quelques feuilles saines, ou ne pas tailler et laisser le plant perdre ses feuilles seul, ce qui donne souvent un plant plus ramifié au printemps mais demande plus de place et risque plus de champignons en milieu humide ; il juge la taille sévère plus adaptée à un endroit frais, la non-taille à un endroit chaud ; rempoter en terreau neuf, racines raccourcies si le pot dépasse 30 cm. Pepperworld : raccourcir les branches de 5 à 10 cm pour l'hivernage au chaud, ou rabattre jusqu'au premier ou deuxième nœud après la fourche (un Y) pour l'hivernage au frais ; le plant perd en général toutes ses feuilles, sans gravité ; terreau bien sec au moment de rentrer. Pepper Geek rappelle qu'un plant peut ne pas survivre à ce traitement. Détails de la taille : page planifiée." },
+        "text": {
+          "fr": "Taille : les guides diffèrent. Pepper Geek : laisser plusieurs nœuds sur la tige principale, certains cultivateurs rabattant jusqu'à une souche de 8 à 10 cm ; tant qu'il reste quelques nœuds, le plant peut repartir ; retirer toutes les feuilles, car les pucerons s'y cachent ; laver les racines au jet pour enlever la terre (un autre piège à nuisibles), tailler les racines à la taille du pot, replanter dans du terreau neuf en sac fermé. The Chilli King : rabattre à 10-15 cm de tige en gardant quelques feuilles saines, ou ne pas tailler et laisser le plant perdre ses feuilles seul, ce qui donne souvent un plant plus ramifié au printemps mais demande plus de place et risque plus de champignons en milieu humide ; il juge la taille sévère plus adaptée à un endroit frais, la non-taille à un endroit chaud ; rempoter en terreau neuf, racines raccourcies si le pot dépasse 30 cm. Pepperworld : raccourcir les branches de 5 à 10 cm pour l'hivernage au chaud, ou rabattre jusqu'au premier ou deuxième nœud après la fourche (un Y) pour l'hivernage au frais ; le plant perd en général toutes ses feuilles, sans gravité ; terreau bien sec au moment de rentrer. Pepper Geek rappelle qu'un plant peut ne pas survivre à ce traitement. Détails de la taille : page planifiée. Riga (2008, poivron hors sol, rabattu au deuxième nœud au-dessus de la première fourche tous les six mois) : les plants rabattus repartent et produisent. OSU Extension : les plants cultivés en pot peuvent être rabattus et gardés dans un garage sous une lampe. Pepper Geek ajoute qu'un plant peut ne pas survivre à l'opération : la taille sévère comporte ce risque."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "Riga 2008, Ratoon cropping technique combined with pluriannual character improves soilless pepper fruit yield, Span. J. Agric. Res. 6 : 430-433 (résumé)",
+            "url": "https://sjar.revistas.csic.es/index.php/sjar/article/view/343",
+            "grade": "A"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ou-le-garder",
       "icon": "window",
-      "title": { "fr": "Frais et clair, sans gel" },
-      "text": { "fr": "Cherche un endroit sans gel, frais, entre 10 et 15 °C, avec un peu de lumière : fenêtre, véranda, cage d'escalier. Plus il fait chaud, plus le plant veut pousser." },
+      "title": {
+        "fr": "Frais ou chaud, sans gel"
+      },
+      "text": {
+        "fr": "Beaucoup de cultivateurs gardent leur plant au frais, vers 10-15 °C, sans gel ; d'autres le gardent au chaud près d'une fenêtre. Le frais le fait dormir ; le chaud demande plus de soin."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : idéalement 13 à 15 °C, ce qui ralentit beaucoup la croissance et aide le plant à s'endormir ; plus chaud, il refait sans cesse des branches et des feuilles et demande plus de soin ; plus froid, il peut trop souffrir ; un garage, une remise ou une entrée fraîche conviennent, à condition de surveiller la température ; un peu de lumière de fenêtre suffit, ou une petite lampe 2 à 3 heures par jour dans une pièce sans fenêtre. The Chilli King : 10 à 15 °C ; une véranda non chauffée marche bien, sinon une fenêtre lumineuse dans une pièce fraîche ; attention aux nuits sous 6 à 8 °C en serre ou véranda non chauffée ; une lampe peut aider si la lumière est faible. Pepperworld : frais et clair mais sans gel ; hivernage au chaud possible à 12-20 °C près d'une fenêtre claire, ou au frais vers 10 °C, sans feuilles, avec moins de nuisibles ; éviter courants d'air et air sec ; aérer régulièrement. Un plant dont les feuilles tombent en hiver n'est pas forcément malade : les trois guides le disent normal. Pour la lumière, voir la page « Pas assez de lumière »." },
+        "text": {
+          "fr": "Pepper Geek : idéalement 13 à 15 °C, ce qui ralentit beaucoup la croissance et aide le plant à s'endormir ; plus chaud, il refait sans cesse des branches et des feuilles et demande plus de soin ; plus froid, il peut trop souffrir ; un garage, une remise ou une entrée fraîche conviennent, à condition de surveiller la température ; un peu de lumière de fenêtre suffit, ou une petite lampe 2 à 3 heures par jour dans une pièce sans fenêtre. The Chilli King : 10 à 15 °C ; une véranda non chauffée marche bien, sinon une fenêtre lumineuse dans une pièce fraîche ; attention aux nuits sous 6 à 8 °C en serre ou véranda non chauffée ; une lampe peut aider si la lumière est faible. Pepperworld : frais et clair mais sans gel ; hivernage au chaud possible à 12-20 °C près d'une fenêtre claire, ou au frais vers 10 °C, sans feuilles, avec moins de nuisibles ; éviter courants d'air et air sec ; aérer régulièrement. Un plant dont les feuilles tombent en hiver n'est pas forcément malade : les trois guides le disent normal. Pour la lumière, voir la page « Pas assez de lumière ». RHS : un piment hiverné se garde dans un endroit chaud et lumineux, comme un rebord de fenêtre ou une véranda, et s'arrose avec parcimonie, sans température donnée. OSU Extension : plusieurs jardiniers gardent leurs piments en « stasis » entre 40 et 55 °F (environ 4 à 13 °C), rabattus, dans un garage sous une lampe ; les jours d'hiver y sont trop courts pour mûrir des fruits, le but est seulement de garder les plants vivants. Les sources lues se partagent donc entre un hivernage au chaud et un hivernage au frais."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "presque-pas-d-eau",
       "icon": "droplet",
-      "title": { "fr": "Presque pas d'eau" },
-      "text": { "fr": "Arrose très peu, environ toutes les 2 à 4 semaines, quand le terreau est sec. Pas d'engrais pendant l'hiver." },
+      "title": {
+        "fr": "Presque pas d'eau"
+      },
+      "text": {
+        "fr": "Arrose très peu : des cultivateurs parlent d'une fois toutes les 2 à 4 semaines, selon le pot. Selon des cultivateurs, pas d'engrais en hiver."
+      },
       "details": {
-        "text": { "fr": "À basse température, le plant boit très peu : trop d'eau fait pourrir les racines. Pepper Geek : vers 13-15 °C, de l'eau toutes les 3 à 4 semaines environ, davantage d'intervalle avec un grand pot ; attention surtout à ne pas trop arroser ; pas d'engrais. The Chilli King : de l'eau toutes les 2 à 3 semaines au plus ; vérifier une fois par semaine ; laisser le terreau sécher entre deux arrosages, sans que le plant sèche tout à fait ; pas d'engrais de l'hiver. Pepperworld : peu d'eau et pas d'engrais ; si l'air du chauffage est sec, vaporiser parfois les feuilles ; reprendre l'arrosage régulier à la sortie de l'hiver. Ces rythmes viennent de cultivateurs ; le bon intervalle dépend du pot, du terreau et de la température : pour vérifier, voir le test du doigt." },
+        "text": {
+          "fr": "À basse température, le plant boit très peu : trop d'eau fait pourrir les racines. Pepper Geek : vers 13-15 °C, de l'eau toutes les 3 à 4 semaines environ, davantage d'intervalle avec un grand pot ; attention surtout à ne pas trop arroser ; pas d'engrais. The Chilli King : de l'eau toutes les 2 à 3 semaines au plus ; vérifier une fois par semaine ; laisser le terreau sécher entre deux arrosages, sans que le plant sèche tout à fait ; pas d'engrais de l'hiver. Pepperworld : peu d'eau et pas d'engrais ; si l'air du chauffage est sec, vaporiser parfois les feuilles ; reprendre l'arrosage régulier à la sortie de l'hiver. Ces rythmes viennent de cultivateurs ; le bon intervalle dépend du pot, du terreau et de la température : pour vérifier, voir le test du doigt. RHS : arroser avec parcimonie. OSU Extension : quelle que soit la méthode d'hivernage, couper sévèrement l'eau et attendre le printemps pour fertiliser (conseil donné pour l'ensemble des plantes hivernées de l'article)."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "surveille-les-pucerons",
       "icon": "eye",
-      "title": { "fr": "Surveille les pucerons" },
-      "text": { "fr": "Dans la maison, rien ne mange les pucerons, qui se multiplient vite : regarde ton plant souvent. Si tu en vois, isole-le des autres plantes." },
+      "title": {
+        "fr": "Surveille les pucerons"
+      },
+      "text": {
+        "fr": "Dans la maison, rien ne mange les pucerons, qui se multiplient vite. Des cultivateurs regardent leur plant tous les 1 à 2 jours et isolent celui qui en a."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : pucerons, acariens et moucherons du terreau prospèrent sans prédateurs ; ils vérifient leurs plants tous les 1 à 2 jours, séparent tout plant touché, gardent les plants d'hiver loin de la zone de semis et enlèvent les jeunes feuilles qui repoussent, où les pucerons vont d'abord ; ils citent le neem ou le savon insecticide en pulvérisation. Pepperworld : les pucerons restent actifs en hiver, surtout dans les pièces chauffées ; isoler le plant ; il cite aussi un jus d'ail et le neem ; il dit que l'hivernage au frais n'attire presque pas de nuisibles. Par prudence : lire l'étiquette de tout produit, ne pas le laisser à portée des enfants, et préférer d'abord isoler et enlever la repousse infestée ; ces précautions ne viennent pas des pages lues. Aucune dose n'est donnée ici. Pour reconnaître le nuisible : pucerons, petites bêtes sous les feuilles, moucherons du terreau." },
+        "text": {
+          "fr": "Pepper Geek : pucerons, acariens et moucherons du terreau prospèrent sans prédateurs ; ils vérifient leurs plants tous les 1 à 2 jours, séparent tout plant touché, gardent les plants d'hiver loin de la zone de semis et enlèvent les jeunes feuilles qui repoussent, où les pucerons vont d'abord ; ils citent le neem ou le savon insecticide en pulvérisation. Pepperworld : les pucerons restent actifs en hiver, surtout dans les pièces chauffées ; isoler le plant ; il cite aussi un jus d'ail et le neem ; il dit que l'hivernage au frais n'attire presque pas de nuisibles. Par prudence : lire l'étiquette de tout produit, ne pas le laisser à portée des enfants, et préférer d'abord isoler et enlever la repousse infestée ; ces précautions ne viennent pas des pages lues. Aucune dose n'est donnée ici. Pour reconnaître le nuisible : pucerons, petites bêtes sous les feuilles, moucherons du terreau."
+        },
         "sources": [
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" },
-          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "la-reprise",
       "icon": "sun",
-      "title": { "fr": "Quand le plant repart" },
-      "text": { "fr": "Quand de nouvelles pousses apparaissent, arrose peu à peu plus et donne plus de lumière. Sors-le par étapes, quand le gel est fini." },
+      "title": {
+        "fr": "Quand le plant repart"
+      },
+      "text": {
+        "fr": "Quand de nouvelles pousses apparaissent, des cultivateurs arrosent peu à peu plus et donnent plus de lumière. Ils sortent le plant par étapes, une fois le gel fini."
+      },
       "details": {
-        "text": { "fr": "The Chilli King : dès les premières pousses, reprendre un engrais dilué à moitié dose, puis monter vers la pleine dose en un mois ; arroser plus souvent à mesure que le plant demande de l'eau ; rempoter si le plant est à l'étroit ; approcher d'une fenêtre lumineuse ; endurcir en une à deux semaines, car même une nuit froide après une pièce chaude peut le freiner ; si des fleurs apparaissent très tôt sur un plant encore petit, envisager de les retirer. Pepper Geek : endurcir un plant hiverné comme un semis ; ses nouvelles feuilles s'adaptent vite au soleil ; rempoter dans un pot plus grand quelques semaines avant la sortie. Sortir le plant une fois le gel terminé est une prudence de bon sens, cohérente avec le fait qu'il craint le gel, mais qu'aucune page lue ne date. Les gestes de reprise ont leur page propre, planifiée." },
+        "text": {
+          "fr": "The Chilli King : dès les premières pousses, reprendre un engrais dilué à moitié dose, puis monter vers la pleine dose en un mois ; arroser plus souvent à mesure que le plant demande de l'eau ; rempoter si le plant est à l'étroit ; approcher d'une fenêtre lumineuse ; endurcir en une à deux semaines, car même une nuit froide après une pièce chaude peut le freiner ; si des fleurs apparaissent très tôt sur un plant encore petit, envisager de les retirer. Pepper Geek : endurcir un plant hiverné comme un semis ; ses nouvelles feuilles s'adaptent vite au soleil ; rempoter dans un pot plus grand quelques semaines avant la sortie. Sortir le plant une fois le gel terminé est une prudence de bon sens, cohérente avec le fait qu'il craint le gel, mais qu'aucune page lue ne date. Les gestes de reprise ont leur page propre, planifiée. OSU Extension : les plants rabattus gardés au garage retournent dehors à la fin du printemps."
+        },
         "sources": [
-          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "C" },
-          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "C" }
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
         ]
       }
     }

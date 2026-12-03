@@ -1,118 +1,241 @@
 {
   "id": "tuteurage",
   "domain": "17-taille-et-conduite",
-  "title": { "fr": "Tuteurage" },
+  "title": {
+    "fr": "Tuteurage"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras quand un tuteur aide un piment, où le planter et comment attacher la tige sans l'abîmer." },
-  "brief": { "fr": "Page d'action (geste). Message central : un piment n'a pas toujours besoin d'un tuteur ; il aide un grand plant chargé de fruits ou une tige cassante. Qui : poivrons, habaneros, ghosts, jalapeños, bananes plutôt oui ; petits piments buissonnants (thaï, tabasco, cayenne), shishito non (Pepper Geek) ; Gerbeaud juge tuteurage et taille non nécessaires au piment, au potager. Où et comment : tuteur à 2-3 pouces (5-7 cm) du pied, planté avant la plantation, enfoncé d'au moins 6 pouces, jusqu'au fond en pot ; lien lâche juste au-dessus d'un nœud, contrôle après un ou deux jours (Pepper Geek) ; tiges cassantes, plusieurs cannes pour les grands plants et les sacs (RHS) ; cage à tomate (Pepper Geek) ; capuchon sur le bout du tuteur contre les blessures aux yeux (Pepper Geek). Avis de praticiens, aucune mesure. Pas de nom de mois. Pas d'image : picto, entrée TODO-IMAGES pour le lien lâche." },
+  "summary": {
+    "fr": "Tu sauras quand un tuteur aide un piment, où le planter et comment attacher la tige sans l'abîmer."
+  },
+  "brief": {
+    "fr": "Page d'action (geste). Message central : un piment n'a pas toujours besoin d'un tuteur ; il aide un grand plant chargé de fruits ou une tige cassante. Qui : poivrons, habaneros, ghosts, jalapeños, bananes plutôt oui ; petits piments buissonnants (thaï, tabasco, cayenne), shishito non (Pepper Geek) ; Gerbeaud juge tuteurage et taille non nécessaires au piment, au potager. Où et comment : tuteur à 2-3 pouces (5-7 cm) du pied, planté avant la plantation, enfoncé d'au moins 6 pouces, jusqu'au fond en pot ; lien lâche juste au-dessus d'un nœud, contrôle après un ou deux jours (Pepper Geek) ; tiges cassantes, plusieurs cannes pour les grands plants et les sacs (RHS) ; cage à tomate (Pepper Geek) ; capuchon sur le bout du tuteur contre les blessures aux yeux (Pepper Geek). Avis de praticiens, aucune mesure. Pas de nom de mois. Pas d'image : picto, entrée TODO-IMAGES pour le lien lâche."
+  },
   "body": [],
-  "related": ["tuteur", "pourquoi-tailler", "pincement", "croissance-du-fruit"],
-  "tags": ["tuteur", "tuteurage", "conduite", "tige", "vent"],
+  "related": [
+    "tuteur",
+    "pourquoi-tailler",
+    "pincement",
+    "croissance-du-fruit"
+  ],
+  "tags": [
+    "tuteur",
+    "tuteurage",
+    "conduite",
+    "tige",
+    "vent"
+  ],
   "screens": [
     {
       "id": "pour-quoi",
       "icon": "plant",
-      "title": { "fr": "Un tuteur, pour quoi faire ?" },
-      "text": { "fr": "Un tuteur est un bâton planté près de la tige. Il aide un plant lourd à rester droit, malgré le vent ou le poids des fruits." },
+      "title": {
+        "fr": "Un tuteur, pour quoi faire ?"
+      },
+      "text": {
+        "fr": "Un tuteur est un bâton planté près de la tige. Il aide un plant lourd à rester droit, malgré le vent ou le poids des fruits."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : quand le feuillage et les fruits se concentrent en haut du plant, il a tendance à pencher ; un support solide le garde droit, aide l'aération et la récolte, et le protège du vent et de la pluie. RHS (Royal Horticultural Society) : les grands plants et ceux en sacs de culture peuvent avoir besoin d'un support, avec des tiges qui peuvent être cassantes. Ce sont des conseils de guides, sans mesure." },
+        "text": {
+          "fr": "Pepper Geek : quand le feuillage et les fruits se concentrent en haut du plant, il a tendance à pencher ; un support solide le garde droit, aide l'aération et la récolte, et le protège du vent et de la pluie. RHS (Royal Horticultural Society) : les grands plants et ceux en sacs de culture peuvent avoir besoin d'un support, avec des tiges qui peuvent être cassantes. Ce sont des conseils de guides, sans mesure."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "qui-en-a-besoin",
       "icon": "check",
-      "title": { "fr": "Qui en a besoin ?" },
-      "text": { "fr": "Un petit piment bas et touffu s'en passe souvent. Un grand plant chargé de gros fruits peut en avoir besoin." },
+      "title": {
+        "fr": "Qui en a besoin ?"
+      },
+      "text": {
+        "fr": "Selon la RHS, les grands plants et ceux en sacs de culture peuvent avoir besoin d'un support. Beaucoup de cultivateurs laissent sans tuteur un petit piment bas et touffu."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Souvent utile : poivrons, jalapeños, piments banane" },
-          { "fr": "Souvent utile : habaneros, ghosts et autres chinense chargés" },
-          { "fr": "Souvent inutile : petits piments (thaï, tabasco, cayenne)" },
-          { "fr": "Souvent inutile : shishito et plants qui se tiennent seuls" }
+          {
+            "fr": "Souvent utile : poivrons, jalapeños, piments banane"
+          },
+          {
+            "fr": "Souvent utile : habaneros, ghosts et autres chinense chargés"
+          },
+          {
+            "fr": "Souvent inutile : petits piments (thaï, tabasco, cayenne)"
+          },
+          {
+            "fr": "Souvent inutile : shishito et plants qui se tiennent seuls"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Pepper Geek : beaucoup de variétés annuum restent courtes et touffues et se tiennent avec leur propre tige ; les poivrons font exception, car le poids des fruits peut plier et casser les tiges ; les chinense comme les ghosts et les habaneros deviennent grands, touffus et chargés de fruits en haut, donc le tuteur ou la cage leur sert ; les petits piments rouges (thaï, tabasco, cayenne), les shishito et la plupart des petits fruits n'en ont probablement pas besoin ; planter les plants assez près (30 à 45 cm) les fait se soutenir entre eux, mais la récolte et l'arrosage deviennent moins faciles ; sous un climat à saison courte, les plants restent plus petits. RHS : les grandes variétés peuvent avoir besoin d'un support. Gerbeaud (fiche potager, France) : contrairement à la tomate, ni tuteurage ni taille ne seraient nécessaires au piment, un avis différent, sans distinction de variété. Ces avis sont de praticiens ; aucun n'est mesuré." },
+        "text": {
+          "fr": "Pepper Geek : beaucoup de variétés annuum restent courtes et touffues et se tiennent avec leur propre tige ; les poivrons font exception, car le poids des fruits peut plier et casser les tiges ; les chinense comme les ghosts et les habaneros deviennent grands, touffus et chargés de fruits en haut, donc le tuteur ou la cage leur sert ; les petits piments rouges (thaï, tabasco, cayenne), les shishito et la plupart des petits fruits n'en ont probablement pas besoin ; planter les plants assez près (30 à 45 cm) les fait se soutenir entre eux, mais la récolte et l'arrosage deviennent moins faciles ; sous un climat à saison courte, les plants restent plus petits. RHS : les grandes variétés peuvent avoir besoin d'un support. Gerbeaud (fiche potager, France) : contrairement à la tomate, ni tuteurage ni taille ne seraient nécessaires au piment, un avis différent, sans distinction de variété. Ces avis sont de praticiens ; aucun n'est mesuré."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "Gerbeaud, Piment : semis, culture et récolte", "url": "https://www.gerbeaud.com/jardin/fiches/piment-semis-culture-recolte,1072.html", "grade": "C" }
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Gerbeaud, Piment : semis, culture et récolte",
+            "url": "https://www.gerbeaud.com/jardin/fiches/piment-semis-culture-recolte,1072.html",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "pose-le-tot",
       "icon": "pin",
-      "title": { "fr": "Pose-le tôt" },
-      "text": { "fr": "Plante le tuteur tout près de la tige, avant que le plant soit lourd. Si tu peux, pose-le avant de planter le piment." },
+      "title": {
+        "fr": "Pose-le tôt"
+      },
+      "text": {
+        "fr": "Beaucoup de cultivateurs plantent le tuteur tôt, tout près de la tige, avant que le plant soit lourd. Si possible, ils le posent avant de planter le piment."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Si tu peux, pose le tuteur avant de planter le piment." },
-          { "fr": "Si le plant penche, mets le tuteur du côté opposé." },
-          { "fr": "Place-le à 5 à 7 cm de la tige." },
-          { "fr": "Enfonce-le d'un coup, d'au moins 15 cm." },
-          { "fr": "En pot, enfonce-le jusqu'au fond du pot." }
+          {
+            "fr": "Le tuteur est posé avant la plantation, si possible."
+          },
+          {
+            "fr": "Si le plant penche : du côté opposé."
+          },
+          {
+            "fr": "À 5 à 7 cm de la tige."
+          },
+          {
+            "fr": "Enfoncé d'un coup, d'au moins 15 cm."
+          },
+          {
+            "fr": "En pot : jusqu'au fond du pot."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Pepper Geek : placer le tuteur tôt dans la saison, pour que le plant soit soutenu dès le début ; le planter à 2 à 3 pouces (5 à 7,5 cm) du pied et l'enfoncer d'au moins 6 pouces (15 cm) ; si le plant penche à droite, planter le tuteur à gauche, car il tire mieux qu'il ne pousse ; en pot, l'enfoncer jusqu'au fond si sa longueur le permet ; l'idéal est de le placer avant la mise en terre pour ne pas le planter au travers des racines ; un gros tuteur en bois peut perturber les racines, donc le mettre juste avant le repiquage ; pour un jeune plant, une brochette en bois fine et pointue passe entre les racines mais ne tiendra pas un plant adulte ; 3 à 4 pieds (90 cm à 1,2 m) pour la plupart des variétés." },
+        "text": {
+          "fr": "Pepper Geek : placer le tuteur tôt dans la saison, pour que le plant soit soutenu dès le début ; le planter à 2 à 3 pouces (5 à 7,5 cm) du pied et l'enfoncer d'au moins 6 pouces (15 cm) ; si le plant penche à droite, planter le tuteur à gauche, car il tire mieux qu'il ne pousse ; en pot, l'enfoncer jusqu'au fond si sa longueur le permet ; l'idéal est de le placer avant la mise en terre pour ne pas le planter au travers des racines ; un gros tuteur en bois peut perturber les racines, donc le mettre juste avant le repiquage ; pour un jeune plant, une brochette en bois fine et pointue passe entre les racines mais ne tiendra pas un plant adulte ; 3 à 4 pieds (90 cm à 1,2 m) pour la plupart des variétés."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" }
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "attache-sans-serrer",
       "icon": "scissors",
-      "title": { "fr": "Attache sans serrer" },
-      "text": { "fr": "Fais un lien lâche autour de la tige et du tuteur, juste au-dessus d'un nœud, l'endroit où une feuille part de la tige. Laisse de la place pour que la tige grossisse." },
+      "title": {
+        "fr": "Attache sans serrer"
+      },
+      "text": {
+        "fr": "Ne serre pas : la tige est cassante. Beaucoup de cultivateurs font un lien lâche, juste au-dessus d'un nœud."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Lien : ruban souple, fil à nouer ou ficelle" },
-          { "fr": "Place : juste au-dessus d'un nœud, vers le milieu du plant" },
-          { "fr": "Serrage : lâche, avec de la place pour grandir" },
-          { "fr": "Contrôle : un jour ou deux après, puis à mesure que le plant grandit" }
+          {
+            "fr": "Lien : ruban souple, fil à nouer ou ficelle"
+          },
+          {
+            "fr": "Place : juste au-dessus d'un nœud (là où une feuille part de la tige), vers le milieu du plant"
+          },
+          {
+            "fr": "Serrage : lâche, avec de la place pour grandir"
+          },
+          {
+            "fr": "Contrôle : un jour ou deux après, puis à mesure que le plant grandit"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Pepper Geek : attacher la tige principale au tuteur avec un ruban autoagrippant, des colliers, des liens à torsion ou de la ficelle, sans serrer, vers le milieu du plant ; laisser de la place pour la croissance ; fixer juste au-dessus d'un nœud de la tige principale pour que le lien ne glisse pas quand le plant grandit ; revérifier après un jour ou deux, secouer un peu le tuteur pour vérifier qu'il est stable ; rattacher régulièrement à mesure que le plant grandit. RHS : prendre soin en attachant, car les tiges peuvent être cassantes. Par prudence, un ruban plat ou un lien souple blessera moins la tige qu'un fil fin : cette précaution n'est pas dans les pages lues. Ce sont des avis de praticiens." },
+        "text": {
+          "fr": "Pepper Geek : attacher la tige principale au tuteur avec un ruban autoagrippant, des colliers, des liens à torsion ou de la ficelle, sans serrer, vers le milieu du plant ; laisser de la place pour la croissance ; fixer juste au-dessus d'un nœud de la tige principale pour que le lien ne glisse pas quand le plant grandit ; revérifier après un jour ou deux, secouer un peu le tuteur pour vérifier qu'il est stable ; rattacher régulièrement à mesure que le plant grandit. RHS : prendre soin en attachant, car les tiges peuvent être cassantes. Par prudence, un ruban plat ou un lien souple blessera moins la tige qu'un fil fin : cette précaution n'est pas dans les pages lues. Ce sont des avis de praticiens."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "cage-ou-plusieurs",
       "icon": "container",
-      "title": { "fr": "Cage ou plusieurs tuteurs" },
-      "text": { "fr": "Un grand plant très branchu se tient mieux avec une cage ou plusieurs tuteurs. Un seul bâton peut ne pas suffire." },
+      "title": {
+        "fr": "Cage ou plusieurs tuteurs"
+      },
+      "text": {
+        "fr": "Pour un grand plant, la RHS conseille plusieurs cannes. Selon des cultivateurs, une cage peut aussi servir."
+      },
       "details": {
-        "text": { "fr": "RHS : pour les grands plants et ceux en sacs de culture, plusieurs cannes par plant. Pepper Geek : une cage à tomate peut servir à un piment, surtout buissonnant ou à gros fruits, comme les poivrons, et à tous les chinense qui se ramifient beaucoup ; une cage de tomate fait environ 1,2 m de haut ; si le plant fait plusieurs tiges, ajouter du soutien autour de chacune aide à porter le poids des fruits ; un simple tuteur central avec quelques attaches suffit pour la majorité des variétés ; un treillis peut aussi servir, mais ils préfèrent un tuteur planté en terre. Ce sont des avis de praticiens." },
+        "text": {
+          "fr": "RHS : pour les grands plants et ceux en sacs de culture, plusieurs cannes par plant. Pepper Geek : une cage à tomate peut servir à un piment, surtout buissonnant ou à gros fruits, comme les poivrons, et à tous les chinense qui se ramifient beaucoup ; une cage de tomate fait environ 1,2 m de haut ; si le plant fait plusieurs tiges, ajouter du soutien autour de chacune aide à porter le poids des fruits ; un simple tuteur central avec quelques attaches suffit pour la majorité des variétés ; un treillis peut aussi servir, mais ils préfèrent un tuteur planté en terre. Ce sont des avis de praticiens."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "protege-tes-yeux",
       "icon": "shield",
-      "title": { "fr": "Protège tes yeux" },
-      "text": { "fr": "Quand tu te penches sur le plant, le bout du tuteur peut te blesser l'œil. Pose un petit capuchon dessus." },
+      "title": {
+        "fr": "Protège tes yeux"
+      },
+      "text": {
+        "fr": "Le bout d'un tuteur peut blesser l'œil quand tu te penches sur le plant. Par prudence, beaucoup de cultivateurs y posent un petit capuchon."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : mettre quelque chose sur le haut des tuteurs pour éviter les blessures aux yeux quand on se penche pour s'occuper des plants ; certains jardiniers utilisent une canette en aluminium vide. C'est une précaution de bon sens d'un guide de praticien, sans autre source." },
+        "text": {
+          "fr": "Pepper Geek : mettre quelque chose sur le haut des tuteurs pour éviter les blessures aux yeux quand on se penche pour s'occuper des plants ; certains jardiniers utilisent une canette en aluminium vide. C'est une précaution de bon sens d'un guide de praticien, sans autre source."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to stake pepper plants", "url": "https://peppergeek.com/staking-pepper-plants/", "grade": "C" }
+          {
+            "label": "Pepper Geek, How to stake pepper plants",
+            "url": "https://peppergeek.com/staking-pepper-plants/",
+            "grade": "E"
+          }
         ]
       }
     }

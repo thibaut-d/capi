@@ -1,106 +1,251 @@
 {
   "id": "pourquoi-tailler",
   "domain": "17-taille-et-conduite",
-  "title": { "fr": "Pourquoi tailler ?" },
+  "title": {
+    "fr": "Pourquoi tailler ?"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que la taille change chez un piment, ce qu'elle coûte, et pourquoi elle n'est pas obligatoire." },
-  "brief": { "fr": "Page d'entrée du chapitre Conduire (action). Message central : tailler un piment est facultatif ; la plante pousse et fructifie sans. Ce que la taille fait (plant plus bas et plus touffu, sourcé par Pepper Geek, Epic Gardening, Chilli King ; un essai de plein champ au Népal sur du C. annuum, Aryal et coll. 2023, trouve le plus de branches, de fruits et de rendement avec un pincement 30 jours après la plantation), ce qu'elle coûte (une à trois semaines de retard, guides de praticiens, rien de mesuré en pot sous lampe dans les pages lues), pourquoi des praticiens ont arrêté (Pepper Geek, Sandia Seed : pas plus de fruits). Quand elle aide (hauteur à garder sous lampe ou sur une fenêtre, petits fruits, saison longue) et quand l'éviter (saison courte, variétés lentes, poivrons). Une seule étude lue : on ne généralise pas son rendement. Les gestes ont leurs pages : pincement, hivernage. Aucun conseil régional, aucun nom de mois. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras ce que la taille change chez un piment, ce qu'elle coûte, et pourquoi elle n'est pas obligatoire."
+  },
+  "brief": {
+    "fr": "Page d'entrée du chapitre Conduire (action). Message central : tailler un piment est facultatif ; la plante pousse et fructifie sans. Ce que la taille fait (plant plus bas et plus touffu, sourcé par Pepper Geek, Epic Gardening, Chilli King ; un essai de plein champ au Népal sur du C. annuum, Aryal et coll. 2023, trouve le plus de branches, de fruits et de rendement avec un pincement 30 jours après la plantation), ce qu'elle coûte (une à trois semaines de retard, guides de praticiens, rien de mesuré en pot sous lampe dans les pages lues), pourquoi des praticiens ont arrêté (Pepper Geek, Sandia Seed : pas plus de fruits). Quand elle aide (hauteur à garder sous lampe ou sur une fenêtre, petits fruits, saison longue) et quand l'éviter (saison courte, variétés lentes, poivrons). Une seule étude lue : on ne généralise pas son rendement. Les gestes ont leurs pages : pincement, hivernage. Aucun conseil régional, aucun nom de mois. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["pincement", "hiverner-un-piment", "pas-assez-de-lumiere", "eviter-les-plantules-qui-filent", "feuilles-jaunes", "taches-sur-les-feuilles"],
-  "tags": ["taille", "conduite", "pincement", "hauteur", "feuilles"],
+  "related": [
+    "pincement",
+    "hiverner-un-piment",
+    "pas-assez-de-lumiere",
+    "eviter-les-plantules-qui-filent",
+    "feuilles-jaunes",
+    "taches-sur-les-feuilles"
+  ],
+  "tags": [
+    "taille",
+    "conduite",
+    "pincement",
+    "hauteur",
+    "feuilles"
+  ],
   "screens": [
     {
       "id": "pas-obligatoire",
       "icon": "scissors",
-      "title": { "fr": "Tailler : pas obligatoire" },
-      "text": { "fr": "Tailler, c'est couper une partie de la plante pour qu'elle pousse autrement. Un piment pousse et donne des fruits sans taille." },
+      "title": {
+        "fr": "Tailler : pas obligatoire"
+      },
+      "text": {
+        "fr": "Tailler, c'est couper une partie de la plante pour qu'elle pousse autrement. Un piment pousse et donne des fruits sans taille."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : la taille est facile mais pas toujours nécessaire ; la plupart des plants poussent très bien sans jamais être taillés, et tous donnent une récolte saine sans taille. Sandia Seed (semencier du Nouveau-Mexique) : le piment forme naturellement sa couronne de feuilles et envoie plusieurs branches basses sans étêtage ; on peut avoir des plants grands, productifs et touffus sans taille. Epic Gardening : certains cultivateurs pincent chaque plant, d'autres jamais ; cela dépend du type de piment, de la longueur de la saison et de ce qu'on veut de la plante. Ces trois guides sont des avis de praticiens, sans mesure à l'appui." },
+        "text": {
+          "fr": "Pepper Geek : la taille est facile mais pas toujours nécessaire ; la plupart des plants poussent très bien sans jamais être taillés, et tous donnent une récolte saine sans taille. Sandia Seed (semencier du Nouveau-Mexique) : le piment forme naturellement sa couronne de feuilles et envoie plusieurs branches basses sans étêtage ; on peut avoir des plants grands, productifs et touffus sans taille. Epic Gardening : certains cultivateurs pincent chaque plant, d'autres jamais ; cela dépend du type de piment, de la longueur de la saison et de ce qu'on veut de la plante. Ces trois guides sont des avis de praticiens, sans mesure à l'appui. RHS : pincer la pointe n'est en général pas nécessaire pour avoir une bonne récolte."
+        },
         "sources": [
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
-          { "label": "Sandia Seed, When to top pepper plants (2025)", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "C" },
-          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-que-ca-change",
       "icon": "plant",
-      "title": { "fr": "Ce que la taille change" },
-      "text": { "fr": "Quand on coupe le bout de la tige, des branches poussent plus bas. Le plant devient plus bas et plus touffu." },
+      "title": {
+        "fr": "Ce que la taille change"
+      },
+      "text": {
+        "fr": "Quand on coupe le bout de la tige, des branches poussent plus bas. Souvent, le plant devient plus bas et plus touffu."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : étêter un jeune plant (retirer les premiers centimètres du haut) donne en général un plant plus bas, au moins à court terme ; la partie retirée est vite remplacée par de nouvelles pousses issues des nœuds du bas ; une tige plus épaisse et un plant plus touffu peuvent donner de meilleurs rendements, sans garantie. Epic Gardening et Chilli King : sans la pointe, le plant ne peut plus monter tout droit et pousse des branches latérales, donc plus d'endroits où les fleurs peuvent se former. Aryal et coll. (2023) : essai de plein champ au Népal sur du Capsicum annuum, pincement à 20, 30 ou 40 jours après le repiquage, ou aucun ; le plant le plus haut est celui qui n'a pas été pincé ; le plus de branches, de feuilles, de fruits et de rendement vient du pincement à 30 jours. C'est un seul essai, sur une variété, en plein champ : il ne dit pas ce qui se passe en pot sous une lampe." },
+        "text": {
+          "fr": "Pepper Geek : étêter un jeune plant (retirer les premiers centimètres du haut) donne en général un plant plus bas, au moins à court terme ; la partie retirée est vite remplacée par de nouvelles pousses issues des nœuds du bas ; une tige plus épaisse et un plant plus touffu peuvent donner de meilleurs rendements, sans garantie. Epic Gardening et Chilli King : sans la pointe, le plant ne peut plus monter tout droit et pousse des branches latérales, donc plus d'endroits où les fleurs peuvent se former. Aryal et coll. (2023) : essai de plein champ au Népal sur du Capsicum annuum, pincement à 20, 30 ou 40 jours après le repiquage, ou aucun ; le plant le plus haut est celui qui n'a pas été pincé ; le plus de branches, de feuilles, de fruits et de rendement vient du pincement à 30 jours. C'est un seul essai, sur une variété, en plein champ : il ne dit pas ce qui se passe en pot sous une lampe."
+        },
         "sources": [
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
-          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
-          { "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci. (résumé)", "url": "https://doi.org/10.53663/turjfas.1359572", "grade": "A" }
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "ce-que-ca-coute",
       "icon": "hourglass",
-      "title": { "fr": "Un retard à prévoir" },
-      "text": { "fr": "Après une coupe, le plant semble s'arrêter une à trois semaines. Les fruits peuvent arriver plus tard." },
+      "title": {
+        "fr": "Un retard à prévoir"
+      },
+      "text": {
+        "fr": "Le plant peut sembler s'arrêter une ou deux semaines, et les fruits peuvent arriver jusqu'à trois semaines plus tard, d'après des cultivateurs."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : étêter freine la croissance de 1 à 2 semaines ; le plant se remet sans dommage durable. Chilli King : le plant est freiné de une à trois semaines ; il rapporte que des discussions entre cultivateurs britanniques expérimentés montrent souvent des plants non pincés qui font mieux, en rendement total et en précocité, sur une saison courte. Epic Gardening : le pincement retarde la récolte d'environ deux semaines ; en région fraîche, on peut finir avec un rendement réduit. Ces délais sont des repères de praticiens ; aucune des pages lues ne les mesure en pot sous une lampe, où la repousse pourrait différer." },
+        "text": {
+          "fr": "Pepper Geek : étêter freine la croissance de 1 à 2 semaines ; le plant se remet sans dommage durable. Chilli King : le plant est freiné de une à trois semaines ; il rapporte que des discussions entre cultivateurs britanniques expérimentés montrent souvent des plants non pincés qui font mieux, en rendement total et en précocité, sur une saison courte. Epic Gardening : le pincement retarde la récolte d'environ deux semaines ; en région fraîche, on peut finir avec un rendement réduit. Ces délais sont des repères de praticiens ; aucune des pages lues ne les mesure en pot sous une lampe, où la repousse pourrait différer. RHS : être prêt à ce que le pincement retarde la fructification."
+        },
         "sources": [
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
-          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
-          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "plus-de-fruits",
       "icon": "scales",
-      "title": { "fr": "Plus de fruits ? Pas sûr" },
-      "text": { "fr": "Tailler ne donne pas forcément plus de fruits. Des cultivateurs expérimentés ont arrêté de tailler leurs piments." },
+      "title": {
+        "fr": "Plus de fruits ? Pas sûr"
+      },
+      "text": {
+        "fr": "Tailler ne donne pas forcément plus de fruits. Des cultivateurs expérimentés ont arrêté de tailler leurs piments."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek (zone 6b des États-Unis) : l'équipe n'étête plus ses plants ; avec assez de lumière au début, ils poussent forts et touffus sans taille, et le retard d'une à deux semaines n'en vaut pas la peine chez eux ; en climat froid (zone 6 ou moins), ils ne conseillent pas d'étêter. Sandia Seed : l'étêtage ne donne pas forcément plus de piments que l'absence d'étêtage ; il peut ralentir la croissance au début et, en saison courte, retarder la récolte avant le premier gel. Aryal et coll. : un essai de plein champ au Népal sur du C. annuum trouve plus de fruits avec un pincement. Les avis et l'essai se contredisent sans qu'on puisse trancher : la saison disponible, la lumière et la variété comptent, et aucune des pages lues ne mesure une taille sur un piment en pot." },
+        "text": {
+          "fr": "Pepper Geek (zone 6b des États-Unis) : l'équipe n'étête plus ses plants ; avec assez de lumière au début, ils poussent forts et touffus sans taille, et le retard d'une à deux semaines n'en vaut pas la peine chez eux ; en climat froid (zone 6 ou moins), ils ne conseillent pas d'étêter. Sandia Seed : l'étêtage ne donne pas forcément plus de piments que l'absence d'étêtage ; il peut ralentir la croissance au début et, en saison courte, retarder la récolte avant le premier gel. Aryal et coll. : un essai de plein champ au Népal sur du C. annuum trouve plus de fruits avec un pincement. Les avis et l'essai se contredisent sans qu'on puisse trancher : la saison disponible, la lumière et la variété comptent, et aucune des pages lues ne mesure une taille sur un piment en pot."
+        },
         "sources": [
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" },
-          { "label": "Sandia Seed, When to top pepper plants (2025)", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "C" },
-          { "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci. (résumé)", "url": "https://doi.org/10.53663/turjfas.1359572", "grade": "A" }
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci. (résumé)",
+            "url": "https://doi.org/10.53663/turjfas.1359572",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "quand-ca-aide",
       "icon": "ruler",
-      "title": { "fr": "Quand ça peut aider" },
-      "text": { "fr": "Tailler peut servir quand la hauteur compte, ou quand la saison est longue. Par exemple sur une étagère ou une fenêtre." },
+      "title": {
+        "fr": "Quand ça peut aider"
+      },
+      "text": {
+        "fr": "Selon des cultivateurs, tailler peut servir quand la hauteur compte, ou quand la saison est longue. Par exemple sur une étagère ou une fenêtre."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Peut aider : un plant à garder bas, sous une lampe ou à la fenêtre" },
-          { "fr": "Peut aider : un petit piment (jalapeño, thaï, cayenne) et une longue saison" },
-          { "fr": "Peut aider : un plant filé par manque de lumière, avec plus de lumière ensuite" },
-          { "fr": "À éviter : saison courte, variété lente à mûrir, poivron à gros fruits" }
+          {
+            "fr": "Peut aider : un plant à garder bas, sous une lampe ou à la fenêtre"
+          },
+          {
+            "fr": "Peut aider : un petit piment (jalapeño, thaï, cayenne) et une longue saison"
+          },
+          {
+            "fr": "Peut aider : un plant filé par manque de lumière, avec plus de lumière ensuite"
+          },
+          {
+            "fr": "À éviter : saison courte, variété lente à mûrir, poivron à gros fruits"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Sandia Seed : tailler peut servir en saison longue, contre le vent, ou pour un piment en petit pot ou en intérieur sous lampe, afin de limiter la hauteur et de le rendre plus touffu. Chilli King : utile pour les plants de rebord de fenêtre qu'on veut compacts, pour les variétés qui mûrissent vite (cayenne, Apache, Ring of Fire, Hungarian Hot Wax) semées tôt, pour les plants filés par manque de lumière (à mettre à plus de lumière après la coupe) ; sans intérêt pour les variétés lentes (habanero, naga, Carolina Reaper), pour les semis tardifs, ni pour les cultures sans chauffage sur un été court. Epic Gardening : utile aux petits et moyens fruits (jalapeño, shishito, habanero) ; les gros fruits (poivron, poblano, cubanelle) n'en ont en général pas besoin. Pepper Geek : ne pas tailler en climat froid. Ce sont des avis de praticiens ; aucune de ces pages ne chiffre le gain ou la perte." },
+        "text": {
+          "fr": "Sandia Seed : tailler peut servir en saison longue, contre le vent, ou pour un piment en petit pot ou en intérieur sous lampe, afin de limiter la hauteur et de le rendre plus touffu. Chilli King : utile pour les plants de rebord de fenêtre qu'on veut compacts, pour les variétés qui mûrissent vite (cayenne, Apache, Ring of Fire, Hungarian Hot Wax) semées tôt, pour les plants filés par manque de lumière (à mettre à plus de lumière après la coupe) ; sans intérêt pour les variétés lentes (habanero, naga, Carolina Reaper), pour les semis tardifs, ni pour les cultures sans chauffage sur un été court. Epic Gardening : utile aux petits et moyens fruits (jalapeño, shishito, habanero) ; les gros fruits (poivron, poblano, cubanelle) n'en ont en général pas besoin. Pepper Geek : ne pas tailler en climat froid. Ce sont des avis de praticiens ; aucune de ces pages ne chiffre le gain ou la perte."
+        },
         "sources": [
-          { "label": "Sandia Seed, When to top pepper plants (2025)", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "C" },
-          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "C" },
-          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "C" },
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" }
+          {
+            "label": "Sandia Seed, When to top pepper plants (2025)",
+            "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants",
+            "grade": "D"
+          },
+          {
+            "label": "The Chilli King, How to pinch out chilli plants",
+            "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Epic Gardening, How to pinch your pepper plants for a better crop (2026)",
+            "url": "https://www.epicgardening.com/pinch-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "feuilles-abimees",
       "icon": "leaf",
-      "title": { "fr": "Les feuilles abîmées" },
-      "text": { "fr": "Une feuille morte ou malade peut s'enlever. Les feuilles tout en bas, près de la terre, aussi : elles reçoivent des éclaboussures." },
+      "title": {
+        "fr": "Les feuilles abîmées"
+      },
+      "text": {
+        "fr": "Une feuille morte ou malade peut s'enlever. Beaucoup de cultivateurs enlèvent aussi les feuilles tout en bas, près de la terre, qui reçoivent des éclaboussures."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek : enlever les feuilles mortes, mourantes ou malades peut ralentir la propagation de la maladie à la plante et à ses voisines ; couper les feuilles du bas, sur les 15 à 20 cm du pied (6 à 8 pouces), garde le feuillage loin de la terre, qui peut abriter des germes que la pluie et le vent éclaboussent sur les feuilles ; on ne retire que des feuilles, pas des branches ; ils recommandent ce geste même s'ils n'étêtent plus. C'est un avis de praticien, sans mesure. Pour les feuilles qui jaunissent ou tachent, la cause d'abord : voir les pages du Plant Doctor." },
+        "text": {
+          "fr": "Pepper Geek : enlever les feuilles mortes, mourantes ou malades peut ralentir la propagation de la maladie à la plante et à ses voisines ; couper les feuilles du bas, sur les 15 à 20 cm du pied (6 à 8 pouces), garde le feuillage loin de la terre, qui peut abriter des germes que la pluie et le vent éclaboussent sur les feuilles ; on ne retire que des feuilles, pas des branches ; ils recommandent ce geste même s'ils n'étêtent plus. C'est un avis de praticien, sans mesure. Pour les feuilles qui jaunissent ou tachent, la cause d'abord : voir les pages du Plant Doctor."
+        },
         "sources": [
-          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "C" }
+          {
+            "label": "Pepper Geek, Pruning pepper plants",
+            "url": "https://peppergeek.com/pruning-pepper-plants/",
+            "grade": "E"
+          }
         ]
       }
     }
