@@ -23,10 +23,10 @@ Liste, format des entrées et pipeline : [TODO-IMAGES.md](TODO-IMAGES.md), la li
 Charte : [docs/design/charte-graphique.md](docs/design/charte-graphique.md), photoréaliste seulement depuis le 2026-11-05. Statut
 `todo` → `done` dans ce fichier-là ; manifeste : `packages/content/images.json`.
 
-**Lot ouvert le 2026-12-01 — variétés courantes sans image** (décision du propriétaire). La section
-« Variétés courantes sans image » de [TODO-IMAGES.md](TODO-IMAGES.md) donne le total restant et l'ordre
-de priorité. Une vraie photo libre a déjà été cherchée pour chacune sur Commons lors de l'ouverture
-du lot. Après chaque livraison, `node scripts/build-common-variety-prompts.mjs` régénère la liste restante.
+**Lot des variétés courantes achevé le 2026-12-03.** Les 301 portraits qui manquaient après les
+recherches de photos libres ont été livrés, dont 5 photos libres et 296 images photoréalistes
+générées. La section « Variétés courantes sans image » de [TODO-IMAGES.md](TODO-IMAGES.md) donne
+la liste à jour, régénérée par `node scripts/build-common-variety-prompts.mjs` après chaque livraison.
 
 **Au 2026-11-06 : les 94 images du lot photoréaliste de [TODO-IMAGES.md](TODO-IMAGES.md) sont livrées.** Le pilote de six images
 est complété par 31 images du guide et 57 portraits de variétés. Prompts, textes alternatifs et provenance sont enregistrés ;
