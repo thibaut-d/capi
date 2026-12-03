@@ -9,14 +9,20 @@ test('le catalogue montre 24 variétés, puis 24 de plus à la demande', async (
   await expect(page.locator('[data-catalogue-source] .vcard--compact:visible')).toHaveCount(0);
   const more = page.getByRole('button', { name: /^Voir 24 de plus/ });
   await expect(more).toBeVisible();
+  const firstLotHeight = await page.evaluate(() => document.documentElement.scrollHeight);
   await more.click();
   await expect(page.locator(visibleCards)).toHaveCount(48);
   await expect(page).toHaveURL(/[?&]voir=48/);
   // Au clavier, on reprend à la première nouvelle carte.
   await expect(page.locator(`${visibleCards} >> nth=24`).locator('a').first()).toBeFocused();
 
-  const height = await page.evaluate(() => document.documentElement.scrollHeight);
-  expect(height).toBeLessThan(40_000);
+  // Les photos allongent les cartes. Le défilement doit grandir du même ordre
+  // que le premier lot, avec une marge d'un écran pour les écarts entre cartes.
+  const { height, viewport } = await page.evaluate(() => ({
+    height: document.documentElement.scrollHeight,
+    viewport: window.innerHeight,
+  }));
+  expect(height).toBeLessThan(2 * firstLotHeight + viewport);
 });
 
 test('filtres et recherche portent sur tout le catalogue, puis repartent du premier lot', async ({ page }) => {
