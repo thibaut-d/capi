@@ -1,0 +1,118 @@
+{
+  "id": "potassium",
+  "domain": "10-nutrition",
+  "title": { "fr": "Potassium" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras à quoi sert le potassium, ce que montre son manque, et quoi vérifier avant d'en ajouter." },
+  "brief": { "fr": "Fiche d'élément (approche connaissance) : potassium. Rôle : eau et stomates, enzymes (Wikipedia C ; la page Macroéléments dit « équilibre de l'eau »). Manque : vieilles feuilles d'abord, jaune puis brun aux bouts, bords et entre les nervures, feuilles qui s'enroulent (UC IPM, Cornell). Cause : rarement le sol ; sol sableux, plantes en pot, pH haut, racines abîmées, eau mal gérée (UC IPM). Excès : réduit le magnésium disponible (UC IPM), sels (CSU). Sources : engrais de potasse chlorure/sulfate/nitrate avec précautions (UC IPM, CSU), cendre de bois seulement en sol acide (Auburn), paillage organique (UC IPM). Les sources lues viennent de plantes de jardin et d'arbres, pas du piment en pot : dit dans les détails. Aucune dose. Pas de photo libre : picto." },
+  "body": [],
+  "related": ["bords-des-feuilles-bruns", "feuilles-jaunes", "comprendre-npk", "comprendre-les-engrais", "accumulation-de-sels", "macroelements", "comment-la-plante-absorbe-les-nutriments", "magnesium", "compost"],
+  "tags": ["nutrition", "potassium", "carence", "excès", "élément nutritif"],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "droplet",
+      "title": { "fr": "À quoi sert le potassium" },
+      "text": { "fr": "Le potassium aide la plante à gérer son eau : il commande l'ouverture des petites bouches des feuilles, les stomates. Il fait aussi marcher beaucoup des réactions de la plante." },
+      "details": {
+        "text": { "fr": "Wikipedia (Plant nutrition) : le potassium n'entre pas dans les grosses molécules de la plante mais il est essentiel à l'activité des enzymes et au réglage de la pression dans les cellules ; il commande l'ouverture et la fermeture des stomates, donc la perte d'eau et la tolérance à la sécheresse. La page Macroéléments du guide dit : équilibre de l'eau et activité cellulaire." },
+        "sources": [
+          { "label": "Wikipedia, Plant nutrition", "url": "https://en.wikipedia.org/wiki/Plant_nutrition", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "leaf",
+      "title": { "fr": "Quand il manque" },
+      "text": { "fr": "Les vieilles feuilles jaunissent, puis brunissent au bout, sur les bords et entre les nervures, et peuvent s'enrouler. Le plant grandit moins." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Vieilles feuilles : jaunes puis brunes aux bords et aux bouts" },
+          { "fr": "Feuilles qui s'enroulent, bords qui paraissent brûlés" },
+          { "fr": "Plant freiné" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Le potassium est mobile : le manque se voit d'abord sur les vieilles feuilles, puis gagne les jeunes. UC IPM (feuillus d'ornement) : jaunissement puis brunissement aux bouts, bords et entre les nervures, feuilles qui peuvent se courber, s'enrouler ou tomber tôt ; UC IPM (légumes) : sur la tomate, tissu jaune entre les nervures principales, feuilles qui s'enroulent, bords qui brûlent. Cornell : croissance freinée, chlorose des vieilles feuilles, nécrose. Aucune source lue ne décrit ces signes sur le piment en pot. Ils ressemblent à ceux d'autres problèmes : bords bruns par le sec, le vent ou les sels (page Bords des feuilles bruns)." },
+        "sources": [
+          { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies in vegetables", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies-vegetables/", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-toujours-le-sol",
+      "icon": "pot",
+      "title": { "fr": "Pas toujours un manque du sol" },
+      "text": { "fr": "Souvent, la terre en a assez, mais les racines ne le prennent pas bien. Un pot, un sol sableux qui se vide vite ou des racines abîmées font exception." },
+      "details": {
+        "text": { "fr": "UC IPM : les signes ne viennent en général pas d'un manque de potassium dans le sol, sauf pour les arbres fruitiers en sol sableux, les palmiers et les plantes en conteneur. Favorisent le manque : sol sableux et lessivé, pH élevé, arrosage inadapté, sol tassé, mal drainé ou noyé, racines blessées, malades ou attaquées par des nématodes. CSU (Colorado) : le potassium est naturellement suffisant à abondant dans la plupart des sols de la région ; manque occasionnel dans les jardins neufs pauvres en matière organique et les sols sableux." },
+        "sources": [
+          { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
+          { "label": "Colorado State, Vegetable gardens: soil management and fertilization", "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": { "fr": "Quand il y en a trop" },
+      "text": { "fr": "Trop de potassium gêne l'entrée du magnésium, et il peut ajouter des sels dans le terreau. Un engrais très riche en potassium n'est donc pas sans risque." },
+      "details": {
+        "text": { "fr": "UC IPM : une forte concentration de potassium réduit la disponibilité du magnésium ; le nitrate de potassium peut apporter un excès d'azote ; corriger un manque avec un engrais complet peut créer un excès d'autres éléments et des problèmes de sels. CSU : un excès de potasse peut augmenter les sels du sol (page Accumulation de sels). Aucune source lue ne décrit le signe visible d'un excès de potassium sur le piment." },
+        "sources": [
+          { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
+          { "label": "Colorado State, Vegetable gardens: soil management and fertilization", "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-il-vient",
+      "icon": "recycle",
+      "title": { "fr": "D'où il vient" },
+      "text": { "fr": "De la terre elle-même, d'un paillage de matière organique qui se décompose, ou d'un engrais de potasse. La cendre de bois en contient aussi, mais elle ne convient qu'à certains sols." },
+      "details": {
+        "text": { "fr": "UC IPM : étaler un paillage organique ; si un apport est utile, préférer des formes à libération lente (silicate de potassium, produits enrobés) ; éviter les sources très lessivées, nitrate et sulfate de potassium, surtout en sol sableux (la page dit aussi que le sulfate « peut être utilisé » : consigne nuancée) ; pas de chlorure de potassium là où le chlore ou le sel posent problème. CSU : chlorure ou sulfate de potassium sont cités comme sources pour le jardin, avec une dose de pleine terre non reprise ici ; le test de sol reste le meilleur guide pour la potasse. Auburn : la cendre de bois contient 1 à 10 % de potasse ; elle est très alcaline, n'est à utiliser que si le sol a un pH inférieur à 6,0, et le test vient avant. Aucune de ces pages ne traite du terreau en pot : par prudence, ne mets pas de cendre dans un pot sans test." },
+        "sources": [
+          { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
+          { "label": "Colorado State, Vegetable gardens: soil management and fertilization", "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/", "grade": "B" },
+          { "label": "Alabama Extension (Auburn), Wood ashes for lime and potash", "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/wood-ashes-for-lime-and-potash/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "a-verifier",
+      "icon": "search",
+      "title": { "fr": "Vérifie avant d'en ajouter" },
+      "text": { "fr": "Des bords bruns ne prouvent pas un manque de potassium. Contrôle d'abord l'eau, le vent, le soleil, les sels et les racines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau. Le terreau est-il sec à fond ou trempé par moments ?" },
+          { "fr": "Vent, chaleur, soleil. Une journée dure, juste avant ?" },
+          { "fr": "Sels. Une croûte blanche, des engrais très rapprochés ?" },
+          { "fr": "Racines et test de terreau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : les causes de manque comprennent l'eau, l'aération, le tassement et les racines abîmées ; un laboratoire peut confirmer un manque par un test du feuillage ou du sol. Cornell : l'humidité, la température et le pH décident de ce que la plante peut prendre. Les contrôles suivent ceux de la page Bords des feuilles bruns. Par prudence, on ajoute de la potasse seulement après eux." },
+        "sources": [
+          { "label": "UC IPM, Potassium deficiency", "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/potassiumdeficiency.html", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies in vegetables", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies-vegetables/", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-les-bords-brunissent",
+      "icon": "magnifier",
+      "title": { "fr": "Si les bords brunissent" },
+      "text": { "fr": "Va à la page « Bords des feuilles bruns » : elle te guide pas à pas, de l'eau jusqu'aux sels et aux racines." }
+    }
+  ]
+}

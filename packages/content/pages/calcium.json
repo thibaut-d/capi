@@ -1,0 +1,130 @@
+{
+  "id": "calcium",
+  "domain": "10-nutrition",
+  "title": { "fr": "Calcium" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que fait le calcium, pourquoi il arrive mal aux fruits, et quoi vérifier avant d'en ajouter." },
+  "brief": { "fr": "Fiche d'élément (approche connaissance) : calcium. Cohérente avec fruit-noir-au-bout : le calcium voyage avec l'eau, la terre en contient en général assez, le problème est le plus souvent la livraison au fruit (eau irrégulière, trop d'azote, sels, racines abîmées : UF/IFAS, UMD, Marcelis et Ho) ; test de sol Mehlich-1 300 ppm ou plus = assez (UF/IFAS) ; sprays foliaires peu fiables (UF/IFAS ; UMD : soulagement temporaire au mieux). Excès : aucune source lue ne décrit un excès de calcium seul sur piment ; ce qui est lu : trop de magnésium gêne le calcium (Clemson). Sources de calcium : minéraux du sol, gypse, nitrate de calcium, eau de puits (UF/IFAS, UMD) ; aucune dose. Les sources lues portent sur poivron et tomate en pleine terre ou en champ, dit dans les détails. Pas de photo : picto." },
+  "body": [],
+  "related": ["fruit-noir-au-bout", "comment-les-racines-absorbent-l-eau", "accumulation-de-sels", "macroelements", "comprendre-npk", "comment-la-plante-absorbe-les-nutriments", "azote", "magnesium"],
+  "tags": ["nutrition", "calcium", "pourriture apicale", "carence", "élément nutritif"],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "texture",
+      "title": { "fr": "À quoi sert le calcium" },
+      "text": { "fr": "Le calcium construit les parois des cellules, comme un ciment qui tient les cellules ensemble. Il sert surtout aux parties qui grandissent vite : jeunes feuilles, pointes, fruits." },
+      "details": {
+        "text": { "fr": "UF/IFAS : le calcium est nécessaire au développement des parois dans les cellules qui se divisent et grandissent, et il forme le pectate de calcium de la lamelle moyenne qui « colle » les cellules en tissus ; sans lui, les cellules s'effondrent, fuient et meurent. Wikipedia ajoute son rôle pour les méristèmes et les racines." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Wikipedia, Plant nutrition", "url": "https://en.wikipedia.org/wiki/Plant_nutrition", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "il-voyage-avec-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Il voyage avec l'eau" },
+      "text": { "fr": "Le calcium monte dans la plante avec l'eau, et il ne redescend pas. Les feuilles, qui laissent partir beaucoup d'eau, en reçoivent plus que les fruits." },
+      "details": {
+        "text": { "fr": "UF/IFAS : le calcium est pris surtout par les jeunes bouts de racines, sans effort de la plante, en suivant l'eau ; il monte surtout avec l'eau qui s'évapore par les feuilles, et la nuit par la pression des racines quand l'air est humide. Il va vers les organes qui évaporent le plus : les grandes feuilles en croissance ; les fruits, couverts de cire, évaporent peu et reçoivent moins. Cornell classe le calcium parmi les éléments peu mobiles, que la plante ne reprend pas dans ses vieilles parties. Les sources lues parlent du poivron de plein champ ; le principe est le même en pot, mais aucune des sources lues ne l'a mesuré en pot." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "fruit",
+      "title": { "fr": "Quand il manque" },
+      "text": { "fr": "Ça se voit sur les parties jeunes. Sur le piment, le signe le plus connu est le fruit qui noircit au bout, à l'opposé de la tige." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Fruit en croissance : tache creuse au bout, qui noircit" },
+          { "fr": "Pousses jeunes : bouts qui se courbent ou brûlent, croissance freinée" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF/IFAS : la pourriture apicale du poivron vient d'un manque de calcium dans les tissus du jeune fruit qui grossit vite ; les fruits les plus précoces sont les plus touchés. Cornell : un élément peu mobile se manque d'abord dans les jeunes feuilles ou celles du haut ; la page ne décrit aucun symptôme de feuille propre au calcium. Wikipedia : les symptômes apparaissent dans la nouvelle croissance, avec parfois des feuilles qui se courbent et des bouts brûlés, et la pourriture apicale. Comme les sources lues ne décrivent pas ce signe sur les feuilles de piment, le tableau des feuilles est donné ici sans photo ni certitude : voir la page Fruit noir au bout pour le signe sûr, celui du fruit." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Wikipedia, Plant nutrition", "url": "https://en.wikipedia.org/wiki/Plant_nutrition", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-manque-dans-la-terre",
+      "icon": "pot",
+      "title": { "fr": "Il est là, mais arrive mal" },
+      "text": { "fr": "Le plus souvent, la terre contient déjà assez de calcium. Ce qui pose problème, c'est l'eau qui manque ou qui varie, des racines abîmées, trop d'azote ou trop de sels." },
+      "details": {
+        "text": { "fr": "UF/IFAS : les sols de culture contiennent en général assez de calcium ; d'autres facteurs mènent le plus souvent à la pourriture apicale : irrigation mal conduite ou racines abîmées (qui réduisent l'eau, donc le calcium), azote en excès qui fait pousser les feuilles aux dépens des fruits, sels élevés près des racines. Université du Maryland : un arrosage irrégulier est un facteur ; l'arrosage régulier suffit si le sol contient assez de calcium. Marcelis et Ho 1999 (résumé seul lu) : chez le poivron, les fruits qui ont eu la pourriture poussaient plus vite au départ, et il faut plus de calcium aux fruits qui grandissent vite. Aucune source lue ne classe ces causes par fréquence. Voir la page Fruit noir au bout." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Université du Maryland, Blossom end rot (vegetables)", "url": "https://extension.umd.edu/resource/blossom-end-rot-vegetables", "grade": "B" },
+          { "label": "Marcelis et Ho 1999, Blossom-end rot in relation to growth rate and calcium content in fruits of sweet pepper, J. Exp. Bot. 50 : 357-363", "url": "https://academic.oup.com/jxb/article/50/332/357/600787", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": { "fr": "Quand il y en a trop" },
+      "text": { "fr": "Un excès de calcium seul est peu décrit pour le piment. Ce qu'on sait : trop de magnésium peut empêcher le calcium d'entrer dans la plante." },
+      "details": {
+        "text": { "fr": "Aucune des pages lues ne décrit un excès de calcium du terreau sur piment : on ne dit donc rien de ses signes. Clemson : si le sol contient déjà assez de magnésium, en ajouter (sel d'Epsom) peut bloquer l'entrée du calcium et aggraver la pourriture apicale de la tomate, du piment et de l'aubergine. Les sels en excès, quels qu'ils soient, gênent aussi l'entrée de l'eau, donc du calcium (UF/IFAS ; page Accumulation de sels)." },
+        "sources": [
+          { "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?", "url": "https://hgic.clemson.edu/epsom-salt/", "grade": "B" },
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-il-vient",
+      "icon": "mountain",
+      "title": { "fr": "D'où il vient" },
+      "text": { "fr": "Des minéraux de la terre, comme le calcaire et le gypse, et parfois de l'eau d'arrosage. Un produit ajouté coûte cher : il ne sert que si un test montre un vrai manque." },
+      "details": {
+        "text": { "fr": "UF/IFAS : le calcium du sol vient de minéraux naturels (calcaire, apatite, gypse) ; l'eau de puits peut en apporter, jusqu'à environ 100 ppm dans l'aquifère calcaire de Floride ; les produits sont le nitrate de calcium, le chlorure de calcium ou des formes chélatées, chers sous forme soluble. Un test Mehlich-1 de 300 ppm ou plus indique assez de calcium dans le sol. Université du Maryland : le gypse (sulfate de calcium) apporte du calcium vite sans changer le pH ; un spray de chlorure de calcium peut donner « un soulagement temporaire ». UF/IFAS : le calcium posé sur les feuilles ne redescend pas vers les fruits, donc ne corrige pas en général. Aucune dose n'est donnée ici : les doses lues sont pour la pleine terre ; ces produits sont cités comme exemples de sources." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Université du Maryland, Blossom end rot (vegetables)", "url": "https://extension.umd.edu/resource/blossom-end-rot-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "a-verifier",
+      "icon": "search",
+      "title": { "fr": "Vérifie avant d'en ajouter" },
+      "text": { "fr": "Avant de verser du calcium, contrôle l'eau, les racines et l'azote. Le calcium ajouté ne sert pas si l'eau ne l'amène pas aux fruits." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Eau. Le pot sèche-t-il par moments, surtout quand les fruits grossissent ?" },
+          { "fr": "Racines. Sont-elles saines ?" },
+          { "fr": "Azote. Le plant est-il très feuillu ?" },
+          { "fr": "Test de terreau. Il dit si le calcium manque vraiment." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UF/IFAS : la lutte commence par l'irrigation et la gestion de l'azote ; savoir que le calcium suit l'eau fait préférer plus d'eau à plus d'engrais calcique. Si le sol et l'eau d'arrosage apportent assez de calcium, il n'y a pas à en ajouter. Le test de sol confirme un calcium insuffisant. Pour le pH, l'Université du Maryland cite un pH de 6,3 à 6,8 contre la pourriture apicale (page sur les légumes, tomate en exemple)." },
+        "sources": [
+          { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
+          { "label": "Université du Maryland, Blossom end rot (vegetables)", "url": "https://extension.umd.edu/resource/blossom-end-rot-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-le-fruit-noircit",
+      "icon": "magnifier",
+      "title": { "fr": "Si le fruit noircit au bout" },
+      "text": { "fr": "Va à la page « Fruit noir au bout » : elle te guide pas à pas, de l'eau jusqu'au test de calcium." }
+    }
+  ]
+}
