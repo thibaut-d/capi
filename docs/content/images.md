@@ -135,3 +135,27 @@ passe la validation et rend une puce vide : la liste est reprise dans
 
 Cible (non réalisée) : des SVG pleins et colorés du design system, nets à toute taille et
 recolorables par l'accent de la fiche, dessinés ou générés une fois puis versionnés comme du code.
+
+## 6. Audit des nouveaux guides du 4 décembre 2026
+
+Le lot ajoute **35 images à 33 pages du guide**. Les 31 visuels prévus couvrent les gestes de culture
+et les diagnostics de Plant Doctor. La relecture a ajouté quatre repères pour reconnaître le manque
+de lumière, les dégâts du gel, le coup de soleil et une mycorhize au microscope. Le lot emploie
+7 photos libres et 28 images photoréalistes portant la pastille « Générée ».
+
+Les images aident à voir un geste, un symptôme ou une différence entre deux états. Les écrans
+centrés sur un seuil ou une explication gardent leur chiffre ou leur pictogramme quand il indique
+plus directement ce qu’il faut retenir.
+
+Trois images du chapitre Sol vivant et pleine terre sont également prêtes dans le paquet de
+contenu. Leur affichage attend le rattachement aux pages, en cours d’écriture dans une autre
+session lors de l’audit.
+
+| Page | Écran | Image |
+| --- | --- | --- |
+| Qu’est-ce que le living soil ? | Une terre nourrie | [Terre et ver](../../packages/content/images/guide/qu-est-ce-que-le-living-soil/une-terre-nourrie.webp) |
+| Pourquoi pailler ? | Un couvercle | [Paillage autour d’un piment](../../packages/content/images/guide/pourquoi-pailler/un-couvercle.webp) |
+| Cultiver en pleine terre | Espace tes plants | [Rangée de piments espacés](../../packages/content/images/guide/cultiver-en-pleine-terre/espace-tes-plants.webp) |
+
+Le [manifeste](../../packages/content/images.json) indique pour chaque image son texte alternatif,
+ses dimensions et, selon sa provenance, son crédit ou le prompt utilisé.
