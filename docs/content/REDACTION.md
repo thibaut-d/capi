@@ -660,6 +660,7 @@ fichier**, `entry.json`, d'`id` « entry ». Gabarit : `packages/content/__templ
 | `groups[].symptoms` | oui, 1 au moins | les symptômes de ce groupe |
 | `symptoms[].id`, `label` | oui | un slug unique **dans tout le fichier** ; ce que le lecteur voit, **avec ses mots** (« Feuilles jaunes », « Fruit noir au bout »), jamais le terme savant |
 | `symptoms[].target` | non | l'id d'un **parcours** (`paths/`) ou d'une **page** (`pages/`) qui répond à ce symptôme. Sans `target`, l'écran affiche « En préparation » (ni lien, ni promesse) |
+| `symptoms[].image` | non | un chemin du manifeste. Pour un symptôme publié, choisis une image de sa fiche ou de son parcours qui montre le signe dans la vignette |
 
 Règles : 3 à 6 symptômes par groupe ; les titres du plan (§ 2.23) et le référentiel de notions
 (thème `symptomes`) donnent les symptômes à écrire ; un symptôme reçoit son `target` le jour où sa

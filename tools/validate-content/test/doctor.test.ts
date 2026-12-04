@@ -28,6 +28,10 @@ describe('Plant Doctor — références croisées', () => {
   it('refuse une image de groupe absente du manifeste', () => {
     expect(errors(content([entry({}, { image: 'guide/absente.webp' })]))).toMatch(/doctor entry, groupe betes : image guide\/absente\.webp absente du manifeste/);
   });
+  it('refuse une vignette de symptôme absente du manifeste', () => {
+    expect(errors(content([entry({ target: 'une-page', image: 'guide/absente.webp' })])))
+      .toContain('doctor entry, symptôme mouches : image guide/absente.webp absente du manifeste');
+  });
   it('le contenu réel est valide', () => {
     expect(validateContent(loadContent(), ok).errors).toEqual([]);
   });

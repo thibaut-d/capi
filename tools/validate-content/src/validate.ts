@@ -283,6 +283,9 @@ export function validateContent(c: Content, opts: ValidateOptions): ValidateResu
         errors.push(`doctor ${entry.id}, groupe ${group.id} : image ${group.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
       }
       for (const s of group.symptoms) {
+        if (s.image !== undefined && !manifest.has(s.image)) {
+          errors.push(`doctor ${entry.id}, symptôme ${s.id} : image ${s.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image »`);
+        }
         if (s.target !== undefined && !pathIds.has(s.target) && !pageIds.has(s.target)) {
           errors.push(`doctor ${entry.id}, symptôme ${s.id} : target ${s.target} introuvable — attendu le nom d'un fichier de packages/content/paths/ ou de packages/content/pages/ (sans .json), ou retire « target » (l'écran dit « En préparation »)`);
         }

@@ -1057,16 +1057,22 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .chapter-card__lead { margin: 0; font-size: var(--font-size-sm); color: var(--color-ink-muted); }
 .explore-foot { margin: var(--space-lg) 0 0; }
 .explore-foot a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
-/* Plant Doctor, « Qu'est-ce que tu vois ? » : une carte par partie du plant, ses symptômes en grandes lignes. */
+/* Plant Doctor, « Qu'est-ce que tu vois ? » : des vignettes pour comparer les symptômes. */
 .doctor-group { margin: 0 0 var(--space-lg); }
 .doctor-group__media { position: relative; margin: 0 0 var(--space-sm); }
 .doctor-group__picture { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--color-surface); }
 .doctor-group__title { margin: 0 0 var(--space-xs); font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
-.doctor-list { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--color-rule); }
+.doctor-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); }
+@media (min-width: 48rem) {
+  .doctor-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .doctor-symptom { border-bottom: 1px solid var(--color-rule); font-size: var(--font-size-md); font-weight: 700; }
-.doctor-symptom__link { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); min-height: 3.5rem; padding: var(--space-xs) 0; color: var(--color-ink); text-decoration: none; }
-.doctor-symptom__link::after { content: '\203A'; font-size: 1.5rem; line-height: 1; color: var(--color-ink-muted); }
+.doctor-symptom__link { display: flex; flex-direction: column; min-height: 3.5rem; height: 100%; color: var(--color-ink); text-decoration: none; }
+.doctor-symptom__media { display: block; position: relative; }
+.doctor-symptom__picture { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--color-surface); border-radius: var(--radius-sm); }
+.doctor-symptom__label { display: flex; gap: var(--space-xs); align-items: center; justify-content: space-between; flex: 1; padding: var(--space-xs) 0; overflow-wrap: anywhere; }
+.doctor-symptom__arrow::after { content: '\203A'; font-size: 1.5rem; line-height: 1; color: var(--color-ink-muted); }
 .doctor-symptom__link:hover, .doctor-symptom__link:focus-visible { text-decoration: underline; }
 .doctor-symptom__link:focus-visible { outline: 3px solid var(--color-accent-sun); outline-offset: 2px; }
-.doctor-symptom--soon { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-xs) var(--space-sm); min-height: 3.5rem; padding: var(--space-xs) 0; color: var(--color-ink-muted); }
+.doctor-symptom--soon { display: flex; flex-direction: column; justify-content: center; gap: var(--space-xs); min-height: 3.5rem; padding: var(--space-xs) 0; color: var(--color-ink-muted); }
 .doctor-symptom__soon { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-ink-muted); }

@@ -25,6 +25,15 @@ test('vingt-trois symptômes ouvrent une page ; aucun n’est encore « en prép
   await expect(page.getByRole('link', { name: 'Feuilles tordues' })).toHaveAttribute('href', '/fr/guide/page/feuilles-tordues/');
   await expect(page.getByRole('link', { name: 'Petites bêtes sous les feuilles' })).toHaveAttribute('href', '/fr/guide/page/petites-betes-sous-les-feuilles/');
   await expect(page.locator('.doctor-symptom__link')).toHaveCount(23);
+  await expect(page.getByRole('link', { name: 'Feuilles collantes', exact: true })).toHaveCount(1);
+  const pictures = page.locator('.doctor-symptom__link img');
+  await expect(pictures).toHaveCount(23);
+  expect(await pictures.evaluateAll((images) => Promise.all(images.map(async (image) => {
+    const img = image as HTMLImageElement;
+    img.loading = 'eager';
+    await img.decode();
+    return img.naturalWidth > 0 && !!img.alt;
+  })))).toEqual(Array(23).fill(true));
 
   await expect(page.locator('.doctor-symptom')).toHaveCount(23);
   await expect(page.getByText('En préparation')).toHaveCount(0);
@@ -64,7 +73,7 @@ for (const url of ['/fr/guide/mon-plant-a-un-probleme/', '/en/guide/mon-plant-a-
 test('capture de l’écran, à 390 px', async ({ page }) => {
   await page.goto('/fr/guide/mon-plant-a-un-probleme/');
   await page.addStyleTag({ content: HIDE_FIXED });
-  await page.locator('.doctor-group__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode().catch(() => undefined); })));
+  await page.locator('.doctor-group__picture, .doctor-symptom__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode(); })));
   await expect(page).toHaveScreenshot('guide-plant-doctor.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
@@ -73,7 +82,7 @@ test.describe('capture 390 × 844, échelle 2', () => {
   test('11-plant-doctor.png', async ({ page }) => {
     await page.goto('/fr/guide/mon-plant-a-un-probleme/');
     await page.addStyleTag({ content: HIDE_FIXED });
-    await page.locator('.doctor-group__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode().catch(() => undefined); })));
+    await page.locator('.doctor-group__picture, .doctor-symptom__picture').evaluateAll((images) => Promise.all(images.map((image) => { const img = image as HTMLImageElement; img.loading = 'eager'; return img.decode(); })));
     await page.screenshot({ path: `${CAPTURES}/11-plant-doctor.png`, fullPage: true });
   });
 });

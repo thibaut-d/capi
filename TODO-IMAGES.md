@@ -1943,3 +1943,10 @@ Les sept visuels suivants accompagnent les écrans de la page. Les crédits et l
 - **La fleur s'ouvre** · réemploi de `guide/le-cycle-complet-du-piment/les-fleurs.webp`.
 - **Un petit fruit vert grossit** · Recadrée sur le fruit par Brindilo. [Kolforn (Wikimedia), CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:-2019-07-20_Cayenne_pepper_(Capsicum_annuum)_forming_fruit,_Trimingham.JPG).
 - **Le fruit change de couleur** · réemploi de `guide/choisir-les-fruits-porte-graines/bien-mur.webp`.
+
+## Plant Doctor — vignettes de diagnostic du 2026-12-04
+
+L’écran « Qu’est-ce que tu vois ? » propose une image par symptôme. Les 23 vignettes reprennent
+les visuels des fiches et du parcours associé. Pour « Feuilles collantes », la photo du miellat
+montre les gouttes sur une feuille de hêtre. Le fichier du guide a été redimensionné et converti
+en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Detail_of_honeydew_rain_on_a_beech_leaf.jpg)

@@ -6,7 +6,12 @@
 import { z } from 'zod';
 import { id, localizedText } from './common';
 
-export const doctorSymptomSchema = z.strictObject({ id, label: localizedText, target: id.optional() });
+export const doctorSymptomSchema = z.strictObject({
+  id,
+  label: localizedText,
+  target: id.optional(),
+  image: z.string().min(1).optional(),
+});
 export type DoctorSymptom = z.infer<typeof doctorSymptomSchema>;
 
 export const doctorGroupSchema = z.strictObject({

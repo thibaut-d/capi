@@ -1,11 +1,11 @@
 ---
 // Plant Doctor, écran d'entrée « Qu'est-ce que tu vois ? » (décision du 2026-12-02, plan § 1 bis) : une grande
-// carte par partie du plant, et sous chacune les symptômes courants en grandes lignes à toucher. Un symptôme
+// carte par partie du plant, et sous chacune les symptômes courants en vignettes à toucher. Un symptôme
 // qui a une page ou un parcours est un lien ; les autres disent « En préparation » (ni lien, ni promesse).
 // Tout le texte vient de `packages/content/doctor/entry.json` ; la page ne fait que du rendu.
 import { getCollection } from 'astro:content';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import type { Lang } from '@capi/content';
+import { pick, type Lang } from '@capi/content';
 import Base from '../../../layouts/Base.astro';
 import PageHeader from '../../../ui/astro/PageHeader.astro';
 import ImageCredit from '../../../ui/astro/ImageCredit.astro';
@@ -18,13 +18,22 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: Lang };
 const T = t(lang);
-const images = (await getCollection('images')).map((entry) => entry.data);
+const images = new Map((await getCollection('images')).map(({ data }) => [data.path, data]));
 const pathIds = new Set((await getCollection('paths')).map((entry) => entry.data.id));
 const entry = (await getCollection('doctor')).map((e) => e.data)[0];
-const groups = entry ? doctorGroups(entry, lang, pathIds).map((group) => {
-  const image = images.find((candidate) => candidate.path === group.image);
-  return { ...group, picture: image ? { src: `/images/${image.path}`, width: image.width, height: image.height, credit: imageCreditOf(image, T as never) } : undefined };
-}) : [];
+const pictureFor = (path?: string) => {
+  const image = path ? images.get(path) : undefined;
+  return image && !image.retired ? {
+    src: `/images/${image.path}`, width: image.width, height: image.height,
+    alt: pick(image.alt, lang), credit: imageCreditOf(image, T),
+    generated: image.license === 'generated',
+  } : undefined;
+};
+const groups = entry ? doctorGroups(entry, lang, pathIds).map((group) => ({
+  ...group,
+  picture: pictureFor(group.image),
+  symptoms: group.symptoms.map((symptom) => ({ ...symptom, picture: pictureFor(symptom.image) })),
+})) : [];
 ---
 
 <Base lang={lang} title={T('doctorTitle')} description={T('doctorLead')} indexable back={{ href: getRelativeLocaleUrl(lang, 'guide'), label: T('guide') }}>
@@ -42,7 +51,19 @@ const groups = entry ? doctorGroups(entry, lang, pathIds).map((group) => {
       <ul class="doctor-list">
         {group.symptoms.map((symptom) => (
           symptom.href ? (
-            <li class="doctor-symptom" data-symptom={symptom.id}><a class="doctor-symptom__link" href={symptom.href}>{symptom.label}</a></li>
+            <li class="doctor-symptom" data-symptom={symptom.id}>
+              <a class="doctor-symptom__link" href={symptom.href} aria-labelledby={`symptom-label-${symptom.id}`}>
+                {symptom.picture && (
+                  <span class="doctor-symptom__media">
+                    <img class="doctor-symptom__picture" src={symptom.picture.src} alt={symptom.picture.alt} width={symptom.picture.width} height={symptom.picture.height} loading="lazy" decoding="async" />
+                    {symptom.picture.generated && <ImageCredit label={symptom.picture.credit.label} />}
+                  </span>
+                )}
+                <span class="doctor-symptom__label" id={`symptom-label-${symptom.id}`}>
+                  {symptom.label}<span class="doctor-symptom__arrow" aria-hidden="true"></span>
+                </span>
+              </a>
+            </li>
           ) : (
             <li class="doctor-symptom doctor-symptom--soon" data-symptom={symptom.id}><span>{symptom.label}</span><span class="doctor-symptom__soon">{T('inPreparation')}</span></li>
           )

@@ -19,7 +19,8 @@ describe('Plant Doctor : écran d’entrée', () => {
   });
 
   it('vingt-trois symptômes sont des liens : vingt-deux pages de Plant Doctor et le parcours des moucherons', () => {
-    const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms).filter((s) => s.href);
+    const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms)
+      .filter((s) => s.href).map(({ id, label, href }) => ({ id, label, href }));
     expect(linked).toEqual([
       { id: 'feuilles-jaunes', label: 'Feuilles jaunes', href: '/fr/guide/page/feuilles-jaunes/' },
       { id: 'taches-sur-les-feuilles', label: 'Taches sur les feuilles', href: '/fr/guide/page/taches-sur-les-feuilles/' },

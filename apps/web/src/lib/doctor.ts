@@ -3,7 +3,7 @@
 // les autres disent « En préparation ». Fonctions pures, testées.
 import { pick, type DoctorEntry, type Lang } from '@capi/content';
 
-export type DoctorSymptomView = { id: string; label: string; href?: string };
+export type DoctorSymptomView = { id: string; label: string; href?: string; image?: string };
 export type DoctorGroupView = { id: string; title: string; image?: string; symptoms: DoctorSymptomView[] };
 
 /** L'adresse d'une cible : un parcours vit sous `/guide/<id>/`, une page sous `/guide/page/<id>/` (barre finale du site). */
@@ -20,6 +20,7 @@ export function doctorGroups(entry: DoctorEntry, lang: Lang, pathIds: ReadonlySe
       id: symptom.id,
       label: pick(symptom.label, lang),
       ...(symptom.target ? { href: doctorTargetHref(symptom.target, lang, pathIds) } : {}),
+      ...(symptom.image ? { image: symptom.image } : {}),
     })),
   }));
 }

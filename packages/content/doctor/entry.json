@@ -6,12 +6,12 @@
       "title": { "fr": "Feuilles", "en": "Leaves" },
       "image": "guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp",
       "symptoms": [
-        { "id": "feuilles-jaunes", "label": { "fr": "Feuilles jaunes", "en": "Yellow leaves" }, "target": "feuilles-jaunes" },
-        { "id": "taches-sur-les-feuilles", "label": { "fr": "Taches sur les feuilles", "en": "Spots on the leaves" }, "target": "taches-sur-les-feuilles" },
-        { "id": "feuilles-tordues", "label": { "fr": "Feuilles tordues", "en": "Twisted leaves" }, "target": "feuilles-tordues" },
-        { "id": "feuilles-molles", "label": { "fr": "Feuilles molles qui tombent", "en": "Limp, drooping leaves" }, "target": "feuilles-molles-qui-tombent" },
-        { "id": "trous-dans-les-feuilles", "label": { "fr": "Trous dans les feuilles", "en": "Holes in the leaves" }, "target": "trous-dans-les-feuilles" },
-        { "id": "bords-bruns", "label": { "fr": "Bords des feuilles bruns", "en": "Brown leaf edges" }, "target": "bords-des-feuilles-bruns" }
+        { "id": "feuilles-jaunes", "label": { "fr": "Feuilles jaunes", "en": "Yellow leaves" }, "target": "feuilles-jaunes", "image": "guide/plant-doctor/feuilles-jaunes/vieilles-feuilles-jaunes.webp" },
+        { "id": "taches-sur-les-feuilles", "label": { "fr": "Taches sur les feuilles", "en": "Spots on the leaves" }, "target": "taches-sur-les-feuilles", "image": "guide/plant-doctor/taches-sur-les-feuilles/taches-bacteriennes.webp" },
+        { "id": "feuilles-tordues", "label": { "fr": "Feuilles tordues", "en": "Twisted leaves" }, "target": "feuilles-tordues", "image": "guide/plant-doctor/feuilles-tordues/feuilles-enroulees.webp" },
+        { "id": "feuilles-molles", "label": { "fr": "Feuilles molles qui tombent", "en": "Limp, drooping leaves" }, "target": "feuilles-molles-qui-tombent", "image": "guide/plant-doctor/feuilles-molles-qui-tombent/poivron-fane.webp" },
+        { "id": "trous-dans-les-feuilles", "label": { "fr": "Trous dans les feuilles", "en": "Holes in the leaves" }, "target": "trous-dans-les-feuilles", "image": "guide/plant-doctor/trous-dans-les-feuilles/trous-varies.webp" },
+        { "id": "bords-bruns", "label": { "fr": "Bords des feuilles bruns", "en": "Brown leaf edges" }, "target": "bords-des-feuilles-bruns", "image": "guide/plant-doctor/bords-des-feuilles-bruns/bords-bruns.webp" }
       ]
     },
     {
@@ -19,9 +19,9 @@
       "title": { "fr": "Tiges", "en": "Stems" },
       "image": "guide/plant-doctor/entree/tiges.webp",
       "symptoms": [
-        { "id": "tige-noire-ou-molle", "label": { "fr": "Tige noire ou molle", "en": "Black or soft stem" }, "target": "tige-noire-ou-molle" },
-        { "id": "plant-qui-ne-grandit-plus", "label": { "fr": "Plant qui ne grandit plus", "en": "Plant that has stopped growing" }, "target": "plant-qui-ne-grandit-plus" },
-        { "id": "tige-violette", "label": { "fr": "Tige violette", "en": "Purple stem" }, "target": "tige-violette" }
+        { "id": "tige-noire-ou-molle", "label": { "fr": "Tige noire ou molle", "en": "Black or soft stem" }, "target": "tige-noire-ou-molle", "image": "guide/plant-doctor/tige-noire-ou-molle/poivron-phytophthora.webp" },
+        { "id": "plant-qui-ne-grandit-plus", "label": { "fr": "Plant qui ne grandit plus", "en": "Plant that has stopped growing" }, "target": "plant-qui-ne-grandit-plus", "image": "guide/plant-doctor/plant-qui-ne-grandit-plus/plant-nain.webp" },
+        { "id": "tige-violette", "label": { "fr": "Tige violette", "en": "Purple stem" }, "target": "tige-violette", "image": "guide/plant-doctor/tige-violette/tiges-violettes.webp" }
       ]
     },
     {
@@ -29,11 +29,11 @@
       "title": { "fr": "Fleurs et fruits", "en": "Flowers and fruit" },
       "image": "guide/le-cycle-complet-du-piment/les-fleurs.webp",
       "symptoms": [
-        { "id": "fleurs-qui-tombent", "label": { "fr": "Fleurs qui tombent", "en": "Flowers falling off" }, "target": "fleurs-qui-tombent" },
-        { "id": "pas-de-fruits", "label": { "fr": "Des fleurs, mais pas de fruits", "en": "Flowers, but no fruit" }, "target": "des-fleurs-mais-pas-de-fruits" },
-        { "id": "fruit-noir-au-bout", "label": { "fr": "Fruit noir au bout", "en": "Fruit black at the tip" }, "target": "fruit-noir-au-bout" },
-        { "id": "fruits-fendus", "label": { "fr": "Fruits fendus", "en": "Split fruit" }, "target": "fruits-fendus" },
-        { "id": "fruits-qui-ne-murissent-pas", "label": { "fr": "Fruits qui ne mûrissent pas", "en": "Fruit that will not ripen" }, "target": "fruits-qui-ne-murissent-pas" }
+        { "id": "fleurs-qui-tombent", "label": { "fr": "Fleurs qui tombent", "en": "Flowers falling off" }, "target": "fleurs-qui-tombent", "image": "guide/plant-doctor/fleurs-qui-tombent/fleurs-au-sol.webp" },
+        { "id": "pas-de-fruits", "label": { "fr": "Des fleurs, mais pas de fruits", "en": "Flowers, but no fruit" }, "target": "des-fleurs-mais-pas-de-fruits", "image": "guide/plant-doctor/des-fleurs-mais-pas-de-fruits/fleurs-de-piment.webp" },
+        { "id": "fruit-noir-au-bout", "label": { "fr": "Fruit noir au bout", "en": "Fruit black at the tip" }, "target": "fruit-noir-au-bout", "image": "guide/plant-doctor/fruit-noir-au-bout/poivron-pourriture-apicale.webp" },
+        { "id": "fruits-fendus", "label": { "fr": "Fruits fendus", "en": "Split fruit" }, "target": "fruits-fendus", "image": "guide/plant-doctor/fruits-fendus/fruit-fendu.webp" },
+        { "id": "fruits-qui-ne-murissent-pas", "label": { "fr": "Fruits qui ne mûrissent pas", "en": "Fruit that will not ripen" }, "target": "fruits-qui-ne-murissent-pas", "image": "guide/plant-doctor/fruits-qui-ne-murissent-pas/jalapenos-maturation.webp" }
       ]
     },
     {
@@ -41,11 +41,11 @@
       "title": { "fr": "Racines et terreau", "en": "Roots and potting mix" },
       "image": "things/terreau/hero.webp",
       "symptoms": [
-        { "id": "terreau-mouille", "label": { "fr": "Terreau qui reste mouillé", "en": "Potting mix that stays wet" }, "target": "terreau-qui-reste-mouille" },
-        { "id": "croute-sur-le-terreau", "label": { "fr": "Croûte dure ou blanche sur le terreau", "en": "Hard or white crust on the potting mix" }, "target": "croute-dure-ou-blanche-sur-le-terreau" },
-        { "id": "vert-sur-le-terreau", "label": { "fr": "Du vert sur le terreau", "en": "Green on the potting mix" }, "target": "du-vert-sur-le-terreau" },
-        { "id": "champignons-dans-le-terreau", "label": { "fr": "Petits champignons dans le terreau", "en": "Small mushrooms in the potting mix" }, "target": "petits-champignons-dans-le-terreau" },
-        { "id": "racines-brunes", "label": { "fr": "Racines brunes", "en": "Brown roots" }, "target": "racines-brunes" }
+        { "id": "terreau-mouille", "label": { "fr": "Terreau qui reste mouillé", "en": "Potting mix that stays wet" }, "target": "terreau-qui-reste-mouille", "image": "guide/plant-doctor/terreau-qui-reste-mouille/pot-dans-leau.webp" },
+        { "id": "croute-sur-le-terreau", "label": { "fr": "Croûte dure ou blanche sur le terreau", "en": "Hard or white crust on the potting mix" }, "target": "croute-dure-ou-blanche-sur-le-terreau", "image": "guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp" },
+        { "id": "vert-sur-le-terreau", "label": { "fr": "Du vert sur le terreau", "en": "Green on the potting mix" }, "target": "du-vert-sur-le-terreau", "image": "guide/plant-doctor/du-vert-sur-le-terreau/hepatique-pot.webp" },
+        { "id": "champignons-dans-le-terreau", "label": { "fr": "Petits champignons dans le terreau", "en": "Small mushrooms in the potting mix" }, "target": "petits-champignons-dans-le-terreau", "image": "guide/plant-doctor/petits-champignons-dans-le-terreau/champignons-jaunes.webp" },
+        { "id": "racines-brunes", "label": { "fr": "Racines brunes", "en": "Brown roots" }, "target": "racines-brunes", "image": "guide/plant-doctor/racines-brunes/racines-pourries.webp" }
       ]
     },
     {
@@ -53,10 +53,10 @@
       "title": { "fr": "Petites bêtes", "en": "Small critters" },
       "image": "guide/la-routine-que-regarder-chaque-jour-chaque-semaine/sous-les-feuilles.webp",
       "symptoms": [
-        { "id": "mouches-au-dessus-du-terreau", "label": { "fr": "Petites mouches au-dessus du terreau", "en": "Tiny flies above the potting mix" }, "target": "des-moucherons-au-dessus-du-terreau" },
-        { "id": "betes-sous-les-feuilles", "label": { "fr": "Petites bêtes sous les feuilles", "en": "Tiny bugs under the leaves" }, "target": "petites-betes-sous-les-feuilles" },
-        { "id": "feuilles-collantes", "label": { "fr": "Feuilles collantes", "en": "Sticky leaves" }, "target": "feuilles-collantes" },
-        { "id": "fruit-pique", "label": { "fr": "Fruit percé ou piqué", "en": "Fruit with holes or bites" }, "target": "fruit-perce-ou-pique" }
+        { "id": "mouches-au-dessus-du-terreau", "label": { "fr": "Petites mouches au-dessus du terreau", "en": "Tiny flies above the potting mix" }, "target": "des-moucherons-au-dessus-du-terreau", "image": "organisms/sciaride/adulte.webp" },
+        { "id": "betes-sous-les-feuilles", "label": { "fr": "Petites bêtes sous les feuilles", "en": "Tiny bugs under the leaves" }, "target": "petites-betes-sous-les-feuilles", "image": "guide/plant-doctor/petites-betes-sous-les-feuilles/puceron.webp" },
+        { "id": "feuilles-collantes", "label": { "fr": "Feuilles collantes", "en": "Sticky leaves" }, "target": "feuilles-collantes", "image": "guide/plant-doctor/feuilles-collantes/miellat-sur-une-feuille.webp" },
+        { "id": "fruit-pique", "label": { "fr": "Fruit percé ou piqué", "en": "Fruit with holes or bites" }, "target": "fruit-perce-ou-pique", "image": "guide/plant-doctor/fruit-perce-ou-pique/fruit-troue.webp" }
       ]
     }
   ]
