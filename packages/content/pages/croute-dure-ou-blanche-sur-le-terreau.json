@@ -6,13 +6,14 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras regarder une croûte sur le terreau, trouver ce qui la forme, et la défaire sans abîmer les racines." },
-  "brief": { "fr": "Page de Plant Doctor (action). Trois causes dans l'ordre de contrôle : eau qui reste dans la soucoupe ou pot sans trou, sels (engrais ou eau dure), peau sèche d'algues ou de champignon. Les sources lues décrivent la croûte blanche comme des sels solubles, et la croûte dure comme un tapis sec d'algues ou de champignon ; aucune ne donne de test pour les départager : l'indice visible est où se trouve le blanc (extérieur du pot, trous, tige : sels ; fils : champignon). Deux méthodes de rinçage lues (Colorado State : remplir le pot deux fois ; Maryland : au moins trois fois le volume du pot) : dites toutes deux. Aucune dose d'engrais, aucune fréquence de rinçage chiffrée dans le texte visible. Pages d'extension sur plantes d'intérieur et en pot, pas sur le piment : dit. Aucune photo libre trouvée : picto de repli. Renvoi vers « Accumulation de sels » pour la mesure d'EC, et vers les pages sur le vert et sur les champignons." },
+  "brief": { "fr": "Page de Plant Doctor (action). Trois causes dans l'ordre de contrôle : eau qui reste dans la soucoupe ou pot sans trou, sels (engrais ou eau dure), peau sèche d'algues ou de champignon. Les sources lues décrivent la croûte blanche comme des sels solubles, et la croûte dure comme un tapis sec d'algues ou de champignon ; aucune ne donne de test pour les départager : l'indice visible est où se trouve le blanc (extérieur du pot, trous, tige : sels ; fils : champignon). Deux méthodes de rinçage lues (Colorado State : remplir le pot deux fois ; Maryland : au moins trois fois le volume du pot) : dites toutes deux. Aucune dose d'engrais, aucune fréquence de rinçage chiffrée dans le texte visible. Pages d'extension sur plantes d'intérieur et en pot, pas sur le piment : dit. Image générée de la croûte blanche. Renvoi vers « Accumulation de sels » pour la mesure d'EC, et vers les pages sur le vert et sur les champignons." },
   "body": [],
   "related": ["accumulation-de-sels", "terreau-qui-reste-mouille", "du-vert-sur-le-terreau", "petits-champignons-dans-le-terreau", "drainage", "mesurer-l-ec"],
   "tags": ["diagnostic", "croûte", "sels", "dépôt blanc", "terreau", "plant doctor"],
   "screens": [
     {
       "id": "ce-que-tu-vois",
+      "image": "guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp",
       "icon": "texture",
       "title": { "fr": "Ce que tu vois" },
       "text": { "fr": "Le dessus du terreau est blanc, ou dur comme une croûte, et l'eau n'y entre plus bien. Ce sont des sels (de petits grains que l'eau laisse en séchant) ou une peau sèche d'algues ou de champignon." },

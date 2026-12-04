@@ -6,13 +6,14 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras regarder les racines sans abîmer le plant, et distinguer des racines qui pourrissent de simples racines brunes." },
-  "brief": { "fr": "Page de Plant Doctor (action) pour les racines brunes, vues en sortant le plant du pot ou en eau. Dit clairement : les sources lues décrivent des racines saines fermes, blanches, avec beaucoup de fines racines (Iowa State), des racines qui pourrissent molles et brunes ou rougeâtres (Iowa State, Wisconsin) ; la couleur seule ne tranche pas : texture, bouts blancs, odeur (Penn State pour les plantes ligneuses ; vendeur d'hydroponie, niveau D, pour l'eau). NC State dit « les racines saines sont toujours blanches » : la page garde la fermeté comme second contrôle. Aucune source lue ne dit si les racines d'un vieux piment brunissent normalement : dit sans détour. Quatre causes dans l'ordre de contrôle : trop d'eau et peu d'air, brun sans maladie, racines en eau (hydroponie), sels. Pas de fongicide sans connaître l'agent (Wisconsin). Pas de photo libre : picto." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour les racines brunes, vues en sortant le plant du pot ou en eau. Dit clairement : les sources lues décrivent des racines saines fermes, blanches, avec beaucoup de fines racines (Iowa State), des racines qui pourrissent molles et brunes ou rougeâtres (Iowa State, Wisconsin) ; la couleur seule ne tranche pas : texture, bouts blancs, odeur (Penn State pour les plantes ligneuses ; vendeur d'hydroponie, niveau D, pour l'eau). NC State dit « les racines saines sont toujours blanches » : la page garde la fermeté comme second contrôle. Aucune source lue ne dit si les racines d'un vieux piment brunissent normalement : dit sans détour. Quatre causes dans l'ordre de contrôle : trop d'eau et peu d'air, brun sans maladie, racines en eau (hydroponie), sels. Pas de fongicide sans connaître l'agent (Wisconsin). Deux images générées illustrent la motte et la comparaison des racines." },
   "body": [],
   "related": ["terreau-qui-reste-mouille", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "tige-noire-ou-molle", "feuilles-molles-qui-tombent", "accumulation-de-sels", "drainage"],
   "tags": ["diagnostic", "racines", "pourriture", "pythium", "phytophthora", "hydroponie", "plant doctor"],
   "screens": [
     {
       "id": "ce-que-tu-vois",
+      "image": "guide/plant-doctor/racines-brunes/racines-pourries.webp",
       "icon": "plant",
       "title": { "fr": "Ce que tu vois" },
       "text": { "fr": "Les racines sont brunes, vues par le trou du pot ou quand tu sors le plant. Brun ne veut pas toujours dire pourri : regarde aussi leur fermeté." },
@@ -27,6 +28,7 @@
     },
     {
       "id": "regarde-les-racines",
+      "image": "guide/plant-doctor/racines-brunes/racines-saines-et-pourries.webp",
       "icon": "magnifier",
       "title": { "fr": "Regarde les racines" },
       "text": { "fr": "Touche d'abord le terreau, puis sors le plant du pot avec douceur. Regarde si les racines sont fermes ou molles, et ne les laisse pas longtemps à l'air." },
