@@ -1,0 +1,117 @@
+{
+  "id": "les-systemes-hydroponiques",
+  "domain": "14-hydroponie",
+  "title": { "fr": "Les systèmes hydroponiques" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître les grandes familles de systèmes hydroponiques et ce que chacune demande." },
+  "brief": { "fr": "Vue d'ensemble : un écran par famille (Kratky, DWC, NFT, marée, goutte-à-goutte), avec renvoi vers les pages détaillées et ce qui convient à un piment, seulement tel que sourcé." },
+  "body": [],
+  "related": ["kratky", "dwc", "nft", "goutte-a-goutte", "pourquoi-choisir-l-hydroponie", "oxygenation-de-la-solution", "solution-nutritive", "substrat"],
+  "tags": ["hydroponie", "systèmes", "kratky", "dwc", "nft", "marée", "goutte-à-goutte"],
+  "screens": [
+    {
+      "id": "deux-familles",
+      "icon": "container",
+      "title": { "fr": "Avec ou sans pompe" },
+      "text": { "fr": "Certains montages n'ont pas de pompe : l'eau monte par une mèche ou reste dans une cuve. D'autres font circuler l'eau avec une pompe, souvent sur minuterie." },
+      "details": {
+        "text": { "fr": "Oklahoma State : systèmes passifs (mèche et support à forte capillarité, le plus simple) et systèmes actifs (la solution est envoyée sur les racines : NFT, culture en eau, marée, goutte-à-goutte, aéroponie). Les systèmes se classent aussi en « liquides » (sans support) et « à agrégat » (support solide), ouverts (la solution n'est pas reprise) ou fermés (elle recircule). UMass Extension y ajoute qu'il faut des pompes et des commandes en plus du support." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "kratky",
+      "icon": "drop",
+      "title": { "fr": "Kratky : sans pompe" },
+      "text": { "fr": "Un pot est posé sur une cuve fermée. L'eau baisse peu à peu, et les racines du haut respirent dans l'air humide ; une grande plante qui boit beaucoup demande une cuve énorme." },
+      "details": {
+        "text": { "fr": "Kratky (Université d'Hawaï, 2004) : l'eau est mise une fois pour toute la culture ; il ne faut pas remonter le niveau au-dessus de 2 cm quand l'eau est descendue sous le pot. Méthode décrite pour la laitue, le concombre et la tomate, pas pour le piment. Pour la tomate : 12 plants, cuve de 757 litres, 30,5 litres de solution par kilo de fruit ; l'auteur juge cette méthode « remplir et oublier » limitée à une curiosité de recherche sauf cas particulier. La page Kratky détaille le principe." },
+        "sources": [
+          { "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648", "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "dwc",
+      "icon": "plant",
+      "title": { "fr": "DWC : racines dans l'eau" },
+      "text": { "fr": "Les racines trempent dans la solution, et une pompe à air y envoie des bulles sans arrêt. Si l'air s'arrête, l'oxygène baisse autour des racines." },
+      "details": {
+        "text": { "fr": "Oklahoma State : le système à culture en eau est le plus simple des systèmes actifs ; la plateforme flotte sur la solution et une pompe à air alimente une pierre à bulles. UF IFAS : facile à monter, adapté aux débutants, mais la température est critique et les racines sont sensibles aux maladies si l'oxygène baisse. Virginia Cooperative Extension : en DWC (radeau flottant) sur épinard et persil, la maladie Pythium est une inquiétude ; l'oxygène dissous idéal est de 7 à 10 ppm, minimum 4 ppm. Page DWC pour le montage." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "nft",
+      "icon": "leaf",
+      "title": { "fr": "NFT : un film d'eau" },
+      "text": { "fr": "Une pompe fait couler une fine lame d'eau dans un canal incliné. Il convient aux salades et aux herbes, moins aux plantes à gros fruits." },
+      "details": {
+        "text": { "fr": "UF IFAS : NFT adapté aux légumes-feuilles et aux herbes, pas aux grandes plantes fruitières ; le dessèchement des racines est un risque si le débit s'arrête. Virginia Cooperative Extension : NFT et radeau flottant donnent les meilleurs rendements sur épinard et persil ; tomates et poivrons n'y ont été cultivés que pour comparaison et ne sont pas recommandés pour ce type de culture ; difficulté pour la tomate à cause des racines et du soutien. Roosta (2024) note que des plantes à grosses racines peuvent gêner l'écoulement et créer des zones sans oxygène. Page NFT pour le détail." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" },
+          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "maree",
+      "icon": "timer",
+      "title": { "fr": "Marée : le bac se vide" },
+      "text": { "fr": "Une pompe sur minuterie inonde le support, puis l'eau redescend dans le réservoir. Il convient à des plantes variées, mais pompe et minuterie doivent bien fonctionner." },
+      "details": {
+        "text": { "fr": "UF IFAS (ebb and flow) : adapté à de nombreuses cultures, y compris de grandes plantes fruitières ; risque de panne mécanique ou de problème de minuterie. Oklahoma State : pompe immergée reliée à une minuterie réglée selon la plante, la température, l'humidité et le support. Virginia Cooperative Extension (« flood and drain » en cubes de laine de roche) n'a testé que l'épinard et le persil : inondation de 12 minutes une fois par jour au départ, la laine de roche se retrouvant parfois trop ou pas assez saturée, d'où des réglages. Aucun résultat sur piment lu pour ce système." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "goutte",
+      "icon": "flask",
+      "title": { "fr": "Goutte-à-goutte" },
+      "text": { "fr": "Un tube dépose la solution au pied de chaque plante, plantée dans un support comme la perlite ou la coco. C'est sans doute le type de système le plus utilisé dans le monde." },
+      "details": {
+        "text": { "fr": "Oklahoma State : les systèmes à goutte-à-goutte sont « probablement le type le plus utilisé au monde » ; une pompe immergée sur minuterie envoie la solution au pied de chaque plante par un petit tuyau. Virginia Cooperative Extension : seaux hollandais remplis de perlite avec deux piquets goutteurs (0,5 gallon par heure chacun) : 5,9 lb de poivrons contre 2,4 lb en NFT ; sacs de support 6,7 lb (petit essai, sans statistiques ; type de poivron non précisé). Oklahoma State ajoute que pour les cultures longues, on choisit couramment des systèmes à support sans recirculation." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "lequel-pour-un-piment",
+      "icon": "pepper",
+      "title": { "fr": "Lequel pour un piment ?" },
+      "text": { "fr": "Pour une plante à fruits qui vit longtemps, les fiches penchent vers un support en seau ou en sac plutôt que vers le canal fin. Aucun essai lu ne compare ces systèmes sur un piment fort." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Kratky : sans pompe, mais cuve énorme pour une grande plante" },
+          { "fr": "DWC : l'air ne doit jamais s'arrêter" },
+          { "fr": "NFT : salades et herbes plutôt que fruits lourds" },
+          { "fr": "Marée et goutte-à-goutte : minuterie à surveiller" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Le seul essai lu qui compare plusieurs systèmes sur du poivron est celui de Virginia Cooperative Extension : sacs de support et seaux hollandais devant le NFT (petit essai, sans statistiques). Oklahoma State : pour les cultures longues ou très exposées aux maladies racinaires, choix courant d'un système à support sans recirculation. Aucune source lue n'a comparé ces systèmes sur des piments forts (Capsicum chinense, baccatum…). Une base de lecture, pas un classement." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "pourquoi-choisir-l-hydroponie",
+  "domain": "14-hydroponie",
+  "title": { "fr": "Pourquoi choisir l'hydroponie ?" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que l'hydroponie apporte, ce qu'elle demande, et si elle te convient." },
+  "brief": { "fr": "Avantages et contreparties de l'hydroponie pour un débutant, honnêtement : maîtrise des apports, pas de terre, mais savoir-faire, électricité, risque de panne. Un écran spécifique sur ce que dit un essai pour le piment." },
+  "body": [],
+  "related": ["les-systemes-hydroponiques", "solution-nutritive", "oxygenation-de-la-solution", "kratky", "dwc", "nft", "cultiver-en-coco", "comprendre-les-racines"],
+  "tags": ["hydroponie", "choix", "avantages", "inconvénients"],
+  "screens": [
+    {
+      "id": "sans-terre",
+      "icon": "droplet",
+      "title": { "fr": "Des racines sans terre" },
+      "text": { "fr": "En hydroponie, les racines baignent dans de l'eau qui contient les engrais. Elles peuvent aussi tenir dans un support sans terre, comme l'argile expansée, la perlite ou la fibre de coco." },
+      "details": {
+        "text": { "fr": "Oklahoma State University (fiche HLA-6442, 2025) définit l'hydroponie comme la culture de plantes dans une solution nutritive liquide, avec ou sans support artificiel ; supports courants : argile expansée, coco, perlite, vermiculite, brique pilée, fibre de bois. Le mot a été employé pour la première fois en 1929 par le professeur Gericke." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-donne",
+      "icon": "check",
+      "title": { "fr": "Ce que ça peut donner" },
+      "text": { "fr": "Tu règles toi-même ce que la plante reçoit, et la terre ne vient plus avec ses mauvaises herbes. Les récoltes plus grosses sont souvent annoncées, mais elles ne sont pas garanties." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Apports et pH réglés par toi" },
+          { "fr": "Pas de mauvaises herbes à arracher" },
+          { "fr": "Moins de maladies et d'insectes venus du sol" },
+          { "fr": "Possible là où il n'y a pas de bonne terre" },
+          { "fr": "Moins d'eau perdue quand l'eau est recyclée" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State liste comme avantages : plus de maîtrise des nutriments, du pH et de l'environnement ; eau et engrais économisés par le recyclage ; croissance plus rapide grâce à plus d'oxygène au niveau racinaire ; élimination ou réduction des insectes, champignons et bactéries du sol ; pas de désherbage ; usage possible là où le sol ne convient pas. La liste parle de « rendements bien plus élevés », mais UMass Extension écrit que des rendements supérieurs sont souvent rapportés alors que des rendements équivalents devraient être possibles en culture conventionnelle ; Oklahoma State note aussi qu'il n'y a aucune preuve concluante qu'un légume hydroponique soit plus nutritif. Pour cette raison, la page ne promet pas de gain de rendement." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-demande",
+      "icon": "scales",
+      "title": { "fr": "Ce que ça demande" },
+      "text": { "fr": "Il faut plus de savoir-faire, de matériel et d'argent qu'avec de la terre. Sans terre pour amortir, une erreur de dosage se voit vite sur la plante." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Un budget de départ plus élevé" },
+          { "fr": "De l'électricité pour la pompe ou l'éclairage" },
+          { "fr": "Des mesures régulières : pH et EC" },
+          { "fr": "Un peu de chimie à apprendre" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State : coûts de départ et de fonctionnement plus élevés qu'en sol, savoir et compétences nécessaires, et maladies comme fusarium et verticillium qui peuvent se propager vite dans tout le système. UMass Extension : l'investissement initial s'alourdit de pompes, cuves, commandes et supports ; les pompes et l'éclairage augmentent la facture d'électricité ; il faut davantage de compétence technique. Penn State Extension : les systèmes hydroponiques sont moins tolérants que la terre et un problème de nutriments donne vite des symptômes. Ces sources visent surtout la serre et la production ; pour un montage de comptoir, l'ordre de grandeur des coûts n'est pas chiffré." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)", "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems", "grade": "B" },
+          { "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition", "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-le-courant-s-arrete",
+      "icon": "timer",
+      "title": { "fr": "Si le courant s'arrête" },
+      "text": { "fr": "Un système avec pompe dépend du courant. Dans un canal à film d'eau, les racines sèchent si l'eau ne coule plus ; en eau profonde, l'air des racines vient de la pompe à air." },
+      "details": {
+        "text": { "fr": "University of Florida IFAS (Collier County) : pour le NFT, « le dessèchement des racines est un risque si le débit s'arrête (panne de courant) » ; pour le DWC, plants en panier au-dessus d'un réservoir oxygéné, avec sensibilité aux maladies racinaires quand l'oxygène baisse ; l'air doit donc rester en marche (déduction de la lecture de la fiche, qui ne chiffre pas la durée de tolérance). Kratky (Université d'Hawaï, 2004) : sa méthode se passe d'électricité et de pompe. Par prudence, prévoir un secours (autre source d'air ou de courant) est un conseil de bon sens, non chiffré par ces sources ; il n'y a pas de durée de panne tolérée par le piment dans les documents lus." },
+        "sources": [
+          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" },
+          { "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648", "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": { "fr": "Et pour un piment ?" },
+      "text": { "fr": "Un poivron porte de gros fruits sur une longue saison. Dans un essai, il a donné plus de fruits en sac ou en seau rempli d'un support que dans un canal à film d'eau." },
+      "figure": { "value": "6,7 / 2,4", "unit": "lb", "label": { "fr": "récolte moyenne de poivrons : sac de support / canal NFT" } },
+      "details": {
+        "text": { "fr": "Virginia Cooperative Extension (SPES-466) : trois systèmes comparés sur tomate et poivron : sacs de support 8,3 lb (tomates) et 6,7 lb (poivrons) ; seau hollandais 7,8 et 5,9 lb ; NFT 4,4 et 2,4 lb. « Les tomates comme les poivrons ont donné de meilleurs rendements dans des sacs et des seaux remplis de substrat qu'en NFT » ; la qualité du fruit ne différait pas. Réserves de la fiche : petit essai, récoltes écourtées par la COVID-19, aucune analyse statistique sur ces cultures ; le type de poivron n'est pas précisé (le texte dit « peppers »). Oklahoma State ajoute que pour les cultures longues, le choix courant est un système à support sans recirculation." },
+        "sources": [
+          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" },
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "search",
+      "title": { "fr": "Terre ou eau ?" },
+      "text": { "fr": "Choisis l'eau si tu as une bonne raison : peu de place, pas de terre, ou l'envie de tout régler. Sinon la terre pardonne davantage les oublis." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Choisis l'eau pour régler toi-même les apports." },
+          { "fr": "Compare aussi avec la fibre de coco." }
+        ],
+        "dont": [
+          { "fr": "Ne l'adopte pas en espérant une récolte plus grosse à coup sûr." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (planification commerciale) : « ne négligez pas la culture en sol » ; il faut une raison valable de choisir l'hydroponie plutôt que la terre. Penn State : les systèmes hydroponiques sont moins tolérants que ceux en sol. La coco fertilisée est traitée dans la page Cultiver en coco." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition", "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

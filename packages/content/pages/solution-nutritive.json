@@ -1,0 +1,129 @@
+{
+  "id": "solution-nutritive",
+  "domain": "14-hydroponie",
+  "title": { "fr": "Solution nutritive" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'est une solution nutritive, comment la préparer prudemment et quand la changer." },
+  "brief": { "fr": "Ce qu'est la solution, eau d'abord, concentrés en deux bacs, EC puis pH, plages avec leurs conditions, sécurité des acides, renouvellement. Aucune dose d'engrais : suivre la notice du produit." },
+  "body": [],
+  "related": ["mesurer-l-ec", "accumulation-de-sels", "comprendre-les-engrais", "macroelements", "calcium", "azote", "racines-brunes", "oxygenation-de-la-solution", "les-systemes-hydroponiques"],
+  "tags": ["hydroponie", "solution nutritive", "EC", "pH", "engrais"],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "flask",
+      "title": { "fr": "De l'eau et des sels" },
+      "text": { "fr": "La solution nutritive est de l'eau où l'on a dissous des engrais. Sans terre, c'est elle qui apporte à la plante tout ce dont elle a besoin." },
+      "details": {
+        "text": { "fr": "Oklahoma State : en hydroponie, les nutriments nécessaires sont apportés par une solution nutritive liquide. Penn State précise que les engrais sont des sels, qui peuvent corroder certains matériaux (d'où du matériel résistant, comme l'inox, pour agiter les concentrés)." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
+          { "label": "Penn State Extension, Hydroponics systems: nutrient solution programs and recipes", "url": "https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ton-eau",
+      "icon": "search",
+      "title": { "fr": "Commence par ton eau" },
+      "text": { "fr": "L'eau du robinet contient déjà des sels, qui changent l'EC et le pH. Une eau très alcaline, riche en bicarbonates, fait monter le pH de la solution." },
+      "details": {
+        "text": { "fr": "Oklahoma State : la toute première étape est de faire analyser l'eau (pH, conductivité électrique, alcalinité), car une eau de mauvaise qualité peut causer des toxicités ou carences dès le départ ou plus tard. Une eau très alcaline (au-delà de 75 ppm) fait monter le pH de la solution ; on peut retirer l'alcalinité par un engrais acide, un acide ajouté (phosphorique, citrique, vinaigre) ou l'osmose inverse. Aucun seuil propre au piment n'est donné." },
+        "sources": [
+          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "deux-bacs",
+      "icon": "container",
+      "title": { "fr": "Deux bacs pour les concentrés" },
+      "text": { "fr": "Si tu fais des concentrés, garde le calcium dans un bac, et les phosphates et sulfates dans l'autre. Mélangés en concentré, ils forment des dépôts qui bouchent les tuyaux." },
+      "details": {
+        "text": { "fr": "Penn State : « utiliser deux bacs pour les solutions concentrées » ; le calcium doit être séparé des phosphates et des sulfates, car des précipités peuvent boucher les goutteurs ; exemple : nitrate de calcium dans un bac, engrais 4-18-38 et sulfate de magnésium dans l'autre ; concentrés à 50, 100 ou 200 fois, plus solubles dans l'eau chaude ; engrais « qualité serre » plus purs et solubles. Ohio State (fiche tomate) : au centième de force, le calcium avec sulfate ou phosphate formerait du gypse et du phosphate insoluble ; le bac du calcium contient aussi le fer chélaté. La règle vaut pour les concentrés ; les engrais prêts à l'emploi du commerce suivent la notice de leur marque, dont l'ordre de mélange n'a été donné par aucune source universitaire lue : par prudence, suis l'ordre de la notice et ne mélange jamais deux concentrés purs." },
+        "sources": [
+          { "label": "Penn State Extension, Hydroponics systems: nutrient solution programs and recipes", "url": "https://extension.psu.edu/hydroponics-systems-nutrient-solution-programs-and-recipes", "grade": "B" },
+          { "label": "Ohio State University CFAES, Hydroponic nutrient solution for optimized greenhouse tomato production (HYG-1437)", "url": "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "dans-l-ordre",
+      "icon": "check",
+      "title": { "fr": "EC d'abord, pH ensuite" },
+      "text": { "fr": "Règle d'abord la richesse de la solution, mesurée par l'EC. Mesure le pH après, et vérifie les deux chaque jour à la même heure." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Mesure l'EC et amène-la dans la plage voulue." },
+          { "fr": "Brasse la solution, puis laisse le pH se stabiliser." },
+          { "fr": "Corrige le pH, petit à petit." },
+          { "fr": "Attends quelques minutes entre deux ajouts." },
+          { "fr": "Recontrôle le lendemain, à la même heure." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6722) : régler d'abord l'EC voulue ; « le pH doit toujours être vérifié après avoir amené l'EC dans la plage » ; remuer la solution et laisser la lecture se stabiliser (quelques minutes) ; ajouter l'acide ou la base lentement, attendre plusieurs minutes avant d'en remettre ; contrôler pH et EC chaque jour, à la même heure ; étalonner les sondes avec des solutions tampons. Voir Mesurer l'EC pour ne pas comparer des mesures prises autrement." },
+        "sources": [
+          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-plages",
+      "icon": "thermometer",
+      "figure": { "value": "0,8 – 1,8", "unit": "mS/cm", "label": { "fr": "EC citée pour les piments, avec un pH de 5,5 à 6" } },
+      "title": { "fr": "Une plage, pas un chiffre" },
+      "text": { "fr": "Pour les piments, une fiche cite une EC de 0,8 à 1,8 mS/cm et un pH de 5,5 à 6 dans la solution. Ce sont des repères généraux, pas une promesse pour ta variété." },
+      "details": {
+        "text": { "fr": "Oklahoma State (HLA-6722, tableau 2) : piments EC 0,8–1,8 mS/cm, pH 5,5–6,0 ; tomate EC 2,0–4,0, pH 6,0–6,5 ; aubergine 2,5–3,5 ; basilic 1,0–1,6. Texte : une solution pour culture hors sol a un pH de 5 à 6 (souvent 5,5) pour que la zone racinaire reste entre 6 et 6,5. La fiche ne dit ni la variété, ni le stade, ni le climat. Ohio State (tomate seulement) : EC d'environ 2,0 dS/m au premier stade, 2,4 au troisième, pH de 5,5 à 6,5 ; surveiller le pH de la zone racinaire. Ces valeurs de tomate ne se transposent pas au piment. Une seule fiche, de grade B, donne la plage piment : à lire comme un repère, pas comme une règle." },
+        "sources": [
+          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" },
+          { "label": "Ohio State University CFAES, Hydroponic nutrient solution for optimized greenhouse tomato production (HYG-1437)", "url": "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "corriger-le-ph",
+      "icon": "glove",
+      "title": { "fr": "Corriger le pH, avec prudence" },
+      "text": { "fr": "Les produits « pH moins » du commerce sont des acides forts. Mets gants et lunettes, ajoute-les en petites quantités, et range-les hors de portée des enfants." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mets des gants et des lunettes." },
+          { "fr": "Verse peu à la fois, puis attends et remesure." },
+          { "fr": "Range le flacon fermé, loin des enfants." }
+        ],
+        "dont": [
+          { "fr": "N'ajoute pas un acide ou une base d'un seul coup." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State : si le pH est trop haut, ajouter lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins » ; s'il est trop bas, de l'hydroxyde de potassium, du carbonate de potassium ou un « pH plus » ; attendre plusieurs minutes entre deux ajouts. Sécurité (grade D, par prudence) : la fiche de sécurité d'un « pH Down » du commerce (Emerald Harvest, 2019) indique de l'acide phosphorique à 40-45 %, « Danger », corrosif pour la peau, les yeux et les métaux, gants et protection des yeux, stockage sous clef, rinçage à l'eau 20 minutes en cas de contact. Aucune source A à C lue ne détaille la manipulation à la maison. Ohio State (tomate, serre) utilise un acide sulfurique dilué ; pas un usage conseillé ici." },
+        "sources": [
+          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" },
+          { "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (SDS), 22 octobre 2019", "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf", "grade": "D" },
+          { "label": "Ohio State University CFAES, Hydroponic nutrient solution for optimized greenhouse tomato production (HYG-1437)", "url": "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "changer-la-solution",
+      "icon": "recycle",
+      "figure": { "value": "2", "unit": "semaines", "label": { "fr": "entre deux changements complets, selon une fiche" } },
+      "title": { "fr": "Changer toute la solution" },
+      "text": { "fr": "Avec le temps, les proportions entre les sels se dérèglent. Une fiche conseille de remplacer toute la solution toutes les deux semaines, et de compléter l'eau bue entre-temps." },
+      "details": {
+        "text": { "fr": "Oklahoma State : de l'eau peut être ajoutée chaque jour pour remplacer celle que la plante consomme ; les rapports entre nutriments peuvent sortir des limites, causant carences et toxicités (le sel de table s'accumule par exemple) ; « il est conseillé de remplacer entièrement la solution nutritive toutes les deux semaines » (hydroponie en général, pas propre au piment). Roosta (2024), poivrons en seaux de 4 litres : solution changée chaque semaine pendant cinq semaines, puis tous les quatre jours, dans un essai de recherche ; ce rythme tient à ce petit volume. Colorado State (PlantTalk 2043) : une solution équilibrée et des sels et un pH contrôlés." },
+        "sources": [
+          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" },
+          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" },
+          { "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
