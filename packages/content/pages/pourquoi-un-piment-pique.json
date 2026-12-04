@@ -1,0 +1,208 @@
+{
+  "id": "pourquoi-un-piment-pique",
+  "domain": "27-science-du-piquant",
+  "title": {
+    "fr": "Pourquoi un piment pique"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que fait la capsaïcine dans ta bouche, et à quoi elle sert à la plante."
+  },
+  "brief": {
+    "fr": "Page d'explication en écrans. Mécanisme : Caterina et al. 1997 (récepteur de la capsaïcine, canal sensible à la chaleur nocive, grade A, résumé lu via PubMed). Raisons pour la plante : dissuasion dirigée (Tewksbury et Nabhan 2001, Nature ; Jordt et Julius 2002, Cell : les oiseaux ne sentent pas la capsaïcine, le récepteur de poulet y est insensible, grade A, résumés lus via PubMed) ; protection contre un champignon (Tewksbury et al. 2008, PNAS, piment sauvage C. chacoense, résumé lu via Europe PMC, grade A). Recueil UC Santa Cruz (grade B) pour les deux raisons en une phrase. Pas de généralisation aux variétés cultivées : dit. Aucun chiffre Scoville ni dose. Les trois pages liées (lieu de la capsaïcine, récepteur, Scoville) ne sont pas redites."
+  },
+  "body": [],
+  "related": [
+    "ou-se-trouve-la-capsaicine",
+    "le-recepteur-trpv1",
+    "echelle-de-scoville",
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "stress-et-piquant",
+    "capsaicine",
+    "scoville"
+  ],
+  "tags": [
+    "capsaïcine",
+    "piquant",
+    "science",
+    "oiseaux",
+    "champignon"
+  ],
+  "screens": [
+    {
+      "id": "une-molecule-du-fruit",
+      "icon": "flask",
+      "title": {
+        "fr": "Une molécule dans le fruit"
+      },
+      "text": {
+        "fr": "Le piment pique à cause de la capsaïcine, une molécule que la plante fabrique dans ses fruits. Elle n'a ni goût, ni odeur, ni couleur : c'est la sensation qu'elle provoque qui se remarque."
+      },
+      "details": {
+        "text": {
+          "fr": "Caterina et al. (1997) : la capsaïcine est l'ingrédient piquant principal des piments « forts ». Recueil UC Santa Cruz (Martin, 2016) : le piquant est dû à un complexe de composés ; la capsaïcine est un alcaloïde très stable, sans saveur, odeur ni couleur, que les papilles perçoivent à une partie par million ; elle commence à se former deux à trois semaines après le début du développement du fruit et augmente jusqu'à la maturité. Où elle se trouve dans le fruit : voir « Où se trouve la capsaïcine ? »."
+        },
+        "sources": [
+          {
+            "label": "Caterina et al. (1997), The capsaicin receptor: a heat-activated ion channel in the pain pathway, Nature 389 (résumé lu via PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          },
+          {
+            "label": "UC Santa Cruz (CASFS), Orin Martin, Peppers: from sweet to fiery (recueil 2016)",
+            "url": "https://www.ccfruitandnuts.ucanr.edu/sites/default/files/2025-05/Peppers-From-Sweet-to-Fiery.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-fausse-alerte",
+      "icon": "fire",
+      "title": {
+        "fr": "Une alerte de chaleur"
+      },
+      "text": {
+        "fr": "La capsaïcine active, sur tes nerfs, le capteur qui signale une chaleur dangereuse. Ton cerveau reçoit donc un vrai message de brûlure."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La capsaïcine touche un nerf de la bouche."
+          },
+          {
+            "fr": "Elle ouvre un petit canal : le récepteur TRPV1."
+          },
+          {
+            "fr": "Le nerf envoie un message de douleur."
+          },
+          {
+            "fr": "Ton cerveau croit à une brûlure."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Caterina et al. (1997) : la capsaïcine provoque une sensation de douleur brûlante en activant sélectivement des neurones sensoriels qui renseignent le système nerveux central sur des stimuli nocifs ; le récepteur isolé est un canal à cations, également activé par une hausse de température dans la plage nocive, donc un transducteur de stimuli thermiques douloureux. Le détail du canal est dans « Le récepteur TRPV1 ». Le résumé lu ne dit pas si le tissu est abîmé : le texte visible dit « message de brûlure » et rien de plus."
+        },
+        "sources": [
+          {
+            "label": "Caterina et al. (1997), The capsaicin receptor: a heat-activated ion channel in the pain pathway, Nature 389 (résumé lu via PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-quoi-faire",
+      "icon": "search",
+      "title": {
+        "fr": "Ce que la plante y gagne"
+      },
+      "text": {
+        "fr": "Les chercheurs ont étudié au moins deux raisons. La capsaïcine écarte certains animaux, et elle protège les graines d'un champignon."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Écarter les mammifères, qui détruisent les graines"
+          },
+          {
+            "fr": "Laisser passer les oiseaux, qui les dispersent"
+          },
+          {
+            "fr": "Protéger les graines d'un champignon"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le recueil UC Santa Cruz (Martin, 2016) résume deux raisons évolutives : un rôle antifongique, qui protège les graines des champignons, et la protection des gousses mûres contre des prédateurs sensibles (mammifères), pour que des consommateurs préférés (oiseaux) dispersent les graines. Les deux écrans suivants donnent les études d'origine. Ce sont des hypothèses étudiées sur des piments sauvages ; elles ne s'excluent pas."
+        },
+        "sources": [
+          {
+            "label": "UC Santa Cruz (CASFS), Orin Martin, Peppers: from sweet to fiery (recueil 2016)",
+            "url": "https://www.ccfruitandnuts.ucanr.edu/sites/default/files/2025-05/Peppers-From-Sweet-to-Fiery.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-oiseaux-ne-sentent-rien",
+      "icon": "eye",
+      "title": {
+        "fr": "Les oiseaux ne sentent rien"
+      },
+      "text": {
+        "fr": "Les oiseaux restent indifférents à la douleur de la capsaïcine : ils mangent le piment et dispersent ses graines. Les mammifères, eux, la sentent : le piment les décourage."
+      },
+      "details": {
+        "text": {
+          "fr": "Tewksbury et Nabhan (Nature 2001) : chez le piment, la capsaïcine décourage de façon sélective les prédateurs vertébrés de fruits sans écarter les disperseurs de graines plus efficaces (« dissuasion dirigée »). Jordt et Julius (Cell 2002) : le piment produit la capsaïcine, qui protège des mammifères prédateurs ; les oiseaux sont indifférents à son effet douloureux et servent donc de vecteurs de dispersion. Le récepteur de poulet, normalement insensible à la capsaïcine, le devient quand on y remplace une région du récepteur de rat ; il reste activé par la chaleur, car les oiseaux détectent la chaleur nocive. Les résumés lus ne disent pas quels mammifères ni quelles espèces de piment : le texte ne les nomme pas."
+        },
+        "sources": [
+          {
+            "label": "Tewksbury et Nabhan (2001), Directed deterrence by capsaicin in chilies, Nature 412 (résumé lu via PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11473305/",
+            "grade": "A"
+          },
+          {
+            "label": "Jordt et Julius (2002), Molecular basis for species-specific sensitivity to hot chili peppers, Cell 108 (résumé lu via PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11853675/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-champignon-a-tenir-loin",
+      "icon": "shield",
+      "title": {
+        "fr": "Un champignon à tenir loin"
+      },
+      "text": {
+        "fr": "Chez un piment sauvage, la capsaïcine protège les graines d'un champignon, le Fusarium. Des insectes piqueurs, en perçant les fruits, lui ouvrent la porte."
+      },
+      "details": {
+        "text": {
+          "fr": "Tewksbury et al. (PNAS 2008, résumé lu via Europe PMC) : chez Capsicum chacoense, naturellement polymorphe pour la production de capsaïcinoïdes, la part de plants qui en produisent varie selon les régions ; cette variation est liée aux dégâts d'un champignon pathogène des graines. Fusarium est la première cause de mort des graines avant leur dispersion, et les capsaïcinoïdes protègent expérimentalement les graines du Fusarium ; les insectes hémiptères facilitent l'entrée du Fusarium dans les fruits, et leur activité de piqûre prédit la part de plants qui produisent des capsaïcinoïdes. Étude sur un piment sauvage : elle ne dit pas que la capsaïcine protège ainsi une variété cultivée."
+        },
+        "sources": [
+          {
+            "label": "Tewksbury et al. (2008), Evolutionary ecology of pungency in wild chilies, PNAS 105 (résumé lu via Europe PMC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575311/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-mon-piment",
+      "icon": "plant",
+      "title": {
+        "fr": "Et mon piment à moi ?"
+      },
+      "text": {
+        "fr": "Ces explications viennent d'études sur des piments sauvages. Elles ne disent pas pourquoi une variété de ton jardin pique plus ou moins que sa voisine."
+      },
+      "details": {
+        "text": {
+          "fr": "Monographie du genre (Barboza et al. 2022) : le piquant est polymorphe chez plusieurs espèces sauvages (C. eximium, C. chacoense, C. baccatum, C. flexuosum) : des plants d'une même localité peuvent avoir des fruits piquants et des fruits doux ; il l'est aussi chez certains cultivars. Ce qui fait varier le piquant d'un fruit de variété cultivée est traité dans « Pourquoi deux fruits de la même variété piquent différemment » et « Stress et piquant » ; la façon de lire une valeur, dans « Échelle de Scoville »."
+        },
+        "sources": [
+          {
+            "label": "Barboza et al. (2022), Monograph of wild and cultivated chili peppers, PhytoKeys 200 (discussion de C. eximium)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

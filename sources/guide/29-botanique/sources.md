@@ -122,3 +122,28 @@ Sources remontées par le propriétaire depuis ses recherches ChatGPT ; chaque U
   · Pages : « Les espèces cultivées », « Différences entre espèces », « Espèces sauvages de Capsicum »
   · Ce qu'on y prend : Kondo, Matsushima et al. (Shinshu / Kyoto / Kindai, poster 14) — **Dalle Khursani**, piment népalais de tradition, est un allotétraploïde rare (2n = 4x = 48) confirmé par cytométrie et observation des chromosomes ; RAD-seq sur 54 accessions pour retrouver ses deux parents parmi les cinq espèces domestiquées. Vergnano (Turin, oral) — caractérisation à grande échelle du germoplasme Capsicum : diversité, domestication et **erreurs d'étiquetage taxonomique** fréquentes dans les collections. Adhikari & Lefebvre (INRAE GAFL, oral) — le piment d'Espelette AOP : 575 plantes génotypées (15 K SNP) et 708 phénotypées chez 23 producteurs sur ≈ 299 ha, première étude de la diversité interne de la population.
 
+
+
+## Pages du chapitre Comprendre le piment (2026-12-04)
+
+Pages : « Capsicum chinense », « Capsicum baccatum », « Capsicum frutescens » (écrans, `packages/content/pages/`). Textes gardés dans `tmp/`.
+
+- [Barboza et al. 2022, Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) — niveau **A**
+  · Lu le 2026-12-04, **texte complet** par l'API Europe PMC (`fullTextXML`, copie `tmp/barboza2022.xml`, texte `tmp/barboza2022.txt`), les pages de descriptions et de discussion des trois espèces.
+  · Droits : CC BY 4.0 (attribution Barboza et al. 2022).
+  · Ce qu'on y prend : *C. chinense* — 2 à 4 (5) fleurs par aisselle, corolle blanc terne ou verdâtre, anthères bleues ou gris-bleu, calice du fruit discoïde avec étranglement annulaire (« caractère le plus visible et le plus constant »), fruits très variables, graines pâles, écologie (forêts tropicales et subtropicales humides, 100-800 m, jusqu'à 1 800 m), domestication supposée en Amazonie, noms de culture (Habanero, Scotch Bonnet, Carolina Reaper…), délimitation difficile avec frutescens et annuum, débat sur le « complexe annuum » (Baral et Bosland 2004, Ibiza et al. 2012, Raveendar et al. 2017) ; *C. baccatum* — corolle blanche à taches jaune-vert, anthères blanches ou jaune pâle, port en zigzag, nœuds le plus souvent violets (var. baccatum sauvage), var. pendulum cultivée aux fruits pendants variables, piquant faible à modéré, écologie 150-1 900 m ; *C. frutescens* — arbuste de 0,3 à 1,5 m, fruits de 9 à 30 mm le plus souvent dressés, calice en coupe profonde sans étranglement, trois types brésiliens (Carvalho et al. 2017), écologie 10-1 500 m, Tabasco (Louisiane) et Malagueta (Brésil).
+  · Limite : la description du baccatum est celle de la var. baccatum sauvage ; aucun passage ne donne de règle de culture en pot.
+
+- [Rutgers Cooperative Extension, Ayeni et al. 2017, Production and Marketing of Habañero Peppers in New Jersey (FS1273)](https://extension.rutgers.edu/fs1273/) — niveau **B**
+  · Lu le 2026-12-04 avec WebFetch (après la redirection `njaes.rutgers.edu` vers `extension.rutgers.edu`).
+  · Ce qu'on y prend : habanero « de pleine saison », près de 200 jours pour des fruits mûrs ; plants repiqués deux à trois fois plus productifs que des semis directs ; fleurs qui tombent au-dessus de 32 °C de jour ; perte de feuilles, fruits abîmés et mort après une exposition prolongée sous 0 °C.
+  · Limite : habanero au champ dans le New Jersey, pas en pot ni en intérieur.
+
+- [UC Santa Cruz (CASFS), Orin Martin, Peppers: from sweet to fiery, recueil d'apprentissage 2016](https://www.ccfruitandnuts.ucanr.edu/sites/default/files/2025-05/Peppers-From-Sweet-to-Fiery.pdf) — niveau **B**
+  · Lu le 2026-12-04, PDF téléchargé et converti avec `pdftotext` (`tmp/uc-peppers.txt`).
+  · Ce qu'on y prend : les cinq espèces cultivées avec leurs noms d'usage (frutescens = tabasco, baccatum = ajís, chinense = habaneros, nom « chinense » inexact car l'espèce vient d'Amazonie).
+
+Tentés sans succès ou non trouvés :
+- Aucune fiche d'extension, de banque de gènes ou étude lue ne donne de règle de culture propre à *C. baccatum* ni à *C. frutescens* (froid, durée du cycle, pot, taille) ; une recherche web le 2026-12-04 n'a rendu que des semenciers, des pépinières et une fiche d'accession GRIN sans durée en jours. La phrase « le baccatum tolère mieux le froid que le chinense » (Wikipédia, grade E) n'est pas reprise.
+- Kew POWO : 403 aux robots (déjà noté plus haut), non cité dans ces pages.
+- La fiche Wikipédia citée plus haut (grade E) n'est pas utilisée pour les faits visibles de ces trois pages.

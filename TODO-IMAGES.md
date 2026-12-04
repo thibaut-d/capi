@@ -1857,3 +1857,36 @@ Les quatre repères complémentaires repérés à la relecture sont le gel, le c
 - **premieres-gelees** · Après le gel, des feuilles sombres et affaissées pendent de plants qui portent encore des piments. Photo libre de Famartin, recadrée, [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:2021-11-05_11_52_32_Pepper_plants_killed_by_frost_along_Indale_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg).
 - **les-mycorhizes** · Vue au microscope d’une racine de lin. Les petites formes sombres et ramifiées appartiennent au champignon. Photo libre de Msturmel, redimensionnée, [public-domain](https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhiza_microscope.jpg).
 - **pas-assez-de-lumiere** · À côté d’un piment compact, un jeune plant se penche, avec une tige fine et de grands écarts entre les feuilles. Image photoréaliste relue, prompt utilisé au manifeste.
+
+## Chapitre Comprendre le piment — pages du 2026-12-04
+
+Entrées facultatives : les écrans fonctionnent avec leur picto. Les photos libres de ces signes seraient préférables à une image générée si une licence claire existe.
+
+### guide/capsicum-chinense/le-collier-sous-le-fruit.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan du bas d'un fruit de piment chinense mûr (orange ou rouge) tenu par sa queue : le calice vert plat, en coupelle peu profonde, avec un étranglement net en forme de collier à la jonction avec la queue ; fond neutre clair.
+
+### guide/capsicum-baccatum/une-fleur-tachetee.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'une fleur de piment baccatum ouverte vue de face : pétales blancs en roue avec des taches vert-jaune au centre et anthères blanches ou jaune pâle ; fond vert flou.
+
+### guide/capsicum-frutescens/un-calice-en-coupe.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : petits fruits de piment frutescens dressés sur leur queue, rouges, étroits et pointus, chacun avec un calice vert profond en coupe qui entoure sa base, sans collier ; fond neutre clair.
+
+### guide/pourquoi-un-piment-pique/les-oiseaux-ne-sentent-rien.webp
+- Statut : todo
+- Taille : bandeau 3:1
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un petit oiseau perché sur une branche de piment sauvage, becquetant un petit fruit rouge, à côté de fruits rouges intacts ; lumière douce, fond naturel flou.
+

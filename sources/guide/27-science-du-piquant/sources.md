@@ -76,3 +76,25 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Pashkovskiy et al. 2023 — Post-harvest red- and far-red-light irradiation and low temperature induce the accumulation of carotenoids, capsaicinoids, and ascorbic acid in *Capsicum annuum* green pepper fruit](https://pmc.ncbi.nlm.nih.gov/articles/PMC10137640/) — *Foods* 12(8) : 1715, anglais ★★ · [DOI 10.3390/foods12081715](https://doi.org/10.3390/foods12081715) · Niveau A (preuve primaire)
   · Droits : **réutilisable** (CC BY 4.0)
   · Ce qu'on y prend (résumé lu) : des fruits verts récoltés, brièvement éclairés en rouge (660 nm) / rouge lointain (730 nm) puis gardés au frais, **accumulent caroténoïdes, capsaïcinoïdes et vitamine C** (phytochromes). Piste pour « que faire des fruits verts en fin de saison ? » : lumière + fraîcheur.
+
+
+## Pages du chapitre Comprendre le piment (2026-12-04)
+
+Page : « Pourquoi un piment pique » (écrans, `packages/content/pages/pourquoi-un-piment-pique.json`). Remplace, pour les faits visibles, l'usage de Wikipédia (grade E) noté plus haut pour cette page.
+
+- [Caterina et al. 1997, The capsaicin receptor: a heat-activated ion channel in the pain pathway, Nature 389 : 816-824](https://pubmed.ncbi.nlm.nih.gov/9349813/) — niveau **A**
+  · Lu le 2026-12-04 : **résumé** par l'outil PubMed (la page PubMed est bloquée aux robots par un mur de cookies). DOI : 10.1038/39807.
+  · Ce qu'on y prend : la capsaïcine, ingrédient piquant principal, provoque une douleur brûlante en activant des neurones sensoriels ; le récepteur est un canal à cations, aussi activé par une température dans la plage nocive.
+- [Tewksbury et Nabhan 2001, Directed deterrence by capsaicin in chilies, Nature 412 : 403-404](https://pubmed.ncbi.nlm.nih.gov/11473305/) — niveau **A**
+  · Lu le 2026-12-04 : **résumé** par l'outil PubMed. DOI : 10.1038/35086653.
+  · Ce qu'on y prend : la capsaïcine décourage de façon sélective les prédateurs vertébrés sans écarter les disperseurs de graines plus efficaces. Le texte complet n'est pas lu : espèces de mammifères et de piment non nommées dans la page.
+- [Jordt et Julius 2002, Molecular basis for species-specific sensitivity to « hot » chili peppers, Cell 108 : 421-430](https://pubmed.ncbi.nlm.nih.gov/11853675/) — niveau **A**
+  · Lu le 2026-12-04 : **résumé** par l'outil PubMed. DOI : 10.1016/s0092-8674(02)00637-2.
+  · Ce qu'on y prend : la capsaïcine protège des mammifères prédateurs ; les oiseaux y sont indifférents et dispersent les graines ; le récepteur de poulet est insensible à la capsaïcine mais activé par la chaleur, une région du récepteur de rat suffit à le rendre sensible.
+- [Tewksbury et al. 2008, Evolutionary ecology of pungency in wild chilies, PNAS 105](https://pmc.ncbi.nlm.nih.gov/articles/PMC2575311/) — niveau **A**
+  · Lu le 2026-12-04 : **résumé** par l'API Europe PMC (la page PMC renvoie un contrôle reCAPTCHA aux robots, le texte complet `fullTextXML` a renvoyé une erreur 500). DOI : 10.1073/pnas.0802691105.
+  · Ce qu'on y prend : *Capsicum chacoense*, polymorphe pour les capsaïcinoïdes ; *Fusarium* première cause de mort des graines avant dispersion ; protection expérimentale des graines ; insectes hémiptères qui facilitent l'entrée du champignon ; lien avec la part de plants piquants par population.
+- UC Santa Cruz (Martin 2016) et Barboza et al. 2022 : voir la section du même jour dans `sources/guide/29-botanique/sources.md` (UC : capsaïcine sans goût ni odeur, formation dès deux à trois semaines de développement du fruit, deux raisons évolutives en une phrase ; monographie : piquant polymorphe chez plusieurs espèces sauvages).
+
+Tentés sans succès :
+- Textes complets de Tewksbury et Nabhan 2001 (Nature, payant) et de Tewksbury et al. 2008 (PMC bloqué aux robots) : seuls les résumés sont lus ; la page ne donne donc aucun détail qui ne figure pas dans les résumés.
