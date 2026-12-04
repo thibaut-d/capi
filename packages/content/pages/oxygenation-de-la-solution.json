@@ -1,115 +1,256 @@
 {
   "id": "oxygenation-de-la-solution",
   "domain": "14-hydroponie",
-  "title": { "fr": "Oxygénation de la solution" },
+  "title": {
+    "fr": "Oxygénation de la solution"
+  },
   "level": 2,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras pourquoi les racines ont besoin d'air dans l'eau et comment le leur donner." },
-  "brief": { "fr": "Oxygène dissous : pourquoi, combien (poivron, un essai), pompe à air, température de l'eau, signes d'alerte, panne, Kratky. Valeurs avec leurs conditions." },
+  "summary": {
+    "fr": "Tu sauras pourquoi les racines ont besoin d'air dans l'eau et comment le leur donner."
+  },
+  "brief": {
+    "fr": "Oxygène dissous : pourquoi, combien (poivron, un essai), pompe à air, température de l'eau, signes d'alerte, panne, Kratky. Valeurs avec leurs conditions."
+  },
   "body": [],
-  "related": ["les-racines-ont-besoin-d-oxygene", "racines-brunes", "dwc", "kratky", "nft", "comprendre-les-racines", "solution-nutritive", "les-systemes-hydroponiques"],
-  "tags": ["hydroponie", "oxygène", "pompe à air", "température de l'eau", "racines"],
+  "related": [
+    "les-racines-ont-besoin-d-oxygene",
+    "racines-brunes",
+    "dwc",
+    "kratky",
+    "nft",
+    "comprendre-les-racines",
+    "solution-nutritive",
+    "les-systemes-hydroponiques"
+  ],
+  "tags": [
+    "hydroponie",
+    "oxygène",
+    "pompe à air",
+    "température de l'eau",
+    "racines"
+  ],
   "screens": [
     {
       "id": "pourquoi",
       "icon": "drop",
-      "title": { "fr": "Les racines respirent" },
-      "text": { "fr": "Les racines respirent, même plongées dans l'eau. Elles prennent l'oxygène qui y est dissous, et sans lui elles s'abîment et la plante pousse moins." },
+      "title": {
+        "fr": "Les racines respirent"
+      },
+      "text": {
+        "fr": "Les racines respirent, même plongées dans l'eau. Elles prennent l'oxygène qui y est dissous, et sans lui elles s'abîment et la plante pousse moins."
+      },
       "details": {
-        "text": { "fr": "Roosta (2024) : l'oxygène du milieu est indispensable au développement des racines et au métabolisme ; en manque, la plante subit une hypoxie. Qin et Ferrarezi (HortScience, 2025), dans leur introduction qui cite d'autres études : un oxygène dissous sous 3 à 4 mg/L freine souvent la croissance des racines et des pousses, avec hypoxie et brunissement des racines et moindre consommation d'eau. Les pages Les racines ont besoin d'oxygène et Comprendre les racines expliquent la respiration en substrat." },
+        "text": {
+          "fr": "Roosta (2024) : l'oxygène du milieu est indispensable au développement des racines et au métabolisme ; en manque, la plante subit une hypoxie. Qin et Ferrarezi (HortScience, 2025), dans leur introduction qui cite d'autres études : un oxygène dissous sous 3 à 4 mg/L freine souvent la croissance des racines et des pousses, avec hypoxie et brunissement des racines et moindre consommation d'eau. Les pages Les racines ont besoin d'oxygène et Comprendre les racines expliquent la respiration en substrat."
+        },
         "sources": [
-          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" },
-          { "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744", "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml", "grade": "A" }
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744",
+            "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "combien",
       "icon": "science",
-      "figure": { "value": "5,3", "unit": "mg/L", "label": { "fr": "d'oxygène dissous, niveau le plus haut testé sur poivrons" } },
-      "title": { "fr": "Combien d'oxygène ?" },
-      "text": { "fr": "Dans une étude sur poivrons en seaux, l'oxygène le plus élevé testé, 5,3 mg par litre, donnait les meilleures racines. Plus bas, la croissance baissait quand l'azote venait de l'ammonium." },
+      "figure": {
+        "value": "5,3",
+        "unit": "mg/L",
+        "label": {
+          "fr": "d'oxygène dissous, le maximum essayé sur poivron doux"
+        }
+      },
+      "title": {
+        "fr": "Combien d'oxygène ?"
+      },
+      "text": {
+        "fr": "Sur un poivron doux en seau de 4 litres, plus il y avait d'oxygène, mieux les racines poussaient, jusqu'à 5,3 mg par litre, le maximum essayé. Pour un piment fort, on ne sait pas."
+      },
       "details": {
-        "text": { "fr": "Roosta (2024) : poivron doux « California Wonder », seaux de 4 litres avec couvercle, 4 plants par seau, azote 5 mM sous forme de nitrate de calcium ou de sulfate d'ammonium, quatre niveaux d'oxygène dissous (1,8 ; 2,6 ; 3,8 ; 5,3 ± 0,2 mg/L), pH 6 à 6,8 tamponné, récolte 10 semaines après la mise en seau. Avec l'ammonium, la plupart des mesures de croissance baissent aux trois niveaux les plus bas. Avec le nitrate, l'oxygène le plus haut augmente nettement la croissance des racines. Conclusion de l'auteur : en culture flottante, ne pas descendre sous 5,3 mg/L (le résumé donne 3,8 mg/L pour l'ammonium et 5,3 pour le nitrate). Une variété, un poivron doux : aucune donnée sur piment fort. Virginia Cooperative Extension donne comme repère en DWC : idéal 7 à 10 ppm, minimum 4 ppm (leur essai a mesuré 5,23 en moyenne)." },
+        "text": {
+          "fr": "Roosta (2024) : poivron doux « California Wonder », seaux de 4 litres avec couvercle, 4 plants par seau, azote 5 mM sous forme de nitrate de calcium ou de sulfate d'ammonium, quatre niveaux d'oxygène dissous (1,8 ; 2,6 ; 3,8 ; 5,3 ± 0,2 mg/L), pH 6 à 6,8 tamponné, récolte 10 semaines après la mise en seau. Le gain de croissance des racines avec l'oxygène le plus haut concerne les plants nourris au nitrate ; avec l'ammonium, la plupart des mesures de croissance baissent aux trois niveaux les plus bas. Conclusion de l'auteur : en culture flottante, ne pas descendre sous 5,3 mg/L (le résumé donne 3,8 mg/L pour l'ammonium et 5,3 pour le nitrate) ; 5,3 est le maximum essayé, pas un optimum prouvé. Désaccord avec Virginia Cooperative Extension, qui donne en DWC (épinard, persil) un idéal de 7 à 10 ppm et un minimum de 4 ppm (leur essai a mesuré 5,23 en moyenne) : les deux repères ne portent ni sur la même plante ni sur la même question. Une variété, un poivron doux : aucune donnée sur piment fort."
+        },
         "sources": [
-          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" },
-          { "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)", "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html", "grade": "B" }
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pompe-a-air",
       "icon": "container",
-      "title": { "fr": "La pompe à air" },
-      "text": { "fr": "Une pompe à air envoie de l'air dans une pierre poreuse, au fond du réservoir. Les bulles brassent l'eau et y font entrer de l'oxygène." },
+      "title": {
+        "fr": "La pompe à air"
+      },
+      "text": {
+        "fr": "Une pompe à air envoie de l'air dans une pierre poreuse, au fond de la cuve d'eau. Les bulles brassent l'eau et y font entrer de l'oxygène."
+      },
       "details": {
-        "text": { "fr": "Oklahoma State : dans le système à culture en eau, une pompe à air alimente la pierre à bulles qui oxygène la solution pour les racines. Roosta (2024) : une pompe à air de 2 W, avec une arrivée d'air réglée par seau de 4 litres, un oxygène suivi chaque jour au mesureur. Qin et Ferrarezi (2025), sur salades et roquette en DWC (pas du piment) : quatre pierres de 5,1 cm sur une pompe, oxygène dissous entre 6,5 et 8 mg/L ; ils notent que ces diffuseurs consomment beaucoup d'énergie à grande échelle. UF IFAS : les pompes à air doivent tourner en continu." },
+        "text": {
+          "fr": "Oklahoma State : dans le système à culture en eau, une pompe à air alimente la pierre à bulles qui oxygène la solution pour les racines. Roosta (2024) : une pompe à air de 2 W, avec une arrivée d'air réglée par seau de 4 litres, un oxygène suivi chaque jour au mesureur. Qin et Ferrarezi (2025), sur salades et roquette en DWC (pas du piment) : quatre pierres de 5,1 cm sur une pompe, oxygène dissous entre 6,5 et 8 mg/L ; ils notent que ces diffuseurs consomment beaucoup d'énergie à grande échelle. UF IFAS : les pompes à air doivent tourner en continu."
+        },
         "sources": [
-          { "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)", "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html", "grade": "B" },
-          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" },
-          { "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744", "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml", "grade": "A" },
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744",
+            "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml",
+            "grade": "A"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "eau-fraiche",
       "icon": "thermometer",
-      "figure": { "value": "20 – 24", "unit": "°C", "label": { "fr": "zone des racines citée par deux fiches" } },
-      "title": { "fr": "Garde l'eau fraîche" },
-      "text": { "fr": "Plus l'eau est chaude, moins elle garde d'oxygène. Deux fiches visent une eau d'environ 20 à 24 °C pour les cultures hydroponiques en général." },
+      "figure": {
+        "value": "20 – 24",
+        "unit": "°C",
+        "label": {
+          "fr": "zone souvent visée pour les racines"
+        }
+      },
+      "title": {
+        "fr": "Garde l'eau fraîche"
+      },
+      "text": {
+        "fr": "Plus l'eau est chaude, moins elle garde d'oxygène. Pour les cultures en eau en général, on vise souvent entre 20 et 24 °C."
+      },
       "details": {
-        "text": { "fr": "Qin et Ferrarezi (2025) : l'oxygène dissous varie à l'inverse de la température de l'eau ; les producteurs règlent souvent l'oxygène en réglant la température ; ils citent une étude sur concombre où refroidir de 33 à 22 °C a fait passer l'oxygène de 5 à 8 mg/L. Colorado State : température optimale de la zone racinaire de 68 à 72 °F (20 à 22 °C). Oklahoma State (HLA-6722) : eau de 72 à 75 °F (22 à 24 °C). Ce sont des valeurs générales, non propres au piment ." },
+        "text": {
+          "fr": "Qin et Ferrarezi (2025) : l'oxygène dissous varie à l'inverse de la température de l'eau ; les producteurs règlent souvent l'oxygène en réglant la température ; ils citent une étude sur concombre où refroidir de 33 à 22 °C a fait passer l'oxygène de 5 à 8 mg/L. Colorado State : température optimale de la zone racinaire de 68 à 72 °F (20 à 22 °C). Oklahoma State (HLA-6722) : eau de 72 à 75 °F (22 à 24 °C). Ce sont des valeurs générales, non propres au piment . Les deux plages se recouvrent à peine : 20 à 22 °C (Colorado State) et 22 à 24 °C (Oklahoma State), d'où « entre 20 et 24 »."
+        },
         "sources": [
-          { "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744", "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml", "grade": "A" },
-          { "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
-          { "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" }
+          {
+            "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744",
+            "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml",
+            "grade": "A"
+          },
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "signes",
       "icon": "eye",
-      "title": { "fr": "Les signes d'alerte" },
-      "text": { "fr": "Des racines brunes, molles, avec peu de petits poils, ou une plante qui ralentit, peuvent signaler un manque d'oxygène. Plusieurs maladies se ressemblent : ce n'est jamais une preuve." },
+      "title": {
+        "fr": "Les signes d'alerte"
+      },
+      "text": {
+        "fr": "Des racines brunes, molles, avec peu de petits poils, ou une plante qui ralentit, peuvent signaler un manque d'oxygène. Plusieurs maladies se ressemblent : ce n'est jamais une preuve."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Racines brunes, molles ou rabougries" },
-          { "fr": "Peu de petits poils sur les racines" },
-          { "fr": "Pousses et racines qui grandissent moins" }
+          {
+            "fr": "Racines brunes, molles ou rabougries"
+          },
+          {
+            "fr": "Peu de petits poils sur les racines"
+          },
+          {
+            "fr": "Pousses et racines qui grandissent moins"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Colorado State : la pourriture à Pythium est la maladie racinaire la plus courante en hydroponie ; un oxygène dissous bas la favorise ; racines brunes, peu de poils, molles ou rabougries ; les symptômes de plusieurs agents se ressemblent et un diagnosticien peut être nécessaire ; ces agents attaquent surtout des plantes déjà stressées. Roosta (2024) et Qin & Ferrarezi (2025) : croissance réduite et brunissement sous oxygène bas. La page Racines brunes guide le diagnostic." },
+        "text": {
+          "fr": "Colorado State : la pourriture à Pythium est la maladie racinaire la plus courante en hydroponie ; un oxygène dissous bas la favorise ; racines brunes, peu de poils, molles ou rabougries ; les symptômes de plusieurs agents se ressemblent et un diagnosticien peut être nécessaire ; ces agents attaquent surtout des plantes déjà stressées. Roosta (2024) et Qin & Ferrarezi (2025) : croissance réduite et brunissement sous oxygène bas. La page Racines brunes guide le diagnostic."
+        },
         "sources": [
-          { "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems", "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/", "grade": "B" },
-          { "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281", "url": "https://doi.org/10.1186/s12870-024-04943-7", "grade": "A" }
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          },
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "si-la-pompe-s-arrete",
       "icon": "timer",
-      "title": { "fr": "Si la pompe s'arrête" },
-      "text": { "fr": "En eau profonde, l'air des racines vient de la pompe : une panne coupe l'air. Par prudence, garde un moyen d'aérer l'eau en secours." },
+      "title": {
+        "fr": "Si la pompe s'arrête"
+      },
+      "text": {
+        "fr": "En eau profonde, l'air des racines vient de la pompe : une panne coupe l'air. Par prudence, garde un moyen d'aérer l'eau en secours."
+      },
       "details": {
-        "text": { "fr": "UF IFAS : en DWC, racines sensibles aux maladies si l'oxygène baisse, et pompes à air à faire tourner en continu. Aucune source lue ne chiffre la durée de panne tolérée par un piment. Le conseil d'un secours d'air est un conseil de bon sens, donné par prudence, non tiré d'une étude." },
+        "text": {
+          "fr": "UF IFAS : en DWC, racines sensibles aux maladies si l'oxygène baisse, et pompes à air à faire tourner en continu. Aucune source lue ne chiffre la durée de panne tolérée par un piment. Le conseil d'un secours d'air est un conseil de bon sens, donné par prudence, non tiré d'une étude."
+        },
         "sources": [
-          { "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)", "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/", "grade": "B" }
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "sans-pompe",
       "icon": "leaf",
-      "title": { "fr": "Sans pompe : l'air du vide" },
-      "text": { "fr": "Dans un Kratky, l'air vient du vide qui grandit au-dessus de l'eau. Ne remonte jamais le niveau une fois les racines sorties dans l'air." },
+      "title": {
+        "fr": "Sans pompe : l'air du vide"
+      },
+      "text": {
+        "fr": "Dans un Kratky, l'air vient du vide qui grandit au-dessus de l'eau. Ne remonte pas le niveau une fois que les racines sont sorties dans l'air."
+      },
       "details": {
-        "text": { "fr": "Kratky (Université d'Hawaï, 2004) : les racines du haut restent dans l'air humide, celles du bas dans la solution ; les racines dans l'air deviennent plus épaisses et plus ramifiées pour absorber plus d'oxygène ; remonter le niveau de plus de 2 cm après ce moment peut blesser la plante (règle : le niveau peut rester ou baisser, jamais monter, sinon les racines se noient). Décrit pour laitue, concombre et tomate, pas pour le piment." },
+        "text": {
+          "fr": "Kratky (Université d'Hawaï, 2004) : les racines du haut restent dans l'air humide, celles du bas dans la solution ; les racines dans l'air deviennent plus épaisses et plus ramifiées pour absorber plus d'oxygène ; remonter le niveau de plus de 2 cm après ce moment peut blesser la plante (règle : le niveau peut rester ou baisser, jamais monter, sinon les racines se noient). Décrit pour laitue, concombre et tomate, pas pour le piment."
+        },
         "sources": [
-          { "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648", "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf", "grade": "B" }
+          {
+            "label": "Kratky, B.A. (2004), A suspended pot, non-circulating hydroponic method, Acta Horticulturae 648",
+            "url": "https://www3.ctahr.hawaii.edu/hawaii/downloads/A_Suspended_Pot_Non-circulating_Hydroponic_method.pdf",
+            "grade": "B"
+          }
         ]
       }
     }
