@@ -70,7 +70,14 @@ export function loadAllCards(lang: string, fetcher: typeof fetch = fetch): Promi
       Array.from({ length: catalogueParts(first) - 1 }, (_, i) => fetchPart(lang, i + 2, fetcher)),
     );
     // Rien n'est versé avant que toutes les parties soient là : la grille ne reste jamais à moitié remplie.
-    const added = [first, ...others].reduce((sum, part) => sum + mergeCards(document, part), 0);
+    // Les cartes versées sont masquées, donc invisibles à moitié versées ; mais les verser toutes d'un coup
+    // faisait une seule tâche longue (≈ 130 ms, Lighthouse /fr/varietes/ 2026-12-04). Une partie par tâche :
+    // le navigateur garde la main entre deux (défilement, saisie dans la recherche).
+    let added = 0;
+    for (const [i, part] of [first, ...others].entries()) {
+      if (i > 0) await new Promise<void>((resolve) => setTimeout(resolve, 0));
+      added += mergeCards(document, part);
+    }
     window.dispatchEvent(new CustomEvent(CARDS_ADDED, { detail: { added } }));
     return added;
   })().catch((error: unknown) => {

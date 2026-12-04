@@ -110,7 +110,8 @@ describe('varietyCardProps (carte pleine)', () => {
   });
 
   it('porte la photo héros et sa pastille d’attribution', () => {
-    expect(props.image).toBe('/images/varieties/carolina-reaper/hero.webp');
+    expect(props.image).toBe('/images/varieties/carolina-reaper/hero-640.webp');
+    expect(props.imageSrcset).toMatch(/hero-640\.webp 640w, \/images\/varieties\/carolina-reaper\/hero\.webp \d+w$/);
     expect(props.imageAlt).toBe('Des Carolina Reaper mûrs');
     expect(props.creditLabel).toBe('CC BY-SA');
     expect(props.creditHref).toBe('https://commons.wikimedia.org/wiki/File:Reaper.jpg');

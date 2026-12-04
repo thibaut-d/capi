@@ -11,7 +11,8 @@
     "typecheck": "astro check && tsc --noEmit -p tsconfig.e2e.json",
     "e2e": "playwright test",
     "lighthouse": "cross-env STAGE=production astro build && lhci autorun",
-    "images": "node scripts/build-images.mjs"
+    "images": "node scripts/build-images.mjs",
+    "thumbs": "node scripts/build-thumbs.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^6.0.6",

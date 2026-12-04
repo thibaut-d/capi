@@ -17,6 +17,11 @@ type Score = { icon: string; label: string; value: number; outOf: string; locale
 type Credit = { creditLabel: string; creditHref?: string; creditTitle?: string };
 type Picture = { image: string; imageAlt: string; imageWidth: number; imageHeight: number };
 
+/** Largeur des vignettes `hero-640.webp` (scripts/build-thumbs.mjs) : une carte n'a pas besoin de l'original. */
+export const THUMB_WIDTH = 640;
+/** Largeur de la photo d'une carte pleine : une, deux ou trois colonnes (global.css, `.card-grid`). */
+export const CARD_IMAGE_SIZES = '(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw';
+
 /** Ce qu'il faut pour habiller une carte : la langue, les libellés, la culture, les images. */
 export type CardContext = {
   lang: Lang;
@@ -27,7 +32,7 @@ export type CardContext = {
   level?: 2 | 3;
 };
 
-export type VarietyCardProps = Partial<Picture> & Partial<Credit> & {
+export type VarietyCardProps = Partial<Picture> & Partial<Credit> & { imageSrcset?: string; imageSizes?: string; } & {
   href: string; dataId: string; crop: string; name: string; f1?: string; kicker: string; tier?: string; tierTag?: string; level?: 2 | 3;
   compareLabel: string; scores: Score[]; aromas: Icon[]; facts: Icon[]; highlights: Icon[];
 };
@@ -47,9 +52,16 @@ const common = (v: Variety, ctx: CardContext) => {
   const range = ([a, b]: readonly [number, number]) => (a === b ? num(a) : `${num(a)} – ${num(b)}`);
 
   const entry = card.heroImage ? images.find((i) => i.path === card.heroImage) : undefined;
+  // Une couverture plus large que la vignette est servie en vignette (`src`) ; l'original reste proposé
+  // dans `srcset` aux écrans denses. Sans vignette (photo déjà étroite), l'original seul.
+  const full = entry ? `/images/varieties/${entry.path}` : undefined;
+  const thumb = entry && full && /\/hero\.webp$/.test(entry.path) && entry.width > THUMB_WIDTH ? full.replace(/hero\.webp$/, `hero-${THUMB_WIDTH}.webp`) : undefined;
   const picture: Partial<Picture> = entry
-    ? { image: `/images/varieties/${entry.path}`, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
+    ? { image: full!, imageAlt: pick(entry.alt, lang), imageWidth: entry.width, imageHeight: entry.height }
     : {};
+  /** La photo des cartes du catalogue (pleine et compacte) : la vignette quand il y en a une. */
+  const cardPicture: Partial<Picture> = thumb ? { ...picture, image: thumb } : picture;
+  const srcset = thumb && entry ? { imageSrcset: `${thumb} ${THUMB_WIDTH}w, ${full} ${entry.width}w`, imageSizes: CARD_IMAGE_SIZES } : {};
   // Provenance : la même pour toutes les images, en bas à droite (charte § 2).
   const source = entry ? imageCreditOf(entry, T) : undefined;
   const credit: Partial<Credit> = source
@@ -104,6 +116,8 @@ const common = (v: Variety, ctx: CardContext) => {
     // La photo reste à part : le rail de la fiche longue la reprend, mais pas le lien ni le niveau
     // de titre (la carte résumé n'est qu'un rappel, sans élément focalisable — design § 4.3).
     picture,
+    cardPicture,
+    srcset,
     identity: {
       href: `/${lang}/varietes/${card.id}/`,
       // Le crochet de la barre de recherche des Variétés (tâche 6, spec catalogue § 3) : elle
@@ -124,11 +138,12 @@ const common = (v: Variety, ctx: CardContext) => {
 
 /** La carte pleine (§ 3) : plus l'espèce, les arômes et les une ou deux particularités. */
 export const varietyCardProps = (v: Variety, ctx: CardContext): VarietyCardProps => {
-  const { card, identity, picture, credit, tier, scores, facts } = common(v, ctx);
+  const { card, identity, cardPicture, srcset, credit, tier, scores, facts } = common(v, ctx);
   const { T } = ctx;
   return {
     ...identity,
-    ...picture,
+    ...cardPicture,
+    ...srcset,
     ...credit,
     ...tier,
     kicker: speciesKicker(card.species, T('speciesOther')),
@@ -165,11 +180,11 @@ export const varietySummaryProps = (v: Variety, ctx: CardContext): VarietySummar
 
 /** La carte compacte : une ligne et demie ; une fiche `infoOnly` y dit son absence, sans notes. */
 export const varietyCardCompactProps = (v: Variety, ctx: CardContext): VarietyCardCompactProps => {
-  const { card, identity, picture, credit, tier, scores, facts } = common(v, ctx);
+  const { card, identity, cardPicture, credit, tier, scores, facts } = common(v, ctx);
   const { T } = ctx;
   // Fiche « information seulement » : ni notes, ni chiffres — on ne les a pas, on dit pourquoi.
   if (card.unavailableReason) {
-    return { ...identity, ...picture, ...credit, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
+    return { ...identity, ...cardPicture, ...credit, unavailable: T('notSold'), unavailableNote: T(REASON_KEY[card.unavailableReason]) };
   }
-  return { ...identity, ...picture, ...credit, ...tier, scores, facts: facts(false) };
+  return { ...identity, ...cardPicture, ...credit, ...tier, scores, facts: facts(false) };
 };

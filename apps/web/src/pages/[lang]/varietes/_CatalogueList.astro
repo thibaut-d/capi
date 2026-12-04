@@ -44,7 +44,8 @@ const notSold = withInfoOnly ? all.filter((v) => v.kind === 'infoOnly') : [];
 {/* `data-catalogue-partial` : il manque des cartes, l'îlot de filtres doit aller chercher le reste. */}
 <div data-catalogue-source data-catalogue-partial={varieties.length < sorted.length || undefined} data-catalogue-parts={parts}>
   <CardGrid>
-    {varieties.map((v) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} />)}
+    {/* Première rangée (trois cartes sur ordinateur) : photos chargées tout de suite, la première en priorité ; le reste attend le défilement. */}
+    {varieties.map((v, i) => <VarietyCard {...varietyCardProps(v, ctx(v, 2))} eager={offset === 0 && i < 3 ? (i === 0 ? 'high' : true) : false} />)}
   </CardGrid>
   {/* Le bouton « Voir plus » de l'îlot de filtres vient ici, sous les cartes. */}
   <div class="show-more-slot" data-catalogue-more></div>

@@ -30,6 +30,11 @@ type Props = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  /** Vignette en `src`, original en `srcset` : la carte montre sa photo à 400 px, pas à 1 200. */
+  imageSrcset?: string;
+  imageSizes?: string;
+  /** Photo du premier écran : chargée tout de suite (la première, en priorité) au lieu d'attendre le défilement. */
+  eager?: boolean | 'high';
   creditLabel?: string;
   /** Fournis par la projection ; la carte ne fait pas de lien sur sa photo, toute la carte mène déjà à la fiche. */
   creditHref?: string;
@@ -42,7 +47,7 @@ type Props = {
   highlights?: Icon[];
 };
 const {
-  href, dataId, crop, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight,
+  href, dataId, crop, name, f1, compareLabel, kicker, tier, tierTag, level = 2, image, imageAlt, imageWidth, imageHeight, imageSrcset, imageSizes, eager = false,
   creditLabel, scores = [], aromas = [], facts = [], highlights = [],
 } = Astro.props;
 const Title = level === 3 ? 'h3' : 'h2';
@@ -57,7 +62,7 @@ const longest = Math.max(...name.split(/\s+/).map((word) => word.length), 5);
   <div class="vcard__top">
     {image ? (
       <div class="vcard__media">
-        <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} loading="lazy" />
+        <img class="vcard__thumb" src={image} alt={imageAlt ?? ''} width={imageWidth} height={imageHeight} srcset={imageSrcset} sizes={imageSrcset ? imageSizes : undefined} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager === 'high' ? 'high' : undefined} />
         {creditLabel && <ImageCredit label={creditLabel} />}
       </div>
     ) : (
