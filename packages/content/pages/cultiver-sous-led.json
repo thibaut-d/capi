@@ -1,0 +1,129 @@
+{
+  "id": "cultiver-sous-led",
+  "domain": "16-environnements",
+  "title": { "fr": "Cultiver sous LED" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quand une lampe LED aide un plant, combien d'heures l'allumer et comment régler sa hauteur." },
+  "brief": { "fr": "Cultiver sous LED, seulement ce que les sources disent. Quand une lampe aide (UMD, Iowa State : complément ou seule source ; lampes de maison insuffisantes), heures (UMN plantules 12-16 h avec une nuit ; Iowa State 14 h, 8-16 ; USask 12-16 ; UNH : le piment n'a pas besoin d'obscurité, une seule affirmation), hauteur (UMN 10 cm au plus et 5 cm idéal pour des plantules ; UNH et USask : brûlure = remonter, étirement = rapprocher ; PPFD baisse avec la distance), chaleur (OSU, UMN : LED peu de chaleur mais boîtier chaud, Kusuma 85 °C de jonction ; UC IPM : nouaison perturbée sous 58 °F la nuit ou au-dessus de 85 °F le jour). Cohérent avec « Pas assez de lumière » : aucune source lue ne donne distance, durée ni puissance pour un piment adulte sous LED ; dit tel quel. Sources : sources/guide/16-environnements/sources.md, section Pages du chapitre Installer (2026-12-04). Pas d'image : picto." },
+  "body": [],
+  "related": ["pas-assez-de-lumiere", "eviter-les-plantules-qui-filent", "choisir-une-led-horticole", "cultiver-en-tente", "securite-electrique-et-eau", "stress-du-a-la-chaleur", "choisir-son-emplacement"],
+  "tags": ["lampe", "LED", "lumière", "heures d'éclairage", "chaleur"],
+  "screens": [
+    {
+      "id": "quand-une-lampe-aide",
+      "icon": "sun",
+      "title": { "fr": "Quand une lampe aide" },
+      "text": { "fr": "Une lampe aide quand la fenêtre ne donne pas assez de lumière, par exemple quand les jours sont courts. Elle peut compléter le jour, ou le remplacer." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur en général) : la lumière artificielle peut compléter la lumière naturelle ou être la seule source. Iowa State (plantes d'intérieur et semis) : presque toutes les plantes profiteraient d'un complément pendant la saison sombre, et beaucoup en profitent toute l'année. Université du Minnesota : pour des plantules, des lampes fluorescentes ou LED valent bien mieux que la seule lumière naturelle, même en serre. UC IPM (piment) : la pollinisation se fait mal à faible lumière. Aucune source lue ne dit qu'un piment adulte a besoin d'une lampe, ni de quelle puissance : voir « Pas assez de lumière »." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "une-lampe-pour-plantes",
+      "icon": "sun",
+      "title": { "fr": "Une lampe faite pour les plantes" },
+      "text": { "fr": "Les lampes de la maison donnent trop peu de lumière utile à une plante. Prends une lampe pour plantes : « Choisir une LED horticole » explique son étiquette." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la plupart des lampes de maison ou de bureau, surtout les ampoules à incandescence et leurs imitations économes, ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps. RHS (plantes d'intérieur) : les ampoules domestiques ordinaires ne conviennent pas, l'intensité est trop faible. Nuance de l'extension du New Hampshire : pour des semis, de simples réglettes LED ou fluorescentes du commerce peuvent suffire, et l'Université du Minnesota dit que des tubes fluorescents blancs standard donnent aussi une lumière correcte aux plantules. Ces nuances portent sur des plantules, pas sur un piment adulte." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-heures",
+      "icon": "clock",
+      "figure": { "value": "12 à 16", "unit": "h", "label": { "fr": "de lampe par jour, pour les jeunes plants" } },
+      "title": { "fr": "Combien d'heures d'éclairage ?" },
+      "text": { "fr": "Pour les jeunes plants, compte 12 à 16 heures de lampe par jour, avec une vraie nuit sans lumière. Pour un piment adulte, on ne connaît pas de durée sûre : demande conseil à une jardinerie." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : 12 à 16 heures de lumière par jour ; ne pas laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'une période d'obscurité chaque nuit. Iowa State (plantes d'intérieur et semis) : 14 heures par jour, que la minuterie garde entre 8 et 16 heures ; la lumière d'une pièce voisine peut troubler la nuit des plantes qui fleurissent selon la durée du jour. Université de la Saskatchewan (jardin d'intérieur, page qui reprend un texte de vendeur) : 12 heures d'éclairage et 12 d'obscurité, et plus de lumière ne donne pas automatiquement plus de récolte. RHS : environ 16 heures pour des semis. Les sources divergent un peu et portent toutes sur des semis ou des plantes d'intérieur. Une seule affirmation, issue d'un webinaire résumé par l'extension du New Hampshire, dit que le piment n'a pas besoin d'une période sombre, à la différence de la tomate ; nous gardons la nuit sans lampe, qui est le conseil général. Aucune source lue ne donne la durée d'éclairage d'un piment adulte. Demande un avis à la jardinerie ou au vendeur de la lampe, en disant que c'est pour un piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "ruler",
+      "title": { "fr": "Règle la hauteur de la lampe" },
+      "text": { "fr": "Plus la lampe est loin, moins elle éclaire. Garde-la près des plantules, puis remonte-la à mesure que les plants grandissent." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Pose la lampe comme le dit sa notice." },
+          { "fr": "Regarde les feuilles du haut chaque jour." },
+          { "fr": "Feuilles brûlées ou blanchies : remonte la lampe." },
+          { "fr": "Tiges longues et fines : rapproche-la, ou allume-la plus longtemps." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : lampes à 10 cm au plus du haut des plantules, 5 cm idéal, suspendues à des chaînes pour les remonter ; le manque de lumière est la grande cause des tiges longues et maigres. Sa fiche sur les plantes d'intérieur : le PPFD baisse quand on s'éloigne de la lampe, 10 à 15 cm pour des plantules, 15 à 30 cm pour des plantes d'intérieur à fleurs, et une bonne distance compte même en LED. Extension du New Hampshire : réglettes à 10 à 15 cm au-dessus des plants ; si des plantules brûlent, remonter la lampe ; si elles s'étirent, la rapprocher ou l'allumer plus longtemps. Université de la Saskatchewan : environ 10 cm au-dessus de la canopée, des lampes trop proches brûlent les feuilles, trop loin les plants filent. Iowa State : une réglette LED de 1,2 m à 45 cm du feuillage, pour des plantes d'intérieur et des semis. Ces distances dépendent de la puissance de la lampe et portent sur des plantules ou des plantes d'intérieur : aucune source lue ne donne la distance pour un piment adulte. Suivre la notice de la lampe est une prudence de bon sens, non tirée d'une source lue. Regarder les feuilles du haut chaque jour est notre suggestion, non un test publié." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Une LED chauffe un peu" },
+      "text": { "fr": "Une LED chauffe moins que d'autres lampes, mais elle chauffe. Pose un thermomètre près des feuilles et lis-le quand la lampe est allumée." },
+      "details": {
+        "text": { "fr": "Université du Minnesota : les LED ne produisent pas trop de chaleur, à la différence des ampoules à incandescence et des lampes au sodium. Oklahoma State : peu de chaleur émise, mais certaines lampes ont un dissipateur de chaleur, plus lourd, et une température élevée autour raccourcit la vie des LED et baisse leur rendement. RHS : les lampes à décharge chauffent beaucoup et ne se posent pas près des plantes. Kusuma et collègues 2020 : la jonction de la puce d'une LED de lampe tourne en général vers 85 °C, d'où l'intérêt d'un bon refroidissement. Le thermomètre près des feuilles est notre suggestion de bon sens, non un test publié ; aucune source lue ne mesure la chaleur d'une LED au-dessus d'un piment." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy, Horticulture Research 7:56 (texte intégral lu via PMC)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "nouaison-et-temperature",
+      "icon": "thermometer",
+      "figure": { "value": "14 à 29", "unit": "°C", "label": { "fr": "pour que le piment noue normalement" } },
+      "title": { "fr": "Nuits froides, jours chauds" },
+      "text": { "fr": "Un piment noue mal quand la nuit passe sous 14 °C ou quand le jour dépasse 29 °C environ. Si la lampe fait monter la chaleur, ça compte." },
+      "details": {
+        "text": { "fr": "UC IPM (piment) : la pollinisation et la nouaison normales n'ont pas lieu quand les nuits tombent sous 58 °F (environ 14 °C), et des températures de jour au-dessus de 85 °F (environ 29 °C) l'empêchent aussi. Ces repères portent sur la formation des fruits, pas sur la croissance, et viennent d'un guide de jardin américain. Que la lampe fasse monter la température au point de passer ce seuil n'est pas mesuré par une source lue : c'est une raison de lire le thermomètre, non une constatation. Voir « Stress dû à la chaleur »." },
+        "sources": [
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-minuterie",
+      "icon": "timer",
+      "title": { "fr": "Une minuterie pour la lampe" },
+      "text": { "fr": "Une minuterie allume et éteint la lampe aux mêmes heures chaque jour. Lis sur son étiquette les watts qu'elle accepte, et lis « Sécurité électrique et eau »." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : une simple minuterie permet d'allumer et d'éteindre les lampes automatiquement. Université de la Saskatchewan : une minuterie garde un horaire régulier, et on la branche d'abord au mur, puis le reste sur elle. Vérifier que la minuterie supporte la puissance de la lampe est une prudence tirée du principe de l'ESFI pour les rallonges, à savoir que le matériel branché ne doit pas dépasser la puissance annoncée du support : aucune source lue ne parle de minuterie de lampe en particulier." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Electrical Safety Foundation International, Extension cord safety tips", "url": "https://www.esfi.org/extension-cord-safety/", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

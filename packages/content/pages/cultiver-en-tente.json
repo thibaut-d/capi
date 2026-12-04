@@ -1,0 +1,120 @@
+{
+  "id": "cultiver-en-tente",
+  "domain": "16-environnements",
+  "title": { "fr": "Cultiver en tente" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'apporte une tente de culture, et comment gérer son air, son humidité et la pollinisation." },
+  "brief": { "fr": "Tente de culture : ce qu'elle donne (espace fermé réfléchissant, lumière contenue : guides de vendeur, grade D, avec UGA pour l'idée d'un milieu fermé géré), air et humidité (UGA : ventilation contre les maladies ; UKY : RH sous 70 % le jour, ventilateurs en continu quand c'est humide, espacement ; sources pour serres et tunnels, pas pour tentes), chaleur (UC IPM : nouaison perturbée au-dessus de 85 °F le jour ; D : lampe et petit volume font monter la chaleur), pollinisation à la main (Pueblo CSU : tapoter ou pinceau, midi-15 h pour le piment ; Arizona CEAC : peu de vent en serre, texte surtout sur la tomate ; Iowa State : piment autofertile), taille et espace. Aucune source universitaire lue ne décrit la tente : dit dans les détails. Aucune source ne chiffre ventilation, humidité ni extraction pour un piment en tente. Sources : sources/guide/16-environnements/sources.md, section Pages du chapitre Installer (2026-12-04). Pas d'image : picto." },
+  "body": [],
+  "related": ["cultiver-sous-led", "choisir-une-led-horticole", "securite-electrique-et-eau", "des-fleurs-mais-pas-de-fruits", "stress-du-a-la-chaleur", "temperature-ideale-du-piment", "isoler-une-fleur"],
+  "tags": ["tente", "culture d'intérieur", "ventilation", "humidité", "pollinisation"],
+  "screens": [
+    {
+      "id": "ce-que-donne-une-tente",
+      "icon": "cube",
+      "title": { "fr": "Une petite pièce pour tes plants" },
+      "text": { "fr": "Une tente de culture est un espace fermé, souvent réfléchissant à l'intérieur. Elle garde la lumière sur les plants et te laisse régler l'air autour d'eux." },
+      "details": {
+        "text": { "fr": "Un guide d'achat de vendeur (Hydrobuilder, grade D) décrit la tente comme un espace de culture fermé sur une armature rigide, à toile extérieure sombre et parois intérieures réfléchissantes, qui retient la lumière et permet de gérer température, humidité et air ; il parle de thermo-hygromètres pour surveiller. L'extension de l'Université de Géorgie (UGA) décrit, pour des installations plus grandes, la culture en milieu fermé ou semi-fermé où les conditions sont gérées activement. Aucune source universitaire lue ne décrit la tente de culture elle-même ni ne dit qu'elle donne de meilleurs piments : la page décrit ce que l'objet permet, pas un gain de récolte." },
+        "sources": [
+          { "label": "Hydrobuilder, Grow tent buying guide", "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide", "grade": "D" },
+          { "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)", "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-air-qui-circule",
+      "icon": "leaf",
+      "title": { "fr": "Fais circuler l'air" },
+      "text": { "fr": "Dans un espace fermé, l'air humide s'installe et les moisissures aiment ça. Un ventilateur qui renouvelle et brasse l'air aide à l'éviter." },
+      "details": {
+        "text": { "fr": "UGA : la ventilation est une mesure contre les maladies, car un bon flux d'air aide à éviter les conditions très humides dont beaucoup de champignons ont besoin ; les ventilateurs, extracteurs et ouvertures en font partie. Université du Kentucky : faire tourner les ventilateurs en continu quand l'humidité est haute, souvent pendant les nuits fraîches ; renouveler l'air avec l'air extérieur réduit l'humidité. Ces deux sources portent sur des serres, des tunnels ou des installations de culture : aucune source lue ne chiffre la ventilation d'une tente de culture ni pour un piment. Un guide de vendeur (Vivosun, grade D) dit qu'une tente est un espace isolé où la température peut monter bien plus haut que dehors et propose des extracteurs ; nous n'en reprenons aucun débit." },
+        "sources": [
+          { "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)", "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/", "grade": "B" },
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "Vivosun, A quick guide to matching tents and ventilation", "url": "https://vivosun.com/growing_guide/a-quick-guide-to-matching-tents-and-ventilation/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "l-humidite",
+      "icon": "droplet",
+      "figure": { "value": "70", "unit": "%", "label": { "fr": "d'humidité de l'air le jour, un repère de serre" } },
+      "title": { "fr": "Garde l'air pas trop humide" },
+      "text": { "fr": "Au-dessus de 70 % d'humidité, surtout longtemps, les maladies des feuilles et des fruits augmentent. Un thermo-hygromètre, qui mesure la température et l'humidité, te le montre." },
+      "details": {
+        "text": { "fr": "Université du Kentucky : une forte humidité favorise beaucoup de maladies des feuilles, des fleurs et des fruits, dont le mildiou et la pourriture grise ; garder l'humidité de jour sous 70 % suffit souvent à freiner la maladie, et au-dessus de 70 %, surtout longtemps, les maladies à champignons peuvent augmenter ; les maladies bactériennes montent vers 85 % et plus. Repères de serre et de tunnel, pas de tente ni de piment en particulier. UGA : l'humidité relative est une mesure imparfaite, car elle change avec la température ; les auteurs préfèrent le déficit de pression de vapeur, avec un air proche de la saturation sous 0,4 kPa. Le thermo-hygromètre est cité par le guide de vendeur Hydrobuilder (grade D) ; le recommander pour mesurer l'humidité est notre suggestion de bon sens." },
+        "sources": [
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)", "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/", "grade": "B" },
+          { "label": "Hydrobuilder, Grow tent buying guide", "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Surveille la chaleur" },
+      "text": { "fr": "La lampe chauffe, et une tente est un petit volume : la chaleur peut monter vite. Au-dessus de 29 °C le jour, un piment noue mal." },
+      "details": {
+        "text": { "fr": "UC IPM (piment) : la nouaison normale n'a pas lieu au-dessus de 85 °F (environ 29 °C) le jour, ni sous 58 °F (environ 14 °C) la nuit. Deux guides de vendeur (grade D) disent que la lumière ajoute de la chaleur et qu'une tente est un espace isolé où la température peut monter plus qu'à l'extérieur ; ce n'est pas mesuré par une source universitaire lue, donc c'est une raison de lire le thermomètre, non une constatation. Voir « Stress dû à la chaleur » et « Température idéale du piment »." },
+        "sources": [
+          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
+          { "label": "Hydrobuilder, Grow tent buying guide", "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide", "grade": "D" },
+          { "label": "Vivosun, A quick guide to matching tents and ventilation", "url": "https://vivosun.com/growing_guide/a-quick-guide-to-matching-tents-and-ventilation/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "la-pollinisation",
+      "icon": "flower",
+      "title": { "fr": "Aide la pollinisation" },
+      "text": { "fr": "Il n'y a presque pas de vent dans une tente. Tapote doucement les fleurs ouvertes, ou touche-les avec un petit pinceau, entre midi et 15 heures : ça peut aider, sans garantie." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Touche les fleurs bien ouvertes." },
+          { "fr": "Prends un pinceau propre pour chaque variété." }
+        ],
+        "dont": [
+          { "fr": "Ne force pas sur un bouton encore fermé." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Extension de Colorado State (comté de Pueblo, texte d'une apprentie maître jardinier, 2020) : les fleurs du piment ont étamines et pistil sur la même fleur ; on tapote la fleur ou on déplace le pollen avec un petit pinceau ou un coton-tige, un par variété pour éviter les croisements ; pour le piment, entre midi et 15 heures ; une brosse à dents électrique peut imiter la vibration d'une abeille. Université d'Arizona (chapitre sur les cultures de serre) : peu de vent en serre, donc on tapote ou on fait vibrer les tiges de fleurs, et chez le piment la fleur est prête quand elle est bien ouverte ; ce passage décrit la tomate, et le piment n'y est détaillé que pour l'ouverture de la fleur. Iowa State : le piment est autofertile. Ces sources ne comparent pas la pollinisation à la main à l'absence de geste dans une tente : le texte dit donc « ça peut aider, sans garantie », comme la page « Des fleurs mais pas de fruits ». Une brosse à dents électrique n'est pas reprise dans le texte visible." },
+        "sources": [
+          { "label": "Colorado State University Extension (Pueblo County), Hand pollination (2020)", "url": "https://pueblo.extension.colostate.edu/?p=3014", "grade": "B" },
+          { "label": "University of Arizona CEAC, Chapter 7, Pollination, fertilization and bee management", "url": "https://ceac.arizona.edu/sites/default/files/Ch7.pdf", "grade": "B" },
+          { "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden", "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-espace",
+      "icon": "width",
+      "title": { "fr": "Laisse de la place" },
+      "text": { "fr": "Des plants serrés gardent l'humidité entre leurs feuilles. Choisis une tente assez grande, avec un passage pour l'air et les câbles." },
+      "details": {
+        "text": { "fr": "Université du Kentucky : des plants serrés, aux feuillages qui se chevauchent, créent des microclimats plus humides que l'air autour ; les plantations serrées sont en général les premières touchées par la maladie ; l'espacement doit laisser l'air circuler à tous les stades. Hydrobuilder (guide de vendeur, grade D) : choisir la taille selon le nombre de plants et la surface éclairée, et laisser plusieurs centimètres autour de la tente pour les gaines, les câbles et le passage. Aucune source lue ne donne la taille de tente qu'il faut à un piment." },
+        "sources": [
+          { "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)", "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf", "grade": "B" },
+          { "label": "Hydrobuilder, Grow tent buying guide", "url": "https://learn.hydrobuilder.com/grow-tent-buying-guide", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-et-les-prises",
+      "icon": "shield",
+      "title": { "fr": "Eau et prises : prudence" },
+      "text": { "fr": "Dans une tente, il y a de l'eau, une lampe et un ventilateur au même endroit. Lis « Sécurité électrique et eau » avant de tout brancher." },
+      "details": {
+        "text": { "fr": "Cet écran renvoie à la page de sécurité, qui s'appuie sur des organismes de sécurité électrique et des extensions. Associer eau et matériel branché dans un petit volume est un risque de bon sens, dit par prudence : aucune source lue ne traite spécialement des tentes de culture." },
+        "sources": [
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

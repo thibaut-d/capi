@@ -1,0 +1,121 @@
+{
+  "id": "securite-electrique-et-eau",
+  "domain": "16-environnements",
+  "title": { "fr": "Sécurité électrique et eau" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras garder l'eau, les prises, les câbles et la minuterie sûrs autour de tes plants." },
+  "brief": { "fr": "Sécurité électrique autour d'une culture, uniquement d'après des organismes de sécurité et des extensions. Eau et courant (Electrical Safety First, UMaine, Ohio State), différentiel (Ohio State : GFCI en lieux humides et 1/40 s ; RHS : bouton de test ; Electrical Safety First : modèle à brancher), câbles et multiprises (ESFI : rallonge provisoire, jamais chaînée, puissance assortie, jamais chaude ou abîmée ; UMaine), minuterie (USask : mur d'abord ; ESFI : puissance assortie), pompes (Electrical Safety First : différentiel testé tous les trois mois pour une pompe de jardin, électricien), enfants (UMaine : cache-prises ; Electrical Safety First : enfants et animaux loin du matériel), électricien. Sources écrites pour le jardin, l'extérieur, les lieux humides ou la maison : leur application à une tente ou une étagère est une prudence dite comme telle. Les normes de prises et de marques de laboratoire diffèrent selon les pays : aucune valeur nationale reprise. Sources : sources/guide/16-environnements/sources.md, section Pages du chapitre Installer (2026-12-04). Picto bouclier sur chaque écran." },
+  "body": [],
+  "related": ["cultiver-sous-led", "cultiver-en-tente", "choisir-une-led-horticole", "les-systemes-hydroponiques", "dwc", "goutte-a-goutte"],
+  "tags": ["sécurité", "électricité", "eau", "prises", "minuterie", "enfants"],
+  "screens": [
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": { "fr": "Garde l'eau loin du courant" },
+      "text": { "fr": "Garde les prises, la minuterie et les câbles loin de l'eau qui coule, goutte ou déborde. Ne touche jamais un câble ou un appareil branché avec des mains mouillées." },
+      "details": {
+        "text": { "fr": "Electrical Safety First (association britannique de sécurité électrique, conseils pour le jardin) : l'électricité et l'eau ne font pas bon ménage ; même s'il n'y a que de la rosée au sol, ne pas utiliser de matériel électrique dehors avant que ce soit sec. Université du Maine (sécurité à la maison) : ne jamais toucher un cordon ou un appareil avec des mains mouillées, éviter d'utiliser des appareils en lieu humide ou sur un sol mouillé, garder les rallonges au sec. Ohio State (fiche sur la terre et les GFCI) : des mains et des pieds secs opposent plus de résistance au courant que des mains et des pieds mouillés. Ces sources parlent de la maison, du jardin et des lieux humides, pas des tentes ni des étagères de culture : placer prises et minuterie loin de l'eau d'une culture est une application de prudence." },
+        "sources": [
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "University of Maine Cooperative Extension, Maine Farm Safety Program: Electrical safety in the home (Bulletin 2350, mis à jour en 2020)", "url": "https://extension.umaine.edu/publications/?p=2920", "grade": "B" },
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-differentiel",
+      "icon": "shield",
+      "title": { "fr": "Une prise protégée" },
+      "text": { "fr": "Branche lampe, pompe et ventilateur sur une prise protégée par un différentiel. Cet appareil coupe le courant dès qu'il fuit : teste-le avec son bouton." },
+      "details": {
+        "text": { "fr": "Ohio State : un GFCI, nom américain du différentiel, est conçu pour protéger les personnes des chocs électriques ; il coupe le courant en 1/40 de seconde en cas de fuite ; il existe en disjoncteur, en prise fixe ou en modèle portable à brancher ; il doit toujours être utilisé dehors et dans les lieux humides ou mouillés. Electrical Safety First et la RHS (RCD, nom britannique) : un différentiel pour tout matériel branché dehors, et un modèle à brancher si le tableau n'en a pas ; la RHS demande d'appuyer sur le bouton de test pour vérifier qu'il marche, de chercher la panne s'il se déclenche et de remplacer celui qui se déclenche souvent sans raison. Ces sources parlent de dehors et de lieux humides : les appliquer à une culture d'intérieur avec de l'eau est une prudence de bon sens." },
+        "sources": [
+          { "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "Royal Horticultural Society, Using electricity safely in the garden", "url": "https://www.rhs.org.uk/garden-design/electricity-in-the-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "cables-et-multiprises",
+      "icon": "shield",
+      "title": { "fr": "Rallonges et multiprises" },
+      "text": { "fr": "Une rallonge est une solution provisoire. Si tu en as besoin tout le temps, fais ajouter des prises." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Vérifie que la rallonge accepte les watts de l'appareil." },
+          { "fr": "Prends du matériel contrôlé par un laboratoire indépendant." }
+        ],
+        "dont": [
+          { "fr": "Ne branche pas une multiprise sur une autre." },
+          { "fr": "Ne fais pas passer un câble dans l'eau." },
+          { "fr": "Ne coupe jamais la broche de terre d'une fiche." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "ESFI (organisation américaine de sécurité électrique) : une rallonge est une solution provisoire, non une extension durable de l'installation ; ne pas la surcharger ni la laisser passer dans l'eau ; ne pas passer un cordon dans un mur, une porte, un plafond ou un sol, car la chaleur ne s'échappe pas ; ne pas chaîner les multiprises, qui se branchent directement sur une prise murale ; une rallonge ou une multiprise doit supporter la puissance de l'appareil, indiquée sur son étiquette, et ne jamais être de puissance plus faible ; ne jamais couper la broche de terre ; n'acheter que des cordons approuvés par un laboratoire d'essai indépendant ; ne pas utiliser une rallonge pour plus d'un appareil ; beaucoup de rallonges signalent trop peu de prises, alors faire poser des prises. Université du Maine : rallonges peu et au sec, jamais sous un tapis, et ne jamais surcharger un circuit avec des appareils de forte puissance. Les marques de laboratoire et les normes de prises diffèrent selon les pays : aucune valeur nationale n'est reprise ici." },
+        "sources": [
+          { "label": "Electrical Safety Foundation International, Extension cord safety tips", "url": "https://www.esfi.org/extension-cord-safety/", "grade": "C" },
+          { "label": "University of Maine Cooperative Extension, Maine Farm Safety Program: Electrical safety in the home (Bulletin 2350, mis à jour en 2020)", "url": "https://extension.umaine.edu/publications/?p=2920", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-minuterie",
+      "icon": "timer",
+      "title": { "fr": "La minuterie" },
+      "text": { "fr": "Branche la minuterie d'abord au mur, puis la lampe sur la minuterie. Lis sur l'étiquette les watts qu'elle accepte, et garde-la au sec." },
+      "details": {
+        "text": { "fr": "Université de la Saskatchewan (page de jardinage d'intérieur reprenant un texte de vendeur) : brancher la minuterie au mur d'abord, puis la multiprise, puis le matériel ; vérifier le commutateur de forçage ; remplacer une minuterie qui ne marche pas après avoir suivi sa notice. ESFI : une rallonge ou une multiprise doit supporter la puissance de l'appareil branché ; appliquer ce principe à une minuterie est une prudence de bon sens, aucune source lue ne parle de minuterie de lampe de culture en particulier. Université du Maine : garder au sec le matériel électrique." },
+        "sources": [
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Electrical Safety Foundation International, Extension cord safety tips", "url": "https://www.esfi.org/extension-cord-safety/", "grade": "C" },
+          { "label": "University of Maine Cooperative Extension, Maine Farm Safety Program: Electrical safety in the home (Bulletin 2350, mis à jour en 2020)", "url": "https://extension.umaine.edu/publications/?p=2920", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-pompes",
+      "icon": "shield",
+      "title": { "fr": "Pompes et réservoirs" },
+      "text": { "fr": "Une pompe à eau branchée sur le secteur demande un différentiel et sa notice suivie. Débranche avant de nettoyer, de régler ou de toucher l'eau." },
+      "details": {
+        "text": { "fr": "Electrical Safety First (pompe d'un jardin) : une pompe à eau sur secteur s'achète chez un vendeur sérieux, se protège par un différentiel testé au moins tous les trois mois, et s'installe selon la notice du fabricant ; câbles et connecteurs protégés des chocs ; en cas de problème, couper l'alimentation de la pompe tout de suite et la faire réparer par un électricien agréé. Le même organisme demande de couper et de débrancher le matériel avant de le nettoyer, de le régler ou de le vérifier. Ces conseils sont écrits pour le jardin : les appliquer à une pompe d'hydroponie, de goutte-à-goutte ou d'aquarium est une prudence. « Toucher l'eau » : débrancher avant d'y mettre la main est la même prudence." },
+        "sources": [
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-enfants",
+      "icon": "shield",
+      "title": { "fr": "Enfants et animaux" },
+      "text": { "fr": "Les jeunes enfants et les animaux restent loin du matériel branché. Un adulte s'occupe des prises, des câbles et des réparations ; mets des cache-prises sur les prises libres." },
+      "details": {
+        "text": { "fr": "Electrical Safety First (matériel de jardin) : garder enfants et animaux bien à l'écart du matériel électrique pendant qu'il sert. Université du Maine : mettre des protections dans les prises libres quand de jeunes enfants vivent dans la maison, et apprendre aux enfants à ne pas mettre d'objets dans les prises ni mordre les cordons. Ces conseils portent sur la maison et le jardin : « un adulte s'occupe des prises, des câbles et des réparations » est une prudence de bon sens, non tirée d'une source lue." },
+        "sources": [
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "University of Maine Cooperative Extension, Maine Farm Safety Program: Electrical safety in the home (Bulletin 2350, mis à jour en 2020)", "url": "https://extension.umaine.edu/publications/?p=2920", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-electricien",
+      "icon": "shield",
+      "title": { "fr": "Quand appeler un électricien" },
+      "text": { "fr": "Un câble ou une rallonge qui chauffe ou qui est abîmé : on ne s'en sert plus. Pour une nouvelle prise ou une pompe qui déraille, demande à un électricien." },
+      "details": {
+        "text": { "fr": "ESFI : ne jamais utiliser un cordon qui paraît chaud ou qui est abîmé ; toucher un seul brin dénudé peut donner un choc ou une brûlure. Electrical Safety First : une pompe en panne se fait réparer par un électricien agréé. RHS (Angleterre et pays de Galles) : depuis 2005, seuls des électriciens qualifiés posent de nouvelles installations, ou le travail est certifié ; des raccords étanches spéciaux sont exigés même en serre ou en abri, car l'intérieur peut devenir humide. Cette règle légale est celle d'un pays : ailleurs, demande à un électricien du lieu. Demande un avis à un électricien dès que tu hésites." },
+        "sources": [
+          { "label": "Electrical Safety Foundation International, Extension cord safety tips", "url": "https://www.esfi.org/extension-cord-safety/", "grade": "C" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "Royal Horticultural Society, Using electricity safely in the garden", "url": "https://www.rhs.org.uk/garden-design/electricity-in-the-garden", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

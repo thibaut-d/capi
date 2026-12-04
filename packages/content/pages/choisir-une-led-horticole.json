@@ -1,0 +1,108 @@
+{
+  "id": "choisir-une-led-horticole",
+  "domain": "25-materiel-et-equipement",
+  "title": { "fr": "Choisir une LED horticole" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras lire les watts, le PPFD et les µmol/J d'une étiquette de lampe pour plantes." },
+  "brief": { "fr": "Lire l'étiquette d'une lampe pour plantes, jamais une marque. Lumens et kelvins ne disent pas la lumière utile (OSU, UNH, Kusuma : lumens pondérés par l'œil humain). Watts = courant consommé ; µmol/J = photons par joule (Kusuma, Westmoreland : HPS 1,7 ; LED mesurées 2,1-2,5 ; récentes 2,5-2,8, ce sont des mesures, pas une règle d'achat) ; PPFD = lumière reçue à une distance (OSU, UMN : baisse avec la distance) ; zone couverte (OSU). OSU donne 25 W/ft2 plantes à forte lumière et PPFD 400-800 pour les cultures en général : non repris, pas pour un piment. Un chiffre d'étiquette est un chiffre de vendeur. Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte : dit tel quel, cohérent avec « Pas assez de lumière ». Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du chapitre Installer (2026-12-04). Pas d'image : picto." },
+  "body": [],
+  "related": ["cultiver-sous-led", "pas-assez-de-lumiere", "cultiver-en-tente", "securite-electrique-et-eau"],
+  "tags": ["lampe", "LED", "PPFD", "watts", "achat"],
+  "screens": [
+    {
+      "id": "les-trois-nombres",
+      "icon": "label",
+      "title": { "fr": "Trois nombres à chercher" },
+      "text": { "fr": "Cherche les watts, le PPFD et les µmol/J. Les lumens et la couleur en kelvins ne disent pas la lumière que la plante reçoit." },
+      "details": {
+        "text": { "fr": "Oklahoma State (LED pour la production de plantes) : les études sur les LED ont remplacé les lumens, les lux et les foot-candles par le PPF, le PPFD et le DLI. Kusuma et collègues 2020 : les fabricants donnent souvent des lumens par watt, mais cette unité ne convient pas à l'horticulture, car les lumens pondèrent les photons selon la sensibilité de l'œil humain, alors que la plante répond au nombre de photons. Extension du New Hampshire : les lumens et les kelvins ne disent pas toute la lumière utilisable. Cette page n'indique aucune marque et ne recommande aucun modèle." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy, Horticulture Research 7:56 (texte intégral lu via PMC)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-watts",
+      "icon": "usage",
+      "title": { "fr": "Watts : le courant pris" },
+      "text": { "fr": "Les watts disent combien de courant la lampe prend, pas combien de lumière elle donne. Deux lampes aux mêmes watts peuvent éclairer différemment." },
+      "details": {
+        "text": { "fr": "Kusuma et collègues 2020 : l'efficacité en horticulture se compte en micromoles de photons par seconde et par watt de puissance électrique reçue. Mesurées, les lampes ne rendent pas toutes pareil : 1,72 µmol/J pour une lampe au sodium de 1 000 W, entre 2,13 et 2,51 µmol/J pour les lampes LED d'un essai de Westmoreland et collègues 2021 (étude sur le cannabis, mais mesures de lampes). Notre calcul : à watts égaux, une lampe à 2,5 µmol/J donne environ 1,5 fois plus de photons qu'une à 1,7. Oklahoma State donne une règle de 25 W par pied carré pour des plantes à forte lumière et 16 W pour des plantes à faible lumière, en précisant que certaines LED ne tournent pas à pleine capacité ; cette règle est écrite pour la production de plantes en général, pas pour le piment, et nous ne la reprenons pas. Aucune source lue ne donne la puissance qu'il faut à un piment." },
+        "sources": [
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy, Horticulture Research 7:56 (texte intégral lu via PMC)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" },
+          { "label": "Westmoreland, Kusuma et Bugbee 2021, Cannabis lighting: decreasing blue photon fraction increases yield but efficacy is more important for cost effective production of cannabinoids, PLoS ONE 16(3):e0248988", "url": "https://doi.org/10.1371/journal.pone.0248988", "grade": "A" },
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-ppfd",
+      "icon": "sun",
+      "title": { "fr": "PPFD : la lumière qui arrive" },
+      "text": { "fr": "Le PPFD mesure les grains de lumière qui tombent sur les feuilles, à une distance donnée. Plus la lampe s'éloigne, plus il baisse." },
+      "details": {
+        "text": { "fr": "Oklahoma State : le PPF est la quantité totale de lumière produite par la lampe chaque seconde ; le PPFD est la quantité qui atteint une surface donnée ; les deux s'expriment en micromoles de photons, par seconde pour le PPF et par mètre carré et par seconde pour le PPFD. Les « grains de lumière » du texte sont ces photons. Université du Minnesota : le PPFD baisse quand les plantes s'éloignent de la lampe ; l'extension du New Hampshire dit aussi que la distance change l'intensité. Oklahoma State cite 400 à 800 µmol/m²/s comme PPFD recommandé pour une meilleure croissance, pour des plantes cultivées en général : aucune source lue ne donne le PPFD d'un piment, et nous ne reprenons pas ce chiffre. Chercher le PPFD donné à la hauteur où tu poseras la lampe est notre suggestion de bon sens : le chiffre du fabricant reste un chiffre de vendeur." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-micromoles-par-joule",
+      "icon": "flask",
+      "figure": { "value": "2,5", "unit": "µmol/J", "label": { "fr": "mesuré sur de bonnes LED récentes" } },
+      "title": { "fr": "µmol/J : le rendement" },
+      "text": { "fr": "Un µmol est une toute petite quantité de grains de lumière. Les µmol/J disent combien la lampe en fait par joule d'électricité : plus c'est haut, mieux elle rend." },
+      "details": {
+        "text": { "fr": "Kusuma et collègues 2020 : l'efficacité est la production de photons par seconde et par watt reçu, donc des µmol/J, un watt valant un joule par seconde. Meilleures lampes LED de 2014 : 1,7 µmol/J ; réalisations récentes : 2,5 à 2,8 µmol/J pour des lampes blanc plus rouge, environ 3 pour des lampes bleu plus rouge ; lampe au sodium de 1 000 W : 1,72 ; seuil minimal d'une liste commerciale de lampes (DLC) : 1,9. Limite théorique avec la technique actuelle : 3,4 (blanc plus rouge) et 4,1 (bleu plus rouge). Westmoreland et collègues 2021 : lampes mesurées de 1,72 (sodium) à 2,51 µmol/J (LED blanc plus rouge). Ce sont des mesures de laboratoire, pas une règle d'achat : aucune source lue ne dit quel µmol/J il faut pour un piment. Notre calcul : la puissance consommée est la lumière voulue divisée par les µmol/J, donc un rendement plus haut consomme moins pour la même lumière." },
+        "sources": [
+          { "label": "Kusuma, Pattison et Bugbee 2020, From physics to fixtures to food: current and potential LED efficacy, Horticulture Research 7:56 (texte intégral lu via PMC)", "url": "https://doi.org/10.1038/s41438-020-0283-7", "grade": "A" },
+          { "label": "Westmoreland, Kusuma et Bugbee 2021, Cannabis lighting, PLoS ONE 16(3):e0248988", "url": "https://doi.org/10.1371/journal.pone.0248988", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-zone",
+      "icon": "width",
+      "title": { "fr": "Une lampe, une zone" },
+      "text": { "fr": "Une lampe éclaire une zone limitée. Compare la taille de ta zone de culture à celle que le fabricant annonce." },
+      "details": {
+        "text": { "fr": "Oklahoma State : la quantité de watts nécessaire dépend du besoin de lumière de la plante et de la surface de culture ; la place d'une lampe se juge par sa distance à la canopée et par l'écart entre lampes ; une zone de couverture plus réduite figure parmi les limites des LED. Comparer à la zone annoncée est notre suggestion de bon sens : la zone annoncée par le fabricant est un chiffre de vendeur. Iowa State : on mesure la lumière au niveau du feuillage avec un luxmètre ou une application de téléphone. Aucune source lue ne donne la surface qu'il faut pour un piment." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-chiffre-du-vendeur",
+      "icon": "scales",
+      "title": { "fr": "Le chiffre du vendeur" },
+      "text": { "fr": "Les nombres de l'étiquette viennent du fabricant. Pour un piment, personne ne donne de PPFD sûr : demande conseil à la jardinerie ou au vendeur de la lampe." },
+      "details": {
+        "text": { "fr": "Les nombres d'une étiquette sont des chiffres de vendeur, grade D, et ne servent jamais seuls à une règle ; les mesures indépendantes de lampes de Westmoreland et collègues 2021 montrent des écarts de rendement entre lampes LED (2,13 à 2,51 µmol/J). Aucune source lue ne donne de PPFD, de puissance ni de distance pour un piment adulte sous LED : voir « Pas assez de lumière ». Demande un avis à la jardinerie ou au vendeur de la lampe, en disant que c'est pour un piment." },
+        "sources": [
+          { "label": "Westmoreland, Kusuma et Bugbee 2021, Cannabis lighting, PLoS ONE 16(3):e0248988", "url": "https://doi.org/10.1371/journal.pone.0248988", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-securite",
+      "icon": "shield",
+      "title": { "fr": "Une lampe sûre aussi" },
+      "text": { "fr": "Regarde si la lampe porte la marque d'un laboratoire de contrôle et si ses câbles sont intacts. Lis « Sécurité électrique et eau »." },
+      "details": {
+        "text": { "fr": "L'ESFI conseille de n'acheter que des rallonges approuvées par un laboratoire d'essai indépendant, et de ne jamais utiliser un cordon abîmé. Appliquer ce principe à une lampe est une prudence de bon sens, non tirée d'une source lue sur les lampes : les marques de laboratoire diffèrent selon les pays." },
+        "sources": [
+          { "label": "Electrical Safety Foundation International, Extension cord safety tips", "url": "https://www.esfi.org/extension-cord-safety/", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}
