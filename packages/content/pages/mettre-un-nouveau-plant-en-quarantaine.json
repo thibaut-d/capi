@@ -1,111 +1,240 @@
 {
   "id": "mettre-un-nouveau-plant-en-quarantaine",
   "domain": "24-maladies-ravageurs-lutte",
-  "title": { "fr": "Mettre un nouveau plant en quarantaine" },
+  "title": {
+    "fr": "Mettre un nouveau plant en quarantaine"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras pourquoi isoler un plant neuf, combien de temps, et quoi regarder." },
-  "brief": { "fr": "Page d'action (à faire / à éviter, en étapes). Sources lues : RHS (les problèmes arrivent surtout avec les plants neufs ; isoler quelques semaines et surveiller ; vider le pot pour regarder les racines ; la page ne chiffre pas les semaines), Plant Heritage (association de conservation, grade C : au moins deux semaines pour un petit plant en pot, six pour un grand ou rare ; regarder au moins chaque semaine, mieux plus souvent ; vider le pot et regarder sous la terre ; rempoter dans son propre terreau si possible ; jeter l'ancien terreau), Penn State Extension (mettre en quarantaine tout plant neuf jusqu'à être sûr qu'il est sain, sans durée ; traiter comme infesté tout plant sorti dehors ; l'auteur regardait ses nouveaux plants chaque jour ; regarder aussi le terreau, larves de moucherons). Aucune de ces sources ne parle du piment : la page le dit, et la durée est un repère de jardiniers, pas une mesure. Aucune distance d'isolement n'est donnée par une source : « à l'écart » est dit par prudence. Pas de traitement ici : renvoi vers les fiches." },
+  "summary": {
+    "fr": "Tu sauras pourquoi isoler un plant neuf, combien de temps, et quoi regarder."
+  },
+  "brief": {
+    "fr": "Page d'action (à faire / à éviter, en étapes). Sources lues : RHS (les problèmes arrivent surtout avec les plants neufs ; isoler quelques semaines et surveiller ; vider le pot pour regarder les racines ; la page ne chiffre pas les semaines), Plant Heritage (association de conservation, grade C : au moins deux semaines pour un petit plant en pot, six pour un grand ou rare ; regarder au moins chaque semaine, mieux plus souvent ; vider le pot et regarder sous la terre ; rempoter dans son propre terreau si possible ; jeter l'ancien terreau), Penn State Extension (mettre en quarantaine tout plant neuf jusqu'à être sûr qu'il est sain, sans durée ; traiter comme infesté tout plant sorti dehors ; l'auteur regardait ses nouveaux plants chaque jour ; regarder aussi le terreau, larves de moucherons). Aucune de ces sources ne parle du piment : la page le dit, et la durée est un repère de jardiniers, pas une mesure. Aucune distance d'isolement n'est donnée par une source : « à l'écart » est dit par prudence. Pas de traitement ici : renvoi vers les fiches."
+  },
   "body": [],
-  "related": ["prevenir-plutot-que-guerir", "petites-betes-sous-les-feuilles", "hygiene-du-materiel", "aleurode", "puceron", "tetranyque", "sciaride"],
-  "tags": ["quarantaine", "prévention", "plant neuf", "ravageurs"],
+  "related": [
+    "prevenir-plutot-que-guerir",
+    "petites-betes-sous-les-feuilles",
+    "hygiene-du-materiel",
+    "aleurode",
+    "puceron",
+    "tetranyque",
+    "sciaride"
+  ],
+  "tags": [
+    "quarantaine",
+    "prévention",
+    "plant neuf",
+    "ravageurs"
+  ],
   "screens": [
     {
       "id": "pourquoi",
       "icon": "shield",
-      "title": { "fr": "Pourquoi isoler un plant neuf ?" },
-      "text": { "fr": "Un plant qui arrive peut cacher une petite bête ou une maladie que tu ne vois pas encore. À l'écart, elle ne passe pas aux autres plants." },
+      "title": {
+        "fr": "Pourquoi isoler un plant neuf ?"
+      },
+      "text": {
+        "fr": "Un plant qui arrive peut cacher une petite bête ou une maladie que tu ne vois pas encore. À l'écart, elle passe moins facilement aux autres plants."
+      },
       "details": {
-        "text": { "fr": "RHS : les problèmes de santé des plantes sont le plus souvent introduits par les plants neufs, leurs parties et leur terreau. Penn State Extension : mettre en quarantaine tous les plants neufs jusqu'à être certain qu'ils n'ont pas d'infestation. Ces pages parlent de plantes de maison et de jardin en général, pas du piment ; aucune ne dit quelle part des plants neufs porte un problème." },
+        "text": {
+          "fr": "RHS : les problèmes de santé des plantes sont le plus souvent introduits par les plants neufs, leurs parties et leur terreau. Penn State Extension : mettre en quarantaine tous les plants neufs jusqu'à être certain qu'ils n'ont pas d'infestation. Ces pages parlent de plantes de maison et de jardin en général, pas du piment ; aucune ne dit quelle part des plants neufs porte un problème."
+        },
         "sources": [
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
-          { "label": "Penn State Extension, Tips for a bug-free houseplant haven", "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven", "grade": "B" }
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Tips for a bug-free houseplant haven",
+            "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "combien-de-temps",
       "icon": "hourglass",
-      "figure": { "value": "2", "unit": "semaines au moins", "label": { "fr": "pour un petit plant en pot" } },
-      "title": { "fr": "Combien de temps ?" },
-      "text": { "fr": "Compte au moins deux semaines pour un petit plant en pot, plus pour un grand. Si tu vois quelque chose, garde-le à l'écart jusqu'à savoir ce que c'est." },
+      "figure": {
+        "value": "2",
+        "unit": "semaines au moins",
+        "label": {
+          "fr": "pour un petit plant en pot"
+        }
+      },
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Les jardiniers comptent au moins deux semaines ; c'est un repère, pas une mesure. Si tu vois quelque chose, garde-le à l'écart jusqu'à savoir ce que c'est."
+      },
       "details": {
-        "text": { "fr": "Plant Heritage (association britannique de conservation, grade C) : au moins deux semaines pour de petites plantes en pot, six semaines pour les plantes de grande valeur de conservation ou plus grandes. RHS : « quelques semaines », sans chiffre. Penn State Extension : jusqu'à être sûr que le plant est sain, sans durée. Aucune de ces sources ne parle du piment, et aucune ne dit pourquoi deux semaines plutôt que trois : c'est un repère de jardiniers, pas une mesure. Les œufs et les larves peuvent mettre du temps à éclore ou à se voir, d'où le « au moins »." },
+        "text": {
+          "fr": "Plant Heritage (association britannique de conservation, grade C) : au moins deux semaines pour de petites plantes en pot, six semaines pour les plantes de grande valeur de conservation ou plus grandes. RHS : « quelques semaines », sans chiffre. Penn State Extension : jusqu'à être sûr que le plant est sain, sans durée. Aucune de ces sources ne parle du piment, et aucune ne dit pourquoi deux semaines plutôt que trois : c'est un repère de jardiniers, pas une mesure. Les œufs et les larves peuvent mettre du temps à éclore ou à se voir, d'où le « au moins »."
+        },
         "sources": [
-          { "label": "Plant Heritage, Plant health advice", "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice", "grade": "C" },
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
-          { "label": "Penn State Extension, Tips for a bug-free houseplant haven", "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven", "grade": "B" }
+          {
+            "label": "Plant Heritage, Plant health advice",
+            "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Tips for a bug-free houseplant haven",
+            "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "comment",
       "icon": "pot",
-      "title": { "fr": "Comment l'installer" },
-      "text": { "fr": "Mets-le loin des autres plants, avec sa propre soucoupe. Lave-toi les mains et nettoie ce que tu as touché avant de revenir aux autres." },
+      "title": {
+        "fr": "Comment l'installer"
+      },
+      "text": {
+        "fr": "Mets-le loin des autres plants, avec sa propre soucoupe. Lave-toi les mains et nettoie ce que tu as touché avant de revenir aux autres."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Pose le plant dans un coin ou une pièce à l'écart des autres plants." },
-          { "fr": "Note le jour d'arrivée et d'où il vient." },
-          { "fr": "Regarde-le comme dit à l'écran suivant." },
-          { "fr": "Quand le temps est passé et que tout est net, rapproche-le des autres." }
+          {
+            "fr": "Pose le plant dans un coin ou une pièce à l'écart des autres plants."
+          },
+          {
+            "fr": "Note le jour d'arrivée et d'où il vient."
+          },
+          {
+            "fr": "Regarde-le comme dit à l'écran suivant."
+          },
+          {
+            "fr": "Quand le temps est passé et que tout est net, rapproche-le des autres."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "RHS : garder les plants neufs séparément, dans une partie isolée, quelques semaines, en les surveillant. Plant Heritage : garder les arrivées à l'écart des plantes déjà là ; noter pour chaque plant l'origine, la date, la taille et l'état ; rempoter dans son propre terreau si possible, surtout si l'on voit un problème ; jeter le terreau d'arrivée en sac, sans l'épandre ni le mettre dans un compost ouvert. Aucune source lue ne donne de distance d'isolement ni ne parle de soucoupe, de mains ou d'outils : ces trois conseils sont de la prudence de bon sens, et le rempotage d'un piment est une étape qui demande de la douceur (voir la page Hygiène du matériel pour les outils)." },
+        "text": {
+          "fr": "RHS : garder les plants neufs séparément, dans une partie isolée, quelques semaines, en les surveillant. Plant Heritage : garder les arrivées à l'écart des plantes déjà là ; noter pour chaque plant l'origine, la date, la taille et l'état ; rempoter dans son propre terreau si possible, surtout si l'on voit un problème ; jeter le terreau d'arrivée en sac, sans l'épandre ni le mettre dans un compost ouvert. Aucune source lue ne donne de distance d'isolement ni ne parle de soucoupe, de mains ou d'outils : ces trois conseils sont de la prudence de bon sens, et le rempotage d'un piment est une étape qui demande de la douceur (voir la page Hygiène du matériel pour les outils)."
+        },
         "sources": [
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
-          { "label": "Plant Heritage, Plant health advice", "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice", "grade": "C" }
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "Plant Heritage, Plant health advice",
+            "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "quoi-regarder",
       "icon": "magnifier",
-      "title": { "fr": "Quoi regarder" },
-      "text": { "fr": "Regarde souvent : dessous des feuilles, jeunes pousses, et aussi le terreau. Si tu peux, sors doucement le plant du pot pour voir les racines." },
+      "title": {
+        "fr": "Quoi regarder"
+      },
+      "text": {
+        "fr": "Regarde souvent : dessous des feuilles, jeunes pousses, et aussi le terreau. Si tu peux, sors doucement le plant du pot pour voir les racines."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Dessous des feuilles : puceron, aleurode, tétranyque" },
-          { "fr": "Terreau : petits moucherons noirs, larves blanches (sciarides)" },
-          { "fr": "Racines : une racine blanche et ferme est bon signe" },
-          { "fr": "Feuilles, tige : taches, trous, feuilles collantes" }
+          {
+            "fr": "Dessous des feuilles : puceron, aleurode, tétranyque"
+          },
+          {
+            "fr": "Terreau : petits moucherons noirs, larves blanches (sciarides)"
+          },
+          {
+            "fr": "Racines : une racine blanche et ferme est bon signe"
+          },
+          {
+            "fr": "Feuilles, tige : taches, trous, feuilles collantes"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Penn State Extension : les bêtes à chercher sont les cochenilles farineuses, les pucerons, les moucherons du terreau, les aleurodes, les cochenilles et les araignées rouges ; les larves de moucherons vivent dans le sol et abîment les racines, donc il faut regarder le terreau et pas seulement les feuilles ; l'auteur examinait ses plants neufs chaque jour. Plant Heritage : regarder au moins chaque semaine, mieux plus souvent ; sortir la plante du pot et regarder sous la ligne du sol et autour des racines. RHS : vider un pot pour chercher les larves de charançon au niveau des racines (un ravageur des plantes de jardin au Royaume-Uni, que le piment en pot n'a pas forcément). « Une racine blanche et ferme est bon signe » n'est pas dit par ces pages : c'est un repère de bon sens, voir la page Racines brunes pour la suite. Aucune source lue ne donne de fréquence précise pour le piment." },
+        "text": {
+          "fr": "Penn State Extension : les bêtes à chercher sont les cochenilles farineuses, les pucerons, les moucherons du terreau, les aleurodes, les cochenilles et les araignées rouges ; les larves de moucherons vivent dans le sol et abîment les racines, donc il faut regarder le terreau et pas seulement les feuilles ; l'auteur examinait ses plants neufs chaque jour. Plant Heritage : regarder au moins chaque semaine, mieux plus souvent ; sortir la plante du pot et regarder sous la ligne du sol et autour des racines. RHS : vider un pot pour chercher les larves de charançon au niveau des racines (un ravageur des plantes de jardin au Royaume-Uni, que le piment en pot n'a pas forcément). « Une racine blanche et ferme est bon signe » n'est pas dit par ces pages : c'est un repère de bon sens, voir la page Racines brunes pour la suite. Aucune source lue ne donne de fréquence précise pour le piment."
+        },
         "sources": [
-          { "label": "Penn State Extension, Tips for a bug-free houseplant haven", "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven", "grade": "B" },
-          { "label": "Plant Heritage, Plant health advice", "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice", "grade": "C" },
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" }
+          {
+            "label": "Penn State Extension, Tips for a bug-free houseplant haven",
+            "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven",
+            "grade": "B"
+          },
+          {
+            "label": "Plant Heritage, Plant health advice",
+            "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "si-tu-trouves",
       "icon": "search",
-      "title": { "fr": "Si tu trouves quelque chose" },
-      "text": { "fr": "Ne le rapproche pas des autres. Trouve d'abord quelle bête c'est, puis suis la page ou la fiche qui lui correspond." },
+      "title": {
+        "fr": "Si tu trouves quelque chose"
+      },
+      "text": {
+        "fr": "Ne le rapproche pas des autres. Trouve d'abord quelle bête c'est, puis suis la page ou la fiche qui lui correspond."
+      },
       "details": {
-        "text": { "fr": "Penn State Extension : garder le plant en quarantaine jusqu'à être sûr qu'il est sain. RHS : signaler un symptôme inhabituel au vendeur. Plant Heritage : rempoter dans son propre terreau surtout si l'on voit un problème. Aucun traitement n'est conseillé ici : les pages « Petites bêtes sous les feuilles » et les fiches Puceron, Aleurode, Tétranyque, Sciaride disent quoi faire, gestes sans produit d'abord. Le bon réflexe est de confirmer la bête avant d'agir." },
+        "text": {
+          "fr": "Penn State Extension : garder le plant en quarantaine jusqu'à être sûr qu'il est sain. RHS : signaler un symptôme inhabituel au vendeur. Plant Heritage : rempoter dans son propre terreau surtout si l'on voit un problème. Aucun traitement n'est conseillé ici : les pages « Petites bêtes sous les feuilles » et les fiches Puceron, Aleurode, Tétranyque, Sciaride disent quoi faire, gestes sans produit d'abord. Le bon réflexe est de confirmer la bête avant d'agir."
+        },
         "sources": [
-          { "label": "Penn State Extension, Tips for a bug-free houseplant haven", "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven", "grade": "B" },
-          { "label": "Plant Heritage, Plant health advice", "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice", "grade": "C" }
+          {
+            "label": "Penn State Extension, Tips for a bug-free houseplant haven",
+            "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven",
+            "grade": "B"
+          },
+          {
+            "label": "Plant Heritage, Plant health advice",
+            "url": "https://www.plantheritage.org.uk/conservation/conservation-cultivation-advice/plant-health-advice",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "retour-dehors",
       "icon": "pin",
-      "title": { "fr": "Plant rentré du dehors ?" },
-      "text": { "fr": "Pareil : à l'écart d'abord, et regarde-le bien avant de le remettre avec les autres." },
+      "title": {
+        "fr": "Plant rentré du dehors ?"
+      },
+      "text": {
+        "fr": "Pareil : à l'écart d'abord, et regarde-le bien avant de le remettre avec les autres."
+      },
       "details": {
-        "text": { "fr": "Penn State Extension : traiter comme infesté tout plant qui a été dehors, et l'isoler des autres en l'amenant à l'intérieur. La page parle de plantes d'intérieur ; pour la durée, aucune source lue ne donne de chiffre propre à ce cas, et la page Aleurodes du guide dit aussi de regarder les plants neufs avant de les rentrer." },
+        "text": {
+          "fr": "Penn State Extension : traiter comme infesté tout plant qui a été dehors, et l'isoler des autres en l'amenant à l'intérieur. La page parle de plantes d'intérieur ; pour la durée, aucune source lue ne donne de chiffre propre à ce cas, et la page Aleurodes du guide dit aussi de regarder les plants neufs avant de les rentrer."
+        },
         "sources": [
-          { "label": "Penn State Extension, Tips for a bug-free houseplant haven", "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven", "grade": "B" }
+          {
+            "label": "Penn State Extension, Tips for a bug-free houseplant haven",
+            "url": "https://extension.psu.edu/tips-for-a-bug-free-houseplant-haven",
+            "grade": "B"
+          }
         ]
       }
     }

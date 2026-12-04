@@ -1,102 +1,227 @@
 {
   "id": "hygiene-du-materiel",
   "domain": "24-maladies-ravageurs-lutte",
-  "title": { "fr": "Hygiène du matériel" },
+  "title": {
+    "fr": "Hygiène du matériel"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras nettoyer et désinfecter pots, bacs et outils, sans te blesser ni abîmer ton matériel." },
-  "brief": { "fr": "Page d'action (étapes, produits, sécurité). Sources lues : UF/IFAS (nettoyer puis désinfecter, deux gestes distincts ; Javel à 10 % en trempage de 30 minutes, efficacité divisée par deux après deux heures ; alcool 70 à 100 % sans rinçage ; la Javel est moins efficace contre les virus ; pots non traités), Wisconsin PDDC (au moins 30 secondes de contact ; alcool à 70 % optimal ; Javel à 0,5 % d'hypochlorite et formule de dilution ; moins fiable contre les virus ; rincer et huiler après la Javel), OSU Extension Fairfield (pots : ôter la terre, désinfecter, rincer, laisser sécher ; Javel à 10 % « en quelques secondes » ; l'alcool n'a pas empêché la transmission dans un essai sur le feu bactérien du pommier), RHS (nettoyer outils et pots, désinfecter les outils de taille, nettoyer les bottes), UC IPM (virus de la mosaïque du tabac très stable, survit des années dans les débris ; limiter les manipulations). Les sources se contredisent sur le temps de contact (30 minutes, 30 secondes, quelques secondes) : la page le dit. Page du Minnesota (UMN) bloquée en 403, non citée. Aucune source lue ne traite des plateaux ni du piment en pot ; la Javel française est moins concentrée que l'américaine : on renvoie à l'étiquette. Sécurité : adulte, étiquette, ne jamais mélanger la Javel avec un autre produit (prudence de bon sens, dite comme telle)." },
+  "summary": {
+    "fr": "Tu sauras nettoyer et désinfecter pots, bacs et outils, sans te blesser ni abîmer ton matériel."
+  },
+  "brief": {
+    "fr": "Page d'action (étapes, produits, sécurité). Sources lues : UF/IFAS (nettoyer puis désinfecter, deux gestes distincts ; Javel à 10 % en trempage de 30 minutes, efficacité divisée par deux après deux heures ; alcool 70 à 100 % sans rinçage ; la Javel est moins efficace contre les virus ; pots non traités), Wisconsin PDDC (au moins 30 secondes de contact ; alcool à 70 % optimal ; Javel à 0,5 % d'hypochlorite et formule de dilution ; moins fiable contre les virus ; rincer et huiler après la Javel), OSU Extension Fairfield (pots : ôter la terre, désinfecter, rincer, laisser sécher ; Javel à 10 % « en quelques secondes » ; l'alcool n'a pas empêché la transmission dans un essai sur le feu bactérien du pommier), RHS (nettoyer outils et pots, désinfecter les outils de taille, nettoyer les bottes), UC IPM (virus de la mosaïque du tabac très stable, survit des années dans les débris ; limiter les manipulations). Les sources se contredisent sur le temps de contact (30 minutes, 30 secondes, quelques secondes) : la page le dit. Page du Minnesota (UMN) bloquée en 403, non citée. Aucune source lue ne traite des plateaux ni du piment en pot ; la Javel française est moins concentrée que l'américaine : on renvoie à l'étiquette. Sécurité : adulte, étiquette, ne jamais mélanger la Javel avec un autre produit (prudence de bon sens, dite comme telle)."
+  },
   "body": [],
-  "related": ["prevenir-plutot-que-guerir", "mettre-un-nouveau-plant-en-quarantaine", "petites-betes-sous-les-feuilles", "est-ce-vraiment-un-ravageur"],
-  "tags": ["hygiène", "désinfection", "outils", "pots", "prévention"],
+  "related": [
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "petites-betes-sous-les-feuilles",
+    "est-ce-vraiment-un-ravageur"
+  ],
+  "tags": [
+    "hygiène",
+    "désinfection",
+    "outils",
+    "pots",
+    "prévention"
+  ],
   "screens": [
     {
       "id": "pourquoi",
       "icon": "scissors",
-      "title": { "fr": "Pourquoi nettoyer pots et outils ?" },
-      "text": { "fr": "Un outil ou un pot sale peut passer un microbe d'une plante à l'autre. Un nettoyage de temps en temps coûte peu." },
+      "title": {
+        "fr": "Pourquoi nettoyer pots et outils ?"
+      },
+      "text": {
+        "fr": "Un outil ou un pot sale peut passer un microbe d'une plante à l'autre. Un nettoyage de temps en temps coûte peu."
+      },
       "details": {
-        "text": { "fr": "RHS : nettoyer les outils et les pots et désinfecter les outils de taille ; de la terre déplacée d'un jardin à l'autre peut propager des maladies du sol, et même les vêtements peuvent porter des ravageurs et des maladies. UC IPM (piment) : les virus de la mosaïque, dont celui du tabac, sont très stables et survivent des années dans les débris de plantes ; limiter les manipulations et les blessures des plants aide à réduire leur passage de plant à plant ; la page ne parle ni d'outils ni de désinfectant. Aucune source lue ne dit combien de maladies ce nettoyage évite sur un piment en pot." },
+        "text": {
+          "fr": "RHS : nettoyer les outils et les pots et désinfecter les outils de taille ; de la terre déplacée d'un jardin à l'autre peut propager des maladies du sol, et même les vêtements peuvent porter des ravageurs et des maladies. UC IPM (piment) : les virus de la mosaïque, dont celui du tabac, sont très stables et survivent des années dans les débris de plantes ; limiter les manipulations et les blessures des plants aide à réduire leur passage de plant à plant ; la page ne parle ni d'outils ni de désinfectant. Aucune source lue ne dit combien de maladies ce nettoyage évite sur un piment en pot."
+        },
         "sources": [
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
-          { "label": "UC IPM, Peppers: tobamovirus diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/", "grade": "B" }
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers: tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "nettoie-d-abord",
       "icon": "recycle",
-      "title": { "fr": "D'abord nettoyer, ensuite désinfecter" },
-      "text": { "fr": "Ce sont deux gestes différents : la terre et la sève sur un outil bloquent le produit. Brosse et rince avant de désinfecter." },
+      "title": {
+        "fr": "D'abord nettoyer, ensuite désinfecter"
+      },
+      "text": {
+        "fr": "Ce sont deux gestes différents : la terre et la sève sur un outil bloquent le produit. Brosse et rince avant de désinfecter."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Enlève la terre et les restes de plante, avec une brosse et de l'eau." },
-          { "fr": "Désinfecte avec un produit adapté (écrans suivants)." },
-          { "fr": "Rince si le produit le demande, puis laisse sécher avant de ranger." }
+          {
+            "fr": "Enlève la terre et les restes de plante, avec une brosse et de l'eau."
+          },
+          {
+            "fr": "Désinfecte avec un produit adapté (écrans suivants)."
+          },
+          {
+            "fr": "Rince si le produit le demande, puis laisse sécher avant de ranger."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "UF/IFAS : nettoyer et désinfecter sont deux étapes distinctes ; essuyer la terre, les débris ou la sève avec un chiffon humide parce que la terre réduit l'efficacité du désinfectant ; après trempage, essuyer l'excès. OSU Extension (Fairfield) : pour les pots, enlever toute la terre et les débris avec une brosse ou un jet d'eau, désinfecter en couvrant toute la surface, coins compris, rincer à l'eau claire et laisser sécher complètement avant de ranger. Aucune de ces pages ne traite des plateaux ou des soucoupes : ils suivent la même logique par prudence." },
+        "text": {
+          "fr": "UF/IFAS : nettoyer et désinfecter sont deux étapes distinctes ; essuyer la terre, les débris ou la sève avec un chiffon humide parce que la terre réduit l'efficacité du désinfectant ; après trempage, essuyer l'excès. OSU Extension (Fairfield) : pour les pots, enlever toute la terre et les débris avec une brosse ou un jet d'eau, désinfecter en couvrant toute la surface, coins compris, rincer à l'eau claire et laisser sécher complètement avant de ranger. Aucune de ces pages ne traite des plateaux ou des soucoupes : ils suivent la même logique par prudence."
+        },
         "sources": [
-          { "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools", "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools", "grade": "B" },
-          { "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots", "url": "https://u.osu.edu/fairfieldmg/?p=395", "grade": "B" }
+          {
+            "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots",
+            "url": "https://u.osu.edu/fairfieldmg/?p=395",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "outils-en-metal",
       "icon": "flask",
-      "title": { "fr": "Outils en métal : l'alcool" },
-      "text": { "fr": "De l'alcool à 70 % (alcool à friction) se frotte sur la lame et sèche seul, sans rinçage. Loin de toute flamme." },
+      "title": {
+        "fr": "Outils en métal : l'alcool"
+      },
+      "text": {
+        "fr": "Avec un adulte : de l'alcool à 70° (pharmacie) se frotte sur la lame et sèche seul, sans rinçage. Loin d'une flamme."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Frotte la lame avec de l'alcool à 70 %, au moins 30 secondes, puis laisse sécher." },
-          { "fr": "Garde l'alcool loin du feu : il s'enflamme facilement." }
+          {
+            "fr": "Avec un adulte, frotte la lame avec de l'alcool à 70° (pharmacie), au moins 30 secondes, puis laisse sécher."
+          },
+          {
+            "fr": "Garde l'alcool loin d'une flamme : il s'enflamme facilement."
+          }
         ],
         "dont": [
-          { "fr": "Ne compte pas sur l'alcool contre tout : il agit moins bien sur les virus que sur les champignons et les bactéries." }
+          {
+            "fr": "Ne compte pas sur l'alcool contre tout : il agit moins bien sur les virus que sur les champignons et les bactéries."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Wisconsin PDDC : traiter au moins 30 secondes avec de l'alcool, un désinfectant du commerce ou de la Javel ; une solution à 70 % est optimale ; l'alcool à friction est à 70 % et s'utilise tel quel ; ces méthodes marchent moins bien sur les virus que sur les champignons et les bactéries ; l'alcool convient mieux aux outils en métal. UF/IFAS : alcool de 70 à 100 %, par essuyage ou trempage, sans rinçage, effet immédiat ; l'alcool est très inflammable. OSU Extension : dans un essai sur le feu bactérien du pommier, l'alcool à 70, 90 et 99 % en trempage de 1, 3 et 5 minutes n'a pas empêché l'outil de transmettre la bactérie à 25 % des pommes saines : l'alcool n'est donc pas sûr contre toutes les maladies. Aucune de ces sources ne parle du piment." },
+        "text": {
+          "fr": "Wisconsin PDDC : traiter au moins 30 secondes avec de l'alcool, un désinfectant du commerce ou de la Javel ; une solution à 70 % est optimale ; l'alcool à friction est à 70 % et s'utilise tel quel ; ces méthodes marchent moins bien sur les virus que sur les champignons et les bactéries ; l'alcool convient mieux aux outils en métal. UF/IFAS : alcool de 70 à 100 %, par essuyage ou trempage, sans rinçage, effet immédiat ; l'alcool est très inflammable. OSU Extension : dans un essai sur le feu bactérien du pommier, l'alcool à 70, 90 et 99 % en trempage de 1, 3 et 5 minutes n'a pas empêché l'outil de transmettre la bactérie à 25 % des pommes saines : l'alcool n'est donc pas sûr contre toutes les maladies. Aucune de ces sources ne parle du piment. « Alcool à 70° (pharmacie) » rend l'alcool à friction (rubbing alcohol) des sources. « Avec un adulte » est une prudence de bon sens ; « loin d'une flamme » vient de l'avertissement d'inflammabilité (UF/IFAS)."
+        },
         "sources": [
-          { "label": "Wisconsin Plant Disease Diagnostics Clinic, Decontaminating your way to healthier plants", "url": "https://pddc.wisc.edu/2022/01/27/january-2021-decontaminating-your-way-to-healthier-plants/", "grade": "B" },
-          { "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools", "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools", "grade": "B" },
-          { "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots", "url": "https://u.osu.edu/fairfieldmg/?p=395", "grade": "B" }
+          {
+            "label": "Wisconsin Plant Disease Diagnostics Clinic, Decontaminating your way to healthier plants",
+            "url": "https://pddc.wisc.edu/2022/01/27/january-2021-decontaminating-your-way-to-healthier-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots",
+            "url": "https://u.osu.edu/fairfieldmg/?p=395",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pots-et-bacs",
       "icon": "pot",
-      "title": { "fr": "Pots et bacs : Javel diluée" },
-      "text": { "fr": "Pour les pots et les bacs, on peut les tremper dans de la Javel diluée, puis rincer à l'eau claire et laisser sécher. Demande à un adulte : lis l'étiquette pour la dilution." },
+      "title": {
+        "fr": "Pots et bacs : Javel diluée"
+      },
+      "text": {
+        "fr": "Un adulte prépare la Javel diluée et y plonge les pots. Toi, tu brosses avant et tu rinces à l'eau claire après, puis tu laisses sécher."
+      },
       "block": {
-        "kind": "callout",
-        "text": { "fr": "Par prudence : un adulte, des gants, une pièce aérée, et jamais de Javel mélangée à un autre produit." }
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Laisse tremper 30 minutes, le temps le plus long conseillé."
+          },
+          {
+            "fr": "Si l'étiquette ne donne pas de dilution, n'utilise pas de Javel : brosse et rince à l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de Javel sur le métal : elle le ronge."
+          },
+          {
+            "fr": "Ne la mélange jamais avec du vinaigre ou un autre produit."
+          },
+          {
+            "fr": "Ne la mets jamais dans une bouteille de boisson ; range-la hors de portée."
+          }
+        ]
       },
       "details": {
-        "text": { "fr": "OSU Extension : avec une Javel à 5,25 % d'hypochlorite de sodium, une solution à 10 % se fait avec une part de Javel pour neuf parts d'eau ; elle tue champignons, bactéries et virus « en quelques secondes » ; la Javel corrode le métal. UF/IFAS : même solution à 10 %, trempage de 30 minutes, efficacité réduite de moitié après deux heures donc à refaire à neuf, rinçage ensuite ; la Javel est corrosive, peut dégager des fumées nocives et est moins efficace sur les virus que d'autres produits. Wisconsin PDDC : viser environ 0,5 % d'hypochlorite de sodium, la force variant selon les produits ; formule : multiplier le pourcentage de la Javel par 2, arrondir à l'entier inférieur, retrancher 1 : le résultat est le nombre de parts d'eau pour une part de Javel ; rincer à l'eau puis huiler les outils en métal ; la Javel peut irriter ou brûler la peau et trouer les vêtements. Les temps de contact diffèrent beaucoup selon les sources (30 minutes, 30 secondes, quelques secondes) : aucune ne dit pourquoi, et aucune ne traite des plateaux. Ces pages sont américaines ; une Javel française est en général moins concentrée que celle de 5,25 % citée, donc le rapport d'une part pour neuf ne s'y applique pas tel quel : se fier à l'étiquette du produit utilisé. La précaution « un adulte, gants, pièce aérée, jamais de mélange » est du bon sens, pas une consigne lue dans ces pages." },
+        "text": {
+          "fr": "OSU Extension : avec une Javel à 5,25 % d'hypochlorite de sodium, une solution à 10 % se fait avec une part de Javel pour neuf parts d'eau ; elle tue champignons, bactéries et virus « en quelques secondes » ; la Javel corrode le métal. UF/IFAS : même solution à 10 %, trempage de 30 minutes, efficacité réduite de moitié après deux heures donc à refaire à neuf, rinçage ensuite ; la Javel est corrosive, peut dégager des fumées nocives et est moins efficace sur les virus que d'autres produits. Wisconsin PDDC : viser environ 0,5 % d'hypochlorite de sodium, la force variant selon les produits ; formule : multiplier le pourcentage de la Javel par 2, arrondir à l'entier inférieur, retrancher 1 : le résultat est le nombre de parts d'eau pour une part de Javel ; rincer à l'eau puis huiler les outils en métal ; la Javel peut irriter ou brûler la peau et trouer les vêtements. Les temps de contact diffèrent beaucoup selon les sources (30 minutes, 30 secondes, quelques secondes) : aucune ne dit pourquoi, et aucune ne traite des plateaux. Ces pages sont américaines ; une Javel française est en général moins concentrée que celle de 5,25 % citée, donc le rapport d'une part pour neuf ne s'y applique pas tel quel : lire sur l'étiquette le pourcentage de chlore actif et la dilution indiquée ; sans dilution indiquée, ne pas utiliser de Javel. Le partage des rôles (l'adulte prépare et manipule, l'enfant brosse et rince), « pas de Javel sans dilution à l'étiquette », « jamais de mélange », « jamais en bouteille de boisson » et « hors de portée » sont des prudences de bon sens, pas des consignes lues dans ces pages. « 30 minutes » est le temps le plus long conseillé (UF/IFAS) ; les autres sources disent 30 secondes ou quelques secondes. « Pas de Javel sur le métal » : OSU et Wisconsin."
+        },
         "sources": [
-          { "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots", "url": "https://u.osu.edu/fairfieldmg/?p=395", "grade": "B" },
-          { "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools", "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools", "grade": "B" },
-          { "label": "Wisconsin Plant Disease Diagnostics Clinic, Decontaminating your way to healthier plants", "url": "https://pddc.wisc.edu/2022/01/27/january-2021-decontaminating-your-way-to-healthier-plants/", "grade": "B" }
+          {
+            "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots",
+            "url": "https://u.osu.edu/fairfieldmg/?p=395",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools",
+            "grade": "B"
+          },
+          {
+            "label": "Wisconsin Plant Disease Diagnostics Clinic, Decontaminating your way to healthier plants",
+            "url": "https://pddc.wisc.edu/2022/01/27/january-2021-decontaminating-your-way-to-healthier-plants/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "quand",
       "icon": "calendar",
-      "title": { "fr": "Quand le faire ?" },
-      "text": { "fr": "Surtout avant de réutiliser un pot, et entre une plante malade et une plante saine." },
+      "title": {
+        "fr": "Quand le faire ?"
+      },
+      "text": {
+        "fr": "Surtout avant de réutiliser un pot, et entre une plante malade et une plante saine."
+      },
       "details": {
-        "text": { "fr": "UF/IFAS et OSU Extension : le nettoyage vient d'abord ; RHS : nettoyer les outils et les pots, désinfecter les outils de taille. Aucune source lue ne donne de rythme (à chaque plante, chaque semaine) ni ne mesure l'effet d'un outil propre sur un piment en pot : « entre une plante malade et une saine » est du bon sens. Contre les virus, ces désinfectants sont moins efficaces que contre champignons et bactéries (Wisconsin PDDC, UF/IFAS) ; pour savoir quoi regarder avant d'agir, voir la page Est-ce vraiment un ravageur ?" },
+        "text": {
+          "fr": "UF/IFAS et OSU Extension : le nettoyage vient d'abord ; RHS : nettoyer les outils et les pots, désinfecter les outils de taille. Aucune source lue ne donne de rythme (à chaque plante, chaque semaine) ni ne mesure l'effet d'un outil propre sur un piment en pot : « entre une plante malade et une saine » est du bon sens. Contre les virus, ces désinfectants sont moins efficaces que contre champignons et bactéries (Wisconsin PDDC, UF/IFAS) ; pour savoir quoi regarder avant d'agir, voir la page Est-ce vraiment un ravageur ?"
+        },
         "sources": [
-          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
-          { "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools", "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools", "grade": "B" }
+          {
+            "label": "RHS, Preventing pest and disease problems",
+            "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools",
+            "grade": "B"
+          }
         ]
       }
     }
