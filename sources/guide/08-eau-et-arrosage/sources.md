@@ -169,8 +169,10 @@ Page : « Combien arroser ? » (`combien-arroser`). Textes gardés dans `tmp/deb
   · Ce qu'on y prend : être prêt à arroser tous les jours par temps chaud et sec ; boutons qui tombent si trop sec.
 - [Watering to beat the summer heat](https://extension.psu.edu/watering-to-beat-the-summer-heat) — Penn State Extension, anglais · Niveau B · Lecture : curl, texte complet
   · Ce qu'on y prend : pots de moins de 10 pouces, arrosage plus fréquent ; légumes plus assoiffés en fleurs ; compter les secondes de tuyau ; arroser une terre très sèche en deux temps.
+- [Growing peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — WVU Extension · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : au jardin, arroser en profondeur et souvent, 1 à 2 pouces par semaine (25 à 50 mm), goutte-à-goutte si possible ; arrosage irrégulier : chute de fleurs. Source de la page « Combien arroser ? ».
 - [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension · Niveau B · Lecture : Chrome piloté, texte complet
-  · Ce qu'on y prend : au jardin, arroser en profondeur, 1 à 2 pouces par semaine ; arrosage irrégulier : chute de fleurs.
+  · Ce qu'on y prend : la copie lue donne la même phrase que WVU (1 à 2 pouces par semaine) ; la page « Cultiver en pleine terre » cite le Minnesota pour un pouce de pluie ou d'arrosage par semaine, version non retrouvée dans la copie lue ici.
 
 ### Tentés sans succès
 

@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras quand sortir tes plants dehors sans les abîmer, grâce à trois repères simples." },
-  "brief": { "fr": "Page débutant. Trois conditions : plus de gel prévu, nuits à 10 °C ou plus plusieurs jours de suite, plant endurci d'abord. Positions relatives à la dernière gelée, jamais de mois. Pleine terre : sol à 16 °C au moins à 10 cm, cohérent avec « Quand planter ». Pot : aucune source ne donne de température de terreau, les nuits servent de repère. Les sources se partagent entre 10 et 12 °C la nuit : on le dit. Trop tôt freine ou abîme ; trop tard grignote la saison." },
+  "brief": { "fr": "Page débutant. Trois conditions : plus de gel prévu, nuits à 10 °C ou plus plusieurs jours de suite, plant endurci d'abord. Positions relatives à la dernière gelée, jamais de mois. Pleine terre : sol à 16 °C au moins, mesuré à 10-15 cm, cohérent avec « Quand planter ». Pot : pas de seuil connu pour le terreau, les nuits servent de repère. Une seule règle visible : 10 °C au moins, 12 °C pour être tranquille ; les écarts (7 à 13 °C) sont dans les détails. Trop tôt freine ou abîme ; trop tard grignote la saison." },
   "body": [],
   "related": ["quand-planter", "endurcir-un-plant", "premieres-gelees", "quand-semer", "temperature-ideale-du-piment"],
   "tags": ["sortir les plants", "dernière gelée", "nuits", "endurcissement", "sol"],
@@ -25,7 +25,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Université du Vermont : repérer la date moyenne de dernière gelée de son lieu, commencer l'endurcissement deux semaines avant, et ne mettre les piments en place que lorsque les nuits sont au-dessus de 50 °F, soit 10 °C. Minnesota : transplanter dehors une fois que les minimales de la nuit dépassent 50 °F. Pour un piment en pot, aucune de ces fiches ne dit autre chose : elles parlent du jardin. Pour les seuils de sol, voir l'écran « Un sol à 16 °C ». Cette page ne donne aucune date : la tienne est celle de ton lieu." },
+        "text": { "fr": "Université du Vermont : repérer la date moyenne de dernière gelée de son lieu, commencer l'endurcissement deux semaines avant, et ne mettre les piments en place que lorsque les nuits sont au-dessus de 50 °F, soit 10 °C. Minnesota : transplanter dehors une fois que les minimales de la nuit dépassent 50 °F. Pour un piment en pot, aucune de ces fiches ne dit autre chose : elles parlent du jardin. Pour le sol, voir l'écran « Un sol à 16 °C ». Cette page ne donne aucune date : la tienne est celle de ton lieu." },
         "sources": [
           { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
           { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
@@ -50,9 +50,9 @@
       "icon": "thermometer",
       "figure": { "value": "10", "unit": "°C", "label": { "fr": "la nuit, plusieurs fois de suite" } },
       "title": { "fr": "Des nuits à 10 °C" },
-      "text": { "fr": "Regarde la météo des nuits. Sors ton plant quand elles restent à 10 °C ou plus, plusieurs de suite." },
+      "text": { "fr": "Attends des nuits à 10 °C ou plus, plusieurs de suite. Pour être tranquille, attends 12 °C : regarde la météo des nuits." },
       "details": {
-        "text": { "fr": "Minnesota, Vermont et Virginie-Occidentale : nuits au-dessus de 50 °F, soit 10 °C. La RHS, pour un climat plus frais : nuits sûres à 12 °C au moins. Les sources ne s'accordent donc pas tout à fait : 10 °C pour les universités américaines, 12 °C pour la RHS. Autre repère : sous 60 °F, soit 15,5 °C, de nuit, la nouaison est mauvaise et les fleurs tombent (Université du Massachusetts, Université du Connecticut) ; cela concerne les nuits de la floraison, pas la sortie. « Plusieurs de suite » est une prudence, pas une durée lue." },
+        "text": { "fr": "Minnesota, Vermont et Virginie-Occidentale : nuits au-dessus de 50 °F, soit 10 °C. La RHS, pour un climat plus frais : nuits sûres à 12 °C au moins. Les sources ne s'accordent donc pas tout à fait : 10 °C pour les universités américaines, 12 °C pour la RHS ; la règle des pages « Quand planter » et « Température idéale du piment » est la même : 10 °C au moins, 12 °C pour être tranquille. Autre repère : sous 60 °F, soit 15,5 °C, de nuit, la nouaison est mauvaise et les fleurs tombent (Université du Massachusetts, Université du Connecticut) ; cela concerne les nuits de la floraison, pas la sortie. « Plusieurs de suite » est une prudence, pas une durée lue." },
         "sources": [
           { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
           { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
@@ -66,16 +66,16 @@
     {
       "id": "un-sol-a-seize-degres",
       "icon": "ruler",
-      "figure": { "value": "16", "unit": "°C", "label": { "fr": "dans le sol, à 10 cm" } },
+      "figure": { "value": "16", "unit": "°C", "label": { "fr": "dans le sol, à 10-15 cm" } },
       "title": { "fr": "Un sol à 16 °C" },
-      "text": { "fr": "En pleine terre, enfonce un thermomètre à 10 cm et plante à partir de 16 °C : plus froid, le plant s'arrête. En pot, aucune source ne donne de seuil : prends les nuits comme repère." },
+      "text": { "fr": "En pleine terre, enfonce un thermomètre à la profondeur de la motte, 10 à 15 cm, et plante dès 16 °C : plus froid, le plant s'arrête. En pot, on ne connaît pas de seuil pour la terre : prends les nuits comme repère." },
       "details": {
-        "text": { "fr": "Université du Massachusetts : planter quand le sol est à 60 °F au moins, soit 15,5 °C. Université du Maryland : un sol sous 65 °F, soit 18 °C, fait que les plants « restent assis » sans pousser. Université du Connecticut : attendre 65 °F avant de transplanter. D'où la fourchette de 16 à 18 °C de la page « Quand planter ». Le Jardinier paresseux (grade E) enfonce le thermomètre à 4 pouces, soit environ 10 cm, dans un commentaire ; les fiches d'extension lues ne précisent pas la profondeur. Aucune source lue ne mesure la température du terreau d'un pot dehors." },
+        "text": { "fr": "Université du Massachusetts : planter quand le sol est à 60 °F au moins, soit 15,5 °C. Université du Maryland : un sol sous 65 °F, soit 18 °C, fait que les plants « restent assis » sans pousser. Université du Connecticut : attendre 65 °F avant de transplanter. D'où la fourchette de 16 à 18 °C de la page « Quand planter ». Profondeur : l'Université du Wisconsin fait mesurer à 4 à 6 pouces, soit 10 à 15 cm, pour des plants à repiquer (2 pouces pour des graines) ; les fiches du Massachusetts, du Maryland et du Connecticut ne donnent pas la profondeur. Aucune source lue ne mesure la température du terreau d'un pot dehors." },
         "sources": [
           { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
           { "label": "University of Maryland Extension, Growing peppers in the home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
           { "label": "UConn Home & Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/", "grade": "B" },
-          { "label": "Le jardinier paresseux, Le bon moment pour faire son jardin", "url": "https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/", "grade": "E" }
+          { "label": "University of Wisconsin Extension, When is the right time to plant vegetable seeds? Check soil temperature", "url": "https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature", "grade": "B" }
         ]
       }
     },
@@ -98,9 +98,9 @@
       "id": "une-nuit-fraiche",
       "icon": "ice",
       "title": { "fr": "Une nuit fraîche arrive" },
-      "text": { "fr": "Pendant l'endurcissement, rentre tes plants si la nuit descend sous 13 °C. Pour un gel annoncé, couvre-les d'un vieux drap, pas d'un plastique." },
+      "text": { "fr": "Pendant l'endurcissement, rentre le plant les nuits plus fraîches : voir « Endurcir un plant ». Pour un gel annoncé, couvre-le d'un vieux drap, pas d'un plastique." },
       "details": {
-        "text": { "fr": "Minnesota : pendant l'endurcissement, rentrer les plants quand la nuit passe sous 55 °F, environ 13 °C. Les sources se partagent : « Endurcir un plant » donne 7 °C d'après l'Université du Maryland, un site de jardinier québécois (grade E) rentre les semis sous 10 °C. Université du Vermont : garder de quoi couvrir, par exemple un vieux drap ou une couverture ; éviter le plastique, qui peut abîmer les feuilles qu'il touche. La page « Premières gelées » détaille la protection en fin de saison." },
+        "text": { "fr": "Les seuils pour rentrer un plant en cours d'endurcissement vont de 7 à 13 °C selon les sources : Minnesota, nuit sous 55 °F, environ 13 °C ; la page « Endurcir un plant » donne 7 °C d'après l'Université du Maryland ; un site de jardinier québécois (grade E) rentre les semis sous 10 °C. Aucune source lue ne tranche ; la page « Quand planter » garde 10 °C comme repère de sortie définitive. Université du Vermont : garder de quoi couvrir, par exemple un vieux drap ou une couverture ; éviter le plastique, qui peut abîmer les feuilles qu'il touche. La page « Premières gelées » détaille la protection en fin de saison." },
         "sources": [
           { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
           { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },

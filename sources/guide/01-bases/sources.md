@@ -186,8 +186,10 @@ Page : « Quand sortir les plants ? » (`quand-sortir-les-plants`). Textes gard�
   · Ce qu'on y prend : attendre 65 °F de sol avant de transplanter ; nuits sous 60 °F ou au-dessus de 75 °F gênent la nouaison.
 - [Chilli pepper, grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · Niveau B · Lecture : curl, texte complet
   · Ce qu'on y prend : nuits sûres à 12 °C au moins ; endurcir 2 à 3 semaines.
+- [When is the right time to plant vegetable seeds? Check soil temperature](https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature) — University of Wisconsin Extension, anglais · Niveau B · Lecture : curl, texte complet (ajouté après relecture, 2026-12-04)
+  · Ce qu'on y prend : mesurer le sol à 2 pouces pour des graines, à 4-6 pouces (10-15 cm) pour des plants à repiquer ; trois matins de suite ; piment, graines : minimum 65 °F. Les fiches du Massachusetts, du Maryland et du Connecticut ne donnent pas la profondeur.
 - [Le bon moment pour faire son jardin](https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/) — Le jardinier paresseux (Québec, 2025), français · Niveau E · Lecture : curl, texte complet
-  · Ce qu'on y prend : rentrer les semis si la nuit passe sous 10 °C ; la date et la température de jour ne décident pas ; un commentaire plante le thermomètre à 4 pouces, soit environ 10 cm.
+  · Ce qu'on y prend : rentrer les semis si la nuit passe sous 10 °C ; la date et la température de jour ne décident pas ; la profondeur de 4 pouces n'apparaît que dans un commentaire de lecteur : elle n'est plus utilisée (remplacée par le Wisconsin).
 
 ### Tentés sans succès
 
