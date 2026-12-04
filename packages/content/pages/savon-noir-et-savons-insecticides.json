@@ -1,0 +1,148 @@
+{
+  "id": "savon-noir-et-savons-insecticides",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Savon noir et savons insecticides" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'est un savon insecticide, sur quelles bêtes il agit, et pourquoi il vient en dernier." },
+  "brief": { "fr": "Page d'action (quand / comment / limites), dernier recours après jet d'eau et retrait des feuilles (voir Petites bêtes sous les feuilles et fiches Puceron, Aleurode, Tétranyque). Sources lues : UConn Extension (sels de potassium d'acides gras ; contact seulement, aucun effet après séchage ; bêtes à corps mou : pucerons, cochenilles farineuses, acariens, thrips, aleurodes ; moins efficace sur œufs et coléoptères ; brûlures, plantes stressées, plus de 90 °F, essai sur une partie puis attendre 24 heures ; eau dure ; savons maison et liquide vaisselle non étiquetés, peuvent dissoudre la cire des feuilles ; irritation de la peau et des yeux ; toxique pour les poissons ; aucune dose), Colorado State Extension (mêmes bêtes ; chenilles non touchées ; pucerons dans les feuilles enroulées non atteints ; essai un jour ou deux avant ; répéter tous les quatre à sept jours pour tétranyques et cochenilles ; savons maison non recommandés ; acariens utiles touchés ; adultes volants comme abeilles et coccinelles en général peu touchés, larves peut-être), GRAB (bulletin de maraîchage bio, grade C : savon noir = savon potassique, 5 à 15 % ou 15 à 30 % de sels d'acides gras pour les savons classiques, 48 à 51 % pour deux produits homologués ; contact seulement ; résultats très variables sur pucerons, souvent décevants si la bouillie n'atteint pas les pucerons des feuilles crispées du poivron ; recommencer après environ 5 jours ; phytotoxicité accrue par la chaleur et sous abri ; eau douce ; forte toxicité pour des auxiliaires adultes (Aphidius, Macrolophus) selon les données ; traiter le soir, hors abeilles ; en foyers). Jardiner Autrement : chercher les produits « Emploi Autorisé au Jardin » sur e-phy. Aucune dose maison n'est donnée par une source de grade B lue : aucune dose ici. Les 2 % cités par GRAB sont ceux de produits homologués pour des professionnels : non repris. Source UC Master Gardener : 403, non citée. La fiche Savon noir (sources.md) disait « sans danger pour les auxiliaires » : contredit par GRAB, corrigé." },
+  "body": [],
+  "related": ["petites-betes-sous-les-feuilles", "pucerons", "puceron", "aleurode", "tetranyque", "coccinelle", "prevenir-plutot-que-guerir"],
+  "tags": ["savon noir", "savon insecticide", "traitement de contact", "pucerons", "ravageurs"],
+  "screens": [
+    {
+      "id": "quand-le-sortir",
+      "icon": "shield",
+      "title": { "fr": "Un dernier recours seulement" },
+      "text": { "fr": "D'abord un jet d'eau et le retrait des feuilles très touchées. Le savon vient après, si ça ne suffit pas et que tu as bien reconnu la bête." },
+      "details": {
+        "text": { "fr": "UConn Extension : recourir à un produit chimique, savon compris, seulement après l'échec des autres méthodes. Les pages Petites bêtes sous les feuilles et les fiches Puceron, Aleurode et Tétranyque du guide (UC IPM) mettent le jet d'eau d'abord et le savon en dernier recours ; UC IPM présente savons et huiles comme les meilleurs produits dans la plupart des cas pour les pucerons. Aucune source lue ne compare l'effet du savon à celui du seul jet d'eau sur un piment en pot." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-cest",
+      "icon": "drop",
+      "title": { "fr": "C'est quoi, un savon insecticide ?" },
+      "text": { "fr": "C'est un savon fait avec des graisses et de la potasse, un produit qui sert à faire le savon. Il agit seulement sur ce qu'il touche, puis il ne fait plus rien une fois sec." },
+      "details": {
+        "text": { "fr": "UConn : les savons insecticides sont des sels de potassium d'acides gras, obtenus en faisant réagir un alcali comme la potasse (hydroxyde de potassium) avec une graisse ; ils tuent seulement au contact, en abîmant les membranes des cellules de l'insecte, et n'ont plus d'effet une fois la pulvérisation sèche. Colorado State : ils peuvent aussi retirer la cire protectrice de certains insectes, qui se dessèchent. GRAB (bulletin de maraîchage bio, grade C) : toxicité par contact seulement, jamais par ingestion ; action décapante et desséchante sur la cuticule de l'insecte et effet étouffant en bouchant ses orifices respiratoires." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" },
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "quelles-betes",
+      "icon": "eye",
+      "title": { "fr": "Sur quelles bêtes ?" },
+      "text": { "fr": "Surtout les petites bêtes à corps mou. Les chenilles et les œufs sont peu touchés." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pucerons, aleurodes, thrips, acariens : oui, si le savon les mouille" },
+          { "fr": "Pucerons cachés dans des feuilles enroulées : le savon ne les atteint pas" },
+          { "fr": "Œufs, chenilles, gros insectes durs : peu ou pas touchés" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : mieux sur les ravageurs à corps mou comme pucerons, cochenilles farineuses, acariens, thrips et aleurodes ; moins efficace sur les œufs d'insectes et les coléoptères à corps dur. Colorado State : les gros insectes comme chenilles, fausses chenilles et larves de coléoptères sont en général insensibles ; les insectes qu'on ne peut pas mouiller entièrement, comme les pucerons dans les feuilles enroulées, ne sont pas maîtrisés. GRAB : les pucerons sont la cible principale mais les résultats varient beaucoup ; souvent décevants si le produit n'atteint pas les pucerons cachés dans les feuilles crispées du poivron ; efficacité moindre sur les gros pucerons verts, fréquents sur aubergine et poivron. Ces pages parlent de cultures de jardin et de serre, pas d'un piment en pot en particulier." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" },
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "comment",
+      "icon": "droplet",
+      "title": { "fr": "Comment l'utiliser" },
+      "text": { "fr": "Suis l'étiquette du produit. Sur un petit coin du plant d'abord, attends un jour, puis traite le tout, bien mouillé dessus et dessous." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Choisis un plant qui n'est ni assoiffé ni en plein soleil chaud." },
+          { "fr": "Teste sur quelques feuilles et attends au moins un jour." },
+          { "fr": "Si rien ne brûle, traite le matin tôt ou le soir, en couvrant bien le dessous des feuilles." },
+          { "fr": "Regarde après quelques jours : il faut parfois recommencer, comme dit l'étiquette." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : tester en traitant une partie de la plante et en attendant au moins 24 heures ; appliquer tôt le matin, quand la rosée est là, ou en début de soirée, et éviter les après-midi chauds et ensoleillés ; asperger à fond mais pas jusqu'à ruisseler ; répéter selon ce que la surveillance montre ; suivre toutes les instructions de l'étiquette. Colorado State : essayer sur une petite zone un jour ou deux avant ; l'effet est court donc il faut parfois répéter, tous les quatre à sept jours pour les acariens et les cochenilles. GRAB : renouveler après environ 5 jours. Aucune de ces pages ne donne de dose utilisable à la maison : la dilution se lit sur l'étiquette du produit, jamais « à l'œil » ; aucune dose n'est donnée ici. Ces délais viennent de jardins et de maraîchage, pas du piment en pot, et ne sont pas ceux d'un produit précis." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" },
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "heat",
+      "title": { "fr": "Les limites : brûlures et chaleur" },
+      "text": { "fr": "Le savon peut brûler les feuilles. Pas par forte chaleur (plus de 32 °C), ni sur un plant qui manque d'eau, ni sur un jeune plant tendre." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Traite tôt le matin ou le soir, et teste d'abord." }
+        ],
+        "dont": [
+          { "fr": "Ne traite pas par plus de 32 °C, ni un plant assoiffé, ni un jeune plant tendre." },
+          { "fr": "N'utilise pas de l'eau très calcaire si l'étiquette le déconseille." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : les signes de brûlure sont des taches jaunes ou brunes, des bouts brûlés et un grillage des feuilles ; le risque dépend de la plante, de sa vigueur, du temps, de la concentration et de la fréquence ; éviter les plantes stressées, c'est-à-dire par plus de 90 °F (environ 32 °C), temps humide ou sec, jeunes plants repiqués, boutures sans racines, plantes à pousses tendres ; une eau riche en minéraux (calcium, fer, magnésium) peut rendre le savon moins efficace et plus toxique pour la plante. Colorado State : certaines plantes sont sensibles ; les dégâts peuvent s'accumuler, donc limiter le nombre d'applications. GRAB : phytotoxicité accrue par la chaleur et sous abri ; les fabricants conseillent une eau douce, la dureté de l'eau pouvant gêner l'efficacité ; ne pas mélanger avec d'autres produits ou engrais, surtout par temps chaud. Aucune source lue ne liste les variétés de piment sensibles." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" },
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": { "fr": "Sécurité : toi, abeilles, alliés" },
+      "text": { "fr": "Le savon peut irriter la peau et les yeux, et il est mauvais pour les poissons. Il peut aussi toucher des auxiliaires : traite seulement les foyers, le soir." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Protège peau et yeux, et garde le produit loin des enfants et des animaux." },
+          { "fr": "Traite le soir, quand les abeilles ne volent plus." },
+          { "fr": "Ne traite que les feuilles touchées : le produit peut aussi atteindre des auxiliaires comme les acariens utiles." },
+          { "fr": "Lis le délai avant récolte sur l'étiquette si tu veux manger les piments." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UConn : faible toxicité pour les mammifères mais irritation possible de la peau et des yeux ; toxique pour les poissons et les animaux aquatiques, donc à ne pas utiliser près de l'eau ; beaucoup de formules sont utilisables sur les cultures alimentaires jusqu'au jour de la récolte ; moins d'effets sur les auxiliaires que bien des pesticides classiques. Colorado State : acariens utiles comme acariens nuisibles sont touchés ; les adultes volants comme abeilles et coccinelles sont en général peu touchés, mais leurs larves peuvent l'être. GRAB (produits homologués pour professionnels) : application en l'absence d'abeilles, de 2 heures avant à 3 heures après le coucher du soleil ; données incomplètes et variables selon les sources, mais toutes montrent une forte toxicité pour des auxiliaires adultes (le parasitoïde Aphidius, la punaise Macrolophus) ; donc traitements restreints et de préférence sur foyers ; délai avant récolte de 1 jour pour ces produits. Les sources se contredisent donc sur l'innocuité pour les auxiliaires : on garde la prudence. « Garde le produit loin des enfants et des animaux » est du bon sens, pas une consigne lue ; l'étiquette reste la règle. Voir la fiche Coccinelle pour garder tes alliés." },
+        "sources": [
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" },
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "savon-noir-francais",
+      "icon": "label",
+      "title": { "fr": "Savon ménager ou produit jardin ?" },
+      "text": { "fr": "Le savon noir du rayon ménage n'est pas vendu pour soigner les plantes, et sa force varie. Cherche plutôt un produit marqué « Emploi Autorisé au Jardin » et lis son étiquette." },
+      "details": {
+        "text": { "fr": "GRAB : le savon noir (savon potassique) est une variante du savon de Marseille, fait avec une huile végétale et de la potasse au lieu de la soude ; les savons « classiques » contiennent 5 à 15 % ou 15 à 30 % de sels d'acides gras, la réglementation ne fixant qu'une fourchette, et ne sont pas homologués comme produits phytosanitaires ; deux produits à 48 et 51 % de sels d'acides gras sont homologués en France, avec une composition garantie ; le bulletin conseille de privilégier ces produits plutôt que les savons « du commerce » à dosage variable. Jardiner Autrement (SNHF) : chercher, sur e-phy (base de l'ANSES), les produits autorisés pour l'usage prévu et portant la mention « Emploi Autorisé au Jardin ». UConn : savons maison et liquides vaisselle ne sont pas étiquetés comme pesticides, et peuvent abîmer la plante en dissolvant la cire des feuilles. Colorado State : les remèdes maison ne sont pas formulés ni testés de façon constante ; les liquides vaisselle puissants peuvent blesser les plantes, abîmer le sol et polluer l'eau. Aucune source de grade B lue ne donne de recette maison avec une dose : aucune dose n'est donnée ici. La page ne dit rien du statut légal d'un savon maison pour un particulier en France, faute de source lue. À noter : la fiche Savon noir de sources.md citait Jardiner Autrement pour le savon noir comme traitement courant ; la fiche lue ne le cite pas, ce passage est corrigé." },
+        "sources": [
+          { "label": "GRAB, Dossier spécial savon noir (bulletin refbio PACA maraîchage, mai-juin 2026)", "url": "https://www.grab.fr/wp-content/uploads/2026/06/dossier-savon-noir-Ref-bio-PACA-maraichage-mai-juin-2026.pdf", "grade": "C" },
+          { "label": "Jardiner Autrement (SNHF), Puceron", "url": "https://www.jardiner-autrement.fr/fiches-techniques/puceron/", "grade": "C" },
+          { "label": "UConn Extension, Insecticidal soaps", "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/", "grade": "B" },
+          { "label": "Colorado State University Extension, Insect control: insecticidal soap", "url": "https://extension.colostate.edu/resource/insect-control-insecticidal-soap/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

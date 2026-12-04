@@ -1,0 +1,102 @@
+{
+  "id": "prevenir-plutot-que-guerir",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": { "fr": "Prévenir plutôt que guérir" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quelques gestes simples qui évitent bien des problèmes avant qu'ils commencent." },
+  "brief": { "fr": "Page de synthèse (à faire / à éviter). Message central : regarder souvent (dessous des feuilles compris), acheter des plants sains, arroser juste, laisser l'air circuler, ne pas forcer l'azote, garder le matériel propre et mettre les nouveaux plants à l'écart. Sources lues : RHS (prévenir les problèmes : inspecter les plants neufs, plants achetés sains, hygiène, eau, circulation d'air, retirer tôt la matière malade ; jardins du Royaume-Uni, pas le piment en pot), Jardiner Autrement/SNHF (puceron : éviter l'excès d'azote, arroser de façon régulière), fiches Pucerons et Routine du guide. Aucune source lue ne chiffre l'effet de ces gestes sur le piment ni ne les classe par efficacité : la page ne le fait pas. Le détail de chaque geste est sur sa page : routine, quarantaine, hygiène." },
+  "body": [],
+  "related": ["la-routine-que-regarder-chaque-jour-chaque-semaine", "mettre-un-nouveau-plant-en-quarantaine", "hygiene-du-materiel", "petites-betes-sous-les-feuilles", "puceron", "est-ce-vraiment-un-ravageur"],
+  "tags": ["prévention", "ravageurs", "maladies", "routine", "hygiène"],
+  "screens": [
+    {
+      "id": "regarde-souvent",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde souvent, dessous aussi" },
+      "text": { "fr": "Passe voir tes plants régulièrement, et retourne quelques feuilles : beaucoup de petites bêtes se cachent dessous. Les voir tôt, c'est le meilleur départ." },
+      "details": {
+        "text": { "fr": "RHS : surveiller ses plantes fait partie de la prévention. Fiche Pucerons du guide (UC IPM, relue en 2026) : regarder les plants au moins deux fois par semaine en pleine croissance, dessous des feuilles compris. La page « Chaque jour, chaque semaine » du guide donne la routine complète. Aucune source lue ne dit combien de problèmes ce geste évite sur un piment en pot : « le meilleur départ » est un conseil de bon sens, pas un résultat mesuré." },
+        "sources": [
+          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
+          { "label": "UC IPM, Aphids (relu le 2026-09-18, voir sources.md du domaine)", "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "plants-sains",
+      "icon": "plant",
+      "title": { "fr": "Choisis des plants en bonne santé" },
+      "text": { "fr": "Avant d'acheter, regarde le plant de près : feuilles, dessous, terreau. Un plant déjà fatigué attire plus de problèmes." },
+      "details": {
+        "text": { "fr": "RHS : les problèmes de santé des plantes arrivent surtout avec les plants neufs, leurs parties et leur terreau ; inspecter un plant neuf, si possible avant l'achat ; acheter des plants sains et vigoureux, car des plants en difficulté vendus à prix réduit sont plus vulnérables aux ravageurs et aux maladies, même sans symptôme visible ; vider un pot pour regarder les racines. La page parle de plantes de jardin au Royaume-Uni, pas du piment en pot : à un petit plant de piment, on tire le pot avec douceur, par prudence." },
+        "sources": [
+          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "eau-juste",
+      "icon": "droplet",
+      "title": { "fr": "Donne l'eau qu'il faut" },
+      "text": { "fr": "Arrose au pied, ni trop, ni trop peu : un plant qui manque d'eau attire davantage les pucerons." },
+      "block": {
+        "kind": "doDont",
+        "do": [{ "fr": "Arrose au pied, de façon régulière." }],
+        "dont": [{ "fr": "N'arrose pas par-dessus les feuilles." }]
+      },
+      "details": {
+        "text": { "fr": "RHS : donner la bonne quantité d'eau, qui change avec les saisons, et éviter l'arrosage par-dessus les plantes. Jardiner Autrement (SNHF, fiche Puceron) : arroser de façon régulière, car les plantes qui manquent d'eau attirent davantage les pucerons. La page « Chaque jour, chaque semaine » détaille le test du doigt. Ces conseils viennent de plantes de jardin ; aucune source lue ne les mesure sur le piment en pot." },
+        "sources": [
+          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" },
+          { "label": "Jardiner Autrement (SNHF), Puceron", "url": "https://www.jardiner-autrement.fr/fiches-techniques/puceron/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "air-et-place",
+      "icon": "leaf",
+      "title": { "fr": "Laisse l'air passer" },
+      "text": { "fr": "Garde de la place entre les plants et aère la pièce ou la serre. Un air qui circule aide, mais ne protège pas à coup sûr." },
+      "details": {
+        "text": { "fr": "RHS : encourager une bonne circulation d'air, par exemple en ouvrant les aérations d'une serre et en espaçant bien les plantes ; la page précise que ces mesures ne protègent pas à coup sûr contre les maladies. Aucune source lue ne donne d'écart conseillé entre deux pots de piment. Un ventilateur sur plants d'intérieur n'est pas décrit par cette page." },
+        "sources": [
+          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop-d-engrais",
+      "icon": "flask",
+      "title": { "fr": "Ne force pas la pousse" },
+      "text": { "fr": "Trop d'engrais azoté fait pousser de jeunes pousses tendres, que les pucerons aiment. Donne ce qu'il faut, pas plus." },
+      "details": {
+        "text": { "fr": "Jardiner Autrement (SNHF, fiche Puceron) : éviter l'excès d'engrais azoté, car les jeunes pousses attirent les pucerons. Les fiches Pucerons et Petites bêtes sous les feuilles du guide (UC IPM) disent la même chose. L'azote est l'élément de l'engrais qui fait pousser les feuilles ; la dose se lit sur l'étiquette de l'engrais. Aucune source lue ne donne la quantité à partir de laquelle c'est « trop » pour un piment." },
+        "sources": [
+          { "label": "Jardiner Autrement (SNHF), Puceron", "url": "https://www.jardiner-autrement.fr/fiches-techniques/puceron/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "le-reste",
+      "icon": "shield",
+      "title": { "fr": "Et trois autres habitudes" },
+      "text": { "fr": "Chacune a sa page : elles se prennent une fois pour toutes." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Mets un plant neuf à l'écart quelque temps avant de le rapprocher des autres." },
+          { "fr": "Garde pots, bacs et outils propres." },
+          { "fr": "Retire tôt une feuille ou une tige malade." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : isoler les plants neufs et les surveiller (voir « Mettre un nouveau plant en quarantaine ») ; nettoyer outils et pots et désinfecter les outils de taille (voir « Hygiène du matériel ») ; enlever vite la matière malade. Si un problème arrive quand même, « Petites bêtes sous les feuilles » et « Est-ce vraiment un ravageur ? » aident à savoir quoi regarder avant d'agir." },
+        "sources": [
+          { "label": "RHS, Preventing pest and disease problems", "url": "https://www.rhs.org.uk/prevention-protection/preventing-pest-and-disease-problems", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
