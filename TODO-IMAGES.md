@@ -1863,32 +1863,36 @@ Les quatre repères complémentaires repérés à la relecture sont le gel, le c
 Entrées facultatives : les écrans fonctionnent avec leur picto. Les photos libres de ces signes seraient préférables à une image générée si une licence claire existe.
 
 ### guide/capsicum-chinense/le-collier-sous-le-fruit.webp
-- Statut : todo
+- Statut : done — 2026-12-04, Panneau L de la figure 47, recadré par Brindilo. [G. E. Barboza, CC-BY-4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F47)
+- Écran : capsicum-chinense / le-collier-sous-le-fruit
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan du bas d'un fruit de piment chinense mûr (orange ou rouge) tenu par sa queue : le calice vert plat, en coupelle peu profonde, avec un étranglement net en forme de collier à la jonction avec la queue ; fond neutre clair.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan du bas d'un fruit de piment chinense mûr (orange ou rouge) tenu par sa queue : le calice vert plat, en coupelle peu profonde, avec un étranglement net en forme de collier à la jonction avec la queue ; fond neutre clair.
 
 ### guide/capsicum-baccatum/une-fleur-tachetee.webp
-- Statut : todo
+- Statut : done — 2026-12-04, Redimensionnée par Brindilo. [Rouibi Dhia Eddine Nadjm, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_baccatum_flower_01.jpg)
+- Écran : capsicum-baccatum / une-fleur-tachetee
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'une fleur de piment baccatum ouverte vue de face : pétales blancs en roue avec des taches vert-jaune au centre et anthères blanches ou jaune pâle ; fond vert flou.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'une fleur de piment baccatum ouverte vue de face : pétales blancs en roue avec des taches vert-jaune au centre et anthères blanches ou jaune pâle ; fond vert flou.
 
 ### guide/capsicum-frutescens/un-calice-en-coupe.webp
-- Statut : todo
+- Statut : done — 2026-12-04, Panneau G de la figure 68, recadré par Brindilo. [G. E. Barboza, CC-BY-4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/#F68)
+- Écran : capsicum-frutescens / un-calice-en-coupe
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : petits fruits de piment frutescens dressés sur leur queue, rouges, étroits et pointus, chacun avec un calice vert profond en coupe qui entoure sa base, sans collier ; fond neutre clair.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : petits fruits de piment frutescens dressés sur leur queue, rouges, étroits et pointus, chacun avec un calice vert profond en coupe qui entoure sa base, sans collier ; fond neutre clair.
 
 ### guide/pourquoi-un-piment-pique/les-oiseaux-ne-sentent-rien.webp
-- Statut : todo
+- Statut : done — 2026-12-04, Recadrée en bandeau par Brindilo. [Alex Popovkin, Bahia, Brazil, CC-BY-2.0](https://commons.wikimedia.org/wiki/File:Sayaca_Tanager_feeding_on_malagueta_peppers.jpg)
+- Écran : pourquoi-un-piment-pique / les-oiseaux-ne-sentent-rien
 - Taille : bandeau 3:1
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un petit oiseau perché sur une branche de piment sauvage, becquetant un petit fruit rouge, à côté de fruits rouges intacts ; lumière douce, fond naturel flou.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un petit oiseau perché sur une branche de piment sauvage, becquetant un petit fruit rouge, à côté de fruits rouges intacts ; lumière douce, fond naturel flou.
 
 
 
@@ -1897,29 +1901,45 @@ Entrées facultatives : les écrans fonctionnent avec leur picto. Les photos lib
 Entrées facultatives : les écrans fonctionnent avec leur picto ou leur chiffre. Une photo libre serait préférable à une image générée si une licence claire existe.
 
 ### guide/polliniser-a-la-main/les-gestes.webp
-- Statut : todo
+- Statut : done — 2026-12-04, ImageGen intégré, prompt effectivement utilisé au manifeste
+- Écran : polliniser-a-la-main / les-gestes
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'un petit pinceau d'aquarelle qui touche le centre d'une fleur de piment blanche ouverte, étamines jaune pâle visibles, fond vert flou de feuilles de piment.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'un petit pinceau d'aquarelle qui touche le centre d'une fleur de piment blanche ouverte, étamines jaune pâle visibles, fond vert flou de feuilles de piment.
 
 ### guide/premieres-fleurs-les-garder-ou-les-retirer/un-bouton-sur-un-jeune-plant.webp
-- Statut : todo
+- Statut : done — 2026-12-04, ImageGen intégré, prompt effectivement utilisé au manifeste
+- Écran : premieres-fleurs-les-garder-ou-les-retirer / il-fleurit-tot
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un jeune plant de piment d'environ vingt centimètres dans un petit pot de terreau, avec un premier bouton de fleur blanc sur la tige, tenu entre le pouce et l'index d'une main ; fond clair flou.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un jeune plant de piment d'environ vingt centimètres dans un petit pot de terreau, avec un premier bouton de fleur blanc sur la tige, tenu entre le pouce et l'index d'une main ; fond clair flou.
 
 ### guide/quand-sortir-les-plants/un-plant-qui-sort-au-soleil-doux.webp
-- Statut : todo
+- Statut : done — 2026-12-04, ImageGen intégré, prompt effectivement utilisé au manifeste
+- Écran : quand-sortir-les-plants / endurcis-d-abord
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : trois jeunes plants de piment en godets posés sur le rebord d'une terrasse à l'ombre claire, un peu de soleil doux sur les feuilles, un thermomètre piqué dans un des pots ; fond de jardin flou.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : trois jeunes plants de piment en godets posés sur le rebord d'une terrasse à l'ombre claire, un peu de soleil doux sur les feuilles, un thermomètre piqué dans un des pots ; fond de jardin flou.
 
 ### guide/combien-arroser/l-eau-sort-par-le-fond.webp
-- Statut : todo
+- Statut : done — 2026-12-04, ImageGen intégré, prompt effectivement utilisé au manifeste
+- Écran : combien-arroser / jusqu-a-l-ecoulement
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un pot en plastique noir contenant un plant de piment, arrosé lentement avec un arrosoir au long bec ; quelques gouttes sortent des trous au fond du pot, au-dessus d'une soucoupe ; fond clair flou.
+- Brief initial : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un pot en plastique noir contenant un plant de piment, arrosé lentement avec un arrosoir au long bec ; quelques gouttes sortent des trous au fond du pot, au-dessus d'une soucoupe ; fond clair flou.
+
+## Stades de développement en images — 2026-12-04
+
+Les sept visuels suivants accompagnent les écrans de la page. Les crédits et les licences figurent dans le manifeste.
+
+- **D'abord, une racine blanche** · réemploi de `guide/comment-germe-une-graine/la-racine-sort.webp`.
+- **Deux feuilles toutes simples** · Recadrée sur les cotylédons par Brindilo. [Salicyna, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_2020-05-21_8780.jpg).
+- **Les vraies feuilles se montrent** · réemploi de `guide/les-premieres-semaines/vraies-feuilles.webp`.
+- **La tige se sépare en deux** · réemploi de `guide/le-cycle-complet-du-piment/la-plante-grandit.webp`.
+- **La fleur s'ouvre** · réemploi de `guide/le-cycle-complet-du-piment/les-fleurs.webp`.
+- **Un petit fruit vert grossit** · Recadrée sur le fruit par Brindilo. [Kolforn (Wikimedia), CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:-2019-07-20_Cayenne_pepper_(Capsicum_annuum)_forming_fruit,_Trimingham.JPG).
+- **Le fruit change de couleur** · réemploi de `guide/choisir-les-fruits-porte-graines/bien-mur.webp`.
