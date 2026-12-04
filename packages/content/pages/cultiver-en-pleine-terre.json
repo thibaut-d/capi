@@ -1,0 +1,107 @@
+{
+  "id": "cultiver-en-pleine-terre",
+  "domain": "15-pleine-terre-et-sol",
+  "title": { "fr": "Cultiver en pleine terre" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras choisir la place, préparer la terre, espacer tes plants et les planter quand le sol est chaud." },
+  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre. Message : soleil 6 h au moins, sol drainé (UMD) ; pas à la place d'une solanacée depuis 3-4 ans (UMN) ; test de sol, pH 6,5-7, compost ou fumier bien décomposé ; en terre tassée 2,5-5 cm de compost sur 15-20 cm, allées pour ne pas tasser (UMN) ; espacement 45 cm × 75-90 cm (UMN), 30-60 cm × 75-90 cm (UMD) ; sol à 18 °C (65 °F) minimum, sinon le plant stagne (UMD) ; renvoi vers quand-planter pour les seuils ; eau régulière, 2,5 cm par semaine (UMN). Pas d'image : picto." },
+  "body": [],
+  "related": ["quand-planter", "connaitre-son-sol-le-test-du-trou-d-eau", "pourquoi-pailler", "choisir-son-paillage", "compost", "nourrir-le-sol-plutot-que-la-plante"],
+  "tags": ["pleine terre", "plantation", "espacement", "sol", "jardin"],
+  "screens": [
+    {
+      "id": "le-coin",
+      "icon": "sun",
+      "figure": { "value": "6", "unit": "h", "label": { "fr": "de soleil direct, au moins" } },
+      "title": { "fr": "Choisis un coin ensoleillé" },
+      "text": { "fr": "Ton piment veut au moins six heures de soleil, et une terre où l'eau ne stagne pas. Un peu d'ombre en fin d'après-midi lui fait du bien." },
+      "details": {
+        "text": { "fr": "Maryland : au moins 6 heures de soleil direct par jour, de préférence 8 à 10 ; un peu d'ombre en fin d'après-midi ; sol bien drainé ou conteneurs d'au moins 5 gallons. Pour juger le drainage, la page du guide « Connaître son sol : le test du trou d'eau » explique le geste." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "change-de-place",
+      "icon": "calendar",
+      "figure": { "value": "3 à 4", "unit": "ans", "label": { "fr": "sans tomate, piment ni aubergine" } },
+      "title": { "fr": "Change de place" },
+      "text": { "fr": "Ne plante pas là où ont poussé tomates, pommes de terre, piments ou aubergines ces dernières années. Les maladies de ces plantes restent dans la terre." },
+      "details": {
+        "text": { "fr": "Minnesota, sur les piments : choisir un endroit sans tomates, pommes de terre, piments, aubergines et tomatilles depuis trois ou quatre ans. Sur la rotation, la même université explique que les microbes qui causent des maladies peuvent passer l'hiver dans le sol et les débris, et que replanter la même culture au même endroit peut augmenter les maladies." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "prepare-la-terre",
+      "icon": "scissors",
+      "title": { "fr": "Prépare la terre" },
+      "text": { "fr": "Mesure d'abord le pH de ta terre. Puis ajoute du compost mûr, et marche sur des allées pour ne pas la tasser." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Fais un test de sol : le pH idéal est entre 6,5 et 7." },
+          { "fr": "Ajoute du compost ou du fumier bien décomposé." },
+          { "fr": "Si la terre est tassée, mélange 2,5 à 5 cm de compost sur 15 à 20 cm." },
+          { "fr": "Garde des allées : un lit de 1,2 m de large se traverse du bras." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota : piments au mieux entre pH 6,5 et 7, test de sol pour doser phosphore et potassium ; compost ou fumier bien décomposé, au printemps ou à l'automne, jamais de fumier frais ; dans une terre tassée, 1 à 2 pouces de compost sur 6 à 8 pouces ; allées dédiées, lits de 4 pieds au plus, outils à main pour limiter le travail du sol. Oregon State : le travail mécanique du sol garde sa place pour de nouvelles planches très tassées et pauvres en matière organique. Les conversions en centimètres sont arrondies." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" },
+          { "label": "Oregon State University Extension, Mulch is key to no-till gardens", "url": "https://extension.oregonstate.edu/news/mulch-key-no-till-gardens", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "espace-tes-plants",
+      "icon": "ruler",
+      "figure": { "value": "45", "unit": "cm", "label": { "fr": "entre deux plants" } },
+      "title": { "fr": "Espace tes plants" },
+      "text": { "fr": "Compte environ 45 cm entre deux plants et 75 à 90 cm entre les rangs. Plus serrés, ils demandent plus d'engrais." },
+      "details": {
+        "text": { "fr": "Minnesota : plants à 18 pouces, rangs à 30 à 36 pouces ; plus serrés quand la température est sous 60 °F, mais un espacement plus serré demande de la fertilisation à la plantation et pendant l'été. Maryland : 12 à 24 pouces sur le rang, 30 à 36 pouces entre rangs, ou deux rangs en quinconce dans une planche de 2 pieds de large. Soit environ 30 à 60 cm sur le rang. Aucune des deux ne distingue les variétés grandes des petites." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sol-chaud",
+      "icon": "thermometer",
+      "figure": { "value": "18", "unit": "°C", "label": { "fr": "dans le sol, selon cette source" } },
+      "title": { "fr": "Attends que le sol chauffe" },
+      "text": { "fr": "Dans un sol froid, ton plant reste bloqué, sans pousser. Les seuils et les astuces sont dans la page « Dehors ou dedans »." },
+      "details": {
+        "text": { "fr": "Maryland : planter avant que le sol atteigne 65 °F, soit environ 18 °C, fait que les plants « restent sur place » ; attendre que le sol soit bien réchauffé. Minnesota : repiquer quand les nuits restent au-dessus de 50 °F, soit 10 °C. Les seuils retenus par la page quand-planter sont un peu plus bas pour le sol, de 15,5 à 16 °C selon deux sources, jusqu'à 18 °C selon d'autres : un ordre de grandeur, pas une valeur unique." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-couverture",
+      "icon": "droplet",
+      "figure": { "value": "2,5", "unit": "cm", "label": { "fr": "d'eau par semaine" } },
+      "title": { "fr": "Arrose et couvre le sol" },
+      "text": { "fr": "Garde la terre régulièrement humide : sans pluie, arrose à fond une fois par semaine. Un paillis aide à garder l'eau." },
+      "details": {
+        "text": { "fr": "Minnesota : une humidité régulière donne les fruits de meilleure qualité ; sans un pouce de pluie par semaine, tremper le sol à fond au moins une fois par semaine, plus souvent en sol sableux ; éviter l'arrosage sur les feuilles ; un petit arrosage de surface favorise des racines peu profondes. Maryland : arrosage goutte-à-goutte ou tuyau poreux ; un sol sec peut causer chute des fleurs, petits fruits et cul noir. Paillis : voir la page pourquoi pailler." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

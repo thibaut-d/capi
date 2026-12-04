@@ -1016,3 +1016,65 @@ Quatre pages : « Qui vit dans le sol ? », « Les mycorhizes », « Les bactér
 - UMass Extension, Biofungicides et Biological control of plant diseases : 403 ; non citées.
 - NRCS Soil Biology Primer (PDF Berkeley : erreur de certificat ; PDF NRCS 2.3, 3.0 et Rangeland : délai dépassé ; PDF ARS : trop lourd) : non lue, non citée. Le primer reste à lire pour un enrichissement futur.
 - Pages de NRCS et de UF/IFAS SS664 : 410 ou redirections ; non citées.
+
+
+## Pages du chapitre Sol vivant et pleine terre (2026-12-04)
+
+Quatre pages : « Qu'est-ce que le living soil ? », « Nourrir le sol plutôt que la plante », « Pourquoi pailler ? » (ici) et « Cultiver en pleine terre » (voir `15-pleine-terre-et-sol/sources.md`). Mode de lecture : WebFetch (texte résumé par l'outil) sauf mention ; les pages de l'université du Minnesota (403 par WebFetch) et le DOM rendu ont été lus avec `scripts/fetch-with-chrome.mjs`, textes dans `tmp/sol-vivant/` (`umn-mulching.txt`, `umn-peppers.txt`, `umn-living-soil.txt`). Les résumés d'études « lus via Consensus » sont des résumés seuls : textes complets non lus. Aucune source de vendeur. **Aucune source lue ne traite du sol vivant du piment en pot** ; ce que font les cultivateurs (poudres minérales, pot gardé des années) est dit tel dans les pages, sans étude.
+
+### Lues
+
+- [University of Minnesota Extension — Living soil, healthy garden](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden) — fiche ★★ (B) · Chrome (WebFetch 403)
+  · Pages : qu-est-ce-que-le-living-soil, nourrir-le-sol-plutot-que-la-plante, pourquoi-pailler, cultiver-en-pleine-terre
+  · Ce qu'on y prend : le sol est un écosystème ; la matière organique ; test de sol (texture, pH, nutriments, MO) ; Ca, S, Mg en général suffisants au Minnesota sauf sol très sableux ; 1 à 2 pouces de compost sur 6 à 8 pouces dans une terre tassée ; allées, lits de 4 pieds au plus ; paillis et couverts : humidité, mauvaises herbes, température ; le paillis réduit les projections de terre sur les feuilles ; rotation des cultures.
+- [University of Minnesota Extension — Mulching for soil and garden health](https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health) — fiche ★★ (B) · Chrome (WebFetch 403)
+  · Pages : pourquoi-pailler
+  · Ce qu'on y prend : quatre effets (humidité, mauvaises herbes, température, matière organique) ; organique contre inorganique ; paille pour le potager, sans graines ; tontes en couche mince ; 2 à 4 pouces, espace dégagé autour des tiges, regarnir ; bibliographie interne non lue.
+- [University of Minnesota Extension — Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — fiche ★★★ (B) · Chrome (WebFetch 403)
+  · Pages : nourrir-le-sol-plutot-que-la-plante, pourquoi-pailler, cultiver-en-pleine-terre
+  · Ce qu'on y prend : pH 6,5 à 7 ; test de sol ; trop d'azote : plants touffus, fruits tardifs ; fumier bien décomposé ou compost, jamais frais ; 3 à 4 ans sans solanacées ; plants à 18 pouces, rangs à 30-36 ; plus serré sous 60 °F avec fertilisation ; un pouce d'eau par semaine ; paillis plastique noir (sol, mauvaises herbes, humidité) ; paillis organique de 3 à 4 pouces.
+- [University of Maryland Extension — Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — fiche ★★ (B) · WebFetch
+  · Pages : cultiver-en-pleine-terre, pourquoi-pailler
+  · Ce qu'on y prend : soleil 6 h au moins, 8 à 10 de préférence ; sol drainé ; espacement 12-24 pouces × 30-36 ; sol à 65 °F sinon les plants « restent sur place » ; paillis de paille, tontes sèches, feuilles ; arrosage régulier, goutte-à-goutte ; pas de pH ni de compost dits.
+- [University of Maryland Extension — Organic matter and soil amendments](https://extension.umd.edu/resource/organic-matter-and-soil-amendments) — fiche ★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil, nourrir-le-sol-plutot-que-la-plante
+  · Ce qu'on y prend : un pouce de compost par an ; compost en top-dressing ou paillis ; 2 à 4 pouces dans des lits neufs argileux ou à sol mince ; rien sur le phosphore.
+- [University of Maryland Extension — Improve soil health for a climate-resilient garden](https://extension.umd.edu/resource/improve-soil-health-climate-resilient-garden) — fiche ★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil
+  · Ce qu'on y prend : « pas de sol nu » ; peu de perturbation ; racines vivantes ; compost 1 pouce par an.
+- [Oregon State University Extension — No-till gardening builds healthier soil at home](https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home) — article ★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil, pourquoi-pailler, cultiver-en-pleine-terre
+  · Ce qu'on y prend : le travail du sol tasse, détruit les pores, perturbe les organismes, remonte les graines ; couvrir toute l'année ; tirer le paillis au début de la saison pour réchauffer ; planches couvertes plus lentes à se réchauffer ; paillis épais gêne le semis direct ; labour utile pour des planches neuves très tassées et pauvres.
+- [Oregon State University Extension — Mulch is key to no-till gardens](https://extension.oregonstate.edu/news/mulch-key-no-till-gardens) — article ★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil, cultiver-en-pleine-terre
+  · Ce qu'on y prend : mêmes éléments, couverts à terminer sans travail du sol, exceptions.
+- [Cornell CALS — Optimizing tillage and cover crops for organic vegetable farms](https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms) — page de recherche ★★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil, nourrir-le-sol-plutot-que-la-plante, pourquoi-pailler
+  · Ce qu'on y prend : quatre fermes bio (NY, ME, MI), cultures maraîchères : sans travail ou travail léger = rendements semblables à un labour profond, beaucoup plus de travail ; paillis de compost : rendements en hausse mais trop de phosphore ; paille ou foin : plus de ravageurs, rendements en baisse ; bâches : 95 à 100 % des mauvaises herbes détruites en 3 semaines. Pas d'essai sur piment, pas de chiffres de rendement repris.
+- [South Dakota State University Extension — Clover cover crops as a living mulch for pepper production, 2022 preliminary results](https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results) — résultats d'essai ★★★ (B) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil
+  · Ce qu'on y prend : piment 'Red Knight' ; sol nu 1,5 « US Fancy » et 3,2 « US 1 » par plant, sous trèfle 0,2-0,3 et 1,2-1,3 ; première année seulement ; une année de plus pourrait changer le résultat.
+- [Mejia Guerra, Salas Sanjuán & López 2018 — Evaluation of physicochemical properties and enzymatic activity of organic substrates during four crop cycles in soilless containers](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/) — *Food Science & Nutrition* 6(8):2066-2078, étude ★★★ (A) · WebFetch (PMC)
+  · Pages : qu-est-ce-que-le-living-soil, nourrir-le-sol-plutot-que-la-plante
+  · Ce qu'on y prend : lombricompost/coco 20/80, 40/60, 60/40 ; melon, tomate, melon, laitue sous serre ; racines laissées ; thé de lombricompost à chaque cycle ; 40/60 adéquat pour plus de quatre cycles avec suppléments organiques ; ions sous les valeurs idéales au fil des cycles. Pas de piment.
+- Selvakumar et coll. 2018, *Horticultural Science and Technology* — [résumé via Consensus](https://consensus.app/papers/details/w:d8bf4ed4-4ff5-4aca-9bd7-f3a114735ad8/) — étude ★★★ (A) · résumé seul
+  · Pages : nourrir-le-sol-plutot-que-la-plante
+  · Ce qu'on y prend : piment rouge, azote égal : engrais chimique, vesce + engrais, compost de bétail : rendements sans différence entre eux, tous au-dessus du témoin.
+- Lee et coll. 2015, *Korean Journal of Soil Science and Fertilizer* — [résumé via Consensus](https://consensus.app/papers/details/w:408abbaa-d58d-4b02-b38e-7c814126c931/) — étude ★★★ (A) · résumé seul
+  · Pages : nourrir-le-sol-plutot-que-la-plante
+  · Ce qu'on y prend : 17 ans, piment rouge : rendement NPK + compost > NPK > compost > témoin ; l'azote reste nécessaire, le compost permet de réduire l'engrais.
+- Gürbüz et coll. 2024, *Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi* — [résumé via Consensus](https://consensus.app/papers/details/w:c43fb5b3-dacd-4a1f-a338-16c3a5ce2439/) — étude ★★★ (A) · résumé seul
+  · Pages : pourquoi-pailler
+  · Ce qu'on y prend : piment annuum, herbe, papier broyé, paille de blé, 5, 10, 15 cm ; sol plus frais et plus humide ; plus épais = moins d'herbes annuelles ; meilleur rendement avec 15 cm de papier. Chiffres de rendement non repris.
+- Muhlison et coll. 2025, *Jurnal Penelitian Pendidikan IPA* — [résumé via Consensus](https://consensus.app/papers/details/w:3d557347-7d29-43ec-949e-af0ae82b5b70/) — étude ★★ (A) · résumé seul
+  · Pages : pourquoi-pailler
+  · Ce qu'on y prend : piment cayenne ; maladies 17,2-19,2 % sous paillis organique contre 28,6 % sans ; plastique : poids de fruit par plant le plus haut.
+- [Charles Dowding — No Dig FAQs](https://charlesdowding.co.uk/blogs/no-dig-resources/faqs) — FAQ ★★ (E) · WebFetch
+  · Pages : qu-est-ce-que-le-living-soil, nourrir-le-sol-plutot-que-la-plante
+  · Ce qu'on y prend : principes (peu de perturbation, nourrir la vie du sol en surface) ; 3 à 5 cm de compost par an sur petite surface ; « le compost n'est pas un engrais » ; aucune étude évaluée par des pairs citée, essais personnels seulement.
+
+### Tentés sans succès
+
+- Missouri Extension, Mulches G6960 (https://extension.missouri.edu/publications/g6960) : 403 par WebFetch et par Chrome ; non citée.
+- UW Extension Kenosha, Organic No-Till Gardening Techniques (PDF) : 404 ; non citée.
+- Recherche web : deux extraits de résultats (Maine, Missouri) sur l'écart de température du plastique noir n'ont pas été ouverts ; aucun chiffre repris.

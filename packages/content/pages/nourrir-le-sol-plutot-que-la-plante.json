@@ -1,0 +1,100 @@
+{
+  "id": "nourrir-le-sol-plutot-que-la-plante",
+  "domain": "13-living-soil-et-no-till",
+  "title": { "fr": "Nourrir le sol plutôt que la plante" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras nourrir ton sol en surface avec du compost, et ce que montrent les essais sur piment." },
+  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre. Message : on apporte de la matière organique que les organismes du sol transforment (UMN) ; apport en surface : compost en top-dressing ou paillis, environ 1 pouce par an au jardin (UMD) ; compost mûr, pas de fumier frais (UMN) ; essais sur piment, en champ : compost à azote égal = engrais chimique (Selvakumar 2018, un cycle) ; sur 17 ans compost seul < engrais, les deux ensemble le mieux (Lee 2015) ; en pot : substrat réutilisé, il faut réapporter des suppléments organiques (Mejia Guerra 2018, melon/tomate/laitue). Trop d'azote : plants touffus qui fructifient tard (UMN). Aucun essai lu ne compare sol nourri au compost et engrais sur piment en pot ; aucune épaisseur de top-dressing en pot lue (prudence : mince). Dowding (E) : « le compost n'est pas un engrais ». Pas d'image : picto." },
+  "body": [],
+  "related": ["qu-est-ce-que-le-living-soil", "compost", "vermicompost", "rapport-carbone-azote", "pourquoi-pailler", "qui-vit-dans-le-sol"],
+  "tags": ["sol vivant", "compost", "top-dressing", "engrais organique", "azote"],
+  "screens": [
+    {
+      "id": "l-idee",
+      "icon": "heart",
+      "title": { "fr": "L'idée : nourrir la terre" },
+      "text": { "fr": "Tu ne donnes pas à manger directement au plant. Tu donnes de la matière organique à la terre : ses habitants la transforment, et la plante prend ce qu'ils libèrent." },
+      "details": {
+        "text": { "fr": "Minnesota : bactéries et champignons décomposent les restes de plantes et d'animaux et rendent les nutriments disponibles pour la plante ; des nématodes, en mangeant, libèrent des nutriments dans leurs déjections ; le compost peut apporter de l'azote et des oligo-éléments comme le manganèse et le zinc. Charles Dowding (grade E) : « le compost n'est pas un engrais », la plupart de ses nutriments sont sous forme peu soluble dans l'eau. Page du guide : qui vit dans le sol ?" },
+        "sources": [
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" },
+          { "label": "Charles Dowding, No Dig FAQs", "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "en-surface",
+      "icon": "pot",
+      "figure": { "value": "2,5", "unit": "cm", "label": { "fr": "de compost par an, au jardin" } },
+      "title": { "fr": "Étale-le en surface" },
+      "text": { "fr": "Pose du compost mûr sur la terre, sans le mélanger : c'est le top-dressing, un apport en surface. Les conseils lus parlent de jardins, pas de pots." },
+      "details": {
+        "text": { "fr": "Maryland : le compost maison ou acheté peut servir de top-dressing ou de paillis pendant la saison, et un pouce par an aide à garder un jardin productif ; les lits de fleurs et de légumes sont à regarnir chaque année. Aucune source lue ne donne d'épaisseur pour un pot : par prudence, commence par une couche mince et regarde la réaction du plant. Charles Dowding (grade E) pose 3 à 5 cm par an sur une petite surface, d'après sa pratique." },
+        "sources": [
+          { "label": "University of Maryland Extension, Organic matter and soil amendments", "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments", "grade": "B" },
+          { "label": "Charles Dowding, No Dig FAQs", "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "du-compost-mur",
+      "icon": "check",
+      "title": { "fr": "Choisis du compost mûr" },
+      "text": { "fr": "Prends du compost bien décomposé. Le fumier frais peut porter des bactéries dangereuses et des graines de mauvaises herbes." },
+      "details": {
+        "text": { "fr": "Minnesota, sur les piments : améliorer le sol avec du fumier bien décomposé ou du compost, au printemps ou à l'automne ; ne pas utiliser de fumier frais, qui peut contenir des bactéries dangereuses et aggraver les mauvaises herbes. Le compost trop jeune au contact des racines est traité dans la page compost." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-essais",
+      "icon": "science",
+      "title": { "fr": "Ce que montrent les essais" },
+      "text": { "fr": "En champ, du compost a donné autant que l'engrais à azote égal. Sur dix-sept ans, le compost seul a donné moins que l'engrais, et les deux ensemble le plus." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Une saison : compost = engrais, à azote égal" },
+          { "fr": "Dix-sept ans : engrais + compost > engrais > compost seul" },
+          { "fr": "Essais en pleine terre, pas en pot" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Selvakumar et coll. 2018 (piment rouge, Corée, une saison) : engrais chimique, vesce velue avec engrais ou compost de bétail, même quantité d'azote ; tous les traitements ont augmenté la croissance et le rendement par rapport au témoin, sans différence entre eux ; le compost a augmenté la matière organique du sol. Lee et coll. 2015 (piment rouge en plein champ, 17 ans) : le rendement le plus haut avec engrais plus compost, puis engrais, puis compost seul, puis témoin ; à long terme, un apport d'azote reste nécessaire, mais le compost permet de réduire l'engrais. Résumés lus via Consensus ; textes complets non lus." },
+        "sources": [
+          { "label": "Selvakumar et al. 2018, Horticultural Science and Technology (résumé lu)", "url": "https://consensus.app/papers/details/w:d8bf4ed4-4ff5-4aca-9bd7-f3a114735ad8/", "grade": "A" },
+          { "label": "Lee et al. 2015, Korean Journal of Soil Science and Fertilizer (résumé lu)", "url": "https://consensus.app/papers/details/w:408abbaa-d58d-4b02-b38e-7c814126c931/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "en-pot",
+      "icon": "container",
+      "title": { "fr": "Et dans un pot ?" },
+      "text": { "fr": "Dans un pot, la réserve s'épuise : un essai en serre a dû réapporter de la matière organique à chaque culture. Aucun essai lu ne compare cela à un engrais sur un piment en pot." },
+      "details": {
+        "text": { "fr": "Mejia Guerra et coll. 2018 : un mélange 40 % lombricompost, 60 % fibre de coco a gardé des propriétés adéquates pour plus de quatre cultures de suite quand on apporte des suppléments organiques ; du thé de lombricompost a été la source de nutriments à chaque cycle ; sels et ions du substrat sont tombés sous les valeurs idéales au fil des cultures. Cultures : melon, tomate, melon, laitue, sous serre, donc ni piment ni balcon. L'essai n'a pas testé l'apport organique séparément du reste du programme." },
+        "sources": [
+          { "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "observe-puis-ajuste",
+      "icon": "magnifier",
+      "title": { "fr": "Observe, puis ajuste" },
+      "text": { "fr": "Trop d'azote donne un plant touffu, tout en feuilles, qui fructifie tard. Un test de sol dit ce qui manque vraiment, avant d'ajouter quoi que ce soit." },
+      "details": {
+        "text": { "fr": "Minnesota, sur les piments : trop d'azote donne des plants touffus et feuillus, lents à porter des fruits ; le phosphore et le potassium se dosent d'après un test de sol, et beaucoup de sols de l'État ont déjà assez de phosphore. Cornell : un paillis de compost a donné trop de phosphore dans le sol d'essais maraîchers. Ces avis parlent de pleine terre ; pour un pot, aucune source lue ne donne de seuil." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms", "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

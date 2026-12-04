@@ -1,0 +1,115 @@
+{
+  "id": "qu-est-ce-que-le-living-soil",
+  "domain": "13-living-soil-et-no-till",
+  "title": { "fr": "Qu'est-ce que le living soil ?" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'on appelle un sol vivant, et ce qui est prouvé ou seulement pratiqué par des cultivateurs." },
+  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre. Message : « living soil » est le mot des cultivateurs pour un sol nourri de matière organique en surface, couvert, peu remué ; les fiches d'extension (UMN, UMD, OSU) décrivent ses briques : matière organique et compost, couverture du sol, peu de travail du sol. Ce qui est documenté : compost et matière organique améliorent air et eau, paillis garde l'eau, travail du sol tasse et réveille les graines de mauvaises herbes, essai sans labour (Cornell) rendements semblables mais plus de travail, trèfle vivant sous piment : rendement en baisse la première année (SDSU). Ce qui est pratique de cultivateurs sans étude lue : recettes de poudres minérales, sol réutilisé des années en pot ; seul analogue publié : Mejia Guerra 2018, mélange lombricompost-coco réutilisé quatre cultures (melon, tomate, laitue) en serre avec apports organiques. Dowding (grade E) : ses propres essais seulement. Pas d'image : picto." },
+  "body": [],
+  "related": ["compost", "vermicompost", "rapport-carbone-azote", "qui-vit-dans-le-sol", "les-mycorhizes", "nourrir-le-sol-plutot-que-la-plante", "pourquoi-pailler", "choisir-son-paillage"],
+  "tags": ["living soil", "sol vivant", "compost", "no-till", "paillage"],
+  "screens": [
+    {
+      "id": "une-terre-nourrie",
+      "icon": "leaf",
+      "title": { "fr": "Une terre qu'on nourrit" },
+      "text": { "fr": "Un sol vivant est une terre pleine de petits êtres : bactéries, champignons, vers. On les nourrit de matière végétale, et eux nourrissent la plante." },
+      "details": {
+        "text": { "fr": "« Living soil » est l'expression qu'emploient les cultivateurs ; les fiches d'extension parlent de sol sain ou vivant. Extension de l'université du Minnesota : le sol est un écosystème vivant ; bactéries et champignons décomposent les restes de plantes et d'animaux, qui deviennent des nutriments pour la plante ; les plantes nourrissent à leur tour les organismes du sol avec leurs restes. Charles Dowding (grade E, cultivateur) résume sa méthode ainsi : nourrir la vie du sol avec de la matière organique en surface, comme dans la nature. Cette page ne dit rien d'un piment en pot : la suite de la page sépare ce qui est mesuré de ce que les cultivateurs font." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" },
+          { "label": "Charles Dowding, No Dig FAQs", "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "du-compost",
+      "icon": "recycle",
+      "figure": { "value": "2,5", "unit": "cm", "label": { "fr": "de compost par an, au jardin" } },
+      "title": { "fr": "Du compost, chaque année" },
+      "text": { "fr": "Le compost apporte de la matière organique. Elle aide l'air et l'eau à circuler dans la terre et nourrit ses habitants." },
+      "details": {
+        "text": { "fr": "Université du Maryland : un pouce de compost par an aide à garder un jardin productif ; la matière organique améliore l'aération, le drainage, la croissance des racines et l'activité biologique ; le compost peut aussi servir de paillis pendant la saison. Minnesota : dans une terre tassée, mélanger 1 à 2 pouces de compost sur 6 à 8 pouces de profondeur, soit 2,5 à 5 cm sur 15 à 20 cm. Ces conseils visent des jardins en pleine terre, pas des pots. Pages du guide : compost, rapport carbone-azote." },
+        "sources": [
+          { "label": "University of Maryland Extension, Organic matter and soil amendments", "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments", "grade": "B" },
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "des-mineraux",
+      "icon": "flask",
+      "title": { "fr": "Des minéraux, si besoin" },
+      "text": { "fr": "Beaucoup de cultivateurs ajoutent des poudres minérales, sans étude derrière. Un test de sol dit ce qui manque vraiment." },
+      "details": {
+        "text": { "fr": "Aucune source lue n'a mesuré l'effet de poudres de roche ou d'autres amendements minéraux de recettes de living soil sur un piment : la page ne donne ni produit ni dose. Minnesota : un test de sol rend la texture, le pH, les nutriments et la matière organique, avec des recommandations pour la plante cultivée ; le calcium, le soufre et le magnésium sont en général suffisants dans les sols de l'État, sauf sol très sableux ; le phosphore et le potassium viennent aussi de l'altération des particules du sol. Ces données parlent de sols de jardin du Minnesota." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "toujours-couvert",
+      "icon": "shield",
+      "title": { "fr": "Toujours couvert" },
+      "text": { "fr": "Un sol vivant n'est jamais nu : paillis ou plantes de couverture le protègent. La couverture garde l'eau et freine les mauvaises herbes." },
+      "details": {
+        "text": { "fr": "Oregon State : couvrir le sol toute l'année avec paille, compost, fumier de bétail décomposé, feuilles sèches ou tontes ; un sol protégé par un paillis garde enfouies les graines dormantes de mauvaises herbes. Minnesota : le paillis et les plantes de couverture conservent l'humidité, limitent les mauvaises herbes et tempèrent la température du sol ; sur sol nu, la pluie projette terre et germes de maladies sur les feuilles. Maryland : « pas de sol nu ». Page du guide : pourquoi pailler." },
+        "sources": [
+          { "label": "Oregon State University Extension, No-till gardening builds healthier soil at home", "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home", "grade": "B" },
+          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" },
+          { "label": "University of Maryland Extension, Improve soil health for a climate-resilient garden", "url": "https://extension.umd.edu/resource/improve-soil-health-climate-resilient-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "trefle-sous-piment",
+      "icon": "plant",
+      "title": { "fr": "Pas de trèfle sous le piment" },
+      "text": { "fr": "Une plante de couverture vivante, comme le trèfle, peut gêner le piment. Dans un essai, les plants sur sol nu ont donné plus de fruits." },
+      "details": {
+        "text": { "fr": "Essai de l'université d'État du Dakota du Sud, première année seulement : piments 'Red Knight' plantés dans du trèfle rouge, blanc ou blanc × kura, avec ou sans travail du sol. Sol nu : 1,5 fruit « US Fancy » et 3,2 « US 1 » par plant ; sous trèfle : 0,2 à 0,3 et 1,2 à 1,3 ; les auteurs concluent que le rendement a baissé avec le paillis vivant, quelle que soit l'espèce, et notent qu'une seconde année pourrait donner un autre résultat. Essai en pleine terre : rien n'est dit d'un pot." },
+        "sources": [
+          { "label": "South Dakota State University Extension, Clover cover crops as a living mulch for pepper production (2022 preliminary results)", "url": "https://extension.sdstate.edu/clover-cover-crops-living-mulch-pepper-production-eastern-south-dakota-2022-preliminary-results", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sans-retourner",
+      "icon": "scissors",
+      "title": { "fr": "Sans retourner la terre" },
+      "text": { "fr": "On évite de bêcher : retourner la terre la tasse et brise ses petits passages d'air et d'eau. Sur des fermes bio, ne pas retourner a donné des récoltes semblables, avec plus de travail." },
+      "details": {
+        "text": { "fr": "Oregon State : le travail du sol tasse la terre, détruit les pores d'air et d'eau, peut augmenter ruissellement et croûte de surface, perturbe les organismes qui vivent autour des racines et remonte les graines de mauvaises herbes ; le travail mécanique garde sa place pour créer des planches très tassées et pauvres en matière organique. Cornell, essais sur quatre fermes bio de cultures maraîchères : sans travail du sol ou travail léger, rendements semblables à un labour profond, mais beaucoup plus de travail ; un paillis de paille ou de foin a fait monter les ravageurs et baisser les rendements, surtout sans travail du sol ; le compost en paillis a donné trop de phosphore dans le sol. Charles Dowding (grade E) annonce plus de récolte sans bêcher, d'après ses propres essais." },
+        "sources": [
+          { "label": "Oregon State University Extension, No-till gardening builds healthier soil at home", "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home", "grade": "B" },
+          { "label": "Oregon State University Extension, Mulch is key to no-till gardens", "url": "https://extension.oregonstate.edu/news/mulch-key-no-till-gardens", "grade": "B" },
+          { "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms", "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms", "grade": "B" },
+          { "label": "Charles Dowding, No Dig FAQs", "url": "https://charlesdowding.co.uk/blogs/no-dig-resources/faqs", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "prouve-ou-pratique",
+      "icon": "science",
+      "title": { "fr": "Prouvé ou seulement pratiqué ?" },
+      "text": { "fr": "Au jardin, compost, paillis et peu de travail du sol sont décrits par des universités. En pot, le sol vivant repose surtout sur l'expérience des cultivateurs." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Décrit au jardin : compost, paillis, peu de travail du sol" },
+          { "fr": "Pratique de cultivateurs : poudres minérales, pot gardé des années" },
+          { "fr": "Aucun essai lu sur le piment en sol vivant en pot" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Le plus proche d'un essai publié : Mejia Guerra et coll. (2018, université d'Almería, serre) ont réutilisé quatre cultures de suite, melon, tomate, melon, laitue, un mélange lombricompost et fibre de coco, racines laissées en place, nourri de thé de lombricompost. Le mélange 40/60 a gardé de bonnes propriétés pour plus de quatre cultures quand on réapporte des suppléments organiques ; les ions du substrat passaient sous les valeurs idéales au fil des cultures. Ce ne sont ni des piments ni un pot de balcon. Aucune des fiches d'extension lues ne parle de pots." },
+        "sources": [
+          { "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

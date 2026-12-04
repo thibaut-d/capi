@@ -1817,3 +1817,30 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Écran : preparer-la-coco / écran brique-qui-gonfle
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : à gauche, une brique de fibre de coco sèche, compacte, brun clair ; à droite, dans un grand seau en plastique gris clair, une brique identique déjà trempée qui a gonflé en une masse de fibres brunes foncées, humides, émiettées, qui remplit le seau ; vue légèrement en plongée, fond neutre clair.
+
+
+## Chapitre Sol vivant et pleine terre — pages du 2026-12-04
+
+### guide/qu-est-ce-que-le-living-soil/une-terre-nourrie.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : qu-est-ce-que-le-living-soil / écran une-terre-nourrie
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : deux mains qui tiennent une poignée de terre brune foncée, grumeleuse, humide, avec un ver de terre visible et quelques fils blancs de champignon ; au fond, flou, un pot de piment dont la terre est couverte de compost.
+
+### guide/pourquoi-pailler/un-couvercle.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : pourquoi-pailler / écran un-couvercle
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un jeune plant de piment en pleine terre entouré d'une couche de paille dorée épaisse, avec un petit cercle de terre nue autour de la tige ; lumière du matin, rangée de plants flous à l'arrière-plan.
+
+### guide/cultiver-en-pleine-terre/espace-tes-plants.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : cultiver-en-pleine-terre / écran espace-tes-plants
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : une rangée de jeunes plants de piment bien espacés dans une planche de potager aux allées de paille, vue légèrement en plongée, terre brune émiettée, lumière douce.
