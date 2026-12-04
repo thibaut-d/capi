@@ -1,0 +1,126 @@
+{
+  "id": "combien-arroser",
+  "domain": "08-eau-et-arrosage",
+  "title": { "fr": "Combien arroser ?" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras donner la bonne quantité d'eau à un piment en pot, sans compter les litres." },
+  "brief": { "fr": "Page débutant. Pas de volume fixe : arroser lentement jusqu'à ce que les premières gouttes sortent par le fond, ce qui mouille toute la terre. Mieux vaut à fond, moins souvent. Pot, météo, stade changent la fréquence, pas la méthode. Le terreau trop sec repousse l'eau : tremper le pot. Pleine terre : 25 à 50 mm par semaine (extension, Minnesota). Cohérent avec « Quand arroser » et les deux tests." },
+  "body": [],
+  "related": ["quand-arroser", "le-test-du-doigt", "le-test-du-poids-du-pot", "terreau-qui-reste-mouille", "feuilles-molles-qui-tombent", "goutte-a-goutte"],
+  "tags": ["arrosage", "quantité d'eau", "pot", "drainage"],
+  "screens": [
+    {
+      "id": "jusqu-a-l-ecoulement",
+      "icon": "droplet",
+      "title": { "fr": "Arrose jusqu'aux gouttes" },
+      "text": { "fr": "Verse l'eau lentement, près de la tige. Arrête-toi quand les premières gouttes sortent par le fond du pot : toute la terre est alors mouillée." },
+      "details": {
+        "text": { "fr": "Illinois Extension : mettre assez d'eau pour que toute la motte devienne humide, c'est-à-dire que l'eau commence à goutter par les trous. Oregon State : arroser les pots lentement jusqu'à voir l'eau goutter par le fond, et vérifier ensuite : si l'on ne sent pas d'humidité à 5 cm, il faut plus d'eau. RHS : s'arrêter juste avant, ou dès qu'on voit l'eau sortir ; saturer complètement le terreau n'est pas nécessaire, ce qui gaspille de l'eau et entraîne des nutriments. Illinois ajoute qu'un peu d'eau qui traverse lave aussi les sels du terreau ; les sources diffèrent donc un peu sur le « un peu plus » après les premières gouttes. Ces fiches parlent des plantes en pot en général." },
+        "sources": [
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Oregon State University Extension, Watering basics", "url": "https://extension.oregonstate.edu/node/250046", "grade": "B" },
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-litres",
+      "icon": "scales",
+      "title": { "fr": "Pas de chiffre en litres" },
+      "text": { "fr": "Aucun nombre de litres ne vaut pour tous les pots. La bonne quantité est celle qui mouille toute la terre : le fond du pot te le dit." },
+      "details": {
+        "text": { "fr": "Illinois : « il n'y a pas de règle absolue » pour arroser un pot ; la RHS : « pas de calendrier fixe » et on s'accorde avec les besoins de la plante en observant. Aucune des fiches lues ne donne un volume d'eau pour un piment en pot. Penn State propose, au jardin, de compter les secondes de tuyau pour arroser chaque plante de la même façon. L'écoulement par le fond reste le repère commun à toutes les fiches lues." },
+        "sources": [
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-taille-du-pot",
+      "icon": "container",
+      "title": { "fr": "Un petit pot sèche vite" },
+      "text": { "fr": "Un petit pot garde peu d'eau et sèche vite : regarde-le souvent. Un grand pot garde l'eau plus longtemps : il demande plus d'eau à chaque fois, mais moins souvent." },
+      "details": {
+        "text": { "fr": "RHS : les pots grands et profonds gardent l'humidité plus longtemps que les pots peu profonds ; la terre cuite sèche vite et le métal chauffe au soleil. Penn State : les pots de moins de 10 pouces, environ 25 cm, demandent de l'eau plus souvent. Illinois : la fréquence dépend aussi du type de pot. « Plus d'eau à chaque fois » pour un grand pot est une déduction, parce qu'il y a plus de terre à mouiller : aucune des fiches ne le dit en chiffres. Aucune ne donne de rythme pour un piment." },
+        "sources": [
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" },
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-meteo-et-le-stade",
+      "icon": "sun",
+      "title": { "fr": "Chaleur, vent, fleurs" },
+      "text": { "fr": "Quand il fait chaud et venteux, le pot sèche plus vite : arrose plus souvent, de la même façon. Pendant la floraison, ne laisse pas la terre sécher complètement." },
+      "details": {
+        "text": { "fr": "RHS : les plantes utilisent et perdent plus d'eau par temps chaud et venteux ; en été sec, arroser tous les jours ou un jour sur deux ; pour les piments, être prêt à arroser tous les jours par temps chaud et sec, et un terreau régulièrement humide pour les semis. Illinois : un pot qui sèche complètement entre deux arrosages fait tomber fleurs et fruits. Penn State : les légumes peuvent avoir besoin de plus d'eau à certains stades, par exemple en fleurs. RHS (piments) : les boutons peuvent tomber si les plants sont trop secs. Aucune source ne dit à partir de quelle sécheresse. Pour savoir quand arroser, voir « Quand arroser »." },
+        "sources": [
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "a-fond-pas-souvent",
+      "icon": "check",
+      "title": { "fr": "À fond, pas goutte à goutte" },
+      "text": { "fr": "Mieux vaut bien arroser quand la terre est sèche que verser un peu tous les jours. Vise la terre, pas les feuilles, et vide la soucoupe après quelques heures." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Arrose lentement, près de la tige." },
+          { "fr": "Vide la soucoupe après quelques heures." }
+        ],
+        "dont": [
+          { "fr": "Ne mouille pas les feuilles." },
+          { "fr": "Ne laisse pas le pot dans l'eau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : il vaut mieux arroser bien quand c'est nécessaire que peu et souvent ; verser l'eau sur le terreau et non sur le feuillage, pour limiter les maladies fongiques ; en été, vider les soucoupes quelques heures après l'arrosage pour que le terreau ne soit pas complètement saturé. Illinois : éviter de mouiller les feuilles, source de maladies du feuillage ; vider l'excès d'une soucoupe ; peu de plantes supportent de rester dans l'eau stagnante. Oregon State : un arrosage lent et profond favorise l'enracinement profond (conseil de jardin). Le test du doigt dit quand revenir : voir « Le test du doigt »." },
+        "sources": [
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" },
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "University of Illinois Extension, Container drainage options", "url": "https://extension.illinois.edu/container-gardens/container-drainage-options", "grade": "B" },
+          { "label": "Oregon State University Extension, Watering basics", "url": "https://extension.oregonstate.edu/node/250046", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-file-sans-mouiller",
+      "icon": "pot",
+      "title": { "fr": "L'eau file sans mouiller" },
+      "text": { "fr": "Un terreau trop sec peut repousser l'eau : elle ressort sans l'avoir mouillé. Plonge alors le pot dans un seau d'eau, jusqu'à ce que le dessus de la terre soit humide." },
+      "details": {
+        "text": { "fr": "Illinois : les terreaux sans terre (soilless) se décollent du bord du pot quand ils sèchent trop ; l'eau passe alors dans l'espace entre le terreau et le pot, qui reste sec ; si possible, plonger le pot dans un seau ou un évier d'eau et attendre que la surface devienne humide ; sinon, plusieurs arrosages successifs. La RHS conseille aussi de plonger les petits pots dans un seau. Penn State : sur une terre très sèche, un peu d'eau d'abord, comme sur une éponge dure. Ces fiches parlent des plantes en pot en général." },
+        "sources": [
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "RHS, How to water containers", "url": "https://rhs.org.uk/container-gardening/how-to-water-containers", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "en-pleine-terre",
+      "icon": "tree",
+      "figure": { "value": "25 à 50", "unit": "mm", "label": { "fr": "d'eau par semaine, en pleine terre" } },
+      "title": { "fr": "Au jardin, en profondeur" },
+      "text": { "fr": "En pleine terre, une fiche d'extension donne 25 à 50 mm d'eau par semaine, en profondeur. La pluie compte, et ce repère ne vaut pas pour un pot." },
+      "details": {
+        "text": { "fr": "Université du Minnesota, pour les piments au jardin : arroser en profondeur et souvent, en apportant 1 à 2 pouces par semaine, soit 25 à 50 mm ; goutte-à-goutte si possible ; un arrosage irrégulier, trop ou trop peu, peut faire tomber les fleurs. Oregon State : le sol argileux garde l'eau et s'arrose moins souvent ; le sable et le terreau en pot sèchent vite. « La pluie compte » est une évidence de bon sens que la fiche ne détaille pas. Aucune source lue ne donne de volume pour un pot." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Oregon State University Extension, Watering basics", "url": "https://extension.oregonstate.edu/node/250046", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

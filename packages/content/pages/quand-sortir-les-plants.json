@@ -1,0 +1,125 @@
+{
+  "id": "quand-sortir-les-plants",
+  "domain": "01-bases",
+  "title": { "fr": "Quand sortir les plants ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quand sortir tes plants dehors sans les abîmer, grâce à trois repères simples." },
+  "brief": { "fr": "Page débutant. Trois conditions : plus de gel prévu, nuits à 10 °C ou plus plusieurs jours de suite, plant endurci d'abord. Positions relatives à la dernière gelée, jamais de mois. Pleine terre : sol à 16 °C au moins à 10 cm, cohérent avec « Quand planter ». Pot : aucune source ne donne de température de terreau, les nuits servent de repère. Les sources se partagent entre 10 et 12 °C la nuit : on le dit. Trop tôt freine ou abîme ; trop tard grignote la saison." },
+  "body": [],
+  "related": ["quand-planter", "endurcir-un-plant", "premieres-gelees", "quand-semer", "temperature-ideale-du-piment"],
+  "tags": ["sortir les plants", "dernière gelée", "nuits", "endurcissement", "sol"],
+  "screens": [
+    {
+      "id": "trois-feux-verts",
+      "icon": "check",
+      "title": { "fr": "Trois feux verts" },
+      "text": { "fr": "Sors tes plants quand les trois sont au vert. Un seul qui manque, et tu attends." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Le gel est passé, plus aucun n'est prévu." },
+          { "fr": "Les nuits restent à 10 °C ou plus." },
+          { "fr": "Le plant a été habitué au dehors." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Vermont : repérer la date moyenne de dernière gelée de son lieu, commencer l'endurcissement deux semaines avant, et ne mettre les piments en place que lorsque les nuits sont au-dessus de 50 °F, soit 10 °C. Minnesota : transplanter dehors une fois que les minimales de la nuit dépassent 50 °F. Pour un piment en pot, aucune de ces fiches ne dit autre chose : elles parlent du jardin. Pour les seuils de sol, voir l'écran « Un sol à 16 °C ». Cette page ne donne aucune date : la tienne est celle de ton lieu." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "apres-la-derniere-gelee",
+      "icon": "snowflake",
+      "title": { "fr": "Repère la dernière gelée" },
+      "text": { "fr": "Cherche la date moyenne de dernière gelée de ton coin, auprès de la météo locale. Elle n'est pas une garantie : un gel tardif reste possible." },
+      "details": {
+        "text": { "fr": "Université du Vermont : la date moyenne de dernière gelée indique quand le risque de gel est assez bas ; à titre d'exemple, dans une ville du Vermont la chance de gel passe de 50 % à 20 % puis à 10 % en moins de trois semaines, « un gel tardif est toujours possible ». Un site de jardinier québécois (grade E) précise de ne pas se fier à la date ni à la température de jour : ce qui compte, c'est la température de la nuit. Aucune de ces pages ne donne de date commune à tous : elle change d'un endroit à l'autre, c'est pourquoi cette page n'en donne pas." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "Le jardinier paresseux, Le bon moment pour faire son jardin", "url": "https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "nuits-a-dix-degres",
+      "icon": "thermometer",
+      "figure": { "value": "10", "unit": "°C", "label": { "fr": "la nuit, plusieurs fois de suite" } },
+      "title": { "fr": "Des nuits à 10 °C" },
+      "text": { "fr": "Regarde la météo des nuits. Sors ton plant quand elles restent à 10 °C ou plus, plusieurs de suite." },
+      "details": {
+        "text": { "fr": "Minnesota, Vermont et Virginie-Occidentale : nuits au-dessus de 50 °F, soit 10 °C. La RHS, pour un climat plus frais : nuits sûres à 12 °C au moins. Les sources ne s'accordent donc pas tout à fait : 10 °C pour les universités américaines, 12 °C pour la RHS. Autre repère : sous 60 °F, soit 15,5 °C, de nuit, la nouaison est mauvaise et les fleurs tombent (Université du Massachusetts, Université du Connecticut) ; cela concerne les nuits de la floraison, pas la sortie. « Plusieurs de suite » est une prudence, pas une durée lue." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "West Virginia University Extension, Growing peppers in West Virginia", "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
+          { "label": "UConn Home & Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-sol-a-seize-degres",
+      "icon": "ruler",
+      "figure": { "value": "16", "unit": "°C", "label": { "fr": "dans le sol, à 10 cm" } },
+      "title": { "fr": "Un sol à 16 °C" },
+      "text": { "fr": "En pleine terre, enfonce un thermomètre à 10 cm et plante à partir de 16 °C : plus froid, le plant s'arrête. En pot, aucune source ne donne de seuil : prends les nuits comme repère." },
+      "details": {
+        "text": { "fr": "Université du Massachusetts : planter quand le sol est à 60 °F au moins, soit 15,5 °C. Université du Maryland : un sol sous 65 °F, soit 18 °C, fait que les plants « restent assis » sans pousser. Université du Connecticut : attendre 65 °F avant de transplanter. D'où la fourchette de 16 à 18 °C de la page « Quand planter ». Le Jardinier paresseux (grade E) enfonce le thermomètre à 4 pouces, soit environ 10 cm, dans un commentaire ; les fiches d'extension lues ne précisent pas la profondeur. Aucune source lue ne mesure la température du terreau d'un pot dehors." },
+        "sources": [
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing peppers in the home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "UConn Home & Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/", "grade": "B" },
+          { "label": "Le jardinier paresseux, Le bon moment pour faire son jardin", "url": "https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "endurcis-d-abord",
+      "icon": "sun",
+      "title": { "fr": "Endurcis-le d'abord" },
+      "text": { "fr": "Habitue ton plant au dehors pendant une à deux semaines, un peu plus longtemps chaque jour. Le soleil direct est bien plus fort que ta lampe ou ta fenêtre et peut brûler ses feuilles." },
+      "details": {
+        "text": { "fr": "Université du Vermont : commencer deux semaines avant la dernière gelée moyenne, quand le jour dépasse 50 °F, par une heure ou deux à l'abri ; le soleil direct est bien plus fort qu'une lampe ou qu'une fenêtre et peut brûler des feuilles tendres ; vent et soleil assèchent aussi les pots plus vite. Minnesota : une semaine ou deux, à l'abri du vent. RHS : deux à trois semaines. UMass : un plant trop endurci reprend lentement et peut produire moins. Le détail du geste est dans « Endurcir un plant »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "une-nuit-fraiche",
+      "icon": "ice",
+      "title": { "fr": "Une nuit fraîche arrive" },
+      "text": { "fr": "Pendant l'endurcissement, rentre tes plants si la nuit descend sous 13 °C. Pour un gel annoncé, couvre-les d'un vieux drap, pas d'un plastique." },
+      "details": {
+        "text": { "fr": "Minnesota : pendant l'endurcissement, rentrer les plants quand la nuit passe sous 55 °F, environ 13 °C. Les sources se partagent : « Endurcir un plant » donne 7 °C d'après l'Université du Maryland, un site de jardinier québécois (grade E) rentre les semis sous 10 °C. Université du Vermont : garder de quoi couvrir, par exemple un vieux drap ou une couverture ; éviter le plastique, qui peut abîmer les feuilles qu'il touche. La page « Premières gelées » détaille la protection en fin de saison." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden, 2025", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "Le jardinier paresseux, Le bon moment pour faire son jardin", "url": "https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "ni-trop-tot-ni-trop-tard",
+      "icon": "hourglass",
+      "title": { "fr": "Ni trop tôt, ni trop tard" },
+      "text": { "fr": "Trop tôt, le froid freine le plant, ou l'abîme. Trop tard, il lui reste moins de temps pour faire ses fruits." },
+      "details": {
+        "text": { "fr": "Trop tôt : Maryland, sol sous 65 °F, plants qui « restent assis » ; UMass, nuits sous 60 °F, mauvaise nouaison ; et tous les guides lus rappellent que le gel abîme le piment. Trop tard : UMass décrit le piment comme une culture de saison chaude qui demande 3 à 4 mois sans gel ; « moins de temps pour les fruits » en découle par déduction, aucune source lue ne chiffre la perte. Pour savoir quand semer pour être prêt, voir « Quand semer »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in the home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

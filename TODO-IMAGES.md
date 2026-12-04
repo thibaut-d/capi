@@ -1890,3 +1890,36 @@ Entrées facultatives : les écrans fonctionnent avec leur picto. Les photos lib
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un petit oiseau perché sur une branche de piment sauvage, becquetant un petit fruit rouge, à côté de fruits rouges intacts ; lumière douce, fond naturel flou.
 
+
+
+## Pages débutants — 2026-12-04
+
+Entrées facultatives : les écrans fonctionnent avec leur picto ou leur chiffre. Une photo libre serait préférable à une image générée si une licence claire existe.
+
+### guide/polliniser-a-la-main/les-gestes.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : gros plan d'un petit pinceau d'aquarelle qui touche le centre d'une fleur de piment blanche ouverte, étamines jaune pâle visibles, fond vert flou de feuilles de piment.
+
+### guide/premieres-fleurs-les-garder-ou-les-retirer/un-bouton-sur-un-jeune-plant.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un jeune plant de piment d'environ vingt centimètres dans un petit pot de terreau, avec un premier bouton de fleur blanc sur la tige, tenu entre le pouce et l'index d'une main ; fond clair flou.
+
+### guide/quand-sortir-les-plants/un-plant-qui-sort-au-soleil-doux.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : trois jeunes plants de piment en godets posés sur le rebord d'une terrasse à l'ombre claire, un peu de soleil doux sur les feuilles, un thermomètre piqué dans un des pots ; fond de jardin flou.
+
+### guide/combien-arroser/l-eau-sort-par-le-fond.webp
+- Statut : todo
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un pot en plastique noir contenant un plant de piment, arrosé lentement avec un arrosoir au long bec ; quelques gouttes sortent des trous au fond du pot, au-dessus d'une soucoupe ; fond clair flou.

@@ -151,3 +151,27 @@ Pages concernées : « Quand arroser ? », « Le test du doigt », « Le test du
   · Ce qu'on y prend : arroser en profondeur avant de partir ; ombre abritée, pots groupés ; régler l'arrosage automatique en « rations de survie » ; demander à quelqu'un si l'absence dépasse quelques jours.
 
 Tentés sans succès : University of Maryland Extension, « Maintaining container-grown vegetables » (403) ; University of Minnesota Extension, « Growing peppers » (403 et Chrome piloté, page vide) ; UC Nursery and Flower Grower, pesée des pots (connexion refusée) ; non citées.
+
+
+## Pages débutants (2026-12-04)
+
+Page : « Combien arroser ? » (`combien-arroser`). Textes gardés dans `tmp/debutants/`.
+
+- [Container gardens: Watering](https://extension.illinois.edu/container-gardens/watering) — University of Illinois Extension, anglais · Niveau B · Lecture : curl, texte complet (plantes en pot en général)
+  · Ce qu'on y prend : arroser pour mouiller toute la motte, jusqu'à ce que l'eau goutte ; lessivage des sels ; terreau trop sec qui se décolle et laisse filer l'eau, tremper le pot ; sécher complètement fait tomber fleurs et fruits ; pas de règle absolue.
+- [Container drainage options](https://extension.illinois.edu/container-gardens/container-drainage-options) — Illinois Extension · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : trou au fond ; vider l'excès de la soucoupe ; pas de gravier au fond.
+- [Watering basics](https://extension.oregonstate.edu/node/250046) — Oregon State University Extension, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : arroser les pots lentement jusqu'à l'écoulement ; contrôler à 5 cm ; terreau en pot : deux fois par jour en été ; matin ; sol argileux garde l'eau.
+- [How to water containers](https://rhs.org.uk/container-gardening/how-to-water-containers) — RHS, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : arroser lentement ; s'arrêter juste avant ou à l'écoulement, saturer n'est pas nécessaire ; bien arroser plutôt que peu et souvent ; grands pots gardent l'eau plus longtemps ; vider les soucoupes ; tremper les petits pots ; pas de calendrier fixe.
+- [Chilli pepper, grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : être prêt à arroser tous les jours par temps chaud et sec ; boutons qui tombent si trop sec.
+- [Watering to beat the summer heat](https://extension.psu.edu/watering-to-beat-the-summer-heat) — Penn State Extension, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : pots de moins de 10 pouces, arrosage plus fréquent ; légumes plus assoiffés en fleurs ; compter les secondes de tuyau ; arroser une terre très sèche en deux temps.
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension · Niveau B · Lecture : Chrome piloté, texte complet
+  · Ce qu'on y prend : au jardin, arroser en profondeur, 1 à 2 pouces par semaine ; arrosage irrégulier : chute de fleurs.
+
+### Tentés sans succès
+
+- Washington State University Extension, « Vacation time and watering containers » (PDF) : texte binaire, non relu cette fois ; non citée. Le FAO 56 (ETc, Kc du poivron) du plan n'a pas été rouvert : aucune valeur de ce type n'est donnée dans la page.

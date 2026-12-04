@@ -138,3 +138,50 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
   · Pages : « Comment une fleur devient un fruit », « Fleur fécondée ou fleur perdue ? », « Différences entre espèces »
   · Ce qu'on y prend : Gisberts et al. (BASF | Nunhems, poster 6) — le caractère « plusieurs fleurs par nœud » bien connu chez *C. chinense* a été cartographié (QTL) puis introgressé dans des lignées élites de *C. annuum* malgré incompatibilité, distorsion de ségrégation, stérilité hybride et **liaison avec le piquant** ; hybrides F1 quasi-isogéniques : +15-25 % de rendement total. Explique pourquoi un habanero fait des bouquets de fleurs et un poivron une seule ; et pourquoi les obtenteurs de poivrons courent après ce gène.
 
+
+
+## Pages débutants (2026-12-04)
+
+Pages : « Polliniser à la main » (`polliniser-a-la-main`) et « Premières fleurs : les garder ou les retirer ? » (`premieres-fleurs-les-garder-ou-les-retirer`). Texte de chaque page gardé dans `tmp/debutants/`.
+
+### Polliniser à la main
+
+- [Pollination and fertilization in the vegetable garden](https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden) — Iowa State University Extension, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : le piment est autopollinisé (tableau des légumes) ; pollinisation, fécondation, causes d'échec (temps très humide ou froid, chaleur et sécheresse).
+- [Hand pollination](https://pueblo.extension.colostate.edu/?p=3014) — Colorado State University Extension, comté de Pueblo, texte d'une apprentie maître jardinière (2020), anglais · Niveau B (texte écrit surtout pour la tomate) · Lecture : curl, texte complet
+  · Ce qu'on y prend : fleurs « parfaites » (piment compris), un peu d'air suffit à l'autopollinisation ; tapoter, pinceau, coton-tige, brosse à dents électrique ; piment entre midi et 15 h (aubergine 6-11 h) ; un pinceau par variété ; air trop humide ou trop sec, chaleur, la main peut ne pas marcher.
+- [Indoor gardening pollination](https://ask.extension.org/kb/faq.php?id=819812) — Ask Extension, réponse d'un expert (Ohio, 2023), anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : piment autopollinisé ; bourdons et vibration ; claquer le doigt sur chaque fleur ; secouer le plant chaque jour.
+- [Poor or incomplete pollination in eggplants and peppers](https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html) et [Lack of pollination](https://ipm.ucanr.edu/home-and-landscape/lack-of-pollination/) — UC IPM, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : pas de nouaison normale sous 58 °F la nuit ni au-dessus de 85 °F le jour ; fruits plats, peu de graines.
+- [Greenhouse sweet and hot peppers (Capsicum annuum)](https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html) — Pollinator best practices, Ontario, anglais · Niveau C · Lecture : curl, texte complet
+  · Ce qu'on y prend : fleurs autofertiles ; anthères poreuses qui demandent une secousse ; en serre sans vent, insectes nécessaires ; bourdons : gains de poids, taille et graines (hot peppers).
+- [Gyalai et al., Challenges and solutions in hand pollination for hybrid pepper seed production](https://link.springer.com/article/10.1007/s00425-026-05012-z) — Planta 2026, CC BY 4.0, anglais · Niveau A (revue) · Lecture : la page Springer ne rend qu'une coquille vide (305 caractères) ; texte lu dans le PDF du dossier `polliniser-a-la-main/`
+  · Ce qu'on y prend : pollen = maillon sensible, au-dessus de 32 °C viabilité et tube pollinique dégradés ; le piment est souvent en partie croisé (7-65 %).
+- [Freitas 2014, Vibração de plantas de pimenta para produção de frutos e sementes em ambiente protegido](https://acervodigital.unesp.br/handle/11449/108863?mode=full) — thèse UNESP, portugais, résumé anglais · Niveau A (thèse) · Lecture : curl, notice et résumé lus (texte intégral non lu)
+  · Ce qu'on y prend : secouer les plants 5 s deux fois par jour n'a pas changé rendement, longueur, diamètre, poids ; une cultivar sur trois a eu plus de graines.
+- [Kwon & Saeed 2003, Effect of temperature on the foraging activity of Bombus terrestris on greenhouse hot pepper](https://www.jstage.jst.go.jp/article/aez/38/3/38_3_275/_article) — Applied Entomology and Zoology 38:275, anglais · Niveau A · Lecture : curl, résumé lu
+  · Ce qu'on y prend : bourdons +27,2 % de masse de fruit et +47,8 % de graines ; activité maximale à 25,7 °C.
+
+### Premières fleurs : les garder ou les retirer ?
+
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension, anglais · Niveau B · Lecture : Chrome piloté (`scripts/fetch-with-chrome.mjs`, DUMP), texte complet (403 en curl)
+  · Ce qu'on y prend : le piment peut fleurir dedans ; pincer les bouquets de boutons jusqu'à juste avant la sortie ; nuits au-dessus de 50 °F ; rentrer sous 55 °F pendant l'endurcissement ; 1 à 2 pouces d'eau par semaine au jardin.
+- [Growing peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — WVU Extension, anglais · Niveau B · Lecture : curl, texte complet (même texte que Minnesota)
+  · Ce qu'on y prend : retirer les fleurs d'un plant acheté pour plus de feuilles ; pincer les boutons avant la sortie.
+- [Marcelis et al. 2004, Journal of Experimental Botany 55:2261](https://academic.oup.com/jxb/article/55/406/2261/585850) — anglais · Niveau A · Lecture : WebFetch (curl en 403) ; tableau de résultats lu
+  · Ce qu'on y prend : 0, 1, 2, 4 fruits gardés : 8, 58, 88, 100 % d'avortement des quatre fleurs suivantes (poivron Mazurka, serre).
+- [Jaimez, Añez & Espinoza 2010, Desfloración : su efecto sobre el aborto de estructuras reproductivas y rendimiento en pimentón](https://produccioncientifica.luz.edu.ve/index.php/agronomia/article/download/26904/27530) — Revista de la Facultad de Agronomía (LUZ) 27:418-432, espagnol, résumé anglais · Niveau A · Lecture : curl PDF, texte extrait (pypdf), introduction, méthodes, conclusions, tableau 2
+  · Ce qu'on y prend : retrait de fleurs au premier nœud : meilleur rendement (poivron Cruzaider, serre non climatisée à 1 936 m) ; plus de fleurs retirées : fruits plus petits et pics retardés ; cite Wien 1997 (retirer les six premières fleurs), non lu.
+- [Chilli pepper, grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : laisser mûrir tôt freine les nouvelles fleurs et réduit la récolte ; nuits à 12 °C au moins ; endurcir 2 à 3 semaines ; boutons qui tombent si trop sec ; pincer à 30 cm retarde la fructification.
+- [Pruning pepper plants](https://peppergeek.com/pruning-pepper-plants/), [How and when to pinch pepper plants](https://www.epicgardening.com/pinch-pepper-plants/), [When to top pepper plants](https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants), [Topping pepper plants and pinching flowers](https://homesteadandchill.com/topping-pepper-plants/), [How to pinch out chilli plants](https://www.thechilliking.com/how-to-pinch-out-chilli-plants/) — Pepper Geek (E), Epic Gardening (D), Sandia Seed (D), Homestead and Chill (E), The Chilli King (E), anglais · Lecture : curl, texte complet
+  · Ce qu'on y prend : habitude de retirer les premières fleurs (petit plant, 2-3 semaines après la plantation) ; saison courte ou départ tardif : laisser fleurir ; retire les fleurs tardives en fin de saison (Epic). Aucune mesure.
+- [Should you prune pepper seedlings?](https://www.gardenmyths.com/pruning-pepper-seedlings/) — Garden Myths (Robert Pavlis), anglais · Niveau E · Lecture : curl, texte complet
+  · Ce qu'on y prend : l'auteur dit n'avoir trouvé aucune preuve pour les conseils en ligne et cite des essais sans effet sur le rendement ; ces essais n'ont pas pu être ouverts, ils ne sont pas cités comme lus.
+
+### Tentés sans succès
+
+- ASHS 2018, résumé du poster sur l'effacement d'une fleur sur trois en serre (`ashs.confex.com/.../Paper28840.html`) : 410, page absente ; CORE (`core.ac.uk/download/359473019.pdf`) : Cloudflare ; non cités. Ni DOAJ (403) ni scielo.br (502) pour l'essai brésilien : la notice UNESP a servi.
+- Missouri Botanical Garden, page « Pollination » : échec de connexion ; non citée.
+- PubMed (Aloni et al. 2001, chaleur et pollen du poivron) : page vide en curl ; non citée.

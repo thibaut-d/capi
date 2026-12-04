@@ -167,3 +167,29 @@ Pages concernées : « Les besoins essentiels d'une plante », « Choisir son em
 ### Tentés sans succès
 
 - Aucune page de ce lot n'est restée illisible côté chapitres Démarrer et Installer ; les échecs sont dans la section du domaine 05 ci-dessous. Aucun chiffre de lampe pour un piment adulte n'est publié : aucune source lue ici ne le donne.
+
+
+## Pages débutants (2026-12-04)
+
+Page : « Quand sortir les plants ? » (`quand-sortir-les-plants`). Textes gardés dans `tmp/debutants/`.
+
+- [Moving starter plants to the garden](https://www.uvm.edu/extension/news/moving-starter-plants-garden) — University of Vermont Extension, 2025, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : repérer la dernière gelée moyenne ; endurcir deux semaines avant ; jour au-dessus de 50 °F ; piments en place quand la nuit dépasse 50 °F ; soleil direct plus fort qu'une lampe ; vent et soleil assèchent les pots ; drap ou couverture, pas de plastique ; un gel tardif reste possible.
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension, anglais · Niveau B · Lecture : Chrome piloté, texte complet
+  · Ce qu'on y prend : nuits au-dessus de 50 °F ; rentrer sous 55 °F pendant l'endurcissement ; une semaine ou deux ; transplanter en fin d'après-midi ou par temps couvert et calme.
+- [Growing peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — WVU Extension · Niveau B · Lecture : curl, texte complet ; mêmes seuils que Minnesota.
+- [Pepper, New England Vegetable Management Guide](https://nevegetable.org/crops/pepper) — UMass Extension, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : culture de saison chaude, 3 à 4 mois sans gel ; sol à 60 °F au moins ; un plant trop endurci reprend lentement ; nuits sous 60 °F, mauvaise nouaison.
+- [Growing peppers in the home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension (mise à jour 2024), anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : sous 65 °F de sol, les plants « restent assis » ; semis 8 à 10 semaines avant la date sans gel.
+- [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn Home & Garden Education Center, anglais · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : attendre 65 °F de sol avant de transplanter ; nuits sous 60 °F ou au-dessus de 75 °F gênent la nouaison.
+- [Chilli pepper, grow your own](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · Niveau B · Lecture : curl, texte complet
+  · Ce qu'on y prend : nuits sûres à 12 °C au moins ; endurcir 2 à 3 semaines.
+- [Le bon moment pour faire son jardin](https://jardinierparesseux.com/le-bon-moment-pour-faire-son-jardin/) — Le jardinier paresseux (Québec, 2025), français · Niveau E · Lecture : curl, texte complet
+  · Ce qu'on y prend : rentrer les semis si la nuit passe sous 10 °C ; la date et la température de jour ne décident pas ; un commentaire plante le thermomètre à 4 pouces, soit environ 10 cm.
+
+### Tentés sans succès
+
+- University of Maryland Extension, « Hardening vegetable seedlings for the home garden » : 403 en curl, « Access denied » via Chrome piloté ; non citée cette fois (l'endurcissement détaillé reste dans `03-jeunes-plants/sources.md`).
+- UC ANR, document 321486 (cloche et plastique, sol à 13 °C) : 403 ; non citée ici. Guide Ontario OMAFRA (PDF de 88 Mo) : téléchargé, seuil de 16 °C non relu cette fois ; non citée ici.

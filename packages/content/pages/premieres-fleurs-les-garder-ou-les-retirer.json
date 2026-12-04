@@ -1,0 +1,96 @@
+{
+  "id": "premieres-fleurs-les-garder-ou-les-retirer",
+  "domain": "18-fleurs-et-pollinisation",
+  "title": { "fr": "Premières fleurs : les garder ou les retirer ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qui est prouvé, et ce qui est une habitude, quand ton jeune piment fleurit tôt." },
+  "brief": { "fr": "Page débutant : comparaison. Documenté : des fiches d'extension conseillent de pincer les boutons d'un jeune plant avant la sortie ; un fruit en route fait tomber les fleurs suivantes (poivron, A) ; un essai en serre froide donne plus de fruits en retirant la première fleur, et moins de gros fruits si on en retire davantage. Habitude de cultivateurs : plant plus gros avant de fructifier, jamais mesurée sur piment en pot. Pratique facultative ; saison courte : beaucoup laissent fleurir." },
+  "body": [],
+  "related": ["pincement", "de-la-fleur-au-fruit", "fleurs-qui-tombent", "nouaison", "endurcir-un-plant", "quand-planter"],
+  "tags": ["fleurs", "pincement", "jeune plant", "fructification"],
+  "screens": [
+    {
+      "id": "il-fleurit-tot",
+      "icon": "flower",
+      "title": { "fr": "Il fleurit déjà ?" },
+      "text": { "fr": "Un jeune piment peut faire des boutons très tôt, parfois encore dedans. Tu peux les garder ou les retirer : les sources ne disent pas toutes la même chose." },
+      "details": {
+        "text": { "fr": "Université du Minnesota et Université de Virginie-Occidentale : « les plants de piment peuvent commencer à fleurir alors qu'ils sont encore à l'intérieur ». Les deux fiches conseillent ensuite de retirer les boutons (voir l'écran suivant). Les guides de cultivateurs lus (Pepper Geek, Epic Gardening, Sandia Seed, Homestead and Chill, Chilli King) disent la même chose, avec des variantes. Mais un essai en serre et un billet de blog qui résume des essais ne trouvent pas de gain net ; on les voit plus bas." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "West Virginia University Extension, Growing peppers in West Virginia", "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "des-fiches-conseillent-de-retirer",
+      "icon": "scissors",
+      "title": { "fr": "Des fiches conseillent de retirer" },
+      "text": { "fr": "Des universités américaines conseillent de pincer les boutons du jeune plant jusqu'à la sortie. Elles visent à faire pousser plus de feuilles d'abord." },
+      "details": {
+        "text": { "fr": "Minnesota : « pincer les bouquets de boutons jusqu'à juste avant de mettre les plants au jardin ». Virginie-Occidentale reprend ce texte et ajoute : retirer toutes les fleurs d'un plant acheté en jardinerie, pour encourager la croissance des feuilles après la plantation. Ces fiches parlent de pleine terre, dans le Nord-Est américain ; elles donnent une consigne, sans mesure à l'appui. Elles ne disent pas combien de temps après la plantation continuer." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "West Virginia University Extension, Growing peppers in West Virginia", "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-fruit-retient-la-plante",
+      "icon": "fruit",
+      "title": { "fr": "Un fruit retient la plante" },
+      "text": { "fr": "C'est l'effet mesuré : un fruit en route fait tomber les fleurs suivantes. En serre, sur des poivrons, quatre fruits gardés ont fait tomber toutes les fleurs d'après." },
+      "details": {
+        "text": { "fr": "Marcelis et collègues (2004), poivron Mazurka en serre néerlandaise : quand on gardait 0, 1, 2 ou 4 fruits plus âgés, 8, 58, 88 et 100 % des quatre fleurs suivantes tombaient, sans que la croissance totale du plant change. Le mécanisme proposé est une compétition pour les sucres, avec aussi un effet de dominance du fruit. La RHS dit la même chose de façon simple : laisser mûrir des piments sur le plant tôt dans la saison freine les nouvelles fleurs et réduit nettement la récolte totale. Ce résultat parle d'un fruit déjà là ; il ne dit pas qu'une première fleur, retirée, change quoi que ce soit au plant." },
+        "sources": [
+          { "label": "Marcelis et al. 2004, Journal of Experimental Botany, abortion of flowers and fruits in sweet pepper", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-seul-essai",
+      "icon": "science",
+      "title": { "fr": "Un essai, des réserves" },
+      "text": { "fr": "Un essai en serre froide a donné plus de fruits en retirant seulement la première fleur. Retirer plus de fleurs retardait la récolte et donnait des fruits plus petits." },
+      "details": {
+        "text": { "fr": "Jaimez et collègues (2010, Venezuela) : poivron Cruzaider, serre non climatisée à 1 936 m d'altitude, quatre traitements (aucune fleur retirée, ou fleurs retirées jusqu'au premier, au deuxième ou au troisième nœud). Le plus grand rendement (P ≤ 0,05) venait du retrait au premier nœud ; plus on retirait de fleurs, plus les fruits étaient petits et plus les pics de récolte étaient retardés. L'essai est fait à basse température, sur un poivron, en serre : il ne dit rien d'un piment fort en pot. Le texte cite aussi Wien (1997) comme source d'une recommandation de retirer les six premières fleurs du poivron sous abri ; cette étude n'a pas été lue ici. Un billet de blog (Garden Myths, grade E) dit que d'autres essais ne trouvent aucun effet sur le rendement ; ses sources n'ont pas pu être ouvertes." },
+        "sources": [
+          { "label": "Jaimez, Añez et Espinoza 2010, Revista de la Facultad de Agronomía (LUZ), desfloración du poivron à basse température", "url": "https://produccioncientifica.luz.edu.ve/index.php/agronomia/article/download/26904/27530", "grade": "A" },
+          { "label": "Garden Myths (Robert Pavlis), Should you prune pepper seedlings?", "url": "https://www.gardenmyths.com/pruning-pepper-seedlings/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "habitude-de-cultivateurs",
+      "icon": "person",
+      "title": { "fr": "L'habitude des cultivateurs" },
+      "text": { "fr": "Beaucoup de cultivateurs retirent les premières fleurs d'un petit plant, pour qu'il grandisse avant de fructifier. Aucune mesure sur un piment en pot n'a été trouvée." },
+      "details": {
+        "text": { "fr": "Pepper Geek : retirer les fleurs tant que le plant est en petit pot, jusqu'à sa mise en place définitive, puis encore 2 à 3 semaines ; cela retarde la production et encourage feuilles et branches. Epic Gardening : retirer les fleurs d'un plant de moins de 20 cm environ, et 2 à 3 semaines après la plantation dehors. Sandia Seed : pincer les premières fleurs, surtout avant le repiquage, pour que l'énergie aille aux feuilles et aux racines. Homestead and Chill : les premiers boutons d'un plant de 20 cm au plus. Chilli King : envisager de les retirer sur un petit plant en reprise. Ce sont des guides de cultivateurs et de vendeurs (grades D et E) ; aucun ne cite de mesure sur piment. La page « Pincement » dit déjà la même chose pour l'extrémité de la tige." },
+        "sources": [
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" },
+          { "label": "Epic Gardening, How and when to pinch pepper plants", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "D" },
+          { "label": "Sandia Seed, When to top pepper plants", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "D" },
+          { "label": "Homestead and Chill, Topping pepper plants and pinching flowers", "url": "https://homesteadandchill.com/topping-pepper-plants/", "grade": "E" },
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "ton-choix",
+      "icon": "scales",
+      "title": { "fr": "Un choix, pas une obligation" },
+      "text": { "fr": "Retirer les boutons d'un petit plant fragile est facultatif. Si ton plant est tardif ou ta saison courte, beaucoup de cultivateurs le laissent fleurir." },
+      "details": {
+        "text": { "fr": "Rien dans les sources lues ne montre qu'un plant dont on garde les premières fleurs soit abîmé. Pepper Geek : avec un départ tardif ou une saison plus courte, on peut laisser le plant fleurir naturellement, et « tailler un piment n'est pas obligatoire » ; Epic Gardening : en fin de saison, retirer les fleurs tardives qui n'auront pas le temps de mûrir. Pepper Geek note que retirer les fleurs retarde la production. Si tu veux comparer, rien n'empêche de retirer les boutons de la moitié de tes plants seulement : Epic Gardening conseille cette comparaison pour le pincement de la tige, et l'idée vaut ici par analogie." },
+        "sources": [
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" },
+          { "label": "Epic Gardening, How and when to pinch pepper plants", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "D" }
+        ]
+      }
+    }
+  ]
+}
