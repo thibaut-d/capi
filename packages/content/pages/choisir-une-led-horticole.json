@@ -15,7 +15,7 @@
       "id": "les-trois-nombres",
       "icon": "label",
       "title": { "fr": "Trois nombres à chercher" },
-      "text": { "fr": "Cherche les watts, le PPFD et les µmol/J. Les lumens et la couleur en kelvins ne disent pas la lumière que la plante reçoit." },
+      "text": { "fr": "Cherche les watts, le PPFD et les µmol/J. Les lumens, c'est la lumière telle que l'œil la voit, pas la plante ; les kelvins disent seulement la couleur." },
       "details": {
         "text": { "fr": "Oklahoma State (LED pour la production de plantes) : les études sur les LED ont remplacé les lumens, les lux et les foot-candles par le PPF, le PPFD et le DLI. Kusuma et collègues 2020 : les fabricants donnent souvent des lumens par watt, mais cette unité ne convient pas à l'horticulture, car les lumens pondèrent les photons selon la sensibilité de l'œil humain, alors que la plante répond au nombre de photons. Extension du New Hampshire : les lumens et les kelvins ne disent pas toute la lumière utilisable. Cette page n'indique aucune marque et ne recommande aucun modèle." },
         "sources": [
@@ -56,9 +56,9 @@
     {
       "id": "les-micromoles-par-joule",
       "icon": "flask",
-      "figure": { "value": "2,5", "unit": "µmol/J", "label": { "fr": "mesuré sur de bonnes LED récentes" } },
+      "figure": { "value": "2,5", "unit": "µmol/J", "label": { "fr": "mesuré sur de bonnes LED récentes, pas une règle d'achat" } },
       "title": { "fr": "µmol/J : le rendement" },
-      "text": { "fr": "Un µmol est une toute petite quantité de grains de lumière. Les µmol/J disent combien la lampe en fait par joule d'électricité : plus c'est haut, mieux elle rend." },
+      "text": { "fr": "Un µmol est une toute petite quantité de grains de lumière, et un joule un peu d'électricité : un watt en consomme un par seconde. Plus les µmol/J sont hauts, mieux la lampe rend." },
       "details": {
         "text": { "fr": "Kusuma et collègues 2020 : l'efficacité est la production de photons par seconde et par watt reçu, donc des µmol/J, un watt valant un joule par seconde. Meilleures lampes LED de 2014 : 1,7 µmol/J ; réalisations récentes : 2,5 à 2,8 µmol/J pour des lampes blanc plus rouge, environ 3 pour des lampes bleu plus rouge ; lampe au sodium de 1 000 W : 1,72 ; seuil minimal d'une liste commerciale de lampes (DLC) : 1,9. Limite théorique avec la technique actuelle : 3,4 (blanc plus rouge) et 4,1 (bleu plus rouge). Westmoreland et collègues 2021 : lampes mesurées de 1,72 (sodium) à 2,51 µmol/J (LED blanc plus rouge). Ce sont des mesures de laboratoire, pas une règle d'achat : aucune source lue ne dit quel µmol/J il faut pour un piment. Notre calcul : la puissance consommée est la lumière voulue divisée par les µmol/J, donc un rendement plus haut consomme moins pour la même lumière." },
         "sources": [
@@ -96,7 +96,7 @@
       "id": "la-securite",
       "icon": "shield",
       "title": { "fr": "Une lampe sûre aussi" },
-      "text": { "fr": "Regarde si la lampe porte la marque d'un laboratoire de contrôle et si ses câbles sont intacts. Lis « Sécurité électrique et eau »." },
+      "text": { "fr": "Les câbles et rallonges de ta lampe doivent porter la marque d'un laboratoire de contrôle et être intacts. Un adulte vérifie les marques sur l'étiquette." },
       "details": {
         "text": { "fr": "L'ESFI conseille de n'acheter que des rallonges approuvées par un laboratoire d'essai indépendant, et de ne jamais utiliser un cordon abîmé. Appliquer ce principe à une lampe est une prudence de bon sens, non tirée d'une source lue sur les lampes : les marques de laboratoire diffèrent selon les pays." },
         "sources": [

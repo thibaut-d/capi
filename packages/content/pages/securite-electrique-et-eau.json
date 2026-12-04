@@ -15,7 +15,7 @@
       "id": "eau-et-courant",
       "icon": "shield",
       "title": { "fr": "Garde l'eau loin du courant" },
-      "text": { "fr": "Garde les prises, la minuterie et les câbles loin de l'eau qui coule, goutte ou déborde. Ne touche jamais un câble ou un appareil branché avec des mains mouillées." },
+      "text": { "fr": "Garde prises, minuterie et câbles loin de l'eau, et ne touche jamais un appareil branché les mains mouillées. Demande à un adulte avant de brancher." },
       "details": {
         "text": { "fr": "Electrical Safety First (association britannique de sécurité électrique, conseils pour le jardin) : l'électricité et l'eau ne font pas bon ménage ; même s'il n'y a que de la rosée au sol, ne pas utiliser de matériel électrique dehors avant que ce soit sec. Université du Maine (sécurité à la maison) : ne jamais toucher un cordon ou un appareil avec des mains mouillées, éviter d'utiliser des appareils en lieu humide ou sur un sol mouillé, garder les rallonges au sec. Ohio State (fiche sur la terre et les GFCI) : des mains et des pieds secs opposent plus de résistance au courant que des mains et des pieds mouillés. Ces sources parlent de la maison, du jardin et des lieux humides, pas des tentes ni des étagères de culture : placer prises et minuterie loin de l'eau d'une culture est une application de prudence." },
         "sources": [
@@ -29,7 +29,7 @@
       "id": "le-differentiel",
       "icon": "shield",
       "title": { "fr": "Une prise protégée" },
-      "text": { "fr": "Branche lampe, pompe et ventilateur sur une prise protégée par un différentiel. Cet appareil coupe le courant dès qu'il fuit : teste-le avec son bouton." },
+      "text": { "fr": "Une prise protégée par un différentiel coupe le courant si le courant passe là où il ne doit pas. Si ta prise n'en a pas, un adulte peut acheter un modèle à brancher ; cherche le bouton Test." },
       "details": {
         "text": { "fr": "Ohio State : un GFCI, nom américain du différentiel, est conçu pour protéger les personnes des chocs électriques ; il coupe le courant en 1/40 de seconde en cas de fuite ; il existe en disjoncteur, en prise fixe ou en modèle portable à brancher ; il doit toujours être utilisé dehors et dans les lieux humides ou mouillés. Electrical Safety First et la RHS (RCD, nom britannique) : un différentiel pour tout matériel branché dehors, et un modèle à brancher si le tableau n'en a pas ; la RHS demande d'appuyer sur le bouton de test pour vérifier qu'il marche, de chercher la panne s'il se déclenche et de remplacer celui qui se déclenche souvent sans raison. Ces sources parlent de dehors et de lieux humides : les appliquer à une culture d'intérieur avec de l'eau est une prudence de bon sens." },
         "sources": [
@@ -48,11 +48,11 @@
         "kind": "doDont",
         "do": [
           { "fr": "Vérifie que la rallonge accepte les watts de l'appareil." },
-          { "fr": "Prends du matériel contrôlé par un laboratoire indépendant." }
+          { "fr": "Prends des rallonges et câbles contrôlés par un laboratoire indépendant ; un adulte vérifie les marques sur l'étiquette." }
         ],
         "dont": [
-          { "fr": "Ne branche pas une multiprise sur une autre." },
-          { "fr": "Ne fais pas passer un câble dans l'eau." },
+          { "fr": "Ne branche pas trop d'appareils sur la même rallonge." },
+          { "fr": "Ne chaîne pas les multiprises et ne mets aucun câble dans l'eau." },
           { "fr": "Ne coupe jamais la broche de terre d'une fiche." }
         ]
       },
@@ -68,7 +68,7 @@
       "id": "la-minuterie",
       "icon": "timer",
       "title": { "fr": "La minuterie" },
-      "text": { "fr": "Branche la minuterie d'abord au mur, puis la lampe sur la minuterie. Lis sur l'étiquette les watts qu'elle accepte, et garde-la au sec." },
+      "text": { "fr": "Branche la minuterie sur la prise protégée du mur, puis la lampe sur la minuterie. Lis sur l'étiquette les watts qu'elle accepte, et garde-la au sec." },
       "details": {
         "text": { "fr": "Université de la Saskatchewan (page de jardinage d'intérieur reprenant un texte de vendeur) : brancher la minuterie au mur d'abord, puis la multiprise, puis le matériel ; vérifier le commutateur de forçage ; remplacer une minuterie qui ne marche pas après avoir suivi sa notice. ESFI : une rallonge ou une multiprise doit supporter la puissance de l'appareil branché ; appliquer ce principe à une minuterie est une prudence de bon sens, aucune source lue ne parle de minuterie de lampe de culture en particulier. Université du Maine : garder au sec le matériel électrique." },
         "sources": [
@@ -107,7 +107,7 @@
       "id": "un-electricien",
       "icon": "shield",
       "title": { "fr": "Quand appeler un électricien" },
-      "text": { "fr": "Un câble ou une rallonge qui chauffe ou qui est abîmé : on ne s'en sert plus. Pour une nouvelle prise ou une pompe qui déraille, demande à un électricien." },
+      "text": { "fr": "Un câble ou une rallonge qui chauffe ou qui est abîmé : préviens un adulte et n'y touche plus. Pour une nouvelle prise ou une pompe qui déraille, dis-le à un adulte, qui appellera un électricien." },
       "details": {
         "text": { "fr": "ESFI : ne jamais utiliser un cordon qui paraît chaud ou qui est abîmé ; toucher un seul brin dénudé peut donner un choc ou une brûlure. Electrical Safety First : une pompe en panne se fait réparer par un électricien agréé. RHS (Angleterre et pays de Galles) : depuis 2005, seuls des électriciens qualifiés posent de nouvelles installations, ou le travail est certifié ; des raccords étanches spéciaux sont exigés même en serre ou en abri, car l'intérieur peut devenir humide. Cette règle légale est celle d'un pays : ailleurs, demande à un électricien du lieu. Demande un avis à un électricien dès que tu hésites." },
         "sources": [

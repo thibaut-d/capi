@@ -5,7 +5,7 @@
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras quand une lampe LED aide un plant, combien d'heures l'allumer et comment régler sa hauteur." },
+  "summary": { "fr": "Tu sauras quand une LED aide, les repères pour jeunes plants, et ce qu'on ignore pour un piment adulte." },
   "brief": { "fr": "Cultiver sous LED, seulement ce que les sources disent. Quand une lampe aide (UMD, Iowa State : complément ou seule source ; lampes de maison insuffisantes), heures (UMN plantules 12-16 h avec une nuit ; Iowa State 14 h, 8-16 ; USask 12-16 ; UNH : le piment n'a pas besoin d'obscurité, une seule affirmation), hauteur (UMN 10 cm au plus et 5 cm idéal pour des plantules ; UNH et USask : brûlure = remonter, étirement = rapprocher ; PPFD baisse avec la distance), chaleur (OSU, UMN : LED peu de chaleur mais boîtier chaud, Kusuma 85 °C de jonction ; UC IPM : nouaison perturbée sous 58 °F la nuit ou au-dessus de 85 °F le jour). Cohérent avec « Pas assez de lumière » : aucune source lue ne donne distance, durée ni puissance pour un piment adulte sous LED ; dit tel quel. Sources : sources/guide/16-environnements/sources.md, section Pages du chapitre Installer (2026-12-04). Pas d'image : picto." },
   "body": [],
   "related": ["pas-assez-de-lumiere", "eviter-les-plantules-qui-filent", "choisir-une-led-horticole", "cultiver-en-tente", "securite-electrique-et-eau", "stress-du-a-la-chaleur", "choisir-son-emplacement"],
@@ -30,7 +30,7 @@
       "id": "une-lampe-pour-plantes",
       "icon": "sun",
       "title": { "fr": "Une lampe faite pour les plantes" },
-      "text": { "fr": "Les lampes de la maison donnent trop peu de lumière utile à une plante. Prends une lampe pour plantes : « Choisir une LED horticole » explique son étiquette." },
+      "text": { "fr": "La plupart des lampes de la maison donnent trop peu de lumière à une plante. Pour des plantules, une réglette du commerce peut suffire." },
       "details": {
         "text": { "fr": "Université du Maryland : la plupart des lampes de maison ou de bureau, surtout les ampoules à incandescence et leurs imitations économes, ne donnent pas assez d'énergie pour qu'une plante survive ou prospère longtemps. RHS (plantes d'intérieur) : les ampoules domestiques ordinaires ne conviennent pas, l'intensité est trop faible. Nuance de l'extension du New Hampshire : pour des semis, de simples réglettes LED ou fluorescentes du commerce peuvent suffire, et l'Université du Minnesota dit que des tubes fluorescents blancs standard donnent aussi une lumière correcte aux plantules. Ces nuances portent sur des plantules, pas sur un piment adulte." },
         "sources": [
@@ -67,9 +67,9 @@
         "kind": "stepFlow",
         "items": [
           { "fr": "Pose la lampe comme le dit sa notice." },
-          { "fr": "Regarde les feuilles du haut chaque jour." },
-          { "fr": "Feuilles brûlées ou blanchies : remonte la lampe." },
-          { "fr": "Tiges longues et fines : rapproche-la, ou allume-la plus longtemps." }
+          { "fr": "Regarde chaque jour les feuilles du haut des plantules." },
+          { "fr": "Plantules aux feuilles brûlées : remonte la lampe." },
+          { "fr": "Plantules aux tiges longues et fines : rapproche la lampe, ou allume-la un peu plus longtemps, sans dépasser 16 heures." }
         ]
       },
       "details": {
@@ -101,7 +101,7 @@
     {
       "id": "nouaison-et-temperature",
       "icon": "thermometer",
-      "figure": { "value": "14 à 29", "unit": "°C", "label": { "fr": "pour que le piment noue normalement" } },
+      "figure": { "value": "14 et 29", "unit": "°C", "label": { "fr": "nuit au moins 14, jour au plus 29, pour que le piment noue" } },
       "title": { "fr": "Nuits froides, jours chauds" },
       "text": { "fr": "Un piment noue mal quand la nuit passe sous 14 °C ou quand le jour dépasse 29 °C environ. Si la lampe fait monter la chaleur, ça compte." },
       "details": {
