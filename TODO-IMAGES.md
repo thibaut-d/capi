@@ -1549,12 +1549,12 @@ n'est pas assez précise pour une image fidèle. Liste régénérée par
 
 <!-- prompts-courantes:fin -->
 
-## Plant Doctor — illustrations manquantes (2026-12-03)
+## Plant Doctor — illustrations livrées le 2026-12-04
 
-Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces écrans : le symptôme est soit absent des banques, soit sur une autre plante et trop ambigu. Cibles dans `packages/content/images/guide/plant-doctor/` (comme les autres images du guide) ; `pnpm validate:content` puis build. Une fois l'image livrée, ajouter l'entrée au manifeste (`generated` + prompt) **et poser `image` sur l'écran indiqué**.
+La recherche initiale dans Wikimedia Commons, USDA et Bugwood a été complétée par deux photos libres, pour les stries de liège et les aleurodes. Les autres écrans de ce lot utilisent des images photoréalistes signalées « Générée ». Les fichiers sont dans `packages/content/images/guide/plant-doctor/` et les crédits et prompts utilisés sont dans `packages/content/images.json`.
 
 ### guide/plant-doctor/trous-dans-les-feuilles/trous-varies.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : trous-dans-les-feuilles / écran ce-que-tu-vois
@@ -1562,7 +1562,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Une feuille de piment Capsicum annuum verte, de près, trouée de plusieurs petits trous ronds de la taille d'une tête d'épingle et de deux trous plus grands aux bords irréguliers, éclairée par transparence ; une autre feuille intacte à côté pour comparer. Les trous sont nets, on voit le jour à travers. Aucun insecte visible.
 
 ### guide/plant-doctor/bords-des-feuilles-bruns/bords-bruns.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : bords-des-feuilles-bruns / écran ce-que-tu-vois
@@ -1570,7 +1570,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plant de piment Capsicum annuum en pot dont plusieurs feuilles ont le bord brun, sec et un peu cassant, sur une bande de 3 à 5 mm, alors que le centre de la feuille reste vert ; les feuilles du bas sont les plus touchées, les jeunes feuilles du haut sont saines. Terreau normal, pot de 3 litres.
 
 ### guide/plant-doctor/plant-qui-ne-grandit-plus/plant-nain.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : plant-qui-ne-grandit-plus / écran ce-que-tu-vois
@@ -1578,7 +1578,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Deux plants de piment du même âge côte à côte, dans des pots identiques sur un rebord de fenêtre lumineux : à gauche un plant normal d'environ 35 cm, bien feuillu ; à droite un plant resté petit, d'environ 10 cm, aux feuilles petites et rapprochées. La différence de taille est évidente au premier regard.
 
 ### guide/plant-doctor/fruits-fendus/fruit-fendu.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : fruits-fendus / écran ce-que-tu-vois
@@ -1586,15 +1586,15 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment vert-rouge sur le plant, avec une vraie fente de 2 cm dans la peau, du côté de l'épaule, qui laisse voir la chair claire et quelques graines, sur fond de feuillage flou. Le reste du fruit est lisse et brillant.
 
 ### guide/plant-doctor/fruits-fendus/fruit-liege.webp
-- Statut : todo
+- Statut : done — 2026-12-04, photo libre de Auno3, recadrée, [public-domain](https://commons.wikimedia.org/wiki/File:JalapenoPeppers.JPG)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : fruits-fendus / écran regarde-la-fente
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment mûr, rouge, dont la peau est marquée de fines lignes brunes sèches, horizontales et serrées, comme du liège, sans aucune ouverture ni pourriture ; fruit sain, brillant, pris de près.
+- Visuel : Des jalapeños verts dont la peau porte de fines stries sèches et claires.
 
 ### guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : croute-dure-ou-blanche-sur-le-terreau / écran ce-que-tu-vois
@@ -1602,7 +1602,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le dessus du terreau d'un pot en plastique noir où pousse un petit plant de piment : une croûte blanche et dure, fine et farineuse, forme une couronne le long du bord du pot et par plaques sur le terreau brun foncé ; lumière rasante qui montre le relief de la croûte.
 
 ### guide/plant-doctor/racines-brunes/racines-pourries.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : racines-brunes / écran ce-que-tu-vois
@@ -1610,7 +1610,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Une motte de piment tout juste sortie de son pot, tenue au-dessus du pot : au centre des racines brunes, molles et sombres, d'aspect pourri, en bas ; quelques racines blanches et fermes encore visibles sur le haut. La main qui tient la motte est gantée de gris neutre.
 
 ### guide/plant-doctor/racines-brunes/racines-saines-et-pourries.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : racines-brunes / écran regarde-les-racines
@@ -1618,7 +1618,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Deux racines de piment posées côte à côte sur une table claire : à gauche une racine ferme, brun clair uniforme, avec un cœur blanc visible à la cassure ; à droite une racine brun foncé, molle et visqueuse, dont la peau se détache comme un doigt de gant. Le contraste ferme / mou est lisible.
 
 ### guide/plant-doctor/fruit-perce-ou-pique/fruit-troue.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : fruit-perce-ou-pique / écran ce-que-tu-vois
@@ -1626,15 +1626,15 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un piment vert sur le plant avec un petit trou rond de 4 mm près du calice et une zone brune molle autour ; un second fruit sain, intact, juste derrière. Pas d'insecte visible, feuillage flou.
 
 ### guide/plant-doctor/petites-betes-sous-les-feuilles/aleurodes.webp
-- Statut : todo
+- Statut : done — 2026-12-04, photo libre de CSIRO, redimensionnée, [CC-BY-3.0](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7704_Silverleaf_whitefly_Bemisia_tabaci_biotype_B.jpg)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : petites-betes-sous-les-feuilles / écran regle-les-aleurodes
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Le dessous d'une feuille de piment, en macro : une vingtaine de minuscules mouches blanches aux ailes pâles posées sur les nervures, et quelques larves plates et translucides ; un nuage blanc s'envole d'un coin de la feuille.
+- Visuel : Vue très agrandie de petits aleurodes blancs au revers d’une feuille de pastèque.
 
 ### guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : tige-noire-ou-molle / écran regle-la-fonte
@@ -1642,7 +1642,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plateau de semis de piment en godets : au premier plan une plantule de 4 cm effondrée, couchée sur le terreau, la tige amincie, brune et translucide au ras du sol ; les plantules voisines sont droites et saines. Terreau fin, lumière douce.
 
 ### guide/plant-doctor/feuilles-jaunes/vieilles-feuilles-jaunes.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : feuilles-jaunes / écran ou-ca-jaunit
@@ -1650,7 +1650,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un plant de piment Capsicum annuum de 40 cm en pot, vu de côté en entier : les deux ou trois feuilles les plus basses sont jaune clair, les feuilles du milieu et du haut sont d'un vert franc. Le contraste bas jaune / haut vert est net, fond de mur clair.
 
 ### guide/plant-doctor/des-moucherons-au-dessus-du-terreau/test-pomme-de-terre.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : ce-qui-vole-au-dessus-du-terreau (parcours des moucherons) / écran test-pomme-de-terre
@@ -1658,28 +1658,28 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Sur le terreau sombre et humide d'un pot, un morceau de pomme de terre crue de 3 cm, face coupée contre le terreau ; à côté, un second morceau retourné laisse voir sur sa face coupée quelques minuscules larves blanc translucide à tête noire. Macro, lumière douce.
 
 ### guide/plant-doctor/des-moucherons-au-dessus-du-terreau/carton-jaune.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : agir-sur-le-terreau (parcours des moucherons) / écran carton-jaune
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main sauf indication. Asset type: image pédagogique de diagnostic Plant Doctor Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un petit carton collant jaune vif, fiché sur un bâtonnet dans le terreau d'un pot de piment ; sur le carton, quelques dizaines de minuscules moucherons noirs pris au piège. Le carton est vierge de toute inscription.
+- Prompt : Photographie éditoriale réaliste de magazine d’horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l’entrée, un seul sujet net qui occupe l’image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d’illustration, pas de dessin, pas de rendu 3D, pas d’aspect plastique, pas d’enfant. Image seule au format paysage 4:3. Vue plongeante sur un pot de piment, un petit carton rectangulaire jaune vif est posé exactement à plat et horizontalement sur la surface du terreau, face collante vers le haut. Quelques minuscules moucherons noirs sont collés au carton, autour d’une douzaine visibles comme de petits points avec quelques ailes fines. Le carton est immobile, n’est ni accroché ni piqué sur une tige, et on le voit toucher directement la surface du terreau. Un petit plant de piment grandit dans le même pot et reste en arrière-plan. Le carton et le terreau sont nets et le carton se voit entièrement.
 
 
 ## Chapitre Semer — pages du 2026-12-03
 
 ### guide/comment-germe-une-graine/la-racine-sort.webp
-- Statut : todo
+- Statut : done — 2026-12-04, photo libre de Sajibur, recadrée, [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Pepper_seed.jpg)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : comment-germe-une-graine / écran la-racine-sort
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Sur un essuie-tout blanc humide, une graine de piment jaune pâle de 3 à 4 mm dont une petite racine blanche d'environ 2 mm vient de sortir ; à côté, une graine voisine encore intacte pour comparer. Pas de règle, pas de flèche.
+- Visuel : Dans la terre, une petite racine claire sort d’une des deux graines de piment.
 
 ## Chapitres Démarrer et Installer — pages du 2026-12-03
 
 ### guide/choisir-son-emplacement/la-fenetre.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : choisir-son-emplacement / écran la-fenetre
@@ -1687,7 +1687,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un petit plant de piment compact de 25 cm en pot sur le rebord d'une grande fenêtre très ensoleillée, soleil direct sur les feuilles, quelques fruits verts et rouges, vitre propre, intérieur clair.
 
 ### guide/choisir-son-pot/les-trous.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : choisir-son-pot / écran les-trous
@@ -1695,7 +1695,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net qui occupe l'image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant, aucune main. Asset type: image pédagogique du guide Capi. Image seule, paysage 4:3, cible 1200 × 900. Sujet : Un pot en plastique noir de 13 cm retourné, fond tourné vers l'objectif : quatre trous de drainage nets au fond, un peu de terreau humide sur le bord ; fond de plan de travail clair.
 
 ### guide/quand-rempoter/sous-le-pot.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : quand-rempoter / écran sous-le-pot
@@ -1705,7 +1705,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 ## Chapitre Arroser — pages du 2026-12-03
 
 ### guide/le-test-du-doigt/enfonce.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : le-test-du-doigt / écran enfonce
@@ -1713,7 +1713,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, macro, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : l'index d'une main d'adulte enfoncé dans le terreau d'un pot de piment, près de la tige, jusqu'à la première articulation ; la terre autour du doigt est visible et un peu plus sombre en profondeur. Paysage 4:3, cible 1200 × 900.
 
 ### guide/le-test-du-poids-du-pot/soulever.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : le-test-du-poids-du-pot / écran repere
@@ -1721,7 +1721,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : deux mains d'adulte soulèvent un pot en plastique contenant un plant de piment, sur un rebord de fenêtre ; le geste de soupeser se lit immédiatement. Paysage 4:3, cible 1200 × 900.
 
 ### guide/partir-en-vacances/meche.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : partir-en-vacances / écran meche
@@ -1731,7 +1731,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 ## Chapitre Conduire — pages du 2026-12-03
 
 ### guide/pincement/ou-couper.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : pincement / écran ou-couper
@@ -1739,25 +1739,25 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : gros plan sur la pointe d'un jeune plant de piment d'environ 15 cm ; une paire de petits ciseaux propres est posée juste au-dessus d'un étage de feuilles, prête à couper la toute petite pointe tendre ; plusieurs étages de feuilles restent visibles sous la coupe ; le plant est encore sans fleur ni bouton. Paysage 4:3, cible 1200 × 900.
 
 ### guide/tuteurage/lien-lache.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : tuteurage / écran attache-sans-serrer
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : la tige d'un plant de piment attachée à un tuteur en bambou planté à 5 cm de la tige, par un ruban souple et plat noué en boucle lâche juste au-dessus d'un nœud de la tige ; on voit de la place entre la tige et le lien ; la tige n'est ni pincée ni marquée. Paysage 4:3, cible 1200 × 900.
+- Prompt : Photographie éditoriale réaliste de magazine d’horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies (cire du fruit, nervures des feuilles, terreau granuleux), couleurs riches et naturelles, fond de feuillage flou ou papier ivoire uni #F8F3E8 selon l’entrée, un seul sujet net qui occupe l’image, grande zone calme pour le texte de la page. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque. Pas d’illustration, pas de dessin, pas de rendu 3D, pas d’aspect plastique, pas d’enfant. Gros plan très lisible en paysage 4:3 sur le tuteurage d’un piment Capsicum annuum. Au premier plan, une tige verte intacte et un tuteur de bambou parallèles, séparés de deux doigts de largeur. Un seul ruban souple plat vert relie les deux en forme de huit : la boucle côté tige est volontairement ample, sa courbe passe à une largeur de tige devant et à gauche de la tige sans la toucher, laissant un jour très visible tout autour. La boucle côté tuteur est nouée sur le bambou. Au milieu, le ruban se croise une fois pour que la tige ne frotte pas le bambou. L’angle trois-quarts plongeant rend visibles le jour dans la boucle large et le croisement du ruban entre le bambou et la tige. Aucun autre lien, aucune main, pas de plaie sur la tige.
 
 ## Chapitre Graines — pages du 2026-12-03
 
 ### guide/choisir-les-fruits-porte-graines/bien-mur.webp
-- Statut : todo
+- Statut : done — 2026-12-04, photo libre de Johnnybam, recadrée, [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Chili_pepper_plant_with_ripe_red_peppers.jpg)
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : choisir-les-fruits-porte-graines / écran bien-mur
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : un plant de piment en pot avec un seul fruit allongé entièrement rouge vif et brillant, bien mûr, en gros plan, resté accroché à la plante ; à côté, un fruit encore vert plus petit, flou à l'arrière-plan ; feuillage sain. Paysage 4:3, cible 1200 × 900.
+- Visuel : Des piments rouges et verts poussent sur le même plant.
 
 ### guide/extraire-les-graines/ouvre-le-fruit.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : extraire-les-graines / écran ouvre-le-fruit
@@ -1765,7 +1765,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : sur une planche en bois clair, un piment rouge coupé en deux dans la longueur, le cœur clair couvert de graines ivoire bien visibles ; une main gantée de caoutchouc bleu tient une petite cuillère et gratte les graines vers une assiette blanche. Paysage 4:3, cible 1200 × 900.
 
 ### guide/conserver-ses-graines/etiquette.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : conserver-ses-graines / écran etiquette
@@ -1773,7 +1773,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte lisible, aucune flèche. Sujet : sur une table en bois, une petite enveloppe en papier kraft ouverte d'où une étiquette en papier blanc dépasse, à côté d'un bocal en verre à couvercle serré contenant quelques enveloppes ; quelques graines de piment ivoire posées devant. Paysage 4:3, cible 1200 × 900.
 
 ### guide/isoler-une-fleur/sachet-sur-bouton.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : isoler-une-fleur / écran avant-louverture
@@ -1783,7 +1783,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 ## Chapitre Récolter — pages du 2026-12-04
 
 ### guide/reconnaitre-un-piment-mur/la-couleur-finale.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : reconnaitre-un-piment-mur / écran la-couleur-finale
@@ -1791,7 +1791,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : trois piments d'une même variété sur une planche en bois clair, du fruit vert au fruit orange puis au fruit rouge vif et brillant, en gros plan, chaque fruit bien net, la queue encore attachée.
 
 ### guide/manipuler-un-piment-tres-fort/des-gants.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : manipuler-un-piment-tres-fort / écran des-gants
@@ -1803,7 +1803,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 ## Chapitre Terreau et coco — pages du 2026-12-04
 
 ### guide/choisir-son-terreau/lire-le-sac.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : choisir-son-terreau / écran lire-le-sac
@@ -1811,7 +1811,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte lisible, aucune marque, aucune flèche. Sujet : un sac de terreau ouvert, posé sur une table en bois clair, dont le bord est replié pour montrer le terreau brun foncé légèrement aéré avec quelques grains blancs de perlite visibles ; l'étiquette du sac est tournée vers l'objectif mais reste floue et sans texte lisible ; une main pose une poignée de terreau dans un pot en terre cuite posé à côté.
 
 ### guide/preparer-la-coco/brique-qui-gonfle.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : preparer-la-coco / écran brique-qui-gonfle
@@ -1822,7 +1822,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 ## Chapitre Sol vivant et pleine terre — pages du 2026-12-04
 
 ### guide/qu-est-ce-que-le-living-soil/une-terre-nourrie.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : qu-est-ce-que-le-living-soil / écran une-terre-nourrie
@@ -1830,7 +1830,7 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : deux mains qui tiennent une poignée de terre brune foncée, grumeleuse, humide, avec un ver de terre visible et quelques fils blancs de champignon ; au fond, flou, un pot de piment dont la terre est couverte de compost.
 
 ### guide/pourquoi-pailler/un-couvercle.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : pourquoi-pailler / écran un-couvercle
@@ -1838,9 +1838,22 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : un jeune plant de piment en pleine terre entouré d'une couche de paille dorée épaisse, avec un petit cercle de terre nue autour de la tige ; lumière du matin, rangée de plants flous à l'arrière-plan.
 
 ### guide/cultiver-en-pleine-terre/espace-tes-plants.webp
-- Statut : todo
+- Statut : done — 2026-12-04, image photoréaliste relue, prompt utilisé au manifeste
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Écran : cultiver-en-pleine-terre / écran espace-tes-plants
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : une rangée de jeunes plants de piment bien espacés dans une planche de potager aux allées de paille, vue légèrement en plongée, terre brune émiettée, lumière douce.
+
+## Audit des guides publiés — 2026-12-04
+
+**38 écrans illustrés** dans les nouveaux guides et Plant Doctor : 7 photos libres et 31 images photoréalistes générées.
+
+Le lot privilégie les gestes à reproduire, les signes à reconnaître et les comparaisons visibles. Les écrans de seuils et d’explications gardent leur chiffre ou leur pictogramme quand il résume mieux le contenu.
+
+Les quatre repères complémentaires repérés à la relecture sont le gel, le coup de soleil, le manque de lumière et la mycorhize.
+
+- **stress-du-a-la-chaleur** · Une tache blanchâtre marque le côté exposé au soleil d’un poivron rouge. Photo libre de Don Ferrin, Louisiana State University Agricultural Center, Bugwood.org, recadrée, [CC-BY-3.0](https://commons.wikimedia.org/wiki/File:5411486-PPT-Suncald_on_exposed_bell_pepper_fruit.jpg).
+- **premieres-gelees** · Après le gel, des feuilles sombres et affaissées pendent de plants qui portent encore des piments. Photo libre de Famartin, recadrée, [CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:2021-11-05_11_52_32_Pepper_plants_killed_by_frost_along_Indale_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg).
+- **les-mycorhizes** · Vue au microscope d’une racine de lin. Les petites formes sombres et ramifiées appartiennent au champignon. Photo libre de Msturmel, redimensionnée, [public-domain](https://commons.wikimedia.org/wiki/File:Arbuscular_mycorrhiza_microscope.jpg).
+- **pas-assez-de-lumiere** · À côté d’un piment compact, un jeune plant se penche, avec une tige fine et de grands écarts entre les feuilles. Image photoréaliste relue, prompt utilisé au manifeste.

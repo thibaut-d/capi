@@ -138,18 +138,16 @@ recolorables par l'accent de la fiche, dessinés ou générés une fois puis ver
 
 ## 6. Audit des nouveaux guides du 4 décembre 2026
 
-Le lot ajoute **35 images à 33 pages du guide**. Les 31 visuels prévus couvrent les gestes de culture
-et les diagnostics de Plant Doctor. La relecture a ajouté quatre repères pour reconnaître le manque
-de lumière, les dégâts du gel, le coup de soleil et une mycorhize au microscope. Le lot emploie
-7 photos libres et 28 images photoréalistes portant la pastille « Générée ».
+L’[audit des guides publiés](../../TODO-IMAGES.md#audit-des-guides-publiés--2026-12-04)
+recense **38 images sur 36 pages du guide**. Il couvre les nouveaux gestes de culture, les
+diagnostics de Plant Doctor et quatre repères ajoutés à la relecture.
 
 Les images aident à voir un geste, un symptôme ou une différence entre deux états. Les écrans
 centrés sur un seuil ou une explication gardent leur chiffre ou leur pictogramme quand il indique
 plus directement ce qu’il faut retenir.
 
-Trois images du chapitre Sol vivant et pleine terre sont également prêtes dans le paquet de
-contenu. Leur affichage attend le rattachement aux pages, en cours d’écriture dans une autre
-session lors de l’audit.
+Le chapitre Sol vivant et pleine terre montre la texture de la terre, le pied dégagé autour du
+paillage et l’espacement des plants.
 
 | Page | Écran | Image |
 | --- | --- | --- |
