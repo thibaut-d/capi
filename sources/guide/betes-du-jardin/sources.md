@@ -99,8 +99,8 @@ Fiches : `packages/content/organisms/{puceron,aleurode,tetranyque,coccinelle}.js
 ### Limites connues
 
 - Aucune source lue ne donne de seuil de traitement, ni de test sur un piment en pot d'intérieur ; les sources décrivent jardins, paysages et serres. Aucune dose écrite dans les fiches (renvoi à l'étiquette).
-- Taille du tétranyque : seule la borne haute (moins de 1,3 mm, UC IPM) est sourcée ; la borne basse de 0,5 mm est une estimation, dite dans la fiche. Aleurode : 1,5-1,6 mm pour l'espèce des serres ; l'autre espèce « un peu plus petite » sans chiffre.
-- Coccinelle : tailles de l'espèce convergente (Hippodamia convergens) ; larve 6 mm (UC IPM) contre 1/3 de pouce (UMN), les deux écrites.
+- Taille du tétranyque : seule la borne haute (moins de 1,3 mm, UC IPM) est sourcée ; la fiche affiche 1,3 mm (plafond sourcé) et dit « les adultes mesurent moins de 1,3 mm ; les jeunes sont plus petits » (corrigé après relecture, 2026-12-04). Aleurode : 1,5-1,6 mm pour l'espèce des serres ; l'autre espèce « un peu plus petite » sans chiffre.
+- Coccinelle : tailles de l'espèce convergente (Hippodamia convergens) ; larve 6 mm (UC IPM) contre 1/3 de pouce (UMN), les deux écrites. Lâchers : UC IPM, fiche coccinelle convergente, « environ 1 500 coccinelles par arbuste de rosier, toutes les 1 à 2 semaines », la plupart s'envolent en 1 à 2 jours ; CSU, rinçage à l'évier et essuyage des feuilles pour les plantes d'intérieur (acariens). Auteur de la photo de larve revérifié sur Commons : Albarubescens, CC BY-SA 4.0.
 
 ### Images (Wikimedia Commons, licence lue par fichier via l'API)
 
