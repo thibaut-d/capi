@@ -1,0 +1,269 @@
+{
+  "id": "cultiver-en-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Cultiver en coco"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change quand tu cultives en coco plutôt qu'en terreau : nourriture, arrosage, écoulement."
+  },
+  "brief": {
+    "fr": "Page « Cultiver en coco » du chapitre Terreau et coco. Ce qui change par rapport au terreau, sourcé : la coco n'est pas un terreau (Altema, piment doux nourri comme un terreau), peu d'azote, de calcium et de magnésium et beaucoup de potassium (Noguera, Purdue, Oklahoma), rythme d'arrosage selon la texture (IFAS, Pimentel-Pujols ; les fabricants se contredisent sur la fréquence), écoulement (Wamser : 10 à 20 % en serre), sels et EC. Les essais sur piment sont surtout des piments doux ou des poivrons en serre : dit dans les détails. Pas de dose d'engrais, pas de fréquence chiffrée pour un pot. La culture par mèche, avec réservoir d'eau claire, est une autre page."
+  },
+  "body": [],
+  "related": [
+    "preparer-la-coco",
+    "fibre-de-coco",
+    "perlite",
+    "mesurer-l-ec",
+    "accumulation-de-sels",
+    "quand-arroser",
+    "le-test-du-poids-du-pot",
+    "le-test-du-doigt",
+    "comprendre-les-engrais",
+    "comment-les-racines-absorbent-l-eau",
+    "les-racines-ont-besoin-d-oxygene",
+    "substrat",
+    "drainage"
+  ],
+  "tags": [
+    "coco",
+    "arrosage",
+    "engrais",
+    "EC",
+    "écoulement"
+  ],
+  "screens": [
+    {
+      "id": "pas-comme-le-terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "La coco n'est pas du terreau"
+      },
+      "text": {
+        "fr": "La coco tient les racines, garde l'eau et laisse passer l'air, mais elle apporte peu de nourriture. Nourrie comme un terreau, elle a donné des piments doux plus tardifs et moins nombreux."
+      },
+      "details": {
+        "text": {
+          "fr": "Altema et al. 2022 (Puerto Rico, Capsicum chinense doux, pots de 9,5 L à l'extérieur) : la coco pure, arrosée et nourrie comme les mélanges à base de tourbe (100 ml d'engrais dilué toutes les trois semaines pour tous les substrats), a donné des plants qui ont fleuri environ deux semaines et demie plus tard, plus petits, avec moins de fruits et un poids de fruits plus faible ; le poids moyen d'un fruit variait peu. Au premier essai, les données de la coco ont été écartées à cause de thrips et d'aleurodes ; au second, sans dégât notable, la coco restait parmi les moins bons substrats. Les auteurs écrivent que d'autres protocoles d'arrosage et de fertilisation sont très probablement nécessaires pour la coco, et que les substrats très poreux sans amendement peuvent manquer d'équilibre entre air et eau. Une seule étude, sur des piments doux."
+        },
+        "sources": [
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nourris-des-le-depart",
+      "icon": "flask",
+      "title": {
+        "fr": "Nourris dès le premier arrosage"
+      },
+      "text": {
+        "fr": "La coco brute apporte beaucoup de potassium, mais peu d'azote, de calcium et de magnésium. Ils viennent de l'engrais : donne-le dès les premiers arrosages, avec un engrais prévu pour la coco."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Beaucoup de potassium"
+          },
+          {
+            "fr": "Peu d'azote"
+          },
+          {
+            "fr": "Peu de calcium et de magnésium"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Noguera et al. 1997 : sur deux cocos, azote minéral, calcium et magnésium disponibles faibles, potassium naturel extrêmement élevé, rapport C/N d'environ 105 ; les essais leur ajoutaient un engrais à libération lente avant plantation et de l'azote chaque semaine à l'arrosage. Purdue : la coco demande plus de calcium, de soufre, de cuivre et de fer que la tourbe, moins de potassium ; des producteurs rapportent une plus forte immobilisation de l'azote soluble qu'avec la tourbe. UF/IFAS : un substrat organique à rapport C/N supérieur à 30 : 1 met les plantes et les microbes en concurrence pour l'azote, d'où un besoin possible de plus d'azote. Oklahoma : il faut en général ajouter calcium et magnésium. Pimentel-Pujols et al. 2026 (poivron doux, serre, coco pure) : le programme d'engrais le plus faible (EC de 1,2 à 1,4 dS/m) a donné le rendement le plus bas, que les auteurs attribuent à un lessivage rapide. La consigne « dès le premier arrosage » vient de fabricants (Plagron, Atami, CANNA, grade D), pour leurs cocos déjà lavées et tamponnées ; la science lue montre ce qui manque, pas à quel jour commencer. Aucune dose ici : suis la notice de l'engrais."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Bell Pepper in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          },
+          {
+            "label": "Plagron, Cocos Premium (fiche produit)",
+            "url": "https://plagron.com/en/hobby/products/cocos-premium",
+            "grade": "D"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          },
+          {
+            "label": "CANNA, CANNA COCO growing guide (fiche produit)",
+            "url": "https://www.canna-uk.com/canna-coco",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rythme-d-arrosage",
+      "icon": "droplet",
+      "title": {
+        "fr": "Le rythme dépend de ta coco"
+      },
+      "text": {
+        "fr": "Une coco fine garde l'eau ; une coco grossière, ou mêlée de perlite, sèche plus vite. Soulève ou touche le pot au lieu de suivre un calendrier."
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : la coco fine a une forte capacité de rétention d'eau et une bonne aération ; la coco en gros morceaux a plus de pores, un meilleur drainage et une aération élevée. Pimentel-Pujols et al. 2026 : la coco pure de l'essai, hétérogène et grossière, drainait vite (en colonne de laboratoire, elle drainait plus vite et demandait moins d'eau pour saturer que les mélanges), ce qui imposait aux poivrons un stress hydrique intermittent malgré trois à quatre arrosages par jour en serre. Les fabricants se contredisent : Atami (D) dit que la coco retient beaucoup d'eau et s'arrose moins souvent que la terre, mais que ses mélanges à la perlite demandent plus d'arrosages ; CANNA (D) dit qu'ajouter perlite ou billes d'argile fait sécher le pot plus vite. « Plus souvent qu'en terreau » n'est donc pas établi : regarde ton pot. Fonteno et al. 2013 : une coco très sèche capte mal l'eau au premier arrosage ; n'attends pas que le pot soit sec à fond et, s'il l'est, arrose en plusieurs passes (prudence). Pour le geste, voir les pages sur le poids du pot et le doigt."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Bell Pepper in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          },
+          {
+            "label": "CANNA, Coir: common forms and applications of coco (article de fabricant)",
+            "url": "https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco",
+            "grade": "D"
+          },
+          {
+            "label": "Fonteno, Fields et Jackson 2013, A pragmatic approach to wettability and hydration of horticultural substrates, Acta Hortic. 1013 (résumé)",
+            "url": "https://doi.org/10.17660/actahortic.2013.1013.15",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laisse-couler",
+      "icon": "drop",
+      "title": {
+        "fr": "Laisse un peu d'eau sortir"
+      },
+      "text": {
+        "fr": "À chaque arrosage, verse assez pour que de l'eau coule au fond du pot. Cet écoulement évacue les sels en trop et garde bas l'EC, la mesure des sels."
+      },
+      "figure": {
+        "value": "10–20",
+        "label": {
+          "fr": "d'eau en plus qui ressort, repère de serre pour le poivron"
+        },
+        "unit": "%"
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et al. 2017 (poivron jaune en coco, canaux de 240 L, serre, 252 jours) : la production de fruits était plus basse sans écoulement, quelles que soient les concentrations d'azote et de potassium, que dans le système recommandé avec 10 à 20 % de drainage du volume de solution apportée. Sans écoulement, la limite supérieure d'EC dans le substrat était dépassée 181 jours après la plantation ; une concentration plus faible de la solution ou un écoulement permettaient de tenir l'EC. Dans le système sans écoulement, l'azote qui maximisait le rendement était estimé à 10,7 mmol/L de solution ; au-delà, l'EC faisait baisser le rendement. Le chiffre de 10 à 20 % est un repère de serre commerciale, pas une règle de pot. CANNA (D) : arroser jusqu'à ce que de l'eau s'écoule. Un système sans écoulement (mèche, sub-irrigation) demande donc de surveiller l'EC de plus près."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution N and K concentrations on bell pepper in a coir substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "CANNA, CANNA COCO growing guide (fiche produit)",
+            "url": "https://www.canna-uk.com/canna-coco",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "surveille-les-sels",
+      "icon": "science",
+      "title": {
+        "fr": "Surveille les sels"
+      },
+      "text": {
+        "fr": "L'engrais laisse des sels dans la coco. Mesure l'EC de l'eau qui sort : si elle monte, donne moins d'engrais ou rince avec de l'eau claire."
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et al. 2017 : l'EC de la solution du substrat s'est maintenue sous la limite avec un écoulement ou avec une solution moins concentrée. UMass : une EC élevée vient en général de trop d'engrais par rapport aux besoins de la plante, mais aussi d'un arrosage ou d'un lessivage insuffisants, d'un mauvais drainage ou de racines abîmées : regarde aussi les racines. UMass encore : les méthodes de mesure (extrait saturé, dilution 1:2, pour-through) ne donnent pas des valeurs comparables ; mesure toujours de la même façon. UF/IFAS : la coco contient souvent beaucoup de sels au départ. Pour la méthode, voir la page sur l'EC, et la page sur l'accumulation de sels pour le rinçage."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution N and K concentrations on bell pepper in a coir substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-seule-ou-melangee",
+      "icon": "cube",
+      "title": {
+        "fr": "Coco seule ou mélangée ?"
+      },
+      "text": {
+        "fr": "Pour des poivrons doux en serre, un mélange moitié coco, moitié enveloppes de riz carbonisées a mieux donné que la coco seule, qui séchait trop vite. Le meilleur mélange pour un pot n'est pas établi."
+      },
+      "details": {
+        "text": {
+          "fr": "Pimentel-Pujols et al. 2026 (poivron doux californien, serre, République dominicaine, 141 jours, 180 plants) : la coco pure, les enveloppes de riz carbonisées pures et un mélange 1:1 ; les enveloppes de riz et le mélange ont donné plus de croissance, des fruits plus gros et plus de rendement que la coco pure. Les auteurs l'expliquent par la macroporosité et le drainage rapide de la coco, qui imposait un stress hydrique intermittent ; augmenter la dose d'engrais n'a pas compensé. Le °Brix était le plus haut en coco, ce qu'ils lisent comme un effet de la déshydratation. Altema et al. 2022 (piment doux en pot) : les substrats très poreux sans amendement peuvent manquer d'équilibre entre air et eau. Aucune de ces études ne teste la perlite en coco, ni un pot de balcon : une page « Coco et perlite » est prévue au plan."
+        },
+        "sources": [
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Bell Pepper in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

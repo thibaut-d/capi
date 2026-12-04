@@ -1,0 +1,322 @@
+{
+  "id": "choisir-son-terreau",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Choisir son terreau"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras lire un sac de terreau : mention sans tourbe, aération, engrais déjà dedans."
+  },
+  "brief": {
+    "fr": "Page « Choisir son terreau » du chapitre Terreau et coco. Ce qu'on regarde sur le sac, seulement ce que les sources de pépinière et de serre (extensions, RHS) disent : usage et ingrédients, sans tourbe (le sac doit le dire), de l'air (perlite, écorce, coco), pas de terre de jardin, engrais de départ ou non, terreau de semis puis terreau plus riche, fraîcheur. Aucune source lue ne compare des marques ni ne teste un terreau sur piment en pot : la page ne cite aucune marque et ne promet aucune performance. Les chiffres viennent de la production en conteneurs."
+  },
+  "body": [],
+  "related": [
+    "faire-son-melange",
+    "perlite-pouzzolane-ou-pierre-ponce",
+    "perlite",
+    "fibre-de-coco",
+    "vermiculite",
+    "terreau-qui-reste-mouille",
+    "les-racines-ont-besoin-d-oxygene",
+    "quand-commencer-l-engrais",
+    "semer-une-graine-de-piment",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "sac",
+    "sans tourbe",
+    "engrais",
+    "choisir"
+  ],
+  "screens": [
+    {
+      "id": "lire-le-sac",
+      "icon": "label",
+      "title": {
+        "fr": "Lis d'abord le sac"
+      },
+      "text": {
+        "fr": "Le sac dit pour quoi le terreau est fait : semis ou plantes en pot. Il liste aussi les ingrédients, et parfois l'engrais ajouté."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Pour quel usage : semis ou plantes en pot"
+          },
+          {
+            "fr": "Les ingrédients"
+          },
+          {
+            "fr": "L'engrais ajouté, s'il y en a"
+          },
+          {
+            "fr": "La date de fabrication, quand elle est écrite"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : cherche sur l'emballage comment utiliser le terreau et pour quelles plantes il convient. L'emballage peut aussi recommander un engrais précis : ce n'est pas un argument de vente, disent les auteurs, parce que les formules n'ont pas les mêmes équilibres de nutriments. Le prix reflète en général la qualité des ingrédients et la quantité d'engrais ajouté. Penn State : savoir quels sont les ingrédients d'un mélange du commerce. Certaines marques, note le RHS, impriment la date de production sur le sac. Aucune de ces sources ne parle du piment en particulier."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Potting Media and Plant Propagation (2025)",
+            "url": "https://extension.psu.edu/potting-media-and-plant-propagation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-tourbe",
+      "icon": "leaf",
+      "title": {
+        "fr": "Sans tourbe, le sac le dit"
+      },
+      "text": {
+        "fr": "La tourbe est de la mousse en partie décomposée, extraite de tourbières. Si le sac ne dit pas « sans tourbe » (peat-free), il en contient très probablement."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Cherche la mention « sans tourbe » ou « peat-free »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Croire qu'« écologique » ou « bio » veut dire sans tourbe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : si le sac ne dit pas peat-free, il ne l'est très probablement pas ; « respectueux de l'environnement » et « organique » ne le garantissent pas. Les terreaux sans tourbe mélangent écorce compostée, fibre de coco, fibre de bois et déchets verts compostés, parfois avec de la terre, du sable ou du gravier. Leurs propriétés diffèrent de celles de la tourbe : l'arrosage et la nutrition peuvent demander des changements, et il vaut la peine d'essayer plusieurs mélanges. La RHS défend les tourbières, qui stockent du carbone ; le logo du Responsible Sourcing Scheme qu'elle cite est britannique. Purdue décrit la tourbe de sphaigne comme de la mousse en partie décomposée, récoltée dans des marais et tourbières des zones tempérées. Aucune source lue ne compare terreau à la tourbe et terreau sans tourbe sur piment en pot ; Altema et al. ont cultivé des piments doux en pot dans des mélanges à base de tourbe, ce qui n'est pas une comparaison."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-l-air",
+      "icon": "cube",
+      "title": {
+        "fr": "Du terreau qui laisse respirer"
+      },
+      "text": {
+        "fr": "Les racines ont besoin d'air autant que d'eau. Un bon terreau garde des vides grâce à des grains comme la perlite, l'écorce compostée ou la fibre de coco."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Perlite : grains blancs et légers"
+          },
+          {
+            "fr": "Écorce compostée : bois stable et poreux"
+          },
+          {
+            "fr": "Fibre de coco : légère et poreuse"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : l'espace d'air est le volume rempli d'air une fois le substrat saturé puis égoutté ; il dépend aussi de la hauteur du pot (plus il est haut, plus l'eau draine et plus l'espace d'air est grand). Rutgers (pépinière) : un mélange idéal garde 10 % ou plus d'air après égouttage, car le manque d'oxygène devient probable en dessous. UGA cite 15 à 30 % comme plage optimale pour des substrats en conteneur. UVM : la perlite allège et améliore aération et drainage. RHS : l'écorce compostée est stable et poreuse et aide à aérer ; la coco est légère et poreuse. Ces repères viennent de la production en conteneurs, pas du piment sur un balcon : ils donnent un ordre de grandeur, pas une mesure à faire chez soi. Pour comparer les roches, voir la page sur perlite, pouzzolane et pierre ponce."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, FS812, Fundamentals of Container Media Management, Part I",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, C 1292-04, Biochar Basics: Properties and Making the Right Mix",
+            "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-terre",
+      "icon": "pot",
+      "title": {
+        "fr": "Pas de terre de jardin"
+      },
+      "text": {
+        "fr": "La terre du jardin est lourde et dense : dans un pot, elle draine mal et manque d'air. Un terreau du commerce est fait pour éviter cela."
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers : la terre minérale n'est pas recommandée comme composant d'un mélange en conteneur, entre autres pour son poids, ses grains inégaux, ses petits pores et son mauvais drainage. UVM : la terre végétale est lourde et dense et peut nuire à l'aération et au drainage. UMass : en production de plants, la terre a été remplacée par des mélanges à base de tourbe parce qu'elle n'aère pas assez et peut abriter maladies et graines d'adventices ; un terreau en sac n'a pas besoin d'être pasteurisé. NCAT note que certains producteurs bio gardent un peu de terre dans leur mélange, qui retient eau et éléments nutritifs, mais cite aussi ses inconvénients : maladies, graines d'adventices, contaminants, poids. Ces textes parlent de serre et de pépinière."
+        },
+        "sources": [
+          {
+            "label": "Rutgers NJAES, FS812, Fundamentals of Container Media Management, Part I",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais-dedans",
+      "icon": "plant",
+      "title": {
+        "fr": "De l'engrais déjà dedans ?"
+      },
+      "text": {
+        "fr": "Certains terreaux contiennent un peu d'engrais de départ pour les premières semaines. Cette réserve s'épuise : prévois ensuite de nourrir ton plant."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Regarde si le sac dit « avec engrais » ou « sans engrais »"
+          },
+          {
+            "fr": "Suis le conseil d'engrais écrit sur le sac, s'il y en a un"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ajouter de l'engrais sans savoir ce que le sac en contient déjà"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : un engrais de départ (starter charge) nourrit les jeunes plants après le repiquage ; un engrais à libération lente peut compléter. RHS : l'emballage peut recommander un engrais précis ; prends celui-là ou un autre de même équilibre NPK et d'oligo-éléments. NCAT (mélanges bio du commerce) : l'engrais de départ ne suffit en général pas pour toute la durée d'élevage d'un plant en serre ; ces mélanges sont prévus pour recevoir un engrais liquide à l'arrosage dès trois semaines après la germination. NCAT cite aussi une étude canadienne sur des plants de piment : la meilleure croissance venait d'engrais organiques granulaires mélangés au substrat plus un engrais liquide organique apporté à l'arrosage trois fois par semaine. La dernière ligne du bloc (ne pas ajouter sans savoir) est une prudence de bon sens, pas un résultat d'étude. Pour le premier engrais d'un jeune piment, voir la page dédiée."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "semis-puis-pot",
+      "icon": "plant",
+      "title": {
+        "fr": "Pauvre pour semer, riche ensuite"
+      },
+      "text": {
+        "fr": "Un terreau de semis est fin et pauvre en engrais, car un excès peut gêner la germination. Après les premières vraies feuilles, le plant passe dans un terreau plus nourrissant."
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : un mélange pour semis est fait de tourbe tamisée, fin, avec très peu d'engrais, voire aucun ; les plantules doivent être rempotées dans un mélange de croissance peu après l'apparition des vraies feuilles. Une forte concentration d'engrais peut inhiber la germination : mieux vaut semer dans un mélange pauvre puis rempoter dans un mélange « enrichi ». NCAT ajoute que de nombreux producteurs sèment directement dans un mélange de croissance ordinaire, ce qui évite un rempotage. RHS : un terreau de semis est drainant, fait de matières fines, et contient peu de nutriments parce que des teneurs élevées pourraient abîmer les semis."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "achete-pour-la-saison",
+      "icon": "calendar",
+      "title": {
+        "fr": "Achète-le pour la saison"
+      },
+      "text": {
+        "fr": "Un terreau sans tourbe ou bio se garde mal. Utilise-le dans la saison d'achat, et regarde la date sur le sac si elle y est."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un terreau sans tourbe laissé trop longtemps commence à se décomposer et les plantes poussent moins bien qu'avec un terreau frais ; utilise-le dans la saison où tu l'as acheté. Un terreau de plus d'un an peut aller au compost, remplir de grands bacs ou amender un massif. NCAT : les mélanges bio du commerce se gardent peu, à cause des agents mouillants organiques et des amendements vivants ; prévoir de les utiliser dans l'année. Pour un terreau classique à la tourbe, aucune source lue ne donne de durée de conservation."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

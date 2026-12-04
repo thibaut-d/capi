@@ -109,3 +109,57 @@ Wikipédia (texte, CC BY-SA 4.0, réutilisable avec attribution) :
 - [Category:Peat](https://commons.wikimedia.org/wiki/Category:Peat) — Wikimedia Commons
   · **Licence : variable par fichier** · réutilisable avec attribution dans la plupart des cas
   · Pages : composants du terreau · photos de tourbe brute, tourbière, récolte de tourbe.
+
+
+## Pages du chapitre Terreau et coco (2026-12-04)
+
+Pages écrites : « Choisir son terreau » (`choisir-son-terreau`) et « Faire son mélange » (`faire-son-melange`). Chaque
+URL ci-dessous a été ouverte et lue le 2026-12-04 ; le texte est gardé dans `tmp/tc/` (hors git). Mode de lecture : `curl`
+puis extraction du texte (HTML) ou `pdftotext` (PDF), sauf mention contraire. Aucune de ces sources ne compare des marques
+de terreau ni ne teste un terreau sur piment en pot : les pages ne citent aucune marque et ne promettent aucune performance ;
+les chiffres viennent de la production en conteneurs (serre, pépinière).
+
+- [Peat-free compost choices](https://www.rhs.org.uk/soil-composts-mulches/peat-free) — Royal Horticultural Society, anglais, fiche conseil — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML)
+  · Pages : « Choisir son terreau »
+  · Ce qu'on y prend : si le sac ne dit pas peat-free il ne l'est très probablement pas (« écologique » et « bio » ne le garantissent pas) ; lire l'usage prévu et l'engrais recommandé sur l'emballage ; prix lié aux ingrédients et à l'engrais ajouté ; terreau de semis pauvre en nutriments ; terreau sans tourbe à utiliser dans la saison d'achat, date de production sur certains sacs ; ingrédients (écorce compostée, coco, fibre de bois, déchets verts).
+- [Potting Media and Plant Propagation](https://extension.psu.edu/potting-media-and-plant-propagation) — Penn State Extension (2025), anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : connaître les ingrédients d'un mélange du commerce ; test biologique de germination (25 graines, 5 à 7 jours, seuil légal de 80 % pour la laitue) ; compost fini à odeur douce, mélanges au compost parfois riches en sels ; valeurs d'un terreau de qualité en laboratoire (pâte saturée) ; conseil d'essayer plusieurs recettes. Texte écrit pour les producteurs bio de plants.
+- [Growing Media and Nutrition](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — UMass Amherst, New England Vegetable Management Guide, anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu (HTML, début jusqu'aux engrais)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : composition des mélanges de plants (tourbe, vermiculite, perlite, coco, composts, engrais de départ, agent mouillant) ; la terre n'aère pas assez et peut abriter maladies et adventices ; un terreau en sac n'a pas besoin d'être pasteurisé ; les méthodes d'analyse (extrait saturé, 1:2, pour-through) ne se comparent pas.
+- [Potting Mixes for Certified Organic Production](https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/) — NCAT / ATTRA, anglais — niveau **C** (documentation spécialisée, organisme à but non lucratif)
+  · Droits : **inspiration seule** · Lu en grande partie (HTML)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : mélange de semis fin et pauvre puis rempotage ; engrais de départ pas toujours suffisant ; mélanges bio à utiliser dans l'année ; Cornell peat-lite 50/50 ; perlite jusqu'à 50 % et masque contre la poussière ; compost 20 à 33 % du volume ; coco au-delà de 50 % : moins de vigueur de plants de tomate (Arenas 2002, cité) ; terre dans un mélange : avantages et inconvénients. Toutes ces données concernent des mélanges bio de serre.
+- [Potting mixes for organic growers](https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html) — University of Vermont Extension (Grubinger), anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu en grande partie (HTML)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : terre végétale lourde et dense ; rôle de chaque ingrédient (vermiculite, perlite, sable, chaux, coir) ; mélanges bio à 20-50 % de compost, compost immature nuisible, mélange tenu chaud et humide une à deux semaines avant plantation ; causes d'une mauvaise germination.
+- [HO-255-W, Evaluating Container Substrates and Their Components](https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf) — Purdue Extension (Owen et Lopez), anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (PDF, vérifié identique au fichier déjà gardé dans `12-coco/comprendre-la-fibre-de-coco/`)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : quatre fonctions d'un substrat ; espace d'air dépendant de la hauteur du pot ; engrais de départ ; tableau d'exemples de recettes de serre (2:1 tourbe : perlite ; 2:1:1 et 3:1:1 avec vermiculite ; la coco peut remplacer la tourbe). Le tableau range plusieurs cultures sur plusieurs recettes sans les apparier : la page ne rattache aucune recette au piment.
+- [Fundamentals of Container Media Management, Part I (FS812)](https://njaes.rutgers.edu/fs812/) — Rutgers NJAES, anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML)
+  · Pages : « Choisir son terreau », « Faire son mélange »
+  · Ce qu'on y prend : 10 % d'air ou plus après égouttage ; terre minérale non recommandée ; propriétés mesurées de tourbe-perlite et tourbe-vermiculite ; évaluer le mélange après l'avoir formulé.
+- [Growing Media for Container Production, Part II (FSA6098)](https://www.uaex.uada.edu/publications/pdf/FSA-6098.pdf) — University of Arkansas Extension, anglais — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (PDF) ; cité surtout pour « Préparer la coco » (voir `12-coco`)
+- [Biochar Basics: Properties and Making the Right Mix (C 1292-04)](https://extension.uga.edu/publications/detail.html?number=C1292-04) — University of Georgia Extension — niveau **B**
+  · Droits : **inspiration seule** · Lu (HTML, résumé en ligne ; le PDF complet n'a pas été ouvert)
+  · Pages : « Choisir son terreau » (espace d'air optimal 15-30 %), « Faire son mélange » (l'effet d'un ajout varie selon la matière)
+- [Soilless Growing Mediums (HLA-6728)](https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html) — Oklahoma State University Extension — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML)
+  · Pages : « Faire son mélange » (via la fiche des composants), voir « Préparer la coco »
+- [Physical and chemical properties of coir waste and their relation to plant growth](https://doi.org/10.17660/ActaHortic.1997.450.45) — Noguera et al., Acta Horticulturae 450 (1997) — niveau **A**
+  · Droits : **inspiration seule** · Lu : **résumé seul** (page ISHS), texte complet non ouvert
+  · Pages : « Faire son mélange » (coco à 50 % avec tourbe claire, lessivée, chaulée, avec engrais à libération lente et azote hebdomadaire)
+- [Container production of four sweet chili pepper lines using soilless substrates](https://doi.org/10.46429/jaupr.v106i1.21048) — Altema, Wessel-Beaver et Linares Ramírez, J. Agric. Univ. P.R. 106(1), 2022 — niveau **A**
+  · Droits : **inspiration seule** · Lu en entier (PDF déjà gardé dans `12-coco/cultiver-en-coco/`, titre et auteurs confirmés par CrossRef) ; rapporte aussi Larcher et Scariot 2009 (coco à 30 % d'un mélange tourbe-perlite), non relu à la source
+  · Pages : « Choisir son terreau », « Faire son mélange »
+
+**Tentés sans succès (2026-12-04)** : aucun pour ce chapitre côté terreau ; la fiche UF/IFAS EP623 a répondu en redirection au `curl` (voir `12-coco`).

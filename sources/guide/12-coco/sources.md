@@ -362,3 +362,53 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
 
 Recherche PubMed + Crossref « coir / perlite / rockwool × sweet pepper » le 2026-09-19 : rien de nouveau au-delà de ce qui est déjà cité (Tuckeldoe 2023 coco vs sol ; Qaryouti 2023 laine de roche vs déchet de palmier ; Wamser 2017 drainage en substrat ; Xiong 2017, Woznicki 2024, McGehee & Raudales 2021, Montesano 2015). L'essai « coco pure vs coco + 30 % perlite » sur piment n'existe pas dans les bases ouvertes ; les comparaisons publiées portent sur concombre (Schon & Compton 1997, HortTechnology) et myrtille (Kingston 2020, HortScience). Règle pour la page « Coco et perlite » : s'appuyer sur les propriétés physiques mesurées des mélanges (porosité d'air, rétention) et le dire — pas sur un essai piment.
 
+
+
+## Pages du chapitre Terreau et coco (2026-12-04)
+
+Pages écrites : « Préparer la coco » (`preparer-la-coco`) et « Cultiver en coco » (`cultiver-en-coco`). Chaque URL ci-dessous
+a été ouverte et lue le 2026-12-04 ; le texte est gardé dans `tmp/tc/` (hors git). Mode de lecture : `curl` puis extraction du
+texte (HTML) ou `pdftotext` (PDF), `scripts/fetch-with-chrome.mjs` pour UF/IFAS, résumé seul pour les articles ISHS.
+Les fabricants (grade D) n'illustrent que leurs propres produits ; aucune dose, aucun volume d'eau, aucun nombre de rinçages
+ni fréquence d'arrosage chiffrée n'est donné dans les pages : aucune source de grade A à C lue n'en fournit pour un pot de coco.
+
+### Études et institutions (A, B)
+
+- [Container production of four sweet chili pepper lines using soilless substrates](https://doi.org/10.46429/jaupr.v106i1.21048) — Altema, Wessel-Beaver et Linares Ramírez, 2022 — **A**
+  · Droits : inspiration seule · Lu en entier (PDF local, `altema-2022-sweet-chili-pepper-soilless-substrates.pdf`)
+  · Pages : « Cultiver en coco », « Préparer la coco »
+  · Ce qu'on y prend : coco pure arrosée et nourrie comme les mélanges à la tourbe (100 ml toutes les trois semaines) : floraison environ deux semaines et demie plus tard, plants plus petits, moins de fruits ; les auteurs jugent probable qu'il faille d'autres protocoles pour la coco ; données de coco écartées au premier essai (thrips, aleurodes) ; salinité très variable sur 13 cocos (Abad 2002, rapporté, non relu).
+- [Effects of Fertigation Programs and Substrates on Growth, Fruit Quality, and Yield of Bell Pepper in Greenhouse Conditions](https://doi.org/10.3390/foods15030505) — Pimentel-Pujols et al., Foods 15(3):505, 2026 — **A**, CC BY
+  · Lu en entier (PMC12896632)
+  · Ce qu'on y prend : coco pure drainant vite, lessivage, stress hydrique intermittent, trois à quatre arrosages par jour en serre ; programme d'engrais le plus faible sur coco pure = rendement le plus bas ; mélange 1:1 coco / enveloppes de riz carbonisées meilleur que la coco seule. Poivron californien en serre, pas piment en pot.
+- [Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate](https://doi.org/10.1371/journal.pone.0180529) — Wamser et al., PLoS ONE 12(7), 2017 — **A**, CC BY
+  · Lu en entier (HTML)
+  · Ce qu'on y prend : poivron en coco, production plus basse sans écoulement qu'avec 10 à 20 % de drainage ; limite d'EC dépassée à 181 jours sans écoulement ; azote optimal estimé à 10,7 mmol/L sans écoulement.
+- [Physical and chemical properties of coir waste and their relation to plant growth](https://doi.org/10.17660/ActaHortic.1997.450.45) — Noguera et al., Acta Hortic. 450, 1997 — **A**
+  · Résumé seul · Ce qu'on y prend : coco très riche en potassium, pauvre en azote minéral, calcium et magnésium disponibles, CEC 73 à 117 m.e./100 g, C/N moyen 105 ; coco lessivée à fond avant usage.
+- [A pragmatic approach to wettability and hydration of horticultural substrates](https://doi.org/10.17660/actahortic.2013.1013.15) — Fonteno, Fields et Jackson, Acta Hortic. 1013, 2013 — **A**
+  · Résumé seul · Ce qu'on y prend : coco et tourbe à 30 % d'humidité de départ captent moins de la moitié de leur maximum à la première hydratation ; à 45 % le maximum est atteint en une fois (substrat coco-écorce-sable avec agent mouillant).
+- [Evaluating Container Substrates and Their Components (HO-255-W)](https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf) — Purdue Extension — **B**
+  · Lu en entier (PDF) · Ce qu'on y prend : coco hydrophile contrairement à la tourbe ; broyée, tamisée à moins de 2 cm, comprimée 3 à 4 fois ; peut contenir trop de K, Na, Cl si mal traitée ; demande plus de Ca, S, Cu, Fe et moins de K que la tourbe ; plus d'immobilisation d'azote rapportée.
+- [Soilless Growing Mediums (HLA-6728)](https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html) — Oklahoma State University Extension — **B**
+  · Lu en entier (HTML) · Ce qu'on y prend : la brique gonfle jusqu'à six fois ; coco riche en sodium et en chlore, à laver ; calcium et magnésium à ajouter pour aider à chasser le sodium et nourrir.
+- [ENH1359/EP623, Common Media Used in Hydroponics](https://edis.ifas.ufl.edu/publication/EP623) — UF/IFAS Extension, 2024 — **B**
+  · Lu en entier via `scripts/fetch-with-chrome.mjs` (`curl` : redirection sans contenu) · Ce qu'on y prend : coco fine = forte rétention, coco grossière = meilleur drainage et aération ; laver ou rincer avant usage (sels) ; rapport C/N supérieur à 30:1 = concurrence pour l'azote ; la tourbe se réhumecte plus difficilement.
+- [Growing Media for Container Production, Part II (FSA6098)](https://www.uaex.uada.edu/publications/pdf/FSA-6098.pdf) — University of Arkansas Extension — **B**
+  · Lu en entier (PDF) · Ce qu'on y prend : repère d'EC d'un substrat frais sans engrais, moins de 750 µmho/cm en pour-through (tous substrats de conteneur, pas la coco en particulier).
+- [Growing Media and Nutrition](https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition) — UMass Amherst — **B**
+  · Lu (HTML) · Ce qu'on y prend : causes d'une EC élevée (trop d'engrais, lessivage insuffisant, racines abîmées) ; les méthodes de mesure ne se comparent pas.
+
+### Fabricants et blogs (D, illustration seule)
+
+- [Coir questions answered](https://www.rhs.org.uk/advice/peat/coir-questions-answered) — RHS, entretien avec le directeur d'un fabricant de substrats à base de coco — **D** pour les chiffres et affirmations du fabricant
+  · Lu en entier (HTML) · coco lavée (grande majorité) spécifiée à moins de 500 µS, en moyenne vers 300 ou moins ; coco tamponnée (nitrate de calcium) pour une petite minorité, inutile pour la plupart des plantes.
+- [Cocos Premium](https://plagron.com/en/hobby/products/cocos-premium) — Plagron — **D** · lu (HTML) · coco « lavée et tamponnée », EC < 0,2 mS/cm (1:1,5), engrais dès le premier jour.
+- [Growing With Coco and What to Consider](https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider) — Atami — **D** · lu (HTML) · coco inerte à nourrir, calcium et magnésium importants, retient beaucoup d'eau, mélanges à la perlite arrosés plus souvent.
+- [Coir: common forms and applications of coco](https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco) — CANNA — **D** · lu (HTML) · blocs compressés parfois mal lavés ; perlite ajoutée = pot plus sec.
+- [CANNA COCO growing guide](https://www.canna-uk.com/canna-coco) — CANNA — **D** · lu (HTML) · arroser jusqu'à écoulement ; ses doses ne sont pas reprises.
+
+**Tentés sans succès (2026-12-04)** :
+- Coco For Cannabis, « How to Prepare and Buffer Coco Coir » et « Growing Cannabis in Coco with High Frequency Fertigation » : `curl` répond 502, et la page rendue par `scripts/fetch-with-chrome.mjs` est vide (défi anti-robot) ; non citées.
+- de Kreij et van Leeuwen 2001 (Commun. Soil Sci. Plant Anal.) : page de l'éditeur en 403, résumé absent de CrossRef ; non citée.
+- Abad et al. 2002 (Bioresource Technology) : non rouvert à la source ; seule la mention rapportée par Altema et al. est utilisée, signalée comme telle.

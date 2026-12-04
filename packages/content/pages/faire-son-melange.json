@@ -1,0 +1,313 @@
+{
+  "id": "faire-son-melange",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Faire son mélange"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras composer un mélange simple de base, de perlite et de compost, et le tester avant de planter."
+  },
+  "brief": {
+    "fr": "Page « Faire son mélange » du chapitre Terreau et coco. Quatre rôles d'un mélange, recette de serre base + perlite (2 : 1, Purdue ; Cornell peat-lite 50/50, NCAT), poussière de perlite, coco en remplacement partiel de la tourbe (50 % dans les essais lus), compost mûr 20 à 33 % (UVM 20 à 50 %), test de germination (Penn State), pas de recette universelle (Rutgers). Aucune proportion pour ajouter de la perlite à un terreau déjà prêt : la page le dit. Aucune dose d'engrais. Les recettes viennent de la serre et de la pépinière, pas du piment en pot."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-terreau",
+    "perlite",
+    "vermiculite",
+    "pouzzolane",
+    "pierre-ponce",
+    "billes-d-argile",
+    "fibre-de-coco",
+    "biochar",
+    "lombricompost",
+    "compost",
+    "vermicompost",
+    "perlite-pouzzolane-ou-pierre-ponce",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "mélange",
+    "perlite",
+    "compost",
+    "recette"
+  ],
+  "screens": [
+    {
+      "id": "quatre-roles",
+      "icon": "cube",
+      "title": {
+        "fr": "Un mélange, quatre rôles"
+      },
+      "text": {
+        "fr": "Un bon mélange tient la plante, laisse passer l'air, garde l'eau et apporte de la nourriture. Chaque ingrédient joue surtout l'un de ces quatre rôles."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Tenir la plante"
+          },
+          {
+            "fr": "Aérer : perlite, écorce"
+          },
+          {
+            "fr": "Garder l'eau : tourbe, coco, vermiculite"
+          },
+          {
+            "fr": "Nourrir : compost, engrais"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : quatre fonctions d'un substrat à garder en tête quand on le formule soi-même — soutenir les plantes, aérer, fournir des nutriments, retenir l'eau. Les composants à forte capacité d'échange (qui retiennent les nutriments) sont l'argile, la tourbe, la fibre de coco, la vermiculite et la plupart des composts ; le sable, la perlite et la laine de roche en ont peu. UVM : la vermiculite retient l'eau et les engrais ; la perlite allège, aère et draine ; le sable ajoute de l'air et du poids ; la chaux relève le pH d'une tourbe très acide. Les fiches du guide sur chaque matière sont liées en bas de page."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "base-et-perlite",
+      "icon": "scales",
+      "title": {
+        "fr": "Une base et de la perlite"
+      },
+      "text": {
+        "fr": "Les serres mélangent deux mesures de base (tourbe ou coco) pour une de perlite, avec un peu de chaux et d'engrais. Un terreau du commerce est déjà ce genre de mélange : lis son sac avant d'y ajouter quoi que ce soit."
+      },
+      "figure": {
+        "value": "2 : 1",
+        "label": {
+          "fr": "mesures de base pour une de perlite, recette de serre"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue, tableau d'exemples de recettes de serre (en volume) : 2:1 tourbe de sphaigne : perlite, avec chaux, agent mouillant, engrais de départ ou à libération lente ; 2:1:1 et 3:1:1 tourbe : perlite : vermiculite. Le tableau les range sous plusieurs cultures (jeunes plants, plantes de massif, vivaces, légumes, fleurs en pot) sans dire laquelle va avec laquelle ; sa note admet la coco à la place de la tourbe. NCAT : le mélange « Cornell peat-lite » est 50 % de tourbe pour 50 % de perlite ou de vermiculite, avec 20 livres de chaux dolomitique par yard cube de tourbe (environ 12 kg par m³) ; la perlite fait couramment jusqu'à la moitié d'un mélange. Rutgers, tableau de propriétés mesurées : tourbe-perlite, 20 % d'air et 48 % d'eau disponible après égouttage ; tourbe-vermiculite, 13 % d'air et 60 % d'eau disponible. Aucune source lue ne donne de proportion pour ajouter de la perlite à un terreau déjà prêt : si tu essaies, commence par peu et regarde comment l'eau s'écoule (prudence, pas un chiffre)."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers NJAES, FS812, Fundamentals of Container Media Management, Part I",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perlite-poussiere",
+      "icon": "shield",
+      "title": {
+        "fr": "Perlite : mouille, masque"
+      },
+      "text": {
+        "fr": "La perlite fait de la poussière qui irrite. Mouille-la avant de la verser et mets un masque si tu en verses beaucoup."
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : la poussière de perlite peut présenter un risque pour la santé si on l'inhale ; il recommande un masque anti-poussière. Le geste de la mouiller d'abord vient de la fiche perlite du guide ; par prudence, comme le masque pour de grandes quantités. Les autres matières pulvérulentes demandent la même attention."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco-dans-le-melange",
+      "icon": "leaf",
+      "title": {
+        "fr": "Coco à la place de tourbe"
+      },
+      "text": {
+        "fr": "La fibre de coco peut prendre une part de la tourbe, à condition d'être rincée. Jusqu'à la moitié du mélange a réussi sur des fleurs ; au-delà, de jeunes plants de tomate ont moins poussé."
+      },
+      "details": {
+        "text": {
+          "fr": "Noguera et al. 1997 : deux cocos (Mexique, Sri Lanka), lessivés à fond, mélangés à 50 % en volume avec de la tourbe de sphaigne claire et chaulés à la dolomie, avec un engrais à libération lente et de l'azote apporté chaque semaine à l'arrosage : calendula et coleus ont poussé aussi bien ou mieux que dans le témoin tourbe-vermiculite (trois quarts, un quart). La coco brute avait peu d'azote, de calcium et de magnésium disponibles et énormément de potassium. NCAT cite Arenas et al. 2002 : au-delà de 50 % de coco, les plants de tomate poussaient moins vigoureusement (immobilisation de l'azote par les microbes), mais les rendements étaient comparables à ceux d'un mélange à la tourbe. Altema et al. 2022 rapportent un autre travail : la coco ne devrait pas remplacer toute la tourbe en conteneur mais pourrait en remplacer environ 30 % d'un mélange tourbe-perlite. Aucun de ces essais ne porte sur le piment. Pour la coco seule, voir « Préparer la coco » et « Cultiver en coco »."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compost-mur",
+      "icon": "recycle",
+      "title": {
+        "fr": "Du compost mûr, en petite part"
+      },
+      "text": {
+        "fr": "Le compost nourrit un peu le mélange. En général on en met entre un cinquième et un tiers du volume, et il doit être mûr."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un compost mûr, à l'odeur douce"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Un compost qui sent l'aigre ou le pourri"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : on recommande en général 20 à 33 % de compost en volume (Rynk 1992) ; jusqu'à 50 % s'est montré bénéfique sur des semis de melon (Tittarelli 2009). Trop de compost, ou un compost pas fini, peut freiner la germination ; un compost immature dégage de l'ammoniac qui abîme les plants. UVM : les mélanges bio contiennent typiquement 20 à 50 % de compost en volume selon la culture, le contenant et les conditions ; un compost immature peut libérer de l'ammoniac, fixer l'azote ou gêner la croissance par des acides organiques pas encore décomposés ; garder un mélange bio au chaud et humide une à deux semaines avant de planter aide ces composés à se dissiper. Penn State : un compost fini a une odeur douce, une odeur aigre ou putride est suspecte ; les mélanges au compost peuvent être riches en sels. Ces textes visent les mélanges bio de plants en serre. Voir aussi les pages du guide sur le compost et le vermicompost."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Potting Media and Plant Propagation (2025)",
+            "url": "https://extension.psu.edu/potting-media-and-plant-propagation",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "teste-ton-melange",
+      "icon": "search",
+      "title": {
+        "fr": "Teste ton mélange avant"
+      },
+      "text": {
+        "fr": "Sème dans ton mélange des graines qui germent vite, comme le cresson ou la laitue. Si peu germent ou si les plantules poussent mal, le mélange est suspect."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Remplis un bac avec ton mélange."
+          },
+          {
+            "fr": "Sème 25 graines de cresson ou de laitue."
+          },
+          {
+            "fr": "Attends 5 à 7 jours."
+          },
+          {
+            "fr": "Compte les plantules : sous 80 % pour la laitue, le mélange est suspect."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : test biologique en serre — 25 graines d'une culture à germination rapide et fiable (cresson, avoine, haricot, laitue), 5 à 7 jours ; si le taux est inférieur au taux de germination légal (80 % pour la laitue), le mélange mérite une analyse des sels ; on peut aussi comparer à un mélange dont on est content. Les mélanges au compost peuvent être riches en sels, ce qui freine la germination. UVM : une mauvaise germination peut aussi venir de graines vieilles, d'un arrosage inadapté, d'une maladie des racines ou du froid, pas seulement du mélange. Penn State donne pour un terreau de qualité, en laboratoire (pâte saturée), un pH de 5,5 à 6,5 et des sels solubles de 1,5 à 3 mmhos/cm ; ces valeurs ne se comparent pas à celles d'un EC-mètre de poche (voir la page sur l'EC)."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Potting Media and Plant Propagation (2025)",
+            "url": "https://extension.psu.edu/potting-media-and-plant-propagation",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Potting mixes for organic growers (Grubinger)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/pottingmix.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-recette-magique",
+      "icon": "flask",
+      "title": {
+        "fr": "Pas de recette magique"
+      },
+      "text": {
+        "fr": "Les mêmes ingrédients ne donnent pas le même air ni la même eau dans tous les pots. Essaie ton mélange dans un pot avant d'en remplir dix."
+      },
+      "details": {
+        "text": {
+          "fr": "Rutgers : les propriétés physiques varient quand on mélange plusieurs composants ; il faut évaluer le mélange après l'avoir formulé. Purdue : la capacité en eau et l'espace d'air dépendent de la hauteur du pot. Penn State conseille d'essayer plusieurs recettes qui ont réussi chez d'autres et de comparer chez soi. Essayer sur un seul pot avant d'en remplir beaucoup est une prudence de bon sens, pas un résultat d'étude. UGA : l'effet d'un ajout sur l'air, la capacité en eau et la porosité varie selon la matière ajoutée (exemple du biochar) : aucun pourcentage ne se transpose sans essai."
+        },
+        "sources": [
+          {
+            "label": "Rutgers NJAES, FS812, Fundamentals of Container Media Management, Part I",
+            "url": "https://njaes.rutgers.edu/fs812/",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Potting Media and Plant Propagation (2025)",
+            "url": "https://extension.psu.edu/potting-media-and-plant-propagation",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, C 1292-04, Biochar Basics: Properties and Making the Right Mix",
+            "url": "https://extension.uga.edu/publications/detail.html?number=C1292-04",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

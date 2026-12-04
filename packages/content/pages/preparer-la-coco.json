@@ -1,0 +1,263 @@
+{
+  "id": "preparer-la-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Préparer la coco"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras faire gonfler et rincer une brique de coco, et savoir si elle manque de calcium."
+  },
+  "brief": {
+    "fr": "Page « Préparer la coco » du chapitre Terreau et coco. Brique qui gonfle jusqu'à 6 fois (Oklahoma), mouillage en plusieurs fois (la coco n'est pas hydrophobe mais très sèche elle boit mal, Purdue, Fonteno), rinçage des sels de sodium et potassium (IFAS, Oklahoma, Purdue, Noguera), étiquette lavée ou tamponnée (RHS fabricant, Plagron D), calcium et magnésium (Oklahoma, Purdue, Noguera). Aucune dose de tamponnage, aucun volume ni nombre de rinçages : aucune source lue n'en donne ; les fabricants n'illustrent que leurs produits (grade D). Le tamponnage détaillé sera une page à part."
+  },
+  "body": [],
+  "related": [
+    "fibre-de-coco",
+    "cultiver-en-coco",
+    "mesurer-l-ec",
+    "accumulation-de-sels",
+    "perlite",
+    "comprendre-les-engrais",
+    "substrat"
+  ],
+  "tags": [
+    "coco",
+    "brique",
+    "rinçage",
+    "tamponner",
+    "calcium"
+  ],
+  "screens": [
+    {
+      "id": "brique-qui-gonfle",
+      "icon": "package",
+      "title": {
+        "fr": "Une brique qui gonfle"
+      },
+      "text": {
+        "fr": "Une brique de coco est de la fibre pressée. Trempée dans l'eau, elle gonfle jusqu'à six fois son volume : prends un grand récipient."
+      },
+      "figure": {
+        "value": "jusqu'à 6",
+        "label": {
+          "fr": "son volume, une fois trempée"
+        },
+        "unit": "fois"
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma : la brique compressée se réhydrate et gonfle jusqu'à six fois sa taille d'origine ; la qualité varie beaucoup selon la source et la fabrication. Purdue : la coco horticole est broyée, tamisée à moins de 2 cm, séchée à l'air puis comprimée de trois à quatre fois en balles ou en blocs ; une fois gonflée, elle s'émiette facilement à la main. CANNA (fabricant, D) : les blocs compressés sont souvent faits de coco mal lavée ou mal tamponnée, et il faut du temps pour qu'ils gonflent régulièrement. Le conseil du grand récipient découle du facteur six ; c'est une prudence de bon sens."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "CANNA, Coir: common forms and applications of coco (article de fabricant)",
+            "url": "https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mouille-en-plusieurs-fois",
+      "icon": "droplet",
+      "title": {
+        "fr": "Mouille en plusieurs fois"
+      },
+      "text": {
+        "fr": "La tourbe sèche repousse l'eau, pas la coco. Mais une coco très sèche boit mal d'un seul coup : verse l'eau en plusieurs fois."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : la tourbe est naturellement hydrophobe quand elle est sèche ; la coco, au contraire, est hydrophile et répartit l'eau sur ses fibres. UF/IFAS : la tourbe se réhumecte plus difficilement que d'autres matières organiques. Fonteno et al. 2013 : un substrat de coco, d'écorce et de sable à 45 % d'humidité atteint son maximum d'eau en une seule hydratation, mais la coco comme la tourbe, ramenées à 30 % d'humidité de départ, captent moins de la moitié de leur maximum à la première hydratation. Aucune source lue ne décrit le protocole pour une brique sèche : verser en plusieurs fois est la conséquence prudente de ces mesures, pas une méthode testée. Une coco qui a séché dans le pot : voir « Cultiver en coco »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          },
+          {
+            "label": "Fonteno, Fields et Jackson 2013, A pragmatic approach to wettability and hydration of horticultural substrates, Acta Hortic. 1013 (résumé)",
+            "url": "https://doi.org/10.17660/actahortic.2013.1013.15",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rince-les-sels",
+      "icon": "drop",
+      "title": {
+        "fr": "Rince les sels"
+      },
+      "text": {
+        "fr": "La coco brute peut être très salée, surtout en sodium et en potassium. Rince-la à l'eau claire, ou achète une coco déjà lavée."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Fais gonfler la brique dans l'eau."
+          },
+          {
+            "fr": "Rince-la à l'eau claire."
+          },
+          {
+            "fr": "Mesure l'EC de l'eau qui sort, toujours de la même façon."
+          },
+          {
+            "fr": "Rince encore tant que cette EC baisse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UF/IFAS : la coco doit être lavée ou rincée avant usage à cause des fortes teneurs en sel courantes là où poussent les cocotiers. Oklahoma : la coco est riche en sodium et en chlore et peut abîmer les plantes, d'où le lavage. Purdue : une coco mal traitée (trempée et rincée) peut contenir trop de potassium, de sodium et de chlorure, et son EC dépasser les niveaux recommandés. Noguera et al. : deux cocos lessivés à fond avant usage, de salinité moyenne (Sri Lanka) à forte (Mexique). Altema et al. rapportent que, sur 13 cocos d'Asie, d'Amérique et d'Afrique, la salinité variait beaucoup d'un lot à l'autre : deux briques de lots différents peuvent demander des rinçages très différents. Repères d'EC, de méthodes différentes qui ne se comparent pas : Arkansas, substrat frais sans engrais, moins de 750 µmho/cm en pour-through (B, tous substrats de conteneur) ; fabricant de coco cité par la RHS, coco lavée à moins de 500 µS, en moyenne vers 300 ou moins (D) ; Plagron, moins de 0,2 mS/cm en extrait 1:1,5 (D). Aucune source lue ne donne un volume d'eau ni un nombre de rinçages : le dernier pas du bloc (rincer tant que l'EC baisse) est un critère de bon sens, pas un protocole testé. Comment mesurer : page sur l'EC."
+        },
+        "sources": [
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          },
+          {
+            "label": "University of Arkansas Extension, FSA6098, Growing Media for Container Production, Part II",
+            "url": "https://www.uaex.uada.edu/publications/pdf/FSA-6098.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Coir questions answered (propos d'un fabricant de substrats à base de coco)",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "D"
+          },
+          {
+            "label": "Plagron, Cocos Premium (fiche produit)",
+            "url": "https://plagron.com/en/hobby/products/cocos-premium",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lavee-tamponnee",
+      "icon": "label",
+      "title": {
+        "fr": "Lavée, tamponnée : lis l'étiquette"
+      },
+      "text": {
+        "fr": "Beaucoup de cocos du commerce sont déjà lavées ; certaines sont aussi tamponnées, traitées au calcium. Suis la notice du fabricant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Brute : à rincer toi-même"
+          },
+          {
+            "fr": "Lavée : sels enlevés avant la vente"
+          },
+          {
+            "fr": "Tamponnée : lavée, puis traitée au calcium"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Un fabricant de substrats à base de coco, interrogé par la RHS : la grande majorité des cocos horticoles sont lavées à l'eau claire (spécification : EC sous 500 µS) ; la coco tamponnée, traitée au nitrate de calcium, ne concerne qu'une petite minorité, et la plupart des plantes n'en ont pas besoin ; elle sert surtout aux plantes sensibles aux sels. Ce sont des propos de fabricant, donc de grade D. Plagron (D) dit de sa coco qu'elle est lavée et tamponnée, sans rinçage nécessaire. CANNA (D) : des blocs compressés sont parfois mal lavés ou mal tamponnés. Par prudence, une étiquette n'est pas une mesure : mesure l'EC de l'eau qui sort (étape précédente)."
+        },
+        "sources": [
+          {
+            "label": "RHS, Coir questions answered (propos d'un fabricant de substrats à base de coco)",
+            "url": "https://www.rhs.org.uk/advice/peat/coir-questions-answered",
+            "grade": "D"
+          },
+          {
+            "label": "Plagron, Cocos Premium (fiche produit)",
+            "url": "https://plagron.com/en/hobby/products/cocos-premium",
+            "grade": "D"
+          },
+          {
+            "label": "CANNA, Coir: common forms and applications of coco (article de fabricant)",
+            "url": "https://www.cannagardening.com/articles/coir-common-forms-and-applications-coco",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcium-magnesium",
+      "icon": "flask",
+      "title": {
+        "fr": "Calcium et magnésium en plus"
+      },
+      "text": {
+        "fr": "La coco brute manque de calcium et de magnésium. Ils aident aussi à chasser le sodium en trop : apporte-les avec un engrais prévu pour la coco, en suivant sa notice."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma : en général, il faut ajouter du calcium et du magnésium, à la fois pour aider à éliminer le sodium et pour nourrir la plante. Purdue : les substrats à base de coco demandent plus de calcium, de soufre, de cuivre et de fer, et moins de potassium. Noguera et al. : calcium et magnésium disponibles faibles dans la coco brute, potassium naturel extrêmement élevé. Atami (D) : fournir assez de calcium et de magnésium est très important en coco. Aucune source de grade A à C lue ne donne de dose chiffrée de calcium ou de magnésium, et les doses de marques (D) varient : suis la notice de ton engrais. Le « tamponnage » désigne le traitement qui charge la coco en calcium avant usage ; une page à part lui sera consacrée."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}

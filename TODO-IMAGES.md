@@ -1798,3 +1798,22 @@ Pas de bonne photo libre trouvée (Wikimedia Commons, USDA, Bugwood) pour ces é
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune flèche. Sujet : une main gantée de nitrile bleu qui tient un petit piment rouge très fort au-dessus d'une planche en bois clair, une fenêtre ouverte floue à l'arrière-plan, couteau posé à côté.
 
+
+
+## Chapitre Terreau et coco — pages du 2026-12-04
+
+### guide/choisir-son-terreau/lire-le-sac.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : choisir-son-terreau / écran lire-le-sac
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte lisible, aucune marque, aucune flèche. Sujet : un sac de terreau ouvert, posé sur une table en bois clair, dont le bord est replié pour montrer le terreau brun foncé légèrement aéré avec quelques grains blancs de perlite visibles ; l'étiquette du sac est tournée vers l'objectif mais reste floue et sans texte lisible ; une main pose une poignée de terreau dans un pot en terre cuite posé à côté.
+
+### guide/preparer-la-coco/brique-qui-gonfle.webp
+- Statut : todo
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Écran : preparer-la-coco / écran brique-qui-gonfle
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Use case: photorealistic-natural Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce, matières vraies, un seul sujet net. Aucun texte, aucune marque, aucune flèche. Sujet : à gauche, une brique de fibre de coco sèche, compacte, brun clair ; à droite, dans un grand seau en plastique gris clair, une brique identique déjà trempée qui a gonflé en une masse de fibres brunes foncées, humides, émiettées, qui remplit le seau ; vue légèrement en plongée, fond neutre clair.
