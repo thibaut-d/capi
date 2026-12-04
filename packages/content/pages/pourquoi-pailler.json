@@ -1,130 +1,285 @@
 {
   "id": "pourquoi-pailler",
   "domain": "13-living-soil-et-no-till",
-  "title": { "fr": "Pourquoi pailler ?" },
+  "title": {
+    "fr": "Pourquoi pailler ?"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que fait un paillis, quand le poser et ce qu'il ne règle pas." },
-  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre. Message : un paillis garde l'eau, freine les mauvaises herbes, tempère la température du sol, nourrit la terre s'il est organique (UMN) ; essais sur piment : sol plus frais et plus humide sous paillis, d'autant moins de mauvaises herbes que la couche est épaisse (Gürbüz 2024, résumé) ; paillis organique : moins de maladie qu'un sol nu, plastique : poids de fruit par plant le plus haut (Muhlison 2025, piment cayenne, résumé) ; profondeur 5-10 cm, 7,5-10 cm pour piment (UMN) ; espace libre autour de la tige (UMN) ; sol chaud d'abord : paillis organique réchauffe plus lentement, plastique noir réchauffe (UMN, OSU) ; limites : paille et foin ont augmenté les ravageurs sur fermes bio maraîchères (Cornell), semis direct plus dur sous paillis épais (OSU), tontes en couche mince et paille sans graines (UMN). Renvoi vers choisir-son-paillage. Image générée pour montrer le sol couvert et le pied dégagé." },
+  "summary": {
+    "fr": "Tu sauras ce que fait un paillis, quand le poser et ce qu'il ne règle pas."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre. Message : un paillis garde l'eau, freine les mauvaises herbes, tempère la température du sol, nourrit la terre s'il est organique (UMN) ; essais sur piment : sol plus frais et plus humide sous paillis, d'autant moins de mauvaises herbes que la couche est épaisse (Gürbüz 2024, résumé) ; paillis organique : moins de maladie qu'un sol nu, plastique : poids de fruit par plant le plus haut (Muhlison 2025, piment cayenne, résumé) ; profondeur 5-10 cm, 7,5-10 cm pour piment (UMN) ; espace libre autour de la tige (UMN) ; sol chaud d'abord : paillis organique réchauffe plus lentement, plastique noir réchauffe (UMN, OSU) ; limites : paille et foin ont augmenté les ravageurs sur fermes bio maraîchères (Cornell), semis direct plus dur sous paillis épais (OSU), tontes en couche mince et paille sans graines (UMN). Renvoi vers choisir-son-paillage. Image générée pour montrer le sol couvert et le pied dégagé."
+  },
   "body": [],
-  "related": ["choisir-son-paillage", "quand-planter", "cultiver-en-pleine-terre", "qu-est-ce-que-le-living-soil", "compost", "rapport-carbone-azote"],
-  "tags": ["paillage", "eau", "température du sol", "mauvaises herbes", "sol vivant"],
+  "related": [
+    "choisir-son-paillage",
+    "quand-planter",
+    "cultiver-en-pleine-terre",
+    "qu-est-ce-que-le-living-soil",
+    "compost",
+    "rapport-carbone-azote"
+  ],
+  "tags": [
+    "paillage",
+    "eau",
+    "température du sol",
+    "mauvaises herbes",
+    "sol vivant"
+  ],
   "screens": [
     {
       "id": "un-couvercle",
       "image": "guide/pourquoi-pailler/un-couvercle.webp",
       "icon": "shield",
-      "title": { "fr": "Un couvercle sur la terre" },
-      "text": { "fr": "Pailler, c'est couvrir la terre autour du plant avec de la paille, des feuilles ou du compost. Cette couverture a quatre effets." },
+      "title": {
+        "fr": "Un couvercle sur la terre"
+      },
+      "text": {
+        "fr": "Pailler, c'est couvrir la terre autour du plant avec de la paille, des feuilles ou du compost. Cette couverture a quatre effets."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Elle garde l'eau" },
-          { "fr": "Elle freine les mauvaises herbes" },
-          { "fr": "Elle tempère la température de la terre" },
-          { "fr": "Elle nourrit la terre, si elle est végétale" }
+          {
+            "fr": "Elle garde l'eau"
+          },
+          {
+            "fr": "Elle freine les mauvaises herbes"
+          },
+          {
+            "fr": "Elle tempère la température de la terre"
+          },
+          {
+            "fr": "Elle nourrit la terre, si elle est végétale"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Minnesota : un paillis améliore la régulation de l'humidité, limite les mauvaises herbes, modère la température du sol et, s'il est organique, construit la matière organique ; les paillis organiques, comme copeaux, écorce, compost, paille, feuilles et tontes, se décomposent et ajoutent de la matière organique, alors que gravier, pierre, films plastiques et toiles n'en ajoutent pas. Le choix de la matière est traité dans la page choisir son paillage." },
+        "text": {
+          "fr": "Minnesota : un paillis améliore la régulation de l'humidité, limite les mauvaises herbes, modère la température du sol et, s'il est organique, construit la matière organique ; les paillis organiques, comme copeaux, écorce, compost, paille, feuilles et tontes, se décomposent et ajoutent de la matière organique, alors que gravier, pierre, films plastiques et toiles n'en ajoutent pas. Le choix de la matière est traité dans la page choisir son paillage."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "il-garde-l-eau",
       "icon": "droplet",
-      "title": { "fr": "Il garde l'eau" },
-      "text": { "fr": "Sous un paillis, la terre sèche moins vite. Dans un essai sur piment, la terre était plus fraîche et plus humide que sur sol nu." },
+      "title": {
+        "fr": "Il garde l'eau"
+      },
+      "text": {
+        "fr": "Sous un paillis, la terre sèche moins vite. Dans un essai sur piment, la terre était plus fraîche et plus humide que sur sol nu."
+      },
       "details": {
-        "text": { "fr": "Minnesota : des études montrent que le paillis réduit l'évaporation à la surface et aide le sol à retenir l'eau, ce qui régularise l'humidité nécessaire aux racines. Gürbüz et coll. 2024 (Capsicum annuum, essai avec paille, herbe et papier broyé en couches de 5, 10 et 15 cm) : sol plus frais et plus humide sous tous les paillis que sur sol nu, avec quelques variations dans le temps. Résumé lu via Consensus ; texte complet non lu." },
+        "text": {
+          "fr": "Minnesota : des études montrent que le paillis réduit l'évaporation à la surface et aide le sol à retenir l'eau, ce qui régularise l'humidité nécessaire aux racines. Gürbüz et coll. 2024 (Capsicum annuum, essai avec paille, herbe et papier broyé en couches de 5, 10 et 15 cm) : sol plus frais et plus humide sous tous les paillis que sur sol nu, avec quelques variations dans le temps. Résumé lu via Consensus ; texte complet non lu."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "Gürbüz et al. 2024, organic mulches in Capsicum annuum, Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi (résumé lu)", "url": "https://consensus.app/papers/details/w:c43fb5b3-dacd-4a1f-a338-16c3a5ce2439/", "grade": "A" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Gürbüz et al. 2024, organic mulches in Capsicum annuum, Iğdır Üniversitesi Fen Bilimleri Enstitüsü Dergisi (résumé lu)",
+            "url": "https://consensus.app/papers/details/w:c43fb5b3-dacd-4a1f-a338-16c3a5ce2439/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "la-temperature",
       "icon": "thermometer",
-      "title": { "fr": "Il change la chaleur du sol" },
-      "text": { "fr": "Un paillis végétal rafraîchit la terre en été, mais la réchauffe plus lentement au printemps. Un plastique noir la réchauffe : c'est pour cela qu'on l'utilise tôt." },
+      "title": {
+        "fr": "Il change la chaleur du sol"
+      },
+      "text": {
+        "fr": "Un paillis végétal rafraîchit la terre en été, mais la réchauffe plus lentement au printemps. Un plastique noir la réchauffe : c'est pour cela qu'on l'utilise tôt."
+      },
       "details": {
-        "text": { "fr": "Minnesota : le paillis isole la surface du sol, abaisse les pointes de température en période chaude et ralentit la perte de chaleur en saison fraîche ; pour les piments, le paillis plastique noir réchauffe le sol, diminue les mauvaises herbes et garde l'humidité. Oregon State : les planches couvertes peuvent se réchauffer plus lentement au printemps, d'où le conseil de tirer le paillis en début de saison pour laisser le soleil chauffer la terre. La page quand-planter reprend le plastique noir et la cloche pour planter plus tôt." },
+        "text": {
+          "fr": "Minnesota : le paillis isole la surface du sol, abaisse les pointes de température en période chaude et ralentit la perte de chaleur en saison fraîche ; pour les piments, le paillis plastique noir réchauffe le sol, diminue les mauvaises herbes et garde l'humidité. Oregon State, séparément : les planches couvertes peuvent se réchauffer plus lentement au printemps, d'où le conseil de tirer le paillis en début de saison pour laisser le soleil chauffer la terre. La page quand-planter reprend le plastique noir et la cloche pour planter plus tôt."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
-          { "label": "Oregon State University Extension, No-till gardening builds healthier soil at home", "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, No-till gardening builds healthier soil at home",
+            "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-mauvaises-herbes",
       "icon": "eye",
-      "figure": { "value": "5 à 10", "unit": "cm", "label": { "fr": "de paillis organique" } },
-      "title": { "fr": "Il freine les mauvaises herbes" },
-      "text": { "fr": "Le paillis cache la terre à la lumière, et les graines germent moins. Arrache d'abord les herbes présentes, puis pose une couche de 5 à 10 cm." },
+      "figure": {
+        "value": "5 à 10",
+        "unit": "cm",
+        "label": {
+          "fr": "de paillis organique"
+        }
+      },
+      "title": {
+        "fr": "Il freine les mauvaises herbes"
+      },
+      "text": {
+        "fr": "Le paillis cache la terre à la lumière, et les graines germent moins. Arrache d'abord les herbes présentes, puis pose une couche de 5 à 10 cm."
+      },
       "details": {
-        "text": { "fr": "Minnesota : le paillis limite la levée des mauvaises herbes surtout en bloquant la lumière ; enlever les herbes avant ; couche de 2 à 4 pouces, soit 5 à 10 cm, pour équilibrer lutte contre les herbes et aération du sol ; pour les piments, 3 à 4 pouces, soit 7,5 à 10 cm, d'herbe sans herbicide, de paille sans graines ou d'autre matière organique. Gürbüz et coll. 2024 (piment) : plus la couche est épaisse, plus les herbes annuelles sont freinées ; la plus forte baisse de poids sec d'herbes avec 15 cm de papier. Résumé lu via Consensus." },
+        "text": {
+          "fr": "Minnesota : le paillis limite la levée des mauvaises herbes surtout en bloquant la lumière ; enlever les herbes avant ; couche de 2 à 4 pouces, soit 5 à 10 cm, pour équilibrer lutte contre les herbes et aération du sol ; pour les piments, 3 à 4 pouces, soit 7,5 à 10 cm, d'herbe sans herbicide, de paille sans graines ou d'autre matière organique. Gürbüz et coll. 2024 (piment) : plus la couche est épaisse, plus les herbes annuelles sont freinées ; la plus forte baisse de poids sec d'herbes avec 15 cm de papier. Résumé lu via Consensus."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
-          { "label": "Gürbüz et al. 2024, organic mulches in Capsicum annuum (résumé lu)", "url": "https://consensus.app/papers/details/w:c43fb5b3-dacd-4a1f-a338-16c3a5ce2439/", "grade": "A" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Gürbüz et al. 2024, organic mulches in Capsicum annuum (résumé lu)",
+            "url": "https://consensus.app/papers/details/w:c43fb5b3-dacd-4a1f-a338-16c3a5ce2439/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "la-vie-du-sol",
       "icon": "recycle",
-      "title": { "fr": "Il nourrit et protège" },
-      "text": { "fr": "Un paillis végétal se décompose et nourrit la terre. Il évite aussi que la pluie éclabousse les feuilles de terre, qui peut porter des maladies." },
+      "title": {
+        "fr": "Il nourrit et protège"
+      },
+      "text": {
+        "fr": "Un paillis végétal se décompose et nourrit la terre. Il évite aussi que la pluie éclabousse les feuilles de terre, qui peut porter des maladies."
+      },
       "details": {
-        "text": { "fr": "Minnesota : les paillis organiques ajoutent de la matière organique en se décomposant, ce qui soutient les microbes du sol ; sur sol nu, la pluie projette des particules de terre et des germes sur feuilles et tiges, et le paillis réduit ces projections. Muhlison et coll. 2025 (piment cayenne, champ, résumé lu) : maladies sur 17,2 à 19,2 % des plants sous paillis organiques contre 28,6 % sans paillis ; le paillis plastique a donné le poids de fruits par plant le plus élevé : le plastique n'est pas battu partout." },
+        "text": {
+          "fr": "Minnesota : les paillis organiques ajoutent de la matière organique en se décomposant, ce qui soutient les microbes du sol ; sur sol nu, la pluie projette des particules de terre et des germes sur feuilles et tiges, et le paillis réduit ces projections. Muhlison et coll. 2025 (piment cayenne, champ, résumé lu) : maladies sur 17,2 à 19,2 % des plants sous paillis organiques contre 28,6 % sans paillis ; le paillis plastique a donné le poids de fruits par plant le plus élevé : le plastique n'est pas battu partout."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Living soil, healthy garden", "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden", "grade": "B" },
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "Muhlison et al. 2025, organic mulch on cayenne pepper, Jurnal Penelitian Pendidikan IPA (résumé lu)", "url": "https://consensus.app/papers/details/w:3d557347-7d29-43ec-949e-af0ae82b5b70/", "grade": "A" }
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Muhlison et al. 2025, organic mulch on cayenne pepper, Jurnal Penelitian Pendidikan IPA (résumé lu)",
+            "url": "https://consensus.app/papers/details/w:3d557347-7d29-43ec-949e-af0ae82b5b70/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "pose-le-bon-moment",
       "icon": "calendar",
-      "title": { "fr": "Pose-le quand le sol est chaud" },
-      "text": { "fr": "Attends que la terre soit réchauffée avant de poser un paillis végétal épais. Laisse toujours un espace libre autour de la tige." },
+      "title": {
+        "fr": "Pose-le quand le sol est chaud"
+      },
+      "text": {
+        "fr": "Un paillis épais ralentit le réchauffement du sol : pose-le une fois la terre chaude. Laisse toujours un espace libre autour de la tige."
+      },
       "details": {
-        "text": { "fr": "Un paillis organique ralentit le réchauffement (Oregon State, Minnesota) et un piment planté en sol froid reste sur place, dit Maryland, qui attend un sol bien réchauffé avant de planter et conseille de pailler avec paille, tontes sèches ou feuilles. Minnesota : garder un espace dégagé entre le paillis et la tige pour éviter maladies et ravageurs ; compléter le paillis organique à mesure qu'il se décompose. Les seuils de température du sol sont dans la page quand-planter ; la page choisir son paillage précise la distance autour du collet." },
+        "text": {
+          "fr": "Oregon State : les planches couvertes se réchauffent plus lentement au printemps. Maryland attend un sol bien réchauffé avant de planter, et un piment planté en sol froid y reste sur place ; il conseille de pailler avec paille, tontes sèches ou feuilles. Poser le paillis seulement une fois le sol chaud est un enchaînement de la page, par prudence : aucune source lue ne le teste telle quelle, sur piment. Minnesota : garder un espace dégagé entre le paillis et la tige pour éviter maladies et ravageurs ; compléter le paillis organique à mesure qu'il se décompose. Les seuils de température du sol sont dans la page quand-planter ; la page choisir son paillage donne la distance autour du collet."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "Oregon State University Extension, No-till gardening builds healthier soil at home", "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, No-till gardening builds healthier soil at home",
+            "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-limites",
       "icon": "shield",
-      "title": { "fr": "Ses limites" },
-      "text": { "fr": "Un paillis épais peut abriter des ravageurs et retarde le réchauffement. Choisis de la paille sans graines, et étale les tontes en couche mince." },
+      "title": {
+        "fr": "Ses limites"
+      },
+      "text": {
+        "fr": "Un paillis de paille ou de foin peut abriter des ravageurs. Choisis de la paille sans graines, et étale les tontes en couche mince."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Paille sans graines" },
-          { "fr": "Tontes en couche mince" }
+          {
+            "fr": "Paille sans graines"
+          },
+          {
+            "fr": "Tontes en couche mince"
+          }
         ],
         "dont": [
-          { "fr": "Tontes épaisses qui se tassent" },
-          { "fr": "Paillis posé sur un sol encore froid" }
+          {
+            "fr": "Tontes épaisses qui se tassent"
+          },
+          {
+            "fr": "Paillis posé sur un sol encore froid"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Minnesota : la paille doit être sans graines ; les tontes en couche mince, car une couche trop épaisse peut gêner la circulation de l'oxygène. Cornell, fermes bio maraîchères : un paillis de paille ou de foin a fait monter les ravageurs et baisser les rendements, surtout sans travail du sol ; ce n'était pas un essai sur piment. Oregon State : un paillis épais gêne le semis direct. Aucune de ces sources n'étudie un pot." },
+        "text": {
+          "fr": "Minnesota : la paille doit être sans graines ; les tontes en couche mince, car une couche trop épaisse peut gêner la circulation de l'oxygène. Cornell, fermes bio maraîchères : un paillis de paille ou de foin a fait monter les ravageurs et baisser les rendements, surtout sans travail du sol ; ce n'était pas un essai sur piment. Oregon State : un paillis épais gêne le semis direct. Aucune de ces sources n'étudie un pot."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Mulching for soil and garden health", "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health", "grade": "B" },
-          { "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms", "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms", "grade": "B" },
-          { "label": "Oregon State University Extension, No-till gardening builds healthier soil at home", "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Mulching for soil and garden health",
+            "url": "https://extension.umn.edu/managing-soil-and-nutrients/mulching-soil-and-garden-health",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell CALS, Optimizing tillage and cover crops for organic vegetable farms",
+            "url": "https://cals.cornell.edu/agricultural-experiment-station/research-impacts/optimizing-tillage-and-cover-crops-organic-vegetable-farms",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, No-till gardening builds healthier soil at home",
+            "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home",
+            "grade": "B"
+          }
         ]
       }
     }
