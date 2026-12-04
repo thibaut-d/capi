@@ -8,7 +8,7 @@ import { settle } from './settle';
 const HIDE_FIXED = '.site-nav, .toc-sheet, .compare-bar { visibility: hidden; }';
 
 const THINGS = ['perlite', 'vermiculite', 'pouzzolane', 'pierre-ponce', 'fibre-de-coco', 'billes-d-argile', 'biochar', 'lombricompost', 'bti'];
-const BEASTS = ['sciaride', 'collembole', 'enchytreide', 'stratiolaelaps-scimitus', 'steinernema-feltiae'];
+const BEASTS = ['sciaride', 'collembole', 'enchytreide', 'stratiolaelaps-scimitus', 'steinernema-feltiae', 'puceron', 'aleurode', 'tetranyque', 'coccinelle'];
 
 const PAGES = [
   '/fr/guide/',
@@ -103,9 +103,9 @@ test('fiche perlite : repère de sécurité visible, « En savoir plus » repli�
   await expect(page).toHaveScreenshot('pilotes-perlite-ouverte.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
-test('liste des bêtes : six fiches', async ({ page }) => {
+test('liste des bêtes : dix fiches', async ({ page }) => {
   await stable(page, '/fr/guide/betes/');
-  await expect(page.locator('main a[href^="/fr/guide/betes/"]')).toHaveCount(6);
+  await expect(page.locator('main a[href^="/fr/guide/betes/"]')).toHaveCount(10);
   await expect(page).toHaveScreenshot('pilotes-betes.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 

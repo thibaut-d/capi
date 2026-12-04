@@ -69,3 +69,44 @@ Conversion : original Commons, côté le plus long ≤ 1 200 px, WebP qualité 8
 | steinernema-feltiae | File:Nematode Steinernema feltiae.jpg | CC-BY-SA-4.0 | Dirk8B | nématode sur une pièce d'un euro, avec l'échelle ; microscope nécessaire pour le reconnaître |
 
 Écartées : Ethan Yeoman (acarien, CC-BY-4.0, genre Gaeolaelaps, vue de dos peu parlante). CC-BY-SA-2.0 et CC-BY-SA-3.0-DE ajoutées à l'énumération le 2026-12-02 (décision du propriétaire).
+
+
+## Fiches bêtes courantes (2026-12-04)
+
+Fiches : `packages/content/organisms/{puceron,aleurode,tetranyque,coccinelle}.json`. Textes lus gardés dans `tmp/betes2/*.txt` (HTML récupéré par curl, converti en texte). Grades : B pour toutes (extension universitaire) ; aucune source de vendeur utilisée.
+
+### URL lues
+
+| Grade | Source | Ce qu'on en a tiré |
+| --- | --- | --- |
+| B | UC IPM, Pest Notes : Aphids — https://ipm.ucanr.edu/home-and-landscape/aphids/ | cornicules (tubes arrière), formes ailées en colonie dense, puceron vert du pêcher (Myzus persicae) sur poivron, reproduction (jusqu'à 80 petits en une semaine), miellat et fumagine, virus malgré peu de pucerons ; jet d'eau fort, taille, azote lent, fourmis, ennemis naturels (momies), lâchers de coccinelles peu efficaces ; savons et huiles en dernier recours (pas au-dessus de 90 °F ni sur plante stressée, tester d'abord) |
+| B | Colorado State University Extension, Aphids — https://extension.colostate.edu/resource/aphids/ | taille 1,5 à 5,0 mm ; puceron vert du pêcher, hôte d'été poivron ; larves de coccinelles prédatrices ; jet d'eau, peu reviennent sur la plante ; savons et pyréthrines non persistants |
+| B | UC IPM, Pest Notes : Whiteflies — https://ipm.ucanr.edu/home-and-landscape/whiteflies/ | adultes à quatre ailes blanchâtres, nymphes immobiles sans pattes visibles, larves cause des dégâts, adultes seuls peu ; B. tabaci sur poivron ; cartons jaunes (un par plante moyenne), jet d'eau, taille des feuilles, réflecteurs, savons et huiles à répéter ; Encarsia pour serre, pas dehors ; infestation installée difficile |
+| B | UConn IPM, Managing whiteflies in the greenhouse — https://ipm.cahnr.uconn.edu/managing-whiteflies-in-the-greenhouse/ | aleurode des serres 1/16 de pouce, ailes à plat ; patate douce un peu plus petit, jaunâtre, ailes à 45° ; pupes plus fiables pour l'identification |
+| B | UC IPM, Pest Notes : Spider mites — https://ipm.ucanr.edu/home-and-landscape/spider-mites/ | adultes moins de 1/20 de pouce, huit pattes, deux points rouges, toile = distinction d'avec pucerons et thrips ; piquetage puis bronzage ; chaleur, poussière, stress hydrique ; loupe 10x, feuille de papier blanc ; brumisation quotidienne sous les feuilles ; insecticides larges = flambées ; acariens prédateurs, un pour dix |
+| B | Colorado State University Extension, Spider mites — https://extension.colostate.edu/resource/spider-mites/ | arachnide ; « araignée rouge » (couleur d'hiver) ; toiles d'araignées confondues ; acariens prédateurs vendus : réussis en intérieur, non démontrés dehors au Colorado ; coccinelles Stethorus ; carbaryl, malathion, imidaclopride au sol aggravent |
+| B | UC IPM, Lady beetles — https://ipm.ucanr.edu/home-and-landscape/lady-beetles/ | stades œuf, larve (« petit alligator », six pattes), nymphe ; larve et adulte prédateurs ; la larve ne doit pas être confondue ; chrysomèle du concombre à longues antennes |
+| B | UC IPM, Natural Enemies Gallery : Convergent lady beetle — https://ipm.ucanr.edu/natural-enemies/convergent-lady-beetle | adulte 4-7 mm, larve jusqu'à 6 mm, nymphe 5 mm, œuf 1 mm en groupes de 10 à 30 |
+| B | Colorado State University Extension, Lady beetles — https://extension.colostate.edu/resource/lady-beetles/ | larves et adultes prédateurs, œufs ressemblant à ceux de chrysomèles, coccinelle du haricot phytophage, coccinelle asiatique dans les maisons, lâchers : fuite, diapause reproductive, parasite ; fleurs (aneth, coriandre, alysse), fourmis, insecticides ; Bti sans effet |
+| B | University of Minnesota Extension, Convergent lady beetle larva — https://apps.extension.umn.edu/garden/diagnose/insect/garden/caterpillars/small/convergentladybeetle.html | larve jusqu'à 1/3 de pouce, bénéfique en jardin |
+
+### Tentés sans succès
+
+- https://extension.umn.edu/yard-and-garden-insects/{aphids,whiteflies,spider-mites,lady-beetles}, https://hgic.clemson.edu/factsheet/{aphids,spider-mites,whiteflies}/, https://ag.umass.edu/greenhouse-floriculture/fact-sheets/whiteflies, https://agrilifeextension.tamu.edu/library/gardening/ladybugs/ : 403 ; non lus, non cités.
+- https://edis.ifas.ufl.edu/publication/IN286 (UF/IFAS, aleurode des serres) : redirigé (307) sans contenu ; https://extension.colostate.edu/resource/whiteflies/, https://extension.psu.edu/{whiteflies,aphids,spider-mites,lady-beetles}, https://content.ces.ncsu.edu/spider-mites, https://entomology.unl.edu/whiteflies/ : 404 ; https://extension.entm.purdue.edu/publications/E-17/E-17.html : refus du serveur. Non cités.
+- Pas de source de vendeur d'insectes utiles lue.
+
+### Limites connues
+
+- Aucune source lue ne donne de seuil de traitement, ni de test sur un piment en pot d'intérieur ; les sources décrivent jardins, paysages et serres. Aucune dose écrite dans les fiches (renvoi à l'étiquette).
+- Taille du tétranyque : seule la borne haute (moins de 1,3 mm, UC IPM) est sourcée ; la borne basse de 0,5 mm est une estimation, dite dans la fiche. Aleurode : 1,5-1,6 mm pour l'espèce des serres ; l'autre espèce « un peu plus petite » sans chiffre.
+- Coccinelle : tailles de l'espèce convergente (Hippodamia convergens) ; larve 6 mm (UC IPM) contre 1/3 de pouce (UMN), les deux écrites.
+
+### Images (Wikimedia Commons, licence lue par fichier via l'API)
+
+| Fiche | Fichier | Licence | Auteur | Ce que la photo montre |
+| --- | --- | --- | --- | --- |
+| puceron | File:Paprika mit Blattlaus Befall-2-Josef Schlaghecken.jpg | CC-BY-4.0 | Schlaghecken Josef | pucerons rouges, bruns et pourpres sous une feuille de poivron (Capsicum annuum) ; fichier déjà rangé pour « Feuilles collantes », recopié |
+| aleurode | File:CSIRO ScienceImage 7704 Silverleaf whitefly Bemisia tabaci biotype B.jpg | CC-BY-3.0 | CSIRO | aleurodes adultes sous une feuille de pastèque (pas un piment) ; recopié du fichier de « Petites bêtes sous les feuilles » |
+| tetranyque | File:Spint (Tetranychus urticae) op paprika.jpg | CC-BY-SA-3.0 | Rasbak | plant de piment tordu et couvert de toile ; les acariens ne se voient pas ; recopié du fichier de « Petites bêtes sous les feuilles » |
+| coccinelle | File:Coccinella septempunctata (larva).jpg | CC-BY-SA-4.0 | Albarubescens | larve de coccinelle à sept points sur une feuille (pas un piment), choisie parce que la larve est ce qu'on prend pour un ravageur |
