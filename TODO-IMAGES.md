@@ -1984,3 +1984,30 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot avec un jeune plant de piment posé sous un porche, dans l'ombre claire, avec un coin de jardin ensoleillé au fond. Aucun texte, aucune marque, aucune flèche.
+
+
+## Racines — 2026-12-05
+
+### guide/reconnaitre-des-racines-saines/racines-saines.webp
+- Statut : todo
+- Écran : reconnaitre-des-racines-saines / saines
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une motte de piment sortie de son pot, posée sur un tissu clair : racines blanches, fermes, avec beaucoup de fines racines. Aucun texte, aucune marque, aucune flèche.
+
+### guide/racines-a-l-etroit/motte-serree.webp
+- Statut : todo
+- Écran : racines-a-l-etroit / le-pot-plein
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une motte de plant de piment sortie de son pot, dont les racines blanches font le tour de la motte et laissent à peine voir du terreau. Aucun texte, aucune marque, aucune flèche.
+
+### guide/drainage-et-eau-stagnante/pot-et-soucoupe.webp
+- Statut : todo
+- Écran : drainage-et-eau-stagnante / soucoupe
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot troué avec un plant de piment posé dans une soucoupe pleine d'eau, vu de côté. Aucun texte, aucune marque, aucune flèche.

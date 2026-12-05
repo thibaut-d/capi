@@ -66,3 +66,59 @@ Publications primaires cherchées via PubMed (E-utilities) et CrossRef ; notices
 - [Aidoo et al. 2017 — A bell pepper cultivar tolerant to chilling enhanced nitrogen allocation and stress-related metabolite accumulation in the roots in response to low root-zone temperature](https://doi.org/10.1111/ppl.12584) — *Physiologia Plantarum* 161, Israël, anglais ★★ · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28444904/) · Niveau A (preuve primaire)
   · Droits : © Wiley — **inspiration seule** (notice PubMed lue)
   · Ce qu'on y prend : racines à 17 °C : échanges gazeux, hauteur, masse et longueur racinaire réduits chez l'hybride sensible (Canon), bien moins chez l'hybride tolérant (S103). Le froid du substrat compte autant que celui de l'air, et la tolérance est variétale.
+
+
+## Pages Racines — reconnaître, à l'étroit, drainage, asphyxie (2026-12-05)
+
+Mode de lecture : toutes les pages ci-dessous ont été récupérées par requête HTTP directe (code 200), texte extrait gardé dans `tmp/rac/` ; les passages cités ont été relus dans ces copies. Burke est la transcription d'une courte vidéo d'un agent d'extension. Les pages de plantes d'intérieur, d'arbres ou de champ ne disent rien d'un piment en pot sain : les pages le disent dans le texte ou dans « En savoir plus ». Un seul classement de causes existe (UC IPM, sols de jardin) ; aucune source ne classe les causes pour un piment en pot.
+
+- [Root rots of houseplants](https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html) — Iowa State University Extension, 2014, anglais, article (B)
+  · Pages : « Reconnaître des racines saines », « Racines à l'étroit », « Racines asphyxiées », « Drainage et eau stagnante »
+  · Ce qu'on y prend : racines saines fermes, blanches, nombreuses racines fines ; racines pourries molles, brunes ou rougeâtres ; les symptômes se prennent pour un manque d'eau, d'où l'examen des racines et du terreau avant d'ajouter de l'eau ; choisir un terreau bien drainé.
+- [Identifying root rot](https://burke.ces.ncsu.edu/identifying-root-rot) — NC State Extension, Burke County, transcription vidéo, anglais (B)
+  · Pages : « Reconnaître des racines saines », « Racines asphyxiées »
+  · Ce qu'on y prend : « des racines saines sont toujours blanches » (sans nuance) ; racines brunes possible signe de pourriture à Phytophthora ; irréversible une fois les racines abîmées, parfois récupérables mais rarement ; plant à regarder dès l'achat ; pot troué.
+- [Diagnosing root death in woody ornamentals](https://extension.psu.edu/diagnosing-root-death-in-woody-ornamentals) — Penn State Extension, anglais (B, arbres et arbustes)
+  · Pages : « Reconnaître des racines saines »
+  · Ce qu'on y prend : racines mortes brun foncé ou noires, peu ou pas de racines ni de pointes blanches, molles ; certaines plantes saines (azalée, rhododendron) ont naturellement des racines foncées.
+- [Root rots (D0095)](https://pddc.wisc.edu/?p=4532) — University of Wisconsin Plant Disease Diagnostics Clinic, 2026, anglais (B)
+  · Pages : « Reconnaître des racines saines », « Racines asphyxiées »
+  · Ce qu'on y prend : tissu mou et brun ; réduire l'humidité du sol sans laisser la plante souffrir de sécheresse ; ne pas utiliser de fongicide sans connaître le champignon, s'adresser à la clinique.
+- [Peppers: root and crown rots and damping-off diseases](https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/) — UC IPM, anglais (B, piment de champ et de serre)
+  · Pages : « Reconnaître des racines saines », « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : Phytophthora capsici : racines gorgées d'eau, brun très foncé, très peu de racines latérales, la quantité totale de racines est la différence la plus frappante ; sol saturé 5 à 6 heures peut suffire à une infection, variétés sensibles gravement atteintes en 5 jours ; optimum 24 à 33 °C. Aucun chiffre ni traitement repris pour le pot.
+- [Aeration deficit](https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html) — UC IPM (relu pour ces pages), anglais (B, jardins et plantes d'ornement)
+  · Pages : « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : un manque d'air bref (heures à jours) donne flétrissement et chute des feuilles, un manque d'air long (semaines à mois) donne croissance freinée, pousses courtes, petites feuilles ; odeur d'œuf pourri, sol gris bleuté ou noir, eau qui stagne ou s'écoule lentement ; cause la plus courante : arroser trop souvent avec un mauvais drainage ; autres causes (tassement, volume de sol insuffisant, plantation trop profonde).
+- [Root-bound plants](https://henderson.ces.ncsu.edu/news/root-bound-plants/) — NC State Extension, Henderson County, anglais (B, exemple d'un aloès)
+  · Pages : « Racines à l'étroit »
+  · Ce qu'on y prend : racines qui ont remplacé le terreau, plante qui s'affaisse avec stress de sécheresse, racines en cercle et par le trou ; retirer jusqu'à un tiers de la masse racinaire (geste non repris pour l'enfant).
+- [Pot-bound indoor plants](https://extension.umd.edu/resource/pot-bound-indoor-plants) — University of Maryland Extension, 2023, anglais (B)
+  · Pages : « Racines à l'étroit »
+  · Ce qu'on y prend : signes de dessèchement, bouts brunis ; l'eau traverse trop vite et le centre de la motte reste sec ; rempoter dans un pot plus grand en desserrant ou coupant la masse.
+- [Overwatered indoor plants](https://extension.umd.edu/resource/overwatered-indoor-plants) — University of Maryland Extension, 2023, anglais (B)
+  · Pages : « Racines à l'étroit », « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : l'excès d'eau réduit l'oxygène du sol et abîme les racines fines ; mêmes signes que la sécheresse ou les racines pourries (flétrissement, jaunissement des feuilles du bas) ; vider les soucoupes.
+- [Choosing containers for houseplants](https://lancaster.unl.edu/choosing-container-houseplants/) — University of Nebraska-Lincoln Extension (Lancaster County), anglais (B)
+  · Pages : « Racines à l'étroit », « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : une grande plante dans un pot trop petit sèche vite ; racines en terre détrempée pourrissent, la plante flétrit comme si elle était sèche ; trou de drainage ; vider la soucoupe.
+- [Container drainage options](https://extension.illinois.edu/container-gardens/container-drainage-options) — University of Illinois Extension, anglais (B)
+  · Pages : « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : un trou au fond est essentiel ; percer un pot sans trou ; évier puis pot couché pour une plante déjà plantée sans drainage ; double pot ; soucoupe amovible ; la couche de gravier est un mythe ; les plantes se remettent rarement d'une pourriture des racines.
+- [Repotting houseplants](https://extension.psu.edu/repotting-houseplants) — Penn State Extension, anglais (B, plantes d'intérieur)
+  · Pages : « Reconnaître des racines saines », « Racines à l'étroit », « Drainage et eau stagnante »
+  · Ce qu'on y prend : signes d'un plant à l'étroit (terreau qui sèche très vite, racines par les trous, croissance ralentie, racines qui font le tour ou terreau presque invisible dans le tiers du bas) ; défaire doucement les racines ; contenant troué obligatoire ; terreau pour pots plutôt que terre du jardin, sans le tasser trop.
+- [Overwatering: the signs and symptoms](https://site.extension.uga.edu/camdenanr/2021/06/overwatering-the-signs-and-symptoms/) — UGA Extension, Camden County, 2021, anglais (C, article d'une conseillère)
+  · Pages : « Racines asphyxiées » (détails seulement)
+  · Ce qu'on y prend : à un stade avancé de pourriture, les plantes se soulèvent facilement et les racines sont sombres et rabougries. Ne fonde aucune règle.
+- [Effect of root restriction on the growth of chilli grown in soilless culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — Zakaria et al., 2020, anglais (A, copie `tmp/gp/epmc.txt`)
+  · Pages : « Racines à l'étroit »
+  · Ce qu'on y prend : 2 392 contre 9 570 cm³, 112 jours, coco ; fruits frais −23 %, nombre de fruits −17 %, poids sec des racines −24 % ; un seul essai.
+- [Antioxidant activation, cell wall reinforcement and ROS regulation promote resistance to waterlogging stress in hot pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) — Gong et al., BMC Plant Biology, 2022, anglais (A)
+  · Pages : « Drainage et eau stagnante », « Racines asphyxiées »
+  · Ce qu'on y prend : le piment tolère mal l'excès d'eau, une inondation de plusieurs heures peut tuer des plants (introduction, reprise d'autres travaux, champ) ; l'étude elle-même porte sur les gènes de tolérance, pas sur le pot.
+- [What happens to your crops in flooded fields?](https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/) — UW–Madison Extension, 2024, anglais (B, cultures de plein champ)
+  · Pages : « Racines asphyxiées »
+  · Ce qu'on y prend : graines et plantules survivent souvent 2 à 4 jours, plus d'une semaine par temps frais ; plus chaud (fin des années 80 °F et au-delà), la mort peut venir en un jour. Aucune donnée sur le piment ni sur le pot.
+
+Tentés sans succès : Univ. du Minnesota « Growing peppers » (403 le 2026-12-05), non cité.

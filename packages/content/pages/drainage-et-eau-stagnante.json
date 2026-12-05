@@ -1,0 +1,276 @@
+{
+  "id": "drainage-et-eau-stagnante",
+  "domain": "04-racines",
+  "title": {
+    "fr": "Drainage et eau stagnante"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi l'eau doit pouvoir sortir du pot, et comment éviter qu'elle stagne."
+  },
+  "brief": {
+    "fr": "À faire / à éviter. Sources : plantes d'intérieur et d'ornement (Illinois, Nebraska, Penn State), piment en champ (UC IPM, Gong). Aucune durée mesurée pour un piment en pot. Ne pas répéter Choisir son pot (trous, cailloux) : renvoyer. Perçage et évier : avec un adulte. Sources : sources/guide/04-racines/sources.md, section Pages Racines (2026-12-05)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau doit pouvoir sortir"
+      },
+      "text": {
+        "fr": "Le drainage, c'est l'eau en trop qui sort du pot par les trous du fond. Si elle reste, elle prend la place de l'air entre les grains de terreau, et les racines en manquent."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : un trou au fond est essentiel, l'eau s'écoule librement et l'air reste disponible pour les racines ; les sols mouillés favorisent la pourriture des racines, et les plantes s'en remettent rarement. UC IPM : l'excès d'eau gêne la circulation de l'oxygène et laisse peu de vides sans eau pour l'air. Nebraska : les racines ont besoin d'air autant que d'eau ; dans une terre détrempée longtemps, elles pourrissent. Voir aussi « Les racines ont besoin d'oxygène »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Le piment supporte mal l'eau stagnante"
+      },
+      "text": {
+        "fr": "Dans un champ, une inondation de quelques heures peut déjà tuer des piments. Pour un pot, aucune durée n'est connue : par prudence, ne laisse pas l'eau stagner au fond."
+      },
+      "details": {
+        "text": {
+          "fr": "Une étude sur le piment (Capsicum annuum) rappelle que l'espèce tolère mal l'excès d'eau : une inondation de plusieurs heures peut tuer des plants (affirmation reprise d'autres travaux, en culture de plein champ). UC IPM, pour la pourriture des racines due à Phytophthora capsici : un sol saturé 5 à 6 heures peut suffire à une infection, et des variétés sensibles peuvent être gravement atteintes en 5 jours (en champ ; c'est une maladie, pas seulement un manque d'air). Aucune durée n'a été mesurée pour un piment en pot : « par prudence » est un choix de la page."
+        },
+        "sources": [
+          {
+            "label": "Gong et al., Antioxidant activation and waterlogging stress in hot pepper, BMC Plant Biology (2022)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/",
+            "grade": "A"
+          },
+          {
+            "label": "UC IPM, Peppers: root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trous",
+      "icon": "pot",
+      "title": {
+        "fr": "Un pot a besoin de trous"
+      },
+      "text": {
+        "fr": "Sans trou au fond, l'eau n'a nulle part où aller et la terre reste mouillée. Prends un pot troué, ou demande à un adulte de percer le fond."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Choisis un pot avec des trous au fond."
+          },
+          {
+            "fr": "Demande à un adulte de percer un pot sans trou."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne perce pas un pot seul."
+          },
+          {
+            "fr": "Ne mets pas de cailloux au fond pour « drainer » : c'est un mythe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : si le pot n'a pas de trou, en percer un ; très peu de terre passe par un trou. Nebraska : le trou de drainage est le troisième facteur clé d'un contenant. Penn State : un contenant à trous est nécessaire pour que l'excès d'eau s'écoule, quitte à en percer. Illinois qualifie aussi de mythe la couche de gravier au fond d'un pot : l'eau s'y accumule dans la terre juste au-dessus (voir « Choisir son pot »). Le perçage par un adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-trou",
+      "icon": "container",
+      "title": {
+        "fr": "Un pot sans trou, déjà planté"
+      },
+      "text": {
+        "fr": "Si le plant est déjà dans un pot sans trou, arrose-le dans l'évier, avec un adulte. Après quelques minutes, couche le pot un instant sur le côté pour vider l'eau en trop."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mieux : rempote le plant dans un pot troué."
+          },
+          {
+            "fr": "Ou glisse un pot troué dans le pot décoratif, et sors-le pour arroser."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas d'eau au fond du pot décoratif."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois : pour une plante déjà dans un pot sans drainage, la meilleure solution est de l'arroser dans un évier puis, après quelques minutes, de coucher le pot une à deux minutes ; la même fiche décrit le double pot (un pot troué glissé dans un pot décoratif, dont il faut vérifier qu'il ne reste pas d'eau au fond). Penn State : rempoter d'abord dans un contenant troué, puis utiliser le pot décoratif comme cache-pot et le vider après l'arrosage. Sources écrites pour des plantes d'ornement et d'intérieur ; la présence d'un adulte est une prudence de la page (pot lourd, plante qui peut basculer)."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "soucoupe",
+      "icon": "drop",
+      "title": {
+        "fr": "Vide la soucoupe"
+      },
+      "text": {
+        "fr": "Si le pot reste dans l'eau de la soucoupe, le terreau continue de boire et reste gorgé d'eau. Vide la soucoupe après l'arrosage."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : si le pot reste dans l'eau, la terre en reprend aussi vite qu'elle en perd, et les vides entre les grains restent pleins d'eau plutôt que d'air ; il faut vider la soucoupe une fois la terre bien mouillée. Illinois : préférer une soucoupe amovible ; l'auteure raconte que son basilic a noirci avec une soucoupe fixe (une seule anecdote). Maryland : verser l'eau des soucoupes pour éviter les moucherons. « Combien arroser ? » parle de quelques heures ; les fiches lues ici disent seulement d'enlever l'eau restante, sans durée."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Overwatered indoor plants (2023)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau",
+      "icon": "texture",
+      "title": {
+        "fr": "Le terreau compte aussi"
+      },
+      "text": {
+        "fr": "Pour un pot, prends un terreau fait pour les pots plutôt que de la terre du jardin, et ne le tasse pas fort. Ce conseil vient des plantes d'appartement."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la terre du jardin dans un contenant d'intérieur peut causer des maladies et des ravageurs ; mieux vaut un mélange sans terre de bonne qualité fait pour les pots, rempli sans le tasser au point de gêner le passage de l'eau et de l'air. Iowa State : choisir un terreau bien drainé. Aucune de ces fiches ne parle du piment ni ne compare des terreaux pour lui."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Root rots of houseplants (2014)",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "signes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Comment voir que l'eau stagne ?"
+      },
+      "text": {
+        "fr": "L'eau reste en flaque sur le terreau, ou met très longtemps à sortir par le fond. Le terreau reste mouillé des jours : voir « Terreau qui reste mouillé »."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM range, parmi les signes d'un manque d'air du sol, l'eau qui s'accumule en surface ou s'écoule lentement (sols de jardin et plantes d'ornement) ; on le transpose au pot par prudence. Le poids du pot et le doigt dans le terreau renseignent aussi, sans chiffre : voir « Le test du poids du pot » et « Le test du doigt »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Aeration deficit",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "drainage",
+    "choisir-son-pot",
+    "les-racines-ont-besoin-d-oxygene",
+    "racines-asphyxiees",
+    "terreau-qui-reste-mouille",
+    "combien-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "rempoter-sans-stresser-la-plante",
+    "reconnaitre-des-racines-saines"
+  ],
+  "tags": [
+    "racines",
+    "drainage",
+    "pot",
+    "eau"
+  ]
+}
