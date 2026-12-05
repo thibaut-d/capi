@@ -1,0 +1,368 @@
+{
+  "id": "lumiere-et-arrosage-en-hiver",
+  "domain": "17-taille-et-conduite",
+  "title": {
+    "fr": "Lumière et arrosage en hiver"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras choisir entre un repos au frais et une croissance sous lampe, et arroser sans noyer le plant."
+  },
+  "brief": {
+    "fr": "Page de la section Hivernage. Deux façons d'hiverner (repos au frais, croissance au chaud et lumineux) décrites par les guides de cultivateurs (D, E), RHS et OSU (B) ; aucune étude ne les compare. Arrosage : règle du guide (test du doigt, test du poids du pot), fiches d'extension (B) pour plantes d'intérieur. Renvois aux pages lumière et LED : aucune durée ni distance sûre connues pour un piment adulte. Sécurité électrique dite. Aucune dose d'engrais. Aucun nom de mois."
+  },
+  "body": [],
+  "related": [
+    "hiverner-un-piment",
+    "reprise-au-printemps",
+    "duree-d-eclairage",
+    "distance-entre-lampe-et-plante",
+    "cultiver-sous-led",
+    "pas-assez-de-lumiere",
+    "securite-electrique-et-eau",
+    "combien-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "quand-arroser",
+    "terreau-qui-reste-mouille",
+    "accumulation-de-sels",
+    "temperature-minimale",
+    "hivernage"
+  ],
+  "tags": [
+    "hivernage",
+    "lumière",
+    "arrosage"
+  ],
+  "screens": [
+    {
+      "id": "deux-facons",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Deux façons d'hiverner"
+      },
+      "text": {
+        "fr": "Des cultivateurs gardent le plant au repos, au frais, d'autres au chaud, près d'une fenêtre claire. Aucune étude ne dit laquelle est meilleure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Au repos : 10 à 15 °C, peu de lumière, très peu d'eau"
+          },
+          {
+            "fr": "En croissance : plus chaud (jusqu'à 20 °C), beaucoup de lumière, plus de soin"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : idéalement 13 à 15 °C, ce qui ralentit beaucoup la croissance ; plus chaud, le plant refait sans cesse des feuilles et demande plus de soin ; plus froid, il peut trop souffrir. The Chilli King (E) : 10 à 15 °C pour garder le plant en repos. Pepperworld (D) : au chaud, 12 à 20 °C près d'une fenêtre claire, ou sans feuilles vers 10 °C, avec très peu de nuisibles ; pas de gel, pas de courant d'air ni d'air sec. RHS (B) : plant taillé, gardé chaud et lumineux (rebord de fenêtre, véranda), arrosé avec parcimonie. OSU Extension (B) : jardiniers de Klamath, plants en « stasis » entre 40 et 55 °F (environ 4 à 13 °C), même au-dessus de 55 °F les jours d'hiver sont trop courts pour mûrir des fruits. Les sources se partagent donc entre repos au frais et chaleur. Voir aussi « Hiverner un piment »."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "repos-lumiere",
+      "icon": "window",
+      "title": {
+        "fr": "Au repos : peu de lumière"
+      },
+      "text": {
+        "fr": "Un plant au repos pousse à peine : la lumière d'une fenêtre suffit, disent des cultivateurs. Dans une pièce sans fenêtre, ils allument une petite lampe 2 à 3 heures par jour."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Une lampe se branche avec un adulte, sur une prise protégée : voir « Sécurité électrique et eau »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : un peu de lumière naturelle de fenêtre suffit pour hiverner ; dans une pièce sans fenêtre, une petite lampe 2 à 3 heures par jour. The Chilli King (E) : une lampe si le local est sombre. OSU Extension (B) : plants rabattus gardés au garage sous une lampe, sans durée donnée. Ces 2 à 3 heures sont un chiffre de cultivateur pour un plant au repos, jamais mesuré ; « Durée d'éclairage » dit qu'aucune durée sûre n'est connue pour un piment adulte. Lampe branchée par un adulte sur une prise protégée : prudence de la page, voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "croissance-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "En croissance : plus de lumière"
+      },
+      "text": {
+        "fr": "Un plant gardé au chaud pousse : il lui faut la fenêtre la plus lumineuse ou une lampe. Sans assez de lumière, un cultivateur voit des feuilles faibles et fines."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Heures de lampe : voir « Durée d'éclairage »."
+          },
+          {
+            "fr": "Distance de la lampe : voir « Distance entre lampe et plante »."
+          },
+          {
+            "fr": "Choisir et brancher une lampe : voir « Cultiver sous LED »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "GrowVeg (D) : les niveaux de lumière sont déjà bas en hiver et encore plus bas dedans ; placer le plant sur la fenêtre la plus ensoleillée, une véranda étant idéale. RHS (B) : chaud et lumineux. Pepper Geek (E), dans une réponse à un lecteur : dans une pièce chaude le plant repousse, mais ses feuilles sont probablement faibles et fines sans lumière d'appoint ; le guide lui-même ne conseille pas de cultiver des piments dedans l'hiver et préfère recommencer d'une graine. OSU Extension (B) : jours d'hiver trop courts pour mûrir des fruits, même au-dessus de 55 °F, et pas de pollinisateurs : le but est de garder les plants vivants. Heures et distance d'une lampe : « Durée d'éclairage » et « Distance entre lampe et plante » ne connaissent aucune valeur sûre pour un piment adulte ; ne les prends pas comme règle d'hiver."
+        },
+        "sources": [
+          {
+            "label": "GrowVeg, Improve your harvest by overwintering peppers",
+            "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrose-peu",
+      "icon": "droplet",
+      "title": {
+        "fr": "Presque pas d'eau au repos"
+      },
+      "text": {
+        "fr": "Un plant qui pousse à peine boit à peine, et trop d'eau fait pourrir les racines. Au frais, des cultivateurs arrosent toutes les 2 à 4 semaines, selon le pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : environ toutes les 3 à 4 semaines vers 13-15 °C, davantage d'écart avec un grand pot ; attention surtout à ne pas trop arroser. The Chilli King (E) : vérifier une fois par semaine, arroser peut-être toutes les 2 à 3 semaines, car l'eau met longtemps à être utilisée et l'excès donne moisissure et pourriture des racines. GrowVeg (D) : garder à peine humide, laisser presque sécher avant d'arroser, laisser l'excès s'écouler. Pepperworld (D) : peu d'eau. RHS (B) : arroser avec parcimonie. OSU (B) : couper sévèrement l'eau. Ces rythmes viennent de cultivateurs, sans mesure : le bon écart dépend du pot, du terreau et de la température."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "GrowVeg, Improve your harvest by overwintering peppers",
+            "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/",
+            "grade": "D"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doigt-poids",
+      "icon": "scales",
+      "title": {
+        "fr": "Doigt ou poids du pot"
+      },
+      "text": {
+        "fr": "Regarde le pot, pas le calendrier : le doigt ou le poids dit s'il faut arroser. Un plant au repos garde son terreau humide longtemps."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Enfonce un doigt près de la tige, ou soulève le pot."
+          },
+          {
+            "fr": "Terre sèche et pot léger : arrose jusqu'aux premières gouttes au fond."
+          },
+          {
+            "fr": "Terre encore humide ou pot lourd : n'arrose pas, vérifie plus tard."
+          },
+          {
+            "fr": "Vide la soucoupe : le plant ne reste pas dans l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "C'est la règle du guide : « Le test du doigt », « Le test du poids du pot », « Combien arroser ? ». Illinois (B, plantes d'intérieur) : enfoncer le doigt jusqu'à la deuxième articulation, ou soulever le pot, léger veut dire peut-être sec ; arroser jusqu'à ce que l'eau sorte, vider la soucoupe. Nebraska Extension (B) : arroser quand le terreau commence à sécher plutôt qu'à date fixe, sur les 2,5 cm du haut ; une plante arrosée tous les jours dehors peut ne demander qu'une fois par semaine ou moins dedans en hiver. Penn State (B) : régler l'arrosage sur l'humidité du terreau. The Chilli King (E) : un humidimètre à sonde, qui n'est pas repris ici ; le guide dit à deux endroits de laisser sécher tout à fait et de ne pas laisser sécher tout à fait, et GrowVeg (D) dit « presque sec » : aucun guide ne dit lequel est le plus sûr. Aucun de ces guides ne mesure le test du doigt sur un piment hiverné."
+        },
+        "sources": [
+          {
+            "label": "Illinois Extension, Tips for moving houseplants indoors and overwinter care (2022)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Bringing houseplants indoors (2023)",
+            "url": "https://lancaster.unl.edu/bringing-houseplants-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Before the first frost: bringing your plants indoors for winter",
+            "url": "https://extension.psu.edu/before-the-first-frost-bringing-your-plants-indoors-for-winter",
+            "grade": "B"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "GrowVeg, Improve your harvest by overwintering peppers",
+            "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaud-boit-plus",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Au chaud, il boit plus"
+      },
+      "text": {
+        "fr": "Un plant qui pousse davantage, au chaud ou sous lampe, boit davantage. Par prudence, vérifie son pot plus souvent."
+      },
+      "details": {
+        "text": {
+          "fr": "The Chilli King (E), pour la reprise : arroser plus souvent à mesure que le plant en demande, en contrôlant le terreau. Penn State (B) et Nebraska Extension (B), pour des plantes d'intérieur : l'eau dépend de la croissance et de la lumière, pas du calendrier. L'écart entre un plant au repos et un plant en croissance n'est chiffré par aucune page lue pour le piment ; la prudence de vérifier plus souvent est celle de la page."
+        },
+        "sources": [
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Penn State Extension, Before the first frost: bringing your plants indoors for winter",
+            "url": "https://extension.psu.edu/before-the-first-frost-bringing-your-plants-indoors-for-winter",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Bringing houseplants indoors (2023)",
+            "url": "https://lancaster.unl.edu/bringing-houseplants-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-d-engrais",
+      "icon": "flask",
+      "title": {
+        "fr": "Pas d'engrais au repos"
+      },
+      "text": {
+        "fr": "Des cultivateurs ne donnent aucun engrais en hiver : un plant qui ne pousse pas n'en a pas besoin. Les sels d'un engrais peuvent s'accumuler dans un pot où rien ne pousse."
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : aucun engrais, un terreau avec un peu de nutriments suffit. The Chilli King (E) : aucun engrais de tout l'hiver. Pepperworld (D) : pas d'engrais. OSU Extension (B) : attendre le printemps pour fertiliser. Penn State (B) et Nebraska Extension (B), pour des plantes d'intérieur : peu ou pas d'engrais quand elles ne poussent pas, car les sels s'accumulent et peuvent abîmer les racines ; un plant qui pousse vraiment sous une lampe ou à une fenêtre très lumineuse est traité comme un plant en croissance : aucune dose n'est connue pour un piment hiverné. Voir « Accumulation de sels »."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          },
+          {
+            "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Before the first frost: bringing your plants indoors for winter",
+            "url": "https://extension.psu.edu/before-the-first-frost-bringing-your-plants-indoors-for-winter",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension (Lancaster), Bringing houseplants indoors (2023)",
+            "url": "https://lancaster.unl.edu/bringing-houseplants-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

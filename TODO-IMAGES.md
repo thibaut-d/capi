@@ -2160,3 +2160,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, deux petits bols côte à côte : des granulés minéraux blancs et bleutés à gauche, un engrais organique brun et grumeleux à droite. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+
+## Hivernage, lot 2.17 — 2026-12-05
+
+### guide/taille-d-hivernage/tige-rabattue-au-noeud.webp
+- Statut : todo
+- Écran : taille-d-hivernage / noeuds
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une tige de piment rabattue, sans feuilles, dans un pot en terre cuite : la tige se divise en deux petites branches en Y, chacune coupée net juste au-dessus d'un nœud, avec un petit bourgeon vert visible. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/lumiere-et-arrosage-en-hiver/piment-au-repos-pres-d-une-fenetre.webp
+- Statut : todo
+- Écran : lumiere-et-arrosage-en-hiver / repos-lumiere
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce d'hiver. Un piment rabattu, presque sans feuilles, dans un pot sur un rebord de fenêtre fraîche, avec une soucoupe vide sous le pot. Aucun texte, aucune marque, aucune flèche, aucune main.
