@@ -110,3 +110,42 @@ Fiches : `packages/content/organisms/{puceron,aleurode,tetranyque,coccinelle}.js
 | aleurode | File:CSIRO ScienceImage 7704 Silverleaf whitefly Bemisia tabaci biotype B.jpg | CC-BY-3.0 | CSIRO | aleurodes adultes sous une feuille de pastèque (pas un piment) ; recopié du fichier de « Petites bêtes sous les feuilles » |
 | tetranyque | File:Spint (Tetranychus urticae) op paprika.jpg | CC-BY-SA-3.0 | Rasbak | plant de piment tordu et couvert de toile ; les acariens ne se voient pas ; recopié du fichier de « Petites bêtes sous les feuilles » |
 | coccinelle | File:Coccinella septempunctata (larva).jpg | CC-BY-SA-4.0 | Albarubescens | larve de coccinelle à sept points sur une feuille (pas un piment), choisie parce que la larve est ce qu'on prend pour un ravageur |
+
+## Fiches bêtes 2 : thrips, cochenille farineuse, limace, chrysope (2026-12-06)
+
+Fiches : `packages/content/organisms/{thrips-californien,cochenille-farineuse,limace,chrysope}.json`. L'id `thrips` est pris par la page du chapitre : la fiche s'appelle `thrips-californien`. Textes lus gardés dans `tmp/org2/` (HTML récupéré par fetch Node, converti en texte ; PDF lus avec pdftotext). Grades : B pour toutes (extension universitaire) ; aucune source de vendeur utilisée.
+
+### URL lues
+
+| Grade | Source | Ce qu'on en a tiré |
+| --- | --- | --- |
+| B | UC IPM, Pest Notes : Thrips — https://ipm.ucanr.edu/home-and-landscape/thrips/ | moins de 1/20 de pouce, ailes frangées, couleur non fiable, identification par un expert ; piquetage, plages argentées, points noirs (excréments) ; thrips californien et thrips de l'oignon sur poivron, tospovirus ; secouer sur papier blanc, pièges collants bleus ou jaunes ; voile fin sur jeunes plants, paillis réfléchissant ; azote ; lâchers d'auxiliaires peu probants ; savons, huiles, pyréthrines temporaires ; les insecticides ne préviennent pas le virus |
+| B | UC IPM, Pest Notes : Mealybugs — https://ipm.ucanr.edu/home-and-landscape/mealybugs/ | corps ovale segmenté couvert de cire, femelles sans ailes, crawlers jaunes à roses sans cire ; sacs d'œufs cotonneux ; miellat, fumagine, fourmis ; plantes d'intérieur sans ennemis naturels ; inspection des plants neufs, jet d'eau, taille, azote ; alcool isopropylique 70 % ou moins au coton-tige avec essai 1 à 2 jours avant ; savons, huiles, neem sur jeunes nymphes ; cochenille des racines ; coccinelle des cochenilles et Leptomastix vendues pour serres et intérieurs ; jeter un plant gravement atteint |
+| B | Kansas State University, MF3001 Mealybug Management in Greenhouses and Interiorscapes (PDF, pdftotext) — https://bookstore.ksre.ksu.edu/pubs/MF3001.pdf | femelle 2 à 5 mm, cycle d'environ 60 jours, jusqu'à 600 œufs ; colonie quasi invisible puis explosion ; azote et stress hydrique ; jet d'eau fort deux fois par semaine ; cire imperméable, deux à trois traitements hebdomadaires ; fourmis |
+| B | UC IPM, Pest Notes : Snails and Slugs — https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/ | mollusques, traînée argentée, trous irréguliers aux bords lisses ; activité nocturne ; cachettes, arrosage matinal, lampe, gants, eau savonneuse ; pas de sel ; planche piège ; bande de cuivre, terre de diatomées ; appâts phosphate de fer plus sûrs, métaldéhyde particulièrement toxique pour chiens et chats ; appât seul insuffisant |
+| B | Oregon State University Extension, EM 9155 How to Control Slugs in Your Garden (PDF, pdftotext) — https://extension.oregonstate.edu/sites/extd8/files/documents/em9155.pdf | active au-dessus de 10 °C, crottes en saucisse, trous entre les nervures ; planches pièges relevées chaque matin ; lampe environ deux heures après la tombée de la nuit ; bière couverte ; cuivre en bande ou spirale autour d'une plante en pot, sans limace à l'intérieur ; appâts toxiques aussi pour enfants et animaux |
+| B | University of Maryland Extension, Slugs and Snails : Vegetables — https://extension.umd.edu/resource/slugs-and-snails-vegetables | limaces adultes 1,5 à 5 pouces ; trous surtout au milieu de la feuille |
+| B | University of Maryland Extension, Slugs and Snails on Flowers — https://extension.umd.edu/resource/slugs-and-snails-flowers | sel, vinaigre, eau bouillante déconseillés ; cuivre oxydé toujours efficace ; terre de diatomées irritante ; métaldéhyde dit sans danger autour des légumes (contredit UC IPM : fiche suit la source la plus prudente) |
+| B | UC IPM, Natural Enemies Gallery : Green Lacewings — https://ipm.ucanr.edu/natural-enemies/green-lacewings | adulte vert, yeux dorés, 19 mm ; larve en alligator, œuf au bout d'un fil, cocon rond ; proies dont pucerons, cochenilles, thrips ; adultes mangent nectar et miellat ; vendues en adultes, œufs, larves pour serres ; éviter insecticides larges, fourmis, poussière, fleurs à nectar |
+| B | Cornell University, Biological Control : Chrysoperla carnea, C. rufilabris — https://biocontrol.entomology.cornell.edu/predators/Chrysoperla.php | adulte 12 à 20 mm, larve moins de 1 à 6-8 mm ; larve 100 à 600 pucerons ; petits essais hors États-Unis sur piment ; lâchers en masse non évalués ; adultes dispersés, larves restent près des proies ; tolérer un peu de pucerons ; C. carnea sec, C. rufilabris humide ; mange la cochenille à longue queue en intérieur |
+
+### Tentés sans succès
+
+- https://extension.colostate.edu/resource/{thrips,mealybugs,slugs-and-snails,lacewings}/ et anciennes adresses topic-areas/insects : 404, non lus, non cités.
+- https://extension.umn.edu/yard-and-garden-insects/{thrips,slugs,mealybugs} : 403 ; https://ipm.cahnr.uconn.edu/mealybugs/ : page sans contenu utile ; https://ipm.cahnr.uconn.edu/thrips/, https://extension.oregonstate.edu/gardening/techniques/slugs-snails-gardens, https://extension.umd.edu/resource/green-lacewings, https://ipm.ucanr.edu/natural-enemies/natural-enemy-releases/ : 404.
+- hort.extension.wisc.edu/articles/slugs/ lu mais non cité.
+- Pas de source de vendeur d'insectes utiles lue.
+
+### Limites connues
+
+- Aucune source lue ne décrit ces quatre bêtes sur un piment en pot d'intérieur, ni ne chiffre leur fréquence ; la cochenille farineuse n'est pas dite fréquente sur piment hiverné (aucune source). Aucune dose n'est écrite ; les produits nommés se limitent à l'alcool isopropylique 70 % ou moins (UC IPM), aux savons et huiles (renvoi à l'étiquette) et aux appâts au phosphate de fer.
+- Chrysope : aucune source B ne dit combien en acheter, ni si l'achat vaut mieux que protéger celles du coin ; Cornell décrit de petits essais sur piment hors États-Unis. Limace : taille tirée d'UMD (1,5 à 5 pouces), UC IPM et OSU ne chiffrent pas.
+
+### Images (Wikimedia Commons, licence lue par fichier via l'API)
+
+| Fiche | Fichier | Licence | Auteur | Ce que la photo montre |
+| --- | --- | --- | --- | --- |
+| thrips-californien | File:Thrips on pepper flower.jpg | CC-BY-4.0 | Metin GÜLEŞCİ | thrips dans une fleur de piment ; fichier déjà rangé pour « Petites bêtes sous les feuilles », recopié |
+| cochenille-farineuse | File:Citrus mealybug Planococcus citrus on Clivia miniata 02.jpg | CC-BY-SA-4.0 | Sinikka Halme | cochenilles farineuses sur une feuille de clivia (pas un piment) |
+| limace | File:Salbei Schnecken Fraß-4-Josef Schlaghecken.jpg | CC-BY-4.0 | Schlaghecken Josef | limace sur sauge, feuille trouée (pas un piment) |
+| chrysope | File:Red-lipped green lacewing larva (11174).jpg | CC-BY-SA-4.0 | Rhododendrites | larve de chrysope sur une feuille (pas un piment) |
