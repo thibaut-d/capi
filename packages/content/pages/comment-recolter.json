@@ -22,7 +22,7 @@
         "fr": "Un outil coupant : un adulte"
       },
       "text": {
-        "fr": "Les ciseaux, le sécateur (une pince coupante de jardin) et le couteau coupent la peau. Par prudence, un adulte coupe avec toi, ou te montre le geste d'abord."
+        "fr": "Les ciseaux, le sécateur (de gros ciseaux de jardin, à ressort) et le couteau coupent la peau. Par prudence, un adulte coupe avec toi, ou te montre le geste d'abord."
       },
       "block": {
         "kind": "doDont",
@@ -42,7 +42,7 @@
       },
       "details": {
         "text": {
-          "fr": "Aucune source lue ne parle de la sécurité des outils coupants pour un enfant : tout cet écran est une prudence de la page. « Sécateur » traduit « pruners » (North Carolina A&T) ; « shears » (Minnesota, Kentucky State) désigne des cisailles ou des ciseaux de jardin. Voir aussi « Hygiène du matériel » pour garder l'outil propre."
+          "fr": "Aucune source lue ne parle de la sécurité des outils coupants pour un enfant : tout cet écran est une prudence de la page. « Sécateur » traduit « pruners » (North Carolina A&T) ; « shears » (Minnesota, Kentucky State) désigne des cisailles ou des ciseaux de jardin. Le sécateur est un outil à ressort, de gros ciseaux de jardin, pas une pince coupante. Voir aussi « Hygiène du matériel » pour garder l'outil propre."
         },
         "sources": [
           {
@@ -131,7 +131,7 @@
       "id": "le-geste",
       "icon": "check",
       "title": {
-        "fr": "Le geste, en quatre temps"
+        "fr": "Le geste, pas à pas"
       },
       "text": {
         "fr": "Coupe, ne tire pas : tirer peut casser une branche. Un fruit mûr se détache parfois facilement, mais couper abîme moins la plante."
@@ -140,10 +140,13 @@
         "kind": "stepFlow",
         "items": [
           {
+            "fr": "Attends que l'adulte soit là."
+          },
+          {
             "fr": "Repère la queue, entre la branche et le fruit."
           },
           {
-            "fr": "Place l'outil sur la queue, un peu plus haut que le fruit."
+            "fr": "Place l'outil sur la queue, un peu plus haut que le fruit, l'autre main loin de la lame."
           },
           {
             "fr": "Coupe, sans tirer sur le fruit."
@@ -155,7 +158,7 @@
       },
       "details": {
         "text": {
-          "fr": "North Carolina A&T : « Cut peppers with pruners rather than pulling, to avoid breaking branches ». Washington State (brouillon) : les piments mûrs « break easily from the plant. However, less damage is done to the plants when the fruits are cut off ». Oregon State dit de cueillir en cassant le fruit de la plante en gardant la queue, sans casser de branche entière, et note que certains jardiniers préfèrent couper ; Minnesota : certaines variétés se détachent facilement, la plupart se cueillent en coupant la queue. Les quatre temps sont une synthèse de la page ; « sans l'écraser » est une prudence."
+          "fr": "North Carolina A&T : « Cut peppers with pruners rather than pulling, to avoid breaking branches ». Washington State (brouillon) : les piments mûrs « break easily from the plant. However, less damage is done to the plants when the fruits are cut off ». Oregon State dit de cueillir en cassant le fruit de la plante en gardant la queue, sans casser de branche entière, et note que certains jardiniers préfèrent couper ; Minnesota : certaines variétés se détachent facilement, la plupart se cueillent en coupant la queue. Les gestes sont une synthèse de la page ; attendre l'adulte, garder l'autre main loin de la lame et ne pas écraser le fruit sont des prudences de la page, sans source."
         },
         "sources": [
           {
@@ -188,11 +191,23 @@
         "fr": "Gants, puis mains lavées"
       },
       "text": {
-        "fr": "Mets des gants pour cueillir des piments forts, puis lave-toi les mains au savon. Pour un piment très fort, laisse un adulte le cueillir : voir « Manipuler un piment très fort »."
+        "fr": "Pour cueillir des piments forts, mets des gants en plastique ou en caoutchouc. Ne touche pas ton visage, puis lave-toi les mains au savon."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pour un piment très fort, laisse un adulte le cueillir : voir « Manipuler un piment très fort »."
+          },
+          {
+            "fr": "Si ça brûle dans l'œil : voir « Que faire après avoir mangé trop fort » ou « Manipuler un piment très fort »."
+          }
+        ],
+        "dont": []
       },
       "details": {
         "text": {
-          "fr": "Minnesota : porter des gants pour cueillir les piments forts, se laver les mains après, avant les toilettes ou de toucher les yeux ; même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Washington State (brouillon) : gants ou lavage immédiat des mains pour éviter cloques et brûlures. Laisser un adulte cueillir un piment très fort est une prudence de la page, alignée sur « Manipuler un piment très fort ». Si ça brûle dans l'œil : voir cette page."
+          "fr": "Gants en plastique ou en caoutchouc : matière reprise de Washington State (pour manipuler les piments forts) et de la page « Récolter ». Minnesota : porter des gants pour cueillir les piments forts, se laver les mains après, avant les toilettes ou de toucher les yeux ; même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Washington State (brouillon) : gants ou lavage immédiat des mains pour éviter cloques et brûlures. Laisser un adulte cueillir un piment très fort est une prudence de la page, alignée sur « Manipuler un piment très fort ». Si ça brûle dans l'œil : voir cette page."
         },
         "sources": [
           {
@@ -215,17 +230,31 @@
         "fr": "Après la cueillette"
       },
       "text": {
-        "fr": "Un fruit qui a sa couleur finale se dégrade vite : mange-le ou range-le sans attendre. Frais, un piment se garde en général une à deux semaines, dans un endroit frais et humide."
+        "fr": "Sur la plante, un fruit qui a sa couleur finale se dégrade vite : cueille-le. Une fois cueilli, un piment se garde en général une à deux semaines."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets-le non lavé dans un sac aéré, à l'endroit le plus chaud du frigo."
+          }
+        ],
+        "dont": []
       },
       "details": {
         "text": {
-          "fr": "Washington State (brouillon) : une fois sa couleur finale atteinte, le piment se dégrade vite et doit être cueilli. Oregon State : les piments frais se gardent peu (une à deux semaines), dans des conditions fraîches et humides (45 à 50 °F, soit 7 à 10 °C, et 85 à 90 % d'humidité) ; Kentucky State, pour le poivron : une à deux semaines au frais. Ces durées viennent de fiches américaines, surtout pour le poivron ; la durée d'un piment fort en pot n'est pas mesurée. Pour garder plus longtemps : voir « Congeler des piments », « Sécher des piments » et « Que faire de ma récolte ? »."
+          "fr": "Washington State (brouillon) : une fois sa couleur finale atteinte, le piment se dégrade vite et doit être cueilli, donc avant la cueillette, sur la plante. Les piments frais ont une vie courte, une à deux semaines ; WSU conseille pour la maison de les réfrigérer non lavés, dans un sac plastique aéré, à l'endroit le plus chaud du frigo. Minnesota : une semaine ou plus au frigo, la peau peut se marquer après trop longtemps au froid. Oregon State et WSU citent 45 à 50 °F (7 à 10 °C) et 85 à 90 % d'humidité : ce sont les conditions de stockage idéales des fiches américaines, pas un réglage de cuisine. Kentucky State, pour le poivron : une à deux semaines au frais. La durée d'un piment fort en pot n'est pas mesurée. Pour garder plus longtemps : voir « Congeler des piments », « Sécher des piments » et « Que faire de ma récolte ? »."
         },
         "sources": [
           {
             "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
             "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
             "grade": "C"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
           },
           {
             "label": "Oregon State University Extension, EC 1227, Grow your own peppers",

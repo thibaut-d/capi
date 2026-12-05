@@ -28,13 +28,19 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Goûte d'abord un tout petit morceau."
+            "fr": "Goûte d'abord un tout petit morceau, et lave-toi les mains avant et après."
           },
           {
             "fr": "Pour un piment très fort, demande un adulte : voir « Manipuler un piment très fort »."
+          },
+          {
+            "fr": "Si ça brûle trop : voir « Que faire après avoir mangé trop fort »."
           }
         ],
         "dont": [
+          {
+            "fr": "Ne goûte pas un piment inconnu en entier."
+          },
           {
             "fr": "Ne te frotte pas les yeux après."
           }
@@ -42,7 +48,7 @@
       },
       "details": {
         "text": {
-          "fr": "Washington State (brouillon) : les piments se mangent à tous les stades, mais sont « most flavorful when mature and fully ripe ». Minnesota : beaucoup de variétés ont une bonne qualité vertes comme mûres (jalapeño vert, Hungarian wax jaune). Mendoza-Sánchez 2015 (résumé seul, jalapeño gardé 30 jours à 25 °C) : matières solubles, acidité et sucres réducteurs augmentent pendant le passage du vert au rouge. Aucune source lue ne décrit le goût d'un fruit vert (« plus végétal », dit le plan) : la page ne l'écrit pas, d'où « goûte ». Le petit morceau, les yeux et l'adulte sont des prudences de la page."
+          "fr": "Washington State (brouillon) : les piments se mangent à tous les stades, mais sont « most flavorful when mature and fully ripe ». Minnesota : beaucoup de variétés ont une bonne qualité vertes comme mûres (jalapeño vert, Hungarian wax jaune). Mendoza-Sánchez 2015 (résumé seul, jalapeño gardé 30 jours à 25 °C après cueillette) : matières solubles, acidité et sucres réducteurs augmentent pendant la conservation, et l'humidité baisse ; le résumé ne dit pas que cette hausse suit la couleur. Aucune source lue ne décrit le goût d'un fruit vert (« plus végétal », dit le plan) : la page ne l'écrit pas, d'où « goûte ». Le petit morceau, les yeux et l'adulte sont des prudences de la page."
         },
         "sources": [
           {
@@ -70,11 +76,11 @@
         "fr": "Plutôt plus piquant au mûr"
       },
       "text": {
-        "fr": "Un conseil de jardinage dit qu'un piment fort plus mûr pique en général plus. Dans un essai, un jalapeño rouge avait plus de capsaïcine, la molécule du piquant, qu'un jalapeño vert."
+        "fr": "Un conseil de jardinage dit qu'un piment fort plus mûr pique en général plus. Dans un essai, un jalapeño gardé 30 jours après la cueillette est devenu rouge, avec plus de capsaïcine, la molécule du piquant, qu'au début, quand il était vert."
       },
       "details": {
         "text": {
-          "fr": "North Carolina A&T : « More mature hot pepper fruits are usually spicier ». Mendoza-Sánchez et al. 2015 (Revista Chapingo, résumé lu) : jalapeño (Capsicum annuum), 30 jours à 25 °C, « the capsaicin in green state was lower than that found for the red state » ; le résumé ne donne pas de chiffre pour la capsaïcine et ne dit pas si les fruits ont été cueillis verts. Une variété, un essai : pas une règle pour tous les piments. Voir « Capsaïcine » pour la molécule."
+          "fr": "North Carolina A&T : « More mature hot pepper fruits are usually spicier ». Mendoza-Sánchez et al. 2015 (Revista Chapingo, résumé lu) : jalapeño (Capsicum annuum), 30 jours à 25 °C, « the capsaicin in green state was lower than that found for the red state » ; le résumé ne donne pas de chiffre pour la capsaïcine et ne dit pas à quel stade les fruits ont été cueillis ; l'essai suit des fruits détachés, pas des fruits mûris sur la plante. Une variété, un essai : pas une règle pour tous les piments. Voir « Capsaïcine » pour la molécule."
         },
         "sources": [
           {
@@ -97,18 +103,18 @@
         "fr": "Vert, il peut déjà piquer"
       },
       "text": {
-        "fr": "Chez un petit piment étudié, le Malagueta, le piquant a surtout monté quand le fruit était encore vert. Ne compte pas sur un fruit vert pour être doux : un piment fort vert peut déjà piquer fort."
+        "fr": "Chez un petit piment étudié, le Malagueta, le piquant a surtout monté tant que le fruit était vert, puis il a peu changé. Ne compte pas sur un fruit vert pour être doux : un piment fort vert peut déjà piquer fort."
       },
       "figure": {
-        "value": "+10",
-        "unit": "%",
+        "value": "×2,5",
+        "unit": "",
         "label": {
-          "fr": "de piquant en plus au rouge qu'au vert, chez le Malagueta"
+          "fr": "de capsaïcinoïdes en plus à 33 jours qu'à 12 jours, chez le Malagueta (fruit encore vert)"
         }
       },
       "details": {
         "text": {
-          "fr": "Fayos et al. 2017 : Malagueta (Capsicum frutescens), serre, capsaïcinoïdes totaux en mg par g de fruit frais, trois répétitions. 0,83 à 12 jours de développement (vert), 2,12 à 33 jours (encore vert), 2,33 à 54 jours (rouge, soit environ 10 % de plus que le vert de 33 jours), 2,57 à 75 jours (fruit sur-mûr, en partie par perte d'eau). Un seul type ; les auteurs notent que le piquant varie même entre fruits d'une même plante. Ces chiffres ne disent rien des autres types de piment. La mise en garde sur un fruit vert est une prudence de la page."
+          "fr": "Fayos et al. 2017 : Malagueta (Capsicum frutescens), serre, capsaïcinoïdes totaux en mg par g de fruit frais, trois répétitions. 0,83 à 12 jours de développement (vert), 2,12 à 33 jours (encore vert), 2,33 à 54 jours (rouge, soit environ 10 % de plus que le vert de 33 jours), 2,57 à 75 jours (fruit sur-mûr, en partie par perte d'eau). Le seul saut testé est de 12 à 33 jours (« significant increase », environ ×2,5) ; entre 33 et 54 jours, 2,12 à 2,33 (+10 %) n'est pas testé, les auteurs parlent de petites hausses et baisses (−3,3 % entre 33 et 40 jours, −2,2 % entre 54 et 61), et la hausse finale vient en partie de la perte d'eau. Plants en pot, serre, mesure en concentration (pas en piquant ressenti). Un seul type ; les auteurs notent que le piquant varie même entre fruits d'une même plante. Ces chiffres ne disent rien des autres types de piment. La mise en garde sur un fruit vert est une prudence de la page."
         },
         "sources": [
           {
@@ -175,10 +181,10 @@
             "fr": "Piquant : plutôt plus au mûr, mais déjà bien là au vert."
           },
           {
-            "fr": "Sucre : plus de sucres mesurés au rouge, chez un jalapeño."
+            "fr": "Sucre : un jalapeño gardé 30 jours en avait plus à la fin, on ne sait pas si c'est la couleur ou l'eau perdue."
           },
           {
-            "fr": "Temps : le rouge demande des semaines de plus : voir « Récolter »."
+            "fr": "Temps : le rouge demande des semaines de plus. Voir « Récolter »."
           },
           {
             "fr": "Sécurité : un piment fort vert peut déjà piquer fort."
@@ -187,7 +193,7 @@
       },
       "details": {
         "text": {
-          "fr": "Récapitulatif des écrans précédents, avec les mêmes sources et les mêmes réserves : un jalapeño (Mendoza), un Malagueta (Fayos), des conseils d'extension sans mesure (Washington State, North Carolina A&T, Minnesota). Une fiche du Maryland dit aussi que les piments laissés mûrir sur la plante gagnent en vitamines A et C ; aucune étude lue ne le mesure ici, la page ne le retient pas comme règle. Le Maryland compte aussi, pour le poivron, 2 à 3 semaines de plus après le stade vert mûr pour mûrir complètement."
+          "fr": "Récapitulatif des écrans précédents, avec les mêmes sources et les mêmes réserves : un jalapeño (Mendoza, sucres liés à la conservation et non à la couleur), un Malagueta (Fayos), des conseils d'extension sans mesure (Washington State, North Carolina A&T, Minnesota). Une fiche du Maryland dit aussi que les piments laissés mûrir sur la plante gagnent en vitamines A et C ; aucune étude lue ne le mesure ici, la page ne le retient pas comme règle. Le Maryland compte aussi, pour le poivron, 2 à 3 semaines de plus après le stade vert mûr pour mûrir complètement."
         },
         "sources": [
           {
