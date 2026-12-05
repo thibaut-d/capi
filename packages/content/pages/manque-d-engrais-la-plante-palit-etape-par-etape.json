@@ -2,7 +2,7 @@
   "id": "manque-d-engrais-la-plante-palit-etape-par-etape",
   "domain": "10-nutrition",
   "title": {
-    "fr": "Manque d'engrais : la plante pâlit, étape par étape"
+    "fr": "Manque d'engrais : ce que la plante peut montrer"
   },
   "level": 1,
   "scope": "universel",
@@ -22,7 +22,9 @@
     "lire-une-etiquette-d-engrais",
     "exces-d-engrais",
     "quand-commencer-l-engrais",
-    "comprendre-npk"
+    "comprendre-npk",
+    "nourrir-une-plantule",
+    "tige-violette"
   ],
   "tags": [
     "engrais",
@@ -37,7 +39,7 @@
         "fr": "Pâle, lente, petite"
       },
       "text": {
-        "fr": "Une plante qui manque de nourriture pousse lentement et devient d'un vert plus pâle. Ses feuilles, ses pousses et ses fruits sont plus petits."
+        "fr": "Une plante qui manque d'azote pousse lentement. Ses feuilles les plus vieilles pâlissent, et ses feuilles, ses pousses et ses fruits restent plus petits."
       },
       "details": {
         "text": {
@@ -45,9 +47,9 @@
         },
         "sources": [
           {
-            "label": "UC IPM, Nitrogen deficiency",
+            "label": "UC IPM, Nitrogen deficiency (arbres et arbustes de jardin, pas le piment)",
             "url": "https://ipm.ucanr.edu/home-and-landscape/nitrogen-deficiency/",
-            "grade": "B"
+            "grade": "C"
           }
         ]
       }
@@ -67,9 +69,9 @@
         },
         "sources": [
           {
-            "label": "UC IPM, Nitrogen deficiency",
+            "label": "UC IPM, Nitrogen deficiency (arbres et arbustes de jardin, pas le piment)",
             "url": "https://ipm.ucanr.edu/home-and-landscape/nitrogen-deficiency/",
-            "grade": "B"
+            "grade": "C"
           },
           {
             "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
@@ -82,7 +84,7 @@
             "grade": "B"
           },
           {
-            "label": "Ask Extension (eXtension), Pepper leaves turning yellow",
+            "label": "Ask Extension (eXtension), yellowing peppers plants",
             "url": "https://ask.extension.org/kb/faq.php?id=743568",
             "grade": "C"
           }
@@ -93,18 +95,18 @@
       "id": "ensuite",
       "icon": "hourglass",
       "title": {
-        "fr": "Puis le jaune monte"
+        "fr": "Si le manque dure"
       },
       "text": {
-        "fr": "Si le manque continue, le jaune peut monter vers le haut de la plante. Au bout d'un long manque, des zones de feuille peuvent brunir et sécher."
+        "fr": "Si le manque dure longtemps, des zones de feuille peuvent brunir et sécher. On ne sait pas dire en combien de jours, ni dans quel ordre pour un piment."
       },
       "details": {
         "text": {
-          "fr": "Ask Extension (poivron, grade C) : le manque d'azote donne des feuilles du bas jaunes, puis une progression vers le haut. Cornell : la nécrose, des tissus bruns et morts, vient d'un manque prolongé et se voit pour l'azote, entre autres éléments. Aucune fiche lue ne donne combien de temps dure chaque étape, ni sur piment, ni en pot : l'ordre est seulement celui qu'elles décrivent. Montana prévient que lorsqu'un manque se voit nettement, la production peut déjà avoir souffert, et que plus un manque est repéré tôt, mieux c'est."
+          "fr": "Seule une réponse d'extension de grade C, sur un poivron, décrit une progression : feuilles du bas jaunes, puis le jaune qui monte. Elle n'est pas reprise dans le texte visible, faute de seconde source, et aucune mesure de durée n'existe. Cornell : la nécrose, des tissus bruns et morts, vient d'un manque prolongé et se voit pour l'azote, entre autres éléments. Aucune fiche lue ne donne combien de temps dure chaque étape, ni sur piment, ni en pot : l'ordre est seulement celui qu'elles décrivent. Montana prévient que lorsqu'un manque se voit nettement, la production peut déjà avoir souffert, et que plus un manque est repéré tôt, mieux c'est."
         },
         "sources": [
           {
-            "label": "Ask Extension (eXtension), Pepper leaves turning yellow",
+            "label": "Ask Extension (eXtension), yellowing peppers plants",
             "url": "https://ask.extension.org/kb/faq.php?id=743568",
             "grade": "C"
           },
@@ -137,16 +139,16 @@
             "fr": "Azote : vieilles feuilles jaunes de façon régulière"
           },
           {
-            "fr": "Phosphore : feuilles vert foncé avec du violet"
+            "fr": "Phosphore : feuilles vert foncé avec du violet (certains piments sont naturellement violets)"
           },
           {
-            "fr": "Fer : jaune entre les nervures vertes, surtout en haut"
+            "fr": "Fer ou magnésium : jaune entre les nervures vertes, le fer surtout en haut"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Montana : le manque d'azote est d'abord visible sur les vieilles feuilles, celui du phosphore donne des feuilles et des tiges vert foncé avec du violet, d'abord sur les vieilles feuilles du bas, celui du fer un jaunissement entre les nervures qui restent vertes. Cornell : le violet est vu surtout avec le phosphore, mais il dépend aussi du climat et certaines plantes saines sont naturellement violettes. Le fer est classé parmi les éléments peu mobiles, dont le manque apparaît d'abord sur les jeunes feuilles. La page « Feuilles jaunes » détaille les autres éléments et les autres causes. Les sources lues ne parlent pas toutes du piment."
+          "fr": "Montana : le manque d'azote est d'abord visible sur les vieilles feuilles, celui du phosphore donne des feuilles et des tiges vert foncé avec du violet, d'abord sur les vieilles feuilles du bas, celui du fer un jaunissement entre les nervures qui restent vertes. Cornell : le violet est vu surtout avec le phosphore, mais il dépend aussi du climat et certaines plantes saines sont naturellement violettes. Le fer est classé parmi les éléments peu mobiles, dont le manque apparaît d'abord sur les jeunes feuilles. Pour le magnésium, Cornell le classe dans les deux listes et une réponse d'extension de grade C le place sur les vieilles feuilles. La page « Feuilles jaunes » détaille les autres éléments et les autres causes, et « Tige violette » explique le violet naturel. Les sources lues ne parlent pas toutes du piment."
         },
         "sources": [
           {
@@ -169,17 +171,17 @@
         "fr": "Pas toujours l'engrais"
       },
       "text": {
-        "fr": "Des racines abîmées, trop ou pas assez d'eau, un terreau froid ou un mauvais pH imitent un manque d'engrais. Ajouter de l'engrais n'y change rien."
+        "fr": "Des racines abîmées, trop ou pas assez d'eau, un terreau froid ou un terreau trop acide ou trop basique (le pH) peuvent faire pâlir la plante comme un manque d'engrais. Ajouter de l'engrais ne règle pas ces causes."
       },
       "details": {
         "text": {
-          "fr": "UC IPM : les plantes déjà installées qui montrent des signes de manque d'azote ont souvent un sol médiocre ou des racines en mauvais état : manque d'air, sol froid, racines blessées, mauvais drainage, tassement, trop ou trop peu d'eau. Ajouter de l'azote ne les corrige pas. Montana : si le froid est en cause, les signes disparaissent quand le sol se réchauffe, et ajouter des nutriments est du gaspillage. Cornell : l'humidité, la température et le pH du sol décident de ce que la plante peut prendre. Ask Extension : un excès d'engrais abîme aussi les racines, ce qui fait apparaître des signes de manque. La page « Excès d'engrais » en parle. Le pH est la mesure de l'acidité du terreau."
+          "fr": "UC IPM : les plantes déjà installées qui montrent des signes de manque d'azote ont souvent un sol médiocre ou des racines en mauvais état : manque d'air, sol froid, racines blessées, mauvais drainage, tassement, trop ou trop peu d'eau. Ajouter de l'azote ne les corrige pas. Montana : si le froid est en cause, les signes disparaissent quand le sol se réchauffe, et ajouter des nutriments est du gaspillage. Cornell : l'humidité, la température et le pH du sol décident de ce que la plante peut prendre. Ask Extension : un excès d'engrais abîme aussi les racines, ce qui fait apparaître des signes de manque. La page « Excès d'engrais » en parle. UC IPM parle d'arbres et de sols de jardin, Montana du froid au champ : l'effet d'un engrais sur un pH hors limites n'est pas testé ici, Cornell dit seulement que le pH décide de ce que la plante peut prendre. Le pH est la mesure de l'acidité du terreau."
         },
         "sources": [
           {
-            "label": "UC IPM, Nitrogen deficiency",
+            "label": "UC IPM, Nitrogen deficiency (arbres et arbustes de jardin, pas le piment)",
             "url": "https://ipm.ucanr.edu/home-and-landscape/nitrogen-deficiency/",
-            "grade": "B"
+            "grade": "C"
           },
           {
             "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
@@ -192,7 +194,7 @@
             "grade": "B"
           },
           {
-            "label": "Ask Extension (réponse de l’Université du Maryland), pepper seedlings with yellow leaves",
+            "label": "Ask Extension (réponse de l’Université du Maryland), Yellowing on leaves of pepper seedlings",
             "url": "https://ask.extension.org/kb/faq.php?id=924427",
             "grade": "C"
           }
@@ -206,7 +208,7 @@
         "fr": "Que faire d'abord"
       },
       "text": {
-        "fr": "Vérifie l'eau d'abord, puis où la plante jaunit. Si seul le bas jaunit et que l'eau va bien, un adulte peut donner un engrais à la dose de l'étiquette."
+        "fr": "Vérifie l'eau d'abord. Si seul le bas jaunit et que l'eau va bien, un adulte peut donner un engrais liquide pour plantes, au pied : un quart de la dose pour une jeune plante (page « Nourrir une plantule »), sinon la dose de l'étiquette."
       },
       "block": {
         "kind": "doDont",
@@ -215,7 +217,10 @@
             "fr": "Soupèse le pot : trop lourd ou trop léger ?"
           },
           {
-            "fr": "Donne l'engrais au pied de la plante, à la dose de l'étiquette."
+            "fr": "Si tu peux, fais tester le terreau (pH, EC) avant d'ajouter."
+          },
+          {
+            "fr": "Note quand tu as donné de l'engrais pour la dernière fois."
           }
         ],
         "dont": [
@@ -229,7 +234,7 @@
       },
       "details": {
         "text": {
-          "fr": "Maryland : si un manque est observé, un engrais liquide appliqué au pied de la plante, en suivant la dose indiquée sur l'étiquette. Cornell et Montana recommandent d'abord un test (sol ou plante) pour confirmer un manque : Ask Extension note qu'un test de sol courant ne convient pas à un mélange sans terre. Montana : plus le manque est corrigé tôt, mieux c'est. Ask Extension (grade C) : un changement d'engrais peut prendre une quinzaine de jours à se voir, et un jaunissement déjà installé ne redevient pas toujours vert. Soupeser le pot est le contrôle de la page « Feuilles jaunes ». Aucune fiche lue ne donne de dose pour un piment en pot."
+          "fr": "Maryland (légumes de jardin) : en cas de manque observé, un engrais liquide appliqué au pied de la plante, à la dose de l'étiquette. Pour une jeune plante en terreau de semis, la page « Nourrir une plantule » donne un quart de la dose. Cornell et Montana recommandent d'abord un test (sol ou plante) pour confirmer un manque : Ask Extension note qu'un test de sol courant ne convient pas à un mélange sans terre. Montana : plus le manque est corrigé tôt, mieux c'est. Ask Extension (grade C) : un changement d'engrais peut prendre une quinzaine de jours à se voir, et un jaunissement déjà installé ne redevient pas toujours vert. Soupeser le pot est le contrôle de la page « Feuilles jaunes ». Aucune fiche lue ne donne de dose pour un piment en pot."
         },
         "sources": [
           {
@@ -248,7 +253,7 @@
             "grade": "B"
           },
           {
-            "label": "Ask Extension (réponse de l’Université du Maryland), pepper seedlings with yellow leaves",
+            "label": "Ask Extension (réponse de l’Université du Maryland), Yellowing on leaves of pepper seedlings",
             "url": "https://ask.extension.org/kb/faq.php?id=924427",
             "grade": "C"
           }
