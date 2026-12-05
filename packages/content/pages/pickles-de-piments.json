@@ -40,7 +40,7 @@
         "fr": "Le danger : le botulisme"
       },
       "text": {
-        "fr": "Des piments en bocal ont déjà rendu des gens si malades qu'ils sont morts. Une bactérie de la terre fabrique un poison dans un bocal sans air et pas assez acide."
+        "fr": "Des piments en bocal ont déjà rendu des gens si malades qu'ils sont morts : une bactérie de la terre fabrique un poison dans un bocal sans air et pas assez acide. Une recette testée, suivie à la lettre, l'en empêche."
       },
       "block": {
         "kind": "callout",
@@ -365,7 +365,7 @@
         "fr": "Les gestes pour l'étagère"
       },
       "text": {
-        "fr": "Le piment est cloqué et pelé, puis mis en bocal avec la saumure chaude. Un adulte fait tous ces gestes, du premier au dernier."
+        "fr": "Le piment est cloqué et pelé, puis mis en bocal avec la saumure chaude. Un adulte fait tous ces gestes."
       },
       "block": {
         "kind": "stepFlow",
@@ -381,9 +381,6 @@
           },
           {
             "fr": "Il fait bouillir la saumure, la laisse frémir 10 minutes, retire l'ail et la verse chaude (1,3 cm vide en haut). Il essuie le bord et pose les couvercles."
-          },
-          {
-            "fr": "Bain d'eau bouillante comme pour la sauce, eau à 60 °C au départ : 10 minutes jusqu'à 300 m, 15 jusqu'à 1 800 m, 20 au-dessus. Repos 12 à 24 heures, puis 5 à 6 semaines."
           }
         ]
       },
@@ -411,19 +408,76 @@
       }
     },
     {
+      "id": "etagere-bain",
+      "icon": "flame",
+      "title": {
+        "fr": "Le bain, le repos, l'attente"
+      },
+      "text": {
+        "fr": "Un adulte fait le bain d'eau bouillante comme pour la sauce, avec une eau à 60 °C au départ. Puis les bocaux reposent, et on attend avant d'en ouvrir un."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte fait le bain d'eau bouillante comme pour la sauce, avec une eau à 60 °C au départ."
+          },
+          {
+            "fr": "Temps : 10 minutes jusqu'à 300 m, 15 jusqu'à 1 800 m, 20 au-dessus."
+          },
+          {
+            "fr": "Repos de 12 à 24 heures, sans toucher les bocaux."
+          },
+          {
+            "fr": "Pour le goût, attends 5 à 6 semaines avant d'ouvrir un bocal."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Pickled Hot Peppers », remplissage à cru (« Raw »), demi-pintes ou pintes : 10 minutes de 0 à 1 000 pieds (≈ 300 m), 15 minutes de 1 001 à 6 000 pieds (≈ 1 800 m), 20 minutes au-dessus ; à la limite entre deux tranches, prendre le temps le plus long est une prudence de la page. Eau de la marmite préchauffée à 60 °C (140 °F) pour un remplissage à cru, contre 82 °C pour la sauce, et gestes du bain : NCHFP, usage du stérilisateur, détaillés dans « Sauce pimentée simple ». Refroidissement de 12 à 24 heures sans toucher (NCHFP). Les 5 à 6 semaines avant d'ouvrir viennent de CSU, pour ses propres recettes et pour la saveur, pas de la fiche NCHFP."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, How to use boiling water and pressure canners",
+            "url": "https://nchfp.uga.edu/how/can/general-information/recommended-canners/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "controler",
       "icon": "magnifier",
       "title": {
         "fr": "Contrôle, range, jette si doute"
       },
       "text": {
-        "fr": "Bocaux traités : le lendemain, appuie au milieu du couvercle, et range-les au frais et au sombre. Bocaux du frigo : ils restent au frigo, même fermés."
+        "fr": "Bocaux traités : le lendemain, appuie au milieu du couvercle. S'il remonte, le bocal va tout de suite au frigo et se mange en quelques jours."
       },
       "block": {
-        "kind": "callout",
-        "text": {
-          "fr": "Pour tous : couvercle bombé, fuite, moisissure ou mauvaise odeur : ne goûte pas, appelle un adulte. Au placard, un couvercle qui remonte plus tard : ne goûte pas non plus."
-        }
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bocaux du frigo : ils restent au frigo, même fermés. Bocaux traités : ils se rangent au frais et au sombre."
+          },
+          {
+            "fr": "Pour tous : couvercle bombé, fuite, bulles qui montent, couleur bizarre, moisissure, mauvaise odeur, jus qui gicle : ne goûte pas. N'ouvre pas le bocal et ne le touche pas, appelle un adulte."
+          },
+          {
+            "fr": "Au placard, un couvercle qui remonte plus tard : ne goûte pas non plus. Voir « Sauce pimentée simple »."
+          }
+        ]
       },
       "details": {
         "text": {
