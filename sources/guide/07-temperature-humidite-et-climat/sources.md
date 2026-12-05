@@ -1287,3 +1287,38 @@ Pages concernées : « Température idéale du piment », « Stress dû à la ch
   · Ce qu'on y prend : piments en pot : veille à 40-55 °F, taillés, garage sous lampe, ressortis au printemps ; but : rester en vie.
 
 Tentés sans succès : University of Missouri Extension, « Leaf the cold behind » (403, Chrome aussi) ; page OSU « Five home-garden plants… » (archivée) ; MSU, « How to plant vegetables tip sheet » (page vide) ; UMN, « A Minnesota guide to garden timing » (403) ; non citées.
+
+
+## Pages du chapitre Climat, lot froid et humidité (2026-12-05)
+
+Pages concernées : « Température minimale », « Stress dû au froid », « Après un gel : la plante est-elle perdue ? », « Humidité de l'air ». Droits : **inspiration seule** (texte réécrit). Lecture : WebFetch (phrases demandées de la page) sauf mention ; extraits gardés dans `tmp/cl/` (hors git). Les fiches brouillon (« évolution d'une plante qui a trop froid », « humidité trop basse / trop élevée ») ne sont pas des sources et ne sont pas reprises.
+
+### Température minimale, stress dû au froid
+- [Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683](https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/) — étude (CC BY) · Niveau A · Lecture : texte intégral PMC via WebFetch. Ce qu'on y prend : plantules à 4 °C, feuilles de *C. chinense* flétries après 6 h et mourantes après 12 h, *C. pubescens* sans flétrissement ; introduction : croissance ralentie sous 12 °C (phrase de contexte). Une seule comparaison de deux espèces en laboratoire.
+- [Nguyen & Lantzke 2022, Plants 11(20) : 2794](https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/) — poivron, Australie-Occidentale · Niveau A · Lecture : WebFetch (phrases demandées). Ce qu'on y prend : « sous 10 °C, plus de stérilité mâle » (phrase de contexte citant d'autres travaux, pas un résultat de l'étude).
+- [Aidoo et al. 2017, Physiologia Plantarum 161](https://pubmed.ncbi.nlm.nih.gov/28444904/) — poivron, froid aux racines · Niveau A · Lecture : résumé PubMed (copie `tmp/cl/aidoo-abs.txt`), texte intégral non lu.
+- [Royal Horticultural Society, How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — Niveau B · Lecture : WebFetch. Nuit minimale d'environ 12 °C, mieux au-dessus de 15 °C ; cloches ; « les piments préfèrent une atmosphère humide », arroser le sol de la serre par temps chaud.
+- [University of Maryland Extension, Stunted young vegetable seedlings](https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings) — Niveau B · Lecture : WebFetch. Températures extrêmes et rabougrissement ; protéger du vent et du froid (voile, châssis, cloche).
+- [University of Maryland Extension, Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — Niveau B · Lecture : WebFetch (relue). Croissance lente par périodes fraîches.
+- [NMSU, Guide H-240](https://pubs.nmsu.edu/_h/H240/index.html) — Niveau B · Lecture : WebFetch (relue). Très sensible au gel ; sol frais retarde ; temps frais retarde la maturité ; nouaison sous 60 °F ; couvertures flottantes ; ne parle pas d'humidité.
+- [University of Minnesota Extension, Diagnose pepper problems : wilted plant](https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html) — Niveau B · Lecture : WebFetch. Gel ou froid : plant flétri, intérieur du fruit brun, feuilles ou pousses décolorées ; la page ne donne aucun seuil.
+- [University of Minnesota Extension, Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — Niveau B · Lecture : copie Chrome `tmp/climat/umn-peppers.txt` relue. Plantation après nuits à 50 °F ; rentrer sous 55 °F pendant l'endurcissement.
+- [Michigan State University Extension, Purpling of leaves (Runkle)](https://www.canr.msu.edu/resources/purple-leaves) — Niveau B · Lecture : Chrome, `tmp/cl/msu-purple.txt`. Plantes ornementales de serre, pas le piment : froid et forte lumière donnent les violets les plus foncés.
+- [Office of the Illinois State Fire Marshal, Space heater safety](https://sfm.illinois.gov/currentfocus/space-heater-safety.html) — Niveau B · Lecture : WebFetch. Trois pieds de tout ce qui brûle ; prise murale, jamais rallonge ni multiprise ; arrêt si bascule ; jamais sans surveillance ; ne dit rien de l'eau.
+- Oregon State EC1227 (copie locale `tmp/climat/osu-ec1227.txt` relue), UC IPM (poor pollination), University of Maryland (poor blossom), NC State (Burke County) : relus par WebFetch ou copie locale pour ce lot ; seuils de nuit 58, 60 et 55 °F confirmés.
+
+### Après un gel
+- [NC State Extension (Wayne County), Care for cold damaged plants](https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020) — Niveau B · Lecture : WebFetch. Attendre quelques semaines avant de tailler ; test de l'ongle ; plantes ligneuses en général, pas le piment.
+- [Purdue Extension, Frost a bit late but little harm done (Lerner, 2013)](https://www.purdue.edu/hla/sites/yardandgarden/frost-a-bit-late-but-little-harm-done/) — Niveau B · Lecture : WebFetch. Poivrons parmi des plantes « mordues » qui doivent se remettre ; repousse du point de croissance ; gel tardif, dégâts limités.
+- [Pepperscale, Will frost kill pepper plants? (2024)](https://pepperscale.com/will-frost-kill-pepper-plants/) — blog, Niveau D · Lecture : WebFetch. Tissu gelé noircit ; feuillage tout noir = perdu ; base de tige décolorée = à jeter ; durée sous 32 °F ; aucun délai ; aucune espèce nommée.
+- [SDSU Extension, Fall frost tolerance of common vegetables](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables) — Niveau B · Lecture : WebFetch (relue). Piment sans tolérance au gel, à protéger ou récolter avant même un gel léger.
+- [Hot-Pain, Wie winterhart ist C. flexuosum (page 9)](https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/page-9) — forum, Niveau E · Lecture : WebFetch. Printemps 2019 : racines « saftig bis zu den Haarwurzeln » (17 juin), deux plants repoussés le 2 juin, pousses de la motte le 15 juillet ; aucun minimum de température dans la page.
+- [Hot-Pain, Rocotos : wie viel Kälte vertragen sie](https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/) — forum, Niveau E · Lecture : WebFetch. Une nuit de gel passe, deux ou trois tuent (Günter) ; bois dur : pousses vertes gelées, tronc repart (60N) ; récits individuels.
+
+### Humidité de l'air
+- [National Weather Service (Louisville), Humidity](https://www.weather.gov/lmk/humidity) — Niveau B · Lecture : WebFetch. Définition de l'humidité relative ; l'air chaud contient plus de vapeur.
+- [Elad et al. 2007, Phytopathology 97 : 813-824](https://pubmed.ncbi.nlm.nih.gov/18943930/) — poivron doux, serres · Niveau A · Lecture : résumé PubMed (`tmp/cl/elad-abs.txt`), texte intégral non lu.
+- [NMSU, Guide H-249](https://pubs.nmsu.edu/_h/H249.pdf) — Niveau B · Lecture : texte du PDF (`tmp/climat/nmsu-h249.txt`) relu. Humidité relative élevée parmi les causes de chute de fleurs.
+- [Arizona Cooperative Extension (Schalau, 2013), flower and fruit drop](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf) — Niveau B · Lecture : texte du PDF (`tmp/cl/arizona-flowerdrop.txt`). Faible humidité et forte lumière : pollen faible chez certaines variétés (document général).
+
+Tentés sans succès : Ontario.ca, « Extreme temperature effects on tomato and pepper crops » (403 pour WebFetch, « not captured » par Chrome) ; PMC11441246 (écran de vérification du navigateur) : non cités.
