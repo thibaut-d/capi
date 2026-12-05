@@ -1,0 +1,262 @@
+{
+  "id": "lire-une-etiquette-d-engrais",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Lire une étiquette d'engrais"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras lire les trois chiffres et la dose d'une étiquette d'engrais, et ranger le produit en sécurité."
+  },
+  "brief": {
+    "fr": "Clemson HGIC (B) pour les chiffres, P2O5 et K2O, complet ou non, lignes de l'étiquette. UNH (B) pour la dose en pot. Sécurité : Poison Control, UC IPM, UF/IFAS (B). Aucune dose en grammes. La dose de l'étiquette est ce que dit le fabricant (D), jamais une règle. Pas de doublon avec comprendre-npk : on va plus loin (oxydes, complet, autres lignes, dose, sécurité). Pictos. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "comprendre-npk",
+    "comprendre-les-engrais",
+    "macroelements",
+    "azote",
+    "potassium",
+    "quand-commencer-l-engrais",
+    "nourrir-une-plantule",
+    "exces-d-engrais",
+    "engrais-mineral-ou-organique",
+    "mesurer-l-ec"
+  ],
+  "tags": [
+    "engrais",
+    "etiquette",
+    "npk"
+  ],
+  "screens": [
+    {
+      "id": "trois-chiffres",
+      "icon": "label",
+      "figure": {
+        "value": "18-4-10",
+        "label": {
+          "fr": "azote, phosphate, potasse, dans cet ordre"
+        }
+      },
+      "title": {
+        "fr": "Les trois grands chiffres"
+      },
+      "text": {
+        "fr": "Sur l'emballage, trois nombres se suivent, comme 18-4-10. Ils disent la part du poids : dans 100 g de ce produit, il y a 18 g d'azote, 4 g de phosphate et 10 g de potasse."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : les trois nombres, ici 18-4-10, donnent le pourcentage en poids d'azote (N), de phosphore exprimé en phosphate (P₂O₅) et de potassium sous forme de potasse (K₂O). La fiche prend l'exemple d'un sac de 100 livres qui contient 18 livres d'azote, 4 de phosphate et 10 de potasse, le reste étant un support inerte. Le fabricant garantit cette composition, c'est la « garantie d'analyse ». La fiche décrit des étiquettes américaines et un sac : elle ne dit pas comment un flacon de liquide l'écrit, ni comment les étiquettes d'autres pays la présentent. La page ne prétend donc pas que chaque étiquette en vente ressemble à celle de l'exemple."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oxydes",
+      "icon": "flask",
+      "title": {
+        "fr": "P₂O₅ et K₂O, c’est quoi ?"
+      },
+      "text": {
+        "fr": "Ces deux écritures sont des noms de composés avec de l'oxygène, des oxydes. Le deuxième chiffre compte le phosphore sous la forme P₂O₅, et le troisième compte le potassium sous la forme K₂O."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "N : azote"
+          },
+          {
+            "fr": "P₂O₅ : phosphate, du phosphore avec de l’oxygène"
+          },
+          {
+            "fr": "K₂O : potasse, du potassium avec de l’oxygène"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le phosphore est « exprimé en phosphate (P₂O₅) » et le potassium « sous forme de potasse (K₂O) ». Les chiffres 4 et 10 ne sont donc pas des masses de phosphore et de potassium purs, mais des masses exprimées sous ces formes. Aucune fiche lue ne donne la règle pour convertir l'une en l'autre : la page ne fait aucun calcul de ce genre. Retiens seulement qu'un chiffre de phosphore ou de potassium lu ailleurs, sans cette forme, ne se compare pas directement à ceux de l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "complet-ou-pas",
+      "icon": "scales",
+      "title": {
+        "fr": "Engrais complet ou incomplet"
+      },
+      "text": {
+        "fr": "Un engrais complet a un chiffre au-dessus de zéro pour N, P et K, comme 18-4-10. Un engrais incomplet en met un à zéro, comme 24-0-11."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau sans vraie terre : les trois éléments aident, pas forcément à parts égales"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : un engrais complet contient les trois éléments principaux, un engrais équilibré en contient des quantités égales (10-10-10), un engrais incomplet comme 24-0-11 peut être conseillé quand une analyse de sol montre assez de phosphore. La fiche écrit pour le jardin : elle conseille d'éviter un engrais complet quand le sol a déjà assez de phosphore et de potassium. Elle fait une exception pour les mélanges sans terre, qui drainent vite : ils profitent des trois éléments, pas forcément d'un engrais équilibré. Elle ajoute que les plantes n'emploient pas les trois en quantités égales, l'azote et le potassium étant demandés en plus grande quantité que le phosphore. Aucune fiche lue ne donne le bon rapport pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "autres-lignes",
+      "icon": "search",
+      "title": {
+        "fr": "Les autres lignes"
+      },
+      "text": {
+        "fr": "Sous les trois chiffres, l'étiquette peut dire si l'azote agit vite ou lentement. Elle peut aussi lister le calcium, le magnésium, le soufre et des oligoéléments, des éléments dont la plante n'a besoin qu'en toute petite quantité."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : la ligne sur les sources d'azote permet de voir la part d'azote à effet lent, insoluble dans l'eau, par rapport à l'azote total (l'exemple : 10 % lent sur 18 % au total, donc plus de la moitié lent). La fiche conseille 50 % ou plus d'azote lent pour des apports étalés. Le calcium, le magnésium et le soufre sont des éléments secondaires, les oligoéléments sont listés à part. La fiche précise que des oligoéléments ajoutés ne servent pas toujours et qu'en excès ils peuvent abîmer ou tuer la plante. Elle écrit pour des sols de Caroline du Sud : aucune fiche lue ne dit lesquels de ces éléments un piment en pot demande de lire en priorité."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Reading a fertilizer label (HGIC 1228)",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-dose",
+      "icon": "drop",
+      "title": {
+        "fr": "La dose est ailleurs"
+      },
+      "text": {
+        "fr": "Les trois chiffres disent de quoi l'engrais est fait, pas combien en verser. La dose est écrite ailleurs sur l'étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Cherche la dose prévue pour les plantes en pot."
+          },
+          {
+            "fr": "Fais mesurer la dose par un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette."
+          },
+          {
+            "fr": "N'utilise pas tel quel un engrais de jardin en granulés dans un pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH (fiche sur les plantes en conteneur) : un engrais granulé de jardin, comme un 10-10-10, ne convient pas à la culture en pot, et l'étiquette achetée doit donner des doses pour la culture en conteneur. UC IPM (page sur les produits de jardin) : ne jamais appliquer plus de produit que la quantité de l'étiquette. Maryland : suivre l'analyse, la dose et la fréquence correctes pour éviter l'excès de sels. La dose de l'étiquette est ce que dit le fabricant : ce n'est pas une règle prouvée pour un piment en pot, et aucune étude lue ne la vérifie sur piment. Pour cette raison la page ne donne aucune dose en grammes. UF/IFAS note que l'étiquette d'un engrais est moins complète que celle d'un pesticide."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Garden chemicals: safe use and disposal",
+            "url": "https://ipm.ucanr.edu/QT/gardenchemicalscard.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Pesticide and fertilizer disposal",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Range et manipule avec soin"
+      },
+      "text": {
+        "fr": "C'est un adulte qui lit l'étiquette, mesure la dose et prépare le mélange. Si quelqu'un en avale ou en reçoit dans les yeux, préviens un adulte tout de suite : il appellera un centre antipoison."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Range l'engrais dans son emballage d'origine, au sec, hors de portée des enfants et des animaux."
+          },
+          {
+            "fr": "Lave-toi les mains après l'avoir touché."
+          },
+          {
+            "fr": "Mets des gants pour une poudre ou des granulés."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange pas deux produits."
+          },
+          {
+            "fr": "Ne le verse jamais dans une bouteille de boisson."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s'il est avalé. Certains produits vendus avec de l'engrais contiennent aussi un désherbant ou un insecticide : il faut lire l'étiquette pour le savoir. Les produits se gardent dans leur emballage d'origine, étiquetés, hors de portée et de vue des enfants et des animaux. En cas de peau ou d'yeux touchés, la fiche conseille de rincer à l'eau courante 15 à 20 minutes et d'appeler un centre antipoison. UC IPM : garder les produits dans leur emballage d'origine, bien fermés, dans un meuble fermé à clé hors de portée, et ne pas utiliser pour la cuisine les outils de mesure du jardin. UF/IFAS : ranger les engrais au sec, jamais à côté des pesticides ou des carburants. Se laver les mains, porter des gants pour une poudre et ne pas mélanger deux produits sont des conseils de bon sens, donnés par prudence : les fiches lues parlent de gants pour les pesticides, pas pour les engrais, et aucune n'étudie le mélange de deux engrais."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Garden chemicals: safe use and disposal",
+            "url": "https://ipm.ucanr.edu/QT/gardenchemicalscard.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Pesticide and fertilizer disposal",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

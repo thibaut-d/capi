@@ -208,3 +208,43 @@ Texte des pages lues gardé dans `tmp/elements/` pour l'IFAS ; les autres lectur
 - Aucune source lue ne décrit un excès de calcium seul, ni un signe visible d'excès de potassium, sur piment : dit comme tel.
 - Auburn et Clemson ne s'accordent pas sur la fréquence d'un manque de magnésium dans les sols de jardin ; les deux positions sont notées dans la fiche.
 - Pas de photo libre lue pour ces quatre fiches : pictos.
+
+
+## Pages du lot Nutrition 2.10 (2026-12-05) : `lire-une-etiquette-d-engrais`, `exces-d-engrais`, `manque-d-engrais-la-plante-palit-etape-par-etape`, `engrais-mineral-ou-organique`
+
+Mode de lecture : page HTML récupérée par script (`tmp/nu-get.mjs`), texte gardé dans `tmp/nu/` et relu ; sauf mention, la page entière a été lue. Aucune dose en grammes n'est reprise. Pictos, aucune photo libre.
+
+### Lues
+
+- [Clemson HGIC 1228, Reading a fertilizer label](https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/) — **B** · page entière · trois chiffres en pourcentage du poids (N, P en P₂O₅, K en K₂O), complet, équilibré, incomplet, lignes de l'étiquette (azote lent, éléments secondaires, oligoéléments), exception des mélanges sans terre ; sol de Caroline du Sud, aucune dose.
+- [Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants](https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants) — **B** · page entière · signes, rinçage d'un volume au moins égal au pot, terreau remplacé dans un petit pot ; plantes d'intérieur.
+- [Université du Maryland, High soluble salts a problem in some high tunnels](https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels) — **B** · page entière · piments sous tunnel : arrêter l'engrais, drainage, rinçage lent ; compost et fumier riches en sels.
+- [Université du Maryland, Mineral and fertilizer salt deposits on indoor plants](https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) — **B** · page entière · trois fois le volume du pot, éviter l'arrosage par le bas et les pots sans trous.
+- [Université du Maryland, Nutrient deficiency in vegetable plants](https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants) — **B** · page entière · engrais liquide au pied, étiquette suivie.
+- [Colorado State, PlantTalk 1339, Leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/) — **B** · page entière · signes, rinçage deux fois, terreau changé en cas extrême.
+- [Colorado State, Vegetable gardens: soil management and fertilization (GardenNotes 711)](https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/) — **B** · page lue en grande partie (sections compost, fumier, azote) · fumier frais et compost non fini (ammoniac, E. coli, quatre mois), libération lente ; jardin, aucune dose reprise.
+- [NMSU, Guide H-240, Growing chile peppers in gardens](https://pubs.nmsu.edu/_h/H240/index.html) — **B** · passages sur l'azote et les engrais organiques lus ; trop d'azote aux dépens des fruits ; jardin.
+- [Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — **B** · page entière (relue) · éléments mobiles et peu mobiles, nécrose après un long manque, violet et phosphore.
+- [Montana State University Extension, Plant nutrient deficiency symptoms](https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html) — **B** · page entière · azote en bas, phosphore vert foncé et violet, fer entre les nervures, froid, manque repéré tôt ; cultures de plein champ et de jardin du Montana.
+- [UC IPM, Nitrogen deficiency](https://ipm.ucanr.edu/home-and-landscape/nitrogen-deficiency/) — **B** · page entière · premiers signes, causes qui imitent le manque ; arbres et arbustes, pas le piment.
+- [Ask Extension, Pepper leaves turning yellow (743568)](https://ask.extension.org/kb/faq.php?id=743568) — **C** · échange entier · poivron : le jaune du bas monte.
+- [Ask Extension (Université du Maryland), pepper seedlings, yellow between the veins (924427)](https://ask.extension.org/kb/faq.php?id=924427) — **C** · échange entier · sels qui brûlent le bout des racines, arrosage par le haut, test de sol inadapté aux mélanges sans terre ; poivrons en godets.
+- [Nebraska Extension, Natural vs. synthetic fertilizers](https://lancaster.unl.edu/natural-vs-synthetic-fertilizers) — **B** · page entière · vitesse, précision, sécurité alimentaire (120 et 90 jours).
+- [UNH Extension, Using fertilizers and potting soil to grow plants](https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants) — **B** · passages sur les engrais en conteneur, les microbes en mélange sans terre et le résumé des quatre options ; plantes en conteneur en général.
+- [UF/IFAS, Types of fertilizer](https://gardeningsolutions.ifas.ufl.edu/care/fertilizer/types-of-fertilizer/) — **B** · page entière · définitions, combiner rapide et lent.
+- [UF/IFAS, Pesticide and fertilizer disposal](https://gardeningsolutions.ifas.ufl.edu/care/pests-and-diseases/pests/pesticide-and-fertilizer-disposal/) — **B** · page entière · rangement au sec, loin des pesticides et carburants, étiquette d'engrais moins complète.
+- [Poison Control, Lawn chemicals](https://www.poison.org/articles/lawn-chemicals) — **B** · page entière · engrais irritant, mal au ventre, produits mélangés à un désherbant, rangement hors de portée, rincer 15 à 20 minutes.
+- [UC IPM, Garden chemicals: safe use and disposal](https://ipm.ucanr.edu/QT/gardenchemicalscard.html) — **B** · lignes sur l'étiquette, le rangement et la dose lues (page surtout consacrée aux pesticides).
+- [Ohio State, HYG-1259, Sustainable fertilizers for containerized floriculture crops](https://ohioline.osu.edu/factsheet/HYG-1259) — **B** · page lue en grande partie · mots confus, température et eau, sels, stockage ; essais sur plantes ornementales, pas sur piment.
+
+### Tentés sans succès
+
+- `https://pubs.nmsu.edu/_h/H249.pdf` (NMSU H-249) — PDF illisible par le script ; non citée dans ces pages.
+- `https://extension.umn.edu/fertilizers/fertilizer-labels` et `https://extension.umn.edu/managing-soil-and-nutrients/fertilizing-and-watering-container-plants` — 403 ; non citées.
+- `https://extension.oregonstate.edu/gardening/techniques/organic-fertilizers`, `https://extension.psu.edu/organic-fertilizers-for-home-gardens` — 404.
+- `https://ask.ifas.ufl.edu/publication/ep081` (UF/IFAS, carences) et la page UC « comparaison d'engrais organiques » — erreur de connexion ; non citées.
+
+### Limites
+
+- Presque toutes les fiches parlent du jardin, des plantes d'intérieur ou de plantes en conteneur en général : chaque page le dit dans ses détails. Aucune étude lue ne compare engrais minéral et organique, ni n'établit une chronologie du manque d'engrais, sur un piment en pot.
+- Le port de gants, le lavage des mains, le lavage des fruits et le non-mélange de deux produits sont donnés « par prudence » : aucune fiche lue ne les établit pour un engrais.

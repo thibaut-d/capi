@@ -1,0 +1,287 @@
+{
+  "id": "engrais-mineral-ou-organique",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Engrais minéral ou organique ?"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change entre un engrais minéral et un engrais organique pour un piment en pot."
+  },
+  "brief": {
+    "fr": "UNL (B) : vitesse, précision, hygiène. UNH (B, plantes en conteneur) : microbes en mélange sans terre, options en pot. UF/IFAS (B) : combiner. Colorado State (B) : fumier frais et compost non fini. OSU (B) : sels des engrais organiques, essais sur ornementales. Aucun jugement de valeur : pas de comparaison de rendement sur piment en pot lue. Hygiène : lavage des mains, délais de récolte (jardin). Pictos. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "comprendre-les-engrais",
+    "lire-une-etiquette-d-engrais",
+    "exces-d-engrais",
+    "accumulation-de-sels",
+    "mesurer-l-ec",
+    "compost",
+    "vermicompost",
+    "substrat",
+    "hygiene-du-materiel"
+  ],
+  "tags": [
+    "engrais",
+    "mineral",
+    "organique"
+  ],
+  "screens": [
+    {
+      "id": "deux-familles",
+      "icon": "package",
+      "title": {
+        "fr": "Deux familles d’engrais"
+      },
+      "text": {
+        "fr": "Un engrais minéral est fabriqué ou extrait, et se dissout dans l'eau. Un engrais organique vient de plantes ou d'animaux, comme le fumier, la farine d'os ou l'émulsion de poisson."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : les engrais synthétiques ne viennent ni d'animaux ni de plantes et ne contiennent pas de carbone, alors que les organiques en contiennent et viennent d'êtres vivants : fumier, farine d'os ou de sang, émulsion de poisson. UF/IFAS : les engrais inorganiques sont extraits ou synthétisés à partir de matières non vivantes, les organiques dérivent de plantes et d'animaux. UNH précise que « organique » est employé ici au sens de « d'origine naturelle ». Ohio State rappelle que les mots sont confus : des produits d'origine minérale, comme le calcaire ou le phosphate naturel, sont acceptés en agriculture biologique, et le sens chimique et le sens réglementaire de « organique » ne se recouvrent pas toujours. « Minéral » traduit ici « inorganique »."
+        },
+        "sources": [
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Types of fertilizer",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/fertilizer/types-of-fertilizer/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vite-ou-lentement",
+      "icon": "timer",
+      "title": {
+        "fr": "Vite ou lentement"
+      },
+      "text": {
+        "fr": "Un engrais minéral dissous est prêt à être pris par les racines tout de suite. Un engrais organique doit d'abord être transformé par de petits êtres vivants invisibles du terreau, les microbes, et cela prend des jours ou des semaines."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : les engrais inorganiques sont souvent rapides ou solubles, mais peuvent aussi être faits pour libérer lentement. Les organiques sont en général à libération lente, car les microbes doivent les décomposer, ce qui peut prendre des jours ou des semaines. UNH : les racines ne prennent que des particules minuscules chargées, les ions, alors que les engrais organiques sont faits de grosses molécules que les microbes doivent d'abord briser. Ohio State : la température et l'eau disponible changent l'activité des microbes, donc la vitesse à laquelle un engrais organique libère ses éléments. Ces fiches parlent des plantes en général, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-un-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Dans un pot, un retard possible"
+      },
+      "text": {
+        "fr": "Dans un terreau sans terre de jardin, les microbes peuvent mettre du temps à devenir assez nombreux. Un engrais organique peut alors agir plus tard que prévu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Organique solide : lent, dépend de l'humidité et de la chaleur"
+          },
+          {
+            "fr": "Organique liquide : plus rapide que le solide, odeur possible"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UNH (fiche sur les plantes en conteneur) : dans un mélange sans terre, il peut falloir du temps aux microbes pour devenir assez nombreux et assez variés. Pour une culture courte, ce retard peut donner des plants chétifs et en manque. Ajouter environ 10 % d'un bon compost, qui n'a ni forte odeur, ni chaleur, ni aspect visqueux, aide les microbes. Les engrais organiques solides peuvent être plus chers, lourds, et leur libération dépend de l'humidité et de la température, les liquides organiques sont plus disponibles mais coûtent plus cher et peuvent sentir. La fiche ne parle pas du piment et ne donne ni dose ni délai chiffré."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doser",
+      "icon": "scales",
+      "title": {
+        "fr": "Doser : pas pareil"
+      },
+      "text": {
+        "fr": "Un engrais minéral a une composition connue, donc sa dose est facile à suivre, mais en donner trop abîme plus vite la plante. Un engrais organique varie davantage, surtout le fumier, donc sa dose est plus difficile à prévoir."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : pour les engrais inorganiques, la teneur standardisée permet de calculer la dose précisément, mais le risque de dégât par surdose est plus élevé. Pour les organiques, la teneur en éléments est faible par kilo de produit, et celle du fumier varie selon l'animal, son âge et son alimentation, ce qui rend la dose plus difficile à fixer. UNH : un engrais soluble peut brûler les plantes s'il est mal mélangé. Aucune dose n'est donnée ici : elle dépend du produit et de son étiquette."
+        },
+        "sources": [
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-deux-brulent",
+      "icon": "fire",
+      "title": {
+        "fr": "Les deux peuvent brûler"
+      },
+      "text": {
+        "fr": "Aucun des deux n'est sans risque pour les racines. Un mélange trop fort brûle, et un fumier frais ou un compost pas fini peut brûler racines et feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "UNH : un engrais soluble peut brûler s'il est mal mélangé. Colorado State : le fumier frais ou le compost non fini peut contenir beaucoup d'ammoniac, et il faut éviter les produits qui sentent l'ammoniac, car ils peuvent brûler racines et feuilles. Le fumier, le compost de fumier et les boues peuvent aussi être riches en sels qui gênent la croissance. Ohio State : certains engrais organiques peuvent faire monter les sels du terreau au-dessus du niveau acceptable, ce qui rend la mesure de l'EC très utile. Colorado State parle du jardin : aucune fiche lue ne donne la quantité sûre pour un pot. Voir les pages « Excès d'engrais » et « Accumulation de sels »."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, Vegetable gardens: soil management and fertilization (GardenNotes 711)",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hygiene",
+      "icon": "glove",
+      "title": {
+        "fr": "Hygiène des organiques"
+      },
+      "text": {
+        "fr": "Un engrais fait d'animaux, comme le fumier, peut porter des microbes qui rendent malade. Lave-toi les mains après l'avoir touché et garde-le loin de ta bouche et de la nourriture."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lave-toi les mains après."
+          },
+          {
+            "fr": "Range le sac fermé, au sec, à l'abri des petites bêtes."
+          },
+          {
+            "fr": "Lave les fruits avant de les manger."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de fumier frais pendant que les fruits grossissent."
+          },
+          {
+            "fr": "Pas de produit qui sent fort l'ammoniac."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : la sécurité alimentaire est un vrai sujet avec les engrais organiques. Pour un engrais d'origine animale, laisser au moins 120 jours entre l'apport et la récolte si la partie mangée touche le sol, et au moins 90 jours dans le cas contraire. Colorado State : à cause d'E. coli, appliquer le fumier frais au moins quatre mois avant la récolte. Ces délais viennent du jardin : aucune fiche lue ne donne de délai pour un piment en pot. Ohio State : ranger les engrais organiques au sec, dans des contenants qui les protègent des animaux nuisibles. Se laver les mains, laver les fruits avant de les manger et un adulte pour manipuler sont des conseils de bon sens, donnés par prudence : aucune fiche lue ne les chiffre pour un pot."
+        },
+        "sources": [
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, Vegetable gardens: soil management and fertilization (GardenNotes 711)",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-deux-marchent",
+      "icon": "check",
+      "title": {
+        "fr": "Les deux marchent"
+      },
+      "text": {
+        "fr": "Les deux familles nourrissent une plante. On les choisit selon la vitesse voulue, le prix, la facilité et ce que l'on trouve, et on peut aussi les combiner."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska : on peut choisir l'un ou l'autre selon ses préférences, son budget, sa facilité d'emploi et la disponibilité, avec une bonne réponse des plantes, ou combiner les deux. UF/IFAS : ajouter un engrais rapide à un engrais organique pour un apport rapide d'azote, et beaucoup de jardiniers combinent plusieurs engrais et techniques. UNH liste quatre combinaisons en pot, avec leurs avantages et leurs défauts : engrais soluble, engrais à libération lente enrobé, solide organique ou liquide organique dans un terreau avec du compost. Aucune étude lue ne compare les deux familles sur un piment en pot. Ohio State a mené des essais sur des plantes en pot (pétunias, géraniums, basilic) : les plantes étaient parfois un peu plus petites avec un engrais organique, mais toujours vendables. Ce ne sont pas des piments."
+        },
+        "sources": [
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Types of fertilizer",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/fertilizer/types-of-fertilizer/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

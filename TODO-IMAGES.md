@@ -2133,3 +2133,30 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un index adulte, vu de côté, s'apprête à effleurer une fleur blanche de piment ouverte, attachée à la plante, les pétales légèrement flous comme s'ils vibraient. Aucun texte, aucune marque, aucune flèche.
+
+
+## Nutrition, lot 2.10 — 2026-12-05
+
+### guide/exces-d-engrais/bord-de-feuille-brule.webp
+- Statut : todo
+- Écran : exces-d-engrais / les-signes
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une feuille de piment verte dont le bord et le bout sont bruns et secs, le reste de la feuille vert sain, sur un fond de feuillage flou. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/manque-d-engrais-la-plante-palit-etape-par-etape/feuilles-du-bas-jaunes.webp
+- Statut : todo
+- Écran : manque-d-engrais-la-plante-palit-etape-par-etape / le-bas-d-abord
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune plant de piment en pot vu de côté : les deux feuilles du bas sont d'un jaune uniforme, les feuilles du haut sont d'un vert plus franc. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/engrais-mineral-ou-organique/deux-engrais-cote-a-cote.webp
+- Statut : todo
+- Écran : engrais-mineral-ou-organique / deux-familles
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, deux petits bols côte à côte : des granulés minéraux blancs et bleutés à gauche, un engrais organique brun et grumeleux à droite. Aucun texte, aucune marque, aucune flèche, aucune main.

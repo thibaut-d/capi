@@ -1,0 +1,278 @@
+{
+  "id": "exces-d-engrais",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Excès d'engrais"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un excès d'engrais et ce qu'on fait : arrêter, vérifier, rincer."
+  },
+  "brief": {
+    "fr": "Maryland (B) : signes de sels solubles, rinçage au volume du pot, remplacer le terreau d'un petit pot. Maryland tunnel (B, piments) : arrêter tout engrais, drainage, rincer lentement. Colorado State (B). Ask Extension (C) : racines brûlées, arrosage par le haut. NMSU (B) : azote en excès, feuilles aux dépens des fruits. Signes à recouper (bords bruns, racines). Aucune dose, aucune durée. Pictos. Sources : sources/guide/10-nutrition/sources.md, section Pages du lot Nutrition (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "accumulation-de-sels",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "bords-des-feuilles-bruns",
+    "mesurer-l-ec",
+    "lire-une-etiquette-d-engrais",
+    "comprendre-les-engrais",
+    "quand-commencer-l-engrais",
+    "drainage-et-eau-stagnante",
+    "racines-brunes"
+  ],
+  "tags": [
+    "engrais",
+    "exces",
+    "sels"
+  ],
+  "screens": [
+    {
+      "id": "plus-n-est-pas-mieux",
+      "icon": "scales",
+      "title": {
+        "fr": "Plus n'est pas mieux"
+      },
+      "text": {
+        "fr": "Donner plus d'engrais ne fait pas pousser plus. Chez le piment, trop d'azote donne beaucoup de feuilles et moins de fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (guide du piment chile au jardin) : trop stimuler la plante avec de l'azote donne une croissance de feuillage excessive aux dépens des fruits. Colorado State (potager) : de fortes quantités d'azote favorisent la croissance aux dépens de la fructification. Ces deux fiches parlent du jardin, pas d'un piment en pot, et ne donnent pas la quantité qui fait basculer. Maryland ajoute que l'excès d'engrais, les apports trop fréquents et l'emploi incorrect de concentrés provoquent un excès de sels solubles : voir l'écran suivant."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, Vegetable gardens: soil management and fertilization (GardenNotes 711)",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Les signes possibles"
+      },
+      "text": {
+        "fr": "Un excès d'engrais laisse des sels, de petits grains dissous qui restent dans le terreau. Ces signes peuvent venir de ce trop-plein, mais aucun n'est sûr à lui seul."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bout et bord des feuilles bruns ou secs"
+          },
+          {
+            "fr": "Croissance ralentie, feuilles du bas qui tombent"
+          },
+          {
+            "fr": "Plante molle, flétrie malgré un terreau mouillé"
+          },
+          {
+            "fr": "Croûte blanche sur le terreau"
+          },
+          {
+            "fr": "Racines abîmées au bout"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (plantes d'intérieur) : les signes typiques sont le brunissement ou le dessèchement du bout et du bord des feuilles, mais aussi une croissance réduite, la chute des feuilles du bas, la mort du bout des racines et le flétrissement. Parfois, un jaunissement ou un arrêt de croissance. Les racines peuvent se dessécher et pourrir. Les sels peuvent former une croûte blanche en surface, surtout après un arrosage par le bas, et faire tomber la tige au ras du terreau. Colorado State ajoute des feuilles flétries même quand le terreau est humide. Maryland (piments sous tunnel) : des bords bruns ou secs, surtout sur les vieilles feuilles qui peuvent s'enrouler, sont l'étape au-dessus d'un stress salin plus général, et le diagnostic reste présomptif. Ces fiches parlent de plantes d'intérieur et de culture sous tunnel, pas d'un piment en pot, et elles ne classent pas les signes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, High soluble salts a problem in some high tunnels (Brust, 2021)",
+            "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-d-abord",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde avant de rincer"
+      },
+      "text": {
+        "fr": "Les mêmes feuilles brunes viennent aussi d'un manque ou d'un excès d'eau, d'une humidité de l'air trop basse ou de racines abîmées. Cherche ces causes d'abord."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "L'engrais : quand et combien en as-tu donné ?"
+          },
+          {
+            "fr": "L'eau : le terreau reste-t-il trempé, ou sèche-t-il à fond ?"
+          },
+          {
+            "fr": "Le blanc : y a-t-il une croûte sur le terreau ou le bord du pot ?"
+          },
+          {
+            "fr": "L'EC : fais mesurer la richesse en sels par un adulte (page « Mesurer l'EC »)."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension (réponse de l'Université du Maryland, piments en godets) : le bord des feuilles qui sèche peut venir d'un excès ou d'un manque d'eau, de racines abîmées ou d'une humidité de l'air trop faible, et un excès d'engrais peut abîmer les racines, ce qui fait apparaître des signes de manque. Les pages « Bords des feuilles bruns » et « Accumulation de sels » détaillent les contrôles et la mesure de l'EC. L'ordre des quatre contrôles suit la facilité de les faire : aucune source lue ne classe ces causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension (réponse de l’Université du Maryland), pepper seedlings with yellow leaves",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arreter",
+      "icon": "timer",
+      "title": {
+        "fr": "Arrête l'engrais"
+      },
+      "text": {
+        "fr": "Si tu soupçonnes un excès, ne donne plus d'engrais le temps de rincer et de vérifier. Quand tu en redonneras, suis la dose et le rythme de l'étiquette, pas plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (piments sous tunnel) : en cours de saison, arrêter tout engrais jusqu'à ce que les sels redescendent à un niveau acceptable, assurer le drainage et rincer. Maryland (plantes d'intérieur) : employer la bonne analyse, à la bonne dose et à la bonne fréquence. Ask Extension : réduire la dose ou la fréquence peut aider. Aucune source lue ne donne la durée de l'arrêt, ni la dose de reprise pour un piment en pot : elles dépendent de la mesure de l'EC et de l'étiquette du produit."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, High soluble salts a problem in some high tunnels (Brust, 2021)",
+            "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (réponse de l’Université du Maryland), pepper seedlings with yellow leaves",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rincer",
+      "icon": "droplet",
+      "title": {
+        "fr": "Rince par le haut"
+      },
+      "text": {
+        "fr": "Verse de l'eau claire sur le dessus du terreau et laisse-la sortir par les trous du fond. Recommence plusieurs fois, avec au moins le volume du pot à chaque fois."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vérifie que les trous du fond laissent sortir l'eau."
+          },
+          {
+            "fr": "Vide la soucoupe après chaque rinçage."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rince pas un pot sans trous."
+          },
+          {
+            "fr": "Ne laisse pas le pot tremper dans l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (plantes d'intérieur) : rincer un grand pot en arrosant avec de l'eau claire, la laisser couler par le bas, répéter plusieurs arrosages d'un volume au moins égal à celui du pot. Une autre fiche du Maryland parle d'au moins trois fois le volume du pot, laissé s'égoutter complètement, et déconseille l'arrosage par le bas et les pots sans trous. Colorado State : gratter la croûte blanche et un peu de terreau de surface sans abîmer les racines, puis remplir le pot d'eau tiède deux fois, en laissant bien couler entre chaque. Maryland (piments sous tunnel) : verser l'eau lentement, pendant plusieurs jours, pour qu'elle s'infiltre sans ruisseler. Les volumes diffèrent d'une fiche à l'autre. Aucune ne parle d'un piment en pot et aucune ne donne un nombre d'arrosages sûr : un rinçage se contrôle ensuite par une mesure de l'EC, voir « Accumulation de sels ». Ask Extension : arroser par le haut chasse les sels, ce que ne fait pas l'arrosage par le bas."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, High soluble salts a problem in some high tunnels (Brust, 2021)",
+            "url": "https://extension.umd.edu/resource/high-soluble-salts-problem-some-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (réponse de l’Université du Maryland), pepper seedlings with yellow leaves",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau-neuf",
+      "icon": "pot",
+      "title": {
+        "fr": "Si rincer ne suffit pas"
+      },
+      "text": {
+        "fr": "Dans un petit pot, un terreau très chargé en sels peut être remplacé par du terreau neuf. Fais-le avec un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland (plantes d'intérieur) : les petits pots dont le terreau est très chargé en sels doivent voir leur terreau remplacé. Colorado State : dans les cas extrêmes, changer le terreau et rempoter. Les deux fiches parlent de plantes d'intérieur : elles ne disent pas à partir de quelle taille de pot ou de quel niveau d'EC on remplace, et aucune ne parle du piment. Demander à un adulte de le faire avec soi est un conseil de bon sens, donné par prudence. La page « Quand rempoter » explique le geste."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes",
+            "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
