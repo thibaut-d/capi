@@ -1,0 +1,226 @@
+{
+  "id": "conserver-des-piments-frais",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Conserver des piments frais"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras garder tes piments frais au frigo quelques semaines, et repérer ce qui les abîme."
+  },
+  "brief": {
+    "fr": "Page d'action courte. Sources B : USU (piment frais au frigo, 2 à 3 semaines), UMN (une semaine ou plus ; froid : peau creusée), OSU EC 1227 (1 à 2 semaines, 45-50 °F), NMSU H-235 (commercial : 45-50 °F, 2 à 3 semaines, dégâts du froid, soleil, perte d'eau), Kentucky (poivron : 2 semaines). WSU brouillon (C) seul pour « non lavés, sac aéré, endroit le plus chaud ». Moisissure : jeter (FSIS : fruit couvert de moisissure, ne pas sentir) ; FSIS permet de couper les légumes fermes comme le poivron mais ne nomme pas le piment fort : pas de « couper ». Pas de durée de congélation ici (page Congeler). Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "congeler-des-piments",
+    "secher-des-piments",
+    "huile-pimentee",
+    "que-faire-de-ma-recolte-vue-d-ensemble",
+    "recolter",
+    "comment-recolter",
+    "manipuler-un-piment-tres-fort"
+  ],
+  "tags": [
+    "conservation",
+    "frigo",
+    "recolte"
+  ],
+  "screens": [
+    {
+      "id": "trier",
+      "icon": "check",
+      "title": {
+        "fr": "Range des piments sains"
+      },
+      "text": {
+        "fr": "Garde au frais seulement des piments fermes, sans tache molle ni moisissure. Si un fruit est moisi, jette-le sans le respirer de près, puis lave-toi les mains."
+      },
+      "details": {
+        "text": {
+          "fr": "USU et NMSU (E-324) : choisir des piments mûrs, lourds pour leur taille, lisses, frais et croquants ; éviter la peau ratatinée, la moisissure, les taches molles et les meurtrissures. USDA FSIS : si un aliment est couvert de moisissure, le jeter ; ne pas le sentir, cela peut gêner la respiration ; la moisissure se propage vite dans les fruits et légumes, et ses racines peuvent être profondes et difficiles à voir ; regarder aussi les aliments voisins. FSIS dit que les légumes fermes à faible humidité, comme le poivron, peuvent être coupés autour d'une petite tache (au moins 2,5 cm autour et en dessous) ; il ne nomme pas le piment fort, petit et fin : cette page ne propose pas de couper et dit de jeter, par prudence. Se laver les mains après est une prudence de la page, sans source lue."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "USDA FSIS, Molds on food: are they dangerous?",
+            "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frigo",
+      "icon": "ice",
+      "title": {
+        "fr": "Au frigo, non lavés"
+      },
+      "text": {
+        "fr": "Mets les piments non lavés dans un sac en plastique percé de petits trous, à l'endroit le plus chaud du frigo. Lave-les juste avant de les manger."
+      },
+      "details": {
+        "text": {
+          "fr": "WSU (brouillon, grade C, seule source pour ce geste) : réfrigérer les piments non lavés, dans un sac en plastique aéré, à l'endroit le plus chaud du frigo, et les rincer juste avant de les manger. NMSU H-235 (stockage commercial de piments néo-mexicains) : un film plastique à petites perforations réduit la perte d'eau tout en laissant l'air passer. Penn State : tout légume se lave avant d'être mangé ou conservé. Les fiches lues ne disent pas pourquoi laver juste avant : la page garde le conseil de WSU sans le chiffrer. USU et UMN disent seulement de les garder au réfrigérateur."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens (brouillon)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "NMSU, H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duree",
+      "icon": "clock",
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Au frigo, un piment frais se garde en général de une à trois semaines. Regarde-les souvent, et jette ceux qui sont moisis."
+      },
+      "figure": {
+        "value": "1 à 3",
+        "unit": "semaines",
+        "label": {
+          "fr": "au frigo, selon le piment"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Les durées lues diffèrent : OSU (EC 1227, piments en général) et WSU (brouillon) une à deux semaines, dans des conditions fraîches et humides de 45 à 50 °F (7 à 10 °C) et 85 à 90 % d'humidité ; UMN une semaine ou plus au réfrigérateur ; USU jusqu'à 2 à 3 semaines pour le piment frais ; NMSU H-235 (stockage commercial, piments néo-mexicains, 45 à 50 °F) 2 à 3 semaines pour la plupart des piments frais ; Kentucky State, pour le poivron, jusqu'à 2 semaines. Aucune fiche lue ne donne de durée par variété ni selon le piquant. La page garde la fourchette entière."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          },
+          {
+            "label": "Kentucky State University, Bell pepper fact sheet",
+            "url": "https://www.kysu.edu/documents/college-of-agriculture-communities-the-sciences/urban-ag/Bell%20Pepper%20Fact%20Sheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens (brouillon)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "froid",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le froid abîme la peau"
+      },
+      "text": {
+        "fr": "Le piment supporte mal le froid : trop longtemps au frigo, sa peau se creuse de petits trous. Il peut aussi ramollir et pourrir plus vite."
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : les piments sont sensibles au froid et leur peau peut se marquer de creux après trop de temps au réfrigérateur. NMSU H-235 : les dégâts du froid apparaissent sous 45 à 50 °F ; signes : ramollissement, creux, plus grande sensibilité à la pourriture ; la congélation abîme à 32 °F (0 °C). Ces repères viennent du stockage de piments néo-mexicains ; aucune fiche lue ne donne le nombre de jours au frigo avant les premiers creux. WSU (brouillon) : placer les piments à l'endroit le plus chaud du frigo."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens (brouillon)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "Pas au soleil ni au chaud"
+      },
+      "text": {
+        "fr": "Hors du frigo, un piment vert perd son eau, se ratatine et change de couleur en quelques jours. Au soleil, il peut aussi brûler."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-235 (piment vert néo-mexicain, contexte commercial) : un piment vert frais perd vite son eau après la récolte, se ratatine et change de couleur en quelques jours s'il n'est pas réfrigéré ; plus d'une heure en plein soleil peut causer coup de soleil et dégâts de chaleur ; en caisse, la perte de poids est de 3,5 % par jour à 75 °F (24 °C) contre 0,5 % à 46 °F (8 °C) ; au-dessus de 70 °F (21 °C), le mûrissement s'accélère. Les fiches lues ne comparent pas les types de piments."
+        },
+        "sources": [
+          {
+            "label": "NMSU, H-235, Postharvest handling of fresh chiles",
+            "url": "https://pubs.nmsu.edu/_h/H235/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-longtemps",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Pour garder plus longtemps"
+      },
+      "text": {
+        "fr": "Au bout de quelques semaines, congèle ou sèche tes piments : ce sont deux autres pages. Ne les mets pas frais dans de l'huile : voir Huile pimentée."
+      },
+      "details": {
+        "text": {
+          "fr": "Renvois seulement, aucune source nouvelle : pages « Congeler des piments », « Sécher des piments » et « Huile pimentée » (risque de botulisme avec des aliments peu acides frais dans l'huile). Les durées de congélation ne sont pas reprises ici."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

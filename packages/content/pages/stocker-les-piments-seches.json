@@ -1,0 +1,231 @@
+{
+  "id": "stocker-les-piments-seches",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Stocker les piments séchés"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ranger tes piments séchés dans un bocal sec et repérer ce qui doit les faire jeter."
+  },
+  "brief": {
+    "fr": "Page d'action sous règle de sécurité. Sources B : NCHFP (refroidir, contenants, petites quantités, frais sec sombre, 4 mois à 1 an qualité, légumes moitié moins que les fruits, vérifier souvent, moisi jeté), CSU Preserve Smart (piments forts : 6 à 12 mois, étiquette, frigo ou congélateur possibles), Penn State, OSU (vitamine A sensible à la lumière), FSIS. Durées = qualité, pas sécurité : dit. Aucune source B lue sur la poudre : renvoyée à la page poudre, règles des aliments séchés en général par prudence. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "reconnaitre-un-piment-parfaitement-sec",
+    "secher-des-piments",
+    "faire-de-la-poudre",
+    "huile-pimentee",
+    "congeler-des-piments"
+  ],
+  "tags": [
+    "sechage",
+    "conservation",
+    "stockage",
+    "securite alimentaire"
+  ],
+  "screens": [
+    {
+      "id": "froid",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Range-les froids"
+      },
+      "text": {
+        "fr": "Laisse les piments séchés refroidir complètement avant de les ranger. Chauds, ils font de la buée, et cette eau peut les faire moisir."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : refroidir complètement ; un aliment chaud transpire, ce qui peut fournir assez d'eau pour que la moisissure se développe. Fiche sur les aliments séchés en général, à laquelle CSU renvoie pour le piment fort."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bocal",
+      "icon": "container",
+      "title": {
+        "fr": "Un bocal propre et sec"
+      },
+      "text": {
+        "fr": "Mets-les dans un bocal en verre propre et bien sec, avec un couvercle qui ferme bien. Remplis-le sans écraser les piments."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : des bocaux de conserve propres et secs, des boîtes de congélation à couvercle bien ajusté ou des sacs de congélation, ou l'emballage sous vide ; contenants à l'épreuve des insectes ; tasser sans écraser ; le verre est excellent car l'eau qui se dépose à l'intérieur se voit facilement. CSU (piments) : contenants ou sacs étanches à l'humidité et à la vapeur. Penn State : contenants hermétiques pour que les légumes n'absorbent pas l'humidité de l'air. USU : sacs en plastique ou bocaux en verre, à température ambiante. Écrire la variété et la date sur le bocal : CSU demande d'étiqueter (nom, date, traitement)."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying fruits and vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petits",
+      "icon": "package",
+      "title": {
+        "fr": "Plusieurs petits bocaux"
+      },
+      "text": {
+        "fr": "Répartis les piments dans plusieurs petits bocaux plutôt qu'un grand. Chaque fois qu'on ouvre un bocal, de l'air humide entre et abîme les piments."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : emballer des quantités qu'on utilisera d'un coup ; à chaque réouverture, l'aliment est exposé à l'air et à l'humidité, ce qui baisse la qualité et peut mener à l'altération. Fiche pour les aliments séchés en général."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lieu",
+      "icon": "window",
+      "title": {
+        "fr": "Au frais, au sec, au noir"
+      },
+      "text": {
+        "fr": "Pose le bocal dans un placard frais, sec et sombre, loin de la cuisinière. Plus il fait chaud, moins les piments gardent leur qualité."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : stocker les aliments séchés dans des endroits frais, secs et sombres ; la chaleur joue sur la qualité, plus il fait chaud, plus la durée de stockage baisse. OSU (Ohio) : la vitamine A, présente dans les poivrons, est sensible à la lumière, donc à garder à l'abri. CSU (piments) : on peut aussi les ranger au réfrigérateur ou au congélateur. « Loin de la cuisinière » est une prudence de la page, sans source lue."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, HYG-5347, Drying fruits and vegetables",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-5347",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duree",
+      "icon": "clock",
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Les piments séchés gardent leur qualité de quelques mois à un an. Plus il fait chaud, moins longtemps."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : les durées conseillées pour les aliments séchés vont de 4 mois à 1 an ; la plupart des fruits séchés se gardent 1 an à 60 °F (16 °C) et 6 mois à 80 °F (27 °C) ; les légumes ont environ la moitié de la durée de vie des fruits. CSU (légumes séchés et piments, bien rangés) : 6 à 12 mois. Ces durées parlent de la qualité, pas de la sécurité : un aliment moisi se jette quelle que soit sa date. Aucune fiche lue ne donne de durée propre au piment fort seul, ni à la poudre."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "surveiller",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde-les de temps en temps"
+      },
+      "text": {
+        "fr": "Regarde le bocal de temps en temps : de la buée dedans veut dire que l'eau est revenue. Mange ces piments vite, ou remets-les à sécher."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : des aliments emballés très secs peuvent s'abîmer si l'eau revient pendant le stockage ; les vérifier souvent ; le verre montre l'humidité qui se dépose ; des aliments touchés par l'humidité mais pas abîmés s'utilisent tout de suite ou se sèchent à nouveau et se remballent."
+        },
+        "sources": [
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jeter",
+      "icon": "shield",
+      "title": {
+        "fr": "Moisi ou mauvaise odeur : jette"
+      },
+      "text": {
+        "fr": "Si tu vois du duvet ou des taches, ou si ça sent mauvais, jette les piments sans les respirer de près. Si tu vois des insectes, jette aussi, par prudence."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : jeter les aliments qui ont une mauvaise odeur ou des traces de moisissure. NCHFP : jeter les aliments moisis ; les aliments séchés sont exposés aux insectes, mais la fiche ne dit pas quoi faire d'un bocal où l'on en voit : jeter est une prudence de la page. USDA FSIS : ne pas sentir un aliment moisi de près, cela peut gêner la respiration. Voir « Reconnaître un piment parfaitement sec » pour le test du bocal."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          },
+          {
+            "label": "USDA FSIS, Molds on food: are they dangerous?",
+            "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
