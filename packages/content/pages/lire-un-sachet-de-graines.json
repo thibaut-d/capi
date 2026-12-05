@@ -15,7 +15,7 @@
       "id": "ce-qu-on-y-trouve",
       "icon": "label",
       "title": { "fr": "Ce qu'on trouve dessus" },
-      "text": { "fr": "Un sachet donne le nom de la plante et de la variété, le vendeur, souvent une date et un numéro de lot. Les mentions ne sont pas les mêmes d'un vendeur à l'autre." },
+      "text": { "fr": "Un sachet donne le nom de la plante et de la variété, le vendeur, et parfois une date et un numéro de lot. Les mentions ne sont pas les mêmes d'un vendeur à l'autre." },
       "block": {
         "kind": "keyPoints",
         "items": [
@@ -104,10 +104,11 @@
       "id": "la-regle-americaine",
       "icon": "shield",
       "figure": { "value": "55", "unit": "%", "label": { "fr": "minimum pour le piment, aux États-Unis" } },
-      "title": { "fr": "Ce que dit la règle officielle" },
-      "text": { "fr": "Aux États-Unis, un lot de piment doit germer à 55 % au moins. En dessous, le sachet doit écrire « Below Standard » (sous la norme) et le vrai pourcentage." },
+      "title": { "fr": "La règle américaine" },
+      "text": { "fr": "Aux États-Unis, un lot de piment est censé germer à 55 % au moins. En dessous, le sachet doit écrire « Below Standard » (sous la norme) et le vrai pourcentage." },
+      "block": { "kind": "infoRow", "items": [ { "fr": "En Europe, une règle existe aussi, mais son chiffre n'a pas pu être lu." } ] },
       "details": {
-        "text": { "fr": "7 CFR 201.31 (règlement de la loi fédérale sur les semences, vente entre États) : norme minimale de germination du piment, 55 %, graines dures comprises. 7 CFR 201.29 : un sachet d'une livre ou moins dont la germination atteint la norme n'a pas à porter le pourcentage ni la date du test ; sous la norme, il doit porter « Below Standard » en caractères d'au moins 8 points, avec le pourcentage de germination et celui de graines dures. Un sachet américain sans pourcentage est donc, selon cette règle, au moins à 55 %. Cette règle ne vaut qu'aux États-Unis ; aucune norme européenne chiffrée pour le piment n'a été lue (les tableaux de la directive de 2002 sont vides dans la copie lue, et ses modifications ultérieures ne sont pas relues). 55 % est un plancher légal : le World Vegetable Center juge 85 % souhaitable pour des producteurs de semences." },
+        "text": { "fr": "7 CFR 201.31 (règlement de la loi fédérale sur les semences, vente entre États) : norme minimale de germination du piment, 55 %, graines dures comprises. 7 CFR 201.29 : un sachet d'une livre ou moins dont la germination atteint la norme n'a pas à porter le pourcentage ni la date du test ; sous la norme, il doit porter « Below Standard » en caractères d'au moins 8 points, avec le pourcentage de germination et celui de graines dures. Un sachet américain sans pourcentage est donc, selon cette règle, au moins à 55 %. Cette règle ne vaut qu'aux États-Unis ; la directive 2002/55/CE renvoie à une faculté germinative minimale fixée à son annexe II, dont le tableau est vide dans la copie lue ; aucune norme européenne chiffrée pour le piment n'a été lue (les tableaux de la directive de 2002 sont vides dans la copie lue, et ses modifications ultérieures ne sont pas relues). 55 % est un plancher légal : le World Vegetable Center juge 85 % souhaitable pour des producteurs de semences." },
         "sources": [
           { "label": "7 CFR 201.31, Minimum germination standards for vegetable seeds", "url": "https://www.law.cornell.edu/cfr/text/7/201.31", "grade": "B" },
           { "label": "7 CFR 201.29, Germination of vegetable seed in containers of 1 pound or less", "url": "https://www.law.cornell.edu/cfr/text/7/201.29", "grade": "B" },
@@ -132,20 +133,21 @@
       "id": "enrobees-et-traitees",
       "icon": "package",
       "title": { "fr": "Graines enrobées ou traitées" },
-      "text": { "fr": "Des graines peuvent être enrobées : une couche les rend plus grosses et plus faciles à poser. Elles peuvent aussi être traitées avec un produit, et l'étiquette doit alors le dire." },
+      "text": { "fr": "Des graines peuvent être enrobées : une couche les rend plus grosses et plus faciles à poser. Elles peuvent aussi être traitées avec un produit, et aux États-Unis l'étiquette doit alors le dire." },
       "block": {
         "kind": "doDont",
         "do": [
           { "fr": "Lis l'étiquette : cherche « traité » ou « treated »." },
-          { "fr": "Après avoir touché des graines traitées, lave-toi les mains." }
+          { "fr": "Mets des gants pour semer des graines traitées, puis lave-toi les mains." },
+          { "fr": "Garde le sachet hors de portée des petits enfants et des animaux." }
         ],
         "dont": [
-          { "fr": "Ne mets jamais des graines traitées à la bouche." },
+          { "fr": "Ne mets jamais des graines traitées à la bouche, et ne les prends pas pour des bonbons." },
           { "fr": "Ne laisse pas le terreau d'une graine enrobée sécher." }
         ]
       },
       "details": {
-        "text": { "fr": "University of Illinois Extension : une graine enrobée (« pelleted ») est petite ou irrégulière et reçoit un enrobage inerte qui augmente son poids et sa taille ; l'enrobage est souvent coloré ; il protège des oiseaux et des rongeurs ; deux précautions : garder le milieu humide sans le détremper, et utiliser les graines dans la saison de l'achat. Nebraska Extension : l'enrobage change le prix et le nombre de graines par sachet. Règlement fédéral américain (7 CFR 201.31a) : une graine traitée doit porter l'indication « traitée » avec le nom du produit ; si le produit restant est nocif pour l'être humain ou les vertébrés, une mention supplémentaire est exigée, comme « Do not use for food » ; certaines substances très toxiques imposent un crâne avec tibias et le mot « Poison ». Directive européenne 2002/55/CE : l'étiquette indique les additifs solides et le rapport entre le poids des graines pures et le poids total. « Lave-toi les mains » et « ne mets jamais à la bouche » sont des prudences de la page, non tirées d'une source ; « ne laisse pas sécher » reprend la précaution d'Illinois." },
+        "text": { "fr": "University of Illinois Extension : une graine enrobée (« pelleted ») est petite ou irrégulière et reçoit un enrobage inerte qui augmente son poids et sa taille ; l'enrobage est souvent coloré ; il protège des oiseaux et des rongeurs ; deux précautions : garder le milieu humide sans le détremper, et utiliser les graines dans la saison de l'achat. Nebraska Extension : l'enrobage change le prix et le nombre de graines par sachet. Règlement fédéral américain (7 CFR 201.31a) : une graine traitée doit porter l'indication « traitée » avec le nom du produit ; si le produit restant est nocif pour l'être humain ou les vertébrés, une mention supplémentaire est exigée, comme « Do not use for food » ; certaines substances très toxiques imposent un crâne avec tibias et le mot « Poison ». Directive européenne 2002/55/CE : l'étiquette indique les additifs solides et le rapport entre le poids des graines pures et le poids total. Les gants, « hors de portée », « pas des bonbons », « lave-toi les mains » et « ne mets jamais à la bouche » sont des prudences de la page, non tirées d'une source lue ; en cas de doute, demande à un adulte. Dans la directive européenne lue, seuls les additifs solides sont à indiquer, pas le traitement ; « ne laisse pas sécher » reprend la précaution d'Illinois." },
         "sources": [
           { "label": "University of Illinois Extension, Pelleted seed gives gardeners a sown in advantage (2022)", "url": "https://extension.illinois.edu/news-releases/pelleted-seed-gives-gardeners-sown-advantage", "grade": "B" },
           { "label": "Nebraska Extension, G1953 Understanding the seed packet", "url": "https://extensionpubs.unl.edu/publication/g1953/html/view", "grade": "B" },
