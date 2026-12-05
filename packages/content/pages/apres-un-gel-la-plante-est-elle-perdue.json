@@ -1,90 +1,203 @@
 {
   "id": "apres-un-gel-la-plante-est-elle-perdue",
   "domain": "07-temperature-humidite-et-climat",
-  "title": { "fr": "Après un gel : la plante est-elle perdue ?" },
+  "title": {
+    "fr": "Après un gel : la plante est-elle perdue ?"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras quoi regarder et quoi attendre après un gel, sans arracher trop vite et sans rien promettre." },
-  "brief": { "fr": "Page de patience après un gel, piment ordinaire (annuum, chinense…) : aucune étude de gel sur un Capsicum entier (axe gel, docs/content/frost-tolerance-notes.md, grades A-E : seul C. flexuosum a des survies répétées rapportées par des cultivateurs, toutes sur forum, donc lues ici comme grade E ; rocoto une nuit, grade B de l'axe, ici E). Sources lues pour cette page : NC State Extension (Wayne County) « Care for cold damaged plants » (attendre quelques semaines, test de l'ongle, plantes ligneuses en général), Purdue (Lerner, 2013 : poivrons touchés, repousse attendue depuis le point de croissance, gel léger), Pepperscale (2024, grade D : tissu gelé noircit, feuillage tout noir = perdu, base de tige décolorée = à jeter, plus le gel dure moins la reprise), Hot-Pain (flexuosum 2019 : tiges mortes, racines juteuses, pousses de la motte en juillet ; rocoto 2017 : une nuit passe, deux ou trois tuent ; bois lignifié repousse). Aucune règle ne repose sur un forum ou un blog seul. Aucun seuil de température en degrés dans le texte visible. Aucun délai garanti. Renvois : premieres-gelees, stress-du-au-froid, hiverner-un-piment. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras quoi regarder et quoi attendre après un gel, sans arracher trop vite et sans rien promettre."
+  },
+  "brief": {
+    "fr": "Page de patience après un gel, piment ordinaire (annuum, chinense…) : aucune étude de gel sur un Capsicum entier (axe gel, docs/content/frost-tolerance-notes.md, grades A-E : seul C. flexuosum a des survies répétées rapportées par des cultivateurs, toutes sur forum, donc lues ici comme grade E ; rocoto une nuit, grade B de l'axe, ici E). Sources lues pour cette page : NC State Extension (Wayne County) « Care for cold damaged plants » (attendre quelques semaines, test de l'ongle, plantes ligneuses en général), Purdue (Lerner, 2013 : poivrons touchés, repousse attendue depuis le point de croissance, gel léger), Pepperscale (2024, grade D : tissu gelé noircit, feuillage tout noir = perdu, base de tige décolorée = à jeter, plus le gel dure moins la reprise), Hot-Pain (flexuosum 2019 : tiges mortes, racines juteuses, pousses de la motte en juillet ; rocoto 2017 : une nuit passe, deux ou trois tuent ; bois lignifié repousse). Aucune règle visible ne repose sur Pepperscale (D) seul : le noir est dit non concluant, « peu de chances » reste dans les détails. Aucun seuil de température en degrés dans le texte visible. Aucun délai garanti. Renvois : premieres-gelees, stress-du-au-froid, hiverner-un-piment. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["premieres-gelees", "stress-du-au-froid", "temperature-minimale", "hiverner-un-piment", "plante-vivace", "quand-sortir-les-plants"],
-  "tags": ["gel", "plante gelée", "repousse", "patience"],
+  "related": [
+    "premieres-gelees",
+    "stress-du-au-froid",
+    "temperature-minimale",
+    "hiverner-un-piment",
+    "plante-vivace",
+    "quand-sortir-les-plants"
+  ],
+  "tags": [
+    "gel",
+    "plante gelée",
+    "repousse",
+    "patience"
+  ],
   "screens": [
     {
       "id": "attends",
       "icon": "hourglass",
-      "title": { "fr": "Ne coupe rien tout de suite" },
-      "text": { "fr": "Les dégâts d'un gel mettent parfois quelques semaines à se voir, et de nouvelles pousses peuvent tarder. N'arrache pas et ne taille pas aussitôt." },
+      "title": {
+        "fr": "Ne coupe rien tout de suite"
+      },
+      "text": {
+        "fr": "Les dégâts d'un gel mettent parfois quelques semaines à se voir : n'arrache pas et ne taille pas aussitôt. Ce conseil vient des plantes de jardin en général, et un gel fort peut avoir tué le plant."
+      },
       "details": {
-        "text": { "fr": "NC State Extension (comté de Wayne, plantes de jardin en général) : « attendre, laisser aux plantes le temps de se remettre avant d'évaluer les dégâts » ; même si des dégâts se voient tôt, ne rien tailler pendant quelques semaines ; la taille n'aide pas la plante à se remettre ; beaucoup de plantes gelées repartent. Purdue (Lerner, 2013, après un gel tardif aux dégâts limités) : poivrons, tomates, pétunias et soucis ont pu être « mordus » mais sont censés se remettre, avec une repousse à partir du point de croissance. Ces deux pages ne portent pas spécialement sur le piment, et Purdue décrit un gel aux dégâts limités : elles ne disent pas combien de nuits ni quel froid un piment supporte." },
+        "text": {
+          "fr": "NC State Extension (comté de Wayne, plantes de jardin en général) : « attendre, laisser aux plantes le temps de se remettre avant d'évaluer les dégâts » ; même si des dégâts se voient tôt, ne rien tailler pendant quelques semaines ; la taille n'aide pas la plante à se remettre ; beaucoup de plantes gelées repartent. Purdue (Lerner, 2013, après un gel tardif aux dégâts limités) : poivrons, tomates, pétunias et soucis ont pu être « mordus » mais sont censés se remettre, avec une repousse à partir du point de croissance. Ces deux pages ne portent pas spécialement sur le piment, et Purdue décrit un gel aux dégâts limités : elles ne disent pas combien de nuits ni quel froid un piment supporte."
+        },
         "sources": [
-          { "label": "NC State Extension (Wayne County), Care for cold damaged plants", "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020", "grade": "B" },
-          { "label": "Purdue Extension, Frost a bit late but little harm done (Lerner, 2013)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/frost-a-bit-late-but-little-harm-done/", "grade": "B" }
+          {
+            "label": "NC State Extension (Wayne County), Care for cold damaged plants",
+            "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Frost a bit late but little harm done (Lerner, 2013)",
+            "url": "https://www.purdue.edu/hla/sites/yardandgarden/frost-a-bit-late-but-little-harm-done/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "regarde",
       "icon": "eye",
-      "title": { "fr": "Regarde ce qui est noir" },
-      "text": { "fr": "Les parties gelées noircissent : si une partie du feuillage et le bas de la tige gardent leur couleur normale, c'est bon signe. Si tout est noir et le bas de la tige décoloré, la plante a peu de chances." },
+      "title": {
+        "fr": "Le noir ne dit pas tout"
+      },
+      "text": {
+        "fr": "Les parties gelées noircissent souvent, mais le noir ne dit pas encore si la plante est perdue. Attends, puis regarde ce qui reste vert."
+      },
       "details": {
-        "text": { "fr": "Pepperscale (site de piments, article d'octobre 2024) : les tissus abîmés par le gel noircissent ; il faut regarder quelles parties gardent leur couleur normale ; si tout le feuillage est noir la plante ne repartira pas, des feuilles en partie décolorées laissent une chance, et une tige décolorée à la base est à jeter ; une plante exposée longtemps sous le point de gel a moins de chances. C'est un article de vulgarisation, sans étude ni mesure : nous ne le prenons pas comme règle seul, mais il va dans le sens de NC State (attendre, puis voir ce qui est vivant). Aucune source lue ne dit en combien de jours le noir apparaît." },
+        "text": {
+          "fr": "Pepperscale (site de piments, article de 2024) : les tissus abîmés par le gel noircissent ; il faut regarder quelles parties gardent leur couleur normale ; si tout le feuillage est noir la plante ne repartira pas, des feuilles en partie décolorées laissent une chance, et une tige décolorée à la base est à jeter ; une plante exposée longtemps sous le point de gel a moins de chances. C'est un article de vulgarisation, sans étude ni mesure : nous ne le prenons pas comme règle : le texte visible ne retient que d'attendre, mais il va dans le sens de NC State (attendre, puis voir ce qui est vivant). Aucune source lue ne dit en combien de jours le noir apparaît."
+        },
         "sources": [
-          { "label": "Pepperscale, Will frost kill pepper plants? (2024)", "url": "https://pepperscale.com/will-frost-kill-pepper-plants/", "grade": "D" },
-          { "label": "NC State Extension (Wayne County), Care for cold damaged plants", "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020", "grade": "B" }
+          {
+            "label": "Pepperscale, Will frost kill pepper plants? (2024)",
+            "url": "https://pepperscale.com/will-frost-kill-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "NC State Extension (Wayne County), Care for cold damaged plants",
+            "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "l-ongle",
       "icon": "search",
-      "title": { "fr": "Le test de l'ongle" },
-      "text": { "fr": "Gratte à peine l'écorce de la tige avec l'ongle, à un seul endroit : du vert dessous veut dire vivante, du beige ou du brun veut dire morte. Ce test vient des arbres et des arbustes, pas du piment." },
+      "title": {
+        "fr": "Le test de l'ongle"
+      },
+      "text": {
+        "fr": "Après quelques semaines d'attente, gratte très légèrement la peau de la tige avec l'ongle, à un seul endroit. Ce test vient des arbres et des arbustes, pas du piment : ne t'en sers pas pour arracher."
+      },
       "details": {
-        "text": { "fr": "NC State Extension (comté de Wayne) : on peut savoir si des branches sont mortes en grattant l'écorce avec l'ongle ; du tissu vert dessous veut dire vivant, du tissu beige ou brun veut dire mort ; pour la taille, commencer par le haut et descendre pour voir jusqu'où la plante a été tuée. La page parle d'arbres et d'arbustes. Aucune source lue ne valide ce test sur un piment, dont la tige est moins ligneuse : gratter un seul endroit, légèrement, est une prudence de bon sens, pas une consigne sourcée." },
+        "text": {
+          "fr": "NC State Extension (comté de Wayne) : on peut savoir si des branches sont mortes en grattant l'écorce avec l'ongle ; du tissu vert dessous veut dire vivant, du tissu beige ou brun veut dire mort ; pour la taille, commencer par le haut et descendre pour voir jusqu'où la plante a été tuée. La page parle d'arbres et d'arbustes. Aucune source lue ne valide ce test sur un piment, dont la tige est moins ligneuse : gratter un seul endroit, légèrement, est une prudence de bon sens, pas une consigne sourcée. Une tige de piment, peu ligneuse, peut rester verte sous la peau puis mourir, et gratter peut l'abîmer : le test ne vaut que pour l'endroit gratté."
+        },
         "sources": [
-          { "label": "NC State Extension (Wayne County), Care for cold damaged plants", "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020", "grade": "B" }
+          {
+            "label": "NC State Extension (Wayne County), Care for cold damaged plants",
+            "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020",
+            "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Du vert dessous : cet endroit est peut-être vivant"
+          },
+          {
+            "fr": "Du beige ou du brun : cet endroit est mort, essaie plus haut"
+          }
         ]
       }
     },
     {
       "id": "la-repousse",
       "icon": "plant",
-      "title": { "fr": "Une tige vivante peut repartir" },
-      "text": { "fr": "Si le gel était léger, le plant peut refaire des feuilles à partir de ce qui a survécu, mais on ne peut promettre ni le délai ni le résultat. Garde-le à l'abri d'un nouveau gel." },
+      "title": {
+        "fr": "Une tige vivante peut repartir"
+      },
+      "text": {
+        "fr": "Si le gel était léger, le plant peut refaire des feuilles. On ne peut promettre ni le délai ni le résultat, alors garde-le à l'abri d'un nouveau gel."
+      },
       "details": {
-        "text": { "fr": "Purdue (2013) : après un gel aux dégâts limités, la repousse est attendue à partir du point de croissance. NC State : il peut falloir plus longtemps pour que de nouvelles pousses sortent. Pour la protection contre un nouveau gel, voir « Premières gelées ». Cas de cultivateurs (messages de forum, grade E, une seule espèce chacun, jamais une règle) : sur Hot-Pain, au printemps 2019, des Capsicum flexuosum aux tiges mortes avaient des racines « juteuses jusqu'aux radicelles », deux plants avaient repoussé début juin et le 15 juillet de nouvelles pousses sortaient de la motte ; pour un rocoto en 2017, un cultivateur raconte qu'une nuit de gel est passée et que deux ou trois nuits de suite ont tué, un autre qu'une plante au bois dur a perdu ses pousses vertes puis a repoussé du tronc. Ce sont des récits individuels, sans mesure, sur des espèces rares (flexuosum, rocoto) : ils ne disent rien d'un annuum ou d'un chinense." },
+        "text": {
+          "fr": "Purdue (2013) : après un gel aux dégâts limités, la repousse est attendue à partir du point de croissance. NC State : il peut falloir plus longtemps pour que de nouvelles pousses sortent. Pour la protection contre un nouveau gel, voir « Premières gelées ». Cas de cultivateurs (messages de forum ; le grade E est celui du type de source, des forums, alors que l'axe gel du guide classe le flexuosum plus haut parce que des cultivateurs indépendants rapportent des survies répétées ; jamais une règle) : sur Hot-Pain, une année, des Capsicum flexuosum aux tiges mortes avaient des racines « juteuses jusqu'aux radicelles », deux plants avaient repoussé et, des semaines plus tard, de nouvelles pousses sortaient de la motte ; pour un rocoto en 2017, un cultivateur raconte qu'une nuit de gel est passée et que deux ou trois nuits de suite ont tué, un autre qu'une plante au bois dur a perdu ses pousses vertes puis a repoussé du tronc. Ce sont des récits individuels, sans mesure, sur des espèces rares (flexuosum, rocoto). Des récits de cultivateurs existent aussi pour le chiltepin, un annuum sauvage qui repartirait de la souche : nous ne les avons pas relus pour cette page. Aucun piment ordinaire (annuum ou chinense cultivé) n'est documenté dans les pages lues."
+        },
         "sources": [
-          { "label": "Purdue Extension, Frost a bit late but little harm done (Lerner, 2013)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/frost-a-bit-late-but-little-harm-done/", "grade": "B" },
-          { "label": "NC State Extension (Wayne County), Care for cold damaged plants", "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020", "grade": "B" },
-          { "label": "Hot-Pain, forum : Wie winterhart ist C. flexuosum (page 9, 2019)", "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/page-9", "grade": "E" },
-          { "label": "Hot-Pain, forum : Rocotos, wie viel Kälte vertragen sie (2017)", "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/", "grade": "E" }
+          {
+            "label": "Purdue Extension, Frost a bit late but little harm done (Lerner, 2013)",
+            "url": "https://www.purdue.edu/hla/sites/yardandgarden/frost-a-bit-late-but-little-harm-done/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (Wayne County), Care for cold damaged plants",
+            "url": "https://wayne.ces.ncsu.edu/news/care-for-cold-damaged-plants-2020",
+            "grade": "B"
+          },
+          {
+            "label": "Hot-Pain, forum : Wie winterhart ist C. flexuosum (page 9, 2019)",
+            "url": "https://chiliforum.hot-pain.de/threads/wie-winterhart-ist-c-flexuosum-das-experiment.34346/page-9",
+            "grade": "E"
+          },
+          {
+            "label": "Hot-Pain, forum : Rocotos, wie viel Kälte vertragen sie (2017)",
+            "url": "https://chiliforum.hot-pain.de/threads/rocotos-locotos-wieviel-kaelte-vertragen-sie.32599/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "pas-de-promesse",
       "icon": "scales",
-      "title": { "fr": "Un gel fort et long" },
-      "text": { "fr": "Plus le gel est fort et long, moins la plante a de chances de repartir. On ne sait pas de quel gel un piment ordinaire peut se remettre : aucune promesse." },
+      "title": {
+        "fr": "Un gel fort et long"
+      },
+      "text": {
+        "fr": "Plus le gel est fort et long, moins la plante a de chances de repartir. On ne sait pas de quel gel un piment ordinaire peut se remettre : aucune promesse."
+      },
       "details": {
-        "text": { "fr": "Pepperscale : une plante exposée longtemps sous le point de gel est moins susceptible de se remettre ; la maturité du plant joue. Aucune des pages lues ne donne un gel (une température, une durée) dont un piment annuum ou chinense se remet : SDSU range le piment dans les légumes sans tolérance au gel, à protéger ou à récolter avant même un gel léger, et NMSU le dit très sensible au gel. Les seuls récits de survie lus portent sur des espèces rares (flexuosum, rocoto) et viennent de forums (grade E) : ils ne fondent aucune règle. Nous n'avons pas trouvé d'essai de gel sur un piment entier dans les pages lues, ce qui ne prouve pas qu'il n'en existe pas." },
+        "text": {
+          "fr": "Pepperscale : une plante exposée longtemps sous le point de gel est moins susceptible de se remettre ; la maturité du plant joue. Aucune des pages lues ne donne un gel (une température, une durée) dont un piment annuum ou chinense se remet : SDSU range le piment dans les légumes sans tolérance au gel, à protéger ou à récolter avant même un gel léger, et NMSU le dit très sensible au gel. Les seuls récits de survie lus portent sur des espèces rares (flexuosum, rocoto) et viennent de forums (grade E) : ils ne fondent aucune règle. Nous n'avons pas trouvé d'essai de gel sur un piment entier dans les pages lues, ce qui ne prouve pas qu'il n'en existe pas."
+        },
         "sources": [
-          { "label": "Pepperscale, Will frost kill pepper plants? (2024)", "url": "https://pepperscale.com/will-frost-kill-pepper-plants/", "grade": "D" },
-          { "label": "SDSU Extension, Fall frost tolerance of common vegetables", "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables", "grade": "B" },
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" }
+          {
+            "label": "Pepperscale, Will frost kill pepper plants? (2024)",
+            "url": "https://pepperscale.com/will-frost-kill-pepper-plants/",
+            "grade": "D"
+          },
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-prochaine-fois",
       "icon": "calendar",
-      "title": { "fr": "Pour la prochaine fois" },
-      "text": { "fr": "Regarde la météo des nuits claires et calmes, et rentre ou couvre le plant avant. Un plant rentré à l'abri peut être gardé en vie : lis « Hiverner un piment »." },
+      "title": {
+        "fr": "Pour la prochaine fois"
+      },
+      "text": {
+        "fr": "Regarde la météo des nuits claires et calmes, et rentre ou couvre le plant avant. Un plant rentré à l'abri peut être gardé en vie : lis « Hiverner un piment »."
+      },
       "details": {
-        "text": { "fr": "Les gestes de protection (voile, rentrer les pots, cueillir avant le gel) sont dans « Premières gelées », avec leurs sources. Pour garder un plant en vie à l'abri du gel, des cultivateurs le taillent et le gardent au frais : voir « Hiverner un piment »." },
+        "text": {
+          "fr": "Les gestes de protection (voile, rentrer les pots, cueillir avant le gel) sont dans « Premières gelées », avec leurs sources. Pour garder un plant en vie à l'abri du gel, des cultivateurs le taillent et le gardent au frais : voir « Hiverner un piment »."
+        },
         "sources": []
       }
     }

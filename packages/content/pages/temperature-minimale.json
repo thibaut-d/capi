@@ -1,105 +1,239 @@
 {
   "id": "temperature-minimale",
   "domain": "07-temperature-humidite-et-climat",
-  "title": { "fr": "Température minimale" },
+  "title": {
+    "fr": "Température minimale"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras jusqu'où la nuit peut être fraîche pour un piment, et à partir de quand il souffre." },
-  "brief": { "fr": "Page de seuils bas (nuit), cohérente avec quand-planter et quand-sortir-les-plants : 10 °C = on peut sortir (UMN : nuits au-dessus de 50 °F), 12 °C = tranquille (RHS : nuit minimale d'environ 12 °C). Fleurs : nuit sous 55-60 °F (13-16 °C) selon NC State, UMD, UC IPM, NMSU (pages lues avant). Sous 10 °C : stérilité mâle des fleurs, phrase de contexte de Nguyen et Lantzke 2022 (poivron), lue sur PMC, qui cite d'autres travaux ; ce n'est pas une mesure de cet article. Gao 2022 (texte intégral PMC lu) : plantules à 4 °C, C. chinense flétrit à 6 h et meurt à 12 h, C. pubescens non ; une seule comparaison de deux espèces en laboratoire, jamais généralisée. Aidoo 2017 : poivron, froid aux racines (résumé PubMed lu). Gel : renvoi à premieres-gelees (NMSU H-240 « très sensible au gel »). Aucune source lue ne donne de durée tolérée ni de seuil pour la terre d'un pot ; le texte visible le dit. Aucun nom de mois. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras jusqu'où la nuit peut être fraîche pour un piment, et à partir de quand il souffre."
+  },
+  "brief": {
+    "fr": "Page de seuils bas (nuit), cohérente avec quand-planter et quand-sortir-les-plants : 10 °C = on peut sortir (UMN : nuits au-dessus de 50 °F), 12 °C = tranquille (RHS : nuit minimale d'environ 12 °C). Fleurs : nuit sous 55-60 °F (13-16 °C) selon NC State, UMD, UC IPM, NMSU (pages lues avant). Sous 10 °C : stérilité mâle des fleurs, phrase de contexte de Nguyen et Lantzke 2022 (poivron), lue sur PMC, qui cite d'autres travaux ; ce n'est pas une mesure de cet article. Gao 2022 (texte intégral PMC lu) : plantules à 4 °C, C. chinense flétrit à 6 h et meurt à 12 h, C. pubescens non ; une seule comparaison de deux espèces en laboratoire, jamais généralisée. Aidoo 2017 : poivron, froid aux racines (résumé PubMed lu). Gel : renvoi à premieres-gelees (NMSU H-240 « très sensible au gel »). Aucune source lue ne donne de durée tolérée ni de seuil pour la terre d'un pot ; le texte visible le dit. Aucun nom de mois. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["temperature-ideale-du-piment", "stress-du-au-froid", "premieres-gelees", "quand-planter", "quand-sortir-les-plants", "endurcir-un-plant", "hiverner-un-piment"],
-  "tags": ["température", "nuit", "froid", "seuil"],
+  "related": [
+    "temperature-ideale-du-piment",
+    "stress-du-au-froid",
+    "premieres-gelees",
+    "quand-planter",
+    "quand-sortir-les-plants",
+    "endurcir-un-plant",
+    "hiverner-un-piment"
+  ],
+  "tags": [
+    "température",
+    "nuit",
+    "froid",
+    "seuil"
+  ],
   "screens": [
     {
       "id": "le-repere",
       "icon": "thermometer",
-      "title": { "fr": "Garde 12 °C la nuit" },
-      "text": { "fr": "Pour être tranquille, garde ton piment là où la nuit reste à 12 °C ou plus. Pour le sortir, attends des nuits à 10 °C au moins." },
-      "figure": { "value": "12", "unit": "°C", "label": { "fr": "la nuit, pour être tranquille" } },
+      "title": {
+        "fr": "Garde 12 °C la nuit"
+      },
+      "text": {
+        "fr": "Pour être tranquille, garde ton piment là où la nuit reste à 12 °C ou plus. Pour le sortir, attends des nuits à 10 °C au moins."
+      },
+      "figure": {
+        "value": "12",
+        "unit": "°C",
+        "label": {
+          "fr": "la nuit, pour être tranquille"
+        }
+      },
       "details": {
-        "text": { "fr": "RHS (guide britannique du piment) : les plants supportent en général une nuit minimale d'environ 12 °C et poussent mieux au-dessus de 15 °C ; la même page attend des nuits d'au moins 12 °C de façon fiable avant de sortir les plants. Université du Minnesota : plantation dehors quand les nuits restent au-dessus de 50 °F (10 °C). Les deux chiffres répondent à deux questions : 10 °C est le seuil pour sortir un plant que l'on a endurci (voir « Quand planter » et « Quand sortir les plants »), 12 °C est la nuit la plus fraîche que la RHS dit supporter, sans abîmer la plante ni la ralentir. Gao et collègues 2022 écrivent dans leur introduction que la croissance du piment est ralentie sous 12 °C : c'est une phrase de contexte, pas un résultat de leur étude. Aucune de ces sources ne distingue les espèces, ni ne dit combien de nuits de suite le plant tient à ces températures." },
+        "text": {
+          "fr": "RHS (guide britannique du piment) : les plants supportent en général une nuit minimale d'environ 12 °C et poussent mieux au-dessus de 15 °C ; la même page attend des nuits d'au moins 12 °C de façon fiable avant de sortir les plants. Université du Minnesota : plantation dehors quand les nuits restent au-dessus de 50 °F (10 °C). Les deux chiffres répondent à deux questions : 10 °C est le seuil pour sortir un plant que l'on a endurci (voir « Quand planter » et « Quand sortir les plants »), 12 °C est la nuit minimale que la RHS dit supportée. Gao et collègues 2022 écrivent dans leur introduction que la croissance du piment est ralentie sous 12 °C : c'est une phrase de contexte, pas un résultat de leur étude. Aucune de ces sources ne distingue les espèces, ni ne dit combien de nuits de suite le plant tient à ces températures."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
-          { "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, CC BY, texte intégral lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "A" }
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, texte intégral lu) : phrase d'introduction, grade C ; le grade A de l'étude porte sur son résultat à 4 °C",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "les-fleurs",
       "icon": "flower",
-      "title": { "fr": "Sous 16 °C, les fleurs peinent" },
-      "text": { "fr": "Si la nuit descend sous environ 13 à 16 °C, les fleurs risquent de ne pas donner de fruit. Le chiffre change un peu d'un guide à l'autre." },
+      "title": {
+        "fr": "Vers 16 °C, les fleurs peinent"
+      },
+      "text": {
+        "fr": "Si la nuit descend sous environ 13 à 16 °C, des fleurs risquent de tomber ou de ne pas faire de fruit. Le chiffre change un peu d'un guide à l'autre."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Nuit sous 16 °C : des fleurs tombent ou ne nouent pas" },
-          { "fr": "Nuit sous 13 °C : même risque" },
-          { "fr": "Certaines variétés ne fleurissent pas du tout sous 16 °C" }
+          {
+            "fr": "Nuit sous 13 à 16 °C : des fleurs peuvent tomber ou ne pas faire de fruit"
+          },
+          {
+            "fr": "Certaines variétés ne fleurissent pas du tout sous 16 °C"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "NMSU H-240 : les fleurs peuvent ne pas nouer sous 60 °F (16 °C) ; UC IPM : pas de pollinisation normale sous 58 °F (14 °C) la nuit ; Université du Maryland : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ; NC State : chute possible sous 55 °F (13 °C) ; Oregon State : certains cultivars ne fleurissent pas sous 60 °F. Ces cinq pages sont celles de « Température idéale du piment », qui détaille les écarts entre elles. Elles portent sur le piment cultivé aux États-Unis et ne distinguent pas les espèces." },
+        "text": {
+          "fr": "NMSU H-240 : les fleurs peuvent ne pas nouer sous 60 °F (16 °C) ; UC IPM : pas de pollinisation normale sous 58 °F (14 °C) la nuit ; Université du Maryland : fleurs et petits fruits tombent quand la nuit passe sous 60 °F (16 °C) ; NC State : chute possible sous 55 °F (13 °C) ; Oregon State : certains cultivars ne fleurissent pas sous 60 °F. Ces cinq pages sont celles de « Température idéale du piment », qui détaille les écarts entre elles. Elles portent sur le piment cultivé aux États-Unis et ne distinguent pas les espèces."
+        },
         "sources": [
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "UC IPM, Poor pollination (peppers)", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
-          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
-          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
-          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" }
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (Burke County), Blossom drop in the garden",
+            "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "sous-dix",
       "icon": "snowflake",
-      "title": { "fr": "Sous 10 °C, il souffre" },
-      "text": { "fr": "Quand il fait moins de 10 °C, le plant ralentit, et chez le poivron plus de fleurs deviennent stériles : elles ne feront jamais de fruit. On ne sait pas combien de temps un piment tient à cette température." },
+      "title": {
+        "fr": "Sous 12 °C, il ralentit"
+      },
+      "text": {
+        "fr": "Sous 12 °C, le plant ralentit, et sous 10 °C des fleurs de poivron peuvent devenir stériles, c'est-à-dire sans fruit. On ne sait pas combien de temps un piment tient ainsi."
+      },
       "details": {
-        "text": { "fr": "Nguyen et Lantzke 2022 (poivron, culture sous toit rétractable, Australie-Occidentale), texte lu sur PMC : « les températures sous 10 °C augmentent le taux de stérilité mâle ». C'est une phrase de contexte qui cite d'autres travaux : l'étude elle-même n'a pas testé les nuits fraîches. Gao et collègues 2022 : la croissance est ralentie sous 12 °C (même remarque). Ni l'une ni l'autre ne dit combien d'heures ou de nuits un plant supporte cette température, et ni l'une ni l'autre ne porte sur un piment en pot. Les fourchettes à 10 °C de nos pages voisines sont des seuils pour sortir un plant, pas des seuils de mort." },
+        "text": {
+          "fr": "Nguyen et Lantzke 2022 (poivron, culture sous toit rétractable, Australie-Occidentale), texte lu sur PMC : « les températures sous 10 °C augmentent le taux de stérilité mâle ». C'est une phrase de contexte qui cite d'autres travaux : l'étude elle-même n'a pas testé les nuits fraîches. Gao et collègues 2022 : la croissance est ralentie sous 12 °C (même remarque). Ni l'une ni l'autre ne dit combien d'heures ou de nuits un plant supporte cette température, et ni l'une ni l'autre ne porte sur un piment en pot. Les fourchettes à 10 °C de nos pages voisines sont des seuils pour sortir un plant, pas des seuils de mort. Les deux phrases viennent des introductions de ces articles : leurs sources sont marquées C, pas A, parce que ce ne sont pas des résultats des auteurs. « Stérilité mâle » veut dire pollen non viable : le fruit peut manquer, ce n'est pas dit « jamais »."
+        },
         "sources": [
-          { "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, CC BY, texte lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/", "grade": "A" },
-          { "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, CC BY, texte intégral lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "A" }
+          {
+            "label": "Nguyen & Lantzke 2022, Plants 11(20) : 2794 (PMC, texte lu) : phrase de contexte citant d'autres travaux",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608960/",
+            "grade": "C"
+          },
+          {
+            "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, texte intégral lu) : phrase d'introduction",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/",
+            "grade": "C"
+          }
         ]
       }
     },
     {
       "id": "le-pot",
       "icon": "pot",
-      "title": { "fr": "Le froid des racines compte aussi" },
-      "text": { "fr": "Un sol froid freine la plante, pas seulement l'air froid, comme le montre un essai sur le poivron. Pour un pot dehors, aucun seuil n'est connu : regarde surtout les nuits." },
+      "title": {
+        "fr": "Le froid des racines compte aussi"
+      },
+      "text": {
+        "fr": "Un essai sur des poivrons a vu un sol froid freiner la plante, pas seulement l'air froid. Pour un pot dehors, aucun seuil n'est connu : regarde surtout les nuits."
+      },
       "details": {
-        "text": { "fr": "Aidoo et collègues 2017 (deux hybrides de poivron, Israël, résumé PubMed lu, texte intégral non lu) : une température basse de la zone racinaire réduit les échanges gazeux, avec un effet plus grand sur l'hybride sensible (Canon) que sur l'hybride sélectionné pour tolérer le stress (S103), dont la hauteur, la masse des pousses et la masse des racines sont moins touchées ; les résultats sont décrits à 17 °C et, pour le froid fort, à 7 °C. Le résumé ne donne pas les trois niveaux testés. NMSU H-240 : un sol frais retarde la levée et ralentit la croissance. L'essai porte sur le poivron, en conditions contrôlées, pas sur un piment en pot dehors ; aucune source lue ne donne de température de terreau à respecter pour un pot." },
+        "text": {
+          "fr": "Aidoo et collègues 2017 (deux hybrides de poivron, Israël, résumé PubMed lu, texte intégral non lu) : une température basse de la zone racinaire réduit les échanges gazeux, avec un effet plus grand sur l'hybride sensible (Canon) que sur l'hybride sélectionné pour tolérer le stress (S103), dont la hauteur, la masse des pousses et la masse des racines sont moins touchées ; les résultats sont décrits à 17 °C et, pour le froid fort, à 7 °C. Le résumé ne donne pas les trois niveaux testés. NMSU H-240 : un sol frais retarde la levée et ralentit la croissance. L'essai porte sur le poivron, en conditions contrôlées, pas sur un piment en pot dehors ; aucune source lue ne donne de température de terreau à respecter pour un pot."
+        },
         "sources": [
-          { "label": "Aidoo et al. 2017, Physiologia Plantarum 161 (résumé lu sur PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/28444904/", "grade": "A" },
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" }
+          {
+            "label": "Aidoo et al. 2017, Physiologia Plantarum 161 (résumé lu sur PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28444904/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "pres-de-zero",
       "icon": "ice",
-      "title": { "fr": "Vers 0 °C, c'est le gel" },
-      "text": { "fr": "À 0 °C, l'eau commence à geler et le piment ne le supporte pas : lis « Premières gelées ». Même sans gel, de jeunes plants d'une espèce (chinense) ont flétri après 6 heures à 4 °C dans un essai." },
+      "title": {
+        "fr": "Vers 0 °C, c'est le gel"
+      },
+      "text": {
+        "fr": "À 0 °C, l'eau commence à geler et le piment ne le supporte pas : lis « Premières gelées ». Sans gel, des feuilles de jeunes plants d'habanero et cousins (espèce chinense) ont flétri après 6 heures à 4 °C, en laboratoire."
+      },
       "details": {
-        "text": { "fr": "NMSU H-240 : le piment est très sensible au gel ; la page « Premières gelées » reprend ce point et les gestes. Gao et collègues 2022 (texte intégral lu) : des plantules de C. chinense et de C. pubescens ont été mises à 4 °C ; les feuilles de C. chinense ont commencé à flétrir après 6 h et à mourir après 12 h, celles de C. pubescens n'ont pas flétri. C'est une seule comparaison entre deux espèces, sur des plantules, en chambre de culture : elle ne dit rien des autres espèces (annuum, baccatum…) ni d'un plant adulte, et on ne sait pas ce qu'elle donnerait à 7 ou 10 °C." },
+        "text": {
+          "fr": "NMSU H-240 : le piment est très sensible au gel ; la page « Premières gelées » reprend ce point et les gestes. Gao et collègues 2022 (texte intégral lu) : des plantules de C. chinense et de C. pubescens ont été mises à 4 °C ; les feuilles de C. chinense ont commencé à flétrir après 6 h et à mourir après 12 h, celles de C. pubescens n'ont pas flétri. C'est une seule comparaison entre deux espèces, sur des plantules, en chambre de culture : elle ne dit rien des autres espèces (annuum, baccatum…) ni d'un plant adulte, et on ne sait pas ce qu'elle donnerait à 7 ou 10 °C. Ce sont les feuilles qui ont flétri, sur des plantules, à 4 °C constants en enceinte de culture."
+        },
         "sources": [
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, CC BY, texte intégral lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "A" }
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, CC BY, texte intégral lu)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "rentre-le",
       "icon": "window",
-      "title": { "fr": "Une nuit fraîche annoncée" },
-      "text": { "fr": "Si la nuit annoncée est plus fraîche que 12 °C, rentre le plant à l'abri, par prudence. Pour un gel annoncé, lis « Premières gelées »." },
+      "title": {
+        "fr": "Une nuit fraîche annoncée"
+      },
+      "text": {
+        "fr": "Si la nuit annoncée descend sous 10 °C, rentre le plant à l'abri. Entre 10 et 12 °C, rentre-le si tu veux être tranquille."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota : pendant l'endurcissement, rentrer les plants quand la nuit passe sous 55 °F (13 °C). Pour un plant installé, aucune source lue ne dit à partir de quelle nuit il faut le rentrer : le conseil de rentrer sous 12 °C est une prudence de bon sens tirée du repère RHS, pas une consigne sourcée. Pour garder un plant sur plusieurs mois à l'abri, voir « Hiverner un piment »." },
+        "text": {
+          "fr": "10 °C est le seuil de sortie des pages voisines (« Quand planter », « Quand sortir les plants ») ; 12 °C est une prudence tirée du repère RHS, pas une consigne sourcée. Université du Minnesota : pendant l'endurcissement d'un jeune plant, rentrer quand la nuit passe sous 55 °F (13 °C). Pour un plant installé, aucune source lue ne dit à partir de quelle nuit rentrer. Pour un gel annoncé, voir « Premières gelées » ; pour garder un plant en vie à l'abri pendant des mois, « Hiverner un piment ». Aucune source lue sur le port d'un pot lourd : la consigne d'être aidé par un adulte est de bon sens."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
-          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter."
+        }
       }
     }
   ]

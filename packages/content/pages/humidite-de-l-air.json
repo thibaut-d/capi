@@ -1,75 +1,156 @@
 {
   "id": "humidite-de-l-air",
   "domain": "07-temperature-humidite-et-climat",
-  "title": { "fr": "Humidité de l'air" },
+  "title": {
+    "fr": "Humidité de l'air"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'est l'humidité de l'air et ce qu'on sait de l'air sec et humide." },
-  "brief": { "fr": "Page d'humidité de l'air, niveau 1, sans VPD. Définition : National Weather Service (humidité relative en pourcentage, relative à la température ; l'air chaud contient plus de vapeur). Piment : RHS (le piment préfère un air humide ; en serre on mouille le sol par temps chaud), OSU EC1227 (un jour sec, chaud ou venteux fait perdre l'eau très vite même avec un sol humide), NMSU H-249 (humidité relative élevée parmi les causes de chute de fleurs), Arizona Cooperative Extension (faible humidité et forte lumière : pollen faible chez certaines variétés, document général), Elad et collègues 2007 (poivron de serre, résumé PubMed lu : oïdium favorisé par 10-15 °C avec une humidité de jour de 85-95 %, chute de feuilles plus forte quand l'humidité passe sous 75 %). Aucune source lue ne donne de plage idéale en pourcentage pour le piment, pour un pot ni pour une pièce ; aucune ne montre qu'une brumisation aide. La fiche brouillon (« brumiser si trop sec », signes feuille molle ou gondolée) n'est pas une source et n'est pas reprise. Les maladies : pas de page publiée à lier pour l'humidité et les maladies. Le VPD n'est pas abordé. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras ce qu'est l'humidité de l'air et ce qu'on sait de l'air sec et humide."
+  },
+  "brief": {
+    "fr": "Page d'humidité de l'air, niveau 1, sans VPD. Définition : National Weather Service (humidité relative en pourcentage, relative à la température ; l'air chaud contient plus de vapeur). Piment : RHS (le piment préfère un air humide ; en serre on mouille le sol par temps chaud), OSU EC1227 (un jour sec, chaud ou venteux fait perdre l'eau très vite même avec un sol humide), NMSU H-249 (humidité relative élevée parmi les causes de chute de fleurs), Arizona Cooperative Extension (faible humidité et forte lumière : pollen faible chez certaines variétés, document général), Elad et collègues 2007 (poivron de serre, résumé PubMed lu : oïdium favorisé par 10-15 °C avec une humidité de jour de 85-95 %, chute de feuilles plus forte quand l'humidité passe sous 75 %). Aucune source lue ne donne de plage idéale en pourcentage pour le piment, pour un pot ni pour une pièce ; aucune ne montre qu'une brumisation aide. La fiche brouillon (« brumiser si trop sec », signes feuille molle ou gondolée) n'est pas une source et n'est pas reprise. Les maladies : pas de page publiée à lier pour l'humidité et les maladies. Le VPD n'est pas abordé. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["stress-du-a-la-chaleur", "fleurs-qui-tombent", "stomates", "temperature-ideale-du-piment", "acclimater-au-vent"],
-  "tags": ["humidité", "air sec", "air humide", "fleurs qui tombent"],
+  "related": [
+    "stress-du-a-la-chaleur",
+    "fleurs-qui-tombent",
+    "stomates",
+    "temperature-ideale-du-piment",
+    "acclimater-au-vent"
+  ],
+  "tags": [
+    "humidité",
+    "air sec",
+    "air humide",
+    "fleurs qui tombent"
+  ],
   "screens": [
     {
       "id": "c-est-quoi",
       "icon": "droplet",
-      "title": { "fr": "C'est quoi, l'humidité de l'air ?" },
-      "text": { "fr": "L'air contient de l'eau invisible, que l'on mesure en pourcentage : plus il est haut, plus l'air est proche de ne plus pouvoir en contenir. L'air chaud en contient plus que l'air froid." },
-      "figure": { "value": "%", "label": { "fr": "humidité relative de l'air" } },
+      "title": {
+        "fr": "C'est quoi, l'humidité de l'air ?"
+      },
+      "text": {
+        "fr": "L'air contient de l'eau que l'on ne voit pas, mesurée en pourcentage : plus le pourcentage est haut, plus l'air est plein d'eau. L'air chaud en contient plus que l'air froid."
+      },
+      "figure": {
+        "value": "0-100",
+        "unit": "%",
+        "label": {
+          "fr": "humidité relative de l'air"
+        }
+      },
       "details": {
-        "text": { "fr": "National Weather Service (États-Unis, page sur l'humidité) : l'humidité relative, en pourcentage, compare la quantité de vapeur d'eau présente à la quantité maximale que l'air peut contenir à sa température actuelle ; l'air chaud peut contenir plus de vapeur que l'air froid, donc, à quantité d'eau égale, le pourcentage monte quand l'air se refroidit et baisse quand il se réchauffe. C'est pourquoi un même air peut sembler humide la nuit et sec l'après-midi. Cette page ne parle pas des plantes." },
+        "text": {
+          "fr": "National Weather Service (États-Unis, page sur l'humidité) : l'humidité relative, en pourcentage, compare la quantité de vapeur d'eau présente à la quantité maximale que l'air peut contenir à sa température actuelle ; l'air chaud peut contenir plus de vapeur que l'air froid, donc, à quantité d'eau égale, le pourcentage monte quand l'air se refroidit et baisse quand il se réchauffe. C'est pourquoi un même air peut sembler humide la nuit et sec l'après-midi. Cette page ne parle pas des plantes."
+        },
         "sources": [
-          { "label": "National Weather Service (Louisville), Humidity", "url": "https://www.weather.gov/lmk/humidity", "grade": "B" }
+          {
+            "label": "National Weather Service (Louisville), Humidity",
+            "url": "https://www.weather.gov/lmk/humidity",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-piment-aime",
       "icon": "plant",
-      "title": { "fr": "Le piment aime plutôt l'air humide" },
-      "text": { "fr": "Un guide de jardinage dit que le piment préfère un air humide. Aucun pourcentage idéal n'est donné, ni pour un pot, ni pour une pièce." },
+      "title": {
+        "fr": "Air un peu humide, en serre"
+      },
+      "text": {
+        "fr": "Dans une serre, on garde l'air un peu humide quand il fait chaud. Pour un piment en pot, chez toi, aucun pourcentage idéal n'est connu."
+      },
       "details": {
-        "text": { "fr": "RHS (guide britannique du piment, pour la serre) : « les piments préfèrent une atmosphère humide » ; par temps chaud, on augmente l'humidité de l'air en mouillant le sol de la serre chaque jour (verser un arrosoir plein sur le sol, puis laisser s'évaporer), ce qui aide aussi à éviter le stress dû à la chaleur. La page ne donne aucun pourcentage. C'est un conseil de serre : aucune source lue ne dit s'il vaut pour un piment en pot à l'intérieur ou sur un balcon. Aucune source lue ne donne non plus d'humidité idéale en pourcentage." },
+        "text": {
+          "fr": "RHS (guide britannique du piment, pour la serre) : « les piments préfèrent une atmosphère humide » ; par temps chaud, on augmente l'humidité de l'air en mouillant le sol de la serre chaque jour (verser un arrosoir plein sur le sol, puis laisser s'évaporer), ce qui aide aussi à éviter le stress dû à la chaleur. La page ne donne aucun pourcentage. C'est un conseil de serre : aucune source lue ne dit s'il vaut pour un piment en pot à l'intérieur ou sur un balcon. Aucune source lue ne donne non plus d'humidité idéale en pourcentage."
+        },
         "sources": [
-          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "air-sec",
       "icon": "sun",
-      "title": { "fr": "Un jour sec, chaud, venteux" },
-      "text": { "fr": "Un jour chaud, sec et venteux, le plant perd son eau très vite et peut lâcher ses fleurs, même si le terreau est mouillé. Touche le terreau pour voir s'il sèche." },
+      "title": {
+        "fr": "Un jour sec, chaud, venteux"
+      },
+      "text": {
+        "fr": "Un jour chaud, sec et venteux, le plant perd son eau très vite et peut lâcher ses fleurs, même si le terreau est mouillé. Touche le terreau : s'il est encore humide, l'air sec est une cause possible."
+      },
       "details": {
-        "text": { "fr": "Oregon State (guide piment) : même quand l'humidité du sol est suffisante, une journée sèche (faible humidité de l'air), chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons et fleurs. Arizona Cooperative Extension (document général sur la chute de fleurs et de fruits, pas sur le piment) : certaines variétés, cultivées sous faible humidité et forte lumière, ont un pollen naturellement faible. Elad et collègues 2007 (poivron doux en serre commerciale, résumé lu) : la chute de feuilles était élevée après de longues périodes à plus de 20 °C ou à moins de 13 °C, et liée de façon positive aux périodes à humidité relative inférieure à 75 % (une corrélation, sans mécanisme donné dans le résumé). Aucune source lue ne dit à quel pourcentage un piment commence à souffrir de l'air sec, ni si un pot protège." },
+        "text": {
+          "fr": "Oregon State (guide piment) : même quand l'humidité du sol est suffisante, une journée sèche (faible humidité de l'air), chaude ou venteuse peut provoquer une transpiration rapide et excessive que la plante ne supporte pas, et faire tomber boutons et fleurs. Arizona Cooperative Extension (document général sur la chute de fleurs et de fruits, pas sur le piment) : certaines variétés, cultivées sous faible humidité et forte lumière, ont un pollen naturellement faible. Elad et collègues 2007 (poivron doux en serre commerciale, résumé lu) : la chute de feuilles était élevée après de longues périodes à plus de 20 °C ou à moins de 13 °C, et liée de façon positive aux périodes à humidité relative inférieure à 75 % (une corrélation, sans mécanisme donné dans le résumé). Aucune source lue ne dit à quel pourcentage un piment commence à souffrir de l'air sec, ni si un pot protège."
+        },
         "sources": [
-          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
-          { "label": "Arizona Cooperative Extension (Schalau), Flower and fruit drop (document général)", "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf", "grade": "B" },
-          { "label": "Elad et al. 2007, Phytopathology 97 : 813-824 (résumé lu sur PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/", "grade": "A" }
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Arizona Cooperative Extension (Schalau), Flower and fruit drop (document général)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Phytopathology 97 : 813-824 (résumé lu sur PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "air-humide",
       "icon": "droplet",
-      "title": { "fr": "Un air très humide gêne aussi" },
-      "text": { "fr": "Un air très humide peut aussi faire tomber des fleurs. Dans une serre fraîche et humide, il a aidé une maladie blanche des feuilles, l'oïdium." },
+      "title": {
+        "fr": "Un air très humide gêne aussi"
+      },
+      "text": {
+        "fr": "Un air très humide peut aussi faire tomber des fleurs. Dans des serres fraîches et humides, des poivrons ont eu plus d'oïdium, du blanc sur les feuilles, ce qui n'est pas prouvé pour un piment en pot."
+      },
       "details": {
-        "text": { "fr": "NMSU H-249 : la chute de fleurs vient de plusieurs stress, dont l'humidité relative élevée, la température élevée, le manque d'eau, le vent, les insectes et les déséquilibres de nutriments ; la page ne donne ni pourcentage ni mécanisme. Elad et collègues 2007 (poivron doux, serres commerciales d'Israël, résumé lu) : l'oïdium Leveillula taurica germe le mieux à 75-85 % d'humidité relative et à 20 °C ; les feuilles étaient plus atteintes après de longues périodes à 10-15 °C avec une humidité de jour de 85 à 95 % et une humidité de nuit élevée ; chauffer la nuit et fermer les parois le jour a réduit la maladie, et passer à un climat chaud le jour a arrêté l'épidémie. Ces résultats portent sur le poivron de serre, pas sur un piment en pot. Aucune page publiée du guide ne traite encore les maladies liées à l'humidité." },
+        "text": {
+          "fr": "NMSU H-249 : la chute de fleurs vient de plusieurs stress, dont l'humidité relative élevée, la température élevée, le manque d'eau, le vent, les insectes et les déséquilibres de nutriments ; la page ne donne ni pourcentage ni mécanisme. Elad et collègues 2007 (poivron doux, serres commerciales d'Israël, résumé lu) : l'oïdium Leveillula taurica germe le mieux à 75-85 % d'humidité relative et à 20 °C ; les feuilles étaient plus atteintes après de longues périodes à 10-15 °C avec une humidité de jour de 85 à 95 % et une humidité de nuit élevée ; chauffer la nuit et fermer les parois le jour a réduit la maladie, et passer à un climat chaud le jour a arrêté l'épidémie. Ces résultats portent sur le poivron de serre, pas sur un piment en pot. Aucune page publiée du guide ne traite encore les maladies liées à l'humidité."
+        },
         "sources": [
-          { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
-          { "label": "Elad et al. 2007, Phytopathology 97 : 813-824 (résumé lu sur PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/", "grade": "A" }
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress (PDF lu)",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Phytopathology 97 : 813-824 (résumé lu sur PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "que-faire",
       "icon": "magnifier",
-      "title": { "fr": "Que faire ?" },
-      "text": { "fr": "Rien à régler au pourcentage : par temps chaud et sec, surveille l'arrosage et mets de l'ombre en fin de journée. Si l'air reste humide et frais, regarde tes feuilles et tes fleurs." },
+      "title": {
+        "fr": "Que faire ?"
+      },
+      "text": {
+        "fr": "Pas de pourcentage à régler : par temps chaud, sec et venteux, regarde le terreau et mets le plant à l'ombre quand le soleil tape. Si l'air reste humide et frais, regarde tes feuilles et tes fleurs."
+      },
       "details": {
-        "text": { "fr": "Aucune source lue ne donne de réglage d'humidité pour un piment en pot, ni de moyen de la mesurer à la maison, ni ne montre qu'une brumisation aide un piment : « regarde tes feuilles et tes fleurs » est un conseil de bon sens, pas une consigne sourcée. Pour la chaleur, l'ombre de fin d'après-midi et l'arrosage sont détaillés dans « Stress dû à la chaleur » ; pour la chute de fleurs, voir « Fleurs qui tombent ». Le déficit de pression de vapeur (VPD), qui combine chaleur et humidité, n'est pas traité ici." },
+        "text": {
+          "fr": "Aucune source lue ne donne de réglage d'humidité pour un piment en pot, ni de moyen de la mesurer à la maison, ni ne montre qu'une brumisation aide un piment : « regarde tes feuilles et tes fleurs » est un conseil de bon sens, pas une consigne sourcée. Pour la chaleur, l'ombre de fin d'après-midi et l'arrosage sont détaillés dans « Stress dû à la chaleur » ; pour la chute de fleurs, voir « Fleurs qui tombent ». Le déficit de pression de vapeur (VPD), qui combine chaleur et humidité, n'est pas traité ici. Le conseil d'ombre vient de « Stress dû à la chaleur », pas d'une source lue ici ; Oregon State dit que l'air sec fait perdre l'eau même quand le sol est humide, donc arroser davantage ne règle pas tout."
+        },
         "sources": []
       }
     }

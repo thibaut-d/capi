@@ -1,97 +1,222 @@
 {
   "id": "premieres-gelees",
   "domain": "07-temperature-humidite-et-climat",
-  "title": { "fr": "Premières gelées" },
+  "title": {
+    "fr": "Premières gelées"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que fait le gel au piment et comment le protéger, le rentrer ou le récolter." },
-  "brief": { "fr": "Page de gel d'automne (anticiper). Message central : un piment ne supporte pas le gel ; anticiper pour protéger, rentrer ou cueillir. Sources : NC State (gel autour de 31-33 °F, gelée forte sous 26-31 °F, dégâts par l'eau qui gèle dans et entre les cellules, durée comptée, nuits claires et calmes les plus froides, piment cité parmi les cultures de saison chaude abîmées ou tuées), SDSU (piment sans tolérance : couvrir ou récolter avant même un gel léger), NMSU H-240 (très sensible au gel), UMD (gel blesse les parties hautes ; plants entiers arrachés avant un gel mortel et pendus dans un garage : une seule page), UMD protection du jardin et UNH (couvertures, degrés gagnés, retirer le jour, double couche), Illinois (couverture haute : tomates et piments tiennent quelques semaines de plus), OSU 2020 (piments en pot gardés vivants à 40-55 °F, taillés, garage avec lampe) et RHS (rentrer en fin de saison). Pas de date, pas de nom de mois : « la première gelée » est une position dans la saison ; la date de l'endroit change et appartient à l'utilisateur. Pas de conseil régional. Les gestes détaillés d'un gel léger (voile, paillage, mur), la reprise après gel et l'hivernage ont leurs pages propres (planifiées) : cette page reste l'entrée. Aucune source lue ne dit à quelle température exacte un piment meurt ni combien de temps il tient : le texte visible le dit. Photo libre de plants de piment abîmés par le gel." },
+  "summary": {
+    "fr": "Tu sauras ce que fait le gel au piment et comment le protéger, le rentrer ou le récolter."
+  },
+  "brief": {
+    "fr": "Page de gel d'automne (anticiper). Message central : un piment ne supporte pas le gel ; anticiper pour protéger, rentrer ou cueillir. Sources : NC State (gel autour de 31-33 °F, gelée forte sous 26-31 °F, dégâts par l'eau qui gèle dans et entre les cellules, durée comptée, nuits claires et calmes les plus froides, piment cité parmi les cultures de saison chaude abîmées ou tuées), SDSU (piment sans tolérance : couvrir ou récolter avant même un gel léger), NMSU H-240 (très sensible au gel), UMD (gel blesse les parties hautes ; plants entiers arrachés avant un gel mortel et pendus dans un garage : une seule page), UMD protection du jardin et UNH (couvertures, degrés gagnés, retirer le jour, double couche), Illinois (couverture haute : tomates et piments tiennent quelques semaines de plus), OSU 2020 (piments en pot gardés vivants à 40-55 °F, taillés, garage avec lampe) et RHS (rentrer en fin de saison). Pas de date, pas de nom de mois : « la première gelée » est une position dans la saison ; la date de l'endroit change et appartient à l'utilisateur. Pas de conseil régional. Les gestes détaillés d'un gel léger (voile, paillage, mur), la reprise après gel et l'hivernage ont leurs pages propres (planifiées) : cette page reste l'entrée. Aucune source lue ne dit à quelle température exacte un piment meurt ni combien de temps il tient : le texte visible le dit. Photo libre de plants de piment abîmés par le gel."
+  },
   "body": [],
-  "related": ["fruits-qui-ne-murissent-pas", "recolter", "quand-planter", "temperature-ideale-du-piment", "endurcir-un-plant", "apres-un-gel-la-plante-est-elle-perdue"],
-  "tags": ["gel", "gelée", "automne", "protection", "récolte"],
+  "related": [
+    "fruits-qui-ne-murissent-pas",
+    "recolter",
+    "quand-planter",
+    "temperature-ideale-du-piment",
+    "endurcir-un-plant",
+    "apres-un-gel-la-plante-est-elle-perdue"
+  ],
+  "tags": [
+    "gel",
+    "gelée",
+    "automne",
+    "protection",
+    "récolte"
+  ],
   "screens": [
     {
       "id": "ce-que-fait-le-gel",
       "image": "guide/premieres-gelees/piment-gele.webp",
       "icon": "snowflake",
-      "title": { "fr": "Un piment craint le gel" },
-      "text": { "fr": "Un piment ne supporte pas le gel. Quand l'eau gèle dans les feuilles, elles sont abîmées, et la plante peut mourir." },
+      "title": {
+        "fr": "Un piment craint le gel"
+      },
+      "text": {
+        "fr": "Un piment ne supporte pas le gel. Quand l'eau gèle dans les feuilles, elles sont abîmées, et la plante peut mourir."
+      },
       "details": {
-        "text": { "fr": "NC State : si l'eau dans les cellules d'une plante ou entre elles gèle, les tissus peuvent être abîmés ; le piment figure parmi les cultures de saison chaude dont le feuillage peut être abîmé ou tué par le gel. SDSU : les piments font partie des légumes qui ne tolèrent pas le gel. NMSU H-240 : le piment est très sensible au gel. Université du Maryland : le gel blesse les parties hautes de la plante. Aucune source lue ne dit si un plant abîmé repart de la souche ni quelle part du plant meurt : ces questions ont leur propre page." },
+        "text": {
+          "fr": "NC State : si l'eau dans les cellules d'une plante ou entre elles gèle, les tissus peuvent être abîmés ; le piment figure parmi les cultures de saison chaude dont le feuillage peut être abîmé ou tué par le gel. SDSU : les piments font partie des légumes qui ne tolèrent pas le gel. NMSU H-240 : le piment est très sensible au gel. Université du Maryland : le gel blesse les parties hautes de la plante. Aucune source lue ne dit si un plant abîmé repart de la souche ni quelle part du plant meurt : ces questions ont leur propre page."
+        },
         "sources": [
-          { "label": "NC State Extension, Frost and freeze protection for vegetable crops", "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/", "grade": "B" },
-          { "label": "SDSU Extension, Fall frost tolerance of common vegetables", "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables", "grade": "B" },
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+          {
+            "label": "NC State Extension, Frost and freeze protection for vegetable crops",
+            "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "leger-ou-fort",
       "icon": "thermometer",
-      "title": { "fr": "Gel léger, gel fort" },
-      "text": { "fr": "Le gel commence autour de 0 °C, quand l'eau gèle sur les surfaces. Plus il fait froid et plus longtemps, plus les dégâts sont grands." },
+      "title": {
+        "fr": "Gel léger, gel fort"
+      },
+      "text": {
+        "fr": "Le gel commence autour de 0 °C, quand l'eau gèle sur les surfaces. Plus il fait froid et plus longtemps, plus les dégâts sont grands."
+      },
       "details": {
-        "text": { "fr": "NC State : le gel se produit quand la température descend à 32 °F (0 °C) et que l'eau gèle sur les surfaces basses ; on le situe d'ordinaire de 31 à 33 °F (environ −0,5 à +0,5 °C) ; sous 26 à 31 °F (environ −3 à −0,5 °C), c'est une gelée forte ; les dégâts dépendent de la température atteinte et de sa durée. SDSU : un légume qui ne tolère pas le gel, comme le piment, doit être couvert ou récolté avant même une gelée légère. Aucune source lue ne donne la température exacte à laquelle un piment meurt ni la durée qu'il supporte." },
+        "text": {
+          "fr": "NC State : le gel se produit quand la température descend à 32 °F (0 °C) et que l'eau gèle sur les surfaces basses ; on le situe d'ordinaire de 31 à 33 °F (environ −0,5 à +0,5 °C) ; sous 26 à 31 °F (environ −3 à −0,5 °C), c'est une gelée forte ; les dégâts dépendent de la température atteinte et de sa durée. SDSU : un légume qui ne tolère pas le gel, comme le piment, doit être couvert ou récolté avant même une gelée légère. Aucune source lue ne donne la température exacte à laquelle un piment meurt ni la durée qu'il supporte."
+        },
         "sources": [
-          { "label": "NC State Extension, Frost and freeze protection for vegetable crops", "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/", "grade": "B" },
-          { "label": "SDSU Extension, Fall frost tolerance of common vegetables", "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables", "grade": "B" }
+          {
+            "label": "NC State Extension, Frost and freeze protection for vegetable crops",
+            "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "surveille",
       "icon": "calendar",
-      "title": { "fr": "Surveille les nuits claires" },
-      "text": { "fr": "La première gelée de la saison arrive à une date qui change d'un endroit et d'une année à l'autre. Regarde la météo, surtout les nuits claires et calmes : ce sont les plus froides." },
+      "title": {
+        "fr": "Surveille les nuits claires"
+      },
+      "text": {
+        "fr": "La première gelée de la saison arrive à une date qui change d'un endroit et d'une année à l'autre. Regarde la météo, surtout les nuits claires et calmes : ce sont les plus froides."
+      },
       "details": {
-        "text": { "fr": "NC State : un ciel dégagé et un vent faible ou nul favorisent le froid. Que la date de la première gelée change d'un endroit et d'une année à l'autre est un constat de bon sens, non tiré d'une page lue ; aucune date n'est donnée ici, volontairement : c'est la tienne qui compte. Repère d'avance cette date moyenne pour ton endroit auprès d'un service de météo local, et prévois de quoi couvrir avant qu'elle n'arrive." },
+        "text": {
+          "fr": "NC State : un ciel dégagé et un vent faible ou nul favorisent le froid. Que la date de la première gelée change d'un endroit et d'une année à l'autre est un constat de bon sens, non tiré d'une page lue ; aucune date n'est donnée ici, volontairement : c'est la tienne qui compte. Repère d'avance cette date moyenne pour ton endroit auprès d'un service de météo local, et prévois de quoi couvrir avant qu'elle n'arrive."
+        },
         "sources": [
-          { "label": "NC State Extension, Frost and freeze protection for vegetable crops", "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/", "grade": "B" }
+          {
+            "label": "NC State Extension, Frost and freeze protection for vegetable crops",
+            "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "cueille",
       "icon": "basket",
-      "title": { "fr": "Cueille avant le gel" },
-      "text": { "fr": "Si le gel arrive et que tu ne peux pas protéger le plant, cueille les fruits, même verts. Un fruit vert cueilli ne rougit pas toujours : lis « Fruits qui ne mûrissent pas »." },
+      "title": {
+        "fr": "Cueille avant le gel"
+      },
+      "text": {
+        "fr": "Si le gel arrive et que tu ne peux pas protéger le plant, cueille les fruits, même verts. Un fruit vert cueilli ne rougit pas toujours : lis « Fruits qui ne mûrissent pas »."
+      },
       "details": {
-        "text": { "fr": "SDSU : un légume sans tolérance au gel, comme le piment, se couvre ou se récolte avant même un gel léger ; la page ne parle pas de la taille des fruits : cueillir aussi les fruits encore verts est une prudence déduite de la sensibilité du piment au gel, non une consigne lue. « Ne rougit pas toujours » est aussi une prudence : aucune source lue ici ne dit si un fruit vert cueilli mûrit, la page « Fruits qui ne mûrissent pas » en discute. Université du Maryland : on peut arracher des plants entiers juste avant un gel mortel et les pendre la tête en bas dans un endroit plus chaud, comme un garage, pour que les fruits mûrissent : c'est une seule page de jardin, sans test, et rien ne dit si cela marche pour tous les piments. Pour savoir si un fruit vert cueilli mûrit, voir « Fruits qui ne mûrissent pas » ; pour couper proprement, voir « Récolter »." },
+        "text": {
+          "fr": "SDSU : un légume sans tolérance au gel, comme le piment, se couvre ou se récolte avant même un gel léger ; la page ne parle pas de la taille des fruits : cueillir aussi les fruits encore verts est une prudence déduite de la sensibilité du piment au gel, non une consigne lue. « Ne rougit pas toujours » est aussi une prudence : aucune source lue ici ne dit si un fruit vert cueilli mûrit, la page « Fruits qui ne mûrissent pas » en discute. Université du Maryland : on peut arracher des plants entiers juste avant un gel mortel et les pendre la tête en bas dans un endroit plus chaud, comme un garage, pour que les fruits mûrissent : c'est une seule page de jardin, sans test, et rien ne dit si cela marche pour tous les piments. Pour savoir si un fruit vert cueilli mûrit, voir « Fruits qui ne mûrissent pas » ; pour couper proprement, voir « Récolter »."
+        },
         "sources": [
-          { "label": "SDSU Extension, Fall frost tolerance of common vegetables", "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+          {
+            "label": "SDSU Extension, Fall frost tolerance of common vegetables",
+            "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "couvre",
       "icon": "shield",
-      "title": { "fr": "Couvre pour une nuit froide" },
-      "text": { "fr": "Pour une nuit de gel léger, couvre le plant le soir avec un voile de protection, un tissu léger. Retire bâches et plastiques dans la journée." },
+      "title": {
+        "fr": "Couvre pour une nuit froide"
+      },
+      "text": {
+        "fr": "Pour une nuit de gel léger, couvre le plant le soir avec un voile de protection, un tissu léger. Retire bâches et plastiques dans la journée."
+      },
       "details": {
-        "text": { "fr": "Université du New Hampshire : les couvertures de jardin, bâches et plastiques ne doivent couvrir les plants que la nuit, surtout sous 30 °F (environ −1 °C), et se retirent le jour ; une couverture flottante épaisse peut protéger de 6 à 10 °F (environ 3 à 6 °C) ; une double couche protège davantage sous 28 °F (environ −2 °C). Université du Maryland : une couverture légère gagne environ 2 °F (1 °C), une moyenne 4 à 6 °F, une lourde jusqu'à 8 °F (environ 4 °C). Illinois Extension : sous une couverture haute, tomates et piments peuvent durer quelques semaines après un gel. NC State : une terre humide garde la chaleur plus longtemps et la libère lentement pendant le froid. Ces degrés gagnés sont des repères de jardin, pas une garantie : aucune source lue ne les mesure pour un piment en pot. Gel léger, voile, paillage et mur auront leur propre page." },
+        "text": {
+          "fr": "Université du New Hampshire : les couvertures de jardin, bâches et plastiques ne doivent couvrir les plants que la nuit, surtout sous 30 °F (environ −1 °C), et se retirent le jour ; une couverture flottante épaisse peut protéger de 6 à 10 °F (environ 3 à 6 °C) ; une double couche protège davantage sous 28 °F (environ −2 °C). Université du Maryland : une couverture légère gagne environ 2 °F (1 °C), une moyenne 4 à 6 °F, une lourde jusqu'à 8 °F (environ 4 °C). Illinois Extension : sous une couverture haute, tomates et piments peuvent durer quelques semaines après un gel. NC State : une terre humide garde la chaleur plus longtemps et la libère lentement pendant le froid. Ces degrés gagnés sont des repères de jardin, pas une garantie : aucune source lue ne les mesure pour un piment en pot. Gel léger, voile, paillage et mur auront leur propre page."
+        },
         "sources": [
-          { "label": "University of New Hampshire Extension, Using row covers in the garden (2020)", "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden", "grade": "B" },
-          { "label": "University of Maryland Extension, Vegetable garden weather and pest protection", "url": "https://extension.umd.edu/resource/vegetable-garden-weather-and-pest-protection", "grade": "B" },
-          { "label": "University of Illinois Extension, Northeastern Illinois: Frost is near! Tips on how to extend the season (2025)", "url": "https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2025-11-04-northeastern-illinois-st-charles-frost-near", "grade": "B" },
-          { "label": "NC State Extension, Frost and freeze protection for vegetable crops", "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/", "grade": "B" }
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Vegetable garden weather and pest protection",
+            "url": "https://extension.umd.edu/resource/vegetable-garden-weather-and-pest-protection",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Northeastern Illinois: Frost is near! Tips on how to extend the season (2025)",
+            "url": "https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2025-11-04-northeastern-illinois-st-charles-frost-near",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Frost and freeze protection for vegetable crops",
+            "url": "https://vegetables.ces.ncsu.edu/news/frost-and-freeze-protection-for-vegetable-crops/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "rentre",
       "icon": "pot",
-      "title": { "fr": "Rentre les pots avant le gel" },
-      "text": { "fr": "Un piment en pot peut rentrer à l'abri avant le gel. Pour le garder vivant, un endroit frais mais sans gel suffit à certains jardiniers." },
+      "title": {
+        "fr": "Rentre les pots avant le gel"
+      },
+      "text": {
+        "fr": "Un piment en pot peut rentrer à l'abri avant le gel. Pour le garder vivant, un endroit frais mais sans gel suffit à certains jardiniers."
+      },
       "details": {
-        "text": { "fr": "Oregon State (page d'un agent d'extension sur des jardiniers locaux, 2020) : des plants cultivés en pot peuvent être taillés, gardés dans un garage sous une lampe de culture, et ressortis au printemps ; entre 40 et 55 °F (environ 4 à 13 °C), ils restent en veille, vivants ; même au-dessus, les jours d'hiver sont trop courts pour mûrir des fruits et il n'y a pas de pollinisateurs : le but est seulement de les garder en vie. RHS : en fin de saison, rentrer les plants si possible pour que les fruits restants se développent ; un piment peut passer l'hiver dans un endroit chauffé, taillé, au chaud et lumineux. Les deux avis diffèrent : veille au frais ou plant au chaud. Aucune source lue ne dit à quelle date ni à quelle température nocturne rentrer pour éviter un choc, ni ce qu'il faut vérifier sur le plant avant l'entrée. Université du Minnesota (jeunes plants en période d'endurcissement) : rentrer quand la nuit descend sous 55 °F (environ 13 °C). L'hivernage aura sa page propre." },
+        "text": {
+          "fr": "Oregon State (page d'un agent d'extension sur des jardiniers locaux, 2020) : des plants cultivés en pot peuvent être taillés, gardés dans un garage sous une lampe de culture, et ressortis au printemps ; entre 40 et 55 °F (environ 4 à 13 °C), ils restent en veille, vivants ; même au-dessus, les jours d'hiver sont trop courts pour mûrir des fruits et il n'y a pas de pollinisateurs : le but est seulement de les garder en vie. RHS : en fin de saison, rentrer les plants si possible pour que les fruits restants se développent ; un piment peut passer l'hiver dans un endroit chauffé, taillé, au chaud et lumineux. Les deux avis diffèrent : veille au frais ou plant au chaud. Aucune source lue ne dit à quelle date ni à quelle température nocturne rentrer pour éviter un choc, ni ce qu'il faut vérifier sur le plant avant l'entrée. Université du Minnesota (jeunes plants en période d'endurcissement) : rentrer quand la nuit descend sous 55 °F (environ 13 °C). L'hivernage aura sa page propre."
+        },
         "sources": [
-          { "label": "Oregon State University Extension, Five plants local gardeners are overwintering (2020, PDF)", "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf", "grade": "B" },
-          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+          {
+            "label": "Oregon State University Extension, Five plants local gardeners are overwintering (2020, PDF)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
         ]
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter."
+        }
       }
     }
   ]

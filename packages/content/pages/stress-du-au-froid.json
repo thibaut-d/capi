@@ -1,102 +1,246 @@
 {
   "id": "stress-du-au-froid",
   "domain": "07-temperature-humidite-et-climat",
-  "title": { "fr": "Stress dû au froid" },
+  "title": {
+    "fr": "Stress dû au froid"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras reconnaître un piment qui a trop froid et le réchauffer sans danger." },
-  "brief": { "fr": "Page de signes + gestes, sans gel (le gel est dans premieres-gelees et apres-un-gel-la-plante-est-elle-perdue). Signes sourcés : croissance lente, maturité retardée (NMSU H-240), fleurs absentes sous 60 °F pour certains cultivars (Oregon State), plant flétri, feuilles ou pousses décolorées après gel ou froid (UMN, page de diagnostic lue), plants rabougris et protection contre le froid (UMD Stunted young vegetable seedlings). Violet : MSU (Runkle, texte lu, plantes de serre non piment : froid et forte lumière donnent les violets les plus foncés ; si une feuille ne devrait pas être violette, vérifier racines, phosphore, lumière, température). Aucune source lue ne décrit une suite de signes en cinq étapes ni ne dit en combien de temps un plant se remet : la fiche brouillon (cinq étapes, noircissement) n'est pas une source et n'est pas reprise. Gestes : voile ou châssis ou cloche (UMD, RHS), rentrer sous 55 °F pendant l'endurcissement (UMN). Chauffage d'appoint : Office du prévôt des incendies de l'Illinois (distance, prise murale, rallonge, éteindre) ; eau et courant renvoyés à securite-electrique-et-eau. Aucun produit, aucune dose. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras reconnaître un piment qui a trop froid et le réchauffer sans danger."
+  },
+  "brief": {
+    "fr": "Page de signes + gestes, sans gel (le gel est dans premieres-gelees et apres-un-gel-la-plante-est-elle-perdue). Signes sourcés : croissance lente, maturité retardée (NMSU H-240), fleurs absentes sous 60 °F pour certains cultivars (Oregon State), plant flétri, feuilles ou pousses décolorées après gel ou froid (UMN, page de diagnostic lue), plants rabougris et protection contre le froid (UMD Stunted young vegetable seedlings). Violet : MSU (Runkle, texte lu, plantes de serre non piment : froid et forte lumière donnent les violets les plus foncés ; si une feuille ne devrait pas être violette, vérifier racines, phosphore, lumière, température). Aucune source lue ne décrit une suite de signes en cinq étapes ni ne dit en combien de temps un plant se remet : la fiche brouillon (cinq étapes, noircissement) n'est pas une source et n'est pas reprise. Gestes : voile ou châssis ou cloche (UMD, RHS), rentrer sous 55 °F pendant l'endurcissement (UMN). Chauffage d'appoint : Office du prévôt des incendies de l'Illinois (distance, prise murale, rallonge, éteindre) ; eau et courant renvoyés à securite-electrique-et-eau. Aucun produit, aucune dose. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["temperature-minimale", "tige-violette", "premieres-gelees", "plant-qui-ne-grandit-plus", "quand-sortir-les-plants", "securite-electrique-et-eau", "hiverner-un-piment", "apres-un-gel-la-plante-est-elle-perdue"],
-  "tags": ["froid", "stress", "feuilles violettes", "croissance lente", "chauffage"],
+  "related": [
+    "temperature-minimale",
+    "tige-violette",
+    "premieres-gelees",
+    "plant-qui-ne-grandit-plus",
+    "quand-sortir-les-plants",
+    "securite-electrique-et-eau",
+    "hiverner-un-piment",
+    "apres-un-gel-la-plante-est-elle-perdue"
+  ],
+  "tags": [
+    "froid",
+    "stress",
+    "feuilles violettes",
+    "croissance lente",
+    "chauffage"
+  ],
   "screens": [
     {
       "id": "les-signes",
       "icon": "snowflake",
-      "title": { "fr": "Ce que fait le froid" },
-      "text": { "fr": "Un piment qui a froid pousse lentement, fleurit mal et peut flétrir. Ses feuilles peuvent aussi virer au violet." },
+      "title": {
+        "fr": "Ce que fait le froid"
+      },
+      "text": {
+        "fr": "Un piment qui a froid pousse lentement, fleurit mal et peut flétrir. Des feuilles violettes peuvent aussi venir du froid, mais ce n'est pas sûr."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Le plant grandit très lentement" },
-          { "fr": "Pas de fleurs, ou des fleurs qui ne donnent rien" },
-          { "fr": "Le plant ou des pousses paraissent flétris" },
-          { "fr": "Des feuilles virent au violet" }
+          {
+            "fr": "Le plant grandit très lentement"
+          },
+          {
+            "fr": "Pas de fleurs, ou des fleurs qui ne donnent rien"
+          },
+          {
+            "fr": "Le plant ou des pousses paraissent flétris"
+          },
+          {
+            "fr": "Des feuilles violettes (pas toujours dues au froid)"
+          }
         ]
       },
       "details": {
-        "text": { "fr": "NMSU H-240 : un temps frais retarde la maturité ; un sol frais ralentit la croissance. Oregon State : certains cultivars ne fleurissent pas sous 60 °F (16 °C). Université du Maryland : des plants rabougris peuvent venir de températures extrêmes, et la page conseille de les protéger du vent et du froid. Université du Minnesota (page de diagnostic du piment) : après un gel ou un coup de froid, le plant peut être flétri, et des feuilles, de jeunes pousses ou le plant entier peuvent être complètement décolorés. MSU (Runkle, plantes ornementales de serre, pas le piment) : un environnement frais augmente la couleur violette des feuilles. Aucune source lue ne donne l'ordre dans lequel ces signes apparaissent, ni la température à laquelle chacun commence : la progression en étapes que montre la fiche brouillon n'est pas reprise." },
+        "text": {
+          "fr": "NMSU H-240 : un temps frais retarde la maturité ; un sol frais ralentit la croissance. Oregon State : certains cultivars ne fleurissent pas sous 60 °F (16 °C). Université du Maryland : des plants rabougris peuvent venir de températures extrêmes, et la page conseille de les protéger du vent et du froid. Université du Minnesota (page de diagnostic du piment) : après un gel ou un coup de froid, le plant peut être flétri, et des feuilles, de jeunes pousses ou le plant entier peuvent être complètement décolorés. MSU (Runkle, plantes ornementales de serre, pas le piment) : un environnement frais augmente la couleur violette des feuilles. Aucune source lue ne donne l'ordre dans lequel ces signes apparaissent, ni la température à laquelle chacun commence : la progression en étapes que montre la fiche brouillon n'est pas reprise."
+        },
         "sources": [
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" },
-          { "label": "University of Maryland Extension, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
-          { "label": "University of Minnesota Extension, Diagnose pepper problems : wilted plant", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" },
-          { "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" }
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Grow your own peppers (EC 1227)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Stunted young vegetable seedlings",
+            "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Diagnose pepper problems : wilted plant",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)",
+            "url": "https://www.canr.msu.edu/resources/purple-leaves",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-violet",
       "icon": "leaf",
-      "title": { "fr": "Le violet ne suffit pas" },
-      "text": { "fr": "Des feuilles violettes ne prouvent pas que le plant a froid : certaines variétés sont violettes, et d'autres causes existent. Compare avec la nuit et lis « Tige violette »." },
+      "title": {
+        "fr": "Le violet ne suffit pas"
+      },
+      "text": {
+        "fr": "Des feuilles violettes ne prouvent pas que le plant a froid : certaines variétés sont violettes, et d'autres causes existent. Compare avec la nuit et lis « Tige violette »."
+      },
       "details": {
-        "text": { "fr": "MSU (Runkle, plantes de serre non piment) : le froid et une forte lumière ensemble donnent souvent les violets les plus foncés ; pour des feuilles qui ne devraient pas être violettes, il faut vérifier que les racines sont saines, qu'il y a assez de phosphore, que la lumière n'est pas trop forte et que la température n'est pas trop basse ; dans les cultures de serre, la couleur peut venir en cinq à sept jours. La page « Tige violette » traite la variété, le froid, les racines et le phosphore. Aucune source lue ne chiffre la température sous laquelle un piment violette." },
+        "text": {
+          "fr": "MSU (Runkle, plantes de serre non piment) : le froid et une forte lumière ensemble donnent souvent les violets les plus foncés ; pour des feuilles qui ne devraient pas être violettes, il faut vérifier que les racines sont saines, qu'il y a assez de phosphore, que la lumière n'est pas trop forte et que la température n'est pas trop basse ; dans les cultures de serre, la couleur peut venir en cinq à sept jours. La page « Tige violette » traite la variété, le froid, les racines et le phosphore. Aucune source lue ne chiffre la température sous laquelle un piment violette."
+        },
         "sources": [
-          { "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" }
+          {
+            "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)",
+            "url": "https://www.canr.msu.edu/resources/purple-leaves",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "verifie",
       "icon": "magnifier",
-      "title": { "fr": "Vérifie que c'est bien le froid" },
-      "text": { "fr": "Un plant qui flétrit ou ne pousse plus n'a pas toujours froid. Regarde d'abord la température des dernières nuits, puis le terreau et les racines." },
+      "title": {
+        "fr": "Vérifie que c'est bien le froid"
+      },
+      "text": {
+        "fr": "Un plant qui flétrit ou ne pousse plus n'a pas toujours froid. Regarde d'abord la température des dernières nuits, puis le terreau et les racines."
+      },
       "details": {
-        "text": { "fr": "La page de diagnostic de l'Université du Minnesota classe le gel ou le coup de froid parmi plusieurs causes de plant flétri, à côté de maladies du sol et de la tige (verticilliose, phytophthora) : aucun signe isolé ne suffit à trancher. Les pages « Plant qui ne grandit plus » et « Feuilles molles qui tombent » détaillent l'eau et les racines. Aucune source lue ne dit comment distinguer le froid de ces causes à l'œil." },
+        "text": {
+          "fr": "La page de diagnostic de l'Université du Minnesota classe le gel ou le coup de froid parmi plusieurs causes de plant flétri, à côté de maladies du sol et de la tige (verticilliose, phytophthora) : aucun signe isolé ne suffit à trancher. Les pages « Plant qui ne grandit plus » et « Feuilles molles qui tombent » détaillent l'eau et les racines. Aucune source lue ne dit comment distinguer le froid de ces causes à l'œil."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Diagnose pepper problems : wilted plant", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Diagnose pepper problems : wilted plant",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "rechauffe",
       "icon": "heat",
-      "title": { "fr": "Réchauffe-le" },
-      "text": { "fr": "Mets le plant là où il fait plus chaud, à l'abri du vent. Dehors, couvre-le le soir avec un voile de protection, un tissu léger, ou une cloche." },
+      "title": {
+        "fr": "Réchauffe-le"
+      },
+      "text": {
+        "fr": "Mets le plant là où il fait plus chaud, à l'abri du vent, mais pas contre un radiateur. Dehors, couvre-le le soir avec un voile de protection, un tissu léger, ou une cloche, et retire cloche et plastique le matin."
+      },
       "details": {
-        "text": { "fr": "Université du Maryland : protéger les plants du vent et du froid avec un voile (couverture flottante), un châssis ou une cloche. RHS : couvrir les jeunes plants de cloches contre le vent et le froid. NMSU H-240 : les couvertures flottantes réchauffent l'air autour des plants. Université du Minnesota : pendant l'endurcissement, rentrer les plants quand la nuit passe sous 55 °F (13 °C). Pour les bâches et plastiques, qui se retirent le jour, voir « Premières gelées ». Aucune source lue ne dit de combien de degrés il faut réchauffer, ni en combien de temps le plant repart." },
+        "text": {
+          "fr": "Université du Maryland : protéger les plants du vent et du froid avec un voile (couverture flottante), un châssis ou une cloche. RHS : couvrir les jeunes plants de cloches contre le vent et le froid. NMSU H-240 : les couvertures flottantes réchauffent l'air autour des plants. Université du Minnesota : pendant l'endurcissement, rentrer les plants quand la nuit passe sous 55 °F (13 °C). Pour les bâches et plastiques, qui se retirent le jour, voir « Premières gelées ». Aucune source lue ne dit de combien de degrés il faut réchauffer, ni en combien de temps le plant repart. Retirer cloche et plastique le jour : conseil de « Premières gelées ». Ne pas poser le plant contre un radiateur est une prudence de bon sens, sans source lue."
+        },
         "sources": [
-          { "label": "University of Maryland Extension, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
-          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" }
+          {
+            "label": "University of Maryland Extension, Stunted young vegetable seedlings",
+            "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
         ]
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter."
+        }
       }
     },
     {
       "id": "chauffage-sans-danger",
       "icon": "shield",
-      "title": { "fr": "Chauffer sans danger" },
-      "text": { "fr": "Un chauffage d'appoint peut mettre le feu : demande à un adulte. Mets-le loin de tout ce qui brûle, branche-le dans la prise du mur, jamais sur une rallonge, et éteins-le quand tu pars ou que tu dors." },
+      "title": {
+        "fr": "Chauffer sans danger"
+      },
+      "text": {
+        "fr": "Le plus sûr est de rentrer le plant dans une pièce déjà chauffée. Si tu veux un chauffage d'appoint, demande à un adulte : il peut mettre le feu."
+      },
       "details": {
-        "text": { "fr": "Office du prévôt des incendies de l'Illinois (chauffages d'appoint) : placer les chauffages à au moins trois pieds (environ 90 cm) de tout ce qui peut brûler ; brancher directement sur une prise ; ne jamais utiliser de rallonge ni de multiprise ; choisir un modèle qui s'arrête s'il bascule ; ne jamais le laisser sans surveillance et l'éteindre pour aller dormir ou sortir. La page lue ne dit rien de l'eau ni des plantes : tiens arrosoirs et pots loin des prises, et lis « Sécurité électrique et eau ». Cette page parle des chauffages d'appoint en général ; aucune source lue ne traite des chauffages à combustible dans une pièce fermée, que nous ne conseillons pas." },
+        "text": {
+          "fr": "Office du prévôt des incendies de l'Illinois (chauffages d'appoint) : placer les chauffages à au moins trois pieds (environ 90 cm) de tout ce qui peut brûler ; brancher directement sur une prise ; ne jamais utiliser de rallonge ni de multiprise ; choisir un modèle qui s'arrête s'il bascule ; ne jamais le laisser sans surveillance et l'éteindre pour aller dormir ou sortir. La page lue ne dit rien de l'eau ni des plantes : tiens arrosoirs et pots loin des prises, et lis « Sécurité électrique et eau ». Cette page parle des chauffages d'appoint en général ; aucune source lue ne traite des chauffages à combustible dans une pièce fermée, que nous ne conseillons pas. La source donne trois pieds (environ 90 cm) : la page arrondit à un mètre par prudence. Rentrer le plant dans une pièce chauffée est la solution de bon sens, sans source lue."
+        },
         "sources": [
-          { "label": "Office of the Illinois State Fire Marshal, Space heater safety", "url": "https://sfm.illinois.gov/currentfocus/space-heater-safety.html", "grade": "B" }
+          {
+            "label": "Office of the Illinois State Fire Marshal, Space heater safety",
+            "url": "https://sfm.illinois.gov/currentfocus/space-heater-safety.html",
+            "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets-le à au moins 1 mètre de tout ce qui brûle"
+          },
+          {
+            "fr": "Branche-le directement dans la prise du mur, jamais sur une rallonge"
+          },
+          {
+            "fr": "Garde l'eau et les pots loin du chauffage et des prises"
+          },
+          {
+            "fr": "Éteins-le quand tu sors ou quand tu dors, et prévois alors un autre abri pour le plant"
+          }
         ]
       }
     },
     {
       "id": "patience",
       "icon": "hourglass",
-      "title": { "fr": "Il repart lentement" },
-      "text": { "fr": "Par temps frais, le piment pousse lentement et mûrit plus tard. On ne sait pas combien de temps il met à se remettre d'une nuit trop fraîche : regarde si de nouvelles feuilles sortent." },
+      "title": {
+        "fr": "Il repart lentement"
+      },
+      "text": {
+        "fr": "Par temps frais, le piment pousse lentement et mûrit plus tard, et on ne sait pas combien de temps il met à se remettre d'une nuit trop fraîche. Regarde si de nouvelles feuilles sortent au bout des tiges."
+      },
       "details": {
-        "text": { "fr": "NMSU H-240 : un temps frais retarde la maturité. Université du Maryland (culture du piment) : la plante pousse lentement pendant les périodes fraîches. Aucune source lue ne mesure la reprise après un coup de froid : « regarde si de nouvelles feuilles sortent » est un conseil de bon sens, pas une consigne sourcée. Si le gel a touché le plant, lis « Après un gel : la plante est-elle perdue ? »." },
+        "text": {
+          "fr": "NMSU H-240 : un temps frais retarde la maturité. Université du Maryland (culture du piment) : la plante pousse lentement pendant les périodes fraîches. Aucune source lue ne mesure la reprise après un coup de froid : « regarde si de nouvelles feuilles sortent » est un conseil de bon sens, pas une consigne sourcée. Si le gel a touché le plant, lis « Après un gel : la plante est-elle perdue ? »."
+        },
         "sources": [
-          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing peppers in a home garden (2024)", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" }
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
         ]
       }
     }
