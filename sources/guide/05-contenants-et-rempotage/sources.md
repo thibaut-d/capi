@@ -133,3 +133,20 @@ Pages concernées : « Choisir son pot », « Quand rempoter ? ». Lecture des t
 - [Match plant to proper container](https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/) — Purdue : défi anti-robot (captcha), non lue, non citée.
 - RHS, pages « potting on » et « repotting houseplants » : 404 aux adresses essayées.
 - Aucun repère « 10-15 L pour un piment adulte » (fiches brouillon du dossier) : aucune source lue ne le donne, il n'est pas écrit.
+
+## Pages du lot plantules et pots (2026-12-05)
+
+Pages écrites : `rempoter-sans-stresser-la-plante`, `quel-volume-de-pot`. Copies de lecture dans `tmp/gp2/` (hors git).
+
+- [Penn State Extension, Repotting houseplants](https://extension.psu.edu/repotting-houseplants) — fiche (B, plantes d'intérieur), curl, texte complet. Lu : humidifier le terreau avant ; arroser la plante et attendre une heure ; laver et désinfecter un pot (1 part de Javel pour 9 d'eau) ; terre cuite neuve trempée une nuit ; démêler les racines en cercle ; haut de la motte environ 1 pouce sous le bord ; terreau tassé doucement, 1 pouce libre en haut ; arroser à fond et laisser égoutter.
+- [University of Minnesota Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — (B), Chrome. Lu : contenant plus large de 1 à 2 pouces ; soulever la motte à la cuillère, jamais par la tige, tenir une feuille.
+- [RHS, How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — (B), curl. Lu : 13 cm quand les racines sortent des trous ; un plant par pot de 22 cm ; variétés compactes de 20 à 30 cm ; pas de litres.
+- [UMD Extension, Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — (B), curl. Lu : conteneurs de 5 gallons au minimum ; plants de 3 à 4 pieds.
+- [UNL Lancaster, Choosing containers for houseplants](https://lancaster.unl.edu/choosing-container-houseplants/) — (B, plantes d'intérieur), curl. Lu : petit plant dans un pot trop grand, terre saturée longtemps.
+- [Illinois Extension, Container drainage options](https://extension.illinois.edu/container-gardens/container-drainage-options) — (B), copie `tmp/debutants/`. Lu : vider l'excès d'une soucoupe, préférer une soucoupe amovible.
+- [Pepper Geek, Best container size for pepper plants](https://peppergeek.com/container-size-for-pepper-plants/) — guide (E), curl. Lu : 3 gallons petites variétés, 5 minimum, 5-10 grandes, 10+ chinense ; non repris comme règle.
+- [Zakaria et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — (A), texte intégral via Europe PMC (copie `tmp/gp/epmc.txt`). Lu : 2 392 contre 9 570 cm³, rendement par plant −23 %, témoin choisi d'après un essai sans restriction entre 6 831 et 10 557 cm³.
+
+### Tentés sans succès (lot du 2026-12-05)
+
+- Clemson HGIC (container vegetable gardening) : lue, aucun volume pour le piment, non citée ; UF/IFAS EP359 (410), Oregon State (404), UMN container gardening (403) : non lues.

@@ -1,0 +1,261 @@
+{
+  "id": "rempoter-sans-stresser-la-plante",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Rempoter sans stresser la plante"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras rempoter un jeune plant en douceur, étape par étape."
+  },
+  "brief": {
+    "fr": "Gestes : arroser une heure avant, terreau neuf humide, pot propre (PSU, plantes d'intérieur) ; pot à peine plus large, trous (UMN, UNL) ; motte à la cuillère, jamais par la tige (UMN) ; démêler les racines qui tournent (PSU, plantes d'intérieur : le dire) ; motte 2,5 cm sous le bord, tasser sans compacter (PSU) ; arroser à fond puis égoutter (PSU, Illinois soucoupe). Aucune source lue ne mesure le stress du rempotage chez le piment : ne pas promettre de reprise. Pas de photo libre : picto. Aligné sur quand-rempoter (13 cm, 2,5-5 cm). Sources : sources/guide/05-contenants-et-rempotage/sources.md, section Pages du lot plantules et pots (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "quand-rempoter",
+    "choisir-son-pot",
+    "quel-volume-de-pot",
+    "combien-arroser",
+    "hygiene-du-materiel",
+    "les-racines-ont-besoin-d-oxygene",
+    "rempotage",
+    "godet"
+  ],
+  "tags": [
+    "rempotage",
+    "pot",
+    "plantule"
+  ],
+  "screens": [
+    {
+      "id": "le-bon-moment",
+      "icon": "clock",
+      "title": {
+        "fr": "Rempote au bon moment"
+      },
+      "text": {
+        "fr": "Rempote quand les racines sortent par les trous du fond, ou quand le plant dépasse son godet. Les autres signes sont décrits dans la page Quand rempoter."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS, pour les piments : quand les racines apparaissent par les trous, passer au pot de 13 cm. Minnesota : changer de contenant les plantules qui dépassent leur alvéole. Penn State, plantes d'intérieur : racines par les trous ou plante à l'étroit."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant",
+      "icon": "droplet",
+      "title": {
+        "fr": "Prépare tout avant"
+      },
+      "text": {
+        "fr": "Arrose le plant environ une heure avant. Mouille aussi le terreau neuf, pour qu'il boive l'eau régulièrement."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose le plant une heure avant."
+          },
+          {
+            "fr": "Mouille le terreau neuf."
+          },
+          {
+            "fr": "Un pot déjà utilisé se lave avec un adulte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State, pour les plantes d'intérieur : humidifier le terreau avant de rempoter pour qu'il absorbe l'eau de façon égale ; arroser la plante dans son pot d'origine et la laisser reposer une heure ; laver et désinfecter un pot déjà utilisé (une part de Javel pour neuf d'eau). La Javel est l'affaire d'un adulte : la page Hygiène du matériel dit comment. Le pot en terre cuite neuf se trempe une nuit pour ne pas boire l'eau du terreau. Aucune source lue ne teste ces gestes sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-pot",
+      "icon": "container",
+      "figure": {
+        "value": "2,5 à 5",
+        "unit": "cm",
+        "label": {
+          "fr": "de largeur en plus, pour un petit plant"
+        }
+      },
+      "title": {
+        "fr": "Un pot à peine plus grand"
+      },
+      "text": {
+        "fr": "Prends un pot un peu plus large, avec des trous au fond. Pas un énorme : un petit plant dans un pot immense garde la terre mouillée trop longtemps."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : pour des plantules qui dépassent leur alvéole, un contenant plus large de 2,5 à 5 cm ; la RHS saute au pot de 13 cm quand les racines sortent des trous ; Penn State dit « légèrement plus grand » (plantes d'intérieur). Nebraska (plantes d'intérieur) : un petit plant dans un pot trop grand peut souffrir d'excès d'eau, la terre restant saturée. Les deux chiffres diffèrent parce qu'ils ne partent pas du même contenant : les deux restent des repères, pas des seuils."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sortir",
+      "icon": "plant",
+      "title": {
+        "fr": "Sors le plant sans le tirer"
+      },
+      "text": {
+        "fr": "Soulève la motte, le bloc de racines et de terreau, avec une cuillère. Ne tiens jamais le plant par la tige : au besoin, tiens-le par une feuille."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : soulever les plantules par la motte, avec une cuillère ou une étiquette en appui ; ne jamais tenir la plantule par la tige, qui peut s'écraser ou perdre son bout en croissance ; pour la stabiliser, tenir une feuille. Un plant qui perd une feuille en refait une ; s'il perd son point de croissance principal, il peut ne pas survivre."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-racines",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Desserre les racines qui tournent"
+      },
+      "text": {
+        "fr": "Si les racines font le tour de la motte, desserre-les doucement. Ce geste se conseille pour les plantes d'appartement."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State, pour les plantes d'intérieur : démêler doucement les racines pour qu'elles ne soient plus feutrées ni en cercle autour de la motte. Aucune source lue ne dit si ce geste aide un jeune piment ni comment il réagit : par prudence, reste très doux avec les racines fines."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-motte",
+      "icon": "pot",
+      "title": {
+        "fr": "Pose la motte, tasse doucement"
+      },
+      "text": {
+        "fr": "Le terreau ne doit pas être tassé fort : l'eau et l'air doivent y passer."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets un peu de terreau au fond."
+          },
+          {
+            "fr": "Pose la motte dessus."
+          },
+          {
+            "fr": "Remplis autour, tasse doucement."
+          },
+          {
+            "fr": "Laisse 2,5 cm libres sous le bord."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : mettre du terreau au fond pour que le haut de la motte soit environ 2,5 cm sous le bord du pot, remplir autour, tasser doucement, et laisser environ 2,5 cm entre le terreau et le haut du pot pour l'eau et la croissance. Un terreau trop tassé gêne le passage de l'eau et de l'air. Source sur les plantes d'intérieur ; la RHS précise seulement de planter à la même hauteur qu'avant lors de la mise en place dehors."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrose",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arrose bien, puis laisse égoutter"
+      },
+      "text": {
+        "fr": "Arrose tout de suite, jusqu'à ce que l'eau sorte par le fond, puis laisse bien égoutter. Vide ensuite la soucoupe."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : arroser abondamment le plant dans son nouveau pot et le laisser bien s'égoutter. Illinois : vider l'eau d'une soucoupe pour que le terreau puisse sécher un peu. Pour la quantité d'eau, voir « Combien arroser ? ». Aucune source lue ne mesure le stress du rempotage chez le piment : la page ne promet pas de reprise."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Repotting houseplants (2026)",
+            "url": "https://extension.psu.edu/repotting-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Container drainage options",
+            "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

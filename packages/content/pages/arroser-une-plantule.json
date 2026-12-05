@@ -1,0 +1,226 @@
+{
+  "id": "arroser-une-plantule",
+  "domain": "03-jeunes-plants",
+  "title": {
+    "fr": "Arroser une plantule"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras arroser une plantule en douceur, sans la noyer."
+  },
+  "brief": {
+    "fr": "Avant la levée : terreau humide, jamais sec, jamais détrempé (UMN, PSU). Brumisateur ou eau dans le plateau, vider le plateau (UMN). Après la levée : réarroser quand le dessus est presque sec, comme Les premières semaines (UMD, non relu le 2026-12-05 : 403). Fenêtre chaude : le terreau sèche (UMN). Fonte des semis : PSU. Aucune fréquence ni quantité en litres : aucune source lue ne les donne pour une plantule de piment. Pas de photo libre : picto ; image souhaitée dans TODO-IMAGES.md. Sources : sources/guide/03-jeunes-plants/sources.md, section Pages du lot plantules et pots (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "les-premieres-semaines",
+    "combien-arroser",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "terreau-qui-reste-mouille",
+    "les-racines-ont-besoin-d-oxygene",
+    "drainage",
+    "godet"
+  ],
+  "tags": [
+    "arrosage",
+    "plantule",
+    "semis"
+  ],
+  "screens": [
+    {
+      "id": "humide",
+      "icon": "droplet",
+      "title": {
+        "fr": "Du terreau humide, pas détrempé"
+      },
+      "text": {
+        "fr": "Tant que la graine n'a pas levé, le terreau doit rester humide, jamais sec. Mais il ne doit pas baigner dans l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Minnesota demande de garder le terreau humide pendant la germination, sans le laisser sécher à l'intérieur du godet. Penn State : la fonte des semis est la plus grave quand le terreau est trop mouillé et l'air très humide ; il conseille d'éviter l'excès d'eau. Ces deux fiches parlent des plantules en général, pas du piment seul."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off (2026)",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pluie-fine",
+      "icon": "droplet",
+      "title": {
+        "fr": "Arrose doucement, en pluie fine"
+      },
+      "text": {
+        "fr": "Un brumisateur est un flacon qui envoie de fines gouttes. Arrose avec lui, sans jet qui déplace le terreau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Brumise le dessus en pluie fine."
+          },
+          {
+            "fr": "Touche le terreau un peu plus bas : il doit y être humide aussi."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de jet : il emporte le terreau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : mouiller la surface doucement avec un vaporisateur pour ne pas laver le terreau hors des godets, mais ne pas laisser l'intérieur sécher : il est facile de mouiller le dessus et de laisser le reste sec. Toucher le terreau plus bas est un geste de bon sens, dit par prudence : la fiche demande seulement de veiller à ce que l'intérieur ne sèche pas."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "par-le-bas",
+      "icon": "pot",
+      "title": {
+        "fr": "Ou verse l'eau dans le plateau"
+      },
+      "text": {
+        "fr": "Tu peux aussi mettre de l'eau dans le plateau : le terreau la boit par le fond. Vide ensuite l'eau qui reste."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Verse un peu d'eau dans le plateau."
+          },
+          {
+            "fr": "Laisse le terreau la boire."
+          },
+          {
+            "fr": "Vide l'eau qui reste."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : ajouter l'eau dans le plateau et la laisser monter dans le terreau ; dans les deux méthodes, vider l'excès pour garder des racines saines. Chaque godet doit avoir des trous au fond. Détail du geste dans « Les premières semaines »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "presque-sec",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Réarrose quand le dessus sèche"
+      },
+      "text": {
+        "fr": "Une fois la plantule sortie de terre, attends que le dessus du terreau soit presque sec avant de réarroser. Touche-le du bout du doigt pour le savoir."
+      },
+      "details": {
+        "text": {
+          "fr": "Le repère « presque sec » est celui de « Les premières semaines », tiré de la fiche de l'université du Maryland lue le 2026-09-27 ; cette fiche refusait l'accès le 2026-12-05 et n'a pas été relue pour cette page. Penn State va dans le même sens : pas d'excès d'eau. Aucune fiche lue ne donne un nombre de jours ni une quantité d'eau pour une plantule de piment. Le test du doigt est un geste de bon sens, dit par prudence."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Care of vegetable seedlings (2023)",
+            "url": "https://extension.umd.edu/resource/care-vegetable-seedlings",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off (2026)",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vitre-chaude",
+      "icon": "sun",
+      "title": {
+        "fr": "Attention à la vitre chaude"
+      },
+      "text": {
+        "fr": "Derrière une vitre au soleil, le terreau peut sécher très vite. Regarde-le plus souvent que d'habitude."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : un rebord de fenêtre peut être l'endroit le plus froid la nuit puis le plus chaud le jour, et la chaleur du jour peut dessécher le terreau jusqu'à tuer des plantules. « Regarde-le plus souvent » est un conseil de bon sens, dit par prudence."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plantule-tombe",
+      "icon": "search",
+      "title": {
+        "fr": "Si la plantule tombe"
+      },
+      "text": {
+        "fr": "Si le pied d'une plantule pourrit au ras du terreau et qu'elle tombe, c'est la fonte des semis : une maladie qui aime l'eau en trop. Retire la plantule malade et arrose moins."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Retire la plantule malade et jette-la."
+          },
+          {
+            "fr": "Laisse de l'air entre les godets."
+          },
+          {
+            "fr": "Prends du terreau neuf et des godets propres."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas d'eau dans le plateau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la fonte des semis est la pourriture de la tige au ras du sol ou juste dessous ; la plantule peut changer de couleur, se flétrir, s'effondrer. Elle vient de champignons et de moisissures d'eau du sol (Rhizoctonia, Fusarium, Pythium, Phytophthora). Conseils : enlever et jeter les plantules atteintes, terreau stérile, pots désinfectés, plants espacés pour réduire l'humidité, pas d'excès d'eau. La page « Terreau qui reste mouillé » aide à repérer l'excès."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off (2026)",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1950,3 +1950,29 @@ L’écran « Qu’est-ce que tu vois ? » propose une image par symptôme. Les 
 les visuels des fiches et du parcours associé. Pour « Feuilles collantes », la photo du miellat
 montre les gouttes sur une feuille de hêtre. Le fichier du guide a été redimensionné et converti
 en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Detail_of_honeydew_rain_on_a_beech_leaf.jpg)
+
+## Plantules et pots — 2026-12-05
+
+### guide/arroser-une-plantule/brumiser.webp
+- Statut : todo
+- Écran : arroser-une-plantule / pluie-fine
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une main d'enfant tient un petit brumisateur au-dessus d'un plateau de godets de terreau de semis où pointent de jeunes pousses de piment. Aucun texte, aucune marque, aucune flèche.
+
+### guide/rempoter-sans-stresser-la-plante/sortir.webp
+- Statut : todo
+- Écran : rempoter-sans-stresser-la-plante / sortir
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une cuillère soulève la motte de terreau et de racines d'un jeune plant de piment sorti de son godet, une main le tient par une feuille. Aucun texte, aucune marque, aucune flèche.
+
+### guide/quel-volume-de-pot/trois-pots.webp
+- Statut : todo
+- Écran : quel-volume-de-pot / par-etapes
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots de plastique de tailles croissantes alignés (godet, pot de 13 cm, grand pot), chacun avec un plant de piment à son stade. Aucun texte, aucune marque, aucune flèche.

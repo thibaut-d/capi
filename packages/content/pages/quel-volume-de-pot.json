@@ -1,0 +1,208 @@
+{
+  "id": "quel-volume-de-pot",
+  "domain": "05-contenants-et-rempotage",
+  "title": {
+    "fr": "Quel volume de pot ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quel volume de pot viser pour ton piment, et pourquoi aucun chiffre ne vaut pour tous."
+  },
+  "brief": {
+    "fr": "Aligné sur choisir-son-pot (RHS 13 cm puis 22 cm ; UMD 5 gallons ; Zakaria 2020). Repères en litres : UMD (B) 19 L minimum pour 90-120 cm ; RHS 22 cm de large (pas de litres, ne pas convertir sans la hauteur). Pepper Geek (E) : 3 gal petits, 5-10 gal grands, 10+ chinense : détails seulement, jamais seul. Pas de repère 10-15 L ni 30-38 L (UMD types of containers 403, non lu). Zakaria : un essai hors sol, deux volumes. Picto. Sources : sources/guide/05-contenants-et-rempotage/sources.md, section Pages du lot plantules et pots (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-pot",
+    "quand-rempoter",
+    "rempoter-sans-stresser-la-plante",
+    "le-test-du-poids-du-pot",
+    "terreau-qui-reste-mouille",
+    "plant-qui-ne-grandit-plus"
+  ],
+  "tags": [
+    "pot",
+    "volume",
+    "contenant"
+  ],
+  "screens": [
+    {
+      "id": "les-litres",
+      "icon": "container",
+      "title": {
+        "fr": "Un volume se compte en litres"
+      },
+      "text": {
+        "fr": "Le volume d'un pot, c'est la place qu'il offre au terreau et aux racines. Un pot de 10 litres tient autant que 10 bouteilles d'un litre."
+      },
+      "details": {
+        "text": {
+          "fr": "Un gallon américain vaut environ 3,8 litres : 5 gallons font donc environ 19 litres, ce qui sert à lire les guides américains. Pour connaître le volume d'un pot sans étiquette, on peut y verser de l'eau mesurée avec un verre doseur : conseil pratique, sans source. La largeur seule ne donne pas les litres, qui dépendent aussi de la hauteur."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "grand-piment",
+      "icon": "plant",
+      "figure": {
+        "value": "19",
+        "unit": "L",
+        "label": {
+          "fr": "au moins, pour un plant de 90 à 120 cm"
+        }
+      },
+      "title": {
+        "fr": "Un grand piment, un grand pot"
+      },
+      "text": {
+        "fr": "Pour un piment qui peut monter à 90 ou 120 cm, vise au moins 19 litres."
+      },
+      "details": {
+        "text": {
+          "fr": "L'université du Maryland (fiche sur les piments au jardin familial) : cultiver en conteneur d'au moins 5 gallons, pour des plants qui peuvent atteindre 3 à 4 pieds, soit 90 à 120 cm. Pepper Geek (grade E) donne un minimum de 5 gallons en général, 3 gallons pour les petites variétés, 5 à 10 pour les grandes, 10 et plus pour les chinense : un site de grade E ne crée pas seul une règle, ces chiffres ne sont donc pas repris. Aucune source lue ne donne de volume par variété."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Pepper Geek, Best container size for pepper plants",
+            "url": "https://peppergeek.com/container-size-for-pepper-plants/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-piment",
+      "icon": "ruler",
+      "figure": {
+        "value": "22",
+        "unit": "cm",
+        "label": {
+          "fr": "de large, pour un plant compact"
+        }
+      },
+      "title": {
+        "fr": "Un petit piment, un petit pot"
+      },
+      "text": {
+        "fr": "Un piment compact, de 20 à 30 cm de haut, peut vivre dans un pot de 22 cm de large, avec un seul plant par pot."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les variétés compactes ne dépassent pas 20 à 30 cm ; pour cultiver en pot, un plant dans un pot de 22 cm. La RHS ne donne pas de litres : 22 cm de large ne se convertit pas sans la hauteur du pot. L'écart avec les 19 litres du Maryland tient à la taille des plants (20-30 cm contre 90-120 cm) ; les deux guides ne disent pas la même chose parce qu'ils ne parlent pas des mêmes plants."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-petit",
+      "icon": "size",
+      "figure": {
+        "value": "−23",
+        "unit": "%",
+        "label": {
+          "fr": "de fruits avec 2,4 L au lieu de 9,6 L"
+        }
+      },
+      "title": {
+        "fr": "Trop petit, moins de fruits"
+      },
+      "text": {
+        "fr": "Des piments cultivés dans 2,4 litres ont donné environ 23 % de fruits en moins que dans 9,6 litres. C'est un seul essai, hors sol : pas une règle."
+      },
+      "details": {
+        "text": {
+          "fr": "Zakaria et al. (2020) : piment Capsicum annuum en colonnes de 2 392 cm³ (racines à l'étroit) ou de 9 570 cm³ (témoin) en culture hors sol ; la croissance, la photosynthèse et le rendement par plant baissent, d'environ 23 % ; la part de fruits dans la plante augmente un peu. Le témoin a été choisi d'après un essai précédent sans signe d'étroitesse entre 6 831 et 10 557 cm³. Deux volumes seulement, sans terre : on ne peut pas en tirer un seuil."
+        },
+        "sources": [
+          {
+            "label": "Zakaria et al., Effect of root restriction on the growth of chilli grown in soilless culture (2020)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-grand",
+      "icon": "pot",
+      "title": {
+        "fr": "Pas trop grand non plus"
+      },
+      "text": {
+        "fr": "Un petit plant dans un pot immense garde la terre mouillée trop longtemps. Ce conseil vient des plantes d'appartement : monte plutôt par étapes."
+      },
+      "details": {
+        "text": {
+          "fr": "Nebraska (plantes d'intérieur) : un petit plant dans un pot trop grand peut souffrir d'un excès d'eau, car le grand volume de terre reste saturé longtemps après l'arrosage. Aucune source lue ne le mesure sur un piment. Voir « Choisir son pot » et « Terreau qui reste mouillé »."
+        },
+        "sources": [
+          {
+            "label": "University of Nebraska-Lincoln Extension in Lancaster County, Choosing containers for houseplants",
+            "url": "https://lancaster.unl.edu/choosing-container-houseplants/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "par-etapes",
+      "icon": "rocket",
+      "title": {
+        "fr": "Monte par étapes"
+      },
+      "text": {
+        "fr": "Ton piment change de pot en grandissant. Chaque étape suit les racines."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un godet pour le jeune plant."
+          },
+          {
+            "fr": "Un pot de 13 cm quand les racines sortent par le fond."
+          },
+          {
+            "fr": "Un grand pot pour le plant adulte : au moins 19 litres s'il devient grand."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un module ou un petit pot pour les plantules de 2 à 3 cm ; le pot de 13 cm quand les racines sortent par les trous ; un pot de 22 cm pour la culture. Maryland : au moins 5 gallons pour les grands plants. Le moment exact de chaque étape est dans « Quand rempoter ? »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

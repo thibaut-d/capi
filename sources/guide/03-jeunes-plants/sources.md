@@ -78,3 +78,12 @@ Page écrite : `quand-commencer-l-engrais`. Sources lues le 2026-12-03.
 - [Penn State Extension, Seed and seedling biology](https://extension.psu.edu/seed-and-seedling-biology) — (B), réserve de la graine.
 
 Les sources divergent sur le moment (UMN plus tardif, Pepper Geek plus précoce) : dit dans la page.
+
+## Pages du lot plantules et pots (2026-12-05)
+
+Pages écrites : `arroser-une-plantule`, `nourrir-une-plantule`. Copies de lecture dans `tmp/gp2/` (hors git).
+
+- [University of Minnesota Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — fiche (B), relue via Chrome piloté le 2026-12-05. Lu : terreau humide pendant la germination, brumiser la surface sans laver le terreau, ou eau dans le plateau puis vider l'excès ; fenêtre : chaleur du jour qui dessèche le terreau ; pas d'engrais avant plusieurs séries de vraies feuilles ; mélange sans terre : engrais soluble à un quart de force, une fois par semaine, eau claire le reste.
+- [Penn State Extension, Safeguard your seedlings from damping-off](https://extension.psu.edu/safeguard-your-seedlings-from-damping-off) — fiche (B), curl, texte complet. Lu : fonte des semis pire avec trop d'humidité du sol et de l'air ; pourriture de la tige au ras du sol ; enlever et jeter les plantes atteintes, terreau stérile, pots désinfectés, plants espacés, pas d'excès d'eau.
+- [Pepper Geek, Fertilizer for pepper plants](https://peppergeek.com/fertilizer-for-pepper-plants/) — guide (E), curl, texte complet. Lu : début environ une semaine après la levée, 2-3 semaines entre les premiers apports, emballage ensuite, milieu riche : attendre, brûlure : taches brunes vers le bord et rinçage. Jamais seul pour une règle.
+- [University of Maryland Extension, Care of vegetable seedlings](https://extension.umd.edu/resource/care-vegetable-seedlings) — **non relue le 2026-12-05** : 403 par curl et WebFetch, « Access denied » par Chrome piloté (normal et fenêtre réelle). Le repère « dessus presque sec » de `arroser-une-plantule` reprend celui de `les-premieres-semaines`, lu le 2026-09-27 ; dit dans les détails de l'écran.
