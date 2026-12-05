@@ -84,17 +84,44 @@
       }
     },
     {
+      "id": "secs",
+      "icon": "check",
+      "title": {
+        "fr": "Moud seulement du bien sec"
+      },
+      "text": {
+        "fr": "Ne moud que des piments bien secs, durs ou cassants. Pour les reconnaître : voir « Reconnaître un piment parfaitement sec »."
+      },
+      "details": {
+        "text": {
+          "fr": "USU : sécher les piments jusqu'à ce qu'ils soient cassants, puis les ranger ; un piment séché peut être réduit en poudre dans un mixeur. NCHFP : les légumes séchés sont cassants, et des aliments touchés par l'humidité s'abîment. Aucune fiche lue ne dit ce qui se passe si l'on moud un piment encore humide : exiger des piments secs est une prudence de la page, liée au risque de moisissure."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, How to preserve chiles",
+            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "proteger",
       "icon": "glove",
       "title": {
         "fr": "Protège mains, yeux et nez"
       },
       "text": {
-        "fr": "L'adulte met des gants en nitrile, des lunettes fermées qui collent au visage et un masque filtrant N95, bien ajusté. Des lunettes ordinaires laissent passer la poussière."
+        "fr": "Les ateliers d'épices utilisent des gants en nitrile, des lunettes fermées et un masque N95 bien ajusté. Par prudence, l'adulte fait de même à la maison."
       },
       "details": {
         "text": {
-          "fr": "NIOSH recommande, pour le broyage d'épices en atelier : des gants en nitrile, des lunettes bien ajustées et des masques filtrants N95 (de classe N95 ou plus). Dans l'atelier, les lunettes de sécurité fournies n'étaient pas serrées et ne protégeaient pas les yeux de la poussière ; certains employés portaient mal le masque (les deux bretelles autour du cou) ou avaient une barbe qui gênait l'étanchéité. Poison Control : gants en caoutchouc, latex ou nitrile pour travailler les piments forts. Ces consignes visent un lieu de travail et des adultes, pas une cuisine ; aucune fiche lue ne les teste pour une personne seule à la maison."
+          "fr": "NIOSH recommande, pour le broyage d'épices en atelier : des gants en nitrile, des lunettes bien ajustées et des masques filtrants N95 (de classe N95 ou plus). Dans l'atelier, les lunettes de sécurité fournies n'étaient pas serrées et ne protégeaient pas les yeux de la poussière ; certains employés portaient mal le masque (les deux bretelles autour du cou) ou avaient une barbe qui gênait l'étanchéité. Poison Control : gants en caoutchouc, latex ou nitrile pour travailler les piments forts. Ces consignes visent un lieu de travail et des adultes, pas une cuisine ; aucune fiche lue ne les teste pour une personne seule à la maison. Une barbe empêche le masque d'être étanche (NIOSH) ; la page ne propose rien d'autre pour un adulte barbu : il ne moud pas, par prudence. NIOSH ne mesurait que la poussière totale, pas la capsaïcine."
         },
         "sources": [
           {
@@ -106,6 +133,25 @@
             "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
             "url": "https://www.poison.org/articles/2010-oct/capsaicin-when-the-chili-is-too-hot",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lunettes fermées qui collent au visage."
+          },
+          {
+            "fr": "Masque N95 bien ajusté."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de lunettes qui ne collent pas : elles laissent passer la poussière."
+          },
+          {
+            "fr": "Un adulte avec une barbe ne moud pas : le masque ne ferme pas bien."
           }
         ]
       }
@@ -167,13 +213,13 @@
             "fr": "Moud par petits coups, puis attends que la poussière retombe."
           },
           {
-            "fr": "Ouvre, puis lave-toi les mains au savon."
+            "fr": "Ne touche pas ton visage. Retire les gants sans toucher le dehors, puis lave-toi les mains au savon."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Étapes composées à partir de Poison Control (gants, fenêtre ouverte, ne pas toucher le visage) et de NIOSH (gants, lunettes, masque). Aucune fiche lue ne donne de quantité, de temps de mouture ni de temps d'attente : « petites quantités », « par petits coups » et le lavage des mains final sont des prudences de la page."
+          "fr": "Étapes composées à partir de Poison Control (gants, fenêtre ouverte, ne pas toucher le visage) et de NIOSH (gants, lunettes, masque). Aucune fiche lue ne donne de quantité, de temps de mouture ni de temps d'attente : « petites quantités », « par petits coups » et le lavage des mains final sont des prudences de la page. « Ne pas toucher le visage » : Poison Control. « Retire les gants sans toucher le dehors » : prudence reprise de la page « Manipuler un piment très fort », la poussière couvrant les gants."
         },
         "sources": [
           {
@@ -196,11 +242,11 @@
         "fr": "Si ça brûle ou gêne"
       },
       "text": {
-        "fr": "Si de la poussière entre dans l'œil, rince-le à l'eau tiède pendant 15 minutes, sans frotter. Si tu as du mal à respirer ou mal à la poitrine, appelle les secours."
+        "fr": "Si de la poussière entre dans l'œil, rince-le à l'eau tiède 15 minutes, sans frotter. Si la douleur reste forte, demande un avis médical, et si tu as du mal à respirer, appelle les secours."
       },
       "details": {
         "text": {
-          "fr": "Poison Control : en cas d'atteinte de l'œil, rincer abondamment à l'eau tiède pendant 15 minutes ; en cas de gêne respiratoire ou de gêne dans la poitrine, appeler les secours. « Sans frotter » est une prudence de la page, comme sur « Manipuler un piment très fort ». Pour la peau et la bouche : voir « Manipuler un piment très fort » et « Que faire après avoir mangé trop fort »."
+          "fr": "Poison Control : en cas d'atteinte de l'œil, rincer abondamment à l'eau tiède pendant 15 minutes ; en cas de gêne respiratoire ou de gêne dans la poitrine, appeler les secours. « Sans frotter » est une prudence de la page, comme sur « Manipuler un piment très fort ». Pour la peau et la bouche : voir « Manipuler un piment très fort » et « Que faire après avoir mangé trop fort ». « Si la douleur reste forte, demande un avis médical » : prudence de bon sens reprise de « Manipuler un piment très fort »."
         },
         "sources": [
           {
@@ -209,31 +255,12 @@
             "grade": "B"
           }
         ]
-      }
-    },
-    {
-      "id": "secs",
-      "icon": "check",
-      "title": {
-        "fr": "Moud seulement du bien sec"
       },
-      "text": {
-        "fr": "Ne moud que des piments bien secs, durs ou cassants. Pour les reconnaître : voir « Reconnaître un piment parfaitement sec »."
-      },
-      "details": {
-        "text": {
-          "fr": "USU : sécher les piments jusqu'à ce qu'ils soient cassants, puis les ranger ; un piment séché peut être réduit en poudre dans un mixeur. NCHFP : les légumes séchés sont cassants, et des aliments touchés par l'humidité s'abîment. Aucune fiche lue ne dit ce qui se passe si l'on moud un piment encore humide : exiger des piments secs est une prudence de la page, liée au risque de moisissure."
-        },
-        "sources": [
+      "block": {
+        "kind": "infoRow",
+        "items": [
           {
-            "label": "Utah State University Extension, How to preserve chiles",
-            "url": "https://extension.usu.edu/preserve-the-harvest/research/chiles",
-            "grade": "B"
-          },
-          {
-            "label": "NCHFP (Université de Géorgie), Packaging and storing dried foods",
-            "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods",
-            "grade": "B"
+            "fr": "Sur la peau ou dans la bouche : voir « Manipuler un piment très fort » et « Que faire après avoir mangé trop fort »."
           }
         ]
       }

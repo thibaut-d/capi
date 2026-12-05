@@ -35,7 +35,7 @@
         "fr": "Sec veut dire sans eau"
       },
       "text": {
-        "fr": "Un piment bien sec n'a presque plus d'eau, donc la moisissure ne s'y installe pas. S'il lui en reste trop, elle peut apparaître : c'est un duvet de champignon."
+        "fr": "Un piment bien sec n'a presque plus d'eau, donc la moisissure ne peut pas s'y installer, tant qu'il reste sec. S'il lui en reste trop, elle peut apparaître : c'est un duvet de champignon."
       },
       "details": {
         "text": {
@@ -72,11 +72,11 @@
         "fr": "Il est dur ou cassant"
       },
       "text": {
-        "fr": "Laisse un piment refroidir, puis essaie de le casser. Bien sec, il est dur ou cassant : s'il plie encore, sèche-le plus longtemps."
+        "fr": "Laisse un piment refroidir, puis essaie de le casser. Bien sec, il est dur ou cassant : encore souple, sèche-le plus longtemps, par prudence."
       },
       "details": {
         "text": {
-          "fr": "NCHFP : les légumes se sèchent jusqu'à devenir cassants ou « croustillants », à environ 10 % d'eau ; certains éclatent s'ils sont frappés. Penn State : secs, les légumes sont durs, cassants ou croquants. OSU (Ohio) : secs, ils croquent et « claquent » quand on les casse en deux. CSU (piments forts) : les piments séchés sont « tough to brittle », durs à cassants. Désaccord : le tableau d'OSU (Ohio) donne « pliable » pour des lanières de piment cuites à la vapeur avant séchage ; la page garde le critère le plus strict. Laisser refroidir avant de tester : OSU et NCHFP le disent pour les fruits (tièdes, ils sont plus souples) et NCHFP demande de refroidir complètement avant de ranger ; appliqué ici par prudence. « S'il plie encore, sèche-le plus longtemps » est une prudence de la page."
+          "fr": "NCHFP : les légumes se sèchent jusqu'à devenir cassants ou « croustillants », à environ 10 % d'eau ; certains éclatent s'ils sont frappés. Penn State : secs, les légumes sont durs, cassants ou croquants. OSU (Ohio) : secs, ils croquent et « claquent » quand on les casse en deux. CSU (piments forts) : les piments séchés sont « tough to brittle », durs à cassants. Désaccord : le tableau d'OSU (Ohio) donne « pliable » pour des lanières de piment cuites à la vapeur avant séchage ; la page garde le critère le plus strict. Laisser refroidir avant de tester : OSU et NCHFP le disent pour les fruits (tièdes, ils sont plus souples) et NCHFP demande de refroidir complètement avant de ranger ; appliqué ici par prudence. « S'il plie encore, sèche-le plus longtemps » est une prudence de la page. « Tough » (CSU) peut vouloir dire un peu souple : la page demande plus que les fiches, par prudence contre la moisissure. Gants par prudence (Poison Control : gants pour travailler les piments forts, ne pas toucher le visage), appliqués ici au test de cassure, sans source qui le teste. Voir « Manipuler un piment très fort »."
         },
         "sources": [
           {
@@ -98,6 +98,24 @@
             "label": "Colorado State University Extension, Preserve Smart: Drying hot peppers",
             "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
             "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/2010-oct/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets des gants si le piment est fort."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas ton visage pendant."
           }
         ]
       }
@@ -113,7 +131,7 @@
       },
       "details": {
         "text": {
-          "fr": "CSU (piments forts) : mettre les piments secs et refroidis, sans tasser, dans de grands récipients remplis aux deux tiers, couverts légèrement, au sec et bien aéré, 4 à 10 jours, en remuant ou secouant chaque jour ; si des gouttes d'eau se forment dedans, remettre les piments sur les claies, puis recommencer. NCHFP, Penn State et OSU (Ohio) disent que les légumes, très secs, n'ont pas besoin de ce conditionnement, et décrivent ce test surtout pour les fruits (7 à 10 jours). CSU est la seule fiche lue qui le demande pour le piment fort ; il ne coûte presque rien, la page le propose."
+          "fr": "CSU (piments forts) : mettre les piments secs et refroidis, sans tasser, dans de grands récipients remplis aux deux tiers, couverts légèrement, au sec et bien aéré, 4 à 10 jours, en remuant ou secouant chaque jour ; si des gouttes d'eau se forment dedans, remettre les piments sur les claies, puis recommencer. NCHFP, Penn State et OSU (Ohio) disent que les légumes, très secs, n'ont pas besoin de ce conditionnement, et décrivent ce test surtout pour les fruits (7 à 10 jours). CSU est la seule fiche lue qui le demande pour le piment fort ; il ne coûte presque rien, la page le propose. Gants si l'on touche les piments : même prudence que pour le test de cassure, sans source qui le teste."
         },
         "sources": [
           {
@@ -135,8 +153,22 @@
             "label": "Ohio State University Extension, HYG-5347, Drying fruits and vegetables",
             "url": "https://ohioline.osu.edu/factsheet/HYG-5347",
             "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/2010-oct/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
           }
         ]
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets des gants si les piments sont forts."
+          }
+        ],
+        "dont": []
       }
     },
     {
@@ -169,7 +201,7 @@
       },
       "details": {
         "text": {
-          "fr": "CSU (piments séchés) : jeter les aliments qui ont une mauvaise odeur ou des traces de moisissure. NCHFP : jeter les aliments moisis. USDA FSIS : ne pas sentir un aliment moisi, cela peut gêner la respiration ; s'il est couvert de moisissure, le jeter, dans un petit sac en papier ou en plastique fermé, puis dans une poubelle couverte hors de portée des enfants et des animaux ; vérifier les aliments voisins ; la moisissure se propage vite dans les fruits et légumes. FSIS permet de couper la moisissure sur des légumes fermes comme le poivron frais ; il ne parle pas du piment sec : la page ne propose pas de couper. Se laver les mains après est une prudence de la page."
+          "fr": "CSU (piments séchés) : jeter les aliments qui ont une mauvaise odeur ou des traces de moisissure. NCHFP : jeter les aliments moisis. USDA FSIS : ne pas sentir un aliment moisi, cela peut gêner la respiration ; s'il est couvert de moisissure, le jeter, dans un petit sac en papier ou en plastique fermé, puis dans une poubelle couverte hors de portée des enfants et des animaux ; vérifier les aliments voisins ; la moisissure se propage vite dans les fruits et légumes. FSIS permet de couper la moisissure sur des légumes fermes comme le poivron frais ; il ne parle pas du piment sec : la page ne propose pas de couper. Se laver les mains après est une prudence de la page. « Ne le goûte pas » : prudence de la page, sans source lue."
         },
         "sources": [
           {
