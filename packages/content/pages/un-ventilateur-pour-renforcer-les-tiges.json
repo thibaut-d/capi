@@ -23,9 +23,9 @@
       "id": "l-idee",
       "icon": "leaf",
       "title": { "fr": "L'idée : être un peu secoué" },
-      "text": { "fr": "Le toucher et le vent peuvent donner des tiges plus courtes et plus solides. Certains jardiniers imitent ce vent avec un petit ventilateur." },
+      "text": { "fr": "Le toucher et le vent peuvent donner des tiges plus courtes et plus solides. Un conseil de jardinage propose d'imiter ce vent avec un petit ventilateur." },
       "details": {
-        "text": { "fr": "Université du Connecticut (guide pour les pépiniéristes de légumes) : le stress mécanique, par le vent, la secousse ou le brossage, réduit l'allongement de la tige et améliore sa solidité ; il peut réduire la hauteur de 20 à 50 % ; le brossage marche mieux que le vent. Les plants reprennent leur croissance normale environ trois jours après l'arrêt. Colorado State (Pueblo) : passer la main sur les jeunes feuilles ou faire souffler doucement un petit ventilateur pour stimuler les racines et renforcer les tiges ; c'est une courte chronique, sans mesure (grade C). Le mot savant est « thigmomorphogenèse » : la forme du plant change au toucher (du grec, thigma, toucher)." },
+        "text": { "fr": "Université du Connecticut (guide pour les pépiniéristes de légumes) : le stress mécanique, par le vent, la secousse ou le brossage, réduit l'allongement de la tige et améliore sa solidité ; il peut réduire la hauteur de 20 à 50 % ; le brossage marche mieux que le vent. Pour le brossage, les plants reprennent leur croissance normale environ trois jours après l'arrêt ; la fiche ne dit pas sur quelles espèces le 20 à 50 % a été mesuré, et cite la tomate pour la dose de brossage (10 à 40 coups par jour, dès 2,5 pouces). Colorado State (Pueblo) : passer la main sur les jeunes feuilles ou faire souffler doucement un petit ventilateur pour stimuler les racines et renforcer les tiges ; c'est une courte chronique, sans mesure (grade C), et la seule source lue qui parle d'un ventilateur. Le mot savant est « thigmomorphogenèse » : la forme du plant change au toucher (du grec, thigma, toucher)." },
         "sources": [
           { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" },
           { "label": "Colorado State University Extension (Pueblo County), Thigmomorphogenesis", "url": "https://pueblo.extension.colostate.edu/thigmomorphogenesis/", "grade": "C" }
@@ -36,13 +36,14 @@
       "id": "et-le-piment",
       "icon": "pepper",
       "title": { "fr": "Et pour le piment ?" },
-      "text": { "fr": "Chez le piment, on n'a pas mesuré l'effet d'un ventilateur. Les guides de pépiniéristes disent que le brossage abîme ses feuilles : ne frotte pas ton plant." },
+      "text": { "fr": "Chez le piment, on n'a pas mesuré l'effet d'un ventilateur. Brosser les plants pour les raccourcir peut les abîmer : ne frotte pas ton plant." },
       "details": {
-        "text": { "fr": "UConn : le brossage a été efficace sur tomate, aubergine, concombre, céleri et certains choux, mais peut abîmer des espèces fragiles comme le piment. Université du Delaware : plantes qui répondent au brossage : tomate, aubergine, concombre ; « les piments sont trop abîmés par cette méthode ». Le conseil de Colorado State (passer la main sur les feuilles) n'est donc pas repris ici pour le piment. Ces fiches parlent du brossage, pas d'un ventilateur : aucune source lue ne mesure un ventilateur sur piment, ni ne dit s'il l'abîme. Les effets chiffrés connus viennent de la tomate." },
+        "text": { "fr": "UConn : le brossage a été efficace sur tomate, aubergine, concombre, céleri et certains choux, mais peut abîmer des espèces fragiles comme le piment. Université du Delaware : plantes qui répondent au brossage : tomate, aubergine, concombre ; « les piments sont trop abîmés par cette méthode ». Le conseil de Colorado State (passer la main sur les feuilles) n'est donc pas repris ici pour le piment. Ces fiches parlent du brossage, pas d'un ventilateur : aucune source lue ne mesure un ventilateur sur piment, ni ne dit s'il l'abîme. Côté inverse, le guide du Massachusetts pour pépiniéristes de piments conseille d'augmenter le mouvement d'air pour conditionner les plants avant la plantation, en prévenant qu'un plant trop endurci reprend lentement. Ni l'une ni l'autre position ne concerne un piment en pot dans une pièce." },
         "sources": [
           { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" },
           { "label": "University of Delaware Cooperative Extension, Vegetable transplant height control (Weekly Crop Update)", "url": "https://sites.udel.edu/weeklycropupdate/?p=59", "grade": "B" },
-          { "label": "Colorado State University Extension (Pueblo County), Thigmomorphogenesis", "url": "https://pueblo.extension.colostate.edu/thigmomorphogenesis/", "grade": "C" }
+          { "label": "Colorado State University Extension (Pueblo County), Thigmomorphogenesis", "url": "https://pueblo.extension.colostate.edu/thigmomorphogenesis/", "grade": "C" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
         ]
       }
     },
@@ -63,23 +64,26 @@
       "id": "si-tu-essaies",
       "icon": "shield",
       "title": { "fr": "Si tu veux quand même essayer" },
-      "text": { "fr": "Demande à un adulte de brancher le ventilateur, loin de l'eau. Mets-le en douceur, regarde les feuilles, et arrête si elles se froissent ou sèchent." },
+      "text": { "fr": "Aucun guide ne donne de réglage : ce sont des gestes de prudence. Un adulte branche le ventilateur sur la vitesse la plus faible." },
       "block": {
         "kind": "doDont",
         "do": [
           { "fr": "Un adulte branche le ventilateur, loin de l'eau et des doigts." },
-          { "fr": "Souffle doucement, peu de temps au début." },
-          { "fr": "Touche le terreau : il sèche plus vite." }
+          { "fr": "Débranche avant d'arroser, mains sèches." },
+          { "fr": "Commence par quelques minutes, par prudence, et touche le terreau : il sèche plus vite." }
         ],
         "dont": [
-          { "fr": "Pas de vent fort ni de ventilateur collé au plant." }
+          { "fr": "Pas de ventilateur collé au plant, ni de vent fort." },
+          { "fr": "Arrête si les feuilles se froissent ou sèchent." }
         ]
       },
       "details": {
-        "text": { "fr": "Aucune source lue ne donne la vitesse, la distance ni la durée d'un ventilateur pour un piment : tous ces gestes sont des prudences de la page. La sécurité vient de la page « Sécurité électrique et eau » : l'eau et l'électricité ne font pas bon ménage, et l'adulte vérifie la prise. Le terreau sèche plus vite dans le vent : Vermont le dit pour les pots dehors ; par prudence, on garde la même règle près d'un ventilateur. Les fiches de pépiniéristes notent que les plants reprennent leur croissance normale environ trois jours après l'arrêt du stress mécanique, et qu'un excès de brossage abîme : réduire la dose si des dégâts apparaissent (UConn, pour la tomate)." },
+        "text": { "fr": "Aucune source lue ne donne la vitesse, la distance ni la durée d'un ventilateur pour un piment : tous ces gestes sont des prudences de la page. « Quelques minutes », « vitesse la plus faible » et « arrête si les feuilles se froissent ou sèchent » sont des prudences de la page, sans durée ni réglage lus. Sécurité : voir « Sécurité électrique et eau » (l'eau et l'électricité ne font pas bon ménage ; ne jamais toucher un appareil branché les mains mouillées ; débrancher avant de toucher l'eau ; un adulte vérifie la prise). Le terreau sèche plus vite dans le vent : Vermont le dit pour les pots dehors ; par prudence, on garde la même règle près d'un ventilateur. UConn, pour le brossage de la tomate : réduire le nombre de passages si des dégâts apparaissent ; la croissance reprend environ trois jours après l'arrêt du brossage." },
         "sources": [
           { "label": "UConn IPM, Managing plant height of vegetable transplants", "url": "https://ipm.cahnr.uconn.edu/managing-plant-height-of-vegetable-transplants/", "grade": "B" },
-          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "Electrical Safety First, Staying safe in the garden", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "University of Maine Cooperative Extension, Maine Farm Safety Program: Electrical safety in the home (Bulletin 2350, mis à jour en 2020)", "url": "https://extension.umaine.edu/publications/?p=2920", "grade": "B" }
         ]
       }
     },

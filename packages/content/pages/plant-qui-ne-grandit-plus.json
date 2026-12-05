@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras chercher pourquoi ton piment ne pousse plus, en vérifiant le froid, l'eau et le pot." },
-  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans l'ordre de contrôle : froid, eau, pot et racines, manque de nourriture, maladie (virus). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de les départager à l'œil : le texte visible le dit. Sources : Université du Maryland (plants de légumes qui n'avancent pas : sécheresse, vent, sol gorgé d'eau, mauvais plants, températures extrêmes, sol tassé ; photo de piment non libre), Université du Minnesota (fiche de diagnostic : un seul plant petit alors que les voisins vont bien, avec marbrures : virus ; aucun traitement), NMSU H-240 (sol frais ralentit la pousse ; plage de température de pousse maximale), Purdue (pot trop petit : sèche vite ; beaucoup de racines visibles : rempoter d'une taille au-dessus ; pot trop grand : trop d'eau), Cornell et Université du Maryland (carences : l'humidité, la température et le pH peuvent imiter un manque ; tester avant d'ajouter). Aucune source lue ne lie une lumière faible à une pousse lente du piment : la lumière n'est donc pas une cause de la page. Virus : aucun soin lu, avis demandé à une pépinière (prudence de la page). Deux plants comparés dans une image générée." },
+  "brief": { "fr": "Page de Plant Doctor (action). Cinq causes dans un ordre de lecture (pas de probabilité) : froid, eau, pot et racines, manque de nourriture, maladie (virus). Aucune source lue ne chiffre la fréquence des causes ni ne donne un moyen sûr de les départager à l'œil : le texte visible le dit. Sources : Université du Maryland (plants de légumes qui n'avancent pas : sécheresse, vent, sol gorgé d'eau, mauvais plants, températures extrêmes, sol tassé ; photo de piment non libre), Université du Minnesota (fiche de diagnostic : un seul plant petit alors que les voisins vont bien, avec marbrures : virus ; aucun traitement), NMSU H-240 (sol frais ralentit la pousse ; plage de température de pousse maximale), Purdue (pot trop petit : sèche vite ; beaucoup de racines visibles : rempoter d'une taille au-dessus ; pot trop grand : trop d'eau), Cornell et Université du Maryland (carences : l'humidité, la température et le pH peuvent imiter un manque ; tester avant d'ajouter). Aucune source lue ne lie une lumière faible à une pousse lente du piment : la lumière n'est donc pas une cause de la page. Virus : aucun soin lu, avis demandé à une pépinière (prudence de la page). Deux plants comparés dans une image générée." },
   "body": [],
   "related": ["feuilles-molles-qui-tombent", "terreau-qui-reste-mouille", "feuilles-jaunes", "les-racines-ont-besoin-d-oxygene", "comprendre-les-racines", "rempotage", "croissance-bloquee-d-un-jeune-plant"],
   "tags": ["diagnostic", "croissance bloquée", "froid", "racines", "pot", "plant doctor"],
@@ -53,8 +53,8 @@
     {
       "id": "les-causes",
       "icon": "search",
-      "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 à 3." },
+      "title": { "fr": "Cinq points à vérifier" },
+      "text": { "fr": "Cet ordre est un ordre de lecture, pas de probabilité. Par prudence, n'ajoute ni engrais ni produit avant d'avoir regardé les points 1 à 3." },
       "block": {
         "kind": "stepFlow",
         "items": [
@@ -66,7 +66,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre suit la facilité du contrôle. Université du Maryland : pour savoir si un pot a besoin d'eau, on le soupèse ou on plonge un bâton ; un terreau sec est plus léger. Cornell et Université du Maryland (carences) : l'humidité, la température et le pH peuvent imiter une carence, d'où l'ordre." },
+        "text": { "fr": "Aucune source lue ne donne la fréquence de ces causes : l'ordre est un ordre de lecture, pas de probabilité ; ne pas ajouter d'engrais avant les points 1 à 3 est une prudence de la page. Université du Maryland : pour savoir si un pot a besoin d'eau, on le soupèse ou on plonge un bâton ; un terreau sec est plus léger. Cornell et Université du Maryland (carences) : l'humidité, la température et le pH peuvent imiter une carence, d'où l'ordre." },
         "sources": [
           { "label": "Université du Maryland, Houseplant dieback (excès d'eau)", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
           { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },

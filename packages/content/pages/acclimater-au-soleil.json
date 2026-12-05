@@ -39,9 +39,9 @@
       "id": "ombre-claire",
       "icon": "sun",
       "title": { "fr": "Commence à l'ombre claire" },
-      "text": { "fr": "Le premier jour, sors le plant une à trois heures dans un endroit abrité : un porche, ou l'ombre claire d'un arbre. Choisis un jour doux ou nuageux, puis rentre-le." },
+      "text": { "fr": "Le premier jour, s'il fait doux (plus de 10 °C), sors le plant une à trois heures dans un endroit abrité, comme un porche ou l'ombre claire d'un arbre. Puis rentre-le." },
       "details": {
-        "text": { "fr": "Université du Vermont : quand le jour dépasse 50 °F (10 °C), un endroit protégé comme un porche couvert ou l'ombre tachetée, une à deux heures le premier jour. Nebraska : deux à trois heures à l'ombre, à l'abri du vent fort, par un jour doux ou nuageux, puis rentrer le plant. Minnesota : quelques heures à l'ombre pendant la chaleur de l'après-midi, à l'abri du vent, et rentrer avant que la nuit ne refroidisse. « Une à trois heures » réunit les fourchettes des deux premières fiches ; aucune ne l'a testée sur un piment. Pour les nuits fraîches, voir « Endurcir un plant »." },
+        "text": { "fr": "Université du Vermont : quand le jour dépasse 50 °F (10 °C), un endroit protégé comme un porche couvert ou l'ombre tachetée, une à deux heures le premier jour. Nebraska : deux à trois heures à l'ombre, à l'abri du vent fort, par un jour doux ou nuageux, puis rentrer le plant. Minnesota : quelques heures à l'ombre pendant la chaleur de l'après-midi, à l'abri du vent, et rentrer avant que la nuit ne refroidisse. « Une à trois heures » réunit les fourchettes des deux premières fiches ; aucune ne l'a testée sur un piment. Le seuil de 10 °C pour le jour vient de Vermont, qui parle du jardin ; Nebraska ajoute un jour doux ou nuageux. Pour les nuits fraîches, voir « Endurcir un plant »." },
         "sources": [
           { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
           { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
@@ -59,11 +59,11 @@
         "items": [
           { "fr": "Premier jour : une à trois heures à l'ombre claire." },
           { "fr": "Chaque jour : un peu plus longtemps, un peu plus de soleil direct." },
-          { "fr": "Après une à deux semaines : il peut rester là où il sera planté." }
+          { "fr": "Après une à deux semaines, si les nuits sont douces : il peut rester là où il sera planté (voir Quand sortir les plants)." }
         ]
       },
       "details": {
-        "text": { "fr": "Vermont : deux semaines, en allongeant le temps dehors ; à la fin, le plant peut être placé là où il sera planté. Minnesota : deux semaines, un peu plus longtemps et un peu plus de soleil direct chaque jour. Nebraska : 7 à 10 jours, avec plus de temps dehors et de soleil chaque jour, jusqu'à 10 à 12 heures dehors, puis 24 heures sur 24 pendant quelques jours. RHS : deux à trois semaines. Les durées vont donc de 7 jours à 3 semaines ; la page « Endurcir un plant » garde « une à deux semaines ». Ce sont des repères pour des plants de légumes, pas des seuils mesurés sur un piment en pot." },
+        "text": { "fr": "Vermont : deux semaines, en allongeant le temps dehors ; à la fin, le plant peut être placé là où il sera planté. Minnesota : deux semaines, un peu plus longtemps et un peu plus de soleil direct chaque jour. Nebraska : 7 à 10 jours, avec plus de temps dehors et de soleil chaque jour, jusqu'à 10 à 12 heures dehors, puis 24 heures sur 24 pendant quelques jours. RHS : deux à trois semaines. Les durées vont donc de 7 jours à 3 semaines ; la page « Endurcir un plant » garde « une à deux semaines ». Ce sont des repères pour des plants de légumes, pas des seuils mesurés sur un piment en pot. Le seuil de nuit est celui de « Quand sortir les plants » ; les sources diffèrent (7 à 13 °C pour rentrer un plant en cours d'endurcissement)." },
         "sources": [
           { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
           { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
@@ -80,7 +80,7 @@
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Remets le plant à l'ombre claire." },
+          { "fr": "Par prudence, remets le plant à l'ombre claire." },
           { "fr": "Garde le terreau légèrement humide." }
         ],
         "dont": [
@@ -117,7 +117,7 @@
         "text": { "fr": "Minnesota : planter par temps couvert ou en fin d'après-midi, quand le soleil a passé son maximum ; un plant endurci peut flétrir au premier plein soleil, mais il se rétablit en général en un jour environ. Nebraska : planter par temps nuageux ou le soir pour que le plant se remette à l'abri du soleil fort. Ces conseils parlent de la mise en terre au jardin ; pour un plant qui reste en pot, aucune fiche lue ne le dit. Voir « Quand sortir les plants » pour le reste." },
         "sources": [
           { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" }
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "C" }
         ]
       }
     },
@@ -125,11 +125,11 @@
       "id": "sauter-l-etape",
       "icon": "hourglass",
       "title": { "fr": "Et si on saute l'étape ?" },
-      "text": { "fr": "Un plant jamais habitué peut blanchir et s'arrêter de pousser environ une semaine, puis repartir. Même quelques jours d'habitude aident." },
+      "text": { "fr": "Un plant jamais habitué peut blanchir et s'arrêter de pousser. Un plant élevé sous lampe risque des dégâts graves, parfois durables : quelques jours d'habitude aident." },
       "details": {
-        "text": { "fr": "Cornell : un chercheur qui plante en plein champ des tomates et des piments sans les endurcir a vu, par plus de 32 °C juste après la plantation, des feuilles blanchies puis brunies et un arrêt de pousse ; les plants repartaient environ une semaine plus tard, au même moment que ceux qui avaient été endurcis, et les premiers fruits mûrs arrivaient en même temps. Il juge deux semaines d'endurcissement inutiles pour des plants de serre, mais conseille quelques jours de soleil et de brise pour des plants élevés sous lampes sans soleil direct, qui risquent des dégâts graves, parfois durables. Les autres fiches lues recommandent l'endurcissement progressif. Il s'agit d'essais de plein champ, pas d'un plant en pot ; la page ne tranche pas entre les deux positions." },
+        "text": { "fr": "Cornell (grade C : chronique d'un chercheur, expérience personnelle, sans chiffre ni mesure) : lors d'un essai de plein champ sur tomate et piment, des plants de serre non endurcis, plantés par plus de 32 °C, ont arrêté de pousser avec des feuilles blanchies puis brunies ; ils ont repris environ une semaine plus tard, en même temps que ceux endurcis. Le même auteur juge deux semaines d'endurcissement inutiles pour des plants de serre, mais dit que des plants élevés sous lampes sans soleil direct risquent des dégâts graves, parfois durables, et conseille quelques jours de soleil et de brise. Maryland dit que l'endurcissement aurait évité le coup de soleil ; Minnesota, que des plants non habitués peuvent flétrir et mourir. Le cas d'un plant en pot n'est pas décrit : la page ne s'appuie pas seule sur la chronique de Cornell." },
         "sources": [
-          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" },
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "C" },
           { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" }
         ]
       }

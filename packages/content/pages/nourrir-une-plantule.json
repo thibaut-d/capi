@@ -63,7 +63,16 @@
         "fr": "Attends plusieurs paires de feuilles"
       },
       "text": {
-        "fr": "Attends que ton plant ait plusieurs paires de vraies feuilles, celles qui ressemblent aux feuilles d'un grand piment. Avant, il n'en a pas besoin ; dans le doute, attends."
+        "fr": "Attends que ton plant ait plusieurs paires de vraies feuilles, celles qui ressemblent aux feuilles d'un grand piment. Avant, il n'en a pas besoin."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Dans le doute, attends." }
+        ],
+        "dont": [
+          { "fr": "Pas d'engrais avant les vraies feuilles." }
+        ]
       },
       "details": {
         "text": {

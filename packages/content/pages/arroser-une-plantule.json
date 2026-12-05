@@ -141,7 +141,17 @@
         "fr": "Réarrose quand le dessus sèche"
       },
       "text": {
-        "fr": "Une fois la plantule sortie de terre, attends que le dessus du terreau soit presque sec avant de réarroser. Touche-le du bout du doigt ; dans le doute, attends un peu et regarde à nouveau."
+        "fr": "Une fois la plantule sortie de terre, attends que le dessus du terreau soit presque sec avant de réarroser."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Touche le terreau du bout du doigt." },
+          { "fr": "Dans le doute, attends un peu et regarde à nouveau." }
+        ],
+        "dont": [
+          { "fr": "Ne réarrose pas un terreau encore mouillé." }
+        ]
       },
       "details": {
         "text": {
