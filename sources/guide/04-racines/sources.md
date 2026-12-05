@@ -75,7 +75,7 @@ Mode de lecture : toutes les pages ci-dessous ont été récupérées par requê
 - [Root rots of houseplants](https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html) — Iowa State University Extension, 2014, anglais, article (B)
   · Pages : « Reconnaître des racines saines », « Racines à l'étroit », « Racines asphyxiées », « Drainage et eau stagnante »
   · Ce qu'on y prend : racines saines fermes, blanches, nombreuses racines fines ; racines pourries molles, brunes ou rougeâtres ; les symptômes se prennent pour un manque d'eau, d'où l'examen des racines et du terreau avant d'ajouter de l'eau ; choisir un terreau bien drainé.
-- [Identifying root rot](https://burke.ces.ncsu.edu/identifying-root-rot) — NC State Extension, Burke County, transcription vidéo, anglais (B)
+- [Identifying root rot](https://burke.ces.ncsu.edu/identifying-root-rot) — NC State Extension, Burke County, transcription d'une vidéo, anglais (C)
   · Pages : « Reconnaître des racines saines », « Racines asphyxiées »
   · Ce qu'on y prend : « des racines saines sont toujours blanches » (sans nuance) ; racines brunes possible signe de pourriture à Phytophthora ; irréversible une fois les racines abîmées, parfois récupérables mais rarement ; plant à regarder dès l'achat ; pot troué.
 - [Diagnosing root death in woody ornamentals](https://extension.psu.edu/diagnosing-root-death-in-woody-ornamentals) — Penn State Extension, anglais (B, arbres et arbustes)
@@ -111,7 +111,7 @@ Mode de lecture : toutes les pages ci-dessous ont été récupérées par requê
 - [Overwatering: the signs and symptoms](https://site.extension.uga.edu/camdenanr/2021/06/overwatering-the-signs-and-symptoms/) — UGA Extension, Camden County, 2021, anglais (C, article d'une conseillère)
   · Pages : « Racines asphyxiées » (détails seulement)
   · Ce qu'on y prend : à un stade avancé de pourriture, les plantes se soulèvent facilement et les racines sont sombres et rabougries. Ne fonde aucune règle.
-- [Effect of root restriction on the growth of chilli grown in soilless culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — Zakaria et al., 2020, anglais (A, copie `tmp/gp/epmc.txt`)
+- [Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli grown in soilless culture](https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/) — Zakaria et al., 2020, anglais (A, copie `tmp/gp/epmc.txt`)
   · Pages : « Racines à l'étroit »
   · Ce qu'on y prend : 2 392 contre 9 570 cm³, 112 jours, coco ; fruits frais −23 %, nombre de fruits −17 %, poids sec des racines −24 % ; un seul essai.
 - [Antioxidant activation, cell wall reinforcement and ROS regulation promote resistance to waterlogging stress in hot pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/) — Gong et al., BMC Plant Biology, 2022, anglais (A)
