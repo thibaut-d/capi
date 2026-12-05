@@ -108,3 +108,19 @@ Textes intégraux lus (curl, texte extrait dans `tmp/co/` et `tmp/rc/`).
 - [Ask Extension (Maryland) 923572](https://ask.extension.org/kb/faq.php?id=923572) — relu · grade C. [WSU, fiche en brouillon](https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf) — copie `tmp/rc/wsu-growing-peppers.txt` · grade C.
 - Marcelis et coll. 2004, UConn : repris des pages publiées, non rouverts.
 - Aucune durée lue pour baccatum ni pubescens ; aucune étude lue sur la chaleur et la vitesse de coloration d'un fruit sur le plant ; aucune étude lue sur la charge en fruits et la vitesse de maturation.
+
+
+## Page « Changement de couleur » (2026-12-05)
+
+Copies de lecture dans `tmp/fl/` (hors git).
+
+- [Wang et al. 2023, Pigment Biosynthesis and Molecular Genetics of Fruit Color in Pepper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10255413/) — Plants 12:2156, CC BY 4.0 · Niveau A (revue) · Lecture : Europe PMC, texte intégral XML (`tmp/fl/pigment-review.txt`) : couleurs jeunes et mûres, parcours de couleur, chlorophylle, caroténoïdes, anthocyanes, brun et olive. La revue écrit « capsaicin » à plusieurs endroits où elle veut dire capsanthine : ces phrases ne sont pas reprises.
+- [Hou et al. 2018, BMC Plant Biology](https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/) — Niveau A · Lecture : texte intégral Europe PMC (`tmp/fl/hou-2018.txt`) : six stades à 1 à 6 semaines après la fleur, pic d'éthylène au début de la coloration, éthylène favorable, ABA freinant la perte du vert.
+- [Aizat et al. 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC4219378/) — Niveau A · Lecture : texte intégral Europe PMC (`tmp/fl/aizat-2013.txt`) : éthylène sans effet sur un capsicum cueilli vert ou au début de la coloration.
+- [Osorio et al. 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3425208/) — Niveau A · Lecture : extraits (`tmp/fl/osorio-2012-quotes.txt`), texte intégral non lisible (reCAPTCHA) : gènes de fabrication de l'éthylène non activés chez un habanero.
+- [Kovács et al. 2022, Antioxidants 11:637](https://pmc.ncbi.nlm.nih.gov/articles/PMC9027134/) — Niveau A · Lecture : texte intégral (`tmp/fl/kovacs-2022.txt`) : fruits jeunes ivoire, vert ou violet, fruits mûrs du blanc au brunâtre, lignées blanc-rouge, lilas-rouge, violet-rouge, violet-jaune.
+- [Pola et al. 2020, Antioxidants 9:203](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139383/) — Niveau A · Lecture : texte intégral (`tmp/fl/pola-2020.txt`) : Takanotsume cueilli vert, 30 °C rouge intense, 20 °C orange-rouge, quatre jours.
+- [Mao et al. 2025, Frontiers in Plant Science](https://doi.org/10.3389/fpls.2025.1680730) — Niveau A · Lecture : texte intégral (`tmp/fl/mao-2025.txt`) : Zunla-1 en pot, lumière rouge 660 nm contre blanche, 140 µmol, 12 h, sur fruits verts à 30 jours après la fleur.
+- [UConn, Peppers](https://homegarden.cahnr.uconn.edu/peppers/) — Niveau B · Lecture : curl, texte complet (`tmp/fl/uconn.txt`) : couleurs mûres et parcours de variétés (Islander, Purple Belle, Super Chile, Banana Supreme).
+- Photo : [Carolina Reaper Stages of Ripening.jpg](https://commons.wikimedia.org/wiki/File:Carolina_Reaper_Stages_of_Ripening.jpg) — Tpinion3, CC BY 4.0 · licence lue par l'API de Commons ; image recadrée pour retirer les bandes noires.
+- Aucune étude lue sur l'effet de la chaleur, du soleil ou du froid sur la vitesse de coloration d'un fruit resté sur le plant ; aucune durée lue pour baccatum ni pubescens.

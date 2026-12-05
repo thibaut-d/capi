@@ -185,3 +185,34 @@ Pages : « Polliniser à la main » (`polliniser-a-la-main`) et « Premières fl
 - ASHS 2018, résumé du poster sur l'effacement d'une fleur sur trois en serre (`ashs.confex.com/.../Paper28840.html`) : 410, page absente ; CORE (`core.ac.uk/download/359473019.pdf`) : Cloudflare ; non cités. Ni DOAJ (403) ni scielo.br (502) pour l'essai brésilien : la notice UNESP a servi.
 - Missouri Botanical Garden, page « Pollination » : échec de connexion ; non citée.
 - PubMed (Aloni et al. 2001, chaleur et pollen du poivron) : page vide en curl ; non citée.
+
+
+## Pages « Anatomie d'une fleur », « Vibrer les fleurs », « Fleur fécondée ou fleur perdue ? » (2026-12-05)
+
+Copies de lecture dans `tmp/fl/` (hors git).
+
+### Anatomie d'une fleur de piment
+
+- [Barboza et al. 2022, Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) — PhytoKeys, CC BY 4.0 · Niveau A (monographie) · Lecture : Europe PMC, texte intégral XML (`tmp/fl/barboza.txt`) ; description du genre, section fleur, description de C. annuum var. annuum, biologie florale
+  · Ce qu'on y prend : 5 à 7 pétales chez C. annuum, corolle blanche de 10 à 22 mm, 5 à 7 étamines, anthères bleu pâle, fente longitudinale, pollen jaune ou blanc, pistil à style court, moyen ou long, stigmate d'environ 0,4 mm, ovaire vert, stigmate réceptif avant l'ouverture des anthères, autofertilité générale, abeilles pollinisatrices documentées.
+- [Parts of a flower](https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/parts-of-a-flower) — UF/IFAS · Niveau B · Lecture : curl, texte complet (`tmp/fl/uf-parts-flower.txt`) : sépales, pétales, pistil (stigmate collant, style, ovaire), étamine (anthère, filet).
+- [Reproductive plant parts](https://extension.oregonstate.edu/gardening/techniques/reproductive-plant-parts) — Oregon State Extension · Niveau B · Lecture : curl, texte complet (`tmp/fl/osu-reproductive.txt`) : stigmate, style, ovaire, ovules, corolle, tube pollinique, fruit.
+- [Photo : Capsicum annuum 15-p.bot-capsic.annu-003.jpg](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_15-p.bot-capsic.annu-003.jpg) — Gilles Ayotte, Bibliothèque de l'Université Laval, CC BY-SA 4.0 · licence lue par l'API de Commons (`tmp/fl/commons-15.json`) et sur la page du fichier.
+
+### Vibrer les fleurs
+
+- [Buzz pollination](https://en.wikipedia.org/wiki/Buzz_pollination) — Wikipédia · Niveau C · Lecture : API Wikipédia, texte complet (`tmp/fl/wiki-buzz_pollination.txt`) : bourdons, abeilles solitaires, pas les abeilles à miel ; « beaucoup de solanacées », tomate, aubergine, pomme de terre, sans le piment.
+- [Greenhouse peppers (Seeds of Diversity Canada)](https://seeds.ca/pollinator/bestpractices/greenhouse_peppers.html) — Niveau C · Lecture : curl, texte complet (`tmp/fl/seeds-ca.txt`) : anthères « poreuses », agitation nécessaire, bourdons, mouche Eristalis tenax sans vibration.
+- [Ask Extension, Indoor gardening pollination](https://ask.extension.org/kb/faq.php?id=819812) — Niveau B · Lecture : curl, texte complet (`tmp/fl/ask-extension-819812.txt`) : vibration par les bourdons, claquer le doigt, secouer le plant chaque jour.
+- [Colorado State, Hand pollination](https://pueblo.extension.colostate.edu/?p=3014) — Niveau B · Lecture : curl, texte complet (`tmp/fl/pueblo-colostate-hand-pollination.txt`) : brosse à dents électrique.
+- [Freitas 2014, Vibração de plantas de pimenta](https://acervodigital.unesp.br/handle/11449/108863?mode=full) — thèse UNESP · Niveau A · Lecture : notice et résumé, anglais et portugais (`tmp/fl/freitas-2014-unesp.txt`), texte intégral non lu : secouage de 5 secondes deux fois par jour, aucun effet sur le rendement, la longueur, le diamètre ni la masse des fruits ; la vibration à côtés fermés a « bénéficié » à Doce Comprida sans mesure précisée dans le résumé.
+- [Kwon et Saeed 2003](https://www.jstage.jst.go.jp/article/aez/38/3/38_3_275/_article) — Applied Entomology and Zoology · Niveau A · Lecture : résumé (`tmp/fl/kwon-saeed-2003.txt`) : bourdons +27,2 % de masse de fruit et +47,8 % de graines, activité maximale à 25,7 °C et en baisse de 69,7 % à 32,7 °C.
+
+### Fleur fécondée ou fleur perdue ?
+
+- [Wubs 2010, thèse de Wageningen](https://edepot.wur.nl/150654) — Niveau A · Lecture : PDF complet extrait avec pypdf (`tmp/fl/wubs.txt`) : 20 à 30 % des fleurs donnent un fruit, avortement actif à la zone de cassure du pédicelle, période critique de 2 semaines (poivrons doux), 10 jours (piments forts), survie stabilisée à 15 et 25 jours (chapitre 4), fruit qui passe la période critique va à la maturité, fleurs tombant 3 à 5 jours après un coup de chaleur (Aloni 1991, cité), 34 % puis 1 % de fruits sans graines (Rylski et Spigelman 1982, cité).
+- [Cruz-Huerta 2010, thèse University of Florida](https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf) — Niveau A · Lecture : PDF complet extrait avec pypdf (`tmp/fl/cruz.txt`) : poivron doux Legionnaire en chambre de culture, chute des pétales 3 à 4 jours après l'ouverture, fruit noué = fruit qui se développe après la chute des pétales, ovaires gonflés par des nuits à 12 °C.
+- [Gyalai et al., Planta 2026](https://link.springer.com/article/10.1007/s00425-026-05012-z) — Niveau A · Lecture : PDF du dossier de « Polliniser à la main » extrait avec pypdf (`tmp/fl/planta.txt`) : zone de cassure du pédicelle, auxine et éthylène, décisions hormonales à 1,5 et 3 jours après l'ouverture, 70 à 80 % d'organes tombés en culture protégée.
+- [Poor blossom and fruit set in vegetable crops](https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables) — University of Maryland Extension · Niveau B · Lecture : curl, texte complet (`tmp/fl/umd-poor.txt`) : chute des fleurs et petits fruits de piment aux nuits sous 60 °F ou au-dessus de 75 °F, jour au-dessus de 95 °F.
+- [Poor or incomplete pollination in eggplants and peppers](https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html) — UC IPM · Niveau B · Lecture : curl, texte complet (`tmp/fl/ucipm-poorpollination.txt`) : fruits petits ou aplatis, peu de graines.
+- Tentés sans succès : recherche d'un signe visible sûr sur une fleur isolée avant sa chute : aucun texte lu n'en décrit un.

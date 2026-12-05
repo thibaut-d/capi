@@ -2114,3 +2114,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Dans un petit bol en verre transparent rempli d'eau claire, quelques graines de piment beiges, certaines au fond, vues légèrement de dessus. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+
+## Fleurs et fruits, lot 2.18 et 2.19 — 2026-12-05
+
+### guide/fleur-fecondee-ou-fleur-perdue/petales-tombes-ovaire-reste.webp
+- Statut : todo
+- Écran : fleur-fecondee-ou-fleur-perdue / signe-d-une-fleur-feconde
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une tige de piment verte : un petit ovaire vert, rond, reste attaché à la tige dans une petite coupe verte, avec seulement quelques pétales blancs fanés encore accrochés. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/vibrer-les-fleurs/un-doigt-qui-fait-vibrer-la-fleur.webp
+- Statut : todo
+- Écran : vibrer-les-fleurs / un-doigt-ou-une-brosse
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un index adulte, vu de côté, s'apprête à effleurer une fleur blanche de piment ouverte, attachée à la plante, les pétales légèrement flous comme s'ils vibraient. Aucun texte, aucune marque, aucune flèche.
