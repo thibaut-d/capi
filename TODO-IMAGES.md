@@ -2030,3 +2030,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Trois piments du même type côte à côte sur un plan clair : un vert, un en train de changer de couleur, un rouge. Aucun texte, aucune marque, aucune flèche.
+
+
+## Cuisiner, lot 1 — 2026-12-05
+
+### guide/retirer-graines-et-placenta/piment-ouvert.webp
+- Statut : todo
+- Écran : retirer-graines-et-placenta / le-blanc
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un piment doux coupé en deux dans la longueur sur une planche claire : la partie blanche et tendre qui porte les graines est bien visible, ainsi que les graines et les petites cloisons blanches. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/manger-un-piment-frais/petit-morceau.webp
+- Statut : todo
+- Écran : manger-un-piment-frais / un-petit-morceau
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une planche claire, un piment frais entier et, à côté, un tout petit morceau coupé, avec une petite assiette. Aucun texte, aucune marque, aucune flèche, aucune main.

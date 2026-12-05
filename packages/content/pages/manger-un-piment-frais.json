@@ -1,0 +1,270 @@
+{
+  "id": "manger-un-piment-frais",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Manger un piment frais"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras goûter un piment frais sans te faire piéger : petit morceau, gants, mains lavées."
+  },
+  "brief": {
+    "fr": "Sources : Poison Control (effets d'un excès, gants, visage et yeux, lait ou eau, secours), UMN (gants, mains, même les piments doux), Zamljen 2021 (écart de force entre fruits d'une même plante), NMSU H-240 et CR-706 (génétique, météo, âge du fruit), Nolden 2019 (texte intégral) et Green 1989 (résumé) pour « attends ». Aucune source lue ne donne de quantité à goûter, de durée d'attente, ni de règle pour les enfants : prudences dites dans les détails. Le geste de retirer le blanc est renvoyé à Retirer graines et placenta, le soulagement à Que faire après avoir mangé trop fort, la couleur à Vert ou mûr."
+  },
+  "body": [],
+  "related": [
+    "que-faire-apres-avoir-mange-trop-fort",
+    "manipuler-un-piment-tres-fort",
+    "retirer-graines-et-placenta",
+    "doser-le-piment-dans-un-plat",
+    "quel-piment-pour-quel-usage",
+    "vert-ou-mur",
+    "cultiver-avec-un-enfant",
+    "echelle-de-scoville",
+    "capsaicine"
+  ],
+  "tags": [
+    "cuisine",
+    "gouter",
+    "securite",
+    "piquant"
+  ],
+  "screens": [
+    {
+      "id": "un-petit-morceau",
+      "icon": "taste",
+      "title": {
+        "fr": "Goûte un tout petit morceau"
+      },
+      "text": {
+        "fr": "Avec un piment que tu ne connais pas, coupe un tout petit bout et goûte-le seul. Attends un peu avant d'en reprendre."
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence : aucune source lue ne dit quelle quantité goûter ni combien de temps attendre. Ce qui la justifie : la force varie d'un fruit à l'autre (écran suivant), et trop de piquant peut donner nausées, vomissements, mal au ventre, diarrhée et brûlure (Poison Control). Dans un essai de laboratoire (72 adultes, capsaïcine dans du jus de tomate), la brûlure ressentie baissait en 2 minutes jusqu'à un peu au-dessus de « faible », et sans rinçage elle était encore un peu au-dessus de sa valeur de départ 10 secondes après avoir avalé (Nolden 2019). Un autre essai (Green 1989, résumé lu seulement), sur un point de la langue avec de la capsaïcine à 3 ppm, a vu la brûlure augmenter quand on recommençait chaque minute, puis baisser après une pause de 15 minutes. Ce sont des mesures de laboratoire sur de la capsaïcine, pas sur un piment frais : elles appuient « attends », sans fixer une durée."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Nolden, Lenart et Hayes 2019, Physiology & Behavior 208 : 112557 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "Green 1989, Neuroscience Letters 107 (résumé)",
+            "url": "https://doi.org/10.1016/0304-3940(89)90812-4",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "meme-fruit",
+      "icon": "fruit",
+      "title": {
+        "fr": "Deux fruits, deux forces"
+      },
+      "text": {
+        "fr": "Deux piments de la même plante peuvent piquer différemment. « Doux » ou « fort » sur une étiquette est un repère, pas une promesse."
+      },
+      "details": {
+        "text": {
+          "fr": "Zamljen 2021 (cayenne, Habanero Orange et Bishop Crown en pot sous serre, six plants par variété, fruits cueillis du 1er au 5e étage de la plante) : chez le cayenne, dans le placenta du premier fruit, 16,15 g de capsaïcinoïdes par kg de matière sèche, contre 3,57 et 3,45 pour les deuxième et troisième fruits (environ 4,6 fois moins). Chez le Habanero Orange du même essai, pas de différence significative entre les fruits : l'écart dépend de la variété. NMSU CR-706 : la génétique, la météo, les conditions de culture et l'âge du fruit changent la teneur en capsaïcinoïdes, et les niveaux de piquant publiés sont des moyennes. NMSU H-240 ajoute les stress (eau, température, maladie, insectes). Voir « Échelle de Scoville »."
+        },
+        "sources": [
+          {
+            "label": "Zamljen et al. 2021, Plants 11 : 101 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747607/",
+            "grade": "A"
+          },
+          {
+            "label": "NMSU, Circular 706, The chile cultivars of New Mexico State University, 1913-2022",
+            "url": "https://pubs.nmsu.edu/_circulars/CR706/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gants",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants si le piment est fort"
+      },
+      "text": {
+        "fr": "Si le piment est fort, ou si tu hésites, mets des gants pour le couper. Même un piment doux peut irriter la peau."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile pour travailler des piments forts. UMN : gants pour cueillir les piments forts, et même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Aucune source lue ne fixe un seuil de piquant à partir duquel les gants s'imposent. « Ou si tu hésites » est une prudence, reprise de « Cultiver avec un enfant » (gants pour tout piment manipulé par un enfant)."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couteau",
+      "icon": "kitchen",
+      "title": {
+        "fr": "Le couteau, avec un adulte"
+      },
+      "text": {
+        "fr": "Demande à un adulte de couper, ou coupe avec lui. Pose le piment sur une planche et fais de petits morceaux."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de bon sens : aucune source lue ne traite du couteau et des enfants. Même règle que dans « Cultiver avec un enfant » : les outils sont l'affaire d'un adulte."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "mains-yeux",
+      "icon": "eye",
+      "title": {
+        "fr": "Mains lavées, yeux tranquilles"
+      },
+      "text": {
+        "fr": "Après, retire les gants sans toucher le dehors et lave-toi les mains au savon. Ne touche pas tes yeux ni ton visage avant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Si ça brûle dans l'œil ou sur la peau : voir « Manipuler un piment très fort »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ne pas toucher le visage ni les yeux après avoir préparé des piments forts ; si du jus de piment entre dans l'œil, rincer longuement à l'eau tiède, 15 minutes. UMN : se laver les mains après avoir touché des piments forts, avant d'aller aux toilettes ou de se toucher les yeux. « Retire les gants sans toucher le dehors » est une prudence reprise de « Manipuler un piment très fort » : aucune source lue ne le dit."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-fort",
+      "icon": "drop",
+      "title": {
+        "fr": "Si c'est trop fort"
+      },
+      "text": {
+        "fr": "Dis-le à un adulte et bois du lait si tu peux. Si respirer devient difficile, appelle les secours."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les gestes complets : « Que faire après avoir mangé trop fort ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : de petites gorgées de lait ou d'eau peuvent aider ; dans un cas rapporté, le centre antipoison a conseillé de la glace ou un antiacide ; en cas de gêne pour respirer ou de douleur dans la poitrine, appeler les secours. En laboratoire, du lait (écrémé ou entier) a réduit la brûlure plus que de l'eau à température ambiante (Nolden 2019 : capsaïcine dans du jus de tomate, 72 adultes). L'eau seule aide donc moins. Tous les gestes sont sur la page voisine."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Nolden, Lenart et Hayes 2019, Physiology & Behavior 208 : 112557 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moins-fort",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Moins fort : retire le blanc"
+      },
+      "text": {
+        "fr": "Pour un piquant plus doux, enlève les graines et le blanc du piment. Le geste est expliqué dans une autre page."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le geste pas à pas : « Retirer graines et placenta »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le blanc (le placenta) est la partie du piment la plus concentrée en piquant (NMSU H-240, Zamljen 2021), mais il n'en porte pas tout : la chair en garde une part. Détails, chiffres et limites sur « Retirer graines et placenta ». Goûte après avoir retiré le blanc, jamais avant."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Zamljen et al. 2021, Plants 11 : 101 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747607/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-defi",
+      "icon": "shield",
+      "title": {
+        "fr": "Jamais par défi"
+      },
+      "text": {
+        "fr": "Ne goûte pas un piment très fort pour te prouver quelque chose. Un superhot est un des piments les plus forts du monde, et un enfant n'en goûte jamais."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de bon sens, reprise de « Cultiver avec un enfant » : aucune source lue ne donne de règle pour les enfants. Poison Control décrit le piquant comme potentiellement très irritant pour la peau, les yeux, l'estomac, l'intestin et, inhalé, la respiration."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

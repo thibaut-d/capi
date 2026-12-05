@@ -161,3 +161,57 @@ Page « Huile pimentée », sources ouvertes et lues le 2026-12-04 ; ces entrée
 
 - OSU PNW 664, Making garlic- and herb-infused oils at home (page du catalogue) : seul le résumé s'affiche, texte intégral sur un autre site, non lu ; non citée.
 - Aucune source lue ne donne de proportions, de température d'infusion ni de durée au frigo pour une huile de piment séché : non écrites.
+
+## Pages Cuisiner, lot 1 (2026-12-05)
+
+Pages « Manger un piment frais », « Retirer graines et placenta », « Doser le piment dans un plat », « Quel piment pour quel usage ? ». Copies de lecture dans `tmp/cu/`.
+
+- [NMSU, Guide H-240, Growing chile peppers in New Mexico gardens](https://pubs.nmsu.edu/_h/H240/index.html) — New Mexico State University, anglais, guide ★★★ (B) · lu en texte intégral par curl le 2026-12-05 (`tmp/cu/nmsu-h240.txt`)
+  · Droits : **inspiration seule**
+  · Pages : retirer-graines-et-placenta, manger-un-piment-frais, quel-piment-pour-quel-usage, doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : capsaïcinoïdes produits par des glandes du placenta, graines pas source mais pouvant en absorber à la cuisson ; stress qui changent le piquant ; types de piments et usages (bell : farci, salade, relish ; yellow wax : salade, saumure, relish ; New Mexican : frais, conserve, séché, congelé, rellenos, gousses rouges moulues ; jalapeño : salsa, conserve, saumure ; cayenne ou serrano pour des salsas très fortes) ; séchage des gousses mûres en chapelets.
+- [NMSU, Circular 706, The chile cultivars of New Mexico State University, 1913-2022](https://pubs.nmsu.edu/_circulars/CR706/index.html) — New Mexico State University, anglais, circulaire ★★★ (B) · lu en texte intégral par curl le 2026-12-05 (`tmp/cu/nmsu-cr706.txt`)
+  · Droits : **inspiration seule**
+  · Pages : retirer-graines-et-placenta, manger-un-piment-frais, doser-le-piment-dans-un-plat, quel-piment-pour-quel-usage
+  · Ce qu'on y prend : capsaïcinoïdes produits dans des glandes ou vésicules du placenta ; graines pas source du piquant, mais au contact ; génétique, météo, conditions de culture et âge du fruit changent la teneur ; niveaux de piquant publiés = moyennes ; paprika = New Mexican doux ou sans piquant, usage industriel.
+- [NMSU, Guide H-235, Postharvest handling of fresh chiles](https://pubs.nmsu.edu/_h/H235/) — New Mexico State University, anglais, guide ★★★ (B) · lu en texte intégral par curl le 2026-12-05 (`tmp/cu/nmsu-h235.txt`)
+  · Droits : **inspiration seule**
+  · Pages : quel-piment-pour-quel-usage
+  · Ce qu'on y prend : pimiento « délicieux frais » ; cerise, serrano et wax souvent en saumure ; jalapeños à chair épaisse.
+- [Zamljen et al. 2021, Metabolic variation among fruits of different chili cultivars (Capsicum spp.) using HPLC/MS, Plants 11 : 101](https://pmc.ncbi.nlm.nih.gov/articles/PMC8747607/) — Université de Ljubljana, anglais, étude ★★★ (A) · **texte intégral** lu le 2026-12-05 (serveur MCP PubMed ; copie XML `tmp/cu/PMC8747607.xml`, texte `tmp/cu/PMC8747607.txt`)
+  · Droits : CC BY 4.0 (attribution)
+  · Pages : manger-un-piment-frais (écart de force entre fruits), retirer-graines-et-placenta (placenta, chair, graines ; parts calculées par la page : `tmp/cu/mass.mjs`), doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : cayenne, Habanero Orange et Bishop Crown, pots sous serre, six plants par variété, fruits des étages 1 à 5 ; placenta le plus concentré ; premier fruit du cayenne 16,15 g/kg MS contre 3,57 et 3,45 ; Habanero Orange sans écart significatif ; graines les plus basses.
+  · Limite : le total de la chair de Bishop Crown (58 g/kg) est incohérent avec ses composants : non repris. Poids secs, pas de mesure du piquant ressenti.
+- [Barboza et al. 2022, Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) — niveau **A** · **texte intégral** relu le 2026-12-05 (`tmp/barboza2022.txt`, passage « Septum and placenta »)
+  · Droits : CC BY 4.0 (attribution)
+  · Pages : retirer-graines-et-placenta
+  · Ce qu'on y prend : capsaïcinoïdes dans les cellules de la cloison entre les loges et du placenta ; cellules épidermiques qui les fabriquent, stockent et sécrètent (sécrétrices ~10 jours après la floraison, glandulaires ~30 jours) ; présence aussi dans la chair et les graines, en quantité notable ou faible selon l'espèce et la variété.
+- [Nolden, Lenart et Hayes 2019, Putting out the fire — Efficacy of common beverages in reducing oral burn from capsaicin, Physiology & Behavior 208 : 112557](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/) — Penn State, anglais, étude ★★★ (A) · **texte intégral** lu le 2026-12-05 (`tmp/cu/PMC6620146.txt`)
+  · Droits : inspiration seule
+  · Pages : manger-un-piment-frais, doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : 72 adultes, 30 mL de jus de tomate pimenté, puis 40 mL de boisson ; les 7 boissons réduisent la brûlure ; face à l'eau, seuls lait écrémé, lait entier et boisson sucrée font mieux ; lait entier pas meilleur qu'écrémé ; sans rinçage la brûlure à 10 s est un peu au-dessus du départ ; consommateurs fréquents rapportent moins de brûlure (études citées, non lues).
+  · Limites (dites par les auteurs) : boissons, pas d'aliment solide ni yaourt ni glace, échantillon universitaire.
+- [Green 1989, Capsaicin sensitization and desensitization on the tongue produced by brief exposures to a low concentration, Neuroscience Letters](https://doi.org/10.1016/0304-3940(89)90812-4) — étude ★★★ (A) · **résumé seul** lu le 2026-12-05 via l'API Europe PMC (PMID 2616028) ; texte intégral payant, non lu
+  · Droits : inspiration seule
+  · Pages : manger-un-piment-frais, doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : capsaïcine à 3 ppm sur la langue, expositions chaque minute (jusqu'à 25) : brûlure croissante ; pause de 15 minutes : désensibilisation.
+- [Gaiser et Hayes 2023, More than fat — Proteins in dairy and plant milks contribute to the reduction of oral burn from capsaicin, Food Quality and Preference 112 : 105041](https://doi.org/10.1016/j.foodqual.2023.105041) — étude ★★★ (A) · **résumé seul** lu le 2026-12-05 via l'API Europe PMC ; texte intégral payant, non lu
+  · Droits : inspiration seule
+  · Pages : doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : laits de soja, d'amande et de vache face à l'eau ; le lait entier n'est pas plus efficace que le lait sans gras ; protéines.
+- [Gaiser et Hayes 2024, Fat, protein, and temperature each contribute to reductions in capsaicin oral burn, Journal of Food Science 89](https://doi.org/10.1111/1750-3841.17221) — étude ★★★ (A) · **résumé seul** lu le 2026-12-05 via l'API Europe PMC (PMID 38955775) ; texte intégral payant, non lu
+  · Droits : inspiration seule
+  · Pages : doser-le-piment-dans-un-plat
+  · Ce qu'on y prend : solution de capsaïcine à 5 ppm ; glace, sorbet, yaourt, lassi, eau froide (4 °C) et eau tiède (37 °C) ; tous mieux que l'eau tiède ; glace et lassi les meilleurs à certains moments ; eau froide mieux que le yaourt.
+- Poison Control (Capsaicin: when the chili is too hot) et University of Minnesota Extension (Growing peppers in home gardens) : déjà inscrits aux domaines 22 et 20 ; copies relues dans `tmp/cu/poison-control.txt` et `tmp/cu/umn-growing-peppers.txt` (lues avant le 2026-12-05, mode noté dans leurs sources). Pages : manger-un-piment-frais, retirer-graines-et-placenta, doser-le-piment-dans-un-plat.
+- Fiches variétés du catalogue (`packages/content/varieties/*.json`) : usages et niveaux « doux » de Friggitello, Fushimi Amanaga, Jimmy Nardello, Corno di Toro, Marconi, Piquillo, Alma Paprika, Nora, Espelette Gorria, Sweet Banana, Habanada. Grade D (vendeurs, cuisiniers) ; exemples, jamais un classement.
+
+### Tentés sans succès
+
+- Aucune source lue ne mesure le piquant ressenti avant et après le retrait du placenta : écrit tel quel, sans chiffre de réduction.
+- Aucune source lue ne donne de quantité de piment par plat, de durée d'attente entre deux bouchées, ni de moyen testé pour adoucir un plat déjà trop fort : écrits comme prudences.
+- Aucune source lue ne traite du piment et des enfants, ni du couteau et des enfants : prudences reprises de « Cultiver avec un enfant ».
+- Textes intégraux de Green 1989, Gaiser et Hayes 2023 et 2024 : payants, non lus (résumés seuls, dits dans les pages).
+- Europe PMC `fullTextXML` pour PMC6620146 : erreur 500, texte lu sur pmc.ncbi.nlm.nih.gov.
+- University of Minnesota Extension : 403 par curl direct ; texte déjà lu par `scripts/fetch-with-chrome.mjs` (copie `tmp/gp/umnpeppers.txt`).
