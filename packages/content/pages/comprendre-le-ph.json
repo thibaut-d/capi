@@ -38,7 +38,7 @@
         "fr": "Le pH, c'est l'acidité"
       },
       "text": {
-        "fr": "Le pH dit si une eau est acide ou basique. L'échelle va de 0 à 14, et 7 est le milieu, ni acide ni basique."
+        "fr": "Le pH dit si une eau est acide ou basique : l'échelle va de 0 à 14, et 7 est le milieu. Chaque point change l'acidité de dix fois : un pH de 5 est dix fois plus acide qu'un pH de 6."
       },
       "block": {
         "kind": "infoRow",
@@ -56,7 +56,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie) : le pH mesure à quel point une solution est acide ou basique au moment de la lecture, sur une échelle de 0 à 14 où 7 est neutre. Cornell (document de cours sur les terreaux en pot) : c'est une mesure de l'acidité due aux ions H+. L'échelle est logarithmique : un écart d'un point correspond à une acidité dix fois différente. Cette phrase vient d'un blog de jardinage (Garden Myths, grade E) et de la définition de l'échelle, pas d'une mesure sur piment. Un petit écart de chiffre est donc un vrai écart."
+          "fr": "Oklahoma State (hydroponie) : le pH mesure à quel point une solution est acide ou basique au moment de la lecture, sur une échelle de 0 à 14 où 7 est neutre. Cornell (document de cours sur les terreaux en pot) : c'est une mesure de l'acidité due aux ions H+. Le facteur dix est la définition du pH (pH = moins le logarithme de la concentration en ions H+), pas une phrase de fiche : ni Cornell ni OSU ne l'énoncent dans les textes lus. Un petit écart de chiffre est donc un vrai écart."
         },
         "sources": [
           {
@@ -68,11 +68,6 @@
             "label": "Cornell, Mattson, Testing container media (document de cours)",
             "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
             "grade": "B"
-          },
-          {
-            "label": "Garden Myths, Soil pH testers: are they accurate?",
-            "url": "https://www.gardenmyths.com/soil-ph-testers-accurate/",
-            "grade": "E"
           }
         ]
       }
@@ -84,11 +79,11 @@
         "fr": "Le terreau a son propre pH"
       },
       "text": {
-        "fr": "Le pH qui compte est celui de l'eau autour des racines. La tourbe, ingrédient courant des terreaux, est très acide, et des experts conseillent d'y ajouter du calcaire, une roche moulue, pour remonter le pH."
+        "fr": "Le pH qui compte est celui de l'eau autour des racines, et le terreau a le sien. La tourbe, des restes de mousse séchés, est très acide : ceux qui fabriquent leur terreau y ajoutent du calcaire, une roche moulue, pour remonter le pH."
       },
       "details": {
         "text": {
-          "fr": "Cornell : le pH est une propriété du terreau lui-même, que l'eau et l'engrais ajoutés modifient ensuite. Le tableau de Cornell donne un pH de 3,5 à 4,2 pour la tourbe, 7,5 pour le sable, 7 à 9 pour la vermiculite (sable et vermiculite sont presque inertes : leur effet dans un mélange est faible), 6,8 pour un compost de vache laitière. Purdue (HO-255-W, producteurs de serre et de pépinière) : on recommande d'ajouter du calcaire dolomitique ou calcitique pour amener le terreau dans la plage voulue, et de mesurer le pH de départ avant de le corriger. Ces textes parlent de producteurs qui fabriquent leur mélange. Aucun ne dit quel pH a le terreau d'un sac acheté en magasin : lis l'étiquette, ou fais mesurer (page « Mesurer le pH »)."
+          "fr": "Cornell : le pH est une propriété du terreau lui-même, que l'eau et l'engrais ajoutés modifient ensuite. Le tableau de Cornell donne un pH de 3,5 à 4,2 pour la tourbe, 7,5 pour le sable, 7 à 9 pour la vermiculite (sable et vermiculite sont presque inertes : leur effet dans un mélange est faible), 6,8 pour un compost de vache laitière. Purdue (HO-255-W, producteurs de serre et de pépinière) : on recommande d'ajouter du calcaire dolomitique ou calcitique pour amener le terreau dans la plage voulue, et de mesurer le pH de départ avant de le corriger. Ces textes parlent de producteurs qui fabriquent leur mélange. La tourbe est présentée comme « ingrédient courant » d'après la liste de Purdue des composants les plus utilisés. Aucun ne dit quel pH a le terreau d'un sac acheté en magasin : lis l'étiquette, ou fais mesurer (page « Mesurer le pH »)."
         },
         "sources": [
           {
@@ -100,6 +95,19 @@
             "label": "Purdue Extension, Evaluating container substrates and their components (HO-255-W)",
             "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pour connaître le pH de ton terreau, mesure-le (page « Mesurer le pH »)."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute rien toi-même : demande à un adulte."
           }
         ]
       }
@@ -126,7 +134,7 @@
             "fr": "Le calcaire et les autres ingrédients du mélange"
           },
           {
-            "fr": "La plante, pour certaines espèces : des racines de géranium le font baisser"
+            "fr": "La plante : certaines plantes changent le pH de leur pot, on ne sait pas pour le piment"
           }
         ]
       },
@@ -161,10 +169,16 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Trop haut : le phosphore et des oligoéléments comme le fer sont plus difficiles à prendre. Un jaune entre les nervures peut venir du fer, même s'il y en a dans le terreau."
+            "fr": "Trop haut : le phosphore et des oligoéléments (éléments dont la plante n'a besoin qu'en toutes petites quantités), comme le fer, sont plus difficiles à prendre."
+          },
+          {
+            "fr": "Un jaune entre les nervures peut venir du fer manquant, même s'il y en a dans le terreau."
           },
           {
             "fr": "Trop bas : certains éléments deviennent si solubles que la plante peut en prendre trop et s'abîmer."
+          },
+          {
+            "fr": "Pour le phosphore, les avis divergent entre terre de jardin et terreau : voir « Tige violette »."
           },
           {
             "fr": "Ces signes ressemblent à ceux d'un manque d'engrais : voir « Feuilles jaunes »."
@@ -196,23 +210,26 @@
         "value": "5,5 – 6,5",
         "unit": "pH",
         "label": {
-          "fr": "plantes en terreau en général, pas propre au piment"
+          "fr": "beaucoup de plantes en terreau, pas propre au piment"
         }
       },
       "title": {
         "fr": "Quel pH viser ?"
       },
       "text": {
-        "fr": "Pour un piment en pot, personne ne donne de plage précise. Pour les plantes en terreau en général, des experts visent environ 5,5 à 6,5, et en pleine terre les avis ne s'accordent pas."
+        "fr": "Pour un piment en pot, personne ne donne de plage précise. Pour beaucoup de plantes en pot, des experts visent environ 5,5 à 6,5, et au jardin les avis ne s'accordent pas."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Terreau avec au moins un cinquième de vraie terre : un peu plus haut, 6,2 à 6,5"
+            "fr": "Terreau de sac, sans terre de jardin : 5,5 à 6,0"
           },
           {
-            "fr": "Pleine terre : 6,5 à 7 pour certains experts, 7 à 8,5 pour d'autres"
+            "fr": "Terreau avec au moins un cinquième de terre de jardin : 6,2 à 6,5"
+          },
+          {
+            "fr": "Au jardin : 6,0 à 7 pour certains, 7 à 8,5 pour d'autres, sans accord"
           }
         ]
       },
@@ -258,10 +275,10 @@
       "id": "sans-terre",
       "icon": "flask",
       "title": {
-        "fr": "Sans terre, un chiffre plus bas"
+        "fr": "Sans terre, un pH proche"
       },
       "text": {
-        "fr": "En hydroponie, on cultive sans terreau, dans une eau où l'on dissout les engrais. Un expert américain donne un pH de 5,5 à 6 pour le piment, plus bas que pour un terreau de pot."
+        "fr": "En hydroponie, on cultive sans terreau, dans une eau où l'on dissout les engrais. Pour le piment, une fiche donne un pH de 5,5 à 6 pour cette eau, sans dire la variété ni l'âge."
       },
       "details": {
         "text": {
@@ -283,33 +300,33 @@
         "fr": "Mesure avant de corriger"
       },
       "text": {
-        "fr": "Un pH hors plage ne se corrige pas à l'aveugle : mesure d'abord (page « Mesurer le pH »), puis demande à un adulte. Les produits pour changer le pH sont des acides ou des bases qui brûlent."
+        "fr": "Mesure d'abord le pH (page « Mesurer le pH »). Corriger un pH est un travail d'adulte : beaucoup de produits sont des acides ou des bases forts, qui brûlent la peau et les yeux."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Fais mesurer le pH par un adulte, qui manipule ces produits avec gants et lunettes."
+            "fr": "Tu peux mesurer le pH toi-même. Pour corriger, laisse un adulte faire, étiquette lue, avec gants et lunettes."
           },
           {
-            "fr": "Si un produit touche la peau ou les yeux, rince longtemps à l'eau et préviens un adulte."
+            "fr": "Si un produit touche la peau ou les yeux, rince longtemps à l'eau et préviens un adulte, qui appelle un centre antipoison si on en a avalé."
           }
         ],
         "dont": [
           {
-            "fr": "Ne verse jamais d'eau dans un acide pur."
+            "fr": "Ne mélange jamais deux produits."
           },
           {
-            "fr": "Ne mélange pas deux produits."
+            "fr": "Ne verse jamais d'eau dans un acide : un adulte verse l'acide dans l'eau."
           },
           {
-            "fr": "Ne laisse pas un flacon à la portée des enfants."
+            "fr": "Ne laisse pas un flacon ouvert ni à portée des petits."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins ». Pour le remonter, on ajoute de l'hydroxyde de potassium, du carbonate de potassium ou un « pH plus ». On attend plusieurs minutes entre deux ajouts. La page « Solution nutritive » en dit plus sur la sécurité. Aucune dose n'est donnée ici, car aucune source lue ne donne de dose pour un terreau de pot. Garden Myths (blog, grade E) recommande une analyse de laboratoire avant de corriger le pH d'un sol. La règle « jamais d'eau dans l'acide », les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche d'université lue ne les écrit pour ces produits."
+          "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins ». Pour le remonter, on ajoute de l'hydroxyde de potassium, du carbonate de potassium ou un « pH plus ». On attend plusieurs minutes entre deux ajouts. Oklahoma State cite des produits doux, comme le vinaigre et l'acide citrique, et d'autres forts, comme l'acide phosphorique et l'hydroxyde de potassium : le texte visible vise « beaucoup » de produits, pas tous. La page « Solution nutritive » en dit plus sur la sécurité, dont l'appel au centre antipoison. Aucune dose n'est donnée ici, car aucune source lue ne donne de dose pour un terreau de pot. Garden Myths (blog, grade E) recommande une analyse de laboratoire avant de corriger le pH d'un sol. La règle « jamais d'eau dans l'acide », les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche d'université lue ne les écrit pour ces produits."
         },
         "sources": [
           {

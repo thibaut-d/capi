@@ -35,7 +35,7 @@
         "fr": "Trois façons de mesurer"
       },
       "text": {
-        "fr": "Une bandelette et des gouttes changent de couleur, et un pH-mètre affiche un chiffre. Les deux premières se lisent à l'œil : c'est approximatif."
+        "fr": "Une bandelette et des gouttes changent de couleur, et un pH-mètre affiche un chiffre. Les deux premières se lisent en comparant des couleurs : tu ne lis pas un chiffre précis."
       },
       "block": {
         "kind": "infoRow",
@@ -47,13 +47,13 @@
             "fr": "Gouttes : un liquide qui colore l'eau, à comparer aussi à des couleurs"
           },
           {
-            "fr": "pH-mètre : un stylo électronique qui donne un chiffre, à régler avant (écran « Calibre avant de mesurer »)"
+            "fr": "pH-mètre : un stylo électronique qui donne un chiffre, plus précis s'il est bien réglé (écran « Calibre avant de mesurer »)"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass (serre) : des stylos de pH, s'ils sont calibrés et bien utilisés, donnent des mesures exactes. Aucune fiche d'université lue ne décrit les bandelettes ni les kits à gouttes. Bluelab (fabricant de sondes, grade D) : une bandelette couvre toute l'échelle de 0 à 14, ne donne pas une lecture précise, se compare à un nuancier dont la lecture dépend de la lumière et des couleurs voisines, et ne sert qu'une fois. Elle convient pour une plage approximative. Garden Myths (blog de jardinage, grade E, sur des tests de sol) : les différences de couleur entre 6,5 et 7,5 sont trop petites pour être distinguées avec confiance, un kit à gouttes ne donne que des valeurs entières, et un pH-mètre de sol à bon marché planté dans la terre est très peu fiable. Ces deux sources se rejoignent sur un point, la lecture à l'œil est grossière, mais aucune ne mesure un piment en pot. Aucun chiffre de précision d'un modèle de poche n'a été lu : il se trouve dans la notice de l'appareil."
+          "fr": "UMass (serre, grade B) : des stylos de pH, s'ils sont calibrés et bien utilisés, donnent des mesures exactes. Aucune source de grade A à C lue ne décrit ni n'évalue les bandelettes ou les kits à gouttes. Bluelab (fabricant de sondes, grade D) les juge moins précises qu'un stylo : une bandelette couvre toute l'échelle de 0 à 14, se compare à un nuancier dont la lecture dépend de la lumière et des couleurs voisines, et ne sert qu'une fois. Garden Myths (blog de jardinage, grade E, sur des tests de sol) trouve la lecture à l'œil grossière. Ce sont l'avis d'un vendeur et celui d'un blog, pas des mesures : la page ne chiffre donc aucun écart. Aucun chiffre de précision d'un modèle de poche n'a été lu, il se trouve dans la notice de l'appareil."
         },
         "sources": [
           {
@@ -78,7 +78,7 @@
       "id": "quoi-mesurer",
       "icon": "droplet",
       "title": {
-        "fr": "Mesure l'eau, pas le terreau sec"
+        "fr": "Mesure l'eau, pas le terreau lui-même"
       },
       "text": {
         "fr": "L'eau d'arrosage se mesure telle quelle. Le terreau se mesure par l'eau qu'on en sort : ne plante pas la sonde dedans."
@@ -108,7 +108,7 @@
         "fr": "Le liquide qui sort du pot"
       },
       "text": {
-        "fr": "Une méthode de serre mesure le liquide qui coule du pot. Elle n'oblige pas à retirer le terreau ni à toucher aux racines."
+        "fr": "Une méthode de serre mesure le liquide qui coule du pot, sans retirer le terreau. Elle est contestée : ne compare que des chiffres pris de la même façon."
       },
       "block": {
         "kind": "stepFlow",
@@ -120,13 +120,13 @@
             "fr": "Laisse égoutter environ une heure, puis glisse une soucoupe dessous."
           },
           {
-            "fr": "Verse de l'eau distillée sur le dessus du terreau, jusqu'à recueillir environ 50 mL dans la soucoupe."
+            "fr": "Verse doucement de l'eau distillée (eau pure vendue en bidon, pas celle du robinet) sur le terreau, jusqu'à recueillir environ 50 mL."
           },
           {
             "fr": "Mesure ce liquide avec un pH-mètre réglé, tout de suite."
           },
           {
-            "fr": "Vide la soucoupe."
+            "fr": "Vide la soucoupe dans l'évier."
           }
         ]
       },
@@ -155,7 +155,7 @@
         "fr": "Ou un mélange terreau et eau"
       },
       "text": {
-        "fr": "Une autre méthode de serre mélange un peu de terreau avec de l'eau distillée. Fais-la avec un adulte, plutôt en rempotant, par prudence : prélever dans un pot en place peut abîmer des racines."
+        "fr": "Une autre méthode de serre mélange un peu de terreau avec de l'eau distillée. Fais-la avec un adulte, plutôt en rempotant, par prudence."
       },
       "block": {
         "kind": "stepFlow",
@@ -167,7 +167,7 @@
             "fr": "S'il est mouillé, laisse-le sécher à l'air, jusqu'à une journée."
           },
           {
-            "fr": "Mélange une part de terreau avec deux parts d'eau distillée."
+            "fr": "Mélange un volume de terreau avec deux volumes d'eau distillée, par exemple deux cuillères de terreau pour quatre d'eau."
           },
           {
             "fr": "Laisse reposer 30 minutes."
@@ -179,7 +179,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass : méthode de dilution 1:2. Prélever dans la zone des racines ou utiliser tout le contenu du pot, jamais à la surface, où les nutriments et les sels sont toujours au plus haut et ne représentent pas la zone des racines. Sécher à l'air, à température ambiante ou sous 80 °F (environ 27 °C), sur une plaque de cuisson ou une soucoupe, en 24 heures si l'échantillon n'est pas très mouillé. Ensuite enlever les racines et les débris, tamiser, puis mélanger un volume de terreau avec deux volumes d'eau distillée, laisser reposer 30 minutes, filtrer avec un filtre à café (deux filtres superposés), mesurer. UMass donne des tableaux de pH pour interpréter, et précise que le tableau d'EC de la fiche vaut seulement pour cette dilution. Le conseil de prélever en rempotant, avec un adulte, est une prudence de la page : la fiche vise des serres où l'on sacrifie des échantillons. Aucune fiche lue ne teste cette méthode sur un piment en pot."
+          "fr": "UMass : méthode de dilution 1:2. Prélever dans la zone des racines ou utiliser tout le contenu du pot, jamais à la surface, où les nutriments et les sels sont toujours au plus haut et ne représentent pas la zone des racines. Sécher à l'air, à température ambiante ou sous 80 °F (environ 27 °C), sur une plaque de cuisson ou une soucoupe, en 24 heures si l'échantillon n'est pas très mouillé. Ensuite enlever les racines et les débris, tamiser, puis mélanger un volume de terreau avec deux volumes d'eau distillée, laisser reposer 30 minutes, filtrer avec un filtre à café (deux filtres superposés), mesurer. UMass donne des tableaux de pH pour interpréter, et précise que le tableau d'EC de la fiche vaut seulement pour cette dilution. Le conseil de prélever en rempotant, avec un adulte, est une prudence de la page, car prélever dans un pot en place peut abîmer des racines : la fiche vise des serres où l'on sacrifie des échantillons. Aucune fiche lue ne teste cette méthode sur un piment en pot."
         },
         "sources": [
           {
@@ -197,7 +197,7 @@
         "fr": "Calibre avant de mesurer"
       },
       "text": {
-        "fr": "Un pH-mètre se règle avec des liquides de référence, appelés tampons, à pH 7 ou à pH 4 et 7. Sans ce réglage, le chiffre n'est pas fiable, et le geste change selon la marque : lis la notice."
+        "fr": "Un pH-mètre se règle avec des liquides de référence, les tampons (pH 7, ou pH 4 et 7), faute de quoi le chiffre n'est pas fiable. Le geste change selon la marque : lis la notice."
       },
       "block": {
         "kind": "doDont",
@@ -206,7 +206,7 @@
             "fr": "Règle le pH-mètre au début de chaque série de mesures."
           },
           {
-            "fr": "Jette les liquides de réglage après les avoir utilisés."
+            "fr": "Jette les liquides de réglage dans l'évier après les avoir utilisés."
           },
           {
             "fr": "Par prudence, range les flacons fermés, hors de portée des enfants."

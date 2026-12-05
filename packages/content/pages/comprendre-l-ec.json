@@ -22,7 +22,8 @@
     "mesurer-le-ph",
     "solution-nutritive",
     "lire-une-etiquette-d-engrais",
-    "croute-dure-ou-blanche-sur-le-terreau"
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "manque-d-engrais-la-plante-palit-etape-par-etape"
   ],
   "tags": [
     "ec",
@@ -37,7 +38,7 @@
         "fr": "L'EC, c'est la quantité de sels"
       },
       "text": {
-        "fr": "L'EC, ou conductivité électrique, dit combien de sels sont dissous dans l'eau. Un sel dissous laisse passer le courant : plus il y en a, mieux le courant passe."
+        "fr": "L'EC, ou conductivité électrique, dit combien de sels sont dissous dans l'eau. Un sel dissous laisse passer le courant (l'électricité) : plus il y en a, mieux il passe."
       },
       "block": {
         "kind": "infoRow",
@@ -78,7 +79,7 @@
         "fr": "mS/cm, dS/m, ppm : les unités"
       },
       "text": {
-        "fr": "mS/cm, dS/m et mmhos/cm sont le même nombre écrit autrement. Le ppm est un calcul fait à partir de l'EC, avec plusieurs échelles possibles : deux appareils peuvent donner deux ppm différents."
+        "fr": "mS/cm (millisiemens par centimètre), dS/m et mmhos/cm sont le même nombre écrit autrement. Le ppm (parties par million) est un calcul fait à partir de l'EC, avec plusieurs échelles possibles : deux appareils peuvent donner deux ppm différents."
       },
       "block": {
         "kind": "infoRow",
@@ -96,7 +97,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass : 1,0 mmhos/cm = 1,0 dS/m = 1,0 mS/cm. Cornell écrit l'EC en dS/m. Oklahoma State la donne en mS/cm et dit qu'elle est parfois écrite en µS/cm, mais sa phrase de conversion est à l'envers : un millisiemens vaut mille microsiemens, donc un nombre en µS/cm se divise par 1 000 pour passer en mS/cm. Cette équivalence est la définition des préfixes, elle ne vient pas d'une fiche. Bluelab (fabricant de sondes, grade D) : parmi les échelles de ppm répandues en hydroponie, il cite 500, 650 et 700. Il écrit ppm 500 = EC × 500 et ppm 700 = EC × 700, avec l'exemple 2,4 d'EC égal à 1 200 ppm sur l'échelle 500 et à 1 680 ppm sur l'échelle 700, sans préciser l'unité de l'EC dans l'exemple. Il demande de faire correspondre l'échelle de l'appareil à celle du livre ou du programme d'engrais suivi. Il présente l'échelle 500 comme basée sur le chlorure de sodium et la 700 sur le chlorure de potassium. Cette page ne reprend pas ces références de chimie. Un chiffre de fabricant n'est jamais seul à fonder une règle : la règle de lire la notice de l'appareil est de bon sens."
+          "fr": "UMass : 1,0 mmhos/cm = 1,0 dS/m = 1,0 mS/cm. Cornell écrit l'EC en dS/m. Oklahoma State la donne en mS/cm et dit qu'elle est parfois écrite en µS/cm, mais sa phrase de conversion est à l'envers : un millisiemens vaut mille microsiemens, donc un nombre en µS/cm se divise par 1 000 pour passer en mS/cm. Cette équivalence est la définition des préfixes, elle ne vient pas d'une fiche. Bluelab (fabricant de sondes, grade D) : parmi les échelles de ppm répandues en hydroponie, il cite 500, 650 et 700. Il écrit ppm 500 = EC × 500 et ppm 700 = EC × 700, avec l'exemple 2,4 d'EC égal à 1 200 ppm sur l'échelle 500 et à 1 680 ppm sur l'échelle 700, sans préciser l'unité de l'EC dans l'exemple. On suppose ici une EC en mS/cm : c'est une hypothèse de la page, pas une phrase de l'article. Il demande de faire correspondre l'échelle de l'appareil à celle du livre ou du programme d'engrais suivi. Il présente l'échelle 500 comme basée sur le chlorure de sodium et la 700 sur le chlorure de potassium. Cette page ne reprend pas ces références de chimie. Un chiffre de fabricant n'est jamais seul à fonder une règle : la règle de lire la notice de l'appareil est de bon sens."
         },
         "sources": [
           {
@@ -139,7 +140,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cornell (plantes de serre) : une EC basse veut dire que les plantes ne reçoivent pas assez de sels d'engrais, avec une croissance freinée ou des feuilles décolorées, et le jaune des feuilles du bas, signe d'un manque d'azote, apparaît souvent en premier. Une EC haute vient d'un excès d'engrais, d'un terreau très salé au départ, d'un lessivage insuffisant ou d'une eau riche en sels, et cause un jaunissement ou un brunissement des bords, la mort du bout des racines, un flétrissement dans un terreau humide, et plus de pourriture des racines par le pythium. Oklahoma State : trop de nutriments cause un stress osmotique, une toxicité par les ions et un déséquilibre, trop peu des carences et une croissance qui ralentit. UMass : les semis, les jeunes plants et les plantes en terreau avec de la vraie terre supportent moins bien l'excès de sels, qui s'il dure peut abîmer les racines, jaunir les feuilles, brûler les bords et faire flétrir. Piment : Butt et ses collègues (2021, grade A) ont cultivé deux variétés de Capsicum annuum en pots de sable, arrosées d'une solution nutritive, avec du sel de cuisine (NaCl) à 0, 1,5, 3, 5 et 7 dS/m dès 15 jours après la germination, et le poids frais et sec a baissé. C'est un essai court sur des plantules avec du sel de cuisine, pas avec un engrais en terreau. Voir « Accumulation de sels » et « Excès d'engrais » pour la suite."
+          "fr": "Cornell (plantes de serre) : une EC basse veut dire que les plantes ne reçoivent pas assez de sels d'engrais, avec une croissance freinée ou des feuilles décolorées, et le jaune des feuilles du bas, signe d'un manque d'azote, apparaît souvent en premier. Une EC haute vient d'un excès d'engrais, d'un terreau très salé au départ, d'un lessivage insuffisant ou d'une eau riche en sels, et cause un jaunissement ou un brunissement des bords, la mort du bout des racines, un flétrissement dans un terreau humide, et plus de pourriture des racines par le pythium. Oklahoma State : trop de nutriments cause un stress osmotique, une toxicité par les ions et un déséquilibre, trop peu des carences et une croissance qui ralentit. UMass : les semis, les jeunes plants et les plantes en terreau avec de la vraie terre supportent moins bien l'excès de sels, qui s'il dure peut abîmer les racines, jaunir les feuilles, brûler les bords et faire flétrir. Piment : Butt et ses collègues (2021, grade A) ont cultivé deux génotypes de Capsicum annuum (Plahi et A-120) en pots de 9 L remplis de sable, arrosés d'une solution nutritive de Hoagland tous les deux jours, avec du sel de cuisine (NaCl) à 0, 1,5, 3, 5 et 7 dS/m dès 15 jours après la germination, avec récolte une semaine après le second apport. Le poids frais et sec a baissé. C'est un essai court sur des plantules avec du sel de cuisine, pas avec un engrais en terreau. Voir « Accumulation de sels » et « Excès d'engrais » pour la suite."
         },
         "sources": [
           {
@@ -225,16 +226,19 @@
         "fr": "Quel chiffre viser ?"
       },
       "text": {
-        "fr": "Pour un piment en pot de terreau, on ne connaît pas de chiffre sûr. Sans terre, un expert américain donne 0,8 à 1,8 mS/cm, et un tableau de serre d'autres chiffres, valables pour sa seule méthode."
+        "fr": "Pour un piment en pot de terreau, on ne connaît pas de chiffre sûr. Sans terre, une fiche d'hydroponie donne 0,8 à 1,8 mS/cm, et un tableau de serre d'autres chiffres, valables seulement pour la dilution 1:2."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Mélange de pot en serre, dilution 1:2 : 0,75 à 1,25 dS/m pour la plupart des plantes, 0,25 à 0,75 pour les semis"
+            "fr": "Mélange de pot en serre, dilution 1:2 (un terreau, deux d'eau distillée, filtrés) : 0,75 à 1,25 dS/m pour la plupart des plantes, 0,25 à 0,75 pour les semis"
           },
           {
             "fr": "Même méthode : de 1,75 à 2,25 dS/m, la croissance baisse et les bords brûlent"
+          },
+          {
+            "fr": "Entre 1,25 et 1,75 : le tableau ne dit rien"
           }
         ]
       },
