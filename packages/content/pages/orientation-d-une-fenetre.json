@@ -6,7 +6,7 @@
   "scope": "universel",
   "status": "published",
   "summary": { "fr": "Tu sauras quelle fenêtre donne le plus de lumière chez toi, et ce qui peut la cacher." },
-  "brief": { "fr": "Orientation d'une fenêtre, seulement ce que les sources disent. Hémisphère nord (NC State, Illinois, UMN : sud la plus lumineuse, est soleil du matin, ouest soleil fort l'après-midi et plus chaud, nord la moins lumineuse) ; hémisphère sud : l'inverse, une seule source lue (site australien, grade D) plus le raisonnement sur la place du soleil, dit tel quel. Distance à la fenêtre (NC State), obstacles (UMN, Illinois, Maryland Grows pour la moustiquaire). Piment : aucune étude ; quelques témoignages de forum, gradés C, tirés de la note du dépôt sur la production derrière une fenêtre sans lampe (docs/content/window-production-notes.md) et relus : Apache sur fenêtre nord à Munich (lumière réfléchie), Golden Limon qui perd ses fleurs derrière une fenêtre sud (chaleur), Demon Red : fenêtre nord peu probable pour fructifier selon un producteur. Pas de classement ni de promesse. Cohérent avec « Pas assez de lumière » (vitre, heures de soleil direct) et « Trop de lumière ». Sources : sources/guide/06-lumiere/sources.md, section Lot Lumière (2026-12-05). Pas d'image : picto ; un schéma des quatre orientations serait utile (TODO-IMAGES.md)." },
+  "brief": { "fr": "Orientation d'une fenêtre, seulement ce que les sources disent. Hémisphère nord (NC State, Illinois, UMN : sud la plus lumineuse, est soleil du matin, ouest soleil fort l'après-midi et plus chaud, nord la moins lumineuse) ; hémisphère sud : l'inverse, une seule source lue (site australien, grade D) plus le raisonnement sur la place du soleil, dit tel quel. Distance à la fenêtre (NC State), obstacles (UMN, Illinois, Maryland Grows pour la moustiquaire). Piment : aucune étude ; quelques témoignages de forum, gradés E (Chilli King : D, vendeur), relus : Apache sur fenêtre nord à Munich (lumière réfléchie), Golden Limon qui perd ses fleurs derrière une fenêtre sud (chaleur), Demon Red : fenêtre nord peu probable pour fructifier selon un producteur. Pas de classement ni de promesse. Cohérent avec « Pas assez de lumière » (vitre, heures de soleil direct) et « Trop de lumière ». Sources : sources/guide/06-lumiere/sources.md, section Lot Lumière (2026-12-05). Pas d'image : picto ; un schéma des quatre orientations serait utile (TODO-IMAGES.md)." },
   "body": [],
   "related": ["pas-assez-de-lumiere", "trop-de-lumiere", "choisir-son-emplacement", "cultiver-sous-led", "stress-du-a-la-chaleur", "fleurs-qui-tombent"],
   "tags": ["fenêtre", "orientation", "soleil", "lumière", "hémisphère"],
@@ -15,18 +15,18 @@
       "id": "quatre-fenetres",
       "icon": "window",
       "title": { "fr": "Quatre fenêtres, quatre lumières" },
-      "text": { "fr": "Dans l'hémisphère nord, la fenêtre au sud donne le plus de lumière, et celle au nord le moins. L'est et l'ouest sont entre les deux." },
+      "text": { "fr": "Loin de l'équateur (la ligne du milieu de la Terre), dans la moitié nord, la fenêtre au sud est la plus lumineuse et celle au nord la moins. Si tu vis dans la moitié sud, passe à l'écran suivant." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Sud : la plus lumineuse" },
-          { "fr": "Est : soleil direct le matin, puis lumière douce" },
+          { "fr": "Est : soleil direct le matin, puis lumière vive sans soleil direct" },
           { "fr": "Ouest : soleil fort l'après-midi et le soir, plus chaud" },
           { "fr": "Nord : la moins lumineuse, sans soleil direct" }
         ]
       },
       "details": {
-        "text": { "fr": "NC State Extension (plantes d'intérieur) : les fenêtres sud donnent en général la lumière la plus forte tout au long de la journée ; les fenêtres est, de la lumière directe le matin et une lumière vive indirecte ensuite ; les fenêtres ouest, une lumière vive le jour et forte l'après-midi et le soir, avec plus de chaleur qu'à l'est ; les fenêtres nord, le moins de lumière, indirecte toute la journée. Université de l'Illinois : nord faible, est ou ouest moyenne, sud forte, sans obstacle. Université du Minnesota : une fenêtre sud sans obstacle donne le plus de lumière naturelle ; l'est ou l'ouest, hors du soleil direct, une lumière moyenne ; le nord une lumière faible, insuffisante pour des semis. Ces fiches parlent de plantes d'intérieur en général et de l'hémisphère nord ; aucune ne mesure la lumière pour un piment." },
+        "text": { "fr": "NC State Extension (plantes d'intérieur) : les fenêtres sud donnent en général la lumière la plus forte tout au long de la journée ; les fenêtres est, de la lumière directe le matin et une lumière vive indirecte ensuite ; les fenêtres ouest, une lumière vive le jour et forte l'après-midi et le soir, avec plus de chaleur qu'à l'est ; les fenêtres nord, le moins de lumière, indirecte toute la journée. Université de l'Illinois : nord faible, est ou ouest moyenne, sud forte, sans obstacle. Université du Minnesota : une fenêtre sud sans obstacle donne le plus de lumière naturelle ; l'est ou l'ouest, hors du soleil direct, une lumière moyenne ; le nord une lumière faible, insuffisante pour des semis. Ces fiches parlent de plantes d'intérieur en général, de fenêtres aux États-Unis, donc loin de l'équateur dans l'hémisphère nord ; aucune ne mesure la lumière pour un piment." },
         "sources": [
           { "label": "NC State Extension (Richmond County), Light considerations for indoor plants", "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/", "grade": "B" },
           { "label": "University of Illinois Extension, Houseplants and indoor lighting (2018)", "url": "https://extension.illinois.edu/blogs/good-growing/2018-05-31-houseplants-and-indoor-lighting", "grade": "B" },
@@ -37,12 +37,12 @@
     {
       "id": "hemisphere-sud",
       "icon": "flag",
-      "title": { "fr": "Dans l'hémisphère sud, c'est l'inverse" },
-      "text": { "fr": "Au sud de l'équateur, le soleil passe dans la partie nord du ciel. La fenêtre la plus lumineuse regarde alors le nord, et la moins lumineuse regarde le sud." },
+      "title": { "fr": "Au sud, c'est l'inverse" },
+      "text": { "fr": "Loin de l'équateur, dans la moitié sud de la Terre (comme en Australie), le soleil passe dans la partie nord du ciel. La fenêtre la plus lumineuse regarde alors le nord, et la moins lumineuse le sud." },
       "details": {
-        "text": { "fr": "Un site australien de soins aux plantes (grade D, auteur non identifié) : en Australie le soleil passe dans la partie nord du ciel ; la fenêtre nord reçoit le plus de lumière, plusieurs heures de soleil direct ; la fenêtre sud le moins, sans soleil direct sauf peut-être au cœur de l'hiver ; il conseille d'inverser « nord » et « sud » en lisant des conseils américains ou européens. Aucune extension de l'hémisphère sud n'a été lue : l'inversion repose sur cette seule page et sur la place du soleil dans le ciel, que la page décrit. Toutes les autres fiches lues supposent l'hémisphère nord. Près de l'équateur, rien n'a été lu." },
+        "text": { "fr": "Un billet d'un amateur qui cultive depuis six ans des plantes dans un appartement de Melbourne (grade E, auteur non identifié, pas un organisme) : en Australie le soleil passe dans la partie nord du ciel ; la fenêtre nord reçoit le plus de lumière, plusieurs heures de soleil direct ; la fenêtre sud le moins, sans soleil direct sauf peut-être au cœur de l'hiver ; il conseille d'inverser « nord » et « sud » en lisant des conseils américains ou européens. Aucune extension de l'hémisphère sud n'a été lue : l'inversion repose sur cette source de grade E et sur la place du soleil dans le ciel, que la page décrit pour l'Australie (Melbourne, environ 37° S), jamais sur la source seule. Toutes les autres fiches lues supposent l'hémisphère nord. Près de l'équateur et sous les tropiques, le soleil passe au nord ou au sud selon la saison : rien n'a été lu, et la page ne le généralise pas." },
         "sources": [
-          { "label": "PlantHelp, Indoor plant lighting in Melbourne (2026)", "url": "https://planthelp.pages.dev/blog/2026-03-26-indoor-plant-lighting-guide-melbourne/", "grade": "D" }
+          { "label": "PlantHelp, Indoor plant lighting in Melbourne (2026)", "url": "https://planthelp.pages.dev/blog/2026-03-26-indoor-plant-lighting-guide-melbourne/", "grade": "E" }
         ]
       }
     },
@@ -50,7 +50,7 @@
       "id": "la-distance",
       "icon": "ruler",
       "title": { "fr": "Plus près, plus de lumière" },
-      "text": { "fr": "La lumière baisse vite quand on s'éloigne de la fenêtre : un plant qui manque de lumière se place près de la vitre. Si ses feuilles brûlent, recule-le : voir « Trop de lumière »." },
+      "text": { "fr": "La lumière baisse vite quand on s'éloigne de la fenêtre : un plant qui manque de lumière se place près de la vitre. Si ses feuilles brûlent, recule-le (voir « Trop de lumière »)." },
       "details": {
         "text": { "fr": "NC State Extension : l'intensité baisse vite quand on s'éloigne d'une fenêtre ou d'une source de lumière, au point qu'une fenêtre sud forte devient un coin trop sombre pour certaines plantes à environ 2,4 m (8 pieds). Placer un plant qui manque de lumière près de la vitre en est notre déduction : la fiche ne parle pas du piment. Le même texte dit que certaines plantes peuvent brûler si la lumière est trop intense : voir « Trop de lumière »." },
         "sources": [
@@ -76,13 +76,13 @@
       "id": "pour-des-fruits",
       "icon": "pepper",
       "title": { "fr": "Et pour des fruits ?" },
-      "text": { "fr": "Quelques cultivateurs racontent leur fenêtre : à Munich, des Apache ont commencé à nouer sur une fenêtre nord, et ailleurs des fleurs sont tombées derrière une fenêtre sud, à cause de la chaleur. Ce sont des cas isolés, pas une règle." },
+      "text": { "fr": "À Munich, des Apache ont commencé à faire des fruits sur une fenêtre nord, avec la lumière renvoyée par les maisons d'en face. Ailleurs, des fleurs sont tombées à une fenêtre sud, peut-être à cause de la chaleur sèche : cas isolés, pas une règle." },
       "details": {
-        "text": { "fr": "Témoignages de forums, grade C, tous relus. Un forum allemand (Munich, 2020, page 4) : un cultivateur écrit que ses plantes ont commencé à fleurir environ quatre semaines plus tôt malgré une lumière très modeste sur une fenêtre nord, aidée par la lumière réfléchie des maisons voisines, qu'il n'utilise plus de lampe, et que les trois Apache d'un autre membre « fruchteln », c'est-à-dire commencent à nouer. La page précédente du fil, résumée dans la note du dépôt, précise que ces Apache sont sur un rebord nord et ont passé l'hiver ; la suite (grossissement, maturité) n'est pas lue. Un autre forum allemand (Golden Limon) : à une fenêtre sud, chute de fleurs, avec « plus chaud derrière la fenêtre qu'on ne pensait » ; l'auteur pense qu'une fenêtre est ou ouest conviendrait mieux l'été. Un producteur anglais (Chilli King, grade C, vendeur de piments) : pour Demon Red, une fenêtre sud donne assez de lumière, une fenêtre nord « peu probable pour fructifier de façon fiable ». Ce sont des avis isolés, sur des variétés différentes, sans mesure de lumière : aucun ne dit quelle orientation convient à ton piment. Le détail variété par variété, avec ses grades, est dans la note du dépôt sur la production derrière une fenêtre sans lampe (window-production-notes). Voir « Stress dû à la chaleur » et « Fleurs qui tombent »." },
+        "text": { "fr": "Témoignages de forums, grade E (la communauté ne crée jamais seule une règle), tous relus. Un forum allemand (Munich, 2020, page 4) : un même cultivateur écrit que ses trois Apache, gardées tout l'hiver sur des appuis de fenêtre, ont commencé à fleurir environ quatre semaines plus tôt malgré une lumière très modeste (fenêtre nord, un peu aidée par la lumière renvoyée par les maisons voisines), qu'il n'utilise plus de lampe, et qu'elles « fruchteln » (commencent à fruiter). La suite (grossissement, maturité) n'est pas lue. Un autre forum allemand (Golden Limon, page 2) : l'auteur écrit que la chute de fleurs à une fenêtre sud est un trait hérité de certains habaneros et que « le climat chaud et sec de l'appui de fenêtre » ne convenait pas à la plante ; la cause « chaleur » est son interprétation, sans mesure ; il pense qu'une fenêtre est ou ouest conviendrait mieux l'été. Un producteur anglais (Chilli King, grade D, vendeur de piments, non rouvert lors de la relecture) : pour Demon Red, une fenêtre sud donne assez de lumière, une fenêtre nord « peu probable pour fructifier de façon fiable ». Ce sont des avis isolés, sur des variétés différentes, sans mesure de lumière : aucun ne dit quelle orientation convient à ton piment. Voir « Stress dû à la chaleur » et « Fleurs qui tombent »." },
         "sources": [
-          { "label": "Forum chili-pepper.de, 2beers Saison 2020 (page 4), cultivateur de Munich", "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4", "grade": "C" },
-          { "label": "Forum chili-pepper.de, Golden Limon F4/F5 (page 2)", "url": "https://chili-pepper.de/threads/golden-limon-f4-f5.78/page-2", "grade": "C" },
-          { "label": "The Chilli King, Demon Red chillies (producteur de piments)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "C" }
+          { "label": "Forum chili-pepper.de, 2beers Saison 2020 (page 4), cultivateur de Munich", "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4", "grade": "E" },
+          { "label": "Forum chili-pepper.de, Golden Limon F4/F5 (page 2)", "url": "https://chili-pepper.de/threads/golden-limon-f4-f5.78/page-2", "grade": "E" },
+          { "label": "The Chilli King, Demon Red chillies (producteur de piments)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "D" }
         ]
       }
     }

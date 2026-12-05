@@ -14,11 +14,11 @@
     {
       "id": "pas-une-distance",
       "icon": "ruler",
-      "figure": { "value": "5 à 60", "unit": "cm", "label": { "fr": "selon les fiches, pour des plantules, suivant la lampe" } },
+      "figure": { "value": "5 à 60", "unit": "cm", "label": { "fr": "pour de très jeunes plants (plantules), selon la lampe" } },
       "title": { "fr": "Pas de distance unique" },
       "text": { "fr": "La bonne distance dépend de la lampe : plus elle est loin, moins elle éclaire. Commence par la notice de ta lampe." },
       "details": {
-        "text": { "fr": "Pour des plantules, les fiches lues donnent : Université du Minnesota (semis, tubes ou LED du commerce) lampes à 10 cm au plus, 5 cm idéal ; la même université (plantes d'intérieur) 10 à 15 cm ; extension du New Hampshire 10 à 15 cm pour une lampe de maison, fluorescente ou LED ; Université de la Saskatchewan (grade C) environ 10 cm, 9 cm pour un tube LED, 10 cm pour un tube fluorescent ; Iowa State, fluorescents 10 à 15 cm et LED souvent 20 à 30 cm, et pour une réglette LED de 1,2 m, 45 cm du feuillage ; RHS, tubes T5 HO environ 60 cm au-dessus des semis. Conversions en centimètres : notre calcul. L'écart vient de la puissance et du type de lampe. La Saskatchewan dit de suivre les recommandations du fabricant ; l'extension du New Hampshire dit de mesurer la lumière avec un luxmètre à la hauteur voulue, et qu'une lumière baisse vite avec la distance. Une notice est un texte de fabricant (grade D) : elle ne remplace pas de regarder la plante." },
+        "text": { "fr": "Pour des plantules, les fiches lues donnent : Université du Minnesota (semis, tubes ou LED du commerce) lampes à 10 cm au plus, 5 cm idéal ; la même université (plantes d'intérieur) 10 à 15 cm ; extension du New Hampshire 10 à 15 cm pour une lampe de maison, fluorescente ou LED ; Université de la Saskatchewan (grade C) environ 10 cm, 9 cm pour un tube LED, 10 cm pour un tube fluorescent ; Iowa State, fluorescents 10 à 15 cm et LED souvent 20 à 30 cm, et pour une réglette LED de 1,2 m, 45 cm du feuillage ; RHS, tubes T5 HO environ 60 cm au-dessus des semis. Conversions en centimètres : notre calcul. L'écart vient de la puissance et du type de lampe. La Saskatchewan dit de suivre les recommandations du fabricant ; l'extension du New Hampshire dit de mesurer la lumière avec un luxmètre à la hauteur voulue, et qu'une lumière baisse vite avec la distance. Les 5 cm de l'Université du Minnesota ne sont pas donnés pour une LED puissante : la notice et la brûlure des feuilles passent avant. Une notice est un texte de fabricant (grade D) : elle ne remplace pas de regarder la plante." },
         "sources": [
           { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
           { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
@@ -34,13 +34,13 @@
       "id": "les-plantules",
       "icon": "plant",
       "title": { "fr": "Pour des plantules" },
-      "text": { "fr": "Sous une réglette, des fiches donnent de 5 à 15 cm au-dessus des pousses, et jusqu'à 30 cm pour certaines LED. Remonte la lampe à mesure que les plants grandissent." },
+      "text": { "fr": "Sous une réglette (une lampe longue et plate), compte de 5 à 15 cm au-dessus des pousses, et jusqu'à 30 cm pour certaines LED. Remonte la lampe à mesure que les plants grandissent." },
       "block": {
         "kind": "stepFlow",
         "items": [
           { "fr": "Un adulte suspend la lampe, par exemple à des chaînes, pour pouvoir la remonter." },
           { "fr": "Place-la près des pousses, comme le dit sa notice." },
-          { "fr": "Remonte-la à mesure que les plants grandissent." }
+          { "fr": "Débranche-la d'abord, puis remonte-la à mesure que les plants grandissent." }
         ]
       },
       "details": {
@@ -57,19 +57,19 @@
       "id": "regarde-la-plante",
       "icon": "eye",
       "title": { "fr": "Règle la hauteur avec la plante" },
-      "text": { "fr": "Regarde ton plant chaque jour : des feuilles brûlées veulent dire trop près, des tiges longues et fines veulent dire trop loin." },
+      "text": { "fr": "Regarde ton plant chaque jour : des feuilles brûlées peuvent vouloir dire que la lampe est trop près, des tiges longues et fines qu'elle est trop loin ou qu'il manque de lumière." },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Feuilles brûlées : éloigne un peu la lampe." },
-          { "fr": "Tiges longues et fines : rapproche la lampe, ou allume-la un peu plus longtemps, sans dépasser 16 heures." }
+          { "fr": "Feuilles brûlées : débranche la lampe, puis éloigne-la un peu." },
+          { "fr": "Tiges longues et fines : débranche la lampe, puis rapproche-la, ou allume-la un peu plus longtemps, sans dépasser 16 heures." }
         ],
         "dont": [
           { "fr": "Ne règle pas la lampe une fois pour toute la saison." }
         ]
       },
       "details": {
-        "text": { "fr": "Extension du New Hampshire : si les semis brûlent, éloigner la lampe ; s'ils s'étirent, la rapprocher ou la laisser plus longtemps. Université de la Saskatchewan : trop près, des feuilles brûlent ; trop haut, les plants deviennent longs et cherchent la lumière. Université du Minnesota : le manque de lumière est la grande cause des tiges longues et maigres. La limite de 16 heures est celle de « Cultiver sous LED » (voir « Durée d'éclairage »). Regarder la plante chaque jour est notre suggestion, non un test publié. Aucune source lue ne donne le rythme pour rapprocher ou éloigner la lampe : « un peu » est une prudence de la page. Ces gestes portent sur des plantules ; pour un piment adulte, aucune source lue ne les décrit." },
+        "text": { "fr": "Extension du New Hampshire : si les semis brûlent, éloigner la lampe ; s'ils s'étirent, la rapprocher ou la laisser plus longtemps. Université de la Saskatchewan : trop près, des feuilles brûlent ; trop haut, les plants deviennent longs et cherchent la lumière. Université du Minnesota : le manque de lumière est la grande cause des tiges longues et maigres. La limite de 16 heures est celle de « Cultiver sous LED » (voir « Durée d'éclairage »). Regarder la plante chaque jour est notre suggestion, non un test publié. Aucune source lue ne donne le rythme pour rapprocher ou éloigner la lampe : « un peu » est une prudence de la page. La chaleur peut aussi allonger les tiges : voir « Éviter les plantules qui filent ». Ces gestes portent sur des plantules ; pour un piment adulte, aucune source lue ne les décrit." },
         "sources": [
           { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" },
           { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
@@ -81,9 +81,9 @@
       "id": "une-lampe-qui-chauffe",
       "icon": "thermometer",
       "title": { "fr": "Une lampe qui chauffe" },
-      "text": { "fr": "Une ampoule ou un tube qui chauffe doit rester plus loin des feuilles. Une LED chauffe moins, mais son boîtier peut être chaud : débranche avant de la bouger." },
+      "text": { "fr": "Une ampoule ou un tube qui chauffe doit rester plus loin des feuilles. Une LED chauffe moins, mais son boîtier peut être chaud : débranche avant de la bouger et attends qu'elle ait refroidi." },
       "details": {
-        "text": { "fr": "RHS : les lampes à décharge donnent beaucoup de chaleur et ne se posent pas près des plantes ; les LED en donnent comparativement peu et peuvent se placer près des plantes. Université du Minnesota : garder une bonne distance est surtout important avec les ampoules qui chauffent (incandescence, sodium), mais compte aussi en LED et fluorescent ; sa fiche note que les lampes très lumineuses peuvent gêner. Extension du New Hampshire (fiche sur les semis sous lampes) : le ballast d'un tube fluorescent chauffe plus que le reste et les plantes dessous peuvent brûler. Oklahoma State : peu de chaleur pour une LED, mais un dissipateur de chaleur sur certaines lampes. Aucune source lue ne propose de tester la chaleur avec la main, ni ne traite des yeux devant une LED : cette page ne propose donc pas ce test. Voir « Sécurité électrique et eau » et, pour le thermomètre près des feuilles, « Cultiver sous LED »." },
+        "text": { "fr": "RHS : les lampes à haute intensité (métal-halogénure, sodium) chauffent énormément et ne se posent pas près des plantes ; les tubes T5 HO donnent peu de chaleur et se placent près des plantes ; les LED fonctionnent à basse température. Attendre que la lampe ait refroidi est une prudence de la page, sans source lue. Université du Minnesota : garder une bonne distance est surtout important avec les ampoules qui chauffent (incandescence, sodium), mais compte aussi en LED et fluorescent ; sa fiche note que les lampes très lumineuses peuvent gêner. Extension du New Hampshire (fiche sur les semis sous lampes) : le ballast d'un tube fluorescent chauffe plus que le reste et les plantes dessous peuvent brûler. Oklahoma State : peu de chaleur pour une LED, mais un dissipateur de chaleur sur certaines lampes. Aucune source lue ne propose de tester la chaleur avec la main, ni ne traite des yeux devant une LED : cette page ne propose donc pas ce test. Voir « Sécurité électrique et eau » et, pour le thermomètre près des feuilles, « Cultiver sous LED »." },
         "sources": [
           { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
           { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
@@ -96,7 +96,7 @@
       "id": "piment-adulte",
       "icon": "pepper",
       "title": { "fr": "Et pour un piment adulte ?" },
-      "text": { "fr": "On ne connaît pas de distance pour un piment adulte, et un piment qui mûrit ses fruits demande plus de lumière qu'une plantule. Demande conseil à une jardinerie ou au vendeur de la lampe." },
+      "text": { "fr": "On ne connaît pas de distance sûre pour un piment adulte, qui demande plus de lumière qu'une plantule quand il mûrit ses fruits. Demande conseil à une jardinerie ou au vendeur de la lampe." },
       "details": {
         "text": { "fr": "Extension du New Hampshire (fiche sur les semis sous lampes) : un jeune piment a besoin de moins de lumière qu'un piment qui mûrit ses fruits. Pour des plantes d'intérieur, l'Université du Minnesota donne 15 à 30 cm pour des plantes à fleurs et 30 à 60 cm pour des plantes à feuillage, et Iowa State 45 cm pour une réglette LED de 1,2 m : ce ne sont pas des distances pour un piment. Aucune source lue ne donne la distance, la puissance ni la durée pour un piment adulte sous lampe ; voir « Pas assez de lumière » et « Cultiver sous LED ». Demande un avis à la jardinerie ou au vendeur de la lampe, en disant que c'est pour un piment." },
         "sources": [
