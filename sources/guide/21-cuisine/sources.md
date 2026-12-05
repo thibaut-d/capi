@@ -215,3 +215,37 @@ Pages « Manger un piment frais », « Retirer graines et placenta », « Doser 
 - Textes intégraux de Green 1989, Gaiser et Hayes 2023 et 2024 : payants, non lus (résumés seuls, dits dans les pages).
 - Europe PMC `fullTextXML` pour PMC6620146 : erreur 500, texte lu sur pmc.ncbi.nlm.nih.gov.
 - University of Minnesota Extension : 403 par curl direct ; texte déjà lu par `scripts/fetch-with-chrome.mjs` (copie `tmp/gp/umnpeppers.txt`).
+
+## Pages Cuisiner, lot 2 (2026-12-05) : piment rôti, sauce pimentée simple, pickles de piments, piments doux
+
+Toutes les pages ci-dessous ont été ouvertes et lues en entier le 2026-12-05 par `curl` (en-tête navigateur), texte conservé dans `tmp/cu2/` ; sauf mention contraire, aucune n'a été citée avant lecture. Aucune de ces pages n'a de licence de réutilisation affichée : **inspiration seule**, citations courtes.
+
+- [NMSU Guide E-324, Processing fresh chile peppers](https://pubs.nmsu.edu/_e/E324/) — NMSU, anglais, fiche ★★★ (B) · copie `tmp/cu2/nmsu-e324.txt`
+  · Pages : piment-roti
+  · Ce qu'on y prend : fente, 205-230 °C, 6 à 8 minutes, brûleur sous grille, barbecue, récipient couvert ou sac alimentaire (jamais un sac poubelle), pelage, gants, frigo sous 2 heures, 3 jours, congélateur. Cadre : chile vert néo-mexicain.
+- [NCHFP, Peppers (canning)](https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/peppers/) — NCHFP, anglais, fiche ★★★ (B) · `tmp/cu2/nchfp-canning-peppers.txt`
+  · Pages : piment-roti
+  · Ce qu'on y prend : four ou gril à 400 °F, 6 à 8 minutes, brûleur sous grille, linge humide, pelage ; mise en garde gants.
+- [NCHFP, Easy Hot Sauce](https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/) — NCHFP, anglais, recette testée ★★★ (B) · `tmp/cu2/nchfp-easy-hot-sauce.txt`
+  · Pages : sauce-pimentee-simple
+  · Ce qu'on y prend : la recette entière (8 tasses de tomates en dés, 1,5 tasse de serranos, 4 tasses de vinaigre à 5 %, sel, épices), cuisson, 7 à 8 demi-pintes, 10/15/20 minutes selon l'altitude.
+- [NCHFP, Cayenne Pepper Sauce](https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/cayenne-pepper-sauce/) — NCHFP, anglais, recette testée ★★★ (B) · `tmp/cu2/nchfp-cayenne-sauce.txt`
+  · Pages : aucune (lue pour comparer ; non reprise : autres quantités, mélange de piments, 2 heures de cuisson)
+- [SDSU Extension, How to make a safe hot sauce](https://extension.sdstate.edu/how-make-safe-hot-sauce) — SDSU, anglais, fiche ★★★ (B) · `tmp/cu2/sdsu-hotsauce.txt`
+  · Pages : sauce-pimentee-simple
+  · Ce qu'on y prend : pH sous 4,6 par un acide, ébullition (détruit les formes actives, pas les spores), recettes testées seulement. Pas de recette ni de durée de frigo.
+- [NCHFP, Pickled Hot Peppers](https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/) — NCHFP, anglais, recette testée ★★★ (B) · `tmp/cu2/nchfp-pickled-hot.txt`
+  · Pages : pickles-de-piments
+  · Ce qu'on y prend : quantités, cloquer et peler, saumure 10 minutes, 10/15/20 minutes.
+- [CSU Extension, Making pickled peppers](https://extension.colostate.edu/resource/making-pickled-peppers/) — Colorado State, anglais, fiche et recettes testées ★★★ (B) · `tmp/cu2/csu-pickled.txt`
+  · Pages : pickles-de-piments, sauce-pimentee-simple
+  · Ce qu'on y prend : botulisme et recettes non testées, vinaigre à 5 %, proportions à ne pas changer, huile = autre recette, recette « Marinated Refrigerated Peppers » (5 tasses de vinaigre, 1 d'eau, 1 cuillère à soupe de sel, 6 à 8 semaines, 6 mois au frigo), 5 à 6 semaines avant d'ouvrir un bocal traité.
+- [NCHFP, Ensuring safe canned foods](https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/), [How to use boiling water and pressure canners](https://nchfp.uga.edu/how/can/general-information/recommended-canners/), [Storing home canned foods](https://nchfp.uga.edu/how/can/general-information/storing-home-canned-foods/), [Cooling jars and testing jar seals](https://nchfp.uga.edu/how/can/general-information/cooling-jars-and-testing-jar-seals/), [Identifying and handling spoiled canned food](https://nchfp.uga.edu/how/can/general-information/identifying-and-handling-spoiled-canned-food/), [Sterilization of empty jars](https://nchfp.uga.edu/how/can/general-information/sterilization-of-empty-jars/) — NCHFP, anglais, fiches ★★★ (B) · `tmp/cu2/*.txt`
+  · Pages : sauce-pimentee-simple, pickles-de-piments
+  · Ce qu'on y prend : botulisme et acidité, usage du stérilisateur à bain d'eau bouillante, rangement, bocal mal fermé au frigo (une semaine selon « Storing », « plusieurs jours » selon « Cooling » : écart dit dans la page), bocaux suspects, stérilisation des bocaux vides.
+- [Document unique de l'AOP « Pemento de Herbón »](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52009XC1218(07)) — EUR-Lex, anglais, document officiel ★★★ (B) · `tmp/cu2/eurlex.txt`
+  · Pages : les-piments-doux-du-gout-sans-la-brulure
+  · Ce qu'on y prend : seulement occasionnellement piquants (« some are spicy, others are not »), piquant léger, sélection contre les fruits trop piquants.
+- NMSU H-240, NMSU CR-706 (NuMex Conquistador sous 10 ppm, NuMex Sweet 300 SHU), UMN (« even sweet peppers may contain enough capsaicin to irritate skin »), Poison Control (gants, fenêtres) : copies de `tmp/cu/`, relues le 2026-12-05.
+
+Tentés sans succès : CDC, « Botulism : home-canned foods » (403 par curl, non citée dans ces pages) ; aucune source de rang B lue ne donne de durée de frigo pour une sauce pimentée maison non traitée (recherche du 2026-12-05 : seulement des blogs et des vendeurs), donc la page « Sauce pimentée simple » n'en donne aucune. Chiffres de la page sur la fréquence de fruits piquants chez le Shishito : non repris (source de vendeur non rouverte).

@@ -1,0 +1,435 @@
+{
+  "id": "sauce-pimentee-simple",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Sauce pimentée simple"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras suivre une recette de sauce pimentée testée par des spécialistes, sans rien changer, et la garder en sécurité."
+  },
+  "brief": {
+    "fr": "Recette : NCHFP « Easy Hot Sauce » (tomates en conserve, serranos, vinaigre à 5 %, bain d'eau bouillante 10/15/20 minutes selon l'altitude), seule recette de sauce pimentée de source B lue qui donne un procédé. Règles : SDSU (pH sous 4,6, vinaigre, porter à ébullition, recettes testées seulement), NCHFP (botulisme, rangement, bocaux mal fermés au frigo, bocaux suspects), CSU (vinaigre à 5 %, ne pas changer les proportions). Aucune durée de frigo testée pour une sauce non traitée : aucune n'est donnée ; seule la durée d'un bocal mal fermé (NCHFP) est reprise. Aucune adaptation de la recette. L'enfant ne touche ni couteau, ni casserole, ni bocal chaud. Cohérent avec Huile pimentée."
+  },
+  "body": [],
+  "related": [
+    "pickles-de-piments",
+    "huile-pimentee",
+    "doser-le-piment-dans-un-plat",
+    "manipuler-un-piment-tres-fort",
+    "quel-piment-pour-quel-usage",
+    "echelle-de-scoville",
+    "cultiver-avec-un-enfant",
+    "capsaicine"
+  ],
+  "tags": [
+    "cuisine",
+    "sauce",
+    "botulisme",
+    "securite alimentaire",
+    "bocaux"
+  ],
+  "screens": [
+    {
+      "id": "recette-testee",
+      "icon": "shield",
+      "title": {
+        "fr": "Une recette testée, sans rien changer"
+      },
+      "text": {
+        "fr": "Une sauce pimentée doit être assez acide pour être sûre. On suit donc une recette testée par des spécialistes, sans changer aucune quantité."
+      },
+      "details": {
+        "text": {
+          "fr": "SDSU Extension : le pH d'une sauce pimentée doit être inférieur à 4,6, on ajoute un acide comme le vinaigre pour y arriver, et la sauce doit être portée à ébullition ; l'acide seul ne détruit rien et la cuisson seule ne remplace pas l'acide. Mise en conserve au bain d'eau bouillante : on ne doit utiliser que des recettes testées, comme celles du National Center for Home Food Preservation. La recette de cette page est « Easy Hot Sauce » du NCHFP. Aucune autre recette de sauce pimentée de source B n'a été lue avec un procédé : les sauces fermentées ou « minute » de blogs ne sont pas reprises."
+        },
+        "sources": [
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "botulisme",
+      "icon": "shield",
+      "title": {
+        "fr": "Le danger : le botulisme"
+      },
+      "text": {
+        "fr": "Une bactérie de la terre, sur les légumes, fabrique un poison dans un bocal sans air et pas assez acide : c'est le botulisme, une maladie grave. Le vinaigre l'en empêche."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si quelqu'un est très malade après avoir mangé une conserve maison, appelle les secours."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : les spores de Clostridium botulinum survivent dans la terre et l'eau, sont inoffensives sur les aliments frais parce que la bactérie ne pousse qu'en l'absence d'air, et peuvent produire une toxine mortelle en 3 à 4 jours dans un aliment humide et peu acide entre 4 et 49 °C (40 à 120 °F). Les aliments acides (pH de 4,6 ou moins) bloquent la bactérie, et le vinaigre, le jus de citron ou l'acide citrique augmentent l'acidité. La recette de cette page passe par l'acide, la cuisson et le traitement en bocal. « Si quelqu'un est très malade après une conserve maison, appelle les secours » est une prudence de la page, sans source lue sur les symptômes."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          },
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingredients",
+      "icon": "kitchen",
+      "title": {
+        "fr": "Les ingrédients, mesurés"
+      },
+      "text": {
+        "fr": "Pour environ 7 à 8 bocaux de 250 mL, avec un vinaigre à 5 % lu sur l'étiquette. Une tasse fait ici 237 mL."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "8 tasses (1,9 L) de tomates en dés en conserve, avec leur jus."
+          },
+          {
+            "fr": "1 tasse et demie (355 mL) de piments serrano, épépinés et hachés."
+          },
+          {
+            "fr": "4 tasses (950 mL) de vinaigre à 5 %."
+          },
+          {
+            "fr": "2 cuillères à café de sel de conserve."
+          },
+          {
+            "fr": "2 cuillères à soupe d'épices à marinade en mélange, dans un sachet fermé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Easy Hot Sauce » : 8 tasses (64 onces) de tomates en dés en conserve avec leur jus, 1 tasse et demie de piments serrano épépinés et hachés, 4 tasses de vinaigre blanc distillé à 5 %, 2 cuillères à café de sel de conserve, 2 cuillères à soupe d'épices à marinade en mélange ; rendement d'environ 7 à 8 demi-pintes. Conversions de cette page : tasse américaine = 237 mL (8 tasses ≈ 1,9 L, 1,5 tasse ≈ 355 mL, 4 tasses ≈ 950 mL). Le vinaigre à 5 % est exigé par la recette, et CSU dit de ne pas utiliser un vinaigre d'acidité inconnue ni de changer les proportions de vinaigre : un vinaigre blanc ménager peut être plus fort que 5 %, ce que la fiche ne teste pas, d'où la lecture de l'étiquette. Les autres piments ne sont pas testés dans cette recette : l'autre fiche NCHFP (Cayenne Pepper Sauce) est une recette différente, avec d'autres quantités. Le sel de conserve est un sel sans additifs (CSU). « Goûte d'abord une petite goutte » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, fenêtre et un adulte"
+      },
+      "text": {
+        "fr": "Les serranos piquent : un adulte les coupe et les épépine, avec des gants. La sauce et les bocaux sont brûlants : c'est aussi l'affaire d'un adulte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Des gants en plastique ou en caoutchouc."
+          },
+          {
+            "fr": "Une fenêtre ouverte."
+          },
+          {
+            "fr": "Un lavage des mains au savon, ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Toucher ton visage."
+          },
+          {
+            "fr": "T'approcher de la casserole ou des bocaux chauds."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Easy Hot Sauce » : porter des gants en plastique ou en caoutchouc pour manipuler, couper et épépiner des piments forts, ou se laver les mains au savon avant de toucher le visage ou les yeux. Poison Control : ouvrir les fenêtres en cuisant des piments forts, ne pas toucher le visage. Que l'enfant ne coupe pas, ne touche ni casserole ni bocal chaud est une prudence de la page : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuisson",
+      "icon": "fire",
+      "title": {
+        "fr": "La cuisson, par un adulte"
+      },
+      "text": {
+        "fr": "La sauce cuit en deux temps. Respecte ces temps : ils servent à la rendre sûre."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets les épices dans un sachet bien noué."
+          },
+          {
+            "fr": "Mélange tout dans une grande casserole. Porte à ébullition en remuant."
+          },
+          {
+            "fr": "Laisse mijoter 20 minutes, jusqu'à ce que les tomates soient molles."
+          },
+          {
+            "fr": "Passe le mélange au moulin à légumes et remets le liquide dans la casserole."
+          },
+          {
+            "fr": "Fais bouillir encore 15 minutes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Easy Hot Sauce » : mettre les épices dans un sachet noué, mélanger tous les ingrédients dans une grande casserole, porter à ébullition en remuant, laisser mijoter 20 minutes jusqu'à ce que les tomates soient molles, passer au moulin à légumes, remettre le liquide dans la casserole, faire bouillir encore 15 minutes. SDSU : porter à ébullition détruit les formes actives de la bactérie du botulisme, mais pas ses spores : c'est l'acidité et le traitement en bocal qui comptent ensuite."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remplir",
+      "icon": "package",
+      "title": {
+        "fr": "Remplir les bocaux"
+      },
+      "text": {
+        "fr": "Un adulte lave des bocaux de 250 mL et les garde chauds. Il les remplit de sauce chaude, en laissant 6 mm sans sauce en haut."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Lave des bocaux de 250 mL et garde-les chauds. Prépare les couvercles comme dit le fabricant."
+          },
+          {
+            "fr": "Verse la sauce chaude dans les bocaux chauds. Laisse 6 mm sans sauce en haut."
+          },
+          {
+            "fr": "Chasse les bulles, essuie le bord, pose les couvercles."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Easy Hot Sauce » : bocaux demi-pinte lavés et gardés chauds, couvercles préparés selon les instructions du fabricant, sauce chaude versée en laissant 1/4 pouce (6 mm) vide, bulles chassées, bord essuyé avec un papier propre et humide, couvercles en deux pièces."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bain",
+      "icon": "flame",
+      "title": {
+        "fr": "Le bain d'eau bouillante"
+      },
+      "text": {
+        "fr": "Le temps dans l'eau dépend de l'altitude : plus tu habites haut, plus il est long. Un adulte fait ces gestes."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets les bocaux dans une grande marmite d'eau bouillante, sur une grille. L'eau les recouvre d'au moins 2,5 cm."
+          },
+          {
+            "fr": "Quand l'eau bout fort, lance le minuteur : 10 minutes jusqu'à 300 m d'altitude, 15 minutes de 300 à 1 800 m, 20 minutes au-dessus."
+          },
+          {
+            "fr": "Éteins et attends 5 minutes. Laisse refroidir 12 à 24 heures sans toucher."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Easy Hot Sauce » : bocaux demi-pinte lavés et gardés chauds, sauce chaude versée en laissant 1/4 pouce (6 mm) vide, bulles chassées, bord essuyé, couvercles en deux pièces. Temps de traitement, bocaux de 250 mL (demi-pinte), remplissage à chaud : 10 minutes de 0 à 1 000 pieds, 15 minutes de 1 001 à 6 000 pieds, 20 minutes au-dessus de 6 000 pieds. Conversions de cette page, arrondies : 1 000 pieds ≈ 300 m, 6 000 pieds ≈ 1 800 m ; à la limite entre deux tranches, prendre le temps le plus long est une prudence de la page. NCHFP (utiliser un stérilisateur à bain d'eau bouillante) : grille au fond, au moins 1 pouce (2,5 cm) d'eau bouillante au-dessus des bocaux, minuterie lancée quand l'eau bout fort, recommencer le décompte si l'ébullition s'arrête, attendre 5 minutes après avoir éteint avant de sortir les bocaux, refroidir 12 à 24 heures sans les toucher. Les altitudes plus hautes que 6 000 pieds ou un autre bocal ne sont pas couverts ici."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Easy Hot Sauce (recette testée)",
+            "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/easy-hot-sauce/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, How to use boiling water and pressure canners",
+            "url": "https://nchfp.uga.edu/how/can/general-information/recommended-canners/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Cooling jars and testing jar seals",
+            "url": "https://nchfp.uga.edu/how/can/general-information/cooling-jars-and-testing-jar-seals/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ferme",
+      "icon": "check",
+      "title": {
+        "fr": "Le bocal est-il bien fermé ?"
+      },
+      "text": {
+        "fr": "Après 12 à 24 heures, appuie au milieu du couvercle. S'il remonte, le bocal est mal fermé : mets-le au frigo et mange-le dans la semaine."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : retirer les bagues et vérifier la fermeture (appui du doigt : le couvercle ne doit pas remonter, ou bruit clair au tapotement d'une cuillère, ou couvercle un peu creux). Bocal non fermé : le retraiter dans les 24 heures est possible mais déconseillé pour la qualité ; sinon, au frigo et à consommer dans la semaine (page « Storing home canned foods »), ou « plusieurs jours » (page « Cooling jars and testing jar seals ») : les deux pages ne donnent pas le même délai, et la page retient la formulation la plus courte par prudence en disant « dans la semaine ». Si la recette n'a pas été suivie à la lettre au départ, tous les bocaux sont à jeter, fermés ou non."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Storing home canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/storing-home-canned-foods/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Cooling jars and testing jar seals",
+            "url": "https://nchfp.uga.edu/how/can/general-information/cooling-jars-and-testing-jar-seals/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "garder",
+      "icon": "ice",
+      "title": {
+        "fr": "Où ranger la sauce ?"
+      },
+      "text": {
+        "fr": "Un bocal bien fermé se range dans un placard frais, sombre et sec. Un bocal ouvert va au frigo : on ne connaît pas de durée testée, donc mange-le plutôt vite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Ranger le bocal fermé au frais, au sombre et au sec."
+          },
+          {
+            "fr": "Mettre un bocal ouvert au frigo."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Garder au placard une sauce qui n'a pas eu le bain d'eau bouillante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP (rangement) : étiqueter et dater les bocaux, les ranger dans un endroit propre, frais, sombre et sec, de préférence entre 10 et 21 °C (50 à 70 °F), jamais au-dessus de 35 °C (95 °F) ni près d'une source de chaleur ; ne pas conserver plus que ce qu'on utilise dans l'année pour la qualité. Aucune source lue ne donne de durée pour une sauce déjà ouverte ni pour une sauce maison non traitée au frigo : aucun chiffre n'est donné. « Mange-le plutôt vite » est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Storing home canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/storing-home-canned-foods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suspect",
+      "icon": "shield",
+      "title": {
+        "fr": "Bocal bizarre : ne goûte pas"
+      },
+      "text": {
+        "fr": "Couvercle gonflé, bocal qui fuit, mousse, mauvaise odeur : ne goûte pas. Demande à un adulte de s'en occuper avec des gants."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : ne pas goûter un aliment dont le couvercle n'est pas bien fermé ni un aliment qui montre des signes d'altération (couvercle gonflé, bulles qui montent, couleur anormale, odeur, liquide qui jaillit, moisissure). Certains aliments peu acides montrent peu de signes : tout bocal suspect est à traiter comme s'il contenait la toxine. Bocal suspect encore fermé : dans un sac poubelle épais, bien fermé, puis à la poubelle. Bocal ouvert, qui fuit ou non fermé : à rendre inoffensif avant de le jeter (gants jetables, bocal couché dans une marmite, au moins 2,5 cm d'eau au-dessus, ébullition 30 minutes), puis nettoyage de la zone à l'eau de Javel diluée. Ces gestes sont ceux de la fiche, réservés à un adulte."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Identifying and handling spoiled canned food",
+            "url": "https://nchfp.uga.edu/how/can/general-information/identifying-and-handling-spoiled-canned-food/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-raccourci",
+      "icon": "ice",
+      "title": {
+        "fr": "Sauce pour le frigo seulement ?"
+      },
+      "text": {
+        "fr": "Cette page n'en donne pas, car on ne connaît pas de durée testée. Pour le frigo, il y a une recette testée : « Pickles de piments »."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune fiche de source B lue ne donne de recette de sauce pimentée à garder seulement au frigo avec une durée. SDSU demande qu'une sauce pimentée ait un pH sous 4,6, vérifié, et un passage à l'ébullition ; sans mesure du pH à la maison, la page ne propose pas de variante. La fiche CSU sur les piments au vinaigre, elle, donne une recette testée pour le frigo : voir « Pickles de piments ». Pour les huiles, voir « Huile pimentée »."
+        },
+        "sources": [
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "piment-roti",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Piment rôti"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras rôtir un piment avec un adulte, retirer sa peau avec des gants et le garder sans risque."
+  },
+  "brief": {
+    "fr": "Sources : NMSU E-324 (chile vert : fente, 400-450 °F, 6-8 minutes, couvrir, peler, frigo sous 2 heures, 3 jours, pas de sac poubelle), NCHFP fiche « Peppers » (four ou gril 400 °F 6-8 minutes, brûleur sous grille, linge humide), Poison Control (gants, fenêtre, capsaïcine irritante si inhalée), UMN. Cadre : fiches sur le chile vert néo-mexicain et sur la préparation pour la conserve, pas sur la cuisine d'un petit piment à la maison : dit dans les détails. Aucune source lue ne traite des enfants devant un four ou une flamme, ni de la fumée d'un piment fort qui rôtit : prudences dites. Rien dans l'huile : renvoi à Huile pimentée."
+  },
+  "body": [],
+  "related": [
+    "huile-pimentee",
+    "congeler-des-piments",
+    "retirer-graines-et-placenta",
+    "manipuler-un-piment-tres-fort",
+    "manger-un-piment-frais",
+    "quel-piment-pour-quel-usage",
+    "les-piments-doux-du-gout-sans-la-brulure",
+    "cultiver-avec-un-enfant",
+    "capsaicine"
+  ],
+  "tags": [
+    "cuisine",
+    "roti",
+    "peau",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "adulte",
+      "icon": "fire",
+      "title": {
+        "fr": "Rôtir : c'est l'affaire d'un adulte"
+      },
+      "text": {
+        "fr": "Un four, un gril ou une flamme brûlent : c'est un adulte qui rôtit les piments. Toi, tu aides pour le reste, avec un adulte à côté."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de la page : aucune source lue ne traite des enfants devant un four, un gril ou une flamme. Même esprit que « Cultiver avec un enfant » (le matériel dangereux est l'affaire d'un adulte) et que « Manipuler un piment très fort » (un enfant ne coupe pas un piment très fort)."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "kitchen",
+      "title": {
+        "fr": "Pourquoi retirer la peau ?"
+      },
+      "text": {
+        "fr": "La peau d'un piment est dure à mâcher. Quand on la chauffe, elle cloque, puis elle se retire facilement."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : la peau « n'est pas facile à mâcher ni à digérer » et peut changer la texture et l'aspect des plats ; la faire cloquer en facilite le retrait. Cadre : cette fiche parle du chile vert néo-mexicain, et la fiche NCHFP sur les piments traite la même opération avant la mise en conserve. Aucune de ces fiches ne parle d'un petit piment fort cuisiné à la maison : les gestes sont les mêmes, sans mesure sur ce cas."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Peppers (canning, hot or sweet)",
+            "url": "https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preparer",
+      "icon": "glove",
+      "title": {
+        "fr": "Prépare le piment"
+      },
+      "text": {
+        "fr": "La petite fente laisse sortir la vapeur pendant que le piment chauffe."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Lave et sèche le piment."
+          },
+          {
+            "fr": "Un adulte fait une petite fente sur le côté, avec des gants."
+          },
+          {
+            "fr": "Pose le piment sur une plaque, sans en empiler."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : laver et sécher le chile, faire une petite fente sur le côté pour laisser sortir la vapeur, les poser sur une plaque en une seule couche. NCHFP : pour la conserve, fendre chaque petit piment de deux à quatre fentes. Les gants viennent de Poison Control (gants en caoutchouc, latex ou nitrile pour travailler des piments forts). Que ce soit un adulte qui coupe est une prudence de la page, reprise de « Manipuler un piment très fort »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Peppers (canning, hot or sweet)",
+            "url": "https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chauffer",
+      "icon": "flame",
+      "title": {
+        "fr": "Trois façons de chauffer"
+      },
+      "text": {
+        "fr": "Tourne souvent le piment, jusqu'à ce que la peau cloque. Pour un gros piment, compte 6 à 8 minutes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Four ou gril : 205 à 230 °C, sur une plaque."
+          },
+          {
+            "fr": "Cuisinière : sur le brûleur, couvert d'une grille en fil métallique épais."
+          },
+          {
+            "fr": "Barbecue : à 13-15 cm au-dessus des braises."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : chauffer le chile « 6 à 8 minutes, en le tournant souvent, jusqu'à ce que la peau cloque et se détache facilement ». Four ou gril : 205 à 230 °C (400 à 450 °F), plaque en une couche. Brûleur : recouvrir le brûleur, au gaz ou électrique, d'une grille en fil métallique épais. Barbecue : charbon à 5 ou 6 pouces (13 à 15 cm) au-dessus des braises, ou gaz chauffé à 205-230 °C. NCHFP : four ou gril à 400 °F, 6 à 8 minutes, ou brûleur sous grille « pendant quelques minutes ». Cadre : ces durées visent des chiles verts d'environ 15 cm. Aucune fiche lue ne donne de durée pour un petit piment : surveille la peau, pas l'horloge."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Peppers (canning, hot or sweet)",
+            "url": "https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vapeur",
+      "icon": "nose",
+      "title": {
+        "fr": "Vapeur et fumée piquantes"
+      },
+      "text": {
+        "fr": "Ouvre une fenêtre et garde ton visage loin de la porte du four quand on l'ouvre. Si respirer devient difficile, appelle les secours."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Une fenêtre ouverte."
+          },
+          {
+            "fr": "Le visage loin de la porte du four."
+          },
+          {
+            "fr": "Un pas dehors si ça pique le nez ou la gorge."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Te pencher au-dessus du piment qui chauffe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : la capsaïcine peut être très irritante si on l'inhale, et il faut ouvrir les fenêtres ou prendre l'air frais en préparant ou en cuisant des piments forts. NMSU E-324 signale de la vapeur qui sort quand on ouvre un récipient couvert (cas du micro-ondes). Aucune source lue ne mesure la fumée d'un piment qui rôtit : « garde ton visage loin » et « sors prendre l'air si ça pique » sont des prudences de la page. Pour les yeux, la peau et le souffle, voir « Manipuler un piment très fort »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couvrir",
+      "icon": "clock",
+      "title": {
+        "fr": "Laisse la peau se décoller"
+      },
+      "text": {
+        "fr": "La vapeur sous un couvercle décolle la peau. Attends quelques minutes avant de toucher les piments."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte sort les piments chauds avec une pince."
+          },
+          {
+            "fr": "Mets-les dans un récipient couvert qui résiste à la chaleur, ou dans un sac alimentaire."
+          },
+          {
+            "fr": "Attends quelques minutes, jusqu'à ce que ce soit assez froid pour les toucher."
+          },
+          {
+            "fr": "Pas de sac poubelle : la chaleur peut y libérer des produits chimiques."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : pour faciliter le pelage, mettre les chiles rôtis dans un récipient couvert qui résiste à la chaleur ou dans un sac alimentaire qui retient la vapeur ; pour un chile plus cuit, couvrir d'un linge humide « quelques minutes ». NCHFP : laisser refroidir, couvrir d'un linge humide, peler « après plusieurs minutes ». E-324 déconseille expressément le sac poubelle : la chaleur peut en libérer des produits chimiques, pesticides compris. La pince est une prudence de la page. Aucune fiche lue ne donne un nombre de minutes précis pour un piment de maison."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Peppers (canning, hot or sweet)",
+            "url": "https://nchfp.uga.edu/how/can/canning-vegetables-and-vegetable-products/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "peler",
+      "icon": "glove",
+      "title": {
+        "fr": "Retire la peau, gants aux mains"
+      },
+      "text": {
+        "fr": "Un piment très fort, c'est un adulte qui le pèle. Pour un piment doux refroidi, tu peux t'y mettre avec un adulte à côté."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets des gants."
+          },
+          {
+            "fr": "Tire doucement la peau. Rince de temps en temps."
+          },
+          {
+            "fr": "S'il reste des bouts collés, un adulte les gratte avec un couteau ou un économe."
+          },
+          {
+            "fr": "Retire les gants sans toucher le dehors, puis lave-toi les mains au savon. Ne touche pas ton visage avant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : la peau cloquée se retire d'une légère traction, avec un rinçage de temps en temps ; là où elle n'a pas cloqué, on la gratte avec un couteau bien aiguisé ou un économe. La fiche conseille des gants en caoutchouc ou une fine couche de graisse solide sur les mains, de garder les mains loin des yeux, et de se laver les mains avant de toucher d'autres personnes. Elle propose aussi du vinaigre ordinaire pour calmer des mains qui brûlent, alors que Poison Control rapporte un cas où le vinaigre n'a pas suffi : cette page renvoie plutôt à « Manipuler un piment très fort ». Retirer les gants sans toucher le dehors est une prudence reprise de cette page."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "garder",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Frigo vite, puis mange ou congèle"
+      },
+      "text": {
+        "fr": "Mets les piments rôtis au frigo dans les 2 heures, puis mange-les ou congèle-les dans les 3 jours. Ne les couvre pas d'huile pour les garder."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU E-324 : les chiles rôtis et pelés doivent aller au frigo dans les 2 heures, puis être utilisés ou congelés dans les 3 jours ; refroidir à moins de 4 °C (40 °F) avant de congeler, en contenants peu profonds. Cadre : chile vert néo-mexicain, sans mesure sur un petit piment fort. Rien dans l'huile : les piments frais sous huile demandent le frigo et une courte durée, et la page « Huile pimentée » explique pourquoi (botulisme). Pour congeler, voir « Congeler des piments »."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide E-324, Processing fresh chile peppers",
+            "url": "https://pubs.nmsu.edu/_e/E324/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

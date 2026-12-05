@@ -2049,3 +2049,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une planche claire, un piment frais entier et, à côté, un tout petit morceau coupé, avec une petite assiette. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+
+## Cuisiner, lot 2 — 2026-12-05
+
+### guide/piment-roti/peau-cloquee.webp
+- Statut : todo
+- Écran : piment-roti / chauffer
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une plaque de four sombre, trois piments verts allongés dont la peau est cloquée et noircie par endroits, vus de dessus. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/les-piments-doux-du-gout-sans-la-brulure/piments-doux-assortis.webp
+- Statut : todo
+- Écran : les-piments-doux-du-gout-sans-la-brulure / usages
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une planche claire, quelques piments doux de formes différentes : un long et recourbé, un en corne rouge, un petit plissé vert, un jaune en forme de banane. Aucun texte, aucune marque, aucune flèche, aucune main.

@@ -1,0 +1,430 @@
+{
+  "id": "pickles-de-piments",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Pickles de piments"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras faire des piments au vinaigre avec une recette testée : au frigo, ou en bocaux traités pour l'étagère."
+  },
+  "brief": {
+    "fr": "Sources : CSU Extension « Making pickled peppers » (recette frigo testée : 5 tasses de vinaigre à 5 %, 1 tasse d'eau, 1 cuillère à soupe de sel pour 6 tasses de saumure, bocaux stérilisés, 6 à 8 semaines puis 6 mois, jamais de placard sans traitement, ne pas changer les proportions, huile = autre recette) et NCHFP « Pickled Hot Peppers » (bocaux traités 10/15/20 minutes), NCHFP rangement et bocaux suspects, stérilisation des bocaux. Aucun chiffre inventé ni adapté. Botulisme dit en mots simples. L'enfant ne manipule ni la saumure chaude, ni les bocaux, ni le couteau. Cohérent avec Huile pimentée (le vinaigre est plus sûr, avec une recette testée)."
+  },
+  "body": [],
+  "related": [
+    "sauce-pimentee-simple",
+    "huile-pimentee",
+    "piment-roti",
+    "doser-le-piment-dans-un-plat",
+    "manipuler-un-piment-tres-fort",
+    "quel-piment-pour-quel-usage",
+    "les-piments-doux-du-gout-sans-la-brulure",
+    "cultiver-avec-un-enfant",
+    "capsaicine"
+  ],
+  "tags": [
+    "cuisine",
+    "pickles",
+    "vinaigre",
+    "botulisme",
+    "securite alimentaire"
+  ],
+  "screens": [
+    {
+      "id": "botulisme",
+      "icon": "shield",
+      "title": {
+        "fr": "Le danger : le botulisme"
+      },
+      "text": {
+        "fr": "Des piments en bocal ont été liés à des morts par botulisme : cette bactérie de la terre fabrique un poison dans un bocal sans air et pas assez acide. Une recette testée l'évite."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : les piments au vinaigre et les mélanges légumes-piments faits à la maison « ont été mis en cause dans des décès par botulisme » à cause de recettes non testées, de produits pas assez acides, d'un excès d'huile ou d'un manque de traitement. NCHFP : la bactérie Clostridium botulinum ne pousse qu'en l'absence d'air, dans un aliment humide et peu acide ; les aliments acides, dont les pickles, bloquent sa croissance. Pour les huiles, voir « Huile pimentée »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regles",
+      "icon": "check",
+      "title": {
+        "fr": "Les règles, sans exception"
+      },
+      "text": {
+        "fr": "Suis une recette testée à la lettre. Le vinaigre doit être à 5 %, et le rapport vinaigre et eau ne change pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Une recette testée, suivie à la lettre."
+          },
+          {
+            "fr": "Du vinaigre à 5 %, vu sur l'étiquette."
+          },
+          {
+            "fr": "Au frigo, ou en bocaux traités au bain d'eau bouillante."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Changer les proportions, ou ajouter de l'huile."
+          },
+          {
+            "fr": "Garder un bocal au placard sans traitement."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : utiliser seulement des recettes aux proportions testées, ne pas modifier les proportions de vinaigre et d'eau, un vinaigre de haute qualité à 5 % d'acidité (cidre ou blanc distillé), jamais un vinaigre d'acidité inconnue ; « tous les pickles de piments gardés à température ambiante doivent être traités ». Un peu de sucre adoucit le goût acide sans changer l'acidité (CSU). Une recette avec de l'huile est une autre recette, testée à part, avec un temps de traitement plus long et pas plus de 2 cuillères à soupe d'huile par pinte : elle n'est pas reprise ici. Un vinaigre blanc ménager peut être plus fort que 5 % : lire l'étiquette est une prudence de la page, la fiche ne teste que le 5 %."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-facons",
+      "icon": "scales",
+      "title": {
+        "fr": "Deux façons de garder"
+      },
+      "text": {
+        "fr": "Au frigo, sans traitement, mais toujours au frigo. Ou sur l'étagère, avec un traitement de bocaux au bain d'eau bouillante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Frigo : sans traitement, toujours au frigo."
+          },
+          {
+            "fr": "Étagère : bocaux traités, bien fermés."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : « le traitement au bain d'eau bouillante peut être omis si les pickles sont gardés au réfrigérateur » ; le produit mariné au frigo est dans une solution très acide, au froid, en présence d'air, des conditions qui ne favorisent pas la toxine du botulisme, sans garantir contre d'autres altérations. NCHFP « Pickled Hot Peppers » : recette de bocaux traités. Le frigo reste obligatoire pour la recette sans traitement."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piments",
+      "icon": "chili",
+      "title": {
+        "fr": "Quels piments ?"
+      },
+      "text": {
+        "fr": "Les recettes citent des piments hongrois, banane, jalapeño, cubanelle ou cerise. Choisis des piments frais, fermes, à chair épaisse et sans défaut."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : piments courants pour les pickles cubanelle, hongrois, cire jaune (yellow wax), cerise douce, banane douce, poivrons ; les piments à chair épaisse et à peau ferme, brillante et sans défaut donnent les meilleurs produits ; éviter les piments mous, ridés ou ternes. NCHFP « Pickled Hot Peppers » : « Hungarian, Banana, Chile, Jalapeño » (4 livres de piments forts longs plus 3 livres de piments doux). Les piments très forts restent l'affaire d'un adulte : voir « Manipuler un piment très fort ». Pour des piments doux, voir « Les piments doux »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gants",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants, fenêtre et un adulte"
+      },
+      "text": {
+        "fr": "Un adulte coupe les piments avec des gants. La saumure bout, les bocaux sont brûlants : ce n'est pas pour les enfants."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Des gants en plastique ou en caoutchouc."
+          },
+          {
+            "fr": "Une fenêtre ouverte."
+          },
+          {
+            "fr": "Un lavage des mains au savon, ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Toucher ton visage."
+          },
+          {
+            "fr": "Approcher la saumure qui bout ou un bocal chaud."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : gants en plastique ou en caoutchouc pour manipuler des piments forts, car le jus de piment peut brûler les yeux et la peau ; NCHFP : ne pas se toucher le visage, se laver les mains au savon. Poison Control : fenêtres ouvertes en préparant des piments forts. Que l'enfant ne coupe pas et ne touche ni saumure chaude ni bocal chaud est une prudence de la page : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frigo-saumure",
+      "icon": "drop",
+      "title": {
+        "fr": "La saumure pour le frigo"
+      },
+      "text": {
+        "fr": "Pour 6 tasses de saumure : 5 tasses de vinaigre à 5 %, 1 tasse d'eau et 1 cuillère à soupe de sel de conserve. Les proportions ne changent pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "5 tasses de vinaigre à 5 % (1,2 L)."
+          },
+          {
+            "fr": "1 tasse d'eau (237 mL)."
+          },
+          {
+            "fr": "1 cuillère à soupe de sel de conserve, sans additifs."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU, « Marinated Refrigerated Peppers » : pour chaque 6 tasses de saumure, 5 tasses de vinaigre, 1 tasse d'eau et 1 cuillère à soupe de sel de conserve ; porter à ébullition, baisser le feu et laisser mijoter 5 minutes. Tasse américaine = 237 mL (5 tasses ≈ 1,2 L, 1 tasse ≈ 237 mL). Faire moins de saumure en gardant le même rapport n'est pas dans la fiche : par prudence, cette page ne propose pas de changement."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frigo-gestes",
+      "icon": "kitchen",
+      "title": {
+        "fr": "Les gestes pour le frigo"
+      },
+      "text": {
+        "fr": "Un adulte fait la saumure et remplit les bocaux. Ils restent 6 à 8 semaines au frigo avant d'être ouverts, puis se mangent dans les 6 mois."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Lave les piments. Laisse les petits entiers avec deux fentes. Un adulte vide et coupe les gros en lanières."
+          },
+          {
+            "fr": "Un adulte stérilise les bocaux, les couvercles et les bagues."
+          },
+          {
+            "fr": "Tasse bien les piments dans les bocaux, en laissant un peu plus d'1 cm en haut."
+          },
+          {
+            "fr": "Un adulte verse la saumure bouillante sur les piments. Elle les couvre tous, avec 3 mm vides en haut. Chasse les bulles."
+          },
+          {
+            "fr": "Pose les couvercles sans les bagues. Laisse refroidir, mets les bagues, puis range au frigo."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : laver les piments ; garder les petits entiers avec deux petites fentes ; vider les gros de leur cœur et de leurs graines et les couper en lanières ; stériliser bocaux, couvercles et bagues ; tasser les piments en laissant environ 1,3 cm (1/2 pouce) ; verser la saumure bouillante en laissant 3 mm (1/8 pouce), chasser les bulles et ajuster pour que le liquide couvre tous les piments, essuyer les bords ; poser les couvercles plats sans les bagues, laisser refroidir, puis mettre les bagues ; réfrigérer 6 à 8 semaines pour que le goût de pickle se développe ; garder au frigo et consommer dans les 6 mois. NCHFP (stérilisation des bocaux vides) : bocaux debout sur la grille d'un stérilisateur à bain d'eau bouillante, recouverts d'eau chaude, 10 minutes d'ébullition pour moins de 1 000 pieds, une minute de plus par 1 000 pieds de plus. Les 6 mois de CSU sont à lire avec la mise en garde de la fiche : la recette ne protège pas des autres altérations, d'où le contrôle de l'odeur et de la moisissure de l'écran « Bocal bizarre »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Sterilization of empty jars",
+            "url": "https://nchfp.uga.edu/how/can/general-information/sterilization-of-empty-jars/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "etagere-ingredients",
+      "icon": "package",
+      "title": {
+        "fr": "La recette pour l'étagère"
+      },
+      "text": {
+        "fr": "Cette recette donne environ 9 bocaux d'une pinte (470 mL). Elle demande beaucoup de piments : 4 livres de forts et 3 livres de doux, soit environ 3,2 kg."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "4 livres de piments forts (1,8 kg) et 3 livres de piments doux (1,4 kg)."
+          },
+          {
+            "fr": "5 tasses de vinaigre à 5 %, 1 tasse d'eau."
+          },
+          {
+            "fr": "4 cuillères à café de sel de conserve, 2 cuillères à soupe de sucre, 2 gousses d'ail."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Pickled Hot Peppers » (recette de l'USDA, Complete Guide to Home Canning) : 4 livres de piments forts longs rouges, verts ou jaunes (≈ 1,8 kg), 3 livres de piments doux rouges et verts mélangés (≈ 1,4 kg), 5 tasses de vinaigre à 5 % (≈ 1,2 L), 1 tasse d'eau, 4 cuillères à café de sel de conserve, 2 cuillères à soupe de sucre, 2 gousses d'ail ; rendement environ 9 pintes (≈ 4,3 L). Les quantités sont celles de la fiche, sans réduction : une version plus petite n'est pas testée."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "etagere-gestes",
+      "icon": "fire",
+      "title": {
+        "fr": "Les gestes pour l'étagère"
+      },
+      "text": {
+        "fr": "Le piment est d'abord cloqué et pelé, puis mis en bocal avec la saumure chaude. Un adulte fait tous ces gestes, bocaux compris."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un adulte lave les piments, fend les petits, coupe les gros en quatre."
+          },
+          {
+            "fr": "Un adulte fait cloquer les piments au four ou au gril, puis les pèle quand ils ont refroidi (voir « Piment rôti »)."
+          },
+          {
+            "fr": "Un adulte remplit les bocaux de piments en laissant 1,3 cm, fait bouillir la saumure 10 minutes, retire l'ail et la verse chaude."
+          },
+          {
+            "fr": "Mets les bocaux au bain d'eau bouillante : 10 minutes jusqu'à 300 m d'altitude, 15 minutes de 300 à 1 800 m, 20 minutes au-dessus."
+          },
+          {
+            "fr": "Laisse refroidir 12 à 24 heures sans toucher. Attends 5 à 6 semaines avant d'ouvrir un bocal."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP « Pickled Hot Peppers » : laver ; fendre les petits piments de 2 à 4 fentes et couper les gros en quatre ; les blanchir à l'eau bouillante ou les faire cloquer (four chaud à 205 °C ou gril, 6 à 8 minutes, ou brûleur sous grille), refroidir et peler ; aplatir les petits ; remplir les bocaux en laissant 1/2 pouce (1,3 cm) ; porter les autres ingrédients à ébullition et laisser mijoter 10 minutes, retirer l'ail ; verser la saumure chaude en laissant 1/2 pouce ; traiter en bain d'eau bouillante, demi-pintes ou pintes crues : 10 minutes de 0 à 1 000 pieds (≈ 300 m), 15 minutes de 1 001 à 6 000 pieds (≈ 1 800 m), 20 minutes au-dessus. À la limite entre deux tranches, prendre le temps le plus long est une prudence de la page. CSU : pour la meilleure saveur, attendre 5 à 6 semaines avant d'ouvrir un bocal traité. Gestes du bain d'eau bouillante : voir « Sauce pimentée simple » (fiche NCHFP sur l'usage du stérilisateur)."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Pickled Hot Peppers (recette testée)",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, How to use boiling water and pressure canners",
+            "url": "https://nchfp.uga.edu/how/can/general-information/recommended-canners/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "controler",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Contrôle, range, jette si doute"
+      },
+      "text": {
+        "fr": "Vérifie que le couvercle ne remonte pas, et range les bocaux au frais et au sombre. Couvercle gonflé, fuite, moisissure ou mauvaise odeur : ne goûte pas."
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP : vérifier la fermeture après 12 à 24 heures ; un bocal pas bien fermé est mis au frigo et consommé dans la semaine ; rangement des bocaux fermés dans un endroit frais, sombre et sec (10 à 21 °C de préférence, jamais au-dessus de 35 °C) ; ne pas goûter un aliment dont le couvercle n'est pas bien fermé ou qui montre des signes d'altération ; bocal suspect : sac poubelle épais bien fermé, ou, s'il est ouvert ou fuit, traitement par un adulte avec gants (voir « Sauce pimentée simple »). Pour les pickles au frigo, CSU ne donne pas de signe d'altération propre ; la page applique par prudence les mêmes signes."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Storing home canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/storing-home-canned-foods/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Identifying and handling spoiled canned food",
+            "url": "https://nchfp.uga.edu/how/can/general-information/identifying-and-handling-spoiled-canned-food/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
