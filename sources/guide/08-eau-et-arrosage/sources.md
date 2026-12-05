@@ -177,3 +177,18 @@ Page : « Combien arroser ? » (`combien-arroser`). Textes gardés dans `tmp/deb
 ### Tentés sans succès
 
 - Washington State University Extension, « Vacation time and watering containers » (PDF) : texte binaire, non relu cette fois ; non citée. Le FAO 56 (ETc, Kc du poivron) du plan n'a pas été rouvert : aucune valeur de ce type n'est donnée dans la page.
+
+## Page Arrosage par le bas (2026-12-05)
+
+Copies de lecture dans `tmp/ph/`.
+
+- [Université du Maryland, Watering indoor plants](https://www.extension.umd.edu/resource/watering-indoor-plants) — niveau **B** · page lue (`tmp/ph/umd-watering.txt`) : définition de l'arrosage par le bas, vider l'excédent, ne jamais laisser dans l'eau, sels laissés par l'évaporation, lavage tous les 4 à 6 mois avec au moins deux fois le volume du pot.
+- [NMSU, Southwest Yard and Garden (2011), proper houseplant watering](https://swyg.nmsu.edu/2011/031911.html) — niveau **B** · page lue (`tmp/ph/nmsu-2011.txt`) : terreau rétréci, bassine, pot qui ne doit pas flotter, pas plus de quelques heures dans l'eau.
+- [Missouri Botanical Garden, How to water indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx) — niveau **B** · page lue (`tmp/ph/mobot-water.txt`) : bassin d'eau, laver par le haut tous les 3 à 4 mois.
+- [Université du Maryland, Mineral and fertilizer salt deposits on indoor plants](https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) et [Fertilizer toxicity or high soluble salts](https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants) — niveau **B** · copies `tmp/nu/` relues pour « éviter l'arrosage par le bas » et « croûte surtout après un arrosage par le bas ».
+- [Ask Extension (Maryland), Yellowing on leaves of pepper seedlings](https://ask.extension.org/kb/faq.php?id=924427) — niveau **C** · copie `tmp/nu/ask-924427.txt` relue : le bas du mélange peut rester trop humide, l'arrosage par le bas ne chasse pas les sels.
+- [Pennisi et van Iersel (Université de Géorgie), Subirrigation and long-lasting poinsettias](https://hortscans.ces.ncsu.edu/uploads/s/u/subirrig_51e435ff2e468.pdf) — Southeastern Floriculture, 2000, réimpression — niveau **C** · PDF lu avec pdftotext (`tmp/ph/ncsu-subirrig.txt`) : poinsettia en serre, solution d'engrais, 15 à 20 minutes, EC de la couche du haut jusqu'à dix fois plus haute.
+
+### Tentés sans succès
+
+- Aucune fiche lue ne donne une durée de trempage pour un piment, ni ne compare arrosage par le haut et par le bas sur un piment. Les pages grand public sur l'arrosage par le bas (Bob Vila, Gardening Know How, Homes & Gardens) vues dans une recherche n'ont pas été lues : non citées.

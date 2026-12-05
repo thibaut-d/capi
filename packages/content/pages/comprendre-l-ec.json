@@ -1,0 +1,292 @@
+{
+  "id": "comprendre-l-ec",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Comprendre l'EC"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que dit l'EC, ce qu'elle ne dit pas, et comment lire ses unités sans te tromper."
+  },
+  "brief": {
+    "fr": "Oklahoma State HLA-6722 (B) : EC = sels dissous, trop et trop peu, piment 0,8 à 1,8 mS/cm sans terre. Cornell (B, document de cours) : sels du terreau, de l'engrais, de l'eau, signes d'EC haute et basse, valeurs dépendantes de la méthode. UMass (B) : 1 mS/cm = 1 dS/m = 1 mmhos/cm, tableau valable pour la dilution 1:2 seulement. Butt 2021 (A, résumé et méthode) : sel de cuisine sur Capsicum annuum en pot de sable. Bluelab (D) : échelles ppm 500 et 700. Aucune EC cible pour un piment en pot. Renvois à Mesurer l'EC, Accumulation de sels, Excès d'engrais. Sources : sources/guide/09-ph-et-ec/sources.md, lot pH et EC (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "mesurer-l-ec",
+    "accumulation-de-sels",
+    "exces-d-engrais",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "solution-nutritive",
+    "lire-une-etiquette-d-engrais",
+    "croute-dure-ou-blanche-sur-le-terreau"
+  ],
+  "tags": [
+    "ec",
+    "conductivité",
+    "sels"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "flask",
+      "title": {
+        "fr": "L'EC, c'est la quantité de sels"
+      },
+      "text": {
+        "fr": "L'EC, ou conductivité électrique, dit combien de sels sont dissous dans l'eau. Un sel dissous laisse passer le courant : plus il y en a, mieux le courant passe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les engrais sont des sels : dans l'eau, ils se séparent en tout petits grains chargés, les ions"
+          },
+          {
+            "fr": "L'eau du robinet contient déjà des sels"
+          },
+          {
+            "fr": "Le terreau en apporte un peu aussi"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : les nutriments sont apportés sous forme de sels, qui se séparent dans l'eau en ions positifs et négatifs. Ces ions conduisent l'électricité, donc la conductivité monte avec les ions ajoutés : l'EC est une bonne mesure de la quantité de sels. Une EC plus haute veut dire plus de sels, une EC plus basse moins de sels. Cornell (document de cours) : les sels solubles peuvent venir du terreau lui-même, des engrais et des impuretés de l'eau ou des engrais. L'appareil mesure le passage d'un courant dans une solution, qui passe plus facilement quand il y a plus de sels. Aucune de ces fiches ne porte sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unites",
+      "icon": "ruler",
+      "title": {
+        "fr": "mS/cm, dS/m, ppm : les unités"
+      },
+      "text": {
+        "fr": "mS/cm, dS/m et mmhos/cm sont le même nombre écrit autrement. Le ppm est un calcul fait à partir de l'EC, avec plusieurs échelles possibles : deux appareils peuvent donner deux ppm différents."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "1 mS/cm = 1 dS/m = 1 mmhos/cm"
+          },
+          {
+            "fr": "1 mS/cm = 1 000 µS/cm"
+          },
+          {
+            "fr": "En ppm, lis la notice de l'appareil : l'échelle change le nombre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : 1,0 mmhos/cm = 1,0 dS/m = 1,0 mS/cm. Cornell écrit l'EC en dS/m. Oklahoma State la donne en mS/cm et dit qu'elle est parfois écrite en µS/cm, mais sa phrase de conversion est à l'envers : un millisiemens vaut mille microsiemens, donc un nombre en µS/cm se divise par 1 000 pour passer en mS/cm. Cette équivalence est la définition des préfixes, elle ne vient pas d'une fiche. Bluelab (fabricant de sondes, grade D) : parmi les échelles de ppm répandues en hydroponie, il cite 500, 650 et 700. Il écrit ppm 500 = EC × 500 et ppm 700 = EC × 700, avec l'exemple 2,4 d'EC égal à 1 200 ppm sur l'échelle 500 et à 1 680 ppm sur l'échelle 700, sans préciser l'unité de l'EC dans l'exemple. Il demande de faire correspondre l'échelle de l'appareil à celle du livre ou du programme d'engrais suivi. Il présente l'échelle 500 comme basée sur le chlorure de sodium et la 700 sur le chlorure de potassium. Cette page ne reprend pas ces références de chimie. Un chiffre de fabricant n'est jamais seul à fonder une règle : la règle de lire la notice de l'appareil est de bon sens."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, What are the different conductivity scales? (fabricant)",
+            "url": "https://support.bluelab.com/hc/en-us/articles/205237090-what-are-the-different-conductivity-scales-what-do-they-mean-",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-dit",
+      "icon": "scales",
+      "title": {
+        "fr": "Ce que dit l'EC"
+      },
+      "text": {
+        "fr": "Une EC haute veut dire beaucoup de sels, une EC basse très peu. Trop de sels gêne la plante et trop peu la prive de nourriture, mais ces signes ressemblent à d'autres causes : mesure avant de conclure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "EC haute : bords des feuilles jaunes puis bruns, bout des racines qui meurt, plante molle même dans un terreau mouillé"
+          },
+          {
+            "fr": "EC basse : croissance freinée, feuilles décolorées, souvent le jaune des feuilles du bas en premier"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (plantes de serre) : une EC basse veut dire que les plantes ne reçoivent pas assez de sels d'engrais, avec une croissance freinée ou des feuilles décolorées, et le jaune des feuilles du bas, signe d'un manque d'azote, apparaît souvent en premier. Une EC haute vient d'un excès d'engrais, d'un terreau très salé au départ, d'un lessivage insuffisant ou d'une eau riche en sels, et cause un jaunissement ou un brunissement des bords, la mort du bout des racines, un flétrissement dans un terreau humide, et plus de pourriture des racines par le pythium. Oklahoma State : trop de nutriments cause un stress osmotique, une toxicité par les ions et un déséquilibre, trop peu des carences et une croissance qui ralentit. UMass : les semis, les jeunes plants et les plantes en terreau avec de la vraie terre supportent moins bien l'excès de sels, qui s'il dure peut abîmer les racines, jaunir les feuilles, brûler les bords et faire flétrir. Piment : Butt et ses collègues (2021, grade A) ont cultivé deux variétés de Capsicum annuum en pots de sable, arrosées d'une solution nutritive, avec du sel de cuisine (NaCl) à 0, 1,5, 3, 5 et 7 dS/m dès 15 jours après la germination, et le poids frais et sec a baissé. C'est un essai court sur des plantules avec du sel de cuisine, pas avec un engrais en terreau. Voir « Accumulation de sels » et « Excès d'engrais » pour la suite."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Butt et al. 2021, Morpho-physiological and biochemical attributes of chili genotypes under salinity (PLoS ONE)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568292/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-dit-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce que l'EC ne dit pas"
+      },
+      "text": {
+        "fr": "L'EC mesure le total des sels, pas lesquels. Une EC correcte ne prouve donc pas que la plante a tout ce qu'il lui faut."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Elle ne dit pas si ce sont des engrais utiles ou des sels venus de l'eau"
+          },
+          {
+            "fr": "Elle ne dit pas si les éléments sont bien équilibrés entre eux"
+          },
+          {
+            "fr": "Elle change selon la méthode : eau seule, liquide du pot et mélange de terreau ne se comparent pas (voir « Mesurer l'EC »)"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : pour gérer les nutriments sans terre, quatre choses comptent, la concentration totale en sels, le pH, l'alcalinité et le rapport entre les nutriments. L'EC ne couvre que la première. Elle précise que l'eau contient naturellement des sels comme le sodium, le calcium, le magnésium, les bicarbonates, les chlorures et les sulfates, qui jouent sur l'EC. La page « Mesurer l'EC » dit que l'EC indique la quantité totale d'ions, pas leur identité. Cornell : les valeurs mesurées dépendent de la méthode utilisée pour tester le terreau. UMass : le tableau d'EC de sa fiche vaut pour la méthode de dilution 1:2 seulement, et il ne faut pas utiliser un autre tableau s'il ne dit pas « méthode 1:2 ». Penn State, cité dans « Faire son mélange », donne des sels de 1,5 à 3 mmhos/cm pour un terreau de qualité mesuré en pâte saturée, ce qui ne se compare pas à un EC-mètre de poche. Aucune de ces fiches ne dit comment lire l'EC d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-chiffre",
+      "icon": "thermometer",
+      "figure": {
+        "value": "0,8 – 1,8",
+        "unit": "mS/cm",
+        "label": {
+          "fr": "piment en solution sans terre, une seule fiche"
+        }
+      },
+      "title": {
+        "fr": "Quel chiffre viser ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot de terreau, on ne connaît pas de chiffre sûr. Sans terre, un expert américain donne 0,8 à 1,8 mS/cm, et un tableau de serre d'autres chiffres, valables pour sa seule méthode."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mélange de pot en serre, dilution 1:2 : 0,75 à 1,25 dS/m pour la plupart des plantes, 0,25 à 0,75 pour les semis"
+          },
+          {
+            "fr": "Même méthode : de 1,75 à 2,25 dS/m, la croissance baisse et les bords brûlent"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722, tableau 2) : piment, EC de 0,8 à 1,8 mS/cm et pH de 5,5 à 6,0, en culture sans terre. La fiche ne donne ni variété, ni stade, ni climat. C'est une seule fiche de grade B : un repère, pas une règle. Elle donne d'autres valeurs pour la tomate, le basilic ou l'aubergine, qui ne se transposent pas au piment. UMass (tableau 3, dilution 1:2, grade B) : 0 à 0,25 dS/m très bas, probable carence, 0,25 à 0,75 convenable pour les semis et les plantes sensibles aux sels, 0,75 à 1,25 niveau souhaitable pour la plupart des plantes, 1,75 à 2,25 croissance réduite et bords brûlés. Le tableau tel que lu ne donne pas la tranche de 1,25 à 1,75. Les plantes de ce tableau sont des plantes de serre, pas des piments. Les deux séries de chiffres n'utilisent pas la même méthode, donc elles ne se contredisent pas : une EC de 1,5 en solution sans terre et une EC de 1,5 en dilution 1:2 ne veulent pas dire la même chose. Cette page ne donne donc pas de chiffre pour ton pot. Voir « Solution nutritive » pour l'hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "et-ensuite",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Si l'EC est trop haute"
+      },
+      "text": {
+        "fr": "Une EC trop haute veut dire trop de sels. Mesure avant de corriger, puis regarde si l'engrais est en cause."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour mesurer : page « Mesurer l'EC »"
+          },
+          {
+            "fr": "Pour comprendre les sels qui restent : page « Accumulation de sels »"
+          },
+          {
+            "fr": "Pour savoir si c'est trop d'engrais : page « Excès d'engrais »"
+          },
+          {
+            "fr": "Pour une croûte blanche : page « Croûte dure ou blanche sur le terreau »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces quatre pages du guide portent déjà les étapes et leurs sources. Celle-ci ne les répète pas. « Accumulation de sels » dit de mesurer avant de corriger, et « Excès d'engrais » traite de l'arrêt de l'engrais et du rinçage."
+        }
+      }
+    }
+  ]
+}

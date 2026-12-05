@@ -1,0 +1,329 @@
+{
+  "id": "comprendre-le-ph",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Comprendre le pH"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que dit le pH, pourquoi il compte pour un piment en pot et quelle plage on vise."
+  },
+  "brief": {
+    "fr": "Cornell (B, document de cours) : définition, solubilité des nutriments, 5,5 à 6,5 en terreau de pot, tourbe acide. Purdue HO-255-W (B) : 5,4 à 6,6, calcaire. UMass (B) : 5,5 à 6,0 sans terre, 6,2 à 6,5 avec 20 % de terre, ce qui fait bouger le pH. OSU HLA-6722 (B) : hydroponie, piment 5,5 à 6,0. Minnesota, Maryland, NMSU (B) : pleine terre, chiffres qui divergent. Aucun chiffre propre au piment en pot. Couvre aussi la page Pourquoi le pH est important du plan. Sources : sources/guide/09-ph-et-ec/sources.md, lot pH et EC (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "mesurer-le-ph",
+    "comprendre-l-ec",
+    "feuilles-jaunes",
+    "manque-d-engrais-la-plante-palit-etape-par-etape",
+    "solution-nutritive",
+    "faire-son-melange",
+    "cultiver-en-pleine-terre",
+    "tige-violette",
+    "substrat"
+  ],
+  "tags": [
+    "ph",
+    "acidite",
+    "nutriments"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "flask",
+      "title": {
+        "fr": "Le pH, c'est l'acidité"
+      },
+      "text": {
+        "fr": "Le pH dit si une eau est acide ou basique. L'échelle va de 0 à 14, et 7 est le milieu, ni acide ni basique."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sous 7 : l'eau est acide"
+          },
+          {
+            "fr": "7 : neutre"
+          },
+          {
+            "fr": "Au-dessus de 7 : l'eau est basique"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : le pH mesure à quel point une solution est acide ou basique au moment de la lecture, sur une échelle de 0 à 14 où 7 est neutre. Cornell (document de cours sur les terreaux en pot) : c'est une mesure de l'acidité due aux ions H+. L'échelle est logarithmique : un écart d'un point correspond à une acidité dix fois différente. Cette phrase vient d'un blog de jardinage (Garden Myths, grade E) et de la définition de l'échelle, pas d'une mesure sur piment. Un petit écart de chiffre est donc un vrai écart."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Garden Myths, Soil pH testers: are they accurate?",
+            "url": "https://www.gardenmyths.com/soil-ph-testers-accurate/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dans-le-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Le terreau a son propre pH"
+      },
+      "text": {
+        "fr": "Le pH qui compte est celui de l'eau autour des racines. La tourbe, ingrédient courant des terreaux, est très acide, et des experts conseillent d'y ajouter du calcaire, une roche moulue, pour remonter le pH."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : le pH est une propriété du terreau lui-même, que l'eau et l'engrais ajoutés modifient ensuite. Le tableau de Cornell donne un pH de 3,5 à 4,2 pour la tourbe, 7,5 pour le sable, 7 à 9 pour la vermiculite (sable et vermiculite sont presque inertes : leur effet dans un mélange est faible), 6,8 pour un compost de vache laitière. Purdue (HO-255-W, producteurs de serre et de pépinière) : on recommande d'ajouter du calcaire dolomitique ou calcitique pour amener le terreau dans la plage voulue, et de mesurer le pH de départ avant de le corriger. Ces textes parlent de producteurs qui fabriquent leur mélange. Aucun ne dit quel pH a le terreau d'un sac acheté en magasin : lis l'étiquette, ou fais mesurer (page « Mesurer le pH »)."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Evaluating container substrates and their components (HO-255-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-le-fait-bouger",
+      "icon": "droplet",
+      "title": {
+        "fr": "Ce qui le fait bouger"
+      },
+      "text": {
+        "fr": "Le pH d'un terreau ne reste pas fixe. Plusieurs choses le déplacent au fil des arrosages."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'eau d'arrosage : une eau riche en bicarbonate, un sel qui rend l'eau basique, le fait monter"
+          },
+          {
+            "fr": "L'engrais : il est plus ou moins acide ou basique selon le produit"
+          },
+          {
+            "fr": "Le calcaire et les autres ingrédients du mélange"
+          },
+          {
+            "fr": "La plante, pour certaines espèces : des racines de géranium le font baisser"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre) : le calcaire (quantité, type, finesse), le pH et l'alcalinité de l'eau d'irrigation, le caractère acide ou basique de l'engrais et les composants du mélange sont les grandes influences sur le pH. Certaines plantes le modifient, le géranium étant le meilleur exemple. Le pH d'une eau d'arrosage ne suffit pas : UMass et Oklahoma State demandent aussi l'alcalinité (la quantité de bicarbonate, qui fait monter le pH). Oklahoma State : une eau de plus de 75 ppm d'alcalinité fait monter le pH d'une solution nutritive, et on peut l'enlever avec un engrais acide, un acide ajouté ou une osmose inverse. Aucune de ces fiches n'étudie l'effet d'un piment sur le pH de son pot, et aucune ne donne la vitesse de la dérive."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-ca-compte",
+      "icon": "leaf",
+      "title": {
+        "fr": "Pourquoi c'est important"
+      },
+      "text": {
+        "fr": "Les racines ne prennent que les nutriments dissous dans l'eau. Le pH change la facilité avec laquelle ils se dissolvent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trop haut : le phosphore et des oligoéléments comme le fer sont plus difficiles à prendre. Un jaune entre les nervures peut venir du fer, même s'il y en a dans le terreau."
+          },
+          {
+            "fr": "Trop bas : certains éléments deviennent si solubles que la plante peut en prendre trop et s'abîmer."
+          },
+          {
+            "fr": "Ces signes ressemblent à ceux d'un manque d'engrais : voir « Feuilles jaunes »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (document de cours, plantes de serre en terreau) : les racines ne prennent que les nutriments dissous. À pH haut, la faible solubilité du phosphore, du fer, du manganèse, du zinc et du bore les rend moins disponibles : des carences apparaissent, par exemple un jaunissement entre les nervures des feuilles hautes quand le fer est présent mais que le pH est trop haut (exemple du pétunia). À pH bas (sous 5,0 pour la plupart des plantes), le fer, le manganèse, le zinc et le bore sont si solubles qu'ils peuvent être pris à dose toxique (exemple : feuilles bronzées sur les vieilles feuilles, géranium et œillet d'Inde). Université du Maryland (légumes, page citant un piment atteint) : la chlorose du fer vient en général d'un pH du sol supérieur à 7,0. La page « Tige violette » cite une autre fiche qui relie un phosphore mal absorbé à un pH bas, alors que Cornell relie le phosphore à un pH haut dans un terreau de pot : les deux parlent de milieux différents (sol de jardin, terreau) et la page ne les départage pas. Les exemples de Cornell ne sont pas des piments."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plage",
+      "icon": "ruler",
+      "figure": {
+        "value": "5,5 – 6,5",
+        "unit": "pH",
+        "label": {
+          "fr": "plantes en terreau en général, pas propre au piment"
+        }
+      },
+      "title": {
+        "fr": "Quel pH viser ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, personne ne donne de plage précise. Pour les plantes en terreau en général, des experts visent environ 5,5 à 6,5, et en pleine terre les avis ne s'accordent pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau avec au moins un cinquième de vraie terre : un peu plus haut, 6,2 à 6,5"
+          },
+          {
+            "fr": "Pleine terre : 6,5 à 7 pour certains experts, 7 à 8,5 pour d'autres"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Terreau de pot, plantes en général. Cornell : pour beaucoup de plantes en terreau, un pH de 5,5 à 6,5 permet d'absorber les nutriments à un niveau suffisant sans toxicité. Purdue (HO-255-W) : la plupart des cultures de serre poussent mieux dans un terreau de pH 5,4 à 6,6. UMass (serre) : 5,5 à 6,0 pour un terreau sans terre et 6,2 à 6,5 pour un terreau avec au moins 20 % de vraie terre, l'écart tenant à l'effet du pH sur la disponibilité des nutriments dans chaque milieu. Le tableau de plantes de l'UMass ne contient pas de piment, et Cornell précise que certaines espèces demandent un pH plus précis. Aucun texte lu ne donne de plage pour un piment en pot : les 5,5 à 6,5 sont un repère général de serre, pas une règle. Pleine terre. Minnesota (guide du piment) : les piments donnent le mieux dans un sol de pH 6,5 à 7. Maryland, pour les légumes : 6,5 visé, 6,0 à 7,0 acceptable. NMSU (guide du piment chile, Nouveau-Mexique) : 7,0 à 8,5 pour un sol limoneux bien drainé. Ces chiffres ne s'accordent pas et décrivent des sols de jardin, pas un pot. La page « Faire son mélange » donne le pH de laboratoire d'un terreau de qualité selon Penn State (5,5 à 6,5)."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, Evaluating container substrates and their components (HO-255-W)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-terre",
+      "icon": "flask",
+      "title": {
+        "fr": "Sans terre, un chiffre plus bas"
+      },
+      "text": {
+        "fr": "En hydroponie, on cultive sans terreau, dans une eau où l'on dissout les engrais. Un expert américain donne un pH de 5,5 à 6 pour le piment, plus bas que pour un terreau de pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722, tableau 2) : piment, EC de 0,8 à 1,8 mS/cm et pH de 5,5 à 6,0. Le texte explique qu'une solution sans terre se tient à un pH de 5 à 6 (souvent 5,5) pour que la zone des racines reste entre 6 et 6,5, plage où les nutriments sont le plus disponibles. En terre, le sol sert de tampon et aide à garder un pH et une EC stables : sans lui, il faut les maintenir à la main. Les 5,5 à 6 de l'hydroponie et les 5,5 à 6,5 d'un terreau ne se contredisent donc pas : le premier est le pH de la solution, le second celui du milieu de culture. Une seule fiche de grade B donne la plage du piment, sans variété, stade ni climat : un repère, pas une règle. Voir « Solution nutritive » pour le reste."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure-avant-de-corriger",
+      "icon": "shield",
+      "title": {
+        "fr": "Mesure avant de corriger"
+      },
+      "text": {
+        "fr": "Un pH hors plage ne se corrige pas à l'aveugle : mesure d'abord (page « Mesurer le pH »), puis demande à un adulte. Les produits pour changer le pH sont des acides ou des bases qui brûlent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais mesurer le pH par un adulte, qui manipule ces produits avec gants et lunettes."
+          },
+          {
+            "fr": "Si un produit touche la peau ou les yeux, rince longtemps à l'eau et préviens un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse jamais d'eau dans un acide pur."
+          },
+          {
+            "fr": "Ne mélange pas deux produits."
+          },
+          {
+            "fr": "Ne laisse pas un flacon à la portée des enfants."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins ». Pour le remonter, on ajoute de l'hydroxyde de potassium, du carbonate de potassium ou un « pH plus ». On attend plusieurs minutes entre deux ajouts. La page « Solution nutritive » en dit plus sur la sécurité. Aucune dose n'est donnée ici, car aucune source lue ne donne de dose pour un terreau de pot. Garden Myths (blog, grade E) recommande une analyse de laboratoire avant de corriger le pH d'un sol. La règle « jamais d'eau dans l'acide », les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche d'université lue ne les écrit pour ces produits."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Garden Myths, Soil pH testers: are they accurate?",
+            "url": "https://www.gardenmyths.com/soil-ph-testers-accurate/",
+            "grade": "E"
+          }
+        ]
+      }
+    }
+  ]
+}

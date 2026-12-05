@@ -1,0 +1,287 @@
+{
+  "id": "mesurer-le-ph",
+  "domain": "09-ph-et-ec",
+  "title": {
+    "fr": "Mesurer le pH"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras mesurer le pH de l'eau ou d'un terreau, avec quel outil, et lire le chiffre sans te tromper."
+  },
+  "brief": {
+    "fr": "UMass (B) : pH-mètre en stylo, calibrage 7 ou 4 et 7, eau mesurée directement, terreau par extraction 1:2 (30 min, filtre à café) ou liquide qui sort du pot, sonde plantée dans le terreau déconseillée. Cornell (B, document de cours) : méthode du liquide qui sort du pot, 50 mL, eau distillée. Bluelab (D, fabricant) et Garden Myths (E, blog) : bandelettes et gouttes approximatives, jamais seuls pour une règle. Aucune fiche d'université lue ne décrit bandelettes ou gouttes. Aucune précision de pH-mètre de poche lue. Sources : sources/guide/09-ph-et-ec/sources.md, lot pH et EC (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "comprendre-le-ph",
+    "mesurer-l-ec",
+    "accumulation-de-sels",
+    "drainage-et-eau-stagnante",
+    "solution-nutritive",
+    "feuilles-jaunes"
+  ],
+  "tags": [
+    "ph",
+    "mesure",
+    "pH-mètre"
+  ],
+  "screens": [
+    {
+      "id": "trois-outils",
+      "icon": "ruler",
+      "title": {
+        "fr": "Trois façons de mesurer"
+      },
+      "text": {
+        "fr": "Une bandelette et des gouttes changent de couleur, et un pH-mètre affiche un chiffre. Les deux premières se lisent à l'œil : c'est approximatif."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bandelette : un papier qu'on trempe, puis on compare sa couleur à un nuancier"
+          },
+          {
+            "fr": "Gouttes : un liquide qui colore l'eau, à comparer aussi à des couleurs"
+          },
+          {
+            "fr": "pH-mètre : un stylo électronique qui donne un chiffre, à régler avant (écran « Calibre avant de mesurer »)"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (serre) : des stylos de pH, s'ils sont calibrés et bien utilisés, donnent des mesures exactes. Aucune fiche d'université lue ne décrit les bandelettes ni les kits à gouttes. Bluelab (fabricant de sondes, grade D) : une bandelette couvre toute l'échelle de 0 à 14, ne donne pas une lecture précise, se compare à un nuancier dont la lecture dépend de la lumière et des couleurs voisines, et ne sert qu'une fois. Elle convient pour une plage approximative. Garden Myths (blog de jardinage, grade E, sur des tests de sol) : les différences de couleur entre 6,5 et 7,5 sont trop petites pour être distinguées avec confiance, un kit à gouttes ne donne que des valeurs entières, et un pH-mètre de sol à bon marché planté dans la terre est très peu fiable. Ces deux sources se rejoignent sur un point, la lecture à l'œil est grossière, mais aucune ne mesure un piment en pot. Aucun chiffre de précision d'un modèle de poche n'a été lu : il se trouve dans la notice de l'appareil."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, The pros and cons of pH testing strips for growing (fabricant)",
+            "url": "https://bluelab.com/blogs/articles/the-pros-and-cons-of-ph-testing-strips-for-growing",
+            "grade": "D"
+          },
+          {
+            "label": "Garden Myths, Soil pH testers: are they accurate?",
+            "url": "https://www.gardenmyths.com/soil-ph-testers-accurate/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quoi-mesurer",
+      "icon": "droplet",
+      "title": {
+        "fr": "Mesure l'eau, pas le terreau sec"
+      },
+      "text": {
+        "fr": "L'eau d'arrosage se mesure telle quelle. Le terreau se mesure par l'eau qu'on en sort : ne plante pas la sonde dedans."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : le pH d'une eau d'irrigation se mesure directement avec le stylo, une fois calibré, la sonde entièrement plongée. Pour un terreau, on extrait le liquide avec de l'eau distillée et on mesure le liquide filtré. Planter la sonde directement dans le terreau n'a, dit UMass, aucune base dans les tests scientifiques de sol et n'est pas recommandé aux professionnels. Cornell : les appareils ne mesurent qu'une solution dans l'eau et ne s'insèrent pas dans le terreau, d'où l'extraction. UMass ajoute que le pH de l'eau d'arrosage est utile mais qu'un test d'alcalinité est nécessaire pour savoir comment l'eau agit sur la culture. Ces fiches parlent de serres, pas d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-liquide-du-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Le liquide qui sort du pot"
+      },
+      "text": {
+        "fr": "Une méthode de serre mesure le liquide qui coule du pot. Elle n'oblige pas à retirer le terreau ni à toucher aux racines."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Arrose le pot comme d'habitude, jusqu'aux premières gouttes au fond."
+          },
+          {
+            "fr": "Laisse égoutter environ une heure, puis glisse une soucoupe dessous."
+          },
+          {
+            "fr": "Verse de l'eau distillée sur le dessus du terreau, jusqu'à recueillir environ 50 mL dans la soucoupe."
+          },
+          {
+            "fr": "Mesure ce liquide avec un pH-mètre réglé, tout de suite."
+          },
+          {
+            "fr": "Vide la soucoupe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (méthode « PourThru », décrite pour des plantes de serre) : arroser à saturation avec l'eau habituelle, laisser égoutter une heure, poser une soucoupe, verser de l'eau distillée sur le terreau pour recueillir 50 mL de liquide, puis mesurer le pH et l'EC. L'avantage cité est de ne pas sortir le terreau et de ne pas déranger la plante. Cornell donne un tableau des volumes d'eau à verser selon la taille du pot, de 50 à 350 mL, que cette page ne reprend pas. UMass juge la méthode assez controversée, peu adoptée hors des pépinières du sud des États-Unis où elle marche très bien, et demande de suivre avec soin la façon de prélever et d'interpréter. Aucune de ces fiches ne l'a testée sur un piment en pot, et elles ne disent pas quelle EC ou quel pH le liquide doit avoir pour un piment. Ne compare un chiffre qu'avec un autre pris de la même façon."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-melange",
+      "icon": "flask",
+      "title": {
+        "fr": "Ou un mélange terreau et eau"
+      },
+      "text": {
+        "fr": "Une autre méthode de serre mélange un peu de terreau avec de l'eau distillée. Fais-la avec un adulte, plutôt en rempotant, par prudence : prélever dans un pot en place peut abîmer des racines."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Prends un peu de terreau près des racines, pas à la surface."
+          },
+          {
+            "fr": "S'il est mouillé, laisse-le sécher à l'air, jusqu'à une journée."
+          },
+          {
+            "fr": "Mélange une part de terreau avec deux parts d'eau distillée."
+          },
+          {
+            "fr": "Laisse reposer 30 minutes."
+          },
+          {
+            "fr": "Filtre avec un filtre à café, puis mesure le liquide."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : méthode de dilution 1:2. Prélever dans la zone des racines ou utiliser tout le contenu du pot, jamais à la surface, où les nutriments et les sels sont toujours au plus haut et ne représentent pas la zone des racines. Sécher à l'air, à température ambiante ou sous 80 °F (environ 27 °C), sur une plaque de cuisson ou une soucoupe, en 24 heures si l'échantillon n'est pas très mouillé. Ensuite enlever les racines et les débris, tamiser, puis mélanger un volume de terreau avec deux volumes d'eau distillée, laisser reposer 30 minutes, filtrer avec un filtre à café (deux filtres superposés), mesurer. UMass donne des tableaux de pH pour interpréter, et précise que le tableau d'EC de la fiche vaut seulement pour cette dilution. Le conseil de prélever en rempotant, avec un adulte, est une prudence de la page : la fiche vise des serres où l'on sacrifie des échantillons. Aucune fiche lue ne teste cette méthode sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calibrer",
+      "icon": "check",
+      "title": {
+        "fr": "Calibre avant de mesurer"
+      },
+      "text": {
+        "fr": "Un pH-mètre se règle avec des liquides de référence, appelés tampons, à pH 7 ou à pH 4 et 7. Sans ce réglage, le chiffre n'est pas fiable, et le geste change selon la marque : lis la notice."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Règle le pH-mètre au début de chaque série de mesures."
+          },
+          {
+            "fr": "Jette les liquides de réglage après les avoir utilisés."
+          },
+          {
+            "fr": "Par prudence, range les flacons fermés, hors de portée des enfants."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne réutilise pas un liquide de réglage déjà servi."
+          },
+          {
+            "fr": "Par prudence, ne goûte jamais ces liquides."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : tous les stylos et appareils doivent être calibrés pour donner des lectures constantes. Un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Pour un pH-mètre, on calibre avec le tampon à pH 7 ou en deux points avec les tampons à pH 4 et pH 7, en posant le stylo dans un petit gobelet de tampon, en attendant une lecture stable puis en ajustant si besoin. Les liquides utilisés sont jetés. La fréquence dépend de l'appareil : les appareils dérivent avec le temps, et UMass conseille de calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : les tampons se vendent en pH 4, 7 ou 10. Ranger les flacons loin des enfants et ne pas les goûter sont des prudences de la page, aucune des fiches lues ne les écrit. Le détail du calibrage et de l'entretien de la sonde est hors de cette page."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lire-le-chiffre",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Lis le chiffre avec soin"
+      },
+      "text": {
+        "fr": "Attends que le chiffre ne bouge plus. Mesure toujours de la même façon, pour pouvoir comparer d'une fois à l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rince la sonde avant de la plonger dans le liquide"
+          },
+          {
+            "fr": "Remue doucement pour chasser les bulles, puis laisse la sonde immobile"
+          },
+          {
+            "fr": "Note le chiffre, la façon de mesurer et le jour"
+          },
+          {
+            "fr": "Ce que le chiffre veut dire : voir « Comprendre le pH »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : rincer le tampon de la sonde, la plonger entièrement, la remuer un peu pour chasser les bulles d'air, puis la laisser immobile jusqu'à une lecture stable, qui est le résultat. Cornell fait mesurer trois échantillons par groupe et calculer la moyenne, et recommande de suivre le pH au fil du temps plutôt qu'une seule fois, pour voir une tendance. UMass ajoute que pour interpréter il faut la plage visée de la plante, et que plusieurs facteurs font bouger le pH. Noter la façon de mesurer et le jour est une prudence de la page, cohérente avec « Mesurer l'EC ». Aucune fiche lue ne donne l'écart de mesure attendu d'un appareil : ne tire pas de conclusion d'une différence de quelques dixièmes."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

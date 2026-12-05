@@ -1,0 +1,296 @@
+{
+  "id": "arrosage-par-le-bas",
+  "domain": "08-eau-et-arrosage",
+  "title": {
+    "fr": "Arrosage par le bas"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras arroser un pot par le bas et pourquoi il faut aussi le laver par le haut."
+  },
+  "brief": {
+    "fr": "NMSU (B) : terreau rétréci qui repousse l'eau, bac, quelques heures au plus. Maryland, plantes d'intérieur (B) : définition, vider l'excédent, ne jamais laisser dans l'eau, sels qui restent à l'évaporation, éviter l'arrosage par le bas. Missouri Botanical Garden (B) : laver par le haut tous les 3 à 4 mois. Maryland Ask Extension (C, piments) : le bas reste humide, les sels ne sont pas chassés. Université de Géorgie (C, poinsettia en serre) : sels jusqu'à dix fois plus hauts dans la couche du haut. Aucune durée propre au piment. Cohérent avec Combien arroser et Drainage et eau stagnante. Sources : sources/guide/08-eau-et-arrosage/sources.md, lot pH et EC (2026-12-05)."
+  },
+  "body": [],
+  "related": [
+    "combien-arroser",
+    "drainage-et-eau-stagnante",
+    "arroser-une-plantule",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "terreau-qui-reste-mouille",
+    "accumulation-de-sels",
+    "exces-d-engrais",
+    "croute-dure-ou-blanche-sur-le-terreau"
+  ],
+  "tags": [
+    "arrosage",
+    "soucoupe",
+    "sels"
+  ],
+  "screens": [
+    {
+      "id": "le-geste",
+      "icon": "pot",
+      "title": {
+        "fr": "Le geste"
+      },
+      "text": {
+        "fr": "Mets de l'eau dans une soucoupe ou un bac, et pose le pot dedans. Le terreau boit l'eau par les trous du fond."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Pose le pot, percé de trous, dans une soucoupe ou un bac."
+          },
+          {
+            "fr": "Verse de l'eau sans engrais autour, sans que le pot flotte ni bascule."
+          },
+          {
+            "fr": "Attends que le dessus du terreau devienne humide."
+          },
+          {
+            "fr": "Sors le pot, avec de l'aide s'il est lourd, et laisse l'eau en trop s'écouler."
+          },
+          {
+            "fr": "Vide la soucoupe ou le bac."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland (plantes d'intérieur) : arroser par le bas, c'est mettre de l'eau dans la soucoupe ou poser le pot dans un récipient d'eau, la laisser monter dans le terreau, puis vider l'excédent. Il ne faut jamais laisser une plante dans l'eau. NMSU : poser le pot dans une bassine avec assez d'eau pour couvrir sa base, mais pas assez pour le faire flotter et le renverser, laisser l'eau monter, puis le sortir et laisser l'eau en trop s'écouler. Missouri Botanical Garden : poser le pot dans un plateau d'eau, attendre que l'eau monte et sature le sol, puis jeter l'excédent. Ces fiches parlent de plantes d'intérieur, pas d'un piment. « Sans engrais » est une prudence de la page : l'écran « Les sels remontent » dit pourquoi. « Dessus du terreau humide » est la façon la plus simple de lire « le sol est humecté » de NMSU, ce n'est pas une mesure."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Watering indoor plants",
+            "url": "https://www.extension.umd.edu/resource/watering-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Southwest Yard and Garden (2011), proper houseplant watering",
+            "url": "https://swyg.nmsu.edu/2011/031911.html",
+            "grade": "B"
+          },
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-c-est-utile",
+      "icon": "check",
+      "title": {
+        "fr": "Quand c'est utile"
+      },
+      "text": {
+        "fr": "Un terreau très sec peut rétrécir et laisser l'eau filer le long du bord sans le mouiller. Le tremper par le bas le mouille plus vite."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU : les terreaux rétrécissent souvent en séchant, et l'eau passe alors autour du terreau plutôt que dedans. Arroser jusqu'à ce que l'eau sorte par le fond ne suffit pas dans ce cas. Arroser lentement peut aider, mais une méthode plus rapide est d'arroser par le bas. Missouri Botanical Garden : l'arrosage par le bas convient à certaines plantes, comme les violettes africaines, que l'eau sur les feuilles abîme. Le piment n'en fait pas partie, la page n'utilise donc pas cet argument. La page « Combien arroser » donne le même geste pour un terreau sec, tremper le pot dans un seau. Aucune fiche lue ne compare l'arrosage par le haut et par le bas sur un piment."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Southwest Yard and Garden (2011), proper houseplant watering",
+            "url": "https://swyg.nmsu.edu/2011/031911.html",
+            "grade": "B"
+          },
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-temps",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Pour un piment, on ne connaît pas de durée sûre. Sors le pot quand le dessus du terreau est humide, sans le laisser plus de quelques heures dans l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche le dessus du terreau pour voir s'il est humide."
+          },
+          {
+            "fr": "Vide la soucoupe ou le bac ensuite."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas le pot dans l'eau pendant des heures."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU : ne pas laisser les pots dans la bassine plus de quelques heures, sinon le système de racines s'engorge et pourrit, et les sels s'accumulent. Une fois le sol humecté, on sort le pot. Cela déroge à la règle « ne laisse pas le pot dans l'eau » de « Combien arroser » : cette règle vise l'eau qui reste, pas un trempage court, et « quelques heures » est aussi la limite de « Drainage et eau stagnante ». Université de Géorgie (poinsettia en serre, grade C) : des tablettes inondées de solution d'engrais pendant environ 15 à 20 minutes saturent le terreau par capillarité. C'est un système de production, avec engrais, sur une plante d'ornement : pas un chiffre pour ton pot. Les fiches du Maryland et de Missouri ne donnent aucune durée. Aucune fiche lue ne donne de durée pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Southwest Yard and Garden (2011), proper houseplant watering",
+            "url": "https://swyg.nmsu.edu/2011/031911.html",
+            "grade": "B"
+          },
+          {
+            "label": "Pennisi et van Iersel, Université de Géorgie, Subirrigation and long-lasting poinsettias (Southeastern Floriculture, 2000)",
+            "url": "https://hortscans.ces.ncsu.edu/uploads/s/u/subirrig_51e435ff2e468.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-sels",
+      "icon": "flask",
+      "title": {
+        "fr": "Les sels remontent"
+      },
+      "text": {
+        "fr": "L'eau monte dans le terreau, puis s'évapore en haut et laisse ses sels. Par le bas, rien ne les chasse : ils s'accumulent vers le haut, parfois en croûte blanche."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : les sels solubles, des minéraux ou des engrais dissous, restent quand l'eau s'évapore du terreau et peuvent gêner l'absorption de l'eau. Une fiche du Maryland dit d'éviter l'arrosage par le bas et de laver le terreau par le haut. Une autre dit que les sels d'engrais peuvent former une croûte blanche en surface, surtout après un arrosage par le bas. Ask Extension (réponse du Maryland à une personne qui arrose ses plants de piment par le bas, grade C) : l'arrosage par le bas ne chasse pas les sels comme l'arrosage par le haut. Université de Géorgie (poinsettia, serre, grade C) : quand l'eau quitte le terreau, les sels du bas montent vers le haut, et la couche du haut de plantes arrosées par le bas peut avoir une EC jusqu'à dix fois plus haute que le milieu et le bas. Cet essai nourrissait les plantes à chaque arrosage par la solution. NMSU explique que la règle de ne pas laisser un pot dans l'eau sert aussi à éviter l'accumulation de sels minéraux dans le terreau. Les sels s'accumulent aussi avec un arrosage par le haut mal fait. Aucune de ces fiches ne mesure l'effet sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Watering indoor plants",
+            "url": "https://www.extension.umd.edu/resource/watering-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants",
+            "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (réponse de l'Université du Maryland), Yellowing on leaves of pepper seedlings",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          },
+          {
+            "label": "Pennisi et van Iersel, Université de Géorgie, Subirrigation and long-lasting poinsettias (Southeastern Floriculture, 2000)",
+            "url": "https://hortscans.ces.ncsu.edu/uploads/s/u/subirrig_51e435ff2e468.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "NMSU, Southwest Yard and Garden (2011), proper houseplant watering",
+            "url": "https://swyg.nmsu.edu/2011/031911.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laver-par-le-haut",
+      "icon": "droplet",
+      "title": {
+        "fr": "Lave-les par le haut"
+      },
+      "text": {
+        "fr": "De temps en temps, arrose longuement par le haut, jusqu'à ce que l'eau sorte bien par le fond. Avec trop peu d'eau, tu pousses les sels vers les racines, et pour un piment personne ne donne le rythme."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Gratte la croûte blanche en surface, sans toucher les racines."
+          },
+          {
+            "fr": "Vérifie que les trous laissent sortir l'eau, puis laisse bien s'égoutter."
+          },
+          {
+            "fr": "Si tu vois du blanc ou des bords bruns, fais mesurer l'EC (page « Accumulation de sels »)."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne rince pas un pot sans trous."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Missouri Botanical Garden : tous les 3 à 4 mois, arroser par le haut les plantes arrosées par le bas pour chasser les sels des eaux dures et des engrais, de préférence dans un évier. Université du Maryland : laver les plantes d'intérieur à l'eau claire tous les 4 à 6 mois, après avoir retiré la croûte de sel, en versant au moins deux fois le volume du pot (une autre fiche dit au moins trois fois) et en laissant bien s'égoutter. Les fiches ne donnent pas la même quantité d'eau : voir « Excès d'engrais », qui renvoie à la mesure de l'EC. Université de Géorgie (poinsettia, serre) : avec une quantité d'eau égale à la moitié ou à la totalité du volume du terreau, les sels du haut sont poussés vers la couche du bas, là où sont les racines, et seule une quantité double du volume a fait baisser l'EC de la couche du bas. Ces rythmes viennent de plantes d'intérieur, aucun d'un piment. « Gratter la croûte » suit « Croûte dure ou blanche sur le terreau »."
+        },
+        "sources": [
+          {
+            "label": "Missouri Botanical Garden, How to water indoor plants",
+            "url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/how-to-water-indoor-plants.aspx",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Watering indoor plants",
+            "url": "https://www.extension.umd.edu/resource/watering-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants",
+            "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Pennisi et van Iersel, Université de Géorgie, Subirrigation and long-lasting poinsettias (Southeastern Floriculture, 2000)",
+            "url": "https://hortscans.ces.ncsu.edu/uploads/s/u/subirrig_51e435ff2e468.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bas-reste-mouille",
+      "icon": "drop",
+      "title": {
+        "fr": "Le bas du pot reste humide"
+      },
+      "text": {
+        "fr": "Par le bas, le fond du terreau peut rester très humide. Avant de recommencer, vérifie que le pot a bien séché."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Touche la terre avec le doigt : page « Le test du doigt »"
+          },
+          {
+            "fr": "Soulève le pot et compare avec son poids juste après l'arrosage : page « Le test du poids du pot »"
+          },
+          {
+            "fr": "Si le pot reste mouillé longtemps : page « Terreau qui reste mouillé »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension (réponse de l'Université du Maryland à une personne qui arrosait ses piments en godets par le bas, grade C) : l'arrosage par le bas peut garder la moitié basse du mélange trop constamment humide. C'est un avis donné sur un cas précis, avec deux terreaux superposés dans le godet. Aucune étude lue ne mesure l'humidité du fond d'un pot de piment arrosé par le bas. Les deux tests de la page sont ceux de la section « Savoir quand arroser » et valent aussi après un arrosage par le bas, par prudence. Une soucoupe vidée reste la règle de « Combien arroser » et de « Drainage et eau stagnante »."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension (réponse de l'Université du Maryland), Yellowing on leaves of pepper seedlings",
+            "url": "https://ask.extension.org/kb/faq.php?id=924427",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
