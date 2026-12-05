@@ -1,0 +1,121 @@
+{
+  "id": "acclimater-au-vent",
+  "domain": "03-jeunes-plants",
+  "title": { "fr": "Acclimater au vent" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras habituer un jeune plant au vent, peu à peu, sans casser sa tige." },
+  "brief": { "fr": "Page du chapitre Semer et lancer les plants, volet vent de l'endurcissement ; renvoie vers « Endurcir un plant » et « Acclimater au soleil ». Sources lues le 2026-12-05 : UVM (le vent peut casser les tiges tendres ; vent et soleil sèchent les pots plus vite ; endroit protégé comme un porche ; introduire peu à peu soleil, températures, vent), UNL (vent fort : feuilles déchirées, tiges cassées ; même vent faible : particules de terre projetées, dégâts comparés à un sablage, perte d'eau accrue, mort de tissus ; abri du vent fort pendant l'endurcissement), UMN (à l'abri du vent au début ; châssis : entrouvrir le couvercle un peu plus chaque jour ; piment : place protégée du vent), Cornell (tige qui plie et peut casser), UMass (piment de pépinière : augmenter le mouvement d'air avant la plantation ; un plant trop endurci reprend lentement), UMD (vents soutenus : une cause de plants rabougris). Aucune source lue ne dit comment passer de l'abri à un endroit plus exposé sans châssis : « un peu moins abrité chaque jour » est une déduction de prudence, dite dans les détails. Aucune ne donne de vitesse de vent supportée par un jeune piment. Pas d'image libre : picto." },
+  "body": [],
+  "related": [
+    "endurcir-un-plant",
+    "acclimater-au-soleil",
+    "un-ventilateur-pour-renforcer-les-tiges",
+    "croissance-bloquee-d-un-jeune-plant",
+    "quand-sortir-les-plants",
+    "combien-arroser",
+    "le-test-du-doigt"
+  ],
+  "tags": ["endurcissement", "vent", "jeune plant", "tige"],
+  "screens": [
+    {
+      "id": "vent-nouveau",
+      "icon": "plant",
+      "title": { "fr": "Le vent est nouveau pour lui" },
+      "text": { "fr": "Dedans, ton plant n'a jamais senti de vent. Dehors, un vent fort peut déchirer ses feuilles ou casser sa tige, et même un vent faible peut les abîmer." },
+      "details": {
+        "text": { "fr": "Université du Nebraska : un fort vent de printemps peut déchirer les feuilles ou casser les tiges ; même un vent assez faible projette de petites particules de terre contre les jeunes plants, comme un sablage, ce qui griffe les cellules, augmente la perte d'eau et peut tuer des tissus. Vermont : le vent peut casser des tiges tendres. Cornell : la tige plie sous le vent et peut casser. Ces fiches parlent des plants de légumes en général ; aucune ne donne la vitesse de vent qu'un jeune piment supporte." },
+        "sources": [
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "a-l-abri",
+      "icon": "shield",
+      "title": { "fr": "Commence à l'abri" },
+      "text": { "fr": "Les premiers jours, mets le plant dans un endroit protégé du vent, sous un porche par exemple. Rentre-le ensuite, avant que la nuit ne refroidisse." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Choisis un coin abrité, comme un porche." },
+          { "fr": "Rentre-le avant la nuit fraîche." }
+        ],
+        "dont": [
+          { "fr": "Pas de vent fort sur un plant qui débute." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Minnesota : mettre les plants dehors quelques heures, à l'abri du vent, puis les rentrer avant que la température ne baisse la nuit ; pour le piment, une place protégée du vent et un peu de soleil. Nebraska : les abriter du vent fort. Vermont : un endroit protégé comme un porche couvert. Le seuil de température pour rentrer le plant diffère selon les sources : voir « Endurcir un plant »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "peu-a-peu",
+      "icon": "calendar",
+      "title": { "fr": "Un peu moins d'abri chaque jour" },
+      "text": { "fr": "Au fil des jours, laisse le plant plus longtemps dehors, puis dans un endroit un peu moins protégé. Compte une à deux semaines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un coin abrité, quelques heures." },
+          { "fr": "Chaque jour : plus longtemps, un peu moins abrité." },
+          { "fr": "Un châssis (mini-serre à couvercle) ? Entrouvre le couvercle un peu plus chaque jour." },
+          { "fr": "Après une à deux semaines : à sa place définitive." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Vermont : en deux semaines, on présente peu à peu au plant le soleil, les températures changeantes, le vent et parfois la pluie ; il peut être mis à sa place définitive à la fin. Minnesota : avec un châssis, entrouvrir le couvercle un peu plus chaque jour pour habituer au vent et au froid. Aucune fiche lue ne décrit comment exposer au vent sans châssis : « un peu moins abrité chaque jour » est une déduction de prudence de la page, pas un geste lu." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-terreau-seche",
+      "icon": "droplet",
+      "title": { "fr": "Le vent sèche le terreau" },
+      "text": { "fr": "Dehors, le vent assèche vite le pot. Touche le terreau chaque jour et arrose-le s'il sèche." },
+      "details": {
+        "text": { "fr": "Vermont : le vent et le soleil assèchent les pots plus vite qu'à l'intérieur ; adapter l'arrosage. Nebraska : dehors, le vent, le soleil et la chaleur font perdre l'eau plus vite. Aucune fiche lue ne donne de quantité ni d'intervalle. Voir « Combien arroser ? » et « Le test du doigt »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "tige-qui-plie",
+      "icon": "magnifier",
+      "title": { "fr": "Si la tige plie" },
+      "text": { "fr": "Si des feuilles se déchirent ou si la tige plie, remets le plant à l'abri du vent. Regarde-le ensuite chaque jour." },
+      "details": {
+        "text": { "fr": "Aucune fiche lue ne dit quoi faire d'une tige pliée ou de feuilles déchirées : l'abri et le suivi quotidien sont une prudence de la page. Maryland : des vents soutenus font partie des causes qui freinent des jeunes plants ; si le plant ne repart pas, voir « Croissance bloquée d'un jeune plant »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "dedans-un-ventilateur",
+      "icon": "leaf",
+      "title": { "fr": "Dedans, un ventilateur ?" },
+      "text": { "fr": "Certains jardiniers font souffler un petit ventilateur sur leurs plants, dedans. On ne sait pas bien si cela aide un piment : voir la page sur le ventilateur." },
+      "details": {
+        "text": { "fr": "Le guide du Massachusetts pour les pépiniéristes de piments conseille, pour conditionner les plants avant la plantation, de réduire la température et l'eau et d'augmenter le mouvement d'air, mais précise qu'un plant trop endurci reprend lentement et que le rendement peut baisser. C'est un guide professionnel, pas un geste pour un plant d'appartement. La page « Un ventilateur pour renforcer les tiges » détaille ce que l'on sait et ce que l'on ignore." },
+        "sources": [
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

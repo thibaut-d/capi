@@ -1976,3 +1976,11 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots de plastique de tailles croissantes alignés (godet, pot de 13 cm, grand pot), chacun avec un plant de piment à son stade. Aucun texte, aucune marque, aucune flèche.
+
+### guide/acclimater-au-soleil/ombre-claire.webp
+- Statut : todo
+- Écran : acclimater-au-soleil / ombre-claire
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot avec un jeune plant de piment posé sous un porche, dans l'ombre claire, avec un coin de jardin ensoleillé au fond. Aucun texte, aucune marque, aucune flèche.

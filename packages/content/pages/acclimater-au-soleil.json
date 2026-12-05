@@ -1,0 +1,138 @@
+{
+  "id": "acclimater-au-soleil",
+  "domain": "03-jeunes-plants",
+  "title": { "fr": "Acclimater au soleil" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras habituer un jeune plant au vrai soleil, peu à peu, sans brûler ses feuilles." },
+  "brief": { "fr": "Page du chapitre Semer et lancer les plants, volet soleil de l'endurcissement ; elle renvoie vers « Endurcir un plant » pour le calendrier global et les nuits fraîches, sans les répéter. Sources lues le 2026-12-05 : UVM (soleil direct bien plus fort qu'une lampe ou une fenêtre, 1 à 2 h le premier jour, porche ou ombre claire, deux semaines), UMN (quelques heures à l'ombre, à l'abri du vent, un peu plus de soleil chaque jour ; flétrissement au premier plein soleil qui passe en général en un jour ; planter par temps couvert ou en fin d'après-midi), UNL (2 à 3 h à l'ombre le premier jour, 7 à 10 jours, jour doux ou nuageux, la lumière extérieure est plus forte que celle des lampes), UMD Brust (coup de soleil : plages blanches ou beiges et papyracées sur feuilles et tiges ; rien à faire que soutenir jusqu'à la repousse), UMD (taches ou brûlures souvent dues au soleil sur plants non endurcis ; le gel blanchit aussi les feuilles), Cornell (essais en plein champ sur tomate et piment : plants non endurcis blanchis puis repartis en environ une semaine ; plants élevés sous lampes sans soleil direct : quelques jours de soleil et de brise conseillés), RHS (deux à trois semaines). Aucune source lue ne donne d'heures de la journée, de durée par paliers ni de seuil de lumière chiffré pour un piment. La fiche UMD « Hardening off » est refusée (403) et n'est pas citée. Pas de photo libre : picto ; image souhaitée dans TODO-IMAGES.md." },
+  "body": [],
+  "related": [
+    "endurcir-un-plant",
+    "acclimater-au-vent",
+    "quand-sortir-les-plants",
+    "quand-planter",
+    "combien-arroser",
+    "le-test-du-doigt",
+    "taches-sur-les-feuilles",
+    "bords-des-feuilles-bruns",
+    "godet"
+  ],
+  "tags": ["endurcissement", "soleil", "jeune plant", "coup de soleil"],
+  "screens": [
+    {
+      "id": "plus-fort",
+      "icon": "sun",
+      "title": { "fr": "Le vrai soleil est plus fort" },
+      "text": { "fr": "Un plant élevé dedans connaît la lumière d'une lampe ou d'une fenêtre. Le soleil direct est bien plus fort et peut brûler ses feuilles tendres." },
+      "details": {
+        "text": { "fr": "Université du Vermont : le soleil direct est bien plus fort qu'une lampe de culture ou que la lumière d'une fenêtre, et peut brûler des feuilles tendres habituées à moins. Université du Nebraska : la lumière du dehors est souvent plus intense que celle des lampes ou d'une serre, et peut brûler les feuilles des plants non endurcis. Université du Maryland : des plants élevés sous une lumière filtrée ne sont pas prêts pour les UV supplémentaires ; le tissu de la feuille se dessèche vite, ce qui donne des plages beiges à blanches. Ces fiches parlent des plants de légumes en général ; aucune ne mesure la lumière que supporte un jeune piment." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ombre-claire",
+      "icon": "sun",
+      "title": { "fr": "Commence à l'ombre claire" },
+      "text": { "fr": "Le premier jour, sors le plant une à trois heures dans un endroit abrité : un porche, ou l'ombre claire d'un arbre. Choisis un jour doux ou nuageux, puis rentre-le." },
+      "details": {
+        "text": { "fr": "Université du Vermont : quand le jour dépasse 50 °F (10 °C), un endroit protégé comme un porche couvert ou l'ombre tachetée, une à deux heures le premier jour. Nebraska : deux à trois heures à l'ombre, à l'abri du vent fort, par un jour doux ou nuageux, puis rentrer le plant. Minnesota : quelques heures à l'ombre pendant la chaleur de l'après-midi, à l'abri du vent, et rentrer avant que la nuit ne refroidisse. « Une à trois heures » réunit les fourchettes des deux premières fiches ; aucune ne l'a testée sur un piment. Pour les nuits fraîches, voir « Endurcir un plant »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "chaque-jour",
+      "icon": "calendar",
+      "title": { "fr": "Un peu plus chaque jour" },
+      "text": { "fr": "Chaque jour, laisse le plant dehors un peu plus longtemps et donne-lui un peu plus de soleil direct. Compte une à deux semaines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Premier jour : une à trois heures à l'ombre claire." },
+          { "fr": "Chaque jour : un peu plus longtemps, un peu plus de soleil direct." },
+          { "fr": "Après une à deux semaines : il peut rester là où il sera planté." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Vermont : deux semaines, en allongeant le temps dehors ; à la fin, le plant peut être placé là où il sera planté. Minnesota : deux semaines, un peu plus longtemps et un peu plus de soleil direct chaque jour. Nebraska : 7 à 10 jours, avec plus de temps dehors et de soleil chaque jour, jusqu'à 10 à 12 heures dehors, puis 24 heures sur 24 pendant quelques jours. RHS : deux à trois semaines. Les durées vont donc de 7 jours à 3 semaines ; la page « Endurcir un plant » garde « une à deux semaines ». Ce sont des repères pour des plants de légumes, pas des seuils mesurés sur un piment en pot." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "RHS, Chilli pepper, grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-feuilles",
+      "icon": "eye",
+      "title": { "fr": "Regarde ses feuilles" },
+      "text": { "fr": "Des taches blanches ou beiges, comme du papier, sont souvent un coup de soleil. Le gel (la glace de la nuit) peut aussi blanchir des feuilles." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Remets le plant à l'ombre claire." },
+          { "fr": "Garde le terreau légèrement humide." }
+        ],
+        "dont": [
+          { "fr": "Ne le remets pas tout de suite au plein soleil." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : une plage blanche ou beige, comme du papier, est le premier signe de coup de soleil ; une fois les feuilles abîmées, on ne peut que soutenir le plant jusqu'à la repousse de nouvelles feuilles. La même page conseille d'arroser et de nourrir le plant pendant sa récupération ; la page « Endurcir un plant » dit de ne pas fertiliser pendant l'endurcissement, et celle-ci ne conseille pas d'engrais. Autre fiche du Maryland : le gel blanchit aussi les feuilles, qui repoussent si le plant est sain ; les taches ou brûlures sont souvent dues au soleil sur un plant non endurci. « Remets-le à l'ombre » est une prudence de la page, pas une consigne lue. Un blanc ne dit pas toujours sa cause : voir « Taches sur les feuilles »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" },
+          { "label": "University of Maryland Extension, Seedling or transplant leaves yellowing, turning white, spotted or scorched (2023)", "url": "https://extension.umd.edu/resource/vegetable-seedlings-or-transplant-leaves-yellowing-turning-white-or-are-spotted-or-scorched", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-pot-seche",
+      "icon": "droplet",
+      "title": { "fr": "Le soleil sèche le pot" },
+      "text": { "fr": "Dehors, le soleil et le vent sèchent le pot plus vite que dedans. Touche le terreau chaque jour et arrose-le s'il sèche." },
+      "details": {
+        "text": { "fr": "Vermont : le vent et le soleil assèchent les pots plus vite qu'à l'intérieur, il faut adapter l'arrosage. Nebraska : dehors, la chaleur, le soleil et le vent font perdre l'eau plus vite ; la fiche conseille de réduire peu à peu l'arrosage pendant l'endurcissement sans laisser les plants flétrir. Cette page garde le terreau légèrement humide, comme « Endurcir un plant » ; aucune fiche lue ne donne de quantité ni d'intervalle. Le geste du doigt est dans « Le test du doigt »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-jour-de-la-plantation",
+      "icon": "plant",
+      "title": { "fr": "Le jour de la plantation" },
+      "text": { "fr": "Pour mettre le plant en place, choisis un jour couvert ou la fin d'après-midi, quand le soleil est moins fort." },
+      "details": {
+        "text": { "fr": "Minnesota : planter par temps couvert ou en fin d'après-midi, quand le soleil a passé son maximum ; un plant endurci peut flétrir au premier plein soleil, mais il se rétablit en général en un jour environ. Nebraska : planter par temps nuageux ou le soir pour que le plant se remette à l'abri du soleil fort. Ces conseils parlent de la mise en terre au jardin ; pour un plant qui reste en pot, aucune fiche lue ne le dit. Voir « Quand sortir les plants » pour le reste." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sauter-l-etape",
+      "icon": "hourglass",
+      "title": { "fr": "Et si on saute l'étape ?" },
+      "text": { "fr": "Un plant jamais habitué peut blanchir et s'arrêter de pousser environ une semaine, puis repartir. Même quelques jours d'habitude aident." },
+      "details": {
+        "text": { "fr": "Cornell : un chercheur qui plante en plein champ des tomates et des piments sans les endurcir a vu, par plus de 32 °C juste après la plantation, des feuilles blanchies puis brunies et un arrêt de pousse ; les plants repartaient environ une semaine plus tard, au même moment que ceux qui avaient été endurcis, et les premiers fruits mûrs arrivaient en même temps. Il juge deux semaines d'endurcissement inutiles pour des plants de serre, mais conseille quelques jours de soleil et de brise pour des plants élevés sous lampes sans soleil direct, qui risquent des dégâts graves, parfois durables. Les autres fiches lues recommandent l'endurcissement progressif. Il s'agit d'essais de plein champ, pas d'un plant en pot ; la page ne tranche pas entre les deux positions." },
+        "sources": [
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" },
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

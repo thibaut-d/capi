@@ -1,0 +1,134 @@
+{
+  "id": "croissance-bloquee-d-un-jeune-plant",
+  "domain": "03-jeunes-plants",
+  "title": { "fr": "Croissance bloquée d'un jeune plant" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras où chercher quand un jeune plant ne grandit plus, sans deviner la cause." },
+  "brief": { "fr": "Page carrefour du chapitre Semer et lancer les plants : elle renvoie vers les causes avec leurs pages et vers Plant Doctor « Plant qui ne grandit plus » (même sujet pour un plant plus grand), sans classer les causes ni donner un diagnostic plus sûr que les sources. Sources lues le 2026-12-05 : UMD « Stunted growth of vegetable seedlings » (sécheresse, vents soutenus, sol gorgé d'eau, mauvais plants, températures extrêmes, sol tassé ; engrais soluble équilibré après la levée ou le repiquage ; croissance freinée = moins de feuillage et de fruits), UMN fiche de diagnostic piment (plant petit alors que les voisins sont sains : virus ; aucun soin donné dans la fiche), UMN Starting seeds (feuilles brûlées par soleil ou vent ; pas d'engrais avant plusieurs vraies feuilles ; quart de force), Cornell (plants non endurcis : arrêt d'environ une semaine), UNL (l'endurcissement ralentit la croissance), UMass (piment : températures de croissance de pépinière, plant trop endurci repart lentement), Purdue (plantes d'intérieur : pot trop petit sèche vite, racines visibles : rempoter, pot de taille juste au-dessus), PSU (fonte des semis, effondrement : autre problème que l'arrêt de pousse). Aucune source lue ne classe les causes par fréquence ni ne les départage à l'œil : l'ordre des écrans suit la facilité de contrôle (même choix que Plant Doctor) et le texte le dit. Pas d'image libre : picto." },
+  "body": [],
+  "related": [
+    "plant-qui-ne-grandit-plus",
+    "eviter-les-plantules-qui-filent",
+    "temperature-ideale-du-piment",
+    "terreau-qui-reste-mouille",
+    "le-test-du-doigt",
+    "arroser-une-plantule",
+    "quand-rempoter",
+    "rempoter-sans-stresser-la-plante",
+    "nourrir-une-plantule",
+    "quand-commencer-l-engrais",
+    "acclimater-au-soleil",
+    "acclimater-au-vent",
+    "endurcir-un-plant",
+    "racines-brunes"
+  ],
+  "tags": ["jeune plant", "croissance bloquée", "diagnostic", "plantule"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": { "fr": "Ce que tu vois" },
+      "text": { "fr": "Ton jeune plant ne grandit plus, ou très lentement. Plusieurs causes sont possibles : on ne peut pas être sûr de la bonne en le regardant seulement." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la sécheresse, les vents soutenus, un sol gorgé d'eau, de mauvais plants, les températures extrêmes et un sol tassé, argileux peuvent tous freiner de jeunes plants ou plants repiqués. La même fiche dit que, si la croissance est freinée de façon marquée à un moment, le plant donne moins de feuillage et de fruits, et de moins bonne qualité. Aucune source lue ne donne la fréquence de ces causes ni de moyen sûr de les départager à l'œil : l'ordre des écrans suit seulement la facilité de contrôle. La fiche porte sur les plants de légumes en général. Un plant plus grand : voir « Plant qui ne grandit plus »." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pause-normale",
+      "icon": "hourglass",
+      "title": { "fr": "Une pause après un changement" },
+      "text": { "fr": "Après une sortie dehors, un plant peut s'arrêter environ une semaine, puis repartir. Regarde-le chaque jour : s'il reste arrêté plus longtemps, cherche une autre cause." },
+      "details": {
+        "text": { "fr": "Cornell : des plants de tomate et de piment mis en plein champ sans endurcissement ont arrêté de pousser, avec des feuilles blanchies puis brunies, et ont repris environ une semaine plus tard ; ce résultat vient d'essais de plein champ sur plants de serre, pas de plants en pot. Nebraska : l'endurcissement ralentit la croissance. Massachusetts, guide pour les pépiniéristes de piments : un plant trop endurci reprend lentement, et le rendement peut baisser. « S'il reste arrêté plus longtemps » est une prudence de la page : aucune source lue ne donne de durée limite." },
+        "sources": [
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "thermometer",
+      "title": { "fr": "Le froid ou la chaleur" },
+      "text": { "fr": "Un jeune plant trop froid, ou trop chaud, pousse mal. Regarde où il vit et lis la page sur la température idéale du piment." },
+      "details": {
+        "text": { "fr": "Maryland : les températures extrêmes font partie des causes de plants rabougris. Massachusetts, guide pour pépiniéristes : le piment aime la chaleur et les plantules se développent bien à 75 °F le jour et 65 °F la nuit (environ 24 °C et 18 °C). Ces repères sont ceux de pépinières et d'autres pages donnent d'autres plages : la page « Température idéale du piment » les compare. Aucune fiche lue ne dit à partir de quel froid un jeune plant s'arrête." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "UMass Extension, New England Vegetable Management Guide, Pepper", "url": "https://nevegetable.org/crops/pepper", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": { "fr": "L'eau : trop ou pas assez" },
+      "text": { "fr": "Un terreau très sec, ou resté mouillé, freine la pousse. Touche-le du doigt : voir « Le test du doigt » et « Terreau qui reste mouillé »." },
+      "details": {
+        "text": { "fr": "Maryland : la sécheresse et un sol gorgé d'eau freinent de jeunes plants ; garder le sol régulièrement humide. Penn State : l'excès d'eau et l'air très humide favorisent la fonte des semis, où le pied pourrit au ras du sol et la plantule s'effondre : c'est un autre problème que l'arrêt de pousse, voir « Arroser une plantule ». Aucune fiche lue ne donne de quantité d'eau ni d'intervalle pour un jeune piment." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "Penn State Extension, Safeguard your seedlings from damping-off (2026)", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-pot",
+      "icon": "pot",
+      "title": { "fr": "Le pot et les racines" },
+      "text": { "fr": "Un pot trop petit sèche vite, un pot trop grand garde trop d'eau. Si beaucoup de racines se voient quand on sort le plant, rempote-le dans un pot un peu plus grand." },
+      "details": {
+        "text": { "fr": "Purdue (conseils pour les plantes d'intérieur, pas pour le piment) : un pot trop petit laisse peu de place et sèche vite, un pot trop grand garde trop d'eau et manque d'air ; si beaucoup de racines se voient, il est temps de rempoter dans la taille juste au-dessus. Maryland : à l'achat, éviter les plants dont les racines sont brunes et tournent au fond du godet. La page « Rempoter sans stresser la plante » donne les gestes ; « Quand rempoter » dit les signes." },
+        "sources": [
+          { "label": "Purdue (Indiana Yard and Garden), Match plant to proper container", "url": "https://www.purdue.edu/hla/sites/yardandgarden/match-plant-to-proper-container/", "grade": "B" },
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-nourriture",
+      "icon": "flask",
+      "title": { "fr": "Pas d'engrais trop vite" },
+      "text": { "fr": "Avant d'ajouter de l'engrais, regarde le froid, l'eau et le pot. Pour nourrir un jeune plant, lis « Nourrir une plantule » : un engrais doux, jamais trop fort." },
+      "details": {
+        "text": { "fr": "Les sources ne s'accordent pas sur le moment : Maryland conseille un engrais soluble équilibré après la levée ou le repiquage, sans dose ; Minnesota dit d'attendre plusieurs vraies feuilles et, pour un mélange sans terre, de donner un engrais à un quart de force une fois par semaine. La page « Quand commencer l'engrais ? » compare ces repères. Aucune source lue ne dit qu'un manque de nourriture arrête un jeune piment plus souvent qu'une autre cause : « regarde d'abord » est une prudence, pour ne pas ajouter d'engrais à un plant qui a froid ou soif." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "vent-et-soleil",
+      "icon": "sun",
+      "title": { "fr": "Le vent et le soleil" },
+      "text": { "fr": "Un plant sorti trop vite peut s'arrêter à cause du vent ou du soleil. Voir « Acclimater au soleil » et « Acclimater au vent »." },
+      "details": {
+        "text": { "fr": "Maryland : des vents soutenus font partie des causes de plants rabougris. Minnesota : des plants jamais habitués au dehors peuvent avoir les feuilles brûlées par le soleil ou le vent, voire flétrir et mourir. Les pages d'acclimatation donnent le geste progressif ; la page « Endurcir un plant » donne le calendrier d'ensemble." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "University of Minnesota Extension, Starting seeds indoors (2026)", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "un-seul-petit",
+      "icon": "shield",
+      "title": { "fr": "Un seul plant reste petit" },
+      "text": { "fr": "Si un seul plant est petit alors que ses voisins vont bien, un virus (une maladie de la plante) est possible. Demande un avis à une pépinière, avec une photo." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (fiche de diagnostic du piment) : les virus (de la mosaïque du concombre, Y de la pomme de terre, de la maladie bronzée de la tomate, et d'autres) donnent des plants petits alors que les voisins ont l'air sains et hauts ; la fiche lue ne donne pas de soin. Aucune source lue ne dit si les autres plants risquent d'être touchés. Demander l'avis d'une pépinière est une prudence de la page, pas un fait lu. Un plant acheté qui était déjà petit peut aussi être un mauvais plant (Maryland)." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Pepper: stunted plant (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/plantstunted.html", "grade": "B" },
+          { "label": "University of Maryland Extension, Stunted growth of vegetable seedlings (2023)", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
