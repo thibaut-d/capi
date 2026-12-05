@@ -47,7 +47,7 @@
         "fr": "Quand rentrer le plant ?"
       },
       "text": {
-        "fr": "Regarde la nuit annoncée, pas la date. Quand elle descend sous 10 °C, mets le plant à l'abri : voir « Température minimale »."
+        "fr": "Regarde la nuit annoncée, pas la date : sous 10 °C, rentre le plant à l'abri du gel, ou sous 12 °C pour être tranquille. Si un gel est annoncé, rentre-le tout de suite : voir « Premières gelées »."
       },
       "block": {
         "kind": "callout",
@@ -57,7 +57,7 @@
       },
       "details": {
         "text": {
-          "fr": "Le seuil de 10 °C est celui de « Température minimale » et de « Quand sortir les plants ». Les guides de cultivateurs donnent des repères proches, sans mesure. Pepper Geek (E) : commencer quand les nuits tombent vers 7 °C (milieu des 40 °F), le plus tard possible pour finir de mûrir les derniers fruits, et rentrer les pots au garage ou à la remise les nuits froides. The Chilli King (E) : après la récolte et avant le premier gel dur, quand les jours restent sous environ 10 °C et les nuits vers 10 °C ; trop tôt, le plant repart en croissance et dépense son énergie en feuilles. Pepperworld (D) : quand les températures d'automne restent durablement sous 10 °C. Les trois guides ne se contredisent pas : le plus tard possible, mais à l'abri du gel. Penn State (B) dit de suivre les prévisions et les minimales de la nuit plutôt que le calendrier, et de ne pas attendre le premier gel ; Illinois (B) commence sous 55 °F (environ 13 °C) en continu : ces deux fiches parlent de plantes d'intérieur tropicales, pas du piment, d'où leurs seuils plus hauts. Aucune page lue ne donne la température où un piment meurt : voir « Premières gelées ». Le pot lourd à porter à deux est une prudence de la page, sans source."
+          "fr": "Le seuil de 10 °C est celui de « Température minimale » et de « Quand sortir les plants ». Les guides de cultivateurs donnent des repères proches, sans mesure. Pepper Geek (E) : commencer quand les nuits tombent vers 7 °C (milieu des 40 °F), le plus tard possible pour finir de mûrir les derniers fruits, et rentrer les pots au garage ou à la remise les nuits froides. The Chilli King (E) : après la récolte et avant le premier gel dur, quand les jours restent sous environ 10 °C et les nuits vers 10 °C. Trop tôt, le plant repart en croissance et dépense son énergie en feuilles. Pepperworld (D) : quand les températures d'automne restent durablement sous 10 °C. Les trois guides ne se contredisent pas : le plus tard possible, mais à l'abri du gel. Penn State (B) dit de suivre les prévisions et les minimales de la nuit plutôt que le calendrier, et de ne pas attendre le premier gel ; Illinois (B) commence sous 55 °F (environ 13 °C) en continu : ces deux fiches parlent de plantes d'intérieur tropicales, pas du piment, d'où leurs seuils plus hauts. Aucune page lue ne donne la température où un piment meurt : voir « Premières gelées ». Le pot lourd à porter à deux est une prudence de la page, sans source. Aucune source lue ne dit à quelle nuit rentrer un piment installé : 10 °C est le seuil des pages voisines, 12 °C une prudence tirée de la RHS (voir « Température minimale »)."
         },
         "sources": [
           {
@@ -89,6 +89,53 @@
       }
     },
     {
+      "id": "moins-de-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Dedans, moins de lumière"
+      },
+      "text": {
+        "fr": "Dedans, il y a moins de lumière : le plant peut jaunir et perdre des feuilles, souvent sans gravité, mais regarde-le pour les bêtes. Si tu peux, mets-le à l'ombre une à deux semaines avant de rentrer."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (B) : réduire peu à peu la lumière une à deux semaines avant d'entrer. Un peu de jaunissement ou de chute de feuilles après la rentrée est normal. L'adaptation peut prendre un à deux mois. Illinois (B) : mettre la plante à l'ombre une semaine, puis la rentrer un jour ou deux, en allongeant peu à peu. Ask Extension (C) : rentrer les plants la nuit seulement, puis de plus en plus longtemps sur deux semaines. Pour le piment, Pepper Geek (E), The Chilli King (E) et Pepperworld (D) disent que perdre ses feuilles en hiver est normal. Ces fiches d'extension parlent de plantes d'intérieur, pas du piment. Pour la lumière dedans : « Lumière et arrosage en hiver »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Before the first frost: bringing your plants indoors for winter",
+            "url": "https://extension.psu.edu/before-the-first-frost-bringing-your-plants-indoors-for-winter",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Tips for moving houseplants indoors and overwinter care (2022)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Bringing plants indoors for winter (n° 920266)",
+            "url": "https://ask.extension.org/kb/faq.php?id=920266",
+            "grade": "C"
+          },
+          {
+            "label": "Pepper Geek, Overwintering pepper plants",
+            "url": "https://peppergeek.com/overwintering-pepper-plants/",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, How to over-winter chilli plants",
+            "url": "https://www.thechilliking.com/growing/over-wintering/",
+            "grade": "E"
+          },
+          {
+            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
+            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
       "id": "fruits",
       "icon": "basket",
       "title": {
@@ -112,7 +159,7 @@
       },
       "details": {
         "text": {
-          "fr": "Pepper Geek (E) : retirer tous les fruits restants. Pepperworld (D) : récolter tous les fruits. The Chilli King (E) : retirer les fruits et essayer de mûrir les fruits verts hors du plant. OSU Extension (B, jardiniers du comté de Klamath) : en hiver, les jours sont trop courts pour mûrir des fruits et il n'y a pas de pollinisateurs ; le but est seulement de garder les plants vivants. Pepper Geek note qu'avec une lampe et une pièce chaude un plant peut continuer à former des fruits, mais ne le conseille pas. Aucune étude lue ne compare un plant sans fruits et un plant avec fruits pour l'hivernage. Gants et mains lavées : prudence de la page (voir « Quand ne pas tailler ? »), sans source."
+          "fr": "Pepper Geek (E) : retirer tous les fruits restants. Pepperworld (D) : récolter tous les fruits. The Chilli King (E) : retirer les fruits et essayer de mûrir les fruits verts hors du plant. OSU Extension (B, jardiniers du comté de Klamath) : en hiver, les jours sont trop courts pour mûrir des fruits et il n'y a pas de pollinisateurs. Le but est seulement de garder les plants vivants. Pepper Geek note qu'avec une lampe et une pièce chaude un plant peut continuer à former des fruits, mais ne le conseille pas. Aucune étude lue ne compare un plant sans fruits et un plant avec fruits pour l'hivernage. Gants et mains lavées : prudence de la page (voir « Quand ne pas tailler ? »), sans source."
         },
         "sources": [
           {
@@ -166,7 +213,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State (B) : inspecter feuilles, tiges et terreau, signes d'insectes ou de maladie. Ask Extension (C, Ohio) : inspecter le plant, le terreau et les pots, y compris sous le bord et au fond du pot ; chercher pucerons, acariens, aleurodes, cochenilles, perce-oreilles et fourmis. Nebraska Extension (B) : aleurodes, acariens (points et toile), cochenilles farineuses, pucerons (miellat collant), moucherons du terreau ; dans la maison chaude, les insectes arrivés avec le plant peuvent se multiplier. Pepperworld (D) : chercher surtout pucerons et acariens (Spinnmilben). The Chilli King (E) : n'hiverner que des plants sans signe de bêtes ni de maladie. Les fiches d'extension parlent de plantes d'intérieur, pas du piment ; cochenilles et cochenilles farineuses n'ont pas de fiche ici. Fiches : Puceron, Tétranyque, Aleurode, Sciaride."
+          "fr": "Penn State (B) : inspecter feuilles, tiges et terreau, signes d'insectes ou de maladie. Ask Extension (C, Ohio) : inspecter le plant, le terreau et les pots, y compris sous le bord et au fond du pot. Chercher pucerons, acariens, aleurodes, cochenilles, perce-oreilles et fourmis. Nebraska Extension (B) : aleurodes, acariens (points et toile), cochenilles farineuses, pucerons (miellat collant), moucherons du terreau. Dans la maison chaude, les insectes arrivés avec le plant peuvent se multiplier. Pepperworld (D) : chercher surtout pucerons et acariens (Spinnmilben). The Chilli King (E) : n'hiverner que des plants sans signe de bêtes ni de maladie. Les fiches d'extension parlent de plantes d'intérieur, pas du piment. Cochenilles et cochenilles farineuses n'ont pas de fiche ici. Fiches : Puceron, Tétranyque, Aleurode, Sciaride."
         },
         "sources": [
           {
@@ -228,7 +275,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State (B) : un bon rinçage au jet de jardin enlève beaucoup de bêtes des feuilles et des tiges ; retirer et jeter feuilles envahies, abîmées ou malades ; laisser égoutter et sécher complètement avant de rentrer. Illinois (B) : le jet peut demander plusieurs essais ; une cochenille bien accrochée se gratte ou s'essuie avec une éponge. Les fiches Puceron et Aleurode (UC IPM, Colorado State, B) décrivent le jet pour une plante robuste, le matin, et conseillent d'essuyer plutôt les jeunes plants fragiles. Aucune de ces pages ne parle d'un piment hiverné. L'adulte pour couper et la lame propre sont des prudences de la page (voir « Hygiène du matériel »)."
+          "fr": "Penn State (B) : un bon rinçage au jet de jardin enlève beaucoup de bêtes des feuilles et des tiges. Retirer et jeter feuilles envahies, abîmées ou malades. Laisser égoutter et sécher complètement avant de rentrer. Illinois (B) : le jet peut demander plusieurs essais. Une cochenille bien accrochée se gratte ou s'essuie avec une éponge. Les fiches Puceron et Aleurode (UC IPM, Colorado State, B) décrivent le jet pour une plante robuste, le matin, et conseillent d'essuyer plutôt les jeunes plants fragiles. Aucune de ces pages ne parle d'un piment hiverné. L'adulte pour couper et la lame propre sont des prudences de la page (voir « Hygiène du matériel »)."
         },
         "sources": [
           {
@@ -251,13 +298,16 @@
         "fr": "Le terreau aussi"
       },
       "text": {
-        "fr": "Des bêtes se cachent dans le terreau. Plonger le pot jusqu'au bord dans de l'eau tiède, au moins 15 minutes, peut les faire sortir : laisse-le ensuite bien égoutter."
+        "fr": "Des bêtes se cachent dans le terreau. Des jardiniers trempent le pot 15 minutes dans l'eau tiède pour les faire sortir : on ne sait pas si c'est bon pour un piment, demande à un adulte."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Des fourmis dans le terreau : il faut rempoter, avec un adulte."
+            "fr": "Après un trempage, laisse égoutter jusqu'à ce que le pot ne goutte plus."
+          },
+          {
+            "fr": "Des fourmis dans le terreau : on peut rempoter, c'est-à-dire changer le plant de pot et de terreau, avec un adulte."
           },
           {
             "fr": "Certains cultivateurs lavent le terreau des racines pour l'hiver : voir « Hiverner un piment »."
@@ -266,7 +316,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State (B) : tremper les pots jusqu'au bord dans de l'eau tiède au moins 15 minutes aide à faire sortir les insectes cachés dans le terreau. Illinois (B) et Ask Extension (C) : rincer le pot à l'eau pour chasser les perce-oreilles et les fourmis ; si des fourmis sont dans le terreau, rempoter. Nebraska Extension (B) : rempoter peut éliminer moucherons et fourmis. Pepper Geek (E) : laver le terreau des racines au jet, replanter dans du terreau neuf en sac fermé ; trempage dans de l'eau savonneuse en option ; ce guide retire aussi toutes les feuilles. The Chilli King (E) : rempoter dans du terreau frais. Pepperworld (D) : que le terreau soit bien sec au moment de rentrer, ce qui s'oppose au trempage : aucune page lue ne dit lequel est plus sûr pour un piment. Aucune page lue ne teste un trempage sur un piment. Le détail des racines et du rempotage est dans « Hiverner un piment »."
+          "fr": "Penn State (B) : tremper les pots jusqu'au bord dans de l'eau tiède au moins 15 minutes aide à faire sortir les insectes cachés dans le terreau. Illinois (B) et Ask Extension (C) : rincer le pot à l'eau pour chasser les perce-oreilles et les fourmis. Si des fourmis sont dans le terreau, rempoter. Nebraska Extension (B) : rempoter peut éliminer moucherons et fourmis. Pepper Geek (E) : laver le terreau des racines au jet, replanter dans du terreau neuf en sac fermé. Trempage dans de l'eau savonneuse en option. Ce guide retire aussi toutes les feuilles. The Chilli King (E) : rempoter dans du terreau frais. Pepperworld (D) : que le terreau soit bien sec au moment de rentrer, ce qui s'oppose au trempage : aucune page lue ne dit lequel est plus sûr pour un piment. Aucune page lue ne teste un trempage sur un piment. Le détail des racines et du rempotage est dans « Hiverner un piment ». Le trempage vient de fiches pour plantes d'intérieur, pas du piment, et va à l'inverse du guide de piment qui veut un terreau bien sec en rentrant : d'où la réserve visible. Illinois dit « peut-être rempoter » pour les fourmis, d'où « on peut »."
         },
         "sources": [
           {
@@ -323,12 +373,15 @@
             "fr": "Un adulte met des gants et suit l'étiquette du produit."
           },
           {
-            "fr": "Teste d'abord sur quelques feuilles."
+            "fr": "Teste sur quelques feuilles et attends au moins un jour avant de traiter tout le plant."
           }
         ],
         "dont": [
           {
             "fr": "Ne mélange pas deux produits."
+          },
+          {
+            "fr": "Ne traite pas un plant qui manque d'eau."
           },
           {
             "fr": "Ne laisse pas le produit à portée des enfants."
@@ -337,7 +390,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State (B) : un savon insecticide ou une huile horticole prévus pour la plante et la bête, en suivant l'étiquette. Illinois (B) : pyréthrine, savons insecticides ou neem, en suivant l'étiquette ; jeter un plant très atteint peut être plus sage. Pepper Geek (E) : savon insecticide ou neem en option avant l'entrée. Pepperworld (D) : jus d'ail ou huile de neem, cités pour les pucerons. Aucune dose n'est donnée ici : les recettes maison et les doses de ces guides ne sont pas reprises. Les précautions (gants, adulte, ne pas mélanger, hors de portée des enfants) viennent de la page « Savon noir et savons insecticides » et de la prudence de bon sens."
+          "fr": "Penn State (B) : un savon insecticide ou une huile horticole prévus pour la plante et la bête, en suivant l'étiquette. Illinois (B) : pyréthrine, savons insecticides ou neem, en suivant l'étiquette. Jeter un plant très atteint peut être plus sage. Pepper Geek (E) : savon insecticide ou neem en option avant l'entrée. Pepperworld (D) : jus d'ail ou huile de neem, cités pour les pucerons. Aucune dose n'est donnée ici : les recettes maison et les doses de ces guides ne sont pas reprises. Les précautions (gants, adulte, ne pas mélanger, hors de portée des enfants) viennent de la page « Savon noir et savons insecticides » et de la prudence de bon sens. Le test, l'attente d'un jour et le plant assoiffé viennent de la page « Savon noir et savons insecticides »."
         },
         "sources": [
           {
@@ -370,7 +423,7 @@
         "fr": "À l'écart, quelques semaines"
       },
       "text": {
-        "fr": "Une fois rentré, garde le plant loin de tes autres plants pendant trois à quatre semaines. Les bêtes que tu n'as pas vues auront le temps de se montrer : voir « Mettre un nouveau plant en quarantaine »."
+        "fr": "Garde le plant à part au moins deux semaines, trois s'il rentre du dehors. Les bêtes que tu n'as pas vues auront le temps de se montrer : voir « Mettre un nouveau plant en quarantaine »."
       },
       "block": {
         "kind": "doDont",
@@ -379,7 +432,7 @@
             "fr": "Garde-le loin de tes semis et de tes jeunes plants."
           },
           {
-            "fr": "Regarde-le tous les 1 à 2 jours."
+            "fr": "Regarde-le souvent, au moins deux fois par semaine, et chaque jour si tu peux."
           }
         ],
         "dont": [
@@ -390,7 +443,7 @@
       },
       "details": {
         "text": {
-          "fr": "Penn State (B) et Illinois (B) : isoler les plantes rentrées trois à quatre semaines. Ask Extension (C) : trois semaines. Nebraska Extension (B) : plusieurs semaines, car les problèmes ne se voient pas tout de suite. « Mettre un nouveau plant en quarantaine » parle de deux semaines pour un plant neuf, repère de jardiniers : ici les fiches lues, pour des plantes d'intérieur rentrées de dehors, vont plus loin. Pepper Geek (E) : garder les plants d'hiver loin de la zone de semis et vérifier tous les 1 à 2 jours. Aucune page lue ne donne la durée sûre pour un piment."
+          "fr": "Penn State (B) et Illinois (B) : isoler les plantes rentrées trois à quatre semaines. Ask Extension (C) : trois semaines. Nebraska Extension (B) : plusieurs semaines, car les problèmes ne se voient pas tout de suite. Ces fiches parlent de plantes d'intérieur rentrées de dehors, pas du piment. Pour un plant neuf venu d'ailleurs, « Mettre un nouveau plant en quarantaine » compte au moins deux semaines : les deux pages disent la même chose. Fréquence du regard : la fiche Puceron conseille deux fois par semaine, et Pepper Geek (E) tous les 1 à 2 jours, en gardant les plants d'hiver loin de la zone de semis. Aucune page lue ne donne la durée sûre pour un piment."
         },
         "sources": [
           {
@@ -417,53 +470,6 @@
             "label": "Pepper Geek, Overwintering pepper plants",
             "url": "https://peppergeek.com/overwintering-pepper-plants/",
             "grade": "E"
-          }
-        ]
-      }
-    },
-    {
-      "id": "moins-de-lumiere",
-      "icon": "sun",
-      "title": {
-        "fr": "Moins de lumière, c'est normal"
-      },
-      "text": {
-        "fr": "Si tu peux, mets le plant à l'ombre une à deux semaines avant de rentrer. Dedans, il peut jaunir et perdre des feuilles : c'est normal."
-      },
-      "details": {
-        "text": {
-          "fr": "Penn State (B) : réduire peu à peu la lumière une à deux semaines avant d'entrer ; un peu de jaunissement ou de chute de feuilles après la rentrée est normal ; l'adaptation peut prendre un à deux mois. Illinois (B) : mettre la plante à l'ombre une semaine, puis la rentrer un jour ou deux, en allongeant peu à peu. Ask Extension (C) : rentrer les plants la nuit seulement, puis de plus en plus longtemps sur deux semaines. Pour le piment, Pepper Geek (E), The Chilli King (E) et Pepperworld (D) disent que perdre ses feuilles en hiver est normal. Ces fiches d'extension parlent de plantes d'intérieur, pas du piment. Pour la lumière dedans : « Lumière et arrosage en hiver »."
-        },
-        "sources": [
-          {
-            "label": "Penn State Extension, Before the first frost: bringing your plants indoors for winter",
-            "url": "https://extension.psu.edu/before-the-first-frost-bringing-your-plants-indoors-for-winter",
-            "grade": "B"
-          },
-          {
-            "label": "Illinois Extension, Tips for moving houseplants indoors and overwinter care (2022)",
-            "url": "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care",
-            "grade": "B"
-          },
-          {
-            "label": "Ask Extension, Bringing plants indoors for winter (n° 920266)",
-            "url": "https://ask.extension.org/kb/faq.php?id=920266",
-            "grade": "C"
-          },
-          {
-            "label": "Pepper Geek, Overwintering pepper plants",
-            "url": "https://peppergeek.com/overwintering-pepper-plants/",
-            "grade": "E"
-          },
-          {
-            "label": "The Chilli King, How to over-winter chilli plants",
-            "url": "https://www.thechilliking.com/growing/over-wintering/",
-            "grade": "E"
-          },
-          {
-            "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)",
-            "url": "https://pepperworld.com/chilipflanzen-ueberwintern/",
-            "grade": "D"
           }
         ]
       }
