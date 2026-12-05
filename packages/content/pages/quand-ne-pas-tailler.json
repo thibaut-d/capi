@@ -1,0 +1,155 @@
+{
+  "id": "quand-ne-pas-tailler",
+  "domain": "17-taille-et-conduite",
+  "title": { "fr": "Quand ne pas tailler ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître les moments où il vaut mieux laisser les ciseaux de côté." },
+  "brief": { "fr": "Page de la section Taille. Elle complète « Pourquoi tailler ? » et « Pincement » sans les répéter : les moments où on attend (saison courte, plant trop jeune, plant fragile, temps humide), les pousses du côté, les feuilles qui abritent les fruits, la sécurité. Aucune étude lue ne chiffre ces moments : presque tout vient de guides de cultivateurs (grades D et E) et de deux fiches d'universités. Les désaccords entre guides sont montrés dans les détails." },
+  "body": [],
+  "related": ["pourquoi-tailler", "pincement", "tuteurage", "hiverner-un-piment", "premieres-fleurs-les-garder-ou-les-retirer", "pas-assez-de-lumiere"],
+  "tags": ["taille", "pincement", "saison", "sécurité"],
+  "screens": [
+    {
+      "id": "rien-a-corriger",
+      "icon": "scissors",
+      "title": { "fr": "Quand laisser les ciseaux" },
+      "text": { "fr": "Un piment qui pousse bien n'a pas besoin de taille. Voici les moments où il vaut mieux attendre." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "La saison est courte, ou le semis est tardif" },
+          { "fr": "Le plant est trop jeune, ou déjà en boutons" },
+          { "fr": "Le plant vient d'être rempoté, ou il fait très chaud" },
+          { "fr": "Il pleut, ou les feuilles sont mouillées" },
+          { "fr": "Les fruits sont jeunes et au soleil" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : pincer le bout de la tige n'est en général pas nécessaire pour avoir une bonne récolte. Pepper Geek (grade E) : l'équipe ne taille pas souvent ses plants, seulement s'ils deviennent trop grands ou si une partie est malade ou morte. Les cinq moments de la liste viennent des écrans suivants, chacun avec ses sources. Aucune étude lue ne compare ces moments entre eux : l'ordre n'est pas un classement." },
+        "sources": [
+          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "saison-courte",
+      "icon": "hourglass",
+      "title": { "fr": "Quand la saison est courte" },
+      "text": { "fr": "Après une coupe, le plant met un moment à repartir. Si l'été est court ou le semis tardif, ce temps te manquera pour les fruits." },
+      "figure": { "value": "1 à 3", "unit": "semaines", "label": { "fr": "de retard après un pincement, selon des cultivateurs" } },
+      "details": {
+        "text": { "fr": "Chilli King (grade E, Royaume-Uni) : un retard de 1 à 3 semaines, et le pincement ne vaut probablement pas la peine pour les piments lents (habanero, naga, Reaper), les semis tardifs et les cultures sans chauffage. Pepper Geek (E) : un retard de 1 à 2 semaines, qui ne vaut pas la peine dans leur climat ; en climat froid, il déconseille l'étêtage. Epic Gardening (D) : le pincement retarde la récolte d'environ deux semaines et, en région fraîche, on peut préférer un rendement réduit ; son autre article propose de s'abstenir quand la saison chaude dure moins de trois mois, et de ne tailler qu'à la plantation et à la récolte. Sandia Seed (D) : l'étêtage peut ralentir la croissance au début et, en saison courte, retarder la récolte avant le gel. RHS (B) : pincer peut retarder la fructification. Université du Minnesota, réponse d'un expert (grade C, 2016) : l'expert n'a jamais entendu parler d'étêtage dans l'État, la saison y est courte et la récolte pourrait en pâtir ; la fiche officielle sur les poivrons n'en parle pas. En sens inverse, Aryal et coll. 2023 (résumé seul lu ; plein champ au Népal, un seul cultivar de piment annuum) : le plus de branches, de fruits et de rendement avec un pincement 30 jours après la plantation, comparé à 20 jours, 40 jours et à l'absence de pincement. Le résumé ne dit pas si la saison y était courte. Aucune source lue ne donne un nombre de jours de saison en dessous duquel il faut renoncer : ces avis viennent surtout de climats frais." },
+        "sources": [
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "E" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "D" },
+          { "label": "Epic Gardening, How to prune pepper plants to increase your harvest", "url": "https://www.epicgardening.com/prune-pepper-plants/", "grade": "D" },
+          { "label": "Sandia Seed, When to top pepper plants", "url": "https://www.sandiaseed.com/blogs/news/when-to-top-pepper-plants", "grade": "D" },
+          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Ask Extension (Université du Minnesota), Should I top off my pepper plants", "url": "https://ask.extension.org/kb/faq.php?id=333053", "grade": "C" },
+          { "label": "Aryal et coll. 2023, Effect of pinching on the growth and yield of chili, Turk. J. Agric. For. Sci.", "url": "https://doi.org/10.53663/turjfas.1359572", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "ni-trop-jeune-ni-trop-tard",
+      "icon": "plant",
+      "title": { "fr": "Ni trop jeune, ni trop tard" },
+      "text": { "fr": "Un semis de moins de quatre feuilles se laisse tranquille, dit un guide. Une fois les boutons de fleurs formés, pincer coupe déjà des fleurs." },
+      "details": {
+        "text": { "fr": "Epic Gardening (D) : éviter de tailler un semis de moins de quatre feuilles, car il est en train de rassembler ses ressources pour survivre. Chilli King (E) : attendre trois à cinq paires de vraies feuilles, 15 à 20 cm, avant les boutons ; trop tard, on coupe des boutons déjà en formation. Pepper Geek (E) : 15 à 20 cm environ, 4 à 6 semaines après la levée sous lampe. RHS (B) : vers 30 cm. Les repères ne sont donc pas d'accord, de 15 à 30 cm ; le seul point commun est de ne pas couper un tout jeune semis. Aryal et coll. 2023 (résumé) : le meilleur essai a pincé 30 jours après la plantation en plein champ, mieux que 20 jours, sans que le résumé dise que 20 jours est trop tôt. Pour le geste de pincer lui-même, voir « Pincement »." },
+        "sources": [
+          { "label": "Epic Gardening, How to prune pepper plants to increase your harvest", "url": "https://www.epicgardening.com/prune-pepper-plants/", "grade": "D" },
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "E" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" },
+          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Aryal et coll. 2023, Turk. J. Agric. For. Sci.", "url": "https://doi.org/10.53663/turjfas.1359572", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "plant-fragile",
+      "icon": "thermometer",
+      "title": { "fr": "Un plant fragile" },
+      "text": { "fr": "Après un rempotage ou pendant une grosse chaleur, attends : chaque coupe fatigue un peu plus le plant, dit un guide. Une feuille malade, elle, s'enlève." },
+      "details": {
+        "text": { "fr": "Beetliebe (grade D, allemand) : le bon moment est quand la plante pousse visiblement et semble stable ; après un rempotage ou pendant une canicule, il faut attendre, car toute intervention est un stress de plus. Un seul guide, et un autre dit le contraire : Epic Gardening (D) conseille de couper un peu au moment de planter pour atténuer le choc de la transplantation, tout en déconseillant une taille importante dans les étés frais et humides. Aucune étude lue ne tranche : « attends » est une prudence de la page, pas une règle lue. Retirer une feuille morte ou malade est conseillé par Pepper Geek (E) et par Savvy Gardening (D)." },
+        "sources": [
+          { "label": "Beetliebe, Chili-Pflanzen schneiden & richtig ausgeizen", "url": "https://www.beetliebe.de/blog/chili-ausgeizen/", "grade": "D" },
+          { "label": "Epic Gardening, How to prune pepper plants to increase your harvest", "url": "https://www.epicgardening.com/prune-pepper-plants/", "grade": "D" },
+          { "label": "Pepper Geek, Pruning pepper plants", "url": "https://peppergeek.com/pruning-pepper-plants/", "grade": "E" },
+          { "label": "Savvy Gardening, Should you prune pepper plants", "url": "https://savvygardening.com/pruning-pepper-plants/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "temps-humide",
+      "icon": "drop",
+      "title": { "fr": "Quand tout est mouillé" },
+      "text": { "fr": "Par prudence, coupe par temps sec, quand les feuilles sont sèches. Un guide explique que les champignons entrent par les coupes et aiment l'humidité." },
+      "details": {
+        "text": { "fr": "Savvy Gardening (grade D) : tailler un jour sec, sans pluie annoncée et plantes sèches, car les spores de champignons entrent par les plaies de taille et aiment l'humidité. C'est une affirmation d'un seul guide, sans mesure derrière, et aucune source plus solide n'a été lue : « par prudence » est donc dit dans le texte." },
+        "sources": [
+          { "label": "Savvy Gardening, Should you prune pepper plants", "url": "https://savvygardening.com/pruning-pepper-plants/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "pousses-du-cote",
+      "icon": "leaf",
+      "title": { "fr": "Les pousses du côté" },
+      "text": { "fr": "Sur un piment à petits fruits, ne retire pas les pousses du côté comme sur une tomate : elles portent des fleurs. Sur un gros poivron, des guides le font." },
+      "details": {
+        "text": { "fr": "Savvy Gardening (D) : ne PAS retirer les pousses d'aisselle des piments à petits fruits au port buissonnant ; les retirer sur les types à gros fruits (poivron, poblano) pour garder la forme naturelle en Y. Selbstversorger.de (D, allemand) : sur piment et poivron, les pousses du côté sont plus fructifères que chez d'autres légumes, le gain de récolte est incertain, l'effet n'est pas prouvé et on perd la forme buissonnante ; il préfère une taille d'ensemble. Epic Gardening (D) : les variétés naturellement buissonnantes ne se taillent que pour la forme. Aucune étude lue ne mesure l'effet de retirer ces pousses sur la récolte du piment." },
+        "sources": [
+          { "label": "Savvy Gardening, Should you prune pepper plants", "url": "https://savvygardening.com/pruning-pepper-plants/", "grade": "D" },
+          { "label": "Selbstversorger.de, Paprika und Chili richtig ausgeizen", "url": "https://www.selbstversorger.de/paprika-chili-ausgeizen/", "grade": "D" },
+          { "label": "Epic Gardening, How to prune pepper plants to increase your harvest", "url": "https://www.epicgardening.com/prune-pepper-plants/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "feuilles-qui-abritent",
+      "icon": "sun",
+      "title": { "fr": "Les feuilles qui font de l'ombre" },
+      "text": { "fr": "La peau d'un jeune fruit est fragile : le plein soleil peut la brûler. Par prudence, ne dégage pas les fruits tant qu'ils sont jeunes." },
+      "details": {
+        "text": { "fr": "Pepper Geek (E, article sur le coup de soleil) : les jeunes feuilles et surtout les fruits en formation sont fragiles ; la peau peu développée d'un jeune fruit ne supporte pas le plein soleil chez beaucoup de variétés ; beaucoup de variétés pendent à l'ombre de leur feuillage. Le guide ne parle pas de taille : relier le coup de soleil au fait d'enlever des feuilles est une déduction de la page, d'où « par prudence ». Savvy Gardening (D) fait l'inverse en fin de saison : enlever les feuilles au-dessus des fruits pour hâter la couleur, et étêter 3 à 4 semaines avant le gel prévu. Epic Gardening (D) : ne jamais enlever plus d'un tiers des feuilles. Les deux conseils peuvent être justes à des moments différents ; aucune étude lue ne les compare." },
+        "sources": [
+          { "label": "Pepper Geek, Sunscald on peppers", "url": "https://peppergeek.com/sunscald-peppers/", "grade": "E" },
+          { "label": "Savvy Gardening, Should you prune pepper plants", "url": "https://savvygardening.com/pruning-pepper-plants/", "grade": "D" },
+          { "label": "Epic Gardening, How to prune pepper plants to increase your harvest", "url": "https://www.epicgardening.com/prune-pepper-plants/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "outils-et-securite",
+      "icon": "glove",
+      "title": { "fr": "Si tu coupes : sécurité" },
+      "text": { "fr": "Des ciseaux ou un sécateur coupent net et blessent : demande à un adulte. Nettoie la lame avant de couper." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Fais-toi aider par un adulte pour les outils coupants." },
+          { "fr": "Nettoie la lame avant, et entre deux plants." },
+          { "fr": "Mets des gants si le plant porte des piments forts, puis lave-toi les mains." },
+          { "fr": "Jette les feuilles malades à la poubelle." }
+        ],
+        "dont": [
+          { "fr": "Ne te frotte pas les yeux après avoir touché des piments forts." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Savvy Gardening (D) : toujours des outils propres, car une maladie peut passer d'un plant à l'autre par la lame ; jeter les feuilles malades à la poubelle plutôt qu'au compost ; mettre des gants si l'on fume, car le virus de la mosaïque du tabac peut passer des mains aux plaies de taille. Epic Gardening et Chilli King (D, E) : des ciseaux propres. Les gants pour les piments forts et l'aide d'un adulte sont des prudences de la page, aucune source lue n'en dit la nécessité pour couper des feuilles. Chilli King dit d'essuyer la lame avec un produit ménager dilué ou de l'alcool, et Pepper Geek d'utiliser des ciseaux propres et bien aiguisés. Aucun produit ni aucune dose n'est donné ici : aucune dose n'a été lue dans une source solide." },
+        "sources": [
+          { "label": "Savvy Gardening, Should you prune pepper plants", "url": "https://savvygardening.com/pruning-pepper-plants/", "grade": "D" },
+          { "label": "Epic Gardening, How to pinch your pepper plants for a better crop", "url": "https://www.epicgardening.com/pinch-pepper-plants/", "grade": "D" },
+          { "label": "The Chilli King, How to pinch out chilli plants", "url": "https://www.thechilliking.com/how-to-pinch-out-chilli-plants/", "grade": "E" }
+        ]
+      }
+    }
+  ]
+}

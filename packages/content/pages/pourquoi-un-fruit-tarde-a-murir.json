@@ -1,0 +1,120 @@
+{
+  "id": "pourquoi-un-fruit-tarde-a-murir",
+  "domain": "19-fructification-et-maturation",
+  "title": { "fr": "Pourquoi un fruit tarde à mûrir" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu connaîtras les causes possibles d'un fruit lent, chacune avec la page qui l'explique." },
+  "brief": { "fr": "Page explicative : une cause par écran, avec renvoi vers la page de la cause. Elle ne diagnostique pas et ne répète pas « Fruits qui ne mûrissent pas » (Plant Doctor), qui donne l'ordre de vérification. Aucun classement par fréquence : aucune source lue n'en donne. Sources lues : deux fiches de NMSU, une de l'OSU, une réponse d'expert de l'Université du Maryland (grade C), une étude sur la lumière rouge (grade A). Aucune étude lue sur la charge en fruits et la vitesse de maturation. Pas de nom de mois." },
+  "body": [],
+  "related": ["maturation", "fruits-qui-ne-murissent-pas", "croissance-du-fruit", "temperature-minimale", "temperature-ideale-du-piment", "stress-du-a-la-chaleur", "pas-assez-de-lumiere", "quand-arroser", "azote", "que-faire-des-fruits-verts-en-fin-de-saison", "premieres-gelees", "reconnaitre-un-piment-mur"],
+  "tags": ["fruit", "maturation", "causes", "retard"],
+  "screens": [
+    {
+      "id": "pas-un-classement",
+      "icon": "hourglass",
+      "title": { "fr": "Un fruit lent n'est pas malade" },
+      "text": { "fr": "Un piment met des semaines à mûrir, et plus encore quand les conditions ne sont pas bonnes. Voici les causes connues : aucune n'est plus fréquente qu'une autre, on ne sait pas." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'un expert, grade C) : la lumière insuffisante ou la plantation serrée, la chaleur et la sécheresse, une variété lente et la charge en fruits sont cités, sans chiffre ni ordre. Aucune source lue ne classe ces causes par fréquence : l'ordre des écrans suit celui des pages liées, pas une probabilité. Combien de temps est normal : « Maturation ». Pour chercher la cause sur ton plant, dans l'ordre le plus simple à contrôler : « Fruits qui ne mûrissent pas »." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "la-variete",
+      "icon": "heritage",
+      "title": { "fr": "Une variété lente" },
+      "text": { "fr": "Certaines variétés mettent plus de jours que d'autres. Regarde la durée annoncée pour la tienne avant de t'inquiéter : voir « Maturation »." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert, C) : les variétés à longue durée avant récolte ou lentes à mûrir retardent les fruits. OSU EC 1227 : consulter les jours avant la récolte du sachet pour choisir selon la durée de la saison. WSU (fiche en brouillon, C) : 60 à 90 jours avant la récolte, jusqu'à 150 pour les piments les plus forts. Les durées lues par espèce sont dans « Maturation » ; aucune ne vaut pour une variété précise." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" },
+          { "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon", "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "snowflake",
+      "title": { "fr": "Le froid" },
+      "text": { "fr": "Quand il fait frais, le fruit peut mettre 15 à 20 jours de plus à mûrir. Voir « Température minimale »." },
+      "figure": { "value": "15 à 20", "unit": "jours", "label": { "fr": "de plus quand le temps est frais, d'après une fiche d'université" } },
+      "details": {
+        "text": { "fr": "OSU EC 1227 : dans beaucoup de régions, les températures de jour et de nuit sont si basses que le fruit peut mettre 15 à 20 jours de plus à mûrir. NMSU H-240 : le temps frais retarde la maturité. Ces fiches parlent de jardins et de champs ; elles ne donnent pas de température précise, et aucune source lue n'en donne pour un piment en pot." },
+        "sources": [
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "heat",
+      "title": { "fr": "Une très forte chaleur" },
+      "text": { "fr": "Au-dessus d'environ 35 °C, des fruits peuvent cesser de se former. Des jardiniers du Maryland voient la récolte arriver plus tard en plein été (voir « Stress dû à la chaleur »)." },
+      "details": {
+        "text": { "fr": "NMSU H-230 (piments de champ du Nouveau-Mexique) : la nouaison peut se bloquer au-dessus d'environ 35 °C (95 °F) quand plusieurs fleurs sont déjà nouées. Université du Maryland (réponse d'expert, C) : la chaleur est un stress qui retarde la maturation, et la fructification est freinée en plein été par les fortes températures du jour et de la soirée, avec l'essentiel de la récolte plus tard ; c'est une observation de jardiniers du Maryland, pas une règle pour tous les climats. Aucune source lue ne donne la température qui ralentit la coloration d'un fruit déjà formé." },
+        "sources": [
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" },
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-et-l-azote",
+      "icon": "droplet",
+      "title": { "fr": "L'eau et l'azote" },
+      "text": { "fr": "Les avis sur l'eau se contredisent : un manque d'eau retarde, dit un expert, mais arroser moins en fin de saison aide les fruits à colorer, dit une fiche. Trop d'azote, l'engrais des feuilles, retarde aussi par temps humide." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert, C) : la sécheresse est un stress qui retarde la maturation. NMSU H-230 (champs de piments du Nouveau-Mexique, irrigués) : diminuer la fréquence d'irrigation en fin de saison favorise la maturation et la couleur ; en cas de forte pluie et d'humidité, un excès d'azote retarde la maturité et donne des fruits gonflés d'eau, tardifs, avec plus de risque de pourriture. Les deux conseils ne portent pas sur la même situation : l'un est un stress de la plante, l'autre un réglage d'irrigation en champ, et aucun n'a été testé en pot. Voir « Quand arroser ? » et « Azote »." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "lumiere-et-place",
+      "icon": "sun",
+      "title": { "fr": "Lumière et place" },
+      "text": { "fr": "Un plant à l'ombre ou serré contre ses voisins peut mûrir plus tard, dit un expert, sans dire combien de lumière il faut (voir « Pas assez de lumière »)." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert, C) : une lumière insuffisante ou une plantation serrée figurent parmi les causes ; aucun chiffre. Mao et coll. 2025 (Frontiers in Plant Science, un piment annuum 'Zunla-1', serre à 25 °C) : des fruits verts à 30 jours après la fleur, éclairés 4, 8 ou 16 jours en lumière rouge, ont changé de couleur plus vite et accumulé plus de capsanthine (le pigment rouge) qu'en lumière blanche. Cette étude compare deux couleurs de lampe sur un fruit déjà vert, pas un plant éclairé trop peu : elle ne dit pas qu'un manque de lumière retarde le fruit." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "Mao et coll. 2025, Red LED light accelerates capsanthin accumulation and fruit ripening in pre-harvest pepper, Front. Plant Sci. 16 : 1680730 (CC BY 4.0)", "url": "https://doi.org/10.3389/fpls.2025.1680730", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "beaucoup-de-fruits",
+      "icon": "basket",
+      "title": { "fr": "Beaucoup de fruits à la fois" },
+      "text": { "fr": "Un plant très chargé peut mûrir plus lentement, dit un expert : retirer des fruits peut aider, sans dire combien. On ne sait pas de combien ça change." },
+      "details": {
+        "text": { "fr": "Université du Maryland (réponse d'expert, C) : réduire le nombre total de fruits sur le plant pourrait hâter la maturation ; aucune quantité. Marcelis et coll. 2004 (poivron doux, serre, un cultivar) : plus on garde de fruits, plus les fleurs suivantes avortent ; cette étude porte sur la chute des fleurs, pas sur la couleur du fruit. Aucune étude lue ne chiffre l'effet de la charge sur la vitesse de maturation d'un piment." },
+        "sources": [
+          { "label": "Ask Extension (Université du Maryland), Peppers that stay green", "url": "https://ask.extension.org/kb/faq.php?id=923572", "grade": "C" },
+          { "label": "Marcelis et coll. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "la-saison-finit",
+      "icon": "calendar",
+      "title": { "fr": "La saison est trop courte" },
+      "text": { "fr": "Un fruit vert peut ne pas avoir le temps de finir avant le gel (voir « Que faire des fruits verts en fin de saison ? » et « Premières gelées »)." },
+      "details": {
+        "text": { "fr": "OSU EC 1227 : certaines variétés ne conviennent pas là où la saison sans gel dure moins de 120 jours ; sinon, il faut prolonger la saison (voiles, paillage plastique, serre). NMSU H-230 : dans les régions à saison plus courte, il peut y avoir peu ou pas de piments rouges à récolter sans variété précoce ; le rouge demande environ 45 jours de plus que le vert. Ces avis viennent de jardins et de champs, pas de pots rentrés à l'abri." },
+        "sources": [
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" },
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

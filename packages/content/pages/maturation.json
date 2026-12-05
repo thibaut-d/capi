@@ -1,0 +1,136 @@
+{
+  "id": "maturation",
+  "domain": "19-fructification-et-maturation",
+  "title": { "fr": "Maturation" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras combien de temps met un piment pour passer de la fleur au fruit mûr, et pourquoi ça varie." },
+  "brief": { "fr": "Page explicative de la section Fruits. Durées lues : deux fiches de NMSU, une de l'OSU, quatre études (trois espèces, serre ou champ). Aucune durée lue pour baccatum ni pubescens. Aucune étude lue sur l'effet de la chaleur sur la vitesse de maturation d'un piment sur le plant : seulement des fiches d'universités (froid +15 à 20 jours). La page de diagnostic « Fruits qui ne mûrissent pas » (Plant Doctor) traite les causes : ici on n'explique que le temps. Pas de nom de mois." },
+  "body": [],
+  "related": ["croissance-du-fruit", "de-la-fleur-au-fruit", "pourquoi-un-fruit-tarde-a-murir", "fruits-qui-ne-murissent-pas", "reconnaitre-un-piment-mur", "vert-ou-mur", "temperature-ideale-du-piment", "annuum", "chinense", "frutescens", "baccatum", "pubescens", "nouaison"],
+  "tags": ["fruit", "maturation", "couleur", "durée", "espèces"],
+  "screens": [
+    {
+      "id": "vert-puis-couleur",
+      "icon": "fruit",
+      "image": "guide/plant-doctor/fruits-qui-ne-murissent-pas/jalapenos-maturation.webp",
+      "title": { "fr": "Vert d'abord, couleur ensuite" },
+      "text": { "fr": "Un piment grossit d'abord, tout vert. Quand il a sa taille, il change de couleur peu à peu jusqu'à sa couleur finale." },
+      "details": {
+        "text": { "fr": "Hou et coll. 2018 (piment Capsicum frutescens, une variété chinoise, en serre) : le fruit passe par six stades, du petit vert au grand vert, puis le début de coloration, le brun et le rouge complet. NMSU H-240 : laissé sur le plant, le fruit peut devenir rouge, jaune, orange ou brun à maturité, selon la variété. Photo : trois jalapeños cueillis (Conrads, Commons, CC BY-SA 4.0), du vert au rouge séché ; elle ne montre pas la maturation sur le plant." },
+        "sources": [
+          { "label": "Hou et coll. 2018, Characterization of the hot pepper (Capsicum frutescens) fruit ripening regulated by ethylene and ABA, BMC Plant Biol. 18 : 303 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/", "grade": "A" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/", "grade": "B" },
+          { "label": "Wikimedia Commons, Jalapeño Peppers - levels of ripening.JPG (Conrads, CC BY-SA 4.0)", "url": "https://commons.wikimedia.org/wiki/File:Jalape%C3%B1o_Peppers_-_levels_of_ripening.JPG", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "un-exemple",
+      "icon": "calendar",
+      "title": { "fr": "Un exemple, semaine par semaine" },
+      "text": { "fr": "Pour un petit piment étudié en serre chaude, il a fallu environ six semaines après l'ouverture de la fleur. D'autres piments mettent plus longtemps." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Semaine 1 : un tout petit fruit vert." },
+          { "fr": "Semaine 3 : un grand fruit vert." },
+          { "fr": "Semaine 4 : le fruit commence à colorer." },
+          { "fr": "Semaine 5 : il devient brun." },
+          { "fr": "Semaine 6 : il est rouge." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Hou et coll. 2018 : variété 'Chaotianjiao 6' (Capsicum frutescens), serre à 25-35 °C et 70 à 90 % d'humidité de l'air, 400 fleurs marquées à l'ouverture sur 50 plants ; six stades relevés à 1, 2, 3, 4, 5 et 6 semaines après la fleur : petit vert, vert moyen, grand vert (3 semaines), début de coloration (4), brun (5), rouge complet (6). Fayos et coll. 2017 (Malagueta, C. frutescens, serre à température et humidité contrôlées) : des fruits cueillis à 12, 19, 26, 33 jours restent verts, à 40 jours ils sont vert et rouge, à 47 jours rouges ; les jours sont comptés depuis le début du développement du fruit. Deux variétés d'une même espèce, en serre chaude : un seul type de petit piment, pas une règle pour les autres." },
+        "sources": [
+          { "label": "Hou et coll. 2018, BMC Plant Biol. 18 : 303 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/", "grade": "A" },
+          { "label": "Fayos et coll. 2017, Ontogenetic variation of individual and total capsaicinoids in Malagueta peppers during fruit maturation, Molecules 22 : 736 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "selon-l-espece",
+      "icon": "species",
+      "title": { "fr": "Selon l'espèce" },
+      "text": { "fr": "Selon des essais, un fruit colore ou mûrit entre 35 et 60 jours après la fleur. Ce sont des cas précis : ne les prends pas pour une règle." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Annuum, lignées d'essai en serre : couleur qui débute vers 40 jours, mûr à 60 jours" },
+          { "fr": "Frutescens, deux variétés en serre : rouge vers 42 à 47 jours" },
+          { "fr": "Chinense, plein champ : couleur qui débute entre 35 et 45 jours" },
+          { "fr": "Chinense, habanero en serre : fruit mûr à 60 jours" },
+          { "fr": "Baccatum, pubescens : aucune durée lue" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Kovács et coll. 2022 (Antioxidants, Capsicum annuum, lignées issues du cultivar 'Soroksári', presque toutes non piquantes, en serre) : échantillons à 20 et 30 jours (vert), 40 jours (début de coloration) et 60 jours (pleine maturité biologique) après la fleur ; ce sont les jours de prélèvement choisis, pas forcément le premier jour mûr. Hou 2018 et Fayos 2017 (frutescens) : voir l'écran précédent, 42 jours (six semaines après la fleur) et 47 jours depuis le début du développement. Étude PLoS One 2016 (plein champ, Inde, Bhut Jolokia et autres chinense) : stade de coloration à 35-45 jours après la fleur chez les chinense, 20 jours pour le stade vert ; aucun nombre de jours pour le stade mûr. Étude Plant Journal 2026 (habanero et trois autres chinense, serre à Viçosa au Brésil) : fruits mûrs prélevés à 60 jours après la fleur, rouges pour l'habanero ; prélèvement à jour fixe, pas le premier jour mûr. Les conditions, les variétés et la façon de compter les jours diffèrent d'une étude à l'autre. Aucune durée n'a été lue pour baccatum ni pubescens (rocoto)." },
+        "sources": [
+          { "label": "Kovács et coll. 2022, Ripening-induced changes in the nutraceutical compounds of differently coloured pepper (Capsicum annuum) breeding lines, Antioxidants 11 : 637 (CC BY 4.0)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027134/", "grade": "A" },
+          { "label": "Hou et coll. 2018, BMC Plant Biol. 18 : 303 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/", "grade": "A" },
+          { "label": "Fayos et coll. 2017, Molecules 22 : 736 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/", "grade": "A" },
+          { "label": "Comparative analysis of fruit metabolites and pungency candidate genes expression between Bhut Jolokia and other Capsicum species, PLoS One 2016 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5147997/", "grade": "A" },
+          { "label": "Integrated transcriptome-metabolome analyses of soluble solids accumulation in Capsicum chinense fruits, Plant J. 2026 (CC BY 4.0)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13348266/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "les-fiches-divergent",
+      "icon": "clock",
+      "title": { "fr": "Les fiches donnent un écart" },
+      "text": { "fr": "Pour un fruit vert de pleine taille, les fiches d'université parlent de 35 à 55 jours après la fleur. Le fruit rouge demande des semaines de plus." },
+      "figure": { "value": "35 à 55", "unit": "jours", "label": { "fr": "de la fleur au fruit vert, selon les fiches" } },
+      "details": {
+        "text": { "fr": "NMSU H-230 (piments du Nouveau-Mexique, plein champ) : le fruit atteint normalement le stade vert mûr 35 à 50 jours après la floraison ; une récolte verte précoce est prête environ 120 jours après la plantation, la récolte rouge environ 165 jours. NMSU H-240 (jardins) : dans de bonnes conditions, 45 à 55 jours après la pollinisation. OSU EC 1227 : au moins 45 à 55 jours après la pollinisation pour un fruit récoltable. Les deux fiches de la même université ne donnent pas les mêmes bornes et ne disent pas pourquoi. La différence de 45 jours entre vert et rouge (165 moins 120) vient de champs de piments du Nouveau-Mexique, pas d'un piment en pot." },
+        "sources": [
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/", "grade": "B" },
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-froid-rallonge",
+      "icon": "thermometer",
+      "title": { "fr": "Le froid rallonge le temps" },
+      "text": { "fr": "Quand les jours et les nuits sont frais, un fruit peut mettre 15 à 20 jours de plus. Une très forte chaleur peut aussi bloquer la formation des fruits." },
+      "details": {
+        "text": { "fr": "OSU EC 1227 : dans beaucoup de régions, les températures de jour et de nuit sont si basses que le fruit peut mettre 15 à 20 jours de plus à mûrir. NMSU H-240 : le temps frais retarde la maturité. NMSU H-230 : la nouaison peut se bloquer au-dessus d'environ 35 °C quand plusieurs fleurs sont déjà nouées ; cela touche la formation des fruits, pas la vitesse de coloration d'un fruit déjà formé. Aucune étude lue ne mesure l'effet de la chaleur sur la vitesse de coloration d'un fruit sur le plant ; les études ci-dessus ont été faites en serre entre 25 et 35 °C (Hou 2018) ou à température contrôlée sans chiffre (Fayos 2017). Ces fiches parlent de piments de jardin et de champ, pas de pots sur un balcon. Voir « Température idéale du piment » et « Température minimale »." },
+        "sources": [
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/", "grade": "B" },
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" },
+          { "label": "Hou et coll. 2018, BMC Plant Biol. 18 : 303", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "le-sachet",
+      "icon": "package",
+      "title": { "fr": "Les jours du sachet" },
+      "text": { "fr": "Le sachet annonce souvent des jours depuis la plantation, pas depuis la fleur. Les piments les plus forts demandent souvent plus de jours." },
+      "details": {
+        "text": { "fr": "OSU EC 1227 : lire les jours avant la récolte indiqués sur le sachet ou dans le catalogue, pour choisir une variété adaptée à la durée de la saison. WSU (fiche en brouillon, grade C) : jours avant la récolte, 60 à 90, jusqu'à 150 pour les piments les plus forts ; la plupart des plants demandent 60 à 70 jours de la plantation à la première récolte. NMSU H-230 : 120 jours pour le vert et 165 pour le rouge après la plantation. Les guides ne disent pas toujours si les jours partent du semis, de la plantation ou de la fleur : vérifie la définition du vendeur. Aucune durée de sachet n'est reprise ici comme règle." },
+        "sources": [
+          { "label": "Oregon State University Extension, EC 1227, Grow your own peppers", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" },
+          { "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon", "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf", "grade": "C" },
+          { "label": "NMSU, Guide H-230, Growing chiles in New Mexico", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-repere",
+      "icon": "eye",
+      "title": { "fr": "Le repère : la couleur finale" },
+      "text": { "fr": "Compte les jours si tu veux, mais regarde surtout la couleur finale de ta variété. Un fruit vert n'est pas raté : il est seulement cueilli plus tôt." },
+      "details": {
+        "text": { "fr": "UConn : le fruit laissé sur le plant devient jaune, orange, rouge, violet ou brun chocolat selon la variété. NMSU H-240 : les fruits se récoltent le plus souvent verts, mais ils peuvent virer au rouge, jaune, orange ou brun à maturité. Pour savoir quand cueillir, lis « Reconnaître un piment mûr » et « Vert ou mûr ? » ; si le fruit tarde, lis « Pourquoi un fruit tarde à mûrir » puis, pour un diagnostic, « Fruits qui ne mûrissent pas »." },
+        "sources": [
+          { "label": "UConn Home and Garden Education Center, Peppers", "url": "https://homegarden.cahnr.uconn.edu/peppers/", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

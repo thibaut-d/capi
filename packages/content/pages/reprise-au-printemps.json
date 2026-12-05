@@ -1,0 +1,115 @@
+{
+  "id": "reprise-au-printemps",
+  "domain": "17-taille-et-conduite",
+  "title": { "fr": "Reprise au printemps" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras relancer un piment qui a passé l'hiver à l'abri, étape par étape, sans le brusquer." },
+  "brief": { "fr": "Page de la section Hivernage, après « Hiverner un piment » (qui n'en dit que deux lignes sur la reprise). Signes de vie, eau, lumière, rempotage, taille, engrais, sortie. Sources lues : guides de cultivateurs (grades D et E), une fiche de la RHS et une de l'Université d'État de l'Oregon. Aucune étude lue sur la reprise d'un piment hiverné : les désaccords entre guides sont montrés. Pas de nom de mois." },
+  "body": [],
+  "related": ["hiverner-un-piment", "quand-sortir-les-plants", "endurcir-un-plant", "temperature-minimale", "rempoter-sans-stresser-la-plante", "quand-rempoter", "quand-arroser", "le-test-du-doigt", "pas-assez-de-lumiere", "quand-ne-pas-tailler", "premieres-fleurs-les-garder-ou-les-retirer", "pucerons", "hivernage"],
+  "tags": ["hivernage", "reprise", "rempotage", "sortie"],
+  "screens": [
+    {
+      "id": "les-signes",
+      "icon": "plant",
+      "title": { "fr": "Le plant se réveille" },
+      "text": { "fr": "Quand les jours rallongent et se réchauffent, de petites pousses vertes sortent de la tige, là où les feuilles étaient attachées. Cela peut prendre quelques semaines." },
+      "details": {
+        "text": { "fr": "Chilli King (grade E) : quand les conditions s'améliorent, la mise en sommeil s'inverse et le plant repousse ; il peut falloir quelques semaines avant que des pousses se forment ; sans taille, de nouvelles feuilles sortent à presque chaque nœud de chaque branche à la fois. Pepper Geek (E) : un plant rabattu qui survit repousse des feuilles aux nœuds de chaque tige. GrowVeg (D) et Pepperworld (D) : un plant sans feuilles pendant l'hiver est normal, il repart au printemps. Aucune source lue ne donne de test sûr pour savoir si un plant sans feuilles est mort ou seulement endormi : on attend donc, en gardant la terre à peine humide. Pepper Geek (E) : les pucerons mangent d'abord les jeunes pousses, d'où l'intérêt de les regarder (voir « Hiverner un piment »)." },
+        "sources": [
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "E" },
+          { "label": "GrowVeg, Improve your harvest by overwintering peppers", "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/", "grade": "D" },
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "arrose-peu-a-peu",
+      "icon": "droplet",
+      "title": { "fr": "Arrose un peu plus, doucement" },
+      "text": { "fr": "Dès que les pousses apparaissent, arrose un peu plus souvent, au fur et à mesure que le plant boit. Vérifie la terre avant chaque arrosage." },
+      "details": {
+        "text": { "fr": "Chilli King (E) : une fois la repousse commencée et la température remontée, le plant demande plus d'eau ; augmenter la fréquence peu à peu selon ses besoins, en contrôlant la terre. GrowVeg (D) : arroser plus souvent dès les premiers signes de repousse. Pepperworld (D) : l'arrosage régulier reprend vers la fin de l'hiver. Aucune source lue ne donne de fréquence pour la reprise. Pour savoir si la terre est sèche : « Le test du doigt »." },
+        "sources": [
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "GrowVeg, Improve your harvest by overwintering peppers", "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/", "grade": "D" },
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "plus-de-lumiere",
+      "icon": "sun",
+      "title": { "fr": "Plus de lumière, peu à peu" },
+      "text": { "fr": "Quand les jours rallongent, rapproche le plant de la fenêtre la plus lumineuse. Sans assez de lumière, les nouvelles pousses s'allongent et restent fines." },
+      "details": {
+        "text": { "fr": "Chilli King (E) : amener le plant vers une meilleure lumière à mesure que les jours rallongent ; une fenêtre ensoleillée accélère nettement la reprise. Pepperworld (D, réponse dans les commentaires de la page) : sans assez de lumière, les plants cherchent la fenêtre et s'allongent, puis se redressent après quelques jours sous lampe. Cette observation porte sur des plants gardés au chaud et sans repos, pas sur un plant qui se réveille : aucune source lue ne chiffre la lumière de la reprise. Voir « Pas assez de lumière »." },
+        "sources": [
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "rempoter-si-besoin",
+      "icon": "pot",
+      "title": { "fr": "Rempoter si besoin" },
+      "text": { "fr": "Si les racines remplissent le pot ou si la terre est vieille, rempote dans de la terre neuve. Un grand pot plein est lourd : demande de l'aide à un adulte." },
+      "details": {
+        "text": { "fr": "Chilli King (E) : si le plant est serré dans son pot ou si la terre n'a pas été changée, le début de la reprise est le bon moment pour rempoter dans du terreau neuf. GrowVeg (D) : rempoter dans du terreau neuf environ six semaines avant la dernière gelée, en grattant 3 à 5 cm de terre ancienne autour de la motte, dans le même pot ou un peu plus grand. Pepperworld (D) : après la pause d'hiver, replanter dans de la terre fraîche. Pepper Geek (E) : un pot agrandi se change quelques semaines avant la sortie ; terre fraîche non stérilisée au printemps. Le moment varie donc d'un guide à l'autre, du réveil à quelques semaines avant la sortie. Aucune étude lue ne les compare. Gestes : « Rempoter sans stresser la plante » et « Quand rempoter ? »." },
+        "sources": [
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "GrowVeg, Improve your harvest by overwintering peppers", "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/", "grade": "D" },
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" },
+          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "tailler-au-reveil",
+      "icon": "scissors",
+      "title": { "fr": "Tailler au réveil ? Avis partagés" },
+      "text": { "fr": "Certains guides retirent les branches sèches avant la reprise, d'autres ne coupent plus rien au printemps. Si tu coupes, demande un adulte pour les ciseaux." },
+      "details": {
+        "text": { "fr": "Pepperworld (D) : avant la reprise, couper les branches sèches jusqu'au premier nœud après une ramification et retirer les feuilles sèches ou jaunes. Dans les commentaires de la même page, une réponse dit au contraire de ne plus tailler quand la plante veut repartir, ce qu'elle juge plutôt contre-productif. Chilli King (E) décrit deux écoles pour la taille d'avant l'hiver, la taille sévère et l'absence de taille, sans trancher pour le printemps. Aucune étude lue ne compare ces choix. Voir « Quand ne pas tailler ? »." },
+        "sources": [
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" },
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "engrais-leger",
+      "icon": "leaf",
+      "title": { "fr": "Un peu d'engrais, après les feuilles" },
+      "text": { "fr": "Un plant endormi ne mange pas : attends de voir de vraies feuilles. Puis donne un engrais léger, et lis l'étiquette." },
+      "details": {
+        "text": { "fr": "Chilli King (E) : dès des feuilles nettes, un engrais liquide équilibré dilué de moitié, porté à pleine dose en un mois ; ne pas nourrir un plant endormi. GrowVeg (D) : un peu d'engrais organique dans le terreau neuf au rempotage, puis un engrais liquide riche en potassium quand les boutons de fleurs apparaissent. Pepperworld (D) : un engrais longue durée dans la terre fraîche. Pepper Geek (E) : pas d'engrais pendant l'hivernage. Les guides se contredisent sur le produit et le moment, et la dose de moitié est celle d'un seul guide (E) : pour une dose, c'est l'étiquette qui fait foi. Voir « Quand commencer l'engrais ? »." },
+        "sources": [
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "GrowVeg, Improve your harvest by overwintering peppers", "url": "https://www.growveg.com/guides/improve-your-harvest-by-overwintering-peppers/", "grade": "D" },
+          { "label": "Pepperworld, Chilipflanzen überwintern (Crash-Kurs Teil 6)", "url": "https://pepperworld.com/chilipflanzen-ueberwintern/", "grade": "D" },
+          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "dehors-par-etapes",
+      "icon": "thermometer",
+      "title": { "fr": "Dehors, par étapes" },
+      "text": { "fr": "Sors le plant quand le gel est fini et que les nuits sont douces. Habitue-le au dehors comme un semis, sur une à deux semaines." },
+      "details": {
+        "text": { "fr": "RHS (B, jeunes plants de piment) : sortir quand les nuits restent d'au moins 12 °C, après deux à trois semaines d'endurcissement. Chilli King (E) : une à deux semaines d'endurcissement, et même tard dans la saison, une nuit froide après une pièce chaude peut faire reculer un plant qui se remet. Pepper Geek (E) : endurcir comme un semis, mais c'est moins critique pour un plant sans feuilles, dont le nouveau feuillage s'adapte vite au soleil ; en pleine terre, endurcir à l'endroit où il sera planté. Université d'État de l'Oregon (B) : des plants en pot rabattus et gardés au garage sous lampe repartent dehors en fin de printemps. Les durées varient d'un guide à l'autre ; la RHS décrit des semis, pas des plants hivernés. Voir « Endurcir un plant » et « Température minimale »." },
+        "sources": [
+          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "The Chilli King, How to over-winter chilli plants", "url": "https://www.thechilliking.com/growing/over-wintering/", "grade": "E" },
+          { "label": "Pepper Geek, Overwintering pepper plants", "url": "https://peppergeek.com/overwintering-pepper-plants/", "grade": "E" },
+          { "label": "Oregon State University Extension (Klamath), Five plants local gardeners are overwintering (2020)", "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/54611/5-overwinter-plants.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -91,3 +91,20 @@ Recherche directe PubMed + Crossref à partir des équipes du catalogue des inst
   · Pages : « Changement de couleur », « Piquant et conditions de culture »
   · Ce qu'on y prend : le déficit hydrique modifie l'accumulation de capsanthine pendant le développement et la maturation — à relire à la main avant de chiffrer ; complète Zamljen 2020 (eau × capsaïcinoïdes).
 
+
+
+## Lot « Maturation » et « Pourquoi un fruit tarde à mûrir » (2026-12-05)
+
+Textes intégraux lus (curl, texte extrait dans `tmp/co/` et `tmp/rc/`).
+
+- [NMSU H-230](https://pubs.nmsu.edu/_h/H230/) et [H-240](https://pubs.nmsu.edu/_h/H240/) — grade B · 35 à 50 jours (H-230) et 45 à 55 jours (H-240) de la fleur au vert mûr ; 120 jours (vert) et 165 jours (rouge) après plantation ; nouaison bloquée au-delà d'environ 35 °C ; excès d'azote par temps humide ; moins d'irrigation en fin de saison ; temps frais retarde. Pages : « Maturation », « Pourquoi un fruit tarde à mûrir ».
+- [OSU EC 1227](https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers) — grade B · au moins 45 à 55 jours après pollinisation, 15 à 20 jours de plus en temps frais, saison sans gel d'au moins 120 jours pour certaines variétés.
+- Hou et coll. 2018 ([PMC6086059](https://pmc.ncbi.nlm.nih.gov/articles/PMC6086059/)) — grade A · frutescens, serre 25-35 °C, six stades de 1 à 6 semaines après la fleur.
+- Fayos et coll. 2017 ([PMC6153989](https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/)) — grade A · tableau 1 : vert jusqu'à 33 jours, vert et rouge à 40, rouge à 47 (jours depuis le début du développement).
+- Kovács et coll. 2022 ([PMC9027134](https://pmc.ncbi.nlm.nih.gov/articles/PMC9027134/)) — grade A · annuum, serre, prélèvements à 20, 30, 40 (coloration), 60 jours (maturité).
+- [PLoS One 2016, Bhut Jolokia et autres Capsicum](https://pmc.ncbi.nlm.nih.gov/articles/PMC5147997/) — grade A · plein champ, coloration chez les chinense à 35-45 jours, vert à 20 jours ; pas de nombre de jours pour le stade mûr.
+- [Plant J. 2026, Capsicum chinense (habanero)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13348266/) — grade A · serre au Brésil, fruits mûrs prélevés à 60 jours ; prélèvement à jour fixe.
+- [Mao et coll. 2025](https://doi.org/10.3389/fpls.2025.1680730) (PMC12708512) — grade A · lumière rouge contre blanche sur fruits verts de 30 jours.
+- [Ask Extension (Maryland) 923572](https://ask.extension.org/kb/faq.php?id=923572) — relu · grade C. [WSU, fiche en brouillon](https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf) — copie `tmp/rc/wsu-growing-peppers.txt` · grade C.
+- Marcelis et coll. 2004, UConn : repris des pages publiées, non rouverts.
+- Aucune durée lue pour baccatum ni pubescens ; aucune étude lue sur la chaleur et la vitesse de coloration d'un fruit sur le plant ; aucune étude lue sur la charge en fruits et la vitesse de maturation.
