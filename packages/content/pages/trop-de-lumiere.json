@@ -1,0 +1,115 @@
+{
+  "id": "trop-de-lumiere",
+  "domain": "06-lumiere",
+  "title": { "fr": "Trop de lumière" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître les signes d'un excès de lumière et quoi faire." },
+  "brief": { "fr": "Trop de lumière, seulement ce que les sources disent. Signes : feuilles brûlées et blanchies (UMN plantes d'intérieur), plage blanche ou beige comme du papier (UMD sunscald, légumes en général), feuilles sèches ou brûlées quand la lampe est trop près (USask, grade C), plantules blanchies ou freinées sous lampe (RHS), brûlure de feuille et baisse de l'intensité (Iowa State). Gestes : plantules qui brûlent, éloigner la lampe (UNH) ; reculer de la vitre (NC State : la lumière baisse vite avec la distance) ; habituer peu à peu au soleil (UVM, UNL, UMD, OSU). Aucune source lue ne dit à partir de quelle lumière un piment brûle, ni comment distinguer cette brûlure d'une autre cause : le texte visible le dit. Le coup de soleil du fruit est dans « Stress dû à la chaleur ». Voix prudente : les conseils derrière une vitre viennent des plantes d'intérieur. Sources : sources/guide/06-lumiere/sources.md, section Lot Lumière (2026-12-05). Pas d'image : picto ; une photo de feuille brûlée serait utile (TODO-IMAGES.md)." },
+  "body": [],
+  "related": ["pas-assez-de-lumiere", "distance-entre-lampe-et-plante", "duree-d-eclairage", "orientation-d-une-fenetre", "cultiver-sous-led", "acclimater-au-soleil", "stress-du-a-la-chaleur", "taches-sur-les-feuilles", "bords-des-feuilles-bruns", "securite-electrique-et-eau"],
+  "tags": ["lumière", "brûlure", "lampe", "coup de soleil", "diagnostic"],
+  "screens": [
+    {
+      "id": "les-signes",
+      "icon": "sun",
+      "title": { "fr": "Des feuilles brûlées ou blanchies" },
+      "text": { "fr": "Trop de lumière peut brûler ou blanchir les feuilles. Regarde d'abord celles du haut, les plus proches de la lampe ou de la vitre." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Une plage blanche ou beige, comme du papier" },
+          { "fr": "Des feuilles sèches, comme brûlées" },
+          { "fr": "Chez les plantules sous lampe : un aspect blanchi ou une croissance freinée" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota (plantes d'intérieur en général) : les plantes exposées à trop de lumière peuvent avoir des feuilles brûlées et blanchies. Université du Maryland (légumes, plants sortis de serre au soleil intense) : une zone qui devient blanche comme du papier ou beige est le premier signe de coup de soleil sur une feuille. RHS (plantes d'intérieur) : des semis qui prennent un aspect blanchi ou qui restent rabougris après avoir poussé sous des lampes figurent parmi les signes de trop de lumière. Iowa State : la brûlure de feuille est un symptôme de trop de lumière, et on baisse alors l'intensité. Université de la Saskatchewan (page qui reprend un texte de vendeur) : des feuilles sèches ou brûlées peuvent indiquer des lampes trop proches. Regarder d'abord les feuilles du haut est notre suggestion, tirée du fait que la lumière vient d'en haut : aucune source lue ne le dit. Aucune source lue ne décrit la brûlure de lumière d'un piment adulte sous lampe, ni ne dit comment la distinguer d'une autre cause : voir « Taches sur les feuilles » et « Bords des feuilles bruns ». Le coup de soleil sur un fruit est dans « Stress dû à la chaleur »." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "lampe-trop-pres",
+      "icon": "sun",
+      "title": { "fr": "Une lampe trop près" },
+      "text": { "fr": "Une lampe trop près peut brûler les feuilles : si des plantules brûlent, éloigne la lampe. Une lampe qui chauffe demande encore plus de distance : voir « Distance entre lampe et plante »." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Débranche la lampe avant de la déplacer." },
+          { "fr": "Éloigne-la un peu à la fois, puis regarde les nouvelles feuilles." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas le boîtier d'une lampe allumée : il peut être chaud." },
+          { "fr": "Par prudence, ne fixe pas une lampe allumée de près." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Extension du New Hampshire : si les semis brûlent, éloigner la lampe. Université de la Saskatchewan (grade C) : des feuilles sèches ou brûlées peuvent venir de lampes trop près des plantes. RHS : les lampes à décharge chauffent beaucoup et ne se posent pas près des plantes, alors que les LED chauffent comparativement peu. Oklahoma State : une LED émet peu de chaleur mais son dissipateur de chaleur existe, donc le boîtier peut être chaud. Débrancher avant de déplacer renvoie à « Sécurité électrique et eau ». « Un peu à la fois », ne pas toucher le boîtier et ne pas fixer la lampe sont des prudences de la page : aucune source lue ne donne le rythme d'éloignement, et aucune source lue ne traite des yeux devant une LED puissante (la seule remarque trouvée, chez l'Université du Minnesota, est que les lampes très lumineuses peuvent gêner)." },
+        "sources": [
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)", "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "soleil-derriere-la-vitre",
+      "icon": "window",
+      "title": { "fr": "Le soleil fort derrière une vitre" },
+      "text": { "fr": "Un plant en plein soleil derrière une vitre peut aussi brûler : recule-le, car la lumière baisse vite quand on s'éloigne de la fenêtre. Ces conseils viennent des plantes d'intérieur, pas du piment." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Recule le pot de la vitre." },
+          { "fr": "Par prudence, tamise le soleil fort avec un voilage." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NC State Extension (plantes d'intérieur) : on parle de lumière directe quand le soleil touche les feuilles avec seulement la vitre entre le soleil et la plante ; certaines plantes réclament beaucoup plus de lumière, d'autres peuvent brûler si elle est trop intense ; l'intensité baisse vite quand on s'éloigne d'une fenêtre, au point qu'une fenêtre sud forte devient un coin sombre à environ 2,4 m. Université de l'Illinois : éviter le soleil direct, qui peut brûler la plante. Un site australien de soins aux plantes (grade D) : une fenêtre ouest peut brûler des plantes sensibles l'été, avec des plages brunes et sèches du côté de la fenêtre. Le voilage est une prudence de la page : aucune source lue ne le conseille pour un piment. Aucune source lue ne dit si un piment brûle derrière une vitre ; « Pas assez de lumière » dit au contraire qu'une vitre retient de la lumière : les deux peuvent être vrais selon la fenêtre et la saison." },
+        "sources": [
+          { "label": "NC State Extension (Richmond County), Light considerations for indoor plants", "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/", "grade": "B" },
+          { "label": "University of Illinois Extension, Houseplants and indoor lighting (2018)", "url": "https://extension.illinois.edu/blogs/good-growing/2018-05-31-houseplants-and-indoor-lighting", "grade": "B" },
+          { "label": "PlantHelp, Indoor plant lighting in Melbourne (2026)", "url": "https://planthelp.pages.dev/blog/2026-03-26-indoor-plant-lighting-guide-melbourne/", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "au-premier-soleil",
+      "icon": "plant",
+      "title": { "fr": "Dehors, le soleil est plus fort" },
+      "text": { "fr": "Un plant élevé dedans brûle facilement à son premier plein soleil. Habitue-le peu à peu : voir « Acclimater au soleil »." },
+      "details": {
+        "text": { "fr": "Université du Vermont : le soleil direct est bien plus fort qu'une lampe de culture ou qu'une fenêtre, et peut brûler des feuilles tendres. Université du Nebraska : la lumière du dehors est souvent plus intense que celle des lampes. Université du Maryland : les plants qui sortent d'une serre en plein soleil intense peuvent avoir des plages blanches comme du papier. Oregon State (guide piment) : des plants non endurcis peuvent avoir un coup de soleil à leur première sortie. Ces fiches parlent de plants de légumes en général ; le calendrier est dans « Acclimater au soleil »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden (2025)", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "University of Nebraska–Lincoln Extension (Lancaster), Hardening off transplants", "url": "https://lancaster.unl.edu/hardening-transplants", "grade": "B" },
+          { "label": "University of Maryland Extension, Sunscald on vegetable leaves (2024)", "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1227.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "a-partir-de-quand",
+      "icon": "magnifier",
+      "title": { "fr": "Trop, à partir de quand ?" },
+      "text": { "fr": "On ne sait pas à partir de quelle lumière un piment brûle : regarde la plante. Une feuille abîmée peut avoir une autre cause (voir « Taches sur les feuilles » et « Bords des feuilles bruns »), alors demande un avis à une jardinerie." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne chiffre la lumière (puissance, distance, durée, soleil direct) qui brûle un piment, ni sous une lampe ni derrière une vitre ; les fiches lues parlent de semis, de légumes ou de plantes d'intérieur en général. Aucune ne dit non plus comment distinguer à l'œil une brûlure de lumière d'une carence, d'un manque d'eau ou d'une maladie : ne pars pas d'un seul signe. Demander un avis à la jardinerie avec une photo des feuilles est une prudence de la page." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

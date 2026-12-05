@@ -1,0 +1,111 @@
+{
+  "id": "duree-d-eclairage",
+  "domain": "06-lumiere",
+  "title": { "fr": "Durée d'éclairage" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras combien d'heures allumer la lampe pour des plantules, et pourquoi garder une nuit." },
+  "brief": { "fr": "Durée d'éclairage, seulement ce que les sources disent. Plantules : 12-16 h (UMN seeds), 14 h entre 8 et 16 (Iowa State), 14-16 h (Iowa State FAQ), 12-16 h (USask, grade C), environ 16 h (RHS). Coherence : « Cultiver sous LED » garde 16 h au plus ; deux fiches vont plus loin (UMN plantes d'intérieur 16-18 h pour semis ; UNH calcule jusqu'à 22 h pour un tube faible, sans parler de nuit) : dit dans les détails, la limite reste 16 h. Nuit noire : UMN seeds et USask (obscurité nécessaire) contre une seule affirmation UNH (le piment n'en a pas besoin, comme dit à « Cultiver sous LED ») : on garde la nuit par prudence. Essais de chercheurs sur piments (Choi 2023 : 20 h avec rouge lointain, chambres de culture ; Shibaeva 2024 : cycles longs sur jeunes plants, chambre de culture, résumés lus) : curiosité, pas un conseil. Piment adulte : aucune source lue ne donne de durée sous lampe ; repères de plantes d'intérieur seulement dans les détails. Minuterie : branchée au mur, prise protégée, tapis chauffant pas sur la minuterie de la lampe (UMN). Pas de PPFD ni de DLI dans le visible. Sources : sources/guide/06-lumiere/sources.md, section Lot Lumière (2026-12-05). Pas d'image : picto." },
+  "body": [],
+  "related": ["cultiver-sous-led", "distance-entre-lampe-et-plante", "trop-de-lumiere", "pas-assez-de-lumiere", "eviter-les-plantules-qui-filent", "choisir-une-led-horticole", "securite-electrique-et-eau"],
+  "tags": ["heures d'éclairage", "minuterie", "nuit", "lampe", "photopériode"],
+  "screens": [
+    {
+      "id": "les-heures",
+      "icon": "clock",
+      "figure": { "value": "12 à 16", "unit": "h", "label": { "fr": "de lampe par jour, pour des plantules" } },
+      "title": { "fr": "Combien d'heures de lampe ?" },
+      "text": { "fr": "Pour des plantules, compte 12 à 16 heures de lampe par jour, et pas plus de 16." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : 12 à 16 heures de lumière par jour. Iowa State : 14 heures, avec une minuterie réglable entre 8 et 16 heures ; sa fiche sur les semis : 14 à 16 heures. Université de la Saskatchewan (page créditant un vendeur, grade C) : 12 à 16 heures, ou 12 allumées et 12 éteintes. RHS : environ 16 heures pour des semis. Les fiches divergent un peu et portent sur des semis ou des plantes d'intérieur. Deux fiches vont plus loin : l'Université du Minnesota (plantes d'intérieur) donne 16 à 18 heures pour des plantules ; l'extension du New Hampshire (fiche sur les semis sous lampes) calcule qu'un tube fluorescent faible demande environ 22 heures pour atteindre la lumière d'un jour voulue, et ne parle pas de la nuit. La page « Cultiver sous LED » garde 16 heures au plus, et celle-ci aussi : c'est un choix de prudence qui laisse une nuit. Quand la lampe complète la fenêtre, la fiche du Minnesota parle du total d'heures de lumière : le jour compte donc aussi, mais la source ne détaille pas le cas." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
+          { "label": "Iowa State University Extension, How do I set up supplemental lights for my seedlings? (FAQ)", "url": "https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Royal Horticultural Society, Artificial lighting for indoor plants", "url": "https://www.rhs.org.uk/plants/types/houseplants/artificial-lighting", "grade": "B" },
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "UNH Extension, Growing seedlings under lights (fact sheet)", "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-nuit",
+      "icon": "leaf",
+      "title": { "fr": "Une vraie nuit sans lumière" },
+      "text": { "fr": "Éteins la lampe chaque nuit : beaucoup de plantes ont besoin de noir pour bien se développer. On n'est pas sûr que le piment en ait besoin, mais par prudence, garde la nuit." },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : ne pas laisser les lampes allumées en continu, car beaucoup de plantes ont besoin d'une période d'obscurité chaque nuit pour se développer. Université de la Saskatchewan (grade C) : les plantes ont besoin d'obscurité pour respirer, et plus de lumière ne fait pas toujours produire plus. Extension du New Hampshire (billet issu d'un webinaire) : la tomate aurait besoin d'environ 6 heures d'obscurité pour fructifier, le piment non ; c'est une seule affirmation, sans mesure, que nous ne reprenons pas comme règle. Garder la nuit est donc la prudence générale de la page, pas une preuve que le piment en a besoin." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-minuterie",
+      "icon": "timer",
+      "title": { "fr": "Une minuterie pour les heures" },
+      "text": { "fr": "Une minuterie allume et éteint la lampe aux mêmes heures chaque jour, et garde la nuit sans que tu y penses. Lis aussi « Sécurité électrique et eau »." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte branche la minuterie sur une prise protégée, loin de l'eau." },
+          { "fr": "Règle les mêmes heures d'allumage et d'extinction chaque jour." },
+          { "fr": "Le premier soir, regarde que la lampe s'éteint bien." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : une simple minuterie allume et éteint les lampes automatiquement ; si un tapis chauffant sert, ne pas le brancher sur la minuterie de la lampe. Université de la Saskatchewan (grade C) : une minuterie garde un horaire régulier ; on la branche d'abord au mur, puis le reste sur elle. Iowa State : la minuterie se règle entre 8 et 16 heures. Électricité : la prise protégée et la distance à l'eau viennent de « Sécurité électrique et eau », avec la vérification des watts acceptés par la minuterie déjà dite dans « Cultiver sous LED ». Regarder le premier soir est une prudence de la page, non une consigne lue." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide for indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "plus-d-heures-ou-plus-pres",
+      "icon": "hourglass",
+      "title": { "fr": "Plus d'heures ou plus près ?" },
+      "text": { "fr": "Si les plantules s'étirent, rapproche la lampe, ou allume-la un peu plus longtemps, sans dépasser 16 heures. Plus d'heures ne fait pas toujours produire plus." },
+      "details": {
+        "text": { "fr": "Extension du New Hampshire : si les semis s'étirent, rapprocher la lampe ou la faire tourner plus longtemps. Sa fiche sur les semis sous lampes calcule, pour une réglette LED précise, 8 heures par jour à 20 cm au-dessus des plants et 16 heures à 50 cm environ : le nombre d'heures nécessaire monte quand la lampe s'éloigne (conversions en centimètres : notre calcul ; un seul appareil testé, pas une règle). Université de la Saskatchewan (grade C) : plus de lumière ne fait pas automatiquement produire plus. Pour la hauteur de la lampe, voir « Distance entre lampe et plante »." },
+        "sources": [
+          { "label": "UNH Extension, Optimizing plant growth with indoor lighting Q&A (2021)", "url": "https://extension.unh.edu/blog/optimizing-plant-growth-indoor-lighting-qa", "grade": "B" },
+          { "label": "UNH Extension, Growing seedlings under lights (fact sheet)", "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "piment-adulte",
+      "icon": "pepper",
+      "title": { "fr": "Et pour un piment adulte ?" },
+      "text": { "fr": "Pour un piment adulte, on ne connaît pas de durée sûre. Demande conseil à une jardinerie ou au vendeur de la lampe, en disant que c'est pour un piment." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne la durée d'éclairage d'un piment adulte sous lampe. Pour des plantes d'intérieur en général, l'Université du Minnesota donne 14 à 16 heures aux plantes à fleurs et 12 à 14 heures aux plantes à feuillage, et l'Université de la Saskatchewan 12 à 14 heures pour un jardin d'intérieur : ce ne sont pas des durées pour un piment. L'extension du New Hampshire dit qu'un piment qui mûrit ses fruits demande plus de lumière qu'une plantule, sans donner d'heures." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "UNH Extension, Growing seedlings under lights (fact sheet)", "url": "https://extension.unh.edu/resource/growing-seedlings-under-lights-fact-sheet", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "essais-de-chercheurs",
+      "icon": "science",
+      "title": { "fr": "Des essais de chercheurs" },
+      "text": { "fr": "Des chercheurs ont essayé des jours bien plus longs sur des piments, jusqu'à 20 heures de lumière, dans des chambres de culture. Ce sont des essais, pas un conseil pour la maison." },
+      "details": {
+        "text": { "fr": "Choi et collègues 2023 (résumé lu) : dans un protocole de sélection accélérée du piment, une photopériode de 20 heures avec une lumière riche en rouge lointain (rapport rouge sur rouge lointain de 0,3) a avancé la première récolte de 75 jours après repiquage (95 jours contre 170 pour le témoin) ; le même travail a testé une serre à 20 heures. Shibaeva et collègues 2024 (résumé lu) : de jeunes plants de poivron et de tomate (deux vraies feuilles) ont reçu pendant 15 jours des cycles de lumière et d'obscurité plus longs que 16/8 heures, à lumière totale égale, en chambre de culture sous LED ; les cycles de 48/24 à 120/60 heures ont donné plus de fruits ensuite, en serre, que le témoin 16/8. Ce sont des conditions de laboratoire, des espèces et des matériels précis, des résumés seuls : rien n'en fait une règle pour une plante en pot chez soi, et la page garde 16 heures au plus avec une nuit." },
+        "sources": [
+          { "label": "Choi et al. 2023, Development of a speed breeding protocol with flowering gene investigation in pepper, Frontiers in Plant Science 14:1151765 (résumé lu)", "url": "https://doi.org/10.3389/fpls.2023.1151765", "grade": "A" },
+          { "label": "Shibaeva et al. 2024, Effects of extended light/dark cycles on Solanaceae plants, Plants 13(2):244 (résumé lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10821415/", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

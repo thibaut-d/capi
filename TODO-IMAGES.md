@@ -2068,3 +2068,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une planche claire, quelques piments doux de formes différentes : un long et recourbé, un en corne rouge, un petit plissé vert, un jaune en forme de banane. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+
+## Lumière, lot 2.6 — 2026-12-05
+
+### guide/trop-de-lumiere/feuille-brulee.webp
+- Statut : todo
+- Écran : trop-de-lumiere / les-signes
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une feuille de piment verte dont une plage claire, beige à blanche, d'aspect papier, touche le bord supérieur, à côté d'une feuille saine. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/orientation-d-une-fenetre/quatre-orientations.webp
+- Statut : todo
+- Écran : orientation-d-une-fenetre / quatre-fenetres
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Illustration éditoriale sobre vue de dessus : une pièce carrée aux quatre murs percés chacun d'une fenêtre, avec un pot de piment devant chaque fenêtre ; le soleil éclaire fortement la fenêtre du bas, doucement celles des côtés, à peine celle du haut. Aucun texte, aucune marque, aucune lettre ni flèche.
