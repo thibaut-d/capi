@@ -1,0 +1,115 @@
+{
+  "id": "les-stades-de-developpement-en-images",
+  "domain": "01-bases",
+  "title": { "fr": "Les stades de développement en images" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras reconnaître chaque stade de ton piment, de la graine au fruit qui mûrit." },
+  "brief": { "fr": "Reconnaître : à quoi ressemble la plante à chaque stade et ce qu'on peut observer. Complète « De la graine au fruit », qui donne les durées et les causes ; ne pas les répéter." },
+  "body": [],
+  "related": [
+    "le-cycle-complet-du-piment",
+    "les-premieres-semaines",
+    "comment-germe-une-graine",
+    "de-la-fleur-au-fruit",
+    "reconnaitre-un-piment-mur",
+    "tenir-un-journal-de-culture"
+  ],
+  "tags": ["stades", "reconnaître", "croissance"],
+  "screens": [
+    {
+      "id": "la-racine",
+      "icon": "leaf",
+      "title": { "fr": "D'abord, une racine blanche" },
+      "text": { "fr": "Avant toute feuille, une petite racine blanche sort de la graine. Si tu la vois, ta graine a germé." },
+      "image": "guide/les-stades-de-developpement-en-images/la-racine.webp",
+      "details": {
+        "text": { "fr": "Penn State Extension : la racine primaire est la première chose qui sort de la graine ; elle ancre la plante et commence à absorber l'eau, puis la tige sort de la graine. Les durées de germination sont dans « De la graine au fruit » et « Comment germe une graine ? »." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "deux-feuilles",
+      "icon": "plant",
+      "title": { "fr": "Deux feuilles toutes simples" },
+      "text": { "fr": "Les deux premières feuilles sont celles de la graine : on les appelle les cotylédons. Elles ne ressemblent pas aux feuilles d'un grand piment." },
+      "image": "guide/les-stades-de-developpement-en-images/deux-feuilles.webp",
+      "details": {
+        "text": { "fr": "Penn State Extension : les cotylédons (feuilles de la graine) sont la première partie visible de la tige ; les vraies feuilles qui viennent ensuite ressemblent à celles de la plante adulte et, contrairement aux cotylédons, produisent l'énergie par la lumière. La forme exacte des cotylédons du piment n'est décrite par aucune des sources lues : la photo en montre." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "vraies-feuilles",
+      "icon": "magnifier",
+      "title": { "fr": "Les vraies feuilles se montrent" },
+      "text": { "fr": "Au milieu des deux premières feuilles, d'autres sortent. Elles ressemblent déjà à celles d'un grand piment : ce sont les vraies feuilles." },
+      "image": "guide/les-stades-de-developpement-en-images/vraies-feuilles.webp",
+      "details": {
+        "text": { "fr": "Penn State Extension : les vraies feuilles ressemblent aux feuilles de la plante adulte. L'université du Maine donne 10 à 14 jours après la levée pour la tomate, plante proche ; aucune source lue ne chiffre ce délai pour le piment, plus lent. C'est le repère de la page « Les premières semaines » pour changer de pot." },
+        "sources": [
+          { "label": "Penn State Extension, Seed and seedling biology", "url": "https://extension.psu.edu/seed-and-seedling-biology", "grade": "B" },
+          { "label": "University of Maine Cooperative Extension, True leaves on tomato seedlings", "url": "https://extension.umaine.edu/gardening/2024/04/03/true-leaves-on-tomato-seedlings/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-fourche",
+      "icon": "shape",
+      "title": { "fr": "La tige se sépare en deux" },
+      "text": { "fr": "Un jour, la tige se partage en fourche. C'est souvent là que s'ouvre la première fleur, puis la plante se ramifie à chaque fourche." },
+      "image": "guide/les-stades-de-developpement-en-images/la-fourche.webp",
+      "details": {
+        "text": { "fr": "NMSU : la floraison commence par une seule fleur au premier nœud de ramification, et le nombre de fleurs double à chaque nœud de plus. NMSU décrit des plants au champ ; en pot, le principe de la fourche est le même, mais aucune source lue ne le mesure sur un piment en pot. Le moment où cela arrive dépend de la variété et de la chaleur (voir « De la graine au fruit »)." },
+        "sources": [
+          { "label": "NMSU, Chile pepper production in New Mexico (H-230)", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-fleur",
+      "icon": "flower",
+      "title": { "fr": "La fleur s'ouvre" },
+      "text": { "fr": "Ici, la fleur est blanche. Selon l'espèce, la fleur change d'aspect, mais c'est elle qui peut devenir un fruit." },
+      "image": "guide/les-stades-de-developpement-en-images/la-fleur.webp",
+      "details": {
+        "text": { "fr": "Oregon State montre côte à côte les fleurs de quatre espèces de Capsicum (annuum, chinense, baccatum, pubescens) pour dire qu'elles diffèrent ; la photo de cet écran est celle d'un piment commun. Une fleur ne donne pas toujours un fruit : trop froid, trop chaud ou sol trop sec, et les fleurs tombent (voir « Fleurs qui tombent » et « Des fleurs mais pas de fruits »)." },
+        "sources": [
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-petit-fruit",
+      "icon": "pepper",
+      "title": { "fr": "Un petit fruit vert grossit" },
+      "text": { "fr": "Quand une fleur a réussi, un petit fruit vert prend sa place. Il s'allonge pendant quelques semaines, puis sa chair s'épaissit." },
+      "image": "guide/les-stades-de-developpement-en-images/le-petit-fruit.webp",
+      "details": {
+        "text": { "fr": "NMSU : le fruit atteint sa longueur finale en 4 à 5 semaines, puis son poids augmente à mesure que la paroi s'épaissit ; il est « vert mûr » 35 à 50 jours après la floraison. Oregon State : au moins 45 à 55 jours après la pollinisation pour un fruit récoltable. Les deux fiches parlent de piments de jardin ; le détail est dans « De la graine au fruit »." },
+        "sources": [
+          { "label": "NMSU, Chile pepper production in New Mexico (H-230)", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-couleur",
+      "icon": "palette",
+      "title": { "fr": "Le fruit change de couleur" },
+      "text": { "fr": "Un fruit mûr prend sa couleur finale. Sur un même plant, tu peux voir en même temps des fruits verts et des fruits colorés." },
+      "image": "guide/les-stades-de-developpement-en-images/la-couleur.webp",
+      "details": {
+        "text": { "fr": "NMSU : le fruit « vert mûr » vient 35 à 50 jours après la floraison ; le piment rouge est récolté « rouge, mûr et en partie séché », et la récolte rouge demande environ 165 jours depuis le semis contre environ 120 jours pour la récolte verte, en semis direct au Nouveau-Mexique. La couleur finale (rouge, jaune, orange, brun…) dépend de la variété ; la page « Reconnaître un piment mûr » détaille le geste." },
+        "sources": [
+          { "label": "NMSU, Chile pepper production in New Mexico (H-230)", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

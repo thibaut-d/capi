@@ -195,3 +195,47 @@ Page : « Quand sortir les plants ? » (`quand-sortir-les-plants`). Textes gard�
 
 - University of Maryland Extension, « Hardening vegetable seedlings for the home garden » : 403 en curl, « Access denied » via Chrome piloté ; non citée cette fois (l'endurcissement détaillé reste dans `03-jeunes-plants/sources.md`).
 - UC ANR, document 321486 (cloche et plastique, sol à 13 °C) : 403 ; non citée ici. Guide Ontario OMAFRA (PDF de 88 Mo) : téléchargé, seuil de 16 °C non relu cette fois ; non citée ici.
+
+## Pages Démarrer, lot 2 (2026-12-04)
+
+Pages : « Cultiver avec un enfant » (`cultiver-avec-un-enfant`), « Planifier sa saison » (`planifier-sa-saison`), « Les stades de développement en images » (`les-stades-de-developpement-en-images`), « Tenir un journal de culture » (`tenir-un-journal-de-culture`). Textes gardés dans `tmp/demarrer2/` (lot 2) et `tmp/debutants/` (fiches déjà relues pour « Quand sortir les plants ? »). Lecture : `fetch` Node (texte complet) sauf mention.
+
+### Cultiver avec un enfant
+- [Health and safety in the garden](https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/health-and-safety-in-the-garden) — RHS School Gardening · Niveau B
+  · Ce qu'on y prend : outils dangereux, souvent faits pour des adultes, à apprendre ; aucun produit chimique par principe, sinon hors de portée ; pas de contact avec la terre en cas de coupure, lavage des mains, gants, tétanos à jour.
+- [Safe Gardening Guidelines](https://kidsgardening.org/gardening-basics-safe-gardening-guidelines/) — KidsGardening (association américaine) · Niveau C
+  · Ce qu'on y prend : surveillance suffisante en permanence ; apprendre le maniement des outils ; ranger outils, engrais et produits hors de portée ; lavage des mains avant et après ; pas de plaies ouvertes ; ne pas manger de produits non lavés.
+- [Garden by Age](https://kidsgardening.org/garden-activities-garden-age/) — KidsGardening · Niveau C
+  · Ce qu'on y prend : repères par âge (3-4 ans jamais sans surveillance, 5 ans à portée de vue, 6-7 étiquettes et sachets, 8-9 plan, 10-11 semis) ; laisser choisir.
+- [Inspiring children in the garden](https://pueblo.extension.colostate.edu/?p=3676) — Colorado State University Extension, Pueblo · Niveau B
+  · Ce qu'on y prend : jeunes enfants toujours surveillés dehors ; lavage des mains ; tâches simples confiées peu à peu.
+- [Capsaicin: when the chili is too hot](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) — Poison Control · Niveau B · lu pour le lot précédent (`manipuler-un-piment-tres-fort`) et relu : gants, fenêtres, pas de contact avec le visage ni les yeux. Aucun enfant n'y est traité.
+
+### Tentés sans succès
+- MSU Extension, « Garden safety for kids, part 2: using tools and preventing injury » (https://www.canr.msu.edu/news/garden_safety_for_kids_part_2_using_tools_and_preventing_injury) : page vide en `fetch`, « not captured » avec Chrome piloté ; non citée (son contenu n'est connu que par un résumé de recherche).
+- Aucune source de programme scolaire ou d'extension lue ne traite des piments forts avec des enfants : les prudences (adulte qui coupe, pas de goût d'un superhot, produits rangés) sont dites « par prudence » dans les détails.
+
+### Planifier sa saison
+Les fiches de `tmp/debutants/` (Vermont, Minnesota, UMass, Maryland, RHS) sont déjà décrites dans la section « Pages débutants » ci-dessus ; ajouts du lot 2 :
+- [Growing peppers in the home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension · Niveau B · semis 8 à 10 semaines avant la date sans gel (12 pour certains types) ; maturité 70 à 85 jours après la mise en place, 90 à 120 pour les habaneros ; compte depuis la date sans gel, non depuis la sortie (dit dans les détails).
+- [Chile pepper production in New Mexico (H-230)](https://pubs.nmsu.edu/_h/H230/) — NMSU · Niveau B · fruits verts environ 120 jours après le semis direct, rouges environ 165 jours ; au Nouveau-Mexique.
+- [Grow your own peppers (EC 1227)](https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers) — Oregon State University Extension · Niveau B · 45 à 55 jours après la pollinisation, 15 à 20 jours de plus au frais ; certaines variétés non cultivables sous 120 jours sans gel.
+- RHS (rempotage dans 13 cm quand les racines sortent ; endurcir 2 à 3 semaines ; nuits à 12 °C), UVM (endurcir deux semaines avant la dernière gelée ; nuits au-dessus de 10 °C) et UMass (3 à 4 mois sans gel ; semis 8 semaines avant la mise en place) : voir « Pages débutants » ; relus pour ce lot dans `tmp/debutants/`.
+
+### Les stades de développement en images
+- [Seed and seedling biology](https://extension.psu.edu/seed-and-seedling-biology) — Penn State Extension · Niveau B · racine primaire d'abord ; cotylédons ; vraies feuilles ressemblant à la plante adulte et seules à faire la photosynthèse. Texte général sur les plantes, non spécifique au piment.
+- [True leaves on tomato seedlings](https://extension.umaine.edu/gardening/2024/04/03/true-leaves-on-tomato-seedlings/) — University of Maine Cooperative Extension · Niveau B · 10 à 14 jours après la levée pour la tomate.
+- NMSU H-230 et Oregon State EC 1227 : voir ci-dessus (fourche, délais du fruit).
+- Images : sept photos Wikimedia Commons déjà au manifeste (`images.json`, commit 490f31c0), licences relues par la commande `pnpm --filter web images`.
+
+### Tentés sans succès
+- PMC6086059 (quatre stades de maturation d'un piment de laboratoire, citée par « De la graine au fruit ») : reCAPTCHA en `fetch`, Chrome piloté « not captured » ; non citée dans cette page.
+- INRAE ePhytia, fiche Tropilég Poivron : page de 2 000 caractères sans contenu en `fetch` ; non citée dans cette page.
+
+### Tenir un journal de culture
+- [Gardening journal: a simple tool that pays off](https://uvm.edu/extension/news/gardening-journal-simple-tool-pays-off) — University of Vermont Extension (2026) · Niveau B · ne pas se fier à la mémoire ; variétés, dates, météo, récoltes, ravageurs ; dates de maturité du sachet variables ; cahier, calendrier, classeur ou tableur.
+- [Garden journaling](https://yardandgarden.extension.iastate.edu/how-to/garden-journaling) — Iowa State University Extension · Niveau B · bénéfices ; que noter (semis, floraison, récolte, quantités) ; photos ; à portée de main.
+- [Keeping a garden journal](https://extension.psu.edu/keeping-a-garden-journal) — Penn State Extension · Niveau B · commencer petit ; papier ou numérique ; photos.
+- [Garden journal](https://extension.illinois.edu/youth-gardening/garden-journal) — Illinois Extension, Youth gardening · Niveau B · journal des jeunes : ce qu'on a fait, réussites et échecs, dessins, photos.
+- NC State, « Garden Journaling » (AG-831) : lu pour la page de domaine (voir `tenir-un-journal-de-culture/sources.md`), non citée dans les écrans.
+- Application Capi : spec `docs/superpowers/specs/2026-09-27-grower-journey-design.md` § 2.2, 2.4, 2.5 (J'ai semé, Photo, moments sans photo, jardin par appareil) ; libellés vérifiés dans `apps/web/src/i18n/locales/fr.json`.

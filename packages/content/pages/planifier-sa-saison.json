@@ -1,0 +1,129 @@
+{
+  "id": "planifier-sa-saison",
+  "domain": "01-bases",
+  "title": { "fr": "Planifier sa saison" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras compter ta saison à rebours : semis, endurcissement, sortie, première récolte." },
+  "brief": { "fr": "Frise de saison en positions relatives, sans nom de mois ni date : le jour de sortie est la référence ; le semis se compte avant, la récolte après. Cohérent avec « Quand semer ? » et « Quand sortir les plants ? »." },
+  "body": [],
+  "related": [
+    "quand-semer",
+    "quand-sortir-les-plants",
+    "endurcir-un-plant",
+    "les-premieres-semaines",
+    "quand-rempoter",
+    "premieres-gelees",
+    "un-premier-piment-facile",
+    "tenir-un-journal-de-culture"
+  ],
+  "tags": ["calendrier", "gel", "semis"],
+  "screens": [
+    {
+      "id": "jour-de-sortie",
+      "icon": "calendar",
+      "title": { "fr": "Choisis ton jour de sortie" },
+      "text": { "fr": "Cherche la date moyenne de dernière gelée de ton coin. Ton plant sort ce jour-là ou plus tard, quand les nuits sont douces : tout le reste se compte à partir de ce jour." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "8 à 10 semaines avant : le semis." },
+          { "fr": "2 semaines avant : l'endurcissement." },
+          { "fr": "Jour J : la sortie." },
+          { "fr": "Une dizaine de semaines après : les premiers fruits." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "L'université du Vermont fait partir tout le calendrier de la date moyenne de dernière gelée du lieu, et rappelle qu'un gel tardif reste possible ; la fiche du Vermont ne met les piments en place que lorsque les nuits dépassent 50 °F, soit 10 °C (voir « Quand sortir les plants ? »). Cette page ne donne aucune date ni aucun mois : ils changent d'un endroit à l'autre. Si ta culture reste entièrement à l'intérieur, la gelée ne compte pas : choisis librement ton jour de départ, les semaines ci-dessous restent des repères. Aucune source lue ne fixe un calendrier pour un piment qui ne sort jamais." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "semis",
+      "icon": "leaf",
+      "figure": { "value": "8 à 10", "unit": "semaines", "label": { "fr": "de semis avant la sortie" } },
+      "title": { "fr": "Sème 8 à 10 semaines avant" },
+      "text": { "fr": "Compte 8 à 10 semaines entre le semis et la sortie. Certaines variétés lentes en demandent jusqu'à 12." },
+      "details": {
+        "text": { "fr": "Université du Maryland : semer 8 à 10 semaines avant la date moyenne sans gel, certains types ou variétés demandant 12 semaines. Université du Massachusetts : semer 8 semaines avant la mise en place au champ. Les deux repères ne partent pas du même jour : le Maryland compte depuis la date sans gel, le Massachusetts depuis la sortie ; comme tu sors à cette date ou après, 8 à 10 semaines avant la sortie est le repère le plus sûr. Un début plus tôt donne une récolte plus précoce et plus longue pour la RHS, à condition de garder les plants dans de bonnes conditions (« Quand semer ? »)." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in the home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "UMass Extension, Pepper (New England Vegetable Management Guide)", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
+          { "label": "RHS, Chilli pepper : grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "rempoter",
+      "icon": "pot",
+      "title": { "fr": "Rempote en route" },
+      "text": { "fr": "Entre le semis et la sortie, ton plant change de pot au moins une fois. Fais-le quand ses racines sortent par les trous du fond." },
+      "details": {
+        "text": { "fr": "La RHS : quand les racines apparaissent par les trous de drainage, passer le plant dans un pot de 13 cm ; rempoter avant que les plants soient trop hauts. Aucune source lue ne donne une semaine précise pour ce geste : la page « Les premières semaines » le place à l'arrivée des vraies feuilles, et « Quand rempoter » détaille la suite." },
+        "sources": [
+          { "label": "RHS, Chilli pepper : grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "endurcir",
+      "icon": "sun",
+      "figure": { "value": "2", "unit": "semaines", "label": { "fr": "dehors, un peu plus chaque jour" } },
+      "title": { "fr": "Endurcis avant de sortir" },
+      "text": { "fr": "Deux semaines avant le jour de sortie, habitue ton plant au dehors un peu plus longtemps chaque jour. Le soleil direct est bien plus fort que ta lampe." },
+      "details": {
+        "text": { "fr": "Université du Vermont : commencer deux semaines avant la dernière gelée moyenne. RHS : deux à trois semaines. Le détail du geste est dans « Endurcir un plant » ; le calendrier du Vermont part de la dernière gelée, celui de cette page de la sortie : les deux coïncident quand tu sors à la date de dernière gelée." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "RHS, Chilli pepper : grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "sortie",
+      "icon": "thermometer",
+      "figure": { "value": "10", "unit": "°C", "label": { "fr": "la nuit, au moins" } },
+      "title": { "fr": "Jour J : sors ton plant" },
+      "text": { "fr": "Le gel est passé et les nuits restent à 10 °C ou plus : le plant peut sortir. Pour être tranquille, attends 12 °C." },
+      "details": {
+        "text": { "fr": "Vermont : nuits au-dessus de 50 °F, soit 10 °C ; RHS : nuits sûres à 12 °C au moins. Les sources ne s'accordent pas tout à fait, voir « Quand sortir les plants ? » qui détaille aussi la chaleur du sol." },
+        "sources": [
+          { "label": "University of Vermont Extension, Moving starter plants to the garden", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
+          { "label": "RHS, Chilli pepper : grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "premiere-recolte",
+      "icon": "fruit",
+      "figure": { "value": "10 à 12", "unit": "semaines", "label": { "fr": "après la sortie, pour la plupart" } },
+      "title": { "fr": "Compte jusqu'au premier fruit" },
+      "text": { "fr": "Après la sortie, compte une dizaine de semaines pour les premiers fruits de la plupart des piments, bien plus pour un habanero. Un fruit vert vient avant un fruit mûr." },
+      "details": {
+        "text": { "fr": "Université du Maryland : à maturité, 70 à 85 jours après la mise en place pour la plupart des types doux et forts, 90 à 120 jours pour les habaneros ; un poivron vert met 2 à 3 semaines de plus pour mûrir. Au Nouveau-Mexique, en semis direct, NMSU compte environ 120 jours depuis le semis jusqu'aux fruits verts et 165 jours jusqu'aux rouges. La fiche du Maryland ne dit pas si « maturité » veut dire vert ou coloré pour chaque type : prends ces chiffres comme un ordre de grandeur, jamais comme une date. Oregon State : au moins 45 à 55 jours après la pollinisation pour un fruit récoltable, 15 à 20 jours de plus quand il fait frais." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing peppers in the home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
+          { "label": "NMSU, Chile pepper production in New Mexico (H-230)", "url": "https://pubs.nmsu.edu/_h/H230/", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "saison-assez-longue",
+      "icon": "hourglass",
+      "figure": { "value": "3 à 4", "unit": "mois", "label": { "fr": "sans gel, après la sortie" } },
+      "title": { "fr": "Ta saison est-elle assez longue ?" },
+      "text": { "fr": "Un piment demande trois à quatre mois sans gel. Compte vers l'avant jusqu'aux premières gelées : si c'est juste, prends une variété précoce ou une protection." },
+      "details": {
+        "text": { "fr": "L'université du Massachusetts décrit le piment comme une culture de saison chaude qui demande 3 à 4 mois sans gel. Oregon State : certaines variétés ne se cultivent pas là où la saison sans gel dure moins de 120 jours ; vérifier les jours jusqu'à la récolte sur le sachet, et prévoir bâche, paillage plastique ou serre si besoin. Les variétés précoces sont présentées dans « Un premier piment facile » et la fin de saison dans « Premières gelées »." },
+        "sources": [
+          { "label": "UMass Extension, Pepper (New England Vegetable Management Guide)", "url": "https://nevegetable.org/crops/pepper", "grade": "B" },
+          { "label": "Oregon State University Extension, Grow your own peppers (EC 1227)", "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

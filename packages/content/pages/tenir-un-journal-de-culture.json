@@ -1,0 +1,121 @@
+{
+  "id": "tenir-un-journal-de-culture",
+  "domain": "01-bases",
+  "title": { "fr": "Tenir un journal de culture" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quoi noter sur ton piment, comment le noter, et à quoi ça te sert." },
+  "brief": { "fr": "Un carnet simple pour le lecteur : dates, première fleur, problèmes, photos. Les bénéfices ne sont dits que tels que les services d'extension les décrivent. L'application Capi est citée comme une option, sans promesse de fonction absente." },
+  "body": [],
+  "related": [
+    "la-routine-que-regarder-chaque-jour-chaque-semaine",
+    "le-cycle-complet-du-piment",
+    "les-stades-de-developpement-en-images",
+    "planifier-sa-saison",
+    "cultiver-avec-un-enfant"
+  ],
+  "tags": ["journal", "notes", "suivi"],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "book",
+      "title": { "fr": "Un carnet pour ne rien oublier" },
+      "text": { "fr": "Avec plusieurs plants, la mémoire s'efface vite. Quelques notes te montrent ce qui a marché et ce qui a raté." },
+      "details": {
+        "text": { "fr": "L'université du Vermont (Extension) : on peut ne pas se fier qu'à sa mémoire ; en notant ce qui se passe au fil de la saison, on finit par repérer des régularités qui aident à mieux employer son temps et ses efforts. Iowa State : le carnet aide à comprendre ce qui marche, à retrouver ce qui a mal tourné (trop ou pas assez d'eau ?) et à préparer la saison suivante. Ces pages parlent du jardin en général, pas du piment ; le gain exact pour un piment n'est mesuré par aucune source lue." },
+        "sources": [
+          { "label": "University of Vermont Extension, Gardening journal : a simple tool that pays off", "url": "https://uvm.edu/extension/news/gardening-journal-simple-tool-pays-off", "grade": "B" },
+          { "label": "Iowa State University Extension, Garden journaling", "url": "https://yardandgarden.extension.iastate.edu/how-to/garden-journaling", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quoi-noter",
+      "icon": "calendar",
+      "title": { "fr": "Que noter ?" },
+      "text": { "fr": "Cinq choses suffisent pour commencer. Ajoute le reste plus tard si tu en as envie." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "La variété et le jour du semis." },
+          { "fr": "Le jour où le plant sort dehors." },
+          { "fr": "Le jour de la première fleur." },
+          { "fr": "Le jour du premier fruit, puis les récoltes." },
+          { "fr": "Les problèmes vus, et ce que tu as fait." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Les listes d'extension recommandent de noter : variétés, dates de semis et de plantation (Vermont) ; dates de floraison, de récolte et quantités récoltées, problèmes et ce qu'on en apprend, météo (Iowa State, Vermont) ; ce qui a bien ou mal poussé (Illinois). « La première fleur » est l'application aux piments de « dates de floraison » ; le choix de ces cinq lignes est une sélection de ce guide, non un modèle publié. Les durées que tu verras ne sont pas des règles : voir « De la graine au fruit »." },
+        "sources": [
+          { "label": "University of Vermont Extension, Gardening journal : a simple tool that pays off", "url": "https://uvm.edu/extension/news/gardening-journal-simple-tool-pays-off", "grade": "B" },
+          { "label": "Iowa State University Extension, Garden journaling", "url": "https://yardandgarden.extension.iastate.edu/how-to/garden-journaling", "grade": "B" },
+          { "label": "Illinois Extension, Youth gardening : Garden journal", "url": "https://extension.illinois.edu/youth-gardening/garden-journal", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "petit-au-debut",
+      "icon": "check",
+      "title": { "fr": "Commence petit" },
+      "text": { "fr": "Trois lignes valent mieux qu'un grand carnet jamais rempli. Garde-le à portée de main, près de tes plants." },
+      "details": {
+        "text": { "fr": "Penn State Extension : mieux vaut commencer petit et ajouter du contenu en route que trop exiger de soi d'un coup et abandonner ; un journal utilisé facilement est utilisé plus souvent. Iowa State : le garder près de soi quand on est au jardin. Pour la routine des gestes à noter, voir « La routine : que regarder chaque jour, chaque semaine »." },
+        "sources": [
+          { "label": "Penn State Extension, Keeping a garden journal", "url": "https://extension.psu.edu/keeping-a-garden-journal", "grade": "B" },
+          { "label": "Iowa State University Extension, Garden journaling", "url": "https://yardandgarden.extension.iastate.edu/how-to/garden-journaling", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "photos",
+      "icon": "eye",
+      "title": { "fr": "Ajoute des photos" },
+      "text": { "fr": "Une photo de ton plant, de temps en temps, vaut mille mots. Tu verras comme il a grandi." },
+      "details": {
+        "text": { "fr": "Iowa State : joindre croquis, photos ou schémas aux notes écrites, y compris sur téléphone ou tablette ; Illinois Extension : dessins et photos du jardin dans le journal ; Penn State : photos dans les classeurs ou dossiers. Aucune source lue ne dit à quelle fréquence prendre les photos : « de temps en temps » est volontairement vague. Pour reconnaître chaque stade, voir « Les stades de développement en images »." },
+        "sources": [
+          { "label": "Iowa State University Extension, Garden journaling", "url": "https://yardandgarden.extension.iastate.edu/how-to/garden-journaling", "grade": "B" },
+          { "label": "Illinois Extension, Youth gardening : Garden journal", "url": "https://extension.illinois.edu/youth-gardening/garden-journal", "grade": "B" },
+          { "label": "Penn State Extension, Keeping a garden journal", "url": "https://extension.psu.edu/keeping-a-garden-journal", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ta-duree",
+      "icon": "hourglass",
+      "title": { "fr": "Ce que le carnet t'apprend" },
+      "text": { "fr": "Le sachet donne une durée moyenne. Ton carnet dit la tienne : combien de jours ton plant a mis pour fleurir et donner des fruits." },
+      "details": {
+        "text": { "fr": "Université du Vermont : les informations du sachet de graines sont des repères, mais les dates de maturité varient selon les conditions du jardin ; l'auteure, après plusieurs années de notes, a repéré quand les ravageurs apparaissaient et a pu surveiller plus tôt. Le Vermont parle de tomates ; la logique vaut pour tout plant, mais aucune source lue ne la mesure sur un piment." },
+        "sources": [
+          { "label": "University of Vermont Extension, Gardening journal : a simple tool that pays off", "url": "https://uvm.edu/extension/news/gardening-journal-simple-tool-pays-off", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "papier-ou-ecran",
+      "icon": "pot",
+      "title": { "fr": "Papier ou téléphone" },
+      "text": { "fr": "Un cahier, un calendrier mural ou un tableau sur téléphone : prends ce que tu auras vraiment sous la main." },
+      "details": {
+        "text": { "fr": "Université du Vermont : cahier, calendrier, classeur ou tableur conviennent, l'essentiel est de noter ce qui se passe. Penn State : papier ou numérique, au choix. Illinois : un cahier à anneaux ou d'école suffit." },
+        "sources": [
+          { "label": "University of Vermont Extension, Gardening journal : a simple tool that pays off", "url": "https://uvm.edu/extension/news/gardening-journal-simple-tool-pays-off", "grade": "B" },
+          { "label": "Penn State Extension, Keeping a garden journal", "url": "https://extension.psu.edu/keeping-a-garden-journal", "grade": "B" },
+          { "label": "Illinois Extension, Youth gardening : Garden journal", "url": "https://extension.illinois.edu/youth-gardening/garden-journal", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "dans-capi",
+      "icon": "plant",
+      "title": { "fr": "Dans l'application Capi" },
+      "text": { "fr": "Si tu utilises l'application, « J'ai semé » enregistre ton semis et « Photo » ajoute une image. Tu notes aussi en un geste les fleurs, le premier fruit, le premier mûr, les récoltes, la taille et le rempotage." },
+      "details": {
+        "text": { "fr": "Ce n'est pas une source : c'est ce que fait l'application Capi (spec « Parcours du jardinier », mise en œuvre le 2026-10-06). Chaque moment se note sans photo, rien n'est obligatoire, et tout reste sur ton appareil (un jardin par appareil, sans compte ni serveur). Les écrans décrits sont ceux de la spec ; pour les problèmes vus ou la météo, garde un carnet à côté, l'application ne les promet pas." },
+        "sources": []
+      }
+    }
+  ]
+}
