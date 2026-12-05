@@ -2011,3 +2011,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot troué avec un plant de piment posé dans une soucoupe pleine d'eau, vu de côté. Aucun texte, aucune marque, aucune flèche.
+
+
+## Récolter, lot 2 — 2026-12-05
+
+### guide/comment-recolter/couper-avec-un-petit-bout-de-queue.webp
+- Statut : todo
+- Écran : comment-recolter / petit-bout-de-queue
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un piment mûr sur sa branche, la queue coupée net un peu au-dessus du fruit pour en laisser un petit bout, des ciseaux de jardin posés à côté, fermés. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/vert-ou-mur/vert-et-mur-cote-a-cote.webp
+- Statut : todo
+- Écran : vert-ou-mur / en-bref
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Trois piments du même type côte à côte sur un plan clair : un vert, un en train de changer de couleur, un rouge. Aucun texte, aucune marque, aucune flèche.

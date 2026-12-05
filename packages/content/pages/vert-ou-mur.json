@@ -1,0 +1,237 @@
+{
+  "id": "vert-ou-mur",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Vert ou mûr ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change du piment vert au piment mûr : goût, piquant, sucre."
+  },
+  "brief": {
+    "fr": "Compare vert et mûr avec les seules mesures lues : goût (Washington State C, UMN), piquant (North Carolina A&T B, Mendoza jalapeño A, Fayos Malagueta A), sucre (Mendoza). Aucune source lue ne décrit le goût d'un fruit vert : le « végétal » du plan n'est pas écrit. Pas de classement de variétés. Résumés seuls pour Mendoza. Reconnaître un piment mûr couvre déjà couleur, fermeté et « vert voulu » : renvoi."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-gout",
+      "icon": "taste",
+      "title": {
+        "fr": "Le goût : goûte les deux"
+      },
+      "text": {
+        "fr": "Un conseil de jardinage dit que le fruit mûr a le plus de goût. Beaucoup de piments sont bons verts aussi : goûte un fruit vert et un fruit mûr de la même plante."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Goûte d'abord un tout petit morceau."
+          },
+          {
+            "fr": "Pour un piment très fort, demande un adulte : voir « Manipuler un piment très fort »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne te frotte pas les yeux après."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State (brouillon) : les piments se mangent à tous les stades, mais sont « most flavorful when mature and fully ripe ». Minnesota : beaucoup de variétés ont une bonne qualité vertes comme mûres (jalapeño vert, Hungarian wax jaune). Mendoza-Sánchez 2015 (résumé seul, jalapeño gardé 30 jours à 25 °C) : matières solubles, acidité et sucres réducteurs augmentent pendant le passage du vert au rouge. Aucune source lue ne décrit le goût d'un fruit vert (« plus végétal », dit le plan) : la page ne l'écrit pas, d'où « goûte ». Le petit morceau, les yeux et l'adulte sont des prudences de la page."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Mendoza-Sánchez et al. 2015, Revista Chapingo Serie Horticultura 21, résumé",
+            "url": "https://agris.fao.org/search/ar/records/6474707d2d3f560f80a9c0ae",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-piquant",
+      "icon": "flame",
+      "title": {
+        "fr": "Plutôt plus piquant au mûr"
+      },
+      "text": {
+        "fr": "Un conseil de jardinage dit qu'un piment fort plus mûr pique en général plus. Dans un essai, un jalapeño rouge avait plus de capsaïcine, la molécule du piquant, qu'un jalapeño vert."
+      },
+      "details": {
+        "text": {
+          "fr": "North Carolina A&T : « More mature hot pepper fruits are usually spicier ». Mendoza-Sánchez et al. 2015 (Revista Chapingo, résumé lu) : jalapeño (Capsicum annuum), 30 jours à 25 °C, « the capsaicin in green state was lower than that found for the red state » ; le résumé ne donne pas de chiffre pour la capsaïcine et ne dit pas si les fruits ont été cueillis verts. Une variété, un essai : pas une règle pour tous les piments. Voir « Capsaïcine » pour la molécule."
+        },
+        "sources": [
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          },
+          {
+            "label": "Mendoza-Sánchez et al. 2015, Revista Chapingo Serie Horticultura 21, résumé",
+            "url": "https://agris.fao.org/search/ar/records/6474707d2d3f560f80a9c0ae",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deja-fort-vert",
+      "icon": "hotface",
+      "title": {
+        "fr": "Vert, il peut déjà piquer"
+      },
+      "text": {
+        "fr": "Chez un petit piment étudié, le Malagueta, le piquant a surtout monté quand le fruit était encore vert. Ne compte pas sur un fruit vert pour être doux : un piment fort vert peut déjà piquer fort."
+      },
+      "figure": {
+        "value": "+10",
+        "unit": "%",
+        "label": {
+          "fr": "de piquant en plus au rouge qu'au vert, chez le Malagueta"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Fayos et al. 2017 : Malagueta (Capsicum frutescens), serre, capsaïcinoïdes totaux en mg par g de fruit frais, trois répétitions. 0,83 à 12 jours de développement (vert), 2,12 à 33 jours (encore vert), 2,33 à 54 jours (rouge, soit environ 10 % de plus que le vert de 33 jours), 2,57 à 75 jours (fruit sur-mûr, en partie par perte d'eau). Un seul type ; les auteurs notent que le piquant varie même entre fruits d'une même plante. Ces chiffres ne disent rien des autres types de piment. La mise en garde sur un fruit vert est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Fayos et al. 2017, Molecules 22 : 736",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-choisir",
+      "icon": "clock",
+      "title": {
+        "fr": "Alors, vert ou mûr ?"
+      },
+      "text": {
+        "fr": "Un jalapeño se cueille souvent vert, d'autres piments forts plutôt à leur couleur finale. Si le gel approche, cueille vert plutôt que de tout perdre : voir « Que faire des fruits verts en fin de saison »."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State : piments forts en général cueillis rouges, sauf le jalapeño et l'ancho, en général cueillis verts. Minnesota : pas besoin d'attendre le rouge pour beaucoup de variétés. North Carolina A&T : un piment fort peut se cueillir vert ou laissé mûrir sur la plante. NMSU H-240 : une récolte « verte » se fait avant tout changement de couleur, fruit ferme et croquant. Aucune source lue ne dit combien de temps le fruit met à rougir selon la variété ; la page « Récolter » donne un exemple de durée sur un jalapeño."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-bref",
+      "icon": "check",
+      "title": {
+        "fr": "Vert et mûr, en bref"
+      },
+      "text": {
+        "fr": "Voici l'essentiel. Aucun repère n'est une règle sûre pour tous les piments."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Goût : le mûr a le plus de goût selon un conseil, mais beaucoup de piments sont bons verts."
+          },
+          {
+            "fr": "Piquant : plutôt plus au mûr, mais déjà bien là au vert."
+          },
+          {
+            "fr": "Sucre : plus de sucres mesurés au rouge, chez un jalapeño."
+          },
+          {
+            "fr": "Temps : le rouge demande des semaines de plus : voir « Récolter »."
+          },
+          {
+            "fr": "Sécurité : un piment fort vert peut déjà piquer fort."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Récapitulatif des écrans précédents, avec les mêmes sources et les mêmes réserves : un jalapeño (Mendoza), un Malagueta (Fayos), des conseils d'extension sans mesure (Washington State, North Carolina A&T, Minnesota). Une fiche du Maryland dit aussi que les piments laissés mûrir sur la plante gagnent en vitamines A et C ; aucune étude lue ne le mesure ici, la page ne le retient pas comme règle. Le Maryland compte aussi, pour le poivron, 2 à 3 semaines de plus après le stade vert mûr pour mûrir complètement."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "North Carolina A&T Cooperative Extension, Growing fruiting vegetables in containers",
+            "url": "https://www.ncat.edu/caes/cooperative-extension/covid-19/fruiting-vegetables.php",
+            "grade": "B"
+          },
+          {
+            "label": "Mendoza-Sánchez et al. 2015, Revista Chapingo Serie Horticultura 21, résumé",
+            "url": "https://agris.fao.org/search/ar/records/6474707d2d3f560f80a9c0ae",
+            "grade": "A"
+          },
+          {
+            "label": "Fayos et al. 2017, Molecules 22 : 736",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/",
+            "grade": "A"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in the home garden",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "recolter",
+    "reconnaitre-un-piment-mur",
+    "fruits-qui-ne-murissent-pas",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "capsaicine",
+    "manipuler-un-piment-tres-fort",
+    "comment-mesure-t-on-le-piquant"
+  ],
+  "tags": [
+    "recolte",
+    "maturite",
+    "gout",
+    "piquant"
+  ]
+}

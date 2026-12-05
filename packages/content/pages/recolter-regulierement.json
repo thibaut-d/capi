@@ -1,0 +1,205 @@
+{
+  "id": "recolter-regulierement",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Récolter régulièrement"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que l'on sait vraiment de l'effet d'une cueillette régulière, et ce qu'on ignore."
+  },
+  "brief": {
+    "fr": "Page d'honnêteté. Le conseil « cueille souvent, la plante refait des fruits » est dans des fiches d'extension sans mesure ; Marcelis 2004 mesure l'effet des fruits gardés (poivron doux, serre) ; Russo 1996 (poivron, champ) trouve l'inverse pour le total de fruits vendables avec peu de cueillettes. Aucune étude lue sur un piment fort ni sur un piment en pot. Marcelis et Russo : résumés seuls lus (OUP 403, AGRIS). Pas de rythme donné."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "le-conseil",
+      "icon": "basket",
+      "title": {
+        "fr": "Un conseil courant"
+      },
+      "text": {
+        "fr": "Un conseil courant : cueille souvent, et la plante continue de fleurir et de faire des fruits. On ne dit pas à quelle fréquence."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : « As you continue to harvest, the plants will continue to produce flowers and set more fruit ». Alabama (2024) : « Regular harvesting encourages the plant to produce more peppers » (aucun intervalle). Kentucky State (poivron) : la cueillette régulière encourage la plante à faire plus de fruits et évite la surmaturité ; il faut cueillir sans cesse pendant la saison. Oregon State : si les piments sont cueillis en mûrissant, les rendements seront meilleurs. Ces phrases sont des conseils de fiches d'extension, sans mesure, écrits pour le jardin ou le poivron ; aucune ne donne un rythme."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Cooperative Extension System, Simple guide for harvesting popular crops (2024)",
+            "url": "https://www.aces.edu/blog/topics/fruits-vegetables-urban/simple-guide-for-harvesting-popular-crops/",
+            "grade": "B"
+          },
+          {
+            "label": "Kentucky State University Cooperative Extension, Bell pepper fact sheet (poivron)",
+            "url": "https://www.kysu.edu/documents/college-of-agriculture-communities-the-sciences/urban-ag/Bell%20Pepper%20Fact%20Sheet.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-fruit-freine",
+      "icon": "science",
+      "title": {
+        "fr": "Un fruit gardé freine la plante"
+      },
+      "text": {
+        "fr": "Chez des poivrons doux de serre, les fruits déjà formés faisaient tomber des fleurs et de jeunes fruits plus tard. Cueillir pourrait aider, mais personne n'a mesuré cela."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Un fruit reste sur la plante."
+          },
+          {
+            "fr": "Il prend une part de la nourriture que la plante fabrique."
+          },
+          {
+            "fr": "Il y a plus de chutes de fleurs et de jeunes fruits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Marcelis et al. 2004 (résumé lu ; texte intégral non lu, accès refusé) : chez le poivron doux (Capsicum annuum) en serre, l'avortement des fleurs et des fruits dépend de ce que la plante produit et de ce que demandent les fruits en place ; avec la même production, il suit la vitesse de croissance des fruits formés avant, et les fleurs sont les plus fragiles pendant la première semaine après l'ouverture. L'essai fait varier le nombre et la position des fruits gardés, pas un calendrier de cueillette : « cueillir aiderait » est une déduction de la page. Un poivron doux de serre n'est pas un piment fort en pot. Voir « Premières fleurs : les garder ou les retirer ? »."
+        },
+        "sources": [
+          {
+            "label": "Marcelis et al. 2004, Journal of Experimental Botany 55 : 2261, résumé",
+            "url": "https://doi.org/10.1093/jxb/erh245",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-essai-contraire",
+      "icon": "search",
+      "title": {
+        "fr": "Un essai dit le contraire"
+      },
+      "text": {
+        "fr": "Dans un essai en champ sur des poivrons, les plants cueillis une seule fois ont donné en moyenne 1,5 fois plus de fruits vendables que les plants cueillis plusieurs fois. C'est un poivron cultivé pour la vente."
+      },
+      "details": {
+        "text": {
+          "fr": "Russo 1996, HortScience 31 : 345-346 (résumé lu, texte intégral non lu ; Oklahoma) : poivron (Capsicum annuum), cueillette en trois passages sur 14 jours (le deuxième et le troisième 7 et 14 jours après le premier), ou en un seul passage 7 ou 14 jours après le premier. Les plants cueillis une fois ont donné, en moyenne, des rendements vendables 1,5 fois plus élevés, plus de fruits, plus larges et plus épais ; l'auteur conclut que retarder la cueillette améliorait qualité et quantité et réduisait les passages. Le résumé ne dit pas à quel stade les fruits étaient cueillis, ni rien du piment fort ou du pot ; l'essai ne mesure pas la floraison et ne dit pas que le conseil des fiches est faux : les deux ne portent pas sur la même chose."
+        },
+        "sources": [
+          {
+            "label": "Russo 1996, HortScience 31 : 345, résumé",
+            "url": "https://agris.fao.org/search/en/records/65df518df125065445a90760",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Pour un piment en pot ?"
+      },
+      "text": {
+        "fr": "On n'a pas trouvé de mesure de la fréquence de cueillette sur un piment fort, ni sur un piment en pot. Le conseil reste un conseil, avec ses limites."
+      },
+      "details": {
+        "text": {
+          "fr": "Recherche dans Europe PMC, AGRIS et le web (2026-12-05) : aucune étude lue ne compare des rythmes de cueillette sur un piment fort ou en pot. Les fiches lues décrivent le jardin ou le poivron ; Marcelis et Russo décrivent le poivron en serre et au champ. La page ne donne donc aucun rythme (« tous les X jours ») : ce serait inventé."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Marcelis et al. 2004, Journal of Experimental Botany 55 : 2261, résumé",
+            "url": "https://doi.org/10.1093/jxb/erh245",
+            "grade": "A"
+          },
+          {
+            "label": "Russo 1996, HortScience 31 : 345, résumé",
+            "url": "https://agris.fao.org/search/en/records/65df518df125065445a90760",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueille-quand-c-est-pret",
+      "icon": "check",
+      "title": {
+        "fr": "Cueille quand c'est prêt"
+      },
+      "text": {
+        "fr": "Cueille un fruit quand il est prêt : couleur, taille, fermeté. Laisse sur la plante ceux que tu veux voir rougir."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un fruit à sa couleur finale se dégrade vite : cueille-le."
+          },
+          {
+            "fr": "Un fruit vert se mange aussi : tu peux le cueillir."
+          },
+          {
+            "fr": "Avant le gel, cueille tout : voir « Premières gelées »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State (brouillon) : une fois sa couleur finale atteinte, le fruit se dégrade vite ; les piments se mangent à tous les stades. Minnesota : cueillir à la taille mature, pas besoin d'attendre le rouge pour beaucoup de variétés. Kentucky State (poivron) : cueillir en continu évite la surmaturité. Aucune source lue ne donne un rythme ; les repères de maturité sont dans « Reconnaître un piment mûr »."
+        },
+        "sources": [
+          {
+            "label": "Washington State University Extension, Growing peppers in home gardens, fiche en brouillon",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/2083/2014/03/Growing-Peppers-in-Home-Gardens-June-23-draft.pdf",
+            "grade": "C"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Kentucky State University Cooperative Extension, Bell pepper fact sheet (poivron)",
+            "url": "https://www.kysu.edu/documents/college-of-agriculture-communities-the-sciences/urban-ag/Bell%20Pepper%20Fact%20Sheet.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "recolter",
+    "comment-recolter",
+    "reconnaitre-un-piment-mur",
+    "de-la-fleur-au-fruit",
+    "premieres-fleurs-les-garder-ou-les-retirer",
+    "premieres-gelees"
+  ],
+  "tags": [
+    "recolte",
+    "production",
+    "frequence"
+  ]
+}
