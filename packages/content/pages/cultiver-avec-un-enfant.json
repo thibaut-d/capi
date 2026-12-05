@@ -5,25 +5,34 @@
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'un enfant peut faire, ce qui demande un adulte, et ce qui reste interdit." },
-  "brief": { "fr": "Écrire pour deux lecteurs : l'enfant de 11 ans et l'adulte qui l'accompagne. Ce que l'enfant fait, ce qui se fait avec un adulte, ce qui ne se fait jamais (produits, outils, piment fort, matériel branché). Sources de programmes de jardins d'école et d'extension ; aucune source lue ne traite du piment fort avec des enfants, les prudences sont dites comme telles." },
+  "summary": { "fr": "Tu sauras ce que tu peux faire seul, avec un adulte, et ce qui reste interdit." },
+  "brief": { "fr": "Écrire pour deux lecteurs : l'enfant de 11 ans (texte à lui parler) et l'adulte qui l'accompagne (ligne « Pour l'adulte »). Ce que l'enfant fait, ce qui se fait avec un adulte, ce qui ne se fait jamais (produits, outils, piment fort, matériel branché). Sources de programmes de jardins d'école et d'extension ; aucune source lue ne traite du piment fort avec des enfants, les prudences sont dites comme telles." },
   "body": [],
   "related": [
-    "manipuler-un-piment-tres-fort",
-    "securite-electrique-et-eau",
-    "que-faire-apres-avoir-mange-trop-fort",
     "un-premier-piment-facile",
-    "tenir-un-journal-de-culture"
+    "manipuler-un-piment-tres-fort",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "securite-electrique-et-eau",
+    "tenir-un-journal-de-culture",
+    "prevenir-plutot-que-guerir"
   ],
   "tags": ["enfant", "sécurité", "débuter"],
   "screens": [
     {
       "id": "un-role",
       "icon": "heart",
-      "title": { "fr": "Donne-lui un vrai rôle" },
-      "text": { "fr": "Laisse l'enfant choisir son piment parmi des variétés faciles. Ensuite, il peut lire le sachet de graines, écrire les étiquettes, observer son plant et le photographier." },
+      "title": { "fr": "Choisis ton piment, joue ton rôle" },
+      "text": { "fr": "Choisis ton piment parmi des piments doux ou peu forts, avec un adulte. Pour l'adulte : voyez « Choisir son premier piment » pour des variétés faciles." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Lire le sachet de graines." },
+          { "fr": "Écrire les étiquettes." },
+          { "fr": "Observer ton plant et le prendre en photo." }
+        ]
+      },
       "details": {
-        "text": { "fr": "KidsGardening conseille de laisser les enfants choisir ce qu'ils plantent, en glissant parmi leurs choix des plantes sûres de réussir, et note qu'à 6-7 ans ils savent faire des étiquettes et lire les sachets de graines. Illinois Extension invite les jeunes à garder un carnet avec dessins et photos. Ces pages parlent du jardinage en général, pas du piment ; un piment est lent (voir « De la graine au fruit »), donc prévois des choses à observer en attendant." },
+        "text": { "fr": "KidsGardening conseille de laisser les enfants choisir ce qu'ils plantent, en glissant parmi leurs choix des plantes sûres de réussir, et note qu'à 6-7 ans ils savent faire des étiquettes et lire les sachets de graines. Illinois Extension invite les jeunes à garder un carnet avec dessins et photos. « Doux ou peu forts » est une prudence de ce guide : ces pages parlent du jardinage en général et ne disent rien du piquant. Un piment est lent (voir « De la graine au fruit »), donc prévois des choses à observer en attendant." },
         "sources": [
           { "label": "KidsGardening, Garden by Age", "url": "https://kidsgardening.org/garden-activities-garden-age/", "grade": "C" },
           { "label": "Illinois Extension, Youth gardening : Garden journal", "url": "https://extension.illinois.edu/youth-gardening/garden-journal", "grade": "B" }
@@ -33,19 +42,19 @@
     {
       "id": "selon-l-age",
       "icon": "person",
-      "title": { "fr": "Selon son âge" },
+      "title": { "fr": "Selon ton âge" },
       "text": { "fr": "L'âge est un repère, pas une règle. Les tout-petits ne restent jamais seuls au jardin." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "3-5 ans : toujours avec un adulte, pour explorer et aider un peu" },
           { "fr": "6-7 ans : lire le sachet, faire les étiquettes" },
-          { "fr": "8-9 ans : plus habile, il dessine la place de ses plants" },
-          { "fr": "10-11 ans : il peut semer et suivre son plant" }
+          { "fr": "8-9 ans : plus habile, dessiner la place des plants" },
+          { "fr": "10-11 ans : semer et suivre son plant" }
         ]
       },
       "details": {
-        "text": { "fr": "KidsGardening décrit les âges ainsi : les 3-4 ans « ne sont jamais en sécurité sans surveillance » ; à 5 ans, un enfant a l'attention et l'adresse pour être laissé à portée de vue ; à 6-7 ans il fait étiquettes et sachets ; à 8-9 ans il dessine un plan de jardin et se sert mieux des outils ; à 10-11 ans il peut semer ses graines. L'extension du Colorado (Pueblo) dit que les jeunes enfants ont toujours besoin d'être surveillés dehors et qu'on confie peu à peu des tâches simples en grandissant. Ces repères ne parlent pas du piment : pour un piment fort, voir l'écran « Piment fort : gants et adulte »." },
+        "text": { "fr": "KidsGardening décrit les âges ainsi : les 3-4 ans « ne sont jamais en sécurité sans surveillance » ; à 5 ans, un enfant a l'attention et l'adresse pour être laissé à portée de vue ; à 6-7 ans il fait étiquettes et sachets ; à 8-9 ans il dessine un plan de jardin et se sert mieux des outils ; à 10-11 ans il peut semer ses graines. L'extension du Colorado (Pueblo) dit que les jeunes enfants ont toujours besoin d'être surveillés dehors et qu'on confie peu à peu des tâches simples en grandissant. Ces repères ne parlent pas du piment : pour un piment fort, voir l'écran « Piment : gants et mains propres »." },
         "sources": [
           { "label": "KidsGardening, Garden by Age", "url": "https://kidsgardening.org/garden-activities-garden-age/", "grade": "C" },
           { "label": "Colorado State University Extension (Pueblo), Inspiring children in the garden", "url": "https://pueblo.extension.colostate.edu/?p=3676", "grade": "B" }
@@ -66,12 +75,12 @@
       }
     },
     {
-      "id": "les-outils",
+      "id": "outils-et-prises",
       "icon": "scissors",
-      "title": { "fr": "Les outils : on montre d'abord" },
-      "text": { "fr": "Un outil est fait pour un adulte : montre à l'enfant comment le porter et le tenir, et reste près de lui. Sécateur, couteau, gros pot : c'est toi qui t'en occupes." },
+      "title": { "fr": "Outils, prises, lampes : un adulte" },
+      "text": { "fr": "Les outils, les prises et les lampes, c'est l'affaire d'un adulte : demande-lui. Pour l'adulte : montrez comment porter et tenir un outil, restez près de l'enfant, gardez-le loin du matériel branché." },
       "details": {
-        "text": { "fr": "La RHS écrit que les outils peuvent être dangereux, sont souvent conçus pour des adultes, et que la plupart des enfants doivent apprendre à les porter et à les manier. KidsGardening demande une surveillance suffisante en permanence, d'apprendre aux enfants à se servir des outils, et de ranger les outils hors de portée quand le jardin est sans surveillance. La liste « sécateur, couteau, gros pot » est une prudence de bon sens : aucune des deux pages ne nomme ces objets." },
+        "text": { "fr": "La RHS écrit que les outils peuvent être dangereux, sont souvent conçus pour des adultes, et que la plupart des enfants doivent apprendre à les porter et à les manier. KidsGardening demande une surveillance suffisante en permanence, d'apprendre aux enfants à se servir des outils, et de ranger les outils hors de portée quand le jardin est sans surveillance. « Sécateur, couteau, gros pot : c'est l'adulte » est une prudence de bon sens, non tirée de ces pages. Pour le matériel branché, la page « Sécurité électrique et eau » donne ses propres sources et ses nuances (eau loin du courant, prise protégée par un différentiel, enfants loin du matériel branché, un adulte pour les prises et les câbles)." },
         "sources": [
           { "label": "RHS School Gardening, Health and safety in the garden", "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/health-and-safety-in-the-garden", "grade": "B" },
           { "label": "KidsGardening, Safe Gardening Guidelines", "url": "https://kidsgardening.org/gardening-basics-safe-gardening-guidelines/", "grade": "C" }
@@ -81,10 +90,10 @@
     {
       "id": "les-produits",
       "icon": "shield",
-      "title": { "fr": "Aucun produit, ou hors de portée" },
-      "text": { "fr": "Le mieux est de n'avoir aucun produit dans le jardin de l'enfant. S'il y en a, ils restent rangés hors de portée et seul un adulte s'en sert." },
+      "title": { "fr": "Pas touche aux produits" },
+      "text": { "fr": "Les engrais et les produits, c'est l'affaire d'un adulte : n'y touche pas. Pour l'adulte : le mieux est de n'en avoir aucun ; sinon, rangez-les hors de portée et servez-vous-en seul." },
       "details": {
-        "text": { "fr": "La RHS, pour les jardins d'école : par principe, le mieux est de ne laisser entrer aucun produit chimique ; s'il y en a, par exemple un engrais, ils doivent être hors de portée des plus jeunes. KidsGardening : un endroit sûr pour les outils, engrais et produits de jardin, hors de portée des enfants quand personne ne surveille. « Seul un adulte s'en sert » est une prudence de bon sens, non tirée de ces pages. Aucune source lue ne traite à part les produits « naturels » (savon, huiles) : par prudence, range-les pareil. Les gestes qui évitent le produit sont dans « Prévenir plutôt que guérir »." },
+        "text": { "fr": "La RHS, pour les jardins d'école : par principe, le mieux est de ne laisser entrer aucun produit chimique ; s'il y en a, par exemple un engrais, ils doivent être hors de portée des plus jeunes. KidsGardening : un endroit sûr pour les outils, engrais et produits de jardin, hors de portée des enfants quand personne ne surveille. « Seul un adulte s'en sert » est une prudence de bon sens, non tirée de ces pages. Aucune source lue ne traite à part les produits « naturels » (savon, huiles) : par prudence, rangez-les pareil. Les gestes qui évitent le produit sont dans « Prévenir plutôt que guérir »." },
         "sources": [
           { "label": "RHS School Gardening, Health and safety in the garden", "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/health-and-safety-in-the-garden", "grade": "B" },
           { "label": "KidsGardening, Safe Gardening Guidelines", "url": "https://kidsgardening.org/gardening-basics-safe-gardening-guidelines/", "grade": "C" }
@@ -94,21 +103,33 @@
     {
       "id": "piment-fort",
       "icon": "glove",
-      "title": { "fr": "Piment fort : gants et adulte" },
-      "text": { "fr": "Un adulte coupe et nettoie les piments forts. Si l'enfant y touche, il met des gants, ne touche ni ses yeux ni son visage, puis se lave les mains." },
+      "title": { "fr": "Piment : gants et mains propres" },
+      "text": { "fr": "Pour tout piment, mets des gants. Après un piment, lave tes mains avant de toucher tes yeux." },
       "block": {
         "kind": "doDont",
         "do": [
           { "fr": "Des gants en caoutchouc, en latex ou en nitrile." },
-          { "fr": "Un lavage des mains à l'eau et au savon ensuite." }
+          { "fr": "Un lavage des mains à l'eau et au savon ensuite." },
+          { "fr": "Pour l'adulte : c'est vous qui coupez un piment fort." }
         ],
         "dont": [
-          { "fr": "Toucher les yeux ou le visage." },
-          { "fr": "Laisser l'enfant couper un piment très fort." }
+          { "fr": "Toucher tes yeux ou ton visage." }
         ]
       },
       "details": {
-        "text": { "fr": "Poison Control (États-Unis) : la capsaïcine peut irriter fortement la peau, les yeux, le tube digestif et les voies respiratoires ; porter des gants en caoutchouc, latex ou nitrile, ouvrir les fenêtres, ne pas toucher le visage ni les yeux après avoir préparé des piments forts. La page ne parle pas des enfants. Que l'adulte coupe et que l'enfant ne le fasse pas est une prudence de bon sens : les risques sont les mêmes et un enfant se frotte facilement les yeux. Aucune source lue ne fixe un piquant à partir duquel les gants s'imposent : la page « Manipuler un piment très fort » les garde par prudence pour tout piment fort." },
+        "text": { "fr": "Poison Control (États-Unis) : la capsaïcine peut irriter fortement la peau, les yeux, le tube digestif et les voies respiratoires ; porter des gants en caoutchouc, latex ou nitrile, ouvrir les fenêtres, ne pas toucher le visage ni les yeux après avoir préparé des piments forts. La page ne parle pas des enfants et ne vise que les piments forts : des gants pour tout piment touché par un enfant, et l'adulte qui coupe, sont des prudences de bon sens (les risques sont les mêmes et un enfant se frotte facilement les yeux). Aucune source lue ne fixe un piquant à partir duquel les gants s'imposent : la page « Manipuler un piment très fort » les garde par prudence pour tout piment fort." },
+        "sources": [
+          { "label": "Poison Control, Capsaicin : when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-brule",
+      "icon": "hotface",
+      "title": { "fr": "Si ça brûle, dis-le" },
+      "text": { "fr": "Si ça brûle, dis-le tout de suite à un adulte. Pour l'adulte : piment avalé ou yeux touchés, appelez un centre antipoison ; voir la page « Que faire après avoir mangé trop fort »." },
+      "details": {
+        "text": { "fr": "Poison Control : pour obtenir l'avis d'un expert après une exposition, utiliser son outil en ligne ou appeler le centre antipoison (1-800-222-1222 aux États-Unis ; ailleurs, le centre de ton pays) ; en cas de gêne pour respirer ou de douleur à la poitrine, appeler les secours ; en cas d'éclaboussure dans l'œil, rincer à l'eau tiède pendant 15 minutes. La page ne traite pas des enfants : demander de prévenir un adulte tout de suite est une prudence de bon sens. Les gestes détaillés sont dans « Manipuler un piment très fort » et « Que faire après avoir mangé trop fort ? »." },
         "sources": [
           { "label": "Poison Control, Capsaicin : when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
         ]
@@ -116,24 +137,14 @@
     },
     {
       "id": "pas-de-defi",
-      "icon": "hotface",
+      "icon": "fire",
       "title": { "fr": "Un superhot ne se goûte pas" },
-      "text": { "fr": "Un superhot est un piment extrême. On ne le goûte pas par défi, et un enfant ne le goûte jamais." },
+      "text": { "fr": "Un superhot est un des piments les plus forts du monde. On ne le goûte jamais par défi, et un enfant ne le goûte jamais du tout." },
       "details": {
-        "text": { "fr": "Aucune source lue ne traite des enfants et des piments très forts : « jamais » est une prudence de bon sens. Poison Control décrit une brûlure intense de la peau, des yeux et du tube digestif, et des gênes respiratoires chez des personnes sensibles ; la page « Que faire après avoir mangé trop fort ? » donne les gestes quand un piment brûle trop. Le mot superhot est défini dans le catalogue de Capi (à partir d'un million d'unités Scoville)." },
+        "text": { "fr": "Aucune source lue ne traite des enfants et des piments très forts : « jamais » est une prudence de bon sens. Poison Control décrit une brûlure intense de la peau, des yeux et du tube digestif, et des gênes respiratoires chez des personnes sensibles. Le mot superhot est défini dans le catalogue de Capi (à partir d'un million d'unités Scoville)." },
         "sources": [
           { "label": "Poison Control, Capsaicin : when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
         ]
-      }
-    },
-    {
-      "id": "courant-et-eau",
-      "icon": "timer",
-      "title": { "fr": "Prises et lampes : un adulte" },
-      "text": { "fr": "Les enfants restent loin du matériel branché : lampe, minuterie, pompe. Un adulte s'occupe des prises et des câbles." },
-      "details": {
-        "text": { "fr": "Cet écran résume la page « Sécurité électrique et eau », qui donne ses propres sources et ses nuances (garder l'eau loin du courant, prise protégée par un différentiel, enfants et animaux loin du matériel branché, un adulte pour les prises et les câbles)." },
-        "sources": []
       }
     }
   ]

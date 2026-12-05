@@ -29,7 +29,7 @@
         "kind": "stepFlow",
         "items": [
           { "fr": "8 à 10 semaines avant : le semis." },
-          { "fr": "2 semaines avant : l'endurcissement." },
+          { "fr": "1 à 2 semaines avant : l'endurcissement." },
           { "fr": "Jour J : la sortie." },
           { "fr": "Une dizaine de semaines après : les premiers fruits." }
         ]
@@ -46,7 +46,7 @@
       "icon": "leaf",
       "figure": { "value": "8 à 10", "unit": "semaines", "label": { "fr": "de semis avant la sortie" } },
       "title": { "fr": "Sème 8 à 10 semaines avant" },
-      "text": { "fr": "Compte 8 à 10 semaines entre le semis et la sortie. Certaines variétés lentes en demandent jusqu'à 12." },
+      "text": { "fr": "Compte 8 à 10 semaines entre le semis et la sortie. Certaines variétés lentes en demandent jusqu'à 12 ; « Quand semer » part de 8 semaines." },
       "details": {
         "text": { "fr": "Université du Maryland : semer 8 à 10 semaines avant la date moyenne sans gel, certains types ou variétés demandant 12 semaines. Université du Massachusetts : semer 8 semaines avant la mise en place au champ. Les deux repères ne partent pas du même jour : le Maryland compte depuis la date sans gel, le Massachusetts depuis la sortie ; comme tu sors à cette date ou après, 8 à 10 semaines avant la sortie est le repère le plus sûr. Un début plus tôt donne une récolte plus précoce et plus longue pour la RHS, à condition de garder les plants dans de bonnes conditions (« Quand semer ? »)." },
         "sources": [
@@ -60,7 +60,7 @@
       "id": "rempoter",
       "icon": "pot",
       "title": { "fr": "Rempote en route" },
-      "text": { "fr": "Entre le semis et la sortie, ton plant change de pot au moins une fois. Fais-le quand ses racines sortent par les trous du fond." },
+      "text": { "fr": "Entre le semis et la sortie, ton plant change de pot quand ses racines sortent par le fond." },
       "details": {
         "text": { "fr": "La RHS : quand les racines apparaissent par les trous de drainage, passer le plant dans un pot de 13 cm ; rempoter avant que les plants soient trop hauts. Aucune source lue ne donne une semaine précise pour ce geste : la page « Les premières semaines » le place à l'arrivée des vraies feuilles, et « Quand rempoter » détaille la suite." },
         "sources": [
@@ -71,11 +71,11 @@
     {
       "id": "endurcir",
       "icon": "sun",
-      "figure": { "value": "2", "unit": "semaines", "label": { "fr": "dehors, un peu plus chaque jour" } },
+      "figure": { "value": "1 à 2", "unit": "semaines", "label": { "fr": "dehors, un peu plus chaque jour" } },
       "title": { "fr": "Endurcis avant de sortir" },
-      "text": { "fr": "Deux semaines avant le jour de sortie, habitue ton plant au dehors un peu plus longtemps chaque jour. Le soleil direct est bien plus fort que ta lampe." },
+      "text": { "fr": "Une à deux semaines avant le jour de sortie, habitue ton plant au dehors un peu plus longtemps chaque jour. Le soleil direct est bien plus fort que ta lampe." },
       "details": {
-        "text": { "fr": "Université du Vermont : commencer deux semaines avant la dernière gelée moyenne. RHS : deux à trois semaines. Le détail du geste est dans « Endurcir un plant » ; le calendrier du Vermont part de la dernière gelée, celui de cette page de la sortie : les deux coïncident quand tu sors à la date de dernière gelée." },
+        "text": { "fr": "Université du Vermont : commencer deux semaines avant la dernière gelée moyenne. RHS : deux à trois semaines. « Une à deux semaines » est la durée de « Quand sortir les plants » ; le détail du geste est dans « Endurcir un plant » ; le calendrier du Vermont part de la dernière gelée, celui de cette page de la sortie : les deux coïncident quand tu sors à la date de dernière gelée." },
         "sources": [
           { "label": "University of Vermont Extension, Moving starter plants to the garden", "url": "https://www.uvm.edu/extension/news/moving-starter-plants-garden", "grade": "B" },
           { "label": "RHS, Chilli pepper : grow your own", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
@@ -101,7 +101,7 @@
       "icon": "fruit",
       "figure": { "value": "10 à 12", "unit": "semaines", "label": { "fr": "après la sortie, pour la plupart" } },
       "title": { "fr": "Compte jusqu'au premier fruit" },
-      "text": { "fr": "Après la sortie, compte une dizaine de semaines pour les premiers fruits de la plupart des piments, bien plus pour un habanero. Un fruit vert vient avant un fruit mûr." },
+      "text": { "fr": "Après la sortie, compte une dizaine de semaines pour des fruits mûrs, plutôt, de la plupart des piments ; bien plus pour un habanero. Un fruit vert vient avant." },
       "details": {
         "text": { "fr": "Université du Maryland : à maturité, 70 à 85 jours après la mise en place pour la plupart des types doux et forts, 90 à 120 jours pour les habaneros ; un poivron vert met 2 à 3 semaines de plus pour mûrir. Au Nouveau-Mexique, en semis direct, NMSU compte environ 120 jours depuis le semis jusqu'aux fruits verts et 165 jours jusqu'aux rouges. La fiche du Maryland ne dit pas si « maturité » veut dire vert ou coloré pour chaque type : prends ces chiffres comme un ordre de grandeur, jamais comme une date. Oregon State : au moins 45 à 55 jours après la pollinisation pour un fruit récoltable, 15 à 20 jours de plus quand il fait frais." },
         "sources": [
@@ -114,9 +114,9 @@
     {
       "id": "saison-assez-longue",
       "icon": "hourglass",
-      "figure": { "value": "3 à 4", "unit": "mois", "label": { "fr": "sans gel, après la sortie" } },
+      "figure": { "value": "3 à 4", "unit": "mois", "label": { "fr": "sans gel" } },
       "title": { "fr": "Ta saison est-elle assez longue ?" },
-      "text": { "fr": "Un piment demande trois à quatre mois sans gel. Compte vers l'avant jusqu'aux premières gelées : si c'est juste, prends une variété précoce ou une protection." },
+      "text": { "fr": "Un piment demande trois à quatre mois sans gel. Compte jusqu'aux premières gelées : si c'est juste, prends une variété précoce ou une protection." },
       "details": {
         "text": { "fr": "L'université du Massachusetts décrit le piment comme une culture de saison chaude qui demande 3 à 4 mois sans gel. Oregon State : certaines variétés ne se cultivent pas là où la saison sans gel dure moins de 120 jours ; vérifier les jours jusqu'à la récolte sur le sachet, et prévoir bâche, paillage plastique ou serre si besoin. Les variétés précoces sont présentées dans « Un premier piment facile » et la fin de saison dans « Premières gelées »." },
         "sources": [
