@@ -1,0 +1,158 @@
+{
+  "id": "lire-un-sachet-de-graines",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Lire un sachet de graines" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce qu'on trouve sur un sachet de graines et ce que chaque mention veut dire." },
+  "brief": { "fr": "Page de lecture : ce que les textes officiels lus demandent d'écrire (règlement fédéral américain, 7 CFR 201, lu sur Cornell LII ; directive européenne 2002/55/CE, texte de 2002 lu sur EUR-Lex, annexe IV, modifications ultérieures non relues) et ce que les fiches d'extension (Nebraska, Alabama) disent du reste. Norme américaine du piment : 55 % ; aucune norme européenne chiffrée lue (les tableaux de la directive sont vides dans la copie lue). Renvoi à generation-f1 pour F1. Les jours du sachet restent des chiffres de vendeur. Image utile : un sachet photographié, sans texte, entrée dans TODO-IMAGES." },
+  "body": [],
+  "related": ["generation-f1", "hybride-f1", "combien-de-temps-pour-germer", "combien-de-temps-une-graine-reste-viable", "conserver-ses-graines", "semer-une-graine-de-piment", "annuum", "chinense"],
+  "tags": ["graine", "sachet", "étiquette", "semences"],
+  "screens": [
+    {
+      "id": "ce-qu-on-y-trouve",
+      "icon": "label",
+      "title": { "fr": "Ce qu'on trouve dessus" },
+      "text": { "fr": "Un sachet donne le nom de la plante et de la variété, le vendeur, souvent une date et un numéro de lot. Les mentions ne sont pas les mêmes d'un vendeur à l'autre." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "L'espèce et la variété" },
+          { "fr": "Le vendeur" },
+          { "fr": "Une date et un numéro de lot" },
+          { "fr": "Un nombre de graines, ou un poids" },
+          { "fr": "Des conseils de semis" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Alabama Extension (fiche 4-H) : l'information imprimée varie d'une entreprise à l'autre ; le sachet donne le type de graine, le nom courant et le nom scientifique, la date d'emballage, les conseils de semis et de culture. Nebraska Extension : les grandes entreprises indiquent le nombre de graines ou leur poids ; « 1M » veut dire 1 000 graines ; pour un poids, la taille de la graine change le nombre de graines par sachet. Règlement fédéral américain (7 CFR 201.27) : le nom et l'adresse de l'expéditeur, ou un code approuvé. Directive européenne 2002/55/CE, annexe IV : « Règles et normes CE », nom et adresse du responsable de l'étiquette, espèce, variété, numéro de référence du lot, poids net ou nombre de graines (hors petits emballages jusqu'à 500 g). Ce texte européen est celui de 2002 tel que publié : ses modifications ultérieures n'ont pas été relues." },
+        "sources": [
+          { "label": "Alabama 4-H Grows, Reading a seed packet", "url": "https://www.aces.edu/wp-content/uploads/2025/03/4HYD-2579_ReadingaSeedPacket_072325L-G.pdf", "grade": "B" },
+          { "label": "Nebraska Extension, G1953 Understanding the seed packet", "url": "https://extensionpubs.unl.edu/publication/g1953/html/view", "grade": "B" },
+          { "label": "7 CFR 201.27, Seller and buyer information", "url": "https://www.law.cornell.edu/cfr/text/7/201.27", "grade": "B" },
+          { "label": "Directive 2002/55/CE concernant la commercialisation des semences de légumes, annexe IV", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "espece-et-variete",
+      "icon": "species",
+      "title": { "fr": "L'espèce et la variété" },
+      "text": { "fr": "Le sachet donne la plante, par exemple « piment », et le nom précis de la variété. Beaucoup ajoutent le nom scientifique, comme Capsicum annuum." },
+      "details": {
+        "text": { "fr": "Directive européenne 2002/55/CE, annexe IV : l'espèce et la variété figurent « au moins en caractères latins » (écrites avec l'alphabet latin, pas forcément en latin scientifique). Règlement fédéral américain (7 CFR 201.26) : l'étiquette porte le nom de chaque sorte (« kind ») et de chaque variété, sans mot qui trompe sur son histoire ou ses caractères. Alabama Extension : les sachets montrent souvent le nom courant et le nom scientifique, mais pas toujours (la fiche prévoit de répondre « non disponible »). L'espèce compte pour le semis : un chinense peut mettre jusqu'à cinq semaines à lever (voir Combien de temps pour germer ?)." },
+        "sources": [
+          { "label": "Directive 2002/55/CE concernant la commercialisation des semences de légumes, annexe IV", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055", "grade": "B" },
+          { "label": "7 CFR 201.26, Kind, variety, and hybrid", "url": "https://www.law.cornell.edu/cfr/text/7/201.26", "grade": "B" },
+          { "label": "Alabama 4-H Grows, Reading a seed packet", "url": "https://www.aces.edu/wp-content/uploads/2025/03/4HYD-2579_ReadingaSeedPacket_072325L-G.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "f1-hybride",
+      "icon": "dna",
+      "title": { "fr": "F1, ou hybride" },
+      "text": { "fr": "F1 veut dire hybride : deux parents choisis ont été croisés. Les graines de ses fruits peuvent donner des plantes différentes : voir « Génération F1 »." },
+      "details": {
+        "text": { "fr": "Règlement fédéral américain (7 CFR 201.26) : une variété hybride doit être désignée « hybrid » sur l'étiquette ; sous 75 % de graines hybrides, elle ne peut pas porter ce mot ; entre 75 et 95 %, l'étiquette doit donner le pourcentage ou dire « contient de 75 à 95 % de graines hybrides ». Directive européenne 2002/55/CE : pour les semences certifiées d'un hybride, l'étiquette officielle porte le mot « hybride » ; l'étiquette du fournisseur d'un petit emballage ne le prévoit pas dans la liste lue. Aucun de ces deux textes ne parle de « F1 » : le mot est celui de la pratique et des vendeurs. Voir la page Génération F1." },
+        "sources": [
+          { "label": "7 CFR 201.26, Kind, variety, and hybrid", "url": "https://www.law.cornell.edu/cfr/text/7/201.26", "grade": "B" },
+          { "label": "Directive 2002/55/CE concernant la commercialisation des semences de légumes, annexe IV", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "date-et-lot",
+      "icon": "calendar",
+      "title": { "fr": "La date et le lot" },
+      "text": { "fr": "La date dit quand les graines ont été emballées, ou testées. Plus un lot vieillit, moins il lève en général." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Date : l'âge des graines" },
+          { "fr": "Numéro de lot : un groupe précis de graines" },
+          { "fr": "Pas de date sur le sachet : demande-la au vendeur." },
+          { "fr": "Voir « Combien de temps une graine reste viable ? »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Alabama Extension : la date d'emballage dit si les graines sont fraîches et si l'on devra peut-être en racheter ; le pourcentage de germination baisse avec la durée de stockage. Directive européenne 2002/55/CE, annexe IV B (étiquette du fournisseur, petits emballages) : la « campagne » de la fermeture ou du dernier examen de la faculté germinative, et le numéro de référence du lot. Règlement fédéral américain : la date du test de germination (mois et année) n'est pas imprimée si le pourcentage atteint la norme dans un conteneur d'une livre ou moins (7 CFR 201.29), voir l'écran suivant : un sachet américain peut donc n'avoir aucune date de test. « Demande-la au vendeur » est une suggestion de la page, non tirée d'une source. Une date n'est pas une date limite : aucun texte lu ne donne une date de péremption pour une graine." },
+        "sources": [
+          { "label": "Alabama 4-H Grows, Reading a seed packet", "url": "https://www.aces.edu/wp-content/uploads/2025/03/4HYD-2579_ReadingaSeedPacket_072325L-G.pdf", "grade": "B" },
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },
+          { "label": "Directive 2002/55/CE concernant la commercialisation des semences de légumes, annexe IV", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055", "grade": "B" },
+          { "label": "7 CFR 201.29, Germination of vegetable seed in containers of 1 pound or less", "url": "https://www.law.cornell.edu/cfr/text/7/201.29", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pourcentage",
+      "icon": "scales",
+      "title": { "fr": "Le pourcentage de germination" },
+      "text": { "fr": "« Germination 85 % » vient d'un test fait sur ce lot, dans de bonnes conditions. Dans ton godet, le résultat peut être différent." },
+      "details": {
+        "text": { "fr": "Alabama Extension : le pourcentage est une estimation de la viabilité des graines, testée par l'entreprise ; il est souvent imprimé sur le sachet ou sur une étiquette ; il baisse avec le temps de stockage, et des conditions mal choisies (semis trop tôt ou trop profond) ne comptent pas parmi les « bonnes conditions ». World Vegetable Center : 85 % de germination au moins est jugé souhaitable pour des graines de piment (test ISTA : quatre répétitions de 100 graines), un objectif de producteur de semences, pas une obligation ; la norme fédérale américaine est plus basse (écran suivant)." },
+        "sources": [
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-regle-americaine",
+      "icon": "shield",
+      "figure": { "value": "55", "unit": "%", "label": { "fr": "minimum pour le piment, aux États-Unis" } },
+      "title": { "fr": "Ce que dit la règle officielle" },
+      "text": { "fr": "Aux États-Unis, un lot de piment doit germer à 55 % au moins. En dessous, le sachet doit écrire « Below Standard » (sous la norme) et le vrai pourcentage." },
+      "details": {
+        "text": { "fr": "7 CFR 201.31 (règlement de la loi fédérale sur les semences, vente entre États) : norme minimale de germination du piment, 55 %, graines dures comprises. 7 CFR 201.29 : un sachet d'une livre ou moins dont la germination atteint la norme n'a pas à porter le pourcentage ni la date du test ; sous la norme, il doit porter « Below Standard » en caractères d'au moins 8 points, avec le pourcentage de germination et celui de graines dures. Un sachet américain sans pourcentage est donc, selon cette règle, au moins à 55 %. Cette règle ne vaut qu'aux États-Unis ; aucune norme européenne chiffrée pour le piment n'a été lue (les tableaux de la directive de 2002 sont vides dans la copie lue, et ses modifications ultérieures ne sont pas relues). 55 % est un plancher légal : le World Vegetable Center juge 85 % souhaitable pour des producteurs de semences." },
+        "sources": [
+          { "label": "7 CFR 201.31, Minimum germination standards for vegetable seeds", "url": "https://www.law.cornell.edu/cfr/text/7/201.31", "grade": "B" },
+          { "label": "7 CFR 201.29, Germination of vegetable seed in containers of 1 pound or less", "url": "https://www.law.cornell.edu/cfr/text/7/201.29", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-jours-du-sachet",
+      "icon": "hourglass",
+      "title": { "fr": "Les jours du sachet" },
+      "text": { "fr": "Les jours avant la levée et avant la maturité sont des repères du vendeur. Sers-t'en pour comparer deux variétés, pas pour prévoir une date." },
+      "details": {
+        "text": { "fr": "Nebraska Extension : pour des sachets de jardin, les jours à la germination comptent jusqu'aux premières pousses visibles ; si une variété est donnée à 75 jours de maturité et une autre à 80, elles mûrissent en général à cinq jours d'écart environ ; ces repères servent à comparer des variétés. La fiche ne dit pas, pour le piment, si le compte part du semis ou du repiquage. Ces jours dépendent de la chaleur : à 15 °C, la graine de poivron lève en environ 25 jours, à 25 °C en environ 8 (INRAE, voir Combien de temps pour germer ?)." },
+        "sources": [
+          { "label": "Nebraska Extension, G1953 Understanding the seed packet", "url": "https://extensionpubs.unl.edu/publication/g1953/html/view", "grade": "B" },
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "enrobees-et-traitees",
+      "icon": "package",
+      "title": { "fr": "Graines enrobées ou traitées" },
+      "text": { "fr": "Des graines peuvent être enrobées : une couche les rend plus grosses et plus faciles à poser. Elles peuvent aussi être traitées avec un produit, et l'étiquette doit alors le dire." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Lis l'étiquette : cherche « traité » ou « treated »." },
+          { "fr": "Après avoir touché des graines traitées, lave-toi les mains." }
+        ],
+        "dont": [
+          { "fr": "Ne mets jamais des graines traitées à la bouche." },
+          { "fr": "Ne laisse pas le terreau d'une graine enrobée sécher." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "University of Illinois Extension : une graine enrobée (« pelleted ») est petite ou irrégulière et reçoit un enrobage inerte qui augmente son poids et sa taille ; l'enrobage est souvent coloré ; il protège des oiseaux et des rongeurs ; deux précautions : garder le milieu humide sans le détremper, et utiliser les graines dans la saison de l'achat. Nebraska Extension : l'enrobage change le prix et le nombre de graines par sachet. Règlement fédéral américain (7 CFR 201.31a) : une graine traitée doit porter l'indication « traitée » avec le nom du produit ; si le produit restant est nocif pour l'être humain ou les vertébrés, une mention supplémentaire est exigée, comme « Do not use for food » ; certaines substances très toxiques imposent un crâne avec tibias et le mot « Poison ». Directive européenne 2002/55/CE : l'étiquette indique les additifs solides et le rapport entre le poids des graines pures et le poids total. « Lave-toi les mains » et « ne mets jamais à la bouche » sont des prudences de la page, non tirées d'une source ; « ne laisse pas sécher » reprend la précaution d'Illinois." },
+        "sources": [
+          { "label": "University of Illinois Extension, Pelleted seed gives gardeners a sown in advantage (2022)", "url": "https://extension.illinois.edu/news-releases/pelleted-seed-gives-gardeners-sown-advantage", "grade": "B" },
+          { "label": "Nebraska Extension, G1953 Understanding the seed packet", "url": "https://extensionpubs.unl.edu/publication/g1953/html/view", "grade": "B" },
+          { "label": "7 CFR 201.31a, Labeling treated seed", "url": "https://www.law.cornell.edu/cfr/text/7/201.31a", "grade": "B" },
+          { "label": "Directive 2002/55/CE concernant la commercialisation des semences de légumes, annexe IV", "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -152,3 +152,74 @@ Pages ouvertes et lues le 2026-12-03 pour écrire `comment-germe-une-graine`, `l
   · Lu : essuie-tout humide roulé dans un bocal avec un peu d'eau, lecture à 7-10 jours ; taux qui baisse avec la durée de stockage ; taux bas : racheter.
 
 Tentés sans succès : Université du Maryland, Care of vegetable seedlings (WebFetch 403 ; via Chrome, aucun passage utile sur l'engrais) ; Illinois Extension, infosheet seed viability (PDF illisible via WebFetch) ; MDPI de Zaghdoud (403, lu via Europe PMC) ; Université de l'Idaho BUL 974 (page d'accueil seulement) ; UC Master Gardeners Santa Clara (403). Non citées.
+
+
+## Pages du chapitre Semer, lot 2 (2026-12-05)
+
+Pages ouvertes et lues le 2026-12-05 pour écrire `combien-de-temps-pour-germer`, `trempage-des-graines`, `lire-un-sachet-de-graines` et `combien-de-temps-une-graine-reste-viable`. Copies de lecture dans `tmp/gr/` (curl + texte, ou `pdftotext` pour les PDF ; WebFetch indiqué quand il a été utilisé). Aucune source de ce lot n'a exigé le passage par Chrome.
+
+- [Chile Pepper Institute (NMSU), Special seed starting instructions](https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html) — page institutionnelle ★★★ (B), curl, texte lu en entier.
+  · Pages : « Combien de temps pour germer ? »
+  · Lu : sol idéal 80-85 °F ; germination en 2 à 4 semaines selon la température du sol, jusqu'à 5 semaines pour certaines variétés chinense ; la graine n'a pas besoin de lumière.
+- [Oregon State University Extension, Soil temperature conditions for vegetable seed germination](https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination) — J. F. Harrington, fiche (B), curl, tableaux lus.
+  · Pages : « Combien de temps pour germer ? »
+  · Lu (piment, en °F) : minimum 60, plage optimale 65-95, optimum 85, maximum 95 ; jours avant l'apparition des plantules, graine à 1,3 cm : 50 °F peu ou pas, 59 °F 25 j, 68 °F 12 j, 77 °F 8 j, 86 °F 8 j, 95 °F 9 j, 104 °F peu ou pas. Recoupe INRAE (13 j à 20 °C) à un jour près.
+- [NMSU, Chile Seed Germination as Affected by Temperature and Salinity](https://pubs.nmsu.edu/research/horticulture/CTF2/index.html) — rapport de la Chile Task Force (B), curl, résumé et introduction lus.
+  · Pages : « Combien de temps pour germer ? »
+  · Lu : quatre types de chile (vert frais, jalapeño, rouge sec, rouge frais), 10, 15 et 20 °C, lecture à 6, 9, 12, 15, 18 et 21 jours ; 10 °C aucune germination, 15 °C inférieure à l'optimum, 20 °C tous à 90 % du maximum après 12 jours ; « c'est la température du sol, pas de l'air, qui gouverne la germination ».
+- [Sallaku, Vuksani et Balliu 2020, Seed germination and initial growth of pepper seedlings…](https://doi.org/10.5296/jas.v8i4.17831) — étude (A), CC BY 4.0, **texte intégral lu** (PDF, `pdftotext`).
+  · Pages : « Trempage des graines », « Combien de temps pour germer ? »
+  · Lu : poivron F1 Belorozec, eau distillée aérée, 48 ou 72 h à 24 °C, rapport 1:5, rincées, essuyées, remises 48 h, semées en tourbe à 18 ou 24 °C ; eau seule : aucun effet significatif, légère amélioration non significative à 24 °C ; PEG : meilleur ; de 18 à 24 °C le temps moyen de germination passe de 17,8 à 12,2 jours (le texte écrit « 68 % » : ses propres chiffres donnent environ 31 %) ; pas d'intérêt au-delà de 48 h ; les auteurs citent une baisse de germination après trempage long chez le soja et le pois chiche (manque d'oxygène). Corrige la ligne du lot 5 ci-dessus (« 48 h d'imbibition suffisent » : exact ; « hydropriming n'apporte rien » : à nuancer, non significatif).
+- [Granata et coll. 2024, Seed priming enhances seed germination and plant growth in four neglected cultivars of Capsicum annuum L., PeerJ](https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/) — étude (A), CC BY, **texte intégral lu** (PMC).
+  · Pages : « Trempage des graines »
+  · Lu : quatre variétés anciennes (papaccella et sassaniello), graines d'un mois gardées à 4 °C ; eau seule 24, 48, 96 h puis séchage à 30 °C ; germination sur papier filtre au noir à 20 °C ; tous les amorçages (hors acide, qui tue l'embryon) raccourcissent le temps moyen de germination ; eau seule 24 h parmi les meilleurs, KNO₃ 6 % 96 h le meilleur. Les valeurs des tableaux n'ont pas été relues.
+- [Pepper Joe's, Should you soak pepper seeds before growing](https://pepperjoe.com/blogs/grow-with-joe/should-you-soak-pepper-seeds-before-growing) — vendeur (D), WebFetch.
+  · Pages : « Trempage des graines »
+  · Lu : variété Kristian, 72 graines par groupe, eau du robinet 8-12 h puis semis : 56/72 sans bain, 47/72 avec l'eau, 44/72 avec tisane de camomille ; pas de température ni de test statistique. Chiffre de vendeur, détails seulement.
+- [Ask Extension, Soaking Seeds in water before planting](https://ask.extension.org/kb/faq.php?id=441900) — réponse d'une bénévole (E), curl.
+  · Pages : « Trempage des graines »
+  · Lu : le piment, la tomate germent très facilement dans un milieu humide et chaud ; les petites graines n'ont en général pas besoin de tremper une nuit. Jamais une règle seule.
+- [7 CFR 201.26, 201.27, 201.29, 201.31 et 201.31a, Federal Seed Act](https://www.law.cornell.edu/cfr/text/7/201.31) — texte réglementaire américain (B, officiel) via Cornell LII, curl, textes lus en entier.
+  · Pages : « Lire un sachet de graines », « Combien de temps une graine reste viable ? »
+  · Lu : piment 55 % de germination minimum (201.31) ; sous la norme, « Below Standard » plus pourcentage de germination et de graines dures, et au-dessus, sachet d'une livre ou moins sans obligation d'afficher pourcentage ni date de test (201.29) ; nom de la sorte et de la variété, « hybrid » obligatoire, 75 % mini (201.26) ; expéditeur ou code (201.27) ; graines traitées, nom du produit, mention « Do not use for food » si le résidu est nocif (201.31a). Copie du texte en vigueur sur LII (dernière modification 2020).
+- [Directive 2002/55/CE concernant la commercialisation des semences de légumes](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002L0055) — texte officiel de l'Union européenne (B), curl sur EUR-Lex, version de 2002 telle que publiée.
+  · Pages : « Lire un sachet de graines »
+  · Lu : annexe IV B, étiquette du fournisseur et petits emballages : « Règles et normes CE », nom et adresse, campagne de fermeture ou du dernier examen de la faculté germinative, espèce, variété, catégorie, numéro de lot, poids ou nombre de graines (sauf petits emballages jusqu'à 500 g), additifs solides ; étiquette officielle des semences certifiées : mot « hybride ». **Les tableaux (dont les taux minimaux de germination) sont vides dans la copie lue ; les modifications ultérieures de la directive n'ont pas été relues.**
+- [Nebraska Extension, G1953 Understanding the seed packet](https://extensionpubs.unl.edu/publication/g1953/html/view) — fiche relue par des pairs (B), curl.
+  · Pages : « Lire un sachet de graines »
+  · Lu : nombre de graines ou poids, « 1M » = 1 000, graines enrobées et prix, jours à la germination, jours à la maturité (75 contre 80 jours : environ 5 jours d'écart).
+- [Alabama 4-H Grows, Reading a seed packet](https://www.aces.edu/wp-content/uploads/2025/03/4HYD-2579_ReadingaSeedPacket_072325L-G.pdf) — fiche (B), PDF lu avec `pdftotext`.
+  · Pages : « Lire un sachet de graines »
+  · Lu : l'information imprimée varie d'une entreprise à l'autre ; nom courant et scientifique, date d'emballage (fraîcheur), conseils de semis, vocabulaire.
+- [University of Illinois Extension, Pelleted seed gives gardeners a sown in advantage](https://extension.illinois.edu/news-releases/pelleted-seed-gives-gardeners-sown-advantage) — communiqué d'extension (B), curl, lu en entier. Date de publication : 2022.
+  · Pages : « Lire un sachet de graines »
+  · Lu : graine enrobée (petite ou irrégulière, enrobage inerte qui augmente poids et taille, souvent coloré), protection contre oiseaux et rongeurs, milieu humide sans excès, à utiliser dans la saison d'achat.
+- [Alabama Cooperative Extension, Test seed germination rate](https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/) — relue en entier (curl).
+  · Pages : « Lire un sachet de graines », « Combien de temps une graine reste viable ? »
+  · Lu : pourcentage souvent imprimé, testé par l'entreprise dans de bonnes conditions (semis trop tôt ou profond exclu) ; il baisse avec le stockage ; test en essuie-tout roulé dans un bocal, lecture à 7-10 jours, racheter si bas.
+- [World Vegetable Center, Producing high quality pepper seed (2025)](https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf) — publication institutionnelle (B), CC BY-SA 3.0, PDF lu avec `pdftotext`, sections 5.2 et 6.3.
+  · Pages : « Lire un sachet de graines », « Combien de temps une graine reste viable ? »
+  · Lu : test ISTA, boîte de Petri ou essuie-tout roulé, quatre répétitions de 100 graines, **au moins 85 % souhaitable** ; stockage 4 à 15 °C, au sec ; environ 7 % d'humidité sous vide partiel en emballage laminé : au moins trois ans, souvent dix ans ou plus ; 1 à 2 ans en contenant perméable.
+- [UC Davis Asian Seed Institute, Saving Pepper Seeds](https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf) — fiche (B), PDF relu avec `pdftotext`.
+  · Pages : « Combien de temps une graine reste viable ? »
+  · Lu : plus de 25 ans en conditions idéales, d'ordinaire 2 à 5 ans ; test du flotteur ; test à l'essuie-tout (10-15 graines, sachet refermable, au chaud deux semaines, pourcentage approximatif).
+- [Oregon State University Extension, Collecting and storing seeds from your garden](https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden) — fiche (B), curl.
+  · Pages : « Combien de temps une graine reste viable ? », « Combien de temps pour germer ? »
+  · Lu : piment parmi les graines à vie courte (1 à 2 ans) ; test à l'essuie-tout (25 à 50 graines, trois couches, sac plastique, au chaud) ; le piment peut demander 10 à 14 jours, contrôle tous les deux jours.
+- [Purdue Extension, Storing leftover garden seed](https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/) — fiche (B), WebFetch (curl refusé par le serveur).
+  · Pages : « Combien de temps une graine reste viable ? »
+  · Lu : tableau de durée de conservation, piment 2 ans « dans des conditions favorables » ; frais, sombre, sec.
+- [AVRDC, Saving seeds of pepper](https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf) — fiche (B), PDF lu avec `pdftotext`.
+  · Pages : « Combien de temps une graine reste viable ? »
+  · Lu : graines sèches gardées sans risque au moins trois ans ; contenants étanches à l'air, moins de 15 °C idéal.
+- [NMSU, Guide H-262, Vegetable seed saving](https://pubs.nmsu.edu/_h/H262.pdf) — guide (B), PDF lu avec `pdftotext`.
+  · Pages : « Combien de temps une graine reste viable ? »
+  · Lu : la plupart des graines de qualité, bien rangées, restent viables au moins 3 à 5 ans (toutes plantes confondues).
+- [Passam, Lambropoulos et Khah 1997, Pepper seed longevity following production under high ambient temperature](https://agris.fao.org/search/en/records/64775d09bc82cd72160c4182) — étude (A), notice AGRIS, **résumé seul** (texte intégral non lu).
+  · Pages : « Combien de temps une graine reste viable ? »
+  · Lu : deux poivrons doux, stockage à 25 ± 3 °C ou à 5 °C ; après 56 et 68 mois, germination réduite à 25 °C, supérieure à 80 % à 5 °C ; levée en tourbe 2-7 % (E-84066) et 17,5 % (Yolo Wonder à 25 °C), sauf Yolo Wonder à 5 °C.
+- [García-Ruiz, Castañeda-Garzón et Valdéz-Hernández 2018, Quality of rocoto pepper seeds in relation to extraction timing, Acta Agronómica 67(2)](https://doi.org/10.15446/acag.v67n2.59057) — étude (A), texte lu (copie de la revue).
+  · Pages : « Combien de temps pour germer ? »
+  · Lu : rocoto (C. pubescens) à Bogotá, 15,43 °C de moyenne, graines à 1 cm, levées comptées tous les trois jours pendant 90 jours ; la durée moyenne d'émergence n'a pas de lecture claire dans l'extrait. Aucun chiffre de durée repris.
+
+Tentés sans succès : Mavi 2018 (Seed Science and Technology, comparaison de cinq espèces, adresse ouverte : réponse de 146 octets) et ISTA 2016 sur la nano-chitine (ingentaconnect, 403) : non lus, non cités. PSU, Information on seed packets : l'adresse renvoie à une autre page : non citée. Purdue OISC, How to read a seed tag : texte sur les semences agricoles, non repris.

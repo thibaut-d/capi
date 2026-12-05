@@ -1,0 +1,122 @@
+{
+  "id": "combien-de-temps-une-graine-reste-viable",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Combien de temps une graine reste viable ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras combien de temps tes graines de piment lèvent encore, et comment le vérifier." },
+  "brief": { "fr": "Niveau 2. Durées publiées très écartées (OSU 1 à 2 ans, Purdue 2 ans, UC Davis 2 à 5 ans et plus de 25 en conditions idéales, AVRDC et WVC au moins 3 ans) : la page les montre sans choisir. Un essai A sur poivrons doux (Passam 1997, résumé seul) : 5 °C contre 25 °C. Test à l'essuie-tout (UC Davis, OSU, Alabama), jamais un seuil de rachat. Renvois : Conserver ses graines (rangement), Pourquoi une graine ne germe pas, Lire un sachet. Pas de photo libre : picto ; image utile dans TODO-IMAGES." },
+  "body": [],
+  "related": ["conserver-ses-graines", "pourquoi-une-graine-ne-germe-pas", "lire-un-sachet-de-graines", "combien-de-temps-pour-germer", "extraire-les-graines", "germination"],
+  "tags": ["graine", "viabilité", "conservation", "test"],
+  "screens": [
+    {
+      "id": "un-repere",
+      "icon": "hourglass",
+      "figure": { "value": "2 à 5", "unit": "ans", "label": { "fr": "durée courante, graines bien rangées" } },
+      "title": { "fr": "Repère : 2 à 5 ans" },
+      "text": { "fr": "Les durées publiées vont de un ou deux ans à plus de vingt-cinq ans. Une durée courante est de deux à cinq ans, pour des graines bien rangées." },
+      "details": {
+        "text": { "fr": "UC Davis (Asian Seed Institute) : rangées dans les meilleures conditions, des graines de piment peuvent rester viables plus de 25 ans, mais elles ne se gardent d'ordinaire que 2 à 5 ans. Oregon State : le piment est classé parmi les graines à vie courte, 1 à 2 ans. Purdue : 2 ans pour le piment, « dans des conditions favorables ». AVRDC : des graines sèches se gardent sans risque au moins trois ans. NMSU : la plupart des graines de qualité, bien rangées, restent viables au moins 3 à 5 ans (toutes plantes confondues). World Vegetable Center : avec environ 7 % d'humidité dans un emballage laminé sous vide partiel, une germination satisfaisante pendant au moins trois ans, souvent une dizaine d'années ou plus. Ces chiffres se contredisent en apparence parce qu'ils ne décrivent pas le même rangement ni la même variété ; aucun ne définit le taux de germination qu'il appelle « viable ». Aucune de ces durées n'est une promesse pour ta graine." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving pepper seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Oregon State University Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" },
+          { "label": "Purdue Extension, Storing leftover garden seed", "url": "https://www.purdue.edu/hla/sites/yardandgarden/storing-leftover-garden-seed/", "grade": "B" },
+          { "label": "AVRDC, Saving seeds of pepper (fiche)", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "snowflake",
+      "figure": { "value": "> 80", "unit": "%", "label": { "fr": "à 5 °C, après plus de quatre ans" } },
+      "title": { "fr": "Le froid garde les graines" },
+      "text": { "fr": "Dans un essai sur deux poivrons doux, des graines gardées à 5 °C germaient encore à plus de 80 % après plus de quatre ans. Gardées à 25 °C, elles germaient moins." },
+      "details": {
+        "text": { "fr": "Passam, Lambropoulos et Khah 1997 (résumé lu, texte intégral non lu) : graines de deux poivrons doux (E-84066 et Yolo Wonder), produites en 1988 à 1990, gardées à 25 ± 3 °C ou à 5 °C. Après 56 mois (E-84066) et 68 mois (Yolo Wonder), celles gardées à 25 °C avaient une germination réduite en laboratoire, celles gardées à 5 °C germaient encore à plus de 80 %. La vitesse de vieillissement variait selon la variété et l'année de culture. Semées en tourbe, ces graines très vieilles n'ont levé qu'à 2 à 7 % (E-84066) et 17,5 % (Yolo Wonder gardée à 25 °C) ; seule exception, Yolo Wonder gardée à 5 °C. Deux variétés douces, des graines de laboratoire : ce n'est ni un seuil ni une garantie pour un piment fort. Rangement détaillé, y compris le frigo avec précaution : voir Conserver ses graines." },
+        "sources": [
+          { "label": "Passam, Lambropoulos et Khah 1997, Pepper seed longevity following production under high ambient temperature (résumé)", "url": "https://agris.fao.org/search/en/records/64775d09bc82cd72160c4182", "grade": "A" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-sec",
+      "icon": "droplet",
+      "title": { "fr": "Des graines bien sèches" },
+      "text": { "fr": "Plus une graine est humide, plus elle risque la moisissure, et moins elle lève ensuite. Range-la bien sèche, au frais et à l'abri de la lumière : voir « Conserver ses graines »." },
+      "details": {
+        "text": { "fr": "World Vegetable Center : l'humidité élevée favorise les champignons, les bactéries et les insectes et peut réduire fortement le pouvoir germinatif ; températures de stockage conseillées de 4 à 15 °C, au sec et à l'obscurité. UC Davis : des graines rangées humides et tièdes peuvent germer ou moisir. AVRDC : au frais, au sec, à l'abri du soleil, moins de 15 °C étant idéal. Les détails de séchage et de contenants sont dans Conserver ses graines." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving pepper seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "AVRDC, Saving seeds of pepper (fiche)", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-test",
+      "icon": "check",
+      "title": { "fr": "Teste avant de semer" },
+      "text": { "fr": "Un test simple dit combien de tes graines lèvent encore. Fais-le bien avant de semer, pour avoir le temps de racheter des graines." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Humidifie deux ou trois feuilles d'essuie-tout." },
+          { "fr": "Pose dessus dix à quinze graines, sans qu'elles se touchent." },
+          { "fr": "Roule l'essuie-tout et glisse-le dans un sachet refermable." },
+          { "fr": "Garde-le au chaud et humide. Regarde tous les deux jours, pendant dix à quatorze jours." },
+          { "fr": "Compte les graines qui ont germé." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : 10 à 15 graines entre des essuie-tout humides, sans qu'elles se touchent, dans un sachet refermable, au chaud pendant deux semaines ; le nombre de graines germées divisé par le nombre posé donne un pourcentage approximatif. Oregon State : 25 à 50 graines sur deux ou trois couches d'essuie-tout humides, roulées sans serrer, dans un sac en plastique, au chaud ; le piment peut demander 10 à 14 jours, avec un contrôle tous les deux jours. Alabama Extension : essuie-tout roulé dans un bocal avec un peu d'eau au fond, vérifier tous les deux jours qu'il reste humide, lecture après 7 à 10 jours : durée générale pour des graines de jardin, que les deux fiches sur le piment allongent ; la page Pourquoi une graine ne germe pas reprend les 7 à 10 jours d'Alabama, et le piment peut demander plus. « Vers 25 °C » n'est dit par aucune de ces fiches : « au chaud » est le mot de UC Davis et d'Oregon State, et 25 °C est la valeur de germination de la page Combien de temps pour germer. UC Davis propose aussi de retirer les graines qui flottent dans un bocal d'eau (elles sont moins denses) ; la fiche ne mesure pas la fiabilité de ce tri, il n'est pas repris ici." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving pepper seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Oregon State University Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" },
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-resultat",
+      "icon": "scales",
+      "title": { "fr": "Lire le résultat" },
+      "text": { "fr": "Divise les graines germées par les graines posées : 8 sur 10, c'est 80 %. Avec peu de graines, c'est un ordre de grandeur, pas un chiffre exact." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Presque aucune graine n'a germé : rachète des graines." },
+          { "fr": "Une partie a germé : lis « Pourquoi une graine ne germe pas ? » pour semer plusieurs graines par godet." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas un essuie-tout moisi à mains nues : jette-le, puis lave-toi les mains." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : le test donne un pourcentage approximatif de graines viables. Alabama Extension : si le pourcentage est bas, jeter les graines et en racheter ; la fiche ne donne aucun seuil. Aucune source lue ne dit à partir de quel pourcentage un lot de maison ne vaut plus d'être semé : « presque aucune » est volontairement vague. Repères pour comparer, pas seuils : la norme américaine de vente du piment est de 55 % (voir Lire un sachet de graines) et le World Vegetable Center juge 85 % souhaitable pour un producteur de semences. Le conseil de semer plusieurs graines par godet vient de la page Pourquoi une graine ne germe pas (Université du Minnesota). « Ne touche pas un essuie-tout moisi à mains nues » est une prudence de la page, non tirée d'une source." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving pepper seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "test-et-terreau",
+      "icon": "pot",
+      "title": { "fr": "Le test et ton godet" },
+      "text": { "fr": "Le test se fait au chaud, sur du papier humide. Dans le terreau, le froid, l'eau ou la profondeur peuvent faire lever moins de graines." },
+      "details": {
+        "text": { "fr": "Alabama Extension : le pourcentage vient d'un test fait dans de bonnes conditions ; un semis trop tôt ou trop profond ne fait pas partie des bonnes conditions. Passam 1997 (résumé) : sur de très vieilles graines de poivron doux, la levée en tourbe était très faible (2 à 7 % pour E-84066, même gardée à 5 °C, alors que sa germination en laboratoire dépassait 80 %), sauf pour Yolo Wonder gardée à 5 °C ; le résumé ne donne pas ce dernier chiffre. Les contrôles dans l'ordre (chaleur, eau, profondeur, âge) sont dans Pourquoi une graine ne germe pas." },
+        "sources": [
+          { "label": "Alabama Cooperative Extension, Test seed germination rate", "url": "https://www.aces.edu/blog/topics/lawn-garden/seed-germination-test/", "grade": "B" },
+          { "label": "Passam, Lambropoulos et Khah 1997 (résumé)", "url": "https://agris.fao.org/search/en/records/64775d09bc82cd72160c4182", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}

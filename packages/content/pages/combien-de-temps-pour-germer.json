@@ -1,0 +1,116 @@
+{
+  "id": "combien-de-temps-pour-germer",
+  "domain": "02-graines-et-germination",
+  "title": { "fr": "Combien de temps pour germer ?" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras combien de temps une graine de piment met à lever, et quand chercher un problème." },
+  "brief": { "fr": "Page de repères : une à quatre semaines au chaud (Chile Pepper Institute, B), chinense jusqu'à cinq semaines ; durées par température du poivron (INRAE B, Oregon State B, mêmes chiffres que Comment germe une graine et Le germoir idéal) ; froid : presque rien à 10 °C (Oregon State, NMSU). Aucune source ne donne le jour où une graine est perdue : la page dit « plus long que d'habitude » et renvoie à Pourquoi une graine ne germe pas. Aucune durée pour baccatum, frutescens ni pubescens : dit. Pas de photo libre : picto." },
+  "body": [],
+  "related": ["comment-germe-une-graine", "le-germoir-ideal", "pourquoi-une-graine-ne-germe-pas", "semer-une-graine-de-piment", "quand-semer", "chinense", "germination"],
+  "tags": ["germination", "graine", "semis", "durée"],
+  "screens": [
+    {
+      "id": "en-semaines",
+      "icon": "hourglass",
+      "figure": { "value": "1 à 4", "unit": "semaines", "label": { "fr": "au chaud" } },
+      "title": { "fr": "Compte en semaines" },
+      "text": { "fr": "Une graine de piment lève en une à quatre semaines, selon la chaleur du terreau. Certains piments de l'espèce chinense, comme l'habanero, peuvent mettre jusqu'à cinq semaines." },
+      "details": {
+        "text": { "fr": "Chile Pepper Institute (NMSU) : les graines de chile mettent 2 à 4 semaines à germer, selon la température du sol, et certaines variétés de l'espèce chinense jusqu'à 5 semaines ; il donne 80 à 85 °F (environ 27 à 29 °C) comme température idéale du sol. La fiche INRAE (poivron, Capsicum annuum) donne 8 jours à 25 ou 30 °C : c'est le bas de la fourchette, pas une contradiction. Ces fiches ne disent pas si la durée est celle de la première pousse ou de la majorité du lot, et la fiche INRAE ne dit pas la variété : prends ces chiffres comme des repères. ChilliChump (grade D, vendeur) parle de chinense jusqu'à six semaines : un chiffre de vendeur, non repris." },
+        "sources": [
+          { "label": "Chile Pepper Institute (NMSU), Special seed starting instructions", "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html", "grade": "B" },
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "La chaleur change tout" },
+      "text": { "fr": "Plus le terreau est chaud, plus la graine va vite, jusqu'à environ 30 °C. Mesure la chaleur dans le terreau, pas dans la pièce." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "À 15 °C : environ 25 jours" },
+          { "fr": "À 20 °C : environ 13 jours" },
+          { "fr": "À 25 ou 30 °C : environ 8 jours" },
+          { "fr": "À 35 °C : environ 9 jours, pas plus vite" },
+          { "fr": "Ces chiffres viennent du poivron. Certains piments forts sont plus lents." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "INRAE ePhytia : durée de germination du poivron (Capsicum annuum) 25 jours à 15 °C, 13 jours à 20 °C, 8 jours à 25 °C, 8 jours à 30 °C, 9 jours à 35 °C. Oregon State University (J. F. Harrington, jours avant l'apparition des plantules, graine semée à 1,3 cm) : 25 jours à 59 °F (15 °C), 12 jours à 68 °F (20 °C), 8 jours à 77 °F (25 °C), 8 jours à 86 °F (30 °C), 9 jours à 95 °F (35 °C) : les deux tableaux se recoupent à un jour près à 20 °C. NMSU (essai de laboratoire sur quatre types de chile) : à 20 °C, tous les types avaient atteint 90 % de leur germination maximale après 12 jours ; « c'est la température du sol, pas celle de l'air, qui commande la germination ». Sallaku et coll. 2020 (poivron F1, texte lu) : de 18 à 24 °C, le temps moyen de germination est passé de 17,8 à 12,2 jours ; le texte de l'article écrit « 68 % » pour cet écart, mais ses propres chiffres donnent environ 31 %, nous gardons les chiffres. Voir Comment germe une graine et Le germoir idéal, qui donnent les mêmes valeurs INRAE." },
+        "sources": [
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination", "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination", "grade": "B" },
+          { "label": "NMSU, Chile seed germination as affected by temperature and salinity", "url": "https://pubs.nmsu.edu/research/horticulture/CTF2/index.html", "grade": "B" },
+          { "label": "Sallaku, Vuksani et Balliu 2020, Journal of Agricultural Studies 8(4)", "url": "https://doi.org/10.5296/jas.v8i4.17831", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "trop-frais",
+      "icon": "snowflake",
+      "title": { "fr": "Trop frais, ça s'arrête" },
+      "text": { "fr": "À 15 °C, la graine met environ 25 jours. À 10 °C, des essais n'ont vu presque aucune graine lever." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Garde le godet au chaud : voir « Le germoir idéal »." },
+          { "fr": "Pour comprendre pourquoi le froid ralentit : voir « Comment germe une graine ? »." }
+        ],
+        "dont": [
+          { "fr": "Ne compte pas sur l'air de la pièce pour chauffer le terreau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oregon State University : à 50 °F (10 °C) et à 104 °F (40 °C), peu ou pas de germination du piment ; 25 jours à 59 °F. NMSU : des graines de quatre types de chile (vert frais, jalapeño, rouge sec, rouge frais) mises à 10 °C n'ont pas germé pendant les 21 jours du test ; à 15 °C la germination restait « inférieure à l'optimum » après 21 jours. Watkins et Cantliffe 1983 (résumé lu) : la force qu'il faut pour que la racine perce le tissu de réserve de la graine baisse plus vite à 25 °C qu'à 15 °C, ce qui explique en partie la lenteur au froid. La dernière ligne (« ne compte pas sur l'air de la pièce ») vient de NMSU, qui rappelle que le sol, pas l'air, commande la germination." },
+        "sources": [
+          { "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination", "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination", "grade": "B" },
+          { "label": "NMSU, Chile seed germination as affected by temperature and salinity", "url": "https://pubs.nmsu.edu/research/horticulture/CTF2/index.html", "grade": "B" },
+          { "label": "Watkins et Cantliffe 1983, Plant Physiology 72 (résumé)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "chaque-espece",
+      "icon": "species",
+      "title": { "fr": "Chaque espèce a son rythme" },
+      "text": { "fr": "Les chiffres précis viennent du poivron, de l'espèce annuum. Pour baccatum, frutescens ou pubescens (le rocoto), on ne connaît pas de durée sûre : compte en semaines." },
+      "details": {
+        "text": { "fr": "Les tableaux de durée par température lus ici (INRAE, Oregon State) portent sur le poivron ou sur « le piment » sans espèce. Le seul écart d'espèce chiffré trouvé est celui du Chile Pepper Institute : chinense jusqu'à 5 semaines, contre 2 à 4 pour les chiles en général. Aucune source lue ne donne de durée pour baccatum, frutescens ou pubescens. Une étude colombienne sur le rocoto (Capsicum pubescens, climat froid, 15 °C de moyenne) compte les levées pendant 90 jours et compare deux dates d'extraction des graines ; elle ne donne pas de durée de première levée lisible (Acta Agronómica 2018, texte lu, grade A)." },
+        "sources": [
+          { "label": "Chile Pepper Institute (NMSU), Special seed starting instructions", "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html", "grade": "B" },
+          { "label": "García-Ruiz et coll. 2018, Acta Agronómica 67(2), rocoto", "url": "https://doi.org/10.15446/acag.v67n2.59057", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "quand-s-inquieter",
+      "icon": "search",
+      "title": { "fr": "Quand s'inquiéter ?" },
+      "text": { "fr": "Au chaud, vers 25 à 30 °C, quatre semaines sans rien, c'est plus long que d'habitude. Pour un chinense, le cap est de cinq semaines." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Vérifie d'abord la chaleur dans le terreau." },
+          { "fr": "Vérifie que le terreau est humide partout." },
+          { "fr": "Puis lis « Pourquoi une graine ne germe pas ? »." }
+        ],
+        "dont": [
+          { "fr": "Ne jette pas le godet avant ces délais." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne donne le jour à partir duquel une graine est perdue. Les quatre et cinq semaines sont le haut des durées du Chile Pepper Institute (2 à 4 semaines, jusqu'à 5 pour les chinense) : au-delà, la graine met plus longtemps que les durées publiées. Un terreau frais allonge la durée : INRAE donne 25 jours à 15 °C, donc un godet froid peut dépasser ces repères sans que la graine soit perdue. « Ne jette pas avant » est une prudence de la page, non tirée d'une source. Oregon State, pour un test de germination en essuie-tout, compte 10 à 14 jours pour le piment. Voir Pourquoi une graine ne germe pas pour les contrôles dans l'ordre." },
+        "sources": [
+          { "label": "Chile Pepper Institute (NMSU), Special seed starting instructions", "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html", "grade": "B" },
+          { "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)", "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron", "grade": "B" },
+          { "label": "Oregon State University Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

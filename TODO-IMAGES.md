@@ -2087,3 +2087,30 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Illustration éditoriale sobre vue de dessus : une pièce carrée aux quatre murs percés chacun d'une fenêtre, avec un pot de piment devant chaque fenêtre ; le soleil éclaire fortement la fenêtre du bas, doucement celles des côtés, à peine celle du haut. Aucun texte, aucune marque, aucune lettre ni flèche.
+
+
+## Graines et germination, lot 2.2 — 2026-12-05
+
+### guide/lire-un-sachet-de-graines/sachets-de-graines.webp
+- Statut : todo
+- Écran : lire-un-sachet-de-graines / ce-qu-on-y-trouve
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une table claire, trois petits sachets de graines en papier, vus de dessus, dont un ouvert d'où s'échappent quelques graines de piment plates et beiges. Aucun texte lisible, aucune marque, aucune flèche, aucune main.
+
+### guide/combien-de-temps-une-graine-reste-viable/test-essuie-tout.webp
+- Statut : todo
+- Écran : combien-de-temps-une-graine-reste-viable / le-test
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un essuie-tout humide déplié sur un plan de travail clair, avec dix graines de piment espacées dessus, dont deux ont une petite racine blanche qui sort. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/trempage-des-graines/graines-dans-l-eau.webp
+- Statut : todo
+- Écran : trempage-des-graines / le-principe
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Dans un petit bol en verre transparent rempli d'eau claire, quelques graines de piment beiges, certaines au fond, vues légèrement de dessus. Aucun texte, aucune marque, aucune flèche, aucune main.
