@@ -2218,3 +2218,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot en plastique noir vu de côté et un peu du dessus, rempli de coco très sombre et gorgée d'eau, avec un jeune plant de piment aux feuilles qui retombent un peu. Une soucoupe pleine d'eau sous le pot. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+## En pot dehors, lot 2.16 — 2026-12-06
+
+### guide/le-pot-qui-chauffe-au-soleil/pot-clair-et-pot-noir.webp
+- Statut : todo
+- Écran : le-pot-qui-chauffe-au-soleil / la-couleur
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle de plein soleil. Sur un sol de terrasse en béton gris, deux pots identiques côte à côte, l'un en plastique blanc, l'autre en plastique noir, chacun avec un jeune plant de piment sain. Aucun texte, aucune marque, aucune main.
+
+### guide/proteger-du-vent/ecran-ajoure-sur-un-balcon.webp
+- Statut : todo
+- Écran : proteger-du-vent / un-ecran-ajoure
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un coin de balcon avec un écran à lattes de bois espacées, derrière lequel un pot bas et large porte un plant de piment chargé de fruits, tenu par un tuteur. Les pots sont posés au sol, loin du rebord. Aucun texte, aucune marque, aucune personne.
+
