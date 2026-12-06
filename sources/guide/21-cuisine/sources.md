@@ -251,3 +251,33 @@ Toutes les pages ci-dessous ont été ouvertes et lues en entier le 2026-12-05 p
 Tentés sans succès : CDC, « Botulism : home-canned foods » (403 par curl, non citée dans ces pages) ; aucune source de rang B lue ne donne de durée de frigo pour une sauce pimentée maison non traitée (recherche du 2026-12-05 : seulement des blogs et des vendeurs), donc la page « Sauce pimentée simple » n'en donne aucune. Chiffres de la page sur la fréquence de fruits piquants chez le Shishito : non repris (source de vendeur non rouverte).
 
 - Relecture du lot 2 (2026-12-05) : UMN, [Chili oil and oil-based products](https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products), relue par `scripts/fetch-with-chrome.mjs` (`tmp/cu2/umn-chili-oil.txt`) pour la liste des symptômes du botulisme (vue trouble ou double, paupières tombantes, difficulté à avaler et à respirer), reprise dans « Sauce pimentée simple » et « Pickles de piments ». Délai d'un bocal non fermé découvert dans les 24 heures : « plusieurs jours » (NCHFP, Cooling jars) ou « une semaine » (NCHFP, Storing) ; les pages retiennent « quelques jours ». AOP Padrón relue pour la capsaïcine plus forte hors zone et le stress hydrique.
+
+## Pages Cuisiner, lot 3 (2026-12-06) : sel pimenté, sauce sweet chili, piments à frire, piment doux ou poivron
+
+Copies de lecture dans `tmp/cu3/`. Toutes ces pages sont de la **inspiration seule** (aucune licence de réutilisation affichée), citations courtes.
+
+- [Clemson HGIC, Finishing salts recipe](https://hgic.clemson.edu/finishing-salts-recipe-preserve-fresh-herbs-from-the-garden/) — Clemson, anglais, fiche ★★★ (B) · curl, 2026-12-06 (`tmp/cu3/clemson.txt`)
+  · Pages : sel-pimente
+  · Ce qu'on y prend : sel aromatisé d'herbes fraîches (1 tasse pour 1 tasse de gros sel, non reprise), herbes testées sèches contre la moisissure, contenant hermétique, frais et sec. Ne parle pas de piment ni de durée.
+- [NCHFP, Packaging and storing dried foods](https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods) et [CSU Preserve Smart, Drying hot peppers](https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot) — B · curl, 2026-12-06 (`tmp/cu3/nchfp-pack.txt`, `csu-peppers.txt`)
+  · Pages : sel-pimente
+  · Ce qu'on y prend : reprise d'humidité, aliment chaud qui transpire, contenants propres et secs, buée = sécher encore, lieu frais, sec et sombre.
+- [OSU Extension, SP 50-701](https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil) — B · curl, 2026-12-06 (`tmp/cu3/osu701.txt`)
+  · Pages : sauce-sweet-chili · ail et piments sont des aliments peu acides.
+- NCHFP « Ensuring safe canned foods », CSU « Making pickled peppers », SDSU « How to make a safe hot sauce », NCHFP « Pickled Hot Peppers », UMN « Chili oil » : copies de `tmp/cu2/`, relues le 2026-12-06 pour sauce-sweet-chili (aliments peu acides au-dessus de pH 4,6, sucre sans effet sur l'acidité, vinaigre à 5 %, ébullition, recettes éprouvées seulement, 2 c. à soupe de sucre dans Pickled Hot Peppers, symptômes du botulisme).
+- [Kansas State, Try shishito peppers](https://enewsletters.k-state.edu/youaskedit/2016/07/14/try-shishito-peppers), [Iowa State, Shishito pepper](https://foodlo.cals.iastate.edu/shishito-pepper), [NMSU Chile Pepper Institute, Shishito (PDF)](https://cpi.nmsu.edu/_assets/documents/qr/Shishito%20recipe.pdf) — B · curl, 2026-12-06 (`tmp/cu3/kstate.txt`, `iastate.txt`, `nmsu-shishito.txt`)
+  · Pages : piments-a-frire
+  · Ce qu'on y prend : un fruit sur dix environ peut piquer un peu (K-State, Iowa State), « gousse chaude occasionnelle » (NMSU), cuisson à la poêle avec un peu d'huile pour faire cloquer la peau, sel, servir tout de suite (K-State). Aucune durée ni température.
+- [OSU Extension, EC 1227, Grow your own peppers](https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers) — B · curl, 2026-12-06 (`tmp/cu3/osu-ec1227.txt`)
+  · Pages : piments-a-frire, piment-doux-ou-poivron-quelle-difference
+  · Ce qu'on y prend : espèce Capsicum annuum (poivron, jalapeño, Padrón, Shishito), poivron sans piquant, poivrons forts Cajun Belle et MexiBell (500 à 4 000 SHU), italien doux, cubanelle, piments à frire (50 à 2 500 SHU, friture ou rôtissage).
+- [Illinois Extension, Kitchen fires](https://extension.illinois.edu/food-safety/kitchen-fires) — B · curl, 2026-12-06 (`tmp/cu3/illinois-fires.txt`)
+  · Pages : piments-a-frire · huile chauffée doucement, jamais sans surveillance, manches vers l'arrière, zone de trois pieds sans enfants, eau loin de l'huile, couvercle sur un feu de poêle.
+- AOP « Pemento de Herbón » (`tmp/cu2/eurlex.txt`), NMSU H-240 (`tmp/cu/nmsu-h240.txt`), UMN, Poison Control, AAO « Ocular exposure to pepper spray » (relue le 2026-12-06 : irrigation de 15 à 20 minutes) : déjà inscrits, relus pour ces pages.
+
+### Tentés sans succès (lot 3)
+
+- Aucune recette de sweet chili testée par une source de rang B (recherches du 2026-12-06 : seulement des blogs et des recettes de vendeurs) : la page n'en donne pas, ni durée de frigo.
+- Aucune source de rang B pour le sel pimenté (proportion, durée) : la page n'en donne pas.
+- Aucune source de rang B pour le Friggitello ni le Fushimi (seulement vendeurs, Wikipédia) : la page ne dit pas leur force.
+- UC ANR (blog Solano, shishito) : 403 par curl, non citée. FSIS « Molds on food » : 403 (WebFetch, curl, Chrome), non citée.

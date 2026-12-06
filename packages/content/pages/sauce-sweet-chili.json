@@ -1,0 +1,271 @@
+{
+  "id": "sauce-sweet-chili",
+  "domain": "21-cuisine",
+  "title": {
+    "fr": "Sauce sweet chili"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi on ne donne pas de recette de sweet chili, et ce que le sucre change."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.21 (◈). Recherche du 2026-12-06 : aucune recette de sweet chili testée par une source de rang B (NCHFP, extensions universitaires), seulement des blogs. La page ne donne donc ni recette, ni proportion, ni durée de frigo, et dit ce qu'on sait : piment et ail peu acides (OSU, NCHFP), botulisme (NCHFP, SDSU, UMN), le sucre ne change pas l'acidité (CSU), vinaigre à 5 % et ébullition (CSU, SDSU), recettes éprouvées seulement (SDSU). Renvoi aux recettes éprouvées du guide (sauce pimentée simple, pickles de piments, qui contiennent un peu de sucre)."
+  },
+  "body": [],
+  "related": [
+    "sauce-pimentee-simple",
+    "pickles-de-piments",
+    "huile-pimentee",
+    "piment-roti",
+    "doser-le-piment-dans-un-plat",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "utiliser-des-gants"
+  ],
+  "tags": [
+    "cuisine",
+    "sauce",
+    "sucre",
+    "vinaigre",
+    "conserve"
+  ],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "taste",
+      "title": {
+        "fr": "Du sucré et du piquant"
+      },
+      "text": {
+        "fr": "Une sauce sweet chili mêle du piment, du sucre et du vinaigre. On la sert avec un plat, pour le goût sucré et piquant."
+      },
+      "details": {
+        "text": {
+          "fr": "Définition de la page. Wikipédia (grade C, jamais seule pour un fait ou un geste visible) décrit une sauce d'origine thaïlandaise, servie en trempette, faite de piment rouge, de vinaigre de riz, de sucre ou de miel, parfois d'ail ou de sauce de poisson. Cette description donne le vocabulaire et rien d'autre : aucune des fiches de rang B lues ne donne de recette."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia, Sweet chili sauce",
+            "url": "https://en.wikipedia.org/wiki/Sweet_chili_sauce",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-recette",
+      "icon": "search",
+      "title": {
+        "fr": "Pas de recette à te donner"
+      },
+      "text": {
+        "fr": "Aucune recette de sweet chili n'a été éprouvée pour le bocal. Seule une recette éprouvée donne assez d'acidité."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas de bocal sans recette éprouvée."
+          },
+          {
+            "fr": "On ne donne pas non plus de durée de frigo."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Recherche du 2026-12-06 : ni NCHFP, ni les extensions universitaires lues (CSU, SDSU, UMN) ne publient de recette de sweet chili testée. Les recettes trouvées viennent de blogs, qui ne fondent rien ici. SDSU : pour une sauce pimentée, n'utiliser que des recettes approuvées et testées (NCHFP ou livres de conserve récents), car le pH doit être sous 4,6. CSU : tout produit de piments gardé à température ambiante doit avoir subi le traitement en bain d'eau bouillante, faute de quoi il y a un risque de botulisme. Aucune source de rang B lue ne donne une durée de conservation au frigo pour une sauce sucrée pimentée maison : la page n'en écrit aucune. Pour les sauces et les piments éprouvés, voir « Sauce pimentée simple » et « Pickles de piments »."
+        },
+        "sources": [
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "botulisme",
+      "icon": "shield",
+      "title": {
+        "fr": "Le danger : le botulisme"
+      },
+      "text": {
+        "fr": "Piment, ail et légumes frais sont peu acides. Dans un bocal sans air, une bactérie de la terre peut fabriquer un poison : le botulisme, une maladie grave."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Vue double, mal à avaler ou à respirer après une conserve maison : appelle les secours."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : l'ail et les piments font partie des aliments peu acides qui peuvent porter Clostridium botulinum, bactérie de la terre, de l'eau et de l'air, qui pousse sans oxygène. NCHFP : les aliments peu acides ont un pH supérieur à 4,6, ce qui inclut tous les légumes frais sauf la plupart des tomates, et la plupart des mélanges d'aliments peu acides et acides restent au-dessus de 4,6 sauf si la recette contient assez de jus de citron, d'acide citrique ou de vinaigre. UMN : symptômes du botulisme, vision trouble ou double, paupières tombantes, parole difficile, difficulté à avaler, faiblesse musculaire, difficulté à respirer. Appeler les secours à ces signes après une conserve maison est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, SP 50-701, Herbs and vegetables in oil",
+            "url": "https://extension.oregonstate.edu/catalog/pub/sp-50-701-herbs-vegetables-oil",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Chili oil and oil-based products (2026)",
+            "url": "https://extension.umn.edu/about/our-stories/news/cottage-food-connection/chili-oil-and-oil-based-products",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sucre",
+      "icon": "scales",
+      "title": {
+        "fr": "Que fait le sucre ?"
+      },
+      "text": {
+        "fr": "Le sucre adoucit le goût du vinaigre. Il ne change pas l'acidité, et c'est l'acidité qui compte pour la sécurité."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : pour un goût moins acide, ajouter un peu de sucre, qui atténue l'acidité du goût sans changer le pH ni l'acidité du produit. NCHFP : les pH de 4,6 ou moins bloquent la bactérie du botulisme. Que l'acidité soit ce qui compte pour la sécurité est la lecture de la page à partir de ces deux fiches. Aucune source lue ne dit combien de sucre une sauce supporte, ni qu'un sirop épais protège une sauce de piments."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Ensuring safe canned foods",
+            "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vinaigre",
+      "icon": "flask",
+      "title": {
+        "fr": "Le vinaigre et la cuisson"
+      },
+      "text": {
+        "fr": "Le vinaigre doit être un vinaigre de cuisine, avec 5 % sur l'étiquette. La sauce doit aussi bouillir, et la recette doit rester telle quelle."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : vinaigre de cidre ou blanc distillé de qualité à 5 % d'acidité, jamais un vinaigre d'acidité inconnue, et proportions testées à ne pas changer. SDSU : une sauce pimentée doit être portée à ébullition et avoir un pH sous 4,6 obtenu par un acide, car le pH seul ne détruit pas les microbes. Écarter le vinaigre ménager, fait pour nettoyer, est une prudence de la page. Un vinaigre à un autre pourcentage que 5 % n'est pas celui des fiches : non couvert."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "South Dakota State University Extension, How to make a safe hot sauce",
+            "url": "https://extension.sdstate.edu/how-make-safe-hot-sauce",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eprouve",
+      "icon": "check",
+      "title": {
+        "fr": "Du sucré-piquant éprouvé"
+      },
+      "text": {
+        "fr": "Les pickles de piments éprouvés contiennent un peu de sucre. Leurs gestes et leur sécurité sont dans « Pickles de piments »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une sauce éprouvée : « Sauce pimentée simple »."
+          },
+          {
+            "fr": "Des piments au vinaigre éprouvés : « Pickles de piments »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP, Pickled Hot Peppers : deux cuillères à soupe de sucre dans la saumure. CSU : une cuillère à soupe ou deux de sucre, facultatives, selon la recette. Ces recettes sont des piments au vinaigre, pas une sauce sweet chili : elles ne remplacent pas la sauce, elles montrent seulement où le sucre trouve sa place dans une recette testée."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Pickled Hot Peppers",
+            "url": "https://nchfp.uga.edu/how/pickle/vegetable-pickles/pickled-hot-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, Making pickled peppers",
+            "url": "https://extension.colostate.edu/resource/making-pickled-peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, des gants"
+      },
+      "text": {
+        "fr": "Le couteau, le feu et le mixeur sont l'affaire d'un adulte. Mets des gants pour tout piment, même doux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Rince au moins 15 minutes, 20 si possible."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMN : même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Poison Control : gants et fenêtres ouvertes pour préparer des piments, et rinçage de l'œil à l'eau tiède pendant 15 minutes. American Academy of Ophthalmology : irrigation de 15 à 20 minutes. Le couteau, le feu et le mixeur à l'adulte sont une prudence reprise de « Cultiver avec un enfant » : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "American Academy of Ophthalmology, Ocular exposure to pepper spray and tear gas",
+            "url": "https://www.aao.org/education/clinical-statement/ocular-exposure-to-pepper-spray-tear-gas-evaluatio",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
