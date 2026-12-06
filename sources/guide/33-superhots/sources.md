@@ -305,3 +305,10 @@ Pages : « Les superhots qui comptent », « La course au record : de Red Savina
 - Pas reprise : Dragon's Breath, 2,4 à 2,48 millions « non officiels » (Wikipédia C, BBC non relue). Pas lu : l'article d'annonce Guinness 2011 du Butch T (404).
 - Désaccords dits dans les détails et jamais tranchés : Red Savina 570 000 (New Yorker) ou 577 000 (Bosland et Baral, ScienceDaily), années 2006 ou 2007 ; Infinity 1 067 286 ou 1 176 182 ; Bhut Jolokia 1 001 304 (mesure publiée) ou « un peu plus de 800 000 » (Guinness 2013, BBC 2011) ; Reaper 1 569 300 (2013) puis 1,64 million (2023) ; Pepper X une seule série de mesures, critiquée dans la presse et par des cultivateurs.
 - Aucune image, aucun picto nouveau : les quatre pages utilisent les pictos existants.
+
+### Corrections après relecture du second lot (2026-12-06)
+
+- Grades révisés : PuckerButt FAQ en **D** (obtenteur, source première de sa propre offre) ; The New Yorker, BBC et Great Lakes Echo en **C** (presse). Les lignes ci-dessus qui les notent B sont remplacées par ce grade. Guinness, communiqué ASHS et extensions restent B.
+- Le propos sur la stabilité des graines du Reaper vient de Ted Barrus, testeur de piments sur YouTube, qui rapporte des dires d'Européens : grade **E**, ouï-dire, retiré du visible (« des clients disent », « des critiques disent »).
+- Zamljen 2021 : texte intégral relu via Europe PMC, copie `tmp/sh2/zamljen-2021-fulltext.txt`. Le « 7 Pot Primo Yellow » y figure, fruit noté « Yellow ». Le nombre de superhots de l'étude n'est plus cité.
+- Le visible ne fixe plus d'ordre pour Infinity, Naga Viper et Butch T (sources divergentes). Le million du Bhut Jolokia n'est plus attribué à Guinness (Guinness 2013 et BBC écrivent « un peu plus de 800 000 »).
