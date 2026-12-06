@@ -1,0 +1,302 @@
+{
+  "id": "the-de-compost",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Thé de compost"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que promet le thé de compost, ce que les essais montrent, et ses risques."
+  },
+  "brief": {
+    "fr": "Page du chapitre La vie invisible du sol, section Les produits du vivant. Thé aéré ou non (UVM, Ingram et Millner), essais contre les maladies (UVM, WSU, Illinois, avec le désaccord de la fiche d'Arizona sur les feuilles de tomate), un essai sur poivron doux en serre égyptienne (thé fait avec de la mélasse, jamais testé pour les microbes), risque sanitaire sourcé en A et B (Salmonella et E. coli qui se multiplient avec des additifs, règle de 90 à 120 jours, mains lavées, eau qui stagne), compost en paillis mieux appuyé que le thé. Aucune recette, aucune dose. Sécurité dans le visible."
+  },
+  "body": [],
+  "related": [
+    "compost",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "vermicompost",
+    "engrais-mineral-ou-organique",
+    "produits-de-culture-et-securite",
+    "qui-vit-dans-le-sol"
+  ],
+  "tags": [
+    "compost",
+    "thé de compost",
+    "sécurité",
+    "microbes"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "drop",
+      "title": {
+        "fr": "De l'eau où trempe du compost"
+      },
+      "text": {
+        "fr": "Le thé de compost est de l'eau où a trempé du compost. Aéré, on y envoie de l'air un à deux jours, sinon il repose plusieurs jours."
+      },
+      "details": {
+        "text": {
+          "fr": "UVM (2005) : un thé aéré reçoit de l'air pendant 24 à 48 heures, un thé non aéré fermente au moins 5 à 8 jours. Le liquide qui coule d'un tas de compost n'est pas un thé et « peut contenir des organismes qui rendent malade ». L'auteur écrit qu'on ne sait pas s'il faut aérer. Ingram et Millner (2007) ont étudié un thé aéré de 36 heures et un thé non aéré de 8,5 jours. Arizona (2017) décrit le seau avec bulleur comme la technique la plus courante chez les particuliers, avec un brassage de 3 jours. Cette page ne donne aucune recette."
+        },
+        "sources": [
+          {
+            "label": "Grubinger (UVM Extension), Compost Tea to Suppress Plant Disease (2005)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/composttea.html",
+            "grade": "B"
+          },
+          {
+            "label": "Ingram et Millner 2007, Factors affecting compost tea as a potential source of Escherichia coli and Salmonella on fresh produce, Journal of Food Protection 70(4):828-834",
+            "url": "https://doi.org/10.4315/0362-028x-70.4.828",
+            "grade": "A"
+          },
+          {
+            "label": "Joe, Rock et McLain (University of Arizona Cooperative Extension), Compost Tea 101 (AZ1739, 2017)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1739-2017.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-montrent-les-essais",
+      "icon": "science",
+      "title": {
+        "fr": "Ce que montrent les essais"
+      },
+      "text": {
+        "fr": "Le thé de compost a surtout fait mieux pousser des cultures que freiné des maladies. Contre les maladies, les essais sont souvent sans effet."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vigne, citrouille, pomme de terre : l'effet sur les maladies changeait d'une année et d'une plante à l'autre"
+          },
+          {
+            "fr": "Tomate, rose, pomme, vigne : le thé aéré n'a presque jamais freiné de maladie"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM (2005), essais de Rodale et de Penn State sur deux ans : sur la vigne, l'oïdium a baissé d'environ 50 % la première année mais le mildiou a augmenté dans un vignoble. Sur la citrouille, l'oïdium n'a pas baissé la première année, les colonies étaient moins nombreuses la seconde. Sur la pomme de terre, le mildiou n'a pas baissé. Conclusion : le thé a donné plus de bénéfices mesurables sur la croissance, le rendement et la qualité que sur les maladies. WSU (vers 2005) : tableau d'essais d'universités de 2003 à 2005, thé aéré sans effet sur la plupart des maladies de tomate, citrouille, courge, rose, pomme, vigne et gazon, avec un effet partiel sur deux maladies de la vigne. Illinois (2019) : « les études montrent que le thé de compost n'a souvent aucun effet sur les maladies ». Ces essais portent sur des cultures de plein champ ou de serre, pas sur le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Grubinger (UVM Extension), Compost Tea to Suppress Plant Disease (2005)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/composttea.html",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Compost Tea, Episode III (vers 2005)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/compost-tea-3.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Enroth (Illinois Extension), Compost tea: miracle product or snake oil? (2019)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2019-08-14-compost-tea-miracle-product-or-snake-oil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-avis-qui-s-opposent",
+      "icon": "scales",
+      "title": {
+        "fr": "Des avis qui s'opposent"
+      },
+      "text": {
+        "fr": "Selon les cas, le thé sur les feuilles a freiné des maladies de tomate, ou n'a eu aucun effet. Pour le thé aéré, les preuves sont les plus faibles."
+      },
+      "details": {
+        "text": {
+          "fr": "Arizona (2017) écrit que le thé de compost appliqué sur les feuilles « a été montré comme freinant des champignons pathogènes de plantes comestibles, dont la tomate », en citant une revue de 2002. WSU (vers 2005) résume deux revues (2002 et 2004) selon lesquelles le thé non aéré peut freiner certaines maladies des feuilles en laboratoire, en serre et au champ, et note qu'il y a très peu d'études publiées sur le thé aéré, dont les essais d'universités n'ont presque jamais montré d'effet. Illinois (2019) juge que le thé n'a souvent aucun effet. Les fiches ne s'accordent donc pas, surtout sur le thé aéré. Aucune de ces fiches n'étudie un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Joe, Rock et McLain (University of Arizona Cooperative Extension), Compost Tea 101 (AZ1739, 2017)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1739-2017.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Compost Tea, Episode III (vers 2005)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/compost-tea-3.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Enroth (Illinois Extension), Compost tea: miracle product or snake oil? (2019)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2019-08-14-compost-tea-miracle-product-or-snake-oil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-poivron",
+      "icon": "pepper",
+      "title": {
+        "fr": "Un essai sur poivron doux"
+      },
+      "text": {
+        "fr": "En serre en Égypte, un thé de compost versé sur la terre a donné de 10 à 13 % de fruits en plus. Il contenait de la mélasse, un sirop de sucre, et n'a pas été testé pour les microbes dangereux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "D'autres apports versés dans la terre ont donné un résultat proche : le thé n'est pas seul à faire mieux"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mohamed et coll. 2021 : poivron doux Zidenka, serre égyptienne, deux saisons. Le thé était fait avec 10 kg de compost mûr de plantes dans 100 L d'eau avec 100 mL de mélasse, pendant 7 jours avec une pompe à air. Les rendements étaient de 12,41 et 13,76 kg/m² contre 11,31 et 12,17 pour le témoin sans apport, soit 9,7 et 13,1 % de plus. L'acide fulvique a donné 12,34 et 13,71, presque autant, et les micro-organismes efficaces le moins. Les auteurs ont mesuré l'azote, le zinc et le manganèse des feuilles, mais pas la présence de microbes dangereux dans le thé. Cette recette, avec de la mélasse, est justement celle que d'autres travaux jugent risquée (voir l'écran suivant)."
+        },
+        "sources": [
+          {
+            "label": "Mohamed et coll. 2021, Impacts of Effective Microorganisms, Compost Tea, Fulvic Acid, Yeast Extract, and Foliar Spray with Seaweed Extract on Sweet Pepper Plants under Greenhouse Conditions, Plants 10(9):1927",
+            "url": "https://doi.org/10.3390/plants10091927",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "risque-pour-la-sante",
+      "icon": "shield",
+      "title": {
+        "fr": "Un risque pour la santé"
+      },
+      "text": {
+        "fr": "Dans un essai de laboratoire, des microbes dangereux, Salmonella et Escherichia coli, se sont multipliés quand on ajoutait des aliments au thé. Sans ces ajouts, ils ne se sont pas multipliés."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ils se sont multipliés dans le thé aéré comme dans le thé non aéré"
+          },
+          {
+            "fr": "Avec des ajouts, le thé aéré en contenait plus que le thé non aéré"
+          },
+          {
+            "fr": "Aucune maladie n'a été reliée à un thé de compost, mais le risque existe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ingram et Millner (2007, USDA) : du compost portant 10 à 1 000 bactéries par gramme de Salmonella Enteritidis et d'E. coli O157:H7 a été brassé en thé aéré (36 heures) ou non aéré (8,5 jours). Sans ajouts, les bactéries et les coliformes étaient indétectables après 8,5 jours dans le thé non aéré, et l'E. coli O157:H7 l'était après 36 heures dans le thé aéré. Avec des mélanges d'aliments du commerce (sept ajouts testés seuls et mélangés), elles ont augmenté de 1 à 4 unités de logarithme, c'est-à-dire de 10 à 10 000 fois, dans les deux types de thé, et davantage dans le thé aéré. Les auteurs conseillent d'éviter les ajouts pour des produits qui se mangent crus. USDA ARS (2006) : des ajouts tels que le kelp soluble, les hydrolysats de poisson et l'acide humique peuvent faire multiplier ces bactéries, et un test du thé avant l'application peut être nécessaire. UVM (2005) : éviter les ajouts, surtout les sucres simples comme la mélasse. Arizona (2017) : le risque est réel, mais aucun lien avec une maladie n'a été établi dans la littérature médicale. L'essai est de laboratoire, sur du compost contaminé exprès : il ne dit pas quel thé de balcon contient quoi."
+        },
+        "sources": [
+          {
+            "label": "Ingram et Millner 2007, Factors affecting compost tea as a potential source of Escherichia coli and Salmonella on fresh produce, Journal of Food Protection 70(4):828-834",
+            "url": "https://doi.org/10.4315/0362-028x-70.4.828",
+            "grade": "A"
+          },
+          {
+            "label": "USDA ARS, Durham, Recommendations for a safer compost tea (2006)",
+            "url": "https://www.ars.usda.gov/news-events/news/research-news/2006/recommendations-for-a-safer-compost-tea/",
+            "grade": "B"
+          },
+          {
+            "label": "Grubinger (UVM Extension), Compost Tea to Suppress Plant Disease (2005)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/composttea.html",
+            "grade": "B"
+          },
+          {
+            "label": "Joe, Rock et McLain (University of Arizona Cooperative Extension), Compost Tea 101 (AZ1739, 2017)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1739-2017.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruits-qu-on-mange",
+      "icon": "glove",
+      "title": {
+        "fr": "Pas sur les fruits qu'on mange"
+      },
+      "text": {
+        "fr": "Pour un thé non testé, la règle des fermes américaines est d'attendre 90 à 120 jours avant de récolter. Par prudence, n'en mets pas sur un piment dont tu manges les fruits."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte brasse et verse le thé, puis se lave les mains et les vêtements"
+          },
+          {
+            "fr": "Si tu en verses, verse-le sur la terre, jamais sur les feuilles ni sur les fruits"
+          },
+          {
+            "fr": "Utilise-le tout de suite : il ne se garde pas. Vide et rince le seau, car l'eau qui stagne attire les moustiques"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute ni mélasse ni autre sucre pour nourrir les microbes du thé"
+          },
+          {
+            "fr": "Ne bois pas ce thé, et garde-le hors de portée des enfants et des animaux"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UVM (2005) : un thé non testé, ou qui échoue au test, peut demander 90 à 120 jours entre l'apport et la récolte, et le thé « se garde peu » et devient pauvre en air. Arizona (2017) : le plus sûr est de n'utiliser le thé que sur des plantes non comestibles ou leurs parties non comestibles, sinon sur la terre au pied et pas sur les feuilles, et de laver mains et vêtements après le jardinage. UConn : éviter le contact d'un thé non maîtrisé avec les plantes comestibles, surtout près de la récolte. CDC : une fois par semaine, vider et frotter, retourner, couvrir ou jeter les seaux qui retiennent de l'eau, car les moustiques y pondent. Un piment donne des fruits sur de longues semaines : conclure « n'en mets pas sur un piment qu'on mange » est une prudence de la page, tirée de ces règles. Rien n'a été mesuré sur un piment en pot. Laisser hors de portée des enfants et des animaux est aussi un conseil de bon sens."
+        },
+        "sources": [
+          {
+            "label": "Grubinger (UVM Extension), Compost Tea to Suppress Plant Disease (2005)",
+            "url": "https://www.uvm.edu/vtvegandberry/factsheets/composttea.html",
+            "grade": "B"
+          },
+          {
+            "label": "Joe, Rock et McLain (University of Arizona Cooperative Extension), Compost Tea 101 (AZ1739, 2017)",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1739-2017.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Pettinelli et Wright Hirsch (UConn Extension), Compost, compost tea, and manure: food safety implications in the vegetable garden",
+            "url": "https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/07/foodsafetycompostfactsheet6-14.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "CDC, Mosquito prevention (page lue en 2026)",
+            "url": "https://www.cdc.gov/mosquitoes/prevention/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-compost-lui-meme",
+      "icon": "recycle",
+      "title": {
+        "fr": "Le compost lui-même"
+      },
+      "text": {
+        "fr": "Du compost étalé autour des plants a de meilleures preuves que le thé contre les maladies du sol. Ces essais viennent de jardins, pas de pots."
+      },
+      "details": {
+        "text": {
+          "fr": "Illinois (2019) : du compost posé autour des plantes en paillis « a des effets bénéfiques pour réduire les maladies du sol », alors que le thé n'a souvent aucun effet sur les maladies. Il conseille d'étaler 2,5 à 5 cm de compost plutôt que de faire un thé. Ce sont des conseils de jardin. Pour un piment en pot, voir « Le compost » et « Nourrir le sol plutôt que la plante »."
+        },
+        "sources": [
+          {
+            "label": "Enroth (Illinois Extension), Compost tea: miracle product or snake oil? (2019)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2019-08-14-compost-tea-miracle-product-or-snake-oil",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

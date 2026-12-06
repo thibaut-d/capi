@@ -1,0 +1,259 @@
+{
+  "id": "stimulateurs-racinaires",
+  "domain": "13-living-soil-et-no-till",
+  "title": {
+    "fr": "Stimulateurs racinaires"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que font les hormones de bouturage, et ce que les produits « racines » ne prouvent pas."
+  },
+  "brief": {
+    "fr": "Page du chapitre La vie invisible du sol, section Les produits du vivant. Deux familles : hormones de bouturage (auxines, K-State, WSU, une étude sur poivron doux, résumé seul) et produits « racines » pour plants (vitamine B1, Arizona et WSU : aucun effet sur une plante entière hors laboratoire). Ce que les sources disent de l'eau pour les arbres et plantes de jardin n'est pas généralisé au piment en pot. Aucune dose. Sécurité dans le visible, étiquette pro (D) lue seulement pour la sécurité."
+  },
+  "body": [],
+  "related": [
+    "comprendre-les-racines",
+    "rempoter-sans-stresser-la-plante",
+    "reconnaitre-des-racines-saines",
+    "produits-de-culture-et-securite",
+    "lire-une-etiquette-d-engrais",
+    "nourrir-le-sol-plutot-que-la-plante"
+  ],
+  "tags": [
+    "racines",
+    "bouturage",
+    "hormone",
+    "auxine",
+    "vitamine B1"
+  ],
+  "screens": [
+    {
+      "id": "deux-sortes-de-produits",
+      "icon": "package",
+      "title": {
+        "fr": "Deux sortes de produits"
+      },
+      "text": {
+        "fr": "Les hormones de bouturage aident une tige coupée à faire des racines. Les produits « racines » pour plants promettent d'aider une plante rempotée."
+      },
+      "details": {
+        "text": {
+          "fr": "Arizona (2024) distingue les deux : les hormones de bouturage (poudres, gels ou liquides à base d'auxines) sont « excellentes pour multiplier des boutures », alors que beaucoup de produits vendus comme stimulateurs de racines pour plants contiennent de la vitamine B1 seule ou mêlée à une auxine ou à de l'engrais. K-State décrit les hormones de bouturage utilisées par les pépiniéristes. Cette page ne conseille aucun achat et ne cite aucune marque."
+        },
+        "sources": [
+          {
+            "label": "Schalau (University of Arizona Cooperative Extension), Root Stimulators, Backyard Gardener 252 (2024)",
+            "url": "https://extension.arizona.edu/sites/default/files/2024-10/RootStimulators.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Kansas State University, Use of Root-Promoting Products for Vegetative Propagation of Nursery Crops (MF3105)",
+            "url": "https://bookstore.ksre.ksu.edu/pubs/mf3105.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-hormone-de-bouturage",
+      "icon": "plant",
+      "title": {
+        "fr": "L'hormone de bouturage"
+      },
+      "text": {
+        "fr": "Elle contient une auxine, une hormone que les plantes fabriquent aussi. Sur des tiges coupées, elle peut augmenter la part qui fait des racines, ou leur nombre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Parfois, elle ne change rien au nombre de racines ni à la part de tiges qui en font"
+          },
+          {
+            "fr": "Trop d'hormone peut gêner l'enracinement"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "K-State : les auxines (IAA, IBA et NAA sont couramment utilisées) « augmentent le pourcentage d'enracinement et le nombre de racines par bouture, favorisent le développement et l'uniformité des racines et stimulent l'enracinement d'espèces difficiles », et un excès d'auxine peut favoriser le cal et gêner l'enracinement. Chalker-Scott (WSU) : sur des boutures, l'IBA a augmenté le nombre de racines, le pourcentage d'enracinement, les deux ou aucun des deux. Les plantes fabriquent elles-mêmes des régulateurs de croissance, dont des auxines (Chalker-Scott, 2008). Ces textes portent sur des plantes de pépinière. Aucune dose ici : suivre l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Kansas State University, Use of Root-Promoting Products for Vegetative Propagation of Nursery Crops (MF3105)",
+            "url": "https://bookstore.ksre.ksu.edu/pubs/mf3105.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Vitamin Stimulants",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/vitamin-b1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Schalau (University of Arizona Cooperative Extension), Root Stimulators, Backyard Gardener 252 (2024)",
+            "url": "https://extension.arizona.edu/sites/default/files/2024-10/RootStimulators.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Curative Kelp (2008)",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/seaweed-extracts.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-poivron-doux",
+      "icon": "pepper",
+      "title": {
+        "fr": "Sur des boutures de poivron"
+      },
+      "text": {
+        "fr": "Dans une étude sur le poivron doux, des boutures ont fait des racines dans tous les supports testés. Elles en faisaient le mieux quand leur base trempait dans l'hormone IBA."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le poivron doux est un piment sans piquant"
+          },
+          {
+            "fr": "Aucune étude lue ne teste un piment fort, ni un autre produit du commerce"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Shirai et Hagimori 2004 (résumé seul lu) : multiplication du poivron doux par boutures sur trois supports (résine phénolique expansée, vermiculite, granulés moulés). Tous les supports ont donné des racines, et l'enracinement était meilleur quand les boutures avaient trempé dans l'acide indole-butyrique (IBA). Les boutures venaient de cultivars variés, même de plants âgés qui avaient beaucoup ramifié, et les pousses de taille moyenne coupées au bas du deuxième nœud enracinaient et poussaient le mieux. Le trempage a été fait à une concentration que cette page ne reprend pas : elle ne vaut ni pour une autre hormone ni pour un autre produit. Des recherches ciblées n'ont pas trouvé d'étude sur piment fort."
+        },
+        "sources": [
+          {
+            "label": "Shirai et Hagimori 2004, A Multiplication Method of Sweet Pepper (Capsicum annuum L.) by Vegetative Propagation, J. Japan. Soc. Hort. Sci. 73(3):259-265 (résumé seul lu)",
+            "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Une hormone se manipule avec soin"
+      },
+      "text": {
+        "fr": "Les hormones de bouturage sont des produits de jardin, pas des jouets. Une étiquette peut demander des gants, et d'éviter la poussière."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte lit l'étiquette et manipule la poudre ou le liquide, avec des gants"
+          },
+          {
+            "fr": "Lave-toi les mains au savon après. Range le produit fermé, hors de portée des enfants et des animaux"
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince à l'eau et préviens un adulte. Si on l'avale, un adulte appelle un centre antipoison"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne respire pas la poudre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "K-State : les étiquettes indiquent l'équipement à porter par les personnes qui manipulent, dont manches longues, pantalon, chaussures et chaussettes, avec des gants résistants à l'eau ou aux produits chimiques selon le produit. L'étiquette EPA d'un produit professionnel à base d'IBA (D, lue seulement pour la sécurité) indique une irritation modérée des yeux, un produit nocif s'il est respiré ou absorbé par la peau, de ne pas respirer la poussière, de se laver au savon après et de rincer les yeux 15 à 20 minutes. Un produit de particulier a sa propre étiquette, qui prime. Ranger hors de portée des enfants et des animaux est un conseil de bon sens. Le reste est dans « Produits de culture et sécurité »."
+        },
+        "sources": [
+          {
+            "label": "Kansas State University, Use of Root-Promoting Products for Vegetative Propagation of Nursery Crops (MF3105)",
+            "url": "https://bookstore.ksre.ksu.edu/pubs/mf3105.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Étiquette EPA d'un produit professionnel à base d'IBA (Hortus, 2015), lue seulement pour la sécurité",
+            "url": "https://www3.epa.gov/pesticides/chem_search/ppls/063310-00022-20151204.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-produits-racines",
+      "icon": "flask",
+      "title": {
+        "fr": "Produits « racines » pour plants"
+      },
+      "text": {
+        "fr": "Beaucoup vantent la vitamine B1, qui n'a pas montré d'effet sur les racines d'une plante entière. Certains contiennent aussi une auxine ou de l'engrais."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vitamine B1 seule : aucun effet démontré sur une plante entière, hors laboratoire"
+          },
+          {
+            "fr": "Dans un tube de laboratoire ou sur des racines isolées, elle joue un rôle"
+          },
+          {
+            "fr": "Une plante qui va bien fabrique sa propre vitamine B1"
+          },
+          {
+            "fr": "Si un produit aide, c'est peut-être grâce à l'auxine qu'il contient"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Arizona (2024) : « des études sur des plantes de bois, des fleurs annuelles et des plantes cultivées n'ont montré aucune réponse de croissance à la vitamine B1 ». Les affirmations des vendeurs viennent de travaux des années 1930 et 1940, réfutés depuis, ou de travaux sur des racines isolées ou en culture sans terre, où la vitamine B1 sert bien. Les plantes en bonne santé fabriquent leur vitamine B1 et des champignons et bactéries des racines aussi. Chalker-Scott (WSU) : une étude a même noté plus de croissance de racines avec de l'eau seule qu'avec de la thiamine. Des produits « racines » contiennent aussi des auxines (IBA, NAA) ou de l'engrais. Arizona note que la NAA peut être toxique pour la racine d'un semis, car elle freine la racine principale. Ces textes portent sur des arbres, des arbustes et des plantes de jardin. Aucune étude lue ne teste ces produits sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Schalau (University of Arizona Cooperative Extension), Root Stimulators, Backyard Gardener 252 (2024)",
+            "url": "https://extension.arizona.edu/sites/default/files/2024-10/RootStimulators.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Vitamin Stimulants",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/vitamin-b1.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "drop",
+      "title": {
+        "fr": "Ce qui aide un plant rempoté"
+      },
+      "text": {
+        "fr": "Pour des arbres et des plantes de jardin, une terre assez humide aide les nouvelles racines. Pour un piment rempoté, on ne sait pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Chalker-Scott (WSU) : une humidité suffisante du sol est « cruciale » pour la croissance de nouvelles racines, et il faut arroser les plants repiqués. Arizona : l'arrosage est le facteur le plus important pour que les racines s'installent, dans un climat sec, et il faut saturer la motte et un peu de la terre voisine. Ces textes parlent de repiquage d'arbres, d'arbustes et de plantes de jardin. Pour un piment en pot, les gestes sont dans « Rempoter sans stresser la plante » et dans « Comprendre les racines »."
+        },
+        "sources": [
+          {
+            "label": "Chalker-Scott (Washington State University), The Myth of Vitamin Stimulants",
+            "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/vitamin-b1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Schalau (University of Arizona Cooperative Extension), Root Stimulators, Backyard Gardener 252 (2024)",
+            "url": "https://extension.arizona.edu/sites/default/files/2024-10/RootStimulators.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

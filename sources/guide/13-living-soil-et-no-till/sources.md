@@ -1078,3 +1078,75 @@ Quatre pages : « Qu'est-ce que le living soil ? », « Nourrir le sol plutôt q
 - Missouri Extension, Mulches G6960 (https://extension.missouri.edu/publications/g6960) : 403 par WebFetch et par Chrome ; non citée.
 - UW Extension Kenosha, Organic No-Till Gardening Techniques (PDF) : 404 ; non citée.
 - Recherche web : deux extraits de résultats (Maine, Missouri) sur l'écart de température du plastique noir n'ont pas été ouverts ; aucun chiffre repris.
+
+
+## Pages du chapitre La vie invisible du sol, section « Les produits du vivant » (2026-12-06)
+
+Quatre pages : « Trichoderma et bactéries utiles », « Extrait d'algues », « Thé de compost », « Stimulateurs racinaires » (`packages/content/pages/`). Mode de lecture : texte intégral pour les articles de PubMed Central (via l'outil PubMed, copies dans `tmp/vi/`), `pdftotext` pour les PDF (copies dans `tmp/vi/`), WebFetch pour les pages web (extraits dans `tmp/vi/notes-webfetch.md`). Aucune source de vendeur (grade D) pour un fait d'efficacité, aucune dose reprise. Aucune étude lue ne porte sur un piment cultivé en pot par un particulier.
+
+### Lues
+
+- Trichoderma guizhouense NJAU4742, engrais organique, piment — Microorganisms 2020, 8(9):1296, DOI 10.3390/microorganisms8091296 (A) · texte intégral (`tmp/vi/tri-guizhouense.txt`)
+  · Pages : trichoderma-et-bacteries-utiles
+  · Ce qu'on y prend : pots de serre, deux terres, deux saisons, tableau 2 des rendements (T6 de +39,8 à +52,0 % contre l'engrais chimique, acides aminés seuls souvent autant). Les pourcentages du résumé ne recoupent pas le tableau : seul le tableau est repris.
+- Reduced Phosphate Fertilizer and Increased Trichoderma, pepper — Plants 2023, 12(16):2998, DOI 10.3390/plants12162998 (A) · texte intégral (`tmp/vi/tri-phosphate.txt`)
+  · Ce qu'on y prend : plein champ à Shenyang, une saison, plus de fruits par plant avec Trichoderma à chaque dose de phosphore. Financement non lu.
+- Trichoderma asperellum et harzianum, anthracnose du piment — BMC Microbiology 2023, DOI 10.1186/s12866-023-02789-x (A) · texte intégral (`tmp/vi/tri-chili.txt`)
+  · Ce qu'on y prend : pots de 1,5 kg en serre, graines enrobées, plants plus grands, taches plus petites sur des fruits cueillis puis infectés au laboratoire.
+- Microbial-based biostimulant, sweet pepper — Frontiers in Plant Science 2020, DOI 10.3389/fpls.2020.567388 (A) · texte intégral (`tmp/vi/bact-pgpr-pc.txt`)
+  · Ce qu'on y prend : serre d'Almería, mycorhizes et Trichoderma koningii, 4,17 contre 3,37 kg par plant (+23,7 %).
+- PGPR et Phytophthora capsici sur piment — Scientific Reports 2020, DOI 10.1038/s41598-020-69410-3 (A) · texte intégral (`tmp/vi/bact-biostim.txt`)
+  · Ce qu'on y prend : pots de serre, souches locales (Bacillus, Pseudomonas), mortalité des semis 42,2 % sans traitement contre 8,9 à 24,4 %.
+- EPA, Trichoderma species summary document (registration review, 2007) (B) · PDF lu en entier (`tmp/vi/epa-tri.txt`)
+  · Ce qu'on y prend : champignon naturel du sol, faible toxicité (catégorie IV pulmonaire et oculaire), aucune hypersensibilité signalée, équipement de protection des manipulateurs dont masque N-95.
+- Konstantinovas et coll. 2017, Modulation of Human Immune Response by Fungal Biocontrol Agents, Front. Microbiol. 8:39, DOI 10.3389/fmicb.2017.00039 (A, revue) · WebFetch, 100 000 caractères sur 125 000
+  · Ce qu'on y prend : spores respirées en grande quantité, infections chez les personnes à défenses affaiblies, 105 réactions cutanées positives à T. harzianum sur 389 patients, peu de recherches sur la santé humaine.
+- Bjorkman, Trichoderma for Control of Soil Pathogens, UConn IPM (texte de 1999, relu en 2012) (B) · WebFetch
+  · Ce qu'on y prend : souche T-22, Pythium, Rhizoctonia, Fusarium, échec en terre inondée ou croûtée, gain surtout sur plants affaiblis, maïs doux et cultures du nord-est.
+- Ashour et coll. 2021, TAM seaweed extract on hot pepper, Plants 10(6):1045, DOI 10.3390/plants10061045 (A) · texte intégral (`tmp/vi/s2.txt`)
+  · Ce qu'on y prend : abris en plastique, deux années, spray et moitié de l'engrais NPK contre engrais complet (+32,22 et +23,20 %).
+- Mohamed et coll. 2021, EM, compost tea, fulvic acid, yeast extract and seaweed extract on sweet pepper, Plants 10(9):1927, DOI 10.3390/plants10091927 (A) · texte intégral (`tmp/vi/s3.txt`)
+  · Ce qu'on y prend : serre égyptienne, deux saisons, tableau 4 (thé de compost +9,7 et +13,1 %, spray d'algues 3 g/L +19,5 et +18,0 %), thé fait avec 100 mL de mélasse pour 100 L, aucun test de microbes dangereux.
+- Two-year study of Ascophyllum nodosum extract on pepper and eggplant, Front. Plant Sci. 2025, DOI 10.3389/fpls.2025.1655340 (A) · texte intégral (`tmp/vi/s4.txt`)
+  · Ce qu'on y prend : plein champ bulgare, +28 % puis +46 % de rendement par plant sur piment, terrains différents d'une année à l'autre, produit fourni par son fabricant.
+- A commercial seaweed extract structured microbial communities… tomato and pepper roots, Microb. Biotechnol. 2019, DOI 10.1111/1751-7915.13473 (A) · texte intégral (`tmp/vi/s1.txt`)
+  · Ce qu'on y prend : bacs de 60 × 30 × 18 cm en serre, huit blocs, extrait versé toutes les deux semaines, racines, tiges et fruits plus lourds. Chiffres non repris.
+- Pérez-Oñate et coll. 2026, méta-analyse des extraits d'algues, Front. Plant Sci. 17:1803269, DOI 10.3389/fpls.2026.1803269 (A) · WebFetch, 100 000 caractères sur 134 000 (puis le reste, références)
+  · Ce qu'on y prend : 198 études, +16,3 %, légumes environ +20 %, au pied 19,0 % contre 15,5 % sur les feuilles, grande hétérogénéité. Le piment n'y est pas détaillé, les résultats du test de biais de publication ne sont pas dans le texte lu, et une entreprise d'extraits d'algues finance en partie l'étude.
+- Chalker-Scott (WSU), The Myth of Curative Kelp (2008) (B) · PDF lu en entier (`tmp/vi/wsu-seaweed.txt`)
+  · Ce qu'on y prend : définition du biostimulant, peu d'effet démontré sur piment, fraise, tomate, conditions de culture plus importantes.
+- Ingram et Millner 2007, compost tea, E. coli et Salmonella, J. Food Prot. 70(4):828-834, DOI 10.4315/0362-028x-70.4.828 (A) · résumé seul lu (PubMed)
+  · Ce qu'on y prend : aéré 36 h et non aéré 8,5 jours, croissance de 1 à 4 log avec ajouts dans les deux, plus forte dans le thé aéré, indétectable sans ajouts.
+- USDA ARS, Durham 2006, Recommendations for a safer compost tea (B) · WebFetch
+  · Ce qu'on y prend : ajouts qui font multiplier les bactéries, test du thé avant application.
+- Grubinger, Compost Tea to Suppress Plant Disease, UVM Extension (2005) (B) · WebFetch (extraits dans `tmp/vi/notes-webfetch.md`)
+  · Ce qu'on y prend : durées, essais de vigne, citrouille et pomme de terre, plus de bénéfices sur la croissance que sur les maladies, mélasse à éviter, 90 à 120 jours, thé qui ne se garde pas.
+- Joe, Rock et McLain, Compost Tea 101, AZ1739 (University of Arizona, 2017) (B) · PDF lu en entier (`tmp/vi/az1739.txt`)
+  · Ce qu'on y prend : thé sur les feuilles de tomate décrit comme freinant des maladies (désaccord avec les autres fiches), risque réel mais lien avec une maladie non établi, thé sur plantes non comestibles de préférence, sur la terre sinon, règle de 90 à 120 jours, mains et vêtements lavés.
+- Pettinelli et Wright Hirsch, Compost, compost tea, and manure (UConn Extension) (B) · PDF lu en entier (`tmp/vi/uconn-fs.txt`)
+  · Ce qu'on y prend : ajouts qui font multiplier Salmonella et E. coli, thé réservé aux plantes non comestibles, éviter le contact près de la récolte.
+- Chalker-Scott (WSU), The Myth of Compost Tea, Episode III (vers 2005) (B) · PDF lu en entier (`tmp/vi/ct-wsu.txt`)
+  · Ce qu'on y prend : thé non aéré parfois utile contre des maladies de feuilles, tableau d'essais d'universités sur thé aéré presque toujours sans effet.
+- Enroth, Compost tea: miracle product or snake oil? (Illinois Extension, 2019) (B) · WebFetch
+  · Ce qu'on y prend : le thé a souvent aucun effet sur les maladies, le compost en paillis réduit les maladies du sol.
+- CDC, Mosquito prevention (B) · WebFetch (la date de relecture affichée par la page est le 23 novembre 2026)
+  · Ce qu'on y prend : vider, frotter, retourner, couvrir ou jeter chaque semaine les seaux qui retiennent de l'eau.
+- Kansas State University, Use of Root-Promoting Products for Vegetative Propagation of Nursery Crops (MF3105) (B) · PDF lu en entier (`tmp/vi/ks.txt`)
+  · Ce qu'on y prend : rôle des auxines, un excès gêne, équipement de protection selon l'étiquette. Doses, tableaux et marques non repris.
+- Schalau, Root Stimulators, Backyard Gardener 252 (University of Arizona, 2024) (B) · PDF lu en entier (`tmp/vi/az-rs.txt`)
+  · Ce qu'on y prend : la vitamine B1 seule ne stimule pas les racines d'une plante entière, les produits contiennent parfois des auxines et de l'engrais, la NAA peut être toxique pour la racine d'un semis.
+- Chalker-Scott (WSU), The Myth of Vitamin Stimulants (B) · PDF lu en entier (`tmp/vi/wsu-b1.txt`)
+  · Ce qu'on y prend : IBA et boutures (plus de racines, plus d'enracinement, les deux ou aucun), vitamine B1 sans effet hors laboratoire, humidité du sol décisive pour les nouvelles racines des arbres et plantes de jardin.
+- Shirai et Hagimori 2004, A Multiplication Method of Sweet Pepper by Vegetative Propagation, J. Japan. Soc. Hort. Sci. 73(3):259-265 (A) · WebFetch, **résumé seul** (la concentration d'IBA du résumé n'est pas reprise)
+  · Ce qu'on y prend : boutures de poivron doux enracinées dans trois supports, meilleur enracinement avec un trempage dans l'IBA.
+- Étiquette EPA d'un produit professionnel à base d'IBA (Hortus, 2015) (D) · PDF lu en entier (`tmp/vi/epa-iba.txt`) · utilisée pour la sécurité seulement
+  · Ce qu'on y prend : irritation modérée des yeux, nocif s'il est respiré ou absorbé par la peau, gants, lavage au savon, rinçage de 15 à 20 minutes.
+
+### Tentés sans succès
+
+- Oregon State Extension, Some garden myths (https://extension.oregonstate.edu/gardening/techniques/some-garden-myths-what-research-has-say) : 403, non citée. Une recherche la dit à l'origine d'une phrase sur E. coli et Salmonella dans le thé aéré : non reprise.
+- UC (Kochanowski), Compost tea should be brewed (https://ucanr.edu/sites/default/files/2012-10/155134.pdf) : 403 par WebFetch, vide par `scripts/fetch-with-chrome.mjs` ; non citée.
+- University of Minnesota Extension, Should you add microbial soil amendments to your garden? : 403 ; non citée.
+- MSU Extension, Rooting hormones improve uniformity among vegetative cuttings : page vide ; non citée.
+- UConn soiltesting, page Compost, compost tea and manure : redirection puis 404 ; remplacée par la fiche PDF de UConn Extension ci-dessus.
+- Recherche d'une étude de boutures de piment fort avec hormone, et de bactéries du commerce testées sur un piment en pot : aucune trouvée (PubMed et web).
