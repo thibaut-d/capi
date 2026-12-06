@@ -1,145 +1,356 @@
 {
   "id": "produire-des-fruits-derriere-une-baie-vitree",
   "domain": "16-environnements",
-  "title": { "fr": "Produire des fruits derrière une baie vitrée" },
+  "title": {
+    "fr": "Produire des fruits derrière une baie vitrée"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras distinguer fleurir, nouer, grossir et mûrir, lire quelques cas sans lampe, et connaître les limites." },
-  "brief": { "fr": "Produire des fruits derrière une fenêtre sans lampe, ni véranda ni serre : documentaire, jamais un classement. Quatre marches distinctes (fleurir, nouer, grossir, mûrir), jamais déduites l'une de l'autre. Cas relus dans leur source (tous grade E, un cultivateur chacun) : Sweet Banana (Finlande, noué mais séché à l'automne), Apache (Munich fenêtre nord lumière renvoyée ; un forum britannique : fruits mûrs en hiver après rabattage), Malawi Bird's Eye et Peruvian White Habanero (journal du nord du pays de Galles), Rocoto Peru (cellier frais aux grandes fenêtres, Finlande). Contre-exemples : Demon Red fenêtre nord (D), gros pot et été sombre (Spicemad 2024), air sec (forum E). Science : Wubs et al. 2009 (A, résumé), plus de lumière = moins de chute, poivron. RHS (B) : serre d'abord, compacts sur rebord ensoleillé. Section « Les limites, dites franchement ». Aucun dossier ne mesure la lumière. Les notes internes du dépôt (docs/content/window-production-notes.md) servent de carte de lecture, jamais de source : chaque cas a été rouvert. Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras distinguer fleurir, nouer, grossir et mûrir, lire quelques cas à la fenêtre, et connaître les limites."
+  },
+  "brief": {
+    "fr": "Produire des fruits derrière une fenêtre sans lampe, ni véranda ni serre : documentaire, jamais un classement. Quatre marches distinctes (fleurir, nouer, grossir, mûrir), jamais déduites l'une de l'autre. Cas relus dans leur source (tous grade E, un cultivateur chacun) : Sweet Banana (Finlande, noué mais séché à l'automne), Apache (Munich fenêtre nord lumière renvoyée ; un forum britannique : fruits mûrs en hiver après rabattage), Malawi Bird's Eye et Peruvian White Habanero (journal du nord du pays de Galles), Rocoto Peru (cellier frais aux grandes fenêtres, Finlande). Contre-exemples : Demon Red fenêtre nord (D), gros pot et été sombre (Spicemad 2024), air sec (forum E). Science : Wubs et al. 2009 (A, résumé), plus de lumière = moins de chute, poivron. RHS (B) : serre d'abord, compacts sur rebord ensoleillé. Section « Les limites, dites franchement ». Aucun dossier ne mesure la lumière. Les notes internes du dépôt (docs/content/window-production-notes.md) servent de carte de lecture, jamais de source : chaque cas a été rouvert. Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["cultiver-derriere-une-baie-vitree", "demarrer-des-plants-derriere-une-baie-vitree", "orientation-d-une-fenetre", "pas-assez-de-lumiere", "trop-de-lumiere", "fleurs-qui-tombent", "des-fleurs-mais-pas-de-fruits", "polliniser-a-la-main", "vibrer-les-fleurs", "hiverner-un-piment", "lumiere-et-arrosage-en-hiver", "cultiver-sous-led", "cultiver-sur-une-etagere", "quel-volume-de-pot", "stress-du-a-la-chaleur", "apache-f1", "malawi-birds-eye", "peruvian-white-habanero", "sweet-banana"],
-  "tags": ["baie vitrée", "fenêtre", "fruits", "nouaison", "hiver", "limites"],
+  "related": [
+    "cultiver-derriere-une-baie-vitree",
+    "demarrer-des-plants-derriere-une-baie-vitree",
+    "orientation-d-une-fenetre",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "fleurs-qui-tombent",
+    "des-fleurs-mais-pas-de-fruits",
+    "polliniser-a-la-main",
+    "vibrer-les-fleurs",
+    "hiverner-un-piment",
+    "lumiere-et-arrosage-en-hiver",
+    "cultiver-sous-led",
+    "cultiver-sur-une-etagere",
+    "quel-volume-de-pot",
+    "stress-du-a-la-chaleur",
+    "apache-f1",
+    "malawi-birds-eye",
+    "peruvian-white-habanero",
+    "sweet-banana"
+  ],
+  "tags": [
+    "baie vitrée",
+    "fenêtre",
+    "fruits",
+    "nouaison",
+    "hiver",
+    "limites"
+  ],
   "screens": [
     {
       "id": "quatre-marches",
       "icon": "flower",
-      "title": { "fr": "Quatre marches vers le fruit" },
-      "text": { "fr": "Un fruit passe par quatre marches : la fleur s'ouvre, elle noue (un petit fruit apparaît), il grossit, puis il mûrit. Réussir l'une n'assure pas la suivante." },
+      "title": {
+        "fr": "Quatre marches vers le fruit"
+      },
+      "text": {
+        "fr": "Un fruit passe par quatre marches : la fleur s'ouvre, elle noue (un petit fruit apparaît), il grossit, puis il mûrit. Réussir l'une n'assure pas la suivante."
+      },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "Fleurir : la fleur s'ouvre." },
-          { "fr": "Nouer : un tout petit fruit se forme." },
-          { "fr": "Grossir : le fruit continue de grandir." },
-          { "fr": "Mûrir : le fruit prend sa couleur." }
+          {
+            "fr": "Fleurir : la fleur s'ouvre."
+          },
+          {
+            "fr": "Nouer : un tout petit fruit se forme."
+          },
+          {
+            "fr": "Grossir : le fruit continue de grandir."
+          },
+          {
+            "fr": "Mûrir : le fruit prend sa couleur."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Wubs, Heuvelink et Marcelis (2009), revue sur le poivron : une grande part des boutons, fleurs et jeunes fruits avorte, et la nouaison varie par cycles ; les stades fragiles vont des très jeunes boutons aux fleurs et fruits jusqu'à 14 jours après l'ouverture. Voir l'écran « La lumière nourrit les fleurs ». Les quatre marches sont la grille de lecture de la page, pas une classification de la source : on ne déduit jamais « noué » de « mûr », car un fruit mûr en hiver peut avoir été noué des semaines plus tôt. Une fleur seule prouve peu : chez le poivron, une grande part des fleurs avorte." },
+        "text": {
+          "fr": "Wubs, Heuvelink et Marcelis (2009), revue sur le poivron : une grande part des boutons, fleurs et jeunes fruits avorte, et la nouaison varie par cycles ; les stades fragiles vont des très jeunes boutons aux fleurs et fruits jusqu'à 14 jours après l'ouverture. Voir l'écran « La lumière nourrit les fleurs ». Les quatre marches sont la grille de lecture de la page, pas une classification de la source : on ne déduit jamais « noué » de « mûr », car un fruit mûr en hiver peut avoir été noué des semaines plus tôt. Une fleur seule prouve peu : chez le poivron, une grande part des fleurs avorte."
+        },
         "sources": [
-          { "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" }
+          {
+            "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)",
+            "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "un-fruit-qui-seche",
       "icon": "pepper",
-      "title": { "fr": "Noué ne veut pas dire mûr" },
-      "text": { "fr": "En Finlande, un Sweet Banana gardé près d'une fenêtre a fleuri à la fin de l'hiver et noué un fruit de 4 cm. L'automne d'avant, deux fruits avaient séché à 5 cm quand la lumière avait baissé." },
+      "title": {
+        "fr": "Noué ne veut pas dire mûr"
+      },
+      "text": {
+        "fr": "En Finlande, un Sweet Banana gardé près d'une fenêtre a fleuri à la fin de l'hiver et noué un fruit de 4 cm. L'automne d'avant, deux fruits noués tard avaient séché à 5 cm quand la lumière avait baissé."
+      },
       "details": {
-        "text": { "fr": "Forum finlandais (2008, grade E, un seul cultivateur) : un Sweet Banana de l'été précédent a passé l'hiver près d'une fenêtre, dans un coin de l'appartement, avec environ une heure de soleil direct par jour et sans lampe ; il a commencé à fleurir vers la fin de l'hiver, et un fruit d'environ 4 cm se développait au moment du message. L'auteur demande s'il pourra mûrir : la suite n'est pas lue, donc la maturité de ce fruit n'est pas démontrée. L'été précédent, la plante n'avait fait qu'un fruit de 13 cm, mûri en environ deux mois, et deux autres fruits, noués tard à l'automne, avaient séché vers 5 cm quand la lumière avait disparu. Le cas montre que la nouaison peut réussir et la croissance échouer. Voir la fiche « Sweet Banana »." },
+        "text": {
+          "fr": "Forum finlandais (2008, grade E, un seul cultivateur) : un Sweet Banana de l'été précédent a passé l'hiver près d'une fenêtre, dans un coin de l'appartement, avec environ une heure de soleil direct par jour et sans lampe ; il a commencé à fleurir vers la fin de l'hiver, et un fruit d'environ 4 cm se développait au moment du message. L'auteur demande s'il pourra mûrir : la suite n'est pas lue, donc la maturité de ce fruit n'est pas démontrée. L'été précédent, la plante n'avait fait qu'un fruit de 13 cm, mûri en environ deux mois, et deux autres fruits, noués tard à l'automne, avaient séché vers 5 cm quand la lumière avait disparu. Le cas montre que la nouaison peut réussir et la croissance échouer. Voir la fiche « Sweet Banana ». Le message ne dit pas où la plante passait l'été et l'automne : l'échec d'automne n'est pas établi comme un échec derrière une vitre."
+        },
         "sources": [
-          { "label": "Chilifoorumi, Chilipalko keväällä, ei-valoisa paikka (2008, forum)", "url": "https://chilifoorumi.fi/index.php?topic=4405.0", "grade": "E" }
+          {
+            "label": "Chilifoorumi, Chilipalko keväällä, ei-valoisa paikka (2008, forum)",
+            "url": "https://chilifoorumi.fi/index.php?topic=4405.0",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "la-lumiere-nourrit",
       "icon": "sun",
-      "title": { "fr": "La lumière nourrit les fleurs" },
-      "text": { "fr": "Chez le poivron (un piment doux), plus de lumière fait tomber moins de fleurs et de petits fruits. On ne l'a pas mesuré derrière une fenêtre." },
+      "title": {
+        "fr": "La lumière nourrit les fleurs"
+      },
+      "text": {
+        "fr": "Chez le poivron (un piment doux), plus de lumière fait tomber moins de fleurs et de petits fruits. On ne l'a pas mesuré derrière une fenêtre."
+      },
       "details": {
-        "text": { "fr": "Wubs et al. (2009), résumé lu, texte entier non lu : chez le poivron (Capsicum annuum), plus de lumière, plus de CO2 et une densité de plantation plus faible augmentent les réserves de sucres par plant et diminuent l'avortement ; l'avortement est élevé quand des fruits à croissance rapide, vers trois semaines après l'ouverture de la fleur, entrent en concurrence avec les nouvelles fleurs, ce qui donne une nouaison par cycles. Un plant déjà chargé de fruits peut donc perdre de nouvelles fleurs. Aucun chiffre de lumière n'est donné pour une fenêtre. Voir « Fleurs qui tombent » et « Pas assez de lumière »." },
+        "text": {
+          "fr": "Wubs et al. (2009), résumé lu, texte entier non lu : chez le poivron (Capsicum annuum), plus de lumière, plus de CO2 et une densité de plantation plus faible augmentent les réserves de sucres par plant et diminuent l'avortement ; l'avortement est élevé quand des fruits à croissance rapide, vers trois semaines après l'ouverture de la fleur, entrent en concurrence avec les nouvelles fleurs, ce qui donne une nouaison par cycles. Un plant déjà chargé de fruits peut donc perdre de nouvelles fleurs. Aucun chiffre de lumière n'est donné pour une fenêtre. Voir « Fleurs qui tombent » et « Pas assez de lumière »."
+        },
         "sources": [
-          { "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" }
+          {
+            "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)",
+            "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "des-cas-releves",
       "icon": "search",
-      "title": { "fr": "Des cas relevés, sans classement" },
-      "text": { "fr": "Certains piments ont fruité à une fenêtre sans lampe. Voici des cas, rangés par ordre alphabétique : ce ne sont pas des preuves." },
+      "title": {
+        "fr": "Des cas relevés, sans classement (1)"
+      },
+      "text": {
+        "fr": "Certains piments ont fruité à une fenêtre, d'autres non. Voici des cas, rangés par ordre alphabétique : ce ne sont pas des preuves."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Apache : à Munich, trois plants ont commencé à fruiter à une fenêtre nord, aidée par la lumière de maisons voisines." },
-          { "fr": "Apache : des petits fruits mûrs en hiver sur un rebord, avec un plant rabattu (coupé court)." },
-          { "fr": "Malawi Bird's Eye : au pays de Galles, deux vagues de fruits à une fenêtre de cuisine, la première mûre." },
-          { "fr": "Peruvian White Habanero : au même endroit, des fruits mûrs à un rebord de chambre et à un rebord de palier." },
-          { "fr": "Rocoto Peru : en Finlande, des dizaines de fruits mûrs au cœur de l'hiver dans un cellier frais aux grandes fenêtres, sans lampe." }
+          {
+            "fr": "Apache : à Munich, trois plants ont commencé à fruiter à une fenêtre nord, aidée par la lumière de maisons proches."
+          },
+          {
+            "fr": "Apache : des petits fruits mûrs en hiver sur un rebord, avec un plant rabattu (coupé court)."
+          },
+          {
+            "fr": "Fatalii : au pays de Galles, ses fleurs tombaient toujours à la fenêtre, jusqu'à une année où il a donné environ 25 fruits."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Tous ces cas sont des témoignages de cultivateurs (grade E), un seul par cas, rouverts pour la page. Apache, Munich (forum allemand, 2020) : trois Apache gardées tout l'hiver sur des appuis de fenêtre ont commencé à fleurir environ quatre semaines plus tôt malgré une lumière très modeste (fenêtre nord, un peu aidée par la lumière que renvoient les maisons voisines), et « fruchteln auch schon » (commencent à fruiter) ; la croissance et la maturité ne sont pas lues. Apache, forum britannique : un plant rabattu jusqu'à la tige principale et gardé sur un rebord a continué à fructifier en hiver, avec « une bonne récolte de petits fruits forts, qui ont même mûri », orientation non dite. Un forum allemand cite aussi Apache, Cayenne Gold et Purple Tiger qui fleurissent et fructifient en hiver sur son rebord, sans détail. Malawi Bird's Eye et Peruvian White Habanero (journal d'un cultivateur du nord du pays de Galles, qui cultive aussi en serre et en porche) : Malawi Bird's Eye à une fenêtre de cuisine, deux vagues de fruits, les mûrs séchés ; Peruvian White Habanero, une plante en pot de 7 L à une fenêtre de chambre entièrement mûrie, une autre de 5 L sur un rebord de palier presque entièrement mûrie. Rocoto Peru (blog finlandais) : des dizaines de fruits mûrs au cœur de l'hiver dans un cellier frais, voire froid, aux grandes fenêtres, sans lumière artificielle ; ce n'est pas une pièce où l'on vit. Voir les fiches Apache F1, Malawi Bird's Eye, Peruvian White Habanero et Sweet Banana." },
+        "text": {
+          "fr": "Tous ces cas sont des témoignages de cultivateurs (grade E), un seul par cas, rouverts pour la page, et ne forment pas une liste complète. Pas de lampe : dit à Munich et pour le Rocoto Peru ; les autres récits n'en parlent pas. Apache, Munich (forum allemand, 2020) : trois Apache gardées tout l'hiver sur des appuis de fenêtre ont commencé à fleurir il y a environ quatre semaines, à la fin de l'hiver, malgré une lumière très modeste (fenêtre nord, un peu aidée par la lumière que renvoient les maisons proches), et « fruchteln auch schon » (commencent à fruiter) ; la croissance et la maturité ne sont pas lues. Dans le même message, l'auteur écrit qu'un autre piment (annuum var. minimum), élevé dans les mêmes conditions, n'avait que de minuscules boutons : il ne sait pas si Apache fait exception. Apache, forum britannique : un plant rabattu d'environ deux tiers à la fin de l'été et gardé sur un rebord a continué à fructifier en hiver, avec « une récolte correcte de petits fruits forts, qui ont même mûri » ; l'auteur dit seulement « rebord de fenêtre », sans orientation ni lampe. Un forum allemand cite aussi Apache, Cayenne Gold et Purple Tiger qui fleurissent et fructifient en hiver sur son rebord, sans détail. Fatalii (journal d'un cultivateur du nord du pays de Galles, qui cultive aussi en serre et en porche) : chaque fois qu'il l'avait essayé à une fenêtre, les fleurs tombaient et il devait le mettre en serre ; une année, en pot de 5 L à une fenêtre, il a donné environ 25 fruits, dont quatre mûrs."
+        },
         "sources": [
-          { "label": "chili-pepper.de, 2beers Saison 2020, page 4 (forum)", "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4", "grade": "E" },
-          { "label": "Forum de Charles Dowding, Chilli trimming (2013-2014)", "url": "https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/", "grade": "E" },
-          { "label": "hot-pain.de, Welche Sorte ist besonders gut für die Fensterbank ? (2013, forum)", "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/", "grade": "E" },
-          { "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)", "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html", "grade": "E" },
-          { "label": "Spicemad, mise à jour des plants de chili (2020, blog de culture)", "url": "https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html", "grade": "E" },
-          { "label": "Chilivaari, billets de fin 2012 (blog)", "url": "https://chilivaari.blogspot.com/2012/12/", "grade": "E" }
+          {
+            "label": "chili-pepper.de, 2beers Saison 2020, page 4 (forum)",
+            "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4",
+            "grade": "E"
+          },
+          {
+            "label": "Forum de Charles Dowding, Chilli trimming (2013-2014)",
+            "url": "https://forum.charlesdowding.co.uk/community/topic/chilli-trimming/",
+            "grade": "E"
+          },
+          {
+            "label": "hot-pain.de, Welche Sorte ist besonders gut für die Fensterbank ? (2013, forum)",
+            "url": "https://chiliforum.hot-pain.de/threads/welche-sorte-ist-besonders-gut-fuer-die-fensterbank.16466/",
+            "grade": "E"
+          },
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2024, blog de culture)",
+            "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-cas-releves-suite",
+      "icon": "search",
+      "title": {
+        "fr": "Des cas relevés, suite"
+      },
+      "text": {
+        "fr": "La suite, toujours par ordre alphabétique. Deux cas sont d'été, et le dernier concerne une autre espèce."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Malawi Bird's Eye : au pays de Galles, en été, deux vagues de fruits à une fenêtre de cuisine, la première mûre."
+          },
+          {
+            "fr": "Peruvian White Habanero : même cultivateur, fruits mûrs en été à un rebord de chambre et à un palier (entre deux étages)."
+          },
+          {
+            "fr": "Rocoto Peru, une autre espèce : en Finlande, des dizaines de fruits mûrs en hiver dans une réserve fraîche aux grandes fenêtres, sans lampe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Malawi Bird's Eye et Peruvian White Habanero (même journal) : Malawi Bird's Eye à une fenêtre de cuisine, deux vagues de fruits, les mûrs séchés ; Peruvian White Habanero, une plante en pot de 7 L à une fenêtre de chambre entièrement mûrie, une autre de 5 L sur un rebord de palier presque entièrement mûrie. Ces deux cas sont d'été. Rocoto Peru (blog finlandais) : l'auteur écrit « aucune lumière artificielle » pour une réserve fraîche, voire froide, aux grandes fenêtres, avec des dizaines de fruits mûrs en hiver ; ce n'est pas une pièce où l'on vit, le billet lu ne dit pas quand ces fruits ont noué, et c'est une autre espèce (Capsicum pubescens), que le blog dit « à part » et qui mûrit avec des jours courts. D'autres billets du même blog, non relus ici, pourraient nuancer la mention de la lampe. Voir les fiches Apache F1, Malawi Bird’s Eye, Peruvian White Habanero et Sweet Banana."
+        },
+        "sources": [
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)",
+            "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html",
+            "grade": "E"
+          },
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2020, blog de culture)",
+            "url": "https://www.spicemad.com/2020/09/chilli-plant-update-24th-september-2020.html",
+            "grade": "E"
+          },
+          {
+            "label": "Chilivaari, billets de fin 2012 (blog)",
+            "url": "https://chilivaari.blogspot.com/2012/12/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "chaque-cas-sa-fenetre",
       "icon": "window",
-      "title": { "fr": "Chaque cas a sa fenêtre" },
-      "text": { "fr": "Chaque cas vient d'une fenêtre, d'un pays et d'une année différents. Un plant a manqué de lumière pendant un été très nuageux." },
+      "title": {
+        "fr": "Chaque cas a sa fenêtre"
+      },
+      "text": {
+        "fr": "Ces cas viennent de fenêtres, d'années et parfois de pays différents. Une année, un plant a eu du mal à recevoir assez de lumière : l'été était très nuageux."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "L'orientation de la fenêtre : voir « Orientation d'une fenêtre »." },
-          { "fr": "Les heures de soleil direct : voir « Pas assez de lumière »." },
-          { "fr": "La saison et le temps de l'année." }
+          {
+            "fr": "L'orientation de la fenêtre : voir « Orientation d'une fenêtre »."
+          },
+          {
+            "fr": "Les heures de soleil direct : voir « Pas assez de lumière »."
+          },
+          {
+            "fr": "La saison et le temps de l'année."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Spicemad (nord du pays de Galles, blog de culture, grade E), été d'une année : « les niveaux de lumière ont été assez bas pour la saison », ciel couvert et frais ; un Peruvian White Habanero en pot de 9 L à une fenêtre a donné des fruits corrects, mais lui fournir assez de lumière a été difficile. Un producteur de piments (grade D, vendeur) juge à l'inverse qu'une fenêtre nord ne donne probablement pas assez de lumière pour fructifier de façon fiable, tandis que les Apache de Munich ont commencé à fruiter à une fenêtre nord : deux observations sur des variétés différentes, sans mesure de lumière dans aucun des cas." },
+        "text": {
+          "fr": "Spicemad (nord du pays de Galles, blog de culture, grade E), été d'une année : « les niveaux de lumière ont été assez bas pour la saison », ciel couvert et frais ; un Peruvian White Habanero en pot de 9 L à une fenêtre a donné des fruits corrects, mais lui fournir assez de lumière a été difficile. Un producteur de piments (grade D, vendeur) juge à l'inverse qu'une fenêtre nord ne donne probablement pas assez de lumière pour fructifier de façon fiable, tandis que les Apache de Munich ont commencé à fruiter à une fenêtre nord : deux observations sur des variétés différentes, sans mesure de lumière dans aucun des cas."
+        },
         "sources": [
-          { "label": "Spicemad, mise à jour des plants de chili (2024, blog de culture)", "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html", "grade": "E" },
-          { "label": "The Chilli King, Demon Red chillies (producteur et vendeur)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "D" },
-          { "label": "chili-pepper.de, 2beers Saison 2020, page 4 (forum)", "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4", "grade": "E" }
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2024, blog de culture)",
+            "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html",
+            "grade": "E"
+          },
+          {
+            "label": "The Chilli King, Demon Red chillies (producteur et vendeur)",
+            "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/",
+            "grade": "D"
+          },
+          {
+            "label": "chili-pepper.de, 2beers Saison 2020, page 4 (forum)",
+            "url": "https://chili-pepper.de/threads/2beers-saison-2020-die-vorstellung-beginnt.1283/page-4",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "gros-pot-et-air-sec",
       "icon": "heat",
-      "title": { "fr": "Gros pot, air sec et chaud" },
-      "text": { "fr": "Dans un grand pot, le plant devient grand et manque de lumière : ses fruits peuvent rester petits. L'air sec et chaud derrière la vitre peut faire tomber des fleurs." },
+      "title": {
+        "fr": "Gros pot, air sec"
+      },
+      "text": {
+        "fr": "Un cultivateur note que, dans un grand pot, le plant devient grand, manque de lumière et donne des fruits plus petits. En hiver, l'air sec du chauffage peut faire tomber des fleurs."
+      },
       "details": {
-        "text": { "fr": "Spicemad (blog, grade E) : un Peruvian White Habanero en pot de 9 L à une fenêtre a donné une récolte correcte mais est devenu trop grand, et lui fournir assez de lumière a été difficile ; l'auteur ajoute que de grands plants dans un petit espace se disputent la lumière, et que, dans de grands pots à l'intérieur, les fruits sont souvent trop petits. C'est un seul cultivateur : la page ne fixe pas de taille de pot (voir « Quel volume de pot ? »). Un forum allemand de culture à l'année (grade E) cite l'air sec derrière la vitre, source d'acariens et de chute de fleurs. UC IPM (B) : la nouaison normale ne se fait pas quand le jour dépasse environ 29 °C ou que la nuit tombe sous 14 °C. Voir « Stress dû à la chaleur » et « Fleurs qui tombent »." },
+        "text": {
+          "fr": "Spicemad (blog, grade E) : un Peruvian White Habanero en pot de 9 L à une fenêtre a donné une récolte correcte mais est devenu trop grand, et lui fournir assez de lumière a été difficile ; l'auteur ajoute que de grands plants dans un petit espace se disputent la lumière, et que, dans de grands pots à l'intérieur, les fruits sont souvent trop petits. C'est un seul cultivateur : la page ne fixe pas de taille de pot (voir « Quel volume de pot ? »). Un forum allemand de culture à l'année (grade E) cite l'air sec derrière la vitre, source d'acariens et de chute de fleurs. UC IPM (B) : la nouaison normale ne se fait pas quand le jour dépasse environ 29 °C ou que la nuit tombe sous 14 °C. Voir « Stress dû à la chaleur » et « Fleurs qui tombent ». Un petit pot donne aussi moins de récolte : voir « Quel volume de pot ? ». Le même forum allemand dit aussi que, près d'une grande fenêtre sud, une lampe n'est pas forcément nécessaire."
+        },
         "sources": [
-          { "label": "Spicemad, mise à jour des plants de chili (2024, blog de culture)", "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html", "grade": "E" },
-          { "label": "chili-pepper.de, Ganzjahresanbau indoor (forum)", "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/", "grade": "E" },
-          { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" }
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2024, blog de culture)",
+            "url": "https://www.spicemad.com/2024/08/chilli-plant-update-18th-august-2024.html",
+            "grade": "E"
+          },
+          {
+            "label": "chili-pepper.de, Ganzjahresanbau indoor (forum)",
+            "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/",
+            "grade": "E"
+          },
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-limites",
       "icon": "magnifier",
-      "title": { "fr": "Les limites, dites franchement" },
-      "text": { "fr": "Voici ce qu'on peut dire sans exagérer. Pour une lampe, voir « Cultiver sous LED » et « Cultiver sur une étagère »." },
+      "title": {
+        "fr": "Les limites, dites franchement"
+      },
+      "text": {
+        "fr": "Voici ce qu'on peut dire sans exagérer : ces cas ne sont pas une liste complète. Pour une lampe, voir « Cultiver sous LED » et « Cultiver sur une étagère »."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Peu de variétés ont été essayées, souvent par une seule personne." },
-          { "fr": "Tout dépend de ta fenêtre : orientation, soleil direct, saison, année." },
-          { "fr": "En hiver, on lit des cas de fruits noués et quelques cas de fruits mûrs, jamais une règle." },
-          { "fr": "Une serre donne souvent de meilleurs résultats : plus de lumière, d'air qui circule et d'humidité." },
-          { "fr": "On ne connaît la lumière d'aucune de ces fenêtres." }
+          {
+            "fr": "Peu de variétés sont documentées, souvent par une seule personne."
+          },
+          {
+            "fr": "Tout dépend de ta fenêtre : orientation, soleil direct, saison, année."
+          },
+          {
+            "fr": "En hiver, on lit des cas de fruits noués et quelques cas de fruits mûrs, jamais une règle."
+          },
+          {
+            "fr": "Une serre donne souvent de meilleurs résultats : plus de lumière, d'air qui circule et d'humidité."
+          },
+          {
+            "fr": "On ne connaît la lumière d'aucune de ces fenêtres."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Les cas lus sont des témoignages de cultivateurs (grade E), un avis de vendeur (D) et une recommandation de la RHS (B) ; la seule source de niveau A lue est une revue sur le poivron, hors fenêtre. La RHS dit que les piments poussent et fructifient mieux en serre, sous tunnel, sous véranda ou en châssis froid, et que les variétés compactes se cultivent aussi sur un rebord ensoleillé ; Spicemad écrit qu'on obtient de bien meilleurs résultats en bonne serre qu'à l'intérieur, grâce à plus de lumière, d'air et d'humidité. Aucun cas lu ne mesure la lumière reçue. Les cas viennent surtout du nord de l'Europe, aucun d'un climat chaud. Un cas isolé, même réussi, ne dit rien de ton plant et de ta fenêtre." },
+        "text": {
+          "fr": "Les cas lus sont des témoignages de cultivateurs (grade E), un avis de vendeur (D) et une recommandation de la RHS (B) ; la seule source de niveau A lue est une revue sur le poivron, hors fenêtre. La RHS dit que les piments poussent et fructifient mieux en serre, sous tunnel, sous véranda ou en châssis froid, et que les variétés compactes se cultivent aussi sur un rebord ensoleillé ; Spicemad écrit qu'on obtient de bien meilleurs résultats en bonne serre qu'à l'intérieur, grâce à plus de lumière, d'air et d'humidité. Aucun cas lu ne mesure la lumière reçue. Les cas viennent surtout du nord de l'Europe, aucun d'un climat chaud. Un cas isolé, même réussi, ne dit rien de ton plant et de ta fenêtre. Les cas du pays de Galles viennent d'un seul cultivateur, qui a aussi une serre et un porche."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)", "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html", "grade": "E" },
-          { "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)",
+            "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html",
+            "grade": "E"
+          },
+          {
+            "label": "Wubs, Heuvelink, Marcelis, Abortion of reproductive organs in sweet pepper (Capsicum annuum L.): a review (2009)",
+            "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/",
+            "grade": "A"
+          }
         ]
       }
     }

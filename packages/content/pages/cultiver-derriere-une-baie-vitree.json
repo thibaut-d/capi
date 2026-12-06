@@ -1,136 +1,308 @@
 {
   "id": "cultiver-derriere-une-baie-vitree",
   "domain": "16-environnements",
-  "title": { "fr": "Cultiver derrière une baie vitrée" },
+  "title": {
+    "fr": "Cultiver derrière une baie vitrée"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que change une vitre pour un piment, pour démarrer des plants comme pour espérer des fruits." },
-  "brief": { "fr": "Porte d'entrée du parcours Baie vitrée, seulement ce que les sources lues disent. La vitre retient de la lumière (UMD, NC State) ; fenêtre la plus lumineuse (UMN, RHS Apache, un producteur D pour le nord) ; froid de nuit et chaleur de jour au rebord (UMN semis, UC IPM seuils de nouaison, un forum E pour l'air sec) ; ni vent ni insectes dedans (renvoi à « Polliniser à la main ») ; démarrer des plants (RHS, UMN) ; des fruits : RHS dit serre, tunnel, véranda d'abord, variétés compactes sur un rebord ensoleillé, un cultivateur dit serre meilleure (E). Carte « Les limites, dites franchement » : peu de variétés documentées, souvent un seul cultivateur, tout dépend de la fenêtre, hiver : cas isolés, serre meilleure. Aucune étude sur un piment derrière une fenêtre. Pages voisines : orientation, pas assez de lumière, trop de lumière, démarrer, produire des fruits. Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras ce que change une vitre pour un piment, pour démarrer des plants comme pour espérer des fruits."
+  },
+  "brief": {
+    "fr": "Porte d'entrée du parcours Baie vitrée, seulement ce que les sources lues disent. La vitre retient de la lumière (UMD, NC State) ; fenêtre la plus lumineuse (UMN, RHS Apache, un producteur D pour le nord) ; froid de nuit et chaleur de jour au rebord (UMN semis, UC IPM seuils de nouaison, un forum E pour l'air sec) ; ni vent ni insectes dedans (renvoi à « Polliniser à la main ») ; démarrer des plants (RHS, UMN) ; des fruits : RHS dit serre, tunnel, véranda d'abord, variétés compactes sur un rebord ensoleillé, un cultivateur dit serre meilleure (E). Carte « Les limites, dites franchement » : peu de variétés documentées, souvent un seul cultivateur, tout dépend de la fenêtre, hiver : cas isolés, serre meilleure. Aucune étude sur un piment derrière une fenêtre. Pages voisines : orientation, pas assez de lumière, trop de lumière, démarrer, produire des fruits. Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["orientation-d-une-fenetre", "pas-assez-de-lumiere", "trop-de-lumiere", "demarrer-des-plants-derriere-une-baie-vitree", "produire-des-fruits-derriere-une-baie-vitree", "cultiver-sur-une-etagere", "cultiver-sous-led", "polliniser-a-la-main", "vibrer-les-fleurs", "hiverner-un-piment", "fleurs-qui-tombent", "temperature-ideale-du-piment"],
-  "tags": ["baie vitrée", "fenêtre", "vitre", "lumière", "intérieur"],
+  "related": [
+    "orientation-d-une-fenetre",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "demarrer-des-plants-derriere-une-baie-vitree",
+    "produire-des-fruits-derriere-une-baie-vitree",
+    "cultiver-sur-une-etagere",
+    "cultiver-sous-led",
+    "polliniser-a-la-main",
+    "vibrer-les-fleurs",
+    "hiverner-un-piment",
+    "fleurs-qui-tombent",
+    "temperature-ideale-du-piment"
+  ],
+  "tags": [
+    "baie vitrée",
+    "fenêtre",
+    "vitre",
+    "lumière",
+    "intérieur"
+  ],
   "screens": [
     {
       "id": "la-vitre",
       "icon": "window",
-      "title": { "fr": "Une vitre retient de la lumière" },
-      "text": { "fr": "Derrière une vitre, une plante reçoit moins de lumière que juste dehors. Une moustiquaire ou une vitre sale en retient encore plus." },
+      "title": {
+        "fr": "Une vitre retient de la lumière"
+      },
+      "text": {
+        "fr": "Derrière une vitre, une plante reçoit moins de lumière que juste dehors. Une moustiquaire ou une vitre sale en retient encore plus."
+      },
       "details": {
-        "text": { "fr": "Université du Maryland (plantes d'intérieur en général) : les fenêtres bloquent « étonnamment » une part de l'intensité du soleil par rapport au même endroit juste dehors, et une moustiquaire posée à l'extérieur la réduit encore. NC State (plantes d'intérieur) : les vitres s'encrassent avec le temps et bloquent alors une part notable de la lumière ; arbres, grands débords de toit et immeubles proches la cachent aussi. Aucune des deux ne donne de chiffre pour une vitre de maison, et aucune ne parle du piment. Pour compter les heures de soleil : voir « Pas assez de lumière »." },
+        "text": {
+          "fr": "Université du Maryland (plantes d'intérieur en général) : les fenêtres bloquent « étonnamment » une part de l'intensité du soleil par rapport au même endroit juste dehors, et une moustiquaire posée à l'extérieur la réduit encore. NC State (plantes d'intérieur) : les vitres s'encrassent avec le temps et bloquent alors une part notable de la lumière ; arbres, grands débords de toit et immeubles proches la cachent aussi. Aucune des deux ne donne de chiffre pour une vitre de maison, et aucune ne parle du piment. Pour compter les heures de soleil : voir « Pas assez de lumière »."
+        },
         "sources": [
-          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
-          { "label": "NC State Extension (Richmond County), Light considerations for indoor plants", "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/", "grade": "B" }
+          {
+            "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (Richmond County), Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-fenetre",
       "icon": "sun",
-      "title": { "fr": "Choisis la fenêtre la plus lumineuse" },
-      "text": { "fr": "Loin de l'équateur (la ligne du milieu de la Terre), dans la moitié nord, la fenêtre sud est la plus lumineuse. Pour les autres fenêtres et la moitié sud, lis « Orientation d'une fenêtre »." },
+      "title": {
+        "fr": "Choisis la fenêtre la plus lumineuse"
+      },
+      "text": {
+        "fr": "Loin de l'équateur (la ligne du milieu de la Terre), dans la moitié nord, la fenêtre sud est la plus lumineuse. Pour les autres fenêtres et la moitié sud, lis « Orientation d'une fenêtre »."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota (plantes d'intérieur) : une fenêtre sud sans obstacle donne le plus de lumière naturelle. RHS, fiche de la variété Apache : plein soleil, orientation sud ou ouest, abritée (la fiche ne dit pas si cela vaut pour la fenêtre ou pour le jardin). Un producteur de piments (grade D, vendeur), à propos de Demon Red : une fenêtre nord ne reçoit pas de soleil direct et fournit probablement trop peu de lumière pour fructifier de façon fiable, une fenêtre sud ou ouest est préférée, et sinon une lampe est la solution pratique. Ce dernier avis vient d'un seul vendeur et d'une seule variété : voir « Orientation d'une fenêtre » pour le détail et pour l'hémisphère sud." },
+        "text": {
+          "fr": "Université du Minnesota (plantes d'intérieur) : une fenêtre sud sans obstacle donne le plus de lumière naturelle. RHS, fiche de la variété Apache : plein soleil, orientation sud ou ouest, abritée (la fiche ne dit pas si cela vaut pour la fenêtre ou pour le jardin). Un producteur de piments (grade D, vendeur), à propos de Demon Red : une fenêtre nord ne reçoit pas de soleil direct et fournit probablement trop peu de lumière pour fructifier de façon fiable, une fenêtre sud ou ouest est préférée, et sinon une lampe est la solution pratique. Ce dernier avis vient d'un seul vendeur et d'une seule variété : voir « Orientation d'une fenêtre » pour le détail et pour l'hémisphère sud."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds", "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants", "grade": "B" },
-          { "label": "RHS, Capsicum annuum Apache (fiche variété)", "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details", "grade": "B" },
-          { "label": "The Chilli King, Demon Red chillies (producteur et vendeur)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "D" }
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Capsicum annuum Apache (fiche variété)",
+            "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details",
+            "grade": "B"
+          },
+          {
+            "label": "The Chilli King, Demon Red chillies (producteur et vendeur)",
+            "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "froid-et-chaud",
       "icon": "thermometer",
-      "title": { "fr": "Froid la nuit, chaud le jour" },
-      "text": { "fr": "Près de la vitre, il peut faire froid la nuit et très chaud le jour. Un piment fait mal ses fruits sous 14 °C la nuit ou au-dessus de 29 °C le jour." },
+      "title": {
+        "fr": "Froid la nuit, chaud le jour"
+      },
+      "text": {
+        "fr": "Près de la vitre, il peut faire froid la nuit et très chaud le jour. Un piment noue mal sous environ 14 °C la nuit ou au-dessus d'environ 29 °C le jour."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Par prudence, pose un thermomètre près des feuilles et lis-le la nuit, puis en plein soleil." }
+          {
+            "fr": "Par prudence, pose un thermomètre près des feuilles et lis-le la nuit, puis en plein jour à l'ombre du plant."
+          },
+          {
+            "fr": "Si des feuilles blanchissent au soleil fort, recule le plant : voir « Trop de lumière »."
+          }
         ],
         "dont": []
       },
       "details": {
-        "text": { "fr": "UC IPM (piment) : la nouaison normale ne se fait pas quand la nuit tombe sous 58 °F (environ 14 °C) ou que le jour dépasse 85 °F (environ 29 °C). Université du Minnesota (semis) : un rebord de fenêtre peut être l'endroit le plus froid de la maison la nuit et le plus chaud le jour. Un forum allemand de culture à l'année (grade E, un cultivateur expérimenté) ajoute que l'air sec du chauffage ou l'air froid au contact de la vitre peuvent gêner les plants en hiver, favoriser des acariens et faire tomber des fleurs ; il conseille de mouiller un peu les feuilles, ce que la page ne reprend pas. Le thermomètre est une prudence de la page : aucune source lue ne le demande. Voir « Température idéale du piment » et « Fleurs qui tombent »." },
+        "text": {
+          "fr": "UC IPM (piment) : la nouaison normale ne se fait pas quand la nuit tombe sous 58 °F (environ 14 °C) ou que le jour dépasse 85 °F (environ 29 °C). Université du Minnesota (semis) : un rebord de fenêtre peut être l'endroit le plus froid de la maison la nuit et le plus chaud le jour. Un forum allemand de culture à l'année (grade E, un cultivateur expérimenté) ajoute que l'air sec du chauffage ou l'air froid au contact de la vitre peuvent gêner les plants en hiver, favoriser des acariens et faire tomber des fleurs ; il conseille de mouiller un peu les feuilles, ce que la page ne reprend pas. Le thermomètre est une prudence de la page : aucune source lue ne le demande. Voir « Température idéale du piment » et « Fleurs qui tombent ». Pour la serre, la RHS donne 12 °C (supportés la nuit), 15 °C (mieux) et 30 °C (la fructification peut baisser au-dessus) : les chiffres diffèrent de quelques degrés, comme dans « Température idéale du piment ». Le thermomètre à l'ombre du plant, puisqu'un thermomètre au soleil lit trop haut, est aussi une prudence de la page. Le conseil de reculer le plant vient de « Trop de lumière » : l'UMN décrit des feuilles brûlées et blanchies par trop de lumière."
+        },
         "sources": [
-          { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "chili-pepper.de, Ganzjahresanbau indoor (forum)", "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/", "grade": "E" }
+          {
+            "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "chili-pepper.de, Ganzjahresanbau indoor (forum)",
+            "url": "https://chili-pepper.de/threads/ganzjahresanbau-indoor.76/",
+            "grade": "E"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "fleurs-sans-insectes",
       "icon": "flower",
-      "title": { "fr": "Ni vent ni insectes dedans" },
-      "text": { "fr": "Dedans, le vent et les insectes ne secouent pas les fleurs. Tu peux le faire à leur place : voir « Polliniser à la main »." },
+      "title": {
+        "fr": "Dedans, peu de vent et d’insectes"
+      },
+      "text": {
+        "fr": "Dedans, le vent et les insectes secouent peu les fleurs. Tu peux le faire à leur place : voir « Polliniser à la main »."
+      },
       "details": {
-        "text": { "fr": "Pepper Geek (blog de culture, grade E) : à l'intérieur, les pollinisateurs n'ont pas accès aux plants, le piment se pollinise facilement seul avec un peu de vent ou une secousse douce, et il conseille de secouer les plants chaque jour tant que les fleurs sont ouvertes. Un blog ne crée pas de règle : les gestes et leurs limites sont dans « Polliniser à la main » et « Vibrer les fleurs », qui s'appuient sur des sources de niveau A à C." },
+        "text": {
+          "fr": "Pepper Geek (blog de culture, grade E) : à l'intérieur, les pollinisateurs n'ont pas accès aux plants, le piment se pollinise facilement seul avec un peu de vent ou une secousse douce, et il conseille de secouer les plants chaque jour tant que les fleurs sont ouvertes. Un blog ne crée pas de règle : les gestes et leurs limites sont dans « Polliniser à la main » et « Vibrer les fleurs », qui s'appuient sur des sources de niveau A à C."
+        },
         "sources": [
-          { "label": "Pepper Geek, How to grow peppers indoors", "url": "https://peppergeek.com/growing-peppers-indoors/", "grade": "E" }
+          {
+            "label": "Pepper Geek, How to grow peppers indoors",
+            "url": "https://peppergeek.com/growing-peppers-indoors/",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "demarrer",
       "icon": "plant",
-      "title": { "fr": "Pour démarrer, la fenêtre aide" },
-      "text": { "fr": "Une fenêtre peut accueillir de jeunes plants, mais elle peut les étirer ou les refroidir. Voir « Démarrer des plants derrière une baie vitrée »." },
+      "title": {
+        "fr": "Démarrer, la fenêtre a des pièges"
+      },
+      "text": {
+        "fr": "Une fenêtre peut accueillir quelques jeunes plants, mais le rebord est froid la nuit et les plants s'étirent. Voir « Démarrer des plants derrière une baie vitrée »."
+      },
       "details": {
-        "text": { "fr": "RHS : les graines de piment lèvent vers 21 °C, un rebord chaud convient aussi bien qu'un propagateur chauffé, puis les jeunes plants se gardent à 16-18 °C en pleine lumière. Université du Minnesota (semis) : un rebord n'est pas un bon endroit pour semer, car il peut être très froid la nuit et très chaud le jour, et les semis qui y poussent sont souvent trop hauts, aux tiges fines et courbées ; avec quelques plants et un large rebord, une fenêtre sud peut pourtant suffire." },
+        "text": {
+          "fr": "RHS : les graines de piment lèvent vers 21 °C, un rebord chaud convient aussi bien qu'un propagateur chauffé, puis les jeunes plants se gardent à 16-18 °C en pleine lumière. Université du Minnesota (semis) : un rebord n'est pas un bon endroit pour semer, car il peut être très froid la nuit et très chaud le jour, et les semis qui y poussent sont souvent trop hauts, aux tiges fines et courbées ; avec quelques plants et un large rebord, une fenêtre sud peut pourtant suffire. Université du Minnesota (lumière) : des semis qui restent longtemps dedans, comme les tomates et les piments, peuvent s'étirer sans lampe d'appoint, même à une fenêtre sud. La RHS accepte donc un rebord chaud pour la levée, et l'UMN le déconseille : les textes ne s'accordent pas, et la page garde la prudence."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "des-fruits",
       "icon": "pepper",
-      "title": { "fr": "Pour des fruits, c'est plus dur" },
-      "text": { "fr": "Derrière une vitre, des piments font des fruits, mais rien n'est assuré. Voir « Produire des fruits derrière une baie vitrée »." },
+      "title": {
+        "fr": "Pour des fruits, c'est plus dur"
+      },
+      "text": {
+        "fr": "Derrière une vitre, des piments font des fruits, mais rien n'est assuré. Voir « Produire des fruits derrière une baie vitrée »."
+      },
       "details": {
-        "text": { "fr": "RHS : les piments poussent et fructifient mieux en serre, sous tunnel, sous véranda ou en châssis froid ; les variétés compactes peuvent aussi se cultiver sur un rebord de fenêtre ensoleillé. Pour Apache et Prairie Fire, la RHS écrit « à cultiver de préférence dedans, sur un rebord ensoleillé, ou en serre ». Un cultivateur anglais (blog, grade E) écrit qu'on obtient de bien meilleurs résultats en bonne serre qu'à l'intérieur, grâce à plus de lumière, d'air qui circule et d'humidité, tout en reconnaissant que certaines variétés donnent des résultats corrects à l'intérieur." },
+        "text": {
+          "fr": "RHS : les piments poussent et fructifient mieux en serre, sous tunnel, sous véranda ou en châssis froid ; les variétés compactes peuvent aussi se cultiver sur un rebord de fenêtre ensoleillé. Pour Apache et Prairie Fire, la RHS écrit « à cultiver de préférence dedans, sur un rebord ensoleillé, ou en serre ». Un cultivateur du nord du pays de Galles (blog, grade E) écrit qu'on obtient de bien meilleurs résultats en bonne serre qu'à l'intérieur, grâce à plus de lumière, d'air qui circule et d'humidité, tout en reconnaissant que certaines variétés donnent des résultats corrects à l'intérieur."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "RHS, Capsicum annuum Prairie Fire (fiche variété)", "url": "https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details", "grade": "B" },
-          { "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)", "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html", "grade": "E" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Capsicum annuum Prairie Fire (fiche variété)",
+            "url": "https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details",
+            "grade": "B"
+          },
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)",
+            "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "les-limites",
       "icon": "magnifier",
-      "title": { "fr": "Les limites, dites franchement" },
-      "text": { "fr": "Derrière une vitre, on ne peut rien promettre pour les fruits. Voici ce qu'on peut dire sans exagérer." },
+      "title": {
+        "fr": "Les limites, dites franchement"
+      },
+      "text": {
+        "fr": "Derrière une vitre, on ne peut rien promettre pour les fruits. Voici ce qu'on peut dire sans exagérer."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Peu de variétés ont été essayées derrière une fenêtre, souvent par une seule personne." },
-          { "fr": "Tout dépend de ta fenêtre : son orientation, le soleil direct, la saison." },
-          { "fr": "En hiver, on lit des cas isolés de fruits sur une fenêtre, jamais une règle." },
-          { "fr": "Une serre ou une véranda donne souvent de meilleurs résultats qu'une fenêtre." }
+          {
+            "fr": "Peu de variétés sont documentées derrière une fenêtre, souvent par une seule personne."
+          },
+          {
+            "fr": "Tout dépend de ta fenêtre : son orientation, le soleil direct, la saison."
+          },
+          {
+            "fr": "En hiver, on lit des cas isolés de fruits sur une fenêtre, jamais une règle."
+          },
+          {
+            "fr": "Une serre ou une véranda (une pièce vitrée) donne souvent de meilleurs résultats qu’une fenêtre."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Les cas lus sont des journaux et des forums de cultivateurs (grade E), une recommandation de la RHS (B) et un avis de vendeur (D) : aucune étude ne suit un piment derrière une fenêtre. Plusieurs cas viennent d'un seul cultivateur du nord du pays de Galles, qui cultive aussi en serre et en porche. Le détail, avec ce que chaque cas prouve et ne prouve pas, est dans « Produire des fruits derrière une baie vitrée ». Pour la serre et la véranda, voir la RHS et le cultivateur cités à l'écran précédent." },
+        "text": {
+          "fr": "Les cas lus sont des journaux et des forums de cultivateurs (grade E), une recommandation de la RHS (B) et un avis de vendeur (D) : aucune étude ne suit un piment derrière une fenêtre. Plusieurs cas viennent d'un seul cultivateur du nord du pays de Galles, qui cultive aussi en serre et en porche. Le détail, avec ce que chaque cas prouve et ne prouve pas, est dans « Produire des fruits derrière une baie vitrée ». Pour la serre et la véranda, voir la RHS et le cultivateur cités à l'écran précédent."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
-          { "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)", "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html", "grade": "E" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Spicemad, mise à jour des plants de chili (2022, blog de culture)",
+            "url": "https://www.spicemad.com/2022/09/chilli-plant-update-5th-september-2022.html",
+            "grade": "E"
+          }
         ]
       }
     },
     {
       "id": "quand-la-fenetre-ne-suffit-pas",
       "icon": "timer",
-      "title": { "fr": "Quand la fenêtre ne suffit pas" },
-      "text": { "fr": "Quand la lumière manque, une lampe pour plantes peut compléter la fenêtre. En hiver, un plant peut aussi se reposer : voir « Hiverner un piment »." },
+      "title": {
+        "fr": "Quand la fenêtre ne suffit pas"
+      },
+      "text": {
+        "fr": "Quand la lumière manque, une lampe pour plantes, branchée par un adulte, peut compléter la fenêtre. En hiver, un plant peut aussi se reposer : voir « Hiverner un piment »."
+      },
       "details": {
-        "text": { "fr": "Université du Maryland : la lumière artificielle peut compléter la lumière naturelle ou être la seule source. Iowa State : l'installation d'une lampe d'appoint est détaillée pour les plantes d'intérieur ; aucune des deux ne donne de réglage pour un piment adulte (voir « Cultiver sous LED »). RHS : un piment peut passer l'hiver au chaud près d'une fenêtre claire, rabattu et arrosé très peu. La lampe se branche avec un adulte : voir « Sécurité électrique et eau »." },
+        "text": {
+          "fr": "Université du Maryland : la lumière artificielle peut compléter la lumière naturelle ou être la seule source. Iowa State : l'installation d'une lampe d'appoint est détaillée pour les plantes d'intérieur ; aucune des deux ne donne de réglage pour un piment adulte (voir « Cultiver sous LED »). RHS : un piment peut passer l'hiver au chaud près d'une fenêtre claire, rabattu et arrosé très peu. La lampe se branche avec un adulte : voir « Sécurité électrique et eau »."
+        },
         "sources": [
-          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
-          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to determine how much supplemental light to provide indoor plants",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     }

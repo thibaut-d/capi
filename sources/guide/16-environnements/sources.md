@@ -200,3 +200,5 @@ Copies de lecture dans tmp/bv/. Grades : A revue de recherche (résumé seul lu)
 - [Demon Red chillies](https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/) — The Chilli King, producteur et vendeur · Niveau D · Lecture : page entière. Fenêtre nord peu probable pour fructifier, fenêtre sud ou ouest préférée, lampe pour les semis très précoces.
 
 Tentés sans succès : page de l'université du Minnesota (403 le 2026-12-06, copies du 2026-12-05 relues) ; page de Marcelis et al. 2004 (403, non citée). Non rouverts, donc non cités : le forum de Gartenforum, l'Overclockers et les autres sources inaccessibles de la shortlist.
+
+- Complément du 2026-12-06 (relecture) : UMN lumière, ligne « tomates et piments peuvent s'étirer sans lampe » (tmp/bv/umn-light.txt) ; RHS, minimum 12 °C, mieux au-dessus de 15 °C, au-dessus de 30 °C la fructification peut baisser (contexte serre).

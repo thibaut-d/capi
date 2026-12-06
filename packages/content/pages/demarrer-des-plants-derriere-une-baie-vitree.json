@@ -1,111 +1,237 @@
 {
   "id": "demarrer-des-plants-derriere-une-baie-vitree",
   "domain": "16-environnements",
-  "title": { "fr": "Démarrer des plants derrière une baie vitrée" },
+  "title": {
+    "fr": "Démarrer des plants derrière une baie vitrée"
+  },
   "level": 1,
   "scope": "universel",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce qu'une fenêtre donne à de jeunes plants, ses pièges, et quand une lampe aide." },
-  "brief": { "fr": "Démarrer des plants derrière une fenêtre, seulement ce que les sources lues disent. Une fenêtre peut suffire pour quelques plants (UMN : fenêtre sud, large rebord, climat froid) mais le rebord est froid la nuit, chaud le jour, et donne des tiges hautes et fines (UMN) ; graines vers 21 °C, plants à 16-18 °C en pleine lumière (RHS) ; la vitre et ce qui est devant retiennent la lumière (UMD, NC State) ; une lampe aide quand le soleil est faible (UMN, un producteur D) ; endurcir 2 à 3 semaines avant de sortir (RHS). Aucun chiffre de lumière pour un semis de piment derrière une vitre : dit tel quel. Cohérent avec « Éviter les plantules qui filent », « Pas assez de lumière », « Cultiver sous LED ». Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto." },
+  "summary": {
+    "fr": "Tu sauras ce qu'une fenêtre donne à de jeunes plants, ses pièges, et quand une lampe aide."
+  },
+  "brief": {
+    "fr": "Démarrer des plants derrière une fenêtre, seulement ce que les sources lues disent. Une fenêtre peut suffire pour quelques plants (UMN : fenêtre sud, large rebord, climat froid) mais le rebord est froid la nuit, chaud le jour, et donne des tiges hautes et fines (UMN) ; graines vers 21 °C, plants à 16-18 °C en pleine lumière (RHS) ; la vitre et ce qui est devant retiennent la lumière (UMD, NC State) ; une lampe aide quand le soleil est faible (UMN, un producteur D) ; endurcir 2 à 3 semaines avant de sortir (RHS). Aucun chiffre de lumière pour un semis de piment derrière une vitre : dit tel quel. Cohérent avec « Éviter les plantules qui filent », « Pas assez de lumière », « Cultiver sous LED ». Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Pas d'image : picto."
+  },
   "body": [],
-  "related": ["cultiver-derriere-une-baie-vitree", "eviter-les-plantules-qui-filent", "pas-assez-de-lumiere", "trop-de-lumiere", "orientation-d-une-fenetre", "cultiver-sous-led", "securite-electrique-et-eau", "semer-une-graine-de-piment", "endurcir-un-plant", "quand-semer"],
-  "tags": ["baie vitrée", "fenêtre", "semis", "plantule", "lumière"],
+  "related": [
+    "cultiver-derriere-une-baie-vitree",
+    "eviter-les-plantules-qui-filent",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "orientation-d-une-fenetre",
+    "cultiver-sous-led",
+    "securite-electrique-et-eau",
+    "semer-une-graine-de-piment",
+    "endurcir-un-plant",
+    "quand-semer"
+  ],
+  "tags": [
+    "baie vitrée",
+    "fenêtre",
+    "semis",
+    "plantule",
+    "lumière"
+  ],
   "screens": [
     {
       "id": "une-fenetre-peut-suffire",
       "icon": "window",
-      "title": { "fr": "Une fenêtre peut suffire, parfois" },
-      "text": { "fr": "Pour quelques plants, une fenêtre bien ensoleillée au large rebord peut suffire. Mais au début de la saison, le soleil est faible et les jours souvent gris." },
+      "title": {
+        "fr": "Une fenêtre, pour quelques plants"
+      },
+      "text": {
+        "fr": "Un guide américain déconseille le rebord pour semer. Même à une fenêtre sud, un piment peut filer sans lampe."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota (semis) : avec seulement quelques plants et de larges rebords, une fenêtre sud peut être tout l'espace de culture nécessaire. Le même texte dit que le soleil, au début du printemps, est relativement faible comparé à une lampe placée près des plants, et que les jours très nuageux sont nombreux. C'est un climat froid du nord des États-Unis : les chiffres d'ailleurs peuvent changer. Un producteur de piments anglais (grade D, vendeur) écrit qu'une fenêtre sud donne en général assez de lumière une fois la saison avancée, mais qu'une lampe améliore nettement les plantules des semis très précoces." },
+        "text": {
+          "fr": "Université du Minnesota (semis) : la partie s'intitule « Évitez le rebord de fenêtre » et dit que la lumière artificielle est essentielle pour des semis sains ; ce n'est qu'à la fin qu'elle ajoute qu'avec seulement quelques plants et de larges rebords, une fenêtre sud peut être tout l'espace nécessaire. Le même texte dit que le soleil, au début du printemps, est relativement faible face à une lampe proche des plants, et que les jours très nuageux sont nombreux : c'est un climat froid du nord des États-Unis. Université du Minnesota (lumière) : des semis qui restent longtemps dedans, comme les tomates et les piments, peuvent s'étirer sans lampe d'appoint. Un producteur de piments britannique (grade D, vendeur) écrit qu'une fenêtre sud donne en général assez de lumière une fois la saison avancée, mais qu'une lampe améliore nettement les plantules des semis très précoces. Les trois avis ne se recouvrent pas tout à fait : la page retient « quelques plants, large rebord, saison avancée » comme seul cas favorable."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "The Chilli King, Demon Red chillies (producteur et vendeur)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "D" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "The Chilli King, Demon Red chillies (producteur et vendeur)",
+            "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/",
+            "grade": "D"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "froid-et-chaud",
       "icon": "thermometer",
-      "title": { "fr": "Le rebord : froid, puis chaud" },
-      "text": { "fr": "Un rebord peut être l'endroit le plus froid la nuit et le plus chaud le jour. Un sol froid peut faire mourir de jeunes plants par maladie, et la chaleur peut dessécher le terreau." },
+      "title": {
+        "fr": "Le rebord : froid, puis chaud"
+      },
+      "text": {
+        "fr": "Un rebord peut être l'endroit le plus froid la nuit et le plus chaud le jour. Un sol froid peut faire mourir de jeunes plants par maladie, et la chaleur peut dessécher le terreau."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Une graine de piment lève vers 21 °C : voir « Semer une graine de piment »." },
-          { "fr": "Par prudence, pose un thermomètre sur le rebord et lis-le la nuit." }
+          {
+            "fr": "Pour la levée, vise environ 21 °C : voir « Semer une graine de piment »."
+          },
+          {
+            "fr": "Par prudence, pose un thermomètre sur le rebord et lis-le la nuit."
+          }
         ],
         "dont": []
       },
       "details": {
-        "text": { "fr": "Université du Minnesota (semis) : un rebord peut être l'endroit le plus froid de la maison la nuit puis le plus chaud le jour ; la plupart des graines veulent un sol chaud et régulier, un sol plus frais peut causer la mort de plants par maladie, et la chaleur du jour peut dessécher le mélange et tuer des plants. RHS : les graines de piment demandent environ 21 °C pour lever, un propagateur chauffé est le mieux, un rebord chaud convient aussi ; les jeunes plants se gardent ensuite à 16-18 °C en pleine lumière. Le thermomètre est une prudence de la page : aucune source lue ne le demande." },
+        "text": {
+          "fr": "Université du Minnesota (semis) : un rebord peut être l'endroit le plus froid de la maison la nuit puis le plus chaud le jour ; la plupart des graines veulent un sol chaud et régulier, un sol plus frais peut causer la mort de plants par maladie, et la chaleur du jour peut dessécher le mélange et tuer des plants. RHS : les graines de piment demandent environ 21 °C pour lever, un propagateur chauffé est le mieux, un rebord chaud convient aussi ; les jeunes plants se gardent ensuite à 16-18 °C en pleine lumière. Le thermomètre est une prudence de la page : aucune source lue ne le demande. La RHS accepte un rebord chaud pour la levée et l'UMN le déconseille : les deux textes ne s'accordent pas."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "tiges-qui-s-allongent",
       "icon": "ruler",
-      "title": { "fr": "Des tiges qui s'allongent" },
-      "text": { "fr": "Sans assez de lumière, un jeune plant s'allonge et se penche vers la vitre. Voir « Éviter les plantules qui filent »." },
+      "title": {
+        "fr": "Des tiges qui s'allongent"
+      },
+      "text": {
+        "fr": "Sans assez de lumière, un jeune plant s'allonge et se penche vers la vitre. Voir « Éviter les plantules qui filent »."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota : les semis élevés sur un rebord ont tendance à être trop hauts, aux tiges fines et courbées, et le manque de lumière est la grande cause des tiges longues et fines. Université du Maryland : un plant peut s'allonger et se pencher vers la lumière quand il en reçoit trop peu. Ces textes parlent des semis en général, pas du piment seul. Les gestes (rapprocher de la fenêtre, tourner le pot, regarder la nouvelle pousse) sont dans « Pas assez de lumière » et « Éviter les plantules qui filent »." },
+        "text": {
+          "fr": "Université du Minnesota : les semis élevés sur un rebord ont tendance à être trop hauts, aux tiges fines et courbées, et le manque de lumière est la grande cause des tiges longues et fines. Université du Maryland : un plant peut s'allonger et se pencher vers la lumière quand il en reçoit trop peu. Ces textes parlent des semis en général, pas du piment seul. Les gestes (rapprocher de la fenêtre, tourner le pot, regarder la nouvelle pousse) sont dans « Pas assez de lumière » et « Éviter les plantules qui filent »."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-qui-cache-la-fenetre",
       "icon": "eye",
-      "title": { "fr": "Regarde ce qui cache ta fenêtre" },
-      "text": { "fr": "Une vitre sale, une moustiquaire, un toit qui dépasse ou un arbre retiennent de la lumière. Regarde ce qu'il y a devant ta fenêtre." },
+      "title": {
+        "fr": "Regarde ce qui cache ta fenêtre"
+      },
+      "text": {
+        "fr": "Une vitre sale, une moustiquaire, un toit qui dépasse ou un arbre retiennent de la lumière. Regarde ce qu'il y a devant ta fenêtre."
+      },
       "details": {
-        "text": { "fr": "NC State : la fenêtre n'est qu'une part de l'équation, car arbres, grands débords de toit et immeubles proches bloquent le soleil, et les vitres s'encrassent avec le temps en bloquant une part notable de la lumière ; l'intensité baisse vite quand on s'éloigne de la fenêtre. Université du Maryland : une moustiquaire à l'extérieur réduit encore l'intensité. Aucune source lue ne chiffre ces pertes pour un piment. Nettoyer la vitre est notre déduction, pas une règle lue." },
+        "text": {
+          "fr": "NC State : la fenêtre n'est qu'une part de l'équation, car arbres, grands débords de toit et immeubles proches bloquent le soleil, et les vitres s'encrassent avec le temps en bloquant une part notable de la lumière ; l'intensité baisse vite quand on s'éloigne de la fenêtre. Université du Maryland : une moustiquaire à l'extérieur réduit encore l'intensité. Aucune source lue ne chiffre ces pertes pour un piment. Nettoyer la vitre est notre déduction, pas une règle lue."
+        },
         "sources": [
-          { "label": "NC State Extension (Richmond County), Light considerations for indoor plants", "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/", "grade": "B" },
-          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" }
+          {
+            "label": "NC State Extension (Richmond County), Light considerations for indoor plants",
+            "url": "https://richmond.ces.ncsu.edu/news/light-considerations-for-indoor-plants/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "une-lampe",
       "icon": "sun",
-      "title": { "fr": "Quand le soleil est encore faible" },
-      "text": { "fr": "Quand le soleil est faible, une lampe pour plantes aide les plantules, c'est-à-dire les très jeunes plants. Un adulte la branche : voir « Cultiver sous LED »." },
+      "title": {
+        "fr": "Quand le soleil est encore faible"
+      },
+      "text": {
+        "fr": "Quand le soleil est faible, une lampe pour plantes aide les plantules, c'est-à-dire les très jeunes plants. Un adulte la branche : voir « Cultiver sous LED »."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota : la lumière artificielle est essentielle pour obtenir des semis sains, et un soleil de début de saison reste faible comparé à une lampe placée près des plants. Un producteur de piments anglais (grade D, vendeur) : pour les semis très précoces, une lampe améliore nettement la qualité des plantules. Distance, durée et choix de la lampe : voir « Distance entre lampe et plante », « Durée d'éclairage » et « Choisir une LED horticole ». La sécurité du branchement est dans « Sécurité électrique et eau »." },
+        "text": {
+          "fr": "Université du Minnesota : la lumière artificielle est essentielle pour obtenir des semis sains, et un soleil de début de saison reste faible comparé à une lampe placée près des plants. Un producteur de piments britannique (grade D, vendeur) : pour les semis très précoces, une lampe améliore nettement la qualité des plantules. Distance, durée et choix de la lampe : voir « Distance entre lampe et plante », « Durée d'éclairage » et « Choisir une LED horticole ». La sécurité du branchement est dans « Sécurité électrique et eau »."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "The Chilli King, Demon Red chillies (producteur et vendeur)", "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/", "grade": "D" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "The Chilli King, Demon Red chillies (producteur et vendeur)",
+            "url": "https://www.thechilliking.com/demon-red-chillies-good-things-come-in-small-packages/",
+            "grade": "D"
+          }
         ]
       }
     },
     {
       "id": "avant-de-sortir",
       "icon": "plant",
-      "title": { "fr": "Avant de sortir" },
-      "text": { "fr": "Un plant élevé derrière une vitre n'a jamais senti le vent ni le plein soleil. Habitue-le peu à peu : voir « Endurcir un plant »." },
+      "title": {
+        "fr": "Avant de sortir"
+      },
+      "text": {
+        "fr": "Un plant élevé derrière une vitre n'est pas habitué au vent ni au plein soleil. Habitue-le peu à peu : voir « Endurcir un plant »."
+      },
       "details": {
-        "text": { "fr": "RHS : les jeunes plants restent à l'intérieur au chaud jusqu'à la fin des gelées, puis on les habitue aux conditions du dehors pendant deux à trois semaines avant de les sortir, quand les nuits restent au moins à 12 °C. Les étapes sont dans « Endurcir un plant », « Acclimater au soleil » et « Acclimater au vent »." },
+        "text": {
+          "fr": "RHS : les jeunes plants restent à l'intérieur au chaud jusqu'à la fin des gelées, puis on les habitue aux conditions du dehors pendant deux à trois semaines avant de les sortir, quand les nuits restent au moins à 12 °C. Les étapes sont dans « Endurcir un plant », « Acclimater au soleil » et « Acclimater au vent ». La première phrase est notre déduction : la RHS ne dit que l'habituation de deux à trois semaines."
+        },
         "sources": [
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "magnifier",
-      "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "On ne connaît pas de chiffre de lumière sûr pour un semis de piment derrière une vitre. Regarde tes plants : tiges, couleur et nouvelles feuilles." },
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne connaît pas de chiffre de lumière sûr pour un semis de piment derrière une vitre. Regarde tes plants : tiges, couleur et nouvelles feuilles."
+      },
       "details": {
-        "text": { "fr": "Les textes lus disent que la vitre retient une part de la lumière sans la chiffrer, et aucun ne mesure la lumière d'une fenêtre pour un semis de piment. La page se limite donc à ce que les plants montrent, comme « Pas assez de lumière » et « Trop de lumière »." },
+        "text": {
+          "fr": "Les textes lus disent que la vitre retient une part de la lumière sans la chiffrer, et aucun ne mesure la lumière d'une fenêtre pour un semis de piment. La page se limite donc à ce que les plants montrent, comme « Pas assez de lumière » et « Trop de lumière »."
+        },
         "sources": [
-          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+          {
+            "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)",
+            "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
         ]
       }
     }
