@@ -106,39 +106,6 @@
       }
     },
     {
-      "id": "sur-poivron-doux",
-      "icon": "pepper",
-      "title": {
-        "fr": "Sur des boutures de poivron"
-      },
-      "text": {
-        "fr": "Dans une étude sur le poivron doux, des boutures ont fait des racines dans tous les supports testés. Elles en faisaient le mieux quand leur base trempait dans l'hormone IBA."
-      },
-      "block": {
-        "kind": "infoRow",
-        "items": [
-          {
-            "fr": "Le poivron doux est un piment sans piquant"
-          },
-          {
-            "fr": "Aucune étude lue ne teste un piment fort, ni un autre produit du commerce"
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "Shirai et Hagimori 2004 (résumé seul lu) : multiplication du poivron doux par boutures sur trois supports (résine phénolique expansée, vermiculite, granulés moulés). Tous les supports ont donné des racines, et l'enracinement était meilleur quand les boutures avaient trempé dans l'acide indole-butyrique (IBA). Les boutures venaient de cultivars variés, même de plants âgés qui avaient beaucoup ramifié, et les pousses de taille moyenne coupées au bas du deuxième nœud enracinaient et poussaient le mieux. Le trempage a été fait à une concentration que cette page ne reprend pas : elle ne vaut ni pour une autre hormone ni pour un autre produit. Des recherches ciblées n'ont pas trouvé d'étude sur piment fort."
-        },
-        "sources": [
-          {
-            "label": "Shirai et Hagimori 2004, A Multiplication Method of Sweet Pepper (Capsicum annuum L.) by Vegetative Propagation, J. Japan. Soc. Hort. Sci. 73(3):259-265 (résumé seul lu)",
-            "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article",
-            "grade": "A"
-          }
-        ]
-      }
-    },
-    {
       "id": "securite",
       "icon": "glove",
       "title": {
@@ -151,13 +118,16 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte lit l'étiquette et manipule la poudre ou le liquide, avec des gants"
+            "fr": "Un adulte lit l'étiquette et manipule la poudre ou le liquide, avec des gants, et un masque s'il lit qu'il en faut"
           },
           {
             "fr": "Lave-toi les mains au savon après. Range le produit fermé, hors de portée des enfants et des animaux"
           },
           {
-            "fr": "Si le produit touche la peau ou les yeux, rince à l'eau et préviens un adulte. Si on l'avale, un adulte appelle un centre antipoison"
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau et appelle un adulte. Pour l'œil, rince au moins 15 minutes et ne le frotte pas"
+          },
+          {
+            "fr": "Si on l'avale, un adulte appelle un centre antipoison, un service de médecins"
           }
         ],
         "dont": [
@@ -185,19 +155,52 @@
       }
     },
     {
+      "id": "sur-poivron-doux",
+      "icon": "pepper",
+      "title": {
+        "fr": "Sur des boutures de poivron"
+      },
+      "text": {
+        "fr": "Dans une étude sur le poivron doux, des boutures ont fait des racines dans tous les mélanges de culture testés. Elles en faisaient le mieux quand leur base trempait dans l'hormone IBA, une auxine."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le poivron doux est un piment sans piquant"
+          },
+          {
+            "fr": "On ne connaît pas d'étude sur un piment fort, ni sur un autre produit du commerce"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Shirai et Hagimori 2004 (résumé seul lu) : multiplication du poivron doux par boutures sur trois supports (résine phénolique expansée, vermiculite, granulés moulés). Tous les supports ont donné des racines, et l'enracinement était meilleur quand les boutures avaient trempé dans l'acide indole-butyrique (IBA). Les boutures venaient de cultivars variés, même de plants âgés qui avaient beaucoup ramifié, et les pousses de taille moyenne coupées au bas du deuxième nœud enracinaient et poussaient le mieux. Le trempage a été fait à une concentration que cette page ne reprend pas : elle ne vaut ni pour une autre hormone ni pour un autre produit. Des recherches ciblées n'ont pas trouvé d'étude sur piment fort."
+        },
+        "sources": [
+          {
+            "label": "Shirai et Hagimori 2004, A Multiplication Method of Sweet Pepper (Capsicum annuum L.) by Vegetative Propagation, J. Japan. Soc. Hort. Sci. 73(3):259-265 (résumé seul lu)",
+            "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
       "id": "les-produits-racines",
       "icon": "flask",
       "title": {
         "fr": "Produits « racines » pour plants"
       },
       "text": {
-        "fr": "Beaucoup vantent la vitamine B1, qui n'a pas montré d'effet sur les racines d'une plante entière. Certains contiennent aussi une auxine ou de l'engrais."
+        "fr": "Beaucoup vantent la vitamine B1, qui n'a pas montré d'effet sur les racines d'arbres, de fleurs et de plantes cultivées testés. Certains contiennent aussi une auxine ou de l'engrais."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Vitamine B1 seule : aucun effet démontré sur une plante entière, hors laboratoire"
+            "fr": "Vitamine B1 seule : aucun effet vu sur les plantes entières testées, hors laboratoire"
           },
           {
             "fr": "Dans un tube de laboratoire ou sur des racines isolées, elle joue un rôle"
@@ -206,13 +209,13 @@
             "fr": "Une plante qui va bien fabrique sa propre vitamine B1"
           },
           {
-            "fr": "Si un produit aide, c'est peut-être grâce à l'auxine qu'il contient"
+            "fr": "Certains contiennent aussi une auxine, qui joue sans doute un rôle"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Arizona (2024) : « des études sur des plantes de bois, des fleurs annuelles et des plantes cultivées n'ont montré aucune réponse de croissance à la vitamine B1 ». Les affirmations des vendeurs viennent de travaux des années 1930 et 1940, réfutés depuis, ou de travaux sur des racines isolées ou en culture sans terre, où la vitamine B1 sert bien. Les plantes en bonne santé fabriquent leur vitamine B1 et des champignons et bactéries des racines aussi. Chalker-Scott (WSU) : une étude a même noté plus de croissance de racines avec de l'eau seule qu'avec de la thiamine. Des produits « racines » contiennent aussi des auxines (IBA, NAA) ou de l'engrais. Arizona note que la NAA peut être toxique pour la racine d'un semis, car elle freine la racine principale. Ces textes portent sur des arbres, des arbustes et des plantes de jardin. Aucune étude lue ne teste ces produits sur un piment en pot."
+          "fr": "Arizona (2024) : « des études sur des plantes de bois, des fleurs annuelles et des plantes cultivées n'ont montré aucune réponse de croissance à la vitamine B1 ». Les affirmations des vendeurs viennent de travaux des années 1930 et 1940, réfutés depuis, ou de travaux sur des racines isolées ou en culture sans terre, où la vitamine B1 sert bien. Les plantes en bonne santé fabriquent leur vitamine B1 et des champignons et bactéries des racines aussi. Chalker-Scott (WSU) : une étude a même noté plus de croissance de racines avec de l'eau seule qu'avec de la thiamine. Des produits « racines » contiennent aussi des auxines (IBA, NAA) ou de l'engrais. Que l'auxine joue un rôle dans leur effet éventuel est une déduction de la page. Arizona note que la NAA peut être toxique pour la racine d'un semis, car elle freine la racine principale. Ces textes portent sur des arbres, des arbustes et des plantes de jardin. Aucune étude lue ne teste ces produits sur un piment en pot."
         },
         "sources": [
           {
