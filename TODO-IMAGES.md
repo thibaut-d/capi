@@ -1954,15 +1954,15 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Plantules et pots — 2026-12-05
 
 ### guide/arroser-une-plantule/brumiser.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : arroser-une-plantule / pluie-fine
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une main d'enfant tient un petit brumisateur au-dessus d'un plateau de godets de terreau de semis où pointent de jeunes pousses de piment. Aucun texte, aucune marque, aucune flèche.
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une main adulte tient un petit brumisateur au-dessus d'un plateau de godets de terreau de semis où pointent de jeunes pousses de piment. Aucun texte, aucune marque, aucune flèche.
 
 ### guide/rempoter-sans-stresser-la-plante/sortir.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : rempoter-sans-stresser-la-plante / sortir
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -1970,7 +1970,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une cuillère soulève la motte de terreau et de racines d'un jeune plant de piment sorti de son godet, une main le tient par une feuille. Aucun texte, aucune marque, aucune flèche.
 
 ### guide/quel-volume-de-pot/trois-pots.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : quel-volume-de-pot / par-etapes
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -1978,7 +1978,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots de plastique de tailles croissantes alignés (godet, pot de 13 cm, grand pot), chacun avec un plant de piment à son stade. Aucun texte, aucune marque, aucune flèche.
 
 ### guide/acclimater-au-soleil/ombre-claire.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/quand-sortir-les-plants/un-plant-qui-sort-au-soleil-doux.webp`
 - Écran : acclimater-au-soleil / ombre-claire
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -1989,7 +1989,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Racines — 2026-12-05
 
 ### guide/reconnaitre-des-racines-saines/racines-saines.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : reconnaitre-des-racines-saines / saines
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -1997,7 +1997,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une motte de piment sortie de son pot, posée sur un tissu clair : racines blanches, fermes, avec beaucoup de fines racines. Aucun texte, aucune marque, aucune flèche.
 
 ### guide/racines-a-l-etroit/motte-serree.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : racines-a-l-etroit / le-pot-plein
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2005,7 +2005,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une motte de plant de piment sortie de son pot, dont les racines blanches font le tour de la motte et laissent à peine voir du terreau. Aucun texte, aucune marque, aucune flèche.
 
 ### guide/drainage-et-eau-stagnante/pot-et-soucoupe.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/plant-doctor/terreau-qui-reste-mouille/pot-dans-leau.webp`
 - Écran : drainage-et-eau-stagnante / soucoupe
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2016,7 +2016,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Récolter, lot 2 — 2026-12-05
 
 ### guide/comment-recolter/couper-avec-un-petit-bout-de-queue.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : comment-recolter / petit-bout-de-queue
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2024,7 +2024,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un piment mûr sur sa branche, la queue coupée net un peu au-dessus du fruit pour en laisser un petit bout, des ciseaux de jardin posés à côté, fermés. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/vert-ou-mur/vert-et-mur-cote-a-cote.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/changement-de-couleur/trois-stades.webp`
 - Écran : vert-ou-mur / en-bref
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2035,7 +2035,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Cuisiner, lot 1 — 2026-12-05
 
 ### guide/retirer-graines-et-placenta/piment-ouvert.webp
-- Statut : todo
+- Statut : done — 2026-12-06, photo recadrée et convertie en WebP par Brindilo. [Paul Goyette, CC-BY-SA-2.0](https://commons.wikimedia.org/wiki/File:Bell_pepper_cut_apart.jpg)
 - Écran : retirer-graines-et-placenta / le-blanc
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2043,7 +2043,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un piment doux coupé en deux dans la longueur sur une planche claire : la partie blanche et tendre qui porte les graines est bien visible, ainsi que les graines et les petites cloisons blanches. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/manger-un-piment-frais/petit-morceau.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : manger-un-piment-frais / un-petit-morceau
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2054,7 +2054,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Cuisiner, lot 2 — 2026-12-05
 
 ### guide/piment-roti/peau-cloquee.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : piment-roti / chauffer
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2062,7 +2062,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une plaque de four sombre, trois piments verts allongés dont la peau est cloquée et noircie par endroits, vus de dessus. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/les-piments-doux-du-gout-sans-la-brulure/piments-doux-assortis.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : les-piments-doux-du-gout-sans-la-brulure / usages
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2073,7 +2073,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Lumière, lot 2.6 — 2026-12-05
 
 ### guide/trop-de-lumiere/feuille-brulee.webp
-- Statut : todo
+- Statut : done — 2026-12-06, photo recadrée et convertie en WebP par Brindilo. [Schlaghecken Josef, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Paprika_Sonnenbrand-4-Schlaghecken.jpg)
 - Écran : trop-de-lumiere / les-signes
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2081,18 +2081,18 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une feuille de piment verte dont une plage claire, beige à blanche, d'aspect papier, touche le bord supérieur, à côté d'une feuille saine. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/orientation-d-une-fenetre/quatre-orientations.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : orientation-d-une-fenetre / quatre-fenetres
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
-- Brief initial : Illustration éditoriale sobre vue de dessus : une pièce carrée aux quatre murs percés chacun d'une fenêtre, avec un pot de piment devant chaque fenêtre ; le soleil éclaire fortement la fenêtre du bas, doucement celles des côtés, à peine celle du haut. Aucun texte, aucune marque, aucune lettre ni flèche.
+- Brief initial : Photographie éditoriale d’une maquette vue de dessus : une pièce carrée aux quatre murs percés chacun d'une fenêtre, avec un pot de piment devant chaque fenêtre ; le soleil éclaire fortement la fenêtre du bas, doucement celles des côtés, à peine celle du haut. Aucun texte, aucune marque, aucune lettre ni flèche.
 
 
 ## Graines et germination, lot 2.2 — 2026-12-05
 
 ### guide/lire-un-sachet-de-graines/sachets-de-graines.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : lire-un-sachet-de-graines / ce-qu-on-y-trouve
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2100,7 +2100,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur une table claire, trois petits sachets de graines en papier, vus de dessus, dont un ouvert d'où s'échappent quelques graines de piment plates et beiges. Aucun texte lisible, aucune marque, aucune flèche, aucune main.
 
 ### guide/combien-de-temps-une-graine-reste-viable/test-essuie-tout.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : combien-de-temps-une-graine-reste-viable / le-test
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2108,7 +2108,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un essuie-tout humide déplié sur un plan de travail clair, avec dix graines de piment espacées dessus, dont deux ont une petite racine blanche qui sort. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/trempage-des-graines/graines-dans-l-eau.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : trempage-des-graines / le-principe
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2119,7 +2119,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Fleurs et fruits, lot 2.18 et 2.19 — 2026-12-05
 
 ### guide/fleur-fecondee-ou-fleur-perdue/petales-tombes-ovaire-reste.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/les-stades-de-developpement-en-images/le-petit-fruit.webp`
 - Écran : fleur-fecondee-ou-fleur-perdue / signe-d-une-fleur-feconde
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2127,7 +2127,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une tige de piment verte : un petit ovaire vert, rond, reste attaché à la tige dans une petite coupe verte, avec seulement quelques pétales blancs fanés encore accrochés. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/vibrer-les-fleurs/un-doigt-qui-fait-vibrer-la-fleur.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : vibrer-les-fleurs / un-doigt-ou-une-brosse
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2138,7 +2138,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Nutrition, lot 2.10 — 2026-12-05
 
 ### guide/exces-d-engrais/bord-de-feuille-brule.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/plant-doctor/bords-des-feuilles-bruns/bords-bruns.webp`
 - Écran : exces-d-engrais / les-signes
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2146,7 +2146,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Gros plan sur une feuille de piment verte dont le bord et le bout sont bruns et secs, le reste de la feuille vert sain, sur un fond de feuillage flou. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/manque-d-engrais-la-plante-palit-etape-par-etape/feuilles-du-bas-jaunes.webp
-- Statut : todo
+- Statut : done — 2026-12-06, réemploi de `guide/plant-doctor/feuilles-jaunes/vieilles-feuilles-jaunes.webp`
 - Écran : manque-d-engrais-la-plante-palit-etape-par-etape / le-bas-d-abord
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2154,7 +2154,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un jeune plant de piment en pot vu de côté : les deux feuilles du bas sont d'un jaune uniforme, les feuilles du haut sont d'un vert plus franc. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/engrais-mineral-ou-organique/deux-engrais-cote-a-cote.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : engrais-mineral-ou-organique / deux-familles
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2165,7 +2165,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Hivernage, lot 2.17 — 2026-12-05
 
 ### guide/taille-d-hivernage/tige-rabattue-au-noeud.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : taille-d-hivernage / noeuds
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2173,7 +2173,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Une tige de piment rabattue, sans feuilles, dans un pot en terre cuite : la tige se divise en deux petites branches en Y, chacune coupée net juste au-dessus d'un nœud, avec un petit bourgeon vert visible. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/lumiere-et-arrosage-en-hiver/piment-au-repos-pres-d-une-fenetre.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : lumiere-et-arrosage-en-hiver / repos-lumiere
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2184,7 +2184,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Terreau, lot 2.11 — 2026-12-06
 
 ### guide/arroser-en-terreau/terreau-decolle-du-bord.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : arroser-en-terreau / comment-le-voir
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2192,7 +2192,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot en plastique noir vu du dessus et un peu de côté : le terreau très sec, beige et poudreux, s'est décollé de la paroi et laisse un petit vide sombre le long du bord. Une jeune plante de piment au centre. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/terreau-horticole-aere-ou-riche-lequel/trois-poignees-de-terreau.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : terreau-horticole-aere-ou-riche-lequel / ce-qui-compte
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2204,7 +2204,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Coco, lot 2.12 — 2026-12-06
 
 ### guide/coco-et-perlite/coco-et-grains-de-perlite.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : coco-et-perlite / pourquoi-melanger
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2212,7 +2212,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, deux petits tas côte à côte : de la fibre de coco brune et fine, et des grains blancs et légers de perlite, avec un troisième tas où les deux sont mêlés. Aucun texte, aucune marque, aucune flèche, aucune main.
 
 ### guide/coco-trop-humide/coco-sombre-et-mouillee.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : coco-trop-humide / ce-que-tu-vois
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2222,7 +2222,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## En pot dehors, lot 2.16 — 2026-12-06
 
 ### guide/le-pot-qui-chauffe-au-soleil/pot-clair-et-pot-noir.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : le-pot-qui-chauffe-au-soleil / la-couleur
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2230,8 +2230,8 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle de plein soleil. Sur un sol de terrasse en béton gris, deux pots identiques côte à côte, l'un en plastique blanc, l'autre en plastique noir, chacun avec un jeune plant de piment sain. Aucun texte, aucune marque, aucune main.
 
 ### guide/proteger-du-vent/ecran-ajoure-sur-un-balcon.webp
-- Statut : todo
-- Écran : proteger-du-vent / un-ecran-ajoure
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
+- Écran : proteger-du-vent / un-ecran-perce
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
@@ -2241,7 +2241,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 ## Derrière une vitre, lot 2.16 — 2026-12-06
 
 ### guide/cultiver-derriere-une-baie-vitree/pimentier-pres-de-la-vitre.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : cultiver-derriere-une-baie-vitree / la-vitre
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
@@ -2249,7 +2249,7 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce d'hiver. Un jeune plant de piment compact en pot sur le large rebord d'une baie vitrée, le jardin flou derrière la vitre, un petit thermomètre à côté du pot. Aucun texte, aucune marque, aucune main
 
 ### guide/cultiver-sur-une-etagere/etagere-a-deux-niveaux.webp
-- Statut : todo
+- Statut : done — 2026-12-06, ImageGen intégré, prompt au manifeste
 - Écran : cultiver-sur-une-etagere / une-lampe-par-niveau
 - Taille : carré
 - Style : photoréaliste (style commun de la charte § 2)
