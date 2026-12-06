@@ -43,7 +43,7 @@
         "kind": "infoRow",
         "items": [
           { "fr": "Un jalapeño et un poivron sont de la même espèce, annuum" },
-          { "fr": "Choisis deux parents qui diffèrent bien, pour voir ce que chacun donne" }
+          { "fr": "Des cultivateurs choisissent deux parents aux fruits très différents, pour mieux voir ce que chacun donne" }
         ]
       },
       "details": {
@@ -63,15 +63,17 @@
       "block": {
         "kind": "doDont",
         "do": [
+          { "fr": "Par prudence, mets des gants pour un piment très fort." },
           { "fr": "Lave-toi les mains après avoir touché un piment fort." },
-          { "fr": "Un adulte nettoie les outils à l'alcool entre deux croisements." }
+          { "fr": "Si ça brûle l'œil, rince à l'eau tiède 15 minutes et appelle un adulte." },
+          { "fr": "Un adulte nettoie les pinces à l'alcool entre deux croisements, pour ne pas mêler les pollens." }
         ],
         "dont": [
           { "fr": "Ne te frotte pas les yeux après avoir touché des piments forts." }
         ]
       },
       "details": {
-        "text": { "fr": "NOVIC : nettoyer tous les outils à l'éthanol avant de faire un autre croisement avec un pollen différent, pour ne pas mêler les pollens. L'alcool est inflammable et irrite les yeux : c'est pourquoi la page confie ce geste à un adulte, ce qui est une prudence de la page. Poison Control (États-Unis) : après un contact avec un piment fort, ne pas toucher le visage ni les yeux, rincer un œil à l'eau tiède pendant 15 minutes. Voir aussi « Que faire en cas de contact avec les yeux »." },
+        "text": { "fr": "NOVIC : nettoyer tous les outils à l'éthanol avant de faire un autre croisement avec un pollen différent, pour ne pas mêler les pollens. L'alcool est inflammable et irrite les yeux : c'est pourquoi la page confie ce geste à un adulte, ce qui est une prudence de la page. Les gants sont aussi une prudence de la page : aucune source lue ne les demande pour le croisement, UC Davis les demande pour sortir les graines des variétés très fortes. Poison Control (États-Unis) : après un contact avec un piment fort, ne pas toucher le visage ni les yeux, rincer un œil à l'eau tiède pendant 15 minutes. Voir aussi « Que faire en cas de contact avec les yeux »." },
         "sources": [
           { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
           { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
@@ -82,11 +84,11 @@
       "id": "enlever-les-etamines",
       "icon": "scissors",
       "title": { "fr": "1. Émasculer : retirer les étamines" },
-      "text": { "fr": "Choisis un bouton qui va s'ouvrir dans environ un jour. Retire les étamines, ces petits sacs de pollen, sans toucher le pistil au centre." },
+      "text": { "fr": "Choisis un bouton qui va s'ouvrir dans environ un jour. Retire les étamines, ces petits bâtons qui portent le pollen, sans toucher le pistil au centre." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Le bouton est gonflé, de 4 à 6 mm de large" },
+          { "fr": "Chez le piment annuum, le bouton gonflé mesure environ 4 à 6 mm de large" },
           { "fr": "Si du pollen sort déjà, choisis un autre bouton" },
           { "fr": "Une loupe aide sur les petites fleurs" }
         ]
@@ -130,12 +132,13 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Sur l'étiquette : mère × père, et la date du croisement" },
-          { "fr": "Attache-la sur la tige de la fleur, pas sur la plante entière" }
+          { "fr": "Sur l'étiquette : les deux parents avec M pour mère et P pour père, et la date : voir « Plante mère et plante père »" },
+          { "fr": "Attache-la sur la tige de la fleur, pas sur la plante entière" },
+          { "fr": "Retire le sachet quand le petit fruit commence à grossir : voir « Isoler une fleur »" }
         ]
       },
       "details": {
-        "text": { "fr": "NOVIC : une petite étiquette « femelle × mâle » avec la date, collée sur le pédicelle qui relie le bouton à la tige. Fatalii (E) : le premier nom de l'étiquette est la femelle. Pepper Geek (E) : un sachet de thé vide pour couvrir la fleur, retiré quand le fruit se forme, et une ficelle avec le croisement. UC Davis (B) : pour garder des graines fidèles, un sac sur le bouton avec une étiquette sur le fruit. Le sachet à utiliser, la matière et les erreurs à éviter sont dans « Isoler une fleur »." },
+        "text": { "fr": "NOVIC : une petite étiquette « femelle × mâle » avec la date, collée sur le pédicelle qui relie le bouton à la tige. Fatalii (E) : le premier nom de l'étiquette est la femelle. Pepper Geek (E) : un sachet de thé vide, en papier, pour couvrir la fleur, retiré quand le fruit se forme, et une ficelle avec le croisement. « Isoler une fleur » conseille plutôt un voile léger, car un papier peut trop chauffer : suivre cette page. L'ordre des noms sur l'étiquette est une convention qui varie d'une source à l'autre : voir « Plante mère et plante père ». UC Davis (B) : pour garder des graines fidèles, un sac sur le bouton avec une étiquette sur le fruit. Le sachet à utiliser, la matière et les erreurs à éviter sont dans « Isoler une fleur »." },
         "sources": [
           { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
           { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
