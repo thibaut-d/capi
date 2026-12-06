@@ -1,0 +1,310 @@
+{
+  "id": "laine-de-roche-et-cubes",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Laine de roche et cubes"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'est la laine de roche, comment la manipuler sans danger et pourquoi on la trempe avant."
+  },
+  "brief": {
+    "fr": "Laine de roche : fabrication et usage (OSU HLA-6728, HLA-6442, IFAS), air 18-25 %, pH neuf 7 à 8 et trempage (OSU, IFAS, désaccord VCE qui la dit inerte), limites racinaires, usage unique contre stérilisation (désaccord OSU/IFAS), sécurité des fibres (OSU irritation B, gants, lunettes, masque, mouiller avant : fiche fabricant D et prudence). Aucun essai piment fort lu. Aucune durée de trempage en source B."
+  },
+  "body": [],
+  "related": [
+    "les-systemes-hydroponiques",
+    "ph-en-hydroponie",
+    "solution-nutritive",
+    "cultiver-dans-des-billes-d-argile",
+    "substrat",
+    "fibre-de-coco",
+    "utiliser-des-gants",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "hydroponie",
+    "laine de roche",
+    "substrat",
+    "cubes"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "cube",
+      "title": {
+        "fr": "De la roche fondue et filée"
+      },
+      "text": {
+        "fr": "La laine de roche est faite de roche fondue, filée en fils fins, puis moulée en cubes, blocs ou plaques. Elle boit l'eau facilement."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : la laine minérale, dont la laine de roche, est stérile, poreuse et non dégradable. Elle est faite surtout de granite ou de calcaire surchauffés, fondus, filés en petits fils et formés en blocs, feuilles, cubes, plaques ou flocons. Elle absorbe l'eau facilement et draine assez bien. Les fiches ne s'accordent pas sur la roche : Oklahoma State (HLA-6442) et la page de Floride parlent de basalte. Oklahoma State (HLA-6442) la dit le support le plus utilisé en hydroponie. Elle existe de petits cubes d'environ 2,5 cm jusqu'à de grandes plaques."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-quoi-faire",
+      "icon": "plant",
+      "title": {
+        "fr": "Semer, bouturer, grandes cultures"
+      },
+      "figure": {
+        "value": "18 – 25",
+        "unit": "%",
+        "label": {
+          "fr": "part d'air dans la laine de roche"
+        }
+      },
+      "text": {
+        "fr": "On l'emploie pour démarrer des graines, enraciner des boutures et cultiver de grandes plantes de serre, comme la tomate. Elle garde de l'eau et de l'air."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : support de départ pour les graines, d'enracinement pour les boutures et de grandes cultures comme la tomate. Elle retient beaucoup d'eau et contient 18 à 25 % d'air, ce qui donne assez d'oxygène aux racines tant qu'elle n'est pas entièrement noyée. Un guide de Floride cite le poivron dans un tableau de cultures qui s'y prêtent, sans essai. On ne connaît pas d'essai de piment fort dans la laine de roche."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Fibres et poussière : protège-toi"
+      },
+      "text": {
+        "fr": "La poussière de laine de roche pique la peau. Par prudence, un adulte la coupe et la prépare, après l'avoir mouillée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte mouille la laine de roche avant de la couper ou de la déchirer."
+          },
+          {
+            "fr": "Un adulte met des gants, des lunettes et un masque contre la poussière."
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible, et ne le frotte pas."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne souffle pas la poussière et ne frotte pas la peau qui pique."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : beaucoup de gens trouvent la poussière de laine minérale irritante pour la peau. La fiche de sécurité d'un fabricant de laine de roche horticole (grade D, un seul produit) dit que les fibres peuvent irriter la peau, les yeux et la gorge (démangeaisons, rougeur, toux), conseille gants, lunettes et un masque contre la poussière si l'air est poussiéreux, de rincer la peau à l'eau courante puis de la laver au savon, de ne pas frotter, de rincer l'œil au moins 15 minutes et de ne pas souffler les fibres avec de l'air. Elle ne dit pas de mouiller avant de couper : c'est une prudence de la page, pour limiter la poussière. Confier la découpe à un adulte est aussi une prudence de la page. Le rinçage de l'œil est celui de Produits de culture et sécurité."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Fiche de sécurité d'un fabricant de laine de roche horticole (Stone Wool Growing Medium, 2019)",
+            "url": "https://cdn.shopify.com/s/files/1/0615/2290/3215/files/Grodan_SDS_GRODAN_Improved_080319_1.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tremper-et-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "La tremper avant l'emploi"
+      },
+      "text": {
+        "fr": "Neuve, la laine de roche a un pH haut, de 7 à 8, alors qu'on vise 5,5 à 6. On la trempe d'abord dans une eau au pH plus bas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un adulte prépare l'eau acide : voir « pH en hydroponie »"
+          },
+          {
+            "fr": "Une autre fiche la dit inerte, sans changement de pH"
+          },
+          {
+            "fr": "On ne connaît pas de durée sûre de trempage"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : le pH du produit neuf est assez haut, de 7,0 à 8,0, et il faut soit corriger le pH en continu vers 5,5 à 6,0, soit conditionner la laine en la trempant dans une solution au pH bas avant l'emploi. Un guide de Floride dit de la tremper d'abord dans une eau à pH 5,5. Virginia Cooperative Extension dit au contraire que la laine de roche est inerte, que son pH ne change pas et que les sels ne s'accumulent pas, à propos de semis d'épinard et de persil. Ces plaques étaient trempées dans de l'eau ou de la solution, sans qu'on lise un réglage du pH. Les trois fiches ne sont pas réconciliées, et aucune ne donne de durée de trempage. Les acides pour baisser le pH sont manipulés par un adulte, voir pH en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "search",
+      "title": {
+        "fr": "Ses limites pour les racines"
+      },
+      "text": {
+        "fr": "Elle amortit peu les écarts d'eau et d'engrais. L'eau peut mal arriver aux racines, même quand le cube semble très mouillé."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trop mouillée ou trop sèche : la laine se règle mal"
+          },
+          {
+            "fr": "Essai de serre sur épinard et persil, pas sur piment"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : environnement racinaire restreint, faible pouvoir tampon pour l'eau et les nutriments, et l'écoulement de l'eau vers les racines peut être gêné même quand la teneur en eau paraît élevée. Virginia Cooperative Extension : dans un système à marée avec des cubes, la laine de roche se retrouvait parfois trop ou pas assez saturée, ce qui a obligé à ajuster la durée d'inondation. L'essai portait sur l'épinard et le persil. Aucun réglage pour un piment n'est donné."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fin",
+      "icon": "recycle",
+      "title": {
+        "fr": "Elle ne se composte pas"
+      },
+      "text": {
+        "fr": "Elle ne pourrit pas, donc elle encombre. Les avis diffèrent : usage unique pour l'un, plaques stérilisées à la vapeur pour l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un petit cube à la maison, aucune méthode n'est donnée"
+          },
+          {
+            "fr": "Cherche un recyclage près de chez toi, s'il existe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6728) : la laine minérale ne se biodégrade pas, ce qui en fait une nuisance quand on la jette, et son usage baisse. Les plaques peuvent être réutilisées après une stérilisation à la vapeur entre deux cultures, et gardent leur structure trois à quatre ans. Un guide de Floride la dit à usage unique, à jeter de façon responsable, avec des filières de recyclage si elles existent. Oregon State, pour les seaux, déconseille de réutiliser les supports, cause principale de maladies et de ravageurs dans les systèmes de maison. Aucune méthode n'est lue pour un cube."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-un-piment",
+      "icon": "pepper",
+      "title": {
+        "fr": "Et pour un piment ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas d'essai de piment fort dans la laine de roche. Elle sert surtout à démarrer graines et boutures, ou en grande culture de serre."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources lues décrivent la laine de roche pour la laitue, la tomate, les semis et les boutures. Un guide de Floride cite le poivron dans un tableau, sans essai, et un essai de Virginie l'emploie pour germer l'épinard et le persil. Pour un piment fort à la maison, aucune source ne compare la laine de roche à la coco, à la perlite ou aux billes d'argile : voir ces pages pour les autres supports."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

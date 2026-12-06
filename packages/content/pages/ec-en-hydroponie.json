@@ -1,0 +1,308 @@
+{
+  "id": "ec-en-hydroponie",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "EC en hydroponie"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quel repère d'EC on donne pour un piment sans terre, et où les chiffres se contredisent."
+  },
+  "brief": {
+    "fr": "EC de la solution : repère piment 0,8 à 1,8 mS/cm (OSU, tableau, sans âge ni type), autres plantes du même tableau, essai de jeunes poivrons doux (Ding 2022) au maximum à 2,9 dS/m, écart montré, EC haute et pourriture apicale (Tadesse 1999, NFT, KCl, résumé), EC basse, correction par eau ou concentré, sécurité des concentrés. Aucune dose. Aucun essai sur piment fort. Cohérent avec comprendre-l-ec, mesurer-l-ec, solution-nutritive."
+  },
+  "body": [],
+  "related": [
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "solution-nutritive",
+    "ph-en-hydroponie",
+    "temperature-de-la-solution",
+    "oxygenation-de-la-solution",
+    "exces-d-engrais",
+    "accumulation-de-sels",
+    "manque-d-engrais-la-plante-palit-etape-par-etape",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
+  ],
+  "tags": [
+    "hydroponie",
+    "ec",
+    "solution nutritive",
+    "conductivité"
+  ],
+  "screens": [
+    {
+      "id": "un-repere",
+      "icon": "flask",
+      "title": {
+        "fr": "Un repère pour le piment"
+      },
+      "figure": {
+        "value": "0,8 – 1,8",
+        "unit": "mS/cm",
+        "label": {
+          "fr": "EC souvent donnée pour les piments en solution"
+        }
+      },
+      "text": {
+        "fr": "Pour un piment sans terre, on donne une EC de 0,8 à 1,8 mS/cm. On ne sait pas si elle change selon la variété ou l'âge."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'EC dit si l'eau est riche en engrais"
+          },
+          {
+            "fr": "mS/cm est l'unité de l'EC"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722), tableau 2 : piments, EC de 0,8 à 1,8 mS/cm avec un pH de 5,5 à 6,0. Le tableau écrit « Peppers » sans dire doux ou fort, et ne donne aucune plage par âge de la plante. La fiche explique que l'EC mesure la quantité de sels, que trop de sels cause un stress osmotique, une toxicité et un déséquilibre, et que trop peu cause des carences. Les pages Comprendre l'EC et Mesurer l'EC expliquent la mesure. Aucune étude lue ne mesure l'EC idéale d'un piment fort en hydroponie."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-autres-plantes",
+      "icon": "scales",
+      "title": {
+        "fr": "Chaque plante a son repère"
+      },
+      "text": {
+        "fr": "Le même tableau donne d'autres chiffres pour d'autres plantes. Un repère de tomate ne vaut pas pour un piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Piment : 0,8 à 1,8"
+          },
+          {
+            "fr": "Laitue : 1,2 à 1,8"
+          },
+          {
+            "fr": "Tomate : 2 à 4"
+          },
+          {
+            "fr": "Aubergine : 2,5 à 3,5"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722), tableau 2, EC en mS/cm : piments 0,8 à 1,8, laitue 1,2 à 1,8, tomate 2,0 à 4,0, aubergine 2,5 à 3,5, concombre 1,7 à 2,0. La tomate et l'aubergine sont de la même famille que le piment, mais leurs repères sont plus hauts : on ne reprend pas un repère d'une plante pour une autre. Le tableau ne dit pas d'où viennent ces plages."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-essai-plus-haut",
+      "icon": "science",
+      "title": {
+        "fr": "Un essai monte plus haut"
+      },
+      "figure": {
+        "value": "2,9",
+        "unit": "dS/m",
+        "label": {
+          "fr": "meilleure pousse d'un essai sur de jeunes poivrons doux"
+        }
+      },
+      "text": {
+        "fr": "Sur de jeunes poivrons doux, la pousse était la meilleure à 2,9 dS/m, la même unité que mS/cm. C'est plus haut que le repère des piments."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les deux chiffres ne se rejoignent pas"
+          },
+          {
+            "fr": "Poivron doux, serre, 25 jours : pas un piment fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ding et ses collègues (2022, Plants 11:1098) : poivron doux Stayer RZ, serre de Shanghai, plants arrivés à la dixième vraie feuille, six EC de 0,72 à 17,4 dS/m, pendant 25 jours, solution de type Hoagland diluée, pH réglé à 5,5, au moins trois répétitions. Le poids frais des pousses était le plus haut à 2,9 dS/m. La hauteur et le diamètre de la tige étaient aussi hauts à 1,45 dS/m, qui est dans le repère d'Oklahoma State. Oklahoma State s'arrête à 1,8 et ne dit pas d'où vient son chiffre : les deux repères sont à lire côte à côte, sans trancher. Aucun des deux ne porte sur un piment fort à la maison."
+        },
+        "sources": [
+          {
+            "label": "Ding et al. (2022), Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture, Plants 11:1098",
+            "url": "https://doi.org/10.3390/plants11081098",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-bas",
+      "icon": "drop",
+      "title": {
+        "fr": "Trop bas, la plante manque"
+      },
+      "text": {
+        "fr": "Une EC trop basse veut dire peu d'engrais, et la plante peut manquer de nourriture. Dans l'essai, 0,72 dS/m a donné une pousse près d'un quart plus légère qu'à 2,9."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : des valeurs très basses s'accompagnent surtout de carences et d'une croissance qui baisse. Ding et ses collègues (2022) : à 0,72 dS/m, comparé à 2,9, la hauteur baissait de 8,7 %, le diamètre de la tige de 6,2 %, le poids frais de 24,6 % et le poids sec de 16,5 %. Essai de 25 jours sur jeunes poivrons doux, en serre : ce n'est pas un seuil pour un piment fort. La page Manque d'engrais aide à reconnaître les signes."
+        },
+        "sources": [
+          {
+            "label": "Ding et al. (2022), Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture, Plants 11:1098",
+            "url": "https://doi.org/10.3390/plants11081098",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-haut",
+      "icon": "heat",
+      "title": {
+        "fr": "Trop haut, elle souffre"
+      },
+      "figure": {
+        "value": "−59,5",
+        "unit": "%",
+        "label": {
+          "fr": "poids frais des pousses à 17,4 dS/m, comparé à 2,9 (jeunes poivrons doux)"
+        }
+      },
+      "text": {
+        "fr": "Une EC très haute freine la pousse. Sur des poivrons doux, monter l'EC avec un sel de potassium a aussi donné plus de pourriture au bout du fruit."
+      },
+      "details": {
+        "text": {
+          "fr": "Ding et ses collègues (2022) : à 17,4 dS/m, comparé à 2,9, la hauteur baissait de 37,2 %, la tige de 21,5 % et le poids frais de 59,5 %. À 11,6 dS/m, le poids frais baissait de 48,9 %. Les EC très hautes freinaient plus la pousse que les très basses. Tadesse, Nichols et Fisher (1999, résumé seul lu) : poivron doux en film d'eau (NFT) à 2, 4, 6, 8 et 10 mS/cm, EC montée en ajoutant du chlorure de potassium. Une EC plus haute a donné plus de pourriture apicale, par un calcium absorbé en moins et plus de potassium et de magnésium dans le fruit. Du calcium en plus à 10 mS/cm a réduit la pourriture. Le sel ajouté étant du potassium, l'effet n'est pas celui d'un engrais complet qu'on concentre."
+        },
+        "sources": [
+          {
+            "label": "Ding et al. (2022), Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture, Plants 11:1098",
+            "url": "https://doi.org/10.3390/plants11081098",
+            "grade": "A"
+          },
+          {
+            "label": "Tadesse, Nichols & Fisher (1999), Nutrient conductivity effects on sweet pepper plants grown using a nutrient film technique, N. Z. J. Crop Hortic. Sci. 27:239-247 (résumé)",
+            "url": "https://doi.org/10.1080/01140671.1999.9514102",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corriger",
+      "icon": "glove",
+      "title": {
+        "fr": "Corriger l'EC avec un adulte"
+      },
+      "text": {
+        "fr": "Trop haute, on ajoute de l'eau. Trop basse, on ajoute du concentré, très fort, que seul un adulte manipule."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Suis la notice du produit pour la quantité."
+          },
+          {
+            "fr": "Brasse, attends que la lecture se stabilise, puis remesure."
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible, et ne le frotte pas."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse jamais un concentré dans l'autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : si la lecture est au-dessus de l'optimum, on dilue avec de l'eau, si elle est en dessous, on ajoute du concentré, en brassant et en attendant que la lecture se stabilise, quelques minutes. La fiche ne donne ni dose ni consigne de sécurité. Les gestes de sécurité reprennent ceux de Solution nutritive et de Produits de culture et sécurité, et la règle de ne pas verser un concentré dans l'autre vient de Solution nutritive (deux bacs). Confier les concentrés à un adulte et remesurer après chaque ajout sont des prudences de la page. Le rinçage de l'œil est celui de Produits de culture et sécurité."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Pour un piment fort à la maison, personne ne donne de chiffre sûr. Prends le repère comme un départ et regarde ta plante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas de repère par âge de la plante"
+          },
+          {
+            "fr": "Pas d'essai sur un piment fort"
+          },
+          {
+            "fr": "Les essais lus sont faits en serre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne donne d'EC idéale par stade ou par type de piment, et les essais cités (Ding, Tadesse) portent sur des poivrons doux en serre. Le repère d'Oklahoma State et le maximum de Ding diffèrent de plus d'un point. Regarder sa plante est une prudence de la page, aucune source ne décrit les signes à l'œil pour un piment en solution. La page Solution nutritive donne la même plage de départ, et Température de la solution et Oxygénation de la solution complètent les réglages."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Ding et al. (2022), Nutrient concentrations induced abiotic stresses to sweet pepper seedlings in hydroponic culture, Plants 11:1098",
+            "url": "https://doi.org/10.3390/plants11081098",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

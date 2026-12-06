@@ -1,0 +1,327 @@
+{
+  "id": "dutch-bucket-seau-hollandais",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Dutch bucket (seau hollandais)"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comment marche un seau hollandais, pour quelles plantes, et ce que ça demande comme drainage et soins."
+  },
+  "brief": {
+    "fr": "Dutch bucket : principe (Oregon State EM 9456, IFAS), grandes plantes, essai Virginia (poivron doux Eros, petit essai sans statistiques), supports, seau alimentaire, sortie avec filtre, pompe (sécurité électrique par prudence), place et suivi. Piments doux et forts cités par Oregon State sans mesure. Aucune dose. Aucun essai sur piment fort."
+  },
+  "body": [],
+  "related": [
+    "les-systemes-hydroponiques",
+    "goutte-a-goutte",
+    "nft",
+    "cultiver-dans-des-billes-d-argile",
+    "fibre-de-coco",
+    "drainage-et-eau-stagnante",
+    "choisir-son-pot",
+    "securite-electrique-et-eau",
+    "ph-en-hydroponie",
+    "ec-en-hydroponie"
+  ],
+  "tags": [
+    "hydroponie",
+    "dutch bucket",
+    "seau hollandais",
+    "goutte-à-goutte"
+  ],
+  "screens": [
+    {
+      "id": "le-principe",
+      "icon": "pot",
+      "title": {
+        "fr": "Un seau par plante"
+      },
+      "text": {
+        "fr": "Chaque plante a son seau rempli d'un support. Un tube amène la solution goutte à goutte, et ce qui coule en trop retourne à la cuve."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9456) : les seaux, aussi appelés Bato buckets ou Dutch buckets, sont des seaux individuels, alimentés par une ligne d'irrigation, avec un schéma où la solution va de la cuve aux seaux et revient. University of Florida IFAS : seaux remplis le plus souvent de perlite, solution apportée par des goutteurs et drainée vers une cuve centrale. Virginia Cooperative Extension : seau hollandais rempli de perlite avec collecte du liquide qui s'écoule. Un goutteur est un petit embout qui laisse tomber la solution goutte à goutte, un support est ce qui tient les racines."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grandes-plantes",
+      "icon": "size",
+      "title": {
+        "fr": "Pour les grandes plantes"
+      },
+      "text": {
+        "fr": "Un seau donne plus de place aux racines que le film d'eau. Les seaux ne s'empilent pas, donc ils vont aux grandes plantes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tomate, concombre, aubergine et piment : plantes citées pour le seau"
+          },
+          {
+            "fr": "Piments doux et forts cités, sans mesure sur un piment fort"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9456) : comparé au film d'eau, un seau offre un volume racinaire plus grand et un meilleur pouvoir tampon. Les seaux conviennent mieux aux grandes plantes à cause de l'impossibilité de les empiler. La fiche cite la tomate, le concombre, l'aubergine, la courgette, le haricot, le melon et les piments, doux comme forts (« thrive »). C'est une affirmation sans mesure. University of Florida IFAS cite la tomate, le piment, le concombre et l'aubergine comme cultures qui s'y plaisent. Aucun essai lu ne mesure un piment fort en seau."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-essai",
+      "icon": "science",
+      "title": {
+        "fr": "Un petit essai sur poivron"
+      },
+      "text": {
+        "fr": "Dans un petit essai, des poivrons doux ont mieux donné en seau qu'en film d'eau (NFT). L'essai n'a pas de statistiques."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivron doux « Eros », pas un piment fort"
+          },
+          {
+            "fr": "Seau de perlite avec goutteurs"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Cooperative Extension (SPES-466) : poivron « Eros » (variété nommée par la fiche, type de fruit non décrit) et tomate, en seau hollandais de perlite avec collecte du drainage, en film d'eau de 9 pouces et en sacs de support. Deux piquets goutteurs de 0,5 gallon par heure chacun par seau. La fiche dit que poivrons et tomates ont mieux donné en sacs et en seaux qu'en NFT, avec une qualité de fruit sans différence. Elle précise que le NFT n'était là que pour comparer et n'est pas recommandé pour ces cultures. La base des rendements (par plante, par seau) n'est pas claire : les pages n'en donnent pas les chiffres. Les réglages de l'essai ne sont pas des repères pour un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-support",
+      "icon": "cube",
+      "title": {
+        "fr": "Dans quoi planter ?"
+      },
+      "text": {
+        "fr": "On remplit le seau de perlite, de coco, de billes d'argile ou de graviers. Les billes se collent souvent aux racines."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Perlite : une roche volcanique légère qui draine bien"
+          },
+          {
+            "fr": "Billes d'argile : voir « Cultiver dans des billes d'argile »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9456) : billes d'argile expansée, perlite, coco, galets de rivière lavés et gravier, le choix dépendant de la rétention d'eau et des besoins de la plante. University of Florida IFAS : une perlite de bonne qualité assure drainage et aération des racines. Oklahoma State (HLA-6728) : les billes d'argile se collent souvent fortement autour des racines dans les seaux hollandais et se séparent difficilement. Aucun essai lu ne compare ces supports pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, Thakulla, Dunn & Hu, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-seau",
+      "icon": "check",
+      "title": {
+        "fr": "Quel seau choisir ?"
+      },
+      "text": {
+        "fr": "Prends un seau alimentaire, en HDPE, jamais un seau qui a contenu des pesticides ou de la peinture. Évite le polystyrène et le PVC simple."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9456) : des seaux de quincaillerie ou des seaux conçus pour l'hydroponie conviennent, à condition qu'ils soient de qualité alimentaire, comme le HDPE, et n'aient pas contenu de produits dangereux comme des pesticides ou des peintures. À éviter : polystyrène et PVC simple. La fiche ne donne pas de taille de seau."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-drainage",
+      "icon": "droplet",
+      "title": {
+        "fr": "Une sortie avec un filtre"
+      },
+      "text": {
+        "fr": "Chaque seau a une sortie munie d'un petit filtre. Sans lui, le support peut boucher les tuyaux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La sortie peut être placée un peu au-dessus du fond : un peu d'eau reste"
+          },
+          {
+            "fr": "Rince les seaux de temps en temps contre les dépôts de sel"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State (EM 9456) : chaque sortie doit avoir un filtre de bonne qualité pour que le support ne bouche pas les tuyaux d'irrigation, et la sortie peut être relevée au-dessus du fond pour créer une petite réserve dans le seau. University of Florida IFAS : rincer régulièrement les seaux pour éviter la cristallisation des nutriments, garder propres tuyaux et goutteurs, et un suivi manuel du pH et de l'EC est essentiel. Ce drainage est celui d'un montage en circuit : pour un pot ordinaire, voir Drainage et eau stagnante, où l'eau qui stagne nuit aux racines. Aucune source lue ne dit quelle hauteur de réserve convient à un piment."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pompe",
+      "icon": "shield",
+      "title": {
+        "fr": "Pompe, eau et courant"
+      },
+      "text": {
+        "fr": "Une pompe envoie la solution jusqu'aux seaux. Un adulte s'occupe du branchement, loin de l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte branche la pompe sur une prise protégée par un différentiel."
+          },
+          {
+            "fr": "Débranche avant de toucher l'eau ou un seau."
+          },
+          {
+            "fr": "Garde prises et minuterie loin des seaux et des fuites."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche jamais la pompe branchée avec les mains mouillées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Florida IFAS : les nutriments arrivent par des goutteurs reliés à une cuve centrale. Virginia Cooperative Extension : des pompes immergées ont alimenté l'essai. Les gestes de sécurité reprennent la page Sécurité électrique et eau, écrite d'après des organismes de sécurité pour le jardin et la maison : leur application à ce montage est une prudence de la page, aucune des fiches de seau lues ne parle de sécurité électrique."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension, Hydroponic Production of Edible Crops: System and Crop Comparisons (SPES-466)",
+            "url": "https://www.pubs.ext.vt.edu/SPES/spes-466/spes-466.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "place-et-suivi",
+      "icon": "timer",
+      "title": {
+        "fr": "De la place et du suivi"
+      },
+      "text": {
+        "fr": "Un seau demande de la place, un suivi du pH et de l'EC, et du nettoyage. Il se monte petit à petit, en ajoutant des seaux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un montage maison reste peu cher"
+          },
+          {
+            "fr": "Voir « pH en hydroponie » et « EC en hydroponie »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Florida IFAS : coût d'un à deux dollars sur une échelle de trois, avantages (cultures à fruits, espacement libre, extension facile par ajout de seaux) et inconvénients (suivi manuel du pH et des nutriments, plus de travail à cause du rinçage et du nettoyage, plus de surface au sol que les systèmes verticaux). Oregon State (EM 9456) : de quatre à seize seaux selon les besoins, chaque seau gérable seul (récolte, tuteurage, taille) et facile à remplacer. Aucune source lue ne donne de temps de travail pour un piment à la maison."
+        },
+        "sources": [
+          {
+            "label": "University of Florida IFAS, Collier County, Hydroponic Production Methods, Part 2 (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/30/hydroponic-production-methods-part-2/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Hydro hints: Buckets (EM 9456, Nelson, Langellotto & Nackley, 2025)",
+            "url": "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
