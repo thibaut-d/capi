@@ -662,3 +662,37 @@ la Wayback Machine (`curl` sur `web.archive.org`, lecture du texte extrait).
 ## Pages du chapitre Sol vivant et pleine terre (2026-12-04)
 
 Page : « Cultiver en pleine terre » (`packages/content/pages/cultiver-en-pleine-terre.json`). Les sources lues sont décrites avec leurs extraits dans `13-living-soil-et-no-till/sources.md`, section du même nom ; lues ici : University of Minnesota Extension (Growing peppers ; Living soil, healthy garden), University of Maryland Extension (Growing peppers in a home garden), Oregon State Extension (Mulch is key to no-till gardens), tous grade B. Ce qu'on y prend pour cette page : soleil 6 h et drainage (Maryland) ; 3 à 4 ans sans solanacées (Minnesota) ; pH 6,5 à 7, test de sol, compost bien décomposé, 1 à 2 pouces sur 6 à 8 pouces en terre tassée, allées, lits de 4 pieds (Minnesota) ; espacement 18 pouces × 30-36 (Minnesota), 12-24 × 30-36 (Maryland) ; sol à 65 °F (Maryland) ; un pouce d'eau par semaine (Minnesota). Aucune source lue ne distingue les variétés grandes des petites pour l'espacement. Les seuils de température du sol sont ceux de la page `quand-planter`, non relus ici.
+
+
+## Lectures du 2026-12-06 : espacement et pluie (espacement-des-plants, proteger-de-la-pluie)
+
+Copies de lecture dans tmp/jd/ (copies HTML converties en texte, résumés OpenAlex en *-oa.txt). Grades : A revue de recherche (résumé seul lu, textes entiers non lus), B université, C documentation spécialisée. Aucune source D ou E.
+
+Espacement :
+- [H-240 Growing chile peppers in gardens](https://pubs.nmsu.edu/_h/H240/index.html) — NMSU · Niveau B · Lecture : texte entier (curl). 8 à 14 pouces sur le rang, rangs de 24 à 30 pouces (« rows 24-30 inches wide », sens de « wide » non précisé). Le chiffre 20-35 × 60-75 cm du readme est une conversion approximative et non la phrase lue.
+- [Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — University of Maryland Extension · Niveau B · Lecture : texte entier (curl). 12 à 24 pouces, rangs de 30 à 36, rangs doubles décalés dans des planches de 2 pieds.
+- [New England Vegetable Management Guide, Pepper](https://nevegetable.org/crops/pepper) — UMass Amherst · Niveau B · Lecture : texte entier (curl). 12 à 18 pouces, rangs de 3 pieds, rangs doubles à 15 pouces sur plastique, plants qui se couchent.
+- [Growing peppers in West Virginia](https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-peppers-in-west-virginia) — WVU Extension · Niveau B · Lecture : texte entier (curl). 15 à 18 pouces, rangs de 30 à 36, densité plus forte étouffe les mauvaises herbes.
+- [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — University of Minnesota Extension · Niveau B · Lecture : DOM rendu (scripts/fetch-with-chrome.mjs, 403 en curl). 18 pouces, rangs de 30 à 36, plus serrés sous 60 °F, plus serrés demande de l'engrais.
+- [How to grow peppers in your garden](https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden.php) — Utah State University Extension · Niveau B · Lecture : texte entier (curl). 18 pouces sur le rang, rangs de 18 à 24 pouces.
+- [Culture du piment](https://www.terrevivante.org/contenu/culture-piment-varietes-plantation-entretien-recolte/) — Terre Vivante · Niveau C · Lecture : texte entier (curl). Un trou tous les 50 cm.
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · Niveau B · Lecture : copie du 2026-12-05 (tmp/gp2/rhs-chilli.txt). Un plant dans un pot de 22 cm.
+- Stoffella et Bryan 1988 (doi 10.21273/jashs.113.6.835), Decoteau et Hatt Graham 1994 (10.21273/hortsci.29.3.149), Adams, Lauckner et Sisnett 2001 (10.22004/ag.econ.256685), Hutton et Handley 2007 (10.21273/horttech.17.2.214), Setiawati et al. 2022 (10.15666/aeer/2001_543553) — Niveau A · Lecture : résumés via OpenAlex, textes entiers non lus. Essais de densité sur poivron, cayenne et piments en champ.
+- Non utilisés : OMAFRA Ontario (non relu), page Oklahoma State (403), Missouri G6372 (403).
+
+Pluie :
+- [Phytophthora blight of peppers](https://content.ces.ncsu.edu/phytophthora-blight-of-peppers) — NC State Extension · Niveau B · Lecture : texte entier (curl). Pluie excessive, sols saturés, 75 à 90 °F, éclaboussures sur les fruits, buttes et paillis plastique, goutte-à-goutte. Les produits chimiques cités ne sont pas repris.
+- [Pepper, Phytophthora blight](https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot) — Pacific Northwest Pest Management Handbooks · Niveau B · Lecture : texte entier (curl). 75 à 91 °F, endroits les plus mouillés, irrigation légère. Les produits et doses ne sont pas repris.
+- [Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — Cornell · Niveau B · Lecture : texte entier (curl). Sols frais et mouillés, 5 à 6 h de saturation, jeunes plants.
+- [Gray mold (Botrytis)](https://extension.illinois.edu/plant-problems/gray-mold-botrytis) — University of Illinois Extension · Niveau B · Lecture : texte entier (curl).
+- [Blossom-end rot (A231)](https://pubs.nmsu.edu/_a/A231/) — NMSU · Niveau B · Lecture : texte entier (curl). Carence en calcium, conditions très humides ou très sèches, variation d'eau brève.
+- [What happens to your crops in flooded fields?](https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/) — UW-Madison Extension · Niveau B · Lecture : texte entier (curl). Cultures de champ en général, pas le piment.
+- [Raised beds vs. in-ground gardens (C 1027-3)](https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/) — University of Georgia Extension · Niveau B · Lecture : texte entier (curl).
+- [Culture sur billons](https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html) — Gerbeaud · Niveau C · Lecture : texte entier (curl). Billon de 15 à 20 cm.
+- [Cloches: how to use them](https://www.rhs.org.uk/prevention-protection/cloches) — RHS · Niveau B · Lecture : texte entier (curl).
+- [Container vegetable gardening](https://hgic.clemson.edu/factsheet/container-vegetable-gardening/) — Clemson HGIC · Niveau B · Lecture : copie du 2026-12-05 (tmp/ex/clemson-container.txt). Abri pendant les fortes pluies, la grêle et les tempêtes.
+- Saptiningsih et al. 2023 ([page](https://sisn.pagepress.org/index.php/nhs/article/view/641), CC BY-NC) — Niveau A · Lecture : résumé de l'éditeur (la page ne porte que le résumé et les références). Capsicum frutescens, 1, 3 et 10 jours d'engorgement, durée critique 10 jours. Les durées « 1 jour sans suite, 3 jours tolérable » des notes antérieures ne sont pas reprises : non relues.
+- Abdulrasaq et Arslan 2026 (doi 10.1134/s1021443725606317) — Niveau A · Lecture : résumé via OpenAlex, texte entier non lu. Capia, 2 à 10 jours, floraison le stade le plus sensible.
+- Ahmad et al. 2024 (doi 10.1186/s12870-024-05541-3) et 2025 (10.1038/s41598-025-87262-7) — Niveau A · Lecture : résumés via OpenAlex, textes entiers non lus. Serre, abri de pluie, serre-filet et champ ouvert sur piment en Indonésie.
+
+Tentés sans succès : Purdue « Nitrogen loss from wet soils » (page vide à la lecture, non citée).
