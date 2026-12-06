@@ -2179,3 +2179,23 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce d'hiver. Un piment rabattu, presque sans feuilles, dans un pot sur un rebord de fenêtre fraîche, avec une soucoupe vide sous le pot. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+
+## Terreau, lot 2.11 — 2026-12-06
+
+### guide/arroser-en-terreau/terreau-decolle-du-bord.webp
+- Statut : todo
+- Écran : arroser-en-terreau / comment-le-voir
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot en plastique noir vu du dessus et un peu de côté : le terreau très sec, beige et poudreux, s'est décollé de la paroi et laisse un petit vide sombre le long du bord. Une jeune plante de piment au centre. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/terreau-horticole-aere-ou-riche-lequel/trois-poignees-de-terreau.webp
+- Statut : todo
+- Écran : terreau-horticole-aere-ou-riche-lequel / ce-qui-compte
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, trois petits tas de terreau côte à côte : un terreau fin et brun foncé, un terreau mêlé de grains blancs de perlite et d'écorce, un terreau brun très grumeleux avec des fibres. Aucun texte, aucune marque, aucune flèche, aucune main.
+

@@ -1,0 +1,329 @@
+{
+  "id": "reutiliser-le-terreau",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Réutiliser le terreau"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand un vieux terreau peut resservir, comment le remettre en état et quand le jeter."
+  },
+  "brief": {
+    "fr": "Page « Réutiliser le terreau » du chapitre Terreau et coco, niveau 2. Maladies et ravageurs, remise en état, chaleur (soleil, four) par un adulte, quand jeter. Les sources parlent de plantes de jardin et de plants de serre, jamais d'un piment en pot. Aucune source lue ne dit où mettre un terreau d'un plant malade, ni ce que la chaleur fait à l'engrais d'un terreau."
+  },
+  "body": [],
+  "related": [
+    "fertiliser-en-terreau",
+    "hygiene-du-materiel",
+    "racines-brunes",
+    "terreau-qui-reste-mouille",
+    "croute-dure-ou-blanche-sur-le-terreau",
+    "accumulation-de-sels",
+    "pourquoi-des-moucherons",
+    "petits-champignons-dans-le-terreau",
+    "choisir-son-terreau",
+    "faire-son-melange",
+    "compost",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "réutiliser",
+    "pasteurisation",
+    "solarisation",
+    "maladies"
+  ],
+  "screens": [
+    {
+      "id": "plant-sain",
+      "icon": "recycle",
+      "title": {
+        "fr": "Oui, si le plant était sain"
+      },
+      "text": {
+        "fr": "Un terreau qui a porté un plant en bonne santé peut resservir. Il ne doit y avoir eu ni maladie, ni insectes, ni trop de mauvaises herbes."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension : si les plantes ont bien poussé et n'ont montré aucun signe de maladie, on peut réutiliser le terreau. Le même texte déconseille de le faire après des problèmes de maladies, de mauvaises herbes ou d'insectes, et conseille ce terreau pour des plantes qui n'ont pas besoin d'un sol riche. Aucune source lue ne dit si c'est le cas du piment. LSU AgCenter : si les plantes étaient saines, la réutilisation est en général acceptable. Ask Extension 892449 (réponse de l'université du Maryland, grade C) : les semenciers conseillent de ne pas réutiliser le terreau pour éviter de revoir une maladie de l'année précédente. L'experte juge qu'une ou deux saisons de plus est sans doute raisonnable si la plante n'avait pas de maladie grave comme la pourriture des racines. Ces textes ne parlent pas du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, container gardening, soil (question 892449, University of Maryland Extension)",
+            "url": "https://ask.extension.org/kb/faq.php?id=892449",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plant-malade",
+      "icon": "shield",
+      "title": {
+        "fr": "Après une maladie, pas de réemploi"
+      },
+      "text": {
+        "fr": "Des virus, des champignons et des bactéries restent dans le terreau longtemps après la mort du plant. Ne le réutilise pas pour un piment : un adulte décide où le mettre."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension : les virus, champignons et bactéries restent dans le terreau bien après la vie de la plante. On peut les détruire, mais cela ne vaut pas le risque, car le temps, l'effort et l'argent investis dans le jardinage pèsent plus que l'économie faite. LSU AgCenter : si les plantes sont mortes d'une maladie bactérienne, fongique ou virale, il ne faut surtout pas réutiliser le terreau. Ask Extension 844682 (grade C) : les virus, champignons et bactéries vivent dans le sol longtemps après la mort du plant. Aucune source lue ne dit où mettre le terreau d'un plant malade. OSU et Ask Extension proposent le compost pour un terreau usagé en général, sans parler du cas de la maladie, et la page n'en fait donc pas une règle. Pour reconnaître des racines malades, voir « Racines brunes »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Reclaiming hydrophobic potting soil (question 844682)",
+            "url": "https://ask.extension.org/kb/faq.php?id=844682",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vide-et-trie",
+      "icon": "search",
+      "title": {
+        "fr": "Vide le pot et trie"
+      },
+      "text": {
+        "fr": "Vide le terreau dans une bassine. Enlève les racines et les gros morceaux, et cherche des larves ou des insectes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets des gants"
+          },
+          {
+            "fr": "Mouille un peu le terreau s'il fait de la poussière, et mets un masque"
+          },
+          {
+            "fr": "Lave-toi les mains ensuite"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne remets pas le terreau dans un pot avant de l'avoir trié"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "LSU AgCenter : retirer les plantes mortes, vider le terreau dans un bac pour en sortir les grosses racines, et attraper les vers blancs ou les insectes. Gants, masque et lavage des mains sont des prudences de la page, sans source lue pour un terreau usagé. Pour la poussière de tourbe ou de perlite sèche, NCAT et UMass conseillent un masque. Penn State : des outils ou des pots contaminés rendent vains les efforts pour assainir le terreau : voir « Hygiène du matériel ». Des moucherons ou des larves dans le terreau : voir « Pourquoi des moucherons »."
+        },
+        "sources": [
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, How to Pasteurize Medium and Sterilize Containers and Tools (2003, copie lue sur growables.org)",
+            "url": "https://mail.growables.org/information/documents/PasteurPennStU.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, Effects of Growing Media on Water and Nutrient Management",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "air-et-engrais",
+      "icon": "plant",
+      "title": {
+        "fr": "Rends-lui de l'air et de l'engrais"
+      },
+      "text": {
+        "fr": "Un vieux terreau est plus tassé et contient moins d'engrais. Mélange-le avec du terreau neuf (environ moitié-moitié est une piste), puis nourris le plant : voir « Fertiliser en terreau »."
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension : le terreau usagé est plus compact et perd sa porosité. Les engrais d'un sac neuf durent en général trois à six mois, donc un engrais à libération lente doit être ajouté au terreau usagé. Pour les grands contenants, le texte propose aussi de retirer seulement les 6 pouces du haut (environ 15 cm) et de les remplacer par du terreau neuf en mélangeant au fur et à mesure. Ask Extension 892449 (grade C) : ajouter environ 50 pour cent de matière neuve (terreau, compost ou perlite) peut améliorer le drainage et diluer les sels. Trop de compost se tasse avec le temps et peut sécher plus vite ou retenir trop d'eau. Les composants d'un terreau se dégradent en particules plus petites, ce qui réduit l'espace d'air. La proportion moitié-moitié n'est mesurée par aucune source lue, ni pour un piment. Aucune source lue ne dit combien de fois on peut réutiliser un terreau."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, container gardening, soil (question 892449, University of Maryland Extension)",
+            "url": "https://ask.extension.org/kb/faq.php?id=892449",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "soleil",
+      "icon": "sun",
+      "title": {
+        "fr": "Le soleil peut le nettoyer"
+      },
+      "text": {
+        "fr": "Un terreau fermé dans un sac noir solide, au soleil, pendant quatre à six semaines, peut perdre les microbes qui rendent malade. Ajoute ensuite du compost ou de l'engrais."
+      },
+      "details": {
+        "text": {
+          "fr": "LSU AgCenter : verser le terreau dans des sacs en plastique noir épais ou des bacs fermés par un couvercle, les sceller et les laisser au soleil pendant quatre à six semaines. La chaleur du soleil tue les agents pathogènes, mais elle accélère aussi la décomposition du terreau, d'où l'ajout de compost ou d'un autre amendement pour rendre sa matière organique. Aucune source lue ne mesure la température atteinte dans le sac, ni l'effet d'un lieu frais ou ombragé. Penn State dit à propos de la chaleur au four qu'elle détruit la plupart des organismes, pas tous. La fiche d'OSU sur les substrats de culture sans terre dit, à propos de la tourbe, que la stérilisation laisse un vide biologique que des champignons nuisibles peuvent combler. Pour le terreau d'un plant malade, OSU Extension juge que le sauver ne vaut pas le risque. Garder le sac hors de portée des enfants et des animaux est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, How to Pasteurize Medium and Sterilize Containers and Tools (2003, copie lue sur growables.org)",
+            "url": "https://mail.growables.org/information/documents/PasteurPennStU.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "four",
+      "icon": "flame",
+      "title": {
+        "fr": "Au four : un adulte seulement"
+      },
+      "text": {
+        "fr": "Un adulte peut chauffer du terreau humide au four, couvert et surveillé au thermomètre. Cela sent la terre longtemps dans le four."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Laisse un adulte faire, avec des gants de four"
+          },
+          {
+            "fr": "Ouvre une fenêtre : l'odeur est forte"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne chauffe jamais le terreau d'un plant malade"
+          },
+          {
+            "fr": "Ne laisse pas le four sans surveillance"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State (fiche de 2003, pour des terreaux faits maison) : préchauffer le four à 180 °F (82 °C), remplir un plat d'environ 4 pouces (10 cm) de terreau humide, couvrir de papier d'aluminium, planter un thermomètre, puis laisser encore 30 minutes quand il indique 180 °F et laisser refroidir. Une odeur de terre peut rester longtemps dans le four. La même fiche note que la plupart des gens préfèrent acheter un terreau déjà stérilisé. LSU AgCenter donne 175 à 200 °F (environ 80 à 93 °C) pendant 30 minutes, dans un plat résistant, couvert, après avoir retiré les insectes. LSU cite aussi le micro-ondes : nous ne le reprenons pas, car aucune source lue n'en décrit les risques. OSU Extension : détruire les agents pathogènes est possible mais ne vaut pas le risque pour un terreau infecté, d'où le dernier interdit. Ouvrir une fenêtre, surveiller le four et porter des gants sont des prudences de la page. Aucune source lue ne dit ce que la chaleur fait à l'engrais du terreau, ni si cela convient au piment. Un terreau acheté en sac n'a pas besoin d'être pasteurisé (UMass)."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, How to Pasteurize Medium and Sterilize Containers and Tools (2003, copie lue sur growables.org)",
+            "url": "https://mail.growables.org/information/documents/PasteurPennStU.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-jeter",
+      "icon": "check",
+      "title": {
+        "fr": "Quand prendre du neuf"
+      },
+      "text": {
+        "fr": "Si un de ces signes apparaît, prends du terreau neuf. Si le plant était sain, le vieux terreau peut aller au compost ou dans un massif."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Le plant a eu une maladie ou des racines pourries"
+          },
+          {
+            "fr": "Des insectes ou beaucoup de mauvaises herbes s'y trouvaient"
+          },
+          {
+            "fr": "Une croûte blanche ou des sels s'y sont accumulés"
+          },
+          {
+            "fr": "Il est tassé et laisse mal passer l'eau et l'air"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU Extension : ne pas réutiliser après des problèmes de maladies, de mauvaises herbes ou d'insectes. Le terreau remplacé peut aller au compost, et le compost fini peut servir ensuite à garnir des contenants ou des massifs. LSU AgCenter : le terreau peut combler des trous dans le jardin, garnir des massifs ou d'autres pots, ou aller au compost. Ask Extension 892449 (grade C) : un terreau peut abîmer les racines par l'accumulation de sels, restes d'engrais et minéraux de l'eau. Ses composants se dégradent aussi, ce qui réduit l'espace d'air. La perlite peut se désagréger après plusieurs cycles de gel et de dégel. Pour les sels, voir « Croûte dure ou blanche sur le terreau » et « Accumulation de sels ». Pour un terreau qui reste mouillé, voir « Terreau qui reste mouillé »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, container gardening, soil (question 892449, University of Maryland Extension)",
+            "url": "https://ask.extension.org/kb/faq.php?id=892449",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

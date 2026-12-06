@@ -163,3 +163,43 @@ les chiffres viennent de la production en conteneurs (serre, pépinière).
   · Pages : « Choisir son terreau », « Faire son mélange »
 
 **Tentés sans succès (2026-12-04)** : aucun pour ce chapitre côté terreau ; la fiche UF/IFAS EP623 a répondu en redirection au `curl` (voir `12-coco`).
+
+
+## Pages terreau horticole, arroser, fertiliser, réutiliser (2026-12-06)
+
+Pages écrites : « Terreau horticole, terreau aéré, terreau riche : lequel ? » (`terreau-horticole-aere-ou-riche-lequel`), « Arroser en terreau » (`arroser-en-terreau`), « Fertiliser en terreau » (`fertiliser-en-terreau`), « Réutiliser le terreau » (`reutiliser-le-terreau`). Chaque URL ci-dessous a été ouverte et lue le 2026-12-06 ; le texte est gardé dans `tmp/te/` (hors git), sauf les copies de `tmp/tc/` déjà citées plus haut (Purdue, UMass nevegetable, NCAT, UVM, RHS, Rutgers, OSU hydroponie). Mode de lecture : `curl` puis extraction du texte (HTML), `pdftotext` pour les PDF. Aucune source ne compare des types ou des marques de terreau, ni ne teste la réutilisation ou l'arrosage d'un terreau sur piment en pot : les pages ne citent aucune marque et ne donnent aucun calendrier.
+
+- [Comment bien choisir son terreau](https://www.inc-conso.fr/content/comment-bien-choisir-son-terreau) — INC (Institut national de la consommation), français — niveau **C** (dossier de consommation avec mesures sur 15 terreaux)
+  · Droits : **inspiration seule** · Lu en entier (HTML) · Pages : « Terreau horticole… », « Arroser en terreau », « Fertiliser en terreau »
+  · Ce qu'on y prend : gammes (universel, horticole, semis et rempotage, spécifiques), terreau horticole enrichi en engrais, norme NF U 44-551 d'application obligatoire (étiquette avec teneurs, plafonds N 2,5, P2O5 2, K2O 2,5, total 5 % de la matière sèche), tourbe blonde qui se rétracte et se réhumidifie difficilement, terreau aéré pour jeunes plantes, prix au litre.
+- [Effects of Growing Media on Water and Nutrient Management](https://www.umass.edu/agriculture-food-environment/book/export/html/9862) — UMass Amherst — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML) · Pages : « Terreau horticole… », « Arroser en terreau », « Fertiliser en terreau »
+  · Ce qu'on y prend : mélanges de tourbe et d'écorce hydrophobes sous 40 % d'eau, agent mouillant ajouté au départ, charge de nutriments, masque anti-poussière pour la tourbe sèche ou la vermiculite, mélanges sans engrais de départ à fertiliser peu après la plantation.
+- [Gardeners can reuse, recycle last year's potting soil](https://extension.okstate.edu/articles/2023/reusing_potting_soil) — Oklahoma State University Extension (article de presse d'un horticulteur) — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML) · Pages : « Réutiliser le terreau », « Fertiliser en terreau »
+  · Ce qu'on y prend : réutiliser si le plant était sain, pas après maladie, mauvaises herbes ou insectes, terreau usagé plus compact, engrais d'un sac neuf trois à six mois, remplacer le haut du terreau dans un grand contenant.
+- [Can you reuse your potting soil?](https://www.lsuagcenter.com/articles/page1671725785873) — LSU AgCenter — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML) · Pages : « Réutiliser le terreau »
+  · Ce qu'on y prend : plants sains, ne pas réutiliser après maladie, tri des racines et des insectes, solarisation en sac noir quatre à six semaines, four à 175-200 °F trente minutes (le micro-ondes cité n'est pas repris).
+- [How to Pasteurize Medium and Sterilize Containers and Tools](https://mail.growables.org/information/documents/PasteurPennStU.pdf) — Penn State Extension (Lamont, Kelley, Sellmer, 2003), copie PDF hébergée par growables.org — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (PDF, `pdftotext`). La page actuelle de Penn State (`extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools`) a répondu par une page de liste sans le texte de la fiche : seule la copie PDF est citée.
+  · Pages : « Réutiliser le terreau » · Ce qu'on y prend : pasteurisation au four à 180 °F (82 °C) trente minutes, terreau humide couvert, thermomètre, odeur de terre, outils et pots contaminés qui annulent l'effort, achat d'un terreau déjà stérile.
+- [Watering Plants in Containers and Plug Trays](https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays) — Iowa State University Extension — niveau **B**
+  · Droits : **inspiration seule** · Lu en entier (HTML) · Pages : « Arroser en terreau »
+  · Ce qu'on y prend : couleur et structure d'un mélange à base de tourbe selon l'humidité (beige et poudreux très sec, noir saturé), couleur moins fiable pour les autres substrats.
+- [Dry soil](https://ask.extension.org/kb/faq.php?id=886084) — Ask Extension, question 886084 — niveau **C** (réponse d'une conseillère à un particulier)
+  · Droits : **inspiration seule** · Lu en entier · Pages : « Arroser en terreau »
+  · Ce qu'on y prend : un terreau sec se remouille mal, tremper les pots dans un seau, ne pas le laisser sécher complètement, sac léger après écoulement.
+- [Reclaiming hydrophobic potting soil](https://ask.extension.org/kb/faq.php?id=844682) — Ask Extension, question 844682 — niveau **C**
+  · Droits : **inspiration seule** · Lu en entier · Pages : « Arroser en terreau », « Réutiliser le terreau », « Fertiliser en terreau »
+  · Ce qu'on y prend : trempage d'un terreau en vrac une nuit, liquide vaisselle pour un terreau de semis (non repris), terreau usagé appauvri par la culture et l'arrosage, agents pathogènes qui restent dans le sol.
+- [container gardening, soil](https://ask.extension.org/kb/faq.php?id=892449) — Ask Extension, question 892449 (réponse du Home and Garden Information Center, University of Maryland Extension) — niveau **C**
+  · Droits : **inspiration seule** · Lu en entier · Pages : « Réutiliser le terreau »
+  · Ce qu'on y prend : précaution des semenciers, une ou deux saisons de plus si pas de maladie grave, environ 50 % de matière neuve pour le drainage et les sels, composants qui se dégradent, perlite qui se désagrège au gel.
+- [Biobizz, fiches techniques Light-Mix et All-Mix](https://biobizz.com/wp-content/uploads/2021/03/Data-Sheets-General-EN-All-Mix.pdf) — fabricant — niveau **D**
+  · Droits : **inspiration seule** · PDF lus (`pdftotext`) · Pages : « Terreau horticole… », « Arroser en terreau »
+  · Ce qu'on y prend : exemples de descriptions de vente (terreau léger, terreau très pré-fertilisé, repos de 36 heures de l'All-Mix). Aucune règle n'en dépend.
+
+**Relues sans être citées** : Cornell (notes de cours sur les milieux de culture, `courses.cit.cornell.edu/hort494`) : la tourbe est « difficile à réhumidifier » et la coco « se réhumidifie facilement », lu mais redondant avec Purdue et l'INC.
+
+**Tentés sans succès (2026-12-06)** : `extension.umn.edu/houseplants/choosing-potting-mix` (403) ; `airnursery.ucdavis.edu/4-clean-potting-media` (403) ; `ucanr.edu/sites/mgscc2016/garden-help/watering-hydrophobic-soil/` (403) ; `extension.umn.edu/yard-and-garden-insects/reusing-potting-soil` (404). Aucun n'est cité.

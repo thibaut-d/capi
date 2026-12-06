@@ -1,0 +1,245 @@
+{
+  "id": "arroser-en-terreau",
+  "domain": "11-terreau",
+  "title": {
+    "fr": "Arroser en terreau"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi un terreau très sec repousse l'eau, et comment le remouiller."
+  },
+  "brief": {
+    "fr": "Page « Arroser en terreau » du chapitre Terreau et coco. Seulement ce que le terreau change à l'arrosage : la tourbe sèche qui repousse l'eau, comment la reconnaître et la remouiller, comment l'éviter. Les règles d'arrosage (quand, combien, test du doigt, du poids, par le bas) sont dans les pages Eau et arrosage et ne sont pas répétées. Les sources parlent de serre, de pépinière ou de plantes de jardin en général, jamais d'un piment en pot."
+  },
+  "body": [],
+  "related": [
+    "combien-arroser",
+    "le-test-du-doigt",
+    "le-test-du-poids-du-pot",
+    "arrosage-par-le-bas",
+    "terreau-qui-reste-mouille",
+    "drainage-et-eau-stagnante",
+    "choisir-son-terreau",
+    "cultiver-en-coco",
+    "fibre-de-coco",
+    "substrat"
+  ],
+  "tags": [
+    "terreau",
+    "arrosage",
+    "tourbe",
+    "terreau sec"
+  ],
+  "screens": [
+    {
+      "id": "tourbe-repousse",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un terreau sec repousse l'eau"
+      },
+      "text": {
+        "fr": "La tourbe, de la mousse en partie décomposée très courante dans les terreaux, repousse l'eau quand elle est très sèche. L'eau file alors le long du bord du pot au lieu d'entrer."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : la tourbe est naturellement hydrophobe quand elle sèche, c'est-à-dire qu'elle repousse l'eau. En séchant, le substrat rétrécit et se décolle souvent des parois du pot, ce qui rend le remouillage encore plus difficile parce que l'eau d'arrosage descend le long du bord au lieu d'être absorbée. UMass (page sur les milieux de culture) : les mélanges à base de tourbe ou d'écorce de pin peuvent devenir hydrophobes quand leur teneur en eau passe sous 40 pour cent, et un agent mouillant est en général ajouté au départ pour aider l'eau à entrer. INC : la tourbe blonde se rétracte fortement en séchant et peut devenir difficile à réhumidifier. Les tourbes brunes et noires, plus anciennes, ne sont pas décrites ainsi. Ces textes parlent de serre, de pépinière et de terreaux en général. Aucun ne mesure ce phénomène sur un piment en pot. Pour la coco, voir « Cultiver en coco »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Effects of Growing Media on Water and Nutrient Management",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "INC, Comment bien choisir son terreau",
+            "url": "https://www.inc-conso.fr/content/comment-bien-choisir-son-terreau",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment-le-voir",
+      "icon": "eye",
+      "title": {
+        "fr": "Comment le reconnaître ?"
+      },
+      "text": {
+        "fr": "Un terreau qui repousse l'eau ne se mouille pas, même quand tu arroses. Cherche ces signes."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "L'eau coule le long du bord et sort vite par le fond"
+          },
+          {
+            "fr": "Le terreau s'est décollé du bord du pot"
+          },
+          {
+            "fr": "Le pot reste léger après l'arrosage"
+          },
+          {
+            "fr": "Le dessus est clair, gris ou beige, et poudreux"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : le rétrécissement fait « décoller » le substrat des parois et l'eau descend le long du bord. Ask Extension 886084 (réponse d'une conseillère à une question sur des sacs de culture, grade C) : si on arrose jusqu'à l'écoulement et que le sac reste léger, c'est qu'il faut tremper davantage. Iowa State : pour un mélange à base de tourbe, la couleur et la structure indiquent l'humidité. Très sec, il est beige ou gris, poudreux et ne forme pas de boule dans la main. Brun foncé, il est humide. Noir et brillant, il est saturé. La même fiche prévient que la couleur est moins fiable pour d'autres substrats. Le test du doigt et celui du poids restent les repères de la page « Le test du doigt » et de la page « Le test du poids du pot »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Watering Plants in Containers and Plug Trays",
+            "url": "https://yardandgarden.extension.iastate.edu/article/2025/04/watering-plants-containers-and-plug-trays",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Dry soil (question 886084)",
+            "url": "https://ask.extension.org/kb/faq.php?id=886084",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "retrempe",
+      "icon": "container",
+      "title": {
+        "fr": "Remouille-le en le trempant"
+      },
+      "text": {
+        "fr": "Un terreau très sec se remouille mieux en trempant le pot qu'en arrosant par le haut. C'est la seule fois où un pot reste dans l'eau, et seulement le temps de mouiller le terreau."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Plonge le pot dans un seau d'eau. Pour un grand pot, demande l'aide d'un adulte : il est lourd une fois mouillé."
+          },
+          {
+            "fr": "Reste près du pot et touche le dessus du terreau de temps en temps."
+          },
+          {
+            "fr": "Sors le pot dès que le dessus du terreau est humide."
+          },
+          {
+            "fr": "Laisse-le s'égoutter, puis vide la soucoupe."
+          },
+          {
+            "fr": "Soulève le pot : s'il reste léger, recommence."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension 886084 (grade C) : un terreau devenu sec est difficile à remouiller, et les articles d'extension que la conseillère a trouvés suggèrent de tremper les pots dans un seau d'eau. Ask Extension 844682 (grade C) : pour du terreau en vrac, le verser dans un seau et le laisser tremper une nuit jusqu'à saturation. Cela ne vaut pas pour un pot déjà planté. Aucune source lue ne donne une durée de trempage pour un pot planté, et aucune ne teste cela sur un piment. C'est pourquoi la page dit de rester près du pot et de le sortir dès que le dessus est humide, des prudences de la page. Un pot laissé longtemps dans l'eau risque d'étouffer les racines : voir « Drainage et eau stagnante ». Le même geste de trempage figure dans « Combien arroser ». La même réponse 844682 propose quelques gouttes de liquide vaisselle pour mouiller un terreau de semis. Cette astuce n'est pas reprise ici : aucune source de niveau B ne la donne, et elle ne concerne pas un piment planté."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension, Dry soil (question 886084)",
+            "url": "https://ask.extension.org/kb/faq.php?id=886084",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension, Reclaiming hydrophobic potting soil (question 844682)",
+            "url": "https://ask.extension.org/kb/faq.php?id=844682",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-trop-sec",
+      "icon": "clock",
+      "title": {
+        "fr": "Évite qu'il sèche trop"
+      },
+      "text": {
+        "fr": "Un terreau devenu très sec se remouille mal. Touche-le avant d'arroser pour ne pas arriver à ce point."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche le terreau avant chaque arrosage"
+          },
+          {
+            "fr": "Soulève le pot pour sentir s'il devient léger"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'attends pas que le terreau se décolle du bord"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue : il faut arroser les substrats riches en tourbe avant un rétrécissement excessif. NCAT : éviter de laisser le mélange sécher, parce que remouiller de la tourbe sèche est difficile. Ask Extension 886084 : ne pas laisser le terreau sécher complètement à cause des difficultés de remouillage. Ces textes ne contredisent pas la règle « arrose quand le haut est sec » de la page « Combien arroser ». Ils mettent en garde contre un terreau sec jusqu'au fond et décollé du pot. Aucune source lue ne donne le moment exact pour un piment en pot. Pour les repères, voir « Le test du doigt » et « Le test du poids du pot »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension, Dry soil (question 886084)",
+            "url": "https://ask.extension.org/kb/faq.php?id=886084",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sac-sec",
+      "icon": "package",
+      "title": {
+        "fr": "Un sac neuf très sec"
+      },
+      "text": {
+        "fr": "Un terreau du sac peut être sec et poussiéreux. Mouille-le dans une bassine en remuant, avant de remplir ton pot, et mets un masque si la poussière monte."
+      },
+      "details": {
+        "text": {
+          "fr": "NCAT : commencer avec une tourbe humidifiée à l'avance, parce qu'elle est très poussiéreuse et difficile à mouiller quand elle est totalement sèche. Le même texte conseille un masque contre la poussière de tourbe sèche ou de perlite. UMass (page sur les milieux de culture) : vérifier que les mélanges sont bien humidifiés avant de planter, et ajouter de l'eau aux mélanges de tourbe avant de remplir des plateaux pour mieux les aérer. La fiche d'un fabricant (grade D) demande de laisser reposer 36 heures un terreau riche mouillé avant son premier usage : c'est propre à ce produit et la page n'en fait pas une règle. Les mots « jusqu'à ce qu'il soit humide partout » et la bassine sont des prudences de la page. Voir aussi « Ouvre le sac sans poussière » dans la page sur les types de terreau."
+        },
+        "sources": [
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "UMass Amherst, Effects of Growing Media on Water and Nutrient Management",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "Biobizz, fiche technique All-Mix (fabricant)",
+            "url": "https://biobizz.com/wp-content/uploads/2021/03/Data-Sheets-General-EN-All-Mix.pdf",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}
