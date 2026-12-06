@@ -11,7 +11,7 @@
     "fr": "Tu sauras comment marche un seau hollandais, pour quelles plantes, et ce que ça demande comme drainage et soins."
   },
   "brief": {
-    "fr": "Dutch bucket : principe (Oregon State EM 9456, IFAS), grandes plantes, essai Virginia (poivron doux Eros, petit essai sans statistiques), supports, seau alimentaire, sortie avec filtre, pompe (sécurité électrique par prudence), place et suivi. Piments doux et forts cités par Oregon State sans mesure. Aucune dose. Aucun essai sur piment fort."
+    "fr": "Dutch bucket : principe (Oregon State EM 9456, IFAS), grandes plantes, essai Virginia (poivron Eros, type non décrit, petit essai sans statistiques), supports, seau alimentaire, sortie avec filtre, pompe (sécurité électrique par prudence), place et suivi. Piments doux et forts cités par Oregon State sans mesure. Aucune dose. Aucun essai sur piment fort."
   },
   "body": [],
   "related": [
@@ -24,7 +24,10 @@
     "choisir-son-pot",
     "securite-electrique-et-eau",
     "ph-en-hydroponie",
-    "ec-en-hydroponie"
+    "ec-en-hydroponie",
+    "perlite",
+    "temperature-de-la-solution",
+    "pourquoi-des-moucherons"
   ],
   "tags": [
     "hydroponie",
@@ -40,7 +43,7 @@
         "fr": "Un seau par plante"
       },
       "text": {
-        "fr": "Chaque plante a son seau rempli d'un support. Un tube amène la solution goutte à goutte, et ce qui coule en trop retourne à la cuve."
+        "fr": "Chaque plante a son seau rempli d'un support : des billes ou de la perlite qui tiennent les racines. Un tube amène la solution goutte à goutte, et le surplus retourne à la cuve d'eau et d'engrais."
       },
       "details": {
         "text": {
@@ -72,7 +75,7 @@
         "fr": "Pour les grandes plantes"
       },
       "text": {
-        "fr": "Un seau donne plus de place aux racines que le film d'eau. Les seaux ne s'empilent pas, donc ils vont aux grandes plantes."
+        "fr": "Un seau donne plus de place aux racines que le film d'eau, un canal où coule un mince filet de solution. Les seaux ne s'empilent pas, donc ils vont aux grandes plantes."
       },
       "block": {
         "kind": "infoRow",
@@ -110,13 +113,16 @@
         "fr": "Un petit essai sur poivron"
       },
       "text": {
-        "fr": "Dans un petit essai, des poivrons doux ont mieux donné en seau qu'en film d'eau (NFT). L'essai n'a pas de statistiques."
+        "fr": "Dans un petit essai, des poivrons ont mieux donné en seau ou en sac de support qu'en film d'eau. L'essai n'a pas de statistiques."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Poivron doux « Eros », pas un piment fort"
+            "fr": "Poivron « Eros » (type non décrit), pas un piment fort"
+          },
+          {
+            "fr": "Les sacs de support ont donné le plus"
           },
           {
             "fr": "Seau de perlite avec goutteurs"
@@ -125,7 +131,7 @@
       },
       "details": {
         "text": {
-          "fr": "Virginia Cooperative Extension (SPES-466) : poivron « Eros » (variété nommée par la fiche, type de fruit non décrit) et tomate, en seau hollandais de perlite avec collecte du drainage, en film d'eau de 9 pouces et en sacs de support. Deux piquets goutteurs de 0,5 gallon par heure chacun par seau. La fiche dit que poivrons et tomates ont mieux donné en sacs et en seaux qu'en NFT, avec une qualité de fruit sans différence. Elle précise que le NFT n'était là que pour comparer et n'est pas recommandé pour ces cultures. La base des rendements (par plante, par seau) n'est pas claire : les pages n'en donnent pas les chiffres. Les réglages de l'essai ne sont pas des repères pour un piment fort."
+          "fr": "Virginia Cooperative Extension (SPES-466) : poivron « Eros » (variété nommée par la fiche, type de fruit non décrit) et tomate, en seau hollandais de perlite avec collecte du drainage, en film d'eau de 9 pouces et en sacs de support. Deux piquets goutteurs de 0,5 gallon par heure chacun par seau. La fiche dit que poivrons et tomates ont mieux donné en sacs et en seaux qu'en NFT, avec le rendement le plus haut dans les sacs de support (tableau 4, poivron : environ 6,7 livres en sac, 5,9 en seau, 2,4 en NFT), avec une qualité de fruit sans différence. Elle précise que le NFT n'était là que pour comparer et n'est pas recommandé pour ces cultures. La base des rendements (par plante, par seau) n'est pas claire : les pages n'en donnent pas les chiffres. Les réglages de l'essai ne sont pas des repères pour un piment fort."
         },
         "sources": [
           {
@@ -186,11 +192,22 @@
         "fr": "Quel seau choisir ?"
       },
       "text": {
-        "fr": "Prends un seau alimentaire, en HDPE, jamais un seau qui a contenu des pesticides ou de la peinture. Évite le polystyrène et le PVC simple."
+        "fr": "Prends un seau en plastique alimentaire, comme le HDPE, jamais un seau qui a contenu des pesticides, de la peinture ou un produit dangereux. Évite le polystyrène et le PVC simple."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le polystyrène, c'est la mousse blanche"
+          },
+          {
+            "fr": "Le PVC simple, c'est le plastique rigide des tuyaux"
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Oregon State (EM 9456) : des seaux de quincaillerie ou des seaux conçus pour l'hydroponie conviennent, à condition qu'ils soient de qualité alimentaire, comme le HDPE, et n'aient pas contenu de produits dangereux comme des pesticides ou des peintures. À éviter : polystyrène et PVC simple. La fiche ne donne pas de taille de seau."
+          "fr": "Oregon State (EM 9456) : des seaux de quincaillerie ou des seaux conçus pour l'hydroponie conviennent, à condition qu'ils soient de qualité alimentaire, comme le HDPE, et n'aient pas contenu de produits dangereux comme des pesticides ou des peintures. À éviter : polystyrène et PVC simple. Dire que le polystyrène est la mousse blanche et le PVC simple le plastique des tuyaux est une explication de la page, absente de la fiche. La fiche ne donne pas de taille de seau."
         },
         "sources": [
           {
@@ -217,13 +234,13 @@
             "fr": "La sortie peut être placée un peu au-dessus du fond : un peu d'eau reste"
           },
           {
-            "fr": "Rince les seaux de temps en temps contre les dépôts de sel"
+            "fr": "Rince les seaux de temps en temps contre les dépôts d'engrais"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oregon State (EM 9456) : chaque sortie doit avoir un filtre de bonne qualité pour que le support ne bouche pas les tuyaux d'irrigation, et la sortie peut être relevée au-dessus du fond pour créer une petite réserve dans le seau. University of Florida IFAS : rincer régulièrement les seaux pour éviter la cristallisation des nutriments, garder propres tuyaux et goutteurs, et un suivi manuel du pH et de l'EC est essentiel. Ce drainage est celui d'un montage en circuit : pour un pot ordinaire, voir Drainage et eau stagnante, où l'eau qui stagne nuit aux racines. Aucune source lue ne dit quelle hauteur de réserve convient à un piment."
+          "fr": "Oregon State (EM 9456) : chaque sortie doit avoir un filtre de bonne qualité pour que le support ne bouche pas les tuyaux d'irrigation, et la sortie peut être relevée au-dessus du fond pour créer une petite réserve dans le seau. University of Florida IFAS : rincer régulièrement les seaux pour éviter la cristallisation des nutriments, garder propres tuyaux et goutteurs, et un suivi manuel du pH et de l'EC est essentiel. Ce drainage est celui d'un montage en circuit : pour un pot ordinaire, voir Drainage et eau stagnante, où l'eau qui stagne nuit aux racines. Un seau non couvert qui garde un peu d'eau peut attirer moustiques et moucherons : voir Pourquoi des moucherons, par prudence de la page. Aucune source lue ne dit quelle hauteur de réserve convient à un piment."
         },
         "sources": [
           {
@@ -252,7 +269,7 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte branche la pompe sur une prise protégée par un différentiel."
+            "fr": "Un adulte branche la pompe sur une prise protégée par un différentiel, qui coupe le courant s'il passe là où il ne doit pas."
           },
           {
             "fr": "Débranche avant de toucher l'eau ou un seau."
@@ -298,7 +315,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Un montage maison reste peu cher"
+            "fr": "Il se monte seau après seau, sans prix donné"
           },
           {
             "fr": "Voir « pH en hydroponie » et « EC en hydroponie »"
@@ -307,7 +324,7 @@
       },
       "details": {
         "text": {
-          "fr": "University of Florida IFAS : coût d'un à deux dollars sur une échelle de trois, avantages (cultures à fruits, espacement libre, extension facile par ajout de seaux) et inconvénients (suivi manuel du pH et des nutriments, plus de travail à cause du rinçage et du nettoyage, plus de surface au sol que les systèmes verticaux). Oregon State (EM 9456) : de quatre à seize seaux selon les besoins, chaque seau gérable seul (récolte, tuteurage, taille) et facile à remplacer. Aucune source lue ne donne de temps de travail pour un piment à la maison."
+          "fr": "University of Florida IFAS : coût d'un à deux dollars sur une échelle de trois, avantages (cultures à fruits, espacement libre, extension facile par ajout de seaux) et inconvénients (suivi manuel du pH et des nutriments, plus de travail à cause du rinçage et du nettoyage, plus de surface au sol que les systèmes verticaux). Oregon State (EM 9456) : de quatre à seize seaux selon les besoins, chaque seau gérable seul (récolte, tuteurage, taille) et facile à remplacer. Le coût est classé modeste par la fiche de Floride, sans prix, et sans compter pompe, cuve et supports, dont les billes d'argile, classées chères par Oklahoma State. Aucune source lue ne donne de temps de travail pour un piment à la maison."
         },
         "sources": [
           {

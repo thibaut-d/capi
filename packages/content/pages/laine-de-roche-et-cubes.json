@@ -21,6 +21,7 @@
     "cultiver-dans-des-billes-d-argile",
     "substrat",
     "fibre-de-coco",
+    "perlite",
     "utiliser-des-gants",
     "produits-de-culture-et-securite",
     "que-faire-en-cas-de-contact-avec-les-yeux"
@@ -74,7 +75,7 @@
         "value": "18 – 25",
         "unit": "%",
         "label": {
-          "fr": "part d'air dans la laine de roche"
+          "fr": "part d'air dans la laine de roche, si elle n'est pas noyée"
         }
       },
       "text": {
@@ -111,16 +112,16 @@
         "kind": "doDont",
         "do": [
           {
-            "fr": "Un adulte mouille la laine de roche avant de la couper ou de la déchirer."
-          },
-          {
-            "fr": "Un adulte met des gants, des lunettes et un masque contre la poussière."
+            "fr": "Un adulte mouille la laine avant de la couper, avec gants, lunettes et masque contre la poussière."
           },
           {
             "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps."
           },
           {
             "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible, et ne le frotte pas."
+          },
+          {
+            "fr": "Si ça gratte la gorge ou fait tousser, va à l'air frais et dis-le à un adulte. Lave-toi les mains au savon ensuite."
           }
         ],
         "dont": [
@@ -131,7 +132,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (HLA-6728) : beaucoup de gens trouvent la poussière de laine minérale irritante pour la peau. La fiche de sécurité d'un fabricant de laine de roche horticole (grade D, un seul produit) dit que les fibres peuvent irriter la peau, les yeux et la gorge (démangeaisons, rougeur, toux), conseille gants, lunettes et un masque contre la poussière si l'air est poussiéreux, de rincer la peau à l'eau courante puis de la laver au savon, de ne pas frotter, de rincer l'œil au moins 15 minutes et de ne pas souffler les fibres avec de l'air. Elle ne dit pas de mouiller avant de couper : c'est une prudence de la page, pour limiter la poussière. Confier la découpe à un adulte est aussi une prudence de la page. Le rinçage de l'œil est celui de Produits de culture et sécurité."
+          "fr": "Oklahoma State (HLA-6728) : beaucoup de gens trouvent la poussière de laine minérale irritante pour la peau. La fiche de sécurité d'un fabricant de laine de roche horticole (grade D, un seul produit) dit que les fibres peuvent irriter la peau, les yeux et la gorge (démangeaisons, rougeur, toux), conseille gants, lunettes et un masque contre la poussière si l'air est poussiéreux, de rincer la peau à l'eau courante puis de la laver au savon, de ne pas frotter, de rincer l'œil au moins 15 minutes et de ne pas souffler les fibres avec de l'air. Elle conseille aussi l'air frais et de boire en cas de gêne de la gorge, et de se laver au savon : le lavage des mains après le travail est une prudence de la page. Elle ne dit pas de mouiller avant de couper : c'est une prudence de la page, pour limiter la poussière. Confier la découpe à un adulte est aussi une prudence de la page. Le rinçage de l'œil est celui de Produits de culture et sécurité."
         },
         "sources": [
           {
@@ -154,16 +155,19 @@
         "fr": "La tremper avant l'emploi"
       },
       "text": {
-        "fr": "Neuve, la laine de roche a un pH haut, de 7 à 8, alors qu'on vise 5,5 à 6. On la trempe d'abord dans une eau au pH plus bas."
+        "fr": "Neuve, la laine de roche a souvent un pH haut, de 7 à 8. Le pH dit si l'eau est acide ou basique : on vise 5,5 à 6."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Un adulte prépare l'eau acide : voir « pH en hydroponie »"
+            "fr": "Certains la trempent d'abord dans une eau au pH plus bas"
           },
           {
-            "fr": "Une autre fiche la dit inerte, sans changement de pH"
+            "fr": "D'autres la disent sans effet sur le pH"
+          },
+          {
+            "fr": "Un adulte prépare l'eau acide, avec gants et lunettes : voir « pH en hydroponie »"
           },
           {
             "fr": "On ne connaît pas de durée sûre de trempage"
@@ -172,7 +176,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (HLA-6728) : le pH du produit neuf est assez haut, de 7,0 à 8,0, et il faut soit corriger le pH en continu vers 5,5 à 6,0, soit conditionner la laine en la trempant dans une solution au pH bas avant l'emploi. Un guide de Floride dit de la tremper d'abord dans une eau à pH 5,5. Virginia Cooperative Extension dit au contraire que la laine de roche est inerte, que son pH ne change pas et que les sels ne s'accumulent pas, à propos de semis d'épinard et de persil. Ces plaques étaient trempées dans de l'eau ou de la solution, sans qu'on lise un réglage du pH. Les trois fiches ne sont pas réconciliées, et aucune ne donne de durée de trempage. Les acides pour baisser le pH sont manipulés par un adulte, voir pH en hydroponie."
+          "fr": "Oklahoma State (HLA-6728) : le pH du produit neuf est assez haut, de 7,0 à 8,0, et il faut soit corriger le pH en continu vers 5,5 à 6,0, soit conditionner la laine en la trempant dans une solution au pH bas avant l'emploi. Un guide de Floride dit de la tremper d'abord dans une eau à pH 5,5. Virginia Cooperative Extension dit au contraire que la laine de roche est inerte, que son pH ne change pas et que les sels ne s'accumulent pas, à propos de semis d'épinard et de persil. Ces plaques étaient trempées dans de l'eau ou de la solution, sans qu'on lise un réglage du pH. Les trois fiches ne sont pas réconciliées, et aucune ne donne de durée de trempage. Les acides pour baisser le pH sont manipulés par un adulte, voir pH en hydroponie. Les gants et les lunettes sont ceux de Solution nutritive, une prudence de la page pour cette étape."
         },
         "sources": [
           {
@@ -200,7 +204,7 @@
         "fr": "Ses limites pour les racines"
       },
       "text": {
-        "fr": "Elle amortit peu les écarts d'eau et d'engrais. L'eau peut mal arriver aux racines, même quand le cube semble très mouillé."
+        "fr": "Elle garde mal un réglage : l'eau et l'engrais changent vite autour des racines. L'eau peut mal arriver aux racines, même quand le cube semble très mouillé."
       },
       "block": {
         "kind": "infoRow",
@@ -248,12 +252,15 @@
           },
           {
             "fr": "Cherche un recyclage près de chez toi, s'il existe"
+          },
+          {
+            "fr": "Sinon, demande à un adulte comment la jeter"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (HLA-6728) : la laine minérale ne se biodégrade pas, ce qui en fait une nuisance quand on la jette, et son usage baisse. Les plaques peuvent être réutilisées après une stérilisation à la vapeur entre deux cultures, et gardent leur structure trois à quatre ans. Un guide de Floride la dit à usage unique, à jeter de façon responsable, avec des filières de recyclage si elles existent. Oregon State, pour les seaux, déconseille de réutiliser les supports, cause principale de maladies et de ravageurs dans les systèmes de maison. Aucune méthode n'est lue pour un cube."
+          "fr": "Demander à un adulte comment la jeter est une prudence de la page, aucune source lue ne donne de geste. Oklahoma State (HLA-6728) : la laine minérale ne se biodégrade pas, ce qui en fait une nuisance quand on la jette, et son usage baisse. Les plaques peuvent être réutilisées après une stérilisation à la vapeur entre deux cultures, et gardent leur structure trois à quatre ans. Un guide de Floride la dit à usage unique, à jeter de façon responsable, avec des filières de recyclage si elles existent. Oregon State, pour les seaux, déconseille de réutiliser les supports, cause principale de maladies et de ravageurs dans les systèmes de maison. Aucune méthode n'est lue pour un cube."
         },
         "sources": [
           {
