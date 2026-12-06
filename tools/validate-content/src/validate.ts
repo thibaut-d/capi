@@ -182,6 +182,8 @@ export function knownRoutes(c: Content): Set<string> {
 const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 /** Fins de phrase : . ! ? … suivis d'une espace ou de la fin (« 0,5 cm » et « 25 °C » n'en sont pas). */
 const sentenceCount = (s: string) => Math.max(1, (s.trim().match(/[.!?…](?=\s|$)/g) ?? []).length);
+/** Une phrase d'écran publiée reste lisible par un lecteur dyslexique : 24 mots au plus. */
+const MAX_SENTENCE_WORDS = 24;
 /** Mots d'une consigne de rédaction : ils n'ont rien à faire dans un texte public. */
 const BRIEF_MARKERS = /forme attendue|message principal|^explique\b|^recommande\b|^indique\b|^liste ce/i;
 
@@ -208,6 +210,13 @@ export function screenPageErrors(p: Page, inPath: boolean, manifest: Map<string,
     if (wordCount(s.title.fr) > 6) out.push(`${at} : titre de ${wordCount(s.title.fr)} mots, 6 mots au plus — « Pose la graine à plat »`);
     if (sentenceCount(s.text.fr) > 2) out.push(`${at} : texte de ${sentenceCount(s.text.fr)} phrases, 2 phrases au plus — le détail va dans « details »`);
     if (wordCount(s.text.fr) > 45) out.push(`${at} : texte de ${wordCount(s.text.fr)} mots, 45 mots au plus — le détail va dans « details »`);
+    if (p.status === 'published') {
+      for (const sentence of s.text.fr.split(/(?<=[.!?])\s+/)) {
+        if (wordCount(sentence) > MAX_SENTENCE_WORDS) {
+          out.push(`${at} : phrase de ${wordCount(sentence)} mots, ${MAX_SENTENCE_WORDS} mots au plus — coupe-la ou déplace le détail dans « details » : « ${sentence.slice(0, 50)}… »`);
+        }
+      }
+    }
     if (s.block) {
       const lines = blockTexts(s.block).length;
       if (lines === 0) out.push(`${at} : bloc « ${s.block.kind} » vide — retire-le ou remplis-le`);

@@ -558,6 +558,12 @@ describe('validateContent', () => {
       const six = Array.from({ length: 6 }, (_, i) => ({ fr: `Ligne ${i}` }));
       expect(errors(withPages(page({ screens: [screen(1, { block: { kind: 'stepFlow', items: six } }), screen(2), screen(3)] })))).toMatch(/ecran-1.*5 lignes/);
     });
+    it('refuse une phrase de plus de 24 mots dans une page publiée, et accepte 24 mots', () => {
+      const mots = (n: number) => Array.from({ length: n }, () => 'mot').join(' ') + '.';
+      expect(errors(withPages(page({ screens: [screen(1, { text: { fr: mots(24) } }), screen(2), screen(3)] })))).toBe('');
+      expect(errors(withPages(page({ screens: [screen(1, { text: { fr: mots(25) } }), screen(2), screen(3)] })))).toMatch(/essai.*ecran-1.*phrase de 25 mots, 24 mots au plus/);
+      expect(errors(withPages(page({ status: 'planned', screens: [screen(1, { text: { fr: mots(25) } }), screen(2), screen(3)] })))).toBe('');
+    });
     it('une page publiée d’un parcours a 3 à 8 écrans ; hors parcours, pas de minimum', () => {
       expect(errors(inPath(page({ screens: [screen(1), screen(2)] })))).toMatch(/3 à 8 écrans/);
       expect(errors(inPath(page({ screens: Array.from({ length: 9 }, (_, i) => screen(i)) })))).toMatch(/3 à 8 écrans/);
