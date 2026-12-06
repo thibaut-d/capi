@@ -49,7 +49,7 @@ test.describe('capture de revue', () => {
   test('/fr/guide/chapitre/semer/ en pleine page', async ({ page }) => {
     await page.goto('/fr/guide/chapitre/semer/');
     await page.addStyleTag({ content: HIDE_FIXED });
-    await page.evaluate(async () => { await Promise.all([...document.images].map((img) => img.decode().catch(() => undefined))); });
+    await page.evaluate(async () => { await Promise.all([...document.images].map((img) => { img.loading = 'eager'; return img.decode().catch(() => undefined); })); });
     await page.screenshot({ path: `${CAPTURES}/12-chapitre-semer.png`, fullPage: true });
   });
 });

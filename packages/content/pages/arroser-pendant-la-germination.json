@@ -1,0 +1,349 @@
+{
+  "id": "arroser-pendant-la-germination",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Arroser pendant la germination"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras mouiller le terreau de tes graines sans les noyer ni les laisser sécher."
+  },
+  "brief": {
+    "fr": "Page d'action avant la levée, sans répéter Arroser une plantule (brumisateur, plateau) ni Le germoir idéal. Principe : humide, jamais détrempé ni sec (Iowa State : un terreau qui sèche fait perdre à la graine l'eau déjà bue, un terreau détrempé la fait pourrir, énoncé pour les graines en général ; Utah State : éponge essorée, arrosage par le bas ou brumisateur fin sans déloger les graines, regarder chaque jour). Terreau mouillé avant le semis (Utah State, UMN). Piège du dessus seul mouillé (UMN). Couvercle garde l'eau, tapis assèche, eau froide refroidit (UMN, Clemson, Kentucky). Aucune source ne compare bas et brumisateur, ni ne donne une durée de bain pour le piment. Après la levée : le dessus peut sécher, renvoi vers Arroser une plantule. Pas de nom de mois. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "arroser-une-plantule",
+    "arrosage-par-le-bas",
+    "le-germoir-ideal",
+    "cultiver-sous-mini-serre",
+    "graines-qui-pourrissent",
+    "moisissure-sur-les-graines",
+    "que-faire-juste-apres-la-levee",
+    "le-test-du-doigt",
+    "securite-electrique-et-eau",
+    "comment-germe-une-graine",
+    "semis"
+  ],
+  "tags": [
+    "germination",
+    "arrosage",
+    "terreau",
+    "humidité"
+  ],
+  "screens": [
+    {
+      "id": "le-juste-milieu",
+      "icon": "droplet",
+      "title": {
+        "fr": "Humide, ni sec ni détrempé"
+      },
+      "text": {
+        "fr": "Une graine qui germe a besoin d'eau et d'air. Un terreau sec peut la tuer, un terreau détrempé peut la faire pourrir."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State Extension : les graines aiment un milieu humide mais pas détrempé. Elles ont besoin d'oxygène et peuvent pourrir si elles baignent. Si le terreau sèche, la graine perd l'eau qu'elle avait bue et meurt. Ces phrases valent pour les graines en général, aucune ne vise le piment seul. Utah State : garder le terreau humide de façon régulière, sans le détremper. Université du Minnesota : garder le terreau humide pendant toute la germination."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avant-de-semer",
+      "icon": "pot",
+      "title": {
+        "fr": "Mouille le terreau avant de semer"
+      },
+      "text": {
+        "fr": "Un terreau déjà humide, comme une éponge essorée, évite de déloger les graines. S'il laisse couler de l'eau quand on le serre, il est trop mouillé."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mouille et mélange le terreau dans un bac, puis remplis les godets."
+          },
+          {
+            "fr": "Serre une poignée : elle doit rester humide, sans laisser couler d'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne sème pas dans un terreau sec : l'eau l'emporterait avec les graines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : un mélange déjà mouillé est essentiel, il rend l'arrosage plus facile et réduit le risque que les graines soient emportées avant la levée. Humidité comparable à une éponge essorée, trop mouillé si l'on peut en presser de l'eau. L'Université du Minnesota conseille aussi d'arroser le mélange avant de semer, et celle du Kentucky de l'avoir humide avant de remplir le contenant. La dernière ligne est une conséquence directe de ces textes, dite par prudence."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Cooperative Extension, Starting plants from seed at home (HO-56)",
+            "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ho56.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-premier-arrosage",
+      "icon": "drop",
+      "title": {
+        "fr": "Le premier arrosage, en douceur"
+      },
+      "text": {
+        "fr": "Après le semis, laisse le terreau boire l'eau par le fond, ou brumise-le en gouttes très fines. Un jet pourrait déplacer les graines."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Pose le godet percé dans un bac, avec un peu d'eau au fond."
+          },
+          {
+            "fr": "Sors-le quand le dessus du terreau devient humide."
+          },
+          {
+            "fr": "Si le dessus reste sec, brumise-le en gouttes très fines."
+          },
+          {
+            "fr": "Laisse l'eau en trop s'écouler, puis vide le bac."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : saturer le mélange après le semis, soit par le bas avec un bassin et des trous de drainage, soit avec un brumisateur réglé en fine brume, sans déloger les graines, surtout celles qui ne sont pas recouvertes. Iowa State : immerger le contenant en partie, le retirer quand la surface est humide et le laisser s'égoutter, ou utiliser une poire de pulvérisation, dont la brume ne dérange ni graines ni terreau. Utah State demande aussi de jeter l'eau d'écoulement. Aucune source lue ne compare les deux méthodes ni ne donne de durée de bain pour le piment. Le détail du bain, des sels et du rinçage est dans « Arrosage par le bas », qui parle de pots plus grands avec engrais : ici, un seul passage court, sans engrais."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-piege-du-dessus",
+      "icon": "search",
+      "title": {
+        "fr": "Le piège du dessus mouillé"
+      },
+      "text": {
+        "fr": "Avec un brumisateur, on mouille vite le dessus et on oublie le fond. Vérifie que l'humidité descend dans le godet."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche le terreau un peu plus bas, loin des graines : voir « Le test du doigt »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne brumise pas le dessus, puis ne l'oublie pas : le fond peut rester sec."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : il est facile de brumiser le dessus du mélange et de laisser le reste sécher, d'où la consigne de ne pas laisser sécher l'intérieur du contenant. Utah State : ne pas laisser de zones sèches se former avant la levée. Toucher le terreau plus bas, loin des graines, est une prudence de la page : les sources demandent de vérifier, sans dire comment."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaque-jour",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde chaque jour"
+      },
+      "text": {
+        "fr": "Regarde ton plateau au moins une fois par jour. Cherche des taches sèches, de l'eau qui reste, ou de la buée sur le couvercle."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Vide l'eau qui reste dans le plateau."
+          },
+          {
+            "fr": "Soulève le couvercle un moment s'il y a de la buée : voir « Cultiver sous mini-serre »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas de zone sèche : des graines peuvent y mourir."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : les graines peuvent lever avant, pendant ou après la période annoncée, donc regarder au moins une fois par jour pour la levée et pour les soucis comme un tapis en panne ou un terreau qui sèche, ne pas garder le mélange trop mouillé et ne pas laisser de zones sèches. Université du Minnesota : vider l'eau en trop du plateau. UVM Extension : de la buée sur le couvercle invite à aérer, car trop d'humidité peut faire pourrir les graines."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couvercle-et-tapis",
+      "icon": "heat",
+      "title": {
+        "fr": "Couvercle et tapis changent tout"
+      },
+      "text": {
+        "fr": "Un couvercle garde l'humidité, et un tapis chauffant assèche le terreau plus vite. Avec un tapis, regarde ton godet plus souvent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose avec de l'eau à la température de la pièce."
+          },
+          {
+            "fr": "Demande à un adulte de brancher le tapis, loin de l'eau : voir « Sécurité électrique et eau »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse pas d'eau près du tapis ni de ses fils."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : un dôme garde l'humidité et la chaleur, les tapis assèchent le mélange plus vite. Clemson : les graines sont extrêmement sensibles au dessèchement, d'où un couvercle jusqu'à ce que toutes aient levé. Université du Kentucky : arroser à la main avec de l'eau froide abaisse la température de germination. Utah State : le plastique chauffe au soleil, ne pas poser un plateau couvert en plein soleil. Les consignes sur le tapis (adulte, loin de l'eau) sont des prudences de la page, appuyées sur « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Cooperative Extension, Starting plants from seed at home (HO-56)",
+            "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ho56.htm",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-tourne-mal",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand l'eau pose problème"
+      },
+      "text": {
+        "fr": "Trop d'eau ou pas assez laisse des traces. Quand la pousse sort, l'arrosage change : le dessus du terreau peut devenir presque sec."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Duvet blanc ou terreau détrempé : voir « Moisissure sur les graines »."
+          },
+          {
+            "fr": "Rien ne sort après les délais : voir « Graines qui pourrissent »."
+          },
+          {
+            "fr": "La pousse est sortie : voir « Arroser une plantule »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Après la levée, Iowa State conseille d'arroser quand la surface est sèche au toucher et Utah State de laisser le mélange un peu sécher entre deux arrosages, sans aller jusqu'au flétrissement. Le Minnesota demande un terreau humide pendant la germination seulement. Les pages liées reprennent ces points sans les répéter ici."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

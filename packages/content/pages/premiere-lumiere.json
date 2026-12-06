@@ -1,0 +1,339 @@
+{
+  "id": "premiere-lumiere",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Première lumière"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand allumer la lampe pour tes premières pousses, et où trouver les réglages d'heures et de distance."
+  },
+  "brief": {
+    "fr": "Page de départ de la lumière, sans répéter Durée d'éclairage, Distance entre lampe et plante, Éviter les plantules qui filent ni Que faire juste après la levée. Avant la levée : la graine n'a pas besoin de lumière (Chile Pepper Institute) ; un seul chinense de Bolivie fait exception (Sato 1984, résumé seul). Dès la première pousse : lampe tout de suite (Iowa State, Utah State), sinon tiges longues (UMN, Kentucky). Fenêtre : avis qui varient, presque toujours insuffisante, une fenêtre plein sud toute la journée peut suffire (Chile Pepper Institute, UMN). Levées inégales : aucune source, prudence dite. Heures 12 à 16 (Iowa State, UMN, Utah State), 16 à 18 chez Clemson, la page garde 16 au plus comme Durée d'éclairage. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "duree-d-eclairage",
+    "distance-entre-lampe-et-plante",
+    "eviter-les-plantules-qui-filent",
+    "que-faire-juste-apres-la-levee",
+    "le-germoir-ideal",
+    "cultiver-sous-mini-serre",
+    "securite-electrique-et-eau",
+    "pas-assez-de-lumiere",
+    "trop-de-lumiere",
+    "les-premieres-semaines",
+    "cotyledon"
+  ],
+  "tags": [
+    "lumière",
+    "levée",
+    "plantule",
+    "lampe"
+  ],
+  "screens": [
+    {
+      "id": "avant-la-levee",
+      "icon": "sun",
+      "title": {
+        "fr": "Avant la levée, pas de lampe"
+      },
+      "text": {
+        "fr": "Une graine de piment n'a pas besoin de lumière pour germer. Attends qu'une pousse sorte de terre pour allumer la lampe."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un essai sur un seul piment chinense de Bolivie a vu la lumière aider la germination. Ce n'est pas une règle pour tous."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Chile Pepper Institute (NMSU) : les graines n'ont pas besoin de lumière pour germer, il faut en donner aux plantules dès qu'elles ont germé. Sato, Yazawa et Namiki 1984 (résumé seul) : une accession bolivienne de chinense, graines trempées, ne germait pas à 30 °C constants dans le noir, et environ la moitié germait sous lumière. Le même résumé note qu'une courte période à 15 °C la faisait germer. Un seul piment, qui contredit le Chile Pepper Institute : la page garde la règle générale. L'Université du Minnesota et Iowa State ne disent pas à quel jour allumer la lampe sur des graines pas encore levées. Voir aussi « Le germoir idéal »."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "Sato, Yazawa et Namiki 1984, Germination Characteristics of the Bolivian Pepper No. 3341 (Capsicum chinense), Environ. Control Biol. 22",
+            "url": "https://www.jstage.jst.go.jp/article/ecb1963/22/2-3/22_2-3_25/_article",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-la-premiere-pousse",
+      "icon": "leaf",
+      "title": {
+        "fr": "Dès la première pousse"
+      },
+      "text": {
+        "fr": "Dès qu'une pousse sort de terre, mets-la sous la lampe. Sans lumière vive, elle s'étire, longue, fine et penchée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de brancher la lampe, loin de l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas les pousses dans la pénombre en attendant les autres graines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : après la germination, les plantules demandent une lumière intense pour éviter des tiges maigres et longues. Utah State : si aucune lampe n'a servi pendant la germination, en ajouter dès que la germination a eu lieu. Université du Minnesota : le manque de lumière est la cause principale des tiges longues et fines. Université du Kentucky : exposer les plantules à la lumière dès leur sortie réduit les tiges maigres. Les deux consignes du bloc sont des prudences de la page, avec « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Cooperative Extension, Starting plants from seed at home (HO-56)",
+            "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ho56.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fenetre",
+      "icon": "window",
+      "title": {
+        "fr": "Une fenêtre suffit-elle ?"
+      },
+      "text": {
+        "fr": "Une fenêtre donne souvent trop peu de lumière aux jeunes pousses. Seule une fenêtre plein sud, au soleil toute la journée, peut suffire."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si les tiges s'étirent, ajoute une lampe : voir « Éviter les plantules qui filent »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas le godet sur un rebord de fenêtre froid la nuit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : dans la plupart des cas, la lumière d'une fenêtre est insuffisante et donne des plants plus faibles. Maryland (HGIC) : la lumière naturelle d'une fenêtre suffit rarement, une croissance acceptable se voit surtout dans les baies vitrées ou vérandas plein sud très ensoleillées. Chile Pepper Institute : la lumière d'un rebord de fenêtre est souvent insuffisante, mais une fenêtre claire plein sud, ensoleillée toute la journée, suffit généralement. Université du Minnesota : un rebord est un mauvais endroit, froid la nuit et chaud le jour, mais une fenêtre plein sud peut suffire pour quelques plants sur de grands rebords. « Plein sud » vaut pour l'hémisphère nord, ces fiches venant des États-Unis."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "levees-inegales",
+      "icon": "clock",
+      "title": {
+        "fr": "Les graines ne lèvent pas ensemble"
+      },
+      "text": {
+        "fr": "Chez le piment, les graines lèvent à des jours différents. Éclaire le plateau dès la première pousse, et surveille la chaleur sous le couvercle."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Le couvercle et sa buée : voir « Cultiver sous mini-serre »."
+          },
+          {
+            "fr": "Les graines pas encore sorties n'ont pas besoin de lumière."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Chile Pepper Institute : 2 à 4 semaines de germination selon la température du sol, d'où des levées étalées. Aucune source lue ne traite le plateau où des graines sont sorties et d'autres pas : éclairer tout le plateau dès la première pousse est une prudence de la page, car les pousses sorties ne doivent pas attendre. Utah State : une lampe à quelques centimètres des graines peut chauffer, et un plateau couvert ne va pas en plein soleil. La page « Cultiver sous mini-serre » donne les repères de chaleur sous le couvercle."
+        },
+        "sources": [
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-heures",
+      "icon": "timer",
+      "figure": {
+        "value": "12 à 16",
+        "unit": "h",
+        "label": {
+          "fr": "de lampe par jour au début"
+        }
+      },
+      "title": {
+        "fr": "Combien d'heures au début ?"
+      },
+      "text": {
+        "fr": "Au début, compte 12 à 16 heures de lampe par jour, puis éteins pour la nuit. Le détail est dans « Durée d'éclairage »."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : 12 à 16 heures par jour après la germination. Université du Minnesota : 12 à 16 heures, ne pas laisser les lumières allumées en continu. Utah State : 12 à 14 heures ou plus. Clemson va plus haut, 16 à 18 heures. La page garde 16 heures au plus, par prudence, comme « Durée d'éclairage » qui donne la discussion complète, la minuterie et la nuit."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-distance",
+      "icon": "ruler",
+      "title": {
+        "fr": "À quelle distance ?"
+      },
+      "text": {
+        "fr": "La lampe doit être près des pousses, sans brûler les feuilles. Les repères sont dans « Distance entre lampe et plante »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Débranche la lampe avant de la bouger."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne règle pas la lampe une fois pour toute la saison."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les fiches vont de quelques centimètres pour une lampe froide à beaucoup plus pour certaines LED : Iowa State donne 4 à 6 pouces, soit 10 à 15 cm, au-dessus des plantes, Utah State 2 à 3 pouces avec prudence pour les feuilles brûlées, Minnesota 10 cm au plus. La page « Distance entre lampe et plante » les compare, sans distance unique."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-premier-regard",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde-les chaque jour"
+      },
+      "text": {
+        "fr": "Un coup d'œil par jour suffit à voir si la lumière convient."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Tiges longues, fines, penchées : voir « Éviter les plantules qui filent »."
+          },
+          {
+            "fr": "Feuilles brûlées sous la lampe : voir « Distance entre lampe et plante »."
+          },
+          {
+            "fr": "Les autres réglages après la levée : voir « Que faire juste après la levée ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les signes de manque de lumière (tiges longues) viennent de l'Université du Minnesota et d'Iowa State, ceux de feuilles brûlées de la page « Distance entre lampe et plante ». Cet écran ne fait que renvoyer vers les pages où chaque cas est détaillé."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, How to successfully start seed indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/how-successfully-start-seed-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

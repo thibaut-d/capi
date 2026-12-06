@@ -1,0 +1,227 @@
+{
+  "id": "reveiller-une-vieille-graine",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Réveiller une vieille graine"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que les études disent de l'âge des graines, et ce qu'on ne sait pas des traitements simples."
+  },
+  "brief": {
+    "fr": "Niveau 2, page d'honnêteté. Âge et rangement : Hagroo et Johal 2019 (C, texte lu), graines de piment fort de 12 mois, 79 % au frigo contre 38 % à la pièce (hybride CH-27), 78 et 37 % pour Punjab Sindhuri, durée moyenne de germination qui augmente. Espèces : Bissoli 2022 (A, résumé seul), chinense et frutescens plus résistants que annuum au vieillissement forcé. Eau seule : aucun essai lu sur des graines vieillies (Sallaku 2020 et Granata 2024 sur des graines non vieillies, voir Trempage des graines). Solutions de laboratoire : gain partiel et jamais le niveau d'un lot gardé au frais, pas de recette ni de dose ici. Geste appuyé : semer deux graines par godet (UMN). Renvois : Trempage des graines, Combien de temps une graine reste viable, Conserver ses graines, Pourquoi une graine ne germe pas. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "trempage-des-graines",
+    "combien-de-temps-une-graine-reste-viable",
+    "conserver-ses-graines",
+    "pourquoi-une-graine-ne-germe-pas",
+    "combien-de-temps-pour-germer",
+    "lire-un-sachet-de-graines",
+    "annuum",
+    "chinense",
+    "frutescens",
+    "germination"
+  ],
+  "tags": [
+    "graines",
+    "viabilité",
+    "âge",
+    "germination"
+  ],
+  "screens": [
+    {
+      "id": "avec-l-age",
+      "icon": "hourglass",
+      "figure": {
+        "value": "79 contre 38",
+        "unit": "%",
+        "label": {
+          "fr": "graines d'un an : frigo contre pièce, en laboratoire"
+        }
+      },
+      "title": {
+        "fr": "L'âge et le rangement comptent"
+      },
+      "text": {
+        "fr": "Dans un essai, des graines de piment fort gardées un an au frigo germaient à 79 %, contre 38 % à la pièce. Avec le temps, elles germent aussi plus lentement."
+      },
+      "details": {
+        "text": {
+          "fr": "Hagroo et Johal 2019 (Punjab Agricultural University, texte entier lu, actes d'une conférence, grade C) : graines fraîches de piment fort annuum, hybride CH-27 et variété Punjab Sindhuri, gardées 12 mois au réfrigérateur ou à température ambiante. Germination : 79 % et 78 % pour les graines du frigo, 38 % et 37 % pour celles de la pièce. Le temps moyen de germination s'allonge avec le vieillissement. Dans le même essai, le vieillissement accéléré, fait de chaleur et d'humidité forcées, abaissait la germination de l'hybride CH-27 jusqu'à 30 % après 12 jours. Deux génotypes seulement, en laboratoire, avec un test de germination standard : un ordre de grandeur, pas un rendement à la maison. Les durées de vie publiées sont dans « Combien de temps une graine reste viable ? »."
+        },
+        "sources": [
+          {
+            "label": "Hagroo et Johal 2019, Effect of priming on physiological seed quality in aged seeds of hot pepper var. Punjab Sindhuri and hybrid CH-27, J. Pharmacogn. Phytochem. SP1",
+            "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "selon-l-espece",
+      "icon": "species",
+      "title": {
+        "fr": "Certaines espèces vieillissent mieux"
+      },
+      "text": {
+        "fr": "En laboratoire, après un vieillissement forcé, les graines de chinense et de frutescens germaient mieux que celles d'annuum. Ce vieillissement use la graine plus vite que le temps."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "L'annuum est l'espèce du poivron, du jalapeño et du cayenne. Le chinense est celle de l'habanero."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Bissoli et coll. 2022, Physiologia Plantarum (résumé lu, grade A) : les espèces peu domestiquées, C. chinense et surtout C. frutescens, ont des taux de germination plus hauts que C. annuum après des traitements de vieillissement accéléré. Tous les Capsicum analysés ont un tégument très lignifié, et la quantité de lignine suit la viabilité. Le résumé ne donne ni les chiffres ni le protocole de vieillissement, et il ne dit pas combien d'années cela représente. La page n'en tire donc aucune durée par espèce."
+        },
+        "sources": [
+          {
+            "label": "Bissoli et coll. 2022, Seed coat lignification level is crucial in Capsicum spp seed longevity, Physiol. Plant. 174 (résumé)",
+            "url": "https://doi.org/10.1111/ppl.13600",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-seule",
+      "icon": "droplet",
+      "title": {
+        "fr": "Tremper une vieille graine ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas d'essai de trempage dans l'eau sur des graines de piment vieillies. Pour le trempage en général, voir « Trempage des graines »."
+      },
+      "block": {
+        "kind": "doDont",
+        "dont": [
+          {
+            "fr": "Par prudence, ne chauffe pas la graine et n'en gratte pas l'enveloppe : cela se fait en laboratoire, avec des outils."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Sallaku, Vuksani et Balliu 2020 (poivron F1, trempage de 48 ou 72 heures) et Granata et coll. 2024 (quatre variétés italiennes de graines d'un mois gardées à 4 °C, eau seule de 24 à 96 heures) n'ont pas testé de graines vieillies. Leurs résultats, en désaccord sur l'eau seule, sont détaillés dans « Trempage des graines ». Aucune autre étude lue ne teste l'eau seule sur de vraies vieilles graines. Watkins et Cantliffe 1983 ont entaillé l'endosperme devant la racine de graines de piment au laboratoire, ce qui a hâté la germination, mais ce geste fin ne se transpose pas à la maison. La consigne du bloc est une prudence de la page, non tirée d'une source."
+        },
+        "sources": [
+          {
+            "label": "Sallaku, Vuksani et Balliu 2020, Seed germination and initial growth of pepper seedlings, J. Agric. Sci. 8",
+            "url": "https://doi.org/10.5296/jas.v8i4.17831",
+            "grade": "A"
+          },
+          {
+            "label": "Granata et coll. 2024, Seed priming enhances seed germination and plant growth in four neglected cultivars of Capsicum annuum L., PeerJ",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526797/",
+            "grade": "A"
+          },
+          {
+            "label": "Watkins et Cantliffe 1983, Plant Physiology 72",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1066184/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-solutions",
+      "icon": "flask",
+      "title": {
+        "fr": "Des solutions de laboratoire"
+      },
+      "text": {
+        "fr": "Dans un essai, des solutions de laboratoire ont porté des graines à 52 % de germination au mieux, contre 79 % au frigo. Elles ne sont pas décrites ici."
+      },
+      "details": {
+        "text": {
+          "fr": "Hagroo et Johal 2019 : graines gardées 12 mois à la pièce, 38 % de germination pour l'hybride CH-27, puis trempées 12 ou 24 heures dans des solutions d'acide ascorbique, de PEG, de GA₃ ou de KNO₃. Tous les traitements ont amélioré la germination, au mieux 52 % pour CH-27, et le KNO₃ était le meilleur. Ces graines restaient loin des 79 % des graines gardées au frigo. Ce sont des produits de laboratoire, à manipuler avec précaution : la page ne les détaille pas et ne donne aucune dose. Résultat de laboratoire sur deux génotypes, grade C."
+        },
+        "sources": [
+          {
+            "label": "Hagroo et Johal 2019, Effect of priming on physiological seed quality in aged seeds of hot pepper var. Punjab Sindhuri and hybrid CH-27, J. Pharmacogn. Phytochem. SP1",
+            "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "semer-plus",
+      "icon": "pot",
+      "title": {
+        "fr": "Semer plus de graines"
+      },
+      "text": {
+        "fr": "Avec des graines plus vieilles, sème deux graines ou plus par godet. Garde ensuite la plus belle pousse."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Coupe la pousse en trop au ras du terreau, avec des ciseaux."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne l'arrache pas : tu pourrais abîmer les racines de l'autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : avec des graines plus vieilles et un taux de germination plus bas, semer deux graines ou plus par cellule, puis, quand les vraies feuilles sont là, couper toutes les pousses sauf la plus saine au ras du sol avec des ciseaux, sans séparer ni arracher les pousses en trop, qui pourraient abîmer les racines de celle qu'on garde."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "teste-et-range",
+      "icon": "check",
+      "title": {
+        "fr": "Teste avant, range mieux après"
+      },
+      "text": {
+        "fr": "Avant de semer, teste ton lot sur un essuie-tout. Pour les prochaines graines, voir « Conserver ses graines »."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Le test, étape par étape : voir « Combien de temps une graine reste viable ? »."
+          },
+          {
+            "fr": "Une graine vieillie lève plus lentement : attends les délais de « Combien de temps pour germer ? »."
+          },
+          {
+            "fr": "Si presque aucune graine ne germe au test, rachète des graines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le test à l'essuie-tout, ses étapes et la lecture du résultat sont dans « Combien de temps une graine reste viable ? », d'après UC Davis, Oregon State et Alabama. Hagroo et Johal montrent que le rangement au frais pèse lourd : 79 % contre 38 % après un an. La durée moyenne de germination augmentait avec l'âge dans le même essai, ce qui justifie d'attendre les délais habituels avant de conclure."
+        },
+        "sources": [
+          {
+            "label": "Hagroo et Johal 2019, Effect of priming on physiological seed quality in aged seeds of hot pepper var. Punjab Sindhuri and hybrid CH-27, J. Pharmacogn. Phytochem. SP1",
+            "url": "https://www.phytojournal.com/archives/2019/vol8issue1S/PartM/Sp-8-1-137-649.pdf",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

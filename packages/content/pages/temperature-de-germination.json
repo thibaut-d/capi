@@ -1,0 +1,374 @@
+{
+  "id": "temperature-de-germination",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Température de germination"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quelle température du terreau tes graines de piment lèvent, et quand c'est trop frais ou trop chaud."
+  },
+  "brief": {
+    "fr": "Page de repères par température. Annuum (poivron) : INRAE 25 j à 15 °C, 13 j à 20 °C, 8 j à 25 et 30 °C, 9 j à 35 °C ; Oregon State, tableau « pepper » en °F : minimum 60, optimum 85, maximum 95, peu ou pas de levée à 50 et 104 °F ; NMSU : rien à 10 °C. Chinense : essai de laboratoire sur dix accessions (Gökpınar 2021, A, texte lu), meilleur à 24 et 27 °C, rien de 9 à 15 °C ni à 39 °C ; Chile Pepper Institute : jusqu'à cinq semaines. Un seul chinense de Bolivie ne germait pas à 30 °C constant (Sato 1984, résumé seul). Autres espèces : aucun essai lu, dit tel quel. Écart expliqué : le tapis de l'Université du Minnesota (27 à 32 °C) dépasse le meilleur des chinense (24 à 27 °C). Aligné sur Comment germe une graine, Combien de temps pour germer et Le germoir idéal. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "comment-germe-une-graine",
+    "le-germoir-ideal",
+    "combien-de-temps-pour-germer",
+    "pourquoi-une-graine-ne-germe-pas",
+    "cultiver-sous-mini-serre",
+    "securite-electrique-et-eau",
+    "temperature-ideale-du-piment",
+    "annuum",
+    "chinense",
+    "baccatum",
+    "frutescens",
+    "pubescens",
+    "germination"
+  ],
+  "tags": [
+    "germination",
+    "température",
+    "terreau",
+    "chaleur"
+  ],
+  "screens": [
+    {
+      "id": "le-terreau",
+      "icon": "thermometer",
+      "figure": {
+        "value": "16 à 35",
+        "unit": "°C",
+        "label": {
+          "fr": "dans le terreau, la plage où la graine lève"
+        }
+      },
+      "title": {
+        "fr": "C'est le terreau qui compte"
+      },
+      "text": {
+        "fr": "La graine réagit à la température du terreau, pas à celle de la pièce. Dans un tableau américain, le piment lève entre 16 et 35 °C environ."
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State University Extension, tableau en °F : pour « pepper », minimum 60, plage optimale 65 à 95, optimum 85, maximum 95. En °C : environ 16, 18 à 35, 29 et 35. Le tableau ne dit pas l'espèce. Il recoupe INRAE, qui mesure sur le poivron (annuum) 25 jours à 15 °C, 13 jours à 20 °C, 8 jours à 25 et à 30 °C, 9 jours à 35 °C. Le rapport de la Chile Task Force de NMSU conclut que la température du sol, et non celle de l'air, gouverne la germination. L'Université du Minnesota ajoute que le terreau d'un contenant intérieur peut être jusqu'à 3 °C plus frais que l'air de la pièce."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination",
+            "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Chile Seed Germination as Affected by Temperature and Salinity",
+            "url": "https://pubs.nmsu.edu/research/horticulture/CTF2/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-frais",
+      "icon": "snowflake",
+      "figure": {
+        "value": "10",
+        "unit": "°C",
+        "label": {
+          "fr": "presque aucune levée"
+        }
+      },
+      "title": {
+        "fr": "Trop frais, presque rien ne sort"
+      },
+      "text": {
+        "fr": "À 10 °C, des essais n'ont vu aucune ou presque aucune graine lever. Vers 15 °C, elle lève, mais très lentement."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde le godet au chaud : voir « Le germoir idéal »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas le godet sur un rebord de fenêtre froid la nuit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (quatre types de chile, 10, 15 et 20 °C, 21 jours) : aucune germination à 10 °C constants, moins que l'optimum à 15 °C, tous à 90 % du maximum après 12 jours à 20 °C. Oregon State : peu ou pas de levée à 50 °F, soit 10 °C, et 25 jours à 59 °F, soit 15 °C. INRAE : 25 jours à 15 °C pour le poivron. Les durées complètes par température sont dans « Combien de temps pour germer ? ». L'Université du Minnesota range le rebord de fenêtre parmi les mauvais endroits : froid la nuit, chaud le jour, et un terreau frais y favorise la mort des plantules par maladie."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Chile Seed Germination as Affected by Temperature and Salinity",
+            "url": "https://pubs.nmsu.edu/research/horticulture/CTF2/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination",
+            "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-meilleur",
+      "icon": "check",
+      "figure": {
+        "value": "25 à 30",
+        "unit": "°C",
+        "label": {
+          "fr": "le plus rapide, pour le poivron"
+        }
+      },
+      "title": {
+        "fr": "Le plus vite, au chaud"
+      },
+      "text": {
+        "fr": "Entre 25 et 30 °C, la graine de poivron lève en environ 8 jours. Les chiffres viennent du poivron."
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : 8 jours à 25 et à 30 °C pour le poivron, Capsicum annuum. Oregon State : optimum à 85 °F, soit environ 29 °C, et 8 jours à 77 et à 86 °F. Chile Pepper Institute (NMSU) : sol idéal de 80 à 85 °F, soit 27 à 29 °C, avec un tapis de chaleur si besoin, et 2 à 4 semaines de germination selon la température du sol. Les chiffres en jours viennent du poivron, une graine de piment fort peut être plus lente."
+        },
+        "sources": [
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination",
+            "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination",
+            "grade": "B"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Les autres durées sont dans « Combien de temps pour germer ? »."
+        }
+      }
+    },
+    {
+      "id": "trop-chaud",
+      "icon": "heat",
+      "figure": {
+        "value": "35",
+        "unit": "°C",
+        "label": {
+          "fr": "pas plus vite qu'à 30 °C"
+        }
+      },
+      "title": {
+        "fr": "Trop chaud, ça n'aide plus"
+      },
+      "text": {
+        "fr": "À 35 °C, une graine de poivron ne lève pas plus vite qu'à 30 °C. À 40 °C, un tableau américain donne peu ou pas de levée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si le terreau dépasse 30 °C, débranche le tapis, avec un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne pose pas un plateau fermé en plein soleil, derrière une vitre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE : 8 jours à 30 °C, 9 jours à 35 °C. Oregon State : maximum 95 °F, soit 35 °C, et peu ou pas de levée à 104 °F, soit 40 °C. Utah State : un tapis chauffant doit avoir un thermostat pour que le contenant ne devienne pas trop chaud, et un plateau couvert ne se place pas en plein soleil, à cause de l'effet de serre. Le seuil de 30 °C pour débrancher le tapis est une prudence de la page : au-delà, les mesures lues ne montrent aucun gain. Écart avec le Minnesota : son tapis vise 27 à 32 °C, ce qui dépasse le meilleur des chinense de l'écran suivant, de 24 à 27 °C."
+        },
+        "sources": [
+          {
+            "label": "INRAE ePhytia / Tropilég, fiche Poivron (2021)",
+            "url": "https://ephytia.inrae.fr/fr/C/23963/Tropileg-Poivron",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Soil temperature conditions for vegetable seed germination",
+            "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-chinense",
+      "icon": "pepper",
+      "title": {
+        "fr": "Les chinense, comme l'habanero"
+      },
+      "text": {
+        "fr": "Dans un essai sur dix piments chinense, la levée était la meilleure à 24 et 27 °C, et nulle à 39 °C. Ils peuvent mettre jusqu'à cinq semaines."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Dans l'essai, rien n'a levé de 9 à 15 °C, et la levée baissait vers 33 et 36 °C."
+          },
+          {
+            "fr": "Un autre essai, sur un seul chinense de Bolivie : à 30 °C constants, la graine ne germait pas."
+          },
+          {
+            "fr": "Un passage de 24 heures à 15 °C, ou de la lumière, l'a fait germer. Ce n'est pas une règle pour tous les piments."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Gökpınar, Balkaya et Şahin 2021 (texte entier lu, journal turc) : dix accessions de C. chinense de banque de graines, graines posées entre des papiers filtres en boîtes de Petri, onze températures constantes de 9 à 39 °C, comptage à 7 et à 14 jours. Aucune germination de 9 à 15 °C, meilleur taux à 24 et 27 °C, baisse à 33 et 36 °C, aucune à 39 °C. C'est une mesure sur papier à température constante, pas dans un terreau, et elle ne dit pas que le chinense préfère le frais : l'optimum de l'annuum vient d'autres essais. Chile Pepper Institute : jusqu'à 5 semaines pour certains chinense. Sato, Yazawa et Namiki 1984 (résumé seul) : une accession bolivienne, graines trempées, aucune germination à 30 °C constants, germination rapide après 24 heures à 15 °C sept jours après le début du trempage, environ la moitié des graines sous lumière à 30 °C, d'où la mention « graine sensible à la lumière ». Un seul piment : l'inverse du Chile Pepper Institute, pour qui la graine n'a pas besoin de lumière. Refroidir ses graines n'est pas conseillé ici : aucun essai à la maison."
+        },
+        "sources": [
+          {
+            "label": "Gökpınar, Balkaya et Şahin 2021, The Effect of Temperature on Seed Germination in Capsicum chinense Genotypes, J. Inst. Sci. Technol. 11",
+            "url": "https://doi.org/10.21597/jist.1027991",
+            "grade": "A"
+          },
+          {
+            "label": "Sato, Yazawa et Namiki 1984, Germination Characteristics of the Bolivian Pepper No. 3341 (Capsicum chinense), Environ. Control Biol. 22",
+            "url": "https://www.jstage.jst.go.jp/article/ecb1963/22/2-3/22_2-3_25/_article",
+            "grade": "A"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-autres-especes",
+      "icon": "species",
+      "title": {
+        "fr": "Les autres espèces"
+      },
+      "text": {
+        "fr": "Pour d'autres espèces de piment, comme le baccatum, le frutescens et le rocoto, on ne connaît pas d'essai de température. On dit 25 à 30 °C pour les piments en général."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pars de 25 à 30 °C, puis regarde ton godet chaque jour."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne jette pas le godet avant les délais de « Combien de temps pour germer ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucun essai de température sur C. baccatum, C. frutescens ni C. pubescens (rocoto) n'a été lu, et la page n'invente aucun chiffre. L'ouvrage de référence PROSEA écrit que les graines de Capsicum germent mieux à 25 à 30 °C : c'est un repère général, qui ne vient pas d'une mesure sur chaque espèce. L'étude du rocoto à Bogotá citée dans « Combien de temps pour germer ? » n'est pas une mesure de température."
+        },
+        "sources": [
+          {
+            "label": "PROSEA, Capsicum (Plant Resources of South-East Asia)",
+            "url": "https://uses.plantnet-project.org/en/Capsicum_(PROSEA)",
+            "grade": "B"
+          },
+          {
+            "label": "Chile Pepper Institute (NMSU), Special seed starting instructions",
+            "url": "https://cpi.nmsu.edu/chile-info/growing-chile-pages/special-seed-starting-instructions.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesurer",
+      "icon": "ruler",
+      "title": {
+        "fr": "Mesure dans le terreau"
+      },
+      "text": {
+        "fr": "Pose un thermomètre dans le terreau, pas dans l'air de la pièce. Un tapis chauffant avec thermostat garde la chaleur sous contrôle."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de brancher le tapis, loin de l'eau : voir « Sécurité électrique et eau »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne branche pas le tapis chauffant sur la minuterie de la lampe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : un tapis chauffant bon marché aide les semences de tomate et de piment, de préférence avec un thermostat qui évite la surchauffe. Université du Minnesota : ne pas brancher le tapis sur la minuterie de la lampe. Le thermomètre dans le terreau est une prudence de la page : NMSU dit que la température du sol gouverne la germination et le Minnesota que le terreau peut être plus frais que l'air, mais aucun des deux ne conseille un thermomètre. Le terreau d'un godet couvert ou chauffé peut s'écarter de l'air de la pièce, et c'est ce que mesure la sonde."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III, germination",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Chile Seed Germination as Affected by Temperature and Salinity",
+            "url": "https://pubs.nmsu.edu/research/horticulture/CTF2/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
