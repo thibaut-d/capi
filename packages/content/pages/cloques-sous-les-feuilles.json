@@ -1,0 +1,351 @@
+{
+  "id": "cloques-sous-les-feuilles",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Cloques sous les feuilles"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître l'œdème, de petites bosses sous les feuilles dues à trop d'eau, et le corriger."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action) pour l'œdème (oedema). Mot expliqué dès le premier écran : de l'eau qui s'accumule dans la feuille. Mécanisme : les racines absorbent plus vite que les feuilles ne perdent l'eau (Utah, Maryland, Delaware). Trois conditions qui favorisent, sans classement : terreau chaud et mouillé, air humide et peu brassé, peu de lumière et nuits fraîches (Maryland, Utah, Wisconsin). Désaccord montré dans les détails : UConn n'a pas vu l'eau du terreau augmenter l'œdème sur des géraniums-lierres. À distinguer des acariens et des thrips (UConn, UC IPM). Les sources parlent de serres, de choux, de tomates, avec une feuille de piment (Maryland) et des fruits de poivron (Delaware). Les bosses déjà formées restent (Maryland). L'image principale reste à générer (TODO-IMAGES)."
+  },
+  "body": [],
+  "related": [
+    "terreau-qui-reste-mouille",
+    "drainage-et-eau-stagnante",
+    "humidite-de-l-air",
+    "pas-assez-de-lumiere",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "petites-betes-sous-les-feuilles",
+    "thrips",
+    "taches-sur-les-feuilles",
+    "feuilles-jaunes",
+    "cultiver-sous-mini-serre"
+  ],
+  "tags": [
+    "diagnostic",
+    "feuilles",
+    "œdème",
+    "oedème",
+    "cloques",
+    "excès d'eau",
+    "humidité",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "De petites bosses d'abord mouillées, puis brunes et dures comme du liège, apparaissent sous les feuilles. C'est l'œdème : l'eau s'accumule dans les feuilles."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : des cloques brunes, liégeuses et comme galeuses se forment sous la feuille et se voient aussi dessus. Sa photo montre une feuille de piment. Utah State : des taches gorgées d'eau, puis des cloques, puis des excroissances liégeuses brunes ou beiges, surtout sous la feuille. Dans les cas graves, elles gagnent les tiges, les feuilles jaunissent, pendent et tombent. Wisconsin : au début, de petites cloques translucides et pleines de liquide, surtout sur les vieilles feuilles. L'œdème, écrit aussi « oedème », est un trouble de la plante, pas une maladie ni une bête. Aucune photo libre n'a été trouvée : picto."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "droplet",
+      "title": {
+        "fr": "Pourquoi ça arrive"
+      },
+      "text": {
+        "fr": "Les racines boivent plus vite que les feuilles ne rejettent l'eau, et l'eau gonfle la feuille. On l'a vu en serre, sur le chou, la tomate et le piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : l'œdème vient d'un déséquilibre d'eau quand les racines absorbent plus vite que les feuilles n'évaporent. L'eau fait gonfler puis éclater des cellules de la feuille, ce qui donne des taches mouillées puis des bosses. Maryland : même mécanisme, avec un sol très humide, des températures fraîches, un temps couvert et un air peu brassé. Delaware : sur des fruits de poivron et de piment doux, l'eau s'accumule dans le fruit et rompt la peau, laissant bosses et cicatrices. La liste d'Utah cite le chou, la tomate et d'autres, sans piment : les feuilles de piment viennent de la photo du Maryland."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Delaware, Edema (oedema) in vegetables (2020)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=15646",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde bien avant de conclure"
+      },
+      "text": {
+        "fr": "Prends une loupe et regarde sous les feuilles. De minuscules bêtes peuvent faire des dégâts qui ressemblent à l'œdème."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Bosses liégeuses sous les feuilles, aucune bête à la loupe : œdème possible"
+          },
+          {
+            "fr": "Petits points clairs et fils fins sous les feuilles : acariens, voir « Petites bêtes sous les feuilles »"
+          },
+          {
+            "fr": "Cicatrices argentées, pousses tordues : thrips, voir la page « Thrips »"
+          },
+          {
+            "fr": "Taches rondes brunes, avec un bord plus foncé : voir « Taches sur les feuilles »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : l'œdème peut être pris pour une maladie ou une galle d'insecte. Sur des géraniums-lierres, des acariens donnent des symptômes comme l'œdème et des thrips laissent des cicatrices blanches et des feuilles déformées. Une loupe grossissant 10 à 20 fois permet de voir les acariens sous la feuille. UC IPM (acariens) : fins points clairs, puis bronzage, fils sous les feuilles. Wisconsin : en regardant la feuille à contre-jour, l'œdème paraît plus clair que le reste."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension, Non-infectious plant disorders: oedema and intumescences (Pundt)",
+            "url": "https://extension.uconn.edu/?p=16237",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Spider mites",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. Plusieurs causes peuvent agir ensemble."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "L'eau. Le terreau reste-t-il chaud et mouillé, avec de l'eau dans la soucoupe ?"
+          },
+          {
+            "fr": "L'air. Est-il humide, peu brassé, avec des plants serrés ?"
+          },
+          {
+            "fr": "La lumière et la fraîcheur. Ciel couvert, lumière faible, nuits fraîches ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : l'excès d'arrosage, l'humidité de l'air et la faible lumière favorisent l'œdème. Maryland : excès d'humidité du sol avec fraîcheur, temps couvert et mauvaise circulation de l'air. Wisconsin : sol chaud et humide, forte humidité de l'air, faible lumière, air frais, mauvaise ventilation. Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Désaccord : UConn rapporte qu'une forte teneur en eau du terreau n'a pas augmenté l'œdème sur quatre variétés de géraniums-lierres en serre. La part de l'eau du terreau n'est donc pas établie pour toutes les plantes."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Non-infectious plant disorders: oedema and intumescences (Pundt)",
+            "url": "https://extension.uconn.edu/?p=16237",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si c'est l'eau"
+      },
+      "text": {
+        "fr": "Arrose moins quand le temps est couvert et frais. Laisse sécher les 5 premiers centimètres du terreau entre deux arrosages."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose le matin, pour que le terreau s'égoutte avant la nuit"
+          },
+          {
+            "fr": "Vide la soucoupe 30 minutes après l'arrosage"
+          }
+        ],
+        "dont": []
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : laisser sécher les 2 premiers pouces (environ 5 cm) de terreau entre deux arrosages, à propos des légumes et des tomates en conteneur. Utah State : éviter l'excès d'arrosage, surtout par temps frais. Wisconsin (plantes d'appartement et de serre) : arroser le matin pour que le terreau soit drainé à la tombée de la nuit, vider l'eau des soucoupes 30 minutes après l'arrosage, utiliser un terreau qui draine bien. Delaware : limiter l'arrosage par temps couvert et humide. Ces conseils viennent de serres et de légumes, pas d'un piment en pot. Voir « Quand arroser » et « Le test du doigt »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Delaware, Edema (oedema) in vegetables (2020)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=15646",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-air",
+      "icon": "plant",
+      "title": {
+        "fr": "Si l'air est trop humide"
+      },
+      "text": {
+        "fr": "Écarte les plants pour que l'air circule entre les feuilles. Aère la pièce, la serre ou la mini-serre."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : espacer davantage les plants et augmenter la ventilation pour réduire l'humidité, en visant moins de 70 % d'humidité relative en hiver dans une serre. Maryland : espacer les plants pour une bonne circulation de l'air. Wisconsin : espacer les plants et brasser l'air. Le seuil de 70 % vient des serres, il n'est pas testé pour un piment dans une pièce : voir « L'humidité de l'air » et « Cultiver sous mini-serre »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Si la lumière manque"
+      },
+      "text": {
+        "fr": "Mets la plante à un endroit plus lumineux. Une pièce un peu moins fraîche, la nuit, aide aussi."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : augmenter l'exposition à la lumière du soleil aide. Wisconsin : augmenter la lumière et la température de l'air aide la plante à perdre l'eau normalement. Ces deux pages ne donnent pas de chiffre. « Un peu moins fraîche » est la lecture prudente de cette page : aucune température n'est donnée. Voir « Pas assez de lumière »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-bosses-restent",
+      "icon": "leaf",
+      "title": {
+        "fr": "Et les bosses déjà là ?"
+      },
+      "text": {
+        "fr": "Les bosses déjà formées restent sur la feuille, mais la plante s'en remet souvent. Si les feuilles jaunissent et tombent, demande un avis à une pépinière."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : l'œdème cesse de se développer quand le temps change, mais les taches existantes restent. Utah State : les plantes atteintes se rétablissent souvent quand les conditions redeviennent favorables, et en cas d'atteinte durable les feuilles jaunissent, pendent et tombent, la plante devenant grêle. Wisconsin : l'œdème n'est en général pas mortel, mais il enlaidit. UConn : dans les cas graves, chute de feuilles et croissance déformée. Demander un avis dit à qui s'adresser, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Small blisters or edema on vegetable leaves",
+            "url": "https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Edema (Veg IPM note)",
+            "url": "https://extension.usu.edu/pests/ipm/notes_ag/veg-edema",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
+            "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Non-infectious plant disorders: oedema and intumescences (Pundt)",
+            "url": "https://extension.uconn.edu/?p=16237",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

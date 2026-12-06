@@ -1,0 +1,279 @@
+{
+  "id": "fruits-deformes",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Fruits déformés"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras repérer pourquoi un fruit pousse de travers et quoi vérifier avant d'agir."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action). Quatre causes dans l'ordre de contrôle, sans classement par fréquence : manque de place (UGA), pollinisation ratée avec grand froid ou grande chaleur (UGA, Maryland), insectes minuscules dont les thrips (UC IPM, page générale, piment non décrit), virus (Minnesota, Texas A&M sur la tomate). Une forme pointue ou aplatie peut aussi venir de la variété (UGA, poivron doux). Les sources parlent du poivron doux en culture, de légumes du jardin et de plantes en général : rien n'est testé sur le piment en pot. Aucun soin pour un fruit déjà déformé. L'image principale reste à générer (TODO-IMAGES). La photo du virus montre des feuilles de poivron marbrées, pas un fruit."
+  },
+  "body": [],
+  "related": [
+    "polliniser-a-la-main",
+    "fleur-fecondee-ou-fleur-perdue",
+    "des-fleurs-mais-pas-de-fruits",
+    "stress-du-a-la-chaleur",
+    "stress-du-au-froid",
+    "thrips",
+    "petites-betes-sous-les-feuilles",
+    "feuilles-tordues",
+    "tuteurage",
+    "pollinisation",
+    "fruits-fendus"
+  ],
+  "tags": [
+    "diagnostic",
+    "fruit",
+    "forme",
+    "pollinisation",
+    "thrips",
+    "virus",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Le fruit pousse aplati, pointu, bosselé ou de travers. Plusieurs causes sont possibles, et on les cherche une à une."
+      },
+      "details": {
+        "text": {
+          "fr": "UGA (poivron doux, guide pour producteurs) décrit trois formes. Le fruit aplati, appelé « pancaking », serait lié à une pollinisation incomplète, plus fréquente par grand chaud ou grand froid, et donne moins de graines. Le fruit pointu, à trois lobes, dépend en partie de la variété. Le fruit mal formé vient souvent du manque de place ou d'une mauvaise pollinisation. Aucune photo libre d'un piment déformé n'a été trouvée : l'écran montre un picto."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-forme",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde la forme et autour"
+      },
+      "text": {
+        "fr": "Compare ton fruit avec ces repères. Regarde aussi les feuilles, les fleurs et la peau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fruit aplati, avec peu de graines dedans : le pollen a peut-être mal passé"
+          },
+          {
+            "fr": "Bosses ou creux là où le fruit touche une tige ou un autre fruit : manque de place"
+          },
+          {
+            "fr": "Cicatrices argentées ou brunes sur la peau, bouts de pousses tordus : insectes possibles"
+          },
+          {
+            "fr": "Feuilles marbrées de deux verts, bosses sur le fruit : un virus est possible"
+          },
+          {
+            "fr": "Fruit pointu, sans autre signe : cela peut venir de la variété"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : le fruit aplati a moins de graines, le fruit pointu a souvent trois lobes et certaines variétés y sont plus sujettes, les bosses et creux viennent du contact avec une tige ou un autre fruit. UC IPM (thrips) : cicatrices brunes ou argentées, crottes en points noirs, bouts de pousses tordus ou morts. Université du Minnesota : une forte infection par un virus donne des motifs sur les feuilles et des déformations et décolorations du fruit. UGA parle du poivron doux en culture, UC IPM de plantes en général : le piment en pot n'est testé par aucune. Aucune source lue ne donne la fréquence de ces causes."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Thrips",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute ni engrais ni produit avant d'avoir fait les points 1 à 3."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "La place. Le fruit touche-t-il une tige, une branche ou un autre fruit ?"
+          },
+          {
+            "fr": "La pollinisation, c'est le pollen qui passe dans la fleur. Y a-t-il eu un grand froid ou une grande chaleur ?"
+          },
+          {
+            "fr": "Les insectes. Vois-tu des cicatrices argentées ou des pousses tordues ?"
+          },
+          {
+            "fr": "Le virus. Les feuilles sont-elles marbrées de vert clair et de vert foncé ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité du contrôle : aucune source lue ne classe ces causes par fréquence. Le froid et la chaleur sont rangés avec la pollinisation parce que UGA et l'Université du Maryland relient les extrêmes de température à une pollinisation ou une nouaison mauvaises. Ne rien ajouter avant d'avoir regardé est une prudence de cette page : aucune des sources lues ne relie la forme du fruit à un manque d'engrais."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-place",
+      "icon": "ruler",
+      "title": {
+        "fr": "Si le fruit manque de place"
+      },
+      "text": {
+        "fr": "Un fruit serré contre une tige ou un autre fruit prend leur forme. Pour les prochains, un plant plus grand laisse plus de place."
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : l'une des causes les plus fréquentes du fruit mal formé est le manque de place, quand le premier fruit grandit dans la fourche et se creuse contre les tiges. Des fruits qui poussent l'un contre l'autre ont des côtés plats. Un palissage très serré peut aussi les entasser. Un plus grand plant ou des variétés à tiges de fruit plus longues limitent le problème. « L'une des plus fréquentes » est l'avis de l'auteur, sans chiffre : cette page ne classe rien. Aucune source lue ne soigne un fruit déjà marqué. Voir « Tuteurage » pour ne pas trop serrer les tiges."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-la-pollinisation",
+      "icon": "flower",
+      "title": {
+        "fr": "Si le pollen a mal passé"
+      },
+      "text": {
+        "fr": "Un fruit aplati peut venir d'un pollen mal passé, surtout par grand froid ou grande chaleur. Quand il fait très chaud, de l'ombre en fin d'après-midi aide."
+      },
+      "details": {
+        "text": {
+          "fr": "UGA : le fruit aplati serait causé par une pollinisation incomplète, plus fréquente par des températures extrêmes, chaudes ou froides. Une pollinisation incomplète donne moins de graines, donc un fruit mal développé. Certaines variétés y sont plus sujettes. L'Université du Maryland recommande, pour la nouaison du poivron et de la tomate, une ombre de fin d'après-midi et de protéger du vent. Elle parle de chute des fleurs et de mauvaise nouaison, pas de forme : conseil repris par prudence. Aucune source lue ne soigne un fruit déjà aplati. Les pages « Polliniser à la main », « Stress dû au froid » et « Stress dû à la chaleur » vont plus loin."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Poor blossom and fruit set in vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-insectes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Si ce sont des insectes"
+      },
+      "text": {
+        "fr": "Des insectes minuscules, les thrips, peuvent marquer et tordre fruits et pousses. Un produit ne répare pas ce qui est déjà abîmé."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Secoue une fleur ou une feuille au-dessus de papier blanc pour voir les insectes"
+          },
+          {
+            "fr": "Retire les parties très abîmées"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'utilise aucun produit avant d'avoir vu les insectes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (thrips, page sur les plantes en général, sans description sur le piment) : les thrips mesurent moins de 1/20 de pouce (environ 1 mm), blessent les tissus et laissent cicatrices brunes ou argentées et pousses tordues. Vérifier leur présence avant d'agir : secouer feuilles ou fleurs sur du papier blanc, ou poser des pièges collants bleus ou jaunes. Éviter l'excès d'arrosage et d'azote, retirer les parties abîmées, protéger les petits plants par un voile. Les produits (huiles, savons, pyréthrines, spinosad) ne restaurent pas les tissus abîmés et agissent mal seuls : ils ne sont pas détaillés ici, aucune dose n'est donnée. Voir « Thrips » et « Petites bêtes sous les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Thrips",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-virus",
+      "icon": "shield",
+      "image": "guide/plant-doctor/fruits-deformes/virus-sur-poivron.webp",
+      "title": {
+        "fr": "Si c'est un virus"
+      },
+      "text": {
+        "fr": "Un virus est un microbe qui abîme feuilles et fruits, et on ne peut pas le soigner. Si c'est sûr, on retire le plant, après l'avis d'une pépinière."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : une forte infection par un virus cause des motifs sur les feuilles, des bosses, des décolorations et des déformations du fruit. Les virus ne se guérissent pas, et la page conseille de retirer les plants atteints. Texas A&M (sur la tomate) : confirmer un virus demande un échantillon envoyé à un laboratoire, et conseille d'arracher et de jeter les plants malades. Demander l'avis d'une pépinière avant d'arracher est une prudence de cette page : plusieurs causes déforment un fruit. Photo : un plant de poivron aux feuilles marbrées et gaufrées, décrit par l'auteur comme atteint du virus de la maladie bronzée de la tomate (Carlos Gonzalez, CC BY-SA 3.0). Elle montre des feuilles, pas un fruit."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, File:Pepper infected with tomato spotted wilt virus.jpg (Carlos Gonzalez, photo recadrée, CC BY-SA 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Pepper_infected_with_tomato_spotted_wilt_virus.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "coup-de-soleil-sur-les-fruits",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Coup de soleil sur les fruits"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un fruit brûlé par le soleil, le distinguer d'un fruit noir au bout et protéger les suivants."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action) pour le coup de soleil du fruit. Dit clairement : zone claire, creuse, molle puis beige et papier, sur le côté exposé (NMSU H-249, Maryland). Départage de la pourriture apicale par la place de la tache (NMSU), renvoi à « Fruit noir au bout ». Trois causes dans l'ordre de contrôle, sans classement par fréquence : feuilles perdues (Maryland, NMSU), fruit soudain à nu (NMSU, UGA), soleil fort d'un coup (Maryland feuilles, renvoi « Acclimater au soleil »). Le fruit brûlé se retire (Maryland). Les sources parlent du poivron et du piment au jardin ou en champ : rien n'est testé en pot. La photo est un poivron rouge sur le plant (Bugwood, CC BY 3.0)."
+  },
+  "body": [],
+  "related": [
+    "fruit-noir-au-bout",
+    "acclimater-au-soleil",
+    "endurcir-un-plant",
+    "stress-du-a-la-chaleur",
+    "trop-de-lumiere",
+    "tuteurage",
+    "petites-betes-sous-les-feuilles",
+    "feuilles-molles-qui-tombent"
+  ],
+  "tags": [
+    "diagnostic",
+    "fruit",
+    "coup de soleil",
+    "soleil",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "image": "guide/stress-du-a-la-chaleur/coup-de-soleil.webp",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Une zone claire, molle et un peu creuse marque un côté du fruit. Elle devient beige et sèche, comme du papier."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (H-249) : la zone touchée est claire, enfoncée, molle et ridée, puis elle devient d'un blanc beige à l'aspect de papier. Une peau brûlée peut ensuite être attaquée par des champignons et des bactéries, ce qui abîme encore le fruit. Université du Maryland : de grandes zones claires et cloquées se forment sur les côtés du fruit tournés vers le soleil. UGA (poivron doux) : le coup de soleil peut apparaître sur n'importe quelle partie du fruit. Photo : un poivron rouge sur le plant (Don Ferrin, LSU AgCenter, Bugwood.org, CC BY 3.0)."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Sunscald of vegetables",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, File:5411486-PPT-Suncald on exposed bell pepper fruit.jpg (Don Ferrin, LSU AgCenter, Bugwood.org, CC BY 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:5411486-PPT-Suncald_on_exposed_bell_pepper_fruit.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-ou",
+      "icon": "magnifier",
+      "comparison": [
+        {
+          "image": "guide/stress-du-a-la-chaleur/coup-de-soleil.webp",
+          "label": {
+            "fr": "Tache sur le côté",
+            "en": "Spot on the side"
+          }
+        },
+        {
+          "image": "guide/plant-doctor/fruit-noir-au-bout/tache-au-bout.webp",
+          "label": {
+            "fr": "Tache au bout",
+            "en": "Spot at the tip"
+          }
+        }
+      ],
+      "title": {
+        "fr": "Regarde où est la tache"
+      },
+      "text": {
+        "fr": "Le coup de soleil se trouve du côté du fruit tourné vers le soleil. Une tache au bout, à l'opposé de la tige, est un autre problème."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Zone claire, molle, du côté du soleil, qui devient papier beige : coup de soleil"
+          },
+          {
+            "fr": "Tache brune au bout opposé à la tige : fruit noir au bout, voir cette page"
+          },
+          {
+            "fr": "Peau juste brunie, sans creux : un simple bronzage, moins grave"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU (H-249) : le coup de soleil n'apparaît que sur le côté du fruit exposé. La pourriture apicale peut se former sur une zone exposée ou non, mais toujours près de l'extrémité florale du fruit. UGA (poivron doux) : le « suntan » est un brunissement de la peau dû au soleil, moins grave qu'un coup de soleil, et les mêmes gestes s'appliquent. UGA ajoute que le coup de soleil peut apparaître sur toute partie du fruit : le côté exposé est donc le repère le plus courant, pas une règle absolue."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. Ne traite rien avant d'avoir fait les points 1 à 3."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Les feuilles. Le plant a-t-il perdu des feuilles, à cause de bêtes ou d'une maladie ?"
+          },
+          {
+            "fr": "La place du fruit. Le plant a-t-il penché, laissant un fruit à nu d'un coup ?"
+          },
+          {
+            "fr": "Le soleil. Un plant jamais habitué au soleil, ou une très forte chaleur d'un coup ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Université du Maryland : le coup de soleil est le plus fréquent sur les plants qui ont perdu du feuillage à cause d'insectes ou de maladies. NMSU : il survient souvent quand un fruit resté à l'ombre est soudain exposé, et la perte de feuilles ou un flétrissement long dus à des maladies y contribuent. Université du Maryland (feuilles) : des plants sortis directement d'une serre ou d'un intérieur ne sont pas prêts pour les UV, et même un plant installé peut brûler pendant une canicule."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Sunscald of vegetables",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Sunscald on vegetable leaves (2024)",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Si les feuilles sont tombées"
+      },
+      "text": {
+        "fr": "Cherche pourquoi les feuilles tombent : bêtes, maladie ou manque d'eau. Un plant bien feuillu protège ses fruits du soleil."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : prévenir le coup de soleil demande des plants sains, bien couverts de feuilles, et de traiter les problèmes d'insectes et de maladies avant qu'ils dégarnissent le plant. NMSU : l'oïdium, la tache bactérienne, le phytophthora, la verticilliose et les nématodes à galles peuvent dégarnir le plant ou le faire flétrir longtemps, ce qui favorise le coup de soleil. Les pages « Petites bêtes sous les feuilles » et « Feuilles molles qui tombent » aident à chercher la cause."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Sunscald of vegetables",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-fruit-a-nu",
+      "icon": "plant",
+      "title": {
+        "fr": "Si le fruit est à nu"
+      },
+      "text": {
+        "fr": "Garde le plant droit, avec un tuteur s'il penche. Par prudence, ne coupe pas les feuilles qui ombragent les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "UGA (poivron doux en culture) : attacher et tuteurer les plants pour qu'ils ne versent pas, ce qui exposerait les fruits, réduit le coup de soleil. Un plus grand feuillage protège aussi. NMSU : le dégât survient souvent quand un fruit à l'ombre est exposé d'un coup. Ne pas couper les feuilles autour des fruits est une prudence de cette page, déduite de ces textes : aucune source lue ne teste l'effeuillage sur le piment. La page « Tuteurage » explique comment tenir un plant."
+        },
+        "sources": [
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-soleil",
+      "icon": "sun",
+      "title": {
+        "fr": "Si le soleil brûle d'un coup"
+      },
+      "text": {
+        "fr": "Un plant élevé dedans brûle vite : habitue-le au soleil peu à peu. Une grosse chaleur peut brûler même un plant installé."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland (feuilles de légumes) : des plants sortis tout droit d'une serre ne sont pas prêts pour le rayonnement et la chaleur du plein air, et la peau des feuilles sèche vite. Même des cultures installées brûlent parfois pendant une canicule, que la page définit comme trois jours de suite à 90 °F (32 °C) ou plus. Habituer les plants auparavant évite le coup de soleil. Cette page parle des feuilles : appliquer la même logique aux fruits est une déduction, pas un essai. NMSU : le feuillage peut aussi brûler quand un soleil intense s'ajoute à de fortes températures. Voir « Acclimater au soleil » et « Endurcir un plant »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Sunscald on vegetable leaves (2024)",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetable-leaves",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-fruit-abime",
+      "icon": "shield",
+      "title": {
+        "fr": "Si le fruit est déjà brûlé"
+      },
+      "text": {
+        "fr": "Retire le fruit abîmé : on ne connaît pas de soin pour la peau brûlée. Elle peut pourrir ensuite, donc ne le mange pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland : retirer tout de suite les fruits touchés, car un fruit brûlé n'est plus comestible selon la page. NMSU et UGA : la peau brûlée peut être envahie par des champignons et des bactéries, qui font pourrir le fruit. Aucune source lue ne propose de soigner la zone brûlée. Le reste du plant n'est pas touché par ce dégât."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Sunscald of vegetables",
+            "url": "https://extension.umd.edu/resource/sunscald-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress",
+            "url": "https://pubs.nmsu.edu/_h/H249.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UGA Extension, C 1306, What's wrong with my pepper? Common defects of bell peppers explained",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -339,3 +339,59 @@ Droits : inspiration seule, faits reformulés. « WebFetch » = page ouverte par
 - Racines : la couleur seule ne tranche pas selon les sources lues ; la fermeté et les bouts blancs viennent d'arbres et d'arbustes (Penn State) et d'un vendeur (niveau D) ; NC State dit au contraire que les racines saines sont toujours blanches. Aucune source de niveau B lue ne dit si de l'eau colorée tache des racines saines.
 - Cochenilles : aucun geste sans produit lu ; le texte renvoie à un avis de pépinière.
 - Seuils en pouces et en °F convertis à l'arrondi dans les textes ; aucun nom de mois.
+
+## Pages 23 à 26 (2026-12-06) : `coup-de-soleil-sur-les-fruits`, `fruits-deformes`, `cloques-sous-les-feuilles`, `choc-apres-rempotage`
+
+Droits : inspiration seule, faits reformulés. Pages ouvertes et lues le 2026-12-06 par `fetch` direct, texte extrait dans `tmp/pd2/` (« lue » = texte complet relu). Aucune source lue ne chiffre la fréquence des causes : les ordres de vérification suivent la facilité du contrôle.
+
+### Lues, `coup-de-soleil-sur-les-fruits`
+
+- [Université du Maryland, Sunscald of vegetables](https://extension.umd.edu/resource/sunscald-vegetables) — **B** · lue (`tmp/pd2/umd-sunscald-veg.txt`) · poivron et autres ; grandes zones claires cloquées du côté du soleil ; plus fréquent sur plants qui ont perdu des feuilles ; fruit inconsommable ; retirer les fruits atteints, plants sains et feuillus.
+- [Université du Maryland, Sunscald on vegetable leaves](https://extension.umd.edu/resource/sunscald-vegetable-leaves) — **B** · lue (`tmp/pd2/umd-sunscald-leaves.txt`) · feuilles : plants sortis de serre mal préparés, canicule (3 jours à 90 °F ou plus), endurcir évite le dégât. Page sur les feuilles : appliquée aux fruits par déduction, dit dans les détails.
+- [NMSU, Guide H-249](https://pubs.nmsu.edu/_h/H249.pdf) — **B** · copie `tmp/climat/nmsu-h249.txt` relue : coup de soleil du côté exposé, souvent fruit d'abord à l'ombre soudain exposé, défoliation et flétrissement dus à des maladies, zone claire enfoncée molle ridée puis papier, champignons secondaires, confusion avec la pourriture apicale.
+- [UGA Extension, C 1306, Common defects of bell peppers](https://fieldreport.caes.uga.edu/publications/C1306/common-defects-of-bell-peppers-explained/) — **B** · lue (`tmp/pd2/uga-c1306.txt`) · poivron doux en culture : coup de soleil sur toute partie du fruit, tuteurage et grand feuillage, « suntan » moins grave, variétés. Kaolin et produits à base de calcium cités par la page : non repris (aucune dose, produit non détaillé).
+- Photo : [Wikimedia Commons, File:5411486-PPT-Suncald on exposed bell pepper fruit.jpg](https://commons.wikimedia.org/wiki/File:5411486-PPT-Suncald_on_exposed_bell_pepper_fruit.jpg) — Don Ferrin, LSU AgCenter, Bugwood.org · **CC BY 3.0** · déjà au manifeste (`guide/stress-du-a-la-chaleur/coup-de-soleil.webp`), réutilisée.
+
+### Lues, `fruits-deformes`
+
+- UGA C 1306 (voir plus haut) : aplatissement (« pancaking »), fruit pointu, fruit mal formé par manque de place ou mauvaise pollinisation, variétés.
+- [Université du Maryland, Poor blossom and fruit set in vegetables](https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables) — **B** · copie `tmp/debutants/` relue : extrêmes de température, ombre de fin d'après-midi, protection du vent ; parle de chute de fleurs et de nouaison, pas de forme du fruit.
+- [UC IPM, Thrips](https://ipm.ucanr.edu/home-and-landscape/thrips/) — **B** · lue (`tmp/pd2/uc-thrips.txt`) · page générale (arbres, ornementales), piment non décrit ; cicatrices, déformation, papier blanc, pièges collants, produits sans restauration des tissus.
+- [Université du Minnesota, Growing peppers in home gardens](https://extension.umn.edu/vegetables/growing-peppers) — **B** · 403 en direct aujourd'hui ; copie lue le 2026-12 dans `tmp/pd2/umn-growing-peppers.txt` (copie de `tmp/cu/`) : virus, motifs sur feuilles, bosses et déformations du fruit, pas de remède, retirer les plants.
+- Texas A&M E-626 (voir pages 4 à 6) : virus, échantillon de laboratoire, arracher ; page sur la tomate.
+- Photo : [Wikimedia Commons, File:Pepper infected with tomato spotted wilt virus.jpg](https://commons.wikimedia.org/wiki/File:Pepper_infected_with_tomato_spotted_wilt_virus.jpg) — Carlos Gonzalez · **CC BY-SA 3.0** (licence et auteur lus via l'API Commons ; image ouverte et vérifiée à l'écran) · feuilles marbrées d'un plant de poivron décrit comme atteint du TSWV, recadrée en 4:3. Elle montre des feuilles, pas un fruit : dit dans l'écran.
+
+### Lues, `cloques-sous-les-feuilles`
+
+- [Université du Maryland, Small blisters or edema on vegetable leaves](https://extension.umd.edu/resource/small-blisters-or-edema-vegetable-leaves) — **B** · lue (`tmp/pd2/umd-edema.txt`) · mécanisme, cloques liégeuses, légende de photo « feuille de piment », arroser quand les 2 premiers pouces sont secs, taches existantes qui restent.
+- [Utah State University Extension, Edema](https://extension.usu.edu/pests/ipm/notes_ag/veg-edema) — **B** · lue (`tmp/pd2/usu-edema.txt`) · hôtes (chou, tomate, courges… pas de piment), mécanisme, symptômes, moins de 70 % d'humidité en serre l'hiver, espacement, lumière.
+- [Université du Delaware, Edema (Oedema) in vegetables](https://sites.udel.edu/weeklycropupdate/?p=15646) — **B** · lue (`tmp/pd2/udel-edema.txt`) · œdème sur fruits de poivron et de piment banane, limiter l'irrigation par temps couvert et humide.
+- [Université du Wisconsin, Edema](https://hort.extension.wisc.edu/articles/edema/) — **B** · lue (`tmp/pd2/wisc-edema.txt`) · cloques sous les vieilles feuilles, arroser le matin, soucoupes, aération ; plantes d'appartement et de serre.
+- [UConn Extension, Oedema and intumescences](https://extension.uconn.edu/?p=16237) — **B** · lue (`tmp/pd2/uconn-edema.txt`) · confusion avec acariens et thrips, loupe ; désaccord : l'eau du terreau n'a pas augmenté l'œdème sur géraniums-lierres (Kansas State). Géraniums, serres commerciales.
+- UC IPM spider mites : voir pages 1 à 3.
+- Pas de photo libre trouvée (Commons : aucun fichier sur l'œdème du piment) : picto, entrée `Statut: todo` dans `TODO-IMAGES.md`.
+
+### Lues, `choc-apres-rempotage`
+
+- [Cornell, Horticulture Section, Avoid transplant shock](https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock) — **C** (billet de professeur) · lue (`tmp/pd2/cornell-shock.txt`) · mécanisme, endurcir, et essai personnel où des plants non endurcis ont repris en une semaine aussi vite que les endurcis (champ, tomate et piment, plus de 90 °F).
+- [Rutgers, Hot dry weather and transplant death](https://plant-pest-advisory.rutgers.edu/hot-dry-weather-and-transplant-death) — **B** · lue (`tmp/pd2/rutgers-shock.txt`) · plants de piment non endurcis, tige blanchie.
+- [Université du Delaware, Transplant losses](https://sites.udel.edu/weeklycropupdate/?p=7964) — **B** · lue (`tmp/pd2/udel-losses.txt`) · choc plus fréquent par froid et vent, nuits sous 50 °F, causes (endurcissement, racines, manipulation, engrais).
+- [Université du Maryland, Planting vegetable transplants](https://extension.umd.edu/resource/planting-vegetable-transplants) — **B** · lue (`tmp/pd2/umd-transplants.txt`) · jour couvert et sans vent, eau avant, rentrer la nuit sous 50 °F pendant l'endurcissement.
+- [University of Illinois Extension, Tips for repotting houseplants](https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants) — **C** (billet) · lue (`tmp/pd2/il-repot.txt`) · rempoter dérange les racines, la plante peut flétrir puis reprendre avec temps, eau, lumière.
+- [NParks, GardeningSG, Transplanting shock](https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/) — **B** · lue (`tmp/pd2/nparks-shock.txt`) · jardin tropical : vieilles feuilles qui jaunissent, eau chaque jour une semaine, engrais après deux semaines. Conseils d'eau et d'engrais non repris, dit dans les détails.
+- Reprise : Université du Maryland, Houseplant dieback (excès d'eau).
+- Pas de photo libre trouvée : picto, entrée `Statut: todo` dans `TODO-IMAGES.md`.
+
+### Tentés sans succès (pages 23 à 26)
+
+- `https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/edema-intumescence` — 403 : non lue, non citée.
+- `https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/fruitdistorted.html` et `https://extension.umd.edu/resource/edema-houseplants` — 404.
+- `https://www.canr.msu.edu/news/hardening-off-vegetable-transplants-is-easy` — page vide (84 caractères) : non lue, non citée.
+- Vues seulement dans des résultats de recherche, ni ouvertes ni citées : Stylist, Gardening Know How, Epic Gardening, Sandia Seed, Alibaba, UVM, Cornell (guide du poivron).
+
+### Limites (pages 23 à 26)
+
+- Coup de soleil : les sources parlent du poivron et du piment en champ ; rien n'est testé en pot. Le conseil de ne pas couper les feuilles autour du fruit est une prudence de la page.
+- Fruits déformés : UGA décrit le poivron doux commercial ; UC IPM les thrips en général ; aucune source ne chiffre la fréquence ni ne soigne un fruit déjà déformé.
+- Œdème : sources de serre et de légumes (chou, tomate, géranium), avec une feuille de piment (Maryland) et des fruits (Delaware). Seuil de 70 % : serre, hiver.
+- Choc : jardin, champ, plantes d'appartement ; un seul essai chiffré (Cornell, une semaine). Seuils en °F convertis à l'arrondi, aucun nom de mois.

@@ -1,0 +1,367 @@
+{
+  "id": "choc-apres-rempotage",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": {
+    "fr": "Choc après un rempotage"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître le choc de transplantation et aider un plant mou après un rempotage ou une sortie dehors."
+  },
+  "brief": {
+    "fr": "Page de Plant Doctor (action) pour le choc de transplantation. Quatre causes dans l'ordre de contrôle, sans classement : soleil et vent, froid, racines abîmées, eau (Cornell, Rutgers, Maryland, Delaware, Illinois). Désaccord montré : Cornell n'a pas vu les plants endurcis repartir plus vite dans un essai de jardin sur tomate et piment, alors que les autres guides conseillent d'endurcir. NParks (jardin tropical) conseille de l'eau chaque jour pendant une semaine puis de l'engrais : non repris, en contradiction avec la prudence sur l'eau et l'engrais. La plupart des sources parlent de plants de jardin ou de plantes d'appartement : rien n'est testé sur le piment en pot. Renvois : « Rempoter sans stresser la plante », « Endurcir un plant », « Feuilles molles qui tombent ». L'image principale reste à générer (TODO-IMAGES)."
+  },
+  "body": [],
+  "related": [
+    "rempoter-sans-stresser-la-plante",
+    "endurcir-un-plant",
+    "feuilles-molles-qui-tombent",
+    "acclimater-au-soleil",
+    "acclimater-au-vent",
+    "quand-sortir-les-plants",
+    "stress-du-au-froid",
+    "racines-a-l-etroit",
+    "quand-arroser",
+    "le-test-du-doigt",
+    "rempotage"
+  ],
+  "tags": [
+    "diagnostic",
+    "plant entier",
+    "choc de transplantation",
+    "rempotage",
+    "feuilles molles",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Ce que tu vois"
+      },
+      "text": {
+        "fr": "Après un rempotage ou une sortie dehors, les feuilles pendent, molles. C'est souvent le choc de transplantation : la plante a été déplacée et doit se réinstaller."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : après un changement de milieu, le plant ferme ses pores, ralentit sa croissance, ses feuilles peuvent jaunir, brunir ou blanchir. Il repart ensuite avec de nouvelles pousses, avec un retard de croissance. Université de l'Illinois (plantes d'appartement) : après un rempotage, une plante peut flétrir ou perdre des feuilles, puis reprendre avec du temps, de l'eau et de la lumière. NParks : les vieilles feuilles peuvent jaunir et tomber, sans toucher les nouvelles. Delaware : le choc est plus fréquent par temps froid et venteux ou quand les nuits passent sous 50 °F (10 °C). Une plante molle n'a pas toujours soif : voir « Feuilles molles qui tombent »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "C"
+          },
+          {
+            "label": "University of Illinois Extension, Tips for repotting houseplants (2018)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants",
+            "grade": "C"
+          },
+          {
+            "label": "NParks (Singapour), GardeningSG, Transplanting shock",
+            "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Delaware, Transplant losses",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=7964",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde ce qui a changé"
+      },
+      "text": {
+        "fr": "Le choc vient d'un changement récent. Cherche ce qui a changé pour la plante."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Rempotée il y a peu : les racines ont été dérangées"
+          },
+          {
+            "fr": "Sortie dehors, soleil ou vent fort : feuilles blanchies ou brunes"
+          },
+          {
+            "fr": "Nuits fraîches depuis la sortie : le froid freine la plante"
+          },
+          {
+            "fr": "Terreau détrempé, feuilles molles : trop d'eau possible, voir « Feuilles molles qui tombent »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : en plein soleil, la fine cuticule du plant élevé à l'abri ne le protège pas, les feuilles peuvent surchauffer, jaunir, brunir ou blanchir. Rutgers : des plants de piment non endurcis, posés sur sol nu, ont montré une tige blanchie par le soleil. Delaware : le choc dépend aussi de racines serrées, d'un plant trop jeune ou d'une manipulation brutale. Illinois : le rempotage dérange les racines, surtout si l'on défait la motte. Aucune source lue ne classe ces causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers, Hot dry weather and transplant death",
+            "url": "https://plant-pest-advisory.rutgers.edu/hot-dry-weather-and-transplant-death",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Delaware, Transplant losses",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=7964",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Tips for repotting houseplants (2018)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie dans cet ordre"
+      },
+      "text": {
+        "fr": "Du plus simple à contrôler au plus compliqué. N'ajoute pas d'engrais avant d'avoir fait les points 1 à 3."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Le soleil et le vent. La plante vient-elle de sortir, sans habitude ?"
+          },
+          {
+            "fr": "Le froid. Les nuits ont-elles été fraîches depuis la sortie ?"
+          },
+          {
+            "fr": "Les racines. Ont-elles été tirées, coupées ou tassées au rempotage ?"
+          },
+          {
+            "fr": "L'eau. Le terreau est-il trempé, ou sec jusqu'au fond ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "L'ordre suit la facilité du contrôle : aucune source lue ne classe ces causes par fréquence. Ne pas ajouter d'engrais est une prudence de cette page : Delaware cite l'excès d'engrais parmi les risques de perte après transplantation, et Cornell conseille de ne pas fertiliser pendant l'endurcissement."
+        },
+        "sources": [
+          {
+            "label": "Université du Delaware, Transplant losses",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=7964",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-soleil",
+      "icon": "sun",
+      "title": {
+        "fr": "Soleil et vent trop forts"
+      },
+      "text": {
+        "fr": "Un plant habitué dehors abîme moins ses feuilles. Dans un essai de jardin, il n'a pourtant pas repris plus vite."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets la plante à l'ombre claire, à l'abri du vent"
+          },
+          {
+            "fr": "Habitue-la ensuite au soleil, peu à peu"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne la remets pas en plein soleil d'un coup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell, en l'écrivant lui-même contre l'avis courant : l'auteur, en champ sur tomate et piment, a vu ses plants non endurcis, frappés par plus de 90 °F (32 °C) juste après la plantation, jaunir et blanchir, mais repartir environ une semaine plus tard. Les plants endurcis n'avaient pas ces feuilles abîmées, sans reprendre plus vite. Un seul essai, raconté dans un blog de l'université. Rutgers : des plants non endurcis ont brûlé. Maryland : planter par temps couvert et sans vent, arroser plusieurs heures avant. NParks (jardin tropical) : ombre pendant une semaine. Voir « Endurcir un plant », « Acclimater au soleil » et « Acclimater au vent »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "C"
+          },
+          {
+            "label": "Rutgers, Hot dry weather and transplant death",
+            "url": "https://plant-pest-advisory.rutgers.edu/hot-dry-weather-and-transplant-death",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Planting vegetable transplants",
+            "url": "https://extension.umd.edu/resource/planting-vegetable-transplants",
+            "grade": "B"
+          },
+          {
+            "label": "NParks (Singapour), GardeningSG, Transplanting shock",
+            "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-froid",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Si c'est le froid"
+      },
+      "text": {
+        "fr": "Le choc est plus fort par temps frais. Rentre la plante la nuit quand l'air descend sous 10 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "Delaware : le choc est plus fréquent par temps froid et venteux et quand les nuits passent sous 50 °F, soit 10 °C. Maryland : les plantes de saison chaude, comme la tomate et le piment, rentrent la nuit si l'air doit passer sous 50 °F pendant l'endurcissement. Ces seuils viennent de plants de jardin. Voir « Stress dû au froid » et « Quand sortir les plants »."
+        },
+        "sources": [
+          {
+            "label": "Université du Delaware, Transplant losses",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=7964",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Planting vegetable transplants",
+            "url": "https://extension.umd.edu/resource/planting-vegetable-transplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-racines",
+      "icon": "pot",
+      "title": {
+        "fr": "Si ce sont les racines"
+      },
+      "text": {
+        "fr": "Des racines abîmées au rempotage mettent du temps à repartir. Laisse du temps à la plante, avec de l'eau et de la lumière."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde le terreau frais, sans l'inonder"
+          },
+          {
+            "fr": "Surveille la plante chaque jour"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas d'engrais pour l'aider"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université de l'Illinois : rempoter dérange les racines, la plante peut flétrir, puis elle reprend avec assez de temps, d'eau et de lumière. Delaware : des racines abîmées à la sortie du godet, un trou trop profond ou trop haut, ou trop d'engrais (brûlure par les sels) augmentent le risque de perte. Ne pas ajouter d'engrais est une prudence de cette page. NParks conseille un engrais équilibré deux semaines après la plantation : conseil de jardin tropical non repris ici. Voir « Rempoter sans stresser la plante » et « Racines à l'étroit »."
+        },
+        "sources": [
+          {
+            "label": "University of Illinois Extension, Tips for repotting houseplants (2018)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants",
+            "grade": "C"
+          },
+          {
+            "label": "Université du Delaware, Transplant losses",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=7964",
+            "grade": "B"
+          },
+          {
+            "label": "NParks (Singapour), GardeningSG, Transplanting shock",
+            "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si c'est l'eau"
+      },
+      "text": {
+        "fr": "Touche le terreau avant d'arroser : une plante molle n'a pas toujours soif. Trop d'eau et trop peu donnent le même air triste."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maryland (plantes d'intérieur) : le jaunissement ou le flétrissement des feuilles du bas peut venir d'un excès d'eau, qui prive les racines d'oxygène. Maryland (transplants) : ne jamais laisser les plants sécher. NParks conseille d'arroser chaque jour pendant au moins une semaine : conseil de jardin tropical, en pleine terre, que cette page ne reprend pas parce qu'un terreau trempé abîme les racines. Voir « Feuilles molles qui tombent », « Quand arroser » et « Le test du doigt »."
+        },
+        "sources": [
+          {
+            "label": "Université du Maryland, Houseplant dieback (excès d'eau)",
+            "url": "https://extension.umd.edu/resource/overwatered-indoor-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Planting vegetable transplants",
+            "url": "https://extension.umd.edu/resource/planting-vegetable-transplants",
+            "grade": "B"
+          },
+          {
+            "label": "NParks (Singapour), GardeningSG, Transplanting shock",
+            "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "patience",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "La plante finit en général par repartir : de nouvelles feuilles apparaissent. Si elle s'affaisse de plus en plus, demande un avis à une pépinière."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : en plein champ, les plants ont retrouvé une croissance normale environ une semaine plus tard, avec de nouvelles pousses et des feuilles reverdies. Le choc retarde pourtant la maturité des fruits. Illinois : donner assez de temps, d'eau et de lumière. NParks : les symptômes disparaissent une fois la plante installée. Aucune source lue ne donne de délai sûr pour un piment en pot. Si la plante s'affaisse de plus en plus, une autre cause est possible : voir « Feuilles molles qui tombent ». Demander un avis dit à qui s'adresser, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)",
+            "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock",
+            "grade": "C"
+          },
+          {
+            "label": "University of Illinois Extension, Tips for repotting houseplants (2018)",
+            "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants",
+            "grade": "C"
+          },
+          {
+            "label": "NParks (Singapour), GardeningSG, Transplanting shock",
+            "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/transplanting-shock/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

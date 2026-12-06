@@ -50,22 +50,26 @@ describe('contenu réel de Plant Doctor', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
   });
-  it('vingt-trois symptômes ont une cible : vingt-deux pages de Plant Doctor et les moucherons', () => {
+  it('vingt-sept symptômes ont une cible : vingt-six pages de Plant Doctor et les moucherons', () => {
     const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
     expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([
       ['Feuilles jaunes', 'feuilles-jaunes'],
       ['Taches sur les feuilles', 'taches-sur-les-feuilles'],
       ['Feuilles tordues', 'feuilles-tordues'],
+      ['Cloques sous les feuilles', 'cloques-sous-les-feuilles'],
       ['Feuilles molles qui tombent', 'feuilles-molles-qui-tombent'],
       ['Trous dans les feuilles', 'trous-dans-les-feuilles'],
       ['Bords des feuilles bruns', 'bords-des-feuilles-bruns'],
       ['Tige noire ou molle', 'tige-noire-ou-molle'],
       ['Plant qui ne grandit plus', 'plant-qui-ne-grandit-plus'],
+      ['Choc après un rempotage', 'choc-apres-rempotage'],
       ['Tige violette', 'tige-violette'],
       ['Fleurs qui tombent', 'fleurs-qui-tombent'],
       ['Des fleurs, mais pas de fruits', 'des-fleurs-mais-pas-de-fruits'],
       ['Fruit noir au bout', 'fruit-noir-au-bout'],
+      ['Coup de soleil sur les fruits', 'coup-de-soleil-sur-les-fruits'],
       ['Fruits fendus', 'fruits-fendus'],
+      ['Fruits déformés', 'fruits-deformes'],
       ['Fruits qui ne mûrissent pas', 'fruits-qui-ne-murissent-pas'],
       ['Terreau qui reste mouillé', 'terreau-qui-reste-mouille'],
       ['Croûte dure ou blanche sur le terreau', 'croute-dure-ou-blanche-sur-le-terreau'],

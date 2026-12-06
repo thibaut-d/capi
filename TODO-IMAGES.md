@@ -2332,3 +2332,31 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste en gros plan, lumière naturelle douce. Une toute jeune plantule de piment sortie du terreau d'un godet, dont la coque brune de la graine reste posée sur les deux premières feuilles comme un petit casque. Terreau humide, fond neutre. Aucun texte, aucune marque, aucune main
+
+## Plant Doctor, lot 2.23 bis — 2026-12-06
+
+Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (recherches : œdème de feuille de piment, fruit de piment déformé, plant mou après rempotage). Les cartes de l'écran d'entrée de Plant Doctor correspondantes n'ont pas encore d'image : l'ajouter dans `packages/content/doctor/entry.json` avec la même image.
+
+### guide/plant-doctor/fruits-deformes/fruit-aplati.webp
+- Statut : todo
+- Écran : fruits-deformes / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un poivron doux vert sur le plant, nettement aplati et bosselé, à côté d'un fruit de forme normale pour comparaison, sur fond de feuillage flou. Sévérité modérée, symptôme lisible au centre.
+
+### guide/plant-doctor/cloques-sous-les-feuilles/oedeme-sous-la-feuille.webp
+- Statut : todo
+- Écran : cloques-sous-les-feuilles / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Le dessous d'une feuille de piment vert, retournée, couvert de petites bosses brunes et liégeuses en relief, surtout près du bord, sans insecte, sans toile, sans trou. Le dessus de la feuille reste vert et sain.
+
+### guide/plant-doctor/choc-apres-rempotage/plant-mou.webp
+- Statut : todo
+- Écran : choc-apres-rempotage / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un jeune plant de piment fraîchement rempoté dans un pot propre en terre cuite, terreau neuf, feuilles molles qui pendent mais vertes, tige droite. Éclairage doux de rebord de fenêtre, fond neutre.
