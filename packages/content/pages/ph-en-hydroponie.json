@@ -1,0 +1,235 @@
+{
+  "id": "ph-en-hydroponie",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "pH en hydroponie"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi le pH compte sans terre, quelle plage on donne pour un piment et comment le corriger."
+  },
+  "brief": {
+    "fr": "pH de la solution : pas de tampon sans terre, plage 5,5 à 6 (OSU, piment), 5 à 6 dans la cuve pour 6 à 6,5 aux racines, essai poivron à 6 à 6,8, basilic à pH 4 (coût en éléments), alcalinité, EC avant pH, sécurité des acides. Aucun essai de pH sur piment fort. Cohérent avec comprendre-le-ph, solution-nutritive, mesurer-l-ec."
+  },
+  "body": [],
+  "related": [
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "solution-nutritive",
+    "carence-ou-probleme-de-ph",
+    "les-systemes-hydroponiques",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "temperature-de-la-solution"
+  ],
+  "tags": [
+    "hydroponie",
+    "ph",
+    "solution nutritive",
+    "acide"
+  ],
+  "screens": [
+    {
+      "id": "sans-terre",
+      "icon": "flask",
+      "title": {
+        "fr": "Sans terre, rien n'amortit"
+      },
+      "text": {
+        "fr": "Le pH dit si l'eau est acide ou basique. Dans la terre, le sol aide à le garder stable, mais sans terre, rien ne l'amortit."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : en culture dans le sol, le sol joue le rôle de tampon et aide à garder un pH et une EC convenables. Ce tampon manque en culture sans sol, d'où la nécessité de les maintenir soi-même. Le pH influence la disponibilité des nutriments. La page Comprendre le pH explique l'échelle et le terreau."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-plage",
+      "icon": "science",
+      "figure": {
+        "value": "5,5 – 6",
+        "unit": "pH",
+        "label": {
+          "fr": "plage souvent donnée pour les piments en solution"
+        }
+      },
+      "title": {
+        "fr": "Quelle plage viser ?"
+      },
+      "text": {
+        "fr": "Pour les piments en solution, on donne souvent un pH de 5,5 à 6. On ne connaît pas d'essai qui le vérifie sur un piment fort."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State, tableau 2 : piments pH 5,5 à 6,0 avec une EC de 0,8 à 1,8 mS/cm, sans distinction d'âge ni de type de piment. Le même tableau donne 6,0 à 6,5 pour la tomate, 6,0 à 7,0 pour la laitue, 5,5 à 6,0 pour le basilic et 5,0 à 5,5 pour le concombre : la bonne plage change selon la plante. Les pages Comprendre le pH et Solution nutritive reprennent la même plage. Aucune étude lue ne mesure le pH optimal d'un piment fort en hydroponie, et aucune ne donne de plage par stade."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuve-et-racines",
+      "icon": "droplet",
+      "title": {
+        "fr": "La cuve et les racines"
+      },
+      "text": {
+        "fr": "Une fiche vise un pH de 5 à 6 dans la cuve, pour garder 6 à 6,5 autour des racines. Un essai sur poivron doux a tenu 6 à 6,8."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State (HLA-6722) : la solution pour culture sans sol devrait avoir un pH de 5 à 6 (en général 5,5), de sorte que le pH autour des racines reste entre 6 et 6,5, plage où les nutriments sont le plus disponibles. La fiche ne dit pas comment on mesure le pH autour des racines. Roosta (2024), poivron doux « California Wonder » en seaux de 4 litres : pH maintenu entre 6 et 6,8 avec 2,5 g de carbonate de calcium par seau comme tampon. Pour les salades, Gillespie et ses collègues rappellent la plage usuelle de 5,5 à 6,5. Les repères ne coïncident donc pas tout à fait, parce que les plantes, les systèmes et les questions diffèrent. Le tableau pour piments d'Oklahoma State (5,5 à 6) reste le seul repère propre au piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Roosta (2024), pepper plants, nitrogen form and dissolved oxygen, BMC Plant Biology 24:281",
+            "url": "https://doi.org/10.1186/s12870-024-04943-7",
+            "grade": "A"
+          },
+          {
+            "label": "Gillespie, Kubota & Miller (2020), Effects of low pH of hydroponic nutrient solution on plant growth, nutrient uptake, and root rot disease incidence of basil, HortScience 55(8)",
+            "url": "https://doi.org/10.21273/HORTSCI14986-20",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure-chaque-jour",
+      "icon": "timer",
+      "title": {
+        "fr": "Mesure chaque jour"
+      },
+      "text": {
+        "fr": "Mesure le pH après l'EC, chaque jour à la même heure. Une eau riche en bicarbonate, un sel qui rend l'eau basique, le fait monter."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : le pH se vérifie toujours après avoir amené l'EC dans la plage, la solution étant brassée et la lecture stabilisée, et pH et EC se contrôlent chaque jour à la même heure. Une eau d'alcalinité supérieure à 75 ppm fait monter le pH de la solution : il faut alors le vérifier plus souvent, et on peut retirer l'alcalinité avec un engrais acide, un acide ou une osmose inverse. Les pages Solution nutritive, Mesurer le pH et Mesurer l'EC donnent la marche à suivre. Aucune source lue ne chiffre la vitesse de la dérive du pH dans un réservoir de piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Un acide, c'est dangereux"
+      },
+      "text": {
+        "fr": "Beaucoup de produits « pH moins » sont des acides forts, qui brûlent la peau et les yeux. Seul un adulte les manipule, avec gants et lunettes."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte met gants et lunettes, et range le flacon fermé, loin des enfants."
+          },
+          {
+            "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute jamais un acide d'un seul coup."
+          },
+          {
+            "fr": "Par prudence, ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de sécurité d'un acidifiant du commerce (fabricant, grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, la mention « Danger », des brûlures graves de la peau et des lésions des yeux, des gants et une protection des yeux, et un rinçage de la peau ou des yeux d'au moins 20 minutes. Elle ne sert qu'à cette phrase de sécurité. Les gants et les lunettes sont ici une prudence de la page, qui vaut aussi pour un produit « pH plus ». La page Produits de culture et sécurité donne 15 à 20 minutes pour l'œil, et la page Que faire en cas de contact avec les yeux détaille le geste. Oklahoma State cite comme acides le phosphorique, le citrique et le vinaigre, mais ne parle pas de sécurité."
+        },
+        "sources": [
+          {
+            "label": "Emerald Harvest, pH Down Premium pH Acidifier, fiche de sécurité (2019)",
+            "url": "https://s3.amazonaws.com/hydrofarmpubdocs/480-ph-down-sds-2019-10-22.pdf",
+            "grade": "D"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corriger",
+      "icon": "scales",
+      "title": {
+        "fr": "Corriger petit à petit"
+      },
+      "text": {
+        "fr": "Un adulte ajoute très peu de produit à la fois, attend quelques minutes, puis mesure de nouveau. Il recommence jusqu'à la plage voulue."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : si le pH est trop haut, ajouter lentement de l'acide phosphorique, de l'acide citrique, du vinaigre ou un produit « pH moins », attendre plusieurs minutes avant d'en ajouter, et recommencer jusqu'à la plage voulue. S'il est trop bas, ajouter lentement de l'hydroxyde de potassium, du carbonate de potassium ou un produit « pH plus ». Aucune dose n'est donnée ici : aucune source lue ne la fixe pour un volume de piment, et elle dépend de l'eau et de l'engrais. Suivre l'étiquette du produit."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-bas-n-est-pas-mieux",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Plus bas n'est pas mieux"
+      },
+      "text": {
+        "fr": "Sur du basilic, un pH de 4 a freiné une maladie des racines, mais fait baisser le calcium et le phosphore des feuilles. Pour un piment, on ne sait pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Gillespie, Kubota et Miller (2020), basilic en culture en eau profonde sous serre, pH de 4,0 à 5,5 : la croissance n'a pas changé de façon significative. Des plants inoculés avec Pythium aphanidermatum (un organisme d'eau qui fait pourrir les racines) ont formé des spores de repos seulement à pH 5,5, où la croissance a aussi baissé. Les auteurs concluent que pH 4,0 supprime l'effet de cette maladie sans freiner le basilic. Mais les teneurs des feuilles en phosphore, calcium, magnésium, soufre, bore, manganèse et zinc diminuaient avec le pH, tandis que potassium et aluminium montaient. Un seul essai, sur une plante qui n'est pas un piment : à ne pas copier."
+        },
+        "sources": [
+          {
+            "label": "Gillespie, Kubota & Miller (2020), Effects of low pH of hydroponic nutrient solution on plant growth, nutrient uptake, and root rot disease incidence of basil, HortScience 55(8)",
+            "url": "https://doi.org/10.21273/HORTSCI14986-20",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

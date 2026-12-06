@@ -1,0 +1,284 @@
+{
+  "id": "mini-hydroponie-de-comptoir",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Mini-hydroponie de comptoir"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'est un petit jardin d'intérieur tout-en-un et ce qu'il peut vraiment donner avec un piment."
+  },
+  "brief": {
+    "fr": "Appareil tout-en-un (lampe, pompe, cuve). Pour un piment : hauteur de la lampe (12 pouces sur un modèle à six places), pollen à déplacer à la main, eau qui baisse, un seul récit d'amateur (grade C), aucune mesure de rendement, pas de marque recommandée. Sources C et D uniquement, dites comme telles. Couvre aussi la ligne « Mini-hydro : ce que ça donne vraiment et pour qui » du plan."
+  },
+  "body": [],
+  "related": [
+    "les-systemes-hydroponiques",
+    "pourquoi-choisir-l-hydroponie",
+    "solution-nutritive",
+    "securite-electrique-et-eau",
+    "polliniser-a-la-main",
+    "cultiver-sous-led",
+    "oxygenation-de-la-solution",
+    "racines-brunes"
+  ],
+  "tags": [
+    "hydroponie",
+    "intérieur",
+    "comptoir",
+    "lumière"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "container",
+      "title": {
+        "fr": "Un petit jardin tout-en-un"
+      },
+      "text": {
+        "fr": "C'est un petit appareil posé sur le plan de travail, avec une lampe, une pompe et une cuve d'eau. On y met des capsules ou des graines."
+      },
+      "details": {
+        "text": {
+          "fr": "Description tirée de deux présentations : un site de jardinage (Gardener's Path, grade C) décrit un modèle à six places avec une cuve de 2,4 litres, une lampe réglable de 10 à 30 cm au-dessus des plants, allumée 15 heures par jour, et une pompe qui tourne 5 minutes toutes les 30 minutes. Un fabricant français (grade D) présente des modèles de 3 plants jusqu'à environ 15, avec une lampe qui s'allume et s'éteint seule et un réservoir à remplir toutes les deux à trois semaines. Le plan de la page est de montrer ce que ça donne pour un piment, pas de recommander une marque : aucune n'est choisie. Aucune étude indépendante d'un tel appareil avec un piment n'a été trouvée."
+        },
+        "sources": [
+          {
+            "label": "Gardener's Path, A Review of the AeroGarden Harvest Indoor Hydroponic Garden",
+            "url": "https://gardenerspath.com/gear/aerogarden-harvest-hydroponic",
+            "grade": "C"
+          },
+          {
+            "label": "Prêt à Pousser, gammes de jardins d'intérieur (vendeur)",
+            "url": "https://pretapousser.com/en/collections/jardins-interieur/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Eau et prises, attention"
+      },
+      "text": {
+        "fr": "Une pompe et une lampe sont branchées tout près de l'eau. Un adulte branche l'appareil sur une prise protégée, sans rallonge au sol."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Débranche l'appareil avant de le remplir, de le vider ou de toucher l'eau."
+          },
+          {
+            "fr": "Par prudence, vide l'eau si tu n'utilises plus l'appareil."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas l'appareil branché avec les mains mouillées."
+          },
+          {
+            "fr": "Ne laisse pas de rallonge ni de multiprise par terre près de l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les présentations lues décrivent le fonctionnement, mais ne parlent pas de sécurité électrique. Cet écran reprend donc la page Sécurité électrique et eau, qui détaille ses sources. Vider l'eau d'un appareil à l'arrêt est une prudence de la page contre l'eau qui stagne, sans source lue. Le gardenerspath conseille de vider et de remplir la cuve environ chaque mois."
+        },
+        "sources": [
+          {
+            "label": "Gardener's Path, A Review of the AeroGarden Harvest Indoor Hydroponic Garden",
+            "url": "https://gardenerspath.com/gear/aerogarden-harvest-hydroponic",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "ruler",
+      "figure": {
+        "value": "30",
+        "unit": "cm",
+        "label": {
+          "fr": "hauteur maximale de la lampe sur un modèle courant à six places"
+        }
+      },
+      "title": {
+        "fr": "La hauteur est la limite"
+      },
+      "text": {
+        "fr": "Sur un modèle courant, la lampe monte jusqu'à 30 cm environ. Un piment plus haut peut devoir être taillé, pour ne pas toucher les LED."
+      },
+      "details": {
+        "text": {
+          "fr": "Gardener's Path (grade C) : la lampe se règle de 4 à 12 pouces (10 à 30 cm) au-dessus des plants, et pour de grandes plantes, comme tomates ou piments, il conseille de planter moins de places à la fois, les grands modèles accueillant de plus grandes plantes. Pepper Geek (grade C, blog d'amateur avec liens affiliés) : sur un modèle à six places et à lampe de 12 pouces, un piment fort a dû être taillé régulièrement, et l'auteur juge qu'il aurait poussé plus haut avec plus de place. Un fabricant américain (grade D) recommande ses modèles plus hauts, dont la lampe monte à 24 pouces (60 cm) ou plus, pour les piments, et conseille de laisser des places vides. Ces hauteurs viennent de modèles précis d'une marque, pas de tous les appareils."
+        },
+        "sources": [
+          {
+            "label": "Gardener's Path, A Review of the AeroGarden Harvest Indoor Hydroponic Garden",
+            "url": "https://gardenerspath.com/gear/aerogarden-harvest-hydroponic",
+            "grade": "C"
+          },
+          {
+            "label": "Pepper Geek, AeroGarden Harvest Review",
+            "url": "https://peppergeek.com/aerogarden-review/",
+            "grade": "C"
+          },
+          {
+            "label": "Scotts Miracle-Gro, 5 steps to getting perfect peppers (fabricant)",
+            "url": "https://scottsmiraclegro.com/en-us/learn/hydroponic-gardening/5-steps-to-getting-perfect-peppers.html",
+            "grade": "D"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un piment, cherche un modèle où la lampe monte haut"
+          },
+          {
+            "fr": "Plante moins de places que prévu : un piment prend de la largeur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-pollen",
+      "icon": "flower",
+      "title": {
+        "fr": "Le pollen, à la main"
+      },
+      "text": {
+        "fr": "Dans un appareil d'intérieur, un amateur déplace le pollen à la main, avec un coton-tige ou le doigt, tous les quelques jours."
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (grade C) : les piments se pollinisent eux-mêmes, mais il faut déplacer le pollen à la main avec un coton-tige ou le bout du doigt, à répéter tous les quelques jours. Le fabricant américain (grade D) propose aussi de secouer les branches chaque jour ou d'utiliser un ventilateur, lampe allumée. Aucune des deux sources ne mesure l'effet de ces gestes sur la récolte. La page Polliniser à la main détaille le geste."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, AeroGarden Harvest Review",
+            "url": "https://peppergeek.com/aerogarden-review/",
+            "grade": "C"
+          },
+          {
+            "label": "Scotts Miracle-Gro, 5 steps to getting perfect peppers (fabricant)",
+            "url": "https://scottsmiraclegro.com/en-us/learn/hydroponic-gardening/5-steps-to-getting-perfect-peppers.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau baisse plus vite"
+      },
+      "text": {
+        "fr": "Plus le plant grandit, plus il boit : il faut remplir la cuve souvent. Pour l'engrais, suis la notice de l'appareil."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'eau baisse plus vite quand le plant grandit"
+          },
+          {
+            "fr": "Des algues peuvent se former autour du trou d'eau"
+          },
+          {
+            "fr": "Feuilles enroulées avec des bosses blanches : un amateur ne sait pas pourquoi"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (grade C) : la cuve doit être remplie souvent car la consommation d'eau monte beaucoup quand les plants grandissent, des algues apparaissent autour du trou d'eau, et des feuilles enroulées avec des bosses blanches ont été vues. L'auteur soupçonne l'eau ou la circulation de l'air, sans dire si un ventilateur a réglé le problème. Il rapporte aussi de meilleures floraisons avec un autre engrais que celui d'origine : ce conseil n'est pas repris, car aucune dose ni essai n'est donné. Gardener's Path (grade C) : eau distillée à température ambiante conseillée, l'eau du robinet pouvant convenir, et cuve à vider et remplir environ chaque mois. Le fabricant (grade D) cite un apport d'engrais toutes les deux semaines : aucune dose n'est donnée ici."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, AeroGarden Harvest Review",
+            "url": "https://peppergeek.com/aerogarden-review/",
+            "grade": "C"
+          },
+          {
+            "label": "Gardener's Path, A Review of the AeroGarden Harvest Indoor Hydroponic Garden",
+            "url": "https://gardenerspath.com/gear/aerogarden-harvest-hydroponic",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-donne",
+      "icon": "basket",
+      "title": {
+        "fr": "Ce que ça donne vraiment"
+      },
+      "text": {
+        "fr": "Un amateur raconte avoir eu des dizaines de petits piments forts sur un plant. Selon lui, la pleine terre donne de bien meilleures récoltes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un seul récit, sans mesure de la récolte"
+          },
+          {
+            "fr": "Petite variété, sans nom, avec taille régulière"
+          },
+          {
+            "fr": "Aucune comparaison mesurée avec un pot de terreau"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (grade C) : un modèle à six places avec un piment fort et deux basilics, utilisé « pendant plus d'un an », « des dizaines de petits piments », variété non nommée, nombre non donné, piquants et savoureux selon l'auteur, et récoltes « bien meilleures » en pleine terre. C'est un récit d'amateur, avec liens affiliés, pas un essai. Aucune source n'a mesuré un rendement de piment en mini-hydroponie, ni comparé à un pot. La limite par le petit volume des racines, avancée dans le plan, n'est pas vérifiée par une source lue."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, AeroGarden Harvest Review",
+            "url": "https://peppergeek.com/aerogarden-review/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-qui",
+      "icon": "person",
+      "title": {
+        "fr": "Pour qui ?"
+      },
+      "text": {
+        "fr": "C'est un moyen d'essayer l'hydroponie sans monter un système soi-même. Il faut accepter de tailler, de polliniser et de remplir la cuve."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un grand plant, voir Les systèmes hydroponiques"
+          },
+          {
+            "fr": "Pour l'eau et ses réglages, voir Solution nutritive"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Avis de la page, déduit des limites relevées (hauteur de la lampe, pollen à la main, eau à remplir) et non d'une étude : aucune source n'évalue pour qui ces appareils conviennent. Aucune marque n'est recommandée, aucun prix n'est repris (les prix d'un vendeur sont des chiffres de vendeur). Les appareils les plus hauts et les systèmes à pot ou à seau sont traités dans Les systèmes hydroponiques."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

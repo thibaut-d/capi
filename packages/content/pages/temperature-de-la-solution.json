@@ -1,0 +1,209 @@
+{
+  "id": "temperature-de-la-solution",
+  "domain": "14-hydroponie",
+  "title": {
+    "fr": "Température de la solution"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi la température de l'eau compte pour les racines, quelle zone on vise et ce qu'on ignore."
+  },
+  "brief": {
+    "fr": "Température de la solution : oxygène (Qin et Ferrarezi, salades), modèle sur piment annuum 24 à 26 °C (Aji 2020, 15 plants), repères 20 à 24 °C (CSU, OSU) cohérents avec Oxygénation, froid de l'air en serre (Ropokis 2019, pas l'eau), chauffage ou refroidisseur et prise protégée. Pas de seuil de gel ni de seuil de chaleur sur piment."
+  },
+  "body": [],
+  "related": [
+    "oxygenation-de-la-solution",
+    "les-racines-ont-besoin-d-oxygene",
+    "racines-brunes",
+    "dwc",
+    "kratky",
+    "solution-nutritive",
+    "ph-en-hydroponie",
+    "securite-electrique-et-eau",
+    "les-systemes-hydroponiques"
+  ],
+  "tags": [
+    "hydroponie",
+    "température de l'eau",
+    "oxygène",
+    "racines"
+  ],
+  "screens": [
+    {
+      "id": "oxygene",
+      "icon": "thermometer",
+      "title": {
+        "fr": "L'eau chaude garde moins d'air"
+      },
+      "text": {
+        "fr": "Plus l'eau est chaude, moins elle garde d'oxygène, alors que les racines en ont besoin. C'est une première raison de la garder fraîche."
+      },
+      "details": {
+        "text": {
+          "fr": "Qin et Ferrarezi (HortScience, 2025), salades et roquette en culture en eau profonde (pas du piment) : l'oxygène dissous varie à l'inverse de la température de l'eau, une eau plus chaude en contient moins, et les producteurs règlent souvent l'oxygène en réglant la température. Ils citent une étude sur concombre où un refroidissement de 33 à 22 °C a fait passer l'oxygène de 5 à 8 mg/L. Le détail de l'oxygène et de la pompe est dans la page Oxygénation de la solution."
+        },
+        "sources": [
+          {
+            "label": "Qin & Ferrarezi (2025), Boosting hydroponic production of kale and arugula by managing dissolved oxygen, HortScience 60(10):1744",
+            "url": "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sur-piment",
+      "icon": "chili",
+      "figure": {
+        "value": "24 – 26",
+        "unit": "°C",
+        "label": {
+          "fr": "température d'eau où un modèle de croissance de piment culmine"
+        }
+      },
+      "title": {
+        "fr": "Un essai sur piment"
+      },
+      "text": {
+        "fr": "Sur 15 piments en eau, un modèle a donné la meilleure croissance entre 24 et 26 °C. Au-dessus, elle tendait à baisser."
+      },
+      "details": {
+        "text": {
+          "fr": "Aji, Hatou et Morimoto (2020) : piment fort « Takanotsume Togarashi » (Capsicum annuum), 15 plants en culture en eau profonde dans une chambre de culture, avec des profils aléatoires de température de l'eau entre 15 et 37 °C. La croissance était pesée en continu, puis un réseau de neurones a servi à modéliser la réponse. La courbe de croissance en fonction de la température est une estimation par simulation, pas une mesure directe : elle monte avec la température, culmine entre 24 et 26 °C, puis tend à baisser au-dessus de 25 à 26 °C. Les auteurs la rapprochent d'études antérieures sur poivron doux, que la page n'a pas relues. Une variété, une chambre de culture, 15 plants : un repère, pas un seuil."
+        },
+        "sources": [
+          {
+            "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234",
+            "url": "https://doi.org/10.3390/agriculture10060234",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-reperes",
+      "icon": "scales",
+      "title": {
+        "fr": "Deux repères qui se touchent"
+      },
+      "text": {
+        "fr": "Pour la culture en eau en général, on donne souvent 20 à 24 °C. Le modèle sur piment dit 24 à 26 °C : les deux se rejoignent à 24."
+      },
+      "details": {
+        "text": {
+          "fr": "Colorado State (PlantTalk 2043) : zone racinaire optimale de 68 à 72 °F, soit 20 à 22 °C. Oklahoma State (HLA-6722) : eau de 72 à 75 °F, soit 22 à 24 °C. Ces deux valeurs sont générales et ne portent pas sur le piment. Le modèle d'Aji et ses collègues, lui, porte sur un piment fort et culmine à 24-26 °C. La page Oxygénation de la solution écrit « entre 20 et 24 » pour la même raison. Une étude américaine sur laitue (Purdue, eau à 60,5, 64,5, 66,3 et 71,4 °F) a trouvé la meilleure croissance à 71,4 °F, soit 21,9 °C : une salade, le plus chaud des quatre niveaux essayés, donc pas de limite haute."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University PlantTalk 2043, Root disease problems and management in hydroponic systems",
+            "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234",
+            "url": "https://doi.org/10.3390/agriculture10060234",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Controlled Environment Agriculture, essai de température de la solution sur laitue",
+            "url": "https://www.purdue.edu/hla/sites/cea/?p=2437",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-froid",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Et si c'est froid ?"
+      },
+      "text": {
+        "fr": "Le froid de l'air coûte cher à un poivron doux. Dans une serre à 12 °C le jour et 7 °C la nuit, la récolte a baissé de 33 à 50 %."
+      },
+      "details": {
+        "text": {
+          "fr": "Ropokis et ses collègues (2019), serre d'Athènes, deux poivrons doux (« Sammy » et « Orangery ») en NFT : température minimale jour/nuit de 12/7 °C contre 21/16 °C, rendement réduit d'environ 50 % pour « Sammy » et 33 % pour « Orangery », quelle que soit la greffe. L'essai règle la température de l'air de la serre : la température de la solution n'y est pas isolée. Il ne dit donc rien du seuil de froid de l'eau d'un piment fort. Aucune source lue ne donne un seuil de froid pour la solution."
+        },
+        "sources": [
+          {
+            "label": "Ropokis et al. (2019), Effects of temperature and grafting on yield, nutrient uptake, and water use efficiency of a hydroponic sweet pepper crop, Agronomy 9:110",
+            "url": "https://doi.org/10.3390/agronomy9020110",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Chauffer ou refroidir, avec prudence"
+      },
+      "text": {
+        "fr": "Un chauffage ou un refroidisseur d'eau se branche sur une prise protégée, sans rallonge posée au sol. Un adulte s'en occupe et débranche avant de toucher l'eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Débranche tout avant de mettre les mains dans l'eau."
+          },
+          {
+            "fr": "Demande à un adulte de brancher sur une prise protégée."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne pose pas de rallonge ni de multiprise au sol près de l'eau."
+          },
+          {
+            "fr": "Ne touche jamais un appareil branché avec les mains mouillées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aji et ses collègues ont réglé l'eau de leur essai avec un thermostat, un chauffe-eau en céramique et un circulateur refroidisseur : c'est du matériel de laboratoire. Pour un montage à la maison, la prudence électrique est celle de la page Sécurité électrique et eau, qui détaille ses propres sources. Le choix d'un appareil précis n'est pas abordé ici : aucune source lue ne compare des chauffages ou des refroidisseurs pour un réservoir de piment."
+        },
+        "sources": [
+          {
+            "label": "Aji, Hatou & Morimoto (2020), Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper, Agriculture 10:234",
+            "url": "https://doi.org/10.3390/agriculture10060234",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "surveiller",
+      "icon": "eye",
+      "title": {
+        "fr": "Surveille la température"
+      },
+      "text": {
+        "fr": "Prends la température de l'eau avec un thermomètre, à la même heure que le pH et l'EC. Par prudence, garde la cuve à l'ombre, loin d'un radiateur."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : pH et EC se contrôlent chaque jour à la même heure. Mesurer aussi la température au même moment est une prudence de la page, tirée de la logique des deux pages voisines (l'oxygène baisse quand l'eau chauffe), pas d'une étude sur le piment. Mettre la cuve à l'ombre loin d'une source de chaleur est aussi un conseil de bon sens de la page, sans source lue. Aucune source lue ne compare des thermomètres. Racines brunes et molles dans une eau chaude : voir la page Racines brunes."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
