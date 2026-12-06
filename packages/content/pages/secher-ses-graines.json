@@ -43,7 +43,7 @@
         "do": [
           { "fr": "Mets des gants en caoutchouc, latex ou nitrile, et ouvre la fenêtre." },
           { "fr": "Lave-toi les mains au savon après." },
-          { "fr": "Si ça brûle l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, et appelle un adulte." },
+          { "fr": "Si ça brûle l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, et appelle un adulte. Si respirer devient difficile, appelle-le tout de suite." },
           { "fr": "Garde les graines hors de portée des petits enfants et des animaux." }
         ],
         "dont": [
@@ -91,16 +91,16 @@
       "id": "la-chaleur",
       "icon": "thermometer",
       "title": { "fr": "Pas de chaleur forte" },
-      "text": { "fr": "Une chaleur forte abîme une graine encore humide. Pas de radiateur, de four chaud ni de plein soleil." },
+      "text": { "fr": "Une chaleur forte abîme les graines. Pas de radiateur, de four chaud ni de plein soleil." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Au-dessus de 35 °C, des graines de légumes peuvent être abîmées" },
+          { "fr": "Un guide limite le séchage à 35 °C, un autre propose 38 °C : reste en dessous de 35 °C" },
           { "fr": "Un séchage trop rapide, à très haute température, abîme les graines de piment" }
         ]
       },
       "details": {
-        "text": { "fr": "World Vegetable Center : un séchage prolongé dans l'humidité, ou trop rapide à très haute température, abîme les graines par dessèchement. Pour de grands lots, le guide cite un séchage mécanique à 40 à 60 °C avec un flux d'air contrôlé. NMSU (graines de légumes, au sujet des graines qui ont fermenté) : sécher dans un lieu peu humide, sans dépasser 95 °F (35 °C), au-dessus les graines pourraient être abîmées ou tuées. UC Davis propose pour le piment 100 °F (environ 38 °C) pendant environ 6 heures sur une plaque : cela dépasse la limite de NMSU, et la page ne reprend pas ce four, un appareil de chauffe qui reste une affaire d'adulte. Aucune source lue ne compare des températures de séchage sur des graines de piment à la maison." },
+        "text": { "fr": "World Vegetable Center : un séchage prolongé dans l'humidité, ou trop rapide à très haute température, abîme les graines par dessèchement. Pour de grands lots, le guide cite un séchage mécanique à 40 à 60 °C avec un flux d'air contrôlé. NMSU (graines de légumes, au sujet des graines qui ont fermenté) : sécher dans un lieu peu humide, sans dépasser 95 °F (35 °C), au-dessus les graines pourraient être abîmées ou tuées. UC Davis propose pour le piment 100 °F (environ 38 °C) pendant environ 6 heures sur une plaque : cela dépasse la limite de NMSU, et la page ne reprend pas ce four, un appareil de chauffe qui reste une affaire d'adulte. « Pas de radiateur » est une prudence de la page, aucune source ne le dit. Aucune source lue ne compare des températures de séchage sur des graines de piment à la maison." },
         "sources": [
           { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
           { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
