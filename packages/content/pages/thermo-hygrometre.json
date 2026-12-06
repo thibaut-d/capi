@@ -57,6 +57,16 @@
             "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
             "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
             "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting vegetable seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
           }
         ]
       }
@@ -68,27 +78,27 @@
         "fr": "Où le poser ?"
       },
       "text": {
-        "fr": "Pose-le au milieu de tes plants, à leur hauteur, pour lire l'air autour d'eux."
+        "fr": "Pose-le au milieu de tes plants, là où ils sont, pour lire l'air autour d'eux."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
             "fr": "Garde-le toujours au même endroit, pour comparer d'un jour à l'autre."
-          },
-          {
-            "fr": "Si un thermomètre en verre se casse, n'y touche pas : préviens un adulte."
           }
         ],
         "dont": [
           {
-            "fr": "Pas contre une lampe, un chauffage ou une fenêtre en plein soleil : il lirait trop chaud."
+            "fr": "Pas contre une lampe ou un chauffage : il lirait trop chaud."
+          },
+          {
+            "fr": "Si un thermomètre en verre se casse, ne le touche pas : préviens un adulte."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Royal Horticultural Society (serre) : pour mesurer la température que les plantes vivent, placer le thermomètre au milieu de la serre, près de l'endroit où se trouvent la plupart des plantes. Les cadrans de thermostat près d'un chauffage peuvent se tromper de quelques degrés. Un blog de vendeur de serres (grade D) conseille de le mettre parmi les plantes, hors du soleil direct et loin de tout chauffage, et non près de la porte. Un autre vendeur de serres, qui dit citer la RHS, dit à la hauteur des plantes, au centre. Ces conseils sont écrits pour une serre : l'appliquer à une étagère, une tente ou un rebord est une prudence de la page. « Toujours au même endroit » et la consigne sur le verre cassé sont aussi des prudences de la page, non tirées d'une source."
+          "fr": "Royal Horticultural Society (serre) : pour mesurer la température que les plantes vivent, placer le thermomètre au milieu de la serre, près de l'endroit où se trouvent la plupart des plantes. Les cadrans de thermostat près d'un chauffage peuvent se tromper de quelques degrés, d'où « pas contre un chauffage ». Deux points ne viennent que de vendeurs de serres (grade D) et sont des prudences de la page : le placer à la hauteur des plantes, et hors du soleil direct (un thermomètre au soleil lit trop chaud). Ces conseils sont écrits pour une serre : l'appliquer à une étagère, une tente ou un rebord est une prudence de la page. « Toujours au même endroit » et la consigne sur le verre cassé sont aussi des prudences, non tirées d'une source. Pour une lampe, l'idée « pas contre une lampe » est la même que pour un chauffage."
         },
         "sources": [
           {
@@ -125,16 +135,19 @@
             "fr": "Modèle à aiguille bon marché : 10 points d'écart ou plus"
           },
           {
-            "fr": "Modèle électronique réglé : environ 2 points d'écart"
+            "fr": "Modèle électronique à capteur capacitif, bien réglé : environ 2 points d'écart"
           },
           {
-            "fr": "Modèle électronique non réglé : deux à trois fois plus"
+            "fr": "Le même, non réglé : deux à trois fois plus d'écart"
+          },
+          {
+            "fr": "Un point, c'est un pourcentage : 55 % lus pour 65 % réels font 10 points d'écart"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Wikipédia (hygromètre) : le modèle à spirale de papier et de métal, qui donne une indication sur un cadran, se trouve surtout dans les appareils bon marché et sa précision est limitée, avec des écarts de 10 % ou plus. Un capteur capacitif, une fois réglé, est précis à ±2 % d'humidité relative entre 5 et 95 %, et non réglé l'écart est deux à trois fois pire. Ces chiffres sont ceux de la technique en général : aucun modèle de jardinage n'a été testé. L'écart se compte en points de pourcentage (par exemple 55 % lu pour 65 % réels)."
+          "fr": "Wikipédia (hygromètre) : le modèle à spirale de papier et de métal, qui donne une indication sur un cadran, se trouve surtout dans les appareils bon marché et sa précision est limitée, avec des écarts de 10 % ou plus. Un capteur capacitif, une fois réglé, est précis à ±2 % d'humidité relative entre 5 et 95 %, et non réglé l'écart est deux à trois fois pire. Ces chiffres sont ceux de la technique en général : aucun modèle de jardinage n'a été testé. L'écart se compte en points de pourcentage (par exemple 55 % lu pour 65 % réels). Le capteur capacitif mesure l'effet de l'humidité sur une pièce électrique (changement de capacité). Les autres capteurs électroniques, par exemple résistifs, ont une précision plus faible : le ±2 ne vaut que pour le capteur capacitif réglé."
         },
         "sources": [
           {
@@ -164,6 +177,9 @@
             "fr": "Maxi : le plus haut, utile quand la lampe ou le soleil chauffe"
           },
           {
+            "fr": "Remise à zéro : un bouton, ou un petit aimant sur certains modèles en verre"
+          },
+          {
             "fr": "Il ne dit pas à quelle heure il a fait ce froid ou ce chaud"
           },
           {
@@ -173,7 +189,7 @@
       },
       "details": {
         "text": {
-          "fr": "Royal Horticultural Society : un thermomètre mini-maxi donne une mesure juste, parce que le cadran d'un thermostat, près du chauffage, se trompe de quelques degrés. Wikipédia (thermomètre de Six) : le thermomètre indique la température actuelle ainsi que la plus haute et la plus basse depuis la dernière remise à zéro, qui se fait avec un bouton ou un petit aimant sur les modèles à liquide. Un blog de vendeur de serres (grade D) précise que les deux repères n'ont pas d'heure et qu'ils couvrent seulement le temps écoulé depuis la dernière remise à zéro. « Utile pour la nuit » et « utile quand le soleil chauffe » sont des déductions de la page. Le détail des seuils de nuit est dans « Température minimale »."
+          "fr": "Royal Horticultural Society : un thermomètre mini-maxi donne une mesure juste, parce que le cadran d'un thermostat, près du chauffage, se trompe de quelques degrés. Wikipédia (thermomètre de Six) : le thermomètre indique la température actuelle ainsi que la plus haute et la plus basse depuis la dernière remise à zéro, qui se fait avec un bouton ou un petit aimant sur les modèles à liquide. Un blog de vendeur de serres (grade D) précise que les deux repères n'ont pas d'heure et qu'ils couvrent seulement le temps écoulé depuis la dernière remise à zéro. « Utile pour la nuit » et « utile quand le soleil chauffe » sont des déductions de la page. Le détail des seuils de nuit est dans « Température minimale ». « Il ne dit pas à quelle heure » se déduit de la définition de Wikipédia (plus haute et plus basse depuis la remise à zéro) et est confirmé par un vendeur (D)."
         },
         "sources": [
           {
