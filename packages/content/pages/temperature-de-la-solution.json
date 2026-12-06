@@ -43,7 +43,7 @@
       },
       "details": {
         "text": {
-          "fr": "Qin et Ferrarezi (HortScience, 2025), salades et roquette en culture en eau profonde (pas du piment) : l'oxygène dissous varie à l'inverse de la température de l'eau, une eau plus chaude en contient moins, et les producteurs règlent souvent l'oxygène en réglant la température. Ils citent une étude sur concombre où un refroidissement de 33 à 22 °C a fait passer l'oxygène de 5 à 8 mg/L. Le détail de l'oxygène et de la pompe est dans la page Oxygénation de la solution."
+          "fr": "Qin et Ferrarezi (HortScience, 2025), chou kale et roquette en culture en eau profonde (pas du piment) : l'oxygène dissous varie à l'inverse de la température de l'eau, une eau plus chaude en contient moins, et les producteurs règlent souvent l'oxygène en réglant la température. Ils citent une étude sur concombre où un refroidissement de 33 à 22 °C a fait passer l'oxygène de 5 à 8 mg/L. Le détail de l'oxygène et de la pompe est dans la page Oxygénation de la solution."
         },
         "sources": [
           {
@@ -94,7 +94,7 @@
       },
       "details": {
         "text": {
-          "fr": "Colorado State (PlantTalk 2043) : zone racinaire optimale de 68 à 72 °F, soit 20 à 22 °C. Oklahoma State (HLA-6722) : eau de 72 à 75 °F, soit 22 à 24 °C. Ces deux valeurs sont générales et ne portent pas sur le piment. Le modèle d'Aji et ses collègues, lui, porte sur un piment fort et culmine à 24-26 °C. La page Oxygénation de la solution écrit « entre 20 et 24 » pour la même raison. Une étude américaine sur laitue (Purdue, eau à 60,5, 64,5, 66,3 et 71,4 °F) a trouvé la meilleure croissance à 71,4 °F, soit 21,9 °C : une salade, le plus chaud des quatre niveaux essayés, donc pas de limite haute."
+          "fr": "Colorado State (PlantTalk 2043) : zone racinaire optimale de 68 à 72 °F, soit 20 à 22 °C. Oklahoma State (HLA-6722) : eau de 72 à 75 °F, soit 22 à 24 °C. Ces deux valeurs sont générales et ne portent pas sur le piment. Le modèle d'Aji et ses collègues, lui, porte sur un piment fort et culmine à 24-26 °C. La page Oxygénation de la solution écrit « entre 20 et 24 » pour la même raison. Une étude américaine sur laitue (Purdue, eau à 60,5, 64,5, 66,3 et 71,4 °F) a trouvé la meilleure croissance à 71,4 °F, soit 21,9 °C : une salade, le plus chaud des quatre niveaux essayés, donc pas de limite haute. Le 24 commun n'est pas un seuil : c'est un point où deux repères se rejoignent."
         },
         "sources": [
           {
@@ -118,16 +118,24 @@
             "grade": "B"
           }
         ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Repère de la page : 20 à 24 °C, comme sur « Oxygénation de la solution »"
+          }
+        ]
       }
     },
     {
       "id": "le-froid",
       "icon": "snowflake",
       "title": {
-        "fr": "Et si c'est froid ?"
+        "fr": "Et si l'air est froid ?"
       },
       "text": {
-        "fr": "Le froid de l'air coûte cher à un poivron doux. Dans une serre à 12 °C le jour et 7 °C la nuit, la récolte a baissé de 33 à 50 %."
+        "fr": "Le froid de l'air coûte cher à un poivron doux. Avec 12 °C le jour et 7 °C la nuit au minimum, la récolte a baissé de 33 à 50 %."
       },
       "details": {
         "text": {
@@ -138,6 +146,14 @@
             "label": "Ropokis et al. (2019), Effects of temperature and grafting on yield, nutrient uptake, and water use efficiency of a hydroponic sweet pepper crop, Agronomy 9:110",
             "url": "https://doi.org/10.3390/agronomy9020110",
             "grade": "A"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Cet essai ne dit rien de l'eau froide"
           }
         ]
       }
@@ -201,6 +217,14 @@
             "label": "Oklahoma State University Extension, Electrical Conductivity and pH Guide for Hydroponics (HLA-6722, Dunn & Singh, 2017)",
             "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
             "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "EC : la richesse de l'eau en engrais"
           }
         ]
       }

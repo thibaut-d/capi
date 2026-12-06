@@ -37,10 +37,10 @@
       "id": "sans-terre",
       "icon": "flask",
       "title": {
-        "fr": "Sans terre, rien n'amortit"
+        "fr": "Sans terre, le pH bouge"
       },
       "text": {
-        "fr": "Le pH dit si l'eau est acide ou basique. Dans la terre, le sol aide à le garder stable, mais sans terre, rien ne l'amortit."
+        "fr": "Le pH dit si l'eau est acide ou basique. Dans la terre, le sol aide à le garder stable, mais sans terre, personne ne le fait."
       },
       "details": {
         "text": {
@@ -91,11 +91,11 @@
         "fr": "La cuve et les racines"
       },
       "text": {
-        "fr": "Une fiche vise un pH de 5 à 6 dans la cuve, pour garder 6 à 6,5 autour des racines. Un essai sur poivron doux a tenu 6 à 6,8."
+        "fr": "Une fiche vise 5 à 6 dans la cuve, pour garder 6 à 6,5 autour des racines. Les deux repères se rejoignent à 5,5 à 6 : vise cette plage."
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (HLA-6722) : la solution pour culture sans sol devrait avoir un pH de 5 à 6 (en général 5,5), de sorte que le pH autour des racines reste entre 6 et 6,5, plage où les nutriments sont le plus disponibles. La fiche ne dit pas comment on mesure le pH autour des racines. Roosta (2024), poivron doux « California Wonder » en seaux de 4 litres : pH maintenu entre 6 et 6,8 avec 2,5 g de carbonate de calcium par seau comme tampon. Pour les salades, Gillespie et ses collègues rappellent la plage usuelle de 5,5 à 6,5. Les repères ne coïncident donc pas tout à fait, parce que les plantes, les systèmes et les questions diffèrent. Le tableau pour piments d'Oklahoma State (5,5 à 6) reste le seul repère propre au piment."
+          "fr": "Oklahoma State (HLA-6722) : la solution pour culture sans sol devrait avoir un pH de 5 à 6 (en général 5,5), de sorte que le pH autour des racines reste entre 6 et 6,5, plage où les nutriments sont le plus disponibles. La fiche ne dit pas comment on mesure le pH autour des racines. Roosta (2024), poivron doux « California Wonder » en seaux de 4 litres : pH maintenu entre 6 et 6,8 avec 2,5 g de carbonate de calcium par seau comme tampon. Ce pH était un réglage de l'essai (le carbonate de calcium servait de tampon), pas un pH optimal mesuré : l'essai étudiait la forme d'azote et l'oxygène. Pour les salades, Gillespie et ses collègues rappellent la plage usuelle de 5,5 à 6,5. Les repères ne coïncident donc pas tout à fait. Le visible retient 5,5 à 6, plage commune de la cuve et du tableau des piments. Le tableau pour piments d'Oklahoma State (5,5 à 6) reste le seul repère propre au piment."
         },
         "sources": [
           {
@@ -123,7 +123,7 @@
         "fr": "Mesure chaque jour"
       },
       "text": {
-        "fr": "Mesure le pH après l'EC, chaque jour à la même heure. Une eau riche en bicarbonate, un sel qui rend l'eau basique, le fait monter."
+        "fr": "Mesure d'abord l'EC, qui dit si l'eau est riche en engrais, puis le pH, chaque jour à la même heure. Une eau riche en bicarbonate, un sel qui rend l'eau basique, le fait monter."
       },
       "details": {
         "text": {
@@ -142,10 +142,10 @@
       "id": "securite",
       "icon": "glove",
       "title": {
-        "fr": "Un acide, c'est dangereux"
+        "fr": "Acides et bases brûlent"
       },
       "text": {
-        "fr": "Beaucoup de produits « pH moins » sont des acides forts, qui brûlent la peau et les yeux. Seul un adulte les manipule, avec gants et lunettes."
+        "fr": "Les produits « pH moins » (acides) et « pH plus » (bases) brûlent la peau et les yeux. Seul un adulte les manipule, avec gants et lunettes."
       },
       "block": {
         "kind": "doDont",
@@ -157,12 +157,12 @@
             "fr": "Si le produit touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps."
           },
           {
-            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible."
+            "fr": "Pour l'œil, rince au moins 15 minutes, 20 si possible, et ne le frotte pas."
           }
         ],
         "dont": [
           {
-            "fr": "N'ajoute jamais un acide d'un seul coup."
+            "fr": "Un adulte ne verse jamais d'eau dans un acide : il verse l'acide dans l'eau."
           },
           {
             "fr": "Par prudence, ne mélange jamais deux produits."
@@ -171,7 +171,7 @@
       },
       "details": {
         "text": {
-          "fr": "La fiche de sécurité d'un acidifiant du commerce (fabricant, grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, la mention « Danger », des brûlures graves de la peau et des lésions des yeux, des gants et une protection des yeux, et un rinçage de la peau ou des yeux d'au moins 20 minutes. Elle ne sert qu'à cette phrase de sécurité. Les gants et les lunettes sont ici une prudence de la page, qui vaut aussi pour un produit « pH plus ». La page Produits de culture et sécurité donne 15 à 20 minutes pour l'œil, et la page Que faire en cas de contact avec les yeux détaille le geste. Oklahoma State cite comme acides le phosphorique, le citrique et le vinaigre, mais ne parle pas de sécurité."
+          "fr": "La fiche de sécurité d'un acidifiant du commerce (fabricant, grade D, un seul produit) indique de l'acide phosphorique à 40-45 %, la mention « Danger », des brûlures graves de la peau et des lésions des yeux, des gants et une protection des yeux, et un rinçage de la peau ou des yeux d'au moins 20 minutes. Elle ne couvre qu'un acide et ne sert qu'à cette phrase de sécurité. Les gants et les lunettes pour un produit « pH plus » sont une prudence de la page : l'hydroxyde de potassium cité par Oklahoma State est une base caustique. Après le rinçage, un adulte appelle un médecin ou le centre antipoison, comme dans Solution nutritive. La règle de verser l'acide dans l'eau est celle de Comprendre le pH. La page Produits de culture et sécurité donne 15 à 20 minutes pour l'œil, et la page Que faire en cas de contact avec les yeux détaille le geste. Oklahoma State cite comme acides le phosphorique, le citrique et le vinaigre, mais ne parle pas de sécurité."
         },
         "sources": [
           {
@@ -216,11 +216,11 @@
         "fr": "Plus bas n'est pas mieux"
       },
       "text": {
-        "fr": "Sur du basilic, un pH de 4 a freiné une maladie des racines, mais fait baisser le calcium et le phosphore des feuilles. Pour un piment, on ne sait pas."
+        "fr": "Sur du basilic, un pH de 4 a freiné une maladie des racines, mais fait baisser le calcium des feuilles. Pour un piment, on ne sait pas."
       },
       "details": {
         "text": {
-          "fr": "Gillespie, Kubota et Miller (2020), basilic en culture en eau profonde sous serre, pH de 4,0 à 5,5 : la croissance n'a pas changé de façon significative. Des plants inoculés avec Pythium aphanidermatum (un organisme d'eau qui fait pourrir les racines) ont formé des spores de repos seulement à pH 5,5, où la croissance a aussi baissé. Les auteurs concluent que pH 4,0 supprime l'effet de cette maladie sans freiner le basilic. Mais les teneurs des feuilles en phosphore, calcium, magnésium, soufre, bore, manganèse et zinc diminuaient avec le pH, tandis que potassium et aluminium montaient. Un seul essai, sur une plante qui n'est pas un piment : à ne pas copier."
+          "fr": "Gillespie, Kubota et Miller (2020, résumé lu, texte intégral non lu), basilic en culture en eau profonde sous serre, pH de 4,0 à 5,5 : la croissance n'a pas changé de façon significative. Des plants inoculés avec Pythium aphanidermatum (un organisme d'eau qui fait pourrir les racines) ont formé des spores de repos seulement à pH 5,5, où la croissance a aussi baissé. Les auteurs concluent que pH 4,0 supprime l'effet de cette maladie sans freiner le basilic. Mais les teneurs des feuilles en phosphore, calcium, magnésium, soufre, bore, manganèse et zinc diminuaient avec le pH, tandis que potassium et aluminium montaient. Un seul essai, sur une plante qui n'est pas un piment : à ne pas copier."
         },
         "sources": [
           {
