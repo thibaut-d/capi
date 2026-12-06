@@ -86,7 +86,16 @@ capi/
 Caddy qu'il partage avec hyphagraph ([ADR 0008](docs/decisions/0008-hebergement-vps-ovh.md)). Le
 DevOps et les serveurs sont réservés à une session Opus (décision du propriétaire, 2026-09-27).
 
-- Le job `deploy` de la CI construit le site après le gate et lance `scripts/deploy-vps.sh` : rsync
+- **Déploiement depuis le poste (voie actuelle).** Décision du propriétaire, 2026-12-06 : pas
+  d'abonnement payant aux minutes GitHub Actions ; les jobs de la CI ne démarrent plus (dépôt privé,
+  quota gratuit épuisé). Après un gate local vert (AGENTS.md § 9) et un push sur `main` :
+  `bash scripts/deploy-local.sh`. Le script construit `origin/main` en préversion dans une copie
+  propre (`tmp/deploy-worktree`, jamais le dossier de travail partagé par les sessions) puis lance
+  `scripts/deploy-vps.sh` dans un conteneur Alpine (Docker Desktop requis : rsync n'existe pas dans
+  Git Bash). Il lit la clé `~/.ssh/brindilo_deploy` et l'empreinte `~/.ssh/brindilo_known_hosts`
+  (vérifiée le 2026-12-06 : même clé d'hôte que le VPS déjà connu). Retour arrière :
+  `ROLLBACK_TO=<horodatage> bash scripts/deploy-local.sh`.
+- Le job `deploy` de la CI (quand elle tourne) construit le site après le gate et lance `scripts/deploy-vps.sh` : rsync
   de `apps/web/dist` dans `/srv/brindilo/releases/<horodatage>`, puis bascule du lien `current`.
   Aucun rechargement de Caddy. Une tâche cron du serveur ne garde que les cinq dernières versions.
 - Secrets GitHub (Settings → Secrets and variables → Actions) : `BRINDILO_DEPLOY_KEY` (clé privée
