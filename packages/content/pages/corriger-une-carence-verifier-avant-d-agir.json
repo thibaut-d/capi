@@ -1,0 +1,142 @@
+{
+  "id": "corriger-une-carence-verifier-avant-d-agir",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Corriger une carence : vérifier avant d'agir" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quoi vérifier avant de donner de l'engrais à un plant qui pâlit." },
+  "brief": { "fr": "Page pivot de Plant Doctor (action). Message central : des feuilles pâles, jaunes ou violettes imitent un manque d'engrais, et l'engrais ne règle pas les autres causes (Montana State : sous-arrosage, excès d'eau, maladie, insectes, herbicide, Cornell : humidité, température et pH décident de ce que la plante prend, UC IPM, plantes de paysage : sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol). Ordre de lecture : arrosage, racines, pH, puis engrais. Aucune source lue ne donne cet ordre ni ne classe ces causes par fréquence : le texte visible dit que c'est un ordre de lecture, pas une probabilité. Renvois sans répétition vers les pages d'eau, de racines, de pH et d'engrais. Sécurité visible : produits de pH et engrais, dose de l'étiquette, premiers gestes. Aucune dose, aucun produit nommé." },
+  "body": [],
+  "related": ["feuilles-jaunes", "carence-ou-exces-d-eau", "carence-ou-probleme-de-ph", "le-test-du-doigt", "le-test-du-poids-du-pot", "racines-brunes", "reconnaitre-des-racines-saines", "comprendre-le-ph", "mesurer-le-ph", "manque-d-engrais-la-plante-palit-etape-par-etape", "exces-d-engrais", "azote", "lire-une-etiquette-d-engrais"],
+  "tags": ["diagnostic", "carence", "vérifier avant d'agir", "pH", "arrosage", "racines", "engrais", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "magnifier",
+      "title": { "fr": "Pâle ne veut pas dire manque" },
+      "text": { "fr": "Des feuilles pâles, jaunes ou violettes ressemblent à un manque d'engrais. D'autres causes les imitent, et l'engrais ne règle pas ces causes." },
+      "details": {
+        "text": { "fr": "Montana State : de nombreux problèmes de croissance donnent des signes qui ressemblent à des carences, dont un manque d'eau, un excès d'eau, une maladie, des insectes ou un dégât d'herbicide. Elle conseille de confirmer par une analyse avant d'appliquer de l'engrais à grande échelle sur la seule foi des symptômes. Cornell : l'humidité, la température et le pH du terreau doivent convenir pour que la plante prenne ses éléments, des signes de carences différentes peuvent se ressembler et des problèmes sans lien avec l'engrais donnent aussi des signes sur les feuilles. UC IPM (arbres, arbustes et plantes de paysage, pas le piment) : sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque d'éléments dans le sol, mais de conditions défavorables et de tout ce qui abîme les racines. Ajouter des éléments n'améliore pas un feuillage déjà abîmé par une autre cause. Aucune de ces pages ne porte sur le piment en pot." },
+        "sources": [
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ordre",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "C'est un ordre de lecture, du plus simple à contrôler au plus compliqué. Il ne dit pas quelle cause est la plus probable." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "L'arrosage. Le terreau est-il sec ou mouillé, le pot léger ou lourd ?" },
+          { "fr": "Les racines. Sont-elles claires et fermes, ou brunes et molles ?" },
+          { "fr": "Le pH, l'acidité du terreau. Mesure-le avant d'ajouter quoi que ce soit." },
+          { "fr": "L'engrais, seulement si les trois premiers points vont bien." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence, et aucune ne donne cet ordre. Il suit la facilité du contrôle : l'eau se vérifie avec un doigt, les racines en sortant le plant, le pH avec un appareil, l'engrais en dernier. UC IPM cite parmi les causes courantes de signes de carence le manque d'air et le mauvais drainage, un pH élevé de l'eau d'arrosage ou du sol, un arrosage inadapté et tout ce qui abîme les racines, sans les classer. Montana State et Cornell recommandent un test de sol ou de feuille pour confirmer un manque. Ces pages parlent de jardins, de champs et de plantes de paysage." },
+        "sources": [
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" },
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "1. L'arrosage" },
+      "text": { "fr": "Enfonce un doigt dans le terreau et soupèse le pot : sec et léger, arrose, mouillé et lourd, attends. Si tu hésites, lis « Carence ou excès d'eau »." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur) : tester la terre avec le doigt sur environ 5 cm, si elle est sèche elle a probablement besoin d'eau. Soulever le pot et comparer son poids à celui d'après l'arrosage. Un excès d'eau réduit l'oxygène du sol, abîme les fines racines et empêche la plante de prendre l'eau, avec des feuilles du bas et de l'intérieur qui flétrissent ou jaunissent. La profondeur du doigt varie selon les sources, voir « Le test du doigt ». Aucune source lue ne donne un poids chiffré pour un piment. Ces pages parlent de plantes d'intérieur." },
+        "sources": [
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" },
+          { "label": "Université du Maryland, Overwatered indoor plants", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-les-racines",
+      "icon": "plant",
+      "title": { "fr": "2. Les racines" },
+      "text": { "fr": "Par prudence, sors le plant du pot seulement s'il va mal. Des racines fermes et claires sont bon signe, brunes et molles elles peuvent être pourries : lis « Racines brunes »." },
+      "details": {
+        "text": { "fr": "La page « Reconnaître des racines saines » décrit des racines fermes et claires chez des plantes d'intérieur, sans odeur d'œuf pourri. UC IPM (poivron) : dans une maladie de racines, la différence la plus nette entre un plant sain et un plant atteint est la quantité de racines. UC IPM (plantes de paysage) : des racines abîmées, des nématodes, des champignons de pourriture ou un sol trop petit limitent ce que la plante prend et donnent des signes de carence. Sortir le plant seulement s'il va mal est une prudence de la page. Aucune source lue ne compte les racines d'un piment en pot sain." },
+        "sources": [
+          { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-ph",
+      "icon": "flask",
+      "title": { "fr": "3. Le pH" },
+      "text": { "fr": "Le pH est la mesure de l'acidité du terreau. Hors de la bonne plage, la plante peut mal prendre un élément pourtant présent." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mesure le pH toi-même : lis « Mesurer le pH »." },
+          { "fr": "Si le pH sort de la plage, montre le chiffre à un adulte." },
+          { "fr": "Si un produit touche la peau ou les yeux, rince longtemps à l'eau et préviens un adulte." }
+        ],
+        "dont": [
+          { "fr": "Ne verse aucun produit pour changer le pH sans un adulte : beaucoup brûlent la peau et les yeux." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell : les éléments doivent être sous une forme que la plante peut prendre, et l'humidité, la température et le pH du substrat doivent convenir. UC IPM : le pH, acide ou alcalin et à quel point, change la quantité d'éléments que les racines peuvent prendre, et un pH élevé de l'eau d'arrosage ou du sol fait partie des causes courantes de signes de carence. La plage visée en pot est dans « Comprendre le pH ». Les gestes de sécurité sont des prudences de la page, tirées de « Comprendre le pH » et de la pratique de chimie courante : aucune fiche lue ne les écrit pour ces produits. Aucune dose ni aucun produit ne sont donnés." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-l-engrais",
+      "icon": "leaf",
+      "title": { "fr": "4. Puis l'engrais" },
+      "text": { "fr": "Si l'eau, les racines et le pH vont bien, un manque devient possible. Regarde où le jaune apparaît : lis « Feuilles jaunes »." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Fais donner l'engrais par un adulte, à la dose de l'étiquette, jamais plus." },
+          { "fr": "Pour une jeune plante, lis « Nourrir une plantule »." },
+          { "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l'eau. Avalé : un adulte appelle un centre antipoison." }
+        ],
+        "dont": [
+          { "fr": "Ne donne pas d'engrais à un plant dont tu n'as encore rien vérifié." },
+          { "fr": "Ne mélange jamais deux produits." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC IPM : sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol, donc un manque d'azote reste une piste plausible quand le reste va bien. Montana State : l'endroit du jaune, vieilles ou jeunes feuilles, oriente vers l'azote ou le soufre, voir « Feuilles jaunes ». Université du Maryland : pour un manque, un engrais liquide au pied du plant, page sur des légumes de jardin. Poison Control : l'engrais est irritant, rincer la peau et les yeux, appeler un centre antipoison en cas d'ingestion. Ne jamais dépasser la dose de l'étiquette est une prudence, reprise d'un texte d'UC IPM sur les produits de jardin. Aucune dose n'est donnée ici : suis l'étiquette du produit." },
+        "sources": [
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" },
+          { "label": "Université du Maryland, Nutrient deficiency of vegetable plants", "url": "https://extension.umd.edu/node/2576", "grade": "B" },
+          { "label": "Poison Control, Lawn chemicals", "url": "https://www.poison.org/articles/lawn-chemicals", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-tu-hesites",
+      "icon": "person",
+      "title": { "fr": "Si tu hésites encore" },
+      "text": { "fr": "Un test de sol ou de feuille confirme un manque. Montre des photos du plant et de ses racines à un adulte qui s'y connaît ou à une pépinière." },
+      "details": {
+        "text": { "fr": "Cornell : un test de sol permet de vérifier ce qui se passe dans le sol. Montana State : le test de feuille a des limites, car les valeurs dépendent de l'espèce, du stade, de la partie prélevée et du moment, et les plages de référence manquent pour beaucoup d'éléments. Aucune source lue ne dit où faire tester le terreau d'un pot. Montrer des photos à un adulte ou à une pépinière est une prudence de la page." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

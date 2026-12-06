@@ -1,0 +1,133 @@
+{
+  "id": "carence-ou-probleme-de-ph",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Carence ou problème de pH ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras pourquoi mesurer le pH avant d'ajouter de l'engrais à un plant qui jaunit." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : un pH hors de la bonne plage peut empêcher les racines de prendre un élément pourtant présent (Cornell : le pH, l'humidité et la température du substrat doivent convenir, UC IPM : le pH change la disponibilité des éléments et un pH élevé de l'eau ou du sol est une cause courante de signes de carence, Montana State : le froid ralentit le phosphore et le fer). Les signes se ressemblent : il faut mesurer. Fer et pH élevé : Université du Maryland (légumes, plus de 7,0) et Tennessee State (pépinière, le plus souvent). Phosphore et pH : les guides divergent, dit visiblement. Aucune source lue ne mesure un blocage de pH chez un piment en pot. Sécurité visible : produits de pH. Aucune dose, aucun produit nommé. Plage visée en pot : renvoi à « Comprendre le pH »." },
+  "body": [],
+  "related": ["comprendre-le-ph", "mesurer-le-ph", "feuilles-jaunes", "fer", "phosphore", "tige-violette", "manque-d-engrais-la-plante-palit-etape-par-etape", "azote", "corriger-une-carence-verifier-avant-d-agir", "carence-ou-exces-d-eau", "exces-d-engrais"],
+  "tags": ["diagnostic", "carence", "pH", "blocage", "engrais", "plant doctor"],
+  "screens": [
+    {
+      "id": "meme-signe",
+      "icon": "flask",
+      "title": { "fr": "Un même signe, deux causes" },
+      "text": { "fr": "Le pH mesure l'acidité du terreau. Hors de la bonne plage, un élément présent dans le pot peut être mal pris par les racines." },
+      "details": {
+        "text": { "fr": "Cornell : les éléments doivent être sous une forme que la plante peut prendre, et l'humidité, la température et le pH du substrat doivent convenir. UC IPM (plantes de paysage) : le pH, acide ou alcalin et à quel point, change la quantité d'éléments que les racines peuvent prendre, et sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol. Montana State : même si le sol contient assez d'éléments disponibles, les plantes peuvent ne pas pouvoir les prendre, par exemple le phosphore et le fer quand le sol est froid. Aucune de ces pages ne porte sur un piment en pot." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "vrai-manque-ou-blocage",
+      "icon": "scales",
+      "title": { "fr": "Vrai manque ou blocage ?" },
+      "text": { "fr": "Dans un vrai manque, il n'y a pas assez de l'élément dans le terreau. Dans un blocage, il y en a, mais les racines le prennent mal." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Même jaune, mêmes taches : l'œil seul ne suffit pas à les séparer" },
+          { "fr": "Un test du terreau ou de la feuille aide à trancher" },
+          { "fr": "Un pH dans la plage visée n'explique pas le jaune" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell : les signes de carences différentes peuvent se ressembler, des problèmes sans lien avec l'engrais donnent aussi des signes sur les feuilles, et un test de sol permet de vérifier. Montana State : avant d'appliquer de l'engrais à grande échelle sur la foi des symptômes, une analyse des tissus devrait confirmer, car beaucoup de problèmes imitent une carence. La troisième ligne est une lecture logique de ces pages : un pH dans la plage visée écarte seulement le pH, pas l'eau, les racines ou le froid. Aucune source lue ne chiffre un blocage de pH chez un piment en pot." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quand-penser-au-ph",
+      "icon": "eye",
+      "title": { "fr": "Quand penser au pH" },
+      "text": { "fr": "Ces signes peuvent venir du pH, mais aussi d'autres causes. Aucun ne prouve le pH : mesure-le." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Jeunes feuilles jaunes entre les nervures : le fer manque, parfois à cause d'un pH trop haut (au jardin, plus de 7)" },
+          { "fr": "Feuilles du bas violettes : le froid, les racines ou le pH peuvent jouer, et les avis divergent sur le pH" },
+          { "fr": "Plant pâle et lent : eau, racines, froid ou pH, on ne tranche pas à l'œil" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (légumes, une photo montre un piment atteint) : le jaunissement entre les nervures est la chlorose du fer, causée en général par un manque de fer dû à un pH du sol supérieur à 7,0 pour un sol de jardin. Tennessee State (pépinière) : le plus souvent, le manque de fer est lié à un pH alcalin élevé, et le fer est facilement pris par les racines quand le pH du sol va de 5,0 à 6,5. UC IPM : le manque de fer est aussi courant quand le sol est froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. Ces chiffres sont ceux du sol de jardin ou de pépinière, pas d'un pot : la plage de pot est dans « Comprendre le pH ». Pour le phosphore, les guides divergent sur le sens du pH, voir « Tige violette » et « Comprendre le pH »." },
+        "sources": [
+          { "label": "Université du Maryland, Nutrient deficiency of vegetable plants", "url": "https://extension.umd.edu/node/2576", "grade": "B" },
+          { "label": "Tennessee State University Extension, Iron deficiency in nursery production", "url": "https://www.tnstate.edu/extension/documents/iron_deficiency_in_nursery_production.pdf", "grade": "B" },
+          { "label": "UC IPM, Iron deficiency", "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "mesure-avant-d-ajouter",
+      "icon": "ruler",
+      "title": { "fr": "Mesure avant d'ajouter" },
+      "text": { "fr": "Mesure le pH avec un pH-mètre réglé : la page « Mesurer le pH » donne les méthodes. Les bandelettes se lisent à la couleur, sans chiffre précis." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mesure toujours de la même façon, pour comparer d'une fois à l'autre." },
+          { "fr": "Note le chiffre et le jour." }
+        ],
+        "dont": [
+          { "fr": "N'ajoute pas d'engrais pour un jaune avant d'avoir mesuré le pH." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell : un test de sol permet de vérifier ce qui se passe dans le sol. UC IPM : ajouter des éléments n'améliore pas un feuillage déjà abîmé par une autre cause et peut détourner de la vraie cause. Les méthodes, le réglage de l'appareil et les limites des bandelettes sont décrits dans « Mesurer le pH ». Ne pas ajouter d'engrais avant d'avoir mesuré est une prudence de la page." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-le-ph-sort-de-la-plage",
+      "icon": "shield",
+      "title": { "fr": "Si le pH est hors plage" },
+      "text": { "fr": "Montre le chiffre à un adulte : corriger un pH est un travail d'adulte. Beaucoup de produits sont des acides ou des bases forts, qui brûlent la peau et les yeux." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte lit l'étiquette et porte gants et lunettes." },
+          { "fr": "Produit sur la peau ou dans les yeux : rince longtemps à l'eau. Avalé : un adulte appelle un centre antipoison." }
+        ],
+        "dont": [
+          { "fr": "Ne mélange jamais deux produits." },
+          { "fr": "Ne verse jamais d'eau dans un acide : un adulte verse l'acide dans l'eau." },
+          { "fr": "Ne laisse pas un flacon ouvert ni à portée des petits." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement un acide, comme l'acide phosphorique, l'acide citrique ou le vinaigre, et pour le remonter une base, comme l'hydroxyde de potassium, en attendant plusieurs minutes entre deux ajouts. Ces produits vont du doux au fort, et le texte visible vise beaucoup d'entre eux, pas tous. Les consignes de sécurité reprennent « Comprendre le pH ». La règle de ne jamais verser d'eau dans un acide, les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche lue ne les écrit pour ces produits. Aucune dose et aucun produit ne sont conseillés, car aucune source lue ne donne de dose pour un terreau de pot." },
+        "sources": [
+          { "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-le-ph-est-bon",
+      "icon": "check",
+      "title": { "fr": "Si le pH est bon" },
+      "text": { "fr": "Le pH n'explique alors pas le jaune. Reviens à l'eau et aux racines, puis lis « Corriger une carence : vérifier avant d'agir »." },
+      "details": {
+        "text": { "fr": "Cornell : l'humidité, la température et le pH du substrat doivent tous convenir pour que la plante prenne ses éléments. UC IPM : le manque de fer est aussi courant quand le sol est froid, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. Montana State : le froid ralentit le phosphore et le fer." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "UC IPM, Iron deficiency", "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

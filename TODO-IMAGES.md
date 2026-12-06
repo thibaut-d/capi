@@ -2360,3 +2360,23 @@ Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (rec
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un jeune plant de piment fraîchement rempoté dans un pot propre en terre cuite, terreau neuf, feuilles molles qui pendent mais vertes, tige droite. Éclairage doux de rebord de fenêtre, fond neutre.
+
+## Plant Doctor, lot 2.23 ter — 2026-12-06
+
+Aucune photo libre vérifiée pour ces deux écrans : picto en attendant.
+
+### guide/plant-doctor/chute-des-jeunes-fruits/petit-fruit-tombe.webp
+- Statut : todo
+- Écran : chute-des-jeunes-fruits / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Un tout petit fruit vert de piment, de la taille d'un pouce, tombé sur le terreau d'un pot, avec sa petite tige et le calice (la collerette verte), un plant de piment flou à l'arrière-plan. Éclairage doux de rebord de fenêtre, fond neutre.
+
+### guide/plant-doctor/carence-ou-exces-d-eau/terreau-sec-et-mouille.webp
+- Statut : todo
+- Écran : carence-ou-exces-d-eau / écran ce-qui-aide-a-trancher
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, deux sujets nets côte à côte, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Deux pots en plastique identiques avec un piment, vus de face. À gauche, un terreau clair, sec et fissuré, des feuilles molles. À droite, un terreau sombre et mouillé, une soucoupe pleine d'eau, des feuilles du bas jaunes. Fond neutre.
