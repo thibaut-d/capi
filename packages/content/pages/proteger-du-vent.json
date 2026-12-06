@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras abriter ton piment du vent, éviter qu'un pot tombe et savoir quand un tuteur aide." },
-  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors » (le « Protéger du vent » du plan 2.15, pleine terre, est couvert ici pour le pot ; la pleine terre y est dite en une phrase par les sources de champ). Sources lues le 2026-12-06 : UNL EC1779 (PDF entier : vent fort = feuilles arrachées, tiges cassées ; vent très faible renforce les tiges de beaucoup de plantes ; fleurs desséchées donc moins de fruits ; brise-vent de densité 40-60 % pour les légumes ; réduction maximale à 5-8 fois la hauteur, un peu jusqu'à 15 fois), RHS brise-vent (50-60 % de porosité, mur plein = remous, abri sur environ 10 fois la hauteur), RHS toits et balcons (pot bas, fixé, écrans à lattes ou en filet, fixations solides, poids), Wehrbein 2025 (résumé : poivrons abrités par un rang de seigle, +24 % de récolte par plant l'année ventée, aucune différence l'année calme), UMD (piment toujours soutenu, branches cassantes en fin de saison), OSU (tout piment aime un support), Clemson et Penn State (pot léger renversé par le vent ; pot lourd stabilise). Aucune source lue ne donne une vitesse de vent supportée par un piment en pot ni un essai de brise-vent sur balcon : dit. La chute d'un pot depuis un rebord n'est dite par aucune source : prudence signalée. Écart signalé : UMD dit « toujours soutenu », la page Tuteurage rapporte des avis de praticiens (grade E) pour les petits piments. Pas d'image libre : picto, entrée TODO-IMAGES." },
+  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors » (le « Protéger du vent » du plan 2.15, pleine terre, est couvert ici pour le pot ; la pleine terre y est dite par les sources de champ). Sources lues le 2026-12-06 : UNL EC1779 (PDF entier : vent fort = feuilles arrachées, tiges cassées ; vent très faible renforce les tiges de beaucoup de plantes ; fleurs desséchées donc moins de fruits ; brise-vent de densité 40-60 % pour les légumes ; réduction maximale à 5-8 fois la hauteur, un peu jusqu'à 15 fois), RHS brise-vent (50-60 % de porosité, mur plein = remous, abri sur environ 10 fois la hauteur), RHS toits et balcons (pot bas, fixé, écrans à lattes ou en filet, fixations solides, poids), Wehrbein 2025 (résumé seul : poivrons sous paillage, rang de seigle, +24 % de récolte par plant l'année ventée, aucune différence l'année calme), UMD (piment toujours soutenu, branches cassantes en fin de saison), OSU (tout piment aime un support), Clemson (pot léger renversé par le vent ; paillis et brise-vent réduisent les besoins en eau), Penn State (pot lourd stabilise). Aucune source lue ne donne une vitesse de vent supportée par un piment en pot ni un essai de brise-vent sur balcon : dit. La chute d'un pot depuis un rebord, la fixation par un adulte et l'abri avant la tempête sont des prudences non lues, signalées. Écart signalé : UMD dit « toujours soutenu », la page Tuteurage rapporte des avis de praticiens (grade E) pour les petits piments. Pas d'image libre : picto, entrée TODO-IMAGES." },
   "body": [],
   "related": [
     "acclimater-au-vent",
@@ -14,6 +14,8 @@
     "cultiver-en-pot-exterieur",
     "cultiver-en-pleine-terre",
     "balcon-peu-ensoleille",
+    "choisir-son-emplacement",
+    "stress-du-a-la-chaleur",
     "combien-arroser",
     "un-ventilateur-pour-renforcer-les-tiges",
     "quand-sortir-les-plants"
@@ -26,20 +28,20 @@
       "title": { "fr": "Ce que fait le vent" },
       "text": { "fr": "Un vent fort déchire les feuilles, casse des tiges et dessèche les fleurs, donc il y a moins de fruits. Un souffle très léger renforce les tiges de beaucoup de plantes." },
       "details": {
-        "text": { "fr": "Université du Nebraska (EC1779, légumes et fruits, Hodges et Brandle, 2006) : par vent fort, des feuilles sont arrachées et des tiges cassées, des plants peuvent être déracinés ; le vent dessèche les fleurs, ce qui les rend moins attirantes pour les insectes pollinisateurs et réduit la fécondation, donc la nouaison et le rendement ; le stress du vent donne des plants plus petits, aux entre-nœuds plus courts, aux tiges plus épaisses et aux feuilles plus petites. Les vents faibles, de moins de 3 à 5 miles à l'heure (environ 5 à 8 km/h), ont des effets positifs sur beaucoup de plantes : tiges plus épaisses et plus solides. Ce texte parle des cultures de légumes en général : l'effet d'un souffle léger n'est pas mesuré sur le piment (voir « Un ventilateur pour renforcer les tiges »)." },
+        "text": { "fr": "Université du Nebraska (EC1779, légumes et fruits, Hodges et Brandle, 2006, texte entier lu) : par vent fort, des feuilles sont arrachées et des tiges cassées, des plants peuvent être déracinés ; le vent dessèche les fleurs, ce qui les rend moins attirantes pour les insectes pollinisateurs et réduit la fécondation, donc la nouaison et le rendement ; le stress du vent donne des plants plus petits, aux entre-nœuds plus courts, aux tiges plus épaisses et aux feuilles plus petites. Les vents faibles, de moins de 3 à 5 miles à l'heure (environ 5 à 8 km/h), ont des effets positifs sur beaucoup de plantes : tiges plus épaisses et plus solides. Ce texte parle des cultures de légumes en général : l'effet d'un souffle léger n'est pas mesuré sur le piment (voir « Un ventilateur pour renforcer les tiges »)." },
         "sources": [
           { "label": "University of Nebraska–Lincoln Extension, EC1779, Windbreaks for fruit and vegetable crops", "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf", "grade": "B" }
         ]
       }
     },
     {
-      "id": "un-piment-abrite",
+      "id": "un-poivron-abrite",
       "icon": "pepper",
       "figure": { "value": "24", "unit": "%", "label": { "fr": "de récolte en plus par plant, l'année ventée" } },
-      "title": { "fr": "Un piment abrité fait mieux" },
-      "text": { "fr": "Au champ, des poivrons abrités par une rangée de seigle ont donné 24 % de récolte en plus par plant l'année ventée. L'année calme, rien n'a changé." },
+      "title": { "fr": "Un poivron abrité a mieux donné" },
+      "text": { "fr": "Au champ, des poivrons (piments doux) abrités par une rangée de seigle, une céréale, ont donné 24 % de plus l'année ventée. L'année calme, rien n'a changé." },
       "details": {
-        "text": { "fr": "Wehrbein et Wortman (2025, HortScience, Nebraska ; résumé lu via OpenAlex, texte entier non lu) : poivrons (Capsicum annuum) sous paillage, une rangée de seigle semée en travers du vent dominant. Deux ans : stomates (les pores des feuilles par où passe l'eau) plus ouverts de 27 à 29 % chez les poivrons abrités ; terre plus chaude de 0,9 °C l'année la plus ventée ; rendement par plant +24 % cette année-là, aucune différence l'année calme. L'université du Nebraska (EC1779) rapporte aussi, pour des poivrons de champ abrités, des plants plus grands, des fleurs plus tôt, presque cinq fois plus de fleurs par plant 30 jours après la plantation, et une récolte vendable deux fois plus grande : ces chiffres, sans détail d'étude, ne se comparent pas à ceux de Wehrbein. Dans les deux cas : des poivrons de champ, pas des piments en pot." },
+        "text": { "fr": "Wehrbein et Wortman (2025, HortScience, Nebraska ; résumé seul lu via OpenAlex, texte entier non lu) : poivrons (Capsicum annuum) cultivés sous paillage, une rangée de seigle semée en travers du vent dominant. Deux ans : stomates (les pores des feuilles par où passe l'eau) plus ouverts de 27 à 29 % chez les poivrons abrités ; terre plus chaude de 0,9 °C l'année la plus ventée ; rendement par plant +24 % cette année-là, aucune différence l'année calme. L'essai portait en partie sur la durée de vie du paillage ; le rendement par plant est celui du résumé, sans test lu. L'université du Nebraska (EC1779) rapporte aussi, pour des poivrons de champ abrités, des plants plus grands, des fleurs plus tôt, presque cinq fois plus de fleurs par plant 30 jours après la plantation, et une récolte vendable deux fois plus grande : ces chiffres, sans détail d'étude, ne se comparent pas à ceux de Wehrbein. Dans les deux cas : des poivrons de champ, pas des piments en pot." },
         "sources": [
           { "label": "Wehrbein et Wortman 2025, Cover crop windbreaks and bell pepper yield (résumé OpenAlex)", "url": "https://doi.org/10.21273/hortsci18857-25", "grade": "A" },
           { "label": "University of Nebraska–Lincoln Extension, EC1779, Windbreaks for fruit and vegetable crops", "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf", "grade": "B" }
@@ -50,9 +52,16 @@
       "id": "un-coin-abrite",
       "icon": "pin",
       "title": { "fr": "Choisis un coin abrité" },
-      "text": { "fr": "Mets le pot dans un coin protégé du vent, par exemple près d'un mur exposé au soleil. Pendant une tempête, mets-le à l'abri." },
+      "text": { "fr": "Mets le pot dans un coin protégé du vent, par exemple près d'un mur exposé au soleil. Si une tempête est annoncée, demande à un adulte de le mettre à l'abri avant qu'elle arrive." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un pot plein est lourd : demande de l'aide pour le déplacer." },
+          { "fr": "Un plant tout juste sorti n'a jamais senti le vent : voir « Acclimater au vent »." }
+        ]
+      },
       "details": {
-        "text": { "fr": "RHS, pour le piment : un endroit abrité, chaud et ensoleillé, idéalement à côté d'un mur exposé au sud (hémisphère nord) ; des cloches posent un abri contre le vent et le froid pour les jeunes plants. Clemson : mettre les plantes à l'abri pendant les pluies violentes, la grêle ou les tempêtes. Un mur plein a un défaut : des remous du côté sous le vent (voir l'écran suivant). Un pot plein est lourd : par prudence, demande de l'aide pour le déplacer ; cette précaution n'est pas dans les pages lues." },
+        "text": { "fr": "RHS, pour le piment : un endroit abrité, chaud et ensoleillé, idéalement à côté d'un mur exposé au sud (hémisphère nord) ; des cloches posent un abri contre le vent et le froid pour les jeunes plants. Clemson : mettre les plantes à l'abri pendant les pluies violentes, la grêle ou les tempêtes ; « avant qu'elle arrive » et « un adulte » sont notre prudence, non lue (déplacer un pot lourd dans l'orage est dangereux). Clemson dit aussi que le paillis et les brise-vent peuvent réduire les besoins en eau des conteneurs : un abri fait moins sécher le pot, mais il faut le regarder quand même chaque jour (voir « Combien arroser ? »). Un mur plein a un défaut : des tourbillons du côté sous le vent (voir l'écran suivant). Le plant sorti de la maison s'habitue peu à peu : « Acclimater au vent » et « Endurcir un plant » donnent les gestes et leurs sources." },
         "sources": [
           { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
           { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
@@ -61,21 +70,21 @@
       }
     },
     {
-      "id": "un-ecran-ajoure",
+      "id": "un-ecran-perce",
       "icon": "shield",
-      "title": { "fr": "Un écran ajouré, pas plein" },
-      "text": { "fr": "Un écran à lattes ou en filet ralentit le vent. Un mur plein crée des remous derrière lui." },
+      "title": { "fr": "Un écran percé, pas plein" },
+      "text": { "fr": "Un écran à lattes ou en filet ralentit le vent. Un mur plein crée des tourbillons d'air derrière lui." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Ajouré à peu près à moitié : une part du vent passe." },
+          { "fr": "Percé à peu près à moitié : une part du vent passe." },
           { "fr": "Placé en travers du vent qui gêne le plus." },
-          { "fr": "Fixé solidement, car un écran prend le vent." },
+          { "fr": "Fixé solidement par un adulte, avec l'accord du propriétaire ou du gérant de l'immeuble." },
           { "fr": "L'abri s'étend derrière lui sur plusieurs fois sa hauteur." }
         ]
       },
       "details": {
-        "text": { "fr": "RHS (brise-vent) : un brise-vent doit être semi-perméable, filtrant idéalement 50 à 60 % du vent, et une clôture de 50 à 60 % de porosité convient ; un obstacle plein donne des remous nuisibles de chaque côté ; l'abri s'étend sur environ 10 fois la hauteur sous le vent ; les écrans artificiels protègent tout de suite, demandent un support solide, et au-delà de 1,5 m un filet renforcé. RHS (balcons) : écrans à lattes ou en filet qui filtrent le vent ; fixations bien soutenues. Nebraska : pour des légumes, une densité de 40 à 60 % ; réduction maximale du vent entre 5 et 8 fois la hauteur, plus faible jusqu'à 15 fois ; un brise-vent plus dense réduit plus fort mais protège moins loin ; perpendiculaire au vent gênant ; des zones de vent plus fort aux deux bouts. Les chiffres diffèrent un peu (10 fois la hauteur d'un côté, 5 à 8 fois de l'autre) et ne se rapportent ni à un balcon, ni à un pot : ce sont des brise-vent de jardin et de champ. « Ajouré à peu près à moitié » est notre lecture des deux fourchettes, dont les mots (porosité, densité) ne sont pas les mêmes. Par prudence : sur un balcon, un écran fixé au garde-corps ou au mur demande l'accord du propriétaire ou du syndic, et il peut être très chargé par le vent ; cette précaution n'est pas dans les pages lues." },
+        "text": { "fr": "RHS (brise-vent) : un brise-vent doit être semi-perméable, filtrant idéalement 50 à 60 % du vent, et une clôture de 50 à 60 % de porosité convient ; un obstacle plein donne des remous nuisibles de chaque côté ; l'abri s'étend sur environ 10 fois la hauteur sous le vent ; les écrans artificiels protègent tout de suite, demandent un support solide, et au-delà de 1,5 m un filet renforcé. RHS (balcons) : écrans à lattes ou en filet qui filtrent le vent ; fixations bien soutenues. Nebraska : pour des légumes, une densité de 40 à 60 % ; réduction maximale du vent entre 5 et 8 fois la hauteur, plus faible jusqu'à 15 fois ; un brise-vent plus dense réduit plus fort mais protège moins loin ; perpendiculaire au vent gênant, sans trou, plus long que haut ; des zones de vent plus fort aux deux bouts. Les deux chiffres décrivent des choses voisines (RHS : jusqu'où l'abri se sent ; Nebraska : où il est le plus fort, puis plus faible jusqu'à 15 fois) : aucun ne concerne un balcon, ce sont des brise-vent de jardin et de champ. « Percé à peu près à moitié » est notre lecture des deux fourchettes, dont les mots (porosité, densité) ne sont pas les mêmes. Par prudence : un écran prend le vent comme une voile, donc il est fixé par un adulte, avec l'accord du propriétaire ou du gérant, et il est très chargé par le vent s'il est grand ; cette précaution n'est pas dans les pages lues, qui disent seulement que les fixations doivent être bien soutenues." },
         "sources": [
           { "label": "RHS, Windbreaks and shelterbelts", "url": "https://www.rhs.org.uk/plants/types/hedges/windbreaks-shelterbelts", "grade": "B" },
           { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
@@ -88,9 +97,16 @@
       "id": "le-pot-bas",
       "icon": "container",
       "title": { "fr": "Un pot bas se renverse moins" },
-      "text": { "fr": "Sur un balcon ou un toit exposé, un pot bas se renverse moins. Un pot léger peut avoir besoin d'être fixé." },
+      "text": { "fr": "Sur un balcon ou un toit exposé, un pot bas se renverse moins. Un pot léger peut avoir besoin d'être fixé : demande à un adulte." },
+      "block": {
+        "kind": "doDont",
+        "do": [],
+        "dont": [
+          { "fr": "Pas de pot posé sur la barrière du balcon (le garde-corps), ni de jardinière accrochée dehors." }
+        ]
+      },
       "details": {
-        "text": { "fr": "RHS (balcons et toits) : sur un toit exposé, les pots doivent avoir un centre de gravité bas pour ne pas être renversés ; un conteneur peut devoir être fixé pour ne pas se renverser par grand vent ; les plantes basses souffrent moins du vent. Clemson : un conteneur léger se renverse par vent fort. Penn State : des pots lourds, en ciment ou en pierre, aident à empêcher les plantes hautes de tomber. Université du Kentucky, sur des pots de pépinière : placer un pot dans un second pot a aussi servi à réduire les renversements, à condition que le pot extérieur ait une base large ou soit ancré. Il y a une tension : un pot lourd est stable mais un balcon porte un poids limité (RHS : conteneurs légers en fibre de verre, plastique ou métal léger). Aucune page lue ne tranche : « bas et fixé » est ce que la RHS écrit, pas « plus lourd »." },
+        "text": { "fr": "RHS (balcons et toits) : sur un toit exposé, les pots doivent avoir un centre de gravité bas pour ne pas être renversés ; un conteneur peut devoir être fixé pour ne pas se renverser par grand vent ; les plantes basses souffrent moins du vent. Clemson : un conteneur léger se renverse par vent fort. Penn State : des pots lourds, en ciment ou en pierre, aident à empêcher les plantes hautes de tomber. Université du Kentucky, sur des pots de pépinière : placer un pot dans un second pot a aussi servi à réduire les renversements, à condition que le pot extérieur ait une base large ou soit ancré. Il y a une tension : un pot lourd est stable mais un balcon porte un poids limité (RHS : conteneurs légers en fibre de verre, plastique ou métal léger). Aucune page lue ne tranche : « bas et fixé » est ce que la RHS écrit, pas « plus lourd ». « Demande à un adulte » est notre prudence. Aucune page lue ne parle de la chute d'un pot depuis un rebord, de garde-corps ou d'une jardinière accrochée : cette interdiction est une prudence de bon sens, pas une règle lue." },
         "sources": [
           { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
           { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
@@ -101,22 +117,18 @@
       }
     },
     {
-      "id": "pas-sur-le-rebord",
-      "icon": "shield",
-      "title": { "fr": "Pas de pot sur le rebord" },
-      "text": { "fr": "Par prudence, garde les pots au sol, loin du rebord et du garde-corps. Un pot qui tombe de haut peut blesser quelqu'un." },
-      "details": {
-        "text": { "fr": "Aucune page lue ne parle de la chute d'un pot depuis un rebord ou un garde-corps : cet écran est une prudence de bon sens, pas une règle lue. Elle rejoint la RHS, qui note que la hauteur rend balcons et toits vulnérables aux vents forts, et Clemson, pour qui un conteneur léger se renverse par vent fort." },
-        "sources": []
-      }
-    },
-    {
       "id": "le-tuteur",
       "icon": "plant",
       "title": { "fr": "Le tuteur soutient les branches" },
-      "text": { "fr": "Les branches du piment deviennent cassantes en fin de saison et peuvent casser sous le poids des fruits. Un tuteur ou une cage les soutient." },
+      "text": { "fr": "Un grand plant chargé de fruits a des branches cassantes en fin de saison. Un tuteur ou une cage le soutient, et un petit piment touffu peut s'en passer : voir « Tuteurage »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le bout du tuteur peut blesser l'œil : voir l'écran « Protège tes yeux » de « Tuteurage »." }
+        ]
+      },
       "details": {
-        "text": { "fr": "Maryland (page sur les plants qui tombent) : les branches de piment et d'aubergine peuvent devenir à demi ligneuses et cassantes en fin de saison et se rompre sous une forte charge de fruits ; les piments doivent toujours être tuteurés, mis en cage ou soutenus ; un support suffisant évite les dégâts d'orage. Oregon State, en conteneur : tous les piments aiment un support, surtout ceux à gros fruits ; tuteur ou cage à tomate. RHS : les grands plants et ceux en sacs de culture peuvent en avoir besoin, avec plusieurs cannes, en attachant avec soin car les tiges sont cassantes. Écart à connaître : la page « Tuteurage » rapporte des avis de praticiens (grade E) selon lesquels de petits piments touffus s'en passent. Les sources universitaires lues disent « toujours » sans distinguer les variétés. Le détail du geste (planter le tuteur tôt, lien lâche) est dans « Tuteurage »." },
+        "text": { "fr": "Maryland (page sur les plants qui tombent) : les branches de piment et d'aubergine peuvent devenir à demi ligneuses et cassantes en fin de saison et se rompre sous une forte charge de fruits ; les piments doivent toujours être tuteurés, mis en cage ou soutenus ; un support suffisant évite les dégâts d'orage. Oregon State, en conteneur : tous les piments aiment un support, surtout ceux à gros fruits ; tuteur ou cage à tomate. Ces deux pages parlent des piments sans distinguer les variétés. RHS : les grands plants et ceux en sacs de culture peuvent en avoir besoin, avec plusieurs cannes, en attachant avec soin car les tiges sont cassantes. Écart à connaître : la page « Tuteurage » rapporte des avis de praticiens (grade E) selon lesquels de petits piments touffus s'en passent ; c'est pourquoi le texte dit « un grand plant chargé de fruits » et renvoie à cette page pour qui en a besoin. Le détail du geste (planter le tuteur tôt, lien lâche, capuchon) est dans « Tuteurage ». Sur un balcon, un tuteur dépasse du pot à hauteur de visage : le capuchon est une prudence de cette page." },
         "sources": [
           { "label": "University of Maryland Extension, Vegetable plants fall over or stems are broken", "url": "https://extension.umd.edu/resource/vegetable-plants-fall-over-or-stems-are-broken", "grade": "B" },
           { "label": "Oregon State University Extension, Container gardening basics", "url": "https://extension.oregonstate.edu/imported-publication/container-gardening-basics", "grade": "B" },
@@ -125,37 +137,15 @@
       }
     },
     {
-      "id": "un-jeune-plant",
-      "icon": "calendar",
-      "title": { "fr": "Habitue le jeune plant" },
-      "text": { "fr": "Un plant qui sort de la maison n'a jamais senti le vent. Habitue-le peu à peu : voir « Acclimater au vent »." },
-      "details": {
-        "text": { "fr": "Cet écran renvoie à la page « Acclimater au vent » et à « Endurcir un plant », qui donnent les gestes et leurs sources ; il ne contient pas de seuil nouveau. L'université du Nebraska (EC1779) décrit des jeunes plants fragiles face au vent et à la terre soulevée, sans parler de piment en pot." },
-        "sources": []
-      }
-    },
-    {
-      "id": "le-vent-seche",
-      "icon": "droplet",
-      "title": { "fr": "Le vent assèche le pot" },
-      "text": { "fr": "Par vent chaud, le terreau sèche vite : regarde le pot plus souvent, comme dans « Combien arroser ? »." },
-      "details": {
-        "text": { "fr": "RHS, sur les balcons et toits : les conteneurs sèchent vite par temps chaud et venteux ; par temps chaud et venteux, les plantes peuvent demander un arrosage, voire deux, par jour. Clemson : regarder les pots au moins une fois par jour, deux fois les jours chauds, secs ou venteux. Aucune page lue ne donne de quantité : le geste est dans « Combien arroser ? »." },
-        "sources": [
-          { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
-          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
-        ]
-      }
-    },
-    {
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "magnifier",
       "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "On ne connaît pas la vitesse de vent qu'un piment en pot supporte. Les chiffres des brise-vent viennent de jardins et de champs, pas de balcons." },
+      "text": { "fr": "On ne connaît pas la vitesse de vent qu'un piment en pot supporte. On ne sait pas non plus où poser le pot derrière un écran de balcon." },
       "details": {
-        "text": { "fr": "Aucune page lue ne donne une vitesse de vent supportée par un piment, jeune ou adulte, ni une mesure de pot renversé. Les mesures de brise-vent (Nebraska, RHS) concernent des haies, des rangées de seigle et des clôtures, et la seule mesure sur le piment (Wehrbein) est au champ. Pour un balcon, ce sont des principes, pas des réglages." },
-        "sources": []
+        "text": { "fr": "Aucune page lue ne donne une vitesse de vent supportée par un piment, jeune ou adulte, ni une mesure de pot renversé. Les mesures de brise-vent (Nebraska, RHS) concernent des haies, des rangées de seigle et des clôtures, et la seule mesure sur le poivron (Wehrbein) est au champ. Pour un balcon, ce sont des principes, pas des réglages : l'effet maximal d'un brise-vent se situe à plusieurs fois sa hauteur derrière lui (Nebraska : 5 à 8), plus loin que la plupart des balcons, donc un pot juste derrière un petit écran n'est pas forcément dans la zone la mieux protégée. Aucune page lue ne dit où le poser." },
+        "sources": [
+          { "label": "University of Nebraska–Lincoln Extension, EC1779, Windbreaks for fruit and vegetable crops", "url": "https://extensionpubs.unl.edu/publication/ec1779/2006/pdf/view/ec1779-2006.pdf", "grade": "B" }
+        ]
       }
     }
   ]

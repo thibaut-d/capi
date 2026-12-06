@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras compter les heures de soleil de ton balcon, ce qu'on peut en attendre et ce qu'on ignore." },
-  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors ». Sources lues le 2026-12-06 : UMD (6 h au moins, 8-10 de préférence, ombre de fin d'après-midi), Penn State (tomates et piments, 6 h au moins), Clemson (légumes à fruits en pot, 5 h au moins, mieux 8-10), Iowa State (la plupart des légumes, 6 h ; feuilles de 3 à 4 h), RHS (piment : l'endroit le plus ensoleillé ; balcon sans soleil direct mais clair : salades, épinards, radis), jalapeño 2025 (résumé : récolte liée à la lumière une année sur deux). Aucune source lue ne chiffre la perte de récolte d'un piment sous 5-6 h, ni l'effet d'un mur clair : dit tel quel. Le « ⌂ » du plan désigne la collection derrière une fenêtre sans LED : aucune collection pour un balcon, donc aucun renvoi vers des variétés. Pas d'image libre : picto." },
+  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors ». Sources lues le 2026-12-06 : UMD (6 h au moins, 8-10 de préférence, ombre de fin d'après-midi), Penn State (tomates et piments, 6 h au moins), Clemson (légumes à fruits en pot, 5 h au moins, mieux 8-10 ; matériaux clairs autour des plants pour gagner de la lumière), Iowa State (la plupart des légumes, 6 h ; feuilles de 3 à 4 h), RHS (piment : l'endroit le plus ensoleillé ; balcon sans soleil direct mais clair : salades, épinards, radis), Kentucky (sol clair : +2 à 4 °C contre la paroi du pot), jalapeño 2025 (résumé : récolte liée à la lumière une année sur deux). Aucune source lue ne chiffre la perte de récolte d'un piment sous 5-6 h, ni l'effet des surfaces claires sur un piment : dit tel quel, avec l'écart Clemson-Kentucky. Le « ⌂ » du plan désigne la collection derrière une fenêtre sans LED : aucune collection pour un balcon, donc aucun renvoi vers des variétés. Pas d'image libre : picto." },
   "body": [],
   "related": [
     "cultiver-en-pot-exterieur",
@@ -25,9 +25,9 @@
       "icon": "sun",
       "figure": { "value": "6", "unit": "h", "label": { "fr": "de soleil direct, au moins" } },
       "title": { "fr": "Compte les heures de soleil" },
-      "text": { "fr": "Regarde pendant une journée combien d'heures le soleil direct touche ton balcon. Un piment en veut au moins 6, et 8 à 10 de préférence." },
+      "text": { "fr": "Regarde pendant une journée combien d'heures le soleil touche le plant sans rien devant. Un piment en veut au moins 6, et 8 à 10 de préférence." },
       "details": {
-        "text": { "fr": "Maryland : lumière directe au moins 6 heures par jour, de préférence 8 à 10. Penn State : tomates et piments veulent au moins 6 heures. Clemson, pour les légumes qui donnent des fruits en pot : au moins 5 heures, mieux avec 8 à 10 ; ce n'est pas propre au piment. Iowa State : la plupart des légumes demandent au moins 6 heures de soleil direct pour une bonne récolte ; la page ne cite pas le piment. Les seuils vont donc de 5 à 6 heures. « Soleil direct » veut dire que les rayons touchent le plant, sans être arrêtés par un mur, un toit ou un arbre. Pour la façon de compter, voir « Orientation d'une fenêtre » (même idée, côté fenêtre)." },
+        "text": { "fr": "Maryland : lumière directe au moins 6 heures par jour, de préférence 8 à 10. Penn State : tomates et piments veulent au moins 6 heures. Clemson, pour les légumes qui donnent des fruits en pot : au moins 5 heures, mieux avec 8 à 10 ; ce n'est pas propre au piment. Iowa State : la plupart des légumes demandent au moins 6 heures de soleil direct pour une bonne récolte ; la page ne cite pas le piment. Les seuils vont donc de 5 à 6 heures ; la page retient 6. « Soleil direct » veut dire que les rayons touchent le plant, sans être arrêtés par un mur, un toit, un balcon au-dessus ou un arbre. Pour la façon de compter les heures, voir « Pas assez de lumière » ; « Orientation d'une fenêtre » traite la même idée côté fenêtre." },
         "sources": [
           { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
           { "label": "Penn State Extension, Container vegetable gardening: four keys to success", "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success", "grade": "B" },
@@ -37,12 +37,12 @@
       }
     },
     {
-      "id": "sous-le-seuil",
+      "id": "moins-de-soleil",
       "icon": "magnifier",
       "title": { "fr": "Moins de soleil, effet inconnu" },
-      "text": { "fr": "Sous 5 ou 6 heures de soleil direct, la récolte devient incertaine. On ne sait pas chiffrer ce que perd un piment." },
+      "text": { "fr": "Avec moins de 6 heures de soleil direct, on ne sait pas ce que perd un piment. Aucune variété n'a été vérifiée sur un balcon peu ensoleillé, donc on n'en conseille pas." },
       "details": {
-        "text": { "fr": "Les pages lues donnent un minimum (5 ou 6 heures) et ne disent pas ce qui se passe en dessous pour un piment : aucune ne chiffre une perte de fleurs, de fruits ou de récolte. Un résumé lu sur le jalapeño (Agriculture 2025, filets d'ombrage à 40 %, au champ) note que la récolte suivait la lumière reçue une des deux années ; elle ne différait pas entre filets et plein soleil. Rien ne dit ce que deviendrait un piment en pot avec 3 ou 4 heures de soleil. Voir « Pas assez de lumière » pour les signes d'un plant qui en manque (tige longue et fine, peu de fleurs)." },
+        "text": { "fr": "Les pages lues donnent un minimum (5 ou 6 heures) et ne disent pas ce qui se passe en dessous pour un piment : aucune ne chiffre une perte de fleurs, de fruits ou de récolte. Un résumé seul lu sur le jalapeño (Agriculture 2025, filets d'ombrage à 40 %, au champ) note que la récolte suivait la lumière reçue une des deux années ; elle ne différait pas entre filets et plein soleil. Rien ne dit ce que deviendrait un piment en pot avec 3 ou 4 heures de soleil. Voir « Pas assez de lumière » pour les signes d'un plant qui en manque (tige longue et fine, peu de fleurs). Pour les variétés : le projet tient une liste de variétés qui ont fruité derrière une fenêtre sans lampe (axe « ⌂ »), établie d'après des journaux de cultivateurs et jamais classée. Elle concerne une vitre, pas un balcon : la lumière, la chaleur et le vent n'y sont pas les mêmes. Il n'existe pas de liste équivalente pour un balcon peu ensoleillé." },
         "sources": [
           { "label": "Agriculture 2025, Shade nets and organic jalapeño pepper (résumé OpenAlex)", "url": "https://doi.org/10.3390/agriculture15161757", "grade": "A" }
         ]
@@ -74,13 +74,14 @@
       }
     },
     {
-      "id": "mur-clair",
+      "id": "surfaces-claires",
       "icon": "eye",
-      "title": { "fr": "Un mur clair aide-t-il ?" },
-      "text": { "fr": "On conseille parfois un mur clair pour renvoyer la lumière. Aucune mesure ne montre son effet sur un piment." },
+      "title": { "fr": "Les surfaces claires aident-elles ?" },
+      "text": { "fr": "Un guide américain conseille des surfaces claires autour des plants pour avoir plus de lumière. Elles peuvent aussi chauffer le pot : aucune mesure sur un piment." },
       "details": {
-        "text": { "fr": "Aucune des pages lues sur les balcons et les piments ne mentionne un mur clair ou réfléchissant : l'idée vient de conseils courants, sans source lue. Un effet inverse est connu sur les pots : l'université du Kentucky mesure, sur des pots de pépinière au Texas, qu'un sol réfléchissant (coquillages, gravier blanc) a élevé de 4 à 8 °F (2 à 4 °C) la terre contre la paroi. Une surface claire peut donc renvoyer de la lumière sur le plant et de la chaleur sur le pot : voir « Le pot qui chauffe au soleil ». Pour une fenêtre, à Munich, des plants ont profité de la lumière renvoyée par les maisons d'en face : voir « Orientation d'une fenêtre »." },
+        "text": { "fr": "Clemson, pour les légumes à fruits en pot : mettre des matériaux réfléchissants autour des plants (papier d'aluminium, surfaces peintes en blanc, copeaux de marbre) augmente un peu la lumière disponible. Aucune des autres pages lues sur les balcons et les piments n'en parle. L'université du Kentucky mesure l'inverse sur des pots de pépinière au Texas : un sol réfléchissant (coquillages, gravier blanc) a élevé de 4 à 8 °F (2 à 4 °C) la terre contre la paroi du pot, par rapport à une toile noire. Les deux conseils portent sur le même geste et se contredisent en partie : une surface claire peut renvoyer de la lumière sur le plant et de la chaleur sur le pot. Aucune mesure sur un piment : voir « Le pot qui chauffe au soleil ». Pour une fenêtre, à Munich, des plants ont profité de la lumière renvoyée par les maisons d'en face : voir « Orientation d'une fenêtre »." },
         "sources": [
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
           { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
         ]
       }
@@ -89,24 +90,14 @@
       "id": "le-bon-coin",
       "icon": "pin",
       "title": { "fr": "Place le pot au bon coin" },
-      "text": { "fr": "Mets le pot au coin du balcon qui reçoit le plus de soleil. En hauteur, le vent compte aussi : voir « Protéger du vent »." },
+      "text": { "fr": "Mets le pot au coin du balcon qui reçoit le plus de soleil. Un pot plein est lourd : demande de l'aide pour le déplacer." },
       "details": {
-        "text": { "fr": "RHS : le piment veut l'endroit le plus chaud et le plus ensoleillé, à l'abri. RHS, toits-terrasses et balcons : les principales limites sont les vents forts et le soleil, et les plantes basses souffrent moins du vent dans les endroits exposés. Un pot plein de terre est lourd : par prudence, demande de l'aide pour le déplacer, et pense au poids total que supporte le balcon (voir « Cultiver en pot à l'extérieur ») ; cette précaution de déplacement n'est pas dans les pages lues. Aucune page lue ne donne de méthode pour suivre le soleil au fil de la journée." },
+        "text": { "fr": "RHS : le piment veut l'endroit le plus chaud et le plus ensoleillé, à l'abri. RHS, toits-terrasses et balcons : les principales limites sont les vents forts et le soleil, et les plantes basses souffrent moins du vent dans les endroits exposés : voir « Protéger du vent ». Un pot plein de terre est lourd : « demande de l'aide pour le déplacer » est une prudence, pas dans les pages lues ; pense aussi au poids total que supporte le balcon (voir « Cultiver en pot à l'extérieur »). Aucune page lue ne donne de méthode pour suivre le soleil au fil de la journée." },
         "sources": [
           { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
           { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
           { "label": "RHS, How to grow edibles on your balcony", "url": "https://www.rhs.org.uk/advice/grow-your-own/features/how-to-grow-edibles-on-your-balcony", "grade": "B" }
         ]
-      }
-    },
-    {
-      "id": "et-la-variete",
-      "icon": "chili",
-      "title": { "fr": "Quelle variété choisir ?" },
-      "text": { "fr": "Aucune variété n'a été vérifiée sur un balcon peu ensoleillé. On ne peut donc pas en conseiller une." },
-      "details": {
-        "text": { "fr": "Le projet tient une liste de variétés qui ont fruité derrière une fenêtre sans lampe (axe « ⌂ »), établie d'après des journaux de cultivateurs et jamais classée. Elle concerne une vitre, pas un balcon : la lumière, la chaleur et le vent n'y sont pas les mêmes. Il n'existe pas de liste équivalente pour un balcon peu ensoleillé. Pour la lumière derrière une vitre, voir « Orientation d'une fenêtre » et « Pas assez de lumière »." },
-        "sources": []
       }
     }
   ]

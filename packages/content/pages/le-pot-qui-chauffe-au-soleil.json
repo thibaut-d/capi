@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras pourquoi un pot chauffe au soleil, ce que ça fait aux racines et comment le limiter." },
-  "brief": { "fr": "Page de niveau 2, chapitre Installer et équiper, section « En pot dehors ». Sources lues le 2026-12-06 : bulletin HO-119 de l'université du Kentucky (texte entier : plus de 104 °F, soit 40 °C, pendant 5 à 10 h par jour dans une partie du pot de pépinière au soleil ; paroi ouest au-dessus de 120 °F ; le soleil sur la paroi est la cause principale, l'air et le vent comptent peu ; pot clair 9 à 18 °F plus frais que noir ; fibre jusqu'à 18 °F plus frais que plastique noir ; pot dans un pot, regroupement, grand volume ; sol blanc +4 à 8 °F ; un petit arrosage ne refroidit pas le centre) ; Witcher 2020 (résumé : thuya en pot de 11,3 L, pot blanc jusqu'à 7 °C de moins, 3 % du temps au-dessus de 38 °C contre 21 %, pousses +50 %) ; Dodd 2000 (résumé : piment annuum en aéroponie, racines à 20 °C contre 25-40 °C, moins de feuilles, conductivité hydraulique racinaire -80 % après 23 jours) ; Wehrbein ne sert pas ici ; ombrage : HortScience 2014 sur le poivron (résumé), Agriculture 2025 sur le jalapeño (résumé). Aucune de ces sources ne mesure un piment en pot : les chiffres de pot viennent de plantes de pépinière, celui du piment d'un essai sans terre ; dit dans les écrans. Pas d'image libre : picto, entrée TODO-IMAGES." },
+  "brief": { "fr": "Page de niveau 2, chapitre Installer et équiper, section « En pot dehors ». Sources lues le 2026-12-06 : bulletin HO-119 de l'université du Kentucky (texte entier : plus de 104 °F, soit 40 °C, pendant 5 à 10 h par jour dans une partie du pot de pépinière au soleil ; paroi ouest au-dessus de 120 °F ; le soleil sur la paroi est la cause principale, l'air et le vent comptent peu ; pot clair 9 à 18 °F plus frais que noir ; fibre jusqu'à 18 °F plus frais que plastique noir ; pot dans un pot, regroupement, grand volume ; sol blanc +4 à 8 °F ; un petit arrosage ne refroidit pas le centre) ; Witcher 2020 (résumé seul : thuya en pot de 11,3 L, pot blanc jusqu'à 7 °C de moins, 3 % du temps au-dessus de 38 °C contre 21 %, pousses +50 %) ; Dodd 2000 (résumé seul : piment annuum en aéroponie, racines dans l'air sans terre, 20 °C contre 25-40 °C, moins de feuilles, conductivité hydraulique racinaire -80 % après 23 jours) ; ombrage : HortScience 2014 sur le poivron (résumé), Agriculture 2025 sur le jalapeño (résumé). Aucune de ces sources ne mesure un piment en pot : les chiffres de pot viennent de plantes de pépinière, celui du piment d'un essai sans terre ; dit dans les écrans. Pas d'image libre : picto, entrée TODO-IMAGES." },
   "body": [],
   "related": [
     "cultiver-en-pot-exterieur",
@@ -16,19 +16,22 @@
     "terre-cuite-plastique-bois-quel-contenant",
     "quel-volume-de-pot",
     "combien-arroser",
+    "drainage-et-eau-stagnante",
+    "pourquoi-pailler",
     "acclimater-au-soleil",
-    "balcon-peu-ensoleille"
+    "balcon-peu-ensoleille",
+    "proteger-du-vent"
   ],
   "tags": ["pot", "chaleur", "racines", "soleil", "température", "couleur du pot"],
   "screens": [
     {
       "id": "le-risque",
       "icon": "thermometer",
-      "figure": { "value": "40", "unit": "°C", "label": { "fr": "dépassés, dans une partie d'un pot de pépinière au soleil" } },
+      "figure": { "value": "40", "unit": "°C", "label": { "fr": "dépassés, dans une partie d'un pot de jardinerie au soleil" } },
       "title": { "fr": "Un pot au soleil chauffe fort" },
-      "text": { "fr": "Dans des pots de pépinière en plein soleil, une partie de la terre dépasse 40 °C pendant 5 à 10 heures par jour. Ce ne sont pas des pots de piment." },
+      "text": { "fr": "Dans des pots de jardinerie au soleil, une partie de la terre dépasse 40 °C pendant 5 à 10 heures par jour. On ne sait pas si c'est trop pour un piment." },
       "details": {
-        "text": { "fr": "Université du Kentucky (bulletin HO-119, Ingram, Ruter et Martin, 2017) : en plein soleil, la température de la terre des plantes en conteneur dépasse régulièrement 104 °F (40 °C) pendant 5 à 10 heures par jour dans une partie du pot ; en été, près de la paroi ouest elle dépasse généralement 120 °F (49 °C), et plus de 130 °F (54 °C) a été enregistré. Le bulletin parle de plantes de pépinière (arbustes, arbres), surtout dans des pots noirs, dans le sud-est des États-Unis : aucune mesure sur un piment, ni sur un balcon d'Europe. La paroi la plus chaude change avec l'heure et la saison : l'est le matin, le sud vers midi, l'ouest l'après-midi. Le côté nord reste le plus frais." },
+        "text": { "fr": "Université du Kentucky (bulletin HO-119, Ingram, Ruter et Martin, 2017, texte entier lu) : en plein soleil, la température de la terre des plantes en conteneur dépasse régulièrement 104 °F (40 °C) pendant 5 à 10 heures par jour dans une partie du pot ; en été, près de la paroi ouest elle dépasse généralement 120 °F (49 °C), et plus de 130 °F (54 °C) a été enregistré. Le bulletin parle de plantes de pépinière (arbustes, arbres), surtout dans des pots noirs, dans le sud-est des États-Unis : aucune mesure sur un piment, ni sur un balcon d'Europe. La paroi la plus chaude change avec l'heure et la saison : l'est le matin, le sud vers midi, l'ouest l'après-midi. Le côté nord reste le plus frais. Le bulletin donne 104 °F pendant 5 à 6 heures par jour comme seuil à partir duquel la plupart des plantes étudiées souffrent, jamais pour le piment." },
         "sources": [
           { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
         ]
@@ -37,11 +40,11 @@
     {
       "id": "les-racines",
       "icon": "plant",
-      "figure": { "value": "80", "unit": "%", "label": { "fr": "de passage d'eau en moins dans les racines, après 23 jours à 25-40 °C" } },
-      "title": { "fr": "Des racines trop chaudes boivent moins" },
-      "text": { "fr": "Chez de jeunes piments en serre, des racines entre 25 et 40 °C ont donné moins de feuilles que des racines à 20 °C. L'eau y passait 80 % moins bien." },
+      "figure": { "value": "80", "unit": "%", "label": { "fr": "d'eau en moins qui traverse les racines, dans une culture sans terre" } },
+      "title": { "fr": "Racines chaudes : moins d'eau passe" },
+      "text": { "fr": "Dans une culture sans terre, des piments aux racines entre 25 et 40 °C ont donné moins de feuilles que ceux à 20 °C. L'eau traversait 80 % moins bien leurs racines." },
       "details": {
-        "text": { "fr": "Dodd et collaborateurs (2000, Journal of Experimental Botany, résumé lu sur PubMed, texte entier non lu) : des piments (Capsicum annuum) cultivés dans une serre de Singapour, racines à 20 °C constants ou à la température ambiante qui varie entre 25 et 40 °C. À 20 °C : plus de feuilles, plus de surface de feuilles, plus de matière sèche. Passer de 20 °C à l'ambiante a réduit ces mesures, et la conductivité hydraulique des racines (la facilité avec laquelle l'eau les traverse) a baissé de 80 % après 23 jours. Limites : culture aéroponique, c'est-à-dire racines dans l'air, humidifiées sans terre ; un seul essai ; le résumé ne donne ni récolte, ni seuil où le dégât commence, ni ce qui se passerait dans un pot." },
+        "text": { "fr": "Dodd et collaborateurs (2000, Journal of Experimental Botany, résumé seul lu sur PubMed, texte entier non lu) : des piments (Capsicum annuum) cultivés dans une serre de Singapour, racines à 20 °C constants ou à la température ambiante qui varie entre 25 et 40 °C. À 20 °C : plus de feuilles, plus de surface de feuilles, plus de matière sèche. Passer de 20 °C à l'ambiante a réduit ces mesures, et la conductivité hydraulique des racines (la facilité avec laquelle l'eau les traverse) a baissé de 80 % après 23 jours. Le résumé ne donne pas la durée de chaque température ; la valeur de 80 % vient du passage de 20 °C à la température ambiante. Il mesure le passage de l'eau dans les racines, pas ce que la plante boit. Limites : culture aéroponique, c'est-à-dire racines dans l'air humide, sans terre qui isole ; un seul essai ; le résumé ne donne ni récolte, ni seuil où le dégât commence, ni ce qui se passerait dans un pot. Le résumé note aussi que, par air très sec, les plants à racines chaudes avaient des stomates plus ouverts : l'effet n'est pas le même partout." },
         "sources": [
           { "label": "Dodd et al. 2000, supra-optimal root-zone temperatures in Capsicum annuum (résumé PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/10938830/", "grade": "A" }
         ]
@@ -51,9 +54,9 @@
       "id": "la-couleur",
       "icon": "color",
       "title": { "fr": "Un pot clair chauffe moins" },
-      "text": { "fr": "Chez un conifère, le thuya, un pot blanc a limité la chaleur des racines jusqu'à 7 °C de moins qu'un pot noir. Ses pousses ont gagné plus de 50 %." },
+      "text": { "fr": "Chez un arbuste de haie, le thuya, un pot blanc a gardé les racines jusqu'à 7 °C plus fraîches qu'un pot noir. Ses pousses ont gagné plus de 50 %." },
       "details": {
-        "text": { "fr": "Witcher, Pickens et Blythe (2020, Agronomy, résumé lu via OpenAlex, texte entier non lu) : thuya « Green Giant » en pots de 11,3 litres, remplis d'écorce de pin avec ou sans compost. Les pots blancs ont réduit la température maximale des racines de jusqu'à 7 °C ; la terre restait au-dessus de 38 °C pendant 3 % du temps contre 21 % dans les pots noirs ; les pousses ont augmenté de plus de 50 %. Université du Kentucky : au plein soleil, la terre dans des pots blancs, verts, jaunes, argentés ou bleu clair est de 9 à 18 °F (environ 5 à 10 °C) plus fraîche que dans des pots noirs ; l'ombre efface l'effet de la couleur ; un plastique clair peut se dégrader et devenir cassant plus vite. Ces deux sources parlent de plantes de pépinière : le piment n'a pas été mesuré." },
+        "text": { "fr": "Witcher, Pickens et Blythe (2020, Agronomy, résumé seul lu via OpenAlex, texte entier non lu) : thuya « Green Giant » en pots de 11,3 litres, remplis d'écorce de pin avec ou sans compost. Les pots blancs ont réduit la température maximale des racines de jusqu'à 7 °C ; la terre restait au-dessus de 38 °C pendant 3 % du temps contre 21 % dans les pots noirs ; les pousses ont augmenté de plus de 50 %. Université du Kentucky : au plein soleil, la terre dans des pots blancs, verts, jaunes, argentés ou bleu clair est de 9 à 18 °F (environ 5 à 10 °C) plus fraîche que dans des pots noirs ; l'ombre efface l'effet de la couleur ; un plastique clair peut se dégrader et devenir cassant plus vite. Ces deux sources parlent de plantes de pépinière : le piment n'a pas été mesuré." },
         "sources": [
           { "label": "Witcher, Pickens, Blythe 2020, Container color and compost substrate, arborvitae (résumé OpenAlex)", "url": "https://doi.org/10.3390/agronomy10040484", "grade": "A" },
           { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
@@ -63,8 +66,8 @@
     {
       "id": "la-matiere",
       "icon": "texture",
-      "title": { "fr": "La matière compte moins" },
-      "text": { "fr": "Un pot en fibre épaisse a été jusqu'à 10 °C moins chaud qu'un pot en plastique noir. Aucune mesure sur la terre cuite n'a été lue." },
+      "title": { "fr": "Un pot en fibre chauffe peu" },
+      "text": { "fr": "Un pot en fibre épaisse a été jusqu'à 10 °C moins chaud qu'un pot en plastique noir. On n'a pas de mesure sur la terre cuite." },
       "details": {
         "text": { "fr": "Université du Kentucky : la matière du conteneur agit, mais en général moins que la couleur ou le lisse de la surface ; les pots en papier épais ou en fibre absorbent et conduisent moins la chaleur, avec des maximums souvent jusqu'à 18 °F (10 °C) plus bas que dans le plastique noir classique. La terre cuite n'est pas mesurée dans ce bulletin : on ne peut pas dire si elle chauffe plus ou moins. Pour son autre effet (elle sèche plus vite), voir « Terre cuite, plastique, bois : quel contenant ? »." },
         "sources": [
@@ -75,24 +78,25 @@
     {
       "id": "les-gestes",
       "icon": "shield",
-      "title": { "fr": "Protège la paroi du soleil" },
-      "text": { "fr": "La chaleur vient surtout du soleil qui frappe la paroi du pot, pas de l'air. Protège donc la paroi." },
+      "title": { "fr": "Protège le côté du pot" },
+      "text": { "fr": "Pour des plantes de jardinerie, la chaleur vient surtout du soleil sur le côté du pot, pas de l'air. Voici des pistes, non vérifiées sur un piment." },
       "block": {
         "kind": "doDont",
         "do": [
           { "fr": "Choisis un pot de couleur claire." },
-          { "fr": "Mets-le dans un second pot plus large : l'air entre les deux isole." },
-          { "fr": "Groupe les pots, pour que le feuillage ombrage les parois." },
-          { "fr": "Prends un grand pot : son centre reste moins chaud." }
+          { "fr": "Mets-le dans un second pot plus large : l'air entre les deux garde la chaleur dehors. Vide l'eau du fond du second pot." },
+          { "fr": "Groupe les pots, pour que le feuillage ombrage les côtés." },
+          { "fr": "Prends un grand pot : son centre reste moins chaud, mais il est lourd." }
         ],
         "dont": [
           { "fr": "Évite un sol très clair juste sous le pot : il renvoie la lumière." }
         ]
       },
       "details": {
-        "text": { "fr": "Université du Kentucky : le soleil direct sur la paroi est la source principale de chaleur, l'air et le vent comptent peu ; pistes citées : conteneur clair ou réfléchissant, ombre, espacement qui permet l'ombrage mutuel des parois, pot placé dans un pot plus grand (l'effet est fort s'il est enterré, moyen s'il est posé), grand volume (le centre reste plus frais, au moins tant que les racines n'ont pas atteint la paroi), sol très clair qui augmente de 4 à 8 °F (2 à 4 °C) la chaleur contre la paroi par rapport à une toile noire ; attention quand on écarte des plants qui s'ombrageaient entre eux : des parois jusque-là à l'ombre sont soudain exposées, et des racines ont été blessées ainsi. Le bulletin décrit des pépinières, pas un balcon. Par prudence, la nôtre : sur un balcon, le pot extérieur doit être large et stable (le bulletin le dit des pots de pépinière : base large ou ancrage), le pot intérieur garde ses trous, et l'eau doit pouvoir sortir du pot extérieur sans y stagner. Deux pots pèsent plus lourd : voir « Cultiver en pot à l'extérieur », écran sur le poids." },
+        "text": { "fr": "Université du Kentucky : le soleil direct sur la paroi est la source principale de chaleur, l'air et le vent comptent peu ; pistes citées : conteneur clair ou réfléchissant, ombre, espacement qui permet l'ombrage mutuel des parois, pot placé dans un pot plus grand (l'effet est fort s'il est enterré, moyen s'il est posé), grand volume (le centre reste plus frais, au moins tant que les racines n'ont pas atteint la paroi), sol très clair qui augmente de 4 à 8 °F (2 à 4 °C) la chaleur contre la paroi par rapport à une toile noire ; attention quand on écarte des plants qui s'ombrageaient entre eux : des parois jusque-là à l'ombre sont soudain exposées, et des racines ont été blessées ainsi. Le bulletin décrit des pépinières, pas un balcon. Clemson, à l'inverse, conseille des matériaux clairs autour des plants pour gagner de la lumière : voir « Balcon peu ensoleillé ». Par prudence, la nôtre : le second pot doit rester sans eau stagnante au fond (voir « Drainage et eau stagnante », qui dit de vider le cache-pot), être large et stable (le bulletin le dit des pots de pépinière : base large ou ancrage), et le pot intérieur garde ses trous. Deux pots pèsent plus lourd et un pot dans un pot peut être renversé par le vent : voir « Cultiver en pot à l'extérieur », écrans sur le poids et le pot qui tombe, et « Protéger du vent »." },
         "sources": [
-          { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
+          { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
         ]
       }
     },
@@ -100,9 +104,9 @@
       "id": "l-arrosage-de-midi",
       "icon": "droplet",
       "title": { "fr": "Un petit arrosage ne refroidit pas" },
-      "text": { "fr": "Un petit arrosage à midi rafraîchit le dessus du pot et peut réchauffer le centre. Arroser tôt le matin garde la terre un peu moins chaude." },
+      "text": { "fr": "Dans des pots de jardinerie, un petit arrosage à midi rafraîchit le dessus et peut réchauffer le centre. Un plant qui flétrit a quand même besoin d'eau." },
       "details": {
-        "text": { "fr": "Université du Kentucky, sur des pots de pépinière : pour bien refroidir la terre d'un conteneur de type « #3 » à midi, il faudrait au moins 3 quarts d'eau à 79 °F (environ 2,8 litres à 26 °C), presque trois fois ce que retiennent la plupart des terreaux ; un volume plus petit refroidit la surface mais peut réchauffer le centre ; un arrosage avant l'aube donne un maximum du jour légèrement plus bas qu'un arrosage l'après-midi ; arroser plusieurs fois dans la journée n'a qu'un effet limité. Ces arrosages ne suffisent pas à eux seuls à supprimer le stress. Par prudence, un plant qui flétrit a besoin d'eau : ne le laisse pas sans arrosage sous prétexte qu'un arrosage de midi ne refroidit pas ; la page sur le stress dû à la chaleur dit comment arroser." },
+        "text": { "fr": "Université du Kentucky, sur des pots de pépinière : pour bien refroidir la terre d'un conteneur de type « #3 » (environ 11 litres) à midi, il faudrait au moins 3 quarts d'eau à 79 °F (environ 2,8 litres à 26 °C), presque trois fois ce que retiennent la plupart des terreaux ; un volume plus petit refroidit la surface mais peut réchauffer le centre ; un arrosage avant l'aube donne un maximum du jour légèrement plus bas qu'un arrosage l'après-midi (la terre reste un peu moins chaude) ; arroser plusieurs fois dans la journée n'a qu'un effet limité. Ces arrosages ne suffisent pas à eux seuls à supprimer le stress. Par prudence, un plant qui flétrit a besoin d'eau : ne le laisse pas sans arrosage sous prétexte qu'un arrosage de midi ne refroidit pas ; la page sur le stress dû à la chaleur dit comment arroser." },
         "sources": [
           { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
         ]
@@ -111,11 +115,11 @@
     {
       "id": "un-filet-d-ombre",
       "icon": "sun",
-      "figure": { "value": "35", "unit": "%", "label": { "fr": "d'ombre, qui a aidé des poivrons au champ" } },
+      "figure": { "value": "35", "unit": "%", "label": { "fr": "d'ombre : le filet laisse passer le reste de la lumière" } },
       "title": { "fr": "Et un filet d'ombre ?" },
-      "text": { "fr": "Au champ, un filet d'ombre léger a augmenté la récolte de poivrons dans un climat chaud, mais pas celle de piments jalapeños. Aucune mesure ne vient d'un pot." },
+      "text": { "fr": "Au champ, un filet d'ombre léger a augmenté la récolte de poivrons (piments doux) en climat chaud, mais pas celle de jalapeños. Rien n'est mesuré en pot : voir « Stress dû à la chaleur »." },
       "details": {
-        "text": { "fr": "Résumés lus via OpenAlex, textes entiers non lus. Poivron (HortScience 2014, Géorgie, États-Unis, cinq niveaux d'ombre de 0 à 80 %) : la récolte vendable augmente jusqu'à environ 35 % d'ombre puis baisse ; +119 % la première année, +43 % les deux suivantes à 35 % ; moins de fruits brûlés par le soleil. Jalapeño (Agriculture 2025, filets à 40 %) : températures de la terre plus basses sous les filets, plantes plus hautes, mais récolte non différente ; la première année, la récolte allait avec la lumière reçue. Les deux essais portent sur des plants en terre, dans le champ ; l'ombre y agit sur l'air, le sol et la lumière à la fois. Ils ne disent pas ce qu'un filet ferait sur un piment en pot, ni sur un balcon peu ensoleillé (voir « Balcon peu ensoleillé »)." },
+        "text": { "fr": "Résumés seuls lus via OpenAlex, textes entiers non lus. Poivron (HortScience 2014, Géorgie, États-Unis, cinq niveaux d'ombre de 0 à 80 %) : la récolte vendable augmente jusqu'à environ 35 % d'ombre puis baisse ; +119 % la première année, +43 % les deux suivantes à 35 % ; moins de fruits brûlés par le soleil. Jalapeño (Agriculture 2025, filets à 40 %) : températures de la terre plus basses sous les filets, plantes plus hautes, mais récolte non différente ; la première année, la récolte allait avec la lumière reçue. Les deux essais portent sur des plants en terre, dans le champ ; l'ombre y agit sur l'air, le sol et la lumière à la fois. Ils ne disent pas ce qu'un filet ferait sur un piment en pot, ni sur un balcon peu ensoleillé (voir « Balcon peu ensoleillé »). Un filet posé sur un balcon prend le vent comme l'écran de « Protéger du vent » : même prudence, avec un adulte." },
         "sources": [
           { "label": "HortScience 2014, Bell pepper crop as affected by shade level (résumé OpenAlex)", "url": "https://doi.org/10.21273/hortsci.49.7.891", "grade": "A" },
           { "label": "Agriculture 2025, Shade nets and organic jalapeño pepper (résumé OpenAlex)", "url": "https://doi.org/10.3390/agriculture15161757", "grade": "A" }
@@ -126,9 +130,9 @@
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "magnifier",
       "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "Aucune mesure lue ne donne la température de terre qui blesse un piment en pot. Les chiffres viennent d'arbustes de pépinière et d'une culture sans terre." },
+      "text": { "fr": "On ne connaît pas la température de terre qui blesse un piment en pot. Les chiffres viennent d'arbustes de jardinerie et d'une culture sans terre." },
       "details": {
-        "text": { "fr": "Les seuils du bulletin du Kentucky (blessure directe des racines entre 113 et 130 °F, soit 45 à 54 °C, après 30 minutes ; blessure indirecte vers 104 °F, 40 °C, pendant 5 à 6 heures par jour ; viser moins de 108 à 113 °F, 42 à 45 °C) viennent de plantes de pépinière. Le piment n'a que l'essai de Singapour, sans terre. Aucune mesure de la couleur d'un pot sur la récolte de piment n'a été lue. Les gestes de l'écran précédent sont donc des pistes tirées d'autres plantes. Le suivi de la plante (feuilles molles à midi, pot brûlant à la main) reste le repère : voir « Stress dû à la chaleur »." },
+        "text": { "fr": "Les seuils du bulletin du Kentucky (blessure directe des racines entre 113 et 130 °F, soit 45 à 54 °C, après 30 minutes ; blessure indirecte vers 104 °F, 40 °C, pendant 5 à 6 heures par jour ; viser moins de 108 à 113 °F, 42 à 45 °C) viennent de plantes de pépinière. Le piment n'a que l'essai de Singapour, sans terre. Aucune mesure de la couleur d'un pot sur la récolte de piment n'a été lue. Les gestes de l'écran « Protège le côté du pot » sont donc des pistes tirées d'autres plantes. Le suivi de la plante (feuilles molles à midi, pot brûlant à la main) reste le repère : voir « Stress dû à la chaleur »." },
         "sources": [
           { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" },
           { "label": "Dodd et al. 2000, supra-optimal root-zone temperatures in Capsicum annuum (résumé PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/10938830/", "grade": "A" }

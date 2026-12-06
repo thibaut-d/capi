@@ -6,17 +6,23 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras ce qui change dehors, sur un balcon ou une terrasse : soleil, pot, eau, vent et sécurité." },
-  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors » (la page « terrasse » du plan est couverte ici). Message : dehors, soleil et vent sont les deux grandes contraintes d'un balcon (RHS) ; 6 h de soleil direct au moins, 8-10 de préférence (UMD, PSU, Clemson) ; grand pot, 5 gallons soit 19 L au moins (UMD), trous au fond ; le pot sèche plus vite, contrôle chaque jour, deux fois les jours chauds secs ou venteux (Clemson) ; un pot en pleine charge perd ses éléments nutritifs plus vite (OSU) ; chaleur renvoyée par le béton (Clemson) ; pot léger renversé par le vent (Clemson, PSU) ; poids limité d'un balcon, avis d'un professionnel (RHS) ; eau chez le voisin du dessous (Clemson) ; cachettes à limaces sous les pots (UC IPM). La chute d'un pot depuis un rebord n'est dite par aucune source lue : prudence de bon sens, signalée dans les détails. Aucun chiffre de pleine terre appliqué au pot sans le dire. Pas d'image libre : picto." },
+  "brief": { "fr": "Page du chapitre Installer et équiper, section « En pot dehors » (la page « terrasse » du plan est couverte ici). Message : dehors, soleil et vent sont les deux grandes contraintes d'un balcon (RHS) ; sortir quand il ne gèle plus, habituer peu à peu ; 6 h de soleil direct au moins, 8-10 de préférence (UMD, PSU, Clemson) ; grand pot, 5 gallons soit 19 L au plus haut chiffre des guides (UMD), les autres acceptent moins, trous au fond ; le pot plein est lourd et un balcon porte un poids limité (RHS, avis d'un adulte) ; le pot sèche plus vite, contrôle chaque jour, deux fois les jours chauds secs ou venteux (Clemson) ; les éléments nutritifs partent plus vite (OSU), un adulte donne l'engrais ; chaleur renvoyée par le béton (Clemson) ; pot léger renversé par le vent (Clemson, PSU), prudence adulte et rebord signalée comme non lue ; eau chez le voisin du dessous (Clemson). Les limaces (UC IPM) sont dites dans les détails de l'écran du sol dur. Aucun chiffre de pleine terre appliqué au pot sans le dire. Pas d'image libre : picto." },
   "body": [],
   "related": [
     "cultiver-en-pleine-terre",
     "quand-sortir-les-plants",
+    "premieres-gelees",
     "endurcir-un-plant",
     "acclimater-au-soleil",
     "acclimater-au-vent",
     "choisir-son-pot",
     "quel-volume-de-pot",
+    "choisir-son-emplacement",
     "combien-arroser",
+    "drainage-et-eau-stagnante",
+    "fertiliser-en-terreau",
+    "lire-une-etiquette-d-engrais",
+    "tuteurage",
     "stress-du-a-la-chaleur",
     "le-pot-qui-chauffe-au-soleil",
     "balcon-peu-ensoleille",
@@ -29,9 +35,9 @@
       "id": "ce-qui-change",
       "icon": "sun",
       "title": { "fr": "Dehors : soleil et vent" },
-      "text": { "fr": "Sur un balcon ou une terrasse, le soleil et le vent sont les deux grandes contraintes. Un plant qui sort de la maison s'y habitue d'abord peu à peu." },
+      "text": { "fr": "Sur un balcon, le soleil et le vent sont les deux grandes contraintes. Sors le plant quand il ne gèle plus et habitue-le peu à peu : voir « Endurcir un plant »." },
       "details": {
-        "text": { "fr": "RHS (Royal Horticultural Society, Royaume-Uni), à propos des toits-terrasses et des balcons : les principales limites sont les vents forts et le soleil. La page parle de balcons de jardin en général, pas du piment. Pour sortir un plant sans le brusquer, voir « Quand sortir les plants ? », « Endurcir un plant », « Acclimater au soleil » et « Acclimater au vent » : cette page ne répète pas leurs seuils. En pleine terre, la terre amortit la chaleur et le vent mieux qu'un pot : voir « Cultiver en pleine terre » pour l'autre cas." },
+        "text": { "fr": "RHS (Royal Horticultural Society, Royaume-Uni), à propos des toits-terrasses et des balcons : les principales limites sont les vents forts et le soleil. La page parle de balcons de jardin en général, pas du piment. Le moment de sortir et l'habitude au dehors sont dans « Quand sortir les plants ? », « Premières gelées », « Endurcir un plant », « Acclimater au soleil » et « Acclimater au vent » : cette page ne répète pas leurs seuils. En pleine terre, la terre amortit la chaleur et le vent mieux qu'un pot : voir « Cultiver en pleine terre » pour l'autre cas." },
         "sources": [
           { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
           { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
@@ -43,7 +49,7 @@
       "icon": "sun",
       "figure": { "value": "6", "unit": "h", "label": { "fr": "de soleil direct, au moins" } },
       "title": { "fr": "Cherche le coin le plus ensoleillé" },
-      "text": { "fr": "Un piment veut au moins 6 heures de soleil direct par jour, et 8 à 10 de préférence. Prends ton coin le plus chaud et le plus lumineux." },
+      "text": { "fr": "Un piment veut au moins 6 heures de soleil direct par jour, et 8 à 10 de préférence. Direct veut dire : les rayons touchent le plant, sans rien devant." },
       "details": {
         "text": { "fr": "Maryland : au moins 6 heures de lumière directe par jour, de préférence 8 à 10, avec un peu d'ombre en fin d'après-midi. Penn State : tomates et piments veulent au moins 6 heures. Clemson, pour les légumes qui donnent des fruits en pot : au moins 5 heures de soleil direct, mieux avec 8 à 10 ; ce chiffre est général, pas propre au piment. RHS, pour le piment : l'endroit le plus chaud et le plus ensoleillé, abrité, idéalement à côté d'un mur exposé au sud (hémisphère nord, climat britannique). Les seuils diffèrent un peu (5 ou 6 heures au minimum) : aucune page lue ne mesure la perte de récolte en dessous. Pour un balcon qui reçoit moins, voir « Balcon peu ensoleillé »." },
         "sources": [
@@ -57,16 +63,42 @@
     {
       "id": "un-grand-pot",
       "icon": "pot",
-      "figure": { "value": "19", "unit": "L", "label": { "fr": "de terreau, au moins, pour un grand piment" } },
+      "figure": { "value": "19", "unit": "L", "label": { "fr": "de terreau, au moins, selon un guide américain" } },
       "title": { "fr": "Un grand pot, avec des trous" },
-      "text": { "fr": "Un guide américain conseille au moins 19 litres pour un piment dehors. Le pot doit avoir des trous au fond pour laisser sortir l'eau." },
+      "text": { "fr": "Un guide américain conseille au moins 19 litres, d'autres acceptent moins. Le pot a des trous au fond pour laisser sortir l'eau, et plein il est lourd : voir la suite." },
       "details": {
-        "text": { "fr": "Maryland : piments en terre bien drainée ou en conteneurs de 5 gallons au minimum, soit environ 19 litres. Les guides diffèrent : Penn State dit qu'un piment peut bien pousser dans un pot de 14 pouces (environ 36 cm) de large, et que tout pot doit être au moins aussi haut que large ; Oregon State donne 2 à 5 gallons (environ 8 à 19 litres), profonds d'au moins 12 pouces (30 cm), pour la plupart des légumes ; la RHS cultive un plant dans un pot de 22 cm. Ces chiffres ne sont pas ramenés à une variété : « Quel volume de pot ? » détaille la question. Les trous de drainage sont demandés par Clemson, Penn State et Oregon State : voir « Choisir son pot »." },
+        "text": { "fr": "Maryland : piments en terre bien drainée ou en conteneurs de 5 gallons au minimum, soit environ 19 litres, le chiffre le plus haut des guides lus. Les autres disent moins : Penn State dit qu'un piment peut bien pousser dans un pot de 14 pouces (environ 36 cm) de large, et que tout pot doit être au moins aussi haut que large ; Oregon State donne 2 à 5 gallons (environ 8 à 19 litres), profonds d'au moins 12 pouces (30 cm), pour la plupart des légumes ; la RHS cultive un plant dans un pot de 22 cm. Ces chiffres ne sont pas ramenés à une variété : « Quel volume de pot ? » et « Choisir son pot » détaillent la question. Les trous de drainage sont demandés par Clemson, Penn State et Oregon State." },
         "sources": [
           { "label": "University of Maryland Extension, Growing peppers in a home garden", "url": "https://extension.umd.edu/resource/growing-peppers-home-garden", "grade": "B" },
           { "label": "Penn State Extension, Container vegetable gardening: four keys to success", "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success", "grade": "B" },
           { "label": "Oregon State University Extension, Container gardening basics", "url": "https://extension.oregonstate.edu/imported-publication/container-gardening-basics", "grade": "B" },
-          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" }
+          { "label": "RHS, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-poids",
+      "icon": "scales",
+      "title": { "fr": "Un pot plein pèse lourd" },
+      "text": { "fr": "Un pot plein de terre mouillée est lourd, et un balcon ne porte qu'un poids limité. Demande à un adulte de vérifier avec le propriétaire ou le gérant de l'immeuble (le syndic)." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Fais porter un pot plein par un adulte." },
+          { "fr": "Un chariot à roulettes aide à le déplacer : bloque les roulettes quand il est en place." }
+        ],
+        "dont": [
+          { "fr": "Ne porte pas seul un pot plein de terre mouillée." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "RHS : les balcons ne portent qu'un certain poids ; demander à un ingénieur de structure agréé ou à un expert en bâtiment ce qui est possible ; poser les conteneurs lourds près des murs porteurs ou au-dessus d'une poutre ou d'une solive ; des conteneurs en fibre de verre, en plastique ou en métal léger aident. Clemson : des chariots ou plateaux à roulettes servent à déplacer les conteneurs, utiles surtout pour un balcon ou un appartement, pour profiter du soleil et éviter le mauvais temps. Aucune page lue ne donne le poids d'un pot de piment. « Demande à un adulte de vérifier avec le propriétaire ou le gérant de l'immeuble » traduit pour un appartement l'avis d'un professionnel que la RHS demande : c'est notre adaptation. « Fais porter par un adulte » et « bloque les roulettes » sont des prudences, pas des phrases lues. Le poids s'oppose à la stabilité au vent : voir l'écran sur le pot qui tombe et « Protéger du vent »." },
+        "sources": [
+          { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
+          { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
+          { "label": "RHS, How to grow edibles on your balcony", "url": "https://www.rhs.org.uk/advice/grow-your-own/features/how-to-grow-edibles-on-your-balcony", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
         ]
       }
     },
@@ -89,9 +121,9 @@
       "id": "nourris-le",
       "icon": "leaf",
       "title": { "fr": "Nourris-le en cours de route" },
-      "text": { "fr": "Les plantes en pot perdent leurs éléments nutritifs plus vite que celles du jardin. Apporte de l'engrais régulièrement, en suivant l'étiquette." },
+      "text": { "fr": "Les plantes en pot perdent leurs éléments nutritifs plus vite que celles du jardin. Un adulte donne l'engrais en suivant l'étiquette : voir « Fertiliser en terreau »." },
       "details": {
-        "text": { "fr": "Oregon State : les plantes en conteneur sèchent et perdent leurs éléments nutritifs plus vite que celles en terre, donc eau et engrais réguliers comptent. Penn State, pour les légumes en pot : engrais à libération lente à la plantation, puis engrais soluble toutes les deux à quatre semaines. RHS, pour le piment en conteneur : engrais liquide riche en potassium chaque semaine dès le début de la floraison. Les rythmes diffèrent (deux à quatre semaines ou chaque semaine) et aucune page lue ne donne de dose : suivre l'étiquette du produit. Voir « Fertiliser en terreau » et « Lire une étiquette d'engrais »." },
+        "text": { "fr": "Oregon State : les plantes en conteneur sèchent et perdent leurs éléments nutritifs plus vite que celles en terre, donc eau et engrais réguliers comptent. Penn State, pour les légumes en pot : engrais à libération lente à la plantation, puis engrais soluble toutes les deux à quatre semaines. RHS, pour le piment en conteneur : engrais liquide riche en potassium chaque semaine dès le début de la floraison. Les rythmes diffèrent (deux à quatre semaines ou chaque semaine) et aucune page lue ne donne de dose : suivre l'étiquette du produit. La sécurité (gants, hors de portée des enfants) est dans « Lire une étiquette d'engrais » ; « c'est un adulte qui donne l'engrais » reprend la règle de « Fertiliser en terreau »." },
         "sources": [
           { "label": "Oregon State University Extension, Container gardening basics", "url": "https://extension.oregonstate.edu/imported-publication/container-gardening-basics", "grade": "B" },
           { "label": "Penn State Extension, Container vegetable gardening: four keys to success", "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success", "grade": "B" },
@@ -103,74 +135,47 @@
       "id": "le-sol-dur",
       "icon": "thermometer",
       "title": { "fr": "Le sol dur chauffe le pot" },
-      "text": { "fr": "La lumière renvoyée par un sol dur peut surchauffer le pot. Laisse passer l'air dessous, sans contact direct avec le béton." },
+      "text": { "fr": "La lumière renvoyée par un sol dur peut surchauffer le pot. Pose-le sur des cales basses et larges, pour que l'air passe dessous." },
       "details": {
-        "text": { "fr": "Clemson : protéger les plantes de la très forte chaleur causée par la lumière que renvoie le pavé, laisser l'air circuler sous les pots et éviter le contact direct avec le ciment. L'université du Kentucky, sur des pots de pépinière et non des piments : un sol très clair (coquillages ou gravier blanc) a élevé de 4 à 8 °F, soit environ 2 à 4 °C, la température de la terre contre la paroi, par rapport à une toile noire. La page « Le pot qui chauffe au soleil » détaille ces chiffres. Par prudence, si tu lèves le pot sur des cales, choisis des cales larges et stables : cette précaution n'est pas dans les pages lues." },
+        "text": { "fr": "Clemson : protéger les plantes de la très forte chaleur causée par la lumière que renvoie le pavé, laisser l'air circuler sous les pots (sur des palettes ou d'autres supports) et éviter le contact direct avec le ciment. Clemson conseille par ailleurs des matériaux clairs autour des plants pour gagner de la lumière : les deux conseils se contredisent en partie, voir « Balcon peu ensoleillé ». L'université du Kentucky, sur des pots de pépinière et non des piments : un sol très clair (coquillages ou gravier blanc) a élevé de 4 à 8 °F, soit environ 2 à 4 °C, la température de la terre contre la paroi, par rapport à une toile noire. La page « Le pot qui chauffe au soleil » détaille ces chiffres. Les cales basses et larges sont notre prudence (un pot plus haut tombe plus facilement) : cette précaution n'est pas dans les pages lues. Sous un pot, à l'ombre, se cachent aussi des limaces et des escargots : UC IPM conseille d'enlever les endroits frais et ombragés où ils se cachent le jour, pots de fleurs compris (page de jardin en général, sans piment) ; voir « Limace et escargot »." },
         "sources": [
           { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
-          { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" }
+          { "label": "University of Kentucky Extension, HO-119, Reducing heat stress to container-grown plants", "url": "https://publications.mgcafe.uky.edu/files/HO119.pdf", "grade": "B" },
+          { "label": "UC IPM, Snails and slugs", "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/", "grade": "B" }
         ]
       }
     },
     {
-      "id": "le-vent-renverse",
+      "id": "un-pot-qui-tombe",
       "icon": "shield",
-      "title": { "fr": "Le vent peut renverser le pot" },
-      "text": { "fr": "Un pot léger et haut peut se renverser par grand vent. Par tempête, mets-le à l'abri : voir « Protéger du vent »." },
+      "title": { "fr": "Un pot peut tomber et blesser" },
+      "text": { "fr": "Un pot léger ou haut peut se renverser par grand vent, et tomber du rebord. Garde les pots bas, loin de la barrière du balcon, et fais-les abriter par un adulte avant une tempête." },
+      "block": {
+        "kind": "doDont",
+        "do": [],
+        "dont": [
+          { "fr": "Pas de pot posé sur la barrière du balcon (le garde-corps), ni de jardinière accrochée dehors." }
+        ]
+      },
       "details": {
-        "text": { "fr": "Clemson : si le conteneur est léger, un vent fort peut renverser les plantes et faire de gros dégâts ; mettre les plantes à l'abri pendant les pluies violentes, la grêle ou les tempêtes. Penn State : des pots lourds, en ciment ou en pierre, aident à empêcher les plantes hautes de se renverser. RHS, sur les balcons et toits : un conteneur peut devoir être fixé pour ne pas se renverser. Un pot lourd est plus stable, mais un balcon porte un poids limité : voir l'écran sur le poids, et « Protéger du vent » pour le détail." },
+        "text": { "fr": "Clemson : si le conteneur est léger, un vent fort peut renverser les plantes et faire de gros dégâts ; mettre les plantes à l'abri pendant les pluies violentes, la grêle ou les tempêtes. « Avant la tempête » et « par un adulte » sont notre prudence : Clemson dit « pendant », et déplacer un pot lourd dans l'orage est dangereux. Penn State : des pots lourds, en ciment ou en pierre, aident à empêcher les plantes hautes de se renverser. RHS, sur les balcons et toits : un conteneur peut devoir être fixé pour ne pas se renverser ; il doit avoir un centre de gravité bas. Un pot lourd est plus stable, mais un balcon porte un poids limité : voir l'écran sur le poids, et « Protéger du vent ». Aucune page lue ne parle de la chute d'un pot depuis un rebord ni de garde-corps, ni de jardinière accrochée : cet écran est une prudence de bon sens, pas une règle lue ; elle rejoint ce que la RHS dit de la vulnérabilité des balcons au vent." },
         "sources": [
           { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
           { "label": "Penn State Extension, Container vegetable gardening: four keys to success", "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success", "grade": "B" },
-          { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" }
-        ]
-      }
-    },
-    {
-      "id": "le-poids",
-      "icon": "scales",
-      "title": { "fr": "Un pot plein pèse lourd" },
-      "text": { "fr": "Un balcon ne supporte qu'un poids limité, et un pot plein de terre mouillée est lourd. Demande l'avis du propriétaire ou du syndic avant d'en poser beaucoup." },
-      "details": {
-        "text": { "fr": "RHS : les balcons ne portent qu'un certain poids ; demander à un ingénieur de structure agréé ou à un expert en bâtiment ce qui est possible ; poser les conteneurs lourds près des murs porteurs ou au-dessus d'une poutre ou d'une solive ; des conteneurs en fibre de verre, en plastique ou en métal léger aident. Aucune page lue ne donne le poids d'un pot de piment. « Demande l'avis du propriétaire ou du syndic » traduit pour un appartement l'avis d'un professionnel que la RHS demande : c'est notre adaptation, pas une phrase lue. Le poids s'oppose à la stabilité au vent : voir « Protéger du vent »." },
-        "sources": [
-          { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
           { "label": "RHS, Roof gardens and balconies", "url": "https://www.rhs.org.uk/advice/profile?PID=674", "grade": "B" },
-          { "label": "RHS, How to grow edibles on your balcony", "url": "https://www.rhs.org.uk/advice/grow-your-own/features/how-to-grow-edibles-on-your-balcony", "grade": "B" }
+          { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" }
         ]
-      }
-    },
-    {
-      "id": "la-chute",
-      "icon": "shield",
-      "title": { "fr": "Garde les pots loin du rebord" },
-      "text": { "fr": "Par prudence, garde les pots au sol, loin du rebord. Un pot qui tombe d'un étage peut blesser quelqu'un en dessous." },
-      "details": {
-        "text": { "fr": "Aucune page lue ne parle de la chute d'un pot depuis un rebord, ni de garde-corps : cet écran est une prudence de bon sens, pas une règle lue. Elle rejoint ce que disent Clemson et la RHS sur le vent, qui peut renverser un conteneur. Un pot posé au sol, bas et large, tombe de moins haut et se renverse moins qu'un pot sur une rampe." },
-        "sources": []
       }
     },
     {
       "id": "l-eau-du-dessous",
       "icon": "drop",
       "title": { "fr": "Pense au voisin du dessous" },
-      "text": { "fr": "Sur un balcon d'étage, l'eau qui sort du pot peut gêner le voisin du dessous. Prévois où elle ira, par exemple une soucoupe." },
+      "text": { "fr": "Sur un balcon d'étage, l'eau qui sort du pot peut gêner le voisin du dessous. Prévois où elle ira, par exemple une soucoupe que tu vides après quelques heures." },
       "details": {
-        "text": { "fr": "Clemson : sur un balcon d'étage, l'écoulement de l'eau peut poser problème au voisin du dessous, donc prévoir où elle s'écoule. La soucoupe est notre exemple, pas celui de la page lue : « Combien arroser ? » dit de la vider après quelques heures pour ne pas laisser les racines baigner. Voir aussi « Drainage et eau stagnante »." },
+        "text": { "fr": "Clemson : sur un balcon d'étage, l'écoulement de l'eau peut poser problème au voisin du dessous, donc prévoir où elle s'écoule. La soucoupe est notre exemple, pas celui de la page lue (Clemson cite de grands plateaux garnis de copeaux de marbre) : « Combien arroser ? » et « Drainage et eau stagnante » disent de vider la soucoupe après quelques heures pour ne pas laisser les racines baigner. Sur un balcon non couvert, la pluie peut aussi la faire déborder : par prudence, regarde-la après l'averse." },
         "sources": [
           { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
-        ]
-      }
-    },
-    {
-      "id": "des-limaces",
-      "icon": "magnifier",
-      "title": { "fr": "Des limaces sous les pots" },
-      "text": { "fr": "Le jour, limaces et escargots se cachent dans les coins ombragés, par exemple sous un pot. Voir « Limace et escargot »." },
-      "details": {
-        "text": { "fr": "UC IPM (Californie) : enlever les endroits frais et ombragés où ils se cachent le jour, comme les mauvaises herbes, planches, pierres ou pots de fleurs ; les pièges se posent sous des planches ou des pots. La page parle de jardins en général et ne cite pas le piment. La fiche « Limace et escargot » du guide donne les gestes, les barrières et la prudence pour les enfants et les animaux." },
-        "sources": [
-          { "label": "UC IPM, Snails and slugs", "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/", "grade": "B" }
         ]
       }
     }
