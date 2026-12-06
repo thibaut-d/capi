@@ -17,11 +17,13 @@ type Block =
   | { kind: 'doDont'; panels: { tone: 'green' | 'red'; mark: 'check' | 'cross'; title: string; items: string[] }[] }
   | { kind: 'callout' | 'text'; text: string }
   | { kind: 'lookalikes'; items: ComponentProps<typeof LookalikeGrid>['items'] };
+type ImageView = { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string; creditTitle?: string };
 type Props = {
   screen: {
     id: string; title: string; text: string; icon?: string;
     figure?: { value: string; unit?: string; label: string };
-    image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string; creditTitle?: string };
+    image?: ImageView;
+    comparison?: (ImageView & { label: string })[];
     block?: Block;
     details?: { text: string; sources: { title: string; url?: string; note: string }[] };
   };
@@ -37,18 +39,32 @@ const { screen: s, learnMoreLabel, sourcesLabel } = Astro.props;
       <img src={s.image.src} alt={s.image.alt} width={s.image.width} height={s.image.height} loading="lazy" decoding="async" />
       <figcaption><ImageCredit label={s.image.credit} href={s.image.creditUrl} title={s.image.creditTitle} /></figcaption>
     </figure>
-  ) : s.figure ? (
+  ) : !s.comparison && s.figure ? (
     <div class="screen__figure">
       {s.icon && <span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span>}
       <p class="screen__value">{s.figure.value}{s.figure.unit && <span class="screen__unit">{s.figure.unit}</span>}</p>
       <p class="screen__figure-label">{s.figure.label}</p>
     </div>
-  ) : s.icon && s.block?.kind !== 'lookalikes' ? (
+  ) : !s.comparison && s.icon && s.block?.kind !== 'lookalikes' ? (
     <div class="screen__figure screen__figure--icon"><span class="icon screen__figure-icon" aria-hidden="true" data-icon={s.icon}></span></div>
   ) : null}
 
   <h2 class="screen__title">{s.title}</h2>
   <p class="screen__text">{s.text}</p>
+
+  {s.comparison && (
+    <div class:list={['screen__comparison', { 'screen__comparison--three': s.comparison.length === 3 }]}>
+      {s.comparison.map((photo) => (
+        <figure class="screen__media">
+          <div class="screen__comparison-photo">
+            <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
+            <ImageCredit label={photo.credit} href={photo.creditUrl} title={photo.creditTitle} />
+          </div>
+          <figcaption>{photo.label}</figcaption>
+        </figure>
+      ))}
+    </div>
+  )}
 
   {s.block && (
     <div class="screen__block">

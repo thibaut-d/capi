@@ -8,6 +8,7 @@ import { pageBlockViews, type PageBlockView } from './page-body';
 import { frenchSpacing } from './typography';
 
 type Translate = (key: UiKey) => string;
+type ImageView = { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string; creditTitle?: string };
 
 export type ScreenView = {
   id: string;
@@ -15,7 +16,8 @@ export type ScreenView = {
   text: string;
   /** Le chiffre clé : montré en très grand quand l'écran n'a pas d'image. */
   figure?: { value: string; unit?: string; label: string };
-  image?: { src: string; alt: string; width: number; height: number; credit: string; creditUrl?: string; creditTitle?: string };
+  image?: ImageView;
+  comparison?: (ImageView & { label: string })[];
   icon?: string;
   block?: PageBlockView;
   details?: { text: string; sources: { title: string; url?: string; note: string }[] };
@@ -33,15 +35,24 @@ export function pageScreenViews(page: Page, lang: Lang, T: Translate, images: Im
   };
   const p = (x: Parameters<typeof pick>[0]) => pick(x, lang);
   const manifest = new Map(images.map((i) => [i.path, i]));
+  const imageView = (path: string | undefined): ImageView | undefined => {
+    const entry = path ? manifest.get(path) : undefined;
+    if (!entry || entry.retired) return undefined;
+    return { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...credit(entry) };
+  };
   return page.screens.map((s): ScreenView => {
-    const found = s.image ? manifest.get(s.image) : undefined;
-    const entry = found?.retired ? undefined : found;
+    const image = imageView(s.image);
+    const comparison = s.comparison?.flatMap((item) => {
+      const photo = imageView(item.image);
+      return photo ? [{ ...photo, label: frenchSpacing(p(item.label), lang) }] : [];
+    });
     return {
       id: s.id,
       title: frenchSpacing(p(s.title), lang),
       text: p(s.text),
       ...(s.figure ? { figure: { value: s.figure.value, ...(s.figure.unit ? { unit: s.figure.unit } : {}), label: p(s.figure.label) } } : {}),
-      ...(entry ? { image: { src: imageSrc(entry.path), alt: p(entry.alt), width: entry.width, height: entry.height, ...credit(entry) } } : {}),
+      ...(image ? { image } : {}),
+      ...(comparison?.length ? { comparison } : {}),
       ...(s.icon ? { icon: s.icon } : {}),
       ...(s.block ? { block: pageBlockViews([s.block], lang, T, organisms)[0]! } : {}),
       ...(s.details ? {

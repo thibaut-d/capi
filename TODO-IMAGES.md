@@ -2287,3 +2287,20 @@ Les feuilles jaunes, les fruits fendus et les trous dans les feuilles ont déjà
 | Perlite, pouzzolane ou pierre ponce ? · `trois-matieres` | Montrer les trois matériaux du commerce à la même échelle, avec leurs différences de grain et de texture. | Chercher des échantillons photographiés sur la même échelle. Vérifier l’intérêt du rendu avant de créer une image. |
 
 Le premier lot proposé regroupe les cinq repères de diagnostic et les gestes de mini-serre, d’arrosage par le bas et d’espacement. Le bac, l’abri de pluie, la fleur perdue et les trois matières peuvent suivre.
+
+### Intégration du lot approuvé
+
+- **taches-sur-les-feuilles / regarde-les-taches** · `guide/plant-doctor/taches-sur-les-feuilles/taches-bacteriennes.webp`, `guide/trop-de-lumiere/feuille-brulee.webp`, `guide/plant-doctor/taches-sur-les-feuilles/points-clairs-sur-tomate.webp`.
+- **feuilles-molles-qui-tombent / ou-et-quand** · `guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp`.
+- **fruit-noir-au-bout / ou-est-la-tache** · `guide/plant-doctor/fruit-noir-au-bout/tache-au-bout.webp`, `guide/stress-du-a-la-chaleur/coup-de-soleil.webp`.
+- **tige-noire-ou-molle / regarde-la-tige** · `guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp`, `guide/plant-doctor/tige-noire-ou-molle/lesion-au-pied.webp`.
+- **croute-dure-ou-blanche-sur-le-terreau / ou-est-le-blanc** · `guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp`, `guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/duvet-filamenteux.webp`.
+- **cultiver-sous-mini-serre / la-levee** · `guide/cultiver-sous-mini-serre/couvercle-et-levee.webp`.
+- **arrosage-par-le-bas / le-geste** · `guide/les-premieres-semaines/arrose-par-le-bas.webp`.
+- **espacement-des-plants / une-place-pour-chaque-plant** · `guide/espacement-des-plants/deux-rangs.webp`.
+- **cultiver-en-bac-potager / le-drainage** · `guide/cultiver-en-bac-potager/drainage-sol-et-dalle.webp`.
+- **proteger-de-la-pluie / un-abri-aere** · `guide/proteger-de-la-pluie/abri-ouvert.webp`.
+- **fleur-fecondee-ou-fleur-perdue / signe-d-une-fleur-perdue** · `guide/plant-doctor/fleurs-qui-tombent/fleurs-au-sol.webp`.
+- **perlite-pouzzolane-ou-pierre-ponce / trois-matieres** · `guide/perlite-pouzzolane-ou-pierre-ponce/trois-granulats.webp`.
+
+Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Les deux photos de tiers ont été recadrées et converties en WebP. [Natalka Ukraine, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_leaves_with_spider_mite_or_thrips_damage_in_Dnipro_by_baby-bear.org.jpg), [Don Ferrin, CC BY 3.0 US](https://commons.wikimedia.org/wiki/File:P._capsici_blight_on_sweet_pepper.jpg).

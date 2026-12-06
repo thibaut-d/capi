@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras reconnaître la pourriture apicale et corriger l'eau avant d'ajouter du calcium." },
-  "brief": { "fr": "Page de Plant Doctor (action) pour la pourriture apicale. Dit clairement : le calcium arrive mal au fruit, souvent à cause d'une eau qui manque ou varie ; la terre en contient en général assez (IFAS). Départage : tache au bout opposé à la tige, contre un coup de soleil d'un seul côté (NMSU). Quatre causes dans l'ordre de contrôle : eau et racines, azote en excès, sels, calcium réellement absent (rare, à confirmer par un test de sol). La photo montre une pourriture apicale sur un poivron encore sur le plant (Kabir et Díaz-Pérez, figure 4)." },
+  "brief": { "fr": "Page de Plant Doctor (action) pour la pourriture apicale. Dit clairement : le calcium arrive mal au fruit, souvent à cause d'une eau qui manque ou varie ; la terre en contient en général assez (IFAS). Départage : tache au bout opposé à la tige, contre un coup de soleil d'un seul côté (NMSU). Quatre causes dans l'ordre de contrôle : eau et racines, azote en excès, sels, calcium réellement absent (rare, à confirmer par un test de sol). L’image générée montre la position de la lésion sur un poivron encore sur pied. Le comparatif l’oppose à une photo de coup de soleil." },
   "body": [],
   "related": ["comment-les-racines-absorbent-l-eau", "accumulation-de-sels", "macroelements", "calcium", "azote", "reserve-d-eau-meches-et-ollas", "goutte-a-goutte"],
   "tags": ["diagnostic", "fruit", "pourriture apicale", "calcium", "arrosage", "plant doctor"],
@@ -14,19 +14,23 @@
     {
       "id": "ce-que-tu-vois",
       "icon": "fruit",
-      "image": "guide/plant-doctor/fruit-noir-au-bout/poivron-pourriture-apicale.webp",
+      "image": "guide/plant-doctor/fruit-noir-au-bout/tache-au-bout.webp",
       "title": { "fr": "Ce que tu vois" },
       "text": { "fr": "Une tache brune, creuse, noircit au bout du fruit, à l'opposé de la tige : c'est la pourriture apicale." },
       "details": {
-        "text": { "fr": "La tache peut être beige ou brune au début, comme sur ce poivron encore sur le plant. UF/IFAS décrit sur le poivron une tache vert clair ou jaune qui s'enfonce, puis un creux qui noircit sous des champignons qui vivent sur les tissus morts ; les fruits atteints peuvent aussi mûrir trop tôt. Les fruits les plus précoces du plant sont les plus touchés." },
+        "text": { "fr": "La tache peut être beige ou brune au début. UF/IFAS décrit sur le poivron une tache vert clair ou jaune qui s'enfonce, puis un creux qui noircit sous des champignons qui vivent sur les tissus morts ; les fruits atteints peuvent aussi mûrir trop tôt. Les fruits les plus précoces du plant sont les plus touchés." },
         "sources": [
           { "label": "UF/IFAS, SL 284, Blossom-end rot in bell pepper: causes and prevention", "url": "https://ask.ifas.ufl.edu/publication/SS497", "grade": "B" },
-          { "label": "Kabir et Díaz-Pérez, Calcium Route in the Plant and Blossom-End Rot Incidence (2025), figure 4 (photo recadrée, CC BY 4.0)", "url": "https://www.mdpi.com/2311-7524/11/7/807", "grade": "A" }
+          { "label": "Kabir et Díaz-Pérez, Calcium Route in the Plant and Blossom-End Rot Incidence (2025), figure 4", "url": "https://www.mdpi.com/2311-7524/11/7/807", "grade": "A" }
         ]
       }
     },
     {
       "id": "ou-est-la-tache",
+      "comparison": [
+        { "image": "guide/plant-doctor/fruit-noir-au-bout/tache-au-bout.webp", "label": { "fr": "Tache au bout", "en": "Spot at the tip" } },
+        { "image": "guide/stress-du-a-la-chaleur/coup-de-soleil.webp", "label": { "fr": "Tache sur le côté", "en": "Spot on the side" } }
+      ],
       "icon": "magnifier",
       "title": { "fr": "Regarde où est la tache" },
       "text": { "fr": "Le bout du fruit, à l'opposé de la tige, donne la réponse. Un côté seul, tourné vers le soleil, est un autre problème." },

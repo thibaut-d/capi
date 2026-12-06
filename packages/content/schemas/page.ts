@@ -58,12 +58,16 @@ export const screenSchema = z.strictObject({
   text: localizedText,
   figure: z.strictObject({ value: z.string().min(1), unit: z.string().optional(), label: localizedText }).optional(),
   image: z.string().optional(),
+  comparison: z.array(z.strictObject({ image: z.string().min(1), label: localizedText })).min(2).max(3).optional(),
   icon: iconName.optional(),
   block: pageBlockSchema.optional(),
   details: z.strictObject({
     text: localizedText,
     sources: z.array(z.strictObject({ label: z.string().min(1), url: z.url().optional(), grade })).default([]),
   }).optional(),
+}).refine((screen) => !screen.comparison || !screen.image, {
+  path: ['comparison'],
+  message: 'un comparatif remplace l’image seule de l’écran',
 });
 export type Screen = z.infer<typeof screenSchema>;
 

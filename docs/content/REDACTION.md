@@ -474,6 +474,7 @@ Une page de parcours publiée a **3 à 8 écrans**. Chaque écran :
 | `figure` | facultatif : le chiffre clé, `{ "value": "25", "unit": "°C", "label": { "fr": "dans le terreau" } }` — affiché en très grand quand l'image manque |
 | `icon` | facultatif : le picto de repli, un nom de `ICON_NAMES` (`packages/content/schemas/enums.ts`) ; tout autre nom est refusé par `pnpm validate:content` |
 | `image` | facultatif : un chemin du manifeste `images.json` ; l'illustration vient de Codex (entrée dans `TODO-IMAGES.md`) — ne l'écris que quand l'image existe |
+| `comparison` | facultatif : 2 ou 3 objets `{ "image": "guide/…", "label": { "fr": "…" } }` à la place de `image`. La légende nomme le détail visible et chaque photo garde son crédit du manifeste. |
 | `block` | facultatif : **un** des sept blocs ci-dessous, 5 lignes au plus (6 sosies pour `lookalikes`) |
 | `details` | facultatif : « En savoir plus », replié — `text` (les chiffres précis, les exceptions) et `sources` : `[{ "label": "…", "url": "…", "grade": "B" }]`, chaque source déjà lue dans le `sources.md` de la page |
 

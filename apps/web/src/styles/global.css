@@ -582,6 +582,13 @@ a.step-card__title:focus-visible::after { outline: 3px solid var(--color-accent-
 .screen:last-child { border-bottom: 0; }
 .screen__media { margin: 0; display: grid; gap: var(--space-xs); }
 .screen__media img { width: 100%; height: auto; border-radius: var(--radius-md); background: var(--color-surface); }
+.screen__comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); align-items: start; }
+.screen__comparison-photo { position: relative; }
+.screen__comparison-photo img { display: block; aspect-ratio: 1; object-fit: cover; }
+.screen__comparison figcaption { font-weight: 700; }
+@media (min-width: 640px) {
+  .screen__comparison--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .screen__figure { display: grid; justify-items: center; gap: var(--space-xs); padding: var(--space-lg) var(--space-md); border-block: 1px solid var(--color-rule); text-align: center; }
 .screen__figure--icon { padding: var(--space-md); }
 .icon.screen__figure-icon { width: 4rem; height: 4rem; }

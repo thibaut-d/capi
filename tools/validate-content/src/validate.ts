@@ -223,6 +223,9 @@ export function screenPageErrors(p: Page, inPath: boolean, manifest: Map<string,
       if (lines > 5 && s.block.kind !== 'lookalikes') out.push(`${at} : bloc de ${lines} lignes, 5 lignes au plus — coupe l'écran en deux`);
     }
     if (s.image && !manifest.has(s.image)) out.push(`${at} : image ${s.image} absente du manifeste — ajoute son entrée à packages/content/images.json, ou retire « image » (l'écran montre alors le picto et le chiffre)`);
+    for (const item of s.comparison ?? []) {
+      if (!manifest.has(item.image)) out.push(`${at} : photo de comparaison ${item.image} absente du manifeste — ajoute son entrée à packages/content/images.json`);
+    }
   }
   if (inPath && p.status === 'published' && p.screens.length > 0 && (p.screens.length < 3 || p.screens.length > 8)) {
     out.push(`${where} : ${p.screens.length} écrans — une page de parcours a 3 à 8 écrans (une idée par écran)`);

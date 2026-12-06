@@ -572,5 +572,15 @@ describe('validateContent', () => {
       expect(errors(withPages(page({ screens: [screen(1), screen(1), screen(3)] })))).toMatch(/ecran-1.*deux fois/);
       expect(errors(withPages(page({ screens: [screen(1, { image: 'guide/essai/absente.webp' }), screen(2), screen(3)] })))).toMatch(/ecran-1.*image.*manifeste/);
     });
+    it('vérifie chaque photo du comparatif et refuse le cumul avec une image seule', () => {
+      const comparison = [
+        { image: 'guide/essai/premiere.webp', label: { fr: 'Tache au bout' } },
+        { image: 'guide/essai/seconde.webp', label: { fr: 'Tache sur le côté' } },
+      ];
+      const p = page({ screens: [screen(1, { comparison }), screen(2), screen(3)] });
+      expect(errors(withPages(p))).toContain('photo de comparaison guide/essai/premiere.webp absente du manifeste');
+      expect(errors(withPages(p))).toContain('photo de comparaison guide/essai/seconde.webp absente du manifeste');
+      expect(() => page({ screens: [screen(1, { comparison, image: comparison[0]!.image })] })).toThrow(/remplace l’image seule/);
+    });
   });
 });

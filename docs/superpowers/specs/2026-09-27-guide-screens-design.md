@@ -112,3 +112,12 @@ piment » renvoie vers « Chez moi » et le catalogue.
 
 Les autres parcours et les pages approfondies du guide (elles gardent `body`) ; les illustrations
 elles-mêmes (Codex) ; l'audio ou la lecture à voix haute.
+
+## 10. Comparer des signes en photos · 2026-12-06
+
+L'écran de comparaison garde sa question et sa phrase d'orientation au-dessus de deux
+ou trois photos légendées. Sur téléphone, deux photos tiennent côte à côte et une
+troisième passe en dessous. Sur écran large, les trois tiennent sur une ligne.
+Chaque légende nomme le détail visible et chaque photo garde son crédit et son texte
+alternatif. Les indices et les limites du diagnostic restent dans le texte de l'écran.
+Le comparatif tient la place de l'illustration simple de cet écran.
