@@ -38,7 +38,7 @@
         "fr": "Commence par un piment doux"
       },
       "text": {
-        "fr": "Choisis un piment doux ou peu fort, avec un adulte. Un piment très fort, c'est un adulte qui le prépare, pas toi."
+        "fr": "Choisis un piment doux ou peu fort, avec un adulte. Par prudence, un piment très fort, c'est un adulte qui le prépare, pas toi."
       },
       "details": {
         "text": {
@@ -136,7 +136,7 @@
         "fr": "Un enfant sent-il plus fort ?"
       },
       "text": {
-        "fr": "Les avis se contredisent : les enfants seraient plus sensibles, mais on n'a pas de mesure sur le piment. Par prudence, on leur donne des piments doux."
+        "fr": "On ne sait pas si un enfant sent le piquant plus fort qu'un adulte. Par prudence, on lui donne des piments doux."
       },
       "details": {
         "text": {
@@ -163,7 +163,7 @@
         "fr": "Pour l'adulte : hors de portée"
       },
       "text": {
-        "fr": "Pour l'adulte : gardez plants, fruits forts, piments secs et poudre hors de portée des petits. Un adulte coupe et prépare les piments forts, avec des gants."
+        "fr": "Pour l'adulte : par prudence, gardez plants, fruits forts, piments secs et poudre hors de portée des petits. Un adulte coupe et prépare les piments forts, avec des gants."
       },
       "details": {
         "text": {
@@ -185,13 +185,31 @@
         "fr": "Pour l'adulte : quand appeler"
       },
       "text": {
-        "fr": "Pour l'adulte : si l'enfant a avalé un piment fort ou touché ses yeux, appelez le centre antipoison de votre pays. S'il respire mal, a mal à la poitrine ou si son visage gonfle, appelez les secours."
+        "fr": "Pour l'adulte : piment dans l'œil, rincez au moins 15 minutes, 20 si possible, puis appelez le centre antipoison de votre pays. Piment avalé : appelez-le aussi, sans faire vomir."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Lèvres, langue ou gorge qui gonflent, respiration difficile, mal à la poitrine : appelez les secours."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Poison Control : un centre antipoison peut conseiller après une exposition, et en cas de gêne pour respirer ou de gêne dans la poitrine il faut appeler les secours. Futura-Sciences : en cas de gonflement du visage ou de difficulté à respirer, appeler les secours, et si les symptômes persistent ou s'aggravent, un centre antipoison. Les numéros dépendent du pays : la page n'en donne aucun."
+          "fr": "NHS Poisoning : ne pas essayer de faire vomir une personne qui a pu avaler quelque chose de nocif, et appeler les secours en cas de difficulté grave à respirer. NHS Anaphylaxis : appeler les secours si les lèvres, la bouche, la gorge ou la langue gonflent soudain, si la respiration est très rapide ou difficile, ou si la gorge se serre. Poison Control : un centre antipoison (un service de médecins qui conseille après un produit dangereux) peut aider après une exposition, et en cas de gêne pour respirer ou dans la poitrine il faut appeler les secours. Futura-Sciences (C) va dans le même sens. Rincer avant d'appeler pour l'œil est une prudence de la page. Les numéros dépendent du pays : la page n'en donne aucun."
         },
         "sources": [
+          {
+            "label": "NHS (Royaume-Uni), Poisoning",
+            "url": "https://www.nhs.uk/conditions/poisoning/",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Anaphylaxis",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+            "grade": "B"
+          },
           {
             "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
             "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
@@ -201,11 +219,6 @@
             "label": "Futura-Sciences, Jeu du piment",
             "url": "https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/",
             "grade": "C"
-          },
-          {
-            "label": "NHS (Royaume-Uni), Poisoning",
-            "url": "https://www.nhs.uk/conditions/poisoning/",
-            "grade": "B"
           }
         ]
       }

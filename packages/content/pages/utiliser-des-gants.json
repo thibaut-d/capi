@@ -65,6 +65,14 @@
       "text": {
         "fr": "Prends des gants en caoutchouc, en latex ou en nitrile. Le nitrile est un caoutchouc artificiel, sans latex."
       },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Allergique au latex ? Prends du nitrile."
+          }
+        ]
+      },
       "details": {
         "text": {
           "fr": "Poison Control cite le caoutchouc, le latex et le nitrile. Penn State parle de gants en plastique. Aucune source B lue ne compare les gants entre eux face à la capsaïcine. Les gants de tissu ne sont recommandés par aucune source lue, une boutique (grade D) affirme seulement que le coton absorbe l'huile : non reprise comme règle. « Nitrile pour qui est allergique au latex » est une prudence de bon sens, non tirée de ces pages."
@@ -90,7 +98,7 @@
         "fr": "Quand les mettre ?"
       },
       "text": {
-        "fr": "Mets des gants pour tout piment, doux ou fort. Un piment très fort, c'est un adulte qui le coupe."
+        "fr": "Mets des gants pour tout piment, doux ou fort. Par prudence, un piment très fort, c'est un adulte qui le coupe."
       },
       "details": {
         "text": {
@@ -144,11 +152,22 @@
         "fr": "Retire-les sans toucher le dehors"
       },
       "text": {
-        "fr": "Pince le dehors d'un gant près du poignet et retire-le en le retournant. Glisse deux doigts sous l'autre gant et retire-le aussi, puis jette les deux."
+        "fr": "Pince un gant près du poignet et retire-le en le retournant. Garde-le dans ta main gantée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Avec ta main nue, glisse deux doigts sous l'autre gant, au poignet."
+          },
+          {
+            "fr": "Retourne-le par-dessus le premier, puis jette les deux."
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "UMM (consigne de santé générale, pas propre au piment) : saisir l'extérieur d'un gant près du poignet et l'enlever en le retournant, glisser deux doigts sous le bord de l'autre gant et le retirer à l'envers autour du premier, puis jeter les deux. Poison Control, UMN et Penn State ne disent pas comment retirer les gants : la page reprend cette méthode comme prudence, parce que le dehors du gant porte le piquant."
+          "fr": "UMM (consigne de santé générale, pas propre au piment) : saisir l'extérieur d'un gant près du poignet et l'enlever en le retournant, garder le gant retiré dans la paume de la main encore gantée, glisser deux doigts sous le bord de l'autre gant et le retirer à l'envers autour du premier, puis jeter les deux. Poison Control, UMN et Penn State ne disent pas comment retirer les gants : la page reprend cette méthode comme prudence, parce que le dehors du gant porte le piquant."
         },
         "sources": [
           {
@@ -198,16 +217,21 @@
         "fr": "Si ça brûle quand même"
       },
       "text": {
-        "fr": "Si ta peau brûle, rince-la à l'eau tiède. Si c'est dans l'œil, lis la page sur le contact avec les yeux."
+        "fr": "Si ta peau brûle, dis-le à un adulte et rince-la à l'eau tiède. Si c'est dans l'œil, lis la page sur le contact avec les yeux."
       },
       "details": {
         "text": {
-          "fr": "Poison Control : pour la peau, un rinçage à l'eau tiède, de l'huile végétale, un bain de vinaigre dilué ou un antiacide peuvent aider, sans garantie. Les détails sont dans « Manipuler un piment très fort ». Si la douleur reste forte, demander un avis médical est une prudence de bon sens."
+          "fr": "Poison Control : pour la peau, un rinçage à l'eau tiède, de l'huile végétale, un bain de vinaigre dilué ou un antiacide peuvent aider, sans garantie. Les détails sont dans « Manipuler un piment très fort ». CNESST : laver la peau à l'eau et au savon, et consulter un médecin si l'irritation persiste. Le dire à un adulte est une prudence de bon sens."
         },
         "sources": [
           {
             "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
             "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Capsaïcine",
+            "url": "https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591",
             "grade": "B"
           }
         ]
