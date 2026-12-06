@@ -1,0 +1,324 @@
+{
+  "id": "fertiliser-en-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Fertiliser en coco"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi la coco se nourrit plus tôt qu'un terreau, et ce que les essais montrent sur la concentration."
+  },
+  "brief": {
+    "fr": "Page « Fertiliser en coco » du chapitre Terreau et coco. Nourrir dès le début (Noguera, Purdue, Oklahoma, Altema), engrais ajusté à la coco (Yeo), calcium et magnésium avec l'écart entre marques D (Atami, Terra Aquatica), concentration : Rubio et Pimentel-Pujols ne s'accordent pas (poivrons de serre, EC 1,2 à 2,3), mesure de l'EC et du pH, sécurité. Aucune dose ni EC cible pour un piment en pot de coco. Fabricants et sites de cannabis seulement pour montrer des écarts. Adulte qui dose."
+  },
+  "body": [],
+  "related": [
+    "cultiver-en-coco",
+    "preparer-la-coco",
+    "fertiliser-en-terreau",
+    "comprendre-l-ec",
+    "mesurer-l-ec",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "calcium",
+    "magnesium",
+    "lire-une-etiquette-d-engrais",
+    "exces-d-engrais",
+    "accumulation-de-sels",
+    "quand-commencer-l-engrais",
+    "comprendre-les-engrais"
+  ],
+  "tags": [
+    "coco",
+    "engrais",
+    "EC",
+    "pH",
+    "calcium",
+    "magnésium"
+  ],
+  "screens": [
+    {
+      "id": "des-le-debut",
+      "icon": "flask",
+      "title": {
+        "fr": "Nourris la coco dès le début"
+      },
+      "text": {
+        "fr": "La coco brute manque d'azote, de calcium et de magnésium. Nourrie trop rarement, comme un terreau, elle a mal réussi dans un essai."
+      },
+      "details": {
+        "text": {
+          "fr": "Noguera et al. 1997 (A, résumé) : sur deux cocos, l'azote minéral, le calcium et le magnésium disponibles sont faibles et le potassium naturel très élevé. Purdue (B) : les substrats à la coco demandent plus de calcium, de soufre, de cuivre et de fer que la tourbe, et des producteurs rapportent une plus forte immobilisation de l'azote soluble. Oklahoma (B) : il faut en général ajouter du calcium et du magnésium. Altema et al. 2022 (A, piments doux en pots de 9,5 L à Porto Rico) : la coco pure était nourrie comme des mélanges à la tourbe, soit 100 ml de solution toutes les trois semaines. Elle a fleuri environ deux semaines et demie plus tard et donné des plants plus petits et moins de fruits. Les auteurs jugent d'autres protocoles probables pour la coco. Une seule étude, sur des piments doux. Le « dès le premier arrosage » des fabricants (D) n'est pas repris comme règle. Aucune dose ici : suis la notice de l'engrais."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1):15-32",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais-pour-la-coco",
+      "icon": "label",
+      "title": {
+        "fr": "Un engrais prévu pour la coco"
+      },
+      "text": {
+        "fr": "Dans un essai de serre, une solution ajustée à la coco a donné un peu plus de fruits vendables qu'une solution standard. Pour un piment en pot, on ne sait pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis l'étiquette : elle dit si l'engrais est prévu pour la coco"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne copie pas les chiffres d'un essai de serre pour ton pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Yeo et al. 2023 (A, paprika, circuit d'hydroponie fermé, substrat de coco, Corée). Une solution de l'institut coréen, dont les éléments principaux avaient été baissés de 5 à 10 % selon les besoins de la plante, a donné 5,3 à 8,7 % de rendement vendable en plus. La référence était une solution néerlandaise. Une version baissée de 10 à 15 % a fait moins bien que celle de 5 à 10 %. Le gain vient peut-être autant du réglage selon les stades que du substrat : l'essai ne les sépare pas. Le piment en pot de balcon n'est pas étudié. Lire l'étiquette pour voir si un engrais est prévu pour la coco est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "Yeo et al. 2023, Development of Nutrient Solution Compositions for Paprika Cultivation in a Closed Coir Substrate Hydroponic System, Horticulturae 9(4):412",
+            "url": "https://doi.org/10.3390/horticulturae9040412",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcium-et-magnesium",
+      "icon": "scales",
+      "title": {
+        "fr": "Calcium et magnésium : lis l'étiquette"
+      },
+      "text": {
+        "fr": "La coco demande plus de calcium que la tourbe, et le magnésium manque aussi dans la coco brute. Les marques ne s'accordent pas : certaines les ajoutent dans l'engrais, d'autres les vendent à part."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis l'étiquette : elle dit si le calcium et le magnésium sont déjà dedans"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, n'ajoute pas un produit de calcium ou de magnésium à part avant d'avoir lu l'étiquette"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue (B) : les substrats à la coco demandent plus de calcium, de soufre, de cuivre et de fer que la tourbe. Noguera et al. 1997 (A) : calcium et magnésium disponibles faibles dans la coco brute. Oklahoma (B) : on les ajoute pour aider à chasser le sodium et pour nourrir la plante. Aucune source de grade A à C lue ne donne de dose. Les fabricants (D) divergent sur la forme : Terra Aquatica dit que son engrais pour coco est très riche en calcium et en magnésium, et que d'autres engrais pour coco en deux parties demandent un complément calcium-magnésium. Atami propose un complément à part dans son programme. Les pages Calcium et Magnésium disent qu'un excès de l'un peut gêner l'entrée de l'autre : d'où la prudence d'avoir lu l'étiquette avant d'ajouter un produit à part. Les deux marques parlent de leurs propres produits."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "Terra Aquatica, DualPart Coco (fiche produit)",
+            "url": "https://www.terraaquatica.com/mineral-fertiliser-solutions/dualpart-coco/",
+            "grade": "D"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-fort-ou-plus-faible",
+      "icon": "ruler",
+      "title": {
+        "fr": "Plus fort ou plus faible ?"
+      },
+      "text": {
+        "fr": "Les essais de serre ne s'accordent pas : une solution moins forte a mieux réussi dans l'un, moins bien dans l'autre. Pour un piment en pot, on ne sait pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "mS/cm est l'unité de l'EC. La solution est l'eau d'arrosage où l'engrais est dissous"
+          },
+          {
+            "fr": "Poivrons de serre : une solution à 1,7 mS/cm a donné plus de fruits qu'une solution à 2,3 mS/cm"
+          },
+          {
+            "fr": "Autre essai, coco qui draine vite : la solution la plus faible, de 1,2 à 1,4 mS/cm, a été la moins bonne"
+          },
+          {
+            "fr": "Aucun de ces chiffres n'est un chiffre de pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Rubio et al. 2011 (A, poivron doux, coco, serre, Espagne) : une solution Hoagland à demi-force, EC 1,7 mS/cm, donnée huit fois par jour, a donné plus de fruits vendables et moins de fruits noirs au bout qu'une solution pleine, EC 2,3, donnée quatre fois par jour. Le meilleur résultat venait de la demi-force avec trois tiges par plant. La même eau par jour arrivait aux deux : la force et le rythme changeaient ensemble. Pimentel-Pujols et al. 2026 (A, poivron, serre, 141 jours) : trois programmes d'engrais, de 1,2 à 2,2 mS/cm selon les stades. Le plus faible, de 1,2 à 1,4, a été le moins bon, surtout avec la coco seule qui draine vite. Les auteurs parlent d'un lessivage rapide. Yeo et al. 2023 (A) travaillait entre 2,0 et 3,5. Les unités mS/cm et dS/m sont identiques. Ces chiffres sont des solutions d'engrais de grandes serres, pas l'EC d'un pot : voir « Comprendre l'EC »."
+        },
+        "sources": [
+          {
+            "label": "Rubio et al. 2011, Sweet pepper production in substrate in response to salinity, nutrient solution management and training system, Hort. Bras. 29(3):275-281",
+            "url": "https://doi.org/10.1590/s0102-05362011000300003",
+            "grade": "A"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Bell Pepper in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          },
+          {
+            "label": "Yeo et al. 2023, Development of Nutrient Solution Compositions for Paprika Cultivation in a Closed Coir Substrate Hydroponic System, Horticulturae 9(4):412",
+            "url": "https://doi.org/10.3390/horticulturae9040412",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure-l-ec-et-le-ph",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Mesure l'EC et le pH"
+      },
+      "text": {
+        "fr": "Mesure l'EC, qui indique les sels, et le pH de l'eau qui sort du pot, toujours de la même façon. Les plages de pH conseillées varient d'un engrais à l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour un piment en pot de coco, aucun chiffre d'EC n'est sûr"
+          },
+          {
+            "fr": "Pour une culture sans terre dans de l'eau, une fiche donne un pH de 5,5 à 6 pour le piment"
+          },
+          {
+            "fr": "Les fabricants d'engrais pour coco donnent des plages de pH qui vont de 5,2 à 6,5"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (B) : les méthodes de mesure de l'EC ne donnent pas des valeurs comparables entre elles, donc il faut toujours mesurer de la même façon. Purdue (B) : l'EC d'un substrat à la coco peut dépasser les niveaux conseillés si la coco n'a pas été trempée et rincée. Wamser et al. 2017 (A) : sans écoulement, la limite d'EC était dépassée en serre. Pour le pH, une fiche d'hydroponie pour le piment (Oklahoma, B) donne 5,5 à 6,0 et une EC de 0,8 à 1,8 mS/cm, sans substrat de coco. Les fabricants (D) donnent pour leurs engrais de coco des plages de pH différentes : CANNA 5,2 à 6,2, Atami 5,5 à 6,5. Aucune source de grade A à C lue ne donne de pH ni d'EC pour un piment en pot de coco. Voir « Comprendre le pH », « Comprendre l'EC » et « Mesurer l'EC »."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution N and K concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "CANNA, CANNA COCO growing guide (fiche produit)",
+            "url": "https://www.canna-uk.com/canna-coco",
+            "grade": "D"
+          },
+          {
+            "label": "Atami, Growing with Coco Coir (blog de fabricant)",
+            "url": "https://atami.com/blog/cultivation/growing-with-coco-and-what-to-consider",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte dose les engrais"
+      },
+      "text": {
+        "fr": "Doser et mélanger un engrais est un travail d'adulte. Les règles de sécurité sont dans « Lire une étiquette d'engrais »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais lire l'étiquette, mesurer la dose et préparer le mélange par un adulte"
+          },
+          {
+            "fr": "Si l'engrais touche les yeux ou la peau, rince à l'eau courante et préviens un adulte"
+          },
+          {
+            "fr": "Range l'engrais dans son emballage, hors de portée des enfants et des animaux, et lave-toi les mains"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette"
+          },
+          {
+            "fr": "Par prudence, ne mélange pas deux produits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page ne donne aucune dose : les chiffres de dose lus viennent de fabricants (D) et diffèrent d'une marque à l'autre, donc la dose est celle de l'étiquette de ton engrais. Poison Control (B) : un engrais peut irriter les yeux, le nez et la bouche et donner mal au ventre s'il est avalé. Certains produits vendus avec de l'engrais contiennent aussi un désherbant ou un insecticide. Si la peau ou les yeux sont touchés, il conseille de rincer à l'eau courante pendant 15 à 20 minutes, puis d'appeler un centre antipoison. Se laver les mains et ne pas mélanger deux produits sont des conseils de bon sens donnés par prudence. Le reste de la sécurité est dans « Lire une étiquette d'engrais ». Un engrais trop fort abîme la plante : voir « Excès d'engrais »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

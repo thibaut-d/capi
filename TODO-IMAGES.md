@@ -2199,3 +2199,22 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, trois petits tas de terreau côte à côte : un terreau fin et brun foncé, un terreau mêlé de grains blancs de perlite et d'écorce, un terreau brun très grumeleux avec des fibres. Aucun texte, aucune marque, aucune flèche, aucune main.
 
+
+
+## Coco, lot 2.12 — 2026-12-06
+
+### guide/coco-et-perlite/coco-et-grains-de-perlite.webp
+- Statut : todo
+- Écran : coco-et-perlite / pourquoi-melanger
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Sur un plan de travail clair, deux petits tas côte à côte : de la fibre de coco brune et fine, et des grains blancs et légers de perlite, avec un troisième tas où les deux sont mêlés. Aucun texte, aucune marque, aucune flèche, aucune main.
+
+### guide/coco-trop-humide/coco-sombre-et-mouillee.webp
+- Statut : todo
+- Écran : coco-trop-humide / ce-que-tu-vois
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un pot en plastique noir vu de côté et un peu du dessus, rempli de coco très sombre et gorgée d'eau, avec un jeune plant de piment aux feuilles qui retombent un peu. Une soucoupe pleine d'eau sous le pot. Aucun texte, aucune marque, aucune flèche, aucune main.
