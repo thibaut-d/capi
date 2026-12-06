@@ -1,12 +1,18 @@
 {
   "id": "cultiver-sous-mini-serre",
   "domain": "16-environnements",
-  "title": { "fr": "Cultiver sous mini-serre" },
+  "title": {
+    "fr": "Cultiver sous mini-serre"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras utiliser un plateau à couvercle pour les semis et jeunes plants, et quand l'aérer ou l'enlever." },
-  "brief": { "fr": "Page du chapitre Semer et lancer les plants, section « Comprendre la germination », juste après « Le germoir idéal ». Sens retenu : un plateau ou une caisse à couvercle transparent pour semis et plantules (pas le châssis de jardin). Message : le couvercle garde humidité et chaleur avant la levée (UMN, UVM, Clemson) ; la buée est un signal d'aérer (UVM, RHS cloches : l'humidité haute aide le botrytis) ; le couvercle s'enlève quand les pousses sortent, mais les conseils lus diffèrent (Iowa State et Clemson : dès la levée, UVM : dès la levée contre la fonte, Utah State : vers la moitié des graines levées, UMN : quand les plants touchent le couvercle) ; sans aération la température varie beaucoup (RHS mini-serres) et le rebord de fenêtre est chaud le jour (UMN) ; le couvercle ne donne pas de lumière (UMN, Clemson, page « Éviter les plantules qui filent » : la chaleur aggrave l'étirement) ; Clemson juge les mini-serres peu pratiques pour élever des plants (température difficile à tenir), la RHS aussi les juge moins stables qu'une serre à grand volume. Aucune durée sous couvercle mesurée sur le piment. Sécurité : un adulte branche le tapis chauffant (page « Sécurité électrique et eau »). Pas de nom de mois." },
+  "summary": {
+    "fr": "Tu sauras utiliser un plateau à couvercle pour les semis et jeunes plants, et quand l'aérer ou l'enlever."
+  },
+  "brief": {
+    "fr": "Page du chapitre Semer et lancer les plants, section « Comprendre la germination », juste après « Le germoir idéal ». Sens retenu : un plateau ou une caisse à couvercle transparent pour semis et plantules (pas le châssis de jardin). Message : le couvercle garde humidité et chaleur avant la levée (UMN, UVM, Clemson) ; la buée est un signal d'aérer (UVM, RHS cloches : l'humidité haute aide le botrytis) ; le couvercle s'enlève quand les pousses sortent, mais les conseils lus diffèrent (Iowa State et Clemson : dès la levée, UVM : dès la levée contre la fonte, Utah State : vers la moitié des graines levées, UMN : quand les plants touchent le couvercle) ; sans aération la température varie beaucoup (RHS mini-serres) et le rebord de fenêtre est chaud le jour (UMN) ; le couvercle ne donne pas de lumière (UMN, Clemson, page « Éviter les plantules qui filent » : la chaleur aggrave l'étirement) ; Clemson juge les mini-serres peu pratiques pour élever des plants (température difficile à tenir), la RHS aussi les juge moins stables qu'une serre à grand volume. Aucune durée sous couvercle mesurée sur le piment. Sécurité : un adulte branche le tapis chauffant (page « Sécurité électrique et eau »). Pas de nom de mois."
+  },
   "body": [],
   "related": [
     "le-germoir-ideal",
@@ -21,67 +27,139 @@
     "endurcir-un-plant",
     "securite-electrique-et-eau"
   ],
-  "tags": ["mini-serre", "couvercle", "semis", "buée", "plantule"],
+  "tags": [
+    "mini-serre",
+    "couvercle",
+    "semis",
+    "buée",
+    "plantule"
+  ],
   "screens": [
     {
       "id": "une-petite-boite",
       "icon": "window",
-      "title": { "fr": "Une petite serre pour le départ" },
-      "text": { "fr": "Ici, une mini-serre est un plateau ou une caisse à couvercle transparent. Il garde l'humidité et un peu de chaleur autour des graines et des jeunes plants." },
+      "title": {
+        "fr": "Une petite serre pour le départ"
+      },
+      "text": {
+        "fr": "Ici, une mini-serre est un plateau ou une caisse à couvercle transparent. Il garde l'humidité et un peu de chaleur autour des graines et des jeunes plants."
+      },
       "details": {
-        "text": { "fr": "Université du Minnesota : des dômes en plastique clair posés sur les plateaux laissent entrer la lumière et gardent l'humidité ; ils aident aussi à garder la chaleur donnée aux racines. Clemson : pour le semis en plateau, couvrir de film plastique ou d'un dôme de germination tant que toutes les graines n'ont pas levé ; autre méthode, un sac plastique fermé sur le contenant. Cette page parle de ce plateau à couvercle, utilisé dedans. Les châssis et cloches de jardin (RHS) jouent le même rôle à plus grande échelle : la RHS écrit qu'une cloche peut élever la température du sol jusqu'à 10 °C et gagner 3 à 4 semaines à chaque bout de saison. Ce chiffre vient de cultures de jardin en général et n'a pas été mesuré sur un plateau de semis ni sur le piment." },
+        "text": {
+          "fr": "Université du Minnesota : des dômes en plastique clair posés sur les plateaux laissent entrer la lumière et gardent l'humidité. Ils aident aussi à garder la chaleur donnée aux racines. Clemson : pour le semis en plateau, couvrir de film plastique ou d'un dôme de germination tant que toutes les graines n'ont pas levé. Autre méthode, un sac plastique fermé sur le contenant. Cette page parle de ce plateau à couvercle, utilisé dedans. Les châssis et cloches de jardin (RHS) jouent le même rôle à plus grande échelle : la RHS écrit qu'une cloche peut élever la température du sol jusqu'à 10 °C et gagner 3 à 4 semaines à chaque bout de saison. Ce chiffre vient de cultures de jardin en général et n'a pas été mesuré sur un plateau de semis ni sur le piment."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)", "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/", "grade": "B" },
-          { "label": "RHS, Cloches: how to use them", "url": "https://www.rhs.org.uk/prevention-protection/cloches", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "avant-la-levee",
       "icon": "thermometer",
-      "title": { "fr": "Avant la levée, couvercle fermé" },
-      "text": { "fr": "Tant que rien ne sort du terreau, le couvercle l'empêche de sécher. La chaleur du terreau et l'arrosage sont dans « Le germoir idéal »." },
+      "title": {
+        "fr": "Couvercle fermé avant la levée"
+      },
+      "text": {
+        "fr": "Tant que rien ne sort du terreau, le couvercle l'empêche de sécher. La chaleur du terreau et l'arrosage sont dans « Le germoir idéal »."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Pose le plateau dans un endroit chaud, sur un tapis chauffant si tu en as un." },
-          { "fr": "Demande à un adulte de brancher le tapis, loin de l'eau." }
+          {
+            "fr": "Pose le plateau dans un endroit chaud, sur un tapis chauffant si tu en as un."
+          },
+          {
+            "fr": "Demande à un adulte de brancher le tapis, loin de l'eau : jamais les mains mouillées."
+          }
         ],
         "dont": [
-          { "fr": "Ne branche pas le tapis chauffant sur la minuterie de la lampe." }
+          {
+            "fr": "Ne branche pas le tapis chauffant sur la minuterie de la lampe."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "UVM : couvrir le contenant du dôme du plateau ou d'un sac plastique clair pour que le terreau ne sèche pas ; il doit rester humide mais pas détrempé. Minnesota : un tapis chauffant sous le plateau, à ne pas brancher sur la minuterie de la lampe ; les températures de germination sont dans « Le germoir idéal ». Consigne « un adulte branche, loin de l'eau » : prudence de la page, reprise de « Sécurité électrique et eau » ; aucune des pages lues sur les mini-serres ne parle d'électricité. Aucune page lue ne mesure la température dans un plateau fermé." },
+        "text": {
+          "fr": "UVM : couvrir le contenant du dôme du plateau ou d'un sac plastique clair pour que le terreau ne sèche pas. Il doit rester humide mais pas détrempé. Minnesota : un tapis chauffant sous le plateau, à ne pas brancher sur la minuterie de la lampe. Les températures de germination sont dans « Le germoir idéal ». Consigne « un adulte branche, loin de l'eau » : prudence de la page, reprise de « Sécurité électrique et eau ». Aucune des pages lues sur les mini-serres ne parle d'électricité. Aucune page lue ne mesure la température dans un plateau fermé."
+        },
         "sources": [
-          { "label": "UVM Extension, Seed-starting basics", "url": "https://www.uvm.edu/extension/news/seed-starting-basics", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-buee",
       "icon": "droplet",
-      "title": { "fr": "De la buée : aère" },
-      "text": { "fr": "De la buée sur le couvercle montre qu'il fait très humide dedans. Trop d'humidité peut faire pourrir les graines." },
+      "title": {
+        "fr": "De la buée : aère"
+      },
+      "text": {
+        "fr": "De la buée sur le couvercle montre qu'il fait très humide dedans. Trop d'humidité peut faire pourrir les graines."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Soulève le couvercle un moment, ou entrouvre-le." },
-          { "fr": "Vide l'eau qui reste dans le plateau." }
+          {
+            "fr": "Soulève le couvercle un moment, ou entrouvre-le."
+          },
+          {
+            "fr": "Débranche le tapis avec un adulte, puis vide l'eau qui reste dans le plateau."
+          }
         ],
         "dont": [
-          { "fr": "Ne laisse pas le terreau détrempé." }
+          {
+            "fr": "Ne laisse pas le terreau détrempé."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "UVM : si de la buée apparaît, enlever ou aérer le couvercle, car trop d'humidité peut faire pourrir les graines. Penn State : la fonte des semis est la plus grave avec un sol très humide et un air très humide. Illinois, à propos du botrytis, la moisissure grise, qui touche aussi le piment : il lui faut de l'humidité, et un air qui ne bouge pas l'aide ; la RHS écrit qu'une humidité élevée sous des cloches favorise le botrytis si l'aération n'est pas très bonne. Aucune page lue ne dit combien de temps ni combien de fois aérer : « un moment » est notre formulation. Pour vider le plateau, voir « Arroser une plantule »." },
+        "text": {
+          "fr": "UVM : si de la buée apparaît, enlever ou aérer le couvercle, car trop d'humidité peut faire pourrir les graines. Penn State : la fonte des semis est la plus grave avec un sol très humide et un air très humide. Illinois, à propos du botrytis, la moisissure grise, qui touche aussi le piment : il lui faut de l'humidité, et un air qui ne bouge pas l'aide. La RHS écrit qu'une humidité élevée sous des cloches favorise le botrytis si l'aération n'est pas très bonne. Aucune page lue ne dit combien de temps ni combien de fois aérer : « un moment » est notre formulation. Pour vider le plateau, voir « Arroser une plantule ». Débrancher avant de vider l'eau : règle de « Sécurité électrique et eau » (pompes) appliquée au tapis. Aucune page lue sur les mini-serres n'en parle."
+        },
         "sources": [
-          { "label": "UVM Extension, Seed-starting basics", "url": "https://www.uvm.edu/extension/news/seed-starting-basics", "grade": "B" },
-          { "label": "Penn State Extension, Safeguard your seedlings from damping-off", "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off", "grade": "B" },
-          { "label": "University of Illinois Extension, Gray mold (Botrytis)", "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis", "grade": "B" },
-          { "label": "RHS, Cloches: how to use them", "url": "https://www.rhs.org.uk/prevention-protection/cloches", "grade": "B" }
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Gray mold (Botrytis)",
+            "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          }
         ]
       }
     },
@@ -89,80 +167,168 @@
       "id": "la-levee",
       "image": "guide/cultiver-sous-mini-serre/couvercle-et-levee.webp",
       "icon": "plant",
-      "title": { "fr": "Quand les pousses sortent" },
-      "text": { "fr": "Quand les premières pousses sortent de terre, enlève le couvercle. Par prudence, entrouvre-le d'abord pendant quelques jours." },
+      "title": {
+        "fr": "Quand les pousses sortent"
+      },
+      "text": {
+        "fr": "Les conseils ne disent pas tous la même chose sur le moment d'enlever le couvercle. Par prudence, entrouvre-le d'abord pendant quelques jours."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Certains conseils : dès que les graines lèvent." },
-          { "fr": "D'autres : quand la moitié des graines ont levé." },
-          { "fr": "Un autre : quand les plants touchent le couvercle." },
-          { "fr": "Sans couvercle, le terreau sèche plus vite : voir « Arroser une plantule »." }
+          {
+            "fr": "Certains conseils : dès que les premières pousses sortent."
+          },
+          {
+            "fr": "D'autres : quand la moitié des graines ont levé."
+          },
+          {
+            "fr": "D'autres : quand toutes les graines ont levé."
+          },
+          {
+            "fr": "Un autre : quand les plants touchent le couvercle."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Les conseils lus ne s'accordent pas. Iowa State : enlever le film ou le dôme dès que la germination a lieu. Clemson : enlever le sac quand les plantules commencent à apparaître, mais pour un semis en plateau, garder le film ou le dôme jusqu'à ce que toutes les graines aient levé. UVM : enlever le plastique une fois les plantules sorties, pour éviter la fonte des semis. Utah State : enlever le dôme quand environ la moitié des graines ont germé. Minnesota : enlever les dômes quand les plants sont assez hauts pour les toucher. Ce sont des conseils pour des légumes de jardin en général, sans temps donné pour le piment, dont certaines variétés lèvent lentement : voir « Combien de temps pour germer ? ». « Entrouvre d'abord quelques jours » est notre prudence, non lue. Le couvercle sert aussi à garder le terreau humide (UVM) : sans lui, il faut le regarder plus souvent." },
+        "text": {
+          "fr": "Les conseils lus ne s'accordent pas. Iowa State : enlever le film ou le dôme dès que la germination a lieu. Clemson : enlever le sac quand les plantules commencent à apparaître, mais pour un semis en plateau, garder le film ou le dôme jusqu'à ce que toutes les graines aient levé. UVM : enlever le plastique une fois les plantules sorties, pour éviter la fonte des semis. Utah State : enlever le dôme quand environ la moitié des graines ont germé. Minnesota : enlever les dômes quand les plants sont assez hauts pour les toucher. Ce sont des conseils pour des légumes de jardin en général, sans temps donné pour le piment, dont certaines variétés lèvent lentement : voir « Combien de temps pour germer ? ». « Entrouvre d'abord quelques jours » est notre prudence, non lue. Le couvercle sert aussi à garder le terreau humide (UVM) : sans lui, il faut le regarder plus souvent. Sans couvercle, le terreau sèche plus vite : voir « Arroser une plantule ». Le piment lève lentement et inégalement (voir « Comment germe une graine ? »), ce qui rend le choix du moment moins simple que pour un légume qui lève d'un coup."
+        },
         "sources": [
-          { "label": "Iowa State University Extension, Addressing issues with starting seeds indoors", "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors", "grade": "B" },
-          { "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)", "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/", "grade": "B" },
-          { "label": "UVM Extension, Seed-starting basics", "url": "https://www.uvm.edu/extension/news/seed-starting-basics", "grade": "B" },
-          { "label": "Utah State University Extension, Starting vegetable seeds indoors IV", "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-chaleur",
       "icon": "sun",
-      "title": { "fr": "Attention à la chaleur" },
-      "text": { "fr": "Une petite serre sans aération voit sa température varier beaucoup. Derrière une vitre, le rebord devient chaud pendant le jour." },
+      "title": {
+        "fr": "Attention à la chaleur"
+      },
+      "text": {
+        "fr": "Une petite serre sans aération voit sa température varier beaucoup. Un plateau fermé peut faire pareil : derrière une vitre, le rebord devient chaud le jour."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Par prudence, pose un thermomètre dans le plateau et lis-le souvent." },
-          { "fr": "S'il fait très chaud dedans, ouvre le couvercle." }
+          {
+            "fr": "Par prudence, pose un thermomètre dans le terreau du plateau, comme dans « Le germoir idéal »."
+          },
+          {
+            "fr": "S'il fait plus chaud que dans « Le germoir idéal », ouvre le couvercle et vois « Stress dû à la chaleur »."
+          }
         ],
         "dont": []
       },
       "details": {
-        "text": { "fr": "RHS, coldframes et mini-serres : les mini-serres manquent souvent de moyen de régler l'aération, ce qui provoque des variations de température nuisibles ; leur grande surface par rapport à leur volume rend les conditions inégales. Minnesota : un rebord de fenêtre peut être l'endroit le plus froid de la maison la nuit et le plus chaud le jour. Aucune page lue ne donne de température maximale sous couvercle pour un piment : voir « Température idéale du piment » et « Stress dû à la chaleur ». Le thermomètre et « ouvre s'il fait très chaud » sont notre prudence, non lus." },
+        "text": {
+          "fr": "RHS, coldframes et mini-serres : les mini-serres manquent souvent de moyen de régler l'aération, ce qui provoque des variations de température nuisibles. Leur grande surface par rapport à leur volume rend les conditions inégales. Minnesota : un rebord de fenêtre peut être l'endroit le plus froid de la maison la nuit et le plus chaud le jour. Aucune page lue ne donne de température maximale sous couvercle pour un piment : voir « Température idéale du piment » et « Stress dû à la chaleur ». Le thermomètre et « ouvre s'il fait très chaud » sont notre prudence, non lus."
+        },
         "sources": [
-          { "label": "RHS, Coldframes and mini-greenhouses", "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses", "grade": "B" },
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" }
+          {
+            "label": "RHS, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-lumiere",
       "icon": "eye",
-      "title": { "fr": "Le couvercle n'apporte pas de lumière" },
-      "text": { "fr": "Dès que les pousses sortent, elles ont besoin de beaucoup de lumière. Sans elle, elles s'étirent, et la chaleur aggrave cela." },
+      "title": {
+        "fr": "Le couvercle n'apporte pas de lumière"
+      },
+      "text": {
+        "fr": "Dès que les pousses sortent, elles ont besoin de beaucoup de lumière. Sans elle, elles s'étirent, et la chaleur aggrave cela."
+      },
       "details": {
-        "text": { "fr": "Minnesota : une lumière artificielle est essentielle pour des plants sains ; sinon les tiges s'allongent et se penchent. Clemson : 16 à 18 heures de lumière vive pour des plants trapus, sinon plantules longues, faibles, qui tombent ; les plants sur un rebord de fenêtre ont tendance à s'étirer. « La chaleur peut accélérer la croissance et aggraver le décalage » : texte de « Éviter les plantules qui filent ». Les distances de lampe et les durées sont dans « Le germoir idéal » et « Distance entre lampe et plante » : cette page ne les répète pas." },
+        "text": {
+          "fr": "Minnesota : une lumière artificielle est essentielle pour des plants sains. Sinon les tiges s'allongent et se penchent. Clemson : 16 à 18 heures de lumière vive pour des plants trapus, sinon plantules longues, faibles, qui tombent. Les plants sur un rebord de fenêtre ont tendance à s'étirer. « La chaleur peut accélérer la croissance et aggraver le décalage » : texte de « Éviter les plantules qui filent ». Les distances de lampe et les durées sont dans « Le germoir idéal » et « Distance entre lampe et plante » : cette page ne les répète pas."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
-          { "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)", "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-limites",
       "icon": "shield",
-      "title": { "fr": "Ce que ça ne règle pas" },
-      "text": { "fr": "Une mini-serre contient peu d'air, donc sa chaleur et son humidité changent vite. Un guide américain la juge peu pratique pour élever des plants." },
+      "title": {
+        "fr": "Ce que ça ne règle pas"
+      },
+      "text": {
+        "fr": "Une petite serre contient peu d'air : sa chaleur et son humidité changent vite. Pour élever un plant entier, les conseils lus préfèrent une grande serre."
+      },
       "block": {
         "kind": "keyPoints",
         "items": [
-          { "fr": "On ne connaît pas la durée idéale sous couvercle pour un piment." },
-          { "fr": "Un plant qui grandit a besoin de lumière vive et d'air : voir « Les premières semaines »." }
+          {
+            "fr": "On ne connaît pas la durée idéale sous couvercle pour un piment."
+          },
+          {
+            "fr": "Un plant qui grandit a besoin de lumière vive et d'air : voir « Les premières semaines »."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Clemson : les mini-serres ne sont pas idéales pour démarrer des plants, car la température y est difficile à garder constante ; des fourmis et d'autres ravageurs peuvent aussi s'y installer (conseil écrit pour la Caroline du Sud). RHS : serres et tunnels sont meilleurs car un grand volume d'air amortit les variations de température et d'humidité ; les étagères d'une mini-serre font de l'ombre, ce qui ne convient pas pour élever de jeunes plants ; verre mieux que plastique. L'Université du Minnesota et l'UVM, elles, recommandent bien le dôme ou le sac : les pages lues ne se contredisent pas sur le couvercle, seulement sur le fait d'élever tout un plant dans une mini-serre. Aucune page lue ne donne une durée sous couvercle propre au piment. Pour la suite, voir « Les premières semaines » et « Endurcir un plant »." },
+        "text": {
+          "fr": "Clemson : les mini-serres ne sont pas idéales pour démarrer des plants, car la température y est difficile à garder constante. Des fourmis et d'autres ravageurs peuvent aussi s'y installer (conseil écrit pour la Caroline du Sud). RHS : serres et tunnels sont meilleurs car un grand volume d'air amortit les variations de température et d'humidité. Les étagères d'une mini-serre font de l'ombre, ce qui ne convient pas pour élever de jeunes plants. Verre mieux que plastique. L'Université du Minnesota et l'UVM, elles, recommandent bien le dôme ou le sac : les pages lues ne se contredisent pas sur le couvercle, seulement sur le fait d'élever tout un plant dans une mini-serre. Aucune page lue ne donne une durée sous couvercle propre au piment. Pour la suite, voir « Les premières semaines » et « Endurcir un plant ». Clemson et la RHS décrivent des serres miniatures à étagères, pas un plateau à dôme. On ne sait pas si leur constat vaut pour un plateau fermé."
+        },
         "sources": [
-          { "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)", "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/", "grade": "B" },
-          { "label": "RHS, Coldframes and mini-greenhouses", "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses", "grade": "B" },
-          { "label": "UVM Extension, Seed-starting basics", "url": "https://www.uvm.edu/extension/news/seed-starting-basics", "grade": "B" }
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          }
         ]
       }
     }

@@ -1,12 +1,18 @@
 {
   "id": "cultiver-en-bac-potager",
   "domain": "16-environnements",
-  "title": { "fr": "Cultiver en bac potager" },
+  "title": {
+    "fr": "Cultiver en bac potager"
+  },
   "level": 1,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras quelle profondeur, quel mélange et quel arrosage donner à un piment dans un bac potager." },
-  "brief": { "fr": "Page du chapitre Installer et équiper, section « Où cultiver », après « Choisir son emplacement ». Message : un bac potager est un cadre de terre posé sur le sol ou sur une surface dure ; sa terre se réchauffe plus tôt (UMD, UMN, UGA, RHS) et draine mieux ; profondeur : sur une surface dure, 12 à 24 pouces (30 à 61 cm) pour poivrons et piments (UMD), 45 cm ou plus pour la plupart des plantes (RHS), 6 à 8 pouces de hauteur courante pour un bac d'école sur le sol (UGA, aucun piment) ; mélange : divergence (UMN terre végétale et compost, potting soil seul trop séchant ; RHS 7-3-2 avec sable ; UMD sur dalle compost et terreau sans terre 1:1, jusqu'à 20 % de terre dans un bac de 16 pouces au moins ; WSU « landscaping fill » sableux) ; drainage : trous sur les côtés sur une dalle (RHS), liner percé (UMN) ; le bac sèche plus vite (UMD, UMN, WSU, RHS), plus s'il est haut (UMN) ou sur une dalle chaude (UMD) ; remplir à 5 cm sous le bord et laisser tasser (RHS, WSU) ; 6 à 8 h de soleil (UMN), largeur de moins de 1,5 m (RHS) ; sécurité : poids sur balcon (RHS, avis d'un adulte), traverses au goudron (RHS), adulte pour construire et remplir. Aucune source ne teste le piment dans un bac ; les pages sont des conseils de potager en général sauf UMD (piments) et UMN (piment cité pour le soleil). Pas de nom de mois." },
+  "summary": {
+    "fr": "Tu sauras quelle profondeur, quel mélange et quel arrosage donner à un piment dans un bac potager."
+  },
+  "brief": {
+    "fr": "Page du chapitre Installer et équiper, section « Où cultiver », après « Choisir son emplacement ». Message : un bac potager est un cadre de terre posé sur le sol ou sur une surface dure ; sa terre se réchauffe plus tôt (UMD, UMN, UGA, RHS) et draine mieux ; profondeur : sur une surface dure, 12 à 24 pouces (30 à 61 cm) pour poivrons et piments (UMD), 45 cm ou plus pour la plupart des plantes (RHS), 6 à 8 pouces de hauteur courante pour un bac d'école sur le sol (UGA, aucun piment) ; mélange : divergence (UMN terre végétale et compost, potting soil seul trop séchant ; RHS 7-3-2 avec sable ; UMD sur dalle compost et terreau sans terre 1:1, jusqu'à 20 % de terre dans un bac de 16 pouces au moins ; WSU « landscaping fill » sableux) ; drainage : trous sur les côtés sur une dalle (RHS), liner percé (UMN) ; le bac sèche plus vite (UMD, UMN, WSU, RHS), plus s'il est haut (UMN) ou sur une dalle chaude (UMD) ; remplir à 5 cm sous le bord et laisser tasser (RHS, WSU) ; 6 à 8 h de soleil (UMN), largeur de moins de 1,5 m (RHS) ; sécurité : poids sur balcon (RHS, avis d'un adulte), traverses au goudron (RHS), adulte pour construire et remplir. Aucune source ne teste le piment dans un bac ; les pages sont des conseils de potager en général sauf UMD (piments) et UMN (piment cité pour le soleil). Pas de nom de mois."
+  },
   "body": [],
   "related": [
     "choisir-son-emplacement",
@@ -23,60 +29,146 @@
     "compost",
     "choisir-son-terreau"
   ],
-  "tags": ["bac potager", "bac surélevé", "potager surélevé", "terre", "drainage"],
+  "tags": [
+    "bac potager",
+    "bac surélevé",
+    "potager surélevé",
+    "terre",
+    "drainage"
+  ],
   "screens": [
     {
       "id": "un-cadre-de-terre",
       "icon": "cube",
-      "title": { "fr": "Un cadre rempli de terre" },
-      "text": { "fr": "Un bac potager est un cadre rempli de terre, posé sur le sol ou sur une surface dure. Sa terre se réchauffe plus tôt au printemps." },
+      "title": {
+        "fr": "Un cadre rempli de terre"
+      },
+      "text": {
+        "fr": "Un bac potager est un cadre rempli de terre, posé sur le sol ou sur une surface dure. Sa terre se réchauffe plus tôt au printemps."
+      },
       "details": {
-        "text": { "fr": "Maryland : un lit surélevé a des bords en bois ou autre, 2 à 4 pieds de large, 2 à 12 pouces de haut ; sur le sol, les racines passent dans la terre dessous, sur une surface dure elles n'ont que la terre du bac ; la terre se réchauffe plus vite au printemps, draine bien, mais sèche plus vite. Le Minnesota, l'Université de Géorgie et la RHS disent aussi que la terre se réchauffe plus tôt ; pour le piment, la température du sol à attendre est dans « Quand planter ? ». Ces pages parlent de légumes en général ; aucune ne teste un piment dans un bac." },
+        "text": {
+          "fr": "Maryland : un lit surélevé a des bords en bois ou autre, 2 à 4 pieds de large, 2 à 12 pouces de haut. Sur le sol, les racines passent dans la terre dessous, sur une surface dure elles n'ont que la terre du bac. La terre se réchauffe plus vite au printemps, draine bien, mais sèche plus vite. Le Minnesota, l'Université de Géorgie et la RHS disent aussi que la terre se réchauffe plus tôt. Pour le piment, la température du sol à attendre est dans « Quand planter ? ». Ces pages parlent de légumes en général. Aucune ne teste un piment dans un bac."
+        },
         "sources": [
-          { "label": "University of Maryland Extension, Growing vegetables in raised beds", "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds", "grade": "B" },
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
-          { "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)", "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" }
+          {
+            "label": "University of Maryland Extension, Growing vegetables in raised beds",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "la-profondeur",
       "icon": "ruler",
-      "figure": { "value": "30 à 60", "unit": "cm", "label": { "fr": "de terre sur une surface dure, pour un piment" } },
-      "title": { "fr": "Quelle profondeur ?" },
-      "text": { "fr": "Sur une dalle ou une terrasse, un piment veut de 30 à 60 cm de terre. Sur le sol, ses racines peuvent descendre sous le bac." },
+      "figure": {
+        "value": "30 à 60",
+        "unit": "cm",
+        "label": {
+          "fr": "de terre sur une surface dure, selon un conseil pour poivrons et piments"
+        }
+      },
+      "title": {
+        "fr": "Quelle profondeur ?"
+      },
+      "text": {
+        "fr": "Sur une dalle (un sol dur) ou une terrasse, le conseil pour les poivrons et piments est 30 à 60 cm de terre. D'autres conseils parlent de 45 cm ou plus pour la plupart des plantes."
+      },
       "details": {
-        "text": { "fr": "Maryland, bacs sur surface dure : au moins 8 pouces pour salades, haricots et concombres, et 12 à 24 pouces (30 à 61 cm) pour poivrons, tomates et courges ; sur le sol, les racines descendent dans la terre dessous. RHS : 30 cm suffisent pour salades et fraisiers, mais la plupart des plantes ont besoin de 45 cm ou plus. Géorgie (jardins d'école) : bacs courants de 6 à 8 pouces (15 à 20 cm) de haut, posés sur le sol ; aucun piment cité. Minnesota : sur le sol, monter un bac de plus de quelques pouces n'est pas toujours utile. Les chiffres diffèrent parce que les bacs ne sont pas posés au même endroit : une dalle ne donne que la terre du bac. Pour un pot, voir « Quel volume de pot ? »." },
+        "text": {
+          "fr": "Maryland, bacs sur surface dure : au moins 8 pouces pour salades, haricots et concombres, et 12 à 24 pouces (30 à 61 cm) pour poivrons, tomates et courges. Sur le sol, les racines descendent dans la terre dessous. RHS : 30 cm suffisent pour salades et fraisiers, mais la plupart des plantes ont besoin de 45 cm ou plus. Géorgie (jardins d'école) : bacs courants de 6 à 8 pouces (15 à 20 cm) de haut, posés sur le sol. Aucun piment cité. Minnesota : sur le sol, monter un bac de plus de quelques pouces n'est pas toujours utile. Les chiffres diffèrent parce que les bacs ne sont pas posés au même endroit : une dalle ne donne que la terre du bac. Pour un pot, voir « Quel volume de pot ? ». Aucune page lue ne teste une profondeur de bac pour le piment. La RHS ne cite pas le piment."
+        },
         "sources": [
-          { "label": "University of Maryland Extension, Growing vegetables in raised beds", "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)", "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/", "grade": "B" },
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" }
+          {
+            "label": "University of Maryland Extension, Growing vegetables in raised beds",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-melange",
       "icon": "flask",
-      "title": { "fr": "Quel mélange mettre ?" },
-      "text": { "fr": "Les mélanges conseillés varient. Tous mêlent de la terre ou du terreau avec du compost, pour une terre légère qui draine." },
+      "title": {
+        "fr": "Quel mélange mettre ?"
+      },
+      "text": {
+        "fr": "Les mélanges conseillés varient. La plupart mêlent de la terre ou du terreau avec du compost."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Minnesota : moitié ou deux tiers de bonne terre du dessus, le reste en compost." },
-          { "fr": "Royaume-Uni : 7 parts de terre, 3 de compost, 2 de sable gros." },
-          { "fr": "Maryland, sur une dalle : compost et terreau sans terre, à parts égales." },
-          { "fr": "Minnesota : un terreau de pot seul sèche trop vite dans un bac." }
+          {
+            "fr": "Minnesota : moitié ou deux tiers de bonne terre du dessus, le reste en compost."
+          },
+          {
+            "fr": "Royaume-Uni : 7 parts de terre, 3 de compost, 2 de sable gros."
+          },
+          {
+            "fr": "Maryland, sur une dalle : compost et terreau sans terre, à parts égales."
+          },
+          {
+            "fr": "Minnesota : un terreau de pot seul sèche trop vite dans un bac."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Minnesota : environ 2/3 à 1/2 de terre végétale (topsoil, de préférence limoneuse) et 1/2 à 1/3 de compost végétal ; un excès de compost retient mal l'eau ; le terreau de pot (potting soil) convient aux pots et aux semis mais pas aux bacs, car il sèche trop vite ; sable ajouté si la terre est argileuse. RHS : un mélange général de 3 parts de matière organique, 2 de sable gros (sharp sand) et 7 de terre végétale ; sur une surface dure, 3 de matière organique, 4 de sable et 7 de terre, à renouveler souvent comme dans un grand pot. Maryland, bacs sur surface dure : compost et terreau sans terre à parts égales, de la terre jusqu'à 20 % du volume si le bac fait au moins 16 pouces de profondeur ; sur le sol, un mélange compost et terre de 1:2 ou 1:1. Washington State : la « terre » vendue pour remplir les bacs est souvent un remblai sableux avec du compost, qui draine bien mais retient peu l'eau. Les conseils divergent surtout sur le terreau sans terre : le Minnesota le déconseille seul, le Maryland l'utilise sur dalle. « Sable gros » traduit sharp sand. Aucune page lue ne donne un mélange propre au piment. « Choisir son terreau » détaille les terreaux de pot." },
+        "text": {
+          "fr": "Minnesota : environ 2/3 à 1/2 de terre végétale (topsoil, de préférence limoneuse) et 1/2 à 1/3 de compost végétal. Un excès de compost retient mal l'eau. Le terreau de pot (potting soil) convient aux pots et aux semis mais pas aux bacs, car il sèche trop vite. Sable ajouté si la terre est argileuse. RHS : un mélange général de 3 parts de matière organique, 2 de sable gros (sharp sand) et 7 de terre végétale. Sur une surface dure, 3 de matière organique, 4 de sable et 7 de terre, à renouveler souvent comme dans un grand pot. Maryland, bacs sur surface dure : compost et terreau sans terre à parts égales, de la terre jusqu'à 20 % du volume si le bac fait au moins 16 pouces de profondeur. Sur le sol, un mélange compost et terre de 1:2 ou 1:1. Washington State : la « terre » vendue pour remplir les bacs est souvent un remblai sableux avec du compost, qui draine bien mais retient peu l'eau. Les conseils divergent surtout sur le terreau sans terre : le Minnesota le déconseille seul, le Maryland l'utilise sur dalle. « Sable gros » traduit sharp sand. Aucune page lue ne donne un mélange propre au piment. « Choisir son terreau » détaille les terreaux de pot. Le but n'est pas le même partout : le Minnesota cherche à retenir l'eau, la RHS à drainer."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing vegetables in raised beds", "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds", "grade": "B" },
-          { "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?", "url": "https://pubs.extension.wsu.edu/?p=11025", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing vegetables in raised beds",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?",
+            "url": "https://pubs.extension.wsu.edu/?p=11025",
+            "grade": "B"
+          }
         ]
       }
     },
@@ -84,97 +176,202 @@
       "id": "le-drainage",
       "image": "guide/cultiver-en-bac-potager/drainage-sol-et-dalle.webp",
       "icon": "droplet",
-      "title": { "fr": "Laisse l'eau sortir" },
-      "text": { "fr": "Un bac posé sur le sol draine par le dessous. Sur une dalle, l'eau doit trouver une sortie par des trous." },
+      "title": {
+        "fr": "Laisse l'eau sortir"
+      },
+      "text": {
+        "fr": "Un bac posé sur le sol draine par le dessous. Sur une dalle, l'eau doit trouver une sortie par des trous."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Sur une dalle, fais percer des trous au bas des côtés par un adulte." },
-          { "fr": "Sur le sol, laisse le dessous du bac ouvert." }
+          {
+            "fr": "Sur une dalle, fais percer des trous au bas des côtés par un adulte."
+          },
+          {
+            "fr": "Sur le sol, laisse le dessous du bac ouvert."
+          }
         ],
         "dont": [
-          { "fr": "Ne mets pas de plastique plein sous la terre." }
+          {
+            "fr": "Ne mets pas de plastique plein sous la terre."
+          },
+          {
+            "fr": "Sur un balcon, ne laisse pas l'eau couler chez le voisin du dessous : voir « Cultiver en pot à l'extérieur »."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "RHS : sur une surface dure, adapter le bac et le mélange pour bien drainer ; percer de nombreux trous dans les côtés d'un bac en bois ; pour la pierre ou la brique, laisser des vides tous les 45 cm dans les deux premiers rangs, les couvrir de grillage fin et mettre du gravier contre le grillage. Minnesota : si on garnit le bac d'une bâche épaisse, y percer des trous de drainage ou ne garnir que les côtés ; une surface non-sol comme une terrasse peut recevoir une bâche au fond pour garder la terre. Maryland : sur une surface dure, la zone des racines dépend entièrement de l'humidité contenue dans le bac. « Un adulte perce » est notre prudence (outil et bois). Pour l'eau qui reste au pied du plant : « Drainage et eau stagnante »." },
+        "text": {
+          "fr": "RHS : sur une surface dure, adapter le bac et le mélange pour bien drainer. Percer de nombreux trous dans les côtés d'un bac en bois. Pour la pierre ou la brique, laisser des vides tous les 45 cm dans les deux premiers rangs, les couvrir de grillage fin et mettre du gravier contre le grillage. Minnesota : si on garnit le bac d'une bâche épaisse, y percer des trous de drainage ou ne garnir que les côtés. Une surface non-sol comme une terrasse peut recevoir une bâche au fond pour garder la terre. Maryland : sur une surface dure, la zone des racines dépend entièrement de l'humidité contenue dans le bac. « Un adulte perce » est notre prudence (outil et bois). Pour l'eau qui reste au pied du plant : « Drainage et eau stagnante ». Minnesota, sur le sol : une barrière sous le bac risque de gêner la croissance des racines, d'où « laisse le dessous ouvert ». Le voisin du dessous est une prudence de la page, reprise de « Cultiver en pot à l'extérieur »."
+        },
         "sources": [
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
-          { "label": "University of Maryland Extension, Growing vegetables in raised beds", "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds", "grade": "B" }
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing vegetables in raised beds",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "l-arrosage",
       "icon": "drop",
-      "title": { "fr": "Il sèche plus vite qu'au jardin" },
-      "text": { "fr": "La terre d'un bac sèche plus vite que celle du jardin, surtout si le bac est haut ou sur une dalle chaude. Regarde-la souvent." },
+      "title": {
+        "fr": "Il sèche plus vite qu'au jardin"
+      },
+      "text": {
+        "fr": "La terre d'un bac sèche plus vite que celle du jardin, surtout si le bac est haut ou sur une dalle chaude. Regarde-la souvent."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Touche la terre à la profondeur d'un doigt." },
-          { "fr": "Couvre la terre d'un paillis : voir « Pourquoi pailler ? »." }
+          {
+            "fr": "Touche la terre à la profondeur d'un doigt."
+          },
+          {
+            "fr": "Couvre la terre d'un paillis, sans toucher la tige, une fois la terre chaude : voir « Pourquoi pailler ? »."
+          }
         ],
         "dont": []
       },
       "details": {
-        "text": { "fr": "Maryland : arrosage plus fréquent à prévoir par temps chaud et sec ; sur une surface dure, la terre sèche plus vite et subit aussi la chaleur renvoyée par les surfaces. Minnesota : plus le bac est haut, plus il faut arroser ; sur un sol de pavé très chaud, monter le bac d'un ou deux pieds peut réduire la chaleur. RHS : plantes de bac plus vite sèches et plus atteintes que dans le sol du jardin ; vérifier l'humidité à un doigt de profondeur, arroser plus par temps chaud et venteux, ajouter un paillis si la terre est souvent sèche. Washington State : un arrosage goutte-à-goutte aide dès que l'on a plus d'un ou deux bacs. Aucune page lue ne donne de quantité d'eau pour un piment : voir « Combien arroser ? » et « Le test du doigt »." },
+        "text": {
+          "fr": "Maryland : arrosage plus fréquent à prévoir par temps chaud et sec. Sur une surface dure, la terre sèche plus vite et subit aussi la chaleur renvoyée par les surfaces. Minnesota : plus le bac est haut, plus il faut arroser. Sur un sol de pavé très chaud, monter le bac d'un ou deux pieds peut réduire la chaleur. RHS : plantes de bac plus vite sèches et plus atteintes que dans le sol du jardin. Vérifier l'humidité à un doigt de profondeur, arroser plus par temps chaud et venteux, ajouter un paillis si la terre est souvent sèche. Washington State : un arrosage goutte-à-goutte aide dès que l'on a plus d'un ou deux bacs. Aucune page lue ne donne de quantité d'eau pour un piment : voir « Combien arroser ? » et « Le test du doigt ». La RHS ne conseille le paillis que si la terre est souvent sèche."
+        },
         "sources": [
-          { "label": "University of Maryland Extension, Growing vegetables in raised beds", "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds", "grade": "B" },
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?", "url": "https://pubs.extension.wsu.edu/?p=11025", "grade": "B" }
+          {
+            "label": "University of Maryland Extension, Growing vegetables in raised beds",
+            "url": "https://extension.umd.edu/resource/growing-vegetables-raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?",
+            "url": "https://pubs.extension.wsu.edu/?p=11025",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "le-tassement",
       "icon": "scales",
-      "title": { "fr": "La terre baisse avec le temps" },
-      "text": { "fr": "Remplis le bac jusqu'à 5 cm sous le bord, puis laisse la terre se tasser deux semaines. Ajoute de la terre si elle baisse." },
+      "title": {
+        "fr": "La terre baisse avec le temps"
+      },
+      "text": {
+        "fr": "Remplis le bac jusqu'à 5 cm sous le bord, puis laisse la terre se tasser deux semaines. Ajoute de la terre si elle baisse."
+      },
       "details": {
-        "text": { "fr": "RHS : remplir à environ 5 cm sous le bord, tasser, laisser se stabiliser quelques semaines et ajouter de la terre si besoin avant de planter. Washington State : la terre baisse avec le tassement et la décomposition de la matière organique, d'où un apport de terre ou de compost tous les un à deux ans. Maryland : on peut aussi gagner de la profondeur en ajoutant la terre des sentiers. « Deux semaines » est le « couple de semaines » de la RHS." },
+        "text": {
+          "fr": "RHS : remplir à environ 5 cm sous le bord, tasser, laisser se stabiliser environ deux semaines et ajouter de la terre si besoin avant de planter. Washington State : la terre baisse avec le tassement et la décomposition de la matière organique, d'où un apport de terre ou de compost tous les un à deux ans. Maryland : on peut aussi gagner de la profondeur en ajoutant la terre des sentiers. « Deux semaines » est le « couple de semaines » de la RHS."
+        },
         "sources": [
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?", "url": "https://pubs.extension.wsu.edu/?p=11025", "grade": "B" }
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University Extension, Raised beds: will they benefit your vegetable garden?",
+            "url": "https://pubs.extension.wsu.edu/?p=11025",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "soleil-et-largeur",
       "icon": "sun",
-      "title": { "fr": "Du soleil, et pas trop large" },
-      "text": { "fr": "Place le bac là où le soleil reste au moins 6 heures. Fais-le moins large que 1,5 m, pour atteindre le milieu sans marcher dedans." },
+      "title": {
+        "fr": "Du soleil, et pas trop large"
+      },
+      "text": {
+        "fr": "Place le bac là où le soleil reste au moins 6 heures. Fais-le moins large que 1,5 m, pour atteindre le milieu sans marcher dedans."
+      },
       "details": {
-        "text": { "fr": "Minnesota : pour tomates, poivrons et aubergines, au moins 6 à 8 heures de soleil par jour. RHS : bacs larges de moins de 1,5 m pour atteindre le centre sans marcher sur la terre, allées d'au moins 45 cm (1 m pour un fauteuil roulant) ; la RHS conseille aussi des bacs longs orientés nord-sud et placés au sud ou à l'ouest du jardin (climat britannique, hémisphère nord). Les chiffres de soleil pour un pot sont dans « Cultiver en pot à l'extérieur » (6 heures au moins, 8 à 10 de préférence) ; le chiffre du Minnesota se situe dans cette plage. Voir aussi « Choisir son emplacement »." },
+        "text": {
+          "fr": "Minnesota : pour tomates, poivrons et aubergines, au moins 6 à 8 heures de soleil par jour. RHS : bacs larges de moins de 1,5 m pour atteindre le centre sans marcher sur la terre, allées d'au moins 45 cm (1 m pour un fauteuil roulant). La RHS conseille aussi des bacs longs orientés nord-sud et placés au sud ou à l'ouest du jardin (climat britannique, hémisphère nord). Les chiffres de soleil pour un pot sont dans « Cultiver en pot à l'extérieur » (6 heures au moins, 8 à 10 de préférence). Le chiffre du Minnesota se situe dans cette plage. Voir aussi « Choisir son emplacement »."
+        },
         "sources": [
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" }
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "lourd-et-prudence",
       "icon": "shield",
-      "title": { "fr": "Lourd : demande de l'aide" },
-      "text": { "fr": "Un bac plein de terre mouillée est très lourd, et un balcon ou un toit ne porte qu'un poids limité. Fais construire et remplir le bac avec un adulte." },
+      "title": {
+        "fr": "Lourd : demande de l'aide"
+      },
+      "text": {
+        "fr": "Un bac plein de terre mouillée est très lourd, et un balcon ou un toit ne porte qu'un poids limité. Fais construire et remplir le bac avec un adulte."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Sur un balcon ou un toit, demande à un adulte de faire vérifier le poids possible." }
+          {
+            "fr": "Sur un balcon ou un toit, demande à un adulte de vérifier le poids possible avec le propriétaire ou le gérant de l'immeuble."
+          }
         ],
         "dont": [
-          { "fr": "N'utilise pas de vieilles traverses de chemin de fer au goudron." },
-          { "fr": "Ne scie et ne perce pas le bois seul." }
+          {
+            "fr": "N'utilise pas de vieux bois, ni de vieilles poutres de chemin de fer : le goudron ou l'arsenic peuvent passer dans la terre."
+          },
+          {
+            "fr": "Ne scie et ne perce pas le bois seul."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "RHS, balcons et toits : un balcon ne supporte qu'un certain poids ; en cas de doute, demander à un ingénieur de structure agréé ou à un expert en bâtiment ; placer les contenants lourds près des murs porteurs. RHS, bacs : les traverses de chemin de fer imprégnées de créosote (goudron) ne sont plus autorisées au jardin, à cause du risque lié à un contact fréquent avec la peau. Minnesota : le bois traité au cuivre (MCA) est jugé peu toxique ; un bac peut aussi réduire le risque d'une terre contaminée au plomb. « Un adulte construit, perce et remplit » et « demande à un adulte de faire vérifier » sont notre adaptation de ces avis. Aucune page lue ne donne le poids d'un bac rempli. Pour le poids d'un pot sur un balcon : « Cultiver en pot à l'extérieur »." },
+        "text": {
+          "fr": "RHS, balcons et toits : un balcon ne supporte qu'un certain poids. En cas de doute, demander à un ingénieur de structure agréé ou à un expert en bâtiment. Placer les contenants lourds près des murs porteurs. RHS, bacs : les traverses de chemin de fer imprégnées de créosote (goudron) ne sont plus autorisées au jardin, à cause du risque lié à un contact fréquent avec la peau. Minnesota : le bois traité au cuivre (MCA) est jugé peu toxique. Un bac peut aussi réduire le risque d'une terre contaminée au plomb. « Un adulte construit, perce et remplit » et « demande à un adulte de faire vérifier » sont notre adaptation de ces avis. Aucune page lue ne donne le poids d'un bac rempli. Pour le poids d'un pot sur un balcon : « Cultiver en pot à l'extérieur ». Minnesota : éviter le vieux bois. Les poutres de chemin de fer et le bois traité au CCA (cuivre, chrome, arsenic) sont nocifs pour les légumes, car de l'arsenic peut passer dans les plantes. Un bois traité neuf doit être indiqué « contact avec le sol ». La RHS, elle, juge le bois traité sous pression courant et durable."
+        },
         "sources": [
-          { "label": "RHS, Greening balconies and roof gardens", "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens", "grade": "B" },
-          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/raised-beds", "grade": "B" },
-          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" }
+          {
+            "label": "RHS, Greening balconies and roof gardens",
+            "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to make a raised bed",
+            "url": "https://www.rhs.org.uk/garden-features/raised-beds",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Raised bed gardens",
+            "url": "https://extension.umn.edu/vegetables/raised-bed-gardens",
+            "grade": "B"
+          }
         ]
       }
     }

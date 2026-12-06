@@ -1,12 +1,18 @@
 {
   "id": "proteger-de-la-pluie",
   "domain": "15-pleine-terre-et-sol",
-  "title": { "fr": "Protéger de la pluie" },
+  "title": {
+    "fr": "Protéger de la pluie"
+  },
   "level": 2,
   "scope": "piment",
   "status": "published",
-  "summary": { "fr": "Tu sauras ce que fait une pluie longue à un piment et comment limiter les dégâts." },
-  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre, section « Cultiver en pleine terre ». Niveau 2. Message : une pluie longue gorge le sol et prive les racines d'air (Wisconsin, cultures de champ en général) ; sur piment, deux essais en résumé seul : jeune Capsicum frutescens, baisse nette après 10 jours d'eau (Saptiningsih 2023), capia en fleurs, récolte perdue au-delà de 2 jours (Abdulrasaq 2026) ; Phytophthora (chaud, sol saturé, éclaboussures sur fruits : NC State, PNW), Pythium (froid, jeunes plants, 5 à 6 h de saturation : Cornell), botrytis (humidité, air immobile, 20 h vers 20-24 °C : Illinois) ; pourriture apicale liée à des écarts d'eau (NMSU A231), fruits fendus déjà traités ailleurs ; au jardin : coin drainé, butte ou bac, arrosage au pied (NC State, PNW) ; un abri de pluie doit rester aéré (RHS cloches) ; un essai indonésien en résumé seul compare abris et champ ouvert (BMC Plant Biology 2024) ; en pot : abri en cas de forte pluie (Clemson), par un adulte. Aucun produit ni dose : traitements non chimiques, ceux de la fiche PNW ne sont pas repris." },
+  "summary": {
+    "fr": "Tu sauras ce que fait une pluie longue à un piment et comment limiter les dégâts."
+  },
+  "brief": {
+    "fr": "Page du chapitre Sol vivant et pleine terre, section « Cultiver en pleine terre ». Niveau 2. Message : une pluie longue gorge le sol et prive les racines d'air (Wisconsin, cultures de champ en général) ; sur piment, deux essais en résumé seul : jeune Capsicum frutescens, baisse nette après 10 jours d'eau (Saptiningsih 2023), capia en fleurs, récolte perdue au-delà de 2 jours (Abdulrasaq 2026) ; Phytophthora (chaud, sol saturé, éclaboussures sur fruits : NC State, PNW), Pythium (froid, jeunes plants, 5 à 6 h de saturation : Cornell), botrytis (humidité, air immobile, 20 h vers 20-24 °C : Illinois) ; pourriture apicale liée à des écarts d'eau (NMSU A231), fruits fendus déjà traités ailleurs ; au jardin : coin drainé, butte ou bac, arrosage au pied (NC State, PNW) ; un abri de pluie doit rester aéré (RHS cloches) ; un essai indonésien en résumé seul compare abris et champ ouvert (BMC Plant Biology 2024) ; en pot : abri en cas de forte pluie (Clemson), par un adulte. Aucun produit ni dose : traitements non chimiques, ceux de la fiche PNW ne sont pas repris."
+  },
   "body": [],
   "related": [
     "fruits-fendus",
@@ -22,116 +28,242 @@
     "taches-sur-les-feuilles",
     "proteger-du-vent"
   ],
-  "tags": ["pluie", "excès d'eau", "maladies", "abri", "pleine terre"],
+  "tags": [
+    "pluie",
+    "excès d'eau",
+    "maladies",
+    "abri",
+    "pleine terre"
+  ],
   "screens": [
     {
       "id": "l-eau-qui-reste",
       "icon": "droplet",
-      "title": { "fr": "Le problème, c'est l'eau qui reste" },
-      "text": { "fr": "Une pluie longue peut gorger le sol d'eau, et les racines manquent d'air. Des feuilles et des fruits mouillés aident aussi certaines maladies." },
+      "title": {
+        "fr": "Le problème, c'est l'eau qui reste"
+      },
+      "text": {
+        "fr": "Une pluie longue peut gorger le sol d'eau, et les racines manquent d'air. Des feuilles et des fruits mouillés aident aussi certaines maladies."
+      },
       "details": {
-        "text": { "fr": "Université du Wisconsin, pour les cultures de champ en général : un sol saturé limite l'oxygène et les éléments nutritifs disponibles aux racines ; les graines et jeunes plants survivent en général 2 à 4 jours d'inondation, plus d'une semaine s'il fait frais, et peuvent mourir en un jour par temps chaud (maïs, soja, blé : pas le piment). NC State, pour le piment : les conditions favorables à la maladie sont une pluie excessive ou un arrosage par le haut, des sols saturés et la chaleur. Illinois : le botrytis a besoin d'humidité, plus la plante est mouillée, plus il s'installe. Les quatre écrans suivants détaillent ces causes. Le pot qui se gorge d'eau est traité dans « Drainage et eau stagnante » et dans le dernier écran." },
+        "text": {
+          "fr": "Université du Wisconsin, pour les cultures de champ en général : un sol saturé limite l'oxygène et les éléments nutritifs disponibles aux racines. Les graines et jeunes plants survivent en général 2 à 4 jours d'inondation, plus d'une semaine s'il fait frais, et peuvent mourir en un jour par temps chaud (maïs, soja, blé : pas le piment). NC State, pour le piment : les conditions favorables à la maladie sont une pluie excessive ou un arrosage par le haut, des sols saturés et la chaleur. Illinois : le botrytis a besoin d'humidité, plus la plante est mouillée, plus il s'installe. Les quatre écrans suivants détaillent ces causes. Le pot qui se gorge d'eau est traité dans « Drainage et eau stagnante » et dans le dernier écran."
+        },
         "sources": [
-          { "label": "University of Wisconsin-Madison Extension, What happens to your crops in flooded fields?", "url": "https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/", "grade": "B" },
-          { "label": "NC State Extension, Phytophthora blight of peppers", "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers", "grade": "B" },
-          { "label": "University of Illinois Extension, Gray mold (Botrytis)", "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis", "grade": "B" }
+          {
+            "label": "University of Wisconsin-Madison Extension, What happens to your crops in flooded fields?",
+            "url": "https://cropsandsoils.extension.wisc.edu/articles/what-happens-to-your-crops-in-flooded-fields/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Phytophthora blight of peppers",
+            "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Illinois Extension, Gray mold (Botrytis)",
+            "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-jours",
       "icon": "hourglass",
-      "figure": { "value": "10", "unit": "jours", "label": { "fr": "d'eau sur les racines : baisse nette chez un jeune piment" } },
-      "title": { "fr": "Combien de jours d'eau ?" },
-      "text": { "fr": "Un essai sur un jeune piment a noté une baisse nette de la croissance et de la récolte après 10 jours d'eau. Sur un autre piment en fleurs, plus de 2 jours ont ruiné la récolte." },
+      "figure": {
+        "value": "2 à 10",
+        "unit": "jours",
+        "label": {
+          "fr": "d'eau sur les racines : de gros dégâts, selon l'âge du plant"
+        }
+      },
+      "title": {
+        "fr": "Combien de jours d'eau ?"
+      },
+      "text": {
+        "fr": "Dans des tests où l'eau restait sur les racines, un jeune piment a beaucoup moins poussé après 10 jours. En fleurs, un autre a perdu sa récolte après plus de 2 jours."
+      },
       "details": {
-        "text": { "fr": "Résumés lus, textes entiers non lus. Saptiningsih et al. 2023 : Capsicum frutescens soumis à 1, 3 et 10 jours d'eau stagnante au début de la phase végétative ; la durée critique est de 10 jours, avec une baisse forte de la croissance et du rendement ; les plants survivent grâce à la régulation des stomates, à des lenticelles hypertrophiées et à des racines adventives. Abdulrasaq et Arslan 2026 : piment capia (Capsicum annuum), 2 à 10 jours d'engorgement à trois stades ; jusqu'à 74,1 % de rendement en moins ; la floraison est le stade le plus sensible, au-delà de 2 jours la récolte est nulle ; à la fructification l'effet est plus faible. Ces essais imposent un engorgement continu et contrôlé, pas une pluie : le résumé ne dit pas si les plants étaient en pot ou en terre. Aucun seuil pour une semaine de pluie n'en sort. « Drainage et eau stagnante » traite le pot." },
+        "text": {
+          "fr": "Résumés lus, textes entiers non lus. Saptiningsih et al. 2023 : Capsicum frutescens soumis à 1, 3 et 10 jours d'eau stagnante au début de la phase végétative. La durée critique est de 10 jours, avec une baisse forte de la croissance et du rendement. Les plants survivent grâce à la régulation des stomates, à des lenticelles hypertrophiées et à des racines adventives. Abdulrasaq et Arslan 2026 : piment capia (Capsicum annuum), 2 à 10 jours d'engorgement à trois stades. Jusqu'à 74,1 % de rendement en moins. La floraison est le stade le plus sensible, au-delà de 2 jours la récolte est nulle. À la fructification l'effet est plus faible. Ces essais imposent un engorgement continu et contrôlé, pas une pluie : le résumé ne dit pas si les plants étaient en pot ou en terre. Aucun seuil pour une semaine de pluie n'en sort. « Drainage et eau stagnante » traite le pot. Ces chiffres ne sont pas des seuils sûrs : aucun test ne couvre moins de 1 jour ni une pluie. L'essai de 2023 note que les plants ont survécu grâce aux racines nouvelles. « Test » = essai contrôlé, en champ ou en serre."
+        },
         "sources": [
-          { "label": "Saptiningsih et al. 2023, Tolerance of Capsicum frutescens to the duration of waterlogging (Natural History Sciences)", "url": "https://sisn.pagepress.org/index.php/nhs/article/view/641", "grade": "A" },
-          { "label": "Abdulrasaq et Arslan 2026, Waterlogging at different growth stages on capia pepper (Russian Journal of Plant Physiology)", "url": "https://doi.org/10.1134/s1021443725606317", "grade": "A" }
+          {
+            "label": "Saptiningsih et al. 2023, Tolerance of Capsicum frutescens to the duration of waterlogging (Natural History Sciences)",
+            "url": "https://sisn.pagepress.org/index.php/nhs/article/view/641",
+            "grade": "A"
+          },
+          {
+            "label": "Abdulrasaq et Arslan 2026, Waterlogging at different growth stages on capia pepper (Russian Journal of Plant Physiology)",
+            "url": "https://doi.org/10.1134/s1021443725606317",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "racines-malades",
       "icon": "shield",
-      "title": { "fr": "Sol trempé : racines malades" },
-      "text": { "fr": "Par temps chaud et sol trempé, une pourriture des racines (Phytophthora) fait flétrir puis mourir le plant. Au froid, une autre (Pythium) attaque surtout les jeunes plants." },
+      "title": {
+        "fr": "Sol trempé : racines malades"
+      },
+      "text": {
+        "fr": "Par temps chaud et sol trempé, une pourriture des racines (Phytophthora) fait flétrir puis mourir le plant. Une autre (Pythium) attaque surtout les jeunes plants dans un sol mouillé."
+      },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Phytophthora : chaleur, environ 24 à 32 °C, et sol saturé." },
-          { "fr": "Pythium : sol froid et mouillé, surtout au printemps." },
-          { "fr": "Pour Pythium, 5 à 6 heures de sol saturé peuvent suffire." },
-          { "fr": "La pluie qui éclabousse peut porter la pourriture sur les fruits." }
+          {
+            "fr": "Phytophthora : chaleur, environ 24 à 32 °C, et sol saturé."
+          },
+          {
+            "fr": "Pythium : sol mouillé, plus souvent frais, surtout au printemps."
+          },
+          {
+            "fr": "Une infection peut venir après 5 à 6 heures de sol saturé."
+          },
+          {
+            "fr": "La pluie qui éclabousse peut porter la pourriture sur les fruits."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "NC State : Phytophthora capsici vit dans le sol ; conditions favorables : pluie excessive ou arrosage par le haut, sols saturés, 75 à 90 °F (24 à 32 °C) ; le plant flétrit puis meurt, des lésions brunes encerclent la tige au collet ; les fruits s'infectent quand la pluie ou l'arrosage éclabousse de la terre infestée sur eux. PNW (Oregon State et autres) : le microbe est le plus actif par temps humide et chaud, de 75 à 91 °F, et se voit dans les endroits les plus mouillés d'un champ. Cornell : Pythium attaque les racines et le collet, les jeunes plants sont plus sensibles, les sols frais et mouillés le favorisent, une infection peut survenir après 5 à 6 heures de saturation seulement, plus probable au printemps et sur sol tassé. Ces pages parlent de champs de production. La fiche PNW donne des produits chimiques avec des doses : ils ne sont pas repris ici, aucune dose n'est donnée dans cette page." },
+        "text": {
+          "fr": "NC State : Phytophthora capsici vit dans le sol. Conditions favorables : pluie excessive ou arrosage par le haut, sols saturés, 75 à 90 °F (24 à 32 °C). Le plant flétrit puis meurt, des lésions brunes encerclent la tige au collet. Les fruits s'infectent quand la pluie ou l'arrosage éclabousse de la terre infestée sur eux. PNW (Oregon State et autres) : le microbe est le plus actif par temps humide et chaud, de 75 à 91 °F, et se voit dans les endroits les plus mouillés d'un champ. Cornell : Pythium attaque les racines et le collet, les jeunes plants sont plus sensibles, les sols frais et mouillés le favorisent, une infection peut survenir après 5 à 6 heures de saturation seulement, plus probable au printemps et sur sol tassé. Ces pages parlent de champs de production. La fiche PNW donne des produits chimiques avec des doses : ils ne sont pas repris ici, aucune dose n'est donnée dans cette page. Cornell écrit que les sols frais favorisent Pythium, mais que l'humidité compte le plus. Les 5 à 6 heures sont écrites pour ces microbes du sol en général."
+        },
         "sources": [
-          { "label": "NC State Extension, Phytophthora blight of peppers", "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers", "grade": "B" },
-          { "label": "Pacific Northwest Pest Management Handbooks, Pepper, Phytophthora blight (root and crown rot)", "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot", "grade": "B" },
-          { "label": "Cornell, Pythium crown and root rot of pepper", "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/", "grade": "B" }
+          {
+            "label": "NC State Extension, Phytophthora blight of peppers",
+            "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper, Phytophthora blight (root and crown rot)",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Pythium crown and root rot of pepper",
+            "url": "https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "feuilles-mouillees",
       "icon": "eye",
-      "title": { "fr": "Feuilles mouillées : moisissure grise" },
-      "text": { "fr": "Une moisissure grise, le botrytis, s'installe sur les parties mouillées de la plante. Le temps chaud et sec la ralentit." },
+      "title": {
+        "fr": "Feuilles mouillées : moisissure grise"
+      },
+      "text": {
+        "fr": "Une moisissure grise, le botrytis, s'installe sur les parties mouillées de la plante. Le temps chaud et sec la ralentit."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Retire doucement les parties atteintes et jette-les." },
-          { "fr": "Lave-toi les mains ensuite." }
+          {
+            "fr": "Retire doucement les parties atteintes et jette-les."
+          },
+          {
+            "fr": "Lave-toi les mains ensuite."
+          }
         ],
         "dont": [
-          { "fr": "Ne secoue pas une plante couverte de moisissure." }
+          {
+            "fr": "Ne secoue pas une plante couverte de moisissure."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Illinois : le botrytis (Botrytis cinerea) attaque fleurs, feuilles, bourgeons, tiges, plantules et fruits de très nombreuses plantes, dont le piment ; un air qui ne bouge pas l'aide ; entre 68 et 76 °F (20 à 24 °C) et par forte humidité, environ 20 heures suffisent pour infecter ; le temps chaud à très chaud et sec ralentit ou arrête la maladie ; quand on dérange la plante, des nuages de spores peuvent partir ; le remède principal est l'hygiène : retirer les tissus atteints. « Jette-les » et « lave-toi les mains » sont notre prudence, non lue. Aucun produit n'est donné. Voir aussi « Taches sur les feuilles »." },
+        "text": {
+          "fr": "Illinois : le botrytis (Botrytis cinerea) attaque fleurs, feuilles, bourgeons, tiges, plantules et fruits de très nombreuses plantes, dont le piment. Un air qui ne bouge pas l'aide. Entre 68 et 76 °F (20 à 24 °C) et par forte humidité, environ 20 heures suffisent pour infecter. Le temps chaud à très chaud et sec ralentit ou arrête la maladie. Quand on dérange la plante, des nuages de spores peuvent partir. Le remède principal est l'hygiène : retirer les tissus atteints. « Jette-les » et « lave-toi les mains » sont notre prudence, non lue. Aucun produit n'est donné. Voir aussi « Taches sur les feuilles »."
+        },
         "sources": [
-          { "label": "University of Illinois Extension, Gray mold (Botrytis)", "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis", "grade": "B" }
+          {
+            "label": "University of Illinois Extension, Gray mold (Botrytis)",
+            "url": "https://extension.illinois.edu/plant-problems/gray-mold-botrytis",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "les-fruits",
       "icon": "fruit",
-      "title": { "fr": "Des fruits abîmés" },
-      "text": { "fr": "Un sol très mouillé, très sec, ou qui passe de l'un à l'autre, peut noircir le bout des fruits. Pour les fentes, voir « Fruits fendus »." },
+      "title": {
+        "fr": "Des fruits abîmés"
+      },
+      "text": {
+        "fr": "Un sol très mouillé, très sec, ou qui passe de l'un à l'autre, peut noircir le bout des fruits. Pour les fentes, voir « Fruits fendus »."
+      },
       "details": {
-        "text": { "fr": "NMSU, fiche sur la pourriture apicale : un manque de calcium dans le fruit en croissance, aggravé par un déséquilibre en eau et en éléments nutritifs ; l'absorption du calcium peut baisser avec des conditions très humides ou très sèches ; comme le calcium bouge peu dans la plante, une variation de l'eau, même brève, peut créer la carence. La fiche ne parle pas de pluie en particulier. « Fruit noir au bout » et « Fruits fendus » donnent les gestes : cette page ne les répète pas." },
+        "text": {
+          "fr": "NMSU, fiche sur la pourriture apicale : un manque de calcium dans le fruit en croissance, aggravé par un déséquilibre en eau et en éléments nutritifs. L'absorption du calcium peut baisser avec des conditions très humides ou très sèches. Comme le calcium bouge peu dans la plante, une variation de l'eau, même brève, peut créer la carence. La fiche ne parle pas de pluie en particulier. « Fruit noir au bout » et « Fruits fendus » donnent les gestes : cette page ne les répète pas."
+        },
         "sources": [
-          { "label": "NMSU, Blossom-end rot (A231)", "url": "https://pubs.nmsu.edu/_a/A231/", "grade": "B" }
+          {
+            "label": "NMSU, Blossom-end rot (A231)",
+            "url": "https://pubs.nmsu.edu/_a/A231/",
+            "grade": "B"
+          }
         ]
       }
     },
     {
       "id": "au-jardin",
       "icon": "tree",
-      "title": { "fr": "Au jardin : drainer et surélever" },
-      "text": { "fr": "Choisis un coin où l'eau ne stagne pas, et surélève la terre. Arrose au pied, doucement, plutôt que sur les feuilles." },
+      "title": {
+        "fr": "Au jardin : drainer et surélever"
+      },
+      "text": {
+        "fr": "Choisis un coin où l'eau ne stagne pas, et surélève la terre. Arrose au pied plutôt que sur les feuilles."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Plante dans un coin bien drainé." },
-          { "fr": "Surélève la terre en butte ou en bac : voir « Cultiver en bac potager »." },
-          { "fr": "Arrose au pied, avec peu d'eau à la fois, surtout quand il y a des fruits." }
+          {
+            "fr": "Plante dans un coin bien drainé."
+          },
+          {
+            "fr": "Surélève la terre en butte (un tas de terre long et bas) ou en bac : voir « Cultiver en bac potager »."
+          },
+          {
+            "fr": "Arrose au pied plutôt que sur les feuilles : voir « Combien arroser ? »."
+          }
         ],
         "dont": [
-          { "fr": "Ne laisse pas de creux où l'eau de pluie s'installe." }
+          {
+            "fr": "Ne laisse pas de creux où l'eau de pluie s'installe."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "NC State : planter dans un champ bien drainé, sur un terrain régulier sans eau stagnante, utiliser des planches surélevées et un paillis plastique chaque fois que possible, irriguer modérément en goutte-à-goutte et éviter l'arrosage par le haut surtout une fois les fruits formés. PNW : irrigation légère, goutte-à-goutte enterré pour garder la surface sèche. Gerbeaud (site français) : une butte basse de 15 à 20 cm, le billon, permet de cultiver malgré un sol trop argileux ou un climat trop humide. Université de Géorgie : un bac surélevé draine mieux et se réchauffe plus tôt, mais sèche plus vite (voir « Cultiver en bac potager »). Ce sont des pratiques de producteurs, aucun essai lu ne mesure leur effet sur un piment de potager. Le paillis plastique de NC State n'est pas repris ici : voir « Pourquoi pailler ? » pour les paillis du jardin." },
+        "text": {
+          "fr": "NC State : planter dans un champ bien drainé, sur un terrain régulier sans eau stagnante, utiliser des planches surélevées et un paillis plastique chaque fois que possible, irriguer modérément en goutte-à-goutte et éviter l'arrosage par le haut surtout une fois les fruits formés. PNW : irrigation légère, goutte-à-goutte enterré pour garder la surface sèche. Gerbeaud (site français) : une butte basse de 15 à 20 cm, le billon, permet de cultiver malgré un sol trop argileux ou un climat trop humide. Université de Géorgie : un bac surélevé draine mieux et se réchauffe plus tôt, mais sèche plus vite (voir « Cultiver en bac potager »). Ce sont des pratiques de producteurs, aucun essai lu ne mesure leur effet sur un piment de potager. Le paillis plastique de NC State n'est pas repris ici : voir « Pourquoi pailler ? » pour les paillis du jardin. « Modérément » et « légère » (NC State, PNW) décrivent un goutte-à-goutte de champ. Les quantités du jardin sont dans « Combien arroser ? » et « Cultiver en pleine terre »."
+        },
         "sources": [
-          { "label": "NC State Extension, Phytophthora blight of peppers", "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers", "grade": "B" },
-          { "label": "Pacific Northwest Pest Management Handbooks, Pepper, Phytophthora blight (root and crown rot)", "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot", "grade": "B" },
-          { "label": "Gerbeaud, Culture sur billons", "url": "https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html", "grade": "C" },
-          { "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)", "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/", "grade": "B" }
+          {
+            "label": "NC State Extension, Phytophthora blight of peppers",
+            "url": "https://content.ces.ncsu.edu/phytophthora-blight-of-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper, Phytophthora blight (root and crown rot)",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-phytophthora-blight-root-crown-rot",
+            "grade": "B"
+          },
+          {
+            "label": "Gerbeaud, Culture sur billons",
+            "url": "https://www.gerbeaud.com/jardin/fiches/culture-sur-billons,2761.html",
+            "grade": "C"
+          },
+          {
+            "label": "University of Georgia Extension, Raised beds vs. in-ground gardens (C 1027-3)",
+            "url": "https://fieldreport.caes.uga.edu/publications/C1027-3/raised-beds-vs-in-ground-gardens/",
+            "grade": "B"
+          }
         ]
       }
     },
@@ -139,47 +271,89 @@
       "id": "un-abri-aere",
       "image": "guide/proteger-de-la-pluie/abri-ouvert.webp",
       "icon": "window",
-      "title": { "fr": "Un abri de pluie, mais aéré" },
-      "text": { "fr": "Un abri transparent garde la pluie loin des plants. Sans air qui passe, l'humidité monte et la moisissure grise en profite." },
+      "title": {
+        "fr": "Un abri de pluie, mais aéré"
+      },
+      "text": {
+        "fr": "Un abri transparent garde la pluie loin des plants. Sans air qui passe, l'humidité monte et la moisissure grise en profite."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Garde les côtés ouverts, ou soulève-les souvent." },
-          { "fr": "Sous l'abri, la pluie n'arrose plus : touche la terre avant d'arroser." },
-          { "fr": "Fais ancrer l'abri par un adulte : le vent l'emporte." }
+          {
+            "fr": "Garde les côtés ouverts, ou soulève-les souvent."
+          },
+          {
+            "fr": "Sous l'abri, la pluie n'arrose plus : touche la terre avant d'arroser."
+          },
+          {
+            "fr": "Fais fixer l'abri au sol par un adulte, avec l'accord du propriétaire si c'est un balcon : le vent l'emporte."
+          }
         ],
         "dont": [
-          { "fr": "Ne ferme pas l'abri tout autour." }
+          {
+            "fr": "Ne ferme pas l'abri tout autour."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "RHS, cloches : des cultures sensibles comme le concombre et le piment peuvent être couvertes tout l'été ; en gardant la pluie dehors, on évite des maladies ; des cloches bien aérées réduisent des maladies de l'air en limitant le mouillage par la pluie ; l'humidité élevée sous des cloches favorise le botrytis si l'aération n'est pas très bonne ; sans pluie, un goutte-à-goutte peut être utile en été sec ; une cloche mal ancrée peut s'envoler. Un essai en Indonésie (Ahmad et al. 2024, résumé lu) a comparé serre, abri de pluie, serre-filet et champ ouvert sur trois variétés de piment, avec quatre niveaux d'arrosage : le plus de maladies et de ravageurs en champ ouvert, le moins en serre-filet ; le résumé ne dit pas ce que donne l'abri de pluie seul. Un second résumé du même groupe (2025) donne à l'abri de pluie et à la serre-filet la meilleure croissance et la meilleure efficacité d'eau. Aucune page lue ne donne la hauteur, la couverture ni l'ouverture idéales d'un abri pour piment. « Fais ancrer par un adulte » est notre prudence." },
+        "text": {
+          "fr": "RHS, cloches : des cultures sensibles comme le concombre et le piment peuvent être couvertes tout l'été. En gardant la pluie dehors, on évite des maladies. Des cloches bien aérées réduisent des maladies de l'air en limitant le mouillage par la pluie. L'humidité élevée sous des cloches favorise le botrytis si l'aération n'est pas très bonne. Sans pluie, un goutte-à-goutte peut être utile en été sec. Une cloche mal ancrée peut s'envoler. Un essai en Indonésie (Ahmad et al. 2024, résumé lu) a comparé serre, abri de pluie, serre-filet et champ ouvert sur trois variétés de piment, avec quatre niveaux d'arrosage : le plus de maladies et de ravageurs en champ ouvert, le moins en serre-filet. Le résumé ne dit pas ce que donne l'abri de pluie seul. Un second résumé du même groupe (2025) donne à l'abri de pluie et à la serre-filet la meilleure croissance et la meilleure efficacité d'eau. Aucune page lue ne donne la hauteur, la couverture ni l'ouverture idéales d'un abri pour piment. « Fais ancrer par un adulte » est notre prudence. La RHS parle de cloches basses. Un abri pour un plant de piment haut est une extension, non lue."
+        },
         "sources": [
-          { "label": "RHS, Cloches: how to use them", "url": "https://www.rhs.org.uk/prevention-protection/cloches", "grade": "B" },
-          { "label": "Ahmad et al. 2024, Chili cultivars vulnerability across growing microclimates and watering regimens (BMC Plant Biology)", "url": "https://doi.org/10.1186/s12870-024-05541-3", "grade": "A" },
-          { "label": "Ahmad et al. 2025, Microclimates and watering volumes on chili pepper cultivars (Scientific Reports)", "url": "https://doi.org/10.1038/s41598-025-87262-7", "grade": "A" }
+          {
+            "label": "RHS, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "Ahmad et al. 2024, Chili cultivars vulnerability across growing microclimates and watering regimens (BMC Plant Biology)",
+            "url": "https://doi.org/10.1186/s12870-024-05541-3",
+            "grade": "A"
+          },
+          {
+            "label": "Ahmad et al. 2025, Microclimates and watering volumes on chili pepper cultivars (Scientific Reports)",
+            "url": "https://doi.org/10.1038/s41598-025-87262-7",
+            "grade": "A"
+          }
         ]
       }
     },
     {
       "id": "un-pot-sous-la-pluie",
       "icon": "pot",
-      "title": { "fr": "Un pot sous la pluie" },
-      "text": { "fr": "Sous une longue pluie, le terreau d'un pot peut rester très mouillé. Si une forte pluie est annoncée, demande à un adulte de mettre le pot à l'abri." },
+      "title": {
+        "fr": "Un pot sous la pluie"
+      },
+      "text": {
+        "fr": "Sous une longue pluie, le terreau d'un pot peut rester très mouillé. Si une forte pluie est annoncée, demande à un adulte de mettre le pot à l'abri."
+      },
       "block": {
         "kind": "doDont",
         "do": [
-          { "fr": "Vérifie que les trous du fond ne sont pas bouchés." },
-          { "fr": "Vide la soucoupe quand l'eau a fini de couler." }
+          {
+            "fr": "Vérifie que les trous du fond ne sont pas bouchés."
+          },
+          {
+            "fr": "Vide la soucoupe quand l'eau a fini de couler."
+          }
         ],
         "dont": [
-          { "fr": "Ne déplace pas seul un pot plein : demande de l'aide." }
+          {
+            "fr": "Ne déplace pas seul un pot plein : demande de l'aide."
+          }
         ]
       },
       "details": {
-        "text": { "fr": "Clemson, pour les légumes en pot : mettre les plantes à l'abri pendant les fortes pluies, la grêle ou les tempêtes. « Un adulte, avant que la pluie arrive » est notre prudence : un pot plein est lourd. « Sous une longue pluie, le terreau peut rester très mouillé » est notre déduction ; aucune page lue ne mesure l'humidité d'un pot sous la pluie. Les trous et la soucoupe : « Drainage et eau stagnante ». Pour le poids et le vent : « Cultiver en pot à l'extérieur » et « Protéger du vent »." },
+        "text": {
+          "fr": "Clemson, pour les légumes en pot : mettre les plantes à l'abri pendant les fortes pluies, la grêle ou les tempêtes. « Un adulte, avant que la pluie arrive » est notre prudence : un pot plein est lourd. « Sous une longue pluie, le terreau peut rester très mouillé » est notre déduction. Aucune page lue ne mesure l'humidité d'un pot sous la pluie. Les trous et la soucoupe : « Drainage et eau stagnante ». Pour le poids et le vent : « Cultiver en pot à l'extérieur » et « Protéger du vent »."
+        },
         "sources": [
-          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
+          {
+            "label": "Clemson HGIC, Container vegetable gardening",
+            "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/",
+            "grade": "B"
+          }
         ]
       }
     }
