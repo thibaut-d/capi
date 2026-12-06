@@ -15,7 +15,7 @@
       "id": "meme-signe",
       "icon": "flask",
       "title": { "fr": "Un même signe, deux causes" },
-      "text": { "fr": "Le pH mesure l'acidité du terreau. Hors de la bonne plage, un élément présent dans le pot peut être mal pris par les racines." },
+      "text": { "fr": "Le pH mesure l'acidité du terreau. Hors de la plage de « Comprendre le pH », un élément présent dans le pot peut être mal pris par les racines." },
       "details": {
         "text": { "fr": "Cornell : les éléments doivent être sous une forme que la plante peut prendre, et l'humidité, la température et le pH du substrat doivent convenir. UC IPM (plantes de paysage) : le pH, acide ou alcalin et à quel point, change la quantité d'éléments que les racines peuvent prendre, et sauf pour l'azote, la plupart des signes de carence ne viennent pas d'un manque dans le sol. Montana State : même si le sol contient assez d'éléments disponibles, les plantes peuvent ne pas pouvoir les prendre, par exemple le phosphore et le fer quand le sol est froid. Aucune de ces pages ne porte sur un piment en pot." },
         "sources": [
@@ -35,7 +35,7 @@
         "items": [
           { "fr": "Même jaune, mêmes taches : l'œil seul ne suffit pas à les séparer" },
           { "fr": "Un test du terreau ou de la feuille aide à trancher" },
-          { "fr": "Un pH dans la plage visée n'explique pas le jaune" }
+          { "fr": "Un pH dans la plage de « Comprendre le pH » rend un blocage moins probable" }
         ]
       },
       "details": {
@@ -54,7 +54,7 @@
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Jeunes feuilles jaunes entre les nervures : le fer manque, parfois à cause d'un pH trop haut (au jardin, plus de 7)" },
+          { "fr": "Jeunes feuilles jaunes entre les nervures : le fer peut manquer, souvent par pH trop haut au jardin, ou par froid ou racines" },
           { "fr": "Feuilles du bas violettes : le froid, les racines ou le pH peuvent jouer, et les avis divergent sur le pH" },
           { "fr": "Plant pâle et lent : eau, racines, froid ou pH, on ne tranche pas à l'œil" }
         ]
@@ -72,7 +72,7 @@
       "id": "mesure-avant-d-ajouter",
       "icon": "ruler",
       "title": { "fr": "Mesure avant d'ajouter" },
-      "text": { "fr": "Mesure le pH avec un pH-mètre réglé : la page « Mesurer le pH » donne les méthodes. Les bandelettes se lisent à la couleur, sans chiffre précis." },
+      "text": { "fr": "Mesure le pH de l'eau qu'on sort du terreau, pas du terreau lui-même : la page « Mesurer le pH » donne les méthodes. Les bandelettes se lisent à la couleur, sans chiffre précis." },
       "block": {
         "kind": "doDont",
         "do": [
@@ -109,7 +109,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement un acide, comme l'acide phosphorique, l'acide citrique ou le vinaigre, et pour le remonter une base, comme l'hydroxyde de potassium, en attendant plusieurs minutes entre deux ajouts. Ces produits vont du doux au fort, et le texte visible vise beaucoup d'entre eux, pas tous. Les consignes de sécurité reprennent « Comprendre le pH ». La règle de ne jamais verser d'eau dans un acide, les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche lue ne les écrit pour ces produits. Aucune dose et aucun produit ne sont conseillés, car aucune source lue ne donne de dose pour un terreau de pot." },
+        "text": { "fr": "Oklahoma State (hydroponie) : pour baisser un pH trop haut, on ajoute lentement un acide, comme l'acide phosphorique, l'acide citrique ou le vinaigre, et pour le remonter une base, comme l'hydroxyde de potassium, en attendant plusieurs minutes entre deux ajouts. Ces produits vont du doux au fort, et le texte visible vise beaucoup d'entre eux, pas tous. Les consignes de sécurité reprennent « Comprendre le pH ». La règle de ne jamais verser d'eau dans un acide, ne jamais mélanger deux produits, ne pas laisser un flacon ouvert ni à portée des petits, les gants et les lunettes sont des prudences de la page, tirées de la pratique de chimie courante : aucune fiche lue ne les écrit pour ces produits. Aucune dose et aucun produit ne sont conseillés, car aucune source lue ne donne de dose pour un terreau de pot." },
         "sources": [
           { "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)", "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html", "grade": "B" }
         ]
@@ -119,7 +119,7 @@
       "id": "si-le-ph-est-bon",
       "icon": "check",
       "title": { "fr": "Si le pH est bon" },
-      "text": { "fr": "Le pH n'explique alors pas le jaune. Reviens à l'eau et aux racines, puis lis « Corriger une carence : vérifier avant d'agir »." },
+      "text": { "fr": "Le pH n'explique sans doute pas le jaune. Reviens à l'eau et aux racines, puis lis « Corriger une carence : vérifier avant d'agir »." },
       "details": {
         "text": { "fr": "Cornell : l'humidité, la température et le pH du substrat doivent tous convenir pour que la plante prenne ses éléments. UC IPM : le manque de fer est aussi courant quand le sol est froid, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. Montana State : le froid ralentit le phosphore et le fer." },
         "sources": [

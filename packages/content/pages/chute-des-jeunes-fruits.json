@@ -15,9 +15,9 @@
       "id": "ce-que-tu-vois",
       "icon": "fruit",
       "title": { "fr": "Ce que tu vois" },
-      "text": { "fr": "Un petit fruit déjà noué, c'est-à-dire formé après la fleur, se détache et tombe. Chez le poivron doux en serre, la perte est forte et par vagues, mais pour le piment en pot on ne sait pas." },
+      "text": { "fr": "Un petit fruit noué, une fleur qui a commencé à grossir en fruit, se détache et tombe. Cela arrive souvent chez le poivron doux en serre, mais pour le piment en pot on ne sait pas : cherche la cause ci-dessous." },
       "details": {
-        "text": { "fr": "Wubs, Heuvelink et Marcelis (2009, revue sur le poivron doux, résumé lu) : les niveaux d'avortement des boutons, des fleurs et des jeunes fruits sont élevés, avec des variations cycliques de la nouaison. Les stades sensibles sont les très jeunes boutons, les boutons proches de l'ouverture, et les fleurs et fruits jusqu'à 14 jours après l'ouverture. Marcelis et collègues (2004, poivron doux, résumé lu) : en cas d'ombre ou de chauffage de courte durée, fleurs et fruits étaient les plus sensibles pendant la première semaine après l'ouverture de la fleur. NMSU H-249 (piment chile) : la chute concerne les boutons, les fleurs et les jeunes fruits, et plusieurs stress peuvent la causer. Ces travaux de laboratoire et de serre portent sur le poivron doux. Aucune source lue ne mesure la chute chez un piment en pot." },
+        "text": { "fr": "Wubs, Heuvelink et Marcelis (2009, revue sur le poivron doux, résumé lu) : les niveaux d'avortement des boutons, des fleurs et des jeunes fruits sont élevés, avec des variations cycliques de la nouaison. Les stades sensibles sont les très jeunes boutons, les boutons proches de l'ouverture, et les fleurs et fruits jusqu'à 14 jours après l'ouverture. Marcelis et collègues (2004, poivron doux, résumé lu) : en cas d'ombre ou de chauffage de courte durée, fleurs et fruits étaient les plus sensibles pendant la première semaine après l'ouverture de la fleur. NMSU H-249 (piment chile) : la chute concerne les boutons, les fleurs et les jeunes fruits, et plusieurs stress peuvent la causer. Ces travaux de laboratoire et de serre portent sur le poivron doux. Aucune source lue ne mesure la chute chez un piment en pot, ni ne dit combien de chutes sont normales : « un seul fruit tombé ne prouve rien » est une prudence de la page." },
         "sources": [
           { "label": "Wubs, Heuvelink et Marcelis 2009, Abortion of reproductive organs in sweet pepper: a review", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" },
           { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
@@ -29,21 +29,21 @@
       "id": "les-causes",
       "icon": "search",
       "title": { "fr": "Vérifie dans cet ordre" },
-      "text": { "fr": "Du plus simple à contrôler au plus compliqué. Par prudence, n'ajoute pas d'engrais avant d'avoir regardé ces cinq points." },
+      "text": { "fr": "C'est un ordre de contrôle, du plus simple au plus compliqué, pas une probabilité. Les avis sur l'engrais se contredisent : regarde d'abord ces cinq points." },
       "block": {
         "kind": "stepFlow",
         "items": [
-          { "fr": "La chaleur. Note la température du jour et de la nuit près du plant." },
+          { "fr": "La température. Compare le jour et la nuit près du plant avec « Fleurs qui tombent »." },
           { "fr": "L'eau. Enfonce un doigt : le terreau est-il resté très sec, ou très mouillé, longtemps ?" },
           { "fr": "Les fruits. Le plant porte-t-il déjà plusieurs fruits qui grossissent ?" },
           { "fr": "La lumière. Le plant reçoit-il du soleil une bonne partie de la journée ?" },
-          { "fr": "La pollinisation. Les fruits restés sur le plant sont-ils petits, plats, presque sans graines ?" }
+          { "fr": "La pollinisation. Les fruits restés sur le plant sont-ils petits ou plats ? Ouvre-en un avec un adulte : presque sans graines ?" }
         ]
       },
       "details": {
-        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Les sources se contredisent sur l'engrais. NC State (blossom drop) : la chute n'est pas due à un manque de nutriments, ajouter de l'engrais ne la règle pas, et l'azote en excès peut y contribuer. NMSU H-249 : un manque, un excès ou un déséquilibre d'éléments fait partie des stress associés à la chute, et il faut bien arroser et fertiliser pendant la floraison. Wubs, Heuvelink et Marcelis (2009) : un manque d'eau sévère et un faible apport d'éléments augmentent l'avortement. La prudence de la page est seulement de regarder d'abord l'eau, la chaleur, les fruits, la lumière et la pollinisation, sans interdire l'engrais pour toujours." },
+        "text": { "fr": "Aucune source lue ne classe ces causes par fréquence : l'ordre suit la facilité du contrôle. Les sources se contredisent sur l'engrais. NC State (blossom drop) : la chute n'est pas due à un manque de nutriments, ajouter de l'engrais ne la règle pas, et l'azote en excès peut y contribuer. NMSU H-249 : un manque, un excès ou un déséquilibre d'éléments fait partie des stress associés à la chute, et il faut bien arroser et fertiliser pendant la floraison. Université du Maryland : le remède est de donner aux plants assez de soleil, d'eau et d'éléments nutritifs. NC State est la transcription d'une émission de radio d'un agent de comté, d'où son grade C. Wubs, Heuvelink et Marcelis (2009) : un manque d'eau sévère et un faible apport d'éléments augmentent l'avortement. La page ne tranche pas : elle demande seulement de regarder d'abord les cinq points, sans interdire l'engrais. « Fleurs qui tombent » met l'engrais en cinquième cause, cette page parle des jeunes fruits." },
         "sources": [
-          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "C" },
           { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
           { "label": "Wubs, Heuvelink et Marcelis 2009, Abortion of reproductive organs in sweet pepper: a review", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" }
         ]
@@ -52,13 +52,13 @@
     {
       "id": "regle-la-chaleur",
       "icon": "sun",
-      "title": { "fr": "Si c'est la chaleur" },
-      "text": { "fr": "Quand il fait très chaud, mets le plant à l'ombre en fin d'après-midi. Un plant qui a cessé de produire peut reprendre quand la température baisse." },
+      "title": { "fr": "Chaleur ou froid" },
+      "text": { "fr": "Très chaud : mets le plant à l'ombre en fin d'après-midi, nuits fraîches : rentre-le le soir. Seuils dans « Fleurs qui tombent »." },
       "details": {
-        "text": { "fr": "Université du Maryland : des nuits sous 60 °F (16 °C) ou au-dessus de 75 °F (24 °C), ou un jour au-dessus de 95 °F (35 °C), peuvent faire tomber les fleurs et les petits fruits du piment. Les plants cessent souvent de produire pendant les fortes chaleurs, et la production reprend ensuite. Placer poivrons et tomates où ils reçoivent l'ombre de fin d'après-midi améliore le rendement sur la saison. NC State : des nuits au-dessus de 75 °F ou sous 55 °F (13 °C) et des jours à partir de 90 °F (32 °C) peuvent faire tomber les fleurs, et le mieux est d'attendre un temps plus favorable. UC IPM : la pollinisation et la nouaison ne se font pas normalement quand la nuit passe sous 58 °F (14 °C) ou que le jour dépasse 85 °F (29 °C). Wubs, Heuvelink et Marcelis : des nuits fraîches et des jours chauds gênent le développement du pollen, ce qui donne peu de graines, et cela peut causer la chute du fruit. Les seuils varient selon les sources : voir « Fleurs qui tombent » et « Stress dû à la chaleur ». Aucune source lue ne dit en combien de temps un plant reprend." },
+        "text": { "fr": "Université du Maryland : des nuits sous 60 °F (16 °C) ou au-dessus de 75 °F (24 °C), ou un jour au-dessus de 95 °F (35 °C), peuvent faire tomber les fleurs et les petits fruits du piment. Les plants cessent souvent de produire pendant les fortes chaleurs, et la production reprend ensuite. Placer poivrons et tomates où ils reçoivent l'ombre de fin d'après-midi améliore le rendement sur la saison. NC State : des nuits au-dessus de 75 °F ou sous 55 °F (13 °C) et des jours à partir de 90 °F (32 °C) peuvent faire tomber les fleurs, et le mieux est d'attendre un temps plus favorable. UC IPM : la pollinisation et la nouaison ne se font pas normalement quand la nuit passe sous 58 °F (14 °C) ou que le jour dépasse 85 °F (29 °C). Wubs, Heuvelink et Marcelis : des nuits fraîches et des jours chauds gênent le développement du pollen, ce qui donne peu de graines, et cela peut causer la chute du fruit. Les seuils varient selon les sources : voir « Fleurs qui tombent » et « Stress dû à la chaleur ». Un plant qui a cessé de produire peut reprendre quand la température baisse. « Rentre-le le soir » est une prudence de bon sens, aucune source lue ne la formule. Aucune source lue ne dit en combien de temps un plant reprend." },
         "sources": [
           { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
-          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "C" },
           { "label": "UC IPM, Poor or incomplete pollination in eggplants and peppers", "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html", "grade": "B" },
           { "label": "Wubs, Heuvelink et Marcelis 2009, Abortion of reproductive organs in sweet pepper: a review", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" }
         ]
@@ -68,7 +68,7 @@
       "id": "regle-l-eau",
       "icon": "droplet",
       "title": { "fr": "Si c'est l'eau" },
-      "text": { "fr": "Un terreau resté très sec ou très mouillé longtemps peut faire tomber fleurs et petits fruits. Touche le terreau avant chaque arrosage, comme dans « Le test du doigt »." },
+      "text": { "fr": "Un terreau resté très sec ou très mouillé longtemps peut faire tomber fleurs et petits fruits. Fais le test du doigt : sec, arrose, mouillé, attends." },
       "details": {
         "text": { "fr": "Université du Maryland : une terre sèche ou mouillée pendant longtemps fait partie des causes de mauvaise formation des fleurs et des fruits. NMSU H-249 (piment chile) : le manque d'eau fait partie des stress les plus associés à la chute, et la meilleure pratique est de bien arroser et fertiliser pendant la floraison. Wubs, Heuvelink et Marcelis (2009, poivron doux) : un manque d'eau sévère augmente l'avortement. Université du Maryland (légumes) : une sécheresse prolongée freine la formation des fleurs et des fruits. Aucune source lue ne chiffre la durée de sécheresse ou d'excès d'eau qui fait tomber les fruits d'un piment en pot." },
         "sources": [
@@ -83,9 +83,9 @@
       "id": "regle-les-fruits",
       "icon": "basket",
       "title": { "fr": "Beaucoup de fruits sur le plant" },
-      "text": { "fr": "Chez le poivron doux en serre, les fruits qui grossissent déjà peuvent faire tomber les plus jeunes. Récolte les fruits mûrs dès qu'ils le sont : lis « Récolter régulièrement »." },
+      "text": { "fr": "Chez le poivron doux en serre, des fruits qui grossissent peuvent faire tomber les plus jeunes fleurs et fruits. Cueillir les fruits mûrs pourrait aider, on ne l'a pas mesuré chez le piment : lis « Récolter régulièrement »." },
       "details": {
-        "text": { "fr": "Marcelis et collègues (2004, poivron doux, résumé lu) : à même quantité de lumière, le taux d'avortement suit de près la vitesse de croissance des fruits formés plus tôt, qui entrent en concurrence avec les plus jeunes pour les sucres de la plante. Wubs, Heuvelink et Marcelis (2009) : les fleurs tombent beaucoup quand des fruits à croissance rapide, vers trois semaines après l'ouverture, sont présents, puis la nouaison remonte quand ces fruits sont presque mûrs. Université du Maryland : ne pas récolter régulièrement peut signaler à la plante de ralentir la production de fleurs et de fruits. Ces travaux portent sur le poivron doux en serre : aucune source lue ne dit combien de fruits porte un piment en pot, ni s'il faut retirer des fruits. Cette page ne le conseille pas. Voir aussi « Premières fleurs : les garder ou les retirer ? »." },
+        "text": { "fr": "Marcelis et collègues (2004, poivron doux, résumé lu) : à même quantité de lumière, le taux d'avortement suit de près la vitesse de croissance des fruits formés plus tôt, qui entrent en concurrence avec les plus jeunes pour les sucres de la plante. Wubs, Heuvelink et Marcelis (2009) : les fleurs tombent beaucoup quand des fruits à croissance rapide, vers trois semaines après l'ouverture, sont présents, puis la nouaison remonte quand ces fruits sont presque mûrs. Université du Maryland : ne pas récolter régulièrement peut signaler à la plante de ralentir la production de fleurs et de fruits. Ces travaux portent sur le poivron doux en serre : aucune source lue ne dit combien de fruits porte un piment en pot, ni s'il faut retirer des fruits. Cette page ne le conseille pas. Récolter les fruits mûrs est une déduction de la page : les fruits en cause chez Marcelis et Wubs sont en pleine croissance, pas mûrs, et « Récolter régulièrement » rapporte un essai contraire. Voir aussi « Premières fleurs : les garder ou les retirer ? »." },
         "sources": [
           { "label": "Marcelis et al. 2004, Flower and fruit abortion in sweet pepper in relation to source and sink strength, J. Exp. Bot. 55 : 2261-2268", "url": "https://academic.oup.com/jxb/article/55/406/2261/585850", "grade": "A" },
           { "label": "Wubs, Heuvelink et Marcelis 2009, Abortion of reproductive organs in sweet pepper: a review", "url": "https://research.wur.nl/en/publications/abortion-of-reproductive-organs-in-sweet-pepper-capsicum-annuum-l/", "grade": "A" },
@@ -97,7 +97,7 @@
       "id": "regle-la-lumiere",
       "icon": "window",
       "title": { "fr": "Si la lumière manque" },
-      "text": { "fr": "Rapproche le plant d'une fenêtre ou d'une lampe, peu à peu, par prudence. Une ombre épaisse peut faire tomber fleurs et petits fruits." },
+      "text": { "fr": "Peu de lumière peut faire tomber fleurs et petits fruits. Rapproche le plant d'une fenêtre ou d'une lampe, peu à peu, par prudence." },
       "details": {
         "text": { "fr": "Marcelis et collègues (2004, poivron doux, résumé lu) : quand l'apport de lumière baisse, par ombrage, forte densité de plants ou taille des feuilles, le taux d'avortement augmente de façon linéaire. Université du Maryland : l'ombre excessive fait partie des causes de mauvaise nouaison, mais elle conseille quand même l'ombre de fin d'après-midi pour les piments : une ombre légère contre la chaleur n'est pas le problème. UC IPM : la mauvaise pollinisation se produit par faible lumière ou basse température, et il faut planter en plein soleil. Approcher peu à peu est une prudence de la page, car un plant privé de lumière qu'on sort d'un coup au soleil peut brûler : voir « Pas assez de lumière » et « Acclimater au soleil »." },
         "sources": [
@@ -131,7 +131,7 @@
         "sources": [
           { "label": "NMSU, Guide H-249, Chile pepper disorders caused by environmental stress", "url": "https://pubs.nmsu.edu/_h/H249.pdf", "grade": "B" },
           { "label": "Université du Maryland, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
-          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "B" }
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "C" }
         ]
       }
     }
