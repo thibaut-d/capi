@@ -27,6 +27,8 @@ test('le chapitre Semer : sa question, ses sections dans l’ordre, des cartes q
   await expect(semer.getByRole('link', { name: 'Semer', exact: true })).toHaveAttribute('href', '/fr/guide/page/semer-une-graine-de-piment/');
   await expect(page.locator('[data-chapter-card]').first().locator('img')).toHaveAttribute('src', /^\/images\//);
   await page.addStyleTag({ content: HIDE_FIXED });
+  await page.evaluate(async () => { await Promise.all([...document.images].map((img) => { img.loading = 'eager'; return img.decode().catch(() => undefined); })); });
+  expect(await page.evaluate(() => [...document.images].filter((img) => !img.naturalWidth).map((img) => img.src))).toEqual([]);
   await expect(page).toHaveScreenshot('chapitre-semer.png', { fullPage: true, maxDiffPixelRatio: 0.02 });
 });
 
@@ -50,6 +52,7 @@ test.describe('capture de revue', () => {
     await page.goto('/fr/guide/chapitre/semer/');
     await page.addStyleTag({ content: HIDE_FIXED });
     await page.evaluate(async () => { await Promise.all([...document.images].map((img) => { img.loading = 'eager'; return img.decode().catch(() => undefined); })); });
+    expect(await page.evaluate(() => [...document.images].filter((img) => !img.naturalWidth).map((img) => img.src))).toEqual([]);
     await page.screenshot({ path: `${CAPTURES}/12-chapitre-semer.png`, fullPage: true });
   });
 });

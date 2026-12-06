@@ -50,7 +50,7 @@
         "fr": "C'est le terreau qui compte"
       },
       "text": {
-        "fr": "La graine réagit à la température du terreau, pas à celle de la pièce. Dans un tableau américain, le piment lève entre 16 et 35 °C environ."
+        "fr": "La graine réagit à la température du terreau, pas à celle de la pièce. Le piment lève en général entre 16 et 35 °C environ, mais les chinense ont une plage plus étroite."
       },
       "details": {
         "text": {
@@ -94,7 +94,7 @@
         "fr": "Trop frais, presque rien ne sort"
       },
       "text": {
-        "fr": "À 10 °C, des essais n'ont vu aucune ou presque aucune graine lever. Vers 15 °C, elle lève, mais très lentement."
+        "fr": "À 10 °C, des essais n'ont vu aucune ou presque aucune graine lever. Vers 15 °C, une graine de poivron lève très lentement, et un chinense pas du tout."
       },
       "block": {
         "kind": "doDont",
@@ -151,7 +151,7 @@
         "fr": "Le plus vite, au chaud"
       },
       "text": {
-        "fr": "Entre 25 et 30 °C, la graine de poivron lève en environ 8 jours. Les chiffres viennent du poivron."
+        "fr": "Entre 25 et 30 °C, la graine de poivron lève en 8 jours environ, au mieux. Pour un chinense, reste vers 24 à 27 °C."
       },
       "details": {
         "text": {
@@ -176,10 +176,15 @@
         ]
       },
       "block": {
-        "kind": "callout",
-        "text": {
-          "fr": "Les autres durées sont dans « Combien de temps pour germer ? »."
-        }
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Le poivron et la plupart des piments forts sont de la même espèce, annuum."
+          },
+          {
+            "fr": "Les autres durées sont dans « Combien de temps pour germer ? »."
+          }
+        ]
       }
     },
     {
@@ -196,13 +201,16 @@
         "fr": "Trop chaud, ça n'aide plus"
       },
       "text": {
-        "fr": "À 35 °C, une graine de poivron ne lève pas plus vite qu'à 30 °C. À 40 °C, un tableau américain donne peu ou pas de levée."
+        "fr": "À 35 °C, une graine de poivron ne lève pas plus vite qu'à 30 °C. À 40 °C, presque rien ne lève."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Si le terreau dépasse 30 °C, débranche le tapis, avec un adulte."
+            "fr": "Par prudence, si le terreau dépasse 30 °C, débranche le tapis avec un adulte."
+          },
+          {
+            "fr": "Regarde plus tard : s'il a refroidi sous 25 °C, il faut peut-être le rebrancher."
           }
         ],
         "dont": [
@@ -213,7 +221,7 @@
       },
       "details": {
         "text": {
-          "fr": "INRAE : 8 jours à 30 °C, 9 jours à 35 °C. Oregon State : maximum 95 °F, soit 35 °C, et peu ou pas de levée à 104 °F, soit 40 °C. Utah State : un tapis chauffant doit avoir un thermostat pour que le contenant ne devienne pas trop chaud, et un plateau couvert ne se place pas en plein soleil, à cause de l'effet de serre. Le seuil de 30 °C pour débrancher le tapis est une prudence de la page : au-delà, les mesures lues ne montrent aucun gain. Écart avec le Minnesota : son tapis vise 27 à 32 °C, ce qui dépasse le meilleur des chinense de l'écran suivant, de 24 à 27 °C."
+          "fr": "INRAE : 8 jours à 30 °C, 9 jours à 35 °C. Oregon State : maximum 95 °F, soit 35 °C, et peu ou pas de levée à 104 °F, soit 40 °C. Utah State : un tapis chauffant doit avoir un thermostat pour que le contenant ne devienne pas trop chaud, et un plateau couvert ne se place pas en plein soleil, à cause de l'effet de serre. Le seuil de 30 °C pour débrancher le tapis et le seuil de 25 °C pour le rebrancher sont des prudences de la page. Pour le poivron, aucun gain au-delà de 30 °C. Pour les chinense, Gökpınar mesure déjà moins de germination à 30 °C (62 % en moyenne) qu'à 27 °C (86 %), donc 30 °C reste une limite sûre pour les deux. Écart avec le Minnesota : son tapis vise 27 à 32 °C, ce qui dépasse le meilleur des chinense de l'écran suivant, de 24 à 27 °C."
         },
         "sources": [
           {
@@ -246,25 +254,31 @@
         "fr": "Les chinense, comme l'habanero"
       },
       "text": {
-        "fr": "Dans un essai sur dix piments chinense, la levée était la meilleure à 24 et 27 °C, et nulle à 39 °C. Ils peuvent mettre jusqu'à cinq semaines."
+        "fr": "Dans un essai sur dix piments chinense, les graines germaient le mieux à 24 et 27 °C, et pas à 39 °C. Ils peuvent mettre jusqu'à cinq semaines à lever."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Dans l'essai, rien n'a levé de 9 à 15 °C, et la levée baissait vers 33 et 36 °C."
+            "fr": "Sur papier humide, rien n'a germé de 9 à 15 °C. À 30 °C, la germination baissait déjà."
+          },
+          {
+            "fr": "À 30 °C, ces graines ont moins germé qu'à 27 °C, et bien moins à 33 et 36 °C."
           },
           {
             "fr": "Un autre essai, sur un seul chinense de Bolivie : à 30 °C constants, la graine ne germait pas."
           },
           {
-            "fr": "Un passage de 24 heures à 15 °C, ou de la lumière, l'a fait germer. Ce n'est pas une règle pour tous les piments."
+            "fr": "Un passage de 24 heures à 15 °C l'a fait germer, et la lumière a fait germer environ la moitié des graines."
+          },
+          {
+            "fr": "Ce n'est pas une règle pour tous les piments."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Gökpınar, Balkaya et Şahin 2021 (texte entier lu, journal turc) : dix accessions de C. chinense de banque de graines, graines posées entre des papiers filtres en boîtes de Petri, onze températures constantes de 9 à 39 °C, comptage à 7 et à 14 jours. Aucune germination de 9 à 15 °C, meilleur taux à 24 et 27 °C, baisse à 33 et 36 °C, aucune à 39 °C. C'est une mesure sur papier à température constante, pas dans un terreau, et elle ne dit pas que le chinense préfère le frais : l'optimum de l'annuum vient d'autres essais. Chile Pepper Institute : jusqu'à 5 semaines pour certains chinense. Sato, Yazawa et Namiki 1984 (résumé seul) : une accession bolivienne, graines trempées, aucune germination à 30 °C constants, germination rapide après 24 heures à 15 °C sept jours après le début du trempage, environ la moitié des graines sous lumière à 30 °C, d'où la mention « graine sensible à la lumière ». Un seul piment : l'inverse du Chile Pepper Institute, pour qui la graine n'a pas besoin de lumière. Refroidir ses graines n'est pas conseillé ici : aucun essai à la maison."
+          "fr": "Gökpınar, Balkaya et Şahin 2021 (texte entier lu, journal turc) : dix accessions de C. chinense de banque de graines, graines posées entre des papiers filtres en boîtes de Petri, onze températures constantes de 9 à 39 °C, comptage à 7 et à 14 jours, la germination étant la sortie de la radicule. Moyennes sur dix accessions : 86 % à 27 °C, 77 % à 24 °C, 62 % à 30 °C, 32 % à 33 °C, 14 % à 36 °C, rien de 9 à 18 °C ni à 39 °C, avec de fortes différences d'une accession à l'autre. Aucune germination de 9 à 15 °C, meilleur taux à 24 et 27 °C, baisse à 33 et 36 °C, aucune à 39 °C. C'est une mesure sur papier à température constante, pas dans un terreau, et elle ne dit pas que le chinense préfère le frais : l'optimum de l'annuum vient d'autres essais. Chile Pepper Institute : jusqu'à 5 semaines pour certains chinense. Sato, Yazawa et Namiki 1984 (résumé seul) : une accession bolivienne, graines trempées, aucune germination à 30 °C constants, germination rapide après 24 heures à 15 °C sept jours après le début du trempage, environ la moitié des graines sous lumière à 30 °C, d'où la mention « graine sensible à la lumière ». Un seul piment : l'inverse du Chile Pepper Institute, pour qui la graine n'a pas besoin de lumière. Refroidir ses graines n'est pas conseillé ici : aucun essai à la maison."
         },
         "sources": [
           {
@@ -292,7 +306,7 @@
         "fr": "Les autres espèces"
       },
       "text": {
-        "fr": "Pour d'autres espèces de piment, comme le baccatum, le frutescens et le rocoto, on ne connaît pas d'essai de température. On dit 25 à 30 °C pour les piments en général."
+        "fr": "Pour d'autres espèces de piment, comme le baccatum (l'aji), le frutescens (le tabasco) et le rocoto, on ne connaît pas d'essai de température. On dit 25 à 30 °C pour les piments en général."
       },
       "block": {
         "kind": "doDont",
@@ -332,7 +346,7 @@
         "fr": "Mesure dans le terreau"
       },
       "text": {
-        "fr": "Pose un thermomètre dans le terreau, pas dans l'air de la pièce. Un tapis chauffant avec thermostat garde la chaleur sous contrôle."
+        "fr": "Par prudence, pose un thermomètre dans le terreau, pas dans l'air de la pièce. Un tapis chauffant avec thermostat garde la chaleur sous contrôle."
       },
       "block": {
         "kind": "doDont",
