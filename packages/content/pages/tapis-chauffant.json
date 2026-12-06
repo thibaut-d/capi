@@ -1,0 +1,306 @@
+{
+  "id": "tapis-chauffant",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Tapis chauffant"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert un tapis chauffant, le brancher sans danger et savoir quand l'enlever."
+  },
+  "brief": {
+    "fr": "Tapis chauffant de semis, objet seulement, sans marque ni prix. Rôle et caractère facultatif (USU : utile si la pièce est fraîche, UMaine : à défaut, un endroit chaud, UMN : fond chaud, plantules plus tôt, aide contre la fonte des semis), chaleur (UMaine et USU : environ 70 °F, UMN : 80 à 90 °F, la page renvoie à Température de germination pour le piment), thermostat (USU : pour que les godets ne chauffent pas trop, vérifier chaque jour que tapis et thermostat marchent, thermomètre de cuisine dans le terreau), pas d'autre appareil chauffant (UMaine), pas sur la minuterie de la lampe (UMN), sécurité eau et courant (Electrical Safety First : débrancher avant de nettoyer ou de régler, prudences de la page pour le pot qui fuit), quand l'enlever (UMaine : à la moitié des graines levées, UMN : puis terreau vers 70 °F, fond chaud contre la fonte des semis), sans tapis (UMaine : éviter le plein soleil). Cohérent avec Température de germination, Que faire juste après la levée, Les premières semaines. Aucune température maximale de sécurité d'un tapis lue. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot Matériel de départ (2026-12-07)."
+  },
+  "body": [],
+  "related": [
+    "temperature-de-germination",
+    "le-germoir-ideal",
+    "que-faire-juste-apres-la-levee",
+    "cultiver-sous-mini-serre",
+    "securite-electrique-et-eau",
+    "minuterie-et-programmateur",
+    "thermo-hygrometre",
+    "semer-une-graine-de-piment",
+    "les-premieres-semaines",
+    "le-kit-de-depart"
+  ],
+  "tags": [
+    "tapis chauffant",
+    "germination",
+    "chaleur",
+    "thermostat",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "heat",
+      "title": {
+        "fr": "À quoi sert un tapis ?"
+      },
+      "text": {
+        "fr": "Un tapis chauffant se pose sous le plateau de semis pour garder le terreau au chaud. Il est facultatif : un coin chaud peut suffire."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State University : pour les graines qui veulent plus de chaleur, comme les tomates et les poivrons, un tapis bon marché peut aider quand on fait germer dans une pièce fraîche ou qui refroidit la nuit. Université du Maine : des tapis de semis réchauffent le terreau, et à défaut on cherche un endroit chaud de la maison. Université du Minnesota : une chaleur constante par en dessous peut être très utile, les graines de la plupart des plantes semées à l'intérieur lèvent plus tôt et font des racines plus saines dans un terreau chaud. Ces sources parlent des légumes et citent la tomate et le poivron : aucune n'a testé un tapis sur un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III: Germination (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 2751, Starting seeds at home (mis à jour en 2021)",
+            "url": "https://extension.umaine.edu/publications/2751e/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quelle-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quelle chaleur dans le terreau ?"
+      },
+      "text": {
+        "fr": "Les conseils ne donnent pas la même chaleur. Pour le piment, vise 25 à 30 °C dans le terreau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une fiche : environ 21 °C (70 °F)"
+          },
+          {
+            "fr": "Une autre : 27 à 32 °C (80 à 90 °F)"
+          },
+          {
+            "fr": "Pour le piment : voir « Température de germination »"
+          },
+          {
+            "fr": "Par prudence, au-dessus de 30 °C : débranche avec un adulte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maine : les tapis de semis bon marché réchauffent le terreau jusque vers 70 °F (environ 21 °C), et le même document donne 65 à 85 °F comme chaleur optimale du sol pour le poivron. Utah State University : 70 °F est une température acceptable pour les cultures de saison fraîche ou chaude, et un tapis aide si la pièce est plus fraîche. Université du Minnesota : un tapis garde le plateau à 80-90 °F (27 à 32 °C) jusqu'à la levée, puis 70 °F au sol est dit idéal. La page « Température de germination » donne les chiffres propres au piment et aux chinense. Au-dessus de 30 °C, débrancher est la prudence de cette page, la même que dans « Température de germination ». Aucune source lue ne donne la température qu'atteint un tapis, ni une température maximale de sécurité."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 2751, Starting seeds at home (mis à jour en 2021)",
+            "url": "https://extension.umaine.edu/publications/2751e/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avec-thermostat",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Avec ou sans thermostat ?"
+      },
+      "text": {
+        "fr": "Un thermostat coupe le tapis quand il fait assez chaud, pour que les godets ne chauffent pas trop. Sans thermostat, regarde la chaleur du terreau chaque jour."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mesure la chaleur dans le terreau avec un thermomètre de cuisine."
+          },
+          {
+            "fr": "Regarde chaque jour que le tapis et le thermostat marchent."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'utilise pas une couverture ou un coussin chauffant fait pour autre chose."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State University : coupler le tapis avec un thermostat pour réguler la température et éviter que les contenants chauffent trop, et mesurer la chaleur du terreau avec un thermomètre de cuisine bon marché. Le même document demande de regarder les graines au moins une fois par jour, y compris pour voir si le tapis ou le thermostat ne marche pas. Université du Maine : ne pas utiliser d'autres appareils chauffants qui ne sont pas faits pour cet usage, comme une couverture électrique ou un coussin chauffant. Les figures de Utah State appellent « coussin chauffant » le tapis de semis lui-même : la consigne du Maine vise les coussins faits pour le corps. Regarder la chaleur chaque jour sans thermostat est la prudence de la page, car aucune source lue ne dit à quelle température monte un tapis sans réglage."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors III: Germination (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination.php",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 2751, Starting seeds at home (mis à jour en 2021)",
+            "url": "https://extension.umaine.edu/publications/2751e/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": {
+        "fr": "Eau et courant : sécurité"
+      },
+      "text": {
+        "fr": "Un tapis chauffant est un appareil électrique : garde-le loin de l'eau et ne le pose pas sous un pot qui fuit. Un adulte le branche."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte le branche sur une prise du mur protégée par un différentiel."
+          },
+          {
+            "fr": "Débranche-le avant de toucher l'eau ou de le déplacer."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne le touche pas les mains mouillées."
+          },
+          {
+            "fr": "N'utilise pas un tapis ou un câble abîmé : préviens un adulte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First (matériel électrique de jardin) : éteindre et débrancher le matériel avant de le nettoyer, de le régler ou de le vérifier, et le protéger par un différentiel. Aucune source lue ne parle de tapis de semis. Le pot qui fuit, les mains mouillées, le déplacement et le tapis abîmé sont des prudences de bon sens, reprises de « Sécurité électrique et eau », qui cite l'ESFI et l'Université du Maine pour les mains mouillées et les cordons chauds ou abîmés."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-sur-la-minuterie",
+      "icon": "timer",
+      "title": {
+        "fr": "Pas sur la minuterie"
+      },
+      "text": {
+        "fr": "Ne branche pas le tapis sur la minuterie de la lampe. Branche-le à part, sur une prise protégée du mur."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : si l'on utilise une minuterie pour les lampes au-dessus des plantules, ne pas y brancher les tapis chauffants. La source ne donne pas la raison. Voir « Minuterie et programmateur » et « Le germoir idéal », qui répètent la même consigne."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-l-enlever",
+      "icon": "clock",
+      "title": {
+        "fr": "Quand l'enlever ?"
+      },
+      "text": {
+        "fr": "Les conseils varient : certains l'enlèvent quand la moitié des graines ont levé, d'autres baissent la chaleur après la levée. Regarde ton terreau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une fiche : retirer le tapis quand la moitié des graines ont levé"
+          },
+          {
+            "fr": "Une autre : chauffer jusqu'à la levée, puis un terreau vers 21 °C"
+          },
+          {
+            "fr": "Un fond chaud peut aider contre la fonte des semis, quand un plant pourrit au pied"
+          },
+          {
+            "fr": "Voir aussi « Que faire juste après la levée ? »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maine : le tapis n'est utile que jusqu'au début de la germination, et dès qu'environ 50 % des graines sortent, retirer le plateau de la chaleur, enlever le couvercle et le mettre sous la lumière. Université du Minnesota : un tapis garde le plateau chaud jusqu'à la levée, puis un sol à 70 °F (environ 21 °C) est dit idéal, et une chaleur par en dessous peut aider à prévenir la fonte des semis. Les deux conseils ne se contredisent pas tout à fait, mais ils ne disent pas la même chose, et aucune source lue ne les départage pour un piment. La page « Que faire juste après la levée ? » donne le même désaccord pour la chaleur, et « Les premières semaines » conseille un peu moins de chaleur après la levée."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 2751, Starting seeds at home (mis à jour en 2021)",
+            "url": "https://extension.umaine.edu/publications/2751e/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-tapis",
+      "icon": "sun",
+      "title": {
+        "fr": "Et sans tapis ?"
+      },
+      "text": {
+        "fr": "Un coin chaud de la maison peut suffire. Évite le plein soleil derrière une vitre : le terreau peut trop chauffer."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Maine : à défaut de tapis, chercher un endroit chaud de la maison et éviter la lumière directe du soleil, car le sol pourrait devenir trop chaud et tuer les graines. Le texte cite le dessus d'un réfrigérateur ou la proximité d'un poêle à bois : la page ne reprend pas le poêle, qui chauffe fort. Université du Maryland : le dessus d'un réfrigérateur est aussi un endroit chaud pour hâter la germination. Université du Minnesota : le rebord d'une fenêtre peut être l'endroit le plus froid de la maison la nuit et le plus chaud le jour. Voir « Température de germination » pour mesurer la chaleur dans le terreau."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, Bulletin 2751, Starting seeds at home (mis à jour en 2021)",
+            "url": "https://extension.umaine.edu/publications/2751e/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting vegetable seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

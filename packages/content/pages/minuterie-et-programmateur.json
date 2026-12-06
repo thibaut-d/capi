@@ -1,0 +1,285 @@
+{
+  "id": "minuterie-et-programmateur",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Minuterie et programmateur"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert une minuterie, lire ses watts et la brancher sans danger."
+  },
+  "brief": {
+    "fr": "Minuterie de lampe, objet seulement, sans marque ni prix. Rôle (USU : confort, UMN : fait partie du montage, UMD : minuterie de prise 14 à 16 h, Wikipédia : interrupteur à minuterie cyclique 24 h ou 7 jours), types (Wikipédia : mécanique ou électromécanique, électronique sans pièce mobile, aucune comparaison de précision lue), watts (ESFI, rallonge assortie à la puissance de l'appareil, appliqué à la minuterie par prudence), branchement (USask : mur d'abord, texte de vendeur grade C, ESFI : ne pas chaîner), forçage et remplacement (USask), tapis chauffant jamais sur la minuterie de la lampe (UMN), câble chaud ou abîmé (ESFI). Les heures d'éclairage ne sont pas répétées : renvoi à Durée d'éclairage. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot Matériel de départ (2026-12-07). Copies de lecture dans tmp/mt/ et tmp/installer/ et tmp/bv/."
+  },
+  "body": [],
+  "related": [
+    "duree-d-eclairage",
+    "securite-electrique-et-eau",
+    "cultiver-sous-led",
+    "choisir-une-led-horticole",
+    "tapis-chauffant",
+    "le-kit-de-depart",
+    "les-premieres-semaines",
+    "cultiver-en-tente"
+  ],
+  "tags": [
+    "minuterie",
+    "programmateur",
+    "lampe",
+    "watts",
+    "prise",
+    "sécurité"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "timer",
+      "title": {
+        "fr": "Une minuterie, pour quoi faire ?"
+      },
+      "text": {
+        "fr": "Une minuterie, ou programmateur, allume et éteint la lampe aux mêmes heures chaque jour. C'est un confort : tu peux aussi le faire à la main."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State University (semis de légumes) : une minuterie bon marché apporte du confort. Université du Minnesota : une minuterie simple peut faire partie du montage pour que les lampes s'éteignent et s'allument seules. Université du Maryland : lampes allumées 14 à 16 heures par jour avec une minuterie de prise. Wikipédia (interrupteur à minuterie) : un tel appareil allume ou éteint à des heures réglées, et un modèle cyclique répète une période de 24 heures ou de 7 jours. Ces sources parlent de semis et de légumes, et aucune ne dit qu'une minuterie est indispensable. « Programmateur » est, ici, un autre mot courant pour le même appareil, choix de la page. Faire le geste à la main suppose de ne pas oublier : pour les heures et la nuit, voir « Durée d'éclairage »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting vegetable seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia (en), Time switch",
+            "url": "https://en.wikipedia.org/wiki/Time_switch",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-modeles",
+      "icon": "timer",
+      "title": {
+        "fr": "Mécanique ou numérique ?"
+      },
+      "text": {
+        "fr": "Une minuterie mécanique garde l'heure avec un petit moteur qui tourne. Une minuterie numérique compte avec un circuit électronique, sans pièce qui bouge."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mécanique : un cadran de 24 heures qui tourne"
+          },
+          {
+            "fr": "Numérique : un petit circuit électronique"
+          },
+          {
+            "fr": "Les deux répètent les mêmes heures, chaque jour ou chaque semaine"
+          },
+          {
+            "fr": "On ne connaît pas de comparaison de précision entre les deux"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (time switch) : le mécanisme peut être mécanique (horlogerie, rare aujourd'hui), électromécanique (un petit moteur à engrenages qui tourne lentement et actionne des contacts) ou électronique, avec un circuit à semi-conducteurs et sans pièce mobile. La page dit « mécanique » pour ce qui est électromécanique, et « numérique » pour l'électronique. Une photo de l'article montre un modèle à prise avec un cadran cyclique de 24 heures. Une autre photo montre un modèle numérique avec une pile qui garde l'heure sans courant. Aucune source lue ne compare la précision ou la fiabilité des deux types pour une lampe de culture : la page ne conseille donc ni l'un ni l'autre."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Time switch",
+            "url": "https://en.wikipedia.org/wiki/Time_switch",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-watts",
+      "icon": "shield",
+      "title": {
+        "fr": "Les watts à lire"
+      },
+      "text": {
+        "fr": "Les watts disent le courant qu'un appareil prend. Ceux de la lampe ne doivent pas dépasser ceux que la minuterie accepte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lis les watts de la minuterie sur son étiquette."
+          },
+          {
+            "fr": "Lis les watts de la lampe sur la sienne."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne branche pas sur la minuterie plus de watts qu'elle n'en accepte."
+          },
+          {
+            "fr": "Ne branche pas trop d'appareils sur une seule minuterie."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "ESFI (organisation américaine de sécurité électrique, page sur les rallonges) : l'appareil porte une puissance en watts sur son étiquette, il faut l'assortir à la rallonge et ne jamais prendre un cordon de puissance plus faible. ESFI conseille aussi de ne pas utiliser une rallonge pour plus d'un appareil. Aucune source lue ne parle de minuterie de lampe de culture : appliquer ces règles à une minuterie est une prudence de bon sens, comme dans « Sécurité électrique et eau ». La page ne donne aucun nombre de watts, parce que chaque minuterie a le sien sur son étiquette. Sur la notion de watts d'une lampe, voir « Choisir une LED horticole »."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety Foundation International, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-prise",
+      "icon": "shield",
+      "title": {
+        "fr": "Où brancher la minuterie"
+      },
+      "text": {
+        "fr": "Un adulte branche la minuterie sur une prise protégée du mur, loin de l'eau. Un différentiel coupe le courant si le courant passe là où il ne doit pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Branche la minuterie au mur, puis la lampe sur la minuterie."
+          },
+          {
+            "fr": "Garde la minuterie au sec, loin de l'eau d'arrosage."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne chaîne pas les minuteries ou les multiprises l'une derrière l'autre."
+          },
+          {
+            "fr": "Ne touche pas la minuterie les mains mouillées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université de la Saskatchewan (page de jardinage d'intérieur reprenant un texte de vendeur) : brancher la minuterie au mur d'abord, puis la multiprise, puis le matériel. ESFI : les multiprises se branchent directement sur une prise murale et ne se chaînent pas. Garder la minuterie loin de l'eau et ne pas la toucher les mains mouillées sont des prudences de la page, reprises de « Sécurité électrique et eau », qui explique le différentiel et ses sources. Aucune source lue ne parle de minuterie de lampe près d'une culture arrosée."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety Foundation International, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-premier-soir",
+      "icon": "timer",
+      "title": {
+        "fr": "Règle-la, puis vérifie"
+      },
+      "text": {
+        "fr": "Règle les heures d'allumage et d'extinction : voir « Durée d'éclairage ». Le premier soir, regarde que la lampe s'éteint bien."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Après une coupure de courant : vérifie l'heure de la minuterie"
+          },
+          {
+            "fr": "Lampe qui ne suit pas le programme : regarde l'interrupteur de forçage, qui force l'allumage ou l'arrêt"
+          },
+          {
+            "fr": "Toujours rien après avoir lu la notice : un adulte la remplace"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université de la Saskatchewan : suivre la notice de la minuterie, vérifier l'interrupteur de forçage (override), remplacer une minuterie qui ne marche pas après avoir suivi la notice. Vérifier l'heure après une coupure de courant est une prudence de la page : une photo de Wikipédia montre un modèle numérique avec une pile pour garder l'heure, ce qui laisse penser que l'heure peut se perdre sans elle. Les heures d'éclairage ne sont pas répétées ici, parce que les sources en donnent plusieurs et que « Durée d'éclairage » les compare."
+        },
+        "sources": [
+          {
+            "label": "University of Saskatchewan, Gardening at USask, Lights for indoor growing (2023)",
+            "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php",
+            "grade": "C"
+          },
+          {
+            "label": "Wikipédia (en), Time switch",
+            "url": "https://en.wikipedia.org/wiki/Time_switch",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-tapis",
+      "icon": "heat",
+      "title": {
+        "fr": "Pas le tapis chauffant"
+      },
+      "text": {
+        "fr": "Ne branche pas un tapis chauffant sur la minuterie de la lampe. Pour lui, lis « Tapis chauffant »."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : si une minuterie commande les lampes au-dessus des plantules, ne pas y brancher les tapis chauffants. La source ne donne pas la raison. Le plus simple est de suivre la consigne telle quelle : le tapis se branche à part, sur une prise protégée du mur."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-chauffe",
+      "icon": "shield",
+      "title": {
+        "fr": "Si elle chauffe ou est abîmée"
+      },
+      "text": {
+        "fr": "Une minuterie, une rallonge ou un câble qui chauffe ou qui est abîmé : préviens un adulte et n'y touche plus. Un adulte la remplace."
+      },
+      "details": {
+        "text": {
+          "fr": "ESFI : ne jamais utiliser un cordon qui paraît chaud ou qui est abîmé, car toucher un seul brin dénudé peut donner un choc ou une brûlure. La source parle de cordons : l'étendre à une minuterie est une prudence de bon sens. Pour appeler un électricien, voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety Foundation International, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

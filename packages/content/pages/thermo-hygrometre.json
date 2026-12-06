@@ -1,0 +1,266 @@
+{
+  "id": "thermo-hygrometre",
+  "domain": "25-materiel-et-equipement",
+  "title": {
+    "fr": "Thermo-hygromètre"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras où poser un thermo-hygromètre, lire ses chiffres et ce qu'il ne mesure pas."
+  },
+  "brief": {
+    "fr": "Thermo-hygromètre, objet seulement, sans marque ni prix. Rôle (Wikipédia : un hygromètre mesure l'humidité), placement (RHS : thermomètre au milieu, près des plantes, car le cadran du thermostat près du chauffage se trompe de quelques degrés, blog de vendeur grade D : à hauteur des plants, à l'ombre), fiabilité (Wikipédia, hygromètre : modèle à aiguille bon marché 10 points ou plus, capteur capacitif ±2 réglé, deux à trois fois pire sinon), mini et maxi (RHS : thermomètre mini-maxi pour une mesure juste, Wikipédia, thermomètre de Six : température actuelle, plus haute et plus basse depuis la remise à zéro, D : pas d'heure du jour), terreau (UMN : jusqu'à 5 °F plus frais que l'air, USU : thermomètre de cuisine). Aucun pourcentage d'humidité idéal pour un piment en pot : renvoi à Humidité de l'air. Température de nuit : renvoi à Température minimale. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du lot Matériel de départ (2026-12-07). Copies de lecture dans tmp/mt/."
+  },
+  "body": [],
+  "related": [
+    "humidite-de-l-air",
+    "temperature-minimale",
+    "temperature-ideale-du-piment",
+    "temperature-de-germination",
+    "le-germoir-ideal",
+    "cultiver-en-tente",
+    "cultiver-sous-led",
+    "cultiver-sous-mini-serre",
+    "tapis-chauffant",
+    "le-kit-de-depart"
+  ],
+  "tags": [
+    "thermomètre",
+    "hygromètre",
+    "humidité",
+    "température",
+    "mini-maxi"
+  ],
+  "screens": [
+    {
+      "id": "a-quoi-ca-sert",
+      "icon": "thermometer",
+      "title": {
+        "fr": "À quoi sert un thermo-hygromètre ?"
+      },
+      "text": {
+        "fr": "Un thermo-hygromètre mesure la température de l'air et son humidité, en pourcentage. Il n'est pas indispensable pour un premier piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (hygromètre) : un hygromètre mesure l'humidité de l'air, souvent à partir d'une autre grandeur comme la température de condensation, ou un changement électrique de capacité ou de résistance. « Thermo-hygromètre » désigne ici l'appareil qui donne les deux mesures. Que l'appareil ne soit pas indispensable pour un premier piment est un choix de la page : aucune fiche de semis lue (Utah State, Minnesota, Maryland) ne le met dans la liste du matériel, mais elles ne disent pas non plus qu'on peut s'en passer. Voir « Le kit de départ »."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Hygrometer",
+            "url": "https://en.wikipedia.org/wiki/Hygrometer",
+            "grade": "C"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-le-poser",
+      "icon": "pin",
+      "title": {
+        "fr": "Où le poser ?"
+      },
+      "text": {
+        "fr": "Pose-le au milieu de tes plants, à leur hauteur, pour lire l'air autour d'eux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde-le toujours au même endroit, pour comparer d'un jour à l'autre."
+          },
+          {
+            "fr": "Si un thermomètre en verre se casse, n'y touche pas : préviens un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas contre une lampe, un chauffage ou une fenêtre en plein soleil : il lirait trop chaud."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Royal Horticultural Society (serre) : pour mesurer la température que les plantes vivent, placer le thermomètre au milieu de la serre, près de l'endroit où se trouvent la plupart des plantes. Les cadrans de thermostat près d'un chauffage peuvent se tromper de quelques degrés. Un blog de vendeur de serres (grade D) conseille de le mettre parmi les plantes, hors du soleil direct et loin de tout chauffage, et non près de la porte. Un autre vendeur de serres, qui dit citer la RHS, dit à la hauteur des plantes, au centre. Ces conseils sont écrits pour une serre : l'appliquer à une étagère, une tente ou un rebord est une prudence de la page. « Toujours au même endroit » et la consigne sur le verre cassé sont aussi des prudences de la page, non tirées d'une source."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouses: heating efficiently",
+            "url": "https://www.rhs.org.uk/garden-features/heating-greenhouses-efficiently",
+            "grade": "B"
+          },
+          {
+            "label": "Grow Under Glass, Using min-max thermometers for greenhouse monitoring (blog de vendeur)",
+            "url": "https://growunderglass.co.uk/blog/using-min-max-thermometers-greenhouse-monitoring/",
+            "grade": "D"
+          },
+          {
+            "label": "Halls Greenhouses, How to control greenhouse temperature (vendeur de serres)",
+            "url": "https://hallsgreenhouses.com/uk/inspiration/control-greenhouse-temperature",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-repere",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un repère, pas une mesure exacte"
+      },
+      "text": {
+        "fr": "Un petit hygromètre peut se tromper de plusieurs points de pourcentage. Lis son chiffre comme un repère, pas comme une mesure exacte."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Modèle à aiguille bon marché : 10 points d'écart ou plus"
+          },
+          {
+            "fr": "Modèle électronique réglé : environ 2 points d'écart"
+          },
+          {
+            "fr": "Modèle électronique non réglé : deux à trois fois plus"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (hygromètre) : le modèle à spirale de papier et de métal, qui donne une indication sur un cadran, se trouve surtout dans les appareils bon marché et sa précision est limitée, avec des écarts de 10 % ou plus. Un capteur capacitif, une fois réglé, est précis à ±2 % d'humidité relative entre 5 et 95 %, et non réglé l'écart est deux à trois fois pire. Ces chiffres sont ceux de la technique en général : aucun modèle de jardinage n'a été testé. L'écart se compte en points de pourcentage (par exemple 55 % lu pour 65 % réels)."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Hygrometer",
+            "url": "https://en.wikipedia.org/wiki/Hygrometer",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mini-et-maxi",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Lire le mini et le maxi"
+      },
+      "text": {
+        "fr": "Certains modèles gardent la température la plus basse (mini) et la plus haute (maxi) depuis la dernière remise à zéro. Lis-les, puis remets-les à zéro."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Mini : le plus bas, utile pour la nuit"
+          },
+          {
+            "fr": "Maxi : le plus haut, utile quand la lampe ou le soleil chauffe"
+          },
+          {
+            "fr": "Il ne dit pas à quelle heure il a fait ce froid ou ce chaud"
+          },
+          {
+            "fr": "Nuit sous 12 °C : voir « Température minimale »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Royal Horticultural Society : un thermomètre mini-maxi donne une mesure juste, parce que le cadran d'un thermostat, près du chauffage, se trompe de quelques degrés. Wikipédia (thermomètre de Six) : le thermomètre indique la température actuelle ainsi que la plus haute et la plus basse depuis la dernière remise à zéro, qui se fait avec un bouton ou un petit aimant sur les modèles à liquide. Un blog de vendeur de serres (grade D) précise que les deux repères n'ont pas d'heure et qu'ils couvrent seulement le temps écoulé depuis la dernière remise à zéro. « Utile pour la nuit » et « utile quand le soleil chauffe » sont des déductions de la page. Le détail des seuils de nuit est dans « Température minimale »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouses: heating efficiently",
+            "url": "https://www.rhs.org.uk/garden-features/heating-greenhouses-efficiently",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia (en), Six's thermometer",
+            "url": "https://en.wikipedia.org/wiki/Six%27s_thermometer",
+            "grade": "C"
+          },
+          {
+            "label": "Grow Under Glass, Using min-max thermometers for greenhouse monitoring (blog de vendeur)",
+            "url": "https://growunderglass.co.uk/blog/using-min-max-thermometers-greenhouse-monitoring/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-air-et-le-terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "L'air n'est pas le terreau"
+      },
+      "text": {
+        "fr": "Un thermo-hygromètre lit l'air, pas le terreau. Dans un godet, le terreau peut être plus frais que l'air, jusqu'à 3 °C."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Pour des graines, pique un thermomètre de cuisine dans le terreau"
+          },
+          {
+            "fr": "Les chiffres du piment sont dans « Température de germination »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Minnesota : la température du terreau dans des contenants d'intérieur peut être jusqu'à 5 °F (environ 3 °C) plus basse que celle de l'air. Utah State University : mesurer la température du terreau avec un thermomètre de cuisine bon marché. Les sources parlent de semis de légumes en général : le nombre exact change selon le godet et la pièce. Pour un thermomètre qui touche le terreau, essuie-le entre deux godets : prudence de la page, voir « Hygiène du matériel »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire-des-chiffres",
+      "icon": "check",
+      "title": {
+        "fr": "Que faire des chiffres ?"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, aucun pourcentage d'humidité idéal n'est connu : voir « Humidité de l'air ». Regarde surtout la température de nuit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jour chaud, sec et venteux : touche le terreau, voir « Humidité de l'air »"
+          },
+          {
+            "fr": "Buée sous un couvercle : soulève-le, voir « Cultiver sous mini-serre »"
+          },
+          {
+            "fr": "Humidité sous une tente : voir « Cultiver en tente »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "« Humidité de l'air » dit qu'aucun pourcentage idéal n'est connu pour un piment en pot chez soi, et que l'air très humide ou très sec peut gêner. « Température minimale » donne les repères de nuit. Les repères en pourcentage cités pour les serres dans « Cultiver en tente » ne sont pas repris ici : ils viennent de serres, pas de pots à la maison."
+        },
+        "sources": []
+      }
+    }
+  ]
+}
