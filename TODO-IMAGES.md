@@ -2255,3 +2255,35 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière douce de pièce. Une étagère métallique solide à deux niveaux, une lampe de culture suspendue à des chaînes au-dessus de chaque niveau, de jeunes plants de piment en pots sur des bacs, des câbles rangés loin de l'eau. Aucun texte, aucune marque, aucune main
+
+## Audit de compréhension des guides — 2026-12-06
+
+Périmètre : inventaire des pages publiées, relecture des 23 entrées de « Mon plant a un problème » et des fiches de comparaison ou de geste. La capture mobile montre une vignette pour chacun des 23 symptômes et une image pour chacun des cinq groupes. L’inventaire par écran a été recoupé avec les images indirectes des fiches, notamment les cinq photos du comparateur de larves et de moucherons.
+
+Les propositions ci-dessous concernent les écrans où le lecteur doit distinguer deux observations qui changent son geste, reconnaître un détail difficile à voir ou comprendre comment installer quelque chose. Pour les symptômes, chercher d’abord des photos libres et documentées. Garder la provenance lisible pour chaque photo d’une comparaison. Vérifier que le détail utile reste visible à 390 px.
+
+### Mon plant a un problème
+
+| Écran | Proposition | Traitement |
+| --- | --- | --- |
+| Taches sur les feuilles · `regarde-les-taches` | Mettre côte à côte une zone blanchie par le soleil, une feuille finement ponctuée par des acariens et des taches brunes rondes. Le lecteur compare l’aspect, puis vérifie les autres indices. Le texte garde son incertitude sur les causes qui se ressemblent. | Réemployer la [feuille brûlée](packages/content/images/guide/trop-de-lumiere/feuille-brulee.webp) et la [feuille tachée](packages/content/images/guide/plant-doctor/taches-sur-les-feuilles/taches-bacteriennes.webp). Chercher une photo où les ponctuations dues aux acariens sont nettes. |
+| Feuilles molles qui tombent · `ou-et-quand` | Deux plants également affaissés, avec le terreau bien visible. Le lecteur voit pourquoi il faut toucher la terre avant de décider d’arroser. | Réemployer [le comparatif sec et détrempé](packages/content/images/guide/la-routine-que-regarder-chaque-jour-chaque-semaine/feuilles-molles.webp), déjà visible en tête du groupe Feuilles. |
+| Fruit noir au bout · `ou-est-la-tache` et vignette | Sur chaque photo, garder le fruit entier avec sa queue pour distinguer une tache au bout d’une tache sur le côté. La vignette actuelle montre une flèche rouge et la lésion reste petite sur téléphone. | Réemployer la [photo du coup de soleil](packages/content/images/guide/stress-du-a-la-chaleur/coup-de-soleil.webp). Chercher une photo de pourriture apicale dont le bout et la queue sont visibles sans annotation. Utiliser le même cliché pour la nouvelle vignette et la comparaison. |
+| Tige noire ou molle · `regarde-la-tige` et vignette | Montrer où regarder au ras du sol. Le plant flétri photographié au champ rend cette zone difficile à distinguer en vignette. Dans la fiche, rapprocher une plantule amincie et un plant adulte avec une lésion au pied. | Réemployer la [plantule couchée](packages/content/images/guide/plant-doctor/tige-noire-ou-molle/fonte-des-semis.webp) et chercher un gros plan documenté du pied d’un piment adulte. |
+| Croûte dure ou blanche sur le terreau · `ou-est-le-blanc` | Comparer un dépôt granuleux sur le bord du pot à un duvet filamenteux sur le terreau. Le détail aide à décrire ce que le lecteur observe. | Réemployer la [croûte blanche](packages/content/images/guide/plant-doctor/croute-dure-ou-blanche-sur-le-terreau/croute-blanche.webp) si le grain reste lisible. Chercher une photo de filaments en gros plan. |
+
+Les feuilles jaunes, les fruits fendus et les trous dans les feuilles ont déjà des images complémentaires. Le parcours des moucherons permet déjà de comparer cinq organismes en photos.
+
+### Autres guides
+
+| Écran | Proposition | Traitement |
+| --- | --- | --- |
+| Cultiver sous mini-serre · `la-levee` | Montrer le même plateau avant la levée, couvercle en place, puis dès la levée, couvercle déplacé. Le geste devient lisible en une image. | Créer une scène photoréaliste avec seulement le matériel décrit. |
+| Arrosage par le bas · `le-geste` | Montrer une mince couche d’eau sous les godets. Rappeler à côté de l’image que le bain est temporaire, pour que le geste se distingue de l’eau stagnante. | Réemployer les [godets qui boivent par le dessous](packages/content/images/guide/les-premieres-semaines/arrose-par-le-bas.webp). |
+| Espacement des plants · `une-place-pour-chaque-plant` | Vue d’en haut de deux rangs. Le lecteur repère quelle distance mesurer dans le rang et laquelle mesurer entre les rangs. | Créer la vue à deux rangs : la [photo du guide pleine terre](packages/content/images/guide/cultiver-en-pleine-terre/espace-tes-plants.webp) ne montre qu’un rang. Garder les distances dans le texte. |
+| Cultiver en bac potager · `le-drainage` | Montrer la base de deux bacs, l’un ouvert sur la terre, l’autre posé sur une dalle avec une sortie d’eau visible. | Créer un comparatif photoréaliste cadré sur le bas des bacs. |
+| Protéger de la pluie · `un-abri-aere` | Montrer un toit transparent au-dessus des plants et les côtés bien ouverts. | Créer ou trouver une photo où le toit et les ouvertures sont visibles d’un seul regard. |
+| Fleur fécondée ou fleur perdue · `signe-d-une-fleur-perdue` | Compléter la photo du petit fruit encore attaché par une fleur entière tombée. | Réemployer les [fleurs sur le terreau](packages/content/images/guide/plant-doctor/fleurs-qui-tombent/fleurs-au-sol.webp) si le détail tient au petit format. |
+| Perlite, pouzzolane ou pierre ponce ? · `trois-matieres` | Montrer les trois matériaux du commerce à la même échelle, avec leurs différences de grain et de texture. | Chercher des échantillons photographiés sur la même échelle. Vérifier l’intérêt du rendu avant de créer une image. |
+
+Le premier lot proposé regroupe les cinq repères de diagnostic et les gestes de mini-serre, d’arrosage par le bas et d’espacement. Le bac, l’abri de pluie, la fleur perdue et les trois matières peuvent suivre.
