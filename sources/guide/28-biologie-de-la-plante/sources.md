@@ -59,3 +59,21 @@ Copies de lecture dans `tmp/an/`. Lues par fetch Node (texte HTML nettoyé) ou d
 - [Barboza et coll. 2022, PhytoKeys 200](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) (A) · copie `tmp/fl/barboza.txt` : branches en zigzag chez plusieurs espèces.
 
 Tentés sans succès : aucune photo libre annotable d'un plant de piment avec nœud et fourche trouvée et licence lue. Entrée `todo` dans TODO-IMAGES.md. Extension UNL EC1259 : 404. Les sources.md du domaine citent OpenStax, non utilisé ici.
+
+## Pages « Croissance végétative », « Floraison », « Fructification » (2026-12-06)
+
+Copies de lecture dans `tmp/bio/`. Lecture par fetch Node (texte HTML nettoyé) sauf mention contraire.
+
+- [Cruz-Huerta 2010, thèse de l'Université de Floride (poivron doux)](https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf) · A pour ses expériences (nuit à 12 ou 20 °C, plants avec ou sans fruits, tableaux 4-5 et 4-9), B pour sa revue de littérature · copie `tmp/bio/cruz-huerta-2010.txt` (texte intégral extrait du PDF lors du lot Fleurs). Pages : croissance-vegetative, floraison, fructification.
+- [Wubs 2010, thèse de Wageningen](https://edepot.wur.nl/150654) · A · copie `tmp/bio/wubs-2010.txt` : concurrence entre fleurs et fruits, force de la source. Pages : floraison, fructification.
+- [Cohen et coll. 2012, CaJOINTLESS, J. Exp. Bot. 63](https://pmc.ncbi.nlm.nih.gov/articles/PMC3427992/) · A · fetch Node, `tmp/bio/pmc3427992.txt` : environ 10 feuilles avant la fleur terminale, unités de croissance de deux feuilles et une fleur ; la phrase « piment et tomate ne répondent pas à la photopériode » est une phrase d'introduction qui cite un autre article.
+- [Barboza et coll. 2022, PhytoKeys 200](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/) · A · copie `tmp/fl/barboza.txt` : 8 à 39 feuilles sur la première tige des cultivars annuum.
+- [Speed breeding du piment (Capsicum annuum « MicroPep Red »), Frontiers in Plant Science 2023](https://www.frontiersin.org/articles/10.3389/fpls.2023.1151765) · A · fetch Node, `tmp/bio/frontiers2023.txt` : tableau 2, première fleur à 43,6 / 43,1 / 37,5 / 36,5 jours (12, 16, 20, 24 h), 24 h : feuilles ridées et jaunes ; un seul cultivar nain en chambre de culture.
+- [INRAE ePhytia, Tropilég, Pepper (Capsicum annuum)](https://ephytia.inrae.fr/en/C/23963/Tropileg-Poivron) · B · fetch Node, `tmp/bio/ephytia.txt` : « indifférent à la photopériode, floraison retardée au-dessus de 25 °C la nuit, idéalement 15 °C ». Fiche de culture sans étude citée.
+- [PROSEA, Capsicum (Pl@ntUse)](https://uses.plantnet-project.org/en/Capsicum_(PROSEA)) · C · copie `tmp/gm2/prosea.txt` : neutre à la photopériode, certaines formes peuvent réagir, rapports contradictoires, ombrage qui peut retarder la floraison. Cité en détails seulement, ne fonde aucun fait visible.
+- [NMSU, guide H-240, Growing chile peppers in gardens](https://pubs.nmsu.edu/_h/H240/index.html) · B · fetch Node, `tmp/bio/nmsu-h240.txt` : trop d'azote, croissance végétative excessive aux dépens des fruits.
+- [University of Maryland Extension, Poor blossom and fruit set of vegetables](https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables) · B · copie `tmp/dg/umd-poor-blossom.txt` : excès d'azote parmi les causes d'une mauvaise nouaison.
+- [University of Minnesota Extension, Lighting for indoor plants and starting seeds](https://extension.umn.edu/houseplants/light-requirements-houseplants) · B · copie `tmp/bio/umn-light.txt` (lue par Chrome lors du lot Lumière) : tiges étirées sans assez de lumière.
+- OpenStax Biology 2e, [30.1](https://openstax.org/books/biology-2e/pages/30-1-the-plant-body), [30.5](https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants), [32.1](https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure) · B · fetch Node, `tmp/bio/openstax-30-1.txt`, `openstax-30-5.txt`, `openstax-32-1.txt` : méristèmes, sources et puits de sucre. La page 32.1 n'apporte rien sur l'ovaire devenu fruit chez les plantes à fleurs : non citée.
+
+Tentés sans succès : UMN The Science of Plants, chapitres photosynthèse et floraison (adresses devinées, 404 ou 403) ; ISWS Illinois, fiche de besoins de culture du piment (404 : une fiche de moteur de recherche la donnait « jour court et neutre », non lue donc non citée).

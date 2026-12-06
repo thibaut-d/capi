@@ -1,0 +1,259 @@
+{
+  "id": "croissance-vegetative",
+  "domain": "28-biologie-de-la-plante",
+  "title": {
+    "fr": "Croissance végétative"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu comprendras comment un piment fait ses feuilles, ses tiges et ses racines, et ce qui l'aide à grandir."
+  },
+  "brief": {
+    "fr": "Page « Comprendre » sur la croissance sans fleur ni fruit. Sources : OpenStax (méristèmes), Barboza 2022 et Cohen 2012 (nombre de feuilles avant la première fleur), thèse de Cruz-Huerta (essais sur nuit fraîche et fruits, poivron doux), manuel du Minnesota (lumière), NMSU H-240 et Maryland (azote). Elle explique et renvoie aux pages qui donnent les gestes. Pas d'image libre utile : picto."
+  },
+  "body": [],
+  "related": [
+    "anatomie-d-un-plant-de-piment",
+    "comprendre-les-racines",
+    "comment-la-plante-utilise-la-lumiere",
+    "pas-assez-de-lumiere",
+    "temperature-ideale-du-piment",
+    "azote",
+    "exces-d-engrais",
+    "pincement",
+    "floraison",
+    "fructification",
+    "les-stades-de-developpement-en-images"
+  ],
+  "tags": [
+    "croissance",
+    "vegetative",
+    "feuilles",
+    "tige",
+    "racines"
+  ],
+  "screens": [
+    {
+      "id": "des-feuilles-des-tiges-des-racines",
+      "icon": "plant",
+      "title": {
+        "fr": "Des feuilles, des tiges, des racines"
+      },
+      "text": {
+        "fr": "La croissance végétative est celle des feuilles, des tiges et des racines, sans fleur ni fruit. Un jeune piment commence par elle, avant sa première fleur."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax : la croissance vient des méristèmes, des zones où les cellules se divisent sans cesse. Ceux du bout des tiges et des racines, les méristèmes apicaux, allongent la plante. Le manuel du Minnesota décrit la tige comme une suite de nœuds et d'entre-nœuds. Les mots nœud, bourgeon et fourche sont définis dans « Anatomie d'un plant de piment ». Végétatif s'oppose ici à reproducteur : fleurs, fruits et graines."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.1 The Plant Body",
+            "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota, The Science of Plants, 3.2 Shoots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-dizaine-de-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des feuilles avant la première fleur"
+      },
+      "text": {
+        "fr": "La tige principale d'un piment de l'espèce annuum fait de 8 à 39 feuilles selon la variété, puis elle se termine par une fleur. Chez le poivron, c'est souvent une dizaine."
+      },
+      "details": {
+        "text": {
+          "fr": "Barboza et coll. 2022 : la première tige a 8 à 39 feuilles chez les cultivars de Capsicum annuum. Cohen et coll. 2012 : environ 10 feuilles sur la tige principale du cultivar Maor avant la fleur terminale. La revue de la thèse de Cruz-Huerta donne 8 à 15 feuilles chez le poivron doux. Ces lectures ne disent pas ce qui fait varier le nombre, et aucune ne porte sur les autres espèces de piments."
+        },
+        "sources": [
+          {
+            "label": "Barboza et coll. 2022, PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          },
+          {
+            "label": "Cohen et coll. 2012, CaJOINTLESS (J. Exp. Bot. 63)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3427992/",
+            "grade": "A"
+          },
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-continue",
+      "icon": "plant",
+      "title": {
+        "fr": "Elle continue après la fleur"
+      },
+      "text": {
+        "fr": "Après la première fleur, la tige se divise et le plant repart par des branches. Il continue de faire des feuilles tant qu'il pousse."
+      },
+      "details": {
+        "text": {
+          "fr": "Cohen et coll. : après la fleur terminale, la croissance reprend à l'aisselle des deux feuilles les plus hautes, et chaque unité de croissance porte deux feuilles et une fleur. Ces cycles se répètent et peuvent, en théorie, continuer sans fin. La thèse de Cruz-Huerta ajoute que la floraison et la fructification du poivron sont continues tant que le plant pousse, et que la suppression d'une branche rend la forme du plant très variable. Voir la fourche dans « Anatomie d'un plant de piment »."
+        },
+        "sources": [
+          {
+            "label": "Cohen et coll. 2012, CaJOINTLESS (J. Exp. Bot. 63)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3427992/",
+            "grade": "A"
+          },
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere-fait-grandir",
+      "icon": "sun",
+      "title": {
+        "fr": "La lumière fait grandir"
+      },
+      "text": {
+        "fr": "Les feuilles fabriquent le sucre qui sert à grandir. Sans assez de lumière, la tige s'étire, longue et fine : voir « Pas assez de lumière »."
+      },
+      "details": {
+        "text": {
+          "fr": "OpenStax 30.5 : une plante qui a des feuilles vertes fabrique sa propre nourriture, qui part vers les parties en croissance. Extension du Minnesota : sans assez de lumière, les tiges deviennent longues et fines et se penchent vers la lumière, et les piments et tomates semés dedans peuvent s'étirer sans lumière supplémentaire. La chaleur peut aussi allonger les tiges, voir « Pas assez de lumière »."
+        },
+        "sources": [
+          {
+            "label": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+            "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-fraiches-plant-plus-court",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Nuits fraîches, plant plus court"
+      },
+      "text": {
+        "fr": "Dans un essai de 45 jours sur deux poivrons, les plants à 12 °C la nuit étaient plus courts que ceux à 20 °C. Leur poids total ne différait pas de façon nette."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un poivron est un piment doux, sans piquant."
+          },
+          {
+            "fr": "Le jour, il faisait 22 °C dans les deux cas."
+          },
+          {
+            "fr": "Les plants n'avaient ni fleurs ni fruits."
+          },
+          {
+            "fr": "Hauteur moyenne : 69 cm la nuit à 12 °C, 83 cm à 20 °C."
+          },
+          {
+            "fr": "Les températures du piment : voir « Température idéale du piment »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta, expérience 1, en chambre de culture, deux poivrons doux (Legionnaire et Red Cherry Sweet), 18 plants par température, fleurs retirées. Nuit à 12 contre 20 °C : hauteur 69 contre 83 cm, entre-nœuds 4,4 contre 5,4 cm, feuilles 68 contre 74, tous jugés significatifs par l'auteur. Surface foliaire totale et poids sec total (49,3 contre 52,5 g) non significatifs. Dans l'expérience 2, sur un seul cultivar, les plants à 12 °C étaient aussi plus courts (75 contre 84 cm). Un essai sur poivron doux : il ne dit rien d'un piment fort en pot."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (expériences de l'auteur sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-d-azote",
+      "icon": "herb",
+      "title": {
+        "fr": "Trop d'azote, trop de feuilles"
+      },
+      "text": {
+        "fr": "L'azote est un aliment de la plante, présent dans beaucoup d'engrais. Un excès peut donner trop de feuilles et moins de fruits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'azote : voir « Azote »."
+          },
+          {
+            "fr": "Trop d'engrais : voir « Excès d'engrais »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU, guide sur les piments chile au jardin : il faut éviter de trop stimuler les plants avec de l'azote, ce qui peut donner une croissance végétative excessive aux dépens de la production de fruits. L'extension de l'Université du Maryland cite aussi un excès d'azote parmi les causes d'une mauvaise nouaison des légumes. Aucune dose n'est donnée ici : elle est dans les pages d'engrais."
+        },
+        "sources": [
+          {
+            "label": "NMSU, guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Poor blossom and fruit set of vegetables",
+            "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-fruits-freinent-le-reste",
+      "icon": "fruit",
+      "title": {
+        "fr": "Les fruits freinent le reste"
+      },
+      "text": {
+        "fr": "Quand un poivron porte des fruits, il fait moins de feuilles, et ses tiges et ses racines sont plus légères. Les fruits prennent une grande part de son sucre."
+      },
+      "details": {
+        "text": {
+          "fr": "Cruz-Huerta, expérience 2 : cultivar Legionnaire, 41 jours, deux fruits par plant laissés ou retirés. Avec fruits : 76 feuilles contre 86 sans fruits, poids sec des tiges 32,4 contre 41,5 g, des racines 16,0 contre 18,6 g, des feuilles 25,9 contre 30,7 g. Le poids sec total, fruits compris, était à peu près égal (110 contre 105 g, non significatif). La revue de la thèse cite des fruits qui représentent jusqu'à 90 % de la demande en sucre du plant (Hall 1977), sans effet sur la surface foliaire chez d'autres cultivars (Bhatt et Srinivasa-Rao 1997). Voir « Fructification »."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (expériences de l'auteur sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride (revue de littérature sur le poivron doux)",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
