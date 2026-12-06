@@ -1,0 +1,193 @@
+{
+  "id": "bouturer-un-piment",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Bouturer un piment" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras faire une bouture de piment, la faire raciner et savoir quand la rempoter." },
+  "brief": { "fr": "Huit écrans, page « Bouturer » et « Faire raciner une bouture » réunies. Sécurité avant le geste (lame, hormone, gants pour les forts : prudences de la page, le piment fort n'a aucun essai en pot). Chiffres de tige et de racines : Del Valle-Echevarria 2019 (A, texte lu, brumisateur, plants jeunes), Shirai 2004 (A, résumé, poivron doux, IBA 0,5 %), Purdue (B, boutures herbacées en général). Eau, durées de cultivateurs et rempotage à 2,5 cm : Pepper Geek et Gardening Know How (E), dits « des cultivateurs ». Durées en désaccord montrées sans choisir. Hormone : renvoi à Les stimulateurs racinaires." },
+  "body": [],
+  "related": ["stimulateurs-racinaires", "generation-f1", "preserver-une-variete", "hiverner-un-piment", "rempoter-sans-stresser-la-plante", "produits-de-culture-et-securite", "manipuler-un-piment-tres-fort", "que-faire-en-cas-de-contact-avec-les-yeux", "hybride-f1", "substrat"],
+  "tags": ["bouture", "multiplication", "clone", "racines", "reproduction"],
+  "screens": [
+    {
+      "id": "une-copie",
+      "icon": "plant",
+      "title": { "fr": "Une bouture copie le plant" },
+      "text": { "fr": "Une bouture est un bout de tige qui fait ses propres racines, et donne une copie de la plante mère. Les graines d'un F1, elles, ne redonnent pas le même plant." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "On ne connaît pas d'essai sur la bouture d'un piment fort en pot" },
+          { "fr": "Utile pour garder un hybride F1 ou une variété rare : voir « Génération F1 »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria et coll. (2019) présentent la bouture comme un moyen de multiplier un génotype voulu, y compris un hybride dont les graines ne se reproduisent pas fidèlement, ou une lignée rare. L'article est un essai sur six espèces de Capsicum en brumisateur : il ne teste pas de pot. Shirai et Hagimori (2004) ont multiplié des poivrons doux, y compris à partir de plants adultes déjà ramifiés. Aucune étude lue ne teste la bouture d'un piment fort en pot : c'est pourquoi la page donne des repères de guides généraux et de cultivateurs, signalés comme tels. La phrase sur les graines d'un F1 reprend la page « Génération F1 »." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Shirai et Hagimori, A multiplication method of sweet pepper by vegetative propagation, 2004", "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": { "fr": "Lame et hormone : un adulte" },
+      "text": { "fr": "Une bouture se coupe avec une lame, et l'hormone de bouturage est un produit de jardin. Demande à un adulte pour les deux." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte coupe avec une lame propre, et manipule l'hormone de bouturage." },
+          { "fr": "Par prudence, mets des gants pour un piment fort, puis lave-toi les mains." },
+          { "fr": "Si ça brûle l'œil, rince à l'eau tiède au moins 15 minutes, et appelle un adulte." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas ton visage ni ton œil avant de t'être lavé les mains." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria : coupe faite avec des lames stériles et propres. Purdue : pour l'hormone, verser dans un récipient à part la quantité utile et jeter le reste, sans le remettre dans le flacon d'origine. La sécurité de l'hormone (gants, masque si l'étiquette le demande, hors de portée des enfants, centre antipoison) est détaillée dans « Les stimulateurs racinaires » et « Produits de culture et sécurité ». Les gants pour un piment fort sont une prudence de la page : les guides lus recommandent des gants pour ouvrir les fruits (UC Davis, NMSU, Poison Control), aucun ne parle de couper la tige d'un plant. Les 15 minutes de rinçage de l'œil viennent de Poison Control (voir « Que faire en cas de contact avec les yeux ? »). Se laver les mains est une prudence de bon sens." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-tige",
+      "icon": "plant",
+      "title": { "fr": "Choisis une tige saine" },
+      "text": { "fr": "Prends un bout de tige en pleine croissance, d'environ 8 à 15 cm, sur un plant en bonne santé." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Des cultivateurs en coupent plusieurs, car toutes ne raciment pas" },
+          { "fr": "Ils ne sont pas d'accord : tige verte et tendre pour les uns, plus dure pour les autres" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria : boutures de 7,6 à 15,2 cm prises sur le bout des tiges ou sur des pousses latérales solides, avec 2 à 4 groupes de feuilles, sur des plants jeunes dont la tige dépassait 1 mm. Purdue (boutures de plantes herbacées en général) : 5 à 15 cm, au moins trois groupes de feuilles, prises sur des plants sains. Shirai et Hagimori (poivron doux) : les meilleures pousses sont de taille moyenne, avec un dernier entre-nœud de moins de 2 cm et un deuxième de plus de 4 cm, coupées à la base du deuxième entre-nœud. Pepper Geek (E) : tige verte et tendre, pas ligneuse, 2 à 3 nœuds au-dessus de la coupe. Gardening Know How (E) : 7,5 à 12,5 cm, une tige plus ligneuse garde mieux son eau, prendre des tiges en plus. Aucun essai ne compare une tige tendre et une tige ligneuse sur le piment." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Shirai et Hagimori, A multiplication method of sweet pepper by vegetative propagation, 2004", "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Pepper Geek, How to propagate peppers from cuttings", "url": "https://peppergeek.com/propagating-pepper-plant-cuttings/", "grade": "E" },
+          { "label": "Gardening Know How, Pepper plant cutting propagation", "url": "https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "la-coupe",
+      "icon": "scissors",
+      "title": { "fr": "Coupe en biais, enlève le bas" },
+      "text": { "fr": "Coupe en biais, juste sous un nœud, l'endroit où une feuille s'attache à la tige. Enlève les fleurs, les fruits et les feuilles du bas." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les fleurs et les fruits en moins : la bouture garde ses forces pour les racines" },
+          { "fr": "Pour des boutures de jardin en général, on ôte la moitié à deux tiers des feuilles, en partant du bas" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria : coupe à 45 degrés, 0,6 cm sous un nœud, deux nœuds du bas et boutons de fleurs retirés, 2 à 4 groupes de feuilles gardés. Purdue (plantes herbacées) : retirer la moitié à deux tiers des feuilles en partant du bas, plus les fleurs, boutons et fruits pour que l'énergie aille aux racines. Les guides de cultivateurs ne s'accordent pas sur le nombre de feuilles à garder : 3 à 5 feuilles pour Pepper Geek (E), les feuilles du nœud au-dessus de la coupe seulement pour Gardening Know How (E). Pepper Geek ajoute que si la bouture se flétrit les premiers jours, on peut ôter encore quelques feuilles, jamais toutes. Aucun essai ne compare ces choix sur le piment." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Pepper Geek, How to propagate peppers from cuttings", "url": "https://peppergeek.com/propagating-pepper-plant-cuttings/", "grade": "E" },
+          { "label": "Gardening Know How, Pepper plant cutting propagation", "url": "https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "l-hormone",
+      "icon": "flask",
+      "title": { "fr": "L'hormone aide, sans être obligatoire" },
+      "text": { "fr": "Une hormone de bouturage est un produit qui aide une tige coupée à faire des racines. Sur le poivron doux, tremper la base dans l'hormone IBA a donné les meilleures racines." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un adulte la manipule, avec des gants : voir « Les stimulateurs racinaires »" },
+          { "fr": "On ne connaît pas d'essai sur un piment fort" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Shirai et Hagimori (2004, résumé lu) : trois supports ont donné des racines sur des boutures de poivron doux, surtout quand les boutures étaient trempées dans l'IBA à 0,5 %. Purdue : certaines plantes raciment sans hormone, mais l'appliquer à la base de la bouture améliore souvent la réussite, avec 0,1 % pour une plante herbacée. Aucune dose n'est reprise ici : elle dépend de l'étiquette du produit. Del Valle-Echevarria ont utilisé une formule liquide du commerce dans leur brumisateur, sans comparer avec une bouture sans hormone. La page « Les stimulateurs racinaires » détaille ce que prouvent ces produits et la sécurité de l'hormone." },
+        "sources": [
+          { "label": "Shirai et Hagimori, A multiplication method of sweet pepper by vegetative propagation, 2004", "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "le-milieu",
+      "icon": "pot",
+      "title": { "fr": "Un mélange léger ou de l'eau" },
+      "text": { "fr": "Plante la bouture dans un mélange léger et humide, comme moitié vermiculite, moitié perlite. Ce sont des grains minéraux qui aèrent le mélange." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pas de terre du jardin : elle peut porter des maladies" },
+          { "fr": "Des cultivateurs font aussi raciner la tige dans un verre d'eau, à l'abri de la lumière" },
+          { "fr": "Ils changent l'eau chaque semaine, pour éviter moisissures et algues" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Shirai et Hagimori (poivron doux) : la mousse phénolique, la vermiculite et un support en granulés ont tous fait raciner les boutures. Purdue (boutures en général) : moitié vermiculite, moitié perlite, ou un mélange léger sans terre, humide mais bien égoutté, car un mélange gorgé d'eau fait pourrir la bouture. Il faut éviter la terre de jardin, qui peut porter des maladies. Gardening Know How (E) : terreau de semis, cubes de laine de roche, ou sable avec tourbe ou vermiculite. Pepper Geek (E) : un verre opaque à moitié rempli d'eau, au moins un nœud immergé, eau changée environ chaque semaine, rajouter de l'eau invite moisissures et algues, un papier alu ou une chaussette autour du verre coupe la lumière. Aucun essai ne compare l'eau et un mélange sur le piment." },
+        "sources": [
+          { "label": "Shirai et Hagimori, A multiplication method of sweet pepper by vegetative propagation, 2004", "url": "https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Pepper Geek, How to propagate peppers from cuttings", "url": "https://peppergeek.com/propagating-pepper-plant-cuttings/", "grade": "E" },
+          { "label": "Gardening Know How, Pepper plant cutting propagation", "url": "https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "l-air-et-la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Air humide, chaleur douce" },
+      "text": { "fr": "Couvre le pot d'un sac plastique soulevé par des bâtons, sans toucher les feuilles. Mets-le au chaud, de 18 à 24 °C, dans une lumière vive sans soleil direct." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Regarde le mélange tous les quelques jours, et vide l'eau qui s'accumule dans le sac" },
+          { "fr": "Une bouture n'a pas de racines : l'air humide l'empêche de se dessécher" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Purdue (boutures en général) : enfermer le pot dans un sac plastique tenu par des pailles ou des bâtons, bouture sans contact avec le plastique, vérifier l'humidité tous les quelques jours et jeter l'eau qui se rassemble, lumière vive sans soleil direct, 65 à 75 °F (18 à 24 °C). Gardening Know How (E) : brumiser légèrement ou couvrir de plastique, 65 à 70 °F (18 à 21 °C), lumière indirecte. Del Valle-Echevarria : 21 °C, lumière de tubes fluorescents au-dessus des boutures, brumisation continue : ce n'est pas un pot à la maison. Pepper Geek (E) : lumière vive indirecte, pas de soleil fort ni de lampe très puissante qui font allonger la tige ou brûler les feuilles. La phrase sur l'air humide explique la raison de la page et ne vient pas d'une mesure sur le piment." },
+        "sources": [
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Gardening Know How, Pepper plant cutting propagation", "url": "https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm", "grade": "E" },
+          { "label": "Pepper Geek, How to propagate peppers from cuttings", "url": "https://peppergeek.com/propagating-pepper-plant-cuttings/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "les-racines",
+      "icon": "hourglass",
+      "title": { "fr": "Les racines prennent des semaines" },
+      "text": { "fr": "Quand des racines apparaissent, ouvre le sac peu à peu, puis rempote quand la bouture pousse bien sans lui. Les durées publiées vont d'environ deux semaines à deux mois." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Des cultivateurs rempotent quand les racines font environ 2,5 à 5 cm" },
+          { "fr": "Dans un essai en brumisateur, l'annuum (jalapeño, cayenne) a raciné le plus vite, le chinense (habanero) le plus lentement" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria mesurent le délai avant la « formation de nœud », leur repère de reprise de la bouture (ils parlent aussi d'émergence des racines) : 10 à 28 jours selon l'espèce, 15,6 jours en moyenne, 11,6 jours pour C. annuum, le plus rapide, et C. chinense le plus lent, malgré une tige qu'on aurait crue favorable. C. eximium, une espèce sauvage à tiges fines, n'a pas repris. Gardening Know How (E) : de petites racines après environ deux semaines, rempoter vers 2,5 cm de racine. Pepper Geek (E) : un à deux mois dans l'eau, rempoter à partir de 2,5 à 5 cm de racine, et le clonage n'est pas toujours réussi. Purdue (en général) : vérifier les racines après deux à trois semaines, puis une à deux semaines plus tard s'il n'y en a pas, ouvrir le sac peu à peu pour baisser l'humidité, puis rempoter quand la plante pousse bien sans le sac. Les durées ne s'accordent pas : les guides de cultivateurs et l'essai n'ont pas les mêmes conditions. Voir « Rempoter sans stresser la plante » pour le geste." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" },
+          { "label": "Purdue Extension, New plants from cuttings (HO-37-W)", "url": "https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/", "grade": "B" },
+          { "label": "Gardening Know How, Pepper plant cutting propagation", "url": "https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm", "grade": "E" },
+          { "label": "Pepper Geek, How to propagate peppers from cuttings", "url": "https://peppergeek.com/propagating-pepper-plant-cuttings/", "grade": "E" }
+        ]
+      }
+    }
+  ]
+}

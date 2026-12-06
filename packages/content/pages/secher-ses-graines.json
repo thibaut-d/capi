@@ -1,0 +1,156 @@
+{
+  "id": "secher-ses-graines",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Sécher ses graines" },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras sécher tes graines de piment assez longtemps, au bon endroit, et vérifier qu'elles sont sèches." },
+  "brief": { "fr": "Six écrans, après « Extraire les graines » (qui montre le geste de base) : pourquoi sécher (35 à 40 % puis 8 % d'eau, World Vegetable Center B), sécurité avant le geste (UC Davis, NMSU, Poison Control B), où (20 à 30 °C, moins de 60 % d'humidité, WVC), chaleur (35 °C NMSU légumes, 38 °C UC Davis : désaccord, four non repris), durées en désaccord (AVRDC 2 à 3 jours, UGA 2 semaines ou plus pour des légumes en général), test du pli (NMSU, OSA, UC Davis). Aucune durée unique : le test décide. Renvois : Extraire les graines, Conserver ses graines." },
+  "body": [],
+  "related": ["extraire-les-graines", "conserver-ses-graines", "choisir-les-fruits-porte-graines", "combien-de-temps-une-graine-reste-viable", "preserver-une-variete", "manipuler-un-piment-tres-fort", "que-faire-en-cas-de-contact-avec-les-yeux"],
+  "tags": ["graine", "séchage", "conservation", "sécurité"],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "droplet",
+      "figure": { "value": "8", "unit": "%", "label": { "fr": "d'eau visée dans la graine pour la ranger" } },
+      "title": { "fr": "Une graine fraîche est gorgée d'eau" },
+      "text": { "fr": "Une graine de piment mûre contient environ 35 à 40 % d'eau. Pour la ranger, on vise environ 8 %, sinon elle moisit ou germe." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "À la maison, on ne mesure pas l'eau : on teste si la graine casse net" },
+          { "fr": "Un doute ? Un sachet en papier qui respire est plus sûr : voir « Conserver ses graines »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "World Vegetable Center (2025) : à maturité physiologique, les graines de piment contiennent environ 35 à 40 % d'eau, à ramener à environ 8 % pour un stockage optimal. Selon le guide, plus les graines sont séchées vite jusqu'à 7 à 8 % dans de bonnes conditions, plus leur durée de vie et leur germination sont bonnes. Il conseille un contenant qui respire (papier, tissu) quand on ne connaît pas la teneur en eau (Organic Seed Alliance aussi). UC Davis : des graines humides et tièdes peuvent germer ou moisir. Le chiffre de 8 % est une cible de producteur de graines, mesurée avec un appareil : à la maison, le test du pli la remplace, sans la garantir." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": { "fr": "Gants pour les piments forts" },
+      "text": { "fr": "Même séchées, des graines de piment fort peuvent irriter la peau et les yeux. Pour un piment très fort, un adulte t'aide : voir « Manipuler un piment très fort »." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Mets des gants en caoutchouc, latex ou nitrile, et ouvre la fenêtre." },
+          { "fr": "Lave-toi les mains au savon après." },
+          { "fr": "Si ça brûle l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, et appelle un adulte." },
+          { "fr": "Garde les graines hors de portée des petits enfants et des animaux." }
+        ],
+        "dont": [
+          { "fr": "Ne touche pas ton visage ni ton œil, et ne frotte pas." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : pour les piments très forts, lunettes, gants et masque anti-poussière, car les capsaïcinoïdes irritent les yeux, le nez, la peau et la gorge, et se répandent moins quand le fruit a séché. NMSU : gants pour traiter des piments forts. Poison Control : gants en caoutchouc, latex ou nitrile, air frais, ne pas toucher le visage, œil rincé environ 15 minutes à l'eau tiède, urgence si la respiration devient difficile. Aucune source lue ne mesure la capsaïcine d'une graine sèche : la page applique par prudence ces conseils, donnés pour le fruit, aux graines d'un piment fort. Se laver les mains et garder hors de portée des enfants et des animaux sont des prudences de bon sens, non tirées d'une source. Voir « Que faire en cas de contact avec les yeux ? »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ou",
+      "icon": "sun",
+      "title": { "fr": "Étale-les au sec, à l'ombre" },
+      "text": { "fr": "Étale les graines en une couche mince, sur une assiette ou un tamis. Vise une pièce sèche, entre 20 et 30 °C, loin du plein soleil." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Une assiette en verre, en céramique ou en plastique, ou un tamis" },
+          { "fr": "Remue-les de temps en temps" },
+          { "fr": "Dehors, à l'ombre : rentre-les chaque soir" }
+        ],
+        "dont": [
+          { "fr": "Pas d'essuie-tout, les graines collent" },
+          { "fr": "Pas de plein soleil" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "World Vegetable Center : séchage à l'ombre dans un endroit chaud, sec et bien aéré, à l'abri du soleil direct, avec des conditions optimales de 20 à 30 °C et moins de 60 % d'humidité de l'air, lent et irrégulier quand le temps change. Organic Seed Alliance : couche mince sur grille de fenêtre, plaque, assiette céramique ou filtre à café, en remuant de temps en temps. NMSU : surface antiadhésive, les graines peuvent coller au papier absorbant ou au journal. AVRDC : tamis à l'ombre, rentré chaque soir. UGA Extension (graines de légumes en général) : assiette en plastique, verre ou céramique, sans papier absorbant ni papier ciré, humidité de la pièce entre 20 et 40 %. Utah State (légumes en général) accepte le papier ciré : les guides ne s'accordent pas sur ce point. Le test du pli décide du reste." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "UGA Extension, Seed saving basics", "url": "https://site.extension.uga.edu/camdenanr/2022/01/seed-saving-basics/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Pas de chaleur forte" },
+      "text": { "fr": "Une chaleur forte abîme une graine encore humide. Pas de radiateur, de four chaud ni de plein soleil." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Au-dessus de 35 °C, des graines de légumes peuvent être abîmées" },
+          { "fr": "Un séchage trop rapide, à très haute température, abîme les graines de piment" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "World Vegetable Center : un séchage prolongé dans l'humidité, ou trop rapide à très haute température, abîme les graines par dessèchement. Pour de grands lots, le guide cite un séchage mécanique à 40 à 60 °C avec un flux d'air contrôlé. NMSU (graines de légumes, au sujet des graines qui ont fermenté) : sécher dans un lieu peu humide, sans dépasser 95 °F (35 °C), au-dessus les graines pourraient être abîmées ou tuées. UC Davis propose pour le piment 100 °F (environ 38 °C) pendant environ 6 heures sur une plaque : cela dépasse la limite de NMSU, et la page ne reprend pas ce four, un appareil de chauffe qui reste une affaire d'adulte. Aucune source lue ne compare des températures de séchage sur des graines de piment à la maison." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-temps",
+      "icon": "hourglass",
+      "title": { "fr": "Combien de jours ? Ça dépend" },
+      "text": { "fr": "Les durées publiées vont de deux ou trois jours à deux semaines ou plus. Ça dépend de l'air de la pièce : c'est le test du pli qui décide." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "2 à 3 jours à l'ombre, en rentrant les graines chaque soir : une fiche de culture du piment" },
+          { "fr": "2 semaines ou plus : un guide de graines de jardin, dans une pièce à 20 à 40 % d'humidité" },
+          { "fr": "Si tu hésites, laisse encore quelques jours dans une pièce sèche, par prudence" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "AVRDC (piment, fiche 06-667) : sécher sur un tamis à l'ombre pendant 2 à 3 jours, en rentrant les graines chaque soir. UGA Extension : le séchage prend en général 2 semaines ou plus, dans une pièce climatisée à 20 à 40 % d'humidité, pour des graines de légumes surtout de tomate, et la page le garde comme borne haute. Utah State : plusieurs jours à l'air libre pour des graines de légumes. UC Davis : au frais jusqu'à ce que la graine casse sous l'ongle. Les durées dépendent de l'humidité et de la température de l'air : aucune étude lue ne mesure la durée de séchage de graines de piment à la maison. « Laisse encore quelques jours » est une prudence de la page, valable dans une pièce sèche : dans une pièce humide, des graines qui restent mouillées risquent la moisissure." },
+        "sources": [
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "UGA Extension, Seed saving basics", "url": "https://site.extension.uga.edu/camdenanr/2022/01/seed-saving-basics/", "grade": "B" },
+          { "label": "Utah State University Extension, Collecting and storing seeds from your garden", "url": "https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden.php", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-test",
+      "icon": "check",
+      "title": { "fr": "Teste quelques graines" },
+      "text": { "fr": "Plie une graine entre deux doigts : si elle casse net, elle est assez sèche. Si elle plie sans casser, remets-la à sécher et reteste après quelques jours." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Une graine qui plie est encore trop humide pour être rangée" },
+          { "fr": "Quand elles cassent net, range-les : voir « Conserver ses graines »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU : pour tester si les graines sont prêtes à ranger, plier une graine, elle casse en deux quand elle est sèche. Organic Seed Alliance : une graine de poivron bien séchée ne doit pas être flexible, elle casse au lieu de plier. UC Davis : sécher jusqu'à ce que la graine casse sous l'ongle. Ce test se fait sur la graine entière, il ne mesure pas l'eau : voir le premier écran, sur le sachet qui respire. Tester quelques graines, pas une seule, est une prudence de la page. Le geste est aussi décrit dans « Extraire les graines »." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

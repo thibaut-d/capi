@@ -2392,3 +2392,23 @@ Aucune photo libre annotable vérifiée : picto en attendant.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul plant net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Vertical 4:5, 1200 × 1500. Sujet : Un plant de piment entier d'environ 40 cm dans un pot en terre cuite, vu de face : la tige principale bien visible avec ses nœuds, une première fourche nette où la tige se divise en deux branches avec une fleur blanche dans l'angle, des bourgeons dans le creux de quelques feuilles, le dessus des racines non visible. Fond neutre. Les annotations (nœud, bourgeon, fourche) seront ajoutées par l'interface, jamais dans l'image.
+
+## Graines : lot 2 — 2026-12-06
+
+Aucune photo libre vérifiée pour ces écrans : picto en attendant.
+
+### guide/bouturer-un-piment/la-coupe.webp
+- Statut : todo
+- Écran : bouturer-un-piment / écran la-coupe
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Une bouture de piment d'environ 12 cm posée sur un plan de travail clair : tige verte coupée en biais juste sous un nœud, feuilles du bas retirées, deux ou trois feuilles gardées au sommet, sans fleur ni fruit. Fond neutre.
+
+### guide/secher-ses-graines/graines-sur-assiette.webp
+- Statut : todo
+- Écran : secher-ses-graines / écran ou
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, objectif macro, faible profondeur de champ, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul sujet net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Des graines de piment ivoire étalées en une couche mince sur une assiette en céramique blanche, posée près d'une fenêtre dans une pièce lumineuse sans soleil direct. Fond neutre.

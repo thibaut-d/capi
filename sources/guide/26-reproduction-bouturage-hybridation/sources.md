@@ -197,3 +197,41 @@ parlent de plein champ ou de jardin, ce que les écrans disent dans « En savoir
 - UF/IFAS « Should pepper seeds be saved » : l'adresse renvoie une autre page ; non lue, non citée. Les affirmations de sa liste (tailles de graines, durée de séchage d'un mois) ne sont reprises que par UC Davis ci-dessus.
 - Études citées par le World Vegetable Center (Odland et Porter 1941, Franceschetti 1971, Tanksley 1984) : non relues directement ; leurs chiffres ne sont dits que « d'après » le guide.
 - Sources de vendeurs ou de blogueurs sur les sachets (organza, collants, colle sur le bouton) : non retenues ; aucune n'est de grade A à C.
+
+## Pages du chapitre Graines, lot 2 (2026-12-06)
+
+Pages écrites : « Bouturer un piment » (`bouturer-un-piment`, couvre aussi « Faire raciner une bouture »), « Hybridation accidentelle » (`hybridation-accidentelle`), « Préserver une variété » (`preserver-une-variete`), « Sécher ses graines » (`secher-ses-graines`). Mode de lecture : les copies de `tmp/graines/` du lot précédent (UC Davis, NMSU H-262, World Vegetable Center, AVRDC, OSA, Seed Savers, UGA, Utah State) relues pour le séchage, les distances et le nombre de plants ; les nouvelles lectures du 2026-12-06 sont gardées dans `tmp/bt/`.
+
+### Lues et citées
+
+- [Aeroponic cloning of Capsicum spp.](https://doi.org/10.3390/horticulturae5020030) — Del Valle-Echevarria et coll., Horticulturae 5(2):30, 2019 · A · texte intégral lu via Chrome (`tmp/bt/mdpi-aero.txt`)
+  · Pages : « Bouturer un piment », « Préserver une variété »
+  · Pris : six espèces, boutures de 7,6 à 15,2 cm sur des plants jeunes (tige > 1 mm), 2 à 4 groupes de feuilles, deux nœuds du bas et boutons retirés, coupe à 45 degrés, lame propre, 21 °C, formule d'hormone liquide du commerce dans un brumisateur, délai de reprise 10 à 28 jours (annuum 11,6, le plus rapide, chinense le plus lent, eximium sans reprise) ; le clonage proposé pour garder un hybride ou une lignée rare. Aucun pot, aucune comparaison avec ou sans hormone.
+- [A multiplication method of sweet pepper by vegetative propagation](https://www.jstage.jst.go.jp/article/jjshs1925/73/3/73_3_259/_article) — Shirai et Hagimori, J. Japan. Soc. Hort. Sci. 73(3):259-265, 2004 · A · résumé lu (WebFetch)
+  · Pages : « Bouturer un piment »
+  · Pris : trois supports (mousse phénolique, vermiculite, granulés) ont fait raciner des boutures de poivron doux, surtout avec un trempage dans l'IBA à 0,5 % ; pousses moyennes, dernier entre-nœud sous 2 cm et deuxième au-dessus de 4 cm. Texte intégral non lu.
+- [New plants from cuttings (HO-37-W)](https://www.purdue.edu/hla/sites/yardandgarden/publications/new-plants-from-cuttings/) — Purdue Extension · B · page lue (`tmp/bt/purdue-cuttings.txt`, WebFetch)
+  · Pages : « Bouturer un piment »
+  · Pris : boutures herbacées en général, 5 à 15 cm, moitié à deux tiers des feuilles retirées, fleurs et fruits retirés, hormone facultative (0,1 %), reste d'hormone jeté, moitié vermiculite moitié perlite, sac plastique soutenu, 65 à 75 °F, racines vérifiées après 2 à 3 semaines, sac ouvert peu à peu. Aucun conseil propre au piment.
+- [How to propagate peppers from cuttings](https://peppergeek.com/propagating-pepper-plant-cuttings/) — Pepper Geek · E · page lue (`tmp/bt/pg-cuttings.txt`, WebFetch)
+  · Pages : « Bouturer un piment »
+  · Pris : eau dans un verre opaque, eau changée chaque semaine, 1 à 2 mois, rempotage à 2,5 à 5 cm de racine. Dit « des cultivateurs » dans le visible.
+- [Pepper plant cutting propagation](https://www.gardeningknowhow.com/edible/vegetables/pepper/growing-peppers-from-cuttings.htm) — Gardening Know How · E · page lue (`tmp/bt/gkh-cuttings.txt`, WebFetch)
+  · Pages : « Bouturer un piment »
+  · Pris : 7,5 à 12,5 cm, tige plus ligneuse, coupe en biais sous un nœud, mélange de semis ou sable, 18 à 21 °C, racines vers deux semaines, rempotage vers 2,5 cm. Dit « des cultivateurs » dans le visible.
+- [High rates of cross-pollination in chile pepper](https://doi.org/10.21273/hortsci.19.4.580) — Tanksley, HortScience 19(4):580-582, 1984 · A · résumé lu (Crossref et page ASHS ouverte par Chrome, `tmp/bt/tanksley.txt`) ; texte intégral non lu
+  · Pages : « Hybridation accidentelle »
+  · Pris : cinq champs commerciaux du sud du Nouveau-Mexique, deux ans, isozymes, moyenne 42 %, maximum 91 % sur un plant.
+- UC Davis (Saving Pepper Seeds), AVRDC (fiche 06-667), World Vegetable Center (25-1099), NMSU H-262, Organic Seed Alliance, Seed Savers : déjà décrits au lot précédent ; reprises ici pour le pollen et les abeilles (WVC, 98 % des visites, d'après des études non relues), les distances d'isolement (AVRDC 20 m, UC Davis 400 pieds, OSA un quart de mile, WVC jusqu'à 1,6 km), le nombre de plants et le tri (OSA 50 plants conseillés, 5 à 20 parfois ; WVC tri à trois moments), la teneur en eau (WVC 35 à 40 % puis 8 %), 20 à 30 °C et moins de 60 % d'humidité, la limite de 35 °C (NMSU, graines de légumes) face aux 100 °F de UC Davis, le test du pli.
+- [Seed saving basics](https://site.extension.uga.edu/camdenanr/2022/01/seed-saving-basics/) — UGA Extension, Camden County, 2022 · B · page lue (`tmp/graines/uga-basics.txt`)
+  · Pages : « Sécher ses graines »
+  · Pris : sécher en une couche sur une assiette en plastique, verre ou céramique, sans papier absorbant ni papier ciré, humidité 20 à 40 %, deux semaines ou plus (graines de légumes, surtout tomate).
+- [Collecting and storing seeds from your garden](https://extension.usu.edu/yardandgarden/research/collecting-and-storing-seeds-from-your-garden.php) — Utah State University Extension · B · page lue (`tmp/graines/usu-collecting.txt`)
+  · Pages : « Sécher ses graines »
+  · Pris : plusieurs jours à l'air libre sur papier ciré, ou sur serviette ou tamis pour le piment.
+
+### Tentées sans succès, ou lues et non citées
+
+- Raw 2000 (Annals of Botany, abeilles sauvages sur piment fort) : résumé absent de Crossref et de Semantic Scholar, texte fermé : non cité pour un chiffre. Aleemullah 2000 et Pérez-Martínez 2022 : non relus ce jour, non cités.
+- Oregon State Extension (« Five home-garden plants that are suitable for overwintering ») : 403 puis page archivée ; Missouri Extension G6560 : 403 ; MDPI par WebFetch : 403 (lu par Chrome). Ask Extension 890162 (Maryland) : ne parle pas de boutures. Non cités.
+- Aucune étude trouvée sur la bouture d'un piment fort en pot, ni sur l'eau contre un mélange pour le piment.

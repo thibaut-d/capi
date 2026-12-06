@@ -1,0 +1,133 @@
+{
+  "id": "hybridation-accidentelle",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Hybridation accidentelle" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras comment deux piments se croisent sans que tu le veuilles, et ce que ça change pour tes graines." },
+  "brief": { "fr": "Six écrans, schéma cause puis conséquence. Abeilles environ 98 % des visites et autofécondation possible sans elles : World Vegetable Center 2025 (B, chiffres d'études citées, non relues). 42 % moyen et 91 % maximum : Tanksley 1984 (A, résumé lu, champs du Nouveau-Mexique, pas de pots). Distances d'isolement en désaccord, montrées sans choisir : AVRDC 20 m (B), UC Davis 400 pieds (B), OSA un quart de mile (C), table NMSU rapportée par World Vegetable Center jusqu'à 1,6 km (B), Seed Savers : aucune distance ne garantit (C). Conséquence : plants variés (UC Davis). Le fruit de l'année ne change pas est une explication de la page, dite avec « surtout ». Renvois : Isoler une fleur (gestes, entre quelles plantes), Génération F1." },
+  "body": [],
+  "related": ["isoler-une-fleur", "generation-f1", "preserver-une-variete", "choisir-les-fruits-porte-graines", "anatomie-d-une-fleur-de-piment", "polliniser-a-la-main", "vibrer-les-fleurs", "pollinisation", "croisement", "hybride-f1"],
+  "tags": ["croisement", "pollinisation", "abeilles", "graine", "isolement"],
+  "screens": [
+    {
+      "id": "le-pollen-voyage",
+      "icon": "flower",
+      "title": { "fr": "Un insecte apporte du pollen" },
+      "text": { "fr": "Le pollen est la poudre fine qui féconde la fleur. Un insecte qui passe d'un plant à un autre peut déposer du pollen d'une variété sur la fleur d'une autre." },
+      "details": {
+        "text": { "fr": "UC Davis : chaque fleur de piment peut se féconder seule, mais les piments se croisent souvent aussi. Quand le pollen d'une plante arrive sur le pistil d'une fleur d'une autre variété de la même espèce, ou même parfois d'une autre espèce, le fruit donne des graines viables. World Vegetable Center : le pistil est réceptif avant l'ouverture des anthères, et il dépasse parfois les anthères selon la variété et le milieu, ce qui favorise le croisement. Les gestes pour protéger la fleur et les espèces qui se croisent sont dans « Isoler une fleur ». La forme d'une fleur est dans « Anatomie d'une fleur de piment »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-abeilles",
+      "icon": "flower",
+      "figure": { "value": "98", "unit": "%", "label": { "fr": "des visites de fleurs de piment faites par des abeilles" } },
+      "title": { "fr": "Ce sont surtout des abeilles" },
+      "text": { "fr": "D'après un guide de production de graines, environ 98 % des visites de fleurs de piment viennent d'abeilles. Sans elles, un piment se féconde souvent tout seul." },
+      "details": {
+        "text": { "fr": "World Vegetable Center (2025) : les abeilles, dont l'abeille domestique, les bourdons et d'autres abeilles sauvages, font environ 98 % des visites de fleurs de piment. Quand elles sont exclues, l'autofécondation est courante et peut atteindre 100 %, d'après Bosland 1991. Le guide cite ces chiffres d'études et ne les détaille pas, et nous n'avons pas relu ces études : les deux chiffres sont ceux du guide. Ils viennent de cultures de production de graines, pas d'un pot sur un balcon. Raw (2000) a étudié le butinage des abeilles sauvages sur des fleurs de piment fort : son texte n'a pas pu être lu, il n'est pas cité pour un chiffre." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "combien",
+      "icon": "science",
+      "figure": { "value": "42", "unit": "%", "label": { "fr": "de croisement en moyenne, dans cinq champs de piments" } },
+      "title": { "fr": "Au champ, le croisement est fréquent" },
+      "text": { "fr": "Dans cinq champs de piments du Nouveau-Mexique, des mesures ont trouvé 42 % de croisement en moyenne. Sur un seul plant, cela a monté jusqu'à 91 %." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Ce sont des champs, pas des pots sur un balcon" },
+          { "fr": "Plus il y a d'insectes pollinisateurs autour, plus le croisement est fréquent" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Tanksley (1984, HortScience, résumé lu, texte intégral non lu) : taux de pollinisation croisée naturelle estimé par des marqueurs d'enzymes (isozymes) sur des lignées test de Capsicum annuum, pendant deux ans, dans cinq champs commerciaux du sud du Nouveau-Mexique. La moyenne des deux années est de 42 %, avec jusqu'à 91 % pour un plant. L'auteur conclut que ces taux demandent des précautions strictes pour produire des graines. NMSU : la part de croisement dépend du nombre d'insectes pollinisateurs actifs. World Vegetable Center reprend le chiffre de 91 % à titre de maximum au champ. La mesure date de 1984 et ne concerne ni les pots, ni les piments d'autres espèces." },
+        "sources": [
+          { "label": "Tanksley, High rates of cross-pollination in chile pepper, HortScience 1984", "url": "https://doi.org/10.21273/hortsci.19.4.580", "grade": "A" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-distances",
+      "icon": "ruler",
+      "title": { "fr": "Des distances très différentes" },
+      "text": { "fr": "Pour des graines fidèles à la variété, les guides demandent de 20 mètres à plus de 400 mètres entre deux variétés. Aucune distance ne garantit zéro croisement." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "20 mètres, ou une grande culture qui coupe le vent" },
+          { "fr": "120 mètres (400 pieds)" },
+          { "fr": "400 mètres et plus pour produire des graines à vendre" },
+          { "fr": "Jusqu'à 1,6 kilomètre pour des graines certifiées" },
+          { "fr": "Ces distances viennent de champs, pas de pots" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "AVRDC (fiche 06-667) : la plupart des cultivateurs ont des résultats satisfaisants avec 20 m entre variétés, ou une haute culture qui coupe le vent. UC Davis : au moins 400 pieds (environ 120 m). Organic Seed Alliance (poivron) : un quart de mile (environ 400 m) pour la production commerciale de graines, un mile ou plus pour des graines de référence, parfois 150 à 600 pieds s'il y a une culture-barrière. World Vegetable Center, qui reprend un manuel de certification de NMSU : 400 m, 805 m ou 1 610 m selon la classe de graines. Seed Savers Exchange : la distance est la méthode la plus fiable, mais aucune distance ne garantit l'absence de croisement. Aucune mesure sur le piment ne relie un nombre de mètres à un taux de croisement : les distances viennent de pratiques de producteurs et de règles de certification. Aucune n'est réaliste en pot." },
+        "sources": [
+          { "label": "AVRDC, Saving seeds of pepper, fiche 06-667", "url": "https://epakag.ucdavis.edu/vocational_training/factsheets/fs-hort-avrdc-seed-saving-pepper-pdf.pdf", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-ca-change",
+      "icon": "dna",
+      "title": { "fr": "Les graines gardées changent" },
+      "text": { "fr": "Les plants nés de graines croisées peuvent différer du plant d'origine : goût, taille ou forme du fruit. Le fruit de cette année, lui, vient surtout de la plante mère." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Ces plants sont des hybrides, dont on ne connaît pas le père : voir « Génération F1 »" },
+          { "fr": "Un plant qui ne ressemble pas à sa variété a peut-être été croisé" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : les graines issues d'un croisement donnent des plants aux caractères variés, d'où l'intérêt d'isoler pour garder des graines fidèles. Semer des graines d'une plante croisée est une expérience intéressante pour voir varier le goût, la taille et la forme des fruits. La phrase sur le fruit de cette année est une explication de la page : le fruit vient de la plante mère, la graine porte le croisement. Aucune source lue ne traite l'effet du pollen sur le fruit de l'année. La dernière ligne est une déduction de la page, pas une mesure. Le lien avec « Génération F1 » vient de la page : une plante née d'un croisement entre deux variétés est un hybride, ici sans parents choisis." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": { "fr": "Protège la fleur" },
+      "text": { "fr": "Pour des graines fidèles, couvre la fleur avant qu'elle s'ouvre : voir « Isoler une fleur ». Si tu manges le fruit sans garder les graines, ça ne change rien pour toi." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Protège la fleur avec un sachet avant l'ouverture." },
+          { "fr": "Garde les graines des fruits protégés, étiquetés." },
+          { "fr": "Sème à part des graines d'un fruit non protégé, pour voir ce qui sort." }
+        ],
+        "dont": [
+          { "fr": "Ne compte pas sur la distance seule pour garder des graines fidèles." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis : sac sur le bouton avec étiquette sur le fruit, ou autres isolements. Planter des graines d'une plante croisée est une expérience intéressante. NMSU : sachets ou cages pour de petites quantités de graines. Seed Savers Exchange : l'isolement par distance est le plus fiable, mais aucune distance ne garantit l'absence de croisement. La phrase sur le fruit mangé est la conclusion de la page : le croisement joue sur les graines. Le détail des gestes, des sachets et des plantes qui se croisent est dans « Isoler une fleur », et la suite dans « Préserver une variété »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" }
+        ]
+      }
+    }
+  ]
+}

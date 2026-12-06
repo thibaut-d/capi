@@ -1,0 +1,130 @@
+{
+  "id": "preserver-une-variete",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Préserver une variété" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras comment garder une variété de piment fidèle d'une année à l'autre : croisements, nombre de plants, tri." },
+  "brief": { "fr": "Six écrans, liste de règles sans répéter les pages voisines (isoler, choisir les fruits, extraire, conserver). Nombre de plants : Organic Seed Alliance (C, guide du poivron, au moins 50 plants conseillés, parfois 5 à 20). Tri en trois moments : World Vegetable Center 2025 (B) et OSA (C) avec la réserve sur les plants mal placés. Une variété par espèce : Seed Savers (C). Bouture comme copie : Del Valle-Echevarria 2019 (A). Aucune source ne chiffre le nombre de plants pour un piment fort en pot : la page le dit." },
+  "body": [],
+  "related": ["isoler-une-fleur", "hybridation-accidentelle", "choisir-les-fruits-porte-graines", "extraire-les-graines", "secher-ses-graines", "conserver-ses-graines", "bouturer-un-piment", "generation-f1", "pollinisation-libre", "lignee-stable"],
+  "tags": ["variété", "graine", "sélection", "isolement", "diversité"],
+  "screens": [
+    {
+      "id": "garder-fidele",
+      "icon": "heritage",
+      "title": { "fr": "Préserver, c'est garder la variété fidèle" },
+      "text": { "fr": "Préserver une variété, c'est faire en sorte que ses graines redonnent encore les mêmes plants, année après année. Cela marche pour une variété qu'on peut ressemer, pas pour un F1." },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          { "fr": "Éviter les croisements" },
+          { "fr": "Garder les graines de plusieurs plants" },
+          { "fr": "Écarter les plants qui ne ressemblent pas à la variété" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Organic Seed Alliance (guide du poivron) : deux facteurs maintiennent l'intégrité d'une variété, la taille de la population et la distance d'isolement, auxquels s'ajoute le tri des plants (« roguing »). Seed Savers Exchange : l'isolement est l'un des trois piliers avec la gestion du nombre de plants et la sélection. UC Davis : une variété qu'on peut ressemer se reproduit fidèlement quand le croisement par d'autres variétés est empêché, alors que les graines d'un F1 ne redonnent pas en général le même plant. Voir « Génération F1 »." },
+        "sources": [
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-croisement",
+      "icon": "shield",
+      "title": { "fr": "Évite que la variété se croise" },
+      "text": { "fr": "Un croisement par un insecte change les graines que tu gardes : voir « Hybridation accidentelle ». Le sachet sur la fleur est le geste le plus simple : voir « Isoler une fleur »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Éloigner les variétés est la méthode la plus sûre, mais aucune distance ne garantit rien" },
+          { "fr": "Cultiver une seule variété de la même espèce à la fois évite aussi le croisement" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Seed Savers Exchange : l'isolement par distance est la méthode la plus fiable, et on l'obtient souvent en ne gardant les graines que d'une variété d'une espèce à la fois. Aucune distance ne garantit l'absence de croisement. Cette idée est tirée d'un guide général de graines, pas du piment en particulier. Pour des pots côte à côte, les guides du piment proposent le sachet sur la fleur (UC Davis, NMSU, AVRDC)." },
+        "sources": [
+          { "label": "Seed Savers Exchange, Isolation methods", "url": "https://seedsavers.org/learn/isolation-methods/", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "plusieurs-plants",
+      "icon": "plant",
+      "figure": { "value": "50", "unit": "plants", "label": { "fr": "conseillés pour entretenir une variété de poivron, dans un guide" } },
+      "title": { "fr": "Garde les graines de plusieurs plants" },
+      "text": { "fr": "Deux plants de la même variété peuvent différer par des détails invisibles, comme la tenue à la chaleur ou aux maladies. Garder les graines de plusieurs plants garde cette diversité." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le même guide dit que parfois seulement 5 à 20 plants sont utilisés" },
+          { "fr": "Avec quelques pots, garde au moins les graines de plusieurs plants, pas d'un seul" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Organic Seed Alliance : produire et garder les graines de plusieurs plantes aide à garder assez de diversité, car deux plantes d'allure identique peuvent différer par leur tolérance aux ravageurs, aux maladies, à la sécheresse et à la chaleur. Le guide recommande au moins 50 plantes pour entretenir une variété et pour la production commerciale, avec parfois seulement 5 à 20. Il traite le poivron, en champ. Aucune source lue ne donne un nombre pour un piment fort en pot : la dernière ligne est une prudence de la page, qui suit l'idée de plusieurs plantes." },
+        "sources": [
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "tri",
+      "icon": "magnifier",
+      "title": { "fr": "Trie tes plants" },
+      "text": { "fr": "Ne garde pas les graines des plants qui diffèrent de la variété ou qui sont malades. Un plant faible dans un coin ombragé peut juste manquer de soleil : juge-le avec prudence." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Au début : écarte les plants à la croissance, à la tige ou aux feuilles différentes." },
+          { "fr": "À la floraison et aux premiers fruits : écarte ceux dont les traits ne vont pas." },
+          { "fr": "À la récolte : garde les fruits à la forme, la taille et la couleur de la variété." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "World Vegetable Center : tri (« roguing ») à trois moments pour le piment, au stade végétatif pour la croissance, les tiges ou le feuillage déviants, à la floraison et au début de la fructification pour les traits indésirables, à la récolte pour la forme, la taille et la couleur mûre conformes. Il élimine les croisements accidentels des générations passées, les mélanges de graines et les mutations. Organic Seed Alliance : une plante peut mal se comporter dans une zone moins ensoleillée ou moins arrosée sans qu'il s'agisse de sa génétique, et il faut garder assez de plantes pour la diversité et la santé de la variété. Le choix du fruit est dans « Choisir les fruits porte-graines »." },
+        "sources": [
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" },
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "sans-tri",
+      "icon": "hourglass",
+      "title": { "fr": "Sans tri, la variété s'éloigne" },
+      "text": { "fr": "Sans tri, la variété devient de plus en plus variable, saison après saison. Les causes : un croisement passé, un mélange de graines, ou un changement rare, une mutation." },
+      "details": {
+        "text": { "fr": "Organic Seed Alliance : le tri élimine les effets de croisements accidentels d'une génération précédente, de mélanges de graines conservées à la maison ou de mutations génétiques. Sans lui, la variété devient plus variable et peut se détériorer, avec de plus en plus de traits indésirables. World Vegetable Center : même logique pour les graines de production. Une mutation est un changement rare et au hasard dans le matériel génétique d'une plante. Aucune source lue ne chiffre la vitesse de cette dérive pour un piment cultivé à la maison." },
+        "sources": [
+          { "label": "Organic Seed Alliance, Sweet pepper breeding and seed saving guide (2022)", "url": "https://seedalliance.org/publications/sweet-pepper-breeding-and-seed-saving-guide/", "grade": "C" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-bouture",
+      "icon": "scissors",
+      "title": { "fr": "La bouture garde le plant" },
+      "text": { "fr": "Une bouture donne une copie du plant, sans passer par la graine. Des chercheurs y voient un moyen de garder un hybride F1 tel quel : voir « Bouturer un piment »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour bouturer chaque année, il faut garder un plant en vie : voir « Hiverner un piment »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Del Valle-Echevarria et coll. (2019) : un clonage de Capsicum permettrait de garder un hybride précis, puisque les graines d'un hybride ne se reproduisent pas fidèlement, et de préserver des lignées rares ou menacées. C'est une proposition de l'article, dont l'essai porte sur la reprise de boutures en brumisateur, pas sur la conservation d'une variété dans le temps. La ligne sur le plant gardé en vie est une déduction de la page." },
+        "sources": [
+          { "label": "Del Valle-Echevarria et coll., Aeroponic cloning of Capsicum spp., Horticulturae 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" }
+        ]
+      }
+    }
+  ]
+}
