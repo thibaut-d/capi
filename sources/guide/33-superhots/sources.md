@@ -283,3 +283,25 @@ Pages : « Qu'est-ce qu'un superhot ? », « Le défi du piment : pourquoi on di
 - Non lus ce jour : ANSES « Hot pepper challenges » (écran CrowdSec), donc aucun chiffre ANSES ni le décès du One Chip Challenge (Wikipédia, C seulement) n'est repris dans la page défi.
 - Désaccord dit dans les détails : Penn State (graines concentrent la capsaïcine) contre Guinness (ce ne sont pas les graines), et Pepper X sans test indépendant lu.
 - Bosland, Coon et Reeves 2012 (HortTechnology 22(4), A) : texte intégral relu le 2026-12-06 par `scripts/fetch-with-chrome.mjs` (copie `tmp/sh/bosland2012.txt`). Remplace Growing Produce, Southwest Bio-Labs et Wikipédia pour les faits visibles (méthode, moyennes, plants à plus de deux millions, « premier au-dessus du million »).
+
+## Second lot de quatre pages (2026-12-06) : lectures et modes
+
+Pages : « Les superhots qui comptent », « La course au record : de Red Savina à Pepper X », « Acheter des graines de superhot : vraies, fausses, instables », « Le piquant n'est pas tout : arôme, couleur, usages ». Copies de lecture dans `tmp/sh2/`.
+
+- Déjà lus au lot précédent et repris : Bosland et Baral 2007 (A), Bosland, Coon et Reeves 2012 (A, texte intégral), Guinness 2023 (B, `tmp/sh/guinness-pepperx.txt`), Zamljen 2021 (A, résumé Europe PMC), Gavilán 2018 (A), Penn State (B).
+- Guinness 2013, « Confirmed: Smokin Ed's Carolina Reaper » (B) : téléchargement direct, `tmp/sh2/gwr-reaper-2013.txt`. 1 569 300 SHU, croisement habanero doux × Naga Viper, Bhut Jolokia « un peu plus de 800 000 » (désaccord avec Bosland et Baral 1 001 304, dit dans les détails).
+- The New Yorker, « Fire-Eaters » (Lauren Collins, 2013, B) : téléchargement direct, `tmp/sh2/newyorker-fire-eaters.txt`. Chronologie 1994 à 2013, 7 Pot, protocole de cinq à huit générations, litige sur la stabilité des graines du Reaper (Currie : sachets contaminés).
+- BBC News, « Record-breaking chilli is hot news » (2011, B) : téléchargement direct, `tmp/sh2/bbc-infinity.txt`. Infinity 1 176 182 SHU (Warwick). Wikipédia (C) donne 1 067 286, le New Yorker va dans ce sens : désaccord dit dans les détails, la page visible écrit « autour de 1,1 million ».
+- ScienceDaily, communiqué ASHS 2007 (B) : téléchargement direct, `tmp/sh2/sciencedaily-ghost.txt`. Origine du Bhut Jolokia, nom, usage comme assaisonnement économique.
+- Great Lakes Echo, « Pepper wars » (2023, **C**) : téléchargement direct, `tmp/sh2/greatlakesecho.txt`. Rapport de laboratoire de Winthrop obtenu par le média, avis d'un chimiste, réponse du laboratoire. Détails seulement, aucun fait visible n'en dépend.
+- PuckerButt, FAQ (B, source primaire sur sa propre offre) : `scripts/fetch-with-chrome.mjs`, `tmp/sh2/puckerbutt-faq-chrome.txt` (curl bloqué par un contrôle de connexion). « We do not sell Pepper X seeds… patented variety ».
+- Pepper Geek, Pepper X (D) : Chrome, `tmp/sh2/peppergeek-pepperx.txt`. Détails seulement.
+- Spicy Exchange, T-Rex (D) : téléchargement direct, `tmp/sh2/spicyexchange-trex.txt`. Seul chiffre de vendeur de la page 1 (T-Rex), dit « annonce » dans le visible.
+- Wikipédia, copies brutes du code source (C, détails seulement) : Hottest chili pepper, Red Savina, Infinity, Naga Viper, Butch T, Carolina Reaper, Pepper X, Ghost pepper, Moruga, Dragon's Breath dans `tmp/sh2/wiki-*.txt`. Aucun fait visible n'en dépend. Dragon's Breath n'est pas repris.
+- Tanksley 1984, HortScience 19:580-582 (A) : **résumé seul** lu par l'API Crossref (`tmp/sh2/tanksley-crossref.json`), texte intégral non lu. Croisement naturel de l'annuum, 42 % en moyenne, 91 % au plus pour un plant, cinq champs du sud du Nouveau-Mexique. Ne vaut pas pour les chinense : dit dans le visible.
+- Arômes : « Dynamic evolution of pungency and aroma profiles in eight pepper cultivars », Food Chemistry X 2026 (A, CC BY-NC-ND, texte intégral Europe PMC, `tmp/sh2/epmc-PMC13544332-full.txt`) et « Fingerprinting of three chili pepper species », Molecules 2022 (A, CC BY, résumé Europe PMC, `tmp/sh2/epmc-PMC9040714-abstract.txt`).
+- Couleur : Wang et coll. 2023, Plants 12:2156 (A, CC BY), texte intégral Europe PMC (copie `tmp/sh2/wang2023-pigment-review.txt`, lue au chapitre Fructification). La revue écrit « capsaicin » à des endroits où elle veut dire capsanthine : ces phrases ne sont pas reprises.
+- Sachet : Alabama 4-H Grows et Nebraska Extension, reprises de « Lire un sachet de graines » (B, déjà lues). Piments doux : NMSU CR-706 et H-240 (B, déjà lues pour « Les piments doux »).
+- Pas reprise : Dragon's Breath, 2,4 à 2,48 millions « non officiels » (Wikipédia C, BBC non relue). Pas lu : l'article d'annonce Guinness 2011 du Butch T (404).
+- Désaccords dits dans les détails et jamais tranchés : Red Savina 570 000 (New Yorker) ou 577 000 (Bosland et Baral, ScienceDaily), années 2006 ou 2007 ; Infinity 1 067 286 ou 1 176 182 ; Bhut Jolokia 1 001 304 (mesure publiée) ou « un peu plus de 800 000 » (Guinness 2013, BBC 2011) ; Reaper 1 569 300 (2013) puis 1,64 million (2023) ; Pepper X une seule série de mesures, critiquée dans la presse et par des cultivateurs.
+- Aucune image, aucun picto nouveau : les quatre pages utilisent les pictos existants.
