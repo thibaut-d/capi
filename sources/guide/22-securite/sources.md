@@ -150,3 +150,38 @@ Copies de lecture dans `tmp/sec/`. Lues via fetch Node ou WebFetch.
 - Aucune source B lue sur les oiseaux de compagnie et le piment, ni sur les gestes de premiers secours d'un animal exposé : non écrits.
 
 Durée de rinçage de l'œil : Poison Control 15 minutes, MedlinePlus au moins 15, NHS et CNESST au moins 20. Consigne commune des pages : au moins 15 minutes, 20 si possible.
+
+## Lot Sécurité 3 : produits de culture et superhot (2026-12-06)
+
+Copies de lecture dans `tmp/an/`. Lues par fetch Node, sauf mention.
+
+### Page « Produits de culture et sécurité »
+
+- [MedlinePlus, Plant fertilizer poisoning](https://medlineplus.gov/ency/article/002841.htm) ★★★ (B, NLM) · `tmp/an/medline-fertilizer.txt` : légèrement toxique en petite quantité, nocif en grande quantité chez l'enfant, brûlures de la peau possibles, rincer 15 minutes, ne pas faire vomir sauf avis, eau ou lait seulement si le centre le dit, air frais, nom du produit.
+- [MedlinePlus, Isopropanol alcohol poisoning](https://medlineplus.gov/ency/article/002660.htm) ★★★ (B) · `tmp/an/medline-isopropanol.txt` : nocif avalé ou dans les yeux, rincer 15 minutes.
+- [MedlinePlus, Automatic dishwasher soap poisoning](https://medlineplus.gov/ency/article/002729.htm) ★★★ (B) · `tmp/an/med-002729.txt` : savon liquide courant rarement grave, capsules plus concentrées. Lus aussi : Bubble bath soap poisoning (`med-002762.txt`), Detergent poisoning (`med-002777.txt`), non cités.
+- [Poison Control, rubbing alcohol](https://poison.org/articles/rubbing-alcohol-only-looks-like-water) ★★★ (B) · `tmp/an/poison-rubbing.txt` : alcool à friction pas à boire, inflammable, hors de portée des enfants.
+- [Poison Control, Spring cleaning](https://www.poison.org/articles/spring-cleaning) ★★★ (B) · `tmp/an/poison-spring.txt` : ne jamais mélanger des produits de nettoyage, exemples chlore et chloramine, ventiler.
+- [EPA, Storing pesticides safely](https://www.epa.gov/safepestcontrol/storing-pesticides-safely) ★★★ (B) · `tmp/an/epa-storing.txt` : emballage d'origine avec étiquette, jamais dans une bouteille de soda, hors de portée, placard fermé à clé. Parle de pesticides : étendu aux autres produits par prudence, dit dans la page.
+- [RHS, Chemicals: storing and disposing safely](https://www.rhs.org.uk/advice/profile?pid=372) ★★★ (B) · `tmp/an/rhs-chem.txt` : contenant d'origine, hors de portée des enfants, ne pas garder une dilution, l'étiquette sert aux secours.
+- [CNESST, Nitrate de potassium](https://reptox.cnesst.gouv.qc.ca/pages/fiche-complete.aspx?no_produit=6452) ★★★ (B) · `tmp/an/cnesst-kno3.txt` : comburant (H272), à l'abri des matières combustibles, ventilation, ne pas manger ni boire, rincer yeux et peau. La fiche dit « faire vomir » : non reprise, contraire de NHS et MedlinePlus.
+- [CAMEO Chemicals (NOAA), Gibberellic acid](https://cameochemicals.noaa.gov/chemical/20434) ★★★ (B) · `tmp/an/cameo-ga3.txt` : poudre blanche, rubrique santé « aucune information », premiers secours généraux (eau, savon, ne pas faire vomir).
+- [CCOHS, Phosphoric acid](https://ccohs.gc.ca/oshanswers/chemicals/chem_profiles/phosphoric.html) ★★★ (B) · `tmp/an/ccohs-phosphoric.txt` : acide concentré corrosif, rinçage des yeux et de la peau au moins 30 minutes, lunettes et gants.
+- [UConn, Insecticidal soaps](https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/) ★★★ (B) · `tmp/an/uconn-soap.txt` : faible toxicité, irritation possible de la peau et des yeux.
+- [NHS, Poisoning](https://www.nhs.uk/conditions/poisoning/) ★★★ (B) · `tmp/an/nhs-poisoning.txt` : secours si inconscient, respiration très difficile ou crise, ne pas faire vomir, ne rien donner à manger ni boire.
+- [ChemicalBook, Gibberellic acid MSDS](https://www.chemicalbook.com/msds/gibberellic-acid.htm) ★ (D, vendeur) · `tmp/an/chembook-ga3.txt` : H319, gants nitrile, lunettes. Appui seulement.
+
+### Page « Manipuler un superhot »
+
+- [Penn State Extension, Hot peppers: preserving the heat](https://extension.psu.edu/hot-peppers-preserving-the-heat) ★★★ (B) · `tmp/an/psu-hot.txt` : gants et lunettes, lavage des mains avant le visage, ghost pepper à un million d'unités Scoville, Scoville indique la quantité de capsaïcine.
+- [NPIC, Capsaicin general fact sheet](http://www.npic.orst.edu/factsheets/capgen.html) ★★★ (B) · `tmp/sec/npic.txt` : inhalation (toux, gêne, larmes), asthmatiques plus sensibles, aucune donnée de sensibilité accrue des enfants.
+- [CNESST, Capsaïcine](https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591) ★★★ (B) · `tmp/sec/cnesst.txt` : protection des yeux, protection respiratoire si ventilation insuffisante.
+- [Poison Control, Capsaicin](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) ★★★ (B) · `tmp/sec/poison-capsaicin.txt` : jus dans l'œil, inhalation, secours si gêne respiratoire.
+- [Blanc et coll. 1991, Cough in hot pepper workers, Chest 99](https://pubmed.ncbi.nlm.nih.gov/1984979/) (A) · résumé lu par l'outil PubMed : 22 ouvriers exposés et 19 non exposés, toux 59 % contre 21 %.
+- [Firehouse, HazMat 101: lessons in cooking](https://www.firehouse.com/rescue/article/10497088/hazmat-101-lessons-in-cooking) ★ (C, revue de métier) · `tmp/an/firehouse.txt` : un immeuble rempli de vapeurs de piments chauffés sur un feu, une heure de ventilation. Anecdote, jamais seule pour un geste.
+
+### Tentés sans succès (lot Sécurité 3)
+
+- EPA, fiche de l'acide gibbérellique (archive.epa.gov 4110fact.pdf) : PDF image illisible. Colorado State Extension (chiles) : page d'index sans contenu utile. Oklahoma State Extension : 403. Aucune source B lue ne donne le danger chiffré du GA₃ : dit dans la page.
+- Aucune source B lue sur le mélange d'engrais, d'acides de culture et de savons : règle appliquée par prudence, dite.
+- Aucune source B lue ne compare un superhot à un piment moins fort pour la manipulation : dit dans la page.

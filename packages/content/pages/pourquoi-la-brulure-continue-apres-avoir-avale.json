@@ -1,0 +1,260 @@
+{
+  "id": "pourquoi-la-brulure-continue-apres-avoir-avale",
+  "domain": "27-science-du-piquant",
+  "title": {
+    "fr": "Pourquoi la brûlure continue après avoir avalé ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi la brûlure dure encore après avoir avalé, ce qu'on ignore, et quand demander de l'aide."
+  },
+  "brief": {
+    "fr": "Page de science (picto flamme) et de sécurité. Sources lues : Caterina 1997 et Jordt et Julius 2002 (résumés : le capteur de la capsaïcine), Green 1989 (résumé : la brûlure grandit avec les doses répétées, puis baisse après une pause), Nolden et coll. 2019 (texte complet : 72 adultes, jus de tomate pimenté, 2 minutes de mesure, lait mieux que l'eau), Gaiser et Hayes 2024 (résumé : gras, protéine et froid), Poison Control (petites gorgées de lait ou d'eau, secours si gêne respiratoire), NHS (gonflement, ne pas faire vomir). Le brouillon du plan disait que la capsaïcine « colle aux muqueuses » : aucune source lue ne le mesure, la page dit ce qu'on ignore. Aligné sur « Que faire après avoir mangé trop fort ? » pour le lait, la glace, l'eau et les signes d'alerte."
+  },
+  "body": [],
+  "related": [
+    "pourquoi-un-piment-pique",
+    "le-recepteur-trpv1",
+    "capsaicine",
+    "echelle-de-scoville",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "manger-un-piment-frais",
+    "doser-le-piment-dans-un-plat",
+    "piments-forts-et-enfants"
+  ],
+  "tags": [
+    "capsaicine",
+    "brulure",
+    "science",
+    "trpv1"
+  ],
+  "screens": [
+    {
+      "id": "un-message-pas-une-chaleur",
+      "icon": "flame",
+      "title": {
+        "fr": "Un message, pas une chaleur"
+      },
+      "text": {
+        "fr": "La capsaïcine, la molécule du piquant, ne chauffe pas ta bouche. Elle active un récepteur, une petite porte sur un nerf, et ton cerveau lit ça comme une brûlure."
+      },
+      "details": {
+        "text": {
+          "fr": "Caterina et coll. 1997 (résumé lu) : la capsaïcine, ingrédient piquant principal des piments, provoque une douleur brûlante en activant des neurones sensoriels. Le récepteur, un canal qui laisse passer des ions positifs, est aussi activé par des températures dans la plage douloureuse. Jordt et Julius 2002 (résumé lu) : le récepteur du rat est sensible à la capsaïcine, celui du poulet ne l'est pas, mais il réagit à la chaleur. « Une petite porte » est une image de la page pour un canal. Le détail est dans « Le récepteur TRPV1 » et « Pourquoi un piment pique »."
+        },
+        "sources": [
+          {
+            "label": "Caterina et coll. 1997, The capsaicin receptor, Nature 389",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/",
+            "grade": "A"
+          },
+          {
+            "label": "Jordt et Julius 2002, Molecular basis for species-specific sensitivity to hot chili peppers, Cell 108",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11853675/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "elle-fuit-l-eau",
+      "icon": "drop",
+      "title": {
+        "fr": "Elle se mélange mal à l'eau"
+      },
+      "text": {
+        "fr": "La capsaïcine se dissout mal dans l'eau, et mieux dans le gras. Après avoir avalé, l'eau seule aide un peu, le lait aide plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Nolden et coll. 2019 (texte complet) : la capsaïcine est connue comme hydrophobe, c'est-à-dire qu'elle se mélange mal à l'eau, et on suppose qu'elle se répartit dans le gras. 72 adultes ont avalé du jus de tomate pimenté, puis bu 40 mL d'une boisson. Toutes les boissons ont réduit la brûlure par rapport à rien, et seuls le lait écrémé, le lait entier et une boisson sucrée aux fruits ont fait mieux que l'eau. Le lait entier n'a pas fait mieux que l'écrémé, donc la protéine du lait compte peut-être plus que le gras. Gaiser et Hayes 2024 (résumé lu) : glace, lassi, sorbet, yaourt et eau à 4 °C ont fait mieux que l'eau à 37 °C. Poison Control : de petites gorgées de lait ou d'eau peuvent aider. Essais sur des boissons seulement, aucun sur un plat ni sur des enfants."
+        },
+        "sources": [
+          {
+            "label": "Nolden et coll. 2019, Putting out the fire, Physiology and Behavior",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "Gaiser et Hayes 2024, Fat, protein, and temperature each contribute to reductions in capsaicin oral burn, Journal of Food Science",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38955775/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-baisse-peu-a-peu",
+      "icon": "timer",
+      "title": {
+        "fr": "Ça baisse, mais pas d'un coup"
+      },
+      "text": {
+        "fr": "Des adultes ont avalé du jus de tomate pimenté. Leur brûlure baissait pendant 2 minutes, mais elle était encore là à la fin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Après ces 2 minutes, on ne sait pas : la mesure s'arrêtait là."
+          },
+          {
+            "fr": "Boire un peu de lait fait baisser la brûlure plus vite."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nolden et coll. 2019 : 72 adultes (42 femmes, 30 hommes), brûlure notée toutes les 10 secondes pendant 2 minutes après avoir avalé 30 mL de jus de tomate pimenté, sans boisson ensuite pour l'essai témoin. La brûlure initiale était sous « forte » mais au-dessus de « modérée », et continuait de baisser pendant les 2 minutes jusqu'à un peu au-dessus de « faible ». Dans l'essai sans boisson, la note à 10 secondes était même légèrement au-dessus de la note initiale. L'essai s'arrête à 2 minutes : aucune source lue ne mesure la brûlure plus tard, ni après un plat entier ou des piments plus forts."
+        },
+        "sources": [
+          {
+            "label": "Nolden et coll. 2019, Putting out the fire, Physiology and Behavior",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ignore",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ignore"
+      },
+      "text": {
+        "fr": "On ne sait pas bien pourquoi la brûlure dure. Ce qu'on a mesuré : elle baisse peu à peu, et plus vite avec du lait."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sur la langue, des petites doses répétées faisaient grandir la brûlure."
+          },
+          {
+            "fr": "Elle baissait après une pause de 5 minutes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Green 1989 (résumé lu) : sur une zone de la langue, des expositions répétées à la capsaïcine (3 ppm) toutes les minutes faisaient monter la brûlure, ce qui est de la sensibilisation. Après une pause de 15 minutes, la brûlure suivante était plus faible, ce qui est de la désensibilisation, et la pause minimale pour l'obtenir était entre 2,5 et 5 minutes. L'auteur écrit que la réponse augmentait pendant la stimulation puis diminuait après son arrêt. Le brouillon du plan disait que la capsaïcine « colle aux muqueuses » de la bouche et de la gorge : aucune source lue ne le mesure, la page ne l'affirme donc pas. Nolden et coll. 2019 écrivent que le gras ou la protéine du lait pourraient réduire la brûlure, et que le mécanisme reste à déterminer. Cette page ne décide pas entre ces explications."
+        },
+        "sources": [
+          {
+            "label": "Green 1989, Capsaicin sensitization and desensitization on the tongue, Neuroscience Letters 107",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2616028/",
+            "grade": "A"
+          },
+          {
+            "label": "Nolden et coll. 2019, Putting out the fire, Physiology and Behavior",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "ice",
+      "title": {
+        "fr": "Ce qui aide"
+      },
+      "text": {
+        "fr": "Bois du lait, par petites gorgées : c'est ce qui aide le plus. Sans lait, de la glace ou une boisson sucrée aux fruits aident aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'eau seule aide moins que le lait."
+          },
+          {
+            "fr": "Tous les gestes sont dans « Que faire après avoir mangé trop fort ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Même formulation que « Que faire après avoir mangé trop fort ? » et « Manger un piment frais ». Nolden et coll. 2019 : lait écrémé, lait entier et boisson sucrée aux fruits meilleurs que l'eau, l'eau gazeuse froide parmi les moins efficaces. Gaiser et Hayes 2024 : glace, lassi, sorbet, yaourt et eau à 4 °C meilleurs que l'eau à 37 °C. Poison Control : petites gorgées de lait ou d'eau, glace dans un cas rapporté. Aucun essai sur un plat ni sur des enfants."
+        },
+        "sources": [
+          {
+            "label": "Nolden et coll. 2019, Putting out the fire, Physiology and Behavior",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "Gaiser et Hayes 2024, Fat, protein, and temperature each contribute to reductions in capsaicin oral burn, Journal of Food Science",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38955775/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-s-inquieter",
+      "icon": "shield",
+      "title": {
+        "fr": "Quand s'inquiéter ?"
+      },
+      "text": {
+        "fr": "Une brûlure ordinaire baisse peu à peu. Ces signes, eux, demandent un adulte tout de suite."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Tu respires mal, ou ta poitrine fait mal : appelez les secours."
+          },
+          {
+            "fr": "Tes lèvres, ta langue ou ta gorge gonflent : appelez les secours."
+          },
+          {
+            "fr": "Tu as un malaise : un adulte appelle les secours."
+          },
+          {
+            "fr": "La brûlure ne baisse pas : un adulte appelle le centre antipoison de ton pays, un service qui conseille."
+          },
+          {
+            "fr": "Ne fais pas vomir : on pourrait s'étouffer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : en cas de gêne respiratoire ou de gêne dans la poitrine, appeler les secours, et un centre antipoison peut conseiller pour une exposition. Trop de piquant avalé peut causer nausées, vomissements, douleurs au ventre et diarrhée. NHS (anaphylaxie) : appeler les secours si les lèvres, la bouche, la gorge ou la langue gonflent soudain, ou si la respiration est difficile. NHS (poisoning) : ne pas faire vomir une personne qui a avalé quelque chose de nocif, car elle pourrait s'étouffer. « La brûlure ne baisse pas » et « un malaise » sont des signes de prudence de la page, alignés sur « Que faire après avoir mangé trop fort ? » : aucune source lue ne donne de durée à partir de laquelle appeler. Les numéros dépendent du pays : la page n'en donne aucun."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Anaphylaxis",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Poisoning",
+            "url": "https://www.nhs.uk/conditions/poisoning/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -98,3 +98,14 @@ Page : « Pourquoi un piment pique » (écrans, `packages/content/pages/pourquoi
 
 Tentés sans succès :
 - Textes complets de Tewksbury et Nabhan 2001 (Nature, payant) et de Tewksbury et al. 2008 (PMC bloqué aux robots) : seuls les résumés sont lus ; la page ne donne donc aucun détail qui ne figure pas dans les résumés.
+
+## Page « Pourquoi la brûlure continue après avoir avalé ? » (2026-12-06)
+
+- [Caterina et coll. 1997, Nature 389](https://pubmed.ncbi.nlm.nih.gov/9349813/) (A) · résumé relu par l'outil PubMed : la capsaïcine active des neurones sensoriels via un canal à ions, aussi activé par la chaleur douloureuse.
+- [Jordt et Julius 2002, Cell 108](https://pubmed.ncbi.nlm.nih.gov/11853675/) (A) · résumé relu : récepteur du rat sensible, celui du poulet non, mais activé par la chaleur.
+- [Green 1989, Neuroscience Letters 107](https://pubmed.ncbi.nlm.nih.gov/2616028/) (A) · résumé relu : sur la langue, la brûlure grandit avec des expositions répétées, puis baisse après une pause, délai minimal entre 2,5 et 5 minutes.
+- [Nolden et coll. 2019, Physiology and Behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/) (A) · texte complet, copie `tmp/cu/PMC6620146.txt` : 72 adultes, 2 minutes de mesure, brûlure encore au-dessus de « faible » à la fin, lait mieux que l'eau, lait entier pas meilleur qu'écrémé.
+- [Gaiser et Hayes 2024, Journal of Food Science](https://pubmed.ncbi.nlm.nih.gov/38955775/) (A) · résumé relu : glace, lassi, sorbet, yaourt et eau froide meilleurs que l'eau tiède.
+- [Poison Control, Capsaicin](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) (B), [NHS, Anaphylaxis](https://www.nhs.uk/conditions/anaphylaxis/) (B, copie `tmp/sec/nhs-anaphylaxis.txt`), [NHS, Poisoning](https://www.nhs.uk/conditions/poisoning/) (B, copie `tmp/an/nhs-poisoning.txt`) : petites gorgées, signes d'alerte, ne pas faire vomir.
+
+Tentés sans succès : aucune source lue ne mesure combien de temps la capsaïcine reste dans la bouche ni ne démontre qu'elle « colle aux muqueuses ». L'affirmation des notes de plan (Wikipédia, grade E) n'est pas reprise : la page dit ce qu'on ignore. Texte complet de Green 1989 non lu (résumé seul).

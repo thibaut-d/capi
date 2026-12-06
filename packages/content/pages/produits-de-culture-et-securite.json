@@ -1,0 +1,413 @@
+{
+  "id": "produits-de-culture-et-securite",
+  "domain": "22-securite",
+  "title": {
+    "fr": "Produits de culture et sécurité"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ranger, lire et manipuler les produits de culture sans danger, et quoi faire si l'un te touche."
+  },
+  "brief": {
+    "fr": "Page de sécurité universelle (engrais, acide du pH, savon, alcool, produits de laboratoire KNO₃ et GA₃). Sources B lues : MedlinePlus (engrais, alcool isopropylique, savons), EPA (rangement, bouteille de boisson, étiquette), RHS (original, étiquette, ne pas garder une dilution), Poison Control (ne pas mélanger, alcool inflammable), CNESST (KNO₃, comburant), CCOHS (acide phosphorique concentré), CAMEO Chemicals de la NOAA (GA₃), NHS (empoisonnement). CNESST dit « faire vomir » pour le KNO₃ : non repris, contraire de NHS et MedlinePlus. Pour le GA₃, aucune source B ne chiffre le danger : dit. Rinçage des yeux aligné sur les autres pages : tout de suite, au moins 15 minutes, 20 si possible. Aucune dose."
+  },
+  "body": [],
+  "related": [
+    "lire-une-etiquette-d-engrais",
+    "comprendre-le-ph",
+    "savon-noir-et-savons-insecticides",
+    "cultiver-avec-un-enfant",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "piments-forts-et-enfants",
+    "exces-d-engrais"
+  ],
+  "tags": [
+    "securite",
+    "engrais",
+    "ph",
+    "produits"
+  ],
+  "screens": [
+    {
+      "id": "affaire-d-adulte",
+      "icon": "shield",
+      "title": {
+        "fr": "C'est l'affaire d'un adulte"
+      },
+      "text": {
+        "fr": "Un produit de culture, c'est un adulte qui le choisit, le mesure et le verse. Toi, tu observes la plante."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette règle est celle de « Cultiver avec un enfant » et de « Lire une étiquette d'engrais ». Elle est une prudence de la page : aucune source lue ne traite de ce que peut faire un enfant avec ces produits. Ce qui est établi : MedlinePlus dit qu'un engrais pour plantes est légèrement toxique en petite quantité avalée, que de plus grandes quantités peuvent faire du mal aux enfants, et qu'en toucher une grande quantité peut causer de graves brûlures."
+        },
+        "sources": [
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Plant fertilizer poisoning",
+            "url": "https://medlineplus.gov/ency/article/002841.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quels-produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Quels produits ?"
+      },
+      "text": {
+        "fr": "Engrais, acide pour baisser le pH, savon, alcool : ce sont des produits de ménage ou de jardin, pas des jouets. Certains peuvent brûler la peau ou les yeux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Engrais : dangereux avalé en grande quantité, et irritant sur la peau"
+          },
+          {
+            "fr": "Acide « pH moins » : concentré, il peut brûler la peau et les yeux"
+          },
+          {
+            "fr": "Savon : peut irriter la peau et les yeux"
+          },
+          {
+            "fr": "Alcool à friction : jamais avalé, et il prend feu : loin des flammes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MedlinePlus (engrais) : légèrement toxique en petite quantité, nocif en grande quantité chez l'enfant, brûlures graves possibles après contact avec une grande quantité. CCOHS (acide phosphorique concentré, pris comme exemple d'acide) : corrosif, brûlures graves de la peau et des yeux, dommages permanents possibles. La page ne dit pas de quel acide est fait chaque produit « pH moins », elle dit qu'un acide concentré peut brûler. L'étiquette donne la composition. UConn : les savons insecticides ont une faible toxicité pour les mammifères mais peuvent irriter la peau et les yeux. MedlinePlus (savons) : un savon liquide ménager courant cause rarement des lésions graves s'il est avalé, mais les capsules de lessive, plus concentrées, peuvent abîmer l'œsophage. Poison Control : l'alcool à friction (en général de l'alcool isopropylique à 70 %) n'est pas à boire, il est inflammable et se tient loin des flammes. MedlinePlus (alcool isopropylique) : nocif avalé ou dans les yeux."
+        },
+        "sources": [
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Plant fertilizer poisoning",
+            "url": "https://medlineplus.gov/ency/article/002841.htm",
+            "grade": "B"
+          },
+          {
+            "label": "CCOHS (Canada), Phosphoric acid",
+            "url": "https://ccohs.gc.ca/oshanswers/chemicals/chem_profiles/phosphoric.html",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension, Insecticidal soaps",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/insecticidal-soaps/",
+            "grade": "B"
+          },
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Automatic dishwasher soap poisoning",
+            "url": "https://medlineplus.gov/ency/article/002729.htm",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), No, you can't drink rubbing alcohol",
+            "url": "https://poison.org/articles/rubbing-alcohol-only-looks-like-water",
+            "grade": "B"
+          },
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Isopropanol alcohol poisoning",
+            "url": "https://medlineplus.gov/ency/article/002660.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits-de-labo",
+      "icon": "flask",
+      "title": {
+        "fr": "Les produits de laboratoire"
+      },
+      "text": {
+        "fr": "Le KNO₃ (nitrate de potassium) et le GA₃ (acide gibbérellique) sont des poudres de chimie. Sans adulte ni étiquette, on n'y touche pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "KNO₃ : il peut aggraver un incendie, loin de tout ce qui brûle"
+          },
+          {
+            "fr": "GA₃ : on connaît mal ses risques, donc on le traite avec prudence"
+          },
+          {
+            "fr": "Un adulte met gants et lunettes avant d'ouvrir une poudre ou un acide."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CNESST (fiche du nitrate de potassium) : solide comburant, c'est-à-dire qui peut aggraver un incendie (H272), à conserver dans un récipient hermétique, au frais et au sec, à l'abri des matières combustibles, ventiler ou porter une protection respiratoire, ne pas manger ni boire pendant l'usage. La même fiche conseille de faire vomir en cas d'ingestion : la page ne le reprend pas, car NHS et MedlinePlus disent de ne pas faire vomir. CAMEO Chemicals (NOAA) pour l'acide gibbérellique : poudre blanche, rubrique « danger pour la santé » sans information, donc le danger n'est pas chiffré par cette source. Une fiche de vendeur (grade D, ChemicalBook) classe le GA₃ irritant sévère pour les yeux et conseille gants nitrile et lunettes : cela appuie la prudence, sans la fonder. CCOHS (acide phosphorique) : lunettes de sécurité et gants (butyle, caoutchouc, néoprène, nitrile, PVC) pour un acide concentré. Que ces deux poudres servent à la culture du piment n'est pas traité ici : la page parle seulement de sécurité."
+        },
+        "sources": [
+          {
+            "label": "CNESST (Québec), fiche complète Nitrate de potassium",
+            "url": "https://reptox.cnesst.gouv.qc.ca/pages/fiche-complete.aspx?no_produit=6452",
+            "grade": "B"
+          },
+          {
+            "label": "CAMEO Chemicals (NOAA, États-Unis), Gibberellic acid",
+            "url": "https://cameochemicals.noaa.gov/chemical/20434",
+            "grade": "B"
+          },
+          {
+            "label": "CCOHS (Canada), Phosphoric acid",
+            "url": "https://ccohs.gc.ca/oshanswers/chemicals/chem_profiles/phosphoric.html",
+            "grade": "B"
+          },
+          {
+            "label": "ChemicalBook, Gibberellic acid MSDS (fiche de vendeur)",
+            "url": "https://www.chemicalbook.com/msds/gibberellic-acid.htm",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ranger",
+      "icon": "package",
+      "title": {
+        "fr": "Range-les bien"
+      },
+      "text": {
+        "fr": "Un enfant peut prendre un produit pour une boisson. Garde-le donc toujours dans son emballage d'origine, avec son étiquette."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Range le produit dans son emballage d'origine, étiquette lisible."
+          },
+          {
+            "fr": "Mets-le hors de portée des enfants et des animaux, si possible dans un placard fermé à clé."
+          },
+          {
+            "fr": "Tiens l'alcool loin de toute flamme."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse jamais un produit dans une bouteille de boisson."
+          },
+          {
+            "fr": "Ne range pas un produit près de la nourriture."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA (page sur les pesticides domestiques) : garder les produits dans leur contenant d'origine avec l'étiquette, qui donne le mode d'emploi, les ingrédients et les premiers secours, ne jamais transvaser dans une bouteille de soda ou un autre contenant, car des enfants ou d'autres personnes peuvent les prendre pour de la nourriture ou une boisson, ranger hors de portée des enfants et des animaux, si possible dans un placard fermé à clé, jamais près de la nourriture. RHS : garder les produits dans leur contenant d'origine, bien fermés, loin des enfants et des animaux. Ces deux sources parlent de pesticides, et la page étend le conseil aux engrais, aux acides et aux autres produits par prudence. Poison Control : l'alcool à friction est inflammable et se tient loin des flammes."
+        },
+        "sources": [
+          {
+            "label": "EPA (États-Unis), Storing pesticides safely",
+            "url": "https://www.epa.gov/safepestcontrol/storing-pesticides-safely",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chemicals: storing and disposing safely",
+            "url": "https://www.rhs.org.uk/advice/profile?pid=372",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), No, you can't drink rubbing alcohol",
+            "url": "https://poison.org/articles/rubbing-alcohol-only-looks-like-water",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "etiquette",
+      "icon": "label",
+      "title": {
+        "fr": "Lis l'étiquette"
+      },
+      "text": {
+        "fr": "L'étiquette dit ce que contient le produit et quoi faire si on se trompe. Un adulte la lit avant chaque usage."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Garde l'emballage : en cas de problème, il faudra dire le nom du produit."
+          },
+          {
+            "fr": "Pour un engrais, voir « Lire une étiquette d'engrais »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA : l'étiquette liste le mode d'emploi, les ingrédients et les premiers secours en cas d'intoxication accidentelle. RHS : l'étiquette est aussi précieuse pour les secours en cas d'accident. MedlinePlus (engrais) : avoir sous la main le nom du produit, ses ingrédients, l'heure et la quantité avalée avant d'appeler le centre antipoison. « Un adulte la lit avant chaque usage » est une prudence de la page. La dose n'est pas donnée ici : elle est sur l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "EPA (États-Unis), Storing pesticides safely",
+            "url": "https://www.epa.gov/safepestcontrol/storing-pesticides-safely",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chemicals: storing and disposing safely",
+            "url": "https://www.rhs.org.uk/advice/profile?pid=372",
+            "grade": "B"
+          },
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Plant fertilizer poisoning",
+            "url": "https://medlineplus.gov/ency/article/002841.htm",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-melange-pas",
+      "icon": "drop",
+      "title": {
+        "fr": "Ne mélange pas"
+      },
+      "text": {
+        "fr": "Par prudence, ne mélange jamais deux produits. Certains produits ménagers, mélangés, dégagent un gaz qui irrite et fait tousser."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour corriger le pH, c'est un adulte et une page à part : voir « Comprendre le pH »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : ne jamais mélanger des produits de nettoyage, car cela peut produire des fumées toxiques et de graves gênes respiratoires. Exemples donnés : un nettoyant acide pour toilettes avec de l'eau de Javel dégage du chlore, l'ammoniaque avec l'eau de Javel dégage de la chloramine. Ces exemples concernent des produits ménagers. La page n'a trouvé aucune source sur le mélange d'engrais, d'acides de culture et de savons, et applique la règle par prudence. Les mélanges d'engrais et de produits de pH relèvent d'un adulte qui suit l'étiquette."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Spring cleaning",
+            "url": "https://www.poison.org/articles/spring-cleaning",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-touche",
+      "icon": "eye",
+      "title": {
+        "fr": "Si le produit te touche"
+      },
+      "text": {
+        "fr": "Rince tout de suite à l'eau, et appelle un adulte en même temps. Pour l'œil, rince au moins 15 minutes, 20 si possible."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas l'œil : voir « Que faire en cas de contact avec les yeux ? »."
+          },
+          {
+            "fr": "Sur la peau, rince aussi longtemps et enlève les vêtements touchés par le produit."
+          },
+          {
+            "fr": "Un acide concentré se rince plus longtemps encore."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MedlinePlus (engrais, alcool isopropylique, savons) : sur la peau ou dans les yeux, rincer à grande eau pendant au moins 15 minutes. CNESST (nitrate de potassium) : rincer abondamment les yeux et consulter un médecin, retirer les vêtements contaminés, rincer la peau. CAMEO (acide gibbérellique) : rincer à l'eau puis laver la peau à l'eau et au savon. CCOHS pour l'acide phosphorique concentré : rincer les yeux et la peau au moins 30 minutes sans interrompre, d'où « plus longtemps encore » pour un acide. La durée pour l'œil reste celle des autres pages du guide : tout de suite, au moins 15 minutes, 20 si possible. « Appeler un adulte en même temps » est une prudence de la page, aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Plant fertilizer poisoning",
+            "url": "https://medlineplus.gov/ency/article/002841.htm",
+            "grade": "B"
+          },
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Isopropanol alcohol poisoning",
+            "url": "https://medlineplus.gov/ency/article/002660.htm",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Nitrate de potassium",
+            "url": "https://reptox.cnesst.gouv.qc.ca/pages/fiche-complete.aspx?no_produit=6452",
+            "grade": "B"
+          },
+          {
+            "label": "CAMEO Chemicals (NOAA, États-Unis), Gibberellic acid",
+            "url": "https://cameochemicals.noaa.gov/chemical/20434",
+            "grade": "B"
+          },
+          {
+            "label": "CCOHS (Canada), Phosphoric acid",
+            "url": "https://ccohs.gc.ca/oshanswers/chemicals/chem_profiles/phosphoric.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-on-en-avale",
+      "icon": "shield",
+      "title": {
+        "fr": "Si on en avale"
+      },
+      "text": {
+        "fr": "Un adulte appelle tout de suite le centre antipoison de votre pays, un service de médecins qui conseille après un produit dangereux. Il ne fait pas vomir."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde l'emballage, et note l'heure et la quantité avalée."
+          },
+          {
+            "fr": "Si le produit a été respiré, va tout de suite à l'air frais."
+          },
+          {
+            "fr": "Si la personne respire très mal, s'évanouit ou convulse, appelez les secours."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne fais pas vomir la personne."
+          },
+          {
+            "fr": "Ne lui donne rien à boire, sauf si le centre antipoison le dit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "MedlinePlus (engrais, alcool isopropylique, savons) : chercher de l'aide médicale tout de suite, ne pas faire vomir sauf avis du centre antipoison ou d'un médecin, donner de l'eau ou du lait seulement si le centre ou un médecin le dit, et jamais si la personne vomit, convulse ou est peu réveillée. Air frais en cas d'inhalation. Avoir le nom du produit, l'heure et la quantité sous la main. NHS (poisoning) : appeler les secours si la personne a perdu connaissance, ne respire plus, respire très difficilement ou fait une crise, ne pas faire vomir parce qu'elle pourrait s'étouffer, ne rien donner à manger ni à boire. Les deux sources divergent sur l'eau ou le lait, d'où « sauf si le centre antipoison le dit ». CNESST conseille de faire vomir pour le nitrate de potassium : la page ne le reprend pas. Les numéros dépendent du pays : la page n'en donne aucun."
+        },
+        "sources": [
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Plant fertilizer poisoning",
+            "url": "https://medlineplus.gov/ency/article/002841.htm",
+            "grade": "B"
+          },
+          {
+            "label": "MedlinePlus (NLM, États-Unis), Isopropanol alcohol poisoning",
+            "url": "https://medlineplus.gov/ency/article/002660.htm",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Poisoning",
+            "url": "https://www.nhs.uk/conditions/poisoning/",
+            "grade": "B"
+          },
+          {
+            "label": "CNESST (Québec), fiche complète Nitrate de potassium",
+            "url": "https://reptox.cnesst.gouv.qc.ca/pages/fiche-complete.aspx?no_produit=6452",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

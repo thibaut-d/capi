@@ -1,0 +1,283 @@
+{
+  "id": "anatomie-d-un-plant-de-piment",
+  "domain": "28-biologie-de-la-plante",
+  "title": {
+    "fr": "Anatomie d'un plant de piment"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras nommer les parties d'un plant de piment : racine, tige, nœud, bourgeon, fourche et feuille."
+  },
+  "brief": {
+    "fr": "Page de vocabulaire, référence des mots nœud, bourgeon et fourche utilisés par Pincement, Tuteurage et les pages de diagnostic. Sources : manuel ouvert de l'Université du Minnesota (nœud, bourgeon, feuille, racine), RHS (tige cassante), thèse de l'Université de Floride sur le poivron doux (tige principale terminée par une fleur, branches sous la fleur), Barboza et coll. 2022 (branches en zigzag). Photo annotée libre non trouvée : picto et entrée todo dans TODO-IMAGES.md. Aucune photo d'un piment fort ou d'un fruit n'est nécessaire."
+  },
+  "body": [],
+  "related": [
+    "pincement",
+    "tuteurage",
+    "comprendre-les-racines",
+    "premieres-fleurs-les-garder-ou-les-retirer",
+    "de-la-fleur-au-fruit",
+    "anatomie-d-une-fleur-de-piment",
+    "le-cycle-complet-du-piment"
+  ],
+  "tags": [
+    "anatomie",
+    "tige",
+    "noeud",
+    "bourgeon",
+    "fourche",
+    "feuille",
+    "racine"
+  ],
+  "screens": [
+    {
+      "id": "un-plant",
+      "icon": "plant",
+      "title": {
+        "fr": "De la racine à la pointe"
+      },
+      "text": {
+        "fr": "Un plant de piment a des racines sous terre, une tige, des feuilles et des fleurs. Ces mots reviennent partout dans le guide."
+      },
+      "details": {
+        "text": {
+          "fr": "Le manuel ouvert de l'Université du Minnesota décrit le plant en deux ensembles : les racines, sous terre, et les pousses (tige, feuilles, fleurs), au-dessus. Cette page garde ce découpage pour le piment. Les mots nœud et fourche servent dans « Pincement » et « Tuteurage », les mots bourgeon et feuille dans les pages de diagnostic. Aucune photo libre annotable n'a été trouvée : l'écran montre un picto et une photo annotée est demandée dans la liste des images."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.2 Shoots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-tige",
+      "icon": "ruler",
+      "title": {
+        "fr": "La tige"
+      },
+      "text": {
+        "fr": "La tige porte les feuilles et les fleurs. Celle d'un piment peut casser, alors attache-la sans serrer."
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel du Minnesota : une tige se construit en répétant « nœud, entre-nœud, nœud, entre-nœud ». RHS, pour le piment : prendre soin en attachant les tiges, car elles peuvent être cassantes. Le geste d'attacher est détaillé dans « Tuteurage », où il repose sur la RHS et sur des avis de praticiens."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.2 Shoots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-noeud",
+      "icon": "pin",
+      "title": {
+        "fr": "Le nœud"
+      },
+      "text": {
+        "fr": "Un nœud est l'endroit de la tige d'où partent une feuille, et parfois une branche ou une fleur. Entre deux nœuds, la partie de tige s'appelle l'entre-nœud."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un nœud peut être un peu gonflé, ou presque invisible."
+          },
+          {
+            "fr": "Pour attacher une tige, on place le lien juste au-dessus d'un nœud : voir « Tuteurage »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel du Minnesota : un nœud est l'endroit d'où partent sur la tige les branches, les feuilles et les inflorescences (groupes de fleurs). Il est parfois un peu gonflé, parfois non, selon la plante. Une tige alterne nœuds et entre-nœuds. Le manuel décrit les plantes en général, pas le piment seul. Le lien juste au-dessus d'un nœud vient de « Tuteurage » (avis de praticiens)."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.2 Shoots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bourgeon",
+      "icon": "herb",
+      "title": {
+        "fr": "Le bourgeon"
+      },
+      "text": {
+        "fr": "Un bourgeon est une petite pousse en attente. Il peut devenir une branche, une feuille ou une fleur."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le bourgeon du bout de la tige la fait grandir."
+          },
+          {
+            "fr": "Ceux du creux d'une feuille, là où elle touche la tige, font les branches."
+          },
+          {
+            "fr": "Pincer, c'est enlever le bourgeon du bout : voir « Pincement »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel du Minnesota : les bourgeons se trouvent aux nœuds et peuvent se développer en branches, en feuilles ou en inflorescences. Le bourgeon au bout de la tige est le bourgeon apical. Ceux du creux entre le pétiole (le petit pied de la feuille) et la tige sont les bourgeons axillaires. Le manuel dit que retirer le bourgeon du bout encourage les branches, pour les plantes en général. Pour le piment, voir « Pincement »."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.2 Shoots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-2-shoots/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fourche",
+      "icon": "shape",
+      "title": {
+        "fr": "La fourche"
+      },
+      "text": {
+        "fr": "Sur beaucoup de piments, la tige principale finit par une fleur. Juste dessous, le plant repart en branches : la fourche est l'endroit où la tige se divise."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Chaque branche finit à son tour par une fleur, puis le plant repart plus haut."
+          },
+          {
+            "fr": "Une fleur dans la première fourche : voir « Premières fleurs, les garder ou les retirer »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Thèse de l'Université de Floride, revue de littérature sur le poivron doux (Capsicum annuum) : la tige principale porte 8 à 15 feuilles et se termine par une fleur. Les deux ou trois nœuds sous cette fleur portent les premières branches. Chaque branche se termine à son tour par une fleur, de nouvelles feuilles naissent au creux d'une feuille, et le cycle se répète. Barboza et coll. 2022, descriptions d'espèces : branches qui s'écartent en zigzag chez plusieurs espèces de Capsicum. Cette structure est donc établie pour le poivron et décrite pour plusieurs espèces, mais aucune source lue ne la vérifie pour toutes les variétés, d'où « beaucoup de piments ». Le mot fourche est celui des cultivateurs pour ce point de division."
+        },
+        "sources": [
+          {
+            "label": "Cruz-Huerta 2010, thèse de l'Université de Floride, Temperature effects on ovary swelling in sweet pepper",
+            "url": "https://ufdcimages.uflib.ufl.edu/uf/e0/04/12/06/00001/cruzhuerta_n.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Barboza et coll. 2022, Monograph of wild and cultivated chili peppers, PhytoKeys 200",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-feuille",
+      "icon": "leaf",
+      "title": {
+        "fr": "La feuille"
+      },
+      "text": {
+        "fr": "La feuille est la partie plate et verte. Elle capte la lumière et fabrique des sucres dont le plant se nourrit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le pétiole est la petite tige qui relie la feuille au nœud."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel du Minnesota : les feuilles s'attachent à la tige aux nœuds. Elles contiennent beaucoup de chloroplastes et sont les lieux de la photosynthèse, qui capte l'énergie de la lumière et la stocke sous forme d'amidon et de sucre. Une feuille comprend en général un limbe, la partie plate, et un pétiole, la tige qui l'attache au nœud."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.1 Leaves",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-1-leaves/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-racine",
+      "icon": "drop",
+      "title": {
+        "fr": "La racine"
+      },
+      "text": {
+        "fr": "Les racines tiennent le plant dans la terre. Elles absorbent l'eau et les éléments dissous dont le plant se nourrit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour aller plus loin : voir « Comprendre les racines »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Manuel du Minnesota : les racines ancrent la plante au sol et absorbent l'eau et les nutriments solubles. Les nutriments sont les éléments minéraux dont la plante se nourrit. Le manuel ne traite pas le piment à part."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota, The Science of Plants (manuel ouvert), 3.3 Roots",
+            "url": "https://open.lib.umn.edu/horticulture/chapter/3-3-roots/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-mots-a-retenir",
+      "icon": "check",
+      "title": {
+        "fr": "Les mots à retenir"
+      },
+      "text": {
+        "fr": "Retiens ces mots : ils servent dans les pages sur le pincement et le tuteur."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Racine : tient le plant et boit l'eau"
+          },
+          {
+            "fr": "Tige : porte les feuilles et les fleurs"
+          },
+          {
+            "fr": "Nœud : d'où part une feuille"
+          },
+          {
+            "fr": "Bourgeon : petite pousse en attente"
+          },
+          {
+            "fr": "Fourche : là où la tige se divise"
+          }
+        ]
+      }
+    }
+  ]
+}

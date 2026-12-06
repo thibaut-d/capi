@@ -2380,3 +2380,15 @@ Aucune photo libre vérifiée pour ces deux écrans : picto en attendant.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, deux sujets nets côte à côte, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Paysage 4:3, 1200 × 900. Sujet : Deux pots en plastique identiques avec un piment, vus de face. À gauche, un terreau clair, sec et fissuré, des feuilles molles. À droite, un terreau sombre et mouillé, une soucoupe pleine d'eau, des feuilles du bas jaunes. Fond neutre.
+
+## Anatomie d'un plant de piment — 2026-12-06
+
+Aucune photo libre annotable vérifiée : picto en attendant.
+
+### guide/anatomie-d-un-plant-de-piment/plant-annote.webp
+- Statut : todo
+- Écran : anatomie-d-un-plant-de-piment / écran un-plant (puis écrans le-noeud, le-bourgeon, la-fourche)
+- Taille : 1200 × 1500, vertical 4:5
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste de magazine d'horticulture haut de gamme, lumière naturelle douce et directionnelle, matières vraies, couleurs riches et naturelles, un seul plant net au centre, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucun logo, aucune marque, aucune main. Pas d'illustration, pas de dessin, pas de rendu 3D, pas d'aspect plastique, pas d'enfant. Vertical 4:5, 1200 × 1500. Sujet : Un plant de piment entier d'environ 40 cm dans un pot en terre cuite, vu de face : la tige principale bien visible avec ses nœuds, une première fourche nette où la tige se divise en deux branches avec une fleur blanche dans l'angle, des bourgeons dans le creux de quelques feuilles, le dessus des racines non visible. Fond neutre. Les annotations (nœud, bourgeon, fourche) seront ajoutées par l'interface, jamais dans l'image.
