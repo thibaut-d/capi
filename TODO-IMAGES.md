@@ -2304,3 +2304,21 @@ Le premier lot proposé regroupe les cinq repères de diagnostic et les gestes d
 - **perlite-pouzzolane-ou-pierre-ponce / trois-matieres** · `guide/perlite-pouzzolane-ou-pierre-ponce/trois-granulats.webp`.
 
 Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Les deux photos de tiers ont été recadrées et converties en WebP. [Natalka Ukraine, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_leaves_with_spider_mite_or_thrips_damage_in_Dnipro_by_baby-bear.org.jpg), [Don Ferrin, CC BY 3.0 US](https://commons.wikimedia.org/wiki/File:P._capsici_blight_on_sweet_pepper.jpg).
+
+## Taille et conduite, lot 2.17 — 2026-12-06
+
+### guide/topping/coupe-au-dessus-d-un-noeud.webp
+- Statut : todo
+- Écran : topping / le-geste
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste en gros plan, lumière naturelle douce. La tige principale d'un jeune plant de piment en pot, coupée net juste au-dessus d'un nœud, avec deux ou trois étages de feuilles restés dessous et de petits départs de pousses visibles aux nœuds. Des ciseaux propres posés à côté, sans main. Aucun texte, aucune marque
+
+### guide/rajeunir-un-vieux-pied/vieux-pied-rabattu-et-repousse.webp
+- Statut : todo
+- Écran : rajeunir-un-vieux-pied / taille-forte
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière douce de pièce. Un vieux plant de piment à la tige boisée, rabattu à quelques nœuds dans un pot propre, avec de toutes jeunes pousses vertes qui repartent des nœuds. Terreau neuf visible, quelques racines propres posées à côté sur un papier. Aucun texte, aucune marque, aucune main
