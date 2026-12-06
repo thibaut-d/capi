@@ -1,0 +1,137 @@
+{
+  "id": "generation-f2",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Génération F2" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu comprendras pourquoi les plants nés des graines d'un F1 diffèrent, et ce que tu peux en faire." },
+  "brief": { "fr": "Six écrans. Idée : la F2 naît des graines d'un F1, chaque graine est un tirage différent des gènes des deux parents (Wikipedia Mendel, C : ségrégation, exemple du pois, 3 pour 1 pour un caractère simple). Visible : jamais un chiffre de piment inventé. NMSU H-262, UC Davis, OSU Extension (B) : graines de F1 non fidèles, plants variés, souvent moins bons que le F1 pour les légumes en général. Pepper Geek (E) : semer beaucoup, plusieurs générations, jusqu'à dix ans, dit « des cultivateurs ». Prudence goût : prudence de la page. Renvois : Génération F1, Préserver une variété, Isoler une fleur, Bouturer un piment." },
+  "body": [],
+  "related": ["generation-f1", "preserver-une-variete", "isoler-une-fleur", "bouturer-un-piment", "croiser-deux-varietes", "plante-mere-et-plante-pere", "hybridation-accidentelle", "lire-un-sachet-de-graines", "hybride-f1", "lignee-stable", "croisement"],
+  "tags": ["hybride", "f2", "ségrégation", "variation", "graine"],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "lineage",
+      "title": { "fr": "La F2, ce sont les petits-enfants" },
+      "text": { "fr": "La F1 est la première génération née d'un croisement. La F2 naît des graines que l'on récolte sur ces plants F1." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Deux parents sont croisés : voir « Croiser deux variétés »." },
+          { "fr": "Les graines croisées donnent les plants F1 : voir « Génération F1 »." },
+          { "fr": "Les graines des plants F1 donnent les plants F2." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Pepper Geek (E) et NMSU (guide H-262, B) emploient les mêmes termes : F1 pour la première génération après le croisement, F2 pour la suivante, obtenue en semant les graines du F1. « F » vient de « filial », les enfants. La page « Génération F1 » dit qu'un F1 est issu d'un croisement contrôlé. Un F1 issu d'un croisement accidentel se comporte de même, ses graines varient aussi : voir « Hybridation accidentelle »." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-differents",
+      "icon": "dna",
+      "title": { "fr": "Pourquoi les plants diffèrent" },
+      "text": { "fr": "Un plant F1 reçoit des gènes, les instructions de la plante, de ses deux parents. Dans chaque graine, ces gènes se retrouvent triés au hasard, donc chaque graine est un tirage différent." },
+      "details": {
+        "text": { "fr": "Wikipedia (hérédité mendélienne) : lors de la formation des cellules reproductrices, chacune ne garde qu'une version de chaque gène, et les gènes de caractères différents se trient séparément. Les descendants de la F2 diffèrent donc par leurs gènes et par leur aspect, et des caractères des grands-parents réapparaissent. Pepper Geek (E) : chaque graine d'un fruit F1 a une combinaison de gènes différente. NMSU : la F2 présente un assortiment de caractères. Cette explication est celle des manuels de génétique, aucune source lue ne la mesure sur un piment particulier." },
+        "sources": [
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "un-seul-caractere",
+      "icon": "science",
+      "figure": { "value": "3 pour 1", "label": { "fr": "en moyenne, pour un caractère simple chez le pois" } },
+      "title": { "fr": "Un exemple avec un seul caractère" },
+      "text": { "fr": "Chez le pois, pour la couleur de la fleur, la F2 donne en moyenne trois plants d'une couleur pour un de l'autre." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "C'est un cas simple, avec un seul caractère à la fois" },
+          { "fr": "Un piment a beaucoup de caractères, donc les combinaisons se multiplient" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Wikipedia (hérédité mendélienne) : quand deux individus hybrides F1 sont croisés pour un caractère dominant-récessif, la F2 donne 25 % de plants homozygotes dominants, 50 % d'hétérozygotes à l'aspect dominant et 25 % d'homozygotes récessifs, donc un rapport de 3 pour 1 pour l'aspect. L'exemple du texte est celui de Mendel sur la fleur du pois, violette ou blanche. Ce rapport n'est pas mesuré sur un piment dans les sources lues, et ne vaut que pour un caractère décidé par un seul gène avec un gène dominant. La remarque sur les combinaisons qui se multiplient est une déduction de la page." },
+        "sources": [
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "a-la-maison",
+      "icon": "eye",
+      "title": { "fr": "Ce qu'on voit à la maison" },
+      "text": { "fr": "Pour les légumes, des conseillers américains disent que la plupart des plants F2 sont moins bons que le plant F1. Mais c'est aussi un essai intéressant : goût, taille et forme varient." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les plants F2 d'un même fruit peuvent différer par la taille, la couleur ou la forme" },
+          { "fr": "Par prudence, goûte un fruit F2 par petit bout : le piquant peut surprendre" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU (guide H-262, B) : les graines d'un hybride F1 ne donnent pas des plants uniformes, la F2 présente un assortiment de caractères, la plupart bien moins intéressants que le plant hybride (figure 1). Le guide parle des légumes en général, pas du piment. OSU Extension (B) : les graines d'une variété hybride donnent un mélange de types de plants, la plupart inférieurs au parent. UC Davis (B) : semer les graines d'un hybride ou d'une plante croisée est une expérience intéressante pour voir varier le goût, la taille et la forme des fruits. Aucune source lue ne donne la part de bons plants chez le piment. La phrase sur le piquant est une prudence de la page, pas une mesure." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "OSU Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "retrouver-la-f1",
+      "icon": "package",
+      "title": { "fr": "Retrouver le plant F1" },
+      "text": { "fr": "Les graines d'un F1 ne redonnent pas le même plant. Pour retrouver le F1 exact, il faut de nouvelles graines F1 ou une bouture." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Rachète des graines F1 pour retrouver la même combinaison." },
+          { "fr": "Prends une bouture pour garder un plant tel quel : voir « Bouturer un piment »." }
+        ],
+        "dont": [
+          { "fr": "Ne compte pas sur les graines d'un F1 pour avoir les mêmes plants." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "UC Davis, NMSU et OSU (tous B) : la graine d'un hybride F1 n'est généralement pas gardée, car elle ne donne pas des plants fidèles à l'hybride acheté. « Génération F1 » conseille de racheter des graines F1 pour retrouver la combinaison. Del Valle-Echevarria et collègues (2019, A) proposent le clonage pour garder un hybride : voir « Bouturer un piment »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "OSU Extension, Collecting and storing seeds from your garden", "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden", "grade": "B" },
+          { "label": "Del Valle-Echevarria et al., Aeroponic cloning of Capsicum spp., Horticulturae 5(2), 2019", "url": "https://doi.org/10.3390/horticulturae5020030", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-font-les-selectionneurs",
+      "icon": "breeder",
+      "title": { "fr": "Ce que font les sélectionneurs" },
+      "text": { "fr": "Des cultivateurs sèment beaucoup de graines F2 et gardent les graines du plant qu'ils préfèrent. Ils répètent cela plusieurs années." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Ils protègent les fleurs pour éviter un nouveau croisement : voir « Isoler une fleur »" },
+          { "fr": "Un cultivateur compte 7 ou 8 générations, parfois dix ans, pour une variété presque stable" },
+          { "fr": "Pour garder une variété ensuite : voir « Préserver une variété »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Pepper Geek (E) : semer autant de graines F2 que la place le permet, car chaque graine a une combinaison de gènes différente, garder les graines du fruit qui répond à son objectif, isoler les fleurs pour que le plant se féconde seul, répéter. Après 7 ou 8 générations de plants autofécondés, une variété peut être considérée comme presque stable, et le travail peut prendre jusqu'à dix ans à raison d'une génération par an. C'est l'avis d'un cultivateur, pas une mesure. UC Davis (B) : quatre façons d'isoler. Les étapes suivantes (sélectionner, stabiliser) ont leurs propres pages prévues." },
+        "sources": [
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

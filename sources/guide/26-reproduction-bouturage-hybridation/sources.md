@@ -235,3 +235,31 @@ Pages écrites : « Bouturer un piment » (`bouturer-un-piment`, couvre aussi «
 - Raw 2000 (Annals of Botany, abeilles sauvages sur piment fort) : résumé absent de Crossref et de Semantic Scholar, texte fermé : non cité pour un chiffre. Aleemullah 2000 et Pérez-Martínez 2022 : non relus ce jour, non cités.
 - Oregon State Extension (« Five home-garden plants that are suitable for overwintering ») : 403 puis page archivée ; Missouri Extension G6560 : 403 ; MDPI par WebFetch : 403 (lu par Chrome). Ask Extension 890162 (Maryland) : ne parle pas de boutures. Non cités.
 - Aucune étude trouvée sur la bouture d'un piment fort en pot, ni sur l'eau contre un mélange pour le piment.
+
+## Pages du chapitre Graines, lot 3 (2026-12-06)
+
+Pages écrites : « Greffer un piment : pourquoi et quand » (`greffer-un-piment-pourquoi-et-quand`), « Croiser deux variétés » (`croiser-deux-varietes`), « Plante mère et plante père » (`plante-mere-et-plante-pere`), « Génération F2 » (`generation-f2`). Copies de lecture dans `tmp/gf/`.
+
+### Lues et citées
+
+- [Evaluating suitable rootstocks for grafting in organic pepper system](https://doi.org/10.21273/HORTSCI18132-24) — Nagila, Crosby, Leskovar, HortScience 60(1):5-16, 2025 · A · texte intégral lu (PDF ouvert par Chrome, `tmp/gf/hortsci-2025.pdf`, CC BY-NC)
+  · Pris : poivron doux « Mama Mia Giallo » greffé par épissure à 30 jours sur CM-334, YC-207, Keystone Resistant Giant et Scarface, chambre de guérison à 22-24 °C et plus de 95 % d'humidité, survie de plus de 85 %, pots de 810 cm3, cinq semaines, croissance semblable ou meilleure, aucun microbe ajouté ; greffe peu pratiquée sur piment aux États-Unis faute de porte-greffes.
+- [Pérez-Reyes et al. 2025 — Resistencia a Phytophthora capsici de chile manzano injertado en CM-334](https://doi.org/10.18781/R.MEX.FIT.2408-5) — Revista Mexicana de Fitopatología 43(2) · A · texte intégral lu (SciELO, `tmp/gf/perez-reyes.txt`)
+  · Pris : trois hybrides de manzano (C. pubescens) sur CM-334 (C. annuum), serre, sacs de 50 cm de sol infesté, 70 % d'incidence sans greffe contre 0 avec, rendement -2 %, racines plus petites de 50, 53 et 75 % (volume, poids frais, poids sec), 4 ans de production.
+- [Penella et al. 2016 — Salt-tolerant rootstock increases yield of pepper under salinity](https://doi.org/10.1016/j.jplph.2016.02.007) — J. Plant Physiology 193 · A · résumé lu (PubMed efetch, `tmp/gf/penella-2016.txt`)
+  · Pris : +75 % de fruits vendables et -31 % de pourriture apicale en champ salé, -40,6 % de masse sèche de feuilles chez le non greffé à 80 mM.
+- [Onus et Pickersgill 2004 — Unilateral incompatibility in Capsicum](https://doi.org/10.1093/aob/mch139) — Annals of Botany 94(2) · A · résumé lu (PubMed efetch, `tmp/gf/onus.txt`)
+  · Pris : pistils du complexe pubescens bloquent les tubes de pollen d'espèces autocompatibles, pas l'inverse ; pots sous serre, tubes de pollen observés à 24 h.
+- [Grafting Guide](https://u.osu.edu/vegprolab/grafting-guide/) — Ohio State University, Vegetable Production Systems Laboratory · B · page lue (`tmp/gf/osu-grafting-guide.txt`)
+  · Pris : trois étapes, greffe en environ une minute pour un expert, préparation et guérison en semaines, tableau de diamètres de tige.
+- [Pepper pollination guide (Capsicum annuum)](https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf) — NOVIC (Mazourek Lab, Cornell) · C · PDF lu (`tmp/gf/seedsecurity-pepper.txt`, pdftotext)
+  · Pris : bouton de 4 à 6 mm à un jour de l'ouverture, émasculation avant l'émission du pollen, pollen jaune à blanc, étiquette femelle × mâle avec la date, outils à l'éthanol. Le chiffre « fruit mûr en 3 à 5 semaines » n'est pas repris.
+- [Pepper Geek — How to crossbreed peppers properly](https://peppergeek.com/how-to-crossbreed-peppers/) — E · page lue (`tmp/gf/pg-cross.txt`, fetch Node) · [Fatalii's empire — Breeding](https://www.fatalii.net/Growing_chile_peppers/Breeding) — E · page lue (`tmp/gf/fatalii.txt`) · pris : gestes, ordre des noms, 7 à 8 générations, croiser dans les deux sens. Dits « des cultivateurs » dans le visible.
+- [NMSU Innovative Media — Chile hybridization video](https://www.innovativemediablog.nmsu.edu/post/chile-hybridization-video-is-a-hit) — B · page lue (`tmp/gf/nmsu-blog.txt`) · pris : la technique sert aux chercheurs pour la sélection de piments résistants. Aucune étape détaillée.
+- [Mendelian inheritance](https://en.wikipedia.org/wiki/Mendelian_inheritance) — Wikipedia · C · page lue (`tmp/gf/wiki-mendel.txt`) · pris : ségrégation, F2 variée, exemple du pois, rapport 3 pour 1 pour un caractère dominant-récessif.
+- NMSU H-262, UC Davis, OSU Extension (Mansour et Hatch), Poison Control, World Vegetable Center, Tanksley, Del Valle-Echevarria : déjà décrits plus haut, relus dans `tmp/graines/` et `tmp/bt/`.
+
+### Tentées sans succès, ou lues et non citées
+
+- Oklahoma State (« Introduction to vegetable grafting ») : 403 par fetch et WebFetch, page vide avec Chrome : non lue, non citée. Jang et al. 2012 (Springer) : bloqué par un défi JavaScript, seul le DOI est vérifié : non cité. Agnello 2024 et Gisbert-Mullor 2023-2026 : seuls les titres sont vérifiés dans ce lot : non cités.
+- Aucune source de grade A ou B lue ne détaille émasculation et dépôt de pollen pour le piment : le guide NOVIC (C) est le plus proche. Aucun essai lu sur un piment fort greffé en pot.

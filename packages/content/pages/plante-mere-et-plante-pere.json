@@ -1,0 +1,114 @@
+{
+  "id": "plante-mere-et-plante-pere",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Plante mère et plante père" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quelle plante porte le fruit, d'où vient la graine, et si le fruit hérite du père." },
+  "brief": { "fr": "Six écrans, schéma des deux rôles. Rôles : Pepper Geek (E), Fatalii (E), NOVIC (C). Graine : Wikipedia, hérédité mendélienne (C, un jeu de gènes par parent). Fruit de l'année : aucune source lue, dit « surtout » comme dans Hybridation accidentelle. Ordre sur l'étiquette : désaccord montré (NOVIC et Fatalii mère d'abord, Pepper Geek père d'abord avec P et M). Sens du croisement entre espèces : Onus et Pickersgill 2004 (A, résumé lu, pots en serre, tubes polliniques). Aligné sur Hybridation accidentelle et Croiser deux variétés." },
+  "body": [],
+  "related": ["croiser-deux-varietes", "hybridation-accidentelle", "generation-f1", "generation-f2", "isoler-une-fleur", "anatomie-d-une-fleur-de-piment", "polliniser-a-la-main", "capsicum-pubescens", "croisement", "hybride-f1", "pollinisation"],
+  "tags": ["croisement", "mère", "père", "pollen", "graine"],
+  "screens": [
+    {
+      "id": "deux-roles",
+      "icon": "lineage",
+      "title": { "fr": "Deux plantes, deux rôles" },
+      "text": { "fr": "Dans un croisement, la plante mère porte le fruit et reçoit le pollen. La plante père donne seulement du pollen." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Mère : sa fleur est préparée, puis elle porte le fruit" },
+          { "fr": "Père : on prend du pollen sur sa fleur, il ne porte pas ce fruit" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Pepper Geek (E) : la plante maternelle est celle choisie pour porter le fruit, la plante paternelle fournit le pollen qui féconde une fleur de la mère. NOVIC (C) : on prépare des boutons de fleur femelle (émasculés) et on prend le pollen d'une plante donneuse. Fatalii (E) : une fleur « mâle » donne le pollen, une fleur « femelle » est émasculée. Les gestes sont dans « Croiser deux variétés ». Le piment a des fleurs parfaites, avec les deux sexes : la « mère » est donc la fleur dont on retire les étamines, et le « père » la fleur dont on prélève le pollen. Sur une même plante, on peut préparer plusieurs fleurs mères." },
+        "sources": [
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" },
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "la-graine",
+      "icon": "dna",
+      "title": { "fr": "Où naît la graine ?" },
+      "text": { "fr": "La graine se forme dans la fleur de la mère, quand le pollen du père la féconde. Elle reçoit des gènes, les instructions de la plante, de chacun des deux parents." },
+      "details": {
+        "text": { "fr": "Wikipedia (hérédité mendélienne) : lors de la formation des cellules reproductrices, chacune ne garde qu'une version de chaque gène, si bien qu'un descendant reçoit un jeu de gènes de chaque parent. Le piment en est un cas comme les autres plantes à fleurs, mais aucune source lue ne mesure ce mélange pour un piment précis. La phrase sur les « instructions de la plante » est une image simple de la page." },
+        "sources": [
+          { "label": "Wikipedia, Mendelian inheritance", "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "le-fruit-de-l-annee",
+      "icon": "fruit",
+      "title": { "fr": "Et le fruit de l'année ?" },
+      "text": { "fr": "Le fruit que tu manges vient surtout de la plante mère. Le mélange des deux parents est dans ses graines." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Pour voir le croisement, il faut semer les graines" },
+          { "fr": "Les plants nés de ces graines sont la F1 : voir « Génération F1 »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cette phrase est la même explication prudente que dans « Hybridation accidentelle » : le croisement joue surtout sur les graines. Aucune source lue ne traite l'effet du pollen sur le fruit de l'année chez le piment. UC Davis (B) : les graines issues d'un croisement donnent des plants aux caractères variés. La F1 d'un croisement choisi est décrite dans « Génération F1 »." },
+        "sources": [
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pere-inconnu",
+      "icon": "search",
+      "title": { "fr": "Quand le père est inconnu" },
+      "text": { "fr": "Si un insecte a apporté le pollen, tu connais la mère mais pas le père. C'est le cas d'un croisement accidentel : voir « Hybridation accidentelle »." },
+      "details": {
+        "text": { "fr": "Tanksley (1984, A, résumé lu) et World Vegetable Center (B) : au champ, des piments se croisent souvent par des insectes, et la mère est la plante qui porte le fruit. Le père ne se connaît qu'en croisant à la main avec une étiquette. Les chiffres sont dans « Hybridation accidentelle »." },
+        "sources": [
+          { "label": "Tanksley, High rates of cross-pollination in chile pepper, HortScience 1984", "url": "https://doi.org/10.21273/hortsci.19.4.580", "grade": "A" },
+          { "label": "World Vegetable Center, Producing high quality pepper seed (2025)", "url": "https://worldveg.tind.io/record/76153/files/25-1099_Producing%20high%20quality%20pepper%20seed.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-etiquette",
+      "icon": "label",
+      "title": { "fr": "Quel nom écrire en premier ?" },
+      "text": { "fr": "Deux manières d'écrire existent : mère × père, ou père × mère. Par prudence, marque M ou P après chaque nom." },
+      "details": {
+        "text": { "fr": "NOVIC (C) : étiquette « femelle × mâle » avec la date. Fatalii (E) : le premier nom est la femelle. Pepper Geek (E) : le nom du père d'abord, avec [P] et [M], par exemple « Banana [P] x Jalapeño [M] ». Les trois n'écrivent donc pas dans le même ordre. Marquer M ou P après chaque nom est une prudence de cette page, elle lève le doute quel que soit l'ordre." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "le-sens",
+      "icon": "species",
+      "title": { "fr": "Le sens compte, entre espèces" },
+      "text": { "fr": "Entre deux espèces, un croisement peut marcher dans un sens et pas dans l'autre. C'est le cas des rocotos : leur fleur peut bloquer le pollen d'autres espèces." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Des cultivateurs croisent dans les deux sens, pour avoir deux lots de graines" },
+          { "fr": "Le rocoto est l'espèce pubescens" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Onus et Pickersgill (2004, Annals of Botany, résumé lu) : première étude de croisements entre toutes les espèces de Capsicum faciles à obtenir, avec des plants en pots sous serre, et examen au microscope des tubes de pollen dans le pistil 24 heures après. Dans le groupe de C. pubescens, les pistils bloquent le pollen des espèces compatibles avec elles-mêmes, et pas l'inverse. L'étude regarde les tubes de pollen, pas les fruits ni les graines. Pepper Geek (E) conseille de croiser dans les deux sens. La page ne dit pas quelles espèces se croisent : voir « Isoler une fleur »." },
+        "sources": [
+          { "label": "Onus et Pickersgill, Unilateral incompatibility in Capsicum, Annals of Botany 94(2), 2004", "url": "https://doi.org/10.1093/aob/mch139", "grade": "A" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    }
+  ]
+}

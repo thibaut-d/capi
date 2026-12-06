@@ -1,0 +1,169 @@
+{
+  "id": "croiser-deux-varietes",
+  "domain": "26-reproduction-bouturage-hybridation",
+  "title": { "fr": "Croiser deux variétés" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras comment des sélectionneurs croisent deux piments à la main : émasculer, polliniser, protéger, étiqueter." },
+  "brief": { "fr": "Sept écrans, étapes numérotées. Aucune source de grade A ou B ne détaille les gestes pour le piment : le guide de pollinisation de l'équipe de sélection du collectif NOVIC (Cornell, C) donne l'émasculation, le pollen, l'étiquette et les délais, Fatalii (E) et Pepper Geek (E) complètent (pince, loupe, sachet de thé, croiser dans les deux sens). Le visible dit « des sélectionneurs et des cultivateurs décrivent », jamais une règle mesurée. Sécurité avant le geste : pince fine, alcool, mains et yeux. Espèces : NMSU H-262 (B). Renvois : Isoler une fleur, Polliniser à la main, Anatomie d'une fleur, Plante mère et plante père, Génération F1. Greffe et croisement accidentel : pages voisines." },
+  "body": [],
+  "related": ["plante-mere-et-plante-pere", "generation-f1", "generation-f2", "isoler-une-fleur", "polliniser-a-la-main", "anatomie-d-une-fleur-de-piment", "hybridation-accidentelle", "preserver-une-variete", "extraire-les-graines", "croisement", "hybride-f1", "pollinisation"],
+  "tags": ["croisement", "hybride", "émasculation", "pollen", "étiquette"],
+  "screens": [
+    {
+      "id": "choisir-le-pollen",
+      "icon": "flower",
+      "title": { "fr": "Croiser, c'est choisir le pollen" },
+      "text": { "fr": "Croiser deux variétés, c'est choisir toi-même quel pollen féconde quelle fleur. Les gestes qui suivent sont ceux que des sélectionneurs et des cultivateurs décrivent." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Il faut empêcher la fleur de se féconder toute seule" },
+          { "fr": "Il faut aussi empêcher qu'un insecte apporte un autre pollen" },
+          { "fr": "Les graines obtenues portent un mélange des deux parents" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Le guide de pollinisation du collectif NOVIC (équipe de sélection de Cornell, Mazourek Lab) rappelle que le piment a des fleurs parfaites, avec les parties mâles et femelles, et qu'il se pollinise surtout seul, avec un croisement possible si des pollinisateurs sont actifs. Pepper Geek (E) et Fatalii (E) décrivent la même logique. Le Chile Pepper Institute (NMSU) utilise ce croisement manuel pour sélectionner des piments résistants à des maladies, d'après un article de NMSU Innovative Media sur une vidéo de démonstration. Aucune source de grade A ou B lue ne détaille ces gestes pour le piment : ils sont décrits ici comme des pratiques, pas comme des règles mesurées. Les croisements accidentels sont dans « Hybridation accidentelle »." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "NMSU Innovative Media, Chile hybridization video is a hit", "url": "https://www.innovativemediablog.nmsu.edu/post/chile-hybridization-video-is-a-hit", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-parents",
+      "icon": "species",
+      "title": { "fr": "Deux variétés de la même espèce" },
+      "text": { "fr": "Pour un premier croisement, choisis deux variétés de la même espèce. Entre espèces, le résultat est plus incertain : voir « Isoler une fleur »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un jalapeño et un poivron sont de la même espèce, annuum" },
+          { "fr": "Choisis deux parents qui diffèrent bien, pour voir ce que chacun donne" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NMSU (guide H-262) : jalapeño et poivron se croisent, jalapeño et habanero très peu probablement. Fatalii (E) conseille des variétés de la même espèce au début, aux fruits aussi différents que possible pour voir les effets, et Pepper Geek (E) conseille aussi la même espèce. Fatalii reproduit un tableau de compatibilité entre espèces tiré d'une publication de 1983 (IBPGR) : plusieurs croisements donnent des graines non viables. Le choix des parents (qui porte le fruit) est dans « Plante mère et plante père »." },
+        "sources": [
+          { "label": "NMSU, Guide H-262, Vegetable seed saving", "url": "https://pubs.nmsu.edu/_h/H262.pdf", "grade": "B" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": { "fr": "Prépare tes outils et tes mains" },
+      "text": { "fr": "Tu travailles avec des pinces fines sur de petites fleurs. Si tu touches un piment très fort, lave-toi les mains avant de toucher ton visage." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Lave-toi les mains après avoir touché un piment fort." },
+          { "fr": "Un adulte nettoie les outils à l'alcool entre deux croisements." }
+        ],
+        "dont": [
+          { "fr": "Ne te frotte pas les yeux après avoir touché des piments forts." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NOVIC : nettoyer tous les outils à l'éthanol avant de faire un autre croisement avec un pollen différent, pour ne pas mêler les pollens. L'alcool est inflammable et irrite les yeux : c'est pourquoi la page confie ce geste à un adulte, ce qui est une prudence de la page. Poison Control (États-Unis) : après un contact avec un piment fort, ne pas toucher le visage ni les yeux, rincer un œil à l'eau tiède pendant 15 minutes. Voir aussi « Que faire en cas de contact avec les yeux »." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Poison Control, Capsaicin: when the chili is too hot", "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "enlever-les-etamines",
+      "icon": "scissors",
+      "title": { "fr": "1. Émasculer : retirer les étamines" },
+      "text": { "fr": "Choisis un bouton qui va s'ouvrir dans environ un jour. Retire les étamines, ces petits sacs de pollen, sans toucher le pistil au centre." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Le bouton est gonflé, de 4 à 6 mm de large" },
+          { "fr": "Si du pollen sort déjà, choisis un autre bouton" },
+          { "fr": "Une loupe aide sur les petites fleurs" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NOVIC : boutons immatures sur un seul pédicelle, pétales fermés, un peu de couleur, lobe du calice qui commence à s'écarter, environ 4 à 6 mm de large et à un jour de l'ouverture. Retirer les étamines sans abîmer le stigmate, et si elles libèrent déjà du pollen, choisir un autre bouton. Le guide conseille de choisir des boutons en haut de la plante et sans fleur qui s'ouvre dans les trois jours. Fatalii (E) : retirer d'abord les pétales à la pince, puis les étamines, avec une loupe pour les petites fleurs. Pepper Geek (E) : retirer pétales et anthères, il ne reste que la tige, le calice et le pistil. La forme de la fleur est dans « Anatomie d'une fleur de piment »." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "deposer-le-pollen",
+      "icon": "flower",
+      "title": { "fr": "2. Dépose le pollen du père" },
+      "text": { "fr": "Prends une fleur grande ouverte de l'autre variété, la plante père, dont le pollen est jaune à blanc. Dépose-le doucement sur le bout du pistil de la fleur mère." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un pollen foncé et en paquets est probablement trop vieux" },
+          { "fr": "Le pollen doit se voir collé sur le bout du pistil" },
+          { "fr": "Des cultivateurs croisent plusieurs fleurs, car certaines tombent" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NOVIC : prendre une fleur ouverte d'une plante donneuse dont les anthères libèrent du pollen jaune à blanc, éviter le pollen foncé et en paquets, probablement trop vieux. Faire tomber le pollen sur un ongle propre ou une pince, ou utiliser l'anthère comme pinceau, le déposer sur le stigmate sans l'abîmer, jusqu'à le voir coller. Fatalii (E) : bâtonnet de coton, et pollinisation de toutes les fleurs émasculées. Pepper Geek (E) : cuillère foncée, pinceau ou coton-tige, un seul grain de pollen suffit, répéter plusieurs jours, croiser plusieurs fleurs en cas de chute. Ces deux derniers sont des guides de cultivateurs." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "proteger-et-etiqueter",
+      "icon": "label",
+      "title": { "fr": "3. Protège et étiquette" },
+      "text": { "fr": "Couvre la fleur avec un sachet qui respire, comme dans « Isoler une fleur », pour qu'aucun insecte n'ajoute un autre pollen. Attache une étiquette avec les deux parents et la date." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Sur l'étiquette : mère × père, et la date du croisement" },
+          { "fr": "Attache-la sur la tige de la fleur, pas sur la plante entière" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "NOVIC : une petite étiquette « femelle × mâle » avec la date, collée sur le pédicelle qui relie le bouton à la tige. Fatalii (E) : le premier nom de l'étiquette est la femelle. Pepper Geek (E) : un sachet de thé vide pour couvrir la fleur, retiré quand le fruit se forme, et une ficelle avec le croisement. UC Davis (B) : pour garder des graines fidèles, un sac sur le bouton avec une étiquette sur le fruit. Le sachet à utiliser, la matière et les erreurs à éviter sont dans « Isoler une fleur »." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds", "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf", "grade": "B" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "attendre-le-fruit",
+      "icon": "hourglass",
+      "title": { "fr": "4. Attends le fruit" },
+      "text": { "fr": "Des cultivateurs disent que la fleur tombe dans la semaine si le croisement n'a pas pris. Sinon, le fruit grossit : garde-le jusqu'à maturité avant de prendre les graines." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les plants nés de ces graines forment la F1 : voir « Génération F1 »" },
+          { "fr": "Pour sortir et sécher les graines : voir « Extraire les graines »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Fatalii (E) : la fleur tombe dans la semaine environ si le croisement échoue, sinon on a des graines quand le fruit est mûr. NOVIC : le fruit commence à se former dans la semaine après la pollinisation. Le même guide annonce un fruit mûr 3 à 5 semaines après la pollinisation, ce qui est plus court que les durées habituelles d'un piment : la page ne reprend pas ce chiffre. Pepper Geek (E) conseille de ne récolter que les fruits bien mûrs et de croiser aussi dans l'autre sens, la mère devenant père, pour avoir deux lots de graines. Aucune de ces sources ne donne un taux de réussite pour un débutant." },
+        "sources": [
+          { "label": "NOVIC, Pepper pollination guide (Capsicum annuum)", "url": "https://www.seedsecurity.ca/images/resources/PollinationGuide_PDFVersion_PepperENGLISH_REDUCED.pdf", "grade": "C" },
+          { "label": "Fatalii's empire, Breeding", "url": "https://www.fatalii.net/Growing_chile_peppers/Breeding", "grade": "E" },
+          { "label": "Pepper Geek, How to crossbreed peppers properly", "url": "https://peppergeek.com/how-to-crossbreed-peppers/", "grade": "E" }
+        ]
+      }
+    }
+  ]
+}
