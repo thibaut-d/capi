@@ -124,6 +124,9 @@ test('Mon jardin en anglais : tout le menu suit la langue et mène au site angla
 });
 
 test('le lien de retour mène au niveau au-dessus, sans ajouter de ligne au téléphone', async ({ page }) => {
+  // Douze chargements de page à la suite dans un seul test : une page prend ~1 s au repos et 3,5 s
+  // quand le poste est chargé (mesuré le 2026-12-06), donc ~40 s pour le total, au-delà des 30 s.
+  test.slow();
   for (const [url, name, target] of [
     ['/fr/varietes/quickfire/', 'Retour : Catalogue', /\/fr\/varietes\/$/],
     ['/fr/varietes/classements/', 'Retour : Catalogue', /\/fr\/varietes\/$/],
@@ -159,6 +162,10 @@ test('revenir d’une fiche retrouve les filtres et la position dans le catalogu
   expect(scrolled).toBeGreaterThan(300);
   await card.locator('.vcard__link').click();
   await expect(page.locator('.site-back')).toBeVisible();
+  // Le lien « retour » ne devient un retour arrière (qui garde filtres et position) qu'une fois le
+  // script de la page exécuté, au plus tard au DOMContentLoaded ; cliquer avant suit le simple href
+  // (le catalogue sans filtres). Même attente que dans show-more.spec.ts.
+  await page.waitForLoadState('domcontentloaded');
   await page.locator('.site-back').click();
   await expect(page).toHaveURL(url);
   await expect(page.locator('.catalogue-filters__count')).toBeVisible();

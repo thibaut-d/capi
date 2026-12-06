@@ -40,6 +40,9 @@ for (const url of PAGES) {
 }
 
 test('une page déjà visitée est servie à jour après un déploiement, et reste lisible hors ligne', async ({ page, context }) => {
+  // Installation du service worker (~400 fichiers de pré-cache) : 2,4 s au repos, 14 s sous charge
+  // (mesuré le 2026-12-06). On attend l'état observable ; seul le plafond du test s'élargit.
+  test.slow();
   let deployed = false;
   await context.route(/\/fr\/varietes\/quickfire\/(index\.html)?$/, async (route) => {
     const response = await route.fetch();

@@ -12,6 +12,10 @@ import { expect, test } from '@playwright/test';
 const SW = fileURLToPath(new URL('../dist/sw.js', import.meta.url));
 
 test('l’application ouverte prend la nouvelle version quand elle revient au premier plan', async ({ page }) => {
+  // Deux installations du service worker (la première, puis la nouvelle version) de ~400 fichiers de
+  // pré-cache chacune : 2,4 s au repos, 14 s sous charge (mesuré le 2026-12-06). Plafond élargi,
+  // attentes toujours sur l'état observable.
+  test.slow();
   const original = readFileSync(SW, 'utf8');
   try {
     await page.goto('/app/', { waitUntil: 'networkidle' });
@@ -25,7 +29,8 @@ test('l’application ouverte prend la nouvelle version quand elle revient au pr
     await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
     await expect.poll(
       () => page.evaluate(() => (window as unknown as { avant?: boolean }).avant === true).catch(() => true),
-      { timeout: 20_000 },
+      // La nouvelle version doit s'installer (14 s sous charge) avant de recharger la page.
+      { timeout: 45_000 },
     ).toBe(false);
   } finally {
     writeFileSync(SW, original);
