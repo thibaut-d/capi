@@ -2335,7 +2335,7 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 
 ## Plant Doctor, lot 2.23 bis — 2026-12-06
 
-Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (recherches : œdème de feuille de piment, fruit de piment déformé, plant mou après rempotage). Les cartes de l'écran d'entrée de Plant Doctor correspondantes n'ont pas encore d'image : l'ajouter dans `packages/content/doctor/entry.json` avec la même image.
+Aucune photo libre trouvée sur Wikimedia Commons pour ces trois symptômes (recherches : œdème de feuille de piment, fruit de piment déformé, plant mou après rempotage). Les cartes d'entrée de Plant Doctor pour les cloques et les fruits déformés n'ont pas encore d'image : l'ajouter dans `packages/content/doctor/entry.json` avec la même image. La page du choc n'a pas de carte d'entrée (elle s'ouvre depuis « Feuilles molles qui tombent »).
 
 ### guide/plant-doctor/fruits-deformes/fruit-aplati.webp
 - Statut : todo

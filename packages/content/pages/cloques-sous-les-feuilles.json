@@ -8,7 +8,7 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras reconnaître l'œdème, de petites bosses sous les feuilles dues à trop d'eau, et le corriger."
+    "fr": "Tu sauras reconnaître l'œdème, de petites bosses sous les feuilles, comprendre ce qui le favorise et éviter qu'il revienne."
   },
   "brief": {
     "fr": "Page de Plant Doctor (action) pour l'œdème (oedema). Mot expliqué dès le premier écran : de l'eau qui s'accumule dans la feuille. Mécanisme : les racines absorbent plus vite que les feuilles ne perdent l'eau (Utah, Maryland, Delaware). Trois conditions qui favorisent, sans classement : terreau chaud et mouillé, air humide et peu brassé, peu de lumière et nuits fraîches (Maryland, Utah, Wisconsin). Désaccord montré dans les détails : UConn n'a pas vu l'eau du terreau augmenter l'œdème sur des géraniums-lierres. À distinguer des acariens et des thrips (UConn, UC IPM). Les sources parlent de serres, de choux, de tomates, avec une feuille de piment (Maryland) et des fruits de poivron (Delaware). Les bosses déjà formées restent (Maryland). L'image principale reste à générer (TODO-IMAGES)."
@@ -49,7 +49,7 @@
       },
       "details": {
         "text": {
-          "fr": "Université du Maryland : des cloques brunes, liégeuses et comme galeuses se forment sous la feuille et se voient aussi dessus. Sa photo montre une feuille de piment. Utah State : des taches gorgées d'eau, puis des cloques, puis des excroissances liégeuses brunes ou beiges, surtout sous la feuille. Dans les cas graves, elles gagnent les tiges, les feuilles jaunissent, pendent et tombent. Wisconsin : au début, de petites cloques translucides et pleines de liquide, surtout sur les vieilles feuilles. L'œdème, écrit aussi « oedème », est un trouble de la plante, pas une maladie ni une bête. Aucune photo libre n'a été trouvée : picto."
+          "fr": "Université du Maryland : des cloques brunes, liégeuses et comme galeuses se forment sous la feuille et se voient aussi dessus. Sa photo montre une feuille de piment. Utah State : des taches gorgées d'eau, puis des cloques, puis des excroissances liégeuses brunes ou beiges, surtout sous la feuille. Dans les cas graves, elles gagnent les tiges, les feuilles jaunissent, pendent et tombent. Wisconsin : au début, de petites cloques translucides et pleines de liquide, surtout sur les vieilles feuilles. L'œdème, écrit aussi « oedème », est un trouble de la plante, pas une maladie ni une bête. Aucune photo libre n'a été trouvée : picto. Université du Delaware : de l'œdème a aussi été vu sur des fruits de poivron et de piment banane, avec des bosses brunes et des cicatrices."
         },
         "sources": [
           {
@@ -65,6 +65,11 @@
           {
             "label": "Université du Wisconsin, Edema (Plant Disease Diagnostics Clinic)",
             "url": "https://hort.extension.wisc.edu/articles/edema/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Delaware, Edema (oedema) in vegetables (2020)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=15646",
             "grade": "B"
           }
         ]
@@ -109,28 +114,31 @@
         "fr": "Regarde bien avant de conclure"
       },
       "text": {
-        "fr": "Prends une loupe et regarde sous les feuilles. De minuscules bêtes peuvent faire des dégâts qui ressemblent à l'œdème."
+        "fr": "Des bêtes minuscules font des dégâts qui ressemblent à l'œdème, et la loupe ne les montre pas toujours. Si tu n'es pas sûr, montre une photo à une pépinière."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Bosses liégeuses sous les feuilles, aucune bête à la loupe : œdème possible"
+            "fr": "Bosses liégeuses sous les feuilles, et rien de visible à la loupe : œdème possible, pas sûr"
           },
           {
-            "fr": "Petits points clairs et fils fins sous les feuilles : acariens, voir « Petites bêtes sous les feuilles »"
+            "fr": "Petits points clairs et fils fins sous les feuilles : acariens, de toutes petites araignées. Voir « Petites bêtes sous les feuilles »"
           },
           {
-            "fr": "Cicatrices argentées, pousses tordues : thrips, voir la page « Thrips »"
+            "fr": "Cicatrices argentées, pousses tordues : thrips, de minuscules insectes. Voir « Thrips »"
           },
           {
             "fr": "Taches rondes brunes, avec un bord plus foncé : voir « Taches sur les feuilles »"
+          },
+          {
+            "fr": "Bosses brunes sur un fruit, après des jours humides : œdème possible aussi, voir « Fruits déformés »"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UConn : l'œdème peut être pris pour une maladie ou une galle d'insecte. Sur des géraniums-lierres, des acariens donnent des symptômes comme l'œdème et des thrips laissent des cicatrices blanches et des feuilles déformées. Une loupe grossissant 10 à 20 fois permet de voir les acariens sous la feuille. UC IPM (acariens) : fins points clairs, puis bronzage, fils sous les feuilles. Wisconsin : en regardant la feuille à contre-jour, l'œdème paraît plus clair que le reste."
+          "fr": "UConn : l'œdème peut être pris pour une maladie ou une galle d'insecte. Sur des géraniums-lierres, des acariens donnent des symptômes comme l'œdème et des thrips laissent des cicatrices blanches et des feuilles déformées. Une loupe grossissant 10 à 20 fois permet de voir les acariens sous la feuille. UC IPM (acariens) : fins points clairs, puis bronzage, fils sous les feuilles. Wisconsin : en regardant la feuille à contre-jour, l'œdème paraît plus clair que le reste. Le critère du bord foncé pour les taches vient de la page « Taches sur les feuilles » : aucune source lue ici n'oppose l'œdème à une tache bactérienne. Il faut un grossissement de 10 à 20 fois pour voir les acariens : une petite loupe ne permet pas toujours de conclure."
         },
         "sources": [
           {
@@ -209,7 +217,7 @@
         "fr": "Si c'est l'eau"
       },
       "text": {
-        "fr": "Arrose moins quand le temps est couvert et frais. Laisse sécher les 5 premiers centimètres du terreau entre deux arrosages."
+        "fr": "Arrose moins quand le temps est couvert et frais. Arrose seulement quand le terreau est sec au doigt : voir « Le test du doigt »."
       },
       "block": {
         "kind": "doDont",
@@ -218,14 +226,14 @@
             "fr": "Arrose le matin, pour que le terreau s'égoutte avant la nuit"
           },
           {
-            "fr": "Vide la soucoupe 30 minutes après l'arrosage"
+            "fr": "Vide la soucoupe peu après l'arrosage"
           }
         ],
         "dont": []
       },
       "details": {
         "text": {
-          "fr": "Université du Maryland : laisser sécher les 2 premiers pouces (environ 5 cm) de terreau entre deux arrosages, à propos des légumes et des tomates en conteneur. Utah State : éviter l'excès d'arrosage, surtout par temps frais. Wisconsin (plantes d'appartement et de serre) : arroser le matin pour que le terreau soit drainé à la tombée de la nuit, vider l'eau des soucoupes 30 minutes après l'arrosage, utiliser un terreau qui draine bien. Delaware : limiter l'arrosage par temps couvert et humide. Ces conseils viennent de serres et de légumes, pas d'un piment en pot. Voir « Quand arroser » et « Le test du doigt »."
+          "fr": "Université du Maryland : laisser sécher les 2 premiers pouces (environ 5 cm) de terreau entre deux arrosages. C'est un chiffre de légumes et de tomates en conteneur, pas d'un piment en pot : la page « Le test du doigt » donne la règle commune. Utah State : éviter l'excès d'arrosage, surtout par temps frais. Wisconsin (plantes d'appartement et de serre) : arroser le matin pour que le terreau soit drainé à la tombée de la nuit, vider l'eau des soucoupes 30 minutes après l'arrosage (la page dit « peu après » pour rester cohérente avec les autres pages), utiliser un terreau qui draine bien. Delaware : limiter l'arrosage par temps couvert et humide. Ces conseils viennent de serres et de légumes, pas d'un piment en pot. Voir « Quand arroser » et « Le test du doigt »."
         },
         "sources": [
           {
@@ -290,11 +298,11 @@
         "fr": "Si la lumière manque"
       },
       "text": {
-        "fr": "Mets la plante à un endroit plus lumineux. Une pièce un peu moins fraîche, la nuit, aide aussi."
+        "fr": "Mets la plante un peu plus près de la lumière, peu à peu. Par prudence, évite aussi une pièce très fraîche la nuit."
       },
       "details": {
         "text": {
-          "fr": "Utah State : augmenter l'exposition à la lumière du soleil aide. Wisconsin : augmenter la lumière et la température de l'air aide la plante à perdre l'eau normalement. Ces deux pages ne donnent pas de chiffre. « Un peu moins fraîche » est la lecture prudente de cette page : aucune température n'est donnée. Voir « Pas assez de lumière »."
+          "fr": "Utah State : augmenter l'exposition à la lumière du soleil aide. Wisconsin : augmenter la lumière et la température de l'air aide la plante à perdre l'eau normalement. Ces deux pages ne donnent pas de chiffre. Aller peu à peu et éviter une pièce très fraîche sont des prudences de cette page : une plante à la lumière faible qu'on expose d'un coup au soleil peut brûler. Voir « Acclimater au soleil » et « Pas assez de lumière »."
         },
         "sources": [
           {

@@ -18,7 +18,7 @@ describe('Plant Doctor : écran d’entrée', () => {
     for (const g of doctorGroups(entry, 'fr', paths)) expect(g.symptoms.length, g.id).toBeLessThanOrEqual(7);
   });
 
-  it('vingt-sept symptômes sont des liens : vingt-six pages de Plant Doctor et le parcours des moucherons', () => {
+  it('vingt-six symptômes sont des liens : vingt-cinq pages de Plant Doctor et le parcours des moucherons', () => {
     const linked = doctorGroups(entry, 'fr', paths).flatMap((g) => g.symptoms)
       .filter((s) => s.href).map(({ id, label, href }) => ({ id, label, href }));
     expect(linked).toEqual([
@@ -31,7 +31,6 @@ describe('Plant Doctor : écran d’entrée', () => {
       { id: 'bords-bruns', label: 'Bords des feuilles bruns', href: '/fr/guide/page/bords-des-feuilles-bruns/' },
       { id: 'tige-noire-ou-molle', label: 'Tige noire ou molle', href: '/fr/guide/page/tige-noire-ou-molle/' },
       { id: 'plant-qui-ne-grandit-plus', label: 'Plant qui ne grandit plus', href: '/fr/guide/page/plant-qui-ne-grandit-plus/' },
-      { id: 'choc-apres-rempotage', label: 'Choc après un rempotage', href: '/fr/guide/page/choc-apres-rempotage/' },
       { id: 'tige-violette', label: 'Tige violette', href: '/fr/guide/page/tige-violette/' },
       { id: 'fleurs-qui-tombent', label: 'Fleurs qui tombent', href: '/fr/guide/page/fleurs-qui-tombent/' },
       { id: 'pas-de-fruits', label: 'Des fleurs, mais pas de fruits', href: '/fr/guide/page/des-fleurs-mais-pas-de-fruits/' },

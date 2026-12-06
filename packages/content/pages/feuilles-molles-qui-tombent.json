@@ -63,7 +63,8 @@
           { "fr": "Le temps. Les feuilles se redressent-elles le soir, avec un terreau humide ?" },
           { "fr": "Le manque d'eau. Enfonce un doigt, soupèse le pot : sec et léger ?" },
           { "fr": "Trop d'eau. Pot lourd, terreau mouillé, eau dans la soucoupe ?" },
-          { "fr": "Racines ou maladie. Sors le plant du pot : peu de racines, brun foncé ? Tache sombre sur la tige ?" }
+          { "fr": "Racines ou maladie. Sors le plant du pot : peu de racines, brun foncé ? Tache sombre sur la tige ?" },
+          { "fr": "Un changement récent. Le plant vient-il d'être rempoté ou sorti dehors ?" }
         ]
       },
       "details": {
@@ -122,6 +123,20 @@
         "sources": [
           { "label": "UC IPM, Peppers: root and crown rots and damping-off diseases", "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/", "grade": "B" },
           { "label": "Université du Minnesota, Pepper: wilted leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regle-le-choc",
+      "icon": "plant",
+      "title": { "fr": "Si le plant vient de bouger" },
+      "text": { "fr": "Un plant rempoté ou sorti dehors depuis peu peut avoir un choc de transplantation. Lis la page « Choc après un rempotage »." },
+      "details": {
+        "text": { "fr": "Cornell, Université de l'Illinois et Université du Delaware décrivent des feuilles qui flétrissent, jaunissent ou brunissent après un rempotage ou une plantation, puis une reprise avec du temps. La page « Choc après un rempotage » détaille les causes, du soleil et du vent jusqu'aux racines. Elle ne remplace pas les contrôles de l'eau et des racines de cette page." },
+        "sources": [
+          { "label": "Cornell, Horticulture Section, Avoid transplant shock (2021)", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/avoid-transplant-shock", "grade": "C" },
+          { "label": "University of Illinois Extension, Tips for repotting houseplants (2018)", "url": "https://extension.illinois.edu/blogs/good-growing/2018-03-19-tips-repotting-houseplants", "grade": "C" },
+          { "label": "Université du Delaware, Transplant losses", "url": "https://sites.udel.edu/weeklycropupdate/?p=7964", "grade": "B" }
         ]
       }
     }

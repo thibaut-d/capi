@@ -44,11 +44,11 @@
         "fr": "Ce que tu vois"
       },
       "text": {
-        "fr": "Le fruit pousse aplati, pointu, bosselé ou de travers. Plusieurs causes sont possibles, et on les cherche une à une."
+        "fr": "Le fruit pousse aplati, bosselé ou de travers, pas comme les autres fruits de la même variété. Plusieurs causes sont possibles, on les cherche une à une."
       },
       "details": {
         "text": {
-          "fr": "UGA (poivron doux, guide pour producteurs) décrit trois formes. Le fruit aplati, appelé « pancaking », serait lié à une pollinisation incomplète, plus fréquente par grand chaud ou grand froid, et donne moins de graines. Le fruit pointu, à trois lobes, dépend en partie de la variété. Le fruit mal formé vient souvent du manque de place ou d'une mauvaise pollinisation. Aucune photo libre d'un piment déformé n'a été trouvée : l'écran montre un picto."
+          "fr": "UGA (poivron doux, guide pour producteurs) décrit trois formes. Le fruit aplati, appelé « pancaking », serait lié à une pollinisation incomplète, plus fréquente par grand chaud ou grand froid, et donne moins de graines. Le fruit pointu, à trois lobes, dépend en partie de la variété. Le fruit mal formé vient souvent du manque de place ou d'une mauvaise pollinisation. Aucune photo libre d'un piment déformé n'a été trouvée : l'écran montre un picto. UGA décrit le poivron doux de producteur : pour un piment, une forme pointue ou aplatie est souvent la forme normale de la variété. Aucune source lue ne dit si un fruit déformé se mange."
         },
         "sources": [
           {
@@ -57,6 +57,12 @@
             "grade": "B"
           }
         ]
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "On ne sait pas si un fruit déformé se mange : en cas de doute, demande à un adulte."
+        }
       }
     },
     {
@@ -72,25 +78,22 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Fruit aplati, avec peu de graines dedans : le pollen a peut-être mal passé"
+            "fr": "Fruit pointu ou aplati comme tous les fruits de cette variété : c'est sa forme normale"
           },
           {
-            "fr": "Bosses ou creux là où le fruit touche une tige ou un autre fruit : manque de place"
+            "fr": "Un seul fruit aplati, avec peu de graines dedans : le pollen a peut-être mal passé"
+          },
+          {
+            "fr": "Creux ou plis là où le fruit touche une tige ou un autre fruit : manque de place"
           },
           {
             "fr": "Cicatrices argentées ou brunes sur la peau, bouts de pousses tordus : insectes possibles"
-          },
-          {
-            "fr": "Feuilles marbrées de deux verts, bosses sur le fruit : un virus est possible"
-          },
-          {
-            "fr": "Fruit pointu, sans autre signe : cela peut venir de la variété"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UGA : le fruit aplati a moins de graines, le fruit pointu a souvent trois lobes et certaines variétés y sont plus sujettes, les bosses et creux viennent du contact avec une tige ou un autre fruit. UC IPM (thrips) : cicatrices brunes ou argentées, crottes en points noirs, bouts de pousses tordus ou morts. Université du Minnesota : une forte infection par un virus donne des motifs sur les feuilles et des déformations et décolorations du fruit. UGA parle du poivron doux en culture, UC IPM de plantes en général : le piment en pot n'est testé par aucune. Aucune source lue ne donne la fréquence de ces causes."
+          "fr": "UGA : le fruit aplati a moins de graines, le fruit pointu a souvent trois lobes et certaines variétés y sont plus sujettes, les bosses et creux viennent du contact avec une tige ou un autre fruit. UC IPM (thrips) : cicatrices brunes ou argentées, crottes en points noirs, bouts de pousses tordus ou morts. Université du Minnesota : une forte infection par un virus donne des motifs sur les feuilles et des déformations et décolorations du fruit. UGA parle du poivron doux en culture, UC IPM de plantes en général : le piment en pot n'est testé par aucune. Aucune source lue ne donne la fréquence de ces causes. Les bosses et les feuilles marbrées sont traitées à l'écran suivant."
         },
         "sources": [
           {
@@ -101,6 +104,44 @@
           {
             "label": "UC IPM, Thrips",
             "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-bosses",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Des bosses sur la peau ?"
+      },
+      "text": {
+        "fr": "Des jours humides et couverts peuvent donner de l'œdème sur le fruit. Un virus donne aussi des bosses, avec des feuilles marbrées."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petites bosses brunes seules, après des jours humides et couverts : peut-être de l'œdème, voir « Cloques sous les feuilles »"
+          },
+          {
+            "fr": "Bosses sur le fruit et feuilles marbrées de deux verts : un virus est possible"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Delaware : de l'œdème (oedema) a été vu sur des fruits de poivron doux et de piment banane après un temps humide et couvert, avec des bosses brunes en relief et des cicatrices. Université du Minnesota : une forte infection par un virus cause des motifs sur les feuilles et des bosses ou déformations sur le fruit. Des bosses seules ne prouvent donc pas un virus. Voir « Cloques sous les feuilles » et « Feuilles tordues »."
+        },
+        "sources": [
+          {
+            "label": "Université du Delaware, Edema (oedema) in vegetables (2020)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=15646",
             "grade": "B"
           },
           {
@@ -162,11 +203,11 @@
         "fr": "Si le fruit manque de place"
       },
       "text": {
-        "fr": "Un fruit serré contre une tige ou un autre fruit prend leur forme. Pour les prochains, un plant plus grand laisse plus de place."
+        "fr": "Un fruit serré contre une tige ou un autre fruit prend leur forme. Pour les prochains, ne serre pas trop les tiges au tuteur."
       },
       "details": {
         "text": {
-          "fr": "UGA : l'une des causes les plus fréquentes du fruit mal formé est le manque de place, quand le premier fruit grandit dans la fourche et se creuse contre les tiges. Des fruits qui poussent l'un contre l'autre ont des côtés plats. Un palissage très serré peut aussi les entasser. Un plus grand plant ou des variétés à tiges de fruit plus longues limitent le problème. « L'une des plus fréquentes » est l'avis de l'auteur, sans chiffre : cette page ne classe rien. Aucune source lue ne soigne un fruit déjà marqué. Voir « Tuteurage » pour ne pas trop serrer les tiges."
+          "fr": "UGA : l'une des causes les plus fréquentes du fruit mal formé est le manque de place, quand le premier fruit grandit dans la fourche et se creuse contre les tiges. Des fruits qui poussent l'un contre l'autre ont des côtés plats. Un palissage très serré peut aussi les entasser. Un plus grand plant ou des variétés à tiges de fruit plus longues limitent le problème. « L'une des plus fréquentes » est l'avis de l'auteur, sans chiffre : cette page ne classe rien. Aucune source lue ne soigne un fruit déjà marqué. Voir « Tuteurage » pour ne pas trop serrer les tiges. UGA : un palissage très serré peut entasser les branches et déformer les fruits. Choisir une variété à tiges de fruit plus longues ou cultiver un plus grand plant limite aussi le problème : ce choix se fait avant la culture."
         },
         "sources": [
           {
@@ -184,7 +225,7 @@
         "fr": "Si le pollen a mal passé"
       },
       "text": {
-        "fr": "Un fruit aplati peut venir d'un pollen mal passé, surtout par grand froid ou grande chaleur. Quand il fait très chaud, de l'ombre en fin d'après-midi aide."
+        "fr": "Un fruit aplati peut venir d'un pollen mal passé, surtout par grand froid ou grande chaleur. Par prudence, quand il fait très chaud, mets le plant à l'ombre en fin d'après-midi."
       },
       "details": {
         "text": {
@@ -211,7 +252,7 @@
         "fr": "Si ce sont des insectes"
       },
       "text": {
-        "fr": "Des insectes minuscules, les thrips, peuvent marquer et tordre fruits et pousses. Un produit ne répare pas ce qui est déjà abîmé."
+        "fr": "Des insectes minuscules, les thrips, marquent et tordent fruits et pousses. Lis la page « Thrips » : un produit ne répare pas ce qui est déjà abîmé."
       },
       "block": {
         "kind": "doDont",
@@ -220,7 +261,7 @@
             "fr": "Secoue une fleur ou une feuille au-dessus de papier blanc pour voir les insectes"
           },
           {
-            "fr": "Retire les parties très abîmées"
+            "fr": "Retire les pousses très abîmées et garde les feuilles qui ombragent les fruits"
           }
         ],
         "dont": [
@@ -250,11 +291,11 @@
         "fr": "Si c'est un virus"
       },
       "text": {
-        "fr": "Un virus est un microbe qui abîme feuilles et fruits, et on ne peut pas le soigner. Si c'est sûr, on retire le plant, après l'avis d'une pépinière."
+        "fr": "Un virus est un microbe qui abîme feuilles et fruits, et on ne peut pas le soigner. La photo montre des feuilles marbrées, pas un fruit."
       },
       "details": {
         "text": {
-          "fr": "Université du Minnesota : une forte infection par un virus cause des motifs sur les feuilles, des bosses, des décolorations et des déformations du fruit. Les virus ne se guérissent pas, et la page conseille de retirer les plants atteints. Texas A&M (sur la tomate) : confirmer un virus demande un échantillon envoyé à un laboratoire, et conseille d'arracher et de jeter les plants malades. Demander l'avis d'une pépinière avant d'arracher est une prudence de cette page : plusieurs causes déforment un fruit. Photo : un plant de poivron aux feuilles marbrées et gaufrées, décrit par l'auteur comme atteint du virus de la maladie bronzée de la tomate (Carlos Gonzalez, CC BY-SA 3.0). Elle montre des feuilles, pas un fruit."
+          "fr": "Université du Minnesota : une forte infection par un virus cause des motifs sur les feuilles, des bosses, des décolorations et des déformations du fruit. Les virus ne se guérissent pas, et la page conseille de retirer les plants atteints. Texas A&M (sur la tomate) : confirmer un virus demande un échantillon envoyé à un laboratoire, et conseille d'arracher et de jeter les plants malades. Demander l'avis d'une pépinière avant d'arracher est une prudence de cette page : plusieurs causes déforment un fruit. Photo : un plant de poivron aux feuilles marbrées et gaufrées, décrit par l'auteur comme atteint du virus de la maladie bronzée de la tomate (Carlos Gonzalez, CC BY-SA 3.0). Elle montre des feuilles, pas un fruit. Delaware décrit aussi de l'œdème sur des fruits de poivron : des bosses seules ne prouvent pas un virus. UC IPM : les thrips peuvent transmettre des maladies de plantes. La photo est décrite par son auteur comme un virus de la maladie bronzée de la tomate, qu'un laboratoire confirme (Texas A&M demande un échantillon pour la tomate). Ne pas retirer le plant tout de suite est une prudence de cette page : la source conseille de retirer les plants atteints, mais plusieurs causes déforment un fruit."
         },
         "sources": [
           {
@@ -263,14 +304,37 @@
             "grade": "B"
           },
           {
-            "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?",
-            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
-            "grade": "B"
-          },
-          {
             "label": "Wikimedia Commons, File:Pepper infected with tomato spotted wilt virus.jpg (Carlos Gonzalez, photo recadrée, CC BY-SA 3.0)",
             "url": "https://commons.wikimedia.org/wiki/File:Pepper_infected_with_tomato_spotted_wilt_virus.jpg",
             "grade": "C"
+          },
+          {
+            "label": "Université du Delaware, Edema (oedema) in vegetables (2020)",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=15646",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Thrips",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, E-626, What makes tomato leaves twist or curl?",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
+            "grade": "B"
+          }
+        ]
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Montre des photos des feuilles et du fruit à une pépinière ou à un adulte qui s'y connaît"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne retire pas le plant tout de suite"
           }
         ]
       }

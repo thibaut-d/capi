@@ -50,7 +50,7 @@ describe('contenu réel de Plant Doctor', () => {
     expect(doctor.map((d) => d.id)).toEqual(['entry']);
     expect(doctor[0]?.groups.map((g) => g.title.fr)).toEqual(['Feuilles', 'Tiges', 'Fleurs et fruits', 'Racines et terreau', 'Petites bêtes']);
   });
-  it('vingt-sept symptômes ont une cible : vingt-six pages de Plant Doctor et les moucherons', () => {
+  it('vingt-six symptômes ont une cible : vingt-cinq pages de Plant Doctor et les moucherons', () => {
     const withTarget = (doctor[0]?.groups ?? []).flatMap((g) => g.symptoms).filter((s) => s.target);
     expect(withTarget.map((s) => [s.label.fr, s.target])).toEqual([
       ['Feuilles jaunes', 'feuilles-jaunes'],
@@ -62,7 +62,6 @@ describe('contenu réel de Plant Doctor', () => {
       ['Bords des feuilles bruns', 'bords-des-feuilles-bruns'],
       ['Tige noire ou molle', 'tige-noire-ou-molle'],
       ['Plant qui ne grandit plus', 'plant-qui-ne-grandit-plus'],
-      ['Choc après un rempotage', 'choc-apres-rempotage'],
       ['Tige violette', 'tige-violette'],
       ['Fleurs qui tombent', 'fleurs-qui-tombent'],
       ['Des fleurs, mais pas de fruits', 'des-fleurs-mais-pas-de-fruits'],
