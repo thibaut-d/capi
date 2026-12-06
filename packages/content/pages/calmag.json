@@ -1,0 +1,350 @@
+{
+  "id": "calmag",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "CalMag"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'est le CalMag, quand l'eau ou la coco le rendent utile, et pourquoi trop gêne."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance) : CalMag = produit vendu pour ajouter calcium et magnésium. Aucune marque. Aucune source A à C ne décrit ces produits ni ne donne de dose sur piment en pot : dit dans les détails. les fiches de fabricants (D) ne fondent aucune règle. Quand utile : eau pauvre en calcium (moins de 60 mg/L) ou en magnésium (moins de 25 mg/L), repères de serre pour la plupart des cultures (Kentucky HO-111 B). eau osmosée ou adoucie (Texas A&M B, Kentucky : l'eau adoucie ne s'emploie jamais pour arroser). coco brute pauvre en calcium et magnésium disponibles (Noguera A), substrats à la coco plus demandeurs en calcium (Purdue B), calcium et magnésium ajoutés pour chasser le sodium (Oklahoma B). Quand inutile : eau dure, engrais déjà pourvu (Kentucky). Excès : le magnésium gêne le calcium et l'inverse (Kentucky, Clemson B), rapport 3 à 5 de calcium pour 1 de magnésium dans l'eau dure (Kentucky). essais : calcium trop haut freine le piment doux en hydroponie fermée (Ropokis 2021 A), magnésium en champ augmente le rendement mais baisse le calcium du fruit (Lu 2021 A). Sécurité : adulte, étiquette, gants, hors de portée, pas de mélange (SDSU B pour le sel d'Epsom, prudence de la page). Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "calcium",
+    "magnesium",
+    "fertiliser-en-coco",
+    "cultiver-en-coco",
+    "preparer-la-coco",
+    "lire-une-etiquette-d-engrais",
+    "comprendre-le-ph",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "fruit-noir-au-bout",
+    "feuilles-jaunes",
+    "macroelements",
+    "exces-d-engrais",
+    "manque-d-engrais-la-plante-palit-etape-par-etape"
+  ],
+  "tags": [
+    "nutrition",
+    "calmag",
+    "calcium",
+    "magnésium",
+    "coco",
+    "eau",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "flask",
+      "title": {
+        "fr": "Qu'est-ce que le CalMag ?"
+      },
+      "text": {
+        "fr": "Le calcium et le magnésium sont deux éléments dont la plante a besoin. Le CalMag est un produit vendu pour en ajouter à l'eau d'arrosage."
+      },
+      "details": {
+        "text": {
+          "fr": "Le nom vient de calcium et magnésium. Les pages Calcium et Magnésium disent à quoi ils servent. Aucune source de grade A à C lue ne décrit ces produits eux-mêmes, ni leur composition, ni leur effet sur un piment en pot. La composition se lit sur l'étiquette. Les fiches de fabricants (grade D) existent, mais elles parlent de leurs propres produits et ne fondent ici aucune règle. Aucune marque n'est citée ni conseillée."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Tout dépend de ton eau"
+      },
+      "text": {
+        "fr": "Une eau dure apporte déjà du calcium et du magnésium. Une eau osmosée ou adoucie peut en avoir très peu."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau dure : riche en calcium et en magnésium"
+          },
+          {
+            "fr": "Eau osmosée, filtrée pour retirer les sels : peut en manquer"
+          },
+          {
+            "fr": "Eau adoucie : calcium et magnésium remplacés par du sodium"
+          },
+          {
+            "fr": "Repère de serre : sous 60 mg/L de calcium ou 25 mg/L de magnésium, un apport est nécessaire pour la plupart des cultures"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : la dureté de l'eau est la quantité de minéraux dissous, surtout calcium et magnésium. Si l'eau contient moins de 60 ppm de calcium et moins de 25 ppm de magnésium, un apport est nécessaire pour la plupart des cultures. Beaucoup d'engrais complets pour serre et pépinière n'en contiennent pas assez, car l'eau en fournit parfois beaucoup. Un adoucisseur remplace la dureté, donc le calcium et le magnésium, par du sodium : l'eau passée dans un adoucisseur ne doit jamais servir à arroser. Texas A&M (pépinière et serre) : beaucoup de producteurs utilisent l'osmose inverse pour retirer les sels nuisibles, et l'eau osmosée supprime aussi les éléments que l'eau apportait, ce qui peut causer des manques et des déséquilibres. Beaucoup de producteurs mélangent donc l'eau osmosée à une autre eau, à parts égales. Le calcium et le magnésium restants dans une eau osmosée dépendent de l'appareil : aucune source lue ne le chiffre. Le ppm est ici un milligramme par litre. Ces repères sont ceux de la serre et de la pépinière, pas du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Treating irrigation water (ornamental production)",
+            "url": "https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-coco",
+      "icon": "container",
+      "title": {
+        "fr": "La coco en demande plus"
+      },
+      "text": {
+        "fr": "Une coco brute a peu de calcium et de magnésium prêts à servir. Elle en demande plus que la tourbe : voir « Fertiliser en coco »."
+      },
+      "details": {
+        "text": {
+          "fr": "Noguera et al. 1997 (résumé lu) : dans deux fibres de coco testées, le calcium et le magnésium disponibles étaient faibles, alors que le potassium était très haut. Purdue : les substrats à la coco demandent plus de calcium, de soufre, de cuivre et de fer que la tourbe. Oklahoma : la coco est riche en sodium et en chlore et doit être lavée, et le calcium et le magnésium s'ajoutent le plus souvent pour aider à chasser le sodium et nourrir la plante. Ces trois pages parlent de substrats en général, pas du piment en pot. Aucune source A à C lue ne teste un CalMag sur un piment en coco, ni ne donne de dose. La page Fertiliser en coco traite la lecture de l'étiquette d'un engrais pour coco."
+        },
+        "sources": [
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-c-est-inutile",
+      "icon": "check",
+      "title": {
+        "fr": "Quand c'est inutile"
+      },
+      "text": {
+        "fr": "Avec une eau dure, le CalMag peut ne servir à rien. Un engrais qui en contient déjà peut suffire."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau dure : le calcium et le magnésium y sont déjà"
+          },
+          {
+            "fr": "Engrais déjà complet : lis l'étiquette pour le savoir"
+          },
+          {
+            "fr": "Pas de signe net sur la plante : n'ajoute rien"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : au-dessus de 60 ppm de calcium, aucun problème de culture n'est attendu, et une eau riche en calcium peut ne demander aucun apport. Au-dessus de 50 ppm de magnésium, de même, et de 25 à 50 ppm de magnésium suffit pour la plupart des plantes. Un excès de calcium concurrence le phosphore et le magnésium. SDSU (sel d'Epsom, tomate sous tunnel) : n'en donner que si les signes sont visibles. Alabama (Auburn, magnésium) : faire un test avant tout apport, et en ajouter plus que le test ne dit ne fait pas mieux pousser. Ces conseils parlent de légumes et de serre. La phrase « n'ajoute rien sans signe net » est une prudence de la page. Aucune source lue ne compare des piments en pot arrosés avec ou sans CalMag."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels",
+            "url": "https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Magnesium is important to vegetable growth",
+            "url": "https://www.aces.edu/blog/topics/crop-production/magnesium-important-to-vegetable-growth/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-gene",
+      "icon": "scales",
+      "title": {
+        "fr": "Trop d'un des deux gêne l'autre"
+      },
+      "text": {
+        "fr": "Trop de magnésium peut gêner l'entrée du calcium, et trop de calcium peut gêner celle du magnésium. Un ajout sans mesure peut déséquilibrer."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Eau dure en serre : on vise 3 parts de calcium à 5 pour 1 de magnésium"
+          },
+          {
+            "fr": "Culture sans terre, eau en circuit fermé : trop de calcium a freiné des piments doux"
+          },
+          {
+            "fr": "Au champ : plus de magnésium a donné plus de piments, mais moins de calcium dans le fruit"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : pour une eau très dure ou très alcaline, le rapport doit être de 3 à 5 parts de calcium pour 1 de magnésium, car une forte proportion de magnésium peut bloquer l'absorption du calcium et causer un manque de calcium. Une forte quantité de calcium concurrence aussi le phosphore et le magnésium. Clemson : donner du magnésium à un sol qui en a déjà assez peut bloquer l'entrée du calcium et aggraver la pourriture apicale de la tomate, du piment et de l'aubergine. Ropokis et al. 2021 (A, résumé lu, piment doux, hydroponie en circuit fermé sans rejet) : avec de l'eau à 1,5, 3, 4,5 et 6 mmol/L de calcium, le calcium s'accumulait dans la solution qui circule, croissance, rendement et eau absorbée baissaient dès 3 mmol/L, et les auteurs conseillent de rester sous 3 mmol/L dans l'eau. Lu et al. 2021 (A, résumé lu, piment, champ en Chine, deux ans) : un apport de magnésium a augmenté le rendement de 25,6 % en moyenne, sans gain au-delà de 112,5 kg MgO par hectare, et a baissé le calcium, le zinc et la vitamine C du fruit. Ces deux essais ne portent pas sur un pot arrosé à la main : on n'en tire aucune dose. Voir les pages Calcium et Magnésium."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Epsom salt in the garden: is it truly needed?",
+            "url": "https://hgic.clemson.edu/epsom-salt/",
+            "grade": "B"
+          },
+          {
+            "label": "Ropokis et al. 2021, Responses of sweet pepper cultivated in a closed hydroponic system to variable calcium concentrations in the nutrient solution, J. Sci. Food Agric. 101(10) : 4342-4349 (résumé)",
+            "url": "https://doi.org/10.1002/jsfa.11074",
+            "grade": "A"
+          },
+          {
+            "label": "Lu et al. 2021, Nutritional quality and health risk of pepper fruit as affected by magnesium fertilization, J. Sci. Food Agric. 101(2) : 582-592 (résumé)",
+            "url": "https://doi.org/10.1002/jsfa.10670",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-un-adulte-en-ajoute",
+      "icon": "shield",
+      "title": {
+        "fr": "Si un adulte en ajoute"
+      },
+      "text": {
+        "fr": "Un CalMag se dose avec l'étiquette, jamais au hasard. Ici, aucune marque n'est conseillée."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "On ne connaît pas de dose sûre pour un piment en pot : un adulte suit l'étiquette"
+          },
+          {
+            "fr": "Par prudence : gants, produit hors de portée des enfants et des animaux"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette"
+          },
+          {
+            "fr": "Ne mélange pas deux produits concentrés"
+          },
+          {
+            "fr": "N'arrose pas avec l'eau d'un adoucisseur, l'appareil contre le calcaire"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source A à C lue ne donne de dose de CalMag pour un piment en pot. Kentucky : l'eau passée par un adoucisseur ne doit jamais servir à arroser, car l'adoucisseur remplace le calcium et le magnésium par du sodium. SDSU : ne pas mélanger le sel d'Epsom à un autre engrais soluble dans l'eau. La page l'écrit pour le sel d'Epsom et la prudence la reprend pour tout produit concentré. Poison Control (produits de pelouse) : un engrais irrite la peau et les yeux, et se range hors de portée des enfants et des animaux. L'application à un CalMag, les gants et le dosage par un adulte sont des prudences de la page, en accord avec la page Lire une étiquette d'engrais. « Ne dépasse jamais la dose » reprend la règle de cette page. Si un produit touche la peau ou les yeux, la page Lire une étiquette d'engrais dit comment réagir."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels",
+            "url": "https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'en ajouter"
+      },
+      "text": {
+        "fr": "Un signe sur la plante ne prouve pas un manque de calcium ou de magnésium. Contrôle ces points avant tout ajout."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Eau. Dure ou très douce ? Une analyse de l'eau le dit."
+          },
+          {
+            "fr": "Substrat. Terreau ou coco ?"
+          },
+          {
+            "fr": "Engrais. L'étiquette cite-t-elle le calcium et le magnésium ?"
+          },
+          {
+            "fr": "Arrosage et racines. Ils peuvent donner les mêmes signes."
+          },
+          {
+            "fr": "Test de terreau, fait en laboratoire, pour confirmer."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kentucky : un test de l'eau donne le calcium, le magnésium, l'alcalinité et le sodium. Cornell : l'humidité, la température et le pH décident de ce que la plante prend, et des causes sans lien avec l'engrais donnent des signes proches. Les pages Calcium et Magnésium détaillent ces contrôles, avec le test de terreau de laboratoire. Pour le fruit noir au bout, l'eau irrégulière et les racines passent avant le calcium ajouté (page Fruit noir au bout). Aucune source lue ne dit où faire tester un terreau de pot."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)",
+            "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-les-signes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Fruit noir ou feuilles jaunes ?"
+      },
+      "text": {
+        "fr": "Va aux pages « Fruit noir au bout » et « Feuilles jaunes » : elles te guident pas à pas."
+      }
+    }
+  ]
+}

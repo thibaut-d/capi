@@ -248,3 +248,46 @@ Mode de lecture : page HTML récupérée par script (`tmp/nu-get.mjs`), texte ga
 
 - Presque toutes les fiches parlent du jardin, des plantes d'intérieur ou de plantes en conteneur en général : chaque page le dit dans ses détails. Aucune étude lue ne compare engrais minéral et organique, ni n'établit une chronologie du manque d'engrais, sur un piment en pot.
 - Le port de gants, le lavage des mains, le lavage des fruits et le non-mélange de deux produits sont donnés « par prudence » : aucune fiche lue ne les établit pour un engrais.
+
+
+## Fiches des éléments, suite (2026-12-06) : `phosphore`, `fer`, `soufre`, `calmag`
+
+Mode de lecture : pages HTML récupérées par script (`tmp/el-get*.mjs`), PDF convertis par `pdftotext`, résumés PubMed par E-utilities. Copies de lecture dans `tmp/el/`. Sauf mention, la page entière a été lue. Aucune dose reprise, aucune marque citée, pictos, aucune photo libre.
+
+### Lues
+
+- [Texas A&M AgriLife Extension, Essential nutrients for plants](https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants) — **B** · page entière, tableau 1 (`tmp/el/tamu-nutrients.txt`) · fonctions du phosphore, du soufre et du fer, champignons du sol et phosphore.
+- [UConn Extension (IPM), Tomato phosphorus deficiency](https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/) — **B** · page entière (`uconn-p.txt`) · tomate : vieilles feuilles, violet, sol froid sosie, test, pH 6,5 à 6,8, fumier.
+- [Université du Maryland, Nutrient deficiency of vegetable plants (node 2576)](https://extension.umd.edu/node/2576) — **B** · page entière (`umd-node2576.txt`) · phosphore et sol froid, plants restés longtemps en godet, chlorose du fer au-dessus de pH 7,0.
+- [Cornell NYSIPM, Purple, not the new green in spring](https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring) — **C** (blog, plantes à massifs) · page entière (`cornell-purple.txt`) · temps frais, racines réchauffées.
+- [Teagasc, Nutrient deficiencies in greenhouse salad crops](https://teagasc.ie/crops/horticulture/vegetables/nutrient-deficiencies-greenhouse-salad-crops/) — **B** · page entière (`teagasc-greenhouse.txt`) · phosphore : le piment garde ses feuilles vertes et les jeunes feuilles restent petites, désaccord noté avec Montana et UConn. Ne parle ni du fer ni du soufre.
+- [Alabama Extension (Auburn), Excessive phosphorus in garden soils](https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/) — **B** · page entière (`aces-excess-p.txt`) · excès de phosphore, zinc et fer, pH au-dessus de 6,5, jardin.
+- [Cornell e-GRO Alert, Iron deficiency of hydroponic leafy greens and herbs (Mattson, 2016)](https://cea.cals.cornell.edu/files/2019/06/Fe-Def-Spr2016.pdf) — **B** · PDF entier (`cornell-fe-def.txt`) · rôle du fer, fer peu mobile, jeunes feuilles, laitue et basilic en eau.
+- [UC IPM, Iron deficiency](https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/) — **B** · page entière (`ucipm-iron.txt`) · arbres et arbustes de jardin : causes (pH, froid, calcium, drainage, racines), signes, chélate avec les mesures de culture.
+- [University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf) — **B** · PDF entier (`az1415.txt`) · pH élevé, froid, excès d'eau, fer et zinc proches, fer chélaté, acidifier surtout en conteneur, gypse n'acidifie pas. Doses du jardin non reprises.
+- [Tennessee State University Extension, Iron deficiency in nursery production](https://www.tnstate.edu/extension/documents/iron_deficiency_in_nursery_production.pdf) — **B** · PDF entier (`tn-iron-nursery.txt`) · pH 5,0 à 6,5, causes, test par l'eau qui sort du pot, produits de fer temporaires, correction du pH durable. Arbres de pépinière.
+- [Montana State University Extension, Plant nutrient deficiency symptoms](https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html) — **B** · page entière, copie de `tmp/nu/` · phosphore, fer (photo de poivron doux), soufre, froid.
+- [Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms](https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms) — **B** · page entière, copie de `tmp/nu/`.
+- [Rutgers Cooperative Extension, E365, Sulfur nutrition and soil fertility management for New Jersey crops](https://njaes.rutgers.edu/e365/) — **B** · page entière (`rutgers-e365.txt`) · rôle, signes, azote confondu, sols sableux, sulfate, sources, soufre élémentaire acidifiant.
+- [Université du Maryland, Sulfur deficiency in corn and watermelon](https://extension.umd.edu/resource/sulfur-deficiency-corn-and-watermelon) — **B** · page entière (`umd-sulfur.txt`) · maïs doux et pastèque : minéralisation, sol sableux, test de tissu.
+- [University of Kentucky, HO-111, Understanding irrigation water test results (Ingram)](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO111.pdf) — **B** · PDF entier (`uky-ho111.txt`) · calcium sous 60 ppm et magnésium sous 25 ppm, rapport 3 à 5 pour 1, eau d'adoucisseur à ne jamais utiliser, engrais complets parfois insuffisants. Serre et pépinière.
+- [Texas A&M AgriLife Extension, Treating irrigation water (ornamental production)](https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/) — **B** · page entière (`tamu-treating-water.txt`) · osmose inverse, éléments supprimés, mélange à parts égales.
+- [SDSU Extension, Monitoring and correcting magnesium deficiency in high tunnels](https://extension.sdstate.edu/monitoring-and-correcting-magnesium-deficiency-high-tunnels) — **B** · WebFetch, deux phrases relues (signes visibles seulement, pas de mélange du sel d'Epsom avec un engrais soluble).
+- [Ropokis et al. 2021, closed hydroponic sweet pepper and calcium](https://doi.org/10.1002/jsfa.11074) — **A** · résumé PubMed lu (`pubmed-33420737.txt`), texte intégral non lu.
+- [Lu et al. 2021, pepper fruit and magnesium fertilization](https://doi.org/10.1002/jsfa.10670) — **A** · résumé PubMed lu (`pubmed-32673406.txt`), texte intégral non lu.
+- Déjà lues pour d'autres pages et recoupées ici : Purdue HO-255-W, Noguera et al. 1997 (résumé), Oklahoma State HLA-6728 (copies `tmp/coc/`), Clemson HGIC (Epsom, étiquette), Alabama (Auburn) sur le magnésium, Poison Control (`tmp/nu/poison-lawn.txt`).
+
+### Tentés sans succès
+
+- UMass Extension (fiche sur le fer en serre, qualité de l'eau, calcium et magnésium) — 403, y compris par `fetch-with-chrome.mjs`. Non citée.
+- UF/IFAS AG474 (soufre) — erreur de connexion, aussi par Chrome. Non citée.
+- UGA (`hortphys.uga.edu`, test de l'eau), Saskatchewan (qualité de l'eau en serre) — erreur de connexion. Non citées.
+- University of Tennessee PB1617 (via core.ac.uk) — 403. Université du Missouri G9069 — 403. Auburn, `UnderstandingWaterQuality Part2` — 404. Vegetable Crops Hotline (Purdue) sur la dureté — bloqué par un contrôle anti-robot.
+
+### Limites
+
+- Presque toutes les sources parlent de jardin, de pépinière, de serre, de laitue, de tomate ou de cultures de plein champ, pas du piment en pot : chaque page le dit dans ses détails.
+- Aucune source de grade A à C lue ne décrit un produit CalMag, ni ne donne de dose de calcium ou de magnésium pour un piment en pot. Les fiches de fabricants (D) déjà présentes dans `calmag/sources.md` ne fondent aucune règle des pages.
+- Aucune source lue ne dit que l'osmose inverse retire le calcium et le magnésium en toutes lettres : la page le déduit de la dureté (Kentucky) et du retrait des sels (Texas A&M), et le dit comme « peut en manquer ».
+- Aucune source lue ne décrit un excès de soufre ou de fer sur piment.
+- Désaccord noté : Teagasc dit que le piment garde ses feuilles vertes en cas de manque de phosphore, UConn et Montana décrivent le violet.

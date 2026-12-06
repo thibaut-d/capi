@@ -1,0 +1,337 @@
+{
+  "id": "fer",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Fer"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître le jaune des jeunes feuilles dû au fer, et pourquoi le pH compte."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance) : fer, oligoélément. Rôle : chlorophylle, transfert d'énergie (Cornell e-GRO B), enzymes (Texas A&M B). Manque : peu mobile, jeunes feuilles, jaune entre les nervures restées vertes, presque blanc si fort (Cornell e-GRO, UC IPM, Arizona, Montana B. photo de piment doux chez Montana). Sosies : magnésium (feuilles du bas), manganèse, zinc (Arizona, UC IPM), azote et soufre. Cause la plus citée : pH haut (UC IPM, Arizona, Tennessee State, Maryland), mais aussi froid, eau en trop, racines abîmées, trop de phosphore (Montana, UC IPM, Alabama). Remèdes : corriger la cause. produits de fer temporaires (Tennessee State, Arizona). aucune dose. Les sources lues portent sur plantes d'ornement, laitue, jardin et pépinières, pas sur le piment en pot : dit dans les détails. Excès de fer : non traité, renvoi au futur chapitre des oligoéléments. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "feuilles-jaunes",
+    "oligoelements",
+    "comprendre-le-ph",
+    "mesurer-le-ph",
+    "magnesium",
+    "phosphore",
+    "soufre",
+    "azote",
+    "comprendre-npk",
+    "lire-une-etiquette-d-engrais",
+    "fertiliser-en-coco",
+    "comment-la-plante-absorbe-les-nutriments",
+    "racines-asphyxiees"
+  ],
+  "tags": [
+    "nutrition",
+    "fer",
+    "chlorose",
+    "carence",
+    "pH",
+    "oligoélément",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "leaf",
+      "title": {
+        "fr": "À quoi sert le fer"
+      },
+      "text": {
+        "fr": "Le fer aide la plante à fabriquer sa chlorophylle, le vert des feuilles. Il en faut très peu : c'est un oligoélément."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell e-GRO : le fer sert à fabriquer la chlorophylle et au transfert d'énergie dans la photosynthèse. Il est requis en petites quantités, donc rangé parmi les micronutriments. Texas A&M AgriLife (tableau 1) : le fer sert au développement et à l'activité des enzymes, et la plante le prend sous forme d'ions Fe2+ ou Fe3+. La page Oligoéléments dit ce que veut dire « oligo »."
+        },
+        "sources": [
+          {
+            "label": "Cornell e-GRO Alert, Iron deficiency of hydroponic leafy greens and herbs (Mattson)",
+            "url": "https://cea.cals.cornell.edu/files/2019/06/Fe-Def-Spr2016.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand il manque"
+      },
+      "text": {
+        "fr": "Le fer ne se déplace pas dans la plante. Le manque se voit donc sur les jeunes feuilles, en haut, jaunes entre les nervures."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Jeunes feuilles : jaunes entre les nervures, nervures vertes"
+          },
+          {
+            "fr": "Cas fort : jeunes feuilles petites, presque blanches"
+          },
+          {
+            "fr": "Les vieilles feuilles du bas restent vertes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell e-GRO (laitue et basilic en eau) : le fer est peu mobile dans la plante, donc le manque se voit d'abord sur les jeunes feuilles, jaunes entre des nervures vertes, parfois toute la jeune feuille jaune. Si le manque dure, les feuilles récemment mûres jaunissent aussi, et en cas extrême les nouvelles feuilles sont presque blanches. UC IPM (arbres et arbustes) : le jaunissement commence aux bords puis gagne vers le centre, et un manque fort laisse de petites feuilles presque blanches avec des taches brunes ou noires. Arizona : les jeunes feuilles deviennent jaune pâle ou blanches entre les nervures, sans déformation, sauf en cas grave où elles restent petites. Montana : le jaune entre les nervures vertes est net, et la page montre un poivron doux dans ce cas. Aucune de ces pages ne décrit le fer sur le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell e-GRO Alert, Iron deficiency of hydroponic leafy greens and herbs (Mattson)",
+            "url": "https://cea.cals.cornell.edu/files/2019/06/Fe-Def-Spr2016.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-ne-pas-confondre",
+      "icon": "eye",
+      "title": {
+        "fr": "À ne pas confondre"
+      },
+      "text": {
+        "fr": "Plusieurs manques jaunissent entre les nervures. L'âge des feuilles touchées aide à les séparer, mais ne suffit pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Magnésium : jaune entre les nervures aussi, mais sur les feuilles du bas"
+          },
+          {
+            "fr": "Zinc ou manganèse : aspect proche, difficile à séparer à l'œil"
+          },
+          {
+            "fr": "Azote ou soufre : jaune pâle sur toute la feuille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (diagnostic par les feuilles) : le magnésium et le fer donnent un jaune entre les nervures, le manganèse touche les jeunes feuilles, le zinc le milieu des feuilles, et la page rappelle que des causes sans lien avec l'engrais donnent des signes proches. Pour le magnésium, voir la page Magnésium : le manque se voit en bas. Arizona : il peut être difficile de séparer le fer du zinc, les taches du fer sont anguleuses, bordées par les nervures, celles du zinc plus arrondies aux bords moins nets. UC IPM : le manganèse et certains herbicides donnent des dégâts proches, et le fer et le manganèse ont presque les mêmes causes et remèdes. Montana : un jaune uniforme de toute la feuille vient plutôt de l'azote et peut-être du soufre. Seul un test de laboratoire tranche."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Un pH haut cache le fer"
+      },
+      "text": {
+        "fr": "Quand le pH monte, le fer devient plus dur à prendre, même s'il est là. Pour un pot, voir la page « Comprendre le pH »."
+      },
+      "details": {
+        "text": {
+          "fr": "Arizona : la cause de fond du manque de fer est un pH élevé, le fer devient peu soluble et il y en a pourtant assez dans le sol. Tennessee State (arbres de pépinière) : le fer est pris facilement entre pH 5,0 et 6,5 et devient insoluble quand le pH monte, et un test du pH du terreau se fait par la méthode de l'eau qui sort du pot. Maryland (légumes de jardin) : le jaune entre les nervures vient d'ordinaire d'un manque de fer dû à un pH du sol au-dessus de 7,0. UC IPM : la page cite un pH au-dessus de 7,5 pour les plantes de sol acide. Ces seuils sont ceux du sol de jardin et de pépinière, pas du piment en pot. La page Comprendre le pH donne la plage visée pour un terreau. Les plantes ne sont pas toutes aussi sensibles : Arizona note que des plantes de régions acides y sont plus sujettes, sans classer le piment."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Tennessee State University Extension, Iron deficiency in nursery production",
+            "url": "https://www.tnstate.edu/extension/documents/iron_deficiency_in_nursery_production.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency of vegetable plants",
+            "url": "https://extension.umd.edu/node/2576",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-est-la-mais-arrive-mal",
+      "icon": "pot",
+      "title": {
+        "fr": "Il est là, mais mal pris"
+      },
+      "text": {
+        "fr": "Les racines prennent mal le fer quand elles sont abîmées ou trempées. Le froid et trop de phosphore y contribuent aussi."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Froid : les signes passent quand le sol se réchauffe"
+          },
+          {
+            "fr": "Eau en trop ou racines abîmées"
+          },
+          {
+            "fr": "Trop de phosphore, vu en jardin (page « Phosphore »)"
+          },
+          {
+            "fr": "Coco : elle demande plus de fer que la tourbe"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Montana : le fer bouge lentement dans un sol froid, un sol gorgé d'eau abîme les racines et aggrave les manques de fer, et si la cause est le froid, les signes passent quand le sol se réchauffe, ajouter des éléments est alors du gaspillage. Arizona : trop arroser un sol calcaire peut provoquer ou aggraver le manque, et le froid d'un sol d'hiver aussi. UC IPM : sol frais, riche en calcium, mal drainé, noyé, racines blessées par des pourritures ou des nématodes. Tennessee State : sols tassés, mal drainés, racines abîmées, eau d'arrosage très alcaline. Alabama : un excès de phosphore, surtout avec un pH au-dessus de 6,5, peut causer un manque de fer et de zinc. Purdue (grade B, substrats) : les substrats à la coco demandent plus de calcium, de soufre, de cuivre et de fer que la tourbe. Ces pages ne traitent pas du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Tennessee State University Extension, Iron deficiency in nursery production",
+            "url": "https://www.tnstate.edu/extension/documents/iron_deficiency_in_nursery_production.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "que-faire",
+      "icon": "shield",
+      "title": {
+        "fr": "Corriger la cause, pas la couleur"
+      },
+      "text": {
+        "fr": "Un produit de fer ne règle la cause que pour un temps. Dans les guides, la cause la plus citée est un pH trop haut."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mesure le pH (page « Mesurer le pH ») et regarde l'eau et les racines"
+          },
+          {
+            "fr": "Si un produit de fer est utile, un adulte le dose en suivant l'étiquette"
+          },
+          {
+            "fr": "Par prudence : gants, produit hors de portée des enfants et des animaux, jamais deux produits mélangés"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas de fer sur la seule couleur d'une feuille"
+          },
+          {
+            "fr": "Ne change pas le pH toi-même : c'est un travail d'adulte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Tennessee State : corriger le pH est la solution durable. Les pulvérisations sur les feuilles et les apports de sulfate de fer ou de fer chélaté au sol ne sont qu'une solution temporaire, à répéter, et ne corrigent pas la cause. Arizona : le fer chélaté, c'est-à-dire lié à une molécule qui le garde disponible, convient pour le sol, le sulfate de fer non chélaté est déconseillé en sol à pH haut, la pulvérisation sur les feuilles est un apport efficace de secours, et abaisser le pH par du soufre fonctionne surtout en conteneur ou en petit volume, mais un excès acidifie trop. UC IPM : un chélate de fer s'utilise avec une amélioration des conditions de culture. Aucune dose n'est reprise ici : les doses lues sont pour le jardin ou la pépinière. Aucune source lue ne traite d'un produit de fer sur piment en pot. Gants, rangement hors de portée et non-mélange sont des prudences de la page, en accord avec la page Lire une étiquette d'engrais. Changer le pH est laissé à un adulte comme sur la page Comprendre le pH."
+        },
+        "sources": [
+          {
+            "label": "Tennessee State University Extension, Iron deficiency in nursery production",
+            "url": "https://www.tnstate.edu/extension/documents/iron_deficiency_in_nursery_production.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Arizona Extension, AZ1415, Recognizing and treating iron deficiency in the home yard",
+            "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Iron deficiency",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-les-feuilles-jaunissent",
+      "icon": "droplet",
+      "title": {
+        "fr": "Si tes jeunes feuilles jaunissent"
+      },
+      "text": {
+        "fr": "Va à la page « Feuilles jaunes » : elle te guide pas à pas, de l'eau jusqu'au fer et au magnésium."
+      }
+    }
+  ]
+}

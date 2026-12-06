@@ -1,0 +1,328 @@
+{
+  "id": "phosphore",
+  "domain": "10-nutrition",
+  "title": {
+    "fr": "Phosphore"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras à quoi sert le phosphore, ce que montre son manque, et pourquoi le froid imite souvent ce manque."
+  },
+  "brief": {
+    "fr": "Fiche d'élément (approche connaissance) : phosphore. Rôle : cellules, protéines, métabolisme des graisses et des sucres (Texas A&M AgriLife B), transfert d'énergie, racines, floraison, fruits (UConn B, tomate). Manque : élément mobile, vieilles feuilles, vert foncé et violet surtout dessous (Cornell B, Montana B, UConn B tomate). désaccord noté : Teagasc (B, culture sous serre) dit que le piment garde ses feuilles vertes et que ce sont les jeunes feuilles qui restent petites. Sosies : sol froid, choc de transplantation, racines abîmées, terreau trempé (Montana, UConn, UMD, Cornell NYSIPM C). Excès : zinc et fer gênés, surtout avec un pH haut, en jardin (Alabama B). Sources : engrais (deuxième chiffre), fumier, phosphate naturel (UConn), champignons du sol (Texas A&M). Aucune source lue ne traite du phosphore du piment en pot. Aucune dose. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "tige-violette",
+    "comprendre-npk",
+    "comprendre-le-ph",
+    "macroelements",
+    "oligoelements",
+    "feuilles-jaunes",
+    "stress-du-au-froid",
+    "azote",
+    "potassium",
+    "comment-la-plante-absorbe-les-nutriments",
+    "lire-une-etiquette-d-engrais"
+  ],
+  "tags": [
+    "nutrition",
+    "phosphore",
+    "carence",
+    "excès",
+    "violet",
+    "élément nutritif"
+  ],
+  "screens": [
+    {
+      "id": "ce-qu-il-fait",
+      "icon": "flask",
+      "title": {
+        "fr": "À quoi sert le phosphore"
+      },
+      "text": {
+        "fr": "Le phosphore aide la plante à fabriquer ses cellules et ses protéines. Il compte aussi pour les racines, les fleurs et les fruits."
+      },
+      "details": {
+        "text": {
+          "fr": "Texas A&M AgriLife (tableau 1) : le phosphore sert à la formation des cellules, à la fabrication des protéines et au métabolisme des graisses et des sucres. La plante le prend sous forme de phosphate. UConn : le phosphore sert au transfert d'énergie, au développement des racines, à la floraison et à la production de fruits, ce qui est écrit pour la tomate. Rien de plus précis n'est repris pour le piment."
+        },
+        "sources": [
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-manque",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Quand il manque : signes variables"
+      },
+      "text": {
+        "fr": "Le phosphore voyage dans la plante. Un manque se voit d'abord sur les vieilles feuilles, en bas, vert foncé avec parfois du violet."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Vieilles feuilles : vert foncé, parfois violettes, surtout dessous"
+          },
+          {
+            "fr": "Chez le piment, les feuilles peuvent aussi rester vertes"
+          },
+          {
+            "fr": "Plant freiné, jeunes feuilles plus petites"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell classe le phosphore parmi les éléments mobiles, donc visibles d'abord en bas. Montana : feuilles et tiges vert foncé avec du violet, parfois surtout au revers des feuilles, en commençant par les feuilles basses et vieilles. UConn (tomate) : feuilles et tiges du bas vert foncé ou rouge violacé, surtout dessous et sur les nervures, racines moins développées, floraison retardée, chute des boutons. Les sources ne s'accordent pas pour le piment. Teagasc (serre, tomate et autres cultures) écrit que le piment garde sa couleur verte et que les nouvelles feuilles restent plus petites que prévu, et que chez certaines variétés de tomate le violet du pétiole est un trait de la variété. Cornell note que le violet est difficile à juger, car le climat joue et que certaines plantes saines sont naturellement plus violettes. Après un long manque, Cornell décrit aussi des tissus bruns qui meurent. Aucune source lue ne décrit ces signes sur le piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Teagasc, Nutrient deficiencies in greenhouse salad crops",
+            "url": "https://teagasc.ie/crops/horticulture/vegetables/nutrient-deficiencies-greenhouse-salad-crops/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "souvent-le-froid",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Souvent, c'est le froid"
+      },
+      "text": {
+        "fr": "Un sol froid donne le même violet, même si le terreau contient du phosphore. Les racines en prennent peu quand il fait froid ou que tout est trempé."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Regarde d'abord le froid, l'eau et les racines : la page « Tige violette » te guide"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne donne pas d'engrais riche en phosphore sur la seule couleur d'une feuille"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn (tomate) : un sol froid est le sosie le plus courant du manque de phosphore, et un choc de transplantation peut aussi violetter les feuilles. Montana : dans les sols froids, la libération des éléments par la matière organique et le déplacement du phosphore et du fer sont lents, et un sol gorgé d'eau abîme les racines et gêne encore l'absorption. Si la cause est le froid, les signes passent quand le sol se réchauffe, et ajouter des éléments est du gaspillage. UMD : en jeunes plants, les racines sont petites et un sol frais ralentit les microbes qui libèrent les éléments, surtout quand le sol est pauvre. Cornell NYSIPM (C, plantes à massifs) : par temps frais et gris, les plantes boivent moins et prennent moins d'éléments, et des racines réchauffées par le dessous suppriment les signes. Ces pages parlent de tomate, de plantes à massifs et de jardin, pas du piment en pot. La phrase « ne donne pas d'engrais sur la seule couleur » est une prudence de la page, en accord avec Montana et Cornell, qui disent que des causes sans lien avec l'engrais donnent le même aspect."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Montana State University Extension, Plant nutrient deficiency symptoms",
+            "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency of vegetable plants",
+            "url": "https://extension.umd.edu/node/2576",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell NYSIPM, Purple, not the new green in spring (blog)",
+            "url": "https://blogs.cornell.edu/nysipm/2014/05/08/purple-not-the-new-green-in-spring",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-est-la-mais-arrive-mal",
+      "icon": "pot",
+      "title": {
+        "fr": "Il est là, mais mal pris"
+      },
+      "text": {
+        "fr": "Le froid, l'eau et le pH décident de ce que la plante prend. Pour un pot, on ne connaît pas de pH sûr pour le phosphore."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : pour que les éléments soient pris, ils doivent être sous une forme disponible et l'humidité, la température et le pH doivent convenir. UConn (tomate, sol de jardin) : régler le pH entre 6,5 et 6,8 pour une bonne disponibilité des éléments. Ce chiffre n'est pas un repère de pot. La page Comprendre le pH donne la plage visée pour un terreau. Le sens de l'effet d'un pH mal réglé sur le phosphore n'est pas tranché par les pages lues pour un terreau, et la page Tige violette le dit aussi."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-y-en-a-trop",
+      "icon": "scales",
+      "title": {
+        "fr": "Quand il y en a trop"
+      },
+      "text": {
+        "fr": "Dans des jardins, trop de phosphore a gêné l'entrée du zinc et du fer, surtout avec un pH un peu haut. Pour un pot, on ne sait pas."
+      },
+      "details": {
+        "text": {
+          "fr": "Alabama Extension : plus de 40 % des sols de jardin de l'État ont trop de phosphore, venu d'années d'engrais complets, de fumier ou de compost. Cet excès ne fait pas de signe visible en général, mais il peut causer des manques de zinc et de fer, surtout avec un pH au-dessus de 6,5. Le zinc manque aux jeunes feuilles avec des rayures jaunes entre les nervures, le fer jaunit les jeunes feuilles aux nervures vertes. La page dit que ces manques sont difficiles à corriger, car ils viennent d'un déséquilibre, et qu'il vaut mieux prévenir par un test de sol et des engrais pauvres en phosphore. UConn : les fumiers d'animaux sont souvent riches en phosphore. Le phosphore ne part pas avec l'eau dans un sol de jardin, d'après Alabama : aucune source lue ne dit ce qu'il en est dans un pot. Aucune source lue ne décrit un excès de phosphore sur le piment."
+        },
+        "sources": [
+          {
+            "label": "Alabama Extension (Auburn), Excessive phosphorus in garden soils",
+            "url": "https://www.aces.edu/blog/topics/vegetables-lawn-garden/excessive-phosphorus-in-garden-soils/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d-ou-il-vient",
+      "icon": "recycle",
+      "title": {
+        "fr": "D'où il vient"
+      },
+      "text": {
+        "fr": "De la terre, du fumier et des engrais. Sur l'étiquette d'un engrais, c'est le deuxième chiffre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Engrais : le deuxième des trois chiffres (page « Comprendre NPK »)"
+          },
+          {
+            "fr": "Fumier d'animaux : souvent riche en phosphore"
+          },
+          {
+            "fr": "Roches broyées (phosphate naturel) : se défont lentement"
+          },
+          {
+            "fr": "Champignons du sol : aident les racines à le prendre"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les engrais riches en phosphore, comme le phosphate naturel ou le phosphate d'ammonium, mettent du temps à se dégrader, ce qui retarde leur effet sur un test de sol. Les fumiers d'animaux sont généralement riches en phosphore. Texas A&M AgriLife : des champignons du sol aident certaines plantes à prendre le phosphore en agrandissant le contact entre sol et racines. Le deuxième chiffre est le phosphore, écrit en oxyde, comme le dit la page Lire une étiquette d'engrais. Aucune dose n'est donnée, car aucune source lue n'en donne pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M AgriLife Extension, Essential nutrients for plants",
+            "url": "https://agrilifeextension.tamu.edu/library/gardening/essential-nutrients-for-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC 1228, Reading a fertilizer label",
+            "url": "https://hgic.clemson.edu/factsheet/reading-a-fertilizer-label/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Vérifie avant d'en ajouter"
+      },
+      "text": {
+        "fr": "Du violet ne prouve pas un manque de phosphore. Contrôle d'abord ces points, puis demande un avis à un adulte."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Variété. Certains piments ont des tiges violettes naturellement."
+          },
+          {
+            "fr": "Froid. Nuits fraîches, plant sorti trop tôt ?"
+          },
+          {
+            "fr": "Eau et racines. Terreau trempé, racines brunes ?"
+          },
+          {
+            "fr": "pH. Mesure-le (page « Mesurer le pH »)."
+          },
+          {
+            "fr": "Test de terreau ou de feuille, fait en laboratoire."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : la confirmation d'un manque de phosphore passe par un test de sol, de feuille ou les deux, après avoir tenu compte de la température. Cornell : un test de sol vérifie ce qui se passe, car des problèmes sans lien avec la fertilité donnent des signes proches. Les contrôles suivent l'ordre de la page Tige violette. Aucune source lue ne dit où faire tester un terreau de pot. Les pages parlent de tomate, de jardin et de serre, pas du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UConn Extension (IPM), Tomato phosphorus deficiency",
+            "url": "https://ipm.cahnr.uconn.edu/tomato-phosphorous-deficiency/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms",
+            "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-violet",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Si la tige est violette"
+      },
+      "text": {
+        "fr": "Va à la page « Tige violette » : elle te guide pas à pas, de la variété jusqu'au phosphore."
+      }
+    }
+  ]
+}
