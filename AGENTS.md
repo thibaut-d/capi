@@ -169,7 +169,11 @@ pnpm --filter web e2e        # playwright + axe sur chaque page visitée
 pnpm --filter web lighthouse # reconstruit en STAGE=production ; budgets : performance ≥ 90, accessibilité ≥ 95, SEO ≥ 90
 ```
 
-La même séquence tourne dans `.github/workflows/ci.yml` à chaque push ; on ne coche une case de
+La même séquence est décrite dans `.github/workflows/ci.yml`, mais depuis le 2026-12-06 les jobs
+GitHub ne démarrent plus : quota gratuit épuisé, et le propriétaire refuse de payer la CI. Le gate
+local est donc le seul contrôle. Un run rouge sur GitHub n'est pas un échec du code. Le déploiement
+se fait depuis le poste, après push, avec `bash scripts/deploy-local.sh` (README, « Déploiement » ;
+DevOps réservé à Opus). On ne coche une case de
 `TODO.md` que quand les neuf sont à 0. Pas de `--no-verify`, pas de test désactivé pour passer.
 
 ## 10. Git
