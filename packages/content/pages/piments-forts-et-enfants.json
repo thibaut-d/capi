@@ -1,0 +1,214 @@
+{
+  "id": "piments-forts-et-enfants",
+  "domain": "22-securite",
+  "title": {
+    "fr": "Piments forts et enfants"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que tu fais seul, avec un adulte, et ce que l'adulte range."
+  },
+  "brief": {
+    "fr": "Page de sécurité pour deux lecteurs : l'enfant (texte à lui parler) et l'adulte (lignes « Pour l'adulte »). Alignée sur cultiver-avec-un-enfant : piments doux, gants pour tout piment, « si ça brûle, dis-le », jamais de défi. Aucune source lue ne traite des enfants avec le piment fort : prudences dites. Sensibilité de l'enfant : Futura (C, relais d'un avis d'agence, page de l'agence illisible) contre NPIC (B, pas de données) : désaccord dit. Aucun numéro de téléphone."
+  },
+  "body": [],
+  "related": [
+    "cultiver-avec-un-enfant",
+    "utiliser-des-gants",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "manipuler-un-piment-tres-fort",
+    "manger-un-piment-frais",
+    "un-premier-piment-facile",
+    "echelle-de-scoville",
+    "pourquoi-un-piment-pique"
+  ],
+  "tags": [
+    "securite",
+    "enfant",
+    "capsaicine"
+  ],
+  "screens": [
+    {
+      "id": "doux",
+      "icon": "heart",
+      "title": {
+        "fr": "Commence par un piment doux"
+      },
+      "text": {
+        "fr": "Choisis un piment doux ou peu fort, avec un adulte. Un piment très fort, c'est un adulte qui le prépare, pas toi."
+      },
+      "details": {
+        "text": {
+          "fr": "« Doux ou peu fort » et « un adulte prépare le piment très fort » sont des prudences de « Cultiver avec un enfant » : aucune source lue ne traite des enfants avec le piment fort. UMN rappelle que même un piment doux peut irriter la peau, d'où les gants de l'écran suivant."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gants",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants et mains propres"
+      },
+      "text": {
+        "fr": "Mets des gants pour tout piment. Après, lave-toi les mains avant de toucher tes yeux."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants en caoutchouc, latex ou nitrile, et ne pas toucher le visage ni les yeux. UMN : se laver les mains après les piments forts, avant de se toucher les yeux, et même un piment doux peut irriter. Détails dans « Utiliser des gants »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-brule",
+      "icon": "fire",
+      "title": {
+        "fr": "Si ça brûle, dis-le"
+      },
+      "text": {
+        "fr": "Si ça brûle dans l'œil, sur la peau ou dans la bouche, dis-le tout de suite à un adulte. Ne te frotte pas l'œil."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control décrit la douleur et la rougeur sur la peau, les larmes et la douleur dans l'œil, et le piquant dans la bouche. NHS : ne pas frotter l'œil. Dire tout de suite à un adulte est une prudence de bon sens. Les gestes de l'adulte sont dans « Que faire en cas de contact avec les yeux ? » et « Que faire après avoir mangé trop fort ? »."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Eye injuries",
+            "url": "https://www.nhs.uk/conditions/eye-injuries/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "defi",
+      "icon": "shield",
+      "title": {
+        "fr": "Jamais de défi"
+      },
+      "text": {
+        "fr": "Ne goûte jamais un piment très fort pour un défi. Un superhot, un des piments les plus forts du monde, un enfant ne le goûte jamais."
+      },
+      "details": {
+        "text": {
+          "fr": "Futura-Sciences, qui relaie l'agence française de sécurité sanitaire : la tolérance à la capsaïcine varie selon les personnes, les enfants et les personnes fragiles du cœur ou de la digestion y sont particulièrement sensibles, et les « défis » de piment sont signalés comme dangereux. La page de l'agence n'a pas pu être lue, d'où le grade C. « Un enfant ne le goûte jamais » est la règle de « Cultiver avec un enfant »."
+        },
+        "sources": [
+          {
+            "label": "Futura-Sciences, Jeu du piment",
+            "url": "https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sensible",
+      "icon": "person",
+      "title": {
+        "fr": "Un enfant sent-il plus fort ?"
+      },
+      "text": {
+        "fr": "Les avis se contredisent : les enfants seraient plus sensibles, mais on n'a pas de mesure sur le piment. Par prudence, on leur donne des piments doux."
+      },
+      "details": {
+        "text": {
+          "fr": "Futura-Sciences (grade C) : les enfants y sont particulièrement sensibles. NPIC (grade B, sur la capsaïcine en général, surtout comme répulsif) : les enfants peuvent être plus sensibles aux pesticides, mais il n'y a pas de données pour conclure qu'ils le sont à la capsaïcine. Aucune source lue ne mesure la sensibilité d'un enfant au piment mangé : la prudence l'emporte."
+        },
+        "sources": [
+          {
+            "label": "Futura-Sciences, Jeu du piment",
+            "url": "https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/",
+            "grade": "C"
+          },
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte-portee",
+      "icon": "shield",
+      "title": {
+        "fr": "Pour l'adulte : hors de portée"
+      },
+      "text": {
+        "fr": "Pour l'adulte : gardez plants, fruits forts, piments secs et poudre hors de portée des petits. Un adulte coupe et prépare les piments forts, avec des gants."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : gants avec les piments forts, et la capsaïcine irrite la peau, les yeux, le ventre et les voies respiratoires. Ranger hors de portée et ne pas laisser un enfant couper sont des prudences de bon sens, reprises de « Manipuler un piment très fort » et de « Faire de la poudre ». Aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "appeler",
+      "icon": "heart",
+      "title": {
+        "fr": "Pour l'adulte : quand appeler"
+      },
+      "text": {
+        "fr": "Pour l'adulte : si l'enfant a avalé un piment fort ou touché ses yeux, appelez le centre antipoison de votre pays. S'il respire mal, a mal à la poitrine ou si son visage gonfle, appelez les secours."
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control : un centre antipoison peut conseiller après une exposition, et en cas de gêne pour respirer ou de gêne dans la poitrine il faut appeler les secours. Futura-Sciences : en cas de gonflement du visage ou de difficulté à respirer, appeler les secours, et si les symptômes persistent ou s'aggravent, un centre antipoison. Les numéros dépendent du pays : la page n'en donne aucun."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Futura-Sciences, Jeu du piment",
+            "url": "https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/",
+            "grade": "C"
+          },
+          {
+            "label": "NHS (Royaume-Uni), Poisoning",
+            "url": "https://www.nhs.uk/conditions/poisoning/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

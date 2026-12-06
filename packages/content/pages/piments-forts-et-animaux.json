@@ -1,0 +1,247 @@
+{
+  "id": "piments-forts-et-animaux",
+  "domain": "22-securite",
+  "title": {
+    "fr": "Piments forts et animaux"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras pourquoi garder les piments forts loin de tes animaux, et quand appeler un vétérinaire."
+  },
+  "brief": {
+    "fr": "Page de sécurité (picto animal). Sources B : NPIC (effets de la capsaïcine sur les animaux, répulsifs, oiseaux), ASPCA (ail et oignon, appeler un vétérinaire). Sources vétérinaires de la pile (MedicAnimal, Taste of the Wild, PetPlace) en grade C seulement, jamais seules pour un geste. Aucun geste de premiers secours maison sur l'animal, faute de source B. Oiseaux : on ne sait pas, dit. Aucun numéro de téléphone."
+  },
+  "body": [],
+  "related": [
+    "que-faire-apres-avoir-mange-trop-fort",
+    "manipuler-un-piment-tres-fort",
+    "faire-de-la-poudre",
+    "piments-forts-et-enfants",
+    "capsaicine"
+  ],
+  "tags": [
+    "securite",
+    "animaux",
+    "capsaicine"
+  ],
+  "screens": [
+    {
+      "id": "molecule",
+      "icon": "fire",
+      "title": {
+        "fr": "Le piquant gêne aussi les animaux"
+      },
+      "text": {
+        "fr": "La capsaïcine, la molécule du piquant, sert de répulsif dans beaucoup de produits. Chez un animal exposé, elle peut faire tousser et aveugler un moment."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : la capsaïcine est un répulsif pour animaux, utilisé contre les ours et les chiens notamment. Chez les animaux elle provoque de la toux, une cécité temporaire et empêche brièvement les cordes vocales de fonctionner. La fiche décrit surtout des expositions à des sprays."
+        },
+        "sources": [
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chiens-chats",
+      "icon": "heart",
+      "title": {
+        "fr": "Chiens, chats et piment fort"
+      },
+      "text": {
+        "fr": "Un chien ou un chat qui mange du piment fort peut avoir mal à la bouche et au ventre. Il peut baver, vomir ou avoir la diarrhée."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources vétérinaires lues sont des articles de grade C (MedicAnimal et Taste of the Wild, rédigés ou relus par des vétérinaires). MedicAnimal : même un petit morceau peut causer vomissements et diarrhée. Taste of the Wild : une petite quantité de capsaïcine n'est pas toxique mais brûle, et une grande quantité peut irriter la digestion. Les deux ne sont donc pas d'accord sur le petit morceau, d'où « peut ». ASPCA et NPIC (B) : manger une plante peut causer vomissements et gêne digestive chez le chien et le chat, et la capsaïcine irrite la bouche. Les exemples de signes viennent des articles C."
+        },
+        "sources": [
+          {
+            "label": "ASPCA, Toxic and Non-Toxic Plants List",
+            "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "MedicAnimal, Can dogs eat peppers (relu par vétérinaire)",
+            "url": "https://medicanimal.com/blogs/pet-advice/can-dogs-eat-peppers-vet-backed-guide-to-bell-sweet-chilli-peppers",
+            "grade": "C"
+          },
+          {
+            "label": "Taste of the Wild, Can my dog eat that: spicy food (rédigé avec un vétérinaire)",
+            "url": "https://www.tasteofthewildpetfood.com/articles/can-my-dog-eat-that/spicy-food/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hors-de-portee",
+      "icon": "shield",
+      "title": {
+        "fr": "Garde les piments hors de portée"
+      },
+      "text": {
+        "fr": "Garde plants, fruits, piments secs et poudre hors de portée de ton animal. Range aussi les restes de plats pimentés."
+      },
+      "details": {
+        "text": {
+          "fr": "Prudence de bon sens, appuyée par les effets décrits dans les écrans voisins. Taste of the Wild (C) conseille aussi de garder les plats épicés hors de portée. Aucune source lue ne traite des plants de piment mordillés par un animal."
+        },
+        "sources": [
+          {
+            "label": "Taste of the Wild, Can my dog eat that: spicy food (rédigé avec un vétérinaire)",
+            "url": "https://www.tasteofthewildpetfood.com/articles/can-my-dog-eat-that/spicy-food/",
+            "grade": "C"
+          },
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ail-oignon",
+      "icon": "label",
+      "title": {
+        "fr": "Ail et oignon dans le plat"
+      },
+      "text": {
+        "fr": "Un plat pimenté peut contenir de l'ail ou de l'oignon. Ils peuvent abîmer les globules rouges, les cellules rouges du sang, d'un chien ou d'un chat."
+      },
+      "details": {
+        "text": {
+          "fr": "ASPCA : l'oignon, l'ail et la ciboulette irritent la digestion et peuvent abîmer les globules rouges jusqu'à causer une anémie. Les chats y sont plus sensibles, les chiens aussi selon la quantité. Taste of the Wild (C) rappelle le même danger pour les plats épicés. C'est un risque du plat, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "ASPCA, People foods to avoid feeding your pets",
+            "url": "https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
+            "grade": "B"
+          },
+          {
+            "label": "Taste of the Wild, Can my dog eat that: spicy food (rédigé avec un vétérinaire)",
+            "url": "https://www.tasteofthewildpetfood.com/articles/can-my-dog-eat-that/spicy-food/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sprays",
+      "icon": "flask",
+      "title": {
+        "fr": "Répulsifs à la capsaïcine"
+      },
+      "text": {
+        "fr": "Des répulsifs à la capsaïcine existent en spray, en liquide ou en granulés. Lis l'étiquette et garde ton animal loin des plantes traitées tant qu'elles sont mouillées."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : produits en aérosol, en liquide ou en granulés, dont beaucoup sont des répulsifs. Les animaux peuvent être exposés s'ils sont aspergés, mangent des plantes traitées ou marchent sur une surface qui vient d'être traitée et encore mouillée. NPIC conseille de suivre l'étiquette et, pour les personnes, de rester loin des plantes traitées jusqu'à ce qu'elles soient sèches : l'appliquer à l'animal est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poudre-maison",
+      "icon": "pot",
+      "title": {
+        "fr": "Poudre de piment maison"
+      },
+      "text": {
+        "fr": "On ne sait pas si une poudre de piment maison est sans danger pour un animal. Évite d'en mettre là où il passe, par prudence."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne teste la poudre de piment faite maison comme répulsif, ni sa sécurité pour les animaux. NPIC décrit des produits homologués, pas des poudres maison. La poudre de piment est une poussière qui irrite les yeux, le nez et la gorge, voir « Faire de la poudre »."
+        },
+        "sources": [
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oiseaux",
+      "icon": "nose",
+      "title": {
+        "fr": "Et les oiseaux ?"
+      },
+      "text": {
+        "fr": "Un oiseau ne goûte pas le piquant, donc il ne s'éloigne pas d'un piment. On ne sait pas si c'est sans danger pour lui : demande à un vétérinaire."
+      },
+      "details": {
+        "text": {
+          "fr": "NPIC : les oiseaux ne goûtent pas la capsaïcine et ne sont pas repoussés par elle. Aucune source lue ne dit si le piment est sans risque pour un oiseau de compagnie : la page n'affirme rien et renvoie à un vétérinaire."
+        },
+        "sources": [
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "veto",
+      "icon": "heart",
+      "title": {
+        "fr": "Quand appeler un vétérinaire"
+      },
+      "text": {
+        "fr": "Si ton animal a mangé ou reçu du piment fort, appelle un vétérinaire ou un centre antipoison pour animaux. Fais-le tout de suite s'il tousse ou respire mal."
+      },
+      "details": {
+        "text": {
+          "fr": "ASPCA : si l'on pense qu'un animal a avalé une substance toxique, contacter son vétérinaire ou un centre antipoison pour animaux, et noter la quantité avalée. NPIC : la toux est un effet de la capsaïcine chez l'animal. MedicAnimal (C) : voir un vétérinaire si les signes durent plus d'un jour, s'aggravent, ou s'il y a de la léthargie ou un refus de manger. PetPlace (C) : un examen vétérinaire si l'animal continue de plisser ou de larmoyer des yeux. « Tout de suite » pour la toux ou la respiration difficile est une prudence de bon sens. Les numéros dépendent du pays : la page n'en donne aucun."
+        },
+        "sources": [
+          {
+            "label": "ASPCA, People foods to avoid feeding your pets",
+            "url": "https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets",
+            "grade": "B"
+          },
+          {
+            "label": "National Pesticide Information Center (Oregon State University et EPA), Capsaicin General Fact Sheet",
+            "url": "http://www.npic.orst.edu/factsheets/capgen.html",
+            "grade": "B"
+          },
+          {
+            "label": "MedicAnimal, Can dogs eat peppers (relu par vétérinaire)",
+            "url": "https://medicanimal.com/blogs/pet-advice/can-dogs-eat-peppers-vet-backed-guide-to-bell-sweet-chilli-peppers",
+            "grade": "C"
+          },
+          {
+            "label": "PetPlace, What you should do if your dog is sprayed with mace or pepper spray (vétérinaires)",
+            "url": "https://www.petplace.com/article/dogs/pet-health/what-you-should-do-if-your-dog-is-sprayed-with-mace-or-pepper-spray",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -122,3 +122,27 @@ Page « Manipuler un piment très fort », sources ouvertes et lues le 2026-12-0
 
 - UC Davis Asian Seed Institute, Saving pepper seeds (PDF, cité par « Extraire les graines ») : illisible par WebFetch (flux binaire) ; lunettes et masque non repris, la page dit seulement « par prudence ».
 - Aucune source lue ne donne de consigne propre aux enfants ni de seuil de piquant pour les gants : dits comme tels dans la page.
+
+## Lot Sécurité 2 : yeux, gants, enfants, animaux (2026-12-06)
+
+Copies de lecture dans `tmp/sec/`. Lues via fetch Node ou WebFetch.
+
+- [NHS, Eye injuries](https://www.nhs.uk/conditions/eye-injuries/) ★★★ (B) · fetch Node. Produit chimique : eau propre pas chaude, œil ouvert, jet doux, au moins 20 minutes, ne pas frotter, pas de lentilles avant guérison, urgences si produit fort, vue changée, forte douleur, sensibilité à la lumière. Pages : que-faire-en-cas-de-contact-avec-les-yeux, piments-forts-et-enfants.
+- [NHS, Poisoning](https://www.nhs.uk/conditions/poisoning/) ★★★ (B) · fetch Node. Appeler les secours si l'on pense qu'un enfant a touché ou avalé quelque chose de nocif, gêne respiratoire grave. Page : piments-forts-et-enfants.
+- [Poison Control, Capsaicin](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) ★★★ (B) · relu : œil, eau tiède 15 minutes, compresses fraîches, gants caoutchouc, latex ou nitrile, ne pas toucher visage ni yeux, centre antipoison, gêne respiratoire ou poitrine. Pages : yeux, gants, enfants.
+- [CNESST, fiche Capsaïcine](https://reptox.cnesst.gouv.qc.ca/Pages/fiche-complete.aspx?no_produit=149591) ★★★ (B) · relue : yeux, au moins 20 minutes, consulter un médecin. Même fiche : en cas d'ingestion « faire vomir », contraire de « Que faire après avoir mangé trop fort ? » : non reprise.
+- [Vision Center, pepper in eye](https://www.visioncenter.org/conditions/pepper-in-eye/) ★ (C) · relue : 15 à 20 minutes, retirer les lentilles si possible, pas de lait ni huile ni savon dans l'œil. Détails seulement.
+- [UMN, Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) ★★★ (B) · copie `tmp/gp/umnpeppers.txt` : gants, lavage des mains avant toilettes ou yeux, même un piment doux irrite.
+- [UMM, Removing gloves safely](https://www.ummhealth.org/health-library/standard-precautions-removing-gloves-safely) ★★★ (B) · WebFetch : méthode pour retirer des gants, se laver les mains, gants parfois troués. Consigne générale, pas propre au piment.
+- [NPIC, Capsaicin General Fact Sheet](http://www.npic.orst.edu/factsheets/capgen.html) ★★★ (B) · fetch Node : animaux (toux, cécité temporaire, cordes vocales), répulsifs, expositions des animaux de compagnie, oiseaux ne goûtent pas la capsaïcine, aucune donnée de sensibilité accrue des enfants à la capsaïcine.
+- [ASPCA, Toxic plants / People foods](https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets) ★★★ (B) · fetch Node : ail, oignon, ciboulette (anémie, chat plus sensible), contacter son vétérinaire ou ASPCA Poison Control. Aucune fiche piment sur le site.
+- [Futura-Sciences, Jeu du piment](https://www.futura-sciences.com/sante/actualites/alimentation-jeu-piment-ce-passe-corps-peut-transformer-defi-urgence-medicale-136701/) ★★ (C) · WebFetch : enfants particulièrement sensibles, tolérance variable, 15 ou 112 si gonflement du visage ou gêne respiratoire, centre antipoison si ça persiste.
+- MedicAnimal, Taste of the Wild, PetPlace (articles vétérinaires commerciaux) ★ (C) · lus : signes chez le chien, durée d'un jour, examen des yeux. Jamais seuls pour un geste.
+
+### Tentés sans succès (lot Sécurité 2)
+
+- ANSES, Hot pepper challenges : écran anti-robot (CrowdSec), même avec `fetch-with-chrome.mjs` (rien capturé). Non citée. L'avis d'agence n'est connu que par Futura-Sciences (C).
+- Hepper (réponse vétérinaire) : 403. Non citée.
+- Red Cross (retrait des gants) : 403. CDC (feuille de retrait des gants) : 404 puis PDF illisible. Remplacés par UMM.
+- ASPCA : aucune fiche propre au piment ni à la capsaïcine trouvée. Pet Poison Helpline, VCA, AKC, PetMD, Merck : 404.
+- Aucune source B lue sur les oiseaux de compagnie et le piment, ni sur les gestes de premiers secours d'un animal exposé : non écrits.
