@@ -1,0 +1,277 @@
+{
+  "id": "moisissure-sur-les-graines",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Moisissure sur les graines"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître la moisissure d'un semis et quoi faire, sans la confondre avec la fonte des semis."
+  },
+  "brief": {
+    "fr": "Page de diagnostic du chapitre Semer. Sources : UMaine et Ask Extension Maryland (C : le duvet blanc du terreau, signe d'excès d'eau et d'air immobile, pas toujours nocif), UVM (buée : aérer), PSU (fonte des semis, avant et après la levée), ISU, USU. Désaccord à garder : PSU dit que la fonte peut montrer un feutrage blanc, Maryland dit qu'elle n'en montre en général pas. Aucune fiche ne décrit la moisissure sur la graine elle-même, ni ne dit si une graine moisie lève encore. Aucun produit : Maryland dit qu'aucun fongicide d'intérieur n'est conseillé, la cannelle n'est pas prouvée. Sécurité : mains, adulte, aucun produit. Pas de nom de mois."
+  },
+  "body": [],
+  "related": [
+    "du-vert-sur-le-terreau",
+    "terreau-qui-reste-mouille",
+    "tige-noire-ou-molle",
+    "hygiene-du-materiel",
+    "le-germoir-ideal",
+    "cultiver-sous-mini-serre",
+    "graines-qui-pourrissent",
+    "combien-de-temps-une-graine-reste-viable",
+    "petits-champignons-dans-le-terreau",
+    "securite-electrique-et-eau"
+  ],
+  "tags": ["moisissure", "germination", "semis", "terreau"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Du duvet sur le terreau"
+      },
+      "text": {
+        "fr": "Un duvet blanc peut se former sur le terreau d'un semis. C'est une moisissure, un champignon qui aime l'eau et l'air immobile."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maine : une croissance blanche ou argentée sur le terreau d'un semis est fréquente. Maryland (via Ask Extension) : la moisissure est très courante sur un terreau humide, surtout quand l'air circule mal. Les deux réponses décrivent le terreau, pas la graine elle-même. Aucune fiche lue ne décrit une moisissure sur une graine que l'on déterre. Utah State : une couche verte sur le terreau est une algue, sans danger direct mais signe d'excès d'eau, voir « Du vert sur le terreau »."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension (réponse de l'University of Maryland Extension HGIC), wet seedlings with white mold",
+            "url": "https://ask.extension.org/kb/faq.php?id=929740",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "droplet",
+      "title": {
+        "fr": "Pourquoi elle vient"
+      },
+      "text": {
+        "fr": "Elle apparaît quand le terreau reste trop mouillé et que l'air ne bouge pas. Une buée sur le couvercle va avec ce surplus d'humidité."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau trop mouillé ou mal drainé."
+          },
+          {
+            "fr": "Air immobile et godets serrés."
+          },
+          {
+            "fr": "Buée sous un couvercle fermé."
+          },
+          {
+            "fr": "Des spores, minuscules graines de champignon, flottent partout dans l'air."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maine : la croissance blanche est en général un signe d'un terreau trop mouillé. Maryland : un mauvais air et une humidité haute l'aident, les spores flottent dans l'air et aucun terreau ne reste stérile longtemps, même un terreau stérilisé à l'usine. Certains mélanges, riches en écorce par exemple, nourrissent plus de champignons que d'autres. UVM : de la buée est un signe d'aérer. Iowa State : les conditions de la fonte des semis sont un terreau mal drainé, des semis trop serrés et un arrosage excessif."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension (réponse de l'University of Maryland Extension HGIC), wet seedlings with white mold",
+            "url": "https://ask.extension.org/kb/faq.php?id=929740",
+            "grade": "C"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "est-ce-grave",
+      "icon": "shield",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "Un duvet sur le terreau ne blesse pas toujours la plantule, mais il dit que l'excès d'eau la menace. Aucune fiche lue ne dit si une graine moisie peut encore lever."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maine : en soi, ce n'est pas forcément un problème, mais cela place les semis à risque de fonte. Maryland : si la tige n'est pas atteinte de fonte, la plupart des champignons du terreau ne gênent pas la plante. Rien dans ces fiches ne parle d'une graine non levée sous le duvet. Par prudence, la page ne promet ni qu'elle lèvera ni qu'elle est perdue : le délai de « Combien de temps pour germer ? » reste le repère."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension (réponse de l'University of Maryland Extension HGIC), wet seedlings with white mold",
+            "url": "https://ask.extension.org/kb/faq.php?id=929740",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-gestes",
+      "icon": "check",
+      "title": {
+        "fr": "Les gestes, du plus doux"
+      },
+      "text": {
+        "fr": "Commence par ce qui ne coûte rien : un peu moins d'eau en surface et plus d'air autour des godets."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Attends que le dessus ne soit plus mouillé avant de réarroser, sans laisser le fond sécher."
+          },
+          {
+            "fr": "Écarte les godets et soulève le couvercle quand il y a de la buée."
+          },
+          {
+            "fr": "Demande à un adulte de poser un petit ventilateur doux, loin de l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute ni produit ni cannelle : aucun produit n'est conseillé à l'intérieur."
+          },
+          {
+            "fr": "Ne touche pas le duvet à mains nues, et lave-toi les mains après."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maine : laisser le terreau sécher un peu plus avant d'arroser, faire circuler l'air en espaçant les plateaux ou avec un ventilateur proche. Maryland : un petit ventilateur doux, aucun fongicide efficace n'est conseillé à l'intérieur, et la cannelle de cuisine n'est pas prouvée contre les champignons des plantes. UVM : soulever le couvercle quand de la buée apparaît. Attention : avant la levée, le Minnesota veut un terreau qui reste humide et qui ne sèche pas à l'intérieur du godet. Le conseil de laisser sécher vient d'un cas de plants déjà sortis. La page le règle en visant « plus sec en surface, pas au fond », ce qui est notre prudence, non lue. Ventilateur branché par un adulte : voir « Sécurité électrique et eau ». Se laver les mains et ne pas respirer de près la moisissure sont des prudences de la page, aucune fiche lue ne parle du risque pour les personnes. Une personne allergique ou asthmatique demande un avis à un adulte."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          },
+          {
+            "label": "Ask Extension (réponse de l'University of Maryland Extension HGIC), wet seedlings with white mold",
+            "url": "https://ask.extension.org/kb/faq.php?id=929740",
+            "grade": "C"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-la-fonte",
+      "icon": "search",
+      "title": {
+        "fr": "Moisissure ou fonte des semis ?"
+      },
+      "text": {
+        "fr": "La fonte des semis est une autre maladie, qui pourrit la graine ou le pied. Un duvet seul ne la prouve pas, et son absence ne l'exclut pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pied noir ou mou au ras du terreau : voir « Tige noire ou molle »."
+          },
+          {
+            "fr": "Terreau mouillé qui ne sèche pas : voir « Terreau qui reste mouillé »."
+          },
+          {
+            "fr": "Graines qui pourrissent sous la terre : voir « Graines qui pourrissent »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : la fonte des semis désigne la pourriture des graines dans le terreau et l'effondrement des plantules. Elle peut montrer un feutrage blanc, orangé ou rosé selon le champignon. Maryland dit au contraire qu'elle ne produit en général pas de croissance visible en surface : les deux fiches ne s'accordent pas, donc le duvet ne tranche pas. University of Maine : une plantule atteinte de fonte ne se rétablit pas, il vaut mieux l'enlever et la jeter. Penn State dit de retirer et jeter les plantes qui montrent les signes."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension (réponse de l'University of Maryland Extension HGIC), wet seedlings with white mold",
+            "url": "https://ask.extension.org/kb/faq.php?id=929740",
+            "grade": "C"
+          },
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prochains-semis",
+      "icon": "recycle",
+      "title": {
+        "fr": "Pour les prochains semis"
+      },
+      "text": {
+        "fr": "Prends un terreau de semis neuf, des godets propres et ne sème pas trop serré. Le nettoyage des godets se fait avec un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "University of Maine : pour la saison suivante, un terreau stérile sans terre, un arrosage mesuré et un ventilateur installé tôt. Penn State : milieu stérile, pots désinfectés, ne pas semer trop dense, éviter l'excès d'eau. Iowa State : contenants propres, terreau stérile et bien drainé. Aucune dose ni produit de désinfection n'est donné ici : voir « Hygiène du matériel », où un adulte prépare le produit. Aucune fiche lue ne dit combien de temps un terreau neuf reste sans moisissure."
+        },
+        "sources": [
+          {
+            "label": "University of Maine Cooperative Extension, What is the white growth found in the seedling soil",
+            "url": "https://extension.umaine.edu/gardening/?p=23826",
+            "grade": "C"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

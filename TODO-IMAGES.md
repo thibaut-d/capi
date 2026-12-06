@@ -2322,3 +2322,13 @@ Les visuels créés portent leur prompt ImageGen intégré dans le manifeste. Le
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière douce de pièce. Un vieux plant de piment à la tige boisée, rabattu à quelques nœuds dans un pot propre, avec de toutes jeunes pousses vertes qui repartent des nœuds. Terreau neuf visible, quelques racines propres posées à côté sur un papier. Aucun texte, aucune marque, aucune main
+
+## Graines et germination, lot 2.2 bis — 2026-12-06
+
+### guide/plantule-bloquee-dans-la-graine/casque-sur-cotyledons.webp
+- Statut : todo
+- Écran : plantule-bloquee-dans-la-graine / le-casque
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste en gros plan, lumière naturelle douce. Une toute jeune plantule de piment sortie du terreau d'un godet, dont la coque brune de la graine reste posée sur les deux premières feuilles comme un petit casque. Terreau humide, fond neutre. Aucun texte, aucune marque, aucune main

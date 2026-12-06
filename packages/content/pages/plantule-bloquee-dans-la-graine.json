@@ -1,0 +1,206 @@
+{
+  "id": "plantule-bloquee-dans-la-graine",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Plantule bloquée dans la graine"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quoi faire quand la coque de la graine reste collée sur les deux premières feuilles."
+  },
+  "brief": {
+    "fr": "Page d'action du chapitre Semer. Seule source B : Utah State (la coque tombe en général seule, plusieurs jours, ne pas la retirer à la main car on abîme la plantule le plus souvent). Aucune source B ne décrit un geste doux : Pepper Geek (E) mouille la coque, attend dix minutes et la décolle, dit que si elle couvre toute la feuille la plantule meurt : montré comme « des cultivateurs font ainsi », jamais en consigne, avec le désaccord dit. Causes : terreau ou air secs, graine peu enfoncée (Ask Extension, conifères, E, une autre plante) : dit visiblement. Humidité : prudence entre coque sèche et fonte des semis. Aucune durée d'attente donnée par une source. Pas de nom de mois."
+  },
+  "body": [],
+  "related": [
+    "que-faire-juste-apres-la-levee",
+    "comment-germe-une-graine",
+    "les-stades-de-developpement-en-images",
+    "arroser-une-plantule",
+    "semer-une-graine-de-piment",
+    "cotyledon",
+    "pourquoi-une-graine-ne-germe-pas"
+  ],
+  "tags": ["coque", "cotylédons", "levée", "plantule", "semis"],
+  "screens": [
+    {
+      "id": "le-casque",
+      "icon": "plant",
+      "title": {
+        "fr": "Un casque sur les feuilles"
+      },
+      "text": {
+        "fr": "Parfois la pousse sort avec la coque de la graine encore posée sur ses deux premières feuilles. Des cultivateurs l'appellent le casque."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State montre une plantule de tomate qui va bientôt perdre sa coque. Pepper Geek (grade E) appelle « helmet heads » les plantules de piment dans ce cas. La coque ressemble à un casque posé sur les cotylédons, les deux premières feuilles. Ce blog affirme que le piment y est très sujet. Il dit aussi que la plante peut en mourir si les feuilles restent sans lumière. Aucune étude lue ne mesure la fréquence chez le piment, ni la mortalité."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Pepper Geek, How to remove seed coat from seedlings (helmet heads)",
+            "url": "https://peppergeek.com/removing-seed-coat-from-seedlings/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "attends",
+      "icon": "hourglass",
+      "title": {
+        "fr": "D'abord, attends"
+      },
+      "text": {
+        "fr": "Dans la plupart des cas, la coque tombe toute seule quand la plantule grandit, parfois après plusieurs jours. On ne conseille pas de la retirer à la main : le plus souvent, cela abîme la plantule."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Regarde la plantule chaque jour, à la lumière."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne tire pas la coque, ne la gratte pas."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : dans la plupart des cas, la coque se détache du plant qui émerge en grandissant, parfois en plusieurs jours ou plus. Il n'est en général pas recommandé de la retirer physiquement, car cela blesse le plus souvent le jeune plant. La fiche parle de légumes en général et ne cite pas le piment. Aucune fiche lue ne dit combien de temps attendre. Garder la plantule sous la lampe est une prudence de la page, voir « Que faire juste après la levée ? »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "humidite",
+      "icon": "droplet",
+      "title": {
+        "fr": "De l'humidité, sans noyer"
+      },
+      "text": {
+        "fr": "Une coque sèche reste collée. Garde le terreau humide partout, sans qu'il soit détrempé, et ne mouille pas la plantule à grande eau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde le terreau humide partout, sans qu'il soit détrempé."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Pas de jet d'eau sur la plantule."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension (grade E, réponse sur des plantules de conifères, donc une autre plante) : un sol ou un air secs peuvent faire sécher la coque et la coller. Plus d'humidité l'assouplit pour qu'elle tombe. Pepper Geek (E) dit la même chose pour le piment et propose de brumiser le sol chaque jour pendant la germination. Aucune étude ne le teste. Le compromis est notre prudence. Trop d'humidité de l'air favorise la fonte des semis (Penn State), donc humide veut dire pas détrempé. Pas de jet qui couche la plantule : voir « Arroser une plantule »."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension, Conifer germinants seed coat retention",
+            "url": "https://ask.extension.org/kb/faq.php?id=927263",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, How to remove seed coat from seedlings (helmet heads)",
+            "url": "https://peppergeek.com/removing-seed-coat-from-seedlings/",
+            "grade": "E"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-geste",
+      "icon": "glove",
+      "title": {
+        "fr": "Si elle reste collée"
+      },
+      "text": {
+        "fr": "Les avis ne s'accordent pas. Des cultivateurs mouillent la coque puis la décollent du bout des doigts, mais ce geste risque de casser la plantule."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Si tu essaies malgré tout, fais-le avec un adulte, sous une bonne lumière."
+          },
+          {
+            "fr": "Arrête dès que la plantule résiste."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne tire jamais une coque encore sèche."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pepper Geek (E) : mouiller la coque jusqu'à ce qu'elle soit souple, attendre environ 10 minutes, puis la faire glisser doucement. Il écrit que tirer une coque sèche risque de casser la tige et de tuer la plante. Il écrit aussi que si la coque couvre toute la feuille, on ne peut pas la retirer sans arracher les feuilles et la plante ne survit pas. Utah State (B) ne recommande pas de retirer la coque. Aucune source B ne décrit un geste doux : cette page ne le recommande pas. Si quelqu'un veut l'essayer, un adulte, une bonne lumière et l'arrêt dès que la plantule résiste sont des prudences de la page, non lues."
+        },
+        "sources": [
+          {
+            "label": "Pepper Geek, How to remove seed coat from seedlings (helmet heads)",
+            "url": "https://peppergeek.com/removing-seed-coat-from-seedlings/",
+            "grade": "E"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "search",
+      "title": {
+        "fr": "Pourquoi ça arrive"
+      },
+      "text": {
+        "fr": "Deux causes sont citées : un terreau ou un air trop secs, et une graine posée trop près de la surface. Elles viennent de conseils écrits pour d'autres plantes."
+      },
+      "details": {
+        "text": {
+          "fr": "Ask Extension (E, conifères) : une graine plantée trop peu profond ne perd pas sa coque en traversant le terreau, et un sol ou un air secs la collent. Pepper Geek (E) cite surtout les conditions sèches. Un lecteur de ce blog dit que semer sous 7 à 10 mm de terreau a presque fait disparaître le problème. C'est un témoignage, pas un test. Pour la profondeur de semis du piment, voir « Semer une graine de piment ». Aucune étude lue ne compare des profondeurs ni des taux de coques collées chez le piment."
+        },
+        "sources": [
+          {
+            "label": "Ask Extension, Conifer germinants seed coat retention",
+            "url": "https://ask.extension.org/kb/faq.php?id=927263",
+            "grade": "E"
+          },
+          {
+            "label": "Pepper Geek, How to remove seed coat from seedlings (helmet heads)",
+            "url": "https://peppergeek.com/removing-seed-coat-from-seedlings/",
+            "grade": "E"
+          }
+        ]
+      }
+    }
+  ]
+}

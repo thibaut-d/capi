@@ -223,3 +223,43 @@ Pages ouvertes et lues le 2026-12-05 pour écrire `combien-de-temps-pour-germer`
   · Lu : rocoto (C. pubescens) à Bogotá, 15,43 °C de moyenne, graines à 1 cm, levées comptées tous les trois jours pendant 90 jours ; la durée moyenne d'émergence n'a pas de lecture claire dans l'extrait. Aucun chiffre de durée repris.
 
 Tentés sans succès : Mavi 2018 (Seed Science and Technology, comparaison de cinq espèces, adresse ouverte : réponse de 146 octets) et ISTA 2016 sur la nano-chitine (ingentaconnect, 403) : non lus, non cités. PSU, Information on seed packets : l'adresse renvoie à une autre page : non citée. Purdue OISC, How to read a seed tag : texte sur les semences agricoles, non repris.
+
+## Lot 2.2 bis — après la levée, moisissure, pourriture, coque collée (2026-12-06)
+
+Copies de lecture dans `tmp/gm/` et `tmp/jd/`. Pages : « Que faire juste après la levée ? », « Moisissure sur les graines », « Graines qui pourrissent », « Plantule bloquée dans la graine ».
+
+- [Utah State University Extension, Starting vegetable seeds indoors IV, seedling culture and transplanting](https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting) — fiche (B), texte entier lu (copie `tmp/jd/usu-seedling.txt`).
+  · Pages : les quatre.
+  · Lu : dôme enlevé quand environ la moitié des graines ont germé ; tapis chauffants débranchés si trop chaud ; lampes à ajouter après la levée, 12 à 14 heures ; eau, ne pas laisser sécher ni garder trop mouillé ; mauvaise germination (graines vieilles, température, excès ou manque d'eau, semis trop profond) ; plantule qui tombe : retirer avec son terreau ; couche verte = algue ; coque sur la plantule : tombe en général seule en plusieurs jours, ne pas la retirer à la main (photo de tomate). Écrit pour des légumes en général.
+- [Iowa State University Extension, Addressing issues with starting seeds indoors](https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors) — fiche (B), texte entier lu (copie `tmp/jd/isu-issues.txt`).
+  · Pages : « Que faire juste après la levée ? », « Moisissure sur les graines ».
+  · Lu : dôme enlevé dès la germination ; 60 à 70 °F et lampes tout de suite après la germination ; fonte des semis : terreau mal drainé, semis serrés, arrosage excessif.
+- [UVM Extension, Seed-starting basics](https://www.uvm.edu/extension/news/seed-starting-basics) — fiche (B), texte entier lu (copie `tmp/jd/uvm-seed.txt`).
+  · Pages : « Que faire juste après la levée ? », « Moisissure sur les graines », « Graines qui pourrissent ».
+  · Lu : buée = enlever ou aérer le couvercle, trop d'humidité peut faire pourrir les graines ; plastique enlevé une fois les plantules sorties.
+- [Clemson HGIC, Starting seeds indoors (HGIC 1259)](https://hgic.clemson.edu/factsheet/starting-seeds-indoors/) — fiche (B), texte entier lu (copie `tmp/jd/clemson-seed.txt`).
+  · Pages : « Que faire juste après la levée ? », « Graines qui pourrissent ».
+  · Lu : sac enlevé quand les plantules apparaissent, plateau couvert jusqu'à ce que toutes les graines aient levé ; 16 à 18 heures de lumière ; tenir par les cotylédons ; mélange sans terre contre la fonte des semis.
+- [University of Minnesota Extension, Starting seeds indoors](https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors) — fiche (B), copie lue (`tmp/jd/umn-seeds-copie.txt`).
+  · Pages : « Que faire juste après la levée ? », « Moisissure sur les graines », « Graines qui pourrissent ».
+  · Lu : rebord de fenêtre mauvais (froid la nuit, chaud le jour, terreau frais = mort des plantules par maladie) ; manque de lumière = tiges longues ; chaleur du fond utile contre la fonte ; terreau humide pendant la germination, vider l'eau en trop.
+- [Penn State Extension, Safeguard your seedlings from damping-off](https://extension.psu.edu/safeguard-your-seedlings-from-damping-off) — fiche (B), curl, texte entier lu (copie `tmp/gm/psu-damping.txt`).
+  · Pages : « Moisissure sur les graines », « Graines qui pourrissent », « Plantule bloquée dans la graine ».
+  · Lu : fonte avant levée = pourriture de la radicule et de la tige ; après levée = pourriture au collet ; plus grave avec terreau et air très humides ; feutrage blanc, brun clair, orangé ou rosé selon le champignon ; milieu stérile, pots désinfectés, pas de semis trop dense.
+- [University of Maine Cooperative Extension, What is the white growth found in the seedling soil](https://extension.umaine.edu/gardening/?p=23826) — réponse d'un expert d'extension (C), curl, lue en entier (copie `tmp/gm/umaine-white-growth.txt`).
+  · Pages : « Moisissure sur les graines ».
+  · Lu : duvet blanc ou argenté fréquent, signe d'un terreau trop mouillé, pas forcément un problème mais risque de fonte ; arroser moins, faire circuler l'air, terreau stérile sans terre la prochaine fois ; plantules atteintes de fonte à enlever.
+- [Ask Extension, Wet seedlings with some white mold (réponse de l'University of Maryland Extension HGIC)](https://ask.extension.org/kb/faq.php?id=929740) — réponse d'un service d'extension (C), curl, lue en entier (copie `tmp/gm/ask-929740.txt`).
+  · Pages : « Moisissure sur les graines ».
+  · Lu : moisissure très courante sur terreau humide, air qui circule mal ; spores dans l'air, aucun terreau stérile longtemps ; la fonte ne montre en général pas de croissance en surface (désaccord avec Penn State) ; aucun fongicide efficace pour l'intérieur ; cannelle non prouvée.
+- [Ask Extension, Conifer germinants seed coat retention](https://ask.extension.org/kb/faq.php?id=927263) — réponse non signée (E), pour des conifères, curl, lue en entier (copie `tmp/gm/ask-927263.txt`).
+  · Pages : « Plantule bloquée dans la graine ».
+  · Lu : coque collée : semis trop peu profond, sol ou air secs ; plus d'humidité assouplit la coque. Autre plante que le piment.
+- [Pepper Geek, How to remove seed coat from seedlings (helmet heads)](https://peppergeek.com/removing-seed-coat-from-seedlings/) — blog de cultivateurs (E), curl, lu en entier (copie `tmp/gm/peppergeek-helmet.txt`).
+  · Pages : « Plantule bloquée dans la graine ».
+  · Lu : « helmet heads » du piment ; mouiller la coque, attendre 10 minutes, la décoller du bout des doigts ; risque de casser la tige ; coque sur toute la feuille = plante perdue ; prévention : sol et air humides. Jamais une consigne seule.
+- [Cornell, Pythium crown and root rot of pepper](https://blogs.cornell.edu/livegpath/gallery/peppers/pythium-crown-and-root-rot-of-pepper/) — fiche de recherche et d'extension (B), copie `tmp/jd/cornell-pythium.txt`.
+  · Pages : « Graines qui pourrissent ».
+  · Lu : sols mouillés favorables, sols frais aussi mais l'humidité compte le plus ; jeunes plants plus sensibles. Écrit pour des plants repiqués.
+
+Tentés sans succès : TAMU AgriLife Today, adresse trouvée par recherche sur la coque collée (403, non lue, non citée). University of Maryland, Care of vegetable seedlings : accès refusé, non relue pour ces pages. Aucune source B ne décrit un geste doux pour retirer une coque collée : seule Pepper Geek (E) le décrit.

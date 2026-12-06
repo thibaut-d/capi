@@ -1,0 +1,315 @@
+{
+  "id": "que-faire-juste-apres-la-levee",
+  "domain": "02-graines-et-germination",
+  "title": {
+    "fr": "Que faire juste après la levée ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quoi changer quand la première pousse sort : lumière, couvercle, chaleur et eau."
+  },
+  "brief": {
+    "fr": "Page d'action du chapitre Semer, section « Les premières semaines », avant « Les premières semaines ». Quatre réglages après la levée : lumière (ISU, USU, UMN, Clemson), couvercle (avis différents, renvoi vers « Cultiver sous mini-serre »), chaleur (ISU, USU : légumes en général, jamais mesuré sur le piment), eau (UMN, USU, renvoi vers « Arroser une plantule »). Les chiffres de lampe et de chaleur restent dans « Les premières semaines » pour ne pas se contredire. Aucune durée « sensible » inventée : aucune source ne classe les jours. Pas de nom de mois. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sous-mini-serre",
+    "eviter-les-plantules-qui-filent",
+    "arroser-une-plantule",
+    "les-premieres-semaines",
+    "le-germoir-ideal",
+    "tige-noire-ou-molle",
+    "plantule-bloquee-dans-la-graine",
+    "les-stades-de-developpement-en-images",
+    "securite-electrique-et-eau",
+    "cotyledon"
+  ],
+  "tags": ["levée", "plantule", "semis", "germination"],
+  "screens": [
+    {
+      "id": "la-pousse-sort",
+      "icon": "plant",
+      "title": {
+        "fr": "La pousse est sortie"
+      },
+      "text": {
+        "fr": "La levée, c'est le moment où la pousse sort du terreau. Dès lors, ses besoins changent : lumière, couvercle, chaleur et eau."
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page suit des conseils écrits pour des légumes de semis en général. Aucune des fiches lues ne décrit les premiers jours après la levée du piment, ni ne dit quels jours seraient les plus fragiles. Les chiffres de lampe et de chaleur propres au piment sont dans « Les premières semaines ». Les quatre réglages ci-dessous sont ceux que plusieurs fiches universitaires citent après la germination."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "La lumière, tout de suite"
+      },
+      "text": {
+        "fr": "Mets la pousse sous une lampe dès qu'elle sort. La lumière d'une fenêtre ne suffit en général pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Allume la lampe dès que la pousse sort de terre."
+          },
+          {
+            "fr": "Demande à un adulte de brancher la lampe, loin de l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur une fenêtre seule."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : tout de suite après la germination, mettre les plants sous des lampes, car une fenêtre ensoleillée ne donne en général pas assez de lumière. Utah State : si aucune lampe n'a servi pendant la germination, en ajouter après la levée. Le Minnesota juge le rebord de fenêtre mauvais pour les semis et dit que le manque de lumière est la première cause des tiges longues et maigres. Clemson donne 16 à 18 heures de lumière vive. Les durées et distances de lampe sont dans « Les premières semaines » et ne sont pas répétées ici. La consigne sur le branchement est une prudence de la page, reprise de « Sécurité électrique et eau » : aucune fiche lue ne parle d'électricité."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-couvercle",
+      "icon": "window",
+      "title": {
+        "fr": "Le couvercle : les avis varient"
+      },
+      "text": {
+        "fr": "Les conseils ne disent pas tous quand enlever le couvercle. Tout est détaillé dans « Cultiver sous mini-serre »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "De la buée sur le couvercle : soulève-le un moment."
+          },
+          {
+            "fr": "Les plants touchent le couvercle : enlève-le."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : enlever le film ou le dôme dès que la germination a lieu. UVM : enlever le plastique une fois les plantules sorties, pour éviter la fonte des semis. Utah State : l'enlever quand environ la moitié des graines ont germé. Clemson : pour un plateau, garder le couvert jusqu'à ce que toutes les graines aient levé. Minnesota : l'enlever quand les plants peuvent toucher le dôme. Ce sont des conseils pour des légumes en général, sans durée donnée pour le piment, qui lève lentement et de façon inégale. UVM dit aussi que de la buée est un signe d'aérer. Le geste d'entrouvrir d'abord est une prudence de la page, expliquée dans « Cultiver sous mini-serre »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un peu moins de chaleur"
+      },
+      "text": {
+        "fr": "Les conseils lus baissent un peu la chaleur après la levée, mais ils parlent des légumes, pas du piment. Si le terreau devient trop chaud, débranche le tapis avec un adulte."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State : après la germination, un endroit à 60 à 70 °F, soit 16 à 21 °C environ. Utah State : la plupart des légumes préfèrent 60 à 65 °F la nuit, et environ 10 degrés de plus le jour. Il faut débrancher les tapis chauffants si c'est trop chaud. Ces conseils ne visent pas le piment, qui aime la chaleur : les repères pour lui sont dans « Les premières semaines ». Le Minnesota, lui, trouve la chaleur du fond utile contre la fonte des semis et ne dit pas quand l'arrêter. Les fiches ne se contredisent donc pas franchement, mais elles ne donnent pas de moment précis. Débrancher avec un adulte est une prudence de la page, voir « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Addressing issues with starting seeds indoors",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/addressing-issues-starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau : humide, pas détrempé"
+      },
+      "text": {
+        "fr": "Garde le terreau humide sans qu'il baigne. Sans couvercle, il sèche plus vite : regarde-le plus souvent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche le terreau avant d'arroser : voir « Arroser une plantule »."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas d'eau dans le plateau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : une courte période sans eau peut tuer de jeunes plants. Il ne faut pas non plus garder les racines trop mouillées. Le Minnesota et Utah State : vider l'eau qui reste dans le plateau. UVM : le couvercle sert à garder le terreau humide. Qu'il sèche plus vite sans lui, et qu'il faille le regarder plus souvent, est notre déduction, non écrite pour le piment. Les gestes pour arroser sont dans « Arroser une plantule » et ne sont pas répétés ici."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "UVM Extension, Seed-starting basics",
+            "url": "https://www.uvm.edu/extension/news/seed-starting-basics",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-deux-feuilles",
+      "icon": "leaf",
+      "title": {
+        "fr": "Les deux premières feuilles"
+      },
+      "text": {
+        "fr": "Les deux premières feuilles, ce sont les cotylédons, celles de la graine. Les vraies feuilles viennent après."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson parle des cotylédons ou « feuilles de la graine » et conseille de tenir un plant par elles, jamais par la tige, qui est fragile. Les stades suivants sont dans « Les stades de développement en images ». La page ne donne aucun nombre de jours avant les vraies feuilles pour le piment : aucune fiche lue n'en donne."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Starting seeds indoors (HGIC 1259)",
+            "url": "https://hgic.clemson.edu/factsheet/starting-seeds-indoors/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-va-mal",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Si quelque chose va mal"
+      },
+      "text": {
+        "fr": "Trois signes à repérer après la levée ont chacun leur page. Regarde d'abord le pied et la forme de la tige."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pied noir ou mou, plantule couchée : voir « Tige noire ou molle »."
+          },
+          {
+            "fr": "Tige longue, fine et penchée : voir « Éviter les plantules qui filent »."
+          },
+          {
+            "fr": "Coque collée sur les feuilles : voir « Plantule bloquée dans la graine »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State et Penn State : une plantule qui tombe et meurt est probablement atteinte de la fonte des semis. Utah State : un éclairage insuffisant donne des tiges longues et maigres. Le Minnesota : le manque de lumière est la cause principale des tiges allongées. Pour la coque restée sur les feuilles, voir « Plantule bloquée dans la graine ». Aucune fiche lue ne classe ces trois problèmes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors IV",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-seeding-culture-and-transplanting",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
