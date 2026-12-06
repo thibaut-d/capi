@@ -1,0 +1,220 @@
+{
+  "id": "qu-est-ce-qu-un-superhot",
+  "domain": "33-superhots",
+  "title": {
+    "fr": "Qu'est-ce qu'un superhot ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que veut dire superhot, sa place sur l'échelle de Scoville, et pourquoi un adulte s'en occupe."
+  },
+  "brief": {
+    "fr": "Porte d'entrée du domaine Superhots. Mot défini (usage, pas norme : aucune source lue ne le définit), ordre de grandeur sur l'échelle (Guinness pour le jalapeño, Bosland et Baral 2007 pour le premier fruit mesuré au-dessus du million), espèce (Zamljen 2021), mécanisme (NMSU 2015 lu à travers Lab Manager, grade C). Sécurité dite dans le visible, renvoi vers manipuler-un-superhot. Les repères jalapeño 5 000 et habanero 300 000 du brouillon ne sont pas repris : seul le jalapeño de Guinness (3 000 à 8 000) est lu. Aucun chiffre vendeur."
+  },
+  "body": [],
+  "related": [
+    "echelle-de-scoville",
+    "manipuler-un-superhot",
+    "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
+    "pourquoi-un-piment-pique",
+    "piments-forts-et-enfants",
+    "superhot",
+    "capsaicine",
+    "chinense",
+    "placenta",
+    "scoville"
+  ],
+  "tags": [
+    "superhot",
+    "scoville",
+    "piquant"
+  ],
+  "screens": [
+    {
+      "id": "le-mot",
+      "icon": "fire",
+      "title": {
+        "fr": "Un mot d'amateurs"
+      },
+      "text": {
+        "fr": "Un superhot est un piment parmi les plus forts du monde. Le mot vient des amateurs, personne ne l'a défini officiellement."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne définit le mot superhot. Il s'applique, par usage, aux piments mesurés au-dessus d'environ un million d'unités Scoville. Penn State (B) cite le ghost pepper à un million. La barre d'un million a été franchie pour la première fois par le Bhut Jolokia (voir l'écran suivant). Le seuil est donc un repère d'usage, pas une norme."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hot peppers: preserving the heat",
+            "url": "https://extension.psu.edu/hot-peppers-preserving-the-heat",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia, Hottest chili pepper",
+            "url": "https://en.wikipedia.org/wiki/Hottest_chili_pepper",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-echelle",
+      "icon": "scales",
+      "figure": {
+        "value": "1 000 000",
+        "unit": "SHU",
+        "label": {
+          "fr": "le seuil que retiennent les amateurs"
+        }
+      },
+      "title": {
+        "fr": "Sur l'échelle de Scoville"
+      },
+      "text": {
+        "fr": "On compte le piquant en unités Scoville, notées SHU. Un jalapeño en a quelques milliers, un superhot plus d'un million."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un million, c'est des centaines de fois un jalapeño."
+          },
+          {
+            "fr": "Le détail de l'échelle est dans « Échelle de Scoville »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Guinness World Records donne environ 3 000 à 8 000 SHU pour un jalapeño. Un million divisé par 8 000 donne 125, et divisé par 3 000 environ 333 : « des centaines » est un ordre de grandeur, le calcul est celui de la page. Ces valeurs sont des moyennes de fruits mesurés, pas la force de chaque fruit (voir « Pourquoi le chiffre SHU d'un superhot est toujours flou »). Les SHU sont calculés par unité de masse sèche, comparer un fruit frais et une sauce peut tromper."
+        },
+        "sources": [
+          {
+            "label": "Guinness World Records, Pepper X dethrones Carolina Reaper",
+            "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia, Scoville scale",
+            "url": "https://en.wikipedia.org/wiki/Scoville_scale",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-premier",
+      "icon": "pepper",
+      "title": {
+        "fr": "Le premier au-dessus du million"
+      },
+      "text": {
+        "fr": "Le Bhut Jolokia, aussi appelé ghost pepper, a été mesuré à plus d'un million en laboratoire. C'était la première fois pour un piment."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 (HortScience, essai répliqué à Las Cruces en 2005, cinq répétitions, HPLC) : 1 001 304 SHU en moyenne pour le Bhut Jolokia, contre 248 556 pour le Red Savina dans le même essai. Deux autres laboratoires ont donné 927 199 et 879 953 SHU : le million est donc un ordre de grandeur, pas une valeur gravée. Wikipédia (C) rapporte que Guinness a reconnu le fruit comme le plus fort en 2007. Les auteurs décrivent aussi un hybride naturel de Capsicum chinense avec une part de Capsicum frutescens."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "Wikipédia, Ghost pepper",
+            "url": "https://en.wikipedia.org/wiki/Ghost_pepper",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-espece",
+      "icon": "species",
+      "title": {
+        "fr": "Une même famille de piments"
+      },
+      "text": {
+        "fr": "Les superhots étudiés sont tous des Capsicum chinense, une des espèces de piment cultivées. Cette espèce contient plus de capsaïcine que les autres."
+      },
+      "details": {
+        "text": {
+          "fr": "Zamljen et coll. 2021 (Scientific Reports) : sur 21 cultivars de quatre espèces dont sept superhots, le Carolina Reaper a la teneur en capsaïcinoïdes la plus élevée, et les chinense en ont 3,5 à 5 fois plus que les annuum et les baccatum. L'étude porte sur 21 cultivars, pas sur tous les piments du monde. Aucun superhot connu d'une autre espèce n'apparaît dans les sources lues."
+        },
+        "sources": [
+          {
+            "label": "Zamljen et coll. 2021, Scientific Reports",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925605/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-pourquoi",
+      "icon": "science",
+      "title": {
+        "fr": "Pourquoi si fort ?"
+      },
+      "text": {
+        "fr": "Chez un jalapeño, la capsaïcine, la molécule du piquant, est sur le placenta. Chez un superhot, elle couvre aussi la paroi du fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le placenta est la partie blanche qui porte les graines."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Lab Manager (C) rapporte l'étude de Bosland, Coon et Cooke 2015 : au microscope à fluorescence, le jalapeño ne brille que sur le placenta, alors que les superhots brillent sur toute la paroi interne, ce que Bosland décrit comme une mutation jamais vue chez les piments sauvages. L'étude elle-même n'a pas pu être lue (accès fermé aux robots). Le texte garde donc la nuance : c'est une observation sur le Trinidad Moruga Scorpion, pas une preuve pour chaque superhot."
+        },
+        "sources": [
+          {
+            "label": "Lab Manager, How super-hot peppers pack their punch",
+            "url": "https://www.labmanager.com/researchers-investigate-how-super-hot-peppers-pack-their-powerful-punch-10538",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-jouet",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas un piment comme les autres"
+      },
+      "text": {
+        "fr": "Un superhot, c'est un adulte qui le coupe et le cuit, avec des gants. Ne frotte jamais tes yeux après l'avoir touché."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Les gestes sont dans « Manipuler un superhot » et « Que faire en cas de contact avec les yeux ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare la manipulation d'un superhot à celle d'un autre piment fort. La règle « un adulte s'en occupe » est une prudence de la page, alignée sur « Manipuler un superhot » et « Piments forts et enfants ». Les gants et le lavage des mains viennent de Penn State (B). Rincer l'œil au moins 15 minutes, 20 si possible, selon « Que faire en cas de contact avec les yeux ? »."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Hot peppers: preserving the heat",
+            "url": "https://extension.psu.edu/hot-peppers-preserving-the-heat",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

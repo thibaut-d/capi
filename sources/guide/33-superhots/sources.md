@@ -272,3 +272,13 @@ Recherche directe PubMed + Crossref ; DOI résolus, résumés lus (Crossref, Eur
 
 Déjà cités : Bosland, Coon & Reeves 2012 (Moruga > 2 M SHU sur deux plants, forts effets d'environnement), Bosland & Baral 2007 (Bhut Jolokia hybride naturel). Manque : une mesure publiée de Carolina Reaper ou Pepper X hors Guinness — il n'y en a pas dans les bases ; le dire dans la page.
 
+## Lot de quatre pages écrites (2026-12-06) : lectures et modes
+
+Pages : « Qu'est-ce qu'un superhot ? », « Le défi du piment : pourquoi on dit non », « Une graine de superhot pique déjà », « Pourquoi le chiffre SHU d'un superhot est toujours flou ». Copies de lecture dans `tmp/sh/`.
+
+- Taylor, Kelly et Nichols 2020 (PMC7136587) : texte intégral relu via Europe PMC (A). Garçon de 15 ans, Reaper, infarctus du cervelet, guéri à trois mois.
+- Boddhula et coll. 2018 (PMC5893965) : relu via WebFetch, résumé du cas fourni par l'outil (pas de copie brute, la page PMC et Europe PMC refusent les robots). Homme de 34 ans, rétrécissements guéris à cinq semaines.
+- Arens et coll. 2016 (PubMed 27693067) : résumé relu via l'API Europe PMC. 47 ans, déchirure de 2,5 cm, sortie au 23e jour.
+- Sweat et coll. 2016 : résumé relu via l'API Europe PMC. Bosland et Baral 2007 : PDF UC Davis relu (texte extrait). Gavilán Guillen 2018 : texte Redalyc relu. Guinness 2023, ASTA 2026, Southwest Bio-Labs, Growing Produce, Wikipédia Scoville et Hot pepper challenge : relus par téléchargement direct. Lab Manager : relu via WebFetch.
+- Non lus ce jour : ANSES « Hot pepper challenges » (écran CrowdSec), donc aucun chiffre ANSES ni le décès du One Chip Challenge (Wikipédia, C seulement) n'est repris dans la page défi.
+- Désaccord dit dans les détails : Penn State (graines concentrent la capsaïcine) contre Guinness (ce ne sont pas les graines), et Pepper X sans test indépendant lu.

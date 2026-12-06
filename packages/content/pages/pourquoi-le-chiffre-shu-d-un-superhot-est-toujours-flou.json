@@ -1,0 +1,249 @@
+{
+  "id": "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
+  "domain": "33-superhots",
+  "title": {
+    "fr": "Pourquoi le chiffre SHU d'un superhot est toujours flou"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu verras pourquoi deux chiffres différents peuvent décrire le même superhot, et comment lire un record sans te tromper."
+  },
+  "brief": {
+    "fr": "Niveau 2. Idées : un SHU est une moyenne (Sweat 2016, 100 fruits par variété, A ; Bosland, Coon et Reeves 2012 lu via Growing Produce, C) ; la méthode HPLC expliquée simplement (Southwest Bio-Labs, page de méthode d'un laboratoire, C ; Wikipédia pour la conversion, C) ; trois mesures du Bhut Jolokia (Bosland et Baral 2007, A) ; Red Savina annoncé 577 000 contre 248 556 mesuré (même étude, lots différents, dit) ; correction de méthode ASTA 2026 (B, présentation lue sans le détail) ; record Pepper X : moyenne de quatre années d'échantillons mesurée par une université (Guinness, B), sans test indépendant publié lu (désaccord dit en détail, Pepper Geek D non utilisé comme preuve) ; chiffres de vendeurs jamais seuls (Spicy Exchange D, T-Rex 1 à 1,5 million sans méthode). Pas de grille « mesuré / annoncé / vendeur » inventée dans le visible : seulement des questions à se poser. Aucun nom de mois. Deux fruits d'une même variété : renvoi vers la page voisine."
+  },
+  "body": [],
+  "related": [
+    "echelle-de-scoville",
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "qu-est-ce-qu-un-superhot",
+    "pourquoi-un-piment-pique",
+    "superhot",
+    "scoville",
+    "capsaicine"
+  ],
+  "tags": [
+    "superhot",
+    "scoville",
+    "hplc",
+    "mesure"
+  ],
+  "screens": [
+    {
+      "id": "une-moyenne",
+      "icon": "scales",
+      "title": {
+        "fr": "Un chiffre est une moyenne"
+      },
+      "text": {
+        "fr": "Le chiffre d'un superhot est une moyenne de plusieurs fruits. Un fruit précis peut piquer bien plus, ou bien moins."
+      },
+      "details": {
+        "text": {
+          "fr": "Sweat et coll. 2016 (Food Chemistry, A) : 100 fruits par variété, analysés un par un. Le habanero suit une loi normale, le Bhut Jolokia une distribution asymétrique, le jalapeño une distribution très asymétrique. Il faut au moins dix fruits pour décrire une population et capter la queue des plus forts. Les causes de variation entre fruits d'une même variété sont dans « Pourquoi deux fruits de la même variété piquent différemment ? »."
+        },
+        "sources": [
+          {
+            "label": "Sweat et coll. 2016, Food Chemistry 210 (résumé, Europe PMC)",
+            "url": "https://doi.org/10.1016/j.foodchem.2016.04.135",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-hplc",
+      "icon": "flask",
+      "title": {
+        "fr": "Comment un laboratoire mesure"
+      },
+      "text": {
+        "fr": "Le laboratoire broie le fruit, puis en extrait les molécules du piquant. Un appareil, le HPLC, les sépare et mesure combien il y en a."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "HPLC veut dire chromatographie liquide haute performance, une méthode qui trie les molécules."
+          },
+          {
+            "fr": "Un calcul transforme ensuite cette quantité en unités Scoville."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Southwest Bio-Labs (laboratoire commercial, C) décrit la méthode ASTA 21.3 : échantillon broyé ou réduit en purée, extraction des capsaïcinoïdes par un solvant, HPLC qui identifie les trois principaux capsaïcinoïdes et mesure leur concentration, doublons et échantillons de contrôle. Wikipédia (C) : le résultat est converti en SHU en multipliant les parties par million de capsaïcinoïdes par 16 (selon la norme ASTA de 1985, certains utilisent 15). Le test d'origine de Scoville, par dégustation, est subjectif et varie jusqu'à 50 % entre laboratoires. Les SHU sont rapportés à la masse sèche."
+        },
+        "sources": [
+          {
+            "label": "Southwest Bio-Labs, Method",
+            "url": "https://scovilleheatlab.com/method",
+            "grade": "C"
+          },
+          {
+            "label": "Wikipédia, Scoville scale",
+            "url": "https://en.wikipedia.org/wiki/Scoville_scale",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deux-plants",
+      "icon": "plant",
+      "title": {
+        "fr": "Même variété, plants très différents"
+      },
+      "text": {
+        "fr": "Dans un essai, le Trinidad Moruga Scorpion dépassait 1,2 million en moyenne. Mais deux plants dépassaient 2 millions."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland, Coon et Reeves 2012 (HortTechnology), lu à travers un article de Growing Produce (C) car la page de la revue est fermée : fruits mûrs pris au hasard sur plusieurs plants, séchés et broyés. Moyennes : Moruga plus de 1,2 million, Chocolate 7-pot presque 1,17 million, 7-pot plus de 1,06 million, Trinidad Scorpion presque 1,03 million, Bhut Jolokia presque 1,02 million. Deux plants de Moruga ont dépassé 2 millions. L'article ne donne pas le détail de la méthode de mesure."
+        },
+        "sources": [
+          {
+            "label": "Growing Produce, The hottest pepper on Earth (étude de Bosland, Coon et Reeves 2012)",
+            "url": "https://www.growingproduce.com/vegetables/the-hottest-pepper-on-earth/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trois-labos",
+      "icon": "science",
+      "title": {
+        "fr": "Trois mesures, trois chiffres"
+      },
+      "text": {
+        "fr": "Pour le Bhut Jolokia, trois laboratoires ont trouvé environ 1 001 000, 927 000 et 880 000. Tous sont autour du million, aucun n'est identique."
+      },
+      "details": {
+        "text": {
+          "fr": "Bosland et Baral 2007 (HortScience, A) : 1 001 304 SHU dans l'essai répliqué de NMSU. Southwest Bio-Laboratories a trouvé 927 199 et Ag-Biotech 879 953. L'article ne dit pas si les trois laboratoires ont reçu les mêmes fruits : la page parle de trois mesures, pas d'un seul lot. En 2026, l'ASTA (B) a présenté une correction de la méthode 21.3 qui réduirait tous les SHU d'environ 5,6 à 5,8 %, avec cinq ans pour l'adopter : un chiffre dépend aussi de la version de la méthode. La présentation lue ne donne pas le détail du calcul."
+        },
+        "sources": [
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          },
+          {
+            "label": "ASTA, Rethinking Heat: an accuracy update to the SHU methodology (ASTA Method 21.3)",
+            "url": "https://astaspice.org/resources/presentation-rethinking-heat-an-accuracy-update-to-the-scoville-heat-units-shu-methodology-asta-method-21-3",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-record",
+      "icon": "pepper",
+      "title": {
+        "fr": "Même un record est une moyenne"
+      },
+      "text": {
+        "fr": "Pepper X a reçu le record du monde de Guinness avec 2 693 000 en moyenne. Elle vient de fruits de quatre années, mesurés par une université."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un record ne dit pas ce que tu récolteras chez toi."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Guinness World Records (B), 2023 : 2 693 000 SHU en moyenne, calculés par Winthrop University sur des spécimens des quatre dernières années, cultivés par le sélectionneur qui avait créé le précédent record, le Carolina Reaper (1,64 million en moyenne). Wikipédia (C) rapporte que le chiffre est critiqué faute de test indépendant, et Pepper Geek (D, blog de cultivateurs) cite des réserves de la communauté : la page n'a lu aucune seconde mesure publiée. Ce désaccord reste ouvert. Pour le Carolina Reaper, aucune mesure universitaire publiée n'a été lue en texte intégral, et le « pic » à 2,2 millions souvent cité n'est pas certifié."
+        },
+        "sources": [
+          {
+            "label": "Guinness World Records, Pepper X dethrones Carolina Reaper",
+            "url": "https://www.guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706",
+            "grade": "B"
+          },
+          {
+            "label": "Wikipédia, Pepper X",
+            "url": "https://en.wikipedia.org/wiki/Pepper_X",
+            "grade": "C"
+          },
+          {
+            "label": "Pepper Geek, Pepper X",
+            "url": "https://peppergeek.com/pepper-x/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "annonces",
+      "icon": "label",
+      "title": {
+        "fr": "Les chiffres de vendeurs"
+      },
+      "text": {
+        "fr": "Un vendeur de graines peut écrire n'importe quel chiffre. Sans laboratoire ni méthode nommés, c'est une annonce, pas une mesure."
+      },
+      "details": {
+        "text": {
+          "fr": "Exemple de chiffre annoncé : la fiche du T-Rex chez un site spécialisé (Spicy Exchange, D) donne 1 à 1,5 million sans nommer la méthode ni le laboratoire. Autre exemple, plus ancien : le Red Savina a tenu le record Guinness de 1994 à 2006 avec 577 000 SHU, que Bosland et Baral 2007 (A) citent d'après le livre Guinness de 2006, alors que leur essai répliqué a mesuré 248 556 en moyenne. Lots, années et semences diffèrent, l'écart ne prouve donc pas que le chiffre de 577 000 était faux pour d'autres fruits. Aucune mesure publiée n'a été lue pour le T-Rex."
+        },
+        "sources": [
+          {
+            "label": "Spicy Exchange, T-Rex peppers",
+            "url": "https://spicyexchange.com/peppers/t-rex-peppers/",
+            "grade": "D"
+          },
+          {
+            "label": "Bosland et Baral 2007, HortScience 42(2), copie UC Davis",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-bhutjolokiahortsciart_0.pdf",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bien-lire",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Lire un chiffre sans se tromper"
+      },
+      "text": {
+        "fr": "Lis un chiffre SHU comme un ordre de grandeur, du genre « autour du million ». Pose-toi quatre questions avant de le croire."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Qui a mesuré, et avec quelle méthode ?"
+          },
+          {
+            "fr": "Sur combien de fruits, et quelle moyenne ?"
+          },
+          {
+            "fr": "Le chiffre vient-il d'un vendeur de graines ?"
+          },
+          {
+            "fr": "Dans quelles conditions le plant a-t-il poussé ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les questions sont une grille de lecture de la page, tirée des écarts vus dans les écrans précédents : méthode et version (ASTA, laboratoires), nombre de fruits (Sweat 2016), source commerciale (Spicy Exchange), culture (Bosland 2012). Wikipédia (C), à propos de la variation par variété : un facteur de 10 ou plus selon la lignée, le climat, l'humidité et le sol, sans que cette valeur vienne d'une étude lue. Aucune source lue ne mesure l'effet d'une culture sous LED sur un superhot : la page ne chiffre pas la différence."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia, Scoville scale",
+            "url": "https://en.wikipedia.org/wiki/Scoville_scale",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}
