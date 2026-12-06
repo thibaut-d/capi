@@ -109,3 +109,7 @@ Tentés sans succès :
 - [Poison Control, Capsaicin](https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot) (B), [NHS, Anaphylaxis](https://www.nhs.uk/conditions/anaphylaxis/) (B, copie `tmp/sec/nhs-anaphylaxis.txt`), [NHS, Poisoning](https://www.nhs.uk/conditions/poisoning/) (B, copie `tmp/an/nhs-poisoning.txt`) : petites gorgées, signes d'alerte, ne pas faire vomir.
 
 Tentés sans succès : aucune source lue ne mesure combien de temps la capsaïcine reste dans la bouche ni ne démontre qu'elle « colle aux muqueuses ». L'affirmation des notes de plan (Wikipédia, grade E) n'est pas reprise : la page dit ce qu'on ignore. Texte complet de Green 1989 non lu (résumé seul).
+
+## Pages « Stress et piquant » et « Capsaïcine » réécrites en écrans (2026-12-06)
+
+Lectures et copies dans `tmp/pq/` ; détail des sources dans `sources/guide/33-superhots/sources.md` (section « Lot de quatre pages : YouTube et TikTok… »). Études lues : Jeeatid 2018, Plants 2021 (PMC8309139, texte intégral), González-Zamora 2013, Zhang 2020, Uarrota 2021, Antonious et Jarret 2006, Caterina 1997 (résumés), Gavilán 2018. Aucune dose ni recette donnée comme sûre.

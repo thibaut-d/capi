@@ -8,59 +8,311 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu comprendras pourquoi priver un piment d'eau ne le rend pas forcément plus fort et peut réduire la récolte."
+    "fr": "Tu sauras ce que l'eau, la chaleur et l'engrais changent au piquant, et ce qu'on ignore encore."
   },
-  "body": [
-    {
-      "kind": "text",
-      "text": {
-        "fr": "Le stress hydrique modifie le métabolisme des capsaïcinoïdes, mais la réponse dépend du cultivar et du stade. Une concentration plus forte peut aussi coïncider avec moins de fruits."
-      }
-    },
-    {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Certains cultivars augmentent leur concentration."
-        },
-        {
-          "fr": "D'autres perdent des capsaïcinoïdes."
-        },
-        {
-          "fr": "Le rendement baisse souvent sous déficit hydrique."
-        },
-        {
-          "fr": "Le moment du stress change le résultat."
-        }
-      ]
-    },
-    {
-      "kind": "doDont",
-      "do": [
-        {
-          "fr": "Arrose selon les besoins de la plante."
-        },
-        {
-          "fr": "Compare concentration et rendement total."
-        }
-      ],
-      "dont": [
-        {
-          "fr": "Ne stresse pas volontairement une plante pour garantir plus de piquant."
-        }
-      ]
-    },
-    {
-      "kind": "callout",
-      "text": {
-        "fr": "« Moins d'eau égale plus fort » est un mythe trop simple. Les essais sur piment montrent des réponses opposées selon les cultivars."
-      }
-    }
+  "brief": {
+    "fr": "Niveau 2, réécrit en écrans. Eau : Jeeatid 2018 (A, résumé, quatre chinense dont Bhut Jolokia : seul Akanee Pirote gagne) et Plants 2021 (A, texte intégral, deux piments forts en pots, quatre goûteurs : floraison sans effet, formation du fruit en baisse, auteurs : sujet débattu). Chaleur : González-Zamora 2013 (A, résumé, huit annuum, serre contre champ). Engrais : Zhang 2020 (A, résumé, annuum, trois mélanges ammonium-nitrate) et un essai à l'engrais soufré (A, résumé). Revue Uarrota 2021 (A, résumé). Aucune recette donnée comme sûre, aucune dose. Aucun essai sur un superhot sauf Jeeatid (Bhut Jolokia, eau). Pas de nom de mois."
+  },
+  "body": [],
+  "related": [
+    "pourquoi-deux-fruits-de-la-meme-variete-piquent-differemment",
+    "pourquoi-un-piment-pique",
+    "capsaicine",
+    "echelle-de-scoville",
+    "ou-se-trouve-la-capsaicine",
+    "cultiver-un-superhot-ce-qui-change",
+    "ce-qu-on-voit-sur-youtube-et-tiktok",
+    "pourquoi-le-chiffre-shu-d-un-superhot-est-toujours-flou",
+    "stress-du-a-la-chaleur",
+    "utiliser-des-gants"
   ],
-  "related": [],
   "tags": [
     "stress",
     "eau",
-    "piquant"
+    "chaleur",
+    "engrais",
+    "piquant",
+    "capsaïcine"
+  ],
+  "screens": [
+    {
+      "id": "une-idee-simple",
+      "icon": "science",
+      "title": {
+        "fr": "Une idée trop simple"
+      },
+      "text": {
+        "fr": "On entend qu'un piment stressé pique plus. Les essais donnent des résultats différents, selon la variété, le moment et la force du stress."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un stress est une gêne pour la plante, comme le manque d'eau ou la chaleur."
+          },
+          {
+            "fr": "Les essais de cette page portent sur l'eau, la chaleur et l'engrais."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les auteurs de l'essai en pots (Plants 2021, A) écrivent que l'effet du stress hydrique sur le piquant reste un sujet débattu : la capsaïcine est parfois augmentée et parfois diminuée, selon le patrimoine génétique du cultivar et le niveau de stress. La revue d'Uarrota et coll. 2021 (A) résume que le piquant varie avec l'environnement, la variété, la position du fruit sur la plante, la maturité, l'azote et le potassium. Elle écrit que le sel et le manque d'eau, à un niveau adapté, peuvent augmenter la capsaïcine, et que forte lumière et traitements par la chaleur peuvent la réduire. Les essais cités plus bas portent sur le Capsicum annuum, sauf un sur le chinense."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "Uarrota et coll. 2021, Critical Reviews in Food Science and Nutrition 61(4) (revue, résumé, PubMed 32212928)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32212928/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-chinense",
+      "icon": "drop",
+      "title": {
+        "fr": "Moins d'eau : quatre chinense"
+      },
+      "text": {
+        "fr": "Dans une étude de quatre chinense, moins d'eau faisait baisser la récolte. La capsaïcine, la molécule du piquant, ne montait au total que chez une variété."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le Bhut Jolokia, un superhot, en produisait moins avec moins d'eau."
+          },
+          {
+            "fr": "Le habanero orange aussi."
+          },
+          {
+            "fr": "Le chinense est une espèce de piment."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Jeeatid et coll. 2018 (A, résumé, avec Paul Bosland, NMSU) : quatre cultivars de Capsicum chinense, quatre régimes d'arrosage après la floraison (tous les jours, ou tous les 2, 3 ou 4 jours). Le résumé écrit que le stress hydrique réduit le rendement en fruits. Akanee Pirote, arrosé tous les 2 jours, a donné le plus fort rendement en capsaïcinoïdes, grâce à une teneur plus haute et à un rendement en fruits secs plus bas. Bhut Jolokia, Orange Habanero et BGH1719 ont produit moins que le témoin arrosé tous les jours. Les auteurs concluent qu'un stress hydrique adapté peut augmenter le rendement dans certains cultivars, pas dans tous. Le résumé ne donne ni la teneur par fruit ni le détail par régime."
+        },
+        "sources": [
+          {
+            "label": "Jeeatid et coll. 2018, Food Chemistry 245 (résumé, PubMed 29287443)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29287443/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-moment",
+      "icon": "clock",
+      "title": {
+        "fr": "Le moment compte"
+      },
+      "text": {
+        "fr": "Dans un essai en pots, un manque d'eau à la floraison n'a pas changé le piquant. Quand le fruit se formait, le piquant de deux piments forts a baissé."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le piquant a été jugé par quatre goûteurs, pas par un appareil."
+          },
+          {
+            "fr": "D'autres essais trouvent l'inverse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A, texte intégral) : deux génotypes de piments forts et deux de poivrons, en pots, manque d'eau à 35 % de la capacité au champ contre 65 % pour le témoin, soit à la floraison, soit à la formation des fruits. À la floraison, le piquant est resté le même. À la formation des fruits, il a baissé chez les deux piments forts. Le piquant a été estimé par un test de dégustation avec un panel de quatre personnes. Le nombre de fleurs, de fruits et le poids des fruits ont baissé. Les auteurs relèvent que d'autres études trouvent une hausse du piquant avec le manque d'eau, et proposent comme explications possibles un stress court au moment où la capsaïcine commence à se former, contre des stress plus longs ailleurs. Ils écrivent qu'une enquête détaillée est nécessaire : la page ne tranche pas."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "La chaleur : ça dépend"
+      },
+      "text": {
+        "fr": "Dans une étude de huit variétés d'annuum, une forte chaleur a fait monter le piquant de certaines et baisser celui d'autres."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le serrano a monté, le jalapeño a baissé."
+          },
+          {
+            "fr": "La chaleur venait d'une serre sans contrôle de température, comparée à un champ."
+          },
+          {
+            "fr": "Cette étude ne porte pas sur des superhots."
+          },
+          {
+            "fr": "L'annuum est une espèce de piment, comme le jalapeño."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "González-Zamora et coll. 2013 (A, résumé) : huit variétés de Capsicum annuum du nord du Mexique, plantes cultivées au champ et en serre sans régulation de la température pour évaluer l'effet de la température. Le total de capsaïcinoïdes a augmenté avec la température élevée pour Serrano, Puya, Ancho, Guajillo et le poivron, et a diminué pour De árbol et Jalapeño. La serre et le champ diffèrent aussi par d'autres facteurs que la température : la page ne dit pas que seule la chaleur explique l'écart. La revue d'Uarrota et coll. 2021 (A) écrit que les traitements par la chaleur peuvent réduire les capsaïcinoïdes, ce qui va dans le sens du jalapeño et pas du serrano : les sources ne s'accordent pas. Aucun essai de chaleur sur un superhot n'a été lu."
+        },
+        "sources": [
+          {
+            "label": "González-Zamora et coll. 2013, Molecules 18(11) (résumé, PubMed 24184818)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24184818/",
+            "grade": "A"
+          },
+          {
+            "label": "Uarrota et coll. 2021, Critical Reviews in Food Science and Nutrition 61(4) (revue, résumé, PubMed 32212928)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32212928/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais",
+      "icon": "leaf",
+      "title": {
+        "fr": "L'engrais : peu de réponses"
+      },
+      "text": {
+        "fr": "Dans un essai sur un piment annuum, comme le jalapeño, la forme de l'azote de l'engrais a changé la capsaïcine. La mesure portait sur le placenta, la partie blanche du fruit."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "L'ammonium et le nitrate sont deux formes d'azote, un aliment de la plante."
+          },
+          {
+            "fr": "Le mélange à 25 % d'ammonium en avait le plus, parmi trois mélanges essayés."
+          },
+          {
+            "fr": "Ces essais ne donnent pas de dose à suivre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Zhang et coll. 2020 (A, résumé) : piment Longjiao no 5 (Capsicum annuum), trois rapports ammonium-nitrate (0:100, 25:75 et 50:50). Le rapport 25:75 a donné les niveaux les plus hauts de capsaïcine et de dihydrocapsaïcine dans le placenta, et un fruit plus lourd parmi les trois rapports. L'essai compare des formes d'azote, pas des quantités d'engrais. Un autre essai au champ sur un annuum (Protoplasma, A, résumé) écrit qu'un engrais soufré (sulfate d'ammonium) a augmenté les capsaïcinoïdes, sans que le résumé détaille la comparaison avec l'urée et le témoin sans engrais. La revue d'Uarrota (A) cite l'azote et le potassium parmi les facteurs du piquant. Aucun essai sur un superhot n'a été lu."
+        },
+        "sources": [
+          {
+            "label": "Zhang et coll. 2020, Foods 9(2) (résumé, PubMed 32033346)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32033346/",
+            "grade": "A"
+          },
+          {
+            "label": "Zhang et coll., Protoplasma 263 (résumé, PubMed 40629020)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40629020/",
+            "grade": "A"
+          },
+          {
+            "label": "Uarrota et coll. 2021, Critical Reviews in Food Science and Nutrition 61(4) (revue, résumé, PubMed 32212928)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32212928/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi-differents",
+      "icon": "search",
+      "title": {
+        "fr": "Pourquoi ils se contredisent"
+      },
+      "text": {
+        "fr": "Chaque essai a sa variété, son moment, son pot ou son champ. Un résultat vaut pour son cas, pas pour tous les piments."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La variété."
+          },
+          {
+            "fr": "Le moment du stress."
+          },
+          {
+            "fr": "Pot, serre ou champ."
+          },
+          {
+            "fr": "La force et la durée du stress."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A) relie les résultats contraires au patrimoine génétique du cultivar et au niveau de stress, et note qu'un stress court au moment de la formation du fruit n'est pas un stress long. Jeeatid 2018 (A) montre qu'au sein d'une même espèce, un cultivar sur quatre répond de façon positive. Ces quatre facteurs sont la lecture de la page, pas une liste donnée par les auteurs."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "Jeeatid et coll. 2018, Food Chemistry 245 (résumé, PubMed 29287443)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29287443/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-recette",
+      "icon": "shield",
+      "title": {
+        "fr": "Pas de recette pour piquer plus"
+      },
+      "text": {
+        "fr": "Aucune de ces études ne donne un geste sûr pour faire piquer plus. Priver ta plante d'eau peut surtout lui faire perdre des fleurs et des fruits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Arrose quand la plante en a besoin, pas pour la punir."
+          },
+          {
+            "fr": "Un piment très fort se coupe avec des gants et un adulte : voir « Utiliser des gants »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Plants 2021 (A) : le manque d'eau a réduit la survie des fleurs, le nombre de fruits et leur poids. Jeeatid 2018 (A) : le stress hydrique réduit le rendement en fruits. « Arrose quand la plante en a besoin » est une prudence de la page, tirée de ces pertes et non d'une consigne d'arrosage des sources. Les gestes de sécurité sont dans « Utiliser des gants » et « Manipuler un superhot »."
+        },
+        "sources": [
+          {
+            "label": "Effect of Drought Stress on Capsaicin and Antioxidant Contents in Pepper Genotypes at Reproductive Stage, Plants 10(7), 2021 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309139/",
+            "grade": "A"
+          },
+          {
+            "label": "Jeeatid et coll. 2018, Food Chemistry 245 (résumé, PubMed 29287443)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29287443/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
   ]
 }
