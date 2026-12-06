@@ -1,0 +1,125 @@
+{
+  "id": "cultiver-sur-une-etagere",
+  "domain": "16-environnements",
+  "title": { "fr": "Cultiver sur une étagère" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras ce que demande une étagère de plants : une lampe par niveau, de l'air, de la sécurité." },
+  "brief": { "fr": "Cultiver sur une étagère sous lampe, seulement ce que les sources lues disent, en renvoyant aux pages voisines pour la lampe (Cultiver sous LED, Distance entre lampe et plante, Durée d'éclairage, Sécurité électrique et eau). Lue : lumière d'appoint, une lampe de plus ou un réflecteur ou une lampe sur le côté si les feuilles éloignées souffrent (Iowa State) ; lampe suspendue à des chaînes pour la remonter (UMN) ; remonter la lampe quand le plant grandit (USask) ; lampes de maison insuffisantes (UMD) ; Apache jusqu'à 50 cm (RHS) ; air qui circule, un blog (E) et aucune mesure sur le piment (page ventilateur) ; eau et courant (Electrical Safety First C, Ohioline B). Aucune source lue sur une étagère de culture de piment adulte : limites dites telles quelles ; poids et stabilité de l'étagère, bac sous les pots et ventilateur sont des prudences de la page. Sources : sources/guide/16-environnements/sources.md, section Lectures du 2026-12-06 : derrière une baie vitrée. Image utile : étagère de culture (TODO-IMAGES.md)." },
+  "body": [],
+  "related": ["cultiver-sous-led", "distance-entre-lampe-et-plante", "duree-d-eclairage", "securite-electrique-et-eau", "choisir-une-led-horticole", "pas-assez-de-lumiere", "trop-de-lumiere", "un-ventilateur-pour-renforcer-les-tiges", "cultiver-en-tente", "cultiver-derriere-une-baie-vitree"],
+  "tags": ["étagère", "lampe", "LED", "niveaux", "intérieur"],
+  "screens": [
+    {
+      "id": "une-lampe-par-niveau",
+      "icon": "cube",
+      "title": { "fr": "Une lampe pour chaque niveau" },
+      "text": { "fr": "Une lampe éclaire une zone limitée, donc chaque niveau de l'étagère a besoin de la sienne. Voir « Cultiver sous LED »." },
+      "details": {
+        "text": { "fr": "Université du Maryland : la plupart des lampes de la maison ne donnent pas assez d'énergie à une plante pour qu'elle vive et prospère à long terme. Iowa State : quand les plantes manquent de lumière, on peut déplacer la lampe plus près, changer de lampe ou installer une lampe de plus. Qu'un niveau ait sa propre lampe est notre déduction : aucune source lue ne décrit une étagère de culture. Le choix de la lampe est dans « Choisir une LED horticole »." },
+        "sources": [
+          { "label": "University of Maryland Extension (Maryland Grows), Why light levels are important for indoor plant growth (2021)", "url": "https://marylandgrows.umd.edu/2021/12/29/why-light-levels-are-important-for-indoor-plant-growth/", "grade": "B" },
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "la-hauteur",
+      "icon": "ruler",
+      "title": { "fr": "Prévois la hauteur du plant adulte" },
+      "text": { "fr": "Une lampe se remonte à mesure que les plants grandissent. Compte donc la place d'un plant adulte entre deux niveaux." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte suspend la lampe, par exemple à des chaînes, pour pouvoir la remonter." },
+          { "fr": "Débranche-la d'abord, puis remonte-la à mesure que les plants grandissent." },
+          { "fr": "Pour la distance exacte et les heures : voir « Distance entre lampe et plante » et « Durée d'éclairage »." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Minnesota (semis) : suspendre les lampes à des chaînes facilite de les remonter quand les plants grandissent. USask : il faut remonter les lampes quand la canopée grandit. RHS : un plant de piment va de 20 cm à 60 cm ou plus selon la variété, et la fiche d'Apache donne de 10 à 50 cm de haut et de large : un niveau bas ne convient donc qu'à des plants compacts. Aucune source lue ne donne la hauteur à prévoir pour un piment adulte sous lampe, ni la distance sûre : voir « Distance entre lampe et plante ». « Débranche d'abord » est la consigne de cette page voisine." },
+        "sources": [
+          { "label": "University of Minnesota Extension, Starting seeds indoors", "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors", "grade": "B" },
+          { "label": "University of Saskatchewan, Gardening: grow lights", "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/grow-lights.php", "grade": "C" },
+          { "label": "RHS, Capsicum annuum Apache (fiche variété)", "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-feuilles-loin-de-la-lampe",
+      "icon": "eye",
+      "title": { "fr": "Les feuilles loin de la lampe" },
+      "text": { "fr": "La lumière vient d'en haut : les feuilles du bas ou du côté en reçoivent moins. Si elles souffrent, un réflecteur ou une lampe sur le côté peut aider." },
+      "details": {
+        "text": { "fr": "Iowa State : si les signes (tiges qui s'étirent, feuilles qui tombent ou jaunissent, fleurs absentes) n'apparaissent que sur les parties les plus éloignées de la lampe, on peut utiliser des réflecteurs ou des lampes latérales. Que les feuilles du bas reçoivent moins de lumière est notre lecture de cette consigne, pas une mesure. Aucune source lue ne dit si un réflecteur fait gagner de la lumière à un piment sur étagère." },
+        "sources": [
+          { "label": "Iowa State University Extension, How to determine how much supplemental light to provide indoor plants", "url": "https://yardandgarden.extension.iastate.edu/how-to/how-determine-how-much-supplemental-light-provide-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "l-air-entre-les-niveaux",
+      "icon": "leaf",
+      "title": { "fr": "De l'air entre les niveaux" },
+      "text": { "fr": "Sur une étagère serrée, l'air peut rester immobile. Un ventilateur peut le brasser, mais son effet n'est pas mesuré sur le piment : voir « Un ventilateur pour renforcer les tiges »." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Un adulte branche le ventilateur, loin de l'eau et des doigts." },
+          { "fr": "Débranche-le avant d'arroser, les mains sèches." }
+        ],
+        "dont": []
+      },
+      "details": {
+        "text": { "fr": "Pepper Geek (blog de culture, grade E) : un ou deux ventilateurs oscillants suffisent en général dans un espace de culture ouvert, et l'air immobile favorise l'œdème, un excès d'eau dans les feuilles. Un blog ne crée pas de règle, et la page « Un ventilateur pour renforcer les tiges » dit qu'on n'a pas mesuré l'effet d'un ventilateur sur le piment. Ce qui est dit de la sécurité vient de cette page et de « Sécurité électrique et eau » ; aucun réglage de ventilateur n'est lu." },
+        "sources": [
+          { "label": "Pepper Geek, How to grow peppers indoors", "url": "https://peppergeek.com/growing-peppers-indoors/", "grade": "E" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-courant",
+      "icon": "shield",
+      "title": { "fr": "Eau et courant : jamais ensemble" },
+      "text": { "fr": "L'eau d'un pot arrosé peut couler sur les prises, la minuterie et les câbles. Garde-les loin de l'eau, et demande à un adulte de brancher." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Par prudence, pose chaque pot sur un bac ou une soucoupe, et vide-la après quelques heures." },
+          { "fr": "Débranche avant d'arroser, et garde les mains sèches." }
+        ],
+        "dont": [
+          { "fr": "Ne touche jamais un appareil branché avec les mains mouillées." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Electrical Safety First (guide du jardin, donc de l'extérieur) : l'électricité et l'eau ne font pas bon ménage, il faut un différentiel (RCD) avec tout matériel électrique, et les enfants et animaux restent loin des appareils en marche. Ohioline (université de l'Ohio) : des mains mouillées conduisent mieux le courant que des mains sèches, ce qui peut être mortel ; un disjoncteur différentiel (GFCI) coupe vite le courant en cas de défaut. Le bac sous les pots est une prudence de la page : aucune source lue ne parle des étagères. Prise protégée, minuterie et rallonges : voir « Sécurité électrique et eau »." },
+        "sources": [
+          { "label": "Electrical Safety First, Garden safety", "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety", "grade": "C" },
+          { "label": "Ohioline (Ohio State University Extension), Grounding and GFCI protection", "url": "https://ohioline.osu.edu/factsheet/aex-79021", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "solide-et-stable",
+      "icon": "scales",
+      "title": { "fr": "Une étagère solide et stable" },
+      "text": { "fr": "Un pot plein de terre mouillée est lourd, et l'étagère porte tout le poids. Par prudence, demande à un adulte de vérifier qu'elle est solide et stable." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne parle du poids ni de la solidité d'une étagère de culture : c'est une prudence de la page, pour des pots pleins d'eau, des lampes suspendues et des câbles. Pour le poids d'un pot, voir « Cultiver en pot à l'extérieur », où la RHS parle du poids sur un balcon." },
+        "sources": []
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "Pour un piment adulte sur une étagère, on ne connaît ni la hauteur, ni la distance de lampe, ni les heures sûres. Demande conseil à une jardinerie, en disant que c'est pour un piment." },
+      "details": {
+        "text": { "fr": "Aucune source lue ne décrit un piment adulte sur une étagère de culture : nombre de niveaux, hauteur, distance de lampe ou durée d'éclairage. Les repères de « Distance entre lampe et plante » et de « Durée d'éclairage » valent pour des plantules (très jeunes plants), pas pour un piment qui mûrit ses fruits." },
+        "sources": []
+      }
+    }
+  ]
+}

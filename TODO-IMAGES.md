@@ -2237,3 +2237,21 @@ en WebP. [Rosser1954, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Deta
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief initial : Photographie éditoriale réaliste, lumière naturelle douce. Un coin de balcon avec un écran à lattes de bois espacées, derrière lequel un pot bas et large porte un plant de piment chargé de fruits, tenu par un tuteur. Les pots sont posés au sol, loin du rebord. Aucun texte, aucune marque, aucune personne.
 
+
+## Derrière une vitre, lot 2.16 — 2026-12-06
+
+### guide/cultiver-derriere-une-baie-vitree/pimentier-pres-de-la-vitre.webp
+- Statut : todo
+- Écran : cultiver-derriere-une-baie-vitree / la-vitre
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière naturelle douce d'hiver. Un jeune plant de piment compact en pot sur le large rebord d'une baie vitrée, le jardin flou derrière la vitre, un petit thermomètre à côté du pot. Aucun texte, aucune marque, aucune main
+
+### guide/cultiver-sur-une-etagere/etagere-a-deux-niveaux.webp
+- Statut : todo
+- Écran : cultiver-sur-une-etagere / une-lampe-par-niveau
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief initial : Photographie éditoriale réaliste, lumière douce de pièce. Une étagère métallique solide à deux niveaux, une lampe de culture suspendue à des chaînes au-dessus de chaque niveau, de jeunes plants de piment en pots sur des bacs, des câbles rangés loin de l'eau. Aucun texte, aucune marque, aucune main
