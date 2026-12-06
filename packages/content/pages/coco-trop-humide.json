@@ -41,16 +41,13 @@
         "fr": "Ce que tu vois"
       },
       "text": {
-        "fr": "Des cultivateurs de coco décrivent ces signes d'une coco trop mouillée. Ils ressemblent à ceux de la soif : touche la coco avant de conclure."
+        "fr": "Ces signes peuvent venir d'une coco trop mouillée. Ils ressemblent à ceux de la soif : touche la coco avant de conclure."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Des feuilles qui retombent, parfois gonflées et lourdes"
-          },
-          {
-            "fr": "Des feuilles pâles ou jaunes"
+            "fr": "Des feuilles qui retombent ou qui jaunissent"
           },
           {
             "fr": "Une croissance qui ralentit"
@@ -59,13 +56,13 @@
             "fr": "Une coco qui reste mouillée longtemps après l'arrosage"
           },
           {
-            "fr": "Des algues vertes, des moucherons ou une odeur de moisi"
+            "fr": "Des moucherons ou une odeur de moisi"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Budsites (E, un article de blog sur le cannabis en coco) décrit ces signes. Des feuilles qui retombent en griffe ou en canoë, des feuilles gonflées, lourdes et molles, un jaunissement et une croissance ralentie. Des moucherons ou de la moisissure, et une coco qui reste mouillée longtemps avec beaucoup d'eau qui sort. Pour la distinguer d'un manque d'eau, il note que les feuilles d'une plante trop arrosée sont molles et lourdes, et celles d'une plante qui a soif fines et sèches avec un pot léger. Aucune source de grade A à C lue ne décrit ces signes en coco, et aucune ne parle du piment. Les signes d'un manque d'air dans les racines, pour toute plante en pot, sont dans « Racines asphyxiées » et « Terreau qui reste mouillé »."
+          "fr": "Budsites (E, un article de blog sur le cannabis en coco) décrit ces signes. Des feuilles qui retombent en griffe ou en canoë, des feuilles gonflées, lourdes et molles, un jaunissement et une croissance ralentie. Des moucherons ou de la moisissure, et une coco qui reste mouillée longtemps avec beaucoup d'eau qui sort. Pour la distinguer d'un manque d'eau, il note que les feuilles d'une plante trop arrosée sont molles et lourdes, et celles d'une plante qui a soif fines et sèches avec un pot léger. Le flétrissement, le jaunissement et les racines sombres sont appuyés par les pages Racines asphyxiées et Racines brunes (B, C). Le reste n'a que Budsites (E), qui parle de cannabis : gonflées et lourdes, algues vertes, moucherons, moisi. Aucune source de grade A à C lue ne décrit ces signes en coco, et aucune ne parle du piment. Les signes d'un manque d'air dans les racines, pour toute plante en pot, sont dans « Racines asphyxiées » et « Terreau qui reste mouillé »."
         },
         "sources": [
           {
@@ -105,7 +102,7 @@
         },
         "sources": [
           {
-            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Bell Pepper in Greenhouse Conditions, Foods 15(3):505",
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Growth, Fruit Quality, and Yield of Bell Pepper (Capsicum annuum) in Greenhouse Conditions, Foods 15(3):505",
             "url": "https://doi.org/10.3390/foods15030505",
             "grade": "A"
           },
@@ -154,7 +151,7 @@
             "fr": "La taille du pot. Le plant est-il petit dans un pot bien plus grand ?"
           },
           {
-            "fr": "L'endroit. Un lieu sombre, frais ou humide fait sécher le pot plus lentement."
+            "fr": "Par prudence, regarde aussi l'endroit : un lieu sombre, frais ou humide fait sécher le pot plus lentement."
           }
         ]
       },
@@ -164,7 +161,7 @@
         },
         "sources": [
           {
-            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution N and K concentrations on bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
             "url": "https://doi.org/10.1371/journal.pone.0180529",
             "grade": "A"
           },
@@ -239,6 +236,22 @@
       "text": {
         "fr": "Si le plant reste mou malgré tout, sors-le avec douceur et regarde ses racines. Des racines sombres et molles ne reviennent pas : voir « Racines brunes »."
       },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Sors le plant avec douceur en soulevant le bloc de coco, pas la tige"
+          },
+          {
+            "fr": "Remets-le vite en pot et lave-toi les mains"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne tire pas sur la tige"
+          }
+        ]
+      },
       "details": {
         "text": {
           "fr": "Voir « Reconnaître des racines saines » et « Racines brunes » pour les signes et le geste. Budsites (E, cannabis) dit que la coco se remet plus vite d'un excès d'eau que le terreau. Ce n'est pas mesuré dans une source de grade A à C, donc la page ne le promet pas. Si les racines sont déjà pourries, on ne sait pas les sauver."
@@ -256,14 +269,14 @@
       "id": "pourriture",
       "icon": "science",
       "title": {
-        "fr": "Un essai sur la pourriture"
+        "fr": "La pourriture en pépinière"
       },
       "text": {
-        "fr": "Dans un essai en pépinière, des plants élevés en coco ont eu plus de pourriture des racines qu'en mousse ou en tourbe. Ce n'étaient ni des piments ni des pots de culture : le lien avec l'eau n'est pas dit."
+        "fr": "En pépinière, des plants élevés en coco ont eu plus de pourriture des racines qu'en mousse, et qu'en tourbe pour une des deux plantes. Ce n'étaient ni des piments ni des pots de culture : le lien avec l'eau n'est pas dit."
       },
       "details": {
         "text": {
-          "fr": "DeGenring et Poleatewich 2023 (A, résumé lu seul, concombre et calibrachoa, mousse Oasis, tourbe et fibre de coco). Sur les deux cultures, les plants élevés dans la mousse Oasis avaient moins de pourriture des racines à Pythium que ceux élevés en coco. Elle était de 52 % de moins sur le concombre et de 45 à 67 % de moins sur le calibrachoa. Sur le calibrachoa, la tourbe donnait de 25 à 40 % de moins que la coco. Les produits biologiques n'ont rien changé, sauf un sur le calibrachoa en coco. Le résumé ne dit pas si c'est l'eau, l'air ou la texture du substrat. Aucun essai lu ne porte sur un piment."
+          "fr": "DeGenring et Poleatewich 2023 (A, résumé lu seul, concombre et calibrachoa, mousse Oasis, tourbe et fibre de coco). Sur les deux cultures, les plants élevés dans la mousse Oasis avaient moins de pourriture des racines à Pythium que ceux élevés en coco. Elle était de 52 % de moins sur le concombre et de 45 à 67 % de moins sur le calibrachoa. Sur le calibrachoa, la tourbe donnait de 25 à 40 % de moins que la coco. Les produits biologiques n'ont rien changé, sauf un sur le calibrachoa en coco. Le résumé ne dit pas si les plants étaient inoculés (infestés et non infestés pour le calibrachoa), ni si c'est l'eau, l'air ou la texture du substrat. Aucun essai lu ne porte sur un piment."
         },
         "sources": [
           {

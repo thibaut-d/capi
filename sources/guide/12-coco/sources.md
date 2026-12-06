@@ -314,7 +314,7 @@ Camposeco 2018), Springer n'expose que le résumé. 40 sources nouvelles (26 ét
    roche malgré le fret maritime.
 9. **Coco + agrégat : la science rejoint la pratique 70/30.** Gohardoust et al. 2020 (CC BY) et
    Papadimitriou et al. 2024 caractérisent les mélanges coco/perlite : l'eau facilement disponible
-   augmente avec la part de coco, la conductivité hydraulique avec la perlite ; Jeong et al. 2025
+   augmente avec la part de coco, la conductivité hydraulique avec la perlite ; Jeong et al. 2026
    (Corée) trouve qu'un coco *déjà utilisé* broyé et remélangé à 50 % de perlite donne le meilleur
    rendement d'aubergine — argument pour recycler la coco en mélange plutôt qu'en pur. Projar
    (Espagne) recommande pour le poivron professionnel 70 % fibre / 30 % chips en serre moyenne et
@@ -418,14 +418,14 @@ ni fréquence d'arrosage chiffrée n'est donné dans les pages : aucune source d
 
 Chaque URL ci-dessous a été ouverte et lue le 2026-12-06 ; les copies de lecture sont dans `tmp/coc/` (hors git) et, pour
 les sources déjà lues le 2026-12-04, dans `tmp/tc/`. Mode de lecture : `fetch` Node puis extraction du texte (HTML), API Crossref
-pour les résumés (Crossref JSON), `scripts/fetch-with-chrome.mjs` pour la page de Jeong et al. 2025, Europe PMC (XML) pour
+pour les résumés (Crossref JSON), `scripts/fetch-with-chrome.mjs` pour la page de Jeong et al. 2026, Europe PMC (XML) pour
 Randhe et al. 2026, `pdftotext` pour Quesada Roldán 2015. Aucune dose, aucune proportion recommandée et aucune fréquence
 d'arrosage chiffrée pour un pot de coco ne figure dans ces pages : aucune source de grade A à C lue n'en donne.
 Fabricants et sites de cannabis (D, E) : écarts montrés seulement, jamais une règle.
 
 ### Études (A)
 - [Gohardoust et al. 2020, *Agronomy* 10(9):1403](https://doi.org/10.3390/agronomy10091403) — **A**, accès libre · lu en entier (HTML MDPI) · coco, perlite et mélange moitié-moitié mesurés en colonne : vitesse d'écoulement 56, 165 et 305 cm/h, le mélange tombe entre les deux ; la coco n'a pas beaucoup de gros pores.
-- [Jeong et al. 2025, *Hortic. Sci. Technol.* 44(2):266-278](https://doi.org/10.7235/hort.20250058) — **A** · résumé lu (page de l'éditeur via Chrome) · aubergine, coco usagée broyée et perlite 70:30, 50:50, 30:70, 10:90 ; rendement le plus haut à 70:30 et 50:50.
+- [Jeong et al. 2026, *Hortic. Sci. Technol.* 44(2):266-278](https://doi.org/10.7235/hort.20250058) — **A** · résumé lu (page de l'éditeur via Chrome) · aubergine, coco usagée broyée et perlite 70:30, 50:50, 30:70, 10:90 ; rendement le plus haut à 70:30 et 50:50.
 - [Pimentel-Pujols et al. 2026, *Foods* 15(3):505](https://doi.org/10.3390/foods15030505) — **A** · relu en entier (`tmp/tc/foods2026.txt`) · programmes d'engrais EC 1,2 à 2,2 dS/m, coco seule la moins bonne, 173 g contre 227 g.
 - [Altema et al. 2022, *J. Agric. Univ. P.R.* 106(1):15-32](https://doi.org/10.46429/jaupr.v106i1.21048) — **A** · relu en entier (`tmp/tc/altema.txt`) · coco pure nourrie comme un terreau ; « des produits très poreux sans amendement peuvent manquer d'équilibre ».
 - [Quesada Roldán 2015, *Agron. Costarricense* 39(1):25-36](https://doi.org/10.15517/rac.v39i1.19542) — **A**, CC BY-NC-ND · résumé (Crossref) et méthodes lues dans le PDF local · poivron doux sur dalles de coco, eau à la capacité, −15 %, −30 % ; pourriture apicale première cause de rejet.
