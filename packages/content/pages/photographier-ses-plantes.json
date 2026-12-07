@@ -1,0 +1,277 @@
+{
+  "id": "photographier-ses-plantes",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Photographier ses plantes"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras prendre des photos utiles pour suivre ton plant et pour demander de l'aide."
+  },
+  "brief": {
+    "fr": "Lumière, dessus et dessous des feuilles, échelle, plusieurs vues. Une photo seule ne suffit pas toujours à un diagnostic. Renvoi vers le journal de culture."
+  },
+  "body": [],
+  "related": [
+    "tenir-un-journal-de-culture",
+    "petites-betes-sous-les-feuilles",
+    "la-routine-que-regarder-chaque-jour-chaque-semaine",
+    "etiqueter-ses-plants"
+  ],
+  "tags": [
+    "photo",
+    "suivi",
+    "diagnostic"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi",
+      "icon": "eye",
+      "title": {
+        "fr": "Pour suivre, pour demander"
+      },
+      "text": {
+        "fr": "Une photo montre comment ton plant change. Elle aide aussi quelqu'un d'autre à comprendre un problème."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour suivre ton plant : voir « Tenir un journal de culture »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State (B) : parfois un diagnostic se fait sur photo, mais dans la plupart des cas il est impossible avec les photos seules. Les photos donnent tout de même des informations utiles. Iowa State (B) ne donne pas de diagnostic sur une image seule, mais l'accepte pour choisir quel échantillon envoyer. Les deux textes parlent de plantes en général, pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Taking photos of plant disease problems (P3022)",
+            "url": "https://extension.msstate.edu/publications/taking-photos-plant-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Photography (plant problems)",
+            "url": "https://yardandgarden.extension.iastate.edu/pidc/photography",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Prends-la en pleine lumière"
+      },
+      "text": {
+        "fr": "Mets la partie à photographier bien éclairée, sans ombre dessus. Place-toi avec le soleil dans le dos, pas en face."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State (B) : les symptômes doivent être en pleine lumière car les ombres cachent ce qu'on veut voir. Clemson (B) : éviter de photographier face au soleil, qui délave l'image, et garder le soleil derrière soi."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Photography (plant problems)",
+            "url": "https://yardandgarden.extension.iastate.edu/pidc/photography",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Tips for taking good photos to send to your extension agent (2021)",
+            "url": "https://hgic.clemson.edu/factsheet/tips-for-taking-good-photos-to-send-to-your-extension-agent/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dessus-dessous",
+      "icon": "leaf",
+      "title": {
+        "fr": "Dessus et dessous des feuilles"
+      },
+      "text": {
+        "fr": "Photographie le dessus et le dessous d'une feuille abîmée. De petites bêtes peuvent se cacher dessous."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Petites bêtes sous les feuilles »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson (B) : pour les feuilles, photographier le dessus ET le dessous, car des acariens ou des pucerons peuvent être invisibles dessus et évidents dessous. NC State (B) : si le problème est sur une feuille, prendre le dessus et le dessous."
+        },
+        "sources": [
+          {
+            "label": "Clemson Cooperative Extension, Tips for taking good photos to send to your extension agent (2021)",
+            "url": "https://hgic.clemson.edu/factsheet/tips-for-taking-good-photos-to-send-to-your-extension-agent/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (McDowell), Taking photos for disease diagnosis and insect identification (2021)",
+            "url": "https://mcdowell.ces.ncsu.edu/2021/06/taking-photos-for-disease-diagnosis-insect-identification",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "echelle",
+      "icon": "ruler",
+      "title": {
+        "fr": "Pose un objet pour l'échelle"
+      },
+      "text": {
+        "fr": "Pose une pièce de monnaie ou une règle à côté de la feuille ou de la bête. On voit ainsi sa taille."
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State (B) : placer une pièce, un crayon, une règle ou un mètre à côté de la plante ou du symptôme. Clemson (B) : une règle est idéale, mais une pièce, un stylo ou une clé suffisent. NC State (B) : pièce, stylo ou règle."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Photography (plant problems)",
+            "url": "https://yardandgarden.extension.iastate.edu/pidc/photography",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Tips for taking good photos to send to your extension agent (2021)",
+            "url": "https://hgic.clemson.edu/factsheet/tips-for-taking-good-photos-to-send-to-your-extension-agent/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (McDowell), Taking photos for disease diagnosis and insect identification (2021)",
+            "url": "https://mcdowell.ces.ncsu.edu/2021/06/taking-photos-for-disease-diagnosis-insect-identification",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plusieurs-vues",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Le plant entier, puis de près"
+      },
+      "text": {
+        "fr": "Prends le plant entier, puis une feuille ou un fruit abîmé de près. Touche l'écran sur la partie à voir nette, pour mettre au point."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une photo de la partie saine à côté de la partie abîmée."
+          },
+          {
+            "fr": "Le pot ou le coin autour du plant."
+          },
+          {
+            "fr": "Plusieurs photos, puis garde les plus nettes."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Iowa State (B) : photos du plant entier et de près, mise au point en touchant l'écran d'un téléphone, plusieurs photos puis les cinq à dix meilleures. NC State (B) : le plant entier, le lieu, des gros plans, et si possible du tissu sain à côté du tissu abîmé. Mississippi State (B) : une vue du lieu, du plant entier, d'une partie abîmée et d'un gros plan, car l'ensemble peut montrer une répartition utile au diagnostic. Clemson (B) : mieux vaut s'approcher que zoomer de loin."
+        },
+        "sources": [
+          {
+            "label": "Iowa State University Extension, Photography (plant problems)",
+            "url": "https://yardandgarden.extension.iastate.edu/pidc/photography",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (McDowell), Taking photos for disease diagnosis and insect identification (2021)",
+            "url": "https://mcdowell.ces.ncsu.edu/2021/06/taking-photos-for-disease-diagnosis-insect-identification",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Taking photos of plant disease problems (P3022)",
+            "url": "https://extension.msstate.edu/publications/taking-photos-plant-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Tips for taking good photos to send to your extension agent (2021)",
+            "url": "https://hgic.clemson.edu/factsheet/tips-for-taking-good-photos-to-send-to-your-extension-agent/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-suivre",
+      "icon": "clock",
+      "title": {
+        "fr": "Pour suivre : toujours pareil"
+      },
+      "text": {
+        "fr": "Pour comparer d'une semaine à l'autre, photographie au même endroit et à la même distance. Note la date."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Tenir un journal de culture »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Par prudence : aucune source lue ne dit à quelle fréquence photographier ni comment comparer des photos de suivi. Le conseil « même endroit, même distance » est un choix de ce guide, de bon sens. Les services d'extension lus conseillent de joindre des photos au journal de culture, voir « Tenir un journal de culture »."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "demander-de-l-aide",
+      "icon": "heart",
+      "title": {
+        "fr": "Quand tu demandes de l'aide"
+      },
+      "text": {
+        "fr": "Écris avec tes photos la variété, depuis quand le problème est là, et où il a commencé sur le plant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Demande à une jardinerie, ou au service de diagnostic des plantes de ton pays s'il existe."
+          },
+          {
+            "fr": "Une photo ne suffit pas toujours : on peut te demander un morceau de plante."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mississippi State (B) : joindre la variété et la description des symptômes aux photos, car cela change beaucoup le résultat, et un diagnostic demande souvent un échantillon. NC State (B) : dire où les symptômes ont commencé, en haut, en bas ou au milieu du plant. Clemson (B) : dire quand le problème est apparu et ce qui s'est passé avant. Ces services sont américains : l'adresse à qui demander dans ton pays est un choix de ce guide."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Taking photos of plant disease problems (P3022)",
+            "url": "https://extension.msstate.edu/publications/taking-photos-plant-disease-problems",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension (McDowell), Taking photos for disease diagnosis and insect identification (2021)",
+            "url": "https://mcdowell.ces.ncsu.edu/2021/06/taking-photos-for-disease-diagnosis-insect-identification",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson Cooperative Extension, Tips for taking good photos to send to your extension agent (2021)",
+            "url": "https://hgic.clemson.edu/factsheet/tips-for-taking-good-photos-to-send-to-your-extension-agent/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

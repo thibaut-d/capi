@@ -478,3 +478,22 @@ et chili-pepper.de passent.
 - **Été pluvieux 2025** : les *baccatum* (Omnicolor, Angelo, Panca, Amarillo), Serrano Tampiqueño et Ciliegia Piccante produisent quand même ; rocotos tardifs, sélections white/peach ratées. Première liste « pluie et humidité » du dépôt à grade B.
 - **Le flétrissement se rattrape** : Habanero redressé en une heure (Finlande), Basket of Fire remise d'un surdosage. La page peut dire « une feuille qui pend n'est pas une plante morte » — avec le chiltepin en pot (7 j = stress sévère) comme borne haute.
 - **Le noir des ornementales demande les UV** : derrière une vitre, Black Pearl et Royal Black restent plus verts (IlmJoe). Détail utile pour la fiche et l'axe fenêtre.
+
+
+## 13. Relecture pour l'écriture de la page (2026-12-07)
+
+Sources rouvertes et lues pour les écrans publiés (copies de lecture dans `tmp/st2/`) :
+
+- USNA, fiche Black Pearl (PDF, 2 pages) : lue en entier. « Plants withstand high heat and humidity », plein soleil pour la meilleure croissance et la couleur noire, sol drainé, taille inutile, 18 pouces de haut en moyenne. Ni sécheresse ni arrosage. Grade B.
+- LSU AgCenter, piments d'ornement : lue en entier. Fruits « sometimes edible », Chilly Chili non piquant, Purple Flash « not recommended for eating », « once established, peppers are drought tolerant ». Grade B.
+- Niu, Rodriguez et Wang 2006 (HortScience 41 : 1408) : résumé CrossRef lu. Poids sec du piment inchangé sous sécheresse en serre. Grade A, résumé seul.
+- Gajanayake et al. 2011 (HortScience 46 : 878) : résumé CrossRef lu en entier. Classes chaleur et froid. Grade A, résumé seul.
+- Wassie et al. 2023 : texte intégral Europe PMC. 40 jours à 40 % de la capacité au champ, poids frais des pousses −83,83, −77,99 et −77,50 %. Grade A.
+- Gong et al. 2022 : texte intégral Europe PMC. Feuilles flétries à 10 jours : environ 50 % contre 10 %. Grade A.
+- Saptiningsih et al. 2023 : page et résumé lus. Durée critique de 10 jours. Grade A.
+- Jiménez-Leyva et al. 2022 : texte intégral Europe PMC. Survie 5,5 / 86,1 / 91,6 %. Grade A.
+- Pereira-Dias et al. 2020 : PDF local relu (résumé et tableau 1). Grade A.
+- Hot-Pain, fils Black Pearl (2014) et Apache (2009) : premiers messages lus. Grade E, avis seulement.
+- UC IPM, pollinisation pauvre : lue (58 et 85 °F). Grade B.
+
+Tentés sans succès pendant cette relecture : Reddy et Kakani 2007 et Yamazaki 2025 (ScienceDirect, 403, résumés absents de CrossRef et d'Europe PMC) : Serrano et Takanotsume ne sont donc pas cités dans la page. Page RHS Apache : 404. Okstate Oklahoma Proven : 403.

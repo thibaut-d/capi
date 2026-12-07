@@ -1,0 +1,252 @@
+{
+  "id": "deguster-et-noter-un-piment",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Déguster et noter un piment"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras goûter un piment en petite quantité, et noter son arôme, son piquant et sa texture."
+  },
+  "brief": {
+    "fr": "Sécurité d'abord (adulte, gants, yeux), puis regarder, sentir, goûter un petit morceau, noter piquant, arôme, texture. Eau ou lait. La note de goût des fiches variétés est calculée par script, jamais saisie : la note personnelle ne la remplace pas et n'est pas une note officielle."
+  },
+  "body": [],
+  "related": [
+    "manger-un-piment-frais",
+    "que-faire-apres-avoir-mange-trop-fort",
+    "echelle-de-scoville",
+    "le-piquant-n-est-pas-tout",
+    "tenir-un-journal-de-culture",
+    "manipuler-un-piment-tres-fort",
+    "quel-piment-pour-quel-usage"
+  ],
+  "tags": [
+    "gout",
+    "degustation",
+    "notes"
+  ],
+  "screens": [
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Avant de goûter"
+      },
+      "text": {
+        "fr": "Un adulte coupe le piment, avec des gants. Si tu ne sais pas s'il est fort, un adulte goûte en premier."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas ton œil. Si ça touche l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, et appelle un adulte."
+          },
+          {
+            "fr": "Lave-toi les mains avant de toucher ton visage."
+          },
+          {
+            "fr": "Un piment très fort, un enfant ne le goûte jamais : voir « Manger un piment frais »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control (B) : gants pour travailler les piments forts, ne pas toucher le visage ni les yeux, rincer l'œil à grande eau tiède pendant 15 minutes. Inhalée, la capsaïcine peut déclencher une crise d'asthme ou une détresse respiratoire chez des personnes sensibles. « 20 minutes si possible » et « ne frotte pas » viennent de « Manipuler un piment très fort ». Le rôle de l'adulte est une prudence du guide : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (États-Unis), Capsaicin : when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarder-sentir",
+      "icon": "nose",
+      "title": {
+        "fr": "Regarde et sens d'abord"
+      },
+      "text": {
+        "fr": "Regarde la couleur du piment, puis sens-le de loin, sans le coller au nez. Dans huit piments étudiés, l'odeur passe de l'herbe verte à des notes sucrées et fruitées quand ils mûrissent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Écris ce que tu sens : herbe, fruit, sucre, fumée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Food Chemistry X 2026 (A) : huit variétés de trois espèces, aux stades vert, en changement de couleur et rouge. La maturation décale les composés volatils du vert herbacé vers le sucré et le fruité, et fait monter la teneur en capsaïcinoïdes de 24 à 73 %. L'étude mesure en laboratoire, sans dégustation. « De loin » est une prudence : Poison Control (B) signale que la capsaïcine inhalée peut irriter la respiration. Les mots d'arôme de la liste sont un choix du guide."
+        },
+        "sources": [
+          {
+            "label": "Dynamic evolution of pungency and aroma profiles in eight pepper cultivars, Food Chemistry X 2026",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544332/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin : when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-morceau",
+      "icon": "taste",
+      "title": {
+        "fr": "Un tout petit morceau"
+      },
+      "text": {
+        "fr": "Prends un tout petit bout, seul. Attends quelques minutes avant d'en reprendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le piquant peut mettre du temps à monter, et à retomber."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nolden 2019 (A) : 72 adultes, capsaïcine dans du jus de tomate. Sans rien boire, la brûlure ressentie baissait en 2 minutes jusqu'à un peu au-dessus de « faible ». Poison Control (B) : trop de piquant peut donner nausées, vomissements, mal au ventre et diarrhée. Ce sont des mesures sur de la capsaïcine, pas sur un piment frais, et aucune source lue ne fixe une durée d'attente : « quelques minutes » est repris de « Manger un piment frais ». Deux fruits d'une même plante peuvent piquer différemment."
+        },
+        "sources": [
+          {
+            "label": "Nolden, Lenart et Hayes 2019, Physiology & Behavior 208 : 112557 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin : when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piquant",
+      "icon": "flame",
+      "title": {
+        "fr": "Note le piquant"
+      },
+      "text": {
+        "fr": "Note le piquant : faible, moyen ou fort. Note aussi s'il monte vite et combien de temps il dure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le chiffre Scoville est celui de la variété, pas de ton fruit : voir « Échelle de Scoville »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NIST (B) : le test de Scoville demandait à un jury de goûteurs entraînés de diluer un extrait jusqu'à ne plus sentir le piquant. L'article le juge très subjectif et note que la chaleur dépend du type de piment, du sol et du lieu de culture. La capsaïcine se concentre surtout dans la membrane blanche. PepperScale (E) ajoute que deux piments de même chiffre peuvent différer par la vitesse d'arrivée du piquant, sa durée et l'endroit où on le sent : c'est un site de passionnés, cité ici pour l'idée, pas comme mesure. La grille faible, moyen, fort est un choix du guide."
+        },
+        "sources": [
+          {
+            "label": "NIST, How do you measure the « heat » of a pepper ?",
+            "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-heat-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "PepperScale, What is the Scoville scale ?",
+            "url": "https://pepperscale.com/what-is-the-scoville-scale/",
+            "grade": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "texture",
+      "icon": "texture",
+      "title": {
+        "fr": "Note la texture"
+      },
+      "text": {
+        "fr": "Écris si la chair est croquante, juteuse ou molle, et si la peau est fine ou dure."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne propose une grille de texture pour le piment. Ce choix et ces mots sont du guide. Ils servent à comparer tes propres piments entre eux, rien de plus."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "eau-ou-lait",
+      "icon": "drop",
+      "title": {
+        "fr": "Eau ou lait ?"
+      },
+      "text": {
+        "fr": "Garde de l'eau et du lait à portée. Si ça brûle trop, bois du lait par petites gorgées : il aide un peu mieux que l'eau."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voir « Que faire après avoir mangé trop fort ? »."
+          },
+          {
+            "fr": "Si respirer devient difficile ou si ta poitrine fait mal, appelle les secours."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Nolden 2019 (A) : sept boissons testées sur du jus de tomate pimenté, toutes ont réduit la brûlure, et le lait entier, le lait écrémé et une boisson sucrée aux fruits l'ont le plus réduite, plus que l'eau. Poison Control (B) : de petites gorgées de lait ou d'eau peuvent aider, et en cas de gêne pour respirer ou de douleur dans la poitrine, appeler les secours. Les essais portent sur un jus pimenté, pas sur un piment frais, et pas sur des enfants."
+        },
+        "sources": [
+          {
+            "label": "Nolden, Lenart et Hayes 2019, Physiology & Behavior 208 : 112557 (texte intégral)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/",
+            "grade": "A"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin : when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta-note",
+      "icon": "book",
+      "title": {
+        "fr": "Ta note est la tienne"
+      },
+      "text": {
+        "fr": "Écris une note de 1 à 5 pour toi, avec la variété et la date. La note de goût d'une fiche variété est calculée automatiquement, pas saisie à la main."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour garder tes notes : voir « Tenir un journal de culture »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ce n'est pas une source : la note de goût d'une fiche variété est dérivée par script d'un fichier de preuves, avec une règle publique. La note de 1 à 5 de cette page est un choix du guide, sans source. Elle ne remplace pas celle des fiches et n'est pas une note officielle."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

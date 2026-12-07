@@ -24,3 +24,15 @@ ci-dessous, les sources sur le cadre légal qui définit le public de la page.
   · Droits : **réutilisable** (CC BY-SA 4.0) / **inspiration seule** (© Gouvernement du Canada)
   · Ce qu'on y prend : 4 plants par foyer (loi fédérale, 17 oct. 2018) ; **culture domestique interdite au Québec**, médicale seulement au Manitoba ; Colombie-Britannique : plants non visibles depuis l'espace public.
   · Pages : cette page, briefs des zones 7 et 8 (Canada).
+
+
+## Relecture pour l'écriture de la page (2026-12-07)
+
+Sources rouvertes et lues, copies dans `tmp/st2/` :
+
+- BMG, FAQ zum Cannabisgesetz (B) : lue. « Begrenzung des privaten Eigenanbaus auf drei Cannabispflanzen pro Erwachsenen », adultes résidant depuis au moins six mois, à domicile.
+- Santé Canada, détaillants autorisés (B) : lue. Les provinces et territoires peuvent ajouter des exigences sur la culture personnelle. La page ne dit rien du Québec ni du nombre de plants : ces faits ne sont pas repris dans le texte publié.
+- UC IPM, pollinisation pauvre (B) : lue (58 et 85 °F).
+- Poison Control (B) : lue (gants, yeux, 15 minutes).
+
+Les tableaux Wikipédia (E) ne fondent aucun fait publié. Aucun chiffre de lumière ou de coco de la note `cannabis-legal-markets-notes.md` n'est repris : la note est une carte de lecture, pas une source. Les pages renvoyées (tente, LED, coco, hivernage) portent leurs propres sources.
