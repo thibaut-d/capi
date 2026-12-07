@@ -279,3 +279,7 @@ Pages : « Tarsonèmes (broad mites) », « Punaises », « Mineuses », « Quel
 Tentés sans succès : UMN mineuses et punaises (403), UMass broad mite (403), UF/IFAS EDIS IN1053 (échec réseau), pages « featured creatures » UF (redirigées vers une page d'accueil), Penn State broad mites (404), NC State broad mites (404), UC Marin mineuses (403), UC IPM mineuses et tarsonèmes de jardin (404). Recherche Commons : aucune photo libre de fruit piqué par une punaise ni de punaise sur piment.
 
 Limites connues : aucune source lue ne teste ces gestes sur un piment en pot. Les noms de punaises et de mineuses sont américains. Mineuses : l'espèce du piment en Europe n'est pas établie.
+
+Ajout après relecture (2026-12-07), page « Quel ravageur ? » :
+- [Slugs and snails in vegetables](https://extension.umd.edu/resource/slugs-and-snails-vegetables) — University of Maryland Extension · Grade B · Lue (fiche `limace`). Pris : traînée de bave, trous irréguliers des limaces.
+- [Slug and snail control in gardens (EM 9155)](https://extension.oregonstate.edu/sites/extd8/files/documents/em9155.pdf) — Oregon State University Extension · Grade B · Lue (fiche `limace`). Pris : traînée de bave, trous irréguliers, crottes en saucisse.

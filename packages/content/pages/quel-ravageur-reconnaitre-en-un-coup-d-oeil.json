@@ -72,7 +72,7 @@
             "fr": "Note la forme : corps mou, bouclier, ver, mouche ou point qui bouge."
           },
           {
-            "fr": "Note la trace : trou, galerie, tache argentée, déformation ou jus collant."
+            "fr": "Note la trace : trou, chemin creusé dans la feuille (une galerie), tache argentée, déformation ou jus collant."
           },
           {
             "fr": "Choisis l'écran qui ressemble le plus, puis ouvre la fiche indiquée."
@@ -116,7 +116,7 @@
             "fr": "Petits insectes blancs qui s'envolent quand on touche le plant : aleurodes. Voir la fiche « Aleurode »."
           },
           {
-            "fr": "Points minuscules qui courent, fils fins : tétranyques, de toutes petites araignées. Voir la fiche « Tétranyque »."
+            "fr": "Points minuscules qui courent, fils fins : tétranyques, de minuscules acariens, cousins des araignées. Voir la fiche « Tétranyque »."
           },
           {
             "fr": "Insectes très fins, taches argentées, points noirs : thrips. Voir la fiche « Thrips (dont le thrips californien) »."
@@ -166,28 +166,31 @@
         "fr": "Le haut du plant se déforme"
       },
       "text": {
-        "fr": "Les jeunes feuilles se tordent ou se froncent, et on ne voit presque aucune bête. Les causes possibles sont nombreuses."
+        "fr": "Les jeunes feuilles se tordent ou se froncent, avec ou sans bête visible. Les causes possibles sont nombreuses."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Feuilles étroites, dures, sombres, tordues vers le bas : tarsonèmes. Voir « Tarsonèmes »."
+            "fr": "Feuilles qui s'enroulent sur toute la plante après chaleur sèche, vent ou soif : le temps. Voir « Feuilles tordues »."
           },
           {
-            "fr": "Taches argentées, points noirs, pétales tachés : thrips. Voir « Thrips »."
+            "fr": "Pousse du haut tordue après un voisin qui a traité, ou du foin, fumier, compost : un herbicide, produit contre les mauvaises herbes. Voir « Feuilles tordues »."
+          },
+          {
+            "fr": "Taches argentées, points noirs, pétales tachés : des thrips sont possibles. Voir « Thrips »."
+          },
+          {
+            "fr": "Feuilles étroites, dures, sombres, dessous bronzé, sans bête visible : des tarsonèmes sont possibles. Voir « Tarsonèmes »."
           },
           {
             "fr": "Marbrures, anneaux, plant qui s'arrête : un virus est possible. Voir « Virus (TMV, TSWV) »."
-          },
-          {
-            "fr": "Feuilles tordues sans aucune bête : chaleur, soif ou herbicide. Voir « Feuilles tordues »."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UConn, Mississippi State et Virginia Tech : les tarsonèmes tordent et durcissent les jeunes feuilles, et on ne les voit pas sans microscope. UC IPM : les thrips laissent des taches argentées ou brunes et des points noirs, et le thrips californien transmet le virus de la maladie bronzée de la tomate (TSWV). Seul un laboratoire confirme un virus : voir « Virus (TMV, TSWV) ». Les feuilles qui se tordent sans bête viennent aussi de la chaleur, du manque d'eau ou d'un herbicide : voir « Feuilles tordues »."
+          "fr": "UConn, Mississippi State et Virginia Tech : les tarsonèmes tordent et durcissent les jeunes feuilles, et on ne les voit pas sans microscope. UC IPM : les thrips laissent des taches argentées ou brunes et des points noirs, et le thrips californien transmet le virus de la maladie bronzée de la tomate (TSWV). Seul un laboratoire confirme un virus : voir « Virus (TMV, TSWV) ». Les feuilles qui se tordent viennent aussi de la chaleur, du manque d'eau ou d'un herbicide : voir « Feuilles tordues ». L'ordre suit « Feuilles tordues » : du plus simple au plus compliqué, sans classer par fréquence. Les tarsonèmes sont invisibles à l'œil : « sans bête visible » ne les écarte donc pas."
         },
         "sources": [
           {
@@ -258,6 +261,16 @@
             "grade": "B"
           },
           {
+            "label": "Oregon State University Extension, Slug and snail control in gardens (EM 9155)",
+            "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/em9155.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Slugs and snails : Vegetables",
+            "url": "https://extension.umd.edu/resource/slugs-and-snails-vegetables",
+            "grade": "B"
+          },
+          {
             "label": "NC State Extension, Pests of peppers",
             "url": "https://content.ces.ncsu.edu/pests-of-pepper",
             "grade": "B"
@@ -306,7 +319,7 @@
             "fr": "Petit trou près du chapeau, chenille ou crottes dedans : chenilles. Voir « Chenilles »."
           },
           {
-            "fr": "Tache claire et enfoncée, fruit de travers, sans trou : punaises. Voir « Punaises »."
+            "fr": "Tache claire et enfoncée, fruit de travers, sans trou : des punaises sont possibles. Voir « Punaises »."
           },
           {
             "fr": "Trou irrégulier, bave séchée, rien le jour : limaces. Voir « Fruit percé ou piqué »."
@@ -315,13 +328,13 @@
             "fr": "Fruit qui pourrit près de la queue, larve dedans : voir « Fruit percé ou piqué »."
           },
           {
-            "fr": "Fruit brun et rugueux, feuilles du haut tordues : tarsonèmes. Voir « Tarsonèmes »."
+            "fr": "Fruit brun et rugueux, feuilles du haut tordues : des tarsonèmes sont possibles. Voir « Tarsonèmes »."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NC State et Kentucky : la pyrale du maïs entre dans le fruit sous le chapeau, et les crottes se voient. NC State, WSU et Maryland : les punaises laissent des taches claires et un fruit déformé. Mississippi State et Virginia Tech : les tarsonèmes peuvent laisser des fruits à peau brune et rugueuse. UC IPM : le charançon du piment, cité en Californie, a des larves dans le fruit, voir « Fruit percé ou piqué » pour ses limites. Pour un fruit de travers sans bête, voir aussi « Fruits déformés »."
+          "fr": "NC State et Kentucky : la pyrale du maïs entre dans le fruit sous le chapeau, et les crottes se voient. NC State, WSU et Maryland : les punaises laissent des taches claires et un fruit déformé. Mississippi State et Virginia Tech : les tarsonèmes peuvent laisser des fruits à peau brune et rugueuse. UC IPM : le charançon du piment, cité en Californie, a des larves dans le fruit, voir « Fruit percé ou piqué » pour ses limites. Pour un fruit de travers sans bête, voir aussi « Fruits déformés ». UC IPM : les dégâts de punaises à bouclier et de punaises des plantes (Lygus) se ressemblent, et on ne détermine pas toujours la cause. Mississippi State : les tarsonèmes se confondent avec un herbicide ou un virus. Les lignes disent « possible », jamais « c'est »."
         },
         "sources": [
           {
@@ -352,6 +365,16 @@
           {
             "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
             "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Stink bugs (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/stink-bugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Lygus bugs (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/",
             "grade": "B"
           }
         ]
