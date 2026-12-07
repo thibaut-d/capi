@@ -122,3 +122,18 @@ Mode de lecture : toutes les pages ci-dessous ont été récupérées par requê
   · Ce qu'on y prend : graines et plantules survivent souvent 2 à 4 jours, plus d'une semaine par temps frais ; plus chaud (fin des années 80 °F et au-delà), la mort peut venir en un jour. Aucune donnée sur le piment ni sur le pot.
 
 Tentés sans succès : Univ. du Minnesota « Growing peppers » (403 le 2026-12-05), non cité.
+
+## Page « Température de la zone racinaire » (2026-12-07)
+
+Copies de lecture dans `tmp/pt/` (hors git).
+
+- [Díaz-Pérez 2010, HortScience 45(8), Bell pepper grown on plastic film mulches](https://journals.ashs.org/hortsci/view/journals/hortsci/45/8/article-p1196.xml) — étude (A), Chrome piloté, résumé et début du texte (copie `tmp/pt/hs45.txt`). Lu : Géorgie, huit films, température de zone racinaire la plus haute sous le noir, récolte en baisse au-dessus de 27,5 °C de moyenne, plage calculée 25 à 27,5 °C ou moins, effet différent selon la saison. Poivron au champ, pas un pot.
+- [Aidoo et al. 2017, Physiologia Plantarum 161, low root-zone temperature in bell pepper](https://pubmed.ncbi.nlm.nih.gov/28444904/) — étude (A), résumé lu via Europe PMC (copie `tmp/pt/aidoo4.txt`, la page PubMed est bloquée par un contrôle anti-robot). Lu : deux hybrides, trois niveaux de température, échanges gazeux freinés, hybride tolérant moins touché, 17 et 7 °C cités.
+- [Dodd et al. 2000](https://pubmed.ncbi.nlm.nih.gov/10938830/) — résumé relu (copie `tmp/ex/dodd-pubmed.txt`), voir ci-dessus.
+- [Controlling root zone temperature in hydroponic red leaf lettuce](https://pmc.ncbi.nlm.nih.gov/articles/PMC10667003/) — étude (A, salade et non piment), curl, résumé et début (copie `tmp/pt/lettuce.txt`). Lu : 15, 25 ou 35 °C pendant 13 jours, meilleur poids sec à 25 °C. Utilisée comme contraste, non comme repère pour le piment.
+- [Reducing heat stress to container-grown plants (Kentucky HO-119)](https://publications.mgcafe.uky.edu/files/HO119.pdf) — bulletin (B), texte entier relu (copie `tmp/ex/uky-ho119.txt`).
+
+### Tentés sans succès
+
+- Gosselin et Trudel 1986, Root-zone temperature effects on pepper (JASHS 111(2) 220-224) : résumé masqué sur le site (accès libre mais PDF non capturé), non lu, non cité. Gough 2001 (HortScience 36(1), couleur du paillage et racines du piment) : résumé non visible, non cité.
+- Le repère « sous 15 °C environ, l'absorption ralentit nettement » de la fiche brouillon n'est confirmé par aucune source lue sur le piment : il n'est pas écrit.

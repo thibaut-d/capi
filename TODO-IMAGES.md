@@ -2424,3 +2424,31 @@ Aucune photo libre vérifiée pour cet écran : picto en attendant.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Une tige verte de piment et un tuteur en bambou, reliés par une bande de tissu souple nouée en huit : un rond serré sur le tuteur, un rond lâche autour de la tige, avec un peu de jeu. Arrière-plan flou de feuillage, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre.
+
+## Pots et racines : lot pots-textiles — 2026-12-07
+
+Aucune photo libre vérifiée pour ces écrans : picto en attendant.
+
+### guide/pots-textiles-ou-plastique/tissu-et-plastique.webp
+- Statut : todo
+- Écran : pots-textiles-ou-plastique / écran c-est-quoi
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Sur une terrasse en béton clair, un pot en tissu gris épais et un pot en plastique noir de même taille, côte à côte, chacun avec un jeune plant de piment sain. On voit la trame du tissu. Grande zone calme pour le texte. Aucun texte, aucune marque, aucune main.
+
+### guide/terre-cuite-plastique-bois-quel-contenant/trois-matieres.webp
+- Statut : todo
+- Écran : terre-cuite-plastique-bois-quel-contenant / écran trois-matieres
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots vides de même taille alignés sur une table en pierre : un pot en terre cuite non vernie, un pot en plastique noir et un pot en bois de cèdre clair. Grande zone calme pour le texte. Aucun texte, aucune marque, aucune main.
+
+### guide/air-pot-et-pots-a-racines-aeriennes/paroi-trouee.webp
+- Statut : todo
+- Écran : air-pot-et-pots-a-racines-aeriennes / écran le-principe
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Gros plan sur la paroi noire percée de trous d'un pot à élagage à l'air, avec de fines racines blanches qui s'arrêtent à l'entrée des trous. Aucun logo, aucune marque, aucun texte, aucune main.

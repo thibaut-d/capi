@@ -1,60 +1,161 @@
 {
   "id": "terre-cuite-plastique-bois-quel-contenant",
   "domain": "05-contenants-et-rempotage",
-  "title": {
-    "fr": "Terre cuite, plastique, bois : quel contenant ?"
-  },
+  "title": { "fr": "Terre cuite, plastique, bois : quel contenant ?" },
   "level": 2,
-  "scope": "universel",
+  "scope": "piment",
   "status": "published",
-  "summary": {
-    "fr": "Tu choisiras un matériau de contenant selon l'eau, la chaleur, le poids et la durée d'usage."
-  },
-  "body": [
+  "summary": { "fr": "Tu sauras ce que change la matière d'un pot pour l'eau, le poids, la chaleur et la sécurité du bois." },
+  "brief": { "fr": "Page de niveau 2, chapitre Installer et équiper, section Pots. Sources lues : Penn State (repotting houseplants), Nebraska Lancaster (choosing containers for houseplants), Illinois (container material choices), Clemson (container vegetable gardening), Minnesota (raised bed gardens) et RHS (how to make a raised bed) pour le bois, Nambuthiri 2015 (résumé) et Million et Yeager 2022 pour la chaleur du plastique noir. UMD Types of containers : accès refusé, non cité. Aucune de ces sources ne compare des piments selon la matière : dit à l'écran. Désaccord sur le bois traité (RHS contre Minnesota et Illinois) dit en détails, prudence visible. Cohérent avec cultiver-en-bac-potager." },
+  "body": [],
+  "related": [
+    "choisir-son-pot",
+    "pots-textiles-ou-plastique",
+    "air-pot-et-pots-a-racines-aeriennes",
+    "le-pot-qui-chauffe-au-soleil",
+    "cultiver-en-bac-potager",
+    "cultiver-en-pot-exterieur",
+    "combien-arroser",
+    "drainage-et-eau-stagnante",
+    "terreau-qui-reste-mouille"
+  ],
+  "tags": ["pot", "contenant", "terre cuite", "plastique", "bois", "matière"],
+  "screens": [
     {
-      "kind": "infoRow",
-      "items": [
-        {
-          "fr": "Terre cuite : poreuse, lourde, sèche plus vite"
-        },
-        {
-          "fr": "Plastique : léger, retient mieux l'eau, chauffe au soleil"
-        },
-        {
-          "fr": "Bois : isolant, lourd, durée variable"
-        },
-        {
-          "fr": "Pot en tissu : très aéré, demande des arrosages plus fréquents"
-        }
-      ]
+      "id": "trois-matieres",
+      "icon": "container",
+      "title": { "fr": "Trois matières, trois défauts" },
+      "text": { "fr": "Terre cuite, plastique et bois n'ont pas les mêmes qualités. On n'a pas de comparaison de la récolte du piment selon la matière du pot." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Terre cuite : laisse passer l'eau, lourde, peut casser." },
+          { "fr": "Plastique : léger, garde l'eau, le noir chauffe." },
+          { "fr": "Bois : peut pourrir, le bois traité est à éviter." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Penn State résume : la terre cuite et la céramique cassent plus facilement, le bois pourrit, le plastique et la fibre de verre durent et sont légers, la pierre et le béton sont lourds. Les fiches lues parlent de plantes d'intérieur, de légumes en pot et de bacs surélevés, aucune ne compare des piments selon la matière. Le tissu a sa propre page : « Pots textiles ou plastique ? »." },
+        "sources": [
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "keyPoints",
-      "items": [
-        {
-          "fr": "Le drainage compte plus que le matériau seul."
-        },
-        {
-          "fr": "Un petit volume change plus vite de température."
-        },
-        {
-          "fr": "Un contenant lourd résiste mieux au vent."
-        }
-      ]
+      "id": "terre-cuite-seche",
+      "icon": "texture",
+      "title": { "fr": "La terre cuite laisse passer l'eau" },
+      "text": { "fr": "Une terre cuite non vernie est poreuse : elle a de minuscules trous, et l'eau la traverse. La terre y sèche donc plus vite que dans du plastique." },
+      "details": {
+        "text": { "fr": "Penn State : l'argile non vernie est poreuse et tire l'eau et les sels du terreau, ce qui réduit l'engorgement et l'accumulation de sels, mais demande des arrosages plus fréquents qu'en plastique. Nebraska : l'argile est poreuse, l'air entre et l'eau sort par les côtés, alors que le verre, l'argile vernie et le plastique ne laissent rien passer. Clemson : les pots d'argile et les contenants poreux évaporent plus par les côtés et demandent des arrosages plus fréquents. Illinois : un pot poreux enfoncé dans le sol avec son bord visible aspire l'eau du terreau. Nebraska conseille l'argile pour les plantes qui supportent mal la terre mouillée longtemps et si on arrose trop. Penn State la dit idéale pour les succulentes et le plastique pour les plantes qui aiment rester humides. Aucune fiche ne dit ce qui convient au piment. Le choix selon l'habitude d'arrosage est notre déduction, voir l'écran « Selon ton arrosage »." },
+        "sources": [
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "University of Nebraska-Lincoln Extension, Choosing containers for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" }
+        ]
+      }
     },
     {
-      "kind": "callout",
-      "text": {
-        "fr": "Aucun matériau n'est meilleur partout. Choisis d'abord selon ton rythme d'arrosage et l'exposition du pot."
+      "id": "terre-cuite-casse",
+      "icon": "shield",
+      "title": { "fr": "Elle casse et craint le gel" },
+      "text": { "fr": "Une terre cuite est plus lourde que du plastique et casse plus facilement. L'eau qui gèle dans ses pores peut la fendre." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Demande à un adulte de porter un grand pot plein de terre." },
+          { "fr": "Avant l'hiver, vide le pot, sèche-le, et garde-le au sec." }
+        ],
+        "dont": [
+          { "fr": "Ne ramasse pas des morceaux cassés à mains nues." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Penn State : la terre cuite est plus lourde que le plastique et moins lourde que la pierre, elle casse plus facilement. Illinois : l'eau dans les pores de la poterie gonfle en gelant et la fend. Pour la protéger l'hiver, la sécher à fond puis la couvrir d'un plastique pour qu'elle reste sèche, ou la ranger retournée dehors pour qu'elle ne se remplisse pas de neige ni de feuilles. Le conseil de faire porter un grand pot plein par un adulte et de ne pas ramasser des éclats à mains nues est notre prudence, sans source lue. Pour un balcon, Clemson conseille un chariot à roulettes pour déplacer les conteneurs, et « Cultiver en pot à l'extérieur » traite du poids." },
+        "sources": [
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "plastique",
+      "icon": "pot",
+      "title": { "fr": "Le plastique est léger et ferme" },
+      "text": { "fr": "Un pot en plastique ne laisse pas passer l'eau : la terre y reste humide plus longtemps. Il est léger, mais un plastique noir chauffe au soleil." },
+      "details": {
+        "text": { "fr": "Penn State : le plastique et la fibre de verre sont durables et légers, un avantage pour déplacer pot, terreau et eau. Le plastique convient aux plantes qui aiment rester humides. Le même texte note que la pierre et le béton, plus lourds, se renversent moins quand la plante devient lourde du haut. Clemson : si le conteneur est léger, un grand vent peut renverser le plant. Chaleur : Nambuthiri et al. 2015 trouvent la terre du plastique noir environ 6 °C plus chaude que celle de pots en pâte de bois, en tissu ou en fibre de coco, sur des arbustes de pépinière. Illinois : les couleurs sombres absorbent plus de chaleur que les claires, et la température varie plus dans un contenant en métal. Pour la couleur et la fibre, voir « Le pot qui chauffe au soleil ». Pour l'eau stagnante d'un plastique sans trou, voir « Drainage et eau stagnante »." },
+        "sources": [
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
+          { "label": "Nambuthiri et al. 2015, HortTechnology 25(1) (résumé lu)", "url": "https://digitalcommons.usu.edu/psc_facpub/845", "grade": "A" },
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-bois",
+      "icon": "tree",
+      "title": { "fr": "Le bois pourrit, évite le traité" },
+      "text": { "fr": "Un contenant en bois finit par pourrir. Le bois traité ne fait pas l'unanimité : par prudence, évite-le, et évite le vieux bois, pour un piment que tu manges." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Choisis un bois naturellement résistant, comme le cèdre." },
+          { "fr": "Fais couper et percer le bois par un adulte." }
+        ],
+        "dont": [
+          { "fr": "N'utilise pas de vieux bois, ni de vieilles traverses de chemin de fer." },
+          { "fr": "N'utilise pas de bois traité si tu n'es pas sûr de ce qu'il contient." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Illinois : le bois organique pourrit avec le temps, le bois traité dure plus longtemps mais il faut être prudent avec du bois traité pour cultiver de la nourriture, et le cèdre ou le séquoia, naturellement résistants à la pourriture, sont conseillés. Clemson : pour une caisse en bois, du séquoia, du cèdre ou du cyprès résistants à la pourriture. Minnesota (bacs surélevés) : éviter le vieux bois, les traverses de chemin de fer et le bois traité au cuivre, chrome et arsenic (CCA), dont l'arsenic peut passer dans les plantes. Les traitements récents utilisent du cuivre, et un bois traité neuf doit être étiqueté pour le contact avec le sol. RHS : le bois traité sous pression est un choix courant et durable pour un bac surélevé, mais les traverses imprégnées de créosote ne sont plus autorisées au jardin à cause du contact fréquent avec la peau. Le désaccord est réel : la RHS juge le bois traité courant et durable, Illinois conseille la prudence et Minnesota met en garde contre les anciens traitements. Nous suivons la prudence pour un contenant qui sert à manger, comme « Cultiver en bac potager ». Aucune de ces fiches ne mesure ce qui passe d'un bois traité dans un piment. Le fait de faire couper et percer par un adulte est notre prudence. Un pot en bois a aussi besoin de trous au fond : voir « Choisir son pot »." },
+        "sources": [
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" },
+          { "label": "Clemson HGIC, Container vegetable gardening", "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/", "grade": "B" },
+          { "label": "University of Minnesota Extension, Raised bed gardens", "url": "https://extension.umn.edu/vegetables/raised-bed-gardens", "grade": "B" },
+          { "label": "RHS, How to make a raised bed", "url": "https://www.rhs.org.uk/garden-features/how-to-make-a-raised-bed", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "selon-ton-arrosage",
+      "icon": "droplet",
+      "title": { "fr": "Selon ton arrosage" },
+      "text": { "fr": "Si tu arrosais trop, la terre cuite pardonne plus. Si tu oublies d'arroser, le plastique garde mieux l'humidité." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Quelle que soit la matière, vérifie les trous au fond : voir « Choisir son pot »." },
+          { "fr": "Touche la terre avant d'arroser : voir « Combien arroser ? »." }
+        ],
+        "dont": [
+          { "fr": "Ne choisis pas une matière en pensant qu'elle donnera plus de piments." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Nebraska (plantes d'intérieur) : un pot d'argile troué avec une soucoupe ne garantit pas qu'on ne tuera pas la plante par excès d'eau, mais si on a tendance à trop arroser, l'argile est le meilleur choix. Penn State : la terre cuite pour les plantes qui aiment sécher, le plastique pour celles qui aiment rester humides. Ce choix selon l'habitude est notre déduction, sans essai sur piment, et le piment n'est pas rangé dans l'une ou l'autre catégorie par ces fiches. Le piment en pot est exposé aux deux défauts : un pot qui sèche trop vite et un pot qui garde trop d'eau, voir « Racines à l'étroit » et « Drainage et eau stagnante »." },
+        "sources": [
+          { "label": "University of Nebraska-Lincoln Extension, Choosing containers for houseplants", "url": "https://lancaster.unl.edu/choosing-container-houseplants/", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Ce qu'on ne sait pas" },
+      "text": { "fr": "On n'a pas de mesure de la récolte d'un piment selon la matière du pot. On ne sait pas non plus comment la terre cuite chauffe au soleil." },
+      "details": {
+        "text": { "fr": "Les fiches lues parlent de plantes d'intérieur, de légumes en pot et de bacs surélevés. Elles décrivent l'eau, le poids et la tenue dans le temps, jamais la récolte d'un piment. Aucune mesure de température de la terre n'a été lue pour la terre cuite. Notre lecture de la page Types of containers de l'université du Maryland a échoué (accès refusé) : elle n'est pas utilisée." },
+        "sources": [
+          { "label": "University of Illinois Extension, Container material choices", "url": "https://extension.illinois.edu/container-gardens/container-material-choices", "grade": "B" }
+        ]
       }
     }
-  ],
-  "related": [
-    "le-pot-qui-chauffe-au-soleil"
-  ],
-  "tags": [
-    "pot",
-    "contenant",
-    "rempotage"
   ]
 }
