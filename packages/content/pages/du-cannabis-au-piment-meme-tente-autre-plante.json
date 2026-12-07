@@ -24,6 +24,8 @@
     "stress-du-a-la-chaleur",
     "hiverner-un-piment",
     "polliniser-a-la-main",
+    "le-cycle-complet-du-piment",
+    "des-fleurs-mais-pas-de-fruits",
     "securite-electrique-et-eau",
     "manipuler-un-piment-tres-fort"
   ],
@@ -51,7 +53,7 @@
       },
       "details": {
         "text": {
-          "fr": "Bundesministerium für Gesundheit (B) : en Allemagne, un adulte qui y réside depuis au moins six mois peut cultiver chez lui jusqu'à trois plants de cannabis pour son usage. Santé Canada (B) : les provinces et territoires peuvent ajouter des règles sur la culture personnelle. Cette page ne dit rien sur la culture du cannabis et ne l'encourage pas. Elle ne s'adresse pas aux pays où ce n'est pas permis. Le guide ne dresse pas la liste des lois : aucune source lue ne les compare."
+          "fr": "La loi varie selon les pays et les régions. En Allemagne, le ministère de la Santé (B) fixe des conditions, dont une durée de résidence et un nombre de plants. Au Canada, Santé Canada (B) indique que les provinces et territoires peuvent ajouter des règles sur la culture personnelle. Cette page ne dit rien sur la culture du cannabis et ne l'encourage pas. Elle ne s'adresse pas aux pays où ce n'est pas permis. Le guide ne dresse pas la liste des lois."
         },
         "sources": [
           {
@@ -71,7 +73,7 @@
       "id": "meme-materiel",
       "icon": "window",
       "title": {
-        "fr": "Le matériel est le même"
+        "fr": "Ton matériel sert aussi au piment"
       },
       "text": {
         "fr": "Une tente, une lampe, un ventilateur et un thermomètre servent aussi pour un piment. La plante, elle, a d'autres besoins."
@@ -134,7 +136,7 @@
         "value": "14 et 29",
         "unit": "°C",
         "label": {
-          "fr": "nuit au moins 14, jour au plus 29, pour que le piment noue"
+          "fr": "la nuit en dessous, le jour au-dessus : le piment noue mal"
         }
       },
       "block": {
@@ -147,7 +149,7 @@
       },
       "details": {
         "text": {
-          "fr": "UC IPM (B) : chez le piment, la pollinisation et la nouaison normales n'ont pas lieu quand la nuit tombe sous 58 °F (environ 14 °C) ni quand le jour dépasse 85 °F (environ 29 °C). Ces repères viennent d'un guide de jardin américain. Que la lampe et la tente fassent monter la chaleur au point de passer ce seuil ne repose que sur des guides de vendeur (D) : c'est une raison de lire le thermomètre, non une constatation. Voir « Stress dû à la chaleur »."
+          "fr": "UC IPM (B) : chez le piment, la pollinisation et la nouaison normales n'ont pas lieu quand la nuit tombe sous 58 °F (environ 14 °C) ni quand le jour dépasse 85 °F (environ 29 °C). Ces repères viennent d'un guide de jardin américain. La montée de chaleur sous la lampe est reprise de « Cultiver en tente », qui l'appuie sur deux guides de vendeur (D) : c'est une raison de lire le thermomètre, non une constatation. Voir « Stress dû à la chaleur »."
         },
         "sources": [
           {
@@ -172,6 +174,9 @@
         "items": [
           {
             "fr": "Si l'EC, la mesure des sels, monte dans l'eau qui sort, donne moins d'engrais ou rince à l'eau claire."
+          },
+          {
+            "fr": "Le flush avant récolte : sur le piment, on ne sait pas s'il sert. Voir « Rincer la coco »."
           }
         ]
       },
@@ -205,7 +210,15 @@
         "fr": "Aide les fleurs"
       },
       "text": {
-        "fr": "Dans une tente, il n'y a presque pas de vent. Secoue doucement le plant chaque jour pendant la floraison, ou passe un pinceau propre de fleur en fleur."
+        "fr": "Dans une tente, il n'y a presque pas de vent. Secoue doucement le plant chaque jour en floraison, ou passe un pinceau sur les fleurs : ça peut aider, sans garantie."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un pinceau par variété, sinon les pollens se mélangent."
+          }
+        ]
       },
       "details": {
         "text": {
@@ -221,13 +234,13 @@
         "fr": "Sécurité : eau, prises, piments"
       },
       "text": {
-        "fr": "Dans une tente, eau, lampe et prises sont proches : lis « Sécurité électrique et eau » avant de brancher. Mets des gants pour un piment fort."
+        "fr": "Dans une tente, eau, lampe et prises sont proches : lis « Sécurité électrique et eau » avant de brancher. Mets des gants pour toucher un piment, même doux."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Ne frotte pas ton œil. Si ça touche l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, et appelle un adulte."
+            "fr": "Si ça touche l'œil, rince à l'eau tiède au moins 15 minutes, 20 si possible, sans frotter. Puis appelle un médecin ou le centre antipoison."
           },
           {
             "fr": "Un piment très fort se coupe avec un adulte : voir « Manipuler un piment très fort »."

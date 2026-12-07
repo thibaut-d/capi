@@ -484,7 +484,7 @@ et chili-pepper.de passent.
 
 Sources rouvertes et lues pour les écrans publiés (copies de lecture dans `tmp/st2/`) :
 
-- USNA, fiche Black Pearl (PDF, 2 pages) : lue en entier. « Plants withstand high heat and humidity », plein soleil pour la meilleure croissance et la couleur noire, sol drainé, taille inutile, 18 pouces de haut en moyenne. Ni sécheresse ni arrosage. Grade B.
+- USNA, fiche Black Pearl (PDF, 2 pages) : lue en entier. « Plants withstand high heat and humidity », plein soleil pour la meilleure croissance et la couleur noire, sol drainé, taille inutile, 18 pouces de haut en moyenne. Ni sécheresse ni arrosage. Grade C (fiche de l'obtenteur, décision du 2026-12-07, comme la note hardy-varieties-notes.md). Elle dit aussi 2 à 3 pieds (60 à 90 cm) en région chaude.
 - LSU AgCenter, piments d'ornement : lue en entier. Fruits « sometimes edible », Chilly Chili non piquant, Purple Flash « not recommended for eating », « once established, peppers are drought tolerant ». Grade B.
 - Niu, Rodriguez et Wang 2006 (HortScience 41 : 1408) : résumé CrossRef lu. Poids sec du piment inchangé sous sécheresse en serre. Grade A, résumé seul.
 - Gajanayake et al. 2011 (HortScience 46 : 878) : résumé CrossRef lu en entier. Classes chaleur et froid. Grade A, résumé seul.
