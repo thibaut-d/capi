@@ -1,0 +1,418 @@
+{
+  "id": "mineuses",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Mineuses"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras reconnaître les galeries des mineuses dans les feuilles et ce qu'on peut faire sans produit."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Sources B lues : UC IPM (piment, mineuse Liriomyza), Utah State (mineuses des légumes), UConn (mineuses en serre). Américaines, cultures et serres : aucune ne décrit un piment en pot. Aucune source lue ne classe les mineuses par fréquence sur le piment. Désaccords montrés : taille de la mouche (Utah State moins de 2 mm, UConn 1/4 de pouce), gravité (dégâts d'aspect selon UConn et Utah State, chute de feuilles selon UC IPM). Gestes non chimiques d'abord, produits dans les détails sans dose, sécurité dite. Photo Bugwood (David Riley, CC BY 3.0), décrite comme feuilles de piment atteintes, rangée sous Liriomyza non identifié."
+  },
+  "related": [
+    "trous-dans-les-feuilles",
+    "taches-sur-les-feuilles",
+    "petites-betes-sous-les-feuilles",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "pieges-jaunes-et-bleus",
+    "huile-de-neem",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "produits-de-culture-et-securite",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": [
+    "mineuses",
+    "galeries",
+    "Liriomyza",
+    "feuilles"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des galeries dans les feuilles"
+      },
+      "text": {
+        "fr": "Des traits clairs et tortueux courent dans la feuille, comme des chemins. Une larve, un petit ver sans pattes, les creuse entre les deux faces."
+      },
+      "image": "guide/mineuses/galeries-sur-feuilles.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre des feuilles de piment, décrites comme atteintes : des galeries claires et sinueuses les couvrent."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les larves creusent entre la face du dessus et celle du dessous des tunnels blanchâtres et sinueux, d'abord fins puis plus larges quand la larve grossit. Utah State : les piqûres de la mouche laissent de petits points blancs, et la larve cause des cloques, des galeries en plages ou en traits, avec des crottes visibles dans la galerie. La photo vient de Wikimedia Commons (David Riley, University of Georgia, Bugwood.org, CC BY 3.0). Le fichier est rangé sous les maladies et troubles du piment et sous Liriomyza non identifié, avec une description confuse (des larves de mouches mineuses dans les feuilles) : le guide écrit « feuilles de piment, décrites comme atteintes » (grade C). Ces textes décrivent des cultures et des serres : aucun ne décrit un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-bete",
+      "icon": "search",
+      "title": {
+        "fr": "La mouche et sa larve"
+      },
+      "text": {
+        "fr": "Le nom « mineuse » désigne la larve d'une petite mouche. Elle creuse sa galerie comme un mineur."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "La mouche adulte est petite, noire et brillante, avec du jaune sur le dos"
+          },
+          {
+            "fr": "Elle pique la feuille pour manger et pondre : cela laisse de petits points blancs"
+          },
+          {
+            "fr": "L'œuf est dans la feuille, et la larve y creuse sa galerie entre les deux faces"
+          },
+          {
+            "fr": "La larve mûre sort de la feuille et tombe au sol pour se transformer"
+          },
+          {
+            "fr": "Quand il fait chaud, un cycle dure environ 2 semaines, et les générations se suivent"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : mouches brillantes noires avec une tache jaune en triangle sur le dos, œufs ovales blancs pondus dans la feuille, larves entre les deux faces, larve mûre qui quitte la galerie et tombe pour se transformer, cycle de 2 semaines par temps chaud. Utah State : les femelles piquent la feuille pour se nourrir et pondre, l'œuf éclôt en 2 à 4 jours par temps chaud, et une génération dure 15 jours à 1 mois. UConn : 14 jours de l'œuf à l'adulte à 30 °C, une femelle pond environ 100 œufs, la larve a besoin de l'obscurité pour se transformer, et les générations se chevauchent. Les sources ne s'accordent pas sur la taille de la mouche : Utah State écrit moins de 2 mm, UConn environ 1/4 de pouce (6 mm) pour l'espèce américaine. Le guide ne donne donc pas de taille. Le nom des espèces change selon les cultures et les pays : la page ne nomme pas celle du piment."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ni trou, ni tache ?"
+      },
+      "text": {
+        "fr": "Une galerie est un trait clair dans l'épaisseur de la feuille, pas un trou. Compare avec ces autres cas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trous aux bords nets ou mangés, sans galerie : voir « Trous dans les feuilles »"
+          },
+          {
+            "fr": "Taches brunes ou mouillées, sans trait tortueux : voir « Taches sur les feuilles »"
+          },
+          {
+            "fr": "Points clairs, fils fins ou taches argentées sous les feuilles : voir « Petites bêtes sous les feuilles »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM et Utah State : la larve creuse entre les deux faces de la feuille, qui reste entière, alors qu'un trou enlève la feuille. Utah State : les piqûres de la mouche laissent des points blancs, surtout sur le dessus, et peuvent laisser entrer des maladies à bactéries et à champignons. Les galeries sont en traits fins ou en plages (UConn, Utah State). Aucune source lue ne décrit ces galeries sur un piment en pot, ni ne les distingue de façon sûre d'autres dégâts : un doute se règle avec une identification."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gravite",
+      "icon": "scales",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "Souvent, les galeries abîment surtout l'aspect des feuilles. Quand elles sont nombreuses, des feuilles tombent."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un jeune plant supporte moins bien les galeries : si ses feuilles sont très minées, demande un avis à un adulte."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les dégâts sont en général d'aspect, la plante meurt rarement, et c'est plus grave sur les semis et les jeunes plants. Utah State : dans l'Utah, les légumes montrent surtout des dégâts d'aspect, mais en région chaude et en serre cela peut être plus grave, avec moins de photosynthèse et des feuilles qui sèchent et tombent. UC IPM : les feuilles minées tombent avant l'heure et un plant très atteint peut perdre presque toutes ses feuilles, mais la mineuse est rarement un problème dans la vallée Impériale. Les sources se contredisent donc en apparence : le guide dit « souvent d'aspect » et « parfois des feuilles qui tombent ». Utah State : la tomate supporte en moyenne trois galeries par feuille avant de perdre du rendement. C'est un chiffre de tomate, sans valeur pour le piment. UC IPM : si au moins la moitié des larves sont parasitées, la culture tolère en général les dégâts, ce qui vaut pour des champs."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarder",
+      "icon": "search",
+      "title": {
+        "fr": "Où regarder ?"
+      },
+      "text": {
+        "fr": "Regarde d'abord les vieilles feuilles du bas, dessus et dessous. Cherche aussi les petits points blancs laissés par la mouche."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Regarde les feuilles du bas : la plupart des galeries y sont."
+          },
+          {
+            "fr": "Retourne-les : certaines galeries se voient mieux par-dessous."
+          },
+          {
+            "fr": "Cherche des petits points blancs sur le dessus des feuilles."
+          },
+          {
+            "fr": "Une larve morte dans sa galerie vient parfois d'une petite guêpe alliée."
+          },
+          {
+            "fr": "Regarde chaque plant neuf avant de l'installer : galeries ou points blancs ?"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : contrôler régulièrement les feuilles entre la floraison et le développement des fruits, car la plupart des galeries sont sur les vieilles feuilles du bas et certaines se voient mieux par-dessous. Chercher aussi des larves mortes, signe de parasitisme. Utah State : chercher les nouveaux points blancs, et regarder les plants neufs avant de planter. UConn : inspecter les plants qui arrivent, et chercher les points blancs de ponte. Utah State et UConn : des cartons jaunes collants servent à repérer les mouches adultes. Ils surveillent, ils ne luttent pas : voir « Pièges jaunes et bleus »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "scissors",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "Retire les feuilles très minées et protège les plants neufs. Laisse faire les petites guêpes alliées."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Coupe les feuilles très minées et jette-les dans un sac fermé, pas au compost."
+          },
+          {
+            "fr": "Mets un plant neuf en quarantaine : voir « Mettre un nouveau plant en quarantaine »."
+          },
+          {
+            "fr": "Un voile fin arrête les mouches, sauf si des mineuses sont déjà dans la terre."
+          },
+          {
+            "fr": "Évite les produits larges : ils tuent aussi les petites guêpes qui mangent les larves."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne traite pas pour quelques galeries : les dégâts sont souvent seulement d'aspect."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : couper et détruire les feuilles minées pour empêcher le développement des larves, regarder les plants neufs et détruire ceux qui sont atteints, et poser un voile fin avant les mouches, ce qui ne marche que sur un site où il n'y avait pas de pupes de mineuse. UC IPM : des guêpes parasites, surtout du genre Diglyphus, tiennent souvent les mineuses, et les flambées viennent souvent de produits qui les tuent. Utah State dit la même chose des produits à large spectre. « Pas au compost », « sac fermé » et « ne traite pas pour quelques galeries » sont des prudences de la page. UC IPM écrit qu'un traitement peut devenir nécessaire quand les populations sont élevées, dans des cultures. Aucune source lue ne teste ces gestes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les produits ?"
+      },
+      "text": {
+        "fr": "Une larve cachée dans la feuille est dure à atteindre. Un adulte décide d'un produit avec l'étiquette et la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette."
+          },
+          {
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : la cible est la larve, protégée dans la feuille, donc les produits qui entrent dans la feuille agissent mieux, la résistance aux insecticides est courante dans les régions de production intense, et pyréthrinoïdes, abamectines et spinosynes peuvent tuer les abeilles. UC IPM (piment, Californie) : le tableau cite l'abamectine, le spinosad, la cyromazine et l'azadirachtine, qui doit être mangée par les larves, avec la mention « très toxique pour les abeilles » pour plusieurs : ne pas pulvériser sur des cultures en fleurs. UConn : l'abus d'insecticides a donné de la résistance en serre, et des lâchers de guêpes parasites (Diglyphus isaea, Dacnusa sibirica) font partie de la lutte en serre. Aucun nom de produit n'est conseillé ici, aucune dose n'est reprise, et la loi de ton pays fait règle. Voir « Huile de neem » pour ses limites. L'heure est celle de la page « Traiter sans nuire aux pollinisateurs » (OSU : les abeilles domestiques sont en général inactives de une heure après le coucher du soleil jusqu'à deux heures avant le lever). Le soir tôt ne suffit pas : c'est la règle commune des pages du guide. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Un adulte traite », « hors de portée », « lave-toi les mains » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), First aid for poisonings",
+            "url": "https://www.poison.org/first-aid-for-poisonings",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Des feuilles qui tombent en nombre, ou un jeune plant très miné : demande vite un avis."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les mineuses sont souvent liées à une plante hôte, et leur espèce se donne mal à l'œil. Utah State cite trois espèces du genre Liriomyza dans ses légumes, dont certaines ont le piment pour hôte. Aucune source lue ne dit quelle espèce touche un piment en Europe. UC IPM et UConn : un plant très atteint perd des feuilles, surtout les jeunes plants. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Leafminer pests of greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/?p=13175",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

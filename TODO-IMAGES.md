@@ -2497,3 +2497,16 @@ Photo libre réutilisée : « Chenilles » (sphinx sur piment, Commons, domaine 
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un bourdon posé sur une fleur blanche de piment, pétales ouverts et étamines visibles, feuilles vertes floues en arrière-plan. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+
+## Pages Bêtes et lutte, lot 5 : tarsonèmes, punaises, mineuses, quel ravageur (2026-12-07)
+
+Photos libres posées : « Tarsonèmes » (plant décrit comme atteint, Commons, CC BY 3.0 US, Bugwood) et « Mineuses » (feuilles de piment décrites comme atteintes, Commons, CC BY 3.0, David Riley). Aucune photo libre trouvée pour un fruit de piment piqué par une punaise (Commons : seulement des scans de livres anciens) : picto en attendant. La page « Quel ravageur ? » n'a pas de photo.
+
+### guide/punaises/fruit-pique.webp
+- Statut : todo
+- Écran : punaises / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un fruit de piment vert en train de grossir sur le plant, avec une tache claire un peu enfoncée sur la peau, et une punaise verte en forme de bouclier posée à côté, sur une feuille. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

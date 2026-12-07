@@ -1,0 +1,394 @@
+{
+  "id": "tarsonemes",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Tarsonèmes (broad mites)"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras reconnaître les dégâts des tarsonèmes, des acariens invisibles à l'œil nu, et agir d'abord sans produit."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin). Sources B lues : UConn (guide de serre, 2024), Mississippi State (Bug's Eye View, piment), Virginia Tech (ENTO-587NP), UF/IFAS Saint-Lucie (blog sur le piment). Les quatre décrivent des serres, des plants de pépinière et des jardins américains : aucune ne décrit un piment en pot. Aucune source lue ne classe les causes par fréquence. À distinguer de « Feuilles tordues » (herbicide, froid, carences) et de « Virus (TMV, TSWV) ». Gestes sans produit d'abord, produits seulement dans les détails, sans dose, avec la sécurité dite. Photo Bugwood (CC BY 3.0 US), décrite comme poivron atteint, rangée sous Capsicum frutescens."
+  },
+  "related": [
+    "feuilles-tordues",
+    "virus-tmv-tswv",
+    "fruits-deformes",
+    "tetranyque",
+    "petites-betes-sous-les-feuilles",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "hygiene-du-materiel",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "produits-de-culture-et-securite",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil"
+  ],
+  "tags": [
+    "tarsonèmes",
+    "broad mites",
+    "acariens",
+    "feuilles déformées"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Les feuilles du haut se déforment"
+      },
+      "text": {
+        "fr": "Les jeunes feuilles se tordent, deviennent étroites, dures et sombres. Souvent, on ne voit aucune bête."
+      },
+      "image": "guide/tarsonemes/feuilles-tordues-et-etroites.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre un plant décrit comme atteint : le haut porte des feuilles tordues, étroites et sombres."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les feuilles deviennent tordues, dures et déformées, avec le dessous bronzé. Les jeunes bourgeons du bout peuvent mourir, et les bords des feuilles se creusent vers le bas. Mississippi State : des feuilles déformées en lanières sont un signe typique sur le piment, et les dégâts n'apparaissent parfois qu'après la mise en place, quand les fruits se forment. Virginia Tech : les nouveaux bouts sont tordus ou en lanières, plus sombres, avec parfois des plages brunes rugueuses, et les boutons de fleur sont réduits ou déformés. Ces trois textes décrivent surtout des serres, des plants de pépinière et des cultures : aucun ne décrit un piment en pot à la maison. La photo vient de Wikimedia Commons (Merle Shepard, Gerald Carner et P.A.C. Ooi, Bugwood.org, CC BY 3.0 US). Le fichier parle de feuilles de poivron très abîmées et il est rangé sous Capsicum frutescens : le guide écrit « décrit comme atteint ». L'identification vient de la description du fichier (grade C) et non d'un test."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bete-invisible",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une bête trop petite pour l'œil"
+      },
+      "text": {
+        "fr": "Un tarsonème est un acarien, un cousin des araignées. Il mesure environ 0,2 mm : il faut une loupe très forte."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Adulte : pâle, un peu transparent, avec une marque blanche sur le dos chez la femelle"
+          },
+          {
+            "fr": "Œuf : un petit dôme clair, couvert de points blancs"
+          },
+          {
+            "fr": "Il se cache dans les bourgeons, les jeunes feuilles pliées et sous les feuilles"
+          },
+          {
+            "fr": "Il peut avoir quitté un plant très abîmé : les dégâts restent quand il est parti"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech : une femelle mesure environ 0,2 mm, les mâles sont plus petits. Elle est pâle et un peu transparente, avec une marque blanche sur le dos. Les œufs ressemblent à un dôme clair semé de petits points opaques, et ils sont presque moitié aussi grands qu'une femelle. UF/IFAS : les mâles mesurent 0,11 mm et portent des nymphes de femelle vers les pousses neuves. UConn : les œufs, couverts de petites bosses blanches en rangées de losanges, se cherchent sous les feuilles ou les tiges. Avec une bonne lumière et de l'habitude, une loupe qui grossit 20 fois peut les montrer, mais UConn préfère un microscope. UConn et Virginia Tech : le tarsonème se cache dans les bourgeons, les jeunes feuilles non dépliées et les aisselles. Il quitte parfois un plant très abîmé pour un voisin, et les dégâts durent après son départ. Virginia Tech le distingue de l'acarien du cyclamen, aux œufs lisses, et de l'acarien rouillé, au corps conique. Mississippi State : bien plus petit qu'un tétranyque."
+        },
+        "sources": [
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Extension St. Lucie County, Pepper problem: broad mite",
+            "url": "https://blogs.ifas.ufl.edu/stlucieco/2025/07/08/pepper-problem-broad-mite/",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Herbicide, virus ou autre ?"
+      },
+      "text": {
+        "fr": "Des feuilles tordues viennent souvent d'autre chose : herbicide, froid, manque de minéraux ou virus. Regarde d'abord les causes plus simples."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles tordues sur toute la plante, après vent, soif ou chaleur : voir « Feuilles tordues »"
+          },
+          {
+            "fr": "Marbrures claires et foncées, anneaux, plant qui s'arrête : un virus est possible, voir « Virus (TMV, TSWV) »"
+          },
+          {
+            "fr": "Fruits à peau brune et rugueuse : voir aussi « Fruits déformés »"
+          },
+          {
+            "fr": "Points qui courent et fils fins sous les feuilles : un tétranyque, bien plus gros, voir la fiche « Tétranyque »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les dégâts de tarsonèmes peuvent ressembler à ceux d'un herbicide, de certaines carences (bore, calcium), du froid ou de troubles physiologiques. Ils apparaissent souvent d'un coup et par taches. Mississippi State : on pense d'abord à un herbicide, à une carence ou peut-être à un virus, et ce sont pourtant les tarsonèmes. Virginia Tech confond de même avec un herbicide de croissance, des carences ou des causes non vivantes. Ces textes ne donnent pas de moyen de trancher sans microscope. La page « Feuilles tordues » donne l'ordre de vérification des causes simples. Pour un virus, seul un laboratoire peut confirmer : voir « Virus (TMV, TSWV) ». Mississippi State décrit le tarsonème comme bien plus petit que le tétranyque. Le fruit à peau brune et rugueuse est un signe cité par Mississippi State (infestations fortes) et Virginia Tech (plages rugueuses ou liégeuses)."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifier",
+      "icon": "search",
+      "title": {
+        "fr": "Comment vérifier ?"
+      },
+      "text": {
+        "fr": "Les dégâts se voient mieux que la bête. Regarde le haut du plant avec la meilleure loupe possible."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Regarde les jeunes feuilles et les bourgeons du haut, dessus et dessous."
+          },
+          {
+            "fr": "Cherche des feuilles étroites, dures et sombres, aux bords creusés vers le bas."
+          },
+          {
+            "fr": "Prends une loupe qui grossit 20 fois : des œufs à points blancs se voient parfois."
+          },
+          {
+            "fr": "Regarde les plants voisins : la bête a pu quitter le plant le plus abîmé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : on détecte les tarsonèmes surtout par leurs dégâts, et les feuilles près des points de croissance ou récoltées par temps humide en portent plus souvent. Si les signes sont là, on regarde des échantillons au microscope. Virginia Tech : une loupe 20 fois ou un microscope, sous les feuilles neuves, les pousses qui s'étirent et les bourgeons. Comme la bête quitte les plants très abîmés, on cherche aussi sur les plants à côté. Aucune source lue ne dit si une loupe 20 fois suffit à un jardinier : UConn préfère un microscope."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "glove",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "Les tarsonèmes passent d'un plant à l'autre par l'air, les feuilles qui se touchent et les mains. Garde le plant atteint à part et touche-le en dernier."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Éloigne le plant atteint des autres et touche-le en dernier."
+          },
+          {
+            "fr": "Lave-toi les mains après l'avoir touché."
+          },
+          {
+            "fr": "Avec un adulte, jette un plant très abîmé avec son terreau, dans un sac fermé."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne garde pas un plant atteint près des autres, même pour l'hiver."
+          },
+          {
+            "fr": "Ne compte pas sur les feuilles abîmées : elles restent tordues, même quand la bête est partie."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : les tarsonèmes passent d'un plant à l'autre par l'air, le contact entre plants, les mains de ceux qui touchent un plant atteint puis un plant sain, et sur les aleurodes adultes. UConn conseille de retirer un plant atteint dès que possible et d'entrer en dernier dans la zone atteinte. Mississippi State : détruire les plants très atteints, sans répandre les acariens vers d'autres plantes sensibles. Virginia Tech : jeter les plants très atteints, ne pas laisser un plant atteint passer l'hiver sans traitement, et acheter des plants propres, sans dégâts. Les dégâts durent après le départ des acariens (UConn, Virginia Tech, UF/IFAS). « Éloigne », « lave-toi les mains » et « dans un sac fermé, avec son terreau » sont des prudences de la page : aucune source lue ne les écrit. Autres gestes lus et non repris : de l'eau à 43 à 49 °C pendant 15 minutes pour une plante en pot entière (UF/IFAS, Virginia Tech, qui note que toutes ne le supportent pas), et des acariens prédateurs (UConn : en prévention dans les serres, avant les dégâts. Virginia Tech : surtout en serre, pas au jardin). Aucune source lue ne teste ces gestes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Extension St. Lucie County, Pepper problem: broad mite",
+            "url": "https://blogs.ifas.ufl.edu/stlucieco/2025/07/08/pepper-problem-broad-mite/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les produits ?"
+      },
+      "text": {
+        "fr": "Tous les produits contre les acariens ne visent pas les tarsonèmes. Un adulte lit l'étiquette et suit la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette."
+          },
+          {
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Virginia Tech, UConn et Mississippi State : un produit étiqueté contre le tétranyque n'est pas forcément efficace contre le tarsonème, il faut lire l'étiquette. Mississippi State : aucun produit n'est vendu contre les acariens pour le potager. Les jardiniers peuvent retirer les plants atteints et traiter les plantes voisines sensibles avec un pyréthrinoïde, du savon insecticide ou de l'huile horticole, avec une bonne couverture et des traitements répétés, car aucun n'agit dans la plante. Virginia Tech : au jardin, des pyréthrinoïdes, et parmi les options bio la pyréthrine, l'huile horticole, le savon insecticide et l'huile de neem, sur toute la plante, dessous des feuilles compris, en répétant. UF/IFAS : huile horticole, savon insecticide, huile de neem ou soufre, en attendant les pousses neuves. Ces trois sources américaines parlent de produits autorisés aux États-Unis : aucun nom de produit ni aucune dose n'est repris, et la loi de ton pays fait règle. Aucune ne teste ces produits sur un piment en pot. Voir « Savon noir et savons insecticides » et « Huile de neem » pour les limites de ces deux familles. L'heure est celle de la page « Traiter sans nuire aux pollinisateurs » (OSU : les abeilles domestiques sont en général inactives de une heure après le coucher du soleil jusqu'à deux heures avant le lever). Le soir tôt ne suffit pas : c'est la règle commune des pages du guide. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Un adulte traite », « hors de portée », « lave-toi les mains » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Extension St. Lucie County, Pepper problem: broad mite",
+            "url": "https://blogs.ifas.ufl.edu/stlucieco/2025/07/08/pepper-problem-broad-mite/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), First aid for poisonings",
+            "url": "https://www.poison.org/first-aid-for-poisonings",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Les tarsonèmes arrivent souvent avec des plants de serre : dis d'où vient ton plant."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : on regarde des échantillons au microscope, et l'espèce tropicale ne survit en général pas dehors dans le nord-est des États-Unis, elle arrive sur du matériel multiplié. Mississippi State : les infestations sont plus fréquentes en serre, sur les plantes d'intérieur et sur les plants démarrés en serre. Virginia Tech : acheter des plants propres, sans dégâts. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

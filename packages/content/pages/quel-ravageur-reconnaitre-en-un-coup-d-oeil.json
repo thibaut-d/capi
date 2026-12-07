@@ -1,0 +1,472 @@
+{
+  "id": "quel-ravageur-reconnaitre-en-un-coup-d-oeil",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Quel ravageur ? Reconnaître en un coup d'œil"
+  },
+  "level": 1,
+  "summary": {
+    "fr": "Tu sauras trouver quelle bête abîme ton piment d'après l'endroit, la taille, la forme et la trace."
+  },
+  "brief": {
+    "fr": "Page porte d'entrée du plan § 2.24 : tri par ce qu'on voit (endroit, taille, forme, trace), chaque ligne renvoie à la fiche ou à la page de la bête, rien n'est répété. Les faits viennent des fiches et pages liées, qui portent leurs sources (UC IPM, UConn, NC State, Kentucky, Minnesota, Mississippi State, Virginia Tech, WSU, Utah State). Aucune source lue ne classe les bêtes du piment par fréquence : l'ordre des écrans suit l'endroit du dégât, jamais la fréquence. Aucun geste ni produit ici : tout est dans les pages liées. Pas de photo : picto."
+  },
+  "related": [
+    "petites-betes-sous-les-feuilles",
+    "trous-dans-les-feuilles",
+    "fruit-perce-ou-pique",
+    "feuilles-tordues",
+    "feuilles-collantes",
+    "fruits-deformes",
+    "est-ce-vraiment-un-ravageur",
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "pieges-jaunes-et-bleus",
+    "virus-tmv-tswv",
+    "pucerons",
+    "thrips",
+    "chenilles",
+    "tarsonemes",
+    "punaises",
+    "mineuses",
+    "puceron",
+    "aleurode",
+    "tetranyque",
+    "thrips-californien",
+    "cochenille-farineuse",
+    "limace",
+    "sciaride",
+    "drosophile",
+    "collembole",
+    "la-routine-que-regarder-chaque-jour-chaque-semaine"
+  ],
+  "tags": [
+    "ravageurs",
+    "reconnaître",
+    "identifier",
+    "bêtes"
+  ],
+  "screens": [
+    {
+      "id": "commencer",
+      "icon": "search",
+      "title": {
+        "fr": "Par où commencer ?"
+      },
+      "text": {
+        "fr": "Regarde l'endroit, la taille, la forme et la trace de la bête. Une loupe aide beaucoup."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Note l'endroit : haut du plant, dessous des feuilles, fruit, tige ou terreau."
+          },
+          {
+            "fr": "Note la taille : tu vois bien la bête, à peine, ou pas du tout."
+          },
+          {
+            "fr": "Note la forme : corps mou, bouclier, ver, mouche ou point qui bouge."
+          },
+          {
+            "fr": "Note la trace : trou, galerie, tache argentée, déformation ou jus collant."
+          },
+          {
+            "fr": "Choisis l'écran qui ressemble le plus, puis ouvre la fiche indiquée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page range les bêtes par ce qu'on voit, pas par fréquence : aucune source lue ne classe les bêtes du piment par fréquence. Elle ne répète pas les fiches : chaque ligne renvoie à la fiche ou à la page qui donne les sources, les gestes et les limites. Les sources sont américaines pour la plupart, sur des cultures et des jardins : une bête d'Europe peut porter un autre nom. Aucune source lue ne teste cette méthode de tri. Elle reprend l'ordre des questions des pages « Petites bêtes sous les feuilles », « Trous dans les feuilles » et « Fruit percé ou piqué ». NC State et Kentucky donnent la liste des insectes du piment, sans ordre de fréquence utilisable ici."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dessous",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Petites bêtes sous les feuilles"
+      },
+      "text": {
+        "fr": "Ces bêtes sont assez petites pour se cacher sous une feuille. Regarde de près, avec une loupe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Corps mou, en groupe, deux petits tuyaux à l'arrière : pucerons. Voir la fiche « Puceron »."
+          },
+          {
+            "fr": "Petits insectes blancs qui s'envolent quand on touche le plant : aleurodes. Voir la fiche « Aleurode »."
+          },
+          {
+            "fr": "Points minuscules qui courent, fils fins : tétranyques, de toutes petites araignées. Voir la fiche « Tétranyque »."
+          },
+          {
+            "fr": "Insectes très fins, taches argentées, points noirs : thrips. Voir la fiche « Thrips (dont le thrips californien) »."
+          },
+          {
+            "fr": "Boules blanches cotonneuses sur les tiges : cochenilles farineuses. Voir la fiche « Cochenille farineuse »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les caractères viennent des fiches liées. UC IPM : les pucerons ont deux petits tubes à l'arrière et vivent en groupe, les aleurodes adultes sont de minuscules insectes blancs qui s'envolent, les tétranyques sont des acariens qui tissent des fils, les thrips sont très fins avec des ailes frangées et laissent des taches argentées et des points noirs, les cochenilles farineuses sont couvertes d'une cire blanche cotonneuse. Pour une page par bête, voir « Pucerons », « Thrips » et « Petites bêtes sous les feuilles ». Les tarsonèmes, plus petits encore, sont à l'écran suivant. Aucune source lue ne classe ces bêtes par fréquence sur le piment."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Spider mites (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Thrips (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "haut",
+      "icon": "plant",
+      "title": {
+        "fr": "Le haut du plant se déforme"
+      },
+      "text": {
+        "fr": "Les jeunes feuilles se tordent ou se froncent, et on ne voit presque aucune bête. Les causes possibles sont nombreuses."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles étroites, dures, sombres, tordues vers le bas : tarsonèmes. Voir « Tarsonèmes »."
+          },
+          {
+            "fr": "Taches argentées, points noirs, pétales tachés : thrips. Voir « Thrips »."
+          },
+          {
+            "fr": "Marbrures, anneaux, plant qui s'arrête : un virus est possible. Voir « Virus (TMV, TSWV) »."
+          },
+          {
+            "fr": "Feuilles tordues sans aucune bête : chaleur, soif ou herbicide. Voir « Feuilles tordues »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UConn, Mississippi State et Virginia Tech : les tarsonèmes tordent et durcissent les jeunes feuilles, et on ne les voit pas sans microscope. UC IPM : les thrips laissent des taches argentées ou brunes et des points noirs, et le thrips californien transmet le virus de la maladie bronzée de la tomate (TSWV). Seul un laboratoire confirme un virus : voir « Virus (TMV, TSWV) ». Les feuilles qui se tordent sans bête viennent aussi de la chaleur, du manque d'eau ou d'un herbicide : voir « Feuilles tordues »."
+        },
+        "sources": [
+          {
+            "label": "UConn IPM, Managing broad mites on greenhouse crops",
+            "url": "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Thrips (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trous",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des trous ou des galeries"
+      },
+      "text": {
+        "fr": "Une bête a mangé ou creusé la feuille. Le dessin de la trace dit souvent qui."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Trous irréguliers aux bords lisses, bave brillante, dégâts la nuit : limaces. Voir la fiche « Limace et escargot »."
+          },
+          {
+            "fr": "Feuilles mangées en grand, crottes foncées : chenilles. Voir « Chenilles »."
+          },
+          {
+            "fr": "Trait clair et tortueux dans la feuille, sans trou : mineuses. Voir « Mineuses »."
+          },
+          {
+            "fr": "Petits trous ronds comme des plombs, minuscule coléoptère qui saute : altises. Voir « Trous dans les feuilles »."
+          },
+          {
+            "fr": "Plant coupé net au pied, bête grise enroulée dans la terre : ver gris. Voir « Fruit percé ou piqué »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les caractères viennent des pages et fiches liées. UC IPM, OSU et Maryland : les limaces laissent une traînée de bave et des trous irréguliers. NC State et Minnesota : les chenilles mangent les feuilles et laissent des crottes foncées. UC IPM et Utah State : les mineuses creusent des galeries claires entre les deux faces de la feuille. Minnesota : les altises font de petits trous ronds et sautent, et les vers gris coupent les plants au pied et s'enroulent en C. Le sphinx, grosse chenille verte à pointe à l'arrière, est décrit dans « Chenilles ». Aucune source lue ne classe ces causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Snails and slugs (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Tomato hornworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Leafminer",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/leafminer/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Leafminers of vegetable crops",
+            "url": "https://extension.usu.edu/pests/research/leafminers-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Flea beetles",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/flea-beetles",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruits",
+      "icon": "fruit",
+      "title": {
+        "fr": "Des fruits abîmés"
+      },
+      "text": {
+        "fr": "Un fruit peut être percé, piqué, de travers ou pourri près de la queue."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petit trou près du chapeau, chenille ou crottes dedans : chenilles. Voir « Chenilles »."
+          },
+          {
+            "fr": "Tache claire et enfoncée, fruit de travers, sans trou : punaises. Voir « Punaises »."
+          },
+          {
+            "fr": "Trou irrégulier, bave séchée, rien le jour : limaces. Voir « Fruit percé ou piqué »."
+          },
+          {
+            "fr": "Fruit qui pourrit près de la queue, larve dedans : voir « Fruit percé ou piqué »."
+          },
+          {
+            "fr": "Fruit brun et rugueux, feuilles du haut tordues : tarsonèmes. Voir « Tarsonèmes »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State et Kentucky : la pyrale du maïs entre dans le fruit sous le chapeau, et les crottes se voient. NC State, WSU et Maryland : les punaises laissent des taches claires et un fruit déformé. Mississippi State et Virginia Tech : les tarsonèmes peuvent laisser des fruits à peau brune et rugueuse. UC IPM : le charançon du piment, cité en Californie, a des larves dans le fruit, voir « Fruit percé ou piqué » pour ses limites. Pour un fruit de travers sans bête, voir aussi « Fruits déformés »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University, Hortsense : Pepper, Eggplant: Brown marmorated stink bug",
+            "url": "https://hortsense.cahnrs.wsu.edu/?p=4127",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Brown marmorated stink bug in peppers",
+            "url": "https://extension.umd.edu/resource/brown-marmorated-stink-bug-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Mississippi State University Extension, Broad mites (Bug's Eye View)",
+            "url": "https://extension.msstate.edu/newsletters/bugs-eye-view/2016/broad-mites-vol-2-no-16",
+            "grade": "B"
+          },
+          {
+            "label": "Virginia Cooperative Extension (Virginia Tech), Broad mite (ENTO-587NP)",
+            "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ento-587/ento-587.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terreau",
+      "icon": "drop",
+      "title": {
+        "fr": "Du collant, du noir, des moucherons"
+      },
+      "text": {
+        "fr": "Un jus collant, une poussière noire ou des moucherons peuvent venir de bêtes très différentes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles collantes, parfois des fourmis : pucerons, aleurodes ou cochenilles. Voir « Feuilles collantes »."
+          },
+          {
+            "fr": "Poussière noire sur le collant : un champignon qui vit sur ce jus. Voir « Feuilles collantes »."
+          },
+          {
+            "fr": "Petits moucherons sombres près du terreau mouillé : sciarides. Voir la fiche « Sciaride »."
+          },
+          {
+            "fr": "Petites mouches brun clair autour d'un fruit mûr : drosophiles. Voir la fiche « Drosophile »."
+          },
+          {
+            "fr": "Minuscules bêtes qui sautent quand on arrose : collemboles. Voir la fiche « Collembole »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les pucerons, les aleurodes et les cochenilles farineuses laissent un miellat, un jus sucré et collant, sur lequel pousse parfois un champignon noir, et les fourmis s'y installent. UC IPM : la larve du sciaride vit dans le terreau humide et l'adulte est un moucheron sombre. Maryland : la drosophile tourne autour des fruits mûrs. UC IPM : le collembole saute quand on arrose. Les collemboles mangent surtout des débris morts : la fiche les classe sans danger. Aucune source lue ne classe ces bêtes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Aphids (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Mealybugs (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/mealybugs/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Fungus gnats",
+            "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Fruit flies",
+            "url": "https://extension.umd.edu/resource/fruit-flies",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Springtails (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/springtails/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "doute",
+      "icon": "shield",
+      "title": {
+        "fr": "Un doute ? Demande un avis"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Ne traite rien avant d'avoir trouvé la bête : un produit mal choisi tue aussi les alliés."
+          },
+          {
+            "fr": "Une bête vue n'est pas toujours la coupable : voir « Est-ce vraiment un ravageur ? »."
+          },
+          {
+            "fr": "Regarde chaque plant neuf : voir « Mettre un nouveau plant en quarantaine »."
+          },
+          {
+            "fr": "Pour surveiller le plant : voir « Chaque jour, chaque semaine »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (tétranyques) : les insecticides à large spectre tuent les ennemis naturels et font monter le nombre d'acariens. Kentucky : ils détruisent les ennemis naturels des chenilles. Les produits sont à choisir sur l'étiquette selon la loi du pays, avec un adulte : voir « Produits de culture et sécurité ». Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Spider mites (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Entomology, Common insects attacking peppers (ENTFACT-301)",
+            "url": "https://entomology.mgcafe.uky.edu/ef301",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
