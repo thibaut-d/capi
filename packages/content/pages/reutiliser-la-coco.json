@@ -1,0 +1,251 @@
+{
+  "id": "reutiliser-la-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Réutiliser la coco"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand une coco peut resservir, quels risques surveiller et quoi vérifier avant."
+  },
+  "brief": {
+    "fr": "Page « Réutiliser la coco » du chapitre Terreau et coco, niveau 2, cohérente avec « Réutiliser le terreau » (plant sain oui, plant malade non). Woznicki 2024 (fraisier en tunnel, trois cycles, rendement proche de la coco neuve), Boix-Ruiz 2018 (tomate, champignon des racines dans des sacs usagés et un peu dans des sacs neufs), McGehee 2021 (cannabis), DeGenring 2023 (pourriture plus haute en coco qu'en mousse), Jeong 2026 (coco usagée broyée avec perlite, aubergine). Les gestes de tri viennent de « Réutiliser le terreau », rien n'est testé sur une coco de piment. Coco For Cannabis (tamis, retamponnage) : non cité. Hyder 2009 et Mejia Guerra 2018 : non relus, non cités."
+  },
+  "body": [],
+  "related": [
+    "reutiliser-le-terreau",
+    "preparer-la-coco",
+    "rincer-la-coco",
+    "coco-et-perlite",
+    "coco-trop-humide",
+    "hygiene-du-materiel",
+    "racines-brunes",
+    "accumulation-de-sels",
+    "cultiver-en-coco",
+    "fibre-de-coco",
+    "mesurer-l-ec"
+  ],
+  "tags": [
+    "coco",
+    "réutilisation",
+    "maladie",
+    "hygiène"
+  ],
+  "screens": [
+    {
+      "id": "oui-si-saine",
+      "icon": "recycle",
+      "title": {
+        "fr": "Oui, si le plant était sain"
+      },
+      "text": {
+        "fr": "En tunnel sur fraisier, une coco utilisée trois saisons de suite a gardé une récolte proche de celle de la coco neuve. Ce n'est ni un piment ni un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Woznicki et al. 2024 (A, fraisier, tunnel en Norvège) : substrats neufs, utilisés une ou deux années avant, soit jusqu'à trois cycles. La coco réutilisée a donné un rendement comparable à la coco neuve, alors que la tourbe et la fibre de bois, meilleures la première année, ont un peu baissé. Aucune accumulation excessive de sels n'a été notée avec leur conduite d'engrais, et les substrats ont servi sans traitement. Les auteurs ajoutent que si une maladie des racines est présente, la réutilisation devient risquée, et qu'une désinfection à la vapeur est à envisager quand le risque est sérieux. Rien n'est testé sur un piment ni sur un pot de balcon."
+        },
+        "sources": [
+          {
+            "label": "Woznicki et al. 2024, Reuse of coir, peat, and wood fiber in strawberry production, Front. Plant Sci. 14:1307240",
+            "url": "https://doi.org/10.3389/fpls.2023.1307240",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plant-malade",
+      "icon": "shield",
+      "title": {
+        "fr": "Après une maladie, coco neuve"
+      },
+      "text": {
+        "fr": "Sur tomate, des sacs de coco déjà utilisés portaient beaucoup d'un champignon des racines, et des sacs neufs du même lot un peu aussi. Si le plant était malade, prends de la coco neuve."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Lave le pot et les outils : voir « Hygiène du matériel »"
+          },
+          {
+            "fr": "Mets des gants et lave-toi les mains après"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse pas la coco d'un plant malade dans un autre pot ni au pied d'une plante"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Boix-Ruiz et al. 2018 (A, résumé lu, tomate en serre à Almería) : la deuxième année, des symptômes de pourriture du collet et des racines sont apparus avec des sacs de coco déjà cultivés, pas avec des sacs neufs. Le champignon Fusarium oxysporum f. sp. radicis-lycopersici était fréquent dans les sacs cultivés. Des sacs non utilisés du même lot en portaient aussi, en quantité bien plus faible : le sac neuf n'est donc pas toujours indemne. McGehee et Raudales 2021 (A, cannabis en exploitation commerciale au Connecticut) : des Pythium et un Fusarium recueillis dans la coco de plants malades étaient tous pathogènes sur des plants de chanvre. « Prends de la coco neuve » est une prudence alignée sur « Réutiliser le terreau », rien n'est testé sur un piment."
+        },
+        "sources": [
+          {
+            "label": "Boix-Ruiz et al. 2018, Coconut fiber grow bags as a source of primary inoculum of Fusarium oxysporum f. sp. radicis-lycopersici in greenhouse tomato crops in Almeria (Spain), Acta Hortic. 1207:275-280 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.2018.1207.38",
+            "grade": "A"
+          },
+          {
+            "label": "McGehee et Raudales 2021, Pathogenicity and Mefenoxam Sensitivity of Pythium, Globisporangium, and Fusarium Isolates From Coconut Coir and Rockwool in Marijuana (Cannabis sativa L.) Production, Front. Agron. 3:706138",
+            "url": "https://doi.org/10.3389/fagro.2021.706138",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-bouclier",
+      "icon": "eye",
+      "title": {
+        "fr": "La coco ne protège pas d'elle-même"
+      },
+      "text": {
+        "fr": "En pépinière, des plants élevés en coco ont eu plus de pourriture des racines qu'en mousse. Ce n'étaient ni des piments ni des pots de culture."
+      },
+      "details": {
+        "text": {
+          "fr": "DeGenring et Poleatewich 2023 (A, résumé lu) : en pépinière, concombre et calibrachoa propagés en coco ont eu plus de pourriture à Pythium que dans une mousse à usage horticole (52 % de moins sur le concombre en mousse, 45 à 67 % de moins sur le calibrachoa). La tourbe a fait moins de maladie que la coco pour le calibrachoa seulement (25 à 40 % de moins). Cela ne dit pas qu'une coco usagée est plus dangereuse qu'une neuve, mais qu'on ne doit pas compter sur elle pour repousser les maladies. Voir aussi « Coco trop humide »."
+        },
+        "sources": [
+          {
+            "label": "DeGenring et Poleatewich 2023, The Effect of Propagation Substrate on Pythium Root Rot Severity and the Efficacy of Biopesticides, Plant Health Progress 24(3):306-311 (résumé)",
+            "url": "https://doi.org/10.1094/php-01-23-0010-sc",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trier-et-rincer",
+      "icon": "glove",
+      "title": {
+        "fr": "Trie, rince, mesure"
+      },
+      "text": {
+        "fr": "Dans un essai, plus un mélange contenait de coco déjà utilisée, plus il retenait de potassium et de sodium. Par prudence, trie-la comme un terreau, puis rince-la comme une coco neuve."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Vide la coco dans une bassine et enlève les racines et les gros morceaux"
+          },
+          {
+            "fr": "Cherche des larves ou des insectes"
+          },
+          {
+            "fr": "Rince-la à l'eau claire comme une coco neuve : voir « Préparer la coco »"
+          },
+          {
+            "fr": "Fais mesurer l'EC de l'eau qui sort, et rince tant qu'elle baisse"
+          },
+          {
+            "fr": "Mets des gants et un masque anti-poussière, et lave-toi les mains ensuite"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Jeong et al. 2026 (A, aubergine en culture sans terre, coco déjà utilisée une saison de tomate) : dans les mélanges de coco usagée broyée et de perlite, plus la part de coco usagée augmente, plus la CEC (la capacité à retenir des éléments sur les fibres) et les cations échangeables (potassium, sodium, magnésium) sont élevés. Cette comparaison est interne aux mélanges : elle ne dit pas ce qu'une coco neuve retient. Le tri et le masque reprennent « Réutiliser le terreau ». Le rinçage avec mesure de l'EC reprend « Préparer la coco » : par prudence, aucune source lue ne le teste sur une coco déjà utilisée. Woznicki (A) a réutilisé la coco sans traitement avec une conduite d'engrais adaptée et sans accumulation de sels : les deux lectures ne s'accordent pas, la page garde le rinçage par prudence. « Rince tant qu'elle baisse » reprend la règle de « Préparer la coco »."
+        },
+        "sources": [
+          {
+            "label": "Jeong et al. 2026, Eggplant Growth and Physicochemical Characteristics of Coir Substrates Used for Hydroponic Cultivation, Hortic. Sci. Technol. 44(2):266-278",
+            "url": "https://doi.org/10.7235/hort.20250058",
+            "grade": "A"
+          },
+          {
+            "label": "Woznicki et al. 2024, Reuse of coir, peat, and wood fiber in strawberry production, Front. Plant Sci. 14:1307240",
+            "url": "https://doi.org/10.3389/fpls.2023.1307240",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "avec-perlite",
+      "icon": "cube",
+      "title": {
+        "fr": "Mêle-la à de la perlite ?"
+      },
+      "text": {
+        "fr": "En culture sans terre d'aubergine, de la coco usagée broyée, mêlée à 30 ou 50 % de perlite, a donné le plus de fruits. Pour un piment en pot, on ne sait pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Par prudence, mouille la perlite avant de la mêler, et mets un masque et des lunettes : voir « Coco et perlite »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne verse pas de la perlite sèche d'un geste large"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Jeong et al. 2026 (A, coco utilisée une saison de tomate, broyée, mélangée par volume à de la perlite : 70:30, 50:50, 30:70, 10:90, comparée à une dalle de coco du commerce et à de la perlite seule) : le rendement en fruits était le plus haut pour 70:30 et 50:50, et le poids par plant, le diamètre et la part vendable le plus haut pour 50:50. Les cas avec coco avaient les plants les plus petits (hauteur, SPAD, poids de tige), sans tendance nette entre les mélanges. Hydroponie sur aubergine, non un pot de piment. Les mesures de sécurité de la perlite sont celles de « Coco et perlite »."
+        },
+        "sources": [
+          {
+            "label": "Jeong et al. 2026, Eggplant Growth and Physicochemical Characteristics of Coir Substrates Used for Hydroponic Cultivation, Hortic. Sci. Technol. 44(2):266-278",
+            "url": "https://doi.org/10.7235/hort.20250058",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-neuve",
+      "icon": "check",
+      "title": {
+        "fr": "Quand prendre de la coco neuve"
+      },
+      "text": {
+        "fr": "Au moindre doute sur la santé du plant ou sur l'état de la coco, prends-en de la neuve."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Le plant avait une maladie ou des racines pourries"
+          },
+          {
+            "fr": "Tu trouves des larves ou beaucoup d'insectes au tri"
+          },
+          {
+            "fr": "L'EC de l'eau de rinçage ne baisse pas"
+          },
+          {
+            "fr": "Tu n'es pas sûr de ce que le plant a eu"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Liste alignée sur « Réutiliser le terreau » (« Quand prendre du neuf ») et sur « Préparer la coco » (rincer tant que l'EC baisse). Les deux premières lignes s'appuient sur Boix-Ruiz et Woznicki (A) pour la maladie. Les deux autres sont des prudences de la page : aucune source lue n'a fixé de critère pour une coco de piment."
+        },
+        "sources": [
+          {
+            "label": "Boix-Ruiz et al. 2018, Coconut fiber grow bags as a source of primary inoculum of Fusarium oxysporum f. sp. radicis-lycopersici in greenhouse tomato crops in Almeria (Spain), Acta Hortic. 1207:275-280 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.2018.1207.38",
+            "grade": "A"
+          },
+          {
+            "label": "Woznicki et al. 2024, Reuse of coir, peat, and wood fiber in strawberry production, Front. Plant Sci. 14:1307240",
+            "url": "https://doi.org/10.3389/fpls.2023.1307240",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

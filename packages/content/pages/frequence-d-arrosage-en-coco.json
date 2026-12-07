@@ -1,0 +1,220 @@
+{
+  "id": "frequence-d-arrosage-en-coco",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Fréquence d'arrosage en coco"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que les essais disent du rythme d'arrosage en coco, sans les appliquer à un pot."
+  },
+  "brief": {
+    "fr": "Page « Fréquence d'arrosage en coco » du chapitre Terreau et coco, niveau 2, à lire après « Arroser en coco » (qui porte déjà le principe, le poids du pot et l'écoulement). Ici : aucun nombre d'arrosages par jour pour un pot. Les essais de serre arrosent plusieurs fois par jour au goutte-à-goutte (Quesada, Pimentel-Pujols, Betancourt-Flores), déclenchent l'arrosage sur un seuil d'eau perdue plutôt que sur l'horloge (Betancourt-Flores sur poivron, Liu sur tomate), et espacer trop coûte des fruits (Choi, tomate). Concombre : régler sur le climat a gardé la récolte avec un tiers d'eau en moins (Li). Ta 2012 et Shin et Son 2015 : résumés illisibles, non cités. Sites de cannabis et forums : non cités."
+  },
+  "body": [],
+  "related": [
+    "arroser-en-coco",
+    "cultiver-en-coco",
+    "coco-trop-humide",
+    "combien-arroser",
+    "quand-arroser",
+    "le-test-du-poids-du-pot",
+    "le-test-du-doigt",
+    "coco-et-perlite",
+    "mesurer-le-runoff",
+    "fibre-de-coco"
+  ],
+  "tags": [
+    "coco",
+    "arrosage",
+    "fréquence"
+  ],
+  "screens": [
+    {
+      "id": "pas-de-nombre",
+      "icon": "timer",
+      "title": {
+        "fr": "Pas de nombre fixe par jour"
+      },
+      "text": {
+        "fr": "Les essais sur poivron arrosent la coco plusieurs fois par jour, avec un goutte-à-goutte. Aucun ne donne un nombre d'arrosages pour un pot arrosé à la main."
+      },
+      "details": {
+        "text": {
+          "fr": "Quesada Roldán 2015 (A, poivron doux en serre au Costa Rica) : un goutteur sur des dalles de coco, une fois par heure de 7 h à 16 h. Pimentel-Pujols et al. 2026 (A, poivron en serre) : trois à quatre arrosages par jour. Betancourt-Flores et Soto-Bravo 2026 (A, texte intégral lu, poivron doux sur dalles de 18,2 L) : en moyenne 3,7 à 5 arrosages par jour selon le traitement. Ce sont des goutteurs commandés par une machine. Aucun de ces essais ne dit combien arroser un pot de balcon à la main. « Arroser en coco » donne déjà le geste : toucher la coco ou soupeser le pot."
+        },
+        "sources": [
+          {
+            "label": "Quesada Roldán 2015, Producción de chile dulce en invernadero bajo diferentes niveles de agotamiento en la humedad del sustrato, Agron. Costarricense 39(1):25-36",
+            "url": "https://doi.org/10.15517/rac.v39i1.19542",
+            "grade": "A"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Growth, Fruit Quality, and Yield of Bell Pepper (Capsicum annuum) in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          },
+          {
+            "label": "Betancourt-Flores et Soto-Bravo 2026, Efecto del agotamiento hídrico sobre las propiedades físico-hidráulicas, fisicoquímicas y agronómicas en chile y tomate hidropónicos, Agron. Mesoam. 37 (texte intégral)",
+            "url": "https://doi.org/10.15517/9vvdjh52",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-seuil",
+      "icon": "scales",
+      "title": {
+        "fr": "Un seuil plutôt qu'une horloge"
+      },
+      "text": {
+        "fr": "Dans un essai de serre sur poivron en coco, on arrosait quand la coco avait perdu une part de son eau. Arroser tôt ou un peu plus tard a donné des récoltes proches."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Arroser tôt, en petites doses : la récolte la plus haute de l'essai"
+          },
+          {
+            "fr": "Un peu plus tard, en doses plus grandes : une récolte proche"
+          },
+          {
+            "fr": "Encore plus tard : moins de fruits"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Betancourt-Flores et Soto-Bravo 2026 (A, texte intégral lu) : trois niveaux d'assèchement de la teneur en eau, 11 %, 22 % et 32 %, mesurés d'après la courbe de rétention du substrat, avec un drainage visé de 15 %. Chez le poivron doux, le rendement commercial est de 4,94, 4,58 et 4,10 kg par plant. Le niveau 22 % ne se distingue pas du niveau 11 %, et le niveau 32 % est plus bas que les deux. Le nombre d'arrosages par jour baisse de 5,0 à 4,2 puis 3,7 quand le seuil monte, et le volume par arrosage monte d'environ 1,5 à 3,1 puis 4,3 L par dalle. Pour la tomate, Liu et al. 2024 (A, serre, coco) arrosent quand le substrat tombe à 60, 70 ou 80 % de sa capacité en eau : le seuil de 70 % a donné une récolte de 3,65 % sous le seuil de 80 % et une meilleure efficacité de l'eau. Ces seuils sont mesurés par pesée ou par capteur et ne se transposent pas tels quels à un pot. La page ne donne aucun pourcentage à viser pour un pot."
+        },
+        "sources": [
+          {
+            "label": "Betancourt-Flores et Soto-Bravo 2026, Efecto del agotamiento hídrico sobre las propiedades físico-hidráulicas, fisicoquímicas y agronómicas en chile y tomate hidropónicos, Agron. Mesoam. 37 (texte intégral)",
+            "url": "https://doi.org/10.15517/9vvdjh52",
+            "grade": "A"
+          },
+          {
+            "label": "Liu et al. 2024, Effects of Nutrient Solution Application Rates on Yield, Quality, and Water–Fertilizer Use Efficiency on Greenhouse Tomatoes Using Grown-in Coir, Plants 13(6):893",
+            "url": "https://doi.org/10.3390/plants13060893",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trop-espace",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Trop espacer coûte des fruits"
+      },
+      "text": {
+        "fr": "Sur tomate en coco, une coco gardée très peu humide, sans rien laisser sortir, a donné environ un quart de fruits noirs au bout. Ce n'est ni un piment ni un pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Choi, Choi et Lee 2013 (A, résumé lu, tomate en coco, hydroponie sous serre) : quand la teneur en eau du substrat était tenue à 40 ou 50 % par un capteur, aucune eau ne sortait, et 24 et 26 % des fruits avaient la pourriture apicale (le fruit noir au bout). À 60 % ou avec une horloge, il n'y en avait pas. Les plants étaient aussi plus petits à 102 jours. Les auteurs jugent ce niveau trop bas pour la saison chaude de leur essai. À notre lecture, l'essai ne sépare pas le manque d'eau d'un manque de calcium disponible. Quesada (A) trouve la même pourriture apicale comme première cause de rejet avec moins d'eau : voir « Arroser en coco »."
+        },
+        "sources": [
+          {
+            "label": "Choi, Choi et Lee 2013, Non-drainage irrigation scheduling in coir substrate hydroponic system for tomato cultivation by a frequency domain reflectometry sensor, Eur. J. Hortic. Sci. 2013:132-143 (résumé)",
+            "url": "https://doi.org/10.1079/ejhs.2013/3930441",
+            "grade": "A"
+          },
+          {
+            "label": "Quesada Roldán 2015, Producción de chile dulce en invernadero bajo diferentes niveles de agotamiento en la humedad del sustrato, Agron. Costarricense 39(1):25-36",
+            "url": "https://doi.org/10.15517/rac.v39i1.19542",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regler-sur-le-temps",
+      "icon": "sun",
+      "title": {
+        "fr": "Le temps qu'il fait compte"
+      },
+      "text": {
+        "fr": "Sur concombre en coco, régler l'arrosage sur le temps qu'il fait a gardé la même récolte avec un tiers d'eau en moins. Pour un piment en pot, on ne sait pas."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Par prudence, arrose plus souvent quand il fait chaud et clair, et moins quand le temps est gris"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne garde pas le même rythme toute la saison sans regarder la coco"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Li et al. 2024 (A, concombre en coco, serre solaire) : trois façons de commander l'arrosage, par capteur d'humidité, par rayonnement cumulé avec capteur, ou par un calcul d'évapotranspiration d'après la météo. La méthode par la météo a réduit l'eau apportée de 34,04 % par rapport au capteur seul, sans différence significative de rendement, et a augmenté la productivité de l'eau de 44,33 %. Le taux de drainage restait de 17 à 36 % selon les périodes. « Arrose plus souvent quand il fait chaud et clair » est une prudence de la page, déduite de ce principe : aucune source lue ne la teste sur un pot de piment. Randhe 2026 (A) arrose aussi d'après la perte de poids du sac, voir « Arroser en coco »."
+        },
+        "sources": [
+          {
+            "label": "Li et al. 2024, Effects of irrigation scheduling on the yield and irrigation water productivity of cucumber in coconut coir culture, Sci. Rep. 14",
+            "url": "https://doi.org/10.1038/s41598-024-52972-x",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Que faire pour ton pot ?"
+      },
+      "text": {
+        "fr": "Aucun essai ne donne un rythme pour un piment en pot de coco. Regarde le pot, pas le calendrier."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Touche la coco ou soupèse le pot avant d'arroser : voir « Le test du poids du pot »"
+          },
+          {
+            "fr": "Arrose jusqu'aux premières gouttes au fond du pot"
+          },
+          {
+            "fr": "Fais préparer l'engrais par un adulte, avec des gants. Si ça touche les yeux ou la peau, rince à l'eau courante"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne copie pas le nombre d'arrosages par jour d'une serre"
+          },
+          {
+            "fr": "Ne laisse pas la coco sécher à fond, puis ne la noie pas d'un coup"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page ne donne aucun nombre d'arrosages ni aucun volume pour un pot, parce qu'aucune source lue de grade A à C n'en donne pour un piment arrosé à la main. Les essais de serre vont d'un arrosage par heure à quelques arrosages par jour, sur des dalles de coco, avec drainage visé de 10 à 20 %. Les sites de culture et les forums donnent des fréquences, mais ce sont des avis sur d'autres plantes et d'autres pots : ils ne fondent aucun geste ici. La règle des premières gouttes est une prudence de bon sens, comme dans « Combien arroser ? ». Pour la sécurité des engrais : voir « Lire une étiquette d'engrais » et « Fertiliser en coco »."
+        },
+        "sources": [
+          {
+            "label": "Betancourt-Flores et Soto-Bravo 2026, Efecto del agotamiento hídrico sobre las propiedades físico-hidráulicas, fisicoquímicas y agronómicas en chile y tomate hidropónicos, Agron. Mesoam. 37 (texte intégral)",
+            "url": "https://doi.org/10.15517/9vvdjh52",
+            "grade": "A"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

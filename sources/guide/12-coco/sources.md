@@ -448,3 +448,30 @@ Fabricants et sites de cannabis (D, E) : écarts montrés seulement, jamais une 
 - Papadimitriou et al. 2024 (*Scientia Horticulturae* 323:112425) : ScienceDirect répond 403 puis un défi anti-robot ; non citée.
 - de Boodt et Verdonck 1972 : le résumé ISHS ne donne pas les valeurs d'air et d'eau ; non citée. Shin et Son 2015 : Springer répond « Client Challenge » ; non citée.
 - Montesano et al. 2015 (*Front. Plant Sci.* 6:1150) : lu via Europe PMC, non retenu (tomate en sub-irrigation, substrat sans rapport avec la coco).
+
+## Pages du second lot coco : Fréquence d'arrosage, Mesurer le runoff, Rincer la coco, Réutiliser la coco (2026-12-07)
+
+Copies de lecture dans `tmp/coc2/` (texte brut) et `tmp/coc/`, `tmp/ph/`, `tmp/tc/` (copies des lots précédents). Mode de lecture noté pour chaque source.
+
+Lues et citées :
+- Betancourt-Flores et Soto-Bravo 2026 (Agron. Mesoam. 37), texte intégral du PDF du dossier `frequence-d-arrosage-en-coco/` (pdftotext, `tmp/coc2/betancourt-full.txt`) : poivron doux sur dalles de coco de 18,2 L, trois niveaux d'assèchement (11, 22, 32 %), rendement 4,94 / 4,58 / 4,10 kg par plant, 5,0 / 4,2 / 3,7 arrosages par jour. A.
+- Liu et al. 2024 (Plants 13(6):893), texte intégral via Europe PMC (`plants2024-plain.txt`) : tomate en coco, arrosage à 60, 70, 80 % de la capacité en eau. A, hors piment.
+- Choi, Choi et Lee 2013 (Eur. J. Hortic. Sci.), résumé via CrossRef (`choi2013-abstract.txt`) : tomate en coco, 40 et 50 % d'humidité sans écoulement, 24 et 26 % de pourriture apicale. A, hors piment.
+- Li et al. 2024 (Sci. Rep. 14), texte intégral via Europe PMC (`cucumber2024-plain.txt`) : concombre en coco, trois méthodes de pilotage, moins 34 % d'eau, drainage mesuré 17 à 36 %. A, hors piment.
+- Wamser et al. 2017 (PLoS ONE 12(7)), texte intégral (`wamser2017.txt`) : drainage de 10 à 20 %, limite d'EC de 1,5 dS/m sur extrait 1:1,5, sondes et seringues pour prélever la solution du substrat. A.
+- Yeo et al. 2023 (Horticulturae 9(4):412), texte intégral (`yeo2023.txt`) : drainage réglé entre 10 et 40 % selon stade et saison. A.
+- NC State Extension, Soil-less Substrates for Greenhouse Strawberry Production (`ncsu-straw.txt`), page lue, passage sur le drainage relu : drainage et eau d'apport recueillis, EC, pH et volume mesurés chaque semaine. B.
+- Cornell (Mattson), Testing container media (`cornell-media.txt`) et UMass, How to use pH and EC pens (`umass-pens.txt`) : méthode PourThru, causes d'une EC haute, valeurs non comparables d'une méthode à l'autre. B.
+- Woznicki et al. 2024 (Front. Plant Sci. 14:1307240), texte intégral (`woznicki.txt`) : coco réutilisée trois saisons sur fraisier, sans pré-traitement, sans accumulation excessive de sels. A, hors piment.
+- Boix-Ruiz et al. 2018 (Acta Hortic. 1207), résumé de la page ISHS (`boix.txt`) : Forl dans des sacs de coco cultivés et, en moindre quantité, dans des sacs neufs du même lot. A, résumé seul.
+- McGehee et Raudales 2021 (Front. Agron. 3:706138), texte intégral (`mcgehee.txt`) : agents pathogènes isolés de coco et de laine de roche de cannabis en exploitation commerciale. A, hors piment.
+- Jeong et al. 2026 (Hortic. Sci. Technol. 44(2)), page de l'éditeur avec résumé (`jeong2026.txt`) : coco usagée broyée et perlite, aubergine. A. La page de l'éditeur porte « 30 April 2026 » : année 2026.
+- DeGenring et Poleatewich 2023 (Plant Health Progress 24(3)), résumé (`degenring2023-abstract.txt`). A.
+- Plagron, The truth about flushing before harvest (`plagron.txt`) et Rx Green, Cannabis Flushing Trial (`rxgreen.txt`) : lus en entier, grade D (fabricant d'engrais et fournisseur de coco), cités seulement dans le détail de « Rincer la coco », jamais comme fondement d'un geste.
+
+Tentés sans succès ou non retenus :
+- Ta, Shin, Noh et Son 2012 (Hortic. Environ. Biotechnol. 53(2)) : Springer redirige vers une page d'autorisation, aucun résumé dans CrossRef, OpenAlex ni Semantic Scholar. Non cité. Les chiffres que le `sources.md` de la page « Fréquence d'arrosage en coco » lui attribuaient (fréquence d'arrosage, drainage de 20 à 30 %) ne sont pas repris.
+- Shin et Son 2015 (Hortic. Environ. Biotechnol. 56(2)) : aucun résumé accessible. Non cité.
+- Mejia Guerra et al. 2018 (Food Sci. Nutr. 6(8)) : Europe PMC répond 500 sur le texte intégral. Non cité.
+- Hyder, Sims et Wegulo 2009 (HortTechnology 19(1)) : ASHS bloque l'agent. Non cité.
+- Coco For Cannabis (How to Manage Run-off EC, Watering Coco, How to Reuse/Recycle Coco Coir), Grow Weed Easy, forums (RollItUp, Chilifoorumi) : grade D ou E sur le cannabis, non repris pour un geste ou un chiffre visible. Le tableau d'écart EC entrée-sortie, le tamis fin et le retamponnage de Coco For Cannabis ne sont pas dans les pages.

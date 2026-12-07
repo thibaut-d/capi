@@ -1,0 +1,278 @@
+{
+  "id": "mesurer-le-runoff",
+  "domain": "12-coco",
+  "title": {
+    "fr": "Mesurer le runoff : l'eau qui sort du pot"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras récolter l'eau qui sort du pot et ce qu'on peut en lire, ou pas."
+  },
+  "brief": {
+    "fr": "Page « Mesurer le runoff » du chapitre Terreau et coco, niveau 2. Récolter l'eau de drainage et mesurer son EC et son pH, la comparer à l'eau versée (protocole de suivi d'un essai NCSU, B, essai Yeo, A, Cornell et UMass, B). Fourchettes de drainage de serre : Wamser 10 à 20 %, Yeo 10 à 40 %, Li 17 à 36 %. Aucun écart d'EC à viser pour un piment en pot. La limite d'EC de Wamser (1,5 dS/m) porte sur un extrait du substrat et non sur l'eau de drainage. Renvois : mesurer-l-ec, mesurer-le-ph, accumulation-de-sels, arroser-en-coco, rincer-la-coco. Sécurité visible. Coco For Cannabis (tableau d'écart EC) : non cité."
+  },
+  "body": [],
+  "related": [
+    "mesurer-l-ec",
+    "mesurer-le-ph",
+    "comprendre-l-ec",
+    "accumulation-de-sels",
+    "exces-d-engrais",
+    "arroser-en-coco",
+    "rincer-la-coco",
+    "fertiliser-en-coco",
+    "drainage-et-eau-stagnante",
+    "lire-une-etiquette-d-engrais",
+    "drainage",
+    "ec-metre-choisir",
+    "ph-metre-choisir"
+  ],
+  "tags": [
+    "coco",
+    "runoff",
+    "EC",
+    "pH",
+    "drainage"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "droplet",
+      "title": {
+        "fr": "L'eau qui sort du pot"
+      },
+      "text": {
+        "fr": "Le runoff est l'eau qui sort par le fond du pot après l'arrosage. Elle emporte une part des sels du pot, et on peut la mesurer."
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et al. 2017 (A, poivron en coco, serre) : faire drainer renouvelle la solution du substrat et évite sa salinisation en entraînant les éléments non absorbés. NC State (B, fraises hors sol en serre) : l'eau de drainage de chaque unité est recueillie, puis son volume, son EC et son pH sont mesurés chaque semaine, comme ceux de l'eau d'apport. « Runoff » est le mot anglais de cette eau de drainage. L'EC mesure les sels dissous : voir « Comprendre l'EC » et « Mesurer l'EC »."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "NC State Extension, Soil-less Substrates for Greenhouse Strawberry Production in the Southeastern US",
+            "url": "https://content.ces.ncsu.edu/soil-less-substrates-for-greenhouse-strawberry-production-in-the-southeastern-us",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien",
+      "icon": "drop",
+      "title": {
+        "fr": "Combien en laisser sortir ?"
+      },
+      "text": {
+        "fr": "Les essais de serre donnent des fourchettes différentes, de 10 à 40 % de l'eau versée. Aucun ne vise un pot arrosé à la main."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poivron en coco : 10 à 20 % de l'eau versée"
+          },
+          {
+            "fr": "Poivron en coco, selon l'âge et la saison : de 10 à 40 %"
+          },
+          {
+            "fr": "Concombre en coco : 17 à 36 % mesurés"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wamser et al. 2017 (A) : un drainage de 10 à 20 % du volume apporté a donné plus de fruits qu'une conduite sans drainage, et la limite d'EC de l'extrait du substrat (1,5 dS/m) n'était dépassée sans drainage qu'après 181 jours. Yeo et al. 2023 (A, paprika en coco, circuit fermé, saison froide) : le drainage était réglé entre 10 et 40 % selon le stade et la saison. Li et al. 2024 (A, concombre en coco) : drainage mesuré de 17 à 36 % selon les périodes. Un pourcentage de drainage se calcule sur ce que l'installation arrose : un pot de balcon n'a ni goutteur ni mesure du volume. Pour le geste, voir « Arroser en coco » : arroser jusqu'aux premières gouttes."
+        },
+        "sources": [
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Yeo et al. 2023, Development of Nutrient Solution Compositions for Paprika Cultivation in a Closed Coir Substrate Hydroponic System in Republic of Korea’s Winter Cropping Season, Horticulturae 9(4):412",
+            "url": "https://doi.org/10.3390/horticulturae9040412",
+            "grade": "A"
+          },
+          {
+            "label": "Li et al. 2024, Effects of irrigation scheduling on the yield and irrigation water productivity of cucumber in coconut coir culture, Sci. Rep. 14",
+            "url": "https://doi.org/10.1038/s41598-024-52972-x",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "recolter",
+      "icon": "flask",
+      "title": {
+        "fr": "Récolte l'eau qui sort"
+      },
+      "text": {
+        "fr": "Pose le pot sur un récipient propre et arrose comme d'habitude. Mesure l'EC et le pH de l'eau recueillie, et de l'eau que tu as versée."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Pose le pot sur un bac ou une soucoupe propre, avec des trous au fond"
+          },
+          {
+            "fr": "Arrose comme d'habitude, jusqu'à ce que l'eau sorte"
+          },
+          {
+            "fr": "Recueille l'eau qui est sortie, dans un récipient propre"
+          },
+          {
+            "fr": "Mesure son EC et son pH tout de suite, puis ceux de l'eau versée"
+          },
+          {
+            "fr": "Note les chiffres et la façon de mesurer"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Ces étapes décrivent le suivi de NC State (B) : le drainage et l'eau d'apport sont recueillis puis mesurés pour l'EC, le pH et le volume. Wamser (A) rappelle que, sans écoulement, on peut prélever la solution du substrat avec une sonde à succion ou une seringue. Cornell (B) décrit une autre méthode, « PourThru », où l'on verse de l'eau distillée sur le dessus pour recueillir 50 mL : voir « Mesurer le pH ». Aucune de ces sources ne décrit un pot de piment arrosé à la main : les étapes sont une adaptation de la page. Pour régler et lire l'EC-mètre et le pH-mètre : voir « Mesurer l'EC » et « Mesurer le pH »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension, Soil-less Substrates for Greenhouse Strawberry Production in the Southeastern US",
+            "url": "https://content.ces.ncsu.edu/soil-less-substrates-for-greenhouse-strawberry-production-in-the-southeastern-us",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comparer",
+      "icon": "search",
+      "title": {
+        "fr": "Compare l'entrée et la sortie"
+      },
+      "text": {
+        "fr": "Si l'eau qui sort a une EC plus haute que celle de l'eau versée, des sels peuvent s'accumuler dans le pot. Prends toujours la mesure de la même façon."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plus haute en sortie : des sels s'accumulent peut-être, voir « Accumulation de sels »"
+          },
+          {
+            "fr": "Aucune source lue ne donne un écart à viser pour un piment en pot"
+          },
+          {
+            "fr": "Compare des mesures prises de la même façon, à plusieurs jours d'écart"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell (B) : des sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le substrat est salé au départ, ou quand le drainage est insuffisant. Wamser (A) : sans drainage, l'EC de la solution du substrat monte même avec les plus faibles concentrations d'engrais, et on peut la limiter avec moins d'engrais ou avec du drainage. Lire une EC de sortie plus haute que l'EC d'entrée comme un signe d'accumulation est une déduction de la page, qui ne fixe aucun seuil. Les bords de feuille bruns et la plante molle ont d'autres causes possibles : voir « Excès d'engrais »."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-methode",
+      "icon": "ruler",
+      "title": {
+        "fr": "Un chiffre dépend de la méthode"
+      },
+      "text": {
+        "fr": "Un chiffre pris sur l'eau de sortie ne se compare pas à un chiffre pris sur un extrait de substrat. Garde la même méthode d'une fois à l'autre."
+      },
+      "details": {
+        "text": {
+          "fr": "UMass (B) : les valeurs obtenues par l'extrait saturé, la dilution 1:2 et le liquide recueilli en bas (PourThru) ne sont pas équivalentes et ne se comparent pas, il faut utiliser les repères propres à la méthode. Wamser (A) : sa limite d'EC de 1,5 dS/m porte sur un extrait du substrat dilué à 1:1,5, pas sur l'eau de drainage. Les chiffres de serre ne sont donc pas des cibles pour l'EC de l'eau qui sort d'un pot. Aucune source lue ne donne d'EC ou de pH de sortie à viser pour un piment en pot de coco."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Wamser et al. 2017, Influence of drainage and nutrient-solution nitrogen and potassium concentrations on the agronomic behavior of bell-pepper plants cultivated in a substrate, PLoS ONE 12(7)",
+            "url": "https://doi.org/10.1371/journal.pone.0180529",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Un adulte pour les produits"
+      },
+      "text": {
+        "fr": "Doser et mélanger un engrais est un travail d'adulte. Les règles complètes sont dans « Lire une étiquette d'engrais »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais préparer la solution d'engrais et régler les liquides de mesure par un adulte, avec des gants"
+          },
+          {
+            "fr": "Si un produit touche les yeux ou la peau, rince à l'eau courante et préviens un adulte"
+          },
+          {
+            "fr": "Si quelqu'un en avale, un adulte appelle un centre antipoison"
+          },
+          {
+            "fr": "Range les produits hors de portée des enfants et des animaux"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne goûte jamais l'eau recueillie ni les liquides de mesure"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Mêmes règles que « Fertiliser en coco » et « Mesurer le pH ». Le rinçage des yeux et de la peau à l'eau courante et l'appel d'un centre antipoison en cas d'ingestion sont ceux de « Lire une étiquette d'engrais » : leur application à un engrais de coco est une prudence de la page. Ne pas goûter l'eau recueillie est aussi une prudence de la page, aucune source lue ne le dit."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
