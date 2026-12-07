@@ -42,12 +42,18 @@
         "fr": "Un virus, c'est quoi ?"
       },
       "text": {
-        "fr": "Un virus est un microbe minuscule qui abîme la plante de l'intérieur, et aucun soin ne le guérit. La photo montre un poivron décrit comme atteint par le TSWV."
+        "fr": "Un virus est un microbe minuscule qui abîme la plante de l'intérieur, et aucun soin ne le guérit. Deux virus du piment : le TMV, virus de la mosaïque du tabac, et le TSWV, virus de la maladie bronzée de la tomate."
       },
       "image": "guide/plant-doctor/fruits-deformes/virus-sur-poivron.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre les feuilles d'un poivron doux, décrit comme atteint d'un virus. Ce n'est pas un fruit."
+        }
+      },
       "details": {
         "text": {
-          "fr": "Utah State : une fois la plante infectée, il n'y a pas de remède. UC IPM : aucune lutte chimique n'est efficace contre les tobamovirus. La photo (Carlos Gonzalez, CC BY-SA 3.0, Wikimedia Commons) montre un poivron doux, un plant de « Pimiento L », décrit comme atteint par le virus de la maladie bronzée de la tomate (TSWV) : ce sont des feuilles marbrées, pas un fruit, et seul un laboratoire confirme un virus. TMV veut dire virus de la mosaïque du tabac, TSWV virus de la maladie bronzée de la tomate (« tomato spotted wilt »). D'autres virus touchent aussi le piment : cette page n'en traite que deux."
+          "fr": "Utah State : une fois la plante infectée, il n'y a pas de remède. UC IPM : aucune lutte chimique n'est efficace contre les tobamovirus. La photo (Carlos Gonzalez, CC BY-SA 3.0, Wikimedia Commons) montre un poivron doux, un plant de « Pimiento L », décrit comme atteint par le virus de la maladie bronzée de la tomate (TSWV) . Ses feuilles marbrées ressemblent plus aux descriptions du TMV qu'à celles du TSWV (anneaux, bronzage, nécroses) : seul un test tranche. Ce sont des feuilles, pas un fruit. TMV veut dire virus de la mosaïque du tabac, TSWV virus de la maladie bronzée de la tomate (« tomato spotted wilt »). D'autres virus touchent aussi le piment : cette page n'en traite que deux."
         },
         "sources": [
           {
@@ -144,7 +150,7 @@
             "fr": "TMV : un vieux tuteur ou un vieux pot, ou des graines infectées"
           },
           {
-            "fr": "TMV : du tabac infecté, de cigarette ou à chiquer, sur les mains"
+            "fr": "TMV : du tabac infecté (cigarette, tabac à chiquer) sur les mains d'un adulte"
           },
           {
             "fr": "TSWV : les thrips seulement, pas les mains ni les graines"
@@ -186,11 +192,30 @@
         "fr": "Si tu penses en avoir un"
       },
       "text": {
-        "fr": "Ne retire pas le plant tout de suite : montre des photos à une pépinière ou à un adulte qui s'y connaît. Un test peut confirmer le virus."
+        "fr": "Ne retire pas le plant tout de suite. Un adulte peut le faire tester dans un laboratoire de diagnostic des plantes, ou demander à un service de conseil agricole."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Garde le plant à part des autres"
+          },
+          {
+            "fr": "Touche-le en dernier, puis lave-toi les mains au savon"
+          },
+          {
+            "fr": "Ne garde pas ses graines"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne le jette pas tant que ce n'est pas sûr"
+          }
+        ]
       },
       "details": {
         "text": {
-          "fr": "Utah State : un test à base d'anticorps est nécessaire pour identifier le TMV et son cousin ToMV, et les symptômes de fruit du TMV peuvent se confondre avec ceux du TSWV : il faut un laboratoire de diagnostic. UC IPM, TSWV : des tests existent (ELISA, PCR, bandelettes rapides qui répondent en 5 à 10 minutes). Texas A&M (tomate) : un échantillon de feuille peut être envoyé à un laboratoire. Ne pas retirer tout de suite est une prudence de la page : retirer un plant est irréversible, et les premiers signes d'un virus peuvent venir d'autre chose. Voir « Reconnaître une maladie »."
+          "fr": "Utah State : un test à base d'anticorps est nécessaire pour identifier le TMV et son cousin ToMV, et les symptômes de fruit du TMV peuvent se confondre avec ceux du TSWV : il faut un laboratoire de diagnostic. UC IPM, TSWV : des tests existent (ELISA, PCR, bandelettes rapides qui répondent en 5 à 10 minutes). Texas A&M (tomate) : un échantillon de feuille peut être envoyé à un laboratoire. Ne pas retirer tout de suite est une prudence de la page : retirer un plant est irréversible, et les premiers signes d'un virus peuvent venir d'autre chose. Garder le plant à part est aussi une prudence de la page. Utah State (TMV) : ne pas conserver la graine d'un plant infecté. Aucune source lue ne dit à un particulier où envoyer un échantillon : UC IPM et Utah parlent de laboratoires locaux, la page dit donc « laboratoire ou service de conseil agricole » selon le pays. Voir « Reconnaître une maladie »."
         },
         "sources": [
           {
@@ -218,19 +243,19 @@
         "fr": "Si c'est confirmé, retire-le"
       },
       "text": {
-        "fr": "Si le virus est confirmé, retire le plant, car il peut contaminer les autres. Mets-le dans un sac fermé, pas au compost."
+        "fr": "Si un test confirme le virus, un adulte peut retirer le plant : il ne guérit pas et peut contaminer les autres. Mets-le dans un sac fermé, pas au compost."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Porte des gants et ferme le plant dans un sac"
+            "fr": "Porte des gants, ferme le plant dans un sac, puis à la poubelle"
           },
           {
             "fr": "Lave-toi les mains au savon ensuite"
           },
           {
-            "fr": "Nettoie outils et pot avec un adulte : voir « Hygiène du matériel »"
+            "fr": "Nettoie outils et pot avec un adulte, sans être sûr de tuer le virus : voir « Hygiène du matériel »"
           }
         ],
         "dont": [
@@ -238,13 +263,13 @@
             "fr": "Ne touche pas les autres plants avant de t'être lavé les mains"
           },
           {
-            "fr": "Ne remets pas le même terreau dans un pot sans le laver"
+            "fr": "Ne réutilise pas ce terreau"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UC IPM, TSWV : arracher les plants atteints au stade semis, détruire les vieilles cultures et les repousses après la récolte. Texas A&M (tomate) : arracher et jeter les plants malades. Utah State : un plant infecté ne guérit pas et, si des thrips s'y reproduisent, il devient une source pour ses voisins. Les gants, les mains lavées et le sac fermé hors compost sont des prudences de la page, parce que le TMV reste des années dans les débris et que des plants semés dans un pot où un plant infecté a poussé peuvent l'attraper. Utah State cite, pour les outils, un trempage d'une minute dans une solution de lait en poudre à 20 % (constat venu de Floride). Wisconsin et UF/IFAS, déjà citées dans « Hygiène du matériel », disent que la Javel et l'alcool marchent moins bien sur les virus que sur les champignons et les bactéries."
+          "fr": "UC IPM, TSWV : arracher les plants atteints au stade semis, détruire les vieilles cultures et les repousses après la récolte. Texas A&M (tomate) : arracher et jeter les plants malades. Utah State : un plant infecté ne guérit pas et, si des thrips s'y reproduisent, il devient une source pour ses voisins. Les gants, les mains lavées et le sac fermé hors compost sont des prudences de la page, parce que le TMV reste des années dans les débris et que des plants semés dans un pot où un plant infecté a poussé peuvent l'attraper. Utah State (TMV) : retirer tout de suite les plants infectés, ne pas les composter à cause de la longévité du virus, et prendre terreau, pots et ficelle neufs à chaque fois. UC IPM n'écrit que « envisager » d'arracher les plants atteints au stade semis : pour un plant adulte en pot, aucune source lue ne tranche, la décision est celle d'un adulte. Utah State cite, pour les outils, un trempage d'une minute dans une solution de lait en poudre à 20 % (constat venu de Floride, préparé par un adulte, la source ne donne pas l'unité, poids ou volume). Désaccord sur la Javel, d'après « Hygiène du matériel » : OSU écrit qu'elle tue les virus en quelques secondes, alors que Wisconsin et UF/IFAS disent que la Javel et l'alcool agissent moins bien sur les virus que sur les champignons et les bactéries."
         },
         "sources": [
           {
@@ -277,7 +302,7 @@
         "fr": "Pour éviter les virus"
       },
       "text": {
-        "fr": "La prévention est le seul moyen, car un plant malade ne guérit pas. Les mains et les thrips sont les deux chemins à fermer."
+        "fr": "Prévenir est le moyen le plus efficace, car un plant malade ne guérit pas. Deux chemins à fermer : les mains et les thrips."
       },
       "block": {
         "kind": "keyPoints",
@@ -286,16 +311,16 @@
             "fr": "Achète des plants sans taches ni marbrures"
           },
           {
-            "fr": "Lave-toi les mains avant de toucher les plants, surtout après du tabac"
+            "fr": "Lave-toi les mains avant de toucher les plants. Un adulte qui fume ou mâche du tabac le fait aussi"
+          },
+          {
+            "fr": "Ne garde pas les graines d'un plant malade"
           },
           {
             "fr": "Touche peu les plants et ne les blesse pas"
           },
           {
             "fr": "Surveille les thrips : voir « Thrips »"
-          },
-          {
-            "fr": "Arrache les mauvaises herbes autour des plants"
           }
         ]
       },
@@ -334,13 +359,18 @@
         "fr": "Les codes de résistance"
       },
       "text": {
-        "fr": "Sur un sachet, TMV ou TSWV veut dire que la variété résiste à ce virus, sans être sûre de l'éviter. Chaque marque explique ses codes dans une légende."
+        "fr": "Sur un sachet, un code TMV ou TSWV annonce une résistance à ce virus, parfois seulement partielle. Cela ne veut pas dire que le plant ne l'attrapera jamais."
       },
       "details": {
         "text": {
-          "fr": "UC IPM : des gènes de résistance aux tobamovirus (L1 à L4) existent et sont présents dans des variétés du commerce. Utah State : chez la tomate, la résistance a cédé pour certaines variétés, et une variété peut résister à un virus et pas à son cousin. Cornell : sa liste de piments, tirée de catalogues de semences, associe des variétés à TMV, à « Tobamovirus » (Tm) ou à TSWV : ce sont des déclarations de vendeurs, parfois sans la maladie précisée. Une légende de vendeur (Stokes, grade D) donne Tm pour tobamovirus, avec TMV et TSWV. UC IPM, TSWV : pas de variété de piment résistante au TSWV adaptée à la Californie, ce qui ne dit rien des autres pays. Aucune de ces sources ne dit si une variété résistante est à l'abri de tous les virus, ni quelles variétés conviennent à un pot."
+          "fr": "UF/IFAS (chapitre piment, liste de variétés pour la Floride) : sa clé donne TMV = virus de la mosaïque du tabac, Tm = tobamovirus, TSWV = virus de la maladie bronzée de la tomate, et les niveaux R (résistant), IR (résistance intermédiaire) et HR (résistance haute), avec des races numérotées : plusieurs variétés n'ont qu'une résistance intermédiaire au TSWV. UC IPM : des gènes de résistance aux tobamovirus (L1 à L4) existent et sont présents dans des variétés du commerce. Utah State : chez la tomate, la résistance a cédé pour certaines variétés, et une variété peut résister à un virus et pas à son cousin. Cornell : sa liste de piments, tirée de catalogues de semences, associe des variétés à TMV, à « Tobamovirus » (Tm) ou à TSWV : ce sont des déclarations de vendeurs, parfois sans la maladie précisée. Cornell (C) et Stokes (D) donnent aussi le sens des codes, jamais seuls pour une règle. Utah State nomme trois variétés de piment résistantes au TMV, non reprises ici. UC IPM, TSWV : pas de variété de piment résistante au TSWV adaptée à la Californie, ce qui ne dit rien des autres pays. Aucune de ces sources ne dit si une variété résistante est à l'abri de tous les virus, ni quelles variétés conviennent à un pot."
         },
         "sources": [
+          {
+            "label": "UF/IFAS, HS732/CV130, Chapter 13 Pepper production (clé des codes de maladie)",
+            "url": "https://edis.ifas.ufl.edu/publication/CV130",
+            "grade": "B"
+          },
           {
             "label": "UC IPM, Peppers : tobamovirus diseases",
             "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",

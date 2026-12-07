@@ -214,3 +214,6 @@ Pages : « Reconnaître une maladie », « Fonte des semis », « Oïdium », «
 - Photos : [oïdium sur piment](https://commons.wikimedia.org/wiki/File:5573619-PPT-powdery_mildew_(Leveillula_taurica).jpg) (Dr Parthasarathy Seethapathy, Bugwood.org, CC BY 3.0, catégorie « Diseases and disorders of Capsicum », licence lue par l'API Commons et le wikitexte) ; [poivron avec TSWV](https://commons.wikimedia.org/wiki/File:Pepper_infected_with_tomato_spotted_wilt_virus.jpg) (Carlos Gonzalez, CC BY-SA 3.0, déjà au manifeste).
 
 Tentés sans succès : Michigan State University Extension (signes et symptômes, page bloquée Incapsula), OMAFRA (oïdium du piment, 403), Université du Minnesota (prévenir la fonte, 403), Clemson HGIC (fonte des semis, 404). Recherche de Commons : aucune photo libre de fonte des semis sur piment.
+
+Ajout après relecture (2026-12-07) :
+- [Chapter 13, Pepper production (HS732/CV130)](https://edis.ifas.ufl.edu/publication/CV130) — UF/IFAS, anglais · Grade B · Lue (page téléchargée avec cookies, copie `tmp/ml/ufifas-cv130.txt`). Pages : Virus. Pris : clé des codes (TMV, Tm, TSWV, niveaux R, IR, HR, races), des variétés de piment avec résistance intermédiaire au TSWV. Liste de variétés pour la Floride.
