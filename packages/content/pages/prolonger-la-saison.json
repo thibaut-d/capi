@@ -74,7 +74,7 @@
         "fr": "Quel abri choisir ?"
       },
       "text": {
-        "fr": "Plus un abri est fermé, plus il garde la chaleur, et plus il faut l'aérer. Voici les abris courants, du plus léger au plus chaud."
+        "fr": "Plus un abri est fermé, plus il garde la chaleur, et plus il faut l'aérer. Voici les abris courants."
       },
       "block": {
         "kind": "infoRow",
@@ -86,16 +86,19 @@
             "fr": "Tunnel bas : des arceaux couverts de plastique ou de voile."
           },
           {
-            "fr": "Cloche ou châssis : verre ou plastique rigide, pour quelques plants."
+            "fr": "Cloche : un couvercle en verre ou en plastique rigide posé sur un plant."
           },
           {
-            "fr": "Serre : on y entre, elle chauffe plus et demande de l'aération."
+            "fr": "Châssis : une caisse basse avec un couvercle transparent."
+          },
+          {
+            "fr": "Serre : on y entre, et elle demande de l'aération."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Cette phrase est une synthèse de la page : Université du Maryland et Michigan State disent qu'un voile ou un tunnel bas chauffe beaucoup au soleil et se ventile, RHS dit qu'une serre ou un tunnel plastique, grand, tamponne mieux les variations qu'un châssis ou une mini-serre. Le voile est décrit par le Maryland (trois épaisseurs, 1 à 4 °C de protection), le châssis par l'Université du Vermont (5 à 10 °F de plus que dehors, environ 3 à 6 °C), la cloche par la RHS. Les détails sont dans « Tunnel bas et voile » et « Cultiver sous serre »."
+          "fr": "Cette phrase est une synthèse de la page, sans classement du plus léger au plus chaud, car les chiffres lus ne le permettent pas (châssis 3 à 6 °C, voile en été 3 à 8 °C, tunnel bas sous plastique 11 à 17 °C) : Université du Maryland et Michigan State disent qu'un voile ou un tunnel bas chauffe beaucoup au soleil et se ventile, RHS dit seulement qu'un grand volume d'air, serre ou tunnel plastique, amortit mieux les écarts de température qu'un châssis ou une mini-serre, pas qu'il chauffe plus. Le voile est décrit par le Maryland (trois épaisseurs, 1 à 4 °C de protection), le châssis par l'Université du Vermont (5 à 10 °F de plus que dehors, environ 3 à 6 °C), la cloche par la RHS. Les détails sont dans « Tunnel bas et voile » et « Cultiver sous serre »."
         },
         "sources": [
           {
@@ -133,11 +136,11 @@
         "fr": "Au début : lis la nuit"
       },
       "text": {
-        "fr": "Un abri réchauffe un peu les nuits. Garde les repères : 10 °C pour sortir, 12 °C pour être tranquille, lus à côté des plants."
+        "fr": "Un abri réchauffe un peu les nuits, mais peu et pas toutes. Pour décider le soir, garde les repères : 10 °C pour sortir, 12 °C pour être tranquille."
       },
       "details": {
         "text": {
-          "fr": "RHS (cloches) : mettre l'abri une semaine avant de planter, pour que l'air et le sol aient le temps de chauffer. Maryland : poser le voile tout de suite après la plantation. Les repères du guide restent ceux de « Température minimale » et de « Quand sortir les plants » : la page les lit sous l'abri avec un thermomètre mini-maxi, par prudence, car un voile réchauffe peu, de 1 à 4 °C dans les sources lues, et pas toutes les nuits. Aucune source lue ne dit si un abri permet de sortir un piment plus tôt."
+          "fr": "RHS (cloches) : mettre l'abri une semaine avant de planter, pour que l'air et le sol aient le temps de chauffer. Maryland : poser le voile tout de suite après la plantation. Les repères du guide restent ceux de « Température minimale » et de « Quand sortir les plants » : un thermomètre mini-maxi sous l'abri dit ce qui s'est passé, pas ce qui va se passer, et un voile réchauffe peu, de 1 à 4 °C dans les sources lues, donc sans gain compté, c'est le choix le plus sûr. Aucune source lue ne dit si un abri permet de sortir un piment plus tôt. Sous 13 à 16 °C la nuit, des fleurs peuvent tomber (UC IPM 14 °C) : voir « Température minimale », écran « Vers 16 °C, les fleurs peinent »."
         },
         "sources": [
           {
@@ -153,6 +156,11 @@
           {
             "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
             "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
             "grade": "B"
           }
         ]
@@ -170,7 +178,7 @@
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Une cloche en verre est lourde et casse : demande à un adulte, et fixe-la contre le vent."
+          "fr": "Une cloche en verre est lourde et casse : un adulte la pose et la fixe contre le vent."
         }
       },
       "details": {
@@ -225,7 +233,7 @@
         "fr": "Rentre le pot"
       },
       "text": {
-        "fr": "En fin de saison, un pot rentré à l'abri aide les fruits restants à se développer. Rentre-le avant le gel : voir « Premières gelées »."
+        "fr": "Si la nuit annoncée passe sous 10 °C, rentre le pot : les derniers fruits peuvent y finir de se développer. Pour seulement garder le plant en vie, un endroit frais sans gel suffit à certains."
       },
       "block": {
         "kind": "callout",
@@ -235,7 +243,7 @@
       },
       "details": {
         "text": {
-          "fr": "RHS (piment) : vers la fin de la saison, rentrer les plants si possible pour aider les fruits restants à se développer. Oregon State (jardiniers locaux, page citée dans « Premières gelées ») : un piment en pot rentré au garage sous lampe reste en veille, vivant, entre 4 et 13 °C, sans mûrir de fruits. Les deux ne disent pas la même chose, l'un parle de finir les fruits, l'autre de garder la plante en vie : voir « Hiverner un piment ». Un pot rempli de terre est lourd : « demande de l'aide à un adulte » est le conseil de « Premières gelées »."
+          "fr": "RHS (piment) : vers la fin de la saison, rentrer les plants si possible pour aider les fruits restants à se développer. Oregon State (jardiniers locaux, page citée dans « Premières gelées ») : un piment en pot rentré au garage sous lampe reste en veille, vivant, entre 4 et 13 °C, sans mûrir de fruits. Les deux ne disent pas la même chose, l'un parle de finir les fruits, l'autre de garder la plante en vie : voir « Hiverner un piment ». Un pot rempli de terre est lourd : « demande de l'aide à un adulte » est le conseil de « Premières gelées ». 10 °C vient de « Température minimale ». Avant un gel annoncé, voir « Premières gelées »."
         },
         "sources": [
           {
@@ -253,11 +261,11 @@
         "fr": "Cueille vert ou laisse mûrir ?"
       },
       "text": {
-        "fr": "Un fruit laissé mûrir tôt peut ralentir les nouvelles fleurs. Avant un gel fort, cueille tout, même vert : voir « Que faire des fruits verts en fin de saison »."
+        "fr": "Un fruit laissé mûrir tôt dans la saison peut ralentir les nouvelles fleurs. Avant un gel, cueille tout, même vert : voir « Que faire des fruits verts en fin de saison »."
       },
       "details": {
         "text": {
-          "fr": "RHS (piment) : pour avoir plus de fruits, on cueille les piments encore verts, à manger tels quels ou à mûrir plus tard en cuisine. Les fruits laissés mûrir tôt sur la plante réduisent la production de nouvelles fleurs, donc la récolte totale. Les derniers fruits de la saison peuvent mûrir sur la plante. C'est une seule source, anglaise, et elle ne chiffre pas la baisse. Avant un gel, cueillir est le conseil de « Premières gelées ». Un fruit vert ne rougit pas toujours : voir « Fruits qui ne mûrissent pas »."
+          "fr": "RHS (piment) : pour avoir plus de fruits, on cueille les piments encore verts, à manger tels quels ou à mûrir plus tard en cuisine. Les fruits laissés mûrir tôt sur la plante réduisent la production de nouvelles fleurs, donc la récolte totale. Les derniers fruits de la saison peuvent mûrir sur la plante. C'est une seule source, anglaise, et elle ne chiffre pas la baisse. Avant un gel, cueillir est le conseil de « Premières gelées ». Un fruit vert ne rougit pas toujours : voir « Fruits qui ne mûrissent pas ». Les derniers fruits de la saison peuvent mûrir sur la plante, c'est pourquoi le conseil de cueillir vert vaut surtout pour les fruits du début."
         },
         "sources": [
           {

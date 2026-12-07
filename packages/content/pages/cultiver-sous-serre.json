@@ -26,7 +26,9 @@
     "polliniser-a-la-main",
     "vibrer-les-fleurs",
     "securite-electrique-et-eau",
-    "thermo-hygrometre"
+    "thermo-hygrometre",
+    "temperature-ideale-du-piment",
+    "premieres-gelees"
   ],
   "tags": [
     "serre",
@@ -76,12 +78,12 @@
         "value": "30",
         "unit": "°C",
         "label": {
-          "fr": "au-dessus, un piment peut fructifier moins"
+          "fr": "au-dessus, un piment peut faire moins de fruits"
         }
       },
       "details": {
         "text": {
-          "fr": "RHS (piment) : au-dessus de 30 °C, la fructification peut baisser, donc on aère bien et on ombre en cas de chaleur. UC IPM (piment) : la nouaison normale ne se fait pas au-dessus de 85 °F le jour (environ 29 °C), ni sous 58 °F la nuit (environ 14 °C). Les repères diffèrent un peu : 27 °C pour les plantes de serre en général (RHS, au-delà, des dégâts sont possibles), 29 °C pour la nouaison, 30 °C pour le piment. La page garde le repère du piment et renvoie à « Stress dû à la chaleur ». West Virginia University : un piment doux se plaint plus de la chaleur qu'un piment fort, d'après un document sur les tunnels de production."
+          "fr": "RHS (piment) : au-dessus de 30 °C, la fructification peut baisser, donc on aère bien et on ombre en cas de chaleur. UC IPM (piment) : la nouaison normale ne se fait pas au-dessus de 85 °F le jour (environ 29 °C), ni sous 58 °F la nuit (environ 14 °C). Les repères diffèrent un peu : 27 °C pour les plantes de serre en général (RHS, au-delà, des dégâts sont possibles), 29 °C pour la nouaison, 30 °C pour le piment. La page garde le repère du piment et renvoie à « Température idéale du piment » et à « Stress dû à la chaleur ». West Virginia University : un piment doux se plaint plus de la chaleur qu'un piment fort, d'après un document sur les tunnels de production. West Virginia (tunnels de production) donne 75 °F pour aérer (environ 24 °C) et 90 °F au maximum en fructification (environ 32 °C)."
         },
         "sources": [
           {
@@ -114,11 +116,11 @@
         "fr": "Ouvre pour laisser sortir l'air chaud"
       },
       "text": {
-        "fr": "Ouvre la porte et les aérations les jours de soleil. Le thermomètre et les gestes sont dans « Aérer une serre »."
+        "fr": "Ouvre la porte et les aérations, les fenêtres qui s'ouvrent, les jours de soleil. Le thermomètre et les gestes sont dans « Aérer une serre »."
       },
       "details": {
         "text": {
-          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, car la chaleur monte vite sous un toit fermé. Le détail (quand, combien, thermomètre) est dans la page « Aérer une serre ». EXtension (génie agricole) : par une journée chaude d'été, quelques minutes sans aération suffisent pour dépasser 100 °F (environ 38 °C) dans une serre. Cette dernière phrase concerne des serres de production, pas une petite serre d'amateur, mais l'ordre de grandeur montre pourquoi on ne la laisse pas fermée."
+          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, car la chaleur monte vite sous un toit fermé. Le détail (quand, combien, thermomètre) est dans la page « Aérer une serre ». eXtension (génie agricole) : par une journée chaude d'été, quelques minutes sans aération suffisent pour dépasser 100 °F (environ 38 °C) dans une serre. Cette dernière phrase concerne des serres de production, pas une petite serre d'amateur, mais l'ordre de grandeur montre pourquoi on ne la laisse pas fermée."
         },
         "sources": [
           {
@@ -141,17 +143,17 @@
         "fr": "La nuit, elle ne chauffe pas"
       },
       "text": {
-        "fr": "Une serre sans chauffage ne garantit pas une nuit chaude. Garde les repères de « Température minimale » : 10 °C pour sortir, 12 °C pour être tranquille."
+        "fr": "Une serre sans chauffage ne garantit pas une nuit chaude. Si la nuit annoncée passe sous 10 °C, rentre le plant : voir « Température minimale »."
       },
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Un chauffage dans une serre : demande à un adulte. Pas de rallonge, rien de mouillé près de la prise, et pas de flamme dans une serre fermée."
+          "fr": "Un chauffage dans une serre : demande à un adulte, il peut mettre le feu. Les règles sont celles de « Stress dû au froid » : prise du mur sans rallonge, un mètre de tout ce qui brûle, éteint la nuit, pas de flamme."
         }
       },
       "details": {
         "text": {
-          "fr": "Utah State (tunnels de production) : les tunnels ne sont en général pas chauffés et se règlent à la main. Si une nuit froide est annoncée, on ajoute un voile, un petit tunnel ou une couverture, parce qu'une plante abîmée par le froid se remet rarement. RHS (piment) : un piment supporte en général une nuit à 12 °C environ et pousse mieux au-dessus de 15 °C. Les repères du guide restent ceux de « Température minimale », mesurés à côté des plants. Une serre ne donne pas un chiffre de plus : aucune source lue ne dit de combien une serre d'amateur réchauffe une nuit."
+          "fr": "Utah State (tunnels de production) : les tunnels ne sont en général pas chauffés et se règlent à la main. Si une nuit froide est annoncée, on ajoute un voile, un petit tunnel ou une couverture, parce qu'une plante abîmée par le froid se remet rarement. RHS (piment) : un piment supporte en général une nuit à 12 °C environ et pousse mieux au-dessus de 15 °C. Les repères du guide restent ceux de « Température minimale », mesurés à côté des plants. Une serre ne donne pas un chiffre de plus : aucune source lue ne dit de combien une serre d'amateur réchauffe une nuit. Utah State nomme aussi des chauffages au propane : la page ne les conseille pas dans un abri fermé, par prudence, comme « Stress dû au froid », dont les règles de chauffage d'appoint (Illinois, prise du mur, un mètre, éteint pour dormir) sont reprises. Un chauffage éteint pour la nuit ne tient pas la serre : le plus sûr est de rentrer le plant. La RHS dit aussi que propagateurs et chauffages de serre ne se mouillent pas. Sous 13 à 16 °C la nuit, des fleurs peuvent tomber (UC IPM 14 °C) : voir « Température minimale », écran « Vers 16 °C, les fleurs peinent »."
         },
         "sources": [
           {
@@ -162,6 +164,21 @@
           {
             "label": "Royal Horticultural Society, How to grow chilli peppers",
             "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Office of the Illinois State Fire Marshal, Space heater safety",
+            "url": "https://sfm.illinois.gov/currentfocus/space-heater-safety.html",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Using electricity safely in the garden",
+            "url": "https://www.rhs.org.uk/garden-design/electricity-in-the-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
             "grade": "B"
           }
         ]
@@ -174,11 +191,11 @@
         "fr": "Un air humide fait des moisissures"
       },
       "text": {
-        "fr": "Dans une serre fermée, l'air humide et immobile aide les moisissures. Arrose au pied, tôt dans la journée, et fais entrer de l'air frais."
+        "fr": "Dans une serre fermée, l'air humide et immobile aide les moisissures, mais un piment aime un peu d'humidité : les avis diffèrent. Arrose au pied, et fais entrer de l'air frais."
       },
       "details": {
         "text": {
-          "fr": "Université du Kentucky : une forte humidité favorise beaucoup de maladies des feuilles, des fleurs et des fruits, dont la moisissure grise. On limite le mouillage des feuilles en arrosant au goutte-à-goutte plutôt que par le haut, ou tôt si on arrose par le haut, et on renouvelle l'air avec l'air du dehors. Ces conseils parlent de serres et de tunnels, pas d'un piment en particulier. Un désaccord existe : la RHS conseille, pour les piments, de mouiller le sol de la serre par temps chaud pour garder l'air humide, alors que le Kentucky veut garder l'humidité de jour sous 70 %. Les deux visent des situations différentes (chaleur contre moisissure), voir « Aérer une serre » et « Humidité de l'air »."
+          "fr": "Université du Kentucky : une forte humidité favorise beaucoup de maladies des feuilles, des fleurs et des fruits, dont la moisissure grise. On limite le mouillage des feuilles en arrosant au goutte-à-goutte plutôt que par le haut, ou tôt si on arrose par le haut, et on renouvelle l'air avec l'air du dehors. Ces conseils parlent de serres et de tunnels, pas d'un piment en particulier. Un désaccord existe : la RHS conseille, pour les piments, de mouiller le sol de la serre par temps chaud pour garder l'air humide, alors que le Kentucky veut garder l'humidité de jour sous 70 %. Les deux visent des situations différentes (chaleur contre moisissure), voir « Aérer une serre » et « Humidité de l'air ». Le Kentucky demande d'arroser tôt seulement quand on arrose par le haut, et préfère le goutte-à-goutte : la page garde « au pied »."
         },
         "sources": [
           {
@@ -201,7 +218,7 @@
         "fr": "Aide les fleurs"
       },
       "text": {
-        "fr": "Il y a peu de vent dans une serre, et rien ne secoue les fleurs. Tapote-les doucement, ça peut aider : voir « Polliniser à la main »."
+        "fr": "Il y a peu de vent dans une serre, et presque rien ne secoue les fleurs. Tapote-les doucement, ça peut aider : voir « Polliniser à la main »."
       },
       "details": {
         "text": {
@@ -240,7 +257,7 @@
             "fr": "Une vitre cassée coupe : demande à un adulte pour ramasser les éclats."
           },
           {
-            "fr": "Fixe la serre et ses panneaux : un coup de vent peut les arracher."
+            "fr": "Un adulte vérifie que la serre et ses panneaux sont bien fixés : un coup de vent peut les arracher."
           }
         ]
       },

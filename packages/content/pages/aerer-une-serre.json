@@ -23,7 +23,9 @@
     "humidite-de-l-air",
     "proteger-du-vent",
     "securite-electrique-et-eau",
-    "tunnel-bas-et-voile"
+    "tunnel-bas-et-voile",
+    "temperature-ideale-du-piment",
+    "premieres-gelees"
   ],
   "tags": [
     "serre",
@@ -40,7 +42,7 @@
         "fr": "Pourquoi aérer ?"
       },
       "text": {
-        "fr": "Une serre au soleil chauffe très vite et garde l'humidité. Faire entrer de l'air frais baisse la chaleur et l'humidité."
+        "fr": "Une serre au soleil chauffe très vite et garde l'humidité. Faire entrer de l'air frais par la porte et les aérations, les fenêtres qui s'ouvrent, baisse la chaleur et l'humidité."
       },
       "details": {
         "text": {
@@ -72,18 +74,18 @@
         "fr": "Quand ouvrir ?"
       },
       "text": {
-        "fr": "Ouvre portes et aérations tous les jours de soleil, avant que la chaleur monte. Vise sous 27 °C environ."
+        "fr": "Ouvre portes et aérations tous les jours de soleil, avant que la chaleur monte. Vise sous 27 °C environ : c'est le repère des plantes de serre en général."
       },
       "figure": {
         "value": "27",
         "unit": "°C",
         "label": {
-          "fr": "au-delà, des dégâts sont possibles dans une serre"
+          "fr": "au-delà, des dégâts sont possibles pour les plantes de serre"
         }
       },
       "details": {
         "text": {
-          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, et les laisser ouvertes la nuit si la chaleur reste forte. Au-delà de 27 °C environ, des dégâts sont possibles, et l'ombrage sert à rester vers 25-27 °C. RHS (piment) : au-dessus de 30 °C, un piment peut fructifier moins. West Virginia University (tunnels de production, tableau par plante) : pour le piment, seuil d'aération à 75 °F (environ 24 °C), maximum à 85 °F pour les jeunes plants (environ 29 °C) et 90 °F en fructification (environ 32 °C), avec des piments forts plus tolérants que les piments doux. Les chiffres diffèrent : la page garde 27 °C comme repère simple, et renvoie à « Stress dû à la chaleur »."
+          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, et les laisser ouvertes la nuit si la chaleur reste forte. Au-delà de 27 °C environ, des dégâts sont possibles, et l'ombrage sert à rester vers 25-27 °C. RHS (piment) : au-dessus de 30 °C, un piment peut fructifier moins. West Virginia University (tunnels de production, tableau par plante) : pour le piment, seuil d'aération à 75 °F (environ 24 °C), maximum à 85 °F pour les jeunes plants (environ 29 °C) et 90 °F en fructification (environ 32 °C), avec des piments forts plus tolérants que les piments doux. Les chiffres diffèrent : la page garde 27 °C comme repère simple, et renvoie à « Stress dû à la chaleur ». Pour un piment, moins de fruits dès 30 °C (« Température idéale du piment ») et West Virginia ouvre dès 24 °C. Le 27 °C de la RHS vaut pour les plantes de serre en général, il n'est pas attribué au piment."
         },
         "sources": [
           {
@@ -108,14 +110,14 @@
       "id": "le-thermometre",
       "icon": "thermometer",
       "title": {
-        "fr": "Un thermomètre à l'ombre"
+        "fr": "Un thermomètre mini-maxi"
       },
       "text": {
-        "fr": "Pose un thermomètre à l'ombre, à hauteur des plants. Un modèle mini-maxi garde le plus chaud et le plus froid : lis-le chaque jour."
+        "fr": "Pose un thermomètre mini-maxi au milieu de la serre, près des plants. Il garde le plus chaud et le plus froid : lis-le chaque jour, puis remets-le à zéro."
       },
       "details": {
         "text": {
-          "fr": "RHS : suivre la température de la serre avec un thermomètre mini-maxi, qui garde la plus haute et la plus basse. Utah State (tunnels) : suivre chaque jour les minimums et les maximums, car cela guide toute la conduite. RHS (chauffage) : poser le thermomètre au milieu de la serre, près des plants. « À l'ombre » et « à hauteur des plants » ne viennent que de vendeurs de serres (grade D), c'est une prudence de la page : un thermomètre au soleil lit trop chaud. Voir « Thermo-hygromètre »."
+          "fr": "RHS : suivre la température de la serre avec un thermomètre mini-maxi, qui garde la plus haute et la plus basse. Utah State (tunnels) : suivre chaque jour les minimums et les maximums, car cela guide toute la conduite. RHS (chauffage) : poser le thermomètre au milieu de la serre, près des plants. « À l'ombre » et « à hauteur des plants » ne viennent que de vendeurs de serres (grade D), c'est une prudence de la page : un thermomètre au soleil lit trop chaud. Voir « Thermo-hygromètre ». Le milieu de la serre et près des plants viennent de la RHS (B). Remettre à zéro vient de « Thermo-hygromètre » : sans cela, le maximum du lendemain est faux."
         },
         "sources": [
           {
@@ -144,6 +146,14 @@
             "grade": "D"
           }
         ]
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Par prudence, garde-le à l'ombre : au soleil, il lit trop chaud."
+          }
+        ]
       }
     },
     {
@@ -158,12 +168,12 @@
       "block": {
         "kind": "callout",
         "text": {
-          "fr": "Ouvre la porte avant d'entrer dans une serre chaude, et fais attention aux vitres : elles peuvent casser."
+          "fr": "Ouvre la porte avant d'entrer dans une serre chaude, et fais attention aux vitres : elles peuvent casser. Si tu n'atteins pas les aérations du toit, demande à un adulte : pas de chaise ni d'échelle seul."
         }
       },
       "details": {
         "text": {
-          "fr": "RHS : trois endroits laissent passer l'air, la porte, les aérations du toit et les aérations des côtés, souvent à lamelles. Celles des côtés sont moins efficaces que celles du toit. Dans les petites serres, la porte compense en partie le manque d'aération du toit. Université du Minnesota (tunnels) : le problème le plus fréquent est le manque d'aération en haut, car il faut un endroit par où l'air chaud sort. La sécurité (vitres, chaleur) est dite sur l'écran : ouvre avant d'entrer, la RHS note même que dans une vague de chaleur on retire parfois des vitres, ce qui est un geste d'adulte."
+          "fr": "RHS : trois endroits laissent passer l'air, la porte, les aérations du toit et les aérations des côtés, souvent à lamelles. Celles des côtés sont moins efficaces que celles du toit. Dans les petites serres, la porte compense en partie le manque d'aération du toit. Université du Minnesota (tunnels) : le problème le plus fréquent est le manque d'aération en haut, car il faut un endroit par où l'air chaud sort. La sécurité (vitres, chaleur) est dite sur l'écran : ouvre avant d'entrer, la RHS note même que dans une vague de chaleur on retire parfois des vitres, ce qui est un geste d'adulte. Ne pas monter sur une chaise ou une échelle seul est une prudence de la page, aucune source lue n'en parle."
         },
         "sources": [
           {
@@ -191,7 +201,7 @@
         "fr": "Une petite serre chauffe plus"
       },
       "text": {
-        "fr": "Une petite serre a souvent trop peu d'aérations et chauffe vite. Garde la porte ouverte pour compenser."
+        "fr": "Une petite serre a souvent trop peu d'aérations et chauffe vite. Les jours de soleil, garde la porte ouverte pour compenser."
       },
       "details": {
         "text": {
@@ -218,7 +228,7 @@
         "fr": "Ouvre-fenêtre automatique"
       },
       "text": {
-        "fr": "Un ouvre-fenêtre automatique s'ouvre avec la chaleur, mais lentement. Garde aussi la porte ouverte, et ferme les ouvertures par grand vent."
+        "fr": "Un ouvre-fenêtre automatique s'ouvre avec la chaleur, mais lentement, donc garde aussi la porte ouverte les jours de soleil. Par grand vent, ferme tout, par prudence."
       },
       "details": {
         "text": {
@@ -245,11 +255,11 @@
         "fr": "Fermer ou aérer le soir ?"
       },
       "text": {
-        "fr": "Certains conseils disent de fermer en fin d'après-midi pour garder la chaleur. D'autres disent d'aérer pour sécher l'air : par prudence, regarde la nuit annoncée."
+        "fr": "Certains conseils disent de fermer en fin d'après-midi pour garder la chaleur, d'autres d'aérer pour sécher l'air. Par prudence, si la nuit annoncée passe sous 12 °C, ferme les ouvertures puis rouvre-les le matin."
       },
       "details": {
         "text": {
-          "fr": "Utah State (tunnels) : fermer les portes en fin d'après-midi pour garder la chaleur de la nuit. Université du Kentucky (serres chauffées en hiver) : aérer en fin d'après-midi pour chasser l'air chaud et humide, ce qui réduit beaucoup la condensation du soir. Les deux conseils visent des cas différents (la chaleur de la nuit, ou la condensation). Aucune source lue ne tranche pour un piment en serre non chauffée. La page garde les repères de nuit de « Température minimale » (10 °C, 12 °C) et propose de regarder la nuit annoncée avant de fermer : c'est une prudence de la page, pas un résultat."
+          "fr": "Utah State (tunnels) : fermer les portes en fin d'après-midi pour garder la chaleur de la nuit. Université du Kentucky (serres chauffées en hiver) : aérer en fin d'après-midi pour chasser l'air chaud et humide, ce qui réduit beaucoup la condensation du soir. Les deux conseils visent des cas différents (la chaleur de la nuit, ou la condensation). Aucune source lue ne tranche pour un piment en serre non chauffée. La page garde les repères de nuit de « Température minimale » (10 °C, 12 °C) et propose de regarder la nuit annoncée avant de fermer : c'est une prudence de la page, pas un résultat. Le froid pèse plus que la condensation d'une nuit : c'est un choix de la page, ni Utah State ni le Kentucky ne tranchent pour un piment en serre non chauffée. 12 °C vient de « Température minimale »."
         },
         "sources": [
           {
@@ -272,7 +282,7 @@
         "fr": "Si ouvrir ne suffit pas"
       },
       "text": {
-        "fr": "Ajoute un filet d'ombrage, à distance des feuilles. Mouiller le sol rafraîchit, mais l'air humide aide les moisissures : les avis diffèrent."
+        "fr": "Ajoute un filet d'ombrage, un tissu à trous qui coupe un peu de soleil, à distance des feuilles. Mouiller le sol rafraîchit, mais l'air humide aide les moisissures : les avis diffèrent."
       },
       "block": {
         "kind": "callout",
