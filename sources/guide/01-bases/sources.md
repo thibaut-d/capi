@@ -267,7 +267,7 @@ Pages de renvoi : aucune autre URL n'a été ouverte pour ce lot. Chaque fait et
 - Page « Units and calculators explained » de l'EIA : lue, mais elle ne donne pas la formule watts × heures. Non citée.
 
 ### Ce que ces pages ne disent pas
-- Aucun prix, aucun budget type, aucun tarif d'électricité réel : aucune source lue ne chiffre le coût d'un piment à la maison ni d'un setup. Le seul tarif écrit (« 10 unités le kWh ») est un exemple inventé, sans monnaie, dit comme tel. Les 20 watts et les 14 heures du calcul sont des chiffres d'exemple, ni une lampe conseillée ni une puissance nécessaire.
+- Aucun prix, aucun budget type, aucun tarif d'électricité réel : aucune source lue ne chiffre le coût d'un piment à la maison ni d'un setup. Aucun tarif n'est écrit, même d'exemple : le prix du kWh se lit sur la facture, avec un adulte. Les 20 watts et les 14 heures du calcul sont des chiffres d'exemple, ni une lampe conseillée ni une puissance nécessaire.
 - Aucun classement de setup, aucun rendement chiffré, aucun temps de travail chiffré (sauf le repère de contrôle du pot dehors, repris de Cultiver en pot à l'extérieur).
 - « Bio » n'est défini par aucune source lue : la page le prend au sens d'engrais organique et de sol nourri de compost, et ne traite pas les règles d'un label.
 - Aucune étude lue ne compare terreau, coco, hydroponie et sol vivant pour un piment en pot : la page copie seulement ce que disent les pages relues de chaque substrat.

@@ -8,10 +8,10 @@
   "scope": "piment",
   "status": "published",
   "summary": {
-    "fr": "Tu sauras ce qui coûte, ce qui peut attendre, comment calculer l'électricité d'une lampe et ce qui est gratuit."
+    "fr": "Tu sauras ce qui coûte, ce qui peut attendre, calculer l'électricité d'une lampe et ce qu'on peut ne pas acheter."
   },
   "brief": {
-    "fr": "Aucun prix, aucune marque, aucun tarif inventé : le coût se dit en ce qu'on peut calculer soi-même (watts, heures, kWh, prix lu sur sa facture). Le seul tarif écrit est un exemple sans monnaie. Renvois vers le-kit-de-depart, minuterie-et-programmateur, choisir-une-led-horticole. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 4 (2026-12-07)."
+    "fr": "Aucun prix, aucune marque, aucun tarif inventé : le coût se dit en ce qu'on peut calculer soi-même (watts, heures, kWh, prix lu sur sa facture avec un adulte). Aucun tarif, même d'exemple. Renvois vers le-kit-de-depart, minuterie-et-programmateur, choisir-une-led-horticole. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 4 (2026-12-07)."
   },
   "body": [],
   "related": [
@@ -80,7 +80,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Lis le prix de chaque objet dans ton magasin : il change d'un endroit à l'autre."
+            "fr": "Le prix de chaque objet se lit en magasin : il change d'un endroit à l'autre."
           },
           {
             "fr": "Un pot plus grand : voir « Choisir son pot »."
@@ -182,7 +182,7 @@
             "fr": "Un kWh, ou kilowattheure, est l'unité que compte ta facture d'électricité."
           },
           {
-            "fr": "Exemple de calcul : 20 watts pendant 14 heures font 280, soit 0,28 kWh par jour."
+            "fr": "Exemple de calcul : 20 × 14 = 280, puis 280 ÷ 1000 = 0,28 kWh par jour."
           }
         ]
       },
@@ -213,31 +213,28 @@
       "id": "ton-tarif",
       "icon": "calendar",
       "title": {
-        "fr": "Ton coût, avec ton tarif"
+        "fr": "Ton coût, avec ta facture"
       },
       "text": {
-        "fr": "Le prix d'un kWh se lit sur ta facture d'électricité. Multiplie-le par tes kWh : c'est le coût de la lampe."
+        "fr": "Le prix d'un kWh se lit sur la facture d'électricité : demande à un adulte de te la montrer. Multiplie-le par tes kWh pour avoir le coût de la lampe."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Exemple avec un tarif inventé de 10 unités le kWh, pas un vrai prix."
+            "fr": "Un jour : 0,28 kWh × le prix d'un kWh."
           },
           {
-            "fr": "Un jour : 0,28 kWh × 10 = 2,8 unités."
+            "fr": "Trente jours : 0,28 × 30 = 8,4 kWh, puis 8,4 × le prix d'un kWh."
           },
           {
-            "fr": "Trente jours : 8,4 kWh × 10 = 84 unités."
-          },
-          {
-            "fr": "Remplace le 10 par ton tarif : ton résultat sera le tien."
+            "fr": "Écris ton résultat avec la monnaie de ta facture."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Wikipédia : le kilowattheure est l'unité qui sert à facturer l'électricité, donc le prix du kWh figure sur la facture de chaque foyer. Aucun tarif réel n'est cité ici : les tarifs changent selon le pays, le contrat et la période. Le tarif de 10 unités est inventé pour montrer le calcul, sans monnaie. Calculs : 0,28 × 10 = 2,8 et 0,28 × 30 = 8,4 puis 8,4 × 10 = 84. Une lampe allumée moins d'heures consomme moins : le nombre d'heures utile dépend de l'âge du plant (voir « Durée d'éclairage »)."
+          "fr": "Wikipédia : le kilowattheure est l'unité qui sert à facturer l'électricité, donc le prix du kWh figure sur la facture de chaque foyer. Aucun tarif réel n'est cité ici : les tarifs changent selon le pays, le contrat et la période. Calcul : 0,28 × 30 = 8,4 kWh pour trente jours, puis 8,4 fois le prix d'un kWh. Demander à un adulte de montrer la facture est une prudence de la page. Une lampe allumée moins d'heures consomme moins : le nombre d'heures utile dépend de l'âge du plant (voir « Durée d'éclairage »)."
         },
         "sources": [
           {
@@ -261,7 +258,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Pour des plantules, une simple réglette peut suffire : voir « Le kit de départ »."
+            "fr": "Pour des plantules (très jeunes plants), une réglette (tube lumineux à poser dessus) peut suffire : voir « Le kit de départ »."
           },
           {
             "fr": "Les heures d'allumage : voir « Durée d'éclairage »."
@@ -279,7 +276,7 @@
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State et Kusuma et collègues 2020 (voir « Choisir une LED horticole ») : les watts mesurent l'électricité reçue, et deux lampes de mêmes watts ne rendent pas pareil. Utah State University : de simples réglettes fluorescentes ou LED peu coûteuses suffisent pour des plantules. Université du Minnesota : 12 à 16 heures de lumière par jour pour des semis. Aucune source lue ne donne la puissance, la durée ni la distance pour un piment adulte sous lampe : la page le dit et renvoie à un avis de jardinerie, en précisant que c'est pour un piment."
+          "fr": "Oklahoma State (voir « Choisir une LED horticole », qui cite aussi Kusuma et collègues 2020) : les watts mesurent l'électricité reçue, et deux lampes de mêmes watts ne rendent pas pareil. Utah State University : de simples réglettes fluorescentes ou LED peu coûteuses suffisent pour des plantules. Université du Minnesota : 12 à 16 heures de lumière par jour pour des semis. Aucune source lue ne donne la puissance, la durée ni la distance pour un piment adulte sous lampe : la page le dit et renvoie à un avis de jardinerie, en précisant que c'est pour un piment."
         },
         "sources": [
           {
@@ -304,7 +301,7 @@
       "id": "le-gratuit",
       "icon": "gift",
       "title": {
-        "fr": "Ce qui ne coûte rien"
+        "fr": "Ce qu'on peut ne pas acheter"
       },
       "text": {
         "fr": "Quelques gestes évitent d'acheter. Chacun a sa condition, à lire avant."
@@ -313,7 +310,7 @@
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Des graines gardées, seulement d'une variété qu'on peut ressemer, pas d'un F1 : voir « Choisir les fruits porte-graines »."
+            "fr": "Des graines gardées, seulement d'une variété qu'on peut ressemer, pas d'un F1, un hybride de sachet : voir « Choisir les fruits porte-graines »."
           },
           {
             "fr": "Un pot déjà utilisé : brosse-le, puis un adulte le désinfecte, voir « Hygiène du matériel »."
@@ -381,7 +378,7 @@
         "fr": "Une lampe branchée, avec un adulte"
       },
       "text": {
-        "fr": "Un adulte branche la lampe et la minuterie, loin de l'eau : voir « Sécurité électrique et eau ». Un câble ou une prise qui chauffe ou qui est abîmé : préviens un adulte."
+        "fr": "Un adulte branche la lampe et la minuterie, loin de l'eau : voir « Sécurité électrique et eau ». Un câble ou une rallonge qui chauffe ou qui est abîmé : préviens un adulte."
       },
       "block": {
         "kind": "doDont",
@@ -398,7 +395,10 @@
             "fr": "Ne touche pas un appareil branché les mains mouillées."
           },
           {
-            "fr": "N'utilise plus un câble ou une prise qui chauffe ou qui est abîmé."
+            "fr": "N'utilise plus un câble ou une rallonge qui chauffe ou qui est abîmé."
+          },
+          {
+            "fr": "Ne branche pas plus de watts que la minuterie n'en accepte."
           }
         ]
       },
