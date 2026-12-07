@@ -47,7 +47,7 @@
         "fr": "Reconnaître un sphinx"
       },
       "text": {
-        "fr": "Une chenille de sphinx est très grosse, avec une pointe à l'arrière, la corne. Les jeunes sont plus petites, jaunes à blanches, sans marques."
+        "fr": "Le sphinx est un gros papillon de nuit. Sa chenille est très grosse, avec une pointe à l'arrière, la corne."
       },
       "block": {
         "kind": "infoRow",
@@ -59,7 +59,10 @@
             "fr": "Sphinx de la tomate : corne noire, huit marques blanches en V de chaque côté, jusqu'à 10 cm."
           },
           {
-            "fr": "Ces noms viennent des États-Unis : une chenille d'ailleurs peut être une autre espèce."
+            "fr": "Les jeunes sont plus petites, jaunes à blanches, sans marques."
+          },
+          {
+            "fr": "Ces noms viennent des États-Unis : une bête d'ailleurs peut être une autre espèce."
           },
           {
             "fr": "Un doute ? Montre-la à un adulte avant de décider quoi que ce soit."
@@ -68,7 +71,7 @@
       },
       "details": {
         "text": {
-          "fr": "NC State (piment) : le sphinx du tabac est verdâtre, long jusqu'à 3,5 pouces (environ 9 cm), avec une corne anale rouge, de fins poils blancs et sept traits en biais de chaque côté. Minnesota : le sphinx de la tomate mesure jusqu'à 4 pouces (environ 10 cm), les petits sont jaunes à blancs sans marques, les grands portent huit marques blanches en V de chaque côté, et tous ont une corne noire sur le dernier anneau. UC IPM : les sphinx ont tous une corne à l'arrière et sont probablement les plus grosses chenilles du potager. Leurs rayures les rendent difficiles à repérer malgré leur taille. Ce sont des noms et des tailles américains, qui viennent de cultures de tomate et de piment : aucune source lue ne décrit les sphinx d'Europe, et le guide ne dit pas lesquels vivent chez toi. Une identification sûre revient à un adulte ou à une pépinière. La photo du sphinx sur une feuille de piment est sur la page « Chenilles »."
+          "fr": "NC State (piment) : le sphinx du tabac est verdâtre, long jusqu'à 3,5 pouces (environ 9 cm), avec une corne anale rouge, de fins poils blancs et sept traits en biais de chaque côté. Minnesota : le sphinx de la tomate mesure jusqu'à 4 pouces (environ 10 cm), les petits sont jaunes à blancs sans marques, les grands portent huit marques blanches en V de chaque côté, et tous ont une corne noire sur le dernier anneau. UC IPM : les sphinx ont tous une corne à l'arrière et sont probablement les plus grosses chenilles du potager. Leurs rayures les rendent difficiles à repérer malgré leur taille. Ce sont des noms et des tailles américains, qui viennent de cultures de tomate et de piment : aucune source lue ne décrit les sphinx d'Europe, et le guide ne dit pas lesquels vivent chez toi. Une identification sûre revient à un adulte ou à une pépinière. La photo du sphinx sur une feuille de piment est sur la page « Chenilles ». Minnesota : l'adulte est un papillon de nuit d'une envergure de 4 à 5 pouces (environ 10 à 13 cm). Aucune source lue ne décrit les sphinx d'Europe."
         },
         "sources": [
           {
@@ -146,7 +149,7 @@
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Elle ronge surtout les feuilles, et parfois le fruit vert."
+            "fr": "Elle ronge surtout les feuilles, et rarement le fruit du piment."
           },
           {
             "fr": "Sur un fruit, elle laisse parfois une plage rongée en surface."
@@ -174,53 +177,6 @@
           {
             "label": "NC State Extension, Pests of peppers",
             "url": "https://content.ces.ncsu.edu/pests-of-pepper",
-            "grade": "B"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ramasser",
-      "icon": "glove",
-      "title": {
-        "fr": "La ramasser avec des gants"
-      },
-      "text": {
-        "fr": "Une grosse chenille se ramasse à la main, avec des gants. Si tu n'es pas à l'aise, un adulte le fait pour toi."
-      },
-      "block": {
-        "kind": "stepFlow",
-        "items": [
-          {
-            "fr": "Mets des gants avant de toucher la chenille."
-          },
-          {
-            "fr": "Retire-la du plant, ou un adulte la coupe avec des cisailles."
-          },
-          {
-            "fr": "Jette-la dans un seau d'eau savonneuse."
-          },
-          {
-            "fr": "Lave-toi les mains, même si tu portais des gants."
-          },
-          {
-            "fr": "À la visite suivante, regarde s'il y en a d'autres."
-          }
-        ]
-      },
-      "details": {
-        "text": {
-          "fr": "UC IPM : ramasser les sphinx à la main ou les couper aux cisailles. Minnesota : les sphinx sont faciles à trouver à cause de leur taille, cueillir les chenilles est le moyen le plus efficace, et on les jette dans de l'eau savonneuse. Cette efficacité est décrite pour les grosses chenilles de sphinx : aucune source lue ne la mesure sur un piment en pot. Les gants, le lavage des mains et « un adulte le fait pour toi » sont des prudences de la page : aucune source lue ne dit que ces chenilles piquent ou mordent, ni qu'elles sont sans danger. « Regarde s'il y en a d'autres » vient du rythme de deux contrôles par semaine de Minnesota. Pour les petites chenilles, voir la page « Chenilles »."
-        },
-        "sources": [
-          {
-            "label": "University of Minnesota Extension, Tomato hornworms",
-            "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
-            "grade": "B"
-          },
-          {
-            "label": "UC IPM, Pest Notes : Hornworms",
-            "url": "https://ipm.ucanr.edu/home-and-landscape/hornworms/",
             "grade": "B"
           }
         ]
@@ -261,19 +217,66 @@
       }
     },
     {
+      "id": "ramasser",
+      "icon": "glove",
+      "title": {
+        "fr": "La ramasser avec des gants"
+      },
+      "text": {
+        "fr": "Une grosse chenille se ramasse à la main, avec des gants. Si tu n'es pas à l'aise, un adulte le fait pour toi."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Mets des gants avant de la toucher."
+          },
+          {
+            "fr": "Retire-la du plant, ou un adulte la coupe avec des cisailles."
+          },
+          {
+            "fr": "Jette-la dans un seau d'eau savonneuse."
+          },
+          {
+            "fr": "Lave-toi les mains, même si tu portais des gants."
+          },
+          {
+            "fr": "À la visite suivante, regarde s'il y en a d'autres."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : ramasser les sphinx à la main ou les couper aux cisailles. Minnesota : les sphinx sont faciles à trouver à cause de leur taille, cueillir les chenilles est le moyen le plus efficace, et on les jette dans de l'eau savonneuse. Cette efficacité est décrite pour les grosses chenilles de sphinx : aucune source lue ne la mesure sur un piment en pot. Les gants, le lavage des mains et « un adulte le fait pour toi » sont des prudences de la page : aucune source lue ne dit que ces chenilles piquent ou mordent, ni qu'elles sont sans danger. « Regarde s'il y en a d'autres » vient du rythme de deux contrôles par semaine de Minnesota. Pour les petites chenilles, voir la page « Chenilles ». Exception : une chenille couverte de cocons blancs n'est pas ramassée (Minnesota), voir l'écran qui précède."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Tomato hornworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Hornworms",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/hornworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
       "id": "aide",
       "icon": "shield",
       "title": {
         "fr": "Quand demander de l'aide ?"
       },
       "text": {
-        "fr": "Si les chenilles mangent plus vite que tu ne les ramasses, demande conseil à un adulte ou à une jardinerie. Un adulte choisit tout produit, avec l'étiquette et la loi du pays."
+        "fr": "Si les chenilles mangent plus vite que tu ne les ramasses, demande conseil à un adulte ou à une jardinerie. Un adulte traite avec des gants, sans respirer le brouillard, selon l'étiquette et la loi du pays."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Un adulte traite avec des gants, une heure après le coucher du soleil jusqu'à deux heures avant le lever."
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
           },
           {
             "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
@@ -291,7 +294,7 @@
       },
       "details": {
         "text": {
-          "fr": "Minnesota : les pesticides ne sont en général pas nécessaires. Il vaut mieux traiter de petites chenilles que de grandes, avant une forte défoliation, avec une bactérie du sol, Bacillus thuringiensis souche kurstaki (Bt), qui doit être mangée par la chenille et n'atteint pas les autres insectes dont les abeilles. UC IPM : le Bt ou le spinosad agissent contre les petites larves. Le spinosad n'est pas repris ici : UC IPM (thrips) le dit toxique pour les abeilles pendant environ un jour et pour des acariens prédateurs. Aucune dose n'est donnée et aucune source lue ne donne un mode d'emploi pour un piment en pot. La page « Chenilles » dit le détail du Bt. UC IPM et Minnesota : travailler le sol après la récolte détruit les chrysalides de sphinx qui y passent l'hiver. Aucune source lue ne dit quoi faire pour un pot. OSU (ANR-68) : les abeilles domestiques sont en général inactives d'une heure après le coucher du soleil jusqu'à deux heures avant le lever, d'où l'heure commune du guide. UC IPM (base des matières actives) : même si l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide, voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Demande à un adulte » et « hors de portée » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+          "fr": "Minnesota : les pesticides ne sont en général pas nécessaires. Il vaut mieux traiter de petites chenilles que de grandes, avant une forte défoliation, avec une bactérie du sol, Bacillus thuringiensis souche kurstaki (Bt), qui doit être mangée par la chenille et n'atteint pas les autres insectes dont les abeilles. UC IPM : le Bt ou le spinosad agissent contre les petites larves. Le spinosad n'est pas repris ici : UC IPM (thrips) le dit toxique pour les abeilles pendant environ un jour et pour des acariens prédateurs. Aucune dose n'est donnée et aucune source lue ne donne un mode d'emploi pour un piment en pot. La page « Chenilles » dit le détail du Bt. UC IPM et Minnesota : travailler le sol après la récolte détruit les chrysalides de sphinx qui y passent l'hiver. Aucune source lue ne dit quoi faire pour un pot. OSU (ANR-68) : les abeilles domestiques sont en général inactives d'une heure après le coucher du soleil jusqu'à deux heures avant le lever, d'où l'heure commune du guide. UC IPM (base des matières actives) : même si l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide, voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Demande à un adulte » et « hors de portée » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici. « Pas sur des fleurs ouvertes » est la règle de la page « Traiter sans nuire aux pollinisateurs ». « Sans respirer le brouillard » est une prudence de la page."
         },
         "sources": [
           {
