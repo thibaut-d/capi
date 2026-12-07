@@ -11,7 +11,7 @@
     "fr": "Tu sauras mesurer le pH de l'eau ou d'un terreau, avec quel outil, et lire le chiffre sans te tromper."
   },
   "brief": {
-    "fr": "UMass (B) : pH-mètre en stylo, calibrage 7 ou 4 et 7, eau mesurée directement, terreau par extraction 1:2 (30 min, filtre à café) ou liquide qui sort du pot, sonde plantée dans le terreau déconseillée. Cornell (B, document de cours) : méthode du liquide qui sort du pot, 50 mL, eau distillée. Bluelab (D, fabricant) et Garden Myths (E, blog) : bandelettes et gouttes approximatives, jamais seuls pour une règle. Aucune fiche d'université lue ne décrit bandelettes ou gouttes. Aucune précision de pH-mètre de poche lue. Sources : sources/guide/09-ph-et-ec/sources.md, lot pH et EC (2026-12-05)."
+    "fr": "UMass (B) : pH-mètre en stylo, calibrage 7 ou 4 et 7, eau mesurée directement, terreau par extraction 1:2 (30 min, filtre à café) ou liquide qui sort du pot, sonde plantée dans le terreau déconseillée. Cornell (B, document de cours) : méthode du liquide qui sort du pot, 50 mL, eau distillée. Bluelab (D, fabricant) et Garden Myths (E, blog) : bandelettes et gouttes approximatives, jamais seuls pour une règle. Seul Utah State (fiche de sol de jardin) juge les kits « raisonnables », aucune fiche ne les chiffre. Aucune précision de pH-mètre de poche lue. Sources : sources/guide/09-ph-et-ec/sources.md, lot pH et EC (2026-12-05)."
   },
   "body": [],
   "related": [
@@ -56,12 +56,17 @@
       },
       "details": {
         "text": {
-          "fr": "UMass (serre, grade B) : des stylos de pH, s'ils sont calibrés et bien utilisés, donnent des mesures exactes. Aucune source de grade A à C lue ne décrit ni n'évalue les bandelettes ou les kits à gouttes. Bluelab (fabricant de sondes, grade D) les juge moins précises qu'un stylo : une bandelette couvre toute l'échelle de 0 à 14, se compare à un nuancier dont la lecture dépend de la lumière et des couleurs voisines, et ne sert qu'une fois. Garden Myths (blog de jardinage, grade E, sur des tests de sol) trouve la lecture à l'œil grossière. Ce sont l'avis d'un vendeur et celui d'un blog, pas des mesures : la page ne chiffre donc aucun écart. Aucun chiffre de précision d'un modèle de poche n'a été lu, il se trouve dans la notice de l'appareil."
+          "fr": "UMass (serre, grade B) : des stylos de pH, s'ils sont calibrés et bien utilisés, donnent des mesures exactes. Utah State (grade B, fiche sur le pH des sols de jardin) écrit que les kits de jardinerie « fonctionnent raisonnablement » pour estimer le pH d'un sol : c'est un avis sur des sols de jardin, pas sur un terreau de pot. Aucune source de grade A à C lue ne chiffre la précision des bandelettes ou des kits. Bluelab (fabricant de sondes, grade D) les juge moins précises qu'un stylo : une bandelette couvre toute l'échelle de 0 à 14, se compare à un nuancier dont la lecture dépend de la lumière et des couleurs voisines, et ne sert qu'une fois. Garden Myths (blog de jardinage, grade E, sur des tests de sol) trouve la lecture à l'œil grossière. Ce sont l'avis d'un vendeur et celui d'un blog, pas des mesures : la page ne chiffre donc aucun écart. Aucun chiffre de précision d'un modèle de poche n'a été lu, il se trouve dans la notice de l'appareil."
         },
         "sources": [
           {
             "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
             "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Solutions to soil problems II : high pH",
+            "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
             "grade": "B"
           },
           {
