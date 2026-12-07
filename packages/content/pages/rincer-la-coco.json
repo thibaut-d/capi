@@ -50,7 +50,7 @@
             "fr": "Le drainage : un peu d'eau sort à chaque arrosage"
           },
           {
-            "fr": "Le grand rinçage : beaucoup d'eau claire d'un coup, quand les sels montent"
+            "fr": "Le grand rinçage : de l'eau claire par le haut, en plusieurs fois, quand les sels montent"
           },
           {
             "fr": "Le « flush » : on arrête l'engrais et on donne de l'eau claire avant de récolter"
@@ -80,11 +80,11 @@
         "fr": "Le drainage, à chaque arrosage"
       },
       "text": {
-        "fr": "En serre sur poivron en coco, laisser sortir 10 à 20 % de l'eau versée a donné plus de fruits qu'aucun écoulement. Sans écoulement, les sels ont dépassé la limite après environ six mois."
+        "fr": "En serre sur poivron en coco, laisser sortir 10 à 20 % de l'eau a donné une récolte plus lourde qu'aucun écoulement. Les sels ont atteint la limite conseillée vers six mois sans écoulement, vers huit mois avec."
       },
       "details": {
         "text": {
-          "fr": "Wamser et al. 2017 (A, poivron doux en coco, serre, 252 jours de culture) : la production était plus basse sans drainage qu'avec 10 à 20 % de drainage du volume apporté, et la limite d'EC de la solution du substrat (1,5 dS/m) était dépassée 181 jours après la plantation sans drainage. Les auteurs concluent que le système sans écoulement reste faisable et que la différence apparaît surtout en fin de cycle. Ils notent qu'on peut aussi contrôler l'EC avec moins d'engrais dans la solution. Cornell (B) : l'accumulation de sels vient entre autres d'un drainage insuffisant. Ce chiffre vient d'une serre et d'un grand canal de coco, non d'un pot. Pour le geste, arroser jusqu'aux premières gouttes : voir « Arroser en coco ». Pour mesurer l'eau qui sort : voir « Mesurer le runoff »."
+          "fr": "Wamser et al. 2017 (A, poivron doux en coco, serre, 252 jours de culture) : la récolte était moins lourde sans drainage qu'avec 10 à 20 % de drainage du volume apporté (le nombre de fruits ne diffère pas, le poids par fruit si), et la limite d'EC de 1,5 dS/m, mesurée sur un extrait du substrat à 1:1,5, était dépassée au plus tard à 181 jours sans drainage (dès 132 jours pour les plus fortes doses d'azote et de potassium) et à 252 jours avec drainage. Les auteurs concluent que le système sans écoulement reste faisable et que la différence apparaît surtout en fin de cycle. Ils notent qu'on peut aussi contrôler l'EC avec moins d'engrais dans la solution. Cornell (B) : l'accumulation de sels vient entre autres d'un drainage insuffisant. Ce chiffre vient d'une serre et d'un canal de coco de 240 L au Brésil, non d'un pot. Pour le geste, arroser jusqu'aux premières gouttes : voir « Arroser en coco ». Pour mesurer l'eau qui sort : voir « Mesurer le runoff »."
         },
         "sources": [
           {
@@ -107,19 +107,19 @@
         "fr": "Le grand rinçage"
       },
       "text": {
-        "fr": "Quand les sels montent trop, on peut rincer le pot par le haut avec beaucoup d'eau claire. Aucun essai lu ne donne la quantité pour une coco de piment."
+        "fr": "Quand les sels montent, verse de l'eau claire par le haut, plusieurs fois, en laissant s'égoutter. On ne connaît pas la quantité pour une coco de piment."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
+            "fr": "Avant, cherche d'autres causes et arrête l'engrais : voir « Excès d'engrais »"
+          },
+          {
             "fr": "Vérifie que l'eau sort bien par les trous du fond"
           },
           {
-            "fr": "Fais mesurer l'EC avant et après, par un adulte"
-          },
-          {
-            "fr": "Vide la soucoupe après chaque rinçage"
+            "fr": "Fais mesurer l'EC, qui indique les sels, avant et après, par un adulte"
           }
         ],
         "dont": [
@@ -133,7 +133,7 @@
       },
       "details": {
         "text": {
-          "fr": "Les gestes sont ceux de « Excès d'engrais », écrits pour un terreau d'après des fiches de plantes en pot : voir les sources de cette page. Aucune source lue pour celle-ci ne teste un grand rinçage sur une coco de piment, ni ne donne un volume ou un rythme pour elle. Cornell (B) classe un drainage insuffisant parmi les causes d'une EC trop haute. Avant de rincer, la page « Excès d'engrais » demande de chercher d'autres causes et d'arrêter l'engrais. Rincer seulement quand l'EC l'exige est une prudence de la page."
+          "fr": "Les gestes sont ceux de « Excès d'engrais », écrits pour un terreau d'après des fiches de plantes en pot : voir les sources de cette page. Aucune source lue pour celle-ci ne teste un grand rinçage sur une coco de piment, ni ne donne un volume ou un rythme pour elle. Cornell (B) classe un drainage insuffisant parmi les causes d'une EC trop haute. Avant de rincer, la page « Excès d'engrais » demande de chercher d'autres causes et d'arrêter l'engrais. Les guides de terreau donnent au moins le volume du pot à chaque rinçage, ou trois fois ce volume pour des plantes d'intérieur : la page garde « plusieurs fois, en laissant s'égoutter » comme « Excès d'engrais » et ne choisit aucun volume pour la coco. Rincer seulement quand l'EC l'exige est une prudence de la page."
         },
         "sources": [
           {
@@ -151,22 +151,19 @@
         "fr": "Le « flush » avant récolte"
       },
       "text": {
-        "fr": "Le flush, c'est donner de l'eau claire, sans engrais, les derniers jours avant de cueillir. Aucun essai lu sur piment ne montre un effet sur le goût ou la récolte."
+        "fr": "Le flush, c'est donner de l'eau claire, sans engrais, les derniers jours avant de cueillir. Sur le piment, on ne sait pas si cela change le goût ou la récolte."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "Le piment se cueille souvent pendant des semaines : « les derniers jours » est flou"
-          },
-          {
-            "fr": "Ne confonds pas le flush avec le drainage, qui garde les sels bas"
+            "fr": "Ne confonds pas le flush avec le drainage, qui ralentit la montée des sels"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Deux textes de grade D lus pour ce détail : Plagron (D, fabricant d'engrais) écrit qu'aucune recherche scientifique ne prouve un effet du flush sur les nutriments de la plante ni sur la qualité, et que de longues périodes de flush peuvent causer la pourriture des racines. Rx Green (D, fournisseur de coco et d'engrais, essai sur cannabis, 48 plants, une variété, une installation) : des flushs de 0, 7, 10 et 14 jours n'ont donné aucune différence significative de rendement, de puissance, de terpènes ni de goût à l'aveugle. Ce sont des avis commerciaux sur le cannabis, pas des essais sur piment, et ils ne fondent aucun geste. Le désaccord existe : beaucoup de cultivateurs flushent encore. Notre lecture, non sourcée : un piment est cueilli pendant des semaines, donc un flush de fin de culture a peu de sens."
+          "fr": "Deux textes de grade D lus pour ce détail : Plagron (D, fabricant d'engrais) écrit qu'aucune recherche scientifique ne prouve un effet du flush sur les nutriments de la plante ni sur la qualité, et que de longues périodes de flush peuvent causer la pourriture des racines. Rx Green (D, fournisseur de coco et d'engrais, essai sur cannabis, 48 plants, une variété, une installation) : des flushs de 0, 7, 10 et 14 jours n'ont donné aucune différence significative de poids de fleur, de puissance, de terpènes ni de goût à l'aveugle. Seul l'extrait de la chute de taille était plus abondant avec un flush long, et les feuilles plus jaunes : rien de cela ne concerne le piment. Ce sont des avis commerciaux sur le cannabis, pas des essais sur piment, et ils ne fondent aucun geste. Le désaccord existe : beaucoup de cultivateurs flushent encore. Notre lecture, non sourcée : un piment est cueilli pendant des semaines, donc un flush de fin de culture a peu de sens."
         },
         "sources": [
           {
@@ -189,7 +186,7 @@
         "fr": "Quel geste pour ton pot ?"
       },
       "text": {
-        "fr": "Pour un piment en pot de coco, laisse sortir un peu d'eau à chaque arrosage et regarde l'EC de temps en temps. Le grand rinçage est un recours, le flush n'a pas de preuve."
+        "fr": "Pour un piment en pot de coco, laisse sortir un peu d'eau à chaque arrosage et fais mesurer l'EC de temps en temps. Le grand rinçage est un recours, et pour le flush on n'a pas de preuve sur le piment."
       },
       "block": {
         "kind": "doDont",
@@ -198,15 +195,12 @@
             "fr": "Laisse sortir un peu d'eau à chaque arrosage"
           },
           {
-            "fr": "Si l'EC de l'eau qui sort monte, donne moins d'engrais avant de rincer"
-          },
-          {
-            "fr": "Fais préparer l'engrais par un adulte, avec des gants. Si ça touche les yeux ou la peau, rince à l'eau courante"
+            "fr": "Si l'EC de l'eau qui sort monte, ne donne plus d'engrais le temps de vérifier, et préviens un adulte"
           }
         ],
         "dont": [
           {
-            "fr": "Ne compte pas sur un flush pour changer le goût"
+            "fr": "Par prudence, ne compte pas sur un flush pour changer le goût"
           },
           {
             "fr": "Ne rince pas un pot sans trous"
@@ -215,7 +209,7 @@
       },
       "details": {
         "text": {
-          "fr": "Laisser sortir l'eau à chaque arrosage s'appuie sur Wamser (A, poivron en coco, serre) et reste une prudence pour un pot. « Donne moins d'engrais avant de rincer » reprend l'étape « Arrête l'engrais » de « Excès d'engrais » et la conclusion de Wamser : moins d'engrais dans la solution ou du drainage contrôlent l'EC. Aucune source lue de grade A à C ne donne de fréquence de grand rinçage pour un piment en coco."
+          "fr": "Laisser sortir l'eau à chaque arrosage s'appuie sur Wamser (A, poivron en coco, serre) et reste une prudence pour un pot. Wamser dit que moins d'engrais dans la solution ou plus de drainage contrôlent l'EC, et « Excès d'engrais » demande d'arrêter l'engrais le temps de rincer et de vérifier : la page suit cette seconde formule, car le dosage reste un travail d'adulte. Aucune source A à C ne dit que le flush change le goût du piment. Aucune source lue de grade A à C ne donne de fréquence de grand rinçage pour un piment en coco."
         },
         "sources": [
           {
@@ -224,6 +218,40 @@
             "grade": "A"
           }
         ]
+      }
+    },
+    {
+      "id": "securite-engrais",
+      "icon": "shield",
+      "title": {
+        "fr": "L'engrais, un travail d'adulte"
+      },
+      "text": {
+        "fr": "Préparer l'engrais est un travail d'adulte. Les règles complètes sont dans « Lire une étiquette d'engrais »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais préparer l'engrais par un adulte, avec des gants"
+          },
+          {
+            "fr": "Si ça touche les yeux ou la peau, rince à l'eau courante et préviens un adulte"
+          },
+          {
+            "fr": "Si quelqu'un en avale, un adulte appelle un centre antipoison"
+          },
+          {
+            "fr": "Range l'engrais hors de portée des enfants et des animaux"
+          }
+        ],
+        "dont": []
+      },
+      "details": {
+        "text": {
+          "fr": "Gestes de « Lire une étiquette d'engrais » et de « Fertiliser en coco » : leur application à une coco est une prudence de la page."
+        },
+        "sources": []
       }
     }
   ]

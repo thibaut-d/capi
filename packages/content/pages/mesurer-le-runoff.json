@@ -44,7 +44,7 @@
         "fr": "L'eau qui sort du pot"
       },
       "text": {
-        "fr": "Le runoff est l'eau qui sort par le fond du pot après l'arrosage. Elle emporte une part des sels du pot, et on peut la mesurer."
+        "fr": "Le runoff est l'eau qui sort par le fond du pot après l'arrosage. Elle emporte une part des sels du pot, et on peut en mesurer le pH et l'EC (la quantité de sels)."
       },
       "details": {
         "text": {
@@ -84,12 +84,15 @@
           },
           {
             "fr": "Concombre en coco : 17 à 36 % mesurés"
+          },
+          {
+            "fr": "Pour ton pot : arrose jusqu'aux premières gouttes"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Wamser et al. 2017 (A) : un drainage de 10 à 20 % du volume apporté a donné plus de fruits qu'une conduite sans drainage, et la limite d'EC de l'extrait du substrat (1,5 dS/m) n'était dépassée sans drainage qu'après 181 jours. Yeo et al. 2023 (A, paprika en coco, circuit fermé, saison froide) : le drainage était réglé entre 10 et 40 % selon le stade et la saison. Li et al. 2024 (A, concombre en coco) : drainage mesuré de 17 à 36 % selon les périodes. Un pourcentage de drainage se calcule sur ce que l'installation arrose : un pot de balcon n'a ni goutteur ni mesure du volume. Pour le geste, voir « Arroser en coco » : arroser jusqu'aux premières gouttes."
+          "fr": "Wamser et al. 2017 (A) : un drainage de 10 à 20 % du volume apporté a donné une récolte plus lourde qu'une conduite sans drainage (le nombre de fruits ne diffère pas, le poids par fruit si), et la limite d'EC de 1,5 dS/m, mesurée sur un extrait du substrat, était dépassée au plus tard à 181 jours sans drainage et à 252 jours avec drainage. Yeo et al. 2023 (A, paprika en coco, circuit fermé, saison froide) : le drainage était réglé entre 10 et 40 % selon le stade et la saison. Li et al. 2024 (A, concombre en coco) : drainage mesuré de 17 à 36 % selon les périodes. Un pourcentage de drainage se calcule sur ce que l'installation arrose : un pot de balcon n'a ni goutteur ni mesure du volume. Pour le geste, voir « Arroser en coco » : arroser jusqu'aux premières gouttes."
         },
         "sources": [
           {
@@ -114,34 +117,34 @@
       "id": "recolter",
       "icon": "flask",
       "title": {
-        "fr": "Récolte l'eau qui sort"
+        "fr": "Recueille l'eau qui sort"
       },
       "text": {
-        "fr": "Pose le pot sur un récipient propre et arrose comme d'habitude. Mesure l'EC et le pH de l'eau recueillie, et de l'eau que tu as versée."
+        "fr": "Pose le pot sur un récipient propre et arrose comme d'habitude. Fais mesurer l'EC, qui indique les sels, et le pH, l'acidité, de l'eau recueillie et de l'eau versée."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Pose le pot sur un bac ou une soucoupe propre, avec des trous au fond"
+            "fr": "Pose le pot sur un bac propre, avec des trous au fond"
           },
           {
-            "fr": "Arrose comme d'habitude, jusqu'à ce que l'eau sorte"
+            "fr": "Arrose comme d'habitude, jusqu'à ce que l'eau sorte, puis retire le pot du bac"
           },
           {
-            "fr": "Recueille l'eau qui est sortie, dans un récipient propre"
+            "fr": "Recueille l'eau sortie dans un récipient propre"
           },
           {
-            "fr": "Mesure son EC et son pH tout de suite, puis ceux de l'eau versée"
+            "fr": "Fais mesurer son EC et son pH tout de suite, puis ceux de l'eau versée"
           },
           {
-            "fr": "Note les chiffres et la façon de mesurer"
+            "fr": "Note les chiffres, la température et la façon de mesurer"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Ces étapes décrivent le suivi de NC State (B) : le drainage et l'eau d'apport sont recueillis puis mesurés pour l'EC, le pH et le volume. Wamser (A) rappelle que, sans écoulement, on peut prélever la solution du substrat avec une sonde à succion ou une seringue. Cornell (B) décrit une autre méthode, « PourThru », où l'on verse de l'eau distillée sur le dessus pour recueillir 50 mL : voir « Mesurer le pH ». Aucune de ces sources ne décrit un pot de piment arrosé à la main : les étapes sont une adaptation de la page. Pour régler et lire l'EC-mètre et le pH-mètre : voir « Mesurer l'EC » et « Mesurer le pH »."
+          "fr": "Ces étapes décrivent le suivi de NC State (B) : le drainage et l'eau d'apport sont recueillis puis mesurés pour l'EC, le pH et le volume. Wamser (A) rappelle que, sans écoulement, on peut prélever la solution du substrat avec une sonde à succion ou une seringue. Cornell (B) décrit une autre méthode, « PourThru », où l'on verse de l'eau distillée sur le dessus pour recueillir 50 mL : voir « Mesurer le pH ». Aucune de ces sources ne décrit un pot de piment arrosé à la main : les étapes sont une adaptation de la page. « Mesurer l'EC » décrit la méthode PourThru, qui n'est pas celle de cet écran : ne compare pas les deux chiffres. Pour régler et lire l'EC-mètre et le pH-mètre : voir « Mesurer l'EC » et « Mesurer le pH »."
         },
         "sources": [
           {
@@ -178,7 +181,7 @@
             "fr": "Plus haute en sortie : des sels s'accumulent peut-être, voir « Accumulation de sels »"
           },
           {
-            "fr": "Aucune source lue ne donne un écart à viser pour un piment en pot"
+            "fr": "Les serres suivent un écart, mais on n'en connaît pas pour un pot"
           },
           {
             "fr": "Compare des mesures prises de la même façon, à plusieurs jours d'écart"
@@ -187,7 +190,7 @@
       },
       "details": {
         "text": {
-          "fr": "Cornell (B) : des sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le substrat est salé au départ, ou quand le drainage est insuffisant. Wamser (A) : sans drainage, l'EC de la solution du substrat monte même avec les plus faibles concentrations d'engrais, et on peut la limiter avec moins d'engrais ou avec du drainage. Lire une EC de sortie plus haute que l'EC d'entrée comme un signe d'accumulation est une déduction de la page, qui ne fixe aucun seuil. Les bords de feuille bruns et la plante molle ont d'autres causes possibles : voir « Excès d'engrais »."
+          "fr": "Cornell (B) : des sels s'accumulent quand on apporte plus d'engrais que la plante n'en demande, quand le substrat est salé au départ, ou quand le drainage est insuffisant. Wamser (A) : sans drainage, l'EC de la solution du substrat monte même avec les plus faibles concentrations d'engrais, et on peut la limiter avec moins d'engrais ou avec du drainage. Wamser (A) rapporte, pour la serre, qu'on augmente le drainage quand l'EC de l'eau drainée dépasse de plus de 1,0 dS/m celle de l'eau apportée. Ce repère vient d'une culture de serre, pas d'un pot : la page ne le donne pas comme cible. Lire une EC de sortie plus haute que l'EC d'entrée comme un signe d'accumulation est une déduction de la page, qui ne fixe aucun seuil. Les bords de feuille bruns et la plante molle ont d'autres causes possibles : voir « Excès d'engrais »."
         },
         "sources": [
           {
@@ -214,7 +217,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass (B) : les valeurs obtenues par l'extrait saturé, la dilution 1:2 et le liquide recueilli en bas (PourThru) ne sont pas équivalentes et ne se comparent pas, il faut utiliser les repères propres à la méthode. Wamser (A) : sa limite d'EC de 1,5 dS/m porte sur un extrait du substrat dilué à 1:1,5, pas sur l'eau de drainage. Les chiffres de serre ne sont donc pas des cibles pour l'EC de l'eau qui sort d'un pot. Aucune source lue ne donne d'EC ou de pH de sortie à viser pour un piment en pot de coco."
+          "fr": "UMass (B) : les valeurs obtenues par l'extrait saturé, la dilution 1:2 et le liquide recueilli en bas (PourThru) ne sont pas équivalentes et ne se comparent pas, il faut utiliser les repères propres à la méthode. Wamser (A) : sa limite d'EC de 1,5 dS/m porte sur un extrait du substrat dilué à 1:1,5, pas sur l'eau de drainage. Les repères de serre (1,5 dS/m sur extrait, 1,0 dS/m d'écart) ne sont pas des cibles pour un pot."
         },
         "sources": [
           {

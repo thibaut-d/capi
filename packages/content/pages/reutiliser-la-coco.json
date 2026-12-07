@@ -63,16 +63,19 @@
         "fr": "Après une maladie, coco neuve"
       },
       "text": {
-        "fr": "Sur tomate, des sacs de coco déjà utilisés portaient beaucoup d'un champignon des racines, et des sacs neufs du même lot un peu aussi. Si le plant était malade, prends de la coco neuve."
+        "fr": "Sur tomate, des sacs de coco déjà utilisés portaient beaucoup d'un champignon de la tomate, et des sacs neufs un peu aussi. Par prudence, si le plant était malade, prends de la coco neuve."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Lave le pot et les outils : voir « Hygiène du matériel »"
+            "fr": "Par prudence, lave le pot et les outils : voir « Hygiène du matériel »"
           },
           {
             "fr": "Mets des gants et lave-toi les mains après"
+          },
+          {
+            "fr": "Un adulte décide où mettre la coco d'un plant malade"
           }
         ],
         "dont": [
@@ -83,7 +86,7 @@
       },
       "details": {
         "text": {
-          "fr": "Boix-Ruiz et al. 2018 (A, résumé lu, tomate en serre à Almería) : la deuxième année, des symptômes de pourriture du collet et des racines sont apparus avec des sacs de coco déjà cultivés, pas avec des sacs neufs. Le champignon Fusarium oxysporum f. sp. radicis-lycopersici était fréquent dans les sacs cultivés. Des sacs non utilisés du même lot en portaient aussi, en quantité bien plus faible : le sac neuf n'est donc pas toujours indemne. McGehee et Raudales 2021 (A, cannabis en exploitation commerciale au Connecticut) : des Pythium et un Fusarium recueillis dans la coco de plants malades étaient tous pathogènes sur des plants de chanvre. « Prends de la coco neuve » est une prudence alignée sur « Réutiliser le terreau », rien n'est testé sur un piment."
+          "fr": "Boix-Ruiz et al. 2018 (A, résumé lu, tomate en serre à Almería) : la deuxième année, des symptômes de pourriture du collet et des racines sont apparus avec des sacs de coco déjà cultivés, pas avec des sacs neufs. Le champignon Fusarium oxysporum f. sp. radicis-lycopersici était fréquent dans les sacs cultivés. Des sacs non utilisés du même lot en portaient aussi, en quantité bien plus faible : le sac neuf n'est donc pas toujours indemne. McGehee et Raudales 2021 (A, cannabis en exploitation commerciale au Connecticut) : des Pythium et un Fusarium recueillis dans la coco ou la laine de roche de plants malades étaient tous pathogènes sur des plants de chanvre. Ce champignon est propre à la tomate : rien ne dit s'il touche le piment. Les autres cocos analysées n'en portaient pas. « Prends de la coco neuve » est une prudence alignée sur « Réutiliser le terreau », rien n'est testé sur un piment."
         },
         "sources": [
           {
@@ -103,14 +106,14 @@
       "id": "pas-un-bouclier",
       "icon": "eye",
       "title": {
-        "fr": "La coco ne protège pas d'elle-même"
+        "fr": "La coco n'écarte pas les maladies"
       },
       "text": {
         "fr": "En pépinière, des plants élevés en coco ont eu plus de pourriture des racines qu'en mousse. Ce n'étaient ni des piments ni des pots de culture."
       },
       "details": {
         "text": {
-          "fr": "DeGenring et Poleatewich 2023 (A, résumé lu) : en pépinière, concombre et calibrachoa propagés en coco ont eu plus de pourriture à Pythium que dans une mousse à usage horticole (52 % de moins sur le concombre en mousse, 45 à 67 % de moins sur le calibrachoa). La tourbe a fait moins de maladie que la coco pour le calibrachoa seulement (25 à 40 % de moins). Cela ne dit pas qu'une coco usagée est plus dangereuse qu'une neuve, mais qu'on ne doit pas compter sur elle pour repousser les maladies. Voir aussi « Coco trop humide »."
+          "fr": "DeGenring et Poleatewich 2023 (A, résumé lu) : en pépinière, concombre et calibrachoa propagés en coco ont eu plus de pourriture à Pythium que dans une mousse à usage horticole (52 % de moins sur le concombre en mousse, 45 à 67 % de moins sur le calibrachoa). La tourbe a fait moins de maladie que la coco pour le calibrachoa seulement (25 à 40 % de moins). Les plants étaient infestés par le Pythium pour l'essai : il ne dit pas que la coco apporte la maladie. Cela ne dit pas qu'une coco usagée est plus dangereuse qu'une neuve, mais qu'on ne doit pas compter sur elle pour repousser les maladies. Voir aussi « Coco trop humide »."
         },
         "sources": [
           {
@@ -128,31 +131,31 @@
         "fr": "Trie, rince, mesure"
       },
       "text": {
-        "fr": "Dans un essai, plus un mélange contenait de coco déjà utilisée, plus il retenait de potassium et de sodium. Par prudence, trie-la comme un terreau, puis rince-la comme une coco neuve."
+        "fr": "Dans un essai, plus un mélange contenait de coco déjà utilisée, plus il avait de sels et d'éléments en réserve. Par prudence, trie-la comme un terreau, puis rince-la comme une coco neuve."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Vide la coco dans une bassine et enlève les racines et les gros morceaux"
+            "fr": "Mets des gants et un masque anti-poussière, et lave-toi les mains à la fin"
           },
           {
-            "fr": "Cherche des larves ou des insectes"
+            "fr": "Vide la coco dans une bassine, et mouille-la un peu si elle fait de la poussière"
+          },
+          {
+            "fr": "Enlève les racines et les gros morceaux, et cherche des larves"
           },
           {
             "fr": "Rince-la à l'eau claire comme une coco neuve : voir « Préparer la coco »"
           },
           {
-            "fr": "Fais mesurer l'EC de l'eau qui sort, et rince tant qu'elle baisse"
-          },
-          {
-            "fr": "Mets des gants et un masque anti-poussière, et lave-toi les mains ensuite"
+            "fr": "Fais mesurer l'EC (la quantité de sels) de l'eau qui sort, et rince tant qu'elle baisse"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Jeong et al. 2026 (A, aubergine en culture sans terre, coco déjà utilisée une saison de tomate) : dans les mélanges de coco usagée broyée et de perlite, plus la part de coco usagée augmente, plus la CEC (la capacité à retenir des éléments sur les fibres) et les cations échangeables (potassium, sodium, magnésium) sont élevés. Cette comparaison est interne aux mélanges : elle ne dit pas ce qu'une coco neuve retient. Le tri et le masque reprennent « Réutiliser le terreau ». Le rinçage avec mesure de l'EC reprend « Préparer la coco » : par prudence, aucune source lue ne le teste sur une coco déjà utilisée. Woznicki (A) a réutilisé la coco sans traitement avec une conduite d'engrais adaptée et sans accumulation de sels : les deux lectures ne s'accordent pas, la page garde le rinçage par prudence. « Rince tant qu'elle baisse » reprend la règle de « Préparer la coco »."
+          "fr": "Jeong et al. 2026 (A, aubergine en culture sans terre, coco déjà utilisée une saison de tomate) : dans les mélanges de coco usagée broyée et de perlite, plus la part de coco usagée augmente, plus l'EC, la CEC (la capacité à retenir des éléments sur les fibres), les nitrates, le calcium et les cations échangeables (potassium, sodium, magnésium) sont élevés (pH de 5,6 à 6,1). Cette comparaison est interne aux mélanges : elle ne dit pas ce qu'une coco neuve retient. Le tri et le masque reprennent « Réutiliser le terreau ». Le rinçage avec mesure de l'EC reprend « Préparer la coco » : par prudence, aucune source lue ne le teste sur une coco déjà utilisée. Woznicki (A) a réutilisé la coco sans traitement avec une conduite d'engrais adaptée et sans accumulation de sels : les deux lectures ne s'accordent pas, la page garde le rinçage par prudence. « Rince tant qu'elle baisse » reprend la règle de « Préparer la coco »."
         },
         "sources": [
           {
@@ -222,7 +225,7 @@
             "fr": "Tu trouves des larves ou beaucoup d'insectes au tri"
           },
           {
-            "fr": "L'EC de l'eau de rinçage ne baisse pas"
+            "fr": "L'EC (la quantité de sels) de l'eau de rinçage ne baisse pas"
           },
           {
             "fr": "Tu n'es pas sûr de ce que le plant a eu"
@@ -231,7 +234,7 @@
       },
       "details": {
         "text": {
-          "fr": "Liste alignée sur « Réutiliser le terreau » (« Quand prendre du neuf ») et sur « Préparer la coco » (rincer tant que l'EC baisse). Les deux premières lignes s'appuient sur Boix-Ruiz et Woznicki (A) pour la maladie. Les deux autres sont des prudences de la page : aucune source lue n'a fixé de critère pour une coco de piment."
+          "fr": "Liste alignée sur « Réutiliser le terreau » (« Quand prendre du neuf ») et sur « Préparer la coco » (rincer tant que l'EC baisse). Les deux premières lignes s'appuient sur Boix-Ruiz et Woznicki (A) pour la maladie. Les deux autres sont des prudences de la page : aucune source lue n'a fixé de critère pour une coco de piment. Woznicki suggère une désinfection à la vapeur quand le risque est sérieux : le soleil et le four de « Réutiliser le terreau » ne sont pas testés sur la coco et ne sont pas repris ici. Le four reste un travail d'adulte."
         },
         "sources": [
           {
