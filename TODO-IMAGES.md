@@ -2560,3 +2560,32 @@ Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de roco
 - Style : carte simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Brief : carte du monde avec deux routes en traits fins : la route portugaise (Brésil, côte d'Afrique, Inde, Chine) et la route espagnole de l'argent (Pérou et Mexique vers la Chine). Routes en pointillés : ce sont des hypothèses.
+
+
+## Pages Comprendre le piment : rocoto, piments d'ornement, espèces sauvages, oiseaux (2026-12-07)
+
+Quatre photos libres posées (Commons, licence et auteur lus par l'API). Un schéma serait utile.
+
+### guide/le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne/des-fruits-et-des-graines-noires.webp
+- Statut : done — 2026-12-07, 1200 × 1055. [Falcodigiada, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_pubescens_(Rocoto).JPG)
+- Écran : le-rocoto-lent-frileux-de-la-chaleur-increvable-en-automne / un-piment-de-montagne
+
+### guide/piments-d-ornement/black-pearl-au-jardin.webp
+- Statut : done — 2026-12-07, 1200 × 800. [David J. Stang, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_Black_Pearl_5zz.jpg)
+- Écran : piments-d-ornement / beaux-avant-tout
+
+### guide/especes-sauvages-de-capsicum/un-chiltepin-dans-sa-foret.webp
+- Statut : done — 2026-12-07, recadrée en 4:3, 1200 × 900. [NPS, domaine public](https://commons.wikimedia.org/wiki/File:Chiltepin_plant_with_ripe,_red_chilis._(3812acdf-1dd8-b71b-0be4-c8847bc42f61).jpg)
+- Écran : especes-sauvages-de-capsicum / presque-toutes-sauvages
+
+### guide/les-oiseaux-disperseurs-des-piments-sauvages/un-chiltepin-sauvage.webp
+- Statut : done — 2026-12-07, même photo recadrée en 4:3, 1200 × 900. [NPS, domaine public](https://commons.wikimedia.org/wiki/File:Chiltepin_plant_with_ripe,_red_chilis._(3812acdf-1dd8-b71b-0be4-c8847bc42f61).jpg)
+- Écran : les-oiseaux-disperseurs-des-piments-sauvages / un-fruit-qui-attire
+
+### guide/especes-sauvages-de-capsicum/onze-groupes.webp
+- Statut : todo
+- Écran : especes-sauvages-de-capsicum / écran onze-groupes
+- Taille : 1200 × 900, paysage 4:3
+- Style : schéma simple, fond ivoire, pinceau (charte § 2), aucun texte dans l'image
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : un arbre aux branches en éventail, onze rameaux. Trois rameaux voisins, plus fournis, portent des piments cultivés (rouge, jaune, orange). Les huit autres portent de petits fruits sauvages de couleurs variées. Les contours sont flous : le classement peut encore changer.
