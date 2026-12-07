@@ -1,0 +1,381 @@
+{
+  "id": "fonte-des-semis",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": {
+    "fr": "Fonte des semis"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître la fonte des semis et en protéger tes prochains semis."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24, cohérente avec moisissure-sur-les-graines, graines-qui-pourrissent, tige-noire-ou-molle, arroser-une-plantule et hygiene-du-materiel. Sources B lues : UC IPM (jardin et piment), Wisconsin PDDC, Utah State, Penn State. Pas de classement des causes par fréquence : Pythium est « le plus souvent en cause » selon UC IPM, dit comme tel. Aucun produit : graines traitées citées par Wisconsin et Utah en détails seulement, pas conseillées à l'enfant. Javel : par un adulte, étiquette (leçon prevention). Aucune photo libre de piment trouvée : picto et entrée TODO-IMAGES."
+  },
+  "body": [],
+  "related": [
+    "tige-noire-ou-molle",
+    "moisissure-sur-les-graines",
+    "graines-qui-pourrissent",
+    "arroser-une-plantule",
+    "hygiene-du-materiel",
+    "le-germoir-ideal",
+    "eviter-les-plantules-qui-filent",
+    "terreau-qui-reste-mouille",
+    "racines-brunes",
+    "reconnaitre-une-maladie",
+    "les-premieres-semaines",
+    "cotyledon"
+  ],
+  "tags": [
+    "fonte des semis",
+    "damping-off",
+    "plantule",
+    "pythium",
+    "semis"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "La plantule s'effondre"
+      },
+      "text": {
+        "fr": "Une plantule qui allait bien noircit ou s'amincit au ras du terreau, puis tombe. C'est la fonte des semis."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (jardin) : des graines peuvent pourrir avant de lever, des pousses se décomposer avant de sortir, ou la tige de la plantule pourrir au niveau du sol, ce qui la fait tomber. UC IPM (piment) : la tige a souvent une partie sombre et ridée au niveau du sol. Utah State : la plantule peut sembler normale quelques jours, puis le bas de la tige brunit ou noircit et elle tombe. Wisconsin : elle est d'abord saine, puis infectée au ras du sol ou juste dessous. Penn State distingue la fonte avant la levée et après la levée. Aucune de ces sources ne chiffre la vitesse chez le piment."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin PDDC, Damping-off",
+            "url": "https://pddc.wisc.edu/2015/07/19/damping-off/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qui-la-cause",
+      "icon": "science",
+      "title": {
+        "fr": "Qui la cause ?"
+      },
+      "text": {
+        "fr": "Des microbes du sol la causent, le plus souvent un appelé Pythium. Plus la plantule grandit, plus elle résiste en général."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : Pythium est le plus souvent en cause, mais Rhizoctonia, Fusarium et Phytophthora peuvent aussi pourrir les plantules. Penn State et Utah State citent les mêmes quatre. Ce sont des champignons ou des moisissures d'eau (des organismes proches des champignons qui vivent dans l'eau du sol). UC IPM (jardin) : ils sont présents dans presque tous les sols, et les plantules sont plus vulnérables quand elles poussent lentement dans un sol froid et mouillé. UC IPM (piment, production de Californie) : à deux ou trois feuilles, les plantules ne craignent en général plus Pythium, mais Phytophthora capsici peut attaquer à tout âge et Pythium peut encore pourrir des racines plus tard (voir « Racines brunes »). Les premières vraies feuilles viennent après les deux feuilles de la graine, les cotylédons. Aucune source lue ne chiffre la part de chaque microbe sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Ce qu'on peut voir"
+      },
+      "text": {
+        "fr": "Regarde le pied de la plantule, pas seulement les feuilles. Un duvet blanc n'est pas toujours là."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Graine molle, brune, collée de terre : elle a pourri avant de lever"
+          },
+          {
+            "fr": "Pied noir, brun ou aminci au ras du terreau, plantule couchée"
+          },
+          {
+            "fr": "Parfois un duvet ou des fils blancs sur la plantule"
+          },
+          {
+            "fr": "Une plantule tombe, puis ses voisines peuvent tomber aussi"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : une graine atteinte devient molle, brun foncé, avec de la terre prise dans de fins filaments. Penn State : selon l'organisme, un feutrage blanc à brun clair (Rhizoctonia), blanc à orange rosé (Fusarium) ou blanc et cotonneux (Pythium et Phytophthora) peut apparaître quand c'est humide. Utah State : dès qu'une plantule d'un plateau montre des signes, les voisines sont souvent infectées aussi, et des ronds vides apparaissent dans un plateau semé serré. Le duvet seul ne prouve pas la fonte, et son absence ne l'exclut pas (voir « Moisissure sur les graines »)."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-la-fonte",
+      "icon": "search",
+      "title": {
+        "fr": "Est-ce bien la fonte ?"
+      },
+      "text": {
+        "fr": "Une bête peut couper une plantule au ras du terreau. Une plantule longue, fine et penchée manque plutôt de lumière."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tige mâchée ou coupée net : une bête, voir « Tige noire ou molle »"
+          },
+          {
+            "fr": "Longue, fine, penchée vers la lumière : voir « Éviter les plantules qui filent »"
+          },
+          {
+            "fr": "Duvet sur le terreau, plantule droite : voir « Moisissure sur les graines »"
+          },
+          {
+            "fr": "Graines qui ne sortent pas : voir « Graines qui pourrissent »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : des vers gris, des perce-oreilles, des altises, des limaces et des escargots peuvent aussi abîmer des plantules, et il faut savoir si le dégât vient d'une bête ou de la fonte. Pour la plantule qui file, voir la page sur les plantules qui filent. Aucune source lue ne donne de règle à l'œil pour séparer sûrement la fonte d'un autre dégât au pied."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-soin",
+      "icon": "glove",
+      "title": {
+        "fr": "On ne peut pas la soigner"
+      },
+      "text": {
+        "fr": "Une plantule atteinte ne se sauve pas. Retire-la avec son terreau et surveille les voisines."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Mets la plantule et son terreau dans un sac fermé"
+          },
+          {
+            "fr": "Lave-toi les mains au savon avant de toucher les autres"
+          },
+          {
+            "fr": "Surveille les plantules voisines"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas plus pour la sauver"
+          },
+          {
+            "fr": "Ne remets pas ce terreau dans un autre pot"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : une plantule atteinte meurt et ne peut pas être sauvée, seule la prévention marche. Utah State : jeter les plantules atteintes avec leur terreau et surveiller les voisines. Les mains lavées et le sac fermé sont des prudences de la page. Wisconsin et Utah State citent aussi des graines traitées avec un fongicide, vendues ainsi : cette page ne les conseille pas, un adulte devrait lire l'étiquette et suivre la loi du pays avant tout produit. Aucune source lue ne dit si une plantule qui n'a que les racines abîmées peut repartir : UC IPM écrit qu'elle peut continuer à pousser lentement ou finir par mourir."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin PDDC, Damping-off",
+            "url": "https://pddc.wisc.edu/2015/07/19/damping-off/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "Un terreau neuf qui draine"
+      },
+      "text": {
+        "fr": "Sème dans un terreau de semis neuf et léger, qui laisse couler l'eau. N'utilise ni terre de jardin ni compost pas fini."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un mélange de semis léger, qui draine vite, passé à la vapeur ou pasteurisé. Un compost pas fini retient l'eau et favorise la maladie. Wisconsin : un mélange pasteurisé et drainant, pas de terre de jardin, qui contient souvent ces microbes. Utah State : un terreau de semis du commerce doit être exempt de microbes à l'achat, mais il ne doit pas toucher un sol contaminé : garder le sac fermé, dans un récipient à couvercle, et éviter les mains, outils et pots sales. Aucune de ces sources ne parle d'une marque ni ne garantit un terreau sans microbe."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin PDDC, Damping-off",
+            "url": "https://pddc.wisc.edu/2015/07/19/damping-off/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-chaleur",
+      "icon": "drop",
+      "title": {
+        "fr": "Peu d'eau, un peu de chaleur"
+      },
+      "text": {
+        "fr": "Garde le terreau humide, jamais détrempé, et ne sème pas trop profond. Un terreau tiède fait lever vite et laisse moins de temps à la maladie."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : garder le mélange humide mais pas saturé, se contenter de brumiser en surface après le premier arrosage, semer à une profondeur égale à deux fois la largeur de la graine, et viser 65 à 70 °F (environ 18 à 21 °C) pour la plupart des graines, avec un tapis chauffant si besoin. Ce repère n'est pas écrit pour le piment : pour la chaleur du piment, voir « Le germoir idéal ». Wisconsin : semer pas trop profond et faire germer au chaud pour que la plantule sorte vite de la phase fragile, ne pas trop arroser. Utah State : bonne lumière et chaleur, ne pas laisser les plateaux dans l'eau pendant des jours, semer clair pour l'air. Penn State : éviter les semis trop serrés. Ces conseils sont écrits pour des semis variés, pas pour le piment seul."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin PDDC, Damping-off",
+            "url": "https://pddc.wisc.edu/2015/07/19/damping-off/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pots-propres",
+      "icon": "glove",
+      "title": {
+        "fr": "Des pots propres"
+      },
+      "text": {
+        "fr": "Un microbe du sol peut rester sur un pot ou un plateau sale. Lave-les bien avant de semer à nouveau."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Brosse les pots dans de l'eau savonneuse, puis rince"
+          },
+          {
+            "fr": "Javel diluée : seulement par un adulte, en suivant l'étiquette"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne mélange jamais la Javel avec un autre produit"
+          },
+          {
+            "fr": "Ne réutilise pas un pot en plastique qui a eu la fonte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : laver les pots à l'eau savonneuse, les tremper au moins 20 minutes dans de la Javel à 10 %, puis rincer, et ne pas réutiliser les pots en plastique après une fonte des semis ou une pourriture des racines, car ils se désinfectent mal. UC IPM : 30 minutes de trempage dans de la Javel à 10 %, puis séchage à l'air. Utah State : une heure de trempage, rinçage soigné, et des pots neufs chaque année si possible. Les durées diffèrent et aucune source ne dit pourquoi : la page « Hygiène du matériel » donne le partage des rôles et les consignes de sécurité. Ces pages sont américaines : une Javel française est en général moins concentrée, il faut lire le pourcentage de chlore actif sur l'étiquette et, sans dilution indiquée, ne pas utiliser de Javel. Le rôle de l'adulte est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin PDDC, Damping-off",
+            "url": "https://pddc.wisc.edu/2015/07/19/damping-off/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Damping-off diseases in the garden",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/damping-off-diseases-in-the-garden/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -2452,3 +2452,15 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Gros plan sur la paroi noire percée de trous d'un pot à élagage à l'air, avec de fines racines blanches qui s'arrêtent à l'entrée des trous. Aucun logo, aucune marque, aucun texte, aucune main.
+
+## Pages Maladies — lot 2.24 — 2026-12-07
+
+Photo libre posée : « Oïdium » (vrai piment, Commons, CC BY 3.0). Aucune photo libre de piment trouvée pour la fonte des semis (Commons : haricot, basilic, roquette seulement) : picto en attendant.
+
+### guide/fonte-des-semis/plantule-effondree.webp
+- Statut : todo
+- Écran : fonte-des-semis / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un plateau de godets de semis de piment : au premier plan une plantule de 4 cm couchée sur le terreau, la tige amincie, brune et translucide au ras du sol, et des plantules voisines droites et saines. Terreau fin, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

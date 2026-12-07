@@ -1,0 +1,296 @@
+{
+  "id": "oidium",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": {
+    "fr": "Oïdium"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître l'oïdium du piment, souvent caché sous la feuille, et quoi faire."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Oïdium du piment = Leveillula taurica (renommé Phyllactinia taurica en 2025). Sources : UC IPM piment (B), Cornell (B), Elad 2007 (A, serres commerciales de poivron en Israël), Massire 2025 (A, revue). Désaccords montrés : conditions (nuits fraîches et humides pour Elad, jours chauds et secs pour la revue, large plage pour UC IPM), poudre dessous seulement (Cornell) ou parfois dessus (UC IPM), variétés résistantes (UC IPM : la plupart des variétés californiennes sans résistance correcte, la revue : environ 150 accessions résistantes). Aucune étude sur piment en pot. Gestes non chimiques d'abord, très peu documentés : dit. Produits : soufre et bicarbonate cités pour le bio, adulte, étiquette, loi du pays, aucune dose. Photo : vrai piment, Bugwood, CC BY 3.0."
+  },
+  "body": [],
+  "related": [
+    "humidite-de-l-air",
+    "feuilles-jaunes",
+    "taches-sur-les-feuilles",
+    "petites-betes-sous-les-feuilles",
+    "reconnaitre-une-maladie",
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "feuilles-tordues"
+  ],
+  "tags": [
+    "oïdium",
+    "Leveillula taurica",
+    "champignon",
+    "feuilles",
+    "poudre blanche"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Du blanc sous la feuille"
+      },
+      "text": {
+        "fr": "Sur le piment, une poudre blanche couvre souvent le dessous de la feuille. C'est l'oïdium, un champignon : la photo montre le dessous d'une feuille de piment."
+      },
+      "image": "guide/oidium/feutrage-sous-la-feuille.webp",
+      "details": {
+        "text": {
+          "fr": "UC IPM : la poudre blanche forme des plaques qui s'étendent et couvrent tout le dessous de la feuille. Elle est parfois aussi présente dessus. Cornell : elle ne se forme que dessous et elle brunit au lieu de rester blanche. La revue de 2025 décrit des taches jaunes dessus, avec un feutrage blanc dessous. L'agent est Leveillula taurica, renommé Phyllactinia taurica en 2025 : on peut lire l'un ou l'autre nom. Cornell et UC IPM : il vit surtout à l'intérieur de la feuille, au contraire des oïdiums des courges. La photo vient de Wikimedia Commons (Dr Parthasarathy Seethapathy, CC BY 3.0), classée dans les maladies du piment."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables, Powdery mildew of pepper",
+            "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/powdery-mildew-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Massire et al. 2025, Powdery mildew caused by Leveillula taurica : a global challenge for pepper production (Molecular Plant Pathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40709757/",
+            "grade": "A"
+          },
+          {
+            "label": "Wikimedia Commons, powdery mildew (Leveillula taurica) sur piment (Dr. Parthasarathy Seethapathy, Bugwood.org, CC BY 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:5573619-PPT-powdery_mildew_(Leveillula_taurica).jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-dessous",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde dessous et dessus"
+      },
+      "text": {
+        "fr": "Retourne une feuille qui jaunit : la poudre est cachée dessous. Cherche aussi des bords qui se relèvent."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dessous : poudre blanche en plaques, qui peut brunir"
+          },
+          {
+            "fr": "Dessus : plaques jaunes ou brunâtres, parfois sans poudre"
+          },
+          {
+            "fr": "Bords de la feuille qui se relèvent, feuilles qui tombent"
+          },
+          {
+            "fr": "Souvent d'abord sur les feuilles les plus vieilles"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : jaune ou brun sur le dessus des feuilles dont le dessous porte la poudre, bords qui peuvent se relever, feuilles malades qui tombent. Le plus souvent sur les vieilles feuilles, juste avant ou pendant la nouaison des fruits, mais cela peut arriver à tout stade. Cornell : de faibles taches jaunes dessus, la poudre dessous, et des feuilles qui tombent comme avec la tache bactérienne. Ces descriptions viennent de cultures commerciales, pas de piments en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables, Powdery mildew of pepper",
+            "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/powdery-mildew-of-pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "est-ce-grave",
+      "icon": "fruit",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "Les feuilles malades tombent, et un fruit au soleil peut brûler. L'oïdium peut aussi réduire les fleurs et la récolte."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les feuilles malades tombent et laissent les fruits exposés au soleil, ce qui peut les brûler, et la maladie peut causer de fortes pertes de récolte dans les cultures commerciales. Elad : dans des serres commerciales de poivron, le nombre de fleurs et le rendement baissaient sur les cultures atteintes. La revue de 2025 ajoute l'enroulement des feuilles et des fruits brûlés par le soleil. Aucune source lue ne mesure la perte sur un piment en pot, ni la vitesse à laquelle un plant meurt."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          },
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper (Phytopathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          },
+          {
+            "label": "Massire et al. 2025, Powdery mildew caused by Leveillula taurica : a global challenge for pepper production (Molecular Plant Pathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40709757/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Est-ce bien de l'oïdium ?"
+      },
+      "text": {
+        "fr": "Au début, c'est difficile à voir : demande un avis si tu hésites. Des feuilles jaunes ont beaucoup d'autres causes."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles jaunes sans poudre : voir « Feuilles jaunes »"
+          },
+          {
+            "fr": "Taches brunes ou claires : voir « Taches sur les feuilles »"
+          },
+          {
+            "fr": "Petits points clairs, fils, bêtes dessous : voir « Petites bêtes sous les feuilles »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell : repérer l'oïdium du piment peut être difficile, les premiers signes sont discrets et l'intervalle entre l'infection et les symptômes est de 18 à 21 jours, donc de jeunes plants malades peuvent passer inaperçus. UC IPM et Cornell ne donnent pas de règle simple pour séparer à l'œil l'oïdium des autres jaunissements. Un service de diagnostic peut confirmer l'agent."
+        },
+        "sources": [
+          {
+            "label": "Cornell Vegetables, Powdery mildew of pepper",
+            "url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/powdery-mildew-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-il-vient",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quand il s'installe"
+      },
+      "text": {
+        "fr": "Dans des serres, il a été grave avec des nuits fraîches et humides, ou des jours chauds et secs. Rien n'est prouvé pour un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Les sources ne décrivent pas les mêmes conditions. Elad (serres commerciales de poivron en Israël) : les infections graves suivent de longues périodes à 10 à 15 °C avec 85 à 95 % d'humidité le jour, et l'humidité de la nuit pèse. Chauffer la nuit ou fermer les parois de la serre le jour a réduit la maladie dans deux essais. La revue de 2025 : surtout destructeur sous serre, et là où des journées chaudes et sèches alternent avec des nuits fraîches et humides. UC IPM : l'infection a lieu entre 18 et 33 °C avec peu ou beaucoup d'humidité, l'humidité favorisant la germination des spores, et plus de 35 °C la freine un temps. Aucune de ces études ne porte sur un piment en pot. Voir aussi « Humidité de l'air »."
+        },
+        "sources": [
+          {
+            "label": "Elad et al. 2007, Effect of microclimate on Leveillula taurica powdery mildew of sweet pepper (Phytopathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18943930/",
+            "grade": "A"
+          },
+          {
+            "label": "Massire et al. 2025, Powdery mildew caused by Leveillula taurica : a global challenge for pepper production (Molecular Plant Pathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40709757/",
+            "grade": "A"
+          },
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "plant",
+      "title": {
+        "fr": "D'abord, sans produit"
+      },
+      "text": {
+        "fr": "Éloigne le plant atteint des autres : ses spores, de minuscules graines de champignon, voyagent par l'air. Regarde le dessous des feuilles voisines chaque semaine."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Éloigne le plant atteint des autres plants"
+          },
+          {
+            "fr": "Regarde le dessous des feuilles voisines chaque semaine"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne force pas l'engrais : trop d'azote favorise cet oïdium sur la tomate"
+          },
+          {
+            "fr": "Ne traite pas à l'aveugle"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les spores sont portées par le vent, et le champignon vit aussi sur d'autres cultures et sur des mauvaises herbes, donc un nettoyage simple ne suffit pas toujours à le contrôler dans un champ. La revue de 2025 : trop d'azote favorise l'oïdium de la tomate (étude plus ancienne, pas sur le piment), et l'arrosage au goutte-à-goutte réduit la maladie par rapport à l'arrosage par rigoles. L'éloignement du plant est une prudence de la page. Variétés résistantes : UC IPM écrit que la plupart des variétés de Californie n'ont pas de résistance correcte, alors que la revue de 2025 recense environ 150 lignées de collection résistantes, utiles surtout aux sélectionneurs. Aucune source lue ne nomme une variété de jardin résistante, ni de geste simple qui guérit un plant atteint."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          },
+          {
+            "label": "Massire et al. 2025, Powdery mildew caused by Leveillula taurica : a global challenge for pepper production (Molecular Plant Pathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40709757/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-produit",
+      "icon": "flask",
+      "title": {
+        "fr": "Si ça continue"
+      },
+      "text": {
+        "fr": "Ne pulvérise rien toi-même : un adulte lit l'étiquette, met des gants et suit la loi du pays. Pour le bio, le soufre est cité, avec un effet seulement partiel."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : l'oïdium du piment se gère surtout avec des fongicides, appliqués tôt. Le soufre et le bicarbonate de potassium sont acceptés en culture bio. Le soufre ne donne qu'un contrôle partiel même appliqué tôt, et il ne faut pas l'employer dans les deux semaines après une huile. La revue de 2025 cite aussi des produits de synthèse, dont des souches résistantes à l'une des familles, et des champignons utiles comme Trichoderma, qui agissent surtout si on les applique au bon moment. Aucune dose n'est donnée ici, les doses et les produits autorisés changent selon le pays : un adulte lit l'étiquette et la réglementation. Les gants sont une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : powdery mildew",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/powdery-mildew/",
+            "grade": "B"
+          },
+          {
+            "label": "Massire et al. 2025, Powdery mildew caused by Leveillula taurica : a global challenge for pepper production (Molecular Plant Pathology)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40709757/",
+            "grade": "A"
+          }
+        ]
+      }
+    }
+  ]
+}

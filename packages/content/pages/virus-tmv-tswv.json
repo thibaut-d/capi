@@ -1,0 +1,373 @@
+{
+  "id": "virus-tmv-tswv",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": {
+    "fr": "Virus (TMV, TSWV)"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras reconnaître un virus du piment, éviter de le passer et savoir quand retirer un plant."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (niveau 2, piment). Sources B lues : UC IPM (tobamovirus, maladie bronzée), Utah State (TMV et TSWV), Texas A&M E-626 (déjà lue, tomate). Le tabac (cigarette, chique) vient d'Utah State seule. TSWV : jamais par contact ni par la graine, seulement par des thrips (UC IPM). Aucun traitement. Retirer le plant : seulement si confirmé, après avis (leçon fruits-deformes), prudences signalées. Codes de résistance : Cornell (liste tirée de catalogues, grade C) et légende de vendeur (D) : jamais seuls pour une règle. La photo est un poivron doux, des feuilles, pas un fruit : dit dans le visible. Pas de produit."
+  },
+  "body": [],
+  "related": [
+    "fruits-deformes",
+    "thrips-californien",
+    "thrips",
+    "feuilles-tordues",
+    "taches-sur-les-feuilles",
+    "petites-betes-sous-les-feuilles",
+    "hygiene-du-materiel",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "prevenir-plutot-que-guerir",
+    "reconnaitre-une-maladie"
+  ],
+  "tags": [
+    "virus",
+    "TMV",
+    "TSWV",
+    "mosaïque",
+    "maladie bronzée",
+    "thrips"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "science",
+      "title": {
+        "fr": "Un virus, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un virus est un microbe minuscule qui abîme la plante de l'intérieur, et aucun soin ne le guérit. La photo montre un poivron décrit comme atteint par le TSWV."
+      },
+      "image": "guide/plant-doctor/fruits-deformes/virus-sur-poivron.webp",
+      "details": {
+        "text": {
+          "fr": "Utah State : une fois la plante infectée, il n'y a pas de remède. UC IPM : aucune lutte chimique n'est efficace contre les tobamovirus. La photo (Carlos Gonzalez, CC BY-SA 3.0, Wikimedia Commons) montre un poivron doux, un plant de « Pimiento L », décrit comme atteint par le virus de la maladie bronzée de la tomate (TSWV) : ce sont des feuilles marbrées, pas un fruit, et seul un laboratoire confirme un virus. TMV veut dire virus de la mosaïque du tabac, TSWV virus de la maladie bronzée de la tomate (« tomato spotted wilt »). D'autres virus touchent aussi le piment : cette page n'en traite que deux."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Pepper infected with tomato spotted wilt virus (Carlos Gonzalez, CC BY-SA 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Pepper_infected_with_tomato_spotted_wilt_virus.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "eye",
+      "title": {
+        "fr": "Les signes sur ton plant"
+      },
+      "text": {
+        "fr": "Aucun signe ne prouve un virus à lui seul. Un manque, un herbicide ou des bêtes peuvent donner les mêmes feuilles."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles marbrées de deux verts, ou en forme de feuille de chêne"
+          },
+          {
+            "fr": "Taches claires, anneaux ou bronzage sur les feuilles"
+          },
+          {
+            "fr": "Plant qui reste petit, pousses qui se tordent"
+          },
+          {
+            "fr": "Fruits bosselés ou déformés, avec taches ou anneaux"
+          },
+          {
+            "fr": "Parfois une seule partie du plant est touchée"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State, TMV : feuilles en forme de feuille de chêne chez le jalapeño ou mosaïque chez d'autres piments, fruits souvent plus petits, déformés, avec taches ou zones mortes. Utah State et UC IPM, TSWV : taches claires en anneaux sur les feuilles, bronzage, nécroses, fruits bosselés avec des anneaux d'abord pâles ou jaunes puis parfois morts, plants rabougris. UC IPM : si l'infection est tardive, seule une partie du plant peut être atteinte. Utah State : les symptômes de fruit du TMV et du TSWV se confondent, il faut un test de laboratoire pour les départager. Texas A&M (tomate) : les premiers signes d'un virus ressemblent parfois à un dégât d'herbicide. Voir « Feuilles tordues », « Fruits déformés » et « Taches sur les feuilles »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TSWV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M, E-626, What makes tomato leaves twist or curl",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comment-il-passe",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Comment il se transmet"
+      },
+      "text": {
+        "fr": "Le TMV passe par les mains, les outils, les tuteurs et les graines. Le TSWV passe seulement par de petits insectes, les thrips."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "TMV : des mains ou des outils qui ont touché un plant malade"
+          },
+          {
+            "fr": "TMV : un vieux tuteur ou un vieux pot, ou des graines infectées"
+          },
+          {
+            "fr": "TMV : du tabac infecté, de cigarette ou à chiquer, sur les mains"
+          },
+          {
+            "fr": "TSWV : les thrips seulement, pas les mains ni les graines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State, TMV : il passe par la greffe, par des graines infectées, par les outils de taille et par les mains nues (taille, tuteurage), et par les mains qui ont touché des cigarettes ou du tabac à chiquer infectés. Un semis dans un pot ou un bac où a poussé un plant infecté peut l'attraper. Il survit jusqu'à 50 ans dans les débris de plantes et des semaines à des mois sur un tuteur en bois. UC IPM : il est porté par la graine, qui peut être lavée, il se transmet par les manipulations et les blessures, jamais par un insecte, et il reste des années dans les débris. UC IPM, TSWV : il n'est ni porté par la graine ni transmis par contact, seulement par des thrips (dont le thrips californien). Les nymphes qui le prennent en mangeant un plant malade le gardent toute leur vie, et il ne passe pas par les œufs. Utah State dit que la larve doit le prendre pour pouvoir le transmettre, et que les signes apparaissent souvent 7 à 10 jours après la piqûre. Voir « Thrips »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TSWV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-tu-en-as-un",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Si tu penses en avoir un"
+      },
+      "text": {
+        "fr": "Ne retire pas le plant tout de suite : montre des photos à une pépinière ou à un adulte qui s'y connaît. Un test peut confirmer le virus."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : un test à base d'anticorps est nécessaire pour identifier le TMV et son cousin ToMV, et les symptômes de fruit du TMV peuvent se confondre avec ceux du TSWV : il faut un laboratoire de diagnostic. UC IPM, TSWV : des tests existent (ELISA, PCR, bandelettes rapides qui répondent en 5 à 10 minutes). Texas A&M (tomate) : un échantillon de feuille peut être envoyé à un laboratoire. Ne pas retirer tout de suite est une prudence de la page : retirer un plant est irréversible, et les premiers signes d'un virus peuvent venir d'autre chose. Voir « Reconnaître une maladie »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M, E-626, What makes tomato leaves twist or curl",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "retire-le-plant",
+      "icon": "glove",
+      "title": {
+        "fr": "Si c'est confirmé, retire-le"
+      },
+      "text": {
+        "fr": "Si le virus est confirmé, retire le plant, car il peut contaminer les autres. Mets-le dans un sac fermé, pas au compost."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Porte des gants et ferme le plant dans un sac"
+          },
+          {
+            "fr": "Lave-toi les mains au savon ensuite"
+          },
+          {
+            "fr": "Nettoie outils et pot avec un adulte : voir « Hygiène du matériel »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas les autres plants avant de t'être lavé les mains"
+          },
+          {
+            "fr": "Ne remets pas le même terreau dans un pot sans le laver"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM, TSWV : arracher les plants atteints au stade semis, détruire les vieilles cultures et les repousses après la récolte. Texas A&M (tomate) : arracher et jeter les plants malades. Utah State : un plant infecté ne guérit pas et, si des thrips s'y reproduisent, il devient une source pour ses voisins. Les gants, les mains lavées et le sac fermé hors compost sont des prudences de la page, parce que le TMV reste des années dans les débris et que des plants semés dans un pot où un plant infecté a poussé peuvent l'attraper. Utah State cite, pour les outils, un trempage d'une minute dans une solution de lait en poudre à 20 % (constat venu de Floride). Wisconsin et UF/IFAS, déjà citées dans « Hygiène du matériel », disent que la Javel et l'alcool marchent moins bien sur les virus que sur les champignons et les bactéries."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Texas A&M, E-626, What makes tomato leaves twist or curl",
+            "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-626-What-Makes-Tomato-Leaves-Twist-or-Curl.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TSWV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prevention",
+      "icon": "shield",
+      "title": {
+        "fr": "Pour éviter les virus"
+      },
+      "text": {
+        "fr": "La prévention est le seul moyen, car un plant malade ne guérit pas. Les mains et les thrips sont les deux chemins à fermer."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Achète des plants sans taches ni marbrures"
+          },
+          {
+            "fr": "Lave-toi les mains avant de toucher les plants, surtout après du tabac"
+          },
+          {
+            "fr": "Touche peu les plants et ne les blesse pas"
+          },
+          {
+            "fr": "Surveille les thrips : voir « Thrips »"
+          },
+          {
+            "fr": "Arrache les mauvaises herbes autour des plants"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM, TSWV : des plants sans virus et sans thrips, une bonne lutte contre les mauvaises herbes, un suivi des thrips, et la destruction des résidus après la récolte. Utah State : ne pas utiliser un plant qui porte des taches brunes, même une seule, et désherber, car les mauvaises herbes abritent le virus et les thrips. UC IPM, tobamovirus : réduire les manipulations et les blessures. Se laver les mains avant le tabac est tiré d'Utah State, qui est la seule source lue à parler du tabac. Une quarantaine d'un plant neuf (voir « Mettre un nouveau plant en quarantaine ») est une prudence de la page."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TSWV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "codes",
+      "icon": "label",
+      "title": {
+        "fr": "Les codes de résistance"
+      },
+      "text": {
+        "fr": "Sur un sachet, TMV ou TSWV veut dire que la variété résiste à ce virus, sans être sûre de l'éviter. Chaque marque explique ses codes dans une légende."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : des gènes de résistance aux tobamovirus (L1 à L4) existent et sont présents dans des variétés du commerce. Utah State : chez la tomate, la résistance a cédé pour certaines variétés, et une variété peut résister à un virus et pas à son cousin. Cornell : sa liste de piments, tirée de catalogues de semences, associe des variétés à TMV, à « Tobamovirus » (Tm) ou à TSWV : ce sont des déclarations de vendeurs, parfois sans la maladie précisée. Une légende de vendeur (Stokes, grade D) donne Tm pour tobamovirus, avec TMV et TSWV. UC IPM, TSWV : pas de variété de piment résistante au TSWV adaptée à la Californie, ce qui ne dit rien des autres pays. Aucune de ces sources ne dit si une variété résistante est à l'abri de tous les virus, ni quelles variétés conviennent à un pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : tobamovirus diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tobamovirus-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell Vegetables, Disease-resistant pepper varieties (liste tirée de catalogues de semences)",
+            "url": "https://www.vegetables.cornell.edu/pest-management/new-disease-factsheet-page-draft/disease-resistant-pepper-varieties",
+            "grade": "C"
+          },
+          {
+            "label": "Stokes Seeds, Disease resistance legend (vendeur)",
+            "url": "https://www.stokeseeds.com/pages/disease-resistance-legend",
+            "grade": "D"
+          },
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

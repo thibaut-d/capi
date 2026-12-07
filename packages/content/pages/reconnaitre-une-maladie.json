@@ -1,0 +1,345 @@
+{
+  "id": "reconnaitre-une-maladie",
+  "domain": "24-maladies-ravageurs-lutte",
+  "title": {
+    "fr": "Reconnaître une maladie"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras repérer les signes d'une maladie du plant et la distinguer d'un manque ou d'un stress."
+  },
+  "brief": {
+    "fr": "Page porte d'entrée du domaine 24 (plan § 2.24). Elle apprend à reconnaître le type de cause (champignon, bactérie, virus, ou stress et manque qui y ressemblent) sans promettre un diagnostic à l'œil : sources B lues (Penn State, Washington State). Les repères viennent de plantes variées, pas du piment seul : dit dans les détails. Renvoie vers les pages de symptômes et vers Plant Doctor. Aucun produit ni dose. Prudences de la page (signalées en détails) : plant malade touché en dernier, gants, mains lavées, sac fermé hors compost, photos du plant entier."
+  },
+  "body": [],
+  "related": [
+    "taches-sur-les-feuilles",
+    "feuilles-tordues",
+    "fruits-deformes",
+    "tige-noire-ou-molle",
+    "racines-brunes",
+    "fonte-des-semis",
+    "oidium",
+    "virus-tmv-tswv",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "feuilles-jaunes",
+    "carence-ou-exces-d-eau",
+    "hygiene-du-materiel",
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "est-ce-vraiment-un-ravageur"
+  ],
+  "tags": [
+    "maladie",
+    "champignon",
+    "bactérie",
+    "virus",
+    "diagnostic",
+    "plant doctor"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "plant",
+      "title": {
+        "fr": "Une maladie, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Une maladie vient d'un microbe : un champignon, une bactérie ou un virus. Il peut passer d'un plant à l'autre."
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : les champignons, les bactéries, les nématodes et les virus qui causent des maladies sont des pathogènes, et ils passent d'un plant à l'autre par le vent, l'eau, le sol, les ciseaux ou les insectes. Washington State : la grande majorité des champignons et des bactéries ne nuisent pas aux plantes, seul un petit nombre le fait. Les nématodes, de minuscules vers, sont une autre cause que cette page ne détaille pas. Ces repères sont écrits pour des plantes variées, pas pour le piment seul."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University, PNW Gardener's Handbook, chap. 18, Plant problem diagnosis",
+            "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-signes",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Cherche ce qu'on voit"
+      },
+      "text": {
+        "fr": "Un signe, c'est le microbe lui-même : duvet, poudre, fils. Un symptôme, c'est le dégât sur le plant : tache, jaunissement."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Duvet, poudre ou fils blancs : un champignon est possible"
+          },
+          {
+            "fr": "Tache brune qui suit les nervures, avec un bord jaune : une bactérie est possible"
+          },
+          {
+            "fr": "Feuilles marbrées de deux verts, déformées : un virus est possible"
+          },
+          {
+            "fr": "Aucun signe visible : une bactérie ou un virus ne se voient pas"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State : les champignons se voient souvent (fils, spores en masse, petits corps qui portent les spores). Une tache de bactérie commence mouillée, puis devient sèche et anguleuse, souvent bordée par les nervures, parfois entourée d'un halo jaune, et la bactérie elle-même reste le plus souvent invisible. Un virus ne se voit pas non plus : il laisse une mosaïque de verts, des anneaux, des bandes le long des nervures ou des plaques jaunes. Penn State : fils, touffes et spores sont des signes de champignon, et des champignons inoffensifs envahissent vite un tissu déjà mort, ce qui peut tromper. Ces repères aident à penser à une cause, ils ne la prouvent pas : bactérie et champignon donnent des taches qui se ressemblent (voir « Taches sur les feuilles »). Ils viennent de plantes variées, pas du piment seul."
+        },
+        "sources": [
+          {
+            "label": "Washington State University, PNW Gardener's Handbook, chap. 18, Plant problem diagnosis",
+            "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca-y-ressemble",
+      "icon": "search",
+      "title": {
+        "fr": "Ça y ressemble"
+      },
+      "text": {
+        "fr": "L'eau, la chaleur, un manque d'engrais ou un herbicide abîment aussi les plants. Ces causes ne passent pas d'un plant à l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Feuilles jaunes ou pâles : voir « Feuilles jaunes »"
+          },
+          {
+            "fr": "Bords bruns ou feuilles tordues : voir « Bords des feuilles bruns » et « Feuilles tordues »"
+          },
+          {
+            "fr": "Plant mou alors que le terreau est mouillé : voir « Feuilles molles qui tombent »"
+          },
+          {
+            "fr": "Manque d'engrais : voir « Corriger une carence : vérifier avant d'agir »"
+          },
+          {
+            "fr": "Herbicide, un produit contre les mauvaises herbes : voir « Feuilles tordues »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : un manque de nutriments, une chaleur excessive, un dégât d'herbicide, une inondation ou une sécheresse peuvent causer des symptômes proches de ceux des pathogènes, et sans microbe il n'y a pas de passage d'un plant à l'autre. Washington State estime, pour des plantes de jardin et de paysage, qu'une bonne moitié des problèmes courants vient de stress non vivants, et que stress et microbes s'ajoutent souvent : un plant stressé s'infecte plus facilement. Prudence de la page : plusieurs plants atteints en même temps peuvent partager la même cause (même terreau, même lumière), donc leur nombre ne prouve pas une maladie à lui seul."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University, PNW Gardener's Handbook, chap. 18, Plant problem diagnosis",
+            "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-comment-ca-evolue",
+      "icon": "eye",
+      "title": {
+        "fr": "Regarde comment ça évolue"
+      },
+      "text": {
+        "fr": "En général, un stress abîme vite, de façon régulière, puis s'arrête. Une maladie avance plus lentement, par endroits, et gagne du terrain."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Compare avec un plant sain de la même variété."
+          },
+          {
+            "fr": "Note combien de plants sont touchés, et à quel endroit du plant."
+          },
+          {
+            "fr": "Regarde si le dégât grandit d'un jour à l'autre."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Washington State : un dégât d'origine non vivante est en général régulier ou uniforme, peut apparaître vite, touche plusieurs sortes de plantes au même endroit, a un début et une fin nets et ne s'étend pas. Un dégât d'origine vivante se développe en général lentement, au hasard sur la plante, et s'étend ou s'aggrave avec le temps. Ce sont des tendances générales, pas des règles : la page insiste sur la prudence et sur le fait qu'un diagnostic de ce genre n'est pas infaillible. Comparer avec un plant sain de la même variété est une prudence de la page, pas une consigne lue."
+        },
+        "sources": [
+          {
+            "label": "Washington State University, PNW Gardener's Handbook, chap. 18, Plant problem diagnosis",
+            "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-sur",
+      "icon": "flask",
+      "title": {
+        "fr": "Souvent, on n'est pas sûr"
+      },
+      "text": {
+        "fr": "À l'œil, on ne peut pas toujours dire quel microbe est en cause. Si tu hésites, demande un avis à une pépinière ou à un adulte qui s'y connaît."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une photo du plant entier"
+          },
+          {
+            "fr": "Une photo de près des feuilles touchées, dessus et dessous"
+          },
+          {
+            "fr": "Une photo des racines : voir « Racines brunes » pour les regarder avec douceur"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : certaines maladies se reconnaissent facilement, d'autres demandent l'envoi d'un échantillon à un laboratoire. Sa clinique des maladies des plantes (gratuite pour les habitants de Pennsylvanie) accepte aussi des photos de plants malades et sains, et demande des plants entiers, racines comprises, quand on envoie un échantillon. Pour le virus de la maladie bronzée, UC IPM cite des tests de laboratoire (ELISA, PCR) et des bandelettes rapides. Ces services sont locaux : cherche le service de conseil agricole de ton pays, ou une pépinière. Les trois photos proposées sont une prudence de la page, tirée de ces demandes d'échantillon."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : tomato spotted wilt",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/tomato-spotted-wilt/",
+            "grade": "B"
+          },
+          {
+            "label": "Washington State University, PNW Gardener's Handbook, chap. 18, Plant problem diagnosis",
+            "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-attendant",
+      "icon": "shield",
+      "title": {
+        "fr": "En attendant, protège les autres"
+      },
+      "text": {
+        "fr": "Éloigne le plant des autres. Ne traite pas à l'aveugle : un produit dépend de la maladie."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Éloigne le plant, et touche-le en dernier"
+          },
+          {
+            "fr": "Porte des gants, puis lave-toi les mains au savon"
+          },
+          {
+            "fr": "Nettoie pot et outils avec un adulte : voir « Hygiène du matériel »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne vaporise aucun produit sans l'avis d'un adulte"
+          },
+          {
+            "fr": "Ne jette pas un plant malade au compost : mets-le dans un sac fermé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Penn State : on peut propager des microbes du sol en touchant des plants malades avant des plants sains, et il faut se laver souvent les mains. Elle note aussi que les fongicides n'agissent pas de la même façon selon le pathogène : il faut d'abord savoir lequel est en cause. Utah State, pour la fonte des semis : jeter les plantules malades avec leur terreau et surveiller les voisines. Les gants, le sac fermé hors compost et l'éloignement du plant sont des prudences de la page : les virus des plantes résistent des années dans les débris (voir « Virus (TMV, TSWV) »). Aucun produit n'est conseillé ici : un adulte lit l'étiquette et suit la loi du pays."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Safeguard your seedlings from damping-off",
+            "url": "https://extension.psu.edu/safeguard-your-seedlings-from-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Damping-off",
+            "url": "https://extension.usu.edu/pests/research/damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, TMV and ToMV",
+            "url": "https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ou-aller",
+      "icon": "book",
+      "title": {
+        "fr": "Où aller ensuite ?"
+      },
+      "text": {
+        "fr": "Choisis la page qui ressemble à ce que tu vois. Plant Doctor, dans « Mon plant a un problème », te guide aussi pas à pas."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plantule qui s'effondre : « Fonte des semis »"
+          },
+          {
+            "fr": "Poudre blanche sous les feuilles : « Oïdium »"
+          },
+          {
+            "fr": "Marbrures, anneaux ou fruits déformés : « Virus (TMV, TSWV) »"
+          },
+          {
+            "fr": "Taches sur les feuilles : « Taches sur les feuilles »"
+          },
+          {
+            "fr": "Tige noire ou molle : « Tige noire ou molle »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page est une porte d'entrée : chaque cause a sa page, avec ses sources. UC IPM liste pour le piment, entre autres, la tache bactérienne, l'oïdium, la fonte des semis et les pourritures des racines, des virus de mosaïque, le virus de la mosaïque du tabac, la maladie bronzée et la verticilliose. Les pages Botrytis, anthracnose et fusariose du plan ne sont pas encore écrites."
+        },
+        "sources": [
+          {
+            "label": "Penn State Extension, Your plants look sick, now what?",
+            "url": "https://extension.psu.edu/your-plants-look-sick-now-what",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Pest Management Guidelines",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
