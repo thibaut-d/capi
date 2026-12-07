@@ -1,0 +1,322 @@
+{
+  "id": "aerer-une-serre",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Aérer une serre"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quand et comment aérer une serre pour que tes piments ne souffrent pas de la chaleur."
+  },
+  "brief": {
+    "fr": "Aération de serre (plan 2.7). RHS aération (B) pour le geste, 27 °C, mini-maxi et ouvre-fenêtre à cire, RHS piment (30 °C), West Virginia et Minnesota (tunnels de production, pas serre d'amateur), eXtension, Kentucky, Utah State, Vermont. Désaccords dits : fermer le soir pour la chaleur contre aérer pour la condensation, mouiller le sol contre humidité de 70 %, chiffres 24, 27, 29, 30, 32 °C. Thermomètre à l'ombre : D (vendeurs) dit prudence. Sécurité : chaleur avant d'entrer, vitres, vent sur les ouvertures, eau et prises. Aucune source ne chiffre l'aération d'une serre de balcon. Lectures du 2026-12-07 dans tmp/sr/."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sous-serre",
+    "cultiver-sous-mini-serre",
+    "thermo-hygrometre",
+    "stress-du-a-la-chaleur",
+    "temperature-minimale",
+    "humidite-de-l-air",
+    "proteger-du-vent",
+    "securite-electrique-et-eau",
+    "tunnel-bas-et-voile"
+  ],
+  "tags": [
+    "serre",
+    "aération",
+    "chaleur",
+    "ventilation",
+    "thermomètre"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi-aerer",
+      "icon": "leaf",
+      "title": {
+        "fr": "Pourquoi aérer ?"
+      },
+      "text": {
+        "fr": "Une serre au soleil chauffe très vite et garde l'humidité. Faire entrer de l'air frais baisse la chaleur et l'humidité."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : une serre, de verre ou de plastique, peut surchauffer du printemps à l'automne, et peu de plantes supportent une chaleur et un air sec prolongés. L'aération fait entrer l'air du dehors, ce qui baisse la température et freine les moisissures grises. Université du Vermont (ingénieur agricole, tunnels de production) : la seule façon de retirer la chaleur ou l'humidité d'un tunnel ordinaire est de remplacer l'air du dedans par de l'air du dehors. Ces deux textes parlent de serres et de tunnels de production ou de jardin, pas d'un piment en particulier."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension (C. Callahan), Improved ventilation for high tunnels (2017)",
+            "url": "https://blog.uvm.edu/cwcallah/2017/03/24/improved-ventilation-for-high-tunnels/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand-ouvrir",
+      "icon": "clock",
+      "title": {
+        "fr": "Quand ouvrir ?"
+      },
+      "text": {
+        "fr": "Ouvre portes et aérations tous les jours de soleil, avant que la chaleur monte. Vise sous 27 °C environ."
+      },
+      "figure": {
+        "value": "27",
+        "unit": "°C",
+        "label": {
+          "fr": "au-delà, des dégâts sont possibles dans une serre"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, et les laisser ouvertes la nuit si la chaleur reste forte. Au-delà de 27 °C environ, des dégâts sont possibles, et l'ombrage sert à rester vers 25-27 °C. RHS (piment) : au-dessus de 30 °C, un piment peut fructifier moins. West Virginia University (tunnels de production, tableau par plante) : pour le piment, seuil d'aération à 75 °F (environ 24 °C), maximum à 85 °F pour les jeunes plants (environ 29 °C) et 90 °F en fructification (environ 32 °C), avec des piments forts plus tolérants que les piments doux. Les chiffres diffèrent : la page garde 27 °C comme repère simple, et renvoie à « Stress dû à la chaleur »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension (L. W. Jett), High tunnel temperature management",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2011-06/112352.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-thermometre",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un thermomètre à l'ombre"
+      },
+      "text": {
+        "fr": "Pose un thermomètre à l'ombre, à hauteur des plants. Un modèle mini-maxi garde le plus chaud et le plus froid : lis-le chaque jour."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : suivre la température de la serre avec un thermomètre mini-maxi, qui garde la plus haute et la plus basse. Utah State (tunnels) : suivre chaque jour les minimums et les maximums, car cela guide toute la conduite. RHS (chauffage) : poser le thermomètre au milieu de la serre, près des plants. « À l'ombre » et « à hauteur des plants » ne viennent que de vendeurs de serres (grade D), c'est une prudence de la page : un thermomètre au soleil lit trop chaud. Voir « Thermo-hygromètre »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
+            "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Greenhouses: heating efficiently",
+            "url": "https://www.rhs.org.uk/garden-features/heating-greenhouses-efficiently",
+            "grade": "B"
+          },
+          {
+            "label": "Halls Greenhouses, How to control greenhouse temperature (vendeur de serres)",
+            "url": "https://hallsgreenhouses.com/uk/inspiration/control-greenhouse-temperature",
+            "grade": "D"
+          },
+          {
+            "label": "Grow Under Glass, Using min-max thermometers for greenhouse monitoring (blog de vendeur)",
+            "url": "https://growunderglass.co.uk/blog/using-min-max-thermometers-greenhouse-monitoring/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "porte-et-toit",
+      "icon": "window",
+      "title": {
+        "fr": "Porte et toit d'abord"
+      },
+      "text": {
+        "fr": "Ouvre la porte et les aérations du toit : l'air chaud monte et sort par le haut. Les ouvertures sur les côtés aident moins."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Ouvre la porte avant d'entrer dans une serre chaude, et fais attention aux vitres : elles peuvent casser."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : trois endroits laissent passer l'air, la porte, les aérations du toit et les aérations des côtés, souvent à lamelles. Celles des côtés sont moins efficaces que celles du toit. Dans les petites serres, la porte compense en partie le manque d'aération du toit. Université du Minnesota (tunnels) : le problème le plus fréquent est le manque d'aération en haut, car il faut un endroit par où l'air chaud sort. La sécurité (vitres, chaleur) est dite sur l'écran : ouvre avant d'entrer, la RHS note même que dans une vague de chaleur on retire parfois des vitres, ce qui est un geste d'adulte."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)",
+            "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy (J. Bartok, V. Grubinger), Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "une-petite-serre",
+      "icon": "cube",
+      "title": {
+        "fr": "Une petite serre chauffe plus"
+      },
+      "text": {
+        "fr": "Une petite serre a souvent trop peu d'aérations et chauffe vite. Garde la porte ouverte pour compenser."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : dans les grandes serres, un mètre carré d'aération de toit pour cinq mètres carrés de sol (20 %) donne un renouvellement complet de l'air toutes les deux minutes. Les petites serres ont plus de vitres par rapport au sol, devraient avoir un pourcentage encore plus grand, et en ont rarement assez. L'ombrage, qu'on ajoute alors, retire de la lumière et peut freiner la croissance. eXtension (génie agricole) cite une recommandation de 15 à 20 % du sol pour chacune des deux, aérations de côté et aérations de toit. Aucune source lue ne donne une surface pour une serre de balcon."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy (J. Bartok, V. Grubinger), Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ouvre-fenetre-automatique",
+      "icon": "timer",
+      "title": {
+        "fr": "Ouvre-fenêtre automatique"
+      },
+      "text": {
+        "fr": "Un ouvre-fenêtre automatique s'ouvre avec la chaleur, mais lentement. Garde aussi la porte ouverte, et ferme les ouvertures par grand vent."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les ouvre-fenêtres à cire s'ouvrent quand la cire se dilate, ce qui prend du temps, donc on garde porte et aérations de côté ouvertes pour éviter des températures qui abîment avant leur réaction. eXtension : pour les systèmes motorisés, un capteur de vent ferme les ouvertures quand le vent est trop fort, pour ne pas abîmer charnières et bras. Pour une serre à ouverture manuelle, fermer par grand vent est une prudence de la page. Rien n'est lu sur les vents qu'une serre d'amateur supporte."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy (J. Bartok, V. Grubinger), Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-soir",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Fermer ou aérer le soir ?"
+      },
+      "text": {
+        "fr": "Certains conseils disent de fermer en fin d'après-midi pour garder la chaleur. D'autres disent d'aérer pour sécher l'air : par prudence, regarde la nuit annoncée."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State (tunnels) : fermer les portes en fin d'après-midi pour garder la chaleur de la nuit. Université du Kentucky (serres chauffées en hiver) : aérer en fin d'après-midi pour chasser l'air chaud et humide, ce qui réduit beaucoup la condensation du soir. Les deux conseils visent des cas différents (la chaleur de la nuit, ou la condensation). Aucune source lue ne tranche pour un piment en serre non chauffée. La page garde les repères de nuit de « Température minimale » (10 °C, 12 °C) et propose de regarder la nuit annoncée avant de fermer : c'est une prudence de la page, pas un résultat."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
+            "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "si-ouvrir-ne-suffit-pas",
+      "icon": "sun",
+      "title": {
+        "fr": "Si ouvrir ne suffit pas"
+      },
+      "text": {
+        "fr": "Ajoute un filet d'ombrage, à distance des feuilles. Mouiller le sol rafraîchit, mais l'air humide aide les moisissures : les avis diffèrent."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Si tu mouilles le sol, garde l'eau loin des prises et des chauffages."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : l'ombrage est souvent nécessaire du début du printemps à l'automne, mais il retire de la lumière, donc on en met le minimum. Minnesota (tunnels) : un ombrage de 30 % baisse l'air de 6 à 9 °F (environ 3 à 5 °C) et a réduit les coups de soleil des fruits dans un essai de l'Iowa, 50 % peut trop assombrir. West Virginia : un ombrage de 30 à 50 % baisse la température de 5 à 8 °F (environ 3 à 4 °C) et réduit les coups de soleil du piment. New Hampshire : garder le filet à distance des feuilles pour qu'il ne leur transmette pas la chaleur. RHS (piment) : mouiller le sol de la serre par temps chaud garde l'air humide, un piment préférant l'humidité. Kentucky : au-dessus de 70 % d'humidité de jour, les maladies à champignons peuvent augmenter. Voir « Humidité de l'air »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)",
+            "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension (L. W. Jett), High tunnel temperature management",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2011-06/112352.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

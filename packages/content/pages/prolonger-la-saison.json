@@ -1,0 +1,272 @@
+{
+  "id": "prolonger-la-saison",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Prolonger la saison"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras gagner du temps en début et en fin de saison : abri, pot rentré, fruits cueillis."
+  },
+  "brief": {
+    "fr": "Prolonger la saison (plan 2.16, niveau 2). Pas de répétition de Premières gelées, Fruits verts, Hiverner : liens. Sources lues : RHS cloches, châssis et piment (B, Royaume-Uni), Maryland, Michigan State, Vermont, Utah State : aucun chiffre de semaines gagnées sur un piment, dit. Repères de nuit du guide (10 et 12 °C) gardés, lus sous l'abri : prudence dite. Sécurité : verre, vent, pot lourd. Désaccord : rentrer pour finir les fruits (RHS) contre garder en vie (Oregon). Pas d'image : pictos. Lectures du 2026-12-07 dans tmp/sr/."
+  },
+  "body": [],
+  "related": [
+    "premieres-gelees",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "hiverner-un-piment",
+    "tunnel-bas-et-voile",
+    "cultiver-sous-serre",
+    "aerer-une-serre",
+    "quand-sortir-les-plants",
+    "temperature-minimale",
+    "stress-du-au-froid",
+    "fruits-qui-ne-murissent-pas",
+    "endurcir-un-plant"
+  ],
+  "tags": [
+    "saison",
+    "abri",
+    "début de saison",
+    "fin de saison",
+    "récolte"
+  ],
+  "screens": [
+    {
+      "id": "deux-bouts-de-saison",
+      "icon": "calendar",
+      "title": {
+        "fr": "Deux bouts de saison"
+      },
+      "text": {
+        "fr": "Un abri peut gagner des semaines au début et à la fin de la saison. Pour un piment, on ne connaît aucune mesure."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (cloches) : un gain de 3 à 4 semaines à chaque bout de saison, et jusqu'à 10 °C de plus pour le sol sous la cloche, pour la plupart des cultures de jardin au Royaume-Uni. Utah State : tomate et piment plantés 3 à 4 semaines plus tôt sous un tunnel haut, 5 à 6 semaines avec un tunnel bas à l'intérieur. Ce sont des tunnels de production, pas des abris d'amateur. Aucune source lue ne mesure les semaines gagnées sur un piment en pot ou en terre au jardin : la page dit « des semaines », jamais un chiffre."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quel-abri",
+      "icon": "window",
+      "title": {
+        "fr": "Quel abri choisir ?"
+      },
+      "text": {
+        "fr": "Plus un abri est fermé, plus il garde la chaleur, et plus il faut l'aérer. Voici les abris courants, du plus léger au plus chaud."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Voile : un tissu léger, posé sur les plants ou sur des arceaux."
+          },
+          {
+            "fr": "Tunnel bas : des arceaux couverts de plastique ou de voile."
+          },
+          {
+            "fr": "Cloche ou châssis : verre ou plastique rigide, pour quelques plants."
+          },
+          {
+            "fr": "Serre : on y entre, elle chauffe plus et demande de l'aération."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette phrase est une synthèse de la page : Université du Maryland et Michigan State disent qu'un voile ou un tunnel bas chauffe beaucoup au soleil et se ventile, RHS dit qu'une serre ou un tunnel plastique, grand, tamponne mieux les variations qu'un châssis ou une mini-serre. Le voile est décrit par le Maryland (trois épaisseurs, 1 à 4 °C de protection), le châssis par l'Université du Vermont (5 à 10 °F de plus que dehors, environ 3 à 6 °C), la cloche par la RHS. Les détails sont dans « Tunnel bas et voile » et « Cultiver sous serre »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "Michigan State University Extension (M. Ngouajio), Managing row covers to avoid heat injury and poor pollination (2010)",
+            "url": "https://www.canr.msu.edu/news/managing_row_covers_to_avoid_heat_injury_and_poor_pollination",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "University of Vermont Extension, Cold frames as season extenders (2024)",
+            "url": "https://www.uvm.edu/extension/news/cold-frames-season-extenders",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "au-debut",
+      "icon": "early",
+      "title": {
+        "fr": "Au début : lis la nuit"
+      },
+      "text": {
+        "fr": "Un abri réchauffe un peu les nuits. Garde les repères : 10 °C pour sortir, 12 °C pour être tranquille, lus à côté des plants."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (cloches) : mettre l'abri une semaine avant de planter, pour que l'air et le sol aient le temps de chauffer. Maryland : poser le voile tout de suite après la plantation. Les repères du guide restent ceux de « Température minimale » et de « Quand sortir les plants » : la page les lit sous l'abri avec un thermomètre mini-maxi, par prudence, car un voile réchauffe peu, de 1 à 4 °C dans les sources lues, et pas toutes les nuits. Aucune source lue ne dit si un abri permet de sortir un piment plus tôt."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
+            "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-abri-haut-a-la-fin",
+      "icon": "sun",
+      "title": {
+        "fr": "En fin : un abri haut"
+      },
+      "text": {
+        "fr": "Une cloche haute ou un châssis garde un peu de chaleur autour des fruits. Cela adoucit les premiers froids, pas un vrai gel."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Une cloche en verre est lourde et casse : demande à un adulte, et fixe-la contre le vent."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (cloches) : des cloches hautes aident aubergines, tomates et piments à mûrir en fin de saison et amortissent la dureté des premières gelées pour les cultures tardives comme les piments. RHS (châssis) : ils protègent des premiers froids, mais seulement légers (texte sur les boutures et les jeunes plants), et apportent de la chaleur aux cultures d'été frileuses pour mûrir plus vite. La RHS dit aussi que le verre est lourd, cassant, dangereux si on trébuche dessus, et que les cloches légères s'envolent si elles ne sont pas ancrées, le vent étant la première cause de dégâts des châssis légers. Aucune source lue ne chiffre le gain pour un fruit de piment."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-serre-etire-la-recolte",
+      "icon": "pepper",
+      "title": {
+        "fr": "La serre étire la récolte"
+      },
+      "text": {
+        "fr": "Dans une serre, on peut souvent cueillir des piments plus tard en automne. Une serre non chauffée ne garantit pas une nuit chaude."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (piment) : en serre, on peut en général cueillir jusqu'en automne, bien après le début de la récolte dehors. Ce conseil vient du Royaume-Uni. Utah State : les tunnels ne sont en général pas chauffés, et une plante abîmée par le froid se remet rarement. Voir « Cultiver sous serre » et « Aérer une serre »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rentre-le-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Rentre le pot"
+      },
+      "text": {
+        "fr": "En fin de saison, un pot rentré à l'abri aide les fruits restants à se développer. Rentre-le avant le gel : voir « Premières gelées »."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (piment) : vers la fin de la saison, rentrer les plants si possible pour aider les fruits restants à se développer. Oregon State (jardiniers locaux, page citée dans « Premières gelées ») : un piment en pot rentré au garage sous lampe reste en veille, vivant, entre 4 et 13 °C, sans mûrir de fruits. Les deux ne disent pas la même chose, l'un parle de finir les fruits, l'autre de garder la plante en vie : voir « Hiverner un piment ». Un pot rempli de terre est lourd : « demande de l'aide à un adulte » est le conseil de « Premières gelées »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cueille-ou-laisse-murir",
+      "icon": "fruit",
+      "title": {
+        "fr": "Cueille vert ou laisse mûrir ?"
+      },
+      "text": {
+        "fr": "Un fruit laissé mûrir tôt peut ralentir les nouvelles fleurs. Avant un gel fort, cueille tout, même vert : voir « Que faire des fruits verts en fin de saison »."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (piment) : pour avoir plus de fruits, on cueille les piments encore verts, à manger tels quels ou à mûrir plus tard en cuisine. Les fruits laissés mûrir tôt sur la plante réduisent la production de nouvelles fleurs, donc la récolte totale. Les derniers fruits de la saison peuvent mûrir sur la plante. C'est une seule source, anglaise, et elle ne chiffre pas la baisse. Avant un gel, cueillir est le conseil de « Premières gelées ». Un fruit vert ne rougit pas toujours : voir « Fruits qui ne mûrissent pas »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

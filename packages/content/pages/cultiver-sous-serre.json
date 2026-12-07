@@ -1,0 +1,276 @@
+{
+  "id": "cultiver-sous-serre",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Cultiver sous serre"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui change sous une serre : chaleur, air, fleurs et maladies, et où lire la suite."
+  },
+  "brief": {
+    "fr": "Porte d'entrée serre (plan 2.7). Sources : RHS piment (B, climat frais), RHS aération (B), Kentucky (B, serres et tunnels), UC IPM, Arizona CEAC, Iowa State, West Virginia (tunnels de production), eXtension, Utah State, Minnesota. Pas d'essai en serre sur piment fort en pot lu : dit dans les détails. Désaccord humidité (RHS arroser le sol contre Kentucky moins de 70 %) dit dans les détails. Sécurité : chaleur sous serre fermée, verre, vent, chauffage d'appoint (aligné sur Stress dû au froid). Pas d'image : pictos. Lectures du 2026-12-07 dans tmp/sr/."
+  },
+  "body": [],
+  "related": [
+    "aerer-une-serre",
+    "cultiver-sous-mini-serre",
+    "tunnel-bas-et-voile",
+    "prolonger-la-saison",
+    "stress-du-a-la-chaleur",
+    "temperature-minimale",
+    "stress-du-au-froid",
+    "humidite-de-l-air",
+    "polliniser-a-la-main",
+    "vibrer-les-fleurs",
+    "securite-electrique-et-eau",
+    "thermo-hygrometre"
+  ],
+  "tags": [
+    "serre",
+    "chaleur",
+    "aération",
+    "pollinisation",
+    "humidité"
+  ],
+  "screens": [
+    {
+      "id": "une-serre-garde-la-chaleur",
+      "icon": "sun",
+      "title": {
+        "fr": "Une serre garde la chaleur"
+      },
+      "text": {
+        "fr": "Une serre laisse entrer le soleil et garde la chaleur. Pour un piment, c'est un abri chaud, mais qui peut aussi surchauffer."
+      },
+      "details": {
+        "text": {
+          "fr": "Royal Horticultural Society (RHS, société britannique de jardinage) : les piments poussent et fructifient mieux en serre, en tunnel plastique, en véranda ou en châssis, et dehors la récolte peut baisser, surtout dans les étés frais. Ce texte vient d'un climat frais et ne dit pas que la serre est meilleure partout. La même société note qu'une serre, de verre ou de plastique, peut surchauffer du début du printemps à l'automne, et que les serres d'amateur y sont très exposées. La page ne compare pas la serre à un pot dehors dans ton climat."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Trop chaud, moins de fruits"
+      },
+      "text": {
+        "fr": "Au-dessus de 30 °C, un piment peut faire moins de fruits. Garde la serre aérée et ombrée quand le soleil tape."
+      },
+      "figure": {
+        "value": "30",
+        "unit": "°C",
+        "label": {
+          "fr": "au-dessus, un piment peut fructifier moins"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (piment) : au-dessus de 30 °C, la fructification peut baisser, donc on aère bien et on ombre en cas de chaleur. UC IPM (piment) : la nouaison normale ne se fait pas au-dessus de 85 °F le jour (environ 29 °C), ni sous 58 °F la nuit (environ 14 °C). Les repères diffèrent un peu : 27 °C pour les plantes de serre en général (RHS, au-delà, des dégâts sont possibles), 29 °C pour la nouaison, 30 °C pour le piment. La page garde le repère du piment et renvoie à « Stress dû à la chaleur ». West Virginia University : un piment doux se plaint plus de la chaleur qu'un piment fort, d'après un document sur les tunnels de production."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          },
+          {
+            "label": "West Virginia University Extension (L. W. Jett), High tunnel temperature management",
+            "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2011-06/112352.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aerer",
+      "icon": "leaf",
+      "title": {
+        "fr": "Ouvre pour laisser sortir l'air chaud"
+      },
+      "text": {
+        "fr": "Ouvre la porte et les aérations les jours de soleil. Le thermomètre et les gestes sont dans « Aérer une serre »."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : ouvrir toutes les portes et aérations les jours de soleil, car la chaleur monte vite sous un toit fermé. Le détail (quand, combien, thermomètre) est dans la page « Aérer une serre ». EXtension (génie agricole) : par une journée chaude d'été, quelques minutes sans aération suffisent pour dépasser 100 °F (environ 38 °C) dans une serre. Cette dernière phrase concerne des serres de production, pas une petite serre d'amateur, mais l'ordre de grandeur montre pourquoi on ne la laisse pas fermée."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Greenhouse: ventilation and shading",
+            "url": "https://www.rhs.org.uk/garden-features/ventilation-and-shading-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "eXtension Farm Energy (J. Bartok, V. Grubinger), Greenhouse ventilation",
+            "url": "https://farm-energy.extension.org/greenhouse-ventilation/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-nuit",
+      "icon": "snowflake",
+      "title": {
+        "fr": "La nuit, elle ne chauffe pas"
+      },
+      "text": {
+        "fr": "Une serre sans chauffage ne garantit pas une nuit chaude. Garde les repères de « Température minimale » : 10 °C pour sortir, 12 °C pour être tranquille."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un chauffage dans une serre : demande à un adulte. Pas de rallonge, rien de mouillé près de la prise, et pas de flamme dans une serre fermée."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State (tunnels de production) : les tunnels ne sont en général pas chauffés et se règlent à la main. Si une nuit froide est annoncée, on ajoute un voile, un petit tunnel ou une couverture, parce qu'une plante abîmée par le froid se remet rarement. RHS (piment) : un piment supporte en général une nuit à 12 °C environ et pousse mieux au-dessus de 15 °C. Les repères du guide restent ceux de « Température minimale », mesurés à côté des plants. Une serre ne donne pas un chiffre de plus : aucune source lue ne dit de combien une serre d'amateur réchauffe une nuit."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-air-humide",
+      "icon": "droplet",
+      "title": {
+        "fr": "Un air humide fait des moisissures"
+      },
+      "text": {
+        "fr": "Dans une serre fermée, l'air humide et immobile aide les moisissures. Arrose au pied, tôt dans la journée, et fais entrer de l'air frais."
+      },
+      "details": {
+        "text": {
+          "fr": "Université du Kentucky : une forte humidité favorise beaucoup de maladies des feuilles, des fleurs et des fruits, dont la moisissure grise. On limite le mouillage des feuilles en arrosant au goutte-à-goutte plutôt que par le haut, ou tôt si on arrose par le haut, et on renouvelle l'air avec l'air du dehors. Ces conseils parlent de serres et de tunnels, pas d'un piment en particulier. Un désaccord existe : la RHS conseille, pour les piments, de mouiller le sol de la serre par temps chaud pour garder l'air humide, alors que le Kentucky veut garder l'humidité de jour sous 70 %. Les deux visent des situations différentes (chaleur contre moisissure), voir « Aérer une serre » et « Humidité de l'air »."
+        },
+        "sources": [
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pollinisation",
+      "icon": "flower",
+      "title": {
+        "fr": "Aide les fleurs"
+      },
+      "text": {
+        "fr": "Il y a peu de vent dans une serre, et rien ne secoue les fleurs. Tapote-les doucement, ça peut aider : voir « Polliniser à la main »."
+      },
+      "details": {
+        "text": {
+          "fr": "Université d'Arizona (cours sur les serres) : peu de vent en serre, donc on tapote les tiges de fleurs ou on les fait vibrer. Ce passage décrit surtout la tomate. Iowa State : le piment est autofertile, ses fleurs portent étamines et pistil. Aucune source lue ne compare un piment de serre aidé à un piment non aidé : le texte dit « ça peut aider », sans garantie. Voir aussi « Vibrer les fleurs »."
+        },
+        "sources": [
+          {
+            "label": "University of Arizona CEAC, Chapter 7, Pollination, fertilization and bee management",
+            "url": "https://ceac.arizona.edu/sites/default/files/Ch7.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Pollination and fertilization in the vegetable garden",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/pollination-and-fertilization-vegetable-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur-verre-et-vent",
+      "icon": "shield",
+      "title": {
+        "fr": "Chaleur, verre et vent"
+      },
+      "text": {
+        "fr": "Une serre fermée au soleil devient très chaude, pour toi aussi. Le verre et le vent sont les autres dangers."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Ouvre la porte avant d'entrer, et ne reste pas longtemps dans la chaleur."
+          },
+          {
+            "fr": "Une vitre cassée coupe : demande à un adulte pour ramasser les éclats."
+          },
+          {
+            "fr": "Fixe la serre et ses panneaux : un coup de vent peut les arracher."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La chaleur pour les personnes est une prudence de bon sens : l'Université du Minnesota note seulement que travailler dans un tunnel en plein été peut être pénible. Pour le verre, la RHS décrit le verre comme lourd, cassant et dangereux si on trébuche dessus. Pour le vent, la RHS dit que les rafales sont la première cause de dégâts sur châssis et mini-serres légers, qu'on doit piquer au sol, et que les cloches peuvent s'envoler si elles ne sont pas fixées. Ces textes décrivent des abris plus petits qu'une serre, la page les applique à une serre par prudence. Pour un chauffage, voir l'écran « La nuit » et « Sécurité électrique et eau » (la RHS dit aussi que propagateurs et chauffages de serre ne doivent pas être mouillés)."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension (N. Hoidal), Prepare your high tunnel for a hot summer (2024)",
+            "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/04/prepare-your-high-tunnel-for-hot-summer.html",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Using electricity safely in the garden",
+            "url": "https://www.rhs.org.uk/garden-design/electricity-in-the-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

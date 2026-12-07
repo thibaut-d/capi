@@ -1322,3 +1322,16 @@ Pages concernées : « Température minimale », « Stress dû au froid », « A
 - [Arizona Cooperative Extension (Schalau, 2013), flower and fruit drop](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/flowerandfruitdrop_0.pdf) — Niveau B · Lecture : texte du PDF (`tmp/cl/arizona-flowerdrop.txt`). Faible humidité et forte lumière : pollen faible chez certaines variétés (document général).
 
 Tentés sans succès : Ontario.ca, « Extreme temperature effects on tomato and pepper crops » (403 pour WebFetch, « not captured » par Chrome) ; PMC11441246 (écran de vérification du navigateur) : non cités.
+
+## Lectures du 2026-12-07 : prolonger la saison (page prolonger-la-saison)
+
+Copies de lecture dans tmp/sr/ et tmp/jd/. Grades : B université, société savante ou extension. Les entrées « angle 2 » ci-dessus (tunnels nantais, manchons d'eau, blogs) restent lues en résumé et ne fondent aucun geste de la page : ni la source D (Cayenne Diane) ni les blogs. Aucune source ne mesure les semaines gagnées sur un piment : la page le dit.
+
+- [Cloches: how to use them](https://www.rhs.org.uk/prevention-protection/cloches) — RHS · Niveau B · Lecture : texte entier (tmp/jd/rhs-cloches.txt). 3 à 4 semaines gagnées à chaque bout, jusqu'à +10 °C pour le sol, pour la plupart des cultures, abri en place une semaine avant ; cloches hautes pour mûrir les piments en fin de saison, premières gelées amorties ; verre lourd et cassant, ancrage.
+- [Coldframes and mini-greenhouses](https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses) — RHS · Niveau B · Lecture : texte entier (tmp/jd/rhs-coldframes.txt). Chaleur en plus pour aubergine, tomate et piment, premiers froids légers seulement.
+- [How to grow chilli peppers](https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own) — RHS · Niveau B · Lecture : texte entier (tmp/sr/rhs-chilli.txt). Cueillir en serre jusqu'en automne, rentrer les plants en fin de saison, cueillir vert pour plus de fruits.
+- [High tunnels](https://extension.usu.edu/vegetableguide/production/high-tunnels.php) — Utah State University Extension · Niveau B · Lecture : texte entier (tmp/sr/usu-hightunnel-veg.txt). Plantation 3 à 4 semaines plus tôt en tunnel haut, 5 à 6 avec tunnel bas.
+- [Row covers](https://extension.umd.edu/resource/row-covers/) — Université du Maryland · Niveau B · Lecture : texte entier (tmp/sr/umd-rowcovers.txt). Trois épaisseurs, 2 à 8 °F de protection, poser après la plantation.
+- [Cold frames as season extenders](https://www.uvm.edu/extension/news/cold-frames-season-extenders) — Université du Vermont · Niveau B · Lecture : texte entier (tmp/sr/uvm-coldframes.txt). Châssis de 5 à 10 °F plus chaud que dehors. Cette entrée du 2026-09-18 est maintenant lue en entier.
+- [Managing row covers to avoid heat injury and poor pollination](https://www.canr.msu.edu/news/managing_row_covers_to_avoid_heat_injury_and_poor_pollination) — Michigan State University Extension · Niveau B · Lecture : DOM rendu par Chrome piloté (tmp/sr/msu-lowtunnel-heat.html). Voir « Lectures du 2026-12-07 » du domaine 16.
+- Pages voisines relues pour ne pas les répéter : premieres-gelees, hiverner-un-piment, que-faire-des-fruits-verts-en-fin-de-saison, quand-sortir-les-plants, temperature-minimale.
