@@ -96,7 +96,7 @@ encore : pourquoi un sol humide est froid, le paillis organique posé trop tôt,
 
 Lecture : HTML récupéré par `fetch` de Node et dépouillé de ses balises, copies dans `tmp/so2/`. Les quatre études sont lues par leur résumé OpenAlex (`oa-abstracts.txt`), textes entiers non lus.
 
-- [Check soil temperature](https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature) — Wisconsin, B, relue : thermomètre dédié, trois jours de suite, 2 pouces pour les graines, 4 à 6 pour les plants. Le tableau est pour la germination, pas pour la plantation.
+- [Check soil temperature](https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature) — Wisconsin, B, relue : thermomètre dédié, trois jours de suite, 2 pouces pour les graines, 4 à 6 pour les plants. Son tableau donne pour le piment minimum 65 °F et optimum 85 °F, et la fiche le fait lire à 2 pouces pour des graines et à 4 à 6 pouces pour des plants à repiquer.
 - [Pepper](https://nevegetable.org/crops/pepper) — UMass, B, relue : sol au moins 60 °F, centrer les plants dans les trous du plastique noir.
 - [Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — Maryland, B, relue : 65 °F, plants qui « restent assis ». [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn, B, relue : 65 °F, paillis une fois le sol à 70 °F, voiles à retirer à la formation des boutons.
 - [Growing Peppers, soil and cool temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC ANR, B, PDF du dossier relu : 55 °F **la nuit** avec cloches et plastique, 65 °F la nuit.

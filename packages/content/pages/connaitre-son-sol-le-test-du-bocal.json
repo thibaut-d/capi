@@ -78,7 +78,7 @@
         "fr": "Prépare le matériel"
       },
       "text": {
-        "fr": "Il te faut un bocal transparent à bords droits, un feutre, une règle, une montre et une passoire. Un adulte choisit le bocal, car le verre peut casser."
+        "fr": "Il te faut un bocal transparent à bords droits, un feutre indélébile, une règle, une montre et une passoire. Un adulte choisit le bocal, car le verre peut casser."
       },
       "block": {
         "kind": "doDont",
@@ -101,7 +101,7 @@
       },
       "details": {
         "text": {
-          "fr": "Clemson : un bocal transparent à bords droits, un marqueur indélébile, une règle, une montre ou un chronomètre et un tamis ou une vieille passoire. Aucune des deux fiches ne dit si le bocal doit être en verre ou en plastique. Le choix de l'adulte, les mains lavées et le bocal fêlé sont des prudences de la page. RHS : prélever les échantillons à environ 15 cm sous la surface. CSU ajoute à son protocole une cuillère à café de détergent pour lave-vaisselle en poudre non moussant. Cette page ne le reprend pas, et par prudence un produit ménager se manipule avec un adulte."
+          "fr": "Clemson : un bocal transparent à bords droits, un marqueur indélébile, une règle, une montre ou un chronomètre et un tamis ou une vieille passoire. Aucune des deux fiches ne dit si le bocal doit être en verre ou en plastique. Le choix de l'adulte et le bocal fêlé sont des prudences de la page, et RHS demande aussi de se laver les mains. RHS : prélever les échantillons à environ 15 cm sous la surface. CSU ajoute à son protocole une cuillère à café de détergent pour lave-vaisselle en poudre non moussant. Cette page ne le reprend pas, et par prudence un produit ménager se manipule avec un adulte."
         },
         "sources": [
           {
@@ -173,14 +173,14 @@
         "value": "48",
         "unit": "heures",
         "label": {
-          "fr": "pour que l'argile se dépose"
+          "fr": "heures d'attente pour l'argile, parfois plus"
         }
       },
       "title": {
         "fr": "Attends, sans bouger le bocal"
       },
       "text": {
-        "fr": "Pose le bocal sur une surface plate. Marque d'un trait, à l'extérieur du bocal, chaque couche quand elle est déposée."
+        "fr": "Pose le bocal sur une surface plate et lance ta montre. Marque d'un trait, à l'extérieur du bocal, chaque couche quand elle est déposée."
       },
       "block": {
         "kind": "stepFlow",
@@ -192,7 +192,7 @@
             "fr": "Après 2 heures : marque la couche de limon, au-dessus."
           },
           {
-            "fr": "Après 48 heures : marque la couche d'argile, tout en haut."
+            "fr": "Après 48 heures : marque la couche d'argile, tout en haut. Si l'eau est encore trouble, attends encore."
           }
         ]
       },
@@ -255,11 +255,14 @@
         "fr": "Donne un nom à ta terre"
       },
       "text": {
-        "fr": "Un triangle des textures donne le nom de ta terre à partir des trois pourcentages. Un mélange équilibré s'appelle une terre franche, ou loam."
+        "fr": "Un triangle des textures donne le nom de ta terre à partir des trois pourcentages. Un adulte peut le trouver sur internet, avec un calculateur de texture."
       },
       "block": {
         "kind": "keyPoints",
         "items": [
+          {
+            "fr": "Un mélange équilibré s'appelle une terre franche, ou loam."
+          },
           {
             "fr": "Beaucoup de sable : voir « Sol sableux »."
           },
@@ -302,16 +305,16 @@
         "kind": "keyPoints",
         "items": [
           {
-            "fr": "Une argile peut mettre plus de deux jours à se déposer."
+            "fr": "Les grains d'argile peuvent mettre plus de deux jours à se déposer."
           },
           {
             "fr": "Les conseils varient sur la quantité de terre et le temps d'attente."
           },
           {
-            "fr": "Avec 20 % d'argile, une terre se comporte déjà comme une argile."
+            "fr": "Avec 20 % d'argile seulement, une terre colle déjà comme une argile."
           },
           {
-            "fr": "Un laboratoire peut mesurer la texture, souvent contre un supplément."
+            "fr": "Certains laboratoires mesurent la texture, contre un supplément."
           }
         ]
       },

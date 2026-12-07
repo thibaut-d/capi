@@ -49,7 +49,7 @@
             "fr": "Une terre couverte de foin clair chauffe moins vite."
           },
           {
-            "fr": "Une planche surélevée, un bac de terre haut de 10 cm ou plus, est plus chaude en surface."
+            "fr": "Une planche surélevée, un bac de terre haut de 10 cm ou plus, est plus chaude dans les premiers centimètres."
           }
         ]
       },
@@ -94,13 +94,13 @@
             "fr": "Prends un thermomètre de sol, réservé à cet usage."
           },
           {
-            "fr": "Enfonce la sonde à 10-15 cm, là où ira la motte."
+            "fr": "Enfonce la pointe du thermomètre à 10-15 cm, là où ira la motte."
           },
           {
-            "fr": "Relève la température à la même heure, trois jours de suite."
+            "fr": "Note la température à la même heure, trois jours de suite."
           },
           {
-            "fr": "Par prudence, plante quand le plus bas des trois relevés atteint le repère."
+            "fr": "Par prudence, plante quand le plus bas des trois relevés atteint 16 °C au moins."
           }
         ]
       },
@@ -131,7 +131,7 @@
         "fr": "Quel chiffre viser ?"
       },
       "text": {
-        "fr": "Pour planter un piment, les conseils vont de 16 à 18 °C dans le sol. Sous 18 °C, des plants « restent assis » sans pousser."
+        "fr": "Pour planter un piment, les conseils vont de 16 à 18 °C dans le sol. En dessous de 18 °C, des plants « restent assis » : ils ne poussent pas."
       },
       "block": {
         "kind": "infoRow",
@@ -140,18 +140,23 @@
             "fr": "15,5 °C : le minimum donné pour planter au champ."
           },
           {
-            "fr": "18 °C : en dessous, des plants ne poussent pas."
+            "fr": "18 °C : le minimum donné pour un plant, mesuré à 10-15 cm."
           },
           {
-            "fr": "13 °C la nuit : minimum avec une cloche et un plastique sur le sol."
+            "fr": "13 °C dans le sol, la nuit : minimum, mais le plant sera lent."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Massachusetts : planter quand le sol atteint au moins 60 °F, soit 15,5 °C. Maryland : planter avant 65 °F, soit 18 °C, fait que les plants « restent assis ». Connecticut : attendre 65 °F pour repiquer. Ces fiches vont de 15,5 à 18 °C, d'où le repère de 16 °C de « Dehors ou dedans ? » et de « Quand sortir les plants ». UC ANR : le sol minimal pour repiquer est 55 °F, soit 13 °C, la nuit, avec des cloches et un plastique au sol, et l'optimal 65 °F, soit 18 °C, la nuit. Aucune de ces fiches ne dit à quelle profondeur est le chiffre, sauf Wisconsin pour la mesure."
+          "fr": "Massachusetts : planter quand le sol atteint au moins 60 °F, soit 15,5 °C. Maryland : planter avant 65 °F, soit 18 °C, fait que les plants « restent assis ». Connecticut : attendre 65 °F pour repiquer. Ces fiches vont de 15,5 à 18 °C, d'où le repère de 16 °C de « Dehors ou dedans ? » et de « Quand sortir les plants ». UC ANR : le sol minimal pour repiquer est 55 °F, soit 13 °C, la nuit. Les plants seront alors lents, d'où le conseil de cloches (des bidons de lait) et d'un plastique au sol. L'optimal est 65 °F, soit 18 °C, la nuit. Wisconsin donne pour le piment un minimum de 65 °F, soit 18 °C, et un optimum de 85 °F, soit 29 °C, dans un tableau qu'il fait lire à 4 à 6 pouces, soit 10 à 15 cm, pour des plants à repiquer. Les fiches du Massachusetts, du Maryland et du Connecticut ne disent pas la profondeur."
         },
         "sources": [
+          {
+            "label": "University of Wisconsin Extension, When is the right time to plant vegetable seeds ? Check soil temperature",
+            "url": "https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature",
+            "grade": "B"
+          },
           {
             "label": "UMass Amherst, New England Vegetable Management Guide, Pepper",
             "url": "https://nevegetable.org/crops/pepper",
@@ -189,7 +194,7 @@
         "fr": "Ce que les racines préfèrent"
       },
       "text": {
-        "fr": "Dans des tests, un poivron a poussé au mieux avec des racines entre 24 et 30 °C. À 14 °C, des poivrons faisaient moins de photosynthèse, c'est-à-dire moins de sucre avec la lumière."
+        "fr": "Dans des tests, un poivron, un piment doux, a poussé au mieux avec des racines entre 24 et 30 °C. À 14 °C, des poivrons faisaient moins de photosynthèse, c'est-à-dire moins de sucre avec la lumière."
       },
       "block": {
         "kind": "callout",
@@ -232,7 +237,7 @@
         "fr": "Réchauffer le sol"
       },
       "text": {
-        "fr": "De jour, à 10 cm, un plastique noir réchauffe le sol d'environ 2 °C. Un plastique transparent le réchauffe de 3 à 5 °C."
+        "fr": "Dans les champs, de jour, à 10 cm, un plastique noir chauffe le sol d'environ 2 °C de plus qu'une terre nue. Un plastique transparent le chauffe de 3 à 5 °C de plus."
       },
       "block": {
         "kind": "doDont",
@@ -241,7 +246,10 @@
             "fr": "Colle bien le plastique contre la terre, sans poche d'air."
           },
           {
-            "fr": "Pose une cloche ou un voile 4 à 6 semaines avant de planter."
+            "fr": "Pose une cloche, un couvercle transparent, ou un voile, un tissu léger, 4 à 6 semaines avant de planter."
+          },
+          {
+            "fr": "Retire le voile quand les boutons de fleurs se forment : dessous, les fleurs peuvent tomber de chaleur."
           }
         ],
         "dont": [
@@ -292,7 +300,7 @@
         "fr": "Attention au plastique noir"
       },
       "text": {
-        "fr": "Quand l'air atteint 32 °C par ciel clair, un plastique noir peut brûler la tige d'un jeune plant. Les piments plantés tard au printemps sont les plus exposés."
+        "fr": "Quand l'air atteint 32 °C par ciel clair, un plastique noir peut brûler la tige d'un jeune plant. Les piments plantés tard au printemps y sont très sensibles."
       },
       "block": {
         "kind": "doDont",
@@ -304,7 +312,7 @@
             "fr": "Préfère un plant déjà gros, à tige épaisse."
           },
           {
-            "fr": "Pour planter tard, essaie un plastique blanc, plus frais de 5 à 11 °C."
+            "fr": "Quand il fait déjà chaud, essaie un plastique blanc, plus frais de 5 à 11 °C."
           }
         ]
       },
@@ -340,7 +348,7 @@
         "fr": "Pailler au bon moment"
       },
       "text": {
-        "fr": "Un paillis de paille ou de foin posé trop tôt retarde le réchauffement du sol. Attends que la terre soit chaude, puis pose-le."
+        "fr": "Un paillis de paille ou de foin posé trop tôt retarde le réchauffement du sol. Attends que le sol soit chaud, vers 21 °C, puis pose-le."
       },
       "details": {
         "text": {
