@@ -210,7 +210,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass : le liquide étalon d'EC s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Les lectures dérivent avec le temps : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : sur son appareil, on règle l'EC lue sur celle du liquide en tournant un bouton. Un fabricant de sondes (grade D) conseille pour ses stylos un réglage une fois par mois. Les stylos fonctionnent à piles : un adulte les change, une pile bouton avalée est dangereuse, prudence de la page. Note la méthode et la température comme dans « Mesurer l'EC ». Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
+          "fr": "UMass : le liquide étalon d'EC s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Les lectures dérivent avec le temps : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : sur son appareil, on règle l'EC lue sur celle du liquide en tournant un bouton. Un fabricant de sondes (grade D) conseille pour ses stylos un réglage une fois par mois. Pour les piles, voir l'écran « La pile du stylo ». Note la méthode et la température comme dans « Mesurer l'EC ». Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
         },
         "sources": [
           {
@@ -319,6 +319,47 @@
           {
             "label": "Cornell, Mattson, Testing container media (document de cours)",
             "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "piles",
+      "icon": "shield",
+      "title": {
+        "fr": "La pile du stylo"
+      },
+      "text": {
+        "fr": "Un stylo peut fonctionner avec une pile bouton. Une pile bouton avalée est une urgence : un adulte appelle tout de suite le centre antipoison ou les secours."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Un adulte change la pile et range les piles, neuves ou usées, hors de vue et de portée des petits."
+          },
+          {
+            "fr": "Un adulte vérifie que le compartiment de la pile est bien fermé."
+          },
+          {
+            "fr": "Pile avalée : un adulte appelle tout de suite le centre antipoison ou les secours, sans attendre."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse jamais une pile traîner."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Poison Control (États-Unis) : des piles avalées peuvent brûler l'œsophage d'un enfant en deux heures environ, les piles bouton au lithium de 20 mm étant les plus dangereuses, et des brûlures graves ou mortelles ont été signalées même sans symptôme au début. Conseils : ne jamais laisser de piles traîner, ranger les piles de rechange et celles à recycler hors de vue et de portée des jeunes enfants, vérifier que le compartiment de chaque appareil est bien fermé, au besoin avec du ruban solide. Avalée : ne pas attendre, appeler un centre antipoison ou une ligne d'urgence (la fiche donne des numéros américains, non repris ici : en France, un adulte appelle le centre antipoison ou les secours). Que la pile de ce stylo soit une pile bouton dépend du modèle : lis la notice."
+        },
+        "sources": [
+          {
+            "label": "Poison Control (National Capital Poison Center), Batteries cause devastating injuries",
+            "url": "https://www.poison.org/articles/button-batteries",
             "grade": "B"
           }
         ]
