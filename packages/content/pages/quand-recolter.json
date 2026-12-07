@@ -1,0 +1,232 @@
+{
+  "id": "quand-recolter",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Quand récolter ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras où trouver la réponse : couleur, vert ou mûr, nombre de jours, geste de cueillette."
+  },
+  "brief": {
+    "fr": "Porte d'entrée vers reconnaitre-un-piment-mur, vert-ou-mur, maturation, comment-recolter, sans les répéter. Chiffres repris tels quels de ces pages. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 3 (2026-12-07)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "la-couleur",
+      "icon": "color",
+      "title": {
+        "fr": "Cherche la couleur finale"
+      },
+      "text": {
+        "fr": "Un piment mûr a pris sa couleur finale, qui dépend de la variété. Il est aussi ferme et croquant : voir « Reconnaître un piment mûr »."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : un fruit laissé sur le plant devient jaune, orange, rouge, violet ou brun selon la variété. NMSU H-240 : le fruit doit être ferme et croquant. Aucune source lue ne donne de teinte précise à viser pour chaque variété : d'où « selon la variété »."
+        },
+        "sources": [
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vert-ou-mur",
+      "icon": "pepper",
+      "title": {
+        "fr": "Vert ou mûr, c'est un choix"
+      },
+      "text": {
+        "fr": "Beaucoup de piments se mangent bons verts, le jalapeño par exemple. D'autres se cueillent plutôt à leur couleur finale : voir « Vert ou mûr »."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : beaucoup de variétés ont une bonne qualité vertes comme mûres. Oregon State : les piments forts se récoltent en général rouges, sauf le jalapeño et l'ancho. Un fruit vert d'un piment fort peut déjà piquer fort : chez le Malagueta, un seul type étudié, le piquant a surtout monté tant que le fruit était vert (Fayos 2017). Aucune source lue ne classe le goût du vert et du mûr."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Fayos et al. 2017, Molecules 22 : 736",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6153989/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-jours",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Combien de jours ?"
+      },
+      "text": {
+        "fr": "Pour de gros piments, des fiches parlent de 35 à 55 jours de la fleur au fruit vert. Le froid peut en ajouter 15 à 20 : voir « Maturation »."
+      },
+      "figure": {
+        "value": "35 à 55",
+        "unit": "jours",
+        "label": {
+          "fr": "de la fleur au fruit vert, gros piments, selon des fiches"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-230 : 35 à 50 jours après la floraison pour le stade vert mûr. NMSU H-240 et Oregon State : 45 à 55 jours après la pollinisation. Ces fiches ne donnent pas les mêmes bornes. Oregon State : un temps frais peut ajouter 15 à 20 jours. Il s'agit de gros piments de jardin et de champ, pas de pots sur un balcon, et un petit piment peut aller plus vite."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-230, Growing chiles in New Mexico",
+            "url": "https://pubs.nmsu.edu/_h/H230/",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "il-tarde",
+      "icon": "clock",
+      "title": {
+        "fr": "Il reste vert ?"
+      },
+      "text": {
+        "fr": "Un fruit qui garde sa couleur longtemps n'est pas forcément malade. Cherche pourquoi dans « Fruits qui ne mûrissent pas » et « Pourquoi un fruit tarde à mûrir »."
+      },
+      "details": {
+        "text": {
+          "fr": "NMSU H-240 : un temps frais retarde la maturité, et un fruit vert mûr est prêt environ 45 à 55 jours après la pollinisation dans de bonnes conditions. Le diagnostic complet est sur les pages liées, qui ne sont pas répétées ici."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in New Mexico gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "couper",
+      "icon": "scissors",
+      "title": {
+        "fr": "Coupe, ne tire pas"
+      },
+      "text": {
+        "fr": "Coupe la queue avec des ciseaux propres, sans tirer. Tirer peut casser une branche : voir « Comment récolter »."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un outil coupant : un adulte coupe avec toi, ou te montre le geste d'abord."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Oregon State : ne pas casser de branches entières, certains jardiniers préfèrent couper. Minnesota : la plupart des piments se récoltent en coupant la queue avec des cisailles bien coupantes. L'adulte qui coupe avec toi est une prudence de la page « Comment récolter » : aucune source lue ne parle des outils coupants pour un enfant."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, EC 1227, Grow your own peppers",
+            "url": "https://extension.oregonstate.edu/catalog/ec-1227-grow-your-own-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gants",
+      "icon": "glove",
+      "title": {
+        "fr": "Gants pour les piments forts"
+      },
+      "text": {
+        "fr": "Mets des gants en plastique ou en caoutchouc pour cueillir des piments forts. Ne touche pas ton visage, puis lave-toi les mains au savon."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : porter des gants pour cueillir les piments forts, se laver les mains après, avant les toilettes ou de toucher les yeux. Même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Voir « Manipuler un piment très fort » pour le détail."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gel",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Le gel approche : cueille vert"
+      },
+      "text": {
+        "fr": "Si le gel approche, cueille vert plutôt que de tout perdre. Les fruits verts ont leur page : « Que faire des fruits verts en fin de saison »."
+      },
+      "details": {
+        "text": {
+          "fr": "Conseil de bon sens repris de « Vert ou mûr » : aucune source lue ne chiffre ce que vaut un fruit vert cueilli juste avant le gel. Les essais de mûrissement après cueillette, avec leurs limites, sont dans la page liée et ne sont pas repris ici."
+        },
+        "sources": []
+      }
+    }
+  ],
+  "related": [
+    "reconnaitre-un-piment-mur",
+    "vert-ou-mur",
+    "maturation",
+    "comment-recolter",
+    "recolter",
+    "fruits-qui-ne-murissent-pas",
+    "pourquoi-un-fruit-tarde-a-murir",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "manipuler-un-piment-tres-fort",
+    "le-cycle-complet-du-piment"
+  ]
+}

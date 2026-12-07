@@ -239,3 +239,16 @@ Les fiches de `tmp/debutants/` (Vermont, Minnesota, UMass, Maryland, RHS) sont d
 - [Garden journal](https://extension.illinois.edu/youth-gardening/garden-journal) — Illinois Extension, Youth gardening · Niveau B · journal des jeunes : ce qu'on a fait, réussites et échecs, dessins, photos.
 - NC State, « Garden Journaling » (AG-831) : lu pour la page de domaine (voir `tenir-un-journal-de-culture/sources.md`), non citée dans les écrans.
 - Application Capi : spec `docs/superpowers/specs/2026-09-27-grower-journey-design.md` § 2.2, 2.4, 2.5 (J'ai semé, Photo, moments sans photo, jardin par appareil) ; libellés vérifiés dans `apps/web/src/i18n/locales/fr.json`.
+
+
+## Pages Démarrer, lot 3 (2026-12-07)
+
+Pages : « Choisir son mode de culture » (`choisir-son-mode-de-culture`), « Quand récolter ? » (`quand-recolter`), « Quel setup pour moi ? » (`quel-setup-pour-moi`), « Les erreurs classiques de setup » (`les-erreurs-classiques-de-setup`).
+
+Pages de renvoi : aucune nouvelle URL n'a été ouverte pour ce lot. Chaque fait et chaque chiffre est repris tel quel d'une page publiée et relue (Choisir son terreau, Cultiver en coco, Pourquoi choisir l'hydroponie, Cultiver en pleine terre, Qu'est-ce que le living soil, Reconnaître un piment mûr, Vert ou mûr, Maturation, Comment récolter, Choisir son emplacement, les cinq pages de setup, Drainage et eau stagnante, Quand arroser, Pas assez de lumière, Trop de lumière, Choisir son pot, Quand sortir les plants, Excès d'engrais, Sécurité électrique et eau). Les URL citées dans les « En savoir plus » sont celles de ces pages, lues pour elles (copies dans `tmp/debutants/`, `tmp/installer/`, `tmp/demarrer2/` et les dossiers de leurs lots), avec le même grade. Les sources D et E de ces pages (Hydrobuilder, Vivosun, Spicemad, Plagron, Atami, CANNA, Dowding) ne sont reprises par aucun conseil visible.
+
+### Ce que ces pages ne disent pas
+- Aucun classement de setup, de mode de culture ou d'erreur : aucune source lue ne compare les setups pour le piment, ni ne compte les erreurs. Le texte visible dit « on ne sait pas lequel est le meilleur » et compare par place, lumière, temps et coût.
+- Aucun prix : aucune source lue ne chiffre le coût d'un setup pour un piment.
+- Les prudences sans source (adulte qui branche, qui perce, qui coupe, qui vérifie le poids ou la stabilité) sont dites « par prudence » dans les détails.
+- « Plusieurs modes de culture à la fois » et « je ne sais pas » : décisions de conception du 2026-12-01 (`docs/content/guide-plan.md` § 1 bis), pas des faits sourcés.

@@ -1,0 +1,268 @@
+{
+  "id": "quel-setup-pour-moi",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Quel setup pour moi ?"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras te poser les bonnes questions pour choisir entre fenêtre, étagère, tente, balcon et jardin."
+  },
+  "brief": {
+    "fr": "Aucun classement de setup, aucune marque, aucun prix : comparaison par critères (place, lumière, temps, coût), ce qu'on sait et ne sait pas. Renvois vers cultiver-derriere-une-baie-vitree, cultiver-sur-une-etagere, cultiver-en-tente, cultiver-en-pot-exterieur, cultiver-en-pleine-terre. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 3 (2026-12-07)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "pas-de-gagnant",
+      "icon": "scales",
+      "title": {
+        "fr": "Pas de meilleur setup"
+      },
+      "text": {
+        "fr": "Un setup, c'est ton installation : fenêtre, étagère, tente, balcon ou jardin. On ne sait pas lequel est le meilleur : compare place, lumière, temps et coût."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune étude lue ne compare ces installations pour un piment, ni leurs récoltes, ni leurs coûts. Cette page ne classe donc rien. Elle pose des questions et renvoie aux pages de chaque installation, qui disent leurs limites."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "la-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "D'abord : quelle lumière as-tu ?"
+      },
+      "text": {
+        "fr": "Un piment veut au moins 6 heures de soleil direct, et 8 à 10 de préférence. Si ton coin en reçoit moins, une lampe pour plantes peut aider."
+      },
+      "figure": {
+        "value": "6 à 10",
+        "unit": "h",
+        "label": {
+          "fr": "de soleil direct par jour"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : au moins 6 heures de soleil direct, de préférence 8 à 10. La RHS demande le coin le plus chaud et le plus ensoleillé pour un piment dehors. Minnesota : une lampe peut compléter la fenêtre quand la lumière manque. Pour un piment adulte sous lampe, aucune source lue ne donne la distance, la puissance ni la durée."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Lighting for indoor plants and starting seeds",
+            "url": "https://extension.umn.edu/houseplants/light-requirements-houseplants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fenetre",
+      "icon": "window",
+      "title": {
+        "fr": "Tu as une fenêtre ?"
+      },
+      "text": {
+        "fr": "Quelques plants peuvent tenir près d'une fenêtre ensoleillée, mais derrière une vitre rien n'est assuré pour les fruits. Le rebord est un mauvais endroit pour des semis : froid la nuit, chaud le jour."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les variétés compactes peuvent pousser sur un rebord de fenêtre ensoleillé, et les piments fructifient mieux en serre, sous tunnel ou sous véranda. Minnesota déconseille le rebord pour démarrer des graines. Aucune étude ne suit un piment derrière une fenêtre jusqu'aux fruits : voir « Cultiver derrière une baie vitrée »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-etagere",
+      "icon": "size",
+      "title": {
+        "fr": "Une étagère avec lampes ?"
+      },
+      "text": {
+        "fr": "Chaque niveau a besoin de sa lampe, et un pot mouillé pèse lourd. Un adulte branche les lampes et vérifie que l'étagère est stable."
+      },
+      "details": {
+        "text": {
+          "fr": "La lampe par niveau, le poids et la stabilité viennent de « Cultiver sur une étagère ». Aucune source lue ne parle du poids ni de la solidité d'une étagère de culture : c'est une prudence de la page. Electrical Safety First (grade C) et Ohioline : l'eau et le courant ne font pas bon ménage. Pour un piment adulte, on ne connaît ni la hauteur, ni la distance de lampe, ni les heures sûres."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Ohio State University Extension, Grounding and GFCI protection (AEX-790.21, 2015)",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-tente",
+      "icon": "cube",
+      "title": {
+        "fr": "Une tente de culture ?"
+      },
+      "text": {
+        "fr": "Une tente garde la lumière sur les plants. L'air humide et la chaleur peuvent s'y installer, donc il faut les surveiller."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Lampe, ventilateur et eau sont côte à côte : un adulte branche tout."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UGA et l'Université du Kentucky : une bonne circulation d'air aide à éviter les conditions très humides dont beaucoup de champignons ont besoin. Ces sources portent sur des serres et des installations de culture, pas sur une tente. UC IPM : un piment noue mal au-dessus d'environ 29 °C le jour. Aucune source universitaire lue ne dit qu'une tente donne de meilleurs piments. Voir « Cultiver en tente »."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)",
+            "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Poor pollination (peppers)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/poorpollination.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dehors",
+      "icon": "pin",
+      "title": {
+        "fr": "Un balcon ou un jardin ?"
+      },
+      "text": {
+        "fr": "Au balcon ou au jardin, prends le coin le plus chaud et le plus ensoleillé. Un pot plein pèse lourd : un adulte vérifie ce que porte le balcon."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : un endroit abrité et chauffé par le soleil, et les balcons ne portent qu'un certain poids. Faire vérifier par un adulte auprès du propriétaire ou du syndic est notre adaptation de l'avis d'un professionnel que la RHS demande. Au jardin, Maryland et Minnesota donnent des repères de sol : voir « Cultiver en pleine terre » et « Cultiver en pot à l'extérieur »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Greening balconies and roof gardens",
+            "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temps-et-cout",
+      "icon": "clock",
+      "title": {
+        "fr": "Combien de temps, combien d'argent ?"
+      },
+      "text": {
+        "fr": "Un pot dehors se regarde chaque jour, et deux fois les jours chauds, secs ou venteux. On ne chiffre aucun coût ici."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : regarder les pots de légumes au moins une fois par jour, deux fois les jours chauds, secs ou venteux. Aucune source lue ne chiffre le coût ou le temps de chaque installation pour un piment : pas de prix inventé. Pour le matériel de départ, voir « Le kit de départ », qui ne cite aucune marque."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Container vegetable gardening",
+            "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-suite",
+      "icon": "book",
+      "title": {
+        "fr": "Lis la page de ton setup"
+      },
+      "text": {
+        "fr": "Chaque setup a sa page, avec ses limites dites franchement. Pour ce que tu mets dans le pot, lis « Choisir son mode de culture »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fenêtre : « Cultiver derrière une baie vitrée »"
+          },
+          {
+            "fr": "Étagère : « Cultiver sur une étagère »"
+          },
+          {
+            "fr": "Tente : « Cultiver en tente »"
+          },
+          {
+            "fr": "Balcon : « Cultiver en pot à l'extérieur »"
+          },
+          {
+            "fr": "Jardin : « Cultiver en pleine terre »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran ne fait que renvoyer. Les pages liées disent ce qu'on sait et ce qu'on ne sait pas, sans classement entre elles."
+        },
+        "sources": []
+      }
+    }
+  ],
+  "related": [
+    "cultiver-derriere-une-baie-vitree",
+    "cultiver-sur-une-etagere",
+    "cultiver-en-tente",
+    "cultiver-en-pot-exterieur",
+    "cultiver-en-pleine-terre",
+    "choisir-son-emplacement",
+    "choisir-son-mode-de-culture",
+    "le-kit-de-depart",
+    "securite-electrique-et-eau",
+    "les-erreurs-classiques-de-setup"
+  ]
+}

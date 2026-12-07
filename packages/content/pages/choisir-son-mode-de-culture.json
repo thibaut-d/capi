@@ -1,0 +1,274 @@
+{
+  "id": "choisir-son-mode-de-culture",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Choisir son mode de culture"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce que sont les cinq modes de culture, ce que chacun demande, et où lire la suite."
+  },
+  "brief": {
+    "fr": "Porte d'entrée : terreau, coco, hydroponie, pleine terre, sol vivant. Plusieurs modes possibles et « je ne sais pas » à part (décision du 2026-12-01, guide-plan § 1 bis). Comparaison par critères, aucun classement, aucun prix. Faits repris des pages publiées Choisir son terreau, Cultiver en coco, Pourquoi choisir l'hydroponie, Cultiver en pleine terre, Qu'est-ce que le living soil. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 3 (2026-12-07)."
+  },
+  "body": [],
+  "screens": [
+    {
+      "id": "plusieurs-modes",
+      "icon": "container",
+      "title": {
+        "fr": "Cinq modes de culture"
+      },
+      "text": {
+        "fr": "Terreau, coco, hydroponie, pleine terre, sol vivant : ce sont les cinq modes de culture, c'est-à-dire ce dans quoi poussent les racines. Tu peux en avoir plusieurs."
+      },
+      "details": {
+        "text": {
+          "fr": "Ces cinq modes sont ceux du plan du guide. On peut en avoir plusieurs en même temps, par exemple une étagère en coco et un grand bac de sol vivant : c'est un choix de conception du guide, qui ne cache aucun mode et ne verrouille aucun choix. Aucune source n'est nécessaire pour cet écran."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "terreau",
+      "icon": "pot",
+      "title": {
+        "fr": "Terreau : fait pour les pots"
+      },
+      "text": {
+        "fr": "Un terreau du commerce est fait pour les pots : il garde des vides pour l'air. Il peut contenir un peu d'engrais de départ, qui s'épuise : voir « Choisir son terreau »."
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue et RHS : un bon mélange de pot garde des vides d'air (perlite, écorce compostée, coco), et l'emballage dit pour quelles plantes il convient. Un engrais de départ nourrit les jeunes plants au début, et NCAT (grade C) note qu'il ne suffit en général pas pour toute la durée d'élevage. Aucune de ces sources ne parle du piment en particulier. Le détail est dans « Choisir son terreau » et « Fertiliser en terreau »."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "coco",
+      "icon": "droplet",
+      "title": {
+        "fr": "Coco : il faut la nourrir"
+      },
+      "text": {
+        "fr": "La coco garde l'eau et laisse passer l'air, mais elle apporte peu de nourriture. Dans un essai, nourrie comme un terreau, elle a donné des piments doux plus tardifs : voir « Cultiver en coco »."
+      },
+      "details": {
+        "text": {
+          "fr": "Altema et al. 2022 (une seule étude, des piments doux en pots de 9,5 L à Porto Rico) : la coco pure nourrie comme les mélanges à base de tourbe a donné des plants plus tardifs, plus petits, avec moins de fruits. Noguera et al. 1997 : la coco brute est très riche en potassium et pauvre en azote, calcium et magnésium disponibles. Aucune étude lue ne dit si ce résultat vaut pour un piment fort."
+        },
+        "sources": [
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydroponie",
+      "icon": "drop",
+      "title": {
+        "fr": "Hydroponie : l'eau porte l'engrais"
+      },
+      "text": {
+        "fr": "Les racines baignent dans de l'eau qui contient les engrais, ou tiennent dans un support sans terre. Ça demande plus de savoir-faire, de matériel et d'argent : voir « Pourquoi choisir l'hydroponie »."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Une pompe dépend du courant : un adulte la branche, loin de l'eau. Voir « Sécurité électrique et eau »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State définit l'hydroponie comme la culture dans une solution nutritive, avec ou sans support. Oklahoma State, UMass et Penn State : coûts de départ plus élevés, plus de compétence technique, moins de tolérance aux erreurs qu'en sol. Ces sources visent surtout la serre et la production, et aucun prix n'est chiffré pour un montage domestique. UF/IFAS : en canal à film d'eau, les racines sèchent si le débit s'arrête. Le branchement par un adulte est une prudence de la page « Sécurité électrique et eau »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Hydroponics systems and principles of plant nutrition",
+            "url": "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess",
+            "grade": "B"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pleine-terre",
+      "icon": "tree",
+      "title": {
+        "fr": "Pleine terre : un jardin"
+      },
+      "text": {
+        "fr": "Le piment veut au moins 6 heures de soleil direct et une terre où l'eau ne stagne pas. Il attend aussi un sol assez chaud : voir « Cultiver en pleine terre »."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : au moins 6 heures de soleil direct, de préférence 8 à 10, et un sol bien drainé. Minnesota : un endroit sans tomates, pommes de terre, piments ni aubergines depuis trois ou quatre ans. Ces fiches parlent du jardin : elles ne disent rien du piment en pot sur un balcon."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-vivant",
+      "icon": "leaf",
+      "title": {
+        "fr": "Sol vivant : une terre nourrie"
+      },
+      "text": {
+        "fr": "On nourrit la terre de compost et on la couvre : voir « Qu'est-ce que le living soil ». Au jardin c'est bien décrit, mais en pot cela repose surtout sur l'expérience de cultivateurs."
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota et Oregon State décrivent un sol sain nourri de matière organique et couvert de paillis. Aucune fiche d'extension lue ne parle de pots. Le plus proche d'un essai publié est Mejia Guerra 2018 (serre, melon, tomate, laitue, mélange de lombricompost et de coco réutilisé), qui ne porte ni sur des piments ni sur un pot de balcon."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, No-till gardening builds healthier soil at home",
+            "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home",
+            "grade": "B"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "par-criteres",
+      "icon": "scales",
+      "title": {
+        "fr": "Compare par place, temps et coût"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, on ne sait pas quel mode donne le plus de fruits. Compare plutôt ce que chacun demande."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Place : la pleine terre veut un coin de jardin, l'hydroponie peut aider si la place manque."
+          },
+          {
+            "fr": "Lumière : elle dépend de ton emplacement, voir « Choisir son emplacement »."
+          },
+          {
+            "fr": "Temps : l'hydroponie demande plus de savoir-faire que la terre."
+          },
+          {
+            "fr": "Coût : l'hydroponie coûte plus au départ, et aucun prix n'est donné ici."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune étude lue ne compare ces modes entre eux pour un piment en pot, donc cette page ne classe rien. Les lignes reprennent seulement ce que disent les pages détaillées. Oklahoma State : l'hydroponie coûte plus cher au départ et demande plus de savoir-faire que la terre, et une bonne raison de la choisir peut être le manque de place ou de terre. Aucun prix n'est chiffré. Pour la lumière, aucune source lue ne la relie au mode : voir « Choisir son emplacement »."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden (2024)",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne-sais-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Tu ne sais pas ?"
+      },
+      "text": {
+        "fr": "Lis le sac : il dit pour quoi le terreau est fait, et parfois l'engrais ajouté. Sans sac, demande à la jardinerie ou à la personne qui t'a donné le plant."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : l'emballage dit comment utiliser le terreau et pour quelles plantes il convient. Demander à la jardinerie ou à la personne qui a donné le plant est une prudence de la page : aucune source lue ne dit comment reconnaître un substrat à l'œil. Tu peux répondre « je ne sais pas » et lire quand même « Quel setup pour moi ? »."
+        },
+        "sources": [
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "related": [
+    "choisir-son-terreau",
+    "fertiliser-en-terreau",
+    "cultiver-en-coco",
+    "pourquoi-choisir-l-hydroponie",
+    "cultiver-en-pleine-terre",
+    "qu-est-ce-que-le-living-soil",
+    "securite-electrique-et-eau",
+    "choisir-son-emplacement",
+    "quel-setup-pour-moi",
+    "le-kit-de-depart"
+  ]
+}
