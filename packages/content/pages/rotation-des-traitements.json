@@ -1,0 +1,325 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "rotation-des-traitements",
+  "title": {
+    "fr": "Rotation des traitements"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras pourquoi un produit s'use et pourquoi un adulte change de mode d'action."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), niveau 2 : résistance des ravageurs, changer de mode d'action, pour l'adulte, sans dose ni nom de produit conseillé. Sources B lues (copies tmp/ipm/) : UC IPM (gérer la résistance aux pesticides, pépinières et fleurs), Kansas State MF3564 (résistance des arthropodes en serre), UConn (conseils pour la résistance en serre, texte de 2023 repris de Cornell). Les trois parlent de serres et de pépinières : aucune source lue ne donne un rythme pour quelques pots à la maison. Désaccords montrés : combien de fois le même produit (deux fois de suite, une génération, deux à trois générations) et les mélanges (déconseillés par UC IPM et UConn, jugés parfois utiles par Kansas State). Aucune dose, aucun nom de produit conseillé. Le tableau de rotation de Kansas State n'est pas repris (noms de marques américains). Bloc de sécurité commun : gants, heure commune, rinçage de l'œil identique aux autres pages."
+  },
+  "related": [
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "bti",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "prevenir-plutot-que-guerir",
+    "un-calendrier-ipm-hebdomadaire",
+    "pieges-jaunes-et-bleus",
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "tetranyque",
+    "aleurode",
+    "thrips-californien"
+  ],
+  "tags": [
+    "résistance",
+    "mode d'action",
+    "rotation",
+    "insecticides",
+    "traitements"
+  ],
+  "screens": [
+    {
+      "id": "pourquoi-ca-s-use",
+      "icon": "science",
+      "title": {
+        "fr": "Pourquoi un produit s'use-t-il ?"
+      },
+      "text": {
+        "fr": "Quand on traite, quelques ravageurs survivent. Leurs petits héritent de cette force, et au fil des générations le produit tue de moins en moins."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une génération va d'un parent à ses petits, au même âge."
+          },
+          {
+            "fr": "Plus on traite souvent avec le même produit, plus la résistance vient vite."
+          },
+          {
+            "fr": "Un produit qui rate n'est pas toujours usé : il a pu mal toucher la bête ou être lavé."
+          },
+          {
+            "fr": "Ces conseils viennent de serres, où les bêtes se multiplient très vite."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kansas State (MF3564, serres) : la résistance est la capacité de certains individus à survivre à un pesticide. Elle se développe dans la population et se transmet par hérédité. La pression de sélection augmente avec la fréquence des applications, surtout quand des produits au même mode d'action se suivent. UConn : les populations de pucerons, thrips, aleurodes et tétranyques ont développé une résistance aux organophosphorés, aux carbamates et aux pyréthrinoïdes. UConn écrit aussi qu'un échec n'est pas toujours dû à la résistance : mauvaise dose, produit qui n'a pas touché la bête, population trop forte, produit lessivé ou lavé de la feuille. UConn définit une génération comme le temps qui va d'un stade de vie au même stade chez les petits. Ces textes parlent de serres commerciales : aucune source lue ne mesure la résistance sur un piment en pot à la maison, où les bêtes sont moins nombreuses et les traitements plus rares."
+        },
+        "sources": [
+          {
+            "label": "Kansas State University, Resistance management of arthropod pests in greenhouse production systems (MF3564)",
+            "url": "https://bookstore.ksre.ksu.edu/download/resistance-management-of-arthropod-pests-in-greenhouse-production-systems_MF3564",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Tips on managing insecticide resistance in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/11/2023tipsonmanaginginsecticideresistanceghfinal.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mode-d-action",
+      "icon": "flask",
+      "title": {
+        "fr": "Changer de mode d'action"
+      },
+      "text": {
+        "fr": "Le mode d'action est la façon dont un produit tue. Il faut changer cette façon, pas seulement la marque."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Cherche la matière active sur l'étiquette : deux marques peuvent contenir la même."
+          },
+          {
+            "fr": "Un code de mode d'action est parfois imprimé sur l'étiquette."
+          },
+          {
+            "fr": "Deux familles différentes peuvent tuer de la même façon : tourner entre elles ne sert à rien."
+          },
+          {
+            "fr": "Un adulte lit l'étiquette et choisit."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kansas State : tourner entre des produits de modes d'action différents préserve leur efficacité. Le mode d'action peut figurer sous forme de numéro ou de numéro et lettre sur l'étiquette, et il faut tourner les noms communs (les matières actives), pas les noms de marque, car des marques différentes peuvent contenir la même matière active. UC IPM : les produits de modes d'action différents sont en général de classes chimiques différentes. UConn : des insecticides de classes différentes peuvent agir de la même façon, par exemple les organophosphorés et les carbamates, qui bloquent tous deux la même enzyme : tourner entre eux n'évite pas la résistance. Les produits permis changent selon le pays, et aucun produit ni code n'est cité ici : un adulte lit l'étiquette et vérifie la loi."
+        },
+        "sources": [
+          {
+            "label": "Kansas State University, Resistance management of arthropod pests in greenhouse production systems (MF3564)",
+            "url": "https://bookstore.ksre.ksu.edu/download/resistance-management-of-arthropod-pests-in-greenhouse-production-systems_MF3564",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Managing pesticide resistance (floriculture and ornamental nurseries)",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/managing-pesticide-resistance/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Tips on managing insecticide resistance in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/11/2023tipsonmanaginginsecticideresistanceghfinal.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "combien-de-fois",
+      "icon": "timer",
+      "title": {
+        "fr": "Combien de fois le même ?"
+      },
+      "text": {
+        "fr": "Les conseils ne sont pas d'accord entre eux. L'étiquette du produit fixe la limite à ne pas dépasser."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un avis : au plus deux traitements de suite avec le même mode d'action."
+          },
+          {
+            "fr": "Un autre : le même produit 2 à 3 semaines environ, ou pendant une génération du ravageur."
+          },
+          {
+            "fr": "Un troisième : le même pendant deux à trois générations, car elles se chevauchent."
+          },
+          {
+            "fr": "Aucun avis lu ne donne un rythme pour quelques pots à la maison."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : ne pas faire plus de deux applications consécutives de pesticides au même mode d'action, même si l'étiquette le permet, et alterner en général d'une génération du ravageur à l'autre pour les insectes et acariens. Certaines étiquettes sont plus strictes. Kansas State : utiliser un pesticide pendant environ 2 à 3 semaines, ou la durée d'une génération du ravageur, avant de passer à un mode d'action différent, sans changer de produit au sein d'une même génération. UConn : utiliser le même insecticide au moins une génération, si possible deux à trois générations, car dans une serre les générations se chevauchent et les résidus durent, et beaucoup de chercheurs préfèrent une rotation plus longue. UConn compare deux insecticides dans la même génération à un mélange en cuve. Les trois textes sont des guides de serres et de pépinières, avec des cultures traitées souvent : aucune source lue ne dit quoi faire pour un adulte qui traite un ou deux pots de piment. Le guide ne retient donc aucun rythme : l'étiquette du produit fait règle. Les trois textes placent d'abord le fait de traiter peu, voir l'écran suivant."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Managing pesticide resistance (floriculture and ornamental nurseries)",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/managing-pesticide-resistance/",
+            "grade": "B"
+          },
+          {
+            "label": "Kansas State University, Resistance management of arthropod pests in greenhouse production systems (MF3564)",
+            "url": "https://bookstore.ksre.ksu.edu/download/resistance-management-of-arthropod-pests-in-greenhouse-production-systems_MF3564",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Tips on managing insecticide resistance in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/11/2023tipsonmanaginginsecticideresistanceghfinal.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "traiter-moins",
+      "icon": "eye",
+      "title": {
+        "fr": "Traiter moins, c'est le premier moyen"
+      },
+      "text": {
+        "fr": "Moins on traite, plus un produit garde son effet. On regarde d'abord, et on n'agit que si la bête est là."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un traitement se décide après avoir regardé, pas sur un calendrier."
+          },
+          {
+            "fr": "Un adulte ne mélange pas deux produits : c'est aussi une règle de sécurité."
+          },
+          {
+            "fr": "Un produit qui ne dure pas vaut mieux : celui qui reste longtemps aide les résistants."
+          },
+          {
+            "fr": "Les gestes sans produit et les alliés passent d'abord : voir « Auxiliaires : acariens prédateurs et parasitoïdes »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : l'usage minimal des pesticides est le fondement de la gestion de la résistance. Il faut les utiliser seulement quand la surveillance le montre nécessaire, quand la bête est présente au stade que le produit atteint, jamais sur un calendrier fixe, et d'abord privilégier la lutte biologique, l'exclusion et les gestes sans produit. UC IPM conseille d'éviter les produits persistants, car plus un pesticide dure, plus il favorise les populations résistantes. UConn : si le programme repose seulement sur la chimie, la résistance ne peut être que retardée, pas évitée. Mélanges : UC IPM et UConn les déconseillent pour les insectes et les acariens, car ils laissent des survivants résistants aux deux produits. Kansas State écrit que mélanger des modes d'action différents peut retarder la résistance, tout en notant qu'on ne sait pas si c'est plus efficace qu'une rotation, et qu'un mélange de deux produits à cible précise peut au contraire la favoriser. Le guide suit la prudence d'UC IPM et d'UConn, et c'est aussi une règle de sécurité du guide (« ne mélange pas deux produits »)."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Managing pesticide resistance (floriculture and ornamental nurseries)",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/managing-pesticide-resistance/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Tips on managing insecticide resistance in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/11/2023tipsonmanaginginsecticideresistanceghfinal.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Kansas State University, Resistance management of arthropod pests in greenhouse production systems (MF3564)",
+            "url": "https://bookstore.ksre.ksu.edu/download/resistance-management-of-arthropod-pests-in-greenhouse-production-systems_MF3564",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "savons-et-huiles",
+      "icon": "droplet",
+      "title": {
+        "fr": "Savons et huiles, cas à part"
+      },
+      "text": {
+        "fr": "Savons et huiles agissent de plusieurs façons à la fois. Les ravageurs s'y habituent plus difficilement, mais seuls ceux que le spray touche meurent."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Ils étouffent ou abîment la bête de plusieurs façons."
+          },
+          {
+            "fr": "Ils touchent aussi les alliés qu'ils atteignent."
+          },
+          {
+            "fr": "Pas par forte chaleur, ni sur un plant assoiffé : voir « Savon noir et savons insecticides » et « Huile de neem »."
+          },
+          {
+            "fr": "Ce n'est pas un permis de traiter plus souvent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Kansas State : les savons insecticides (sels de potassium d'acides gras), les huiles horticoles (de pétrole, minérales ou à base de neem) et les champignons Beauveria bassiana et Isaria fumosorosea ont des modes d'action à plusieurs cibles, ce qui peut réduire la probabilité de résistance. UConn : savons et huiles ont des modes d'action larges et la résistance est peu probable. L'huile horticole est utilisée depuis plus de cent ans et aucun cas de résistance n'était cité dans ce texte de 2023. UConn ajoute que l'ajout d'un savon ou d'une huile à un insecticide efficace peut aider à retarder la résistance, mais Kansas State écrit que les mélanges ne sont pas à coup sûr plus efficaces : les deux textes ne se contredisent pas, mais le guide ne conseille pas de mélange. Les huiles et les savons ne tuent que les bêtes touchées : voir « Savon noir et savons insecticides » et « Huile de neem » pour les limites (chaleur, essai, plant assoiffé, fleurs). « Ce n'est pas un permis de traiter plus souvent » est une prudence de la page : aucune source lue ne le dit."
+        },
+        "sources": [
+          {
+            "label": "Kansas State University, Resistance management of arthropod pests in greenhouse production systems (MF3564)",
+            "url": "https://bookstore.ksre.ksu.edu/download/resistance-management-of-arthropod-pests-in-greenhouse-production-systems_MF3564",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Tips on managing insecticide resistance in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2023/11/2023tipsonmanaginginsecticideresistanceghfinal.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "glove",
+      "title": {
+        "fr": "Avant tout traitement"
+      },
+      "text": {
+        "fr": "Un adulte traite avec des gants, une heure après le coucher du soleil jusqu'à deux heures avant le lever. Il suit l'étiquette et la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage."
+          },
+          {
+            "fr": "Garde le produit dans son emballage d'origine, hors de portée des enfants et des animaux."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU (ANR-68) : les abeilles domestiques sont en général inactives d'une heure après le coucher du soleil jusqu'à deux heures avant le lever, d'où l'heure commune du guide : voir « Traiter sans nuire aux pollinisateurs ». UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Demande à un adulte », « hors de portée » et « ne mélange pas deux produits » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici. Les produits permis varient selon le pays : un adulte vérifie la loi avant d'acheter. Cette page ne donne aucune dose et ne conseille aucun produit."
+        },
+        "sources": [
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), First aid for poisonings",
+            "url": "https://www.poison.org/first-aid-for-poisonings",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

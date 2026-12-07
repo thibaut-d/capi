@@ -2510,3 +2510,16 @@ Photos libres posées : « Tarsonèmes » (plant décrit comme atteint, Commons,
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un fruit de piment vert en train de grossir sur le plant, avec une tache claire un peu enfoncée sur la peau, et une punaise verte en forme de bouclier posée à côté, sur une feuille. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+
+## Pages Bêtes et lutte, lot 7 : auxiliaires, rotation, calendrier IPM, sphinx (2026-12-07)
+
+Photo libre posée : « Sphinx et grosses chenilles » (sphinx du tabac couvert de cocons de guêpes, Commons, CC BY-SA 4.0, Jamesdcarroll, plante de potager qui n'est pas un piment, dit dans la légende). Les trois autres pages restent au picto. Une seule image serait utile.
+
+### guide/auxiliaires-acariens-predateurs-et-parasitoides/acarien-predateur.webp
+- Statut : todo
+- Écran : auxiliaires-acariens-predateurs-et-parasitoides / écran contre-les-tetranyques
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le dessous d'une feuille de piment vert, avec un acarien prédateur clair à longues pattes, en forme de goutte, qui avance près de plusieurs minuscules acariens rouges et de fines toiles. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.

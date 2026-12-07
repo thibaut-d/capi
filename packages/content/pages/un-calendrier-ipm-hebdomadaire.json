@@ -1,0 +1,310 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "un-calendrier-ipm-hebdomadaire",
+  "title": {
+    "fr": "Un calendrier IPM hebdomadaire"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras ce qu'est la lutte intégrée (IPM) et ce que tu regardes, notes et décides chaque semaine."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24 (chapitre Les bêtes du jardin), niveau 2 : ce qu'on regarde chaque semaine, sans nom de mois, cohérent avec « Chaque jour, chaque semaine » (routine d'arrosage et de regard) et « Prévenir plutôt que guérir » (gestes avant les bêtes), qui ne sont pas répétées. IPM expliqué dans le premier écran (Integrated Pest Management, lutte intégrée). Sources B lues (copies tmp/ipm/) : UC IPM (What is IPM, gérer la résistance, pucerons, tétranyques, surveillance par pièges), EPA (principes de l'IPM, quatre étapes), UConn (cartons collants, aleurodes en serre), Minnesota (sphinx : deux contrôles par semaine). Aucune source lue ne donne un rythme ni un seuil pour un piment en pot : les rythmes viennent de potagers, de serres et de pépinières. La routine du guide dit « deux ou trois fois par semaine » (source de grade C) : cette page dit « au moins deux fois » (UC IPM, grade B), les deux sont compatibles. Aucun nom de mois, aucun mot de saison : la chaleur et le moment du plant donnent le rythme."
+  },
+  "related": [
+    "la-routine-que-regarder-chaque-jour-chaque-semaine",
+    "prevenir-plutot-que-guerir",
+    "mettre-un-nouveau-plant-en-quarantaine",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil",
+    "petites-betes-sous-les-feuilles",
+    "est-ce-vraiment-un-ravageur",
+    "pieges-jaunes-et-bleus",
+    "auxiliaires-acariens-predateurs-et-parasitoides",
+    "rotation-des-traitements",
+    "biodiversite-et-auxiliaires-au-jardin",
+    "puceron",
+    "tetranyque",
+    "aleurode"
+  ],
+  "tags": [
+    "IPM",
+    "lutte intégrée",
+    "surveillance",
+    "calendrier",
+    "dépistage"
+  ],
+  "screens": [
+    {
+      "id": "ipm-c-est-quoi",
+      "icon": "eye",
+      "title": {
+        "fr": "IPM, c'est quoi ?"
+      },
+      "text": {
+        "fr": "IPM veut dire « lutte intégrée » : regarder, reconnaître la bête, prévenir, puis n'agir que si c'est utile. Les produits viennent en dernier."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Regarde tes plants et reconnais la bête."
+          },
+          {
+            "fr": "Empêche les problèmes : plants sains, eau juste, propreté."
+          },
+          {
+            "fr": "N'agis que si la bête gêne vraiment le plant."
+          },
+          {
+            "fr": "Choisis d'abord les gestes les moins risqués, puis regarde si ça a marché."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "IPM veut dire Integrated Pest Management, la lutte intégrée contre les ravageurs. UC IPM : une stratégie qui vise la prévention à long terme par un ensemble de techniques, dont la lutte biologique, les pratiques de culture et les variétés résistantes. Les pesticides ne servent qu'après une surveillance qui montre qu'ils sont utiles, avec le moins de risques possible pour les personnes et les bêtes utiles. Six éléments reviennent dans tous les programmes : identifier la bête, surveiller, savoir quand agir, prévenir, combiner les moyens, vérifier l'effet. EPA : quatre étapes, fixer un seuil d'action, surveiller et identifier, prévenir, puis agir en commençant par les moyens efficaces et peu risqués, la pulvérisation large de produits non spécifiques étant un dernier recours. L'EPA écrit que les mêmes principes s'appliquent à un jardin. Ces textes ne parlent pas du piment en pot : les gestes de cette page sont ceux de potagers et de serres."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, What is Integrated Pest Management (IPM)?",
+            "url": "https://ipm.ucanr.edu/what-is-ipm/",
+            "grade": "B"
+          },
+          {
+            "label": "US EPA, Integrated Pest Management (IPM) principles",
+            "url": "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta-semaine",
+      "icon": "calendar",
+      "title": {
+        "fr": "Ta semaine, en cinq gestes"
+      },
+      "text": {
+        "fr": "Chaque semaine, regarde, compte, note, compare, puis décide. Le jour de la semaine n'a pas d'importance, seul le rythme compte."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Au moins deux fois : retourne quelques feuilles de chaque plant."
+          },
+          {
+            "fr": "Une fois : compte les bêtes sur les cartons collants, s'il y en a."
+          },
+          {
+            "fr": "Une fois : regarde le terreau et les plants neufs mis à l'écart."
+          },
+          {
+            "fr": "Une fois : note ce que tu as vu et compare avec la semaine d'avant."
+          },
+          {
+            "fr": "Une fois : décide. Rien, un geste sans produit, ou demander un avis."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (pucerons) : regarder ses plants au moins deux fois par semaine quand ils poussent vite, dessous des feuilles compris. Minnesota (sphinx) : au moins deux fois par semaine pendant la saison de culture. La page « Chaque jour, chaque semaine » du guide dit deux à trois fois, d'après une fiche de Washington State (grade C) : les deux rythmes sont compatibles. UConn (cartons collants) : relever et compter les cartons chaque semaine, et les changer chaque semaine. UC IPM (pièges des pépinières) : au moins une ou deux fois par semaine. Le guide garde une fois pour un piment en pot, où il y a peu de cartons. Les autres gestes sont décrits dans « Pièges jaunes et bleus », « Mettre un nouveau plant en quarantaine » et « Chaque jour, chaque semaine ». Ces rythmes viennent de potagers, de serres et de pépinières : aucune source lue ne dit combien de fois regarder un piment en pot. Aucun nom de jour ni de mois n'est repris : l'ordre n'est pas imposé."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Aphids",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Tomato hornworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Using sticky cards to monitor for greenhouse insects",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2019stickycardsfactsheet-1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Monitoring with sticky traps (floriculture and ornamental nurseries)",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/monitoring-with-sticky-traps/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quoi-chercher",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce que tu cherches"
+      },
+      "text": {
+        "fr": "Cherche les bêtes, leurs traces et les alliés. Une seule vérification peut montrer les trois."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dessous des feuilles : pucerons, aleurodes, tétranyques, ou une feuille collante."
+          },
+          {
+            "fr": "Cartons collants : de petits adultes volants, comme les aleurodes et les moucherons."
+          },
+          {
+            "fr": "Terreau : petits moucherons, ou larves blanches."
+          },
+          {
+            "fr": "Feuilles et fruits : trous, ou crottes foncées de chenilles."
+          },
+          {
+            "fr": "Alliés : coccinelles, chrysopes, ou pucerons durs, brun doré, qui portent une guêpe."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (pucerons) : retourner les feuilles et chercher aussi des signes d'ennemis naturels, comme les coccinelles, les chrysopes, les larves de syrphes et les momies de pucerons parasités. UConn et UC IPM (pièges) : les cartons jaunes attrapent surtout des adultes volants comme les aleurodes, les moucherons du terreau et certains thrips. Minnesota (sphinx) : les crottes foncées des chenilles se voient bien sur les feuilles. Pour reconnaître la bête, voir « Quel ravageur ? Reconnaître en un coup d'œil » et « Petites bêtes sous les feuilles ». La liste n'est pas classée par fréquence : aucune source lue ne classe ces bêtes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Aphids",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Using sticky cards to monitor for greenhouse insects",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2019stickycardsfactsheet-1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Tomato hornworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "noter-et-comparer",
+      "icon": "check",
+      "title": {
+        "fr": "Note, puis compare"
+      },
+      "text": {
+        "fr": "Écris la date, le plant, la bête et combien tu en vois. La semaine suivante, compare pour savoir si ça empire."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (résistance) : une surveillance régulière et des notes sur la présence, le nombre et les dégâts des bêtes aident à savoir s'il faut agir et quand. UConn (cartons) : garder les résultats des relevés de chaque semaine, souvent sous forme de graphique. UC IPM (IPM) : après un geste, évaluer son effet fait partie des six éléments de tout programme. Un simple carnet suffit : le guide ne demande aucun tableau ni aucune application."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Managing pesticide resistance (floriculture and ornamental nurseries)",
+            "url": "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/managing-pesticide-resistance/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Using sticky cards to monitor for greenhouse insects",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2019stickycardsfactsheet-1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, What is Integrated Pest Management (IPM)?",
+            "url": "https://ipm.ucanr.edu/what-is-ipm/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "decider",
+      "icon": "scales",
+      "title": {
+        "fr": "Traiter ou attendre ?"
+      },
+      "text": {
+        "fr": "Ne traite pas parce que tu vois une bête. Compare avec la semaine d'avant."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Pas plus de bêtes qu'avant : continue de regarder."
+          },
+          {
+            "fr": "Plus de bêtes : gestes sans produit d'abord, comme le jet d'eau ou les feuilles retirées."
+          },
+          {
+            "fr": "Ça continue : demande un avis à un adulte ou à une jardinerie."
+          },
+          {
+            "fr": "Un produit vient en dernier : voir « Rotation des traitements »."
+          },
+          {
+            "fr": "On ne connaît pas de seuil de décision pour un piment en pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "EPA : voir une seule bête ne veut pas dire qu'il faut agir. Le seuil d'action est le point où le nombre de bêtes ou les conditions montrent qu'il faut intervenir, et beaucoup d'organismes sont inoffensifs ou même utiles. Les moyens efficaces et peu risqués passent avant la pulvérisation. UC IPM (IPM) : on décide, d'après la surveillance, si la bête peut être tolérée ou si elle justifie une action. Aucune source lue ne donne un seuil chiffré pour un piment en pot : le guide s'en tient à comparer avec la semaine d'avant, ce qui est une prudence de la page, non testée. Les gestes sans produit sont décrits dans « Prévenir plutôt que guérir » et dans les fiches de bêtes. « Demande un avis à un adulte ou à une jardinerie » est une prudence de la page. Un produit se choisit avec un adulte, l'étiquette et la loi du pays."
+        },
+        "sources": [
+          {
+            "label": "US EPA, Integrated Pest Management (IPM) principles",
+            "url": "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, What is Integrated Pest Management (IPM)?",
+            "url": "https://ipm.ucanr.edu/what-is-ipm/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plus-souvent",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quand regarder plus souvent ?"
+      },
+      "text": {
+        "fr": "Quand il fait chaud, plusieurs bêtes se multiplient plus vite. Regarde alors plus souvent, et regarde chaque plant neuf avant de le rapprocher des autres."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (tétranyques) : ils se multiplient vite par temps chaud et une génération peut durer moins d'une semaine quand la chaleur et la nourriture conviennent. UConn (aleurodes en serre) : le développement dure de 14 à 40 jours selon la température, la plante et l'espèce. UConn (cartons) : quand la chaleur monte et que les insectes se développent, relever les cartons deux fois par semaine. UC IPM (pucerons) : au moins deux fois par semaine quand les plants poussent vite. UC IPM (aleurodes) : toujours inspecter les plants neufs avant de les introduire. « Regarde plus souvent quand il fait chaud » est la conséquence de ces textes. Les durées viennent d'autres plantes, de serres et de jardins : aucune source lue ne les mesure sur un piment en pot. Aucun nom de mois ni de saison n'est donné : ils changent d'un pays à l'autre. Voir « Mettre un nouveau plant en quarantaine »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Spider mites",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Managing whiteflies in the greenhouse",
+            "url": "https://ipm.cahnr.uconn.edu/managing-whiteflies-in-the-greenhouse/",
+            "grade": "B"
+          },
+          {
+            "label": "UConn IPM, Using sticky cards to monitor for greenhouse insects",
+            "url": "https://ipm.cahnr.uconn.edu/wp-content/uploads/sites/3216/2022/12/2019stickycardsfactsheet-1.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Whiteflies",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
