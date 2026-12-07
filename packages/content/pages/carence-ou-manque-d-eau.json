@@ -1,0 +1,144 @@
+{
+  "id": "carence-ou-manque-d-eau",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Carence ou manque d'eau ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si un plant mou manque d'eau ou d'un élément, avant de l'arroser ou de l'engraisser." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : une plante flétrit quand les racines ne peuvent pas fournir assez d'eau, par sécheresse comme par sol gorgé d'eau (Université du Maryland, légumes). Une sécheresse prolongée donne jaunissement, brûlure et chute des feuilles (même source). Un plant mou n'a pas toujours soif (Université du Minnesota, Maryland). Pour trancher : le doigt et le poids du pot, pas la feuille seule. Un flétrissement court par temps chaud ne nuit pas. Aucune source lue ne donne de durée avant de sortir le plant : « quelques jours » est une prudence de la page, dite dans les détails. Renvois vers « Le test du doigt », « Le test du poids du pot », « Combien arroser », « Feuilles molles qui tombent », « Feuilles jaunes », « Corriger une carence ». Aucun chiffre de litres, aucune dose, aucun nom de mois." },
+  "body": [],
+  "related": ["le-test-du-doigt", "le-test-du-poids-du-pot", "combien-arroser", "feuilles-molles-qui-tombent", "feuilles-jaunes", "racines-asphyxiees", "terreau-qui-reste-mouille", "carence-ou-exces-d-eau", "corriger-une-carence-verifier-avant-d-agir"],
+  "tags": ["diagnostic", "carence", "arrosage", "manque d'eau", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "droplet",
+      "title": { "fr": "Soif ou manque d'élément ?" },
+      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Un plant mou n'a pas toujours soif : regarde d'abord le terreau et le pot." },
+      "details": {
+        "text": { "fr": "Université du Maryland (légumes) : une plante flétrit quand les racines ne peuvent pas fournir assez d'eau, par sécheresse comme par sol gorgé d'eau. Un plant mou n'a donc pas toujours soif, et les racines peuvent être en cause. Une carence est un manque d'un élément. Si l'eau et les racines vont bien, voir « Corriger une carence »." },
+        "sources": [
+          { "label": "Université du Maryland, Wilting of vegetable plants", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" },
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide-a-trancher",
+      "icon": "search",
+      "title": { "fr": "Ce qui aide à trancher" },
+      "text": { "fr": "Les feuilles seules ne suffisent pas. Regarde aussi le terreau et le pot, comme pour « Carence ou excès d'eau »." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Terreau sec, pot léger, feuilles molles : manque d'eau possible" },
+          { "fr": "Sécheresse longue, feuilles qui jaunissent ou brûlent : manque d'eau possible" },
+          { "fr": "Molles l'après-midi chaud, droites le soir, terreau humide : le temps" },
+          { "fr": "Terreau mouillé, pot lourd : trop d'eau possible, voir « Carence ou excès d'eau »" },
+          { "fr": "Jaune entre les nervures, ces petits traits de la feuille : voir « Feuilles jaunes »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (légumes) : une sécheresse prolongée donne jaunissement, brûlure des feuilles, chute des feuilles et croissance freinée. Un flétrissement court par temps chaud ne nuit pas, et la plante se redresse le soir si le sol est assez humide. Université du Maryland (plantes d'intérieur) : une plante trop sèche flétrit et devient gris-vert. Aucune source lue ne donne le critère exact pour trancher chez un piment en pot, et la fréquence de ces causes n'est pas chiffrée." },
+        "sources": [
+          { "label": "Université du Maryland, Wilting of vegetable plants", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" },
+          { "label": "Université du Minnesota, Pepper: wilted leaves (outil de diagnostic)", "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/leaveswilted.html", "grade": "B" },
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "test-du-doigt",
+      "icon": "check",
+      "title": { "fr": "Test 1 : le doigt" },
+      "text": { "fr": "Enfonce un doigt dans le terreau, près de la tige, jusqu'à la première articulation. Si le doigt ressort sec, arrose, et s'il ressort mouillé, attends." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur) : tester la terre avec le doigt sur environ 5 cm, et si elle est sèche elle a probablement besoin d'eau. La profondeur varie d'environ 2 à 5 cm selon les sources, voir « Le test du doigt ». Par prudence, aucun engrais tant que le terreau est mouillé. Aucune source lue ne chiffre le test pour le piment, et un pot trop grand pour être soulevé se teste avec le doigt et les feuilles." },
+        "sources": [
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "test-du-poids",
+      "icon": "scales",
+      "title": { "fr": "Test 2 : le poids" },
+      "text": { "fr": "Soulève le pot juste après l'arrosage, pour retenir son poids. Avant le suivant, soulève-le de nouveau." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Pot nettement plus léger : touche la terre, puis arrose si elle est sèche." }
+        ],
+        "dont": [
+          { "fr": "Pot encore lourd : n'arrose pas." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : soulever régulièrement le pot et comparer son poids à celui d'après l'arrosage, car le terreau sec est plus léger. Le poids de référence change quand le plant grandit : voir « Le test du poids du pot ». Aucune source lue ne donne un poids chiffré pour un piment en pot." },
+        "sources": [
+          { "label": "Université du Maryland, Overwatered indoor plants", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-trop-sec",
+      "icon": "drop",
+      "title": { "fr": "Si c'est trop sec" },
+      "text": { "fr": "Arrose à fond, jusqu'à ce que l'eau sorte par le bas du pot. Lis « Combien arroser ? » pour la bonne quantité." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Arrose lentement, près de la tige." },
+          { "fr": "Vide la soucoupe après quelques heures." }
+        ],
+        "dont": [
+          { "fr": "Ne mouille pas les feuilles." },
+          { "fr": "Ne laisse pas le pot dans l'eau." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (légumes) : sur une longue période, la sécheresse jaunit les feuilles, les brûle, les fait tomber et freine la croissance. Un terreau trop sec peut repousser l'eau : plonge le pot dans un seau d'eau jusqu'à ce que le dessus soit humide, puis sors-le tout de suite (page « Combien arroser ? »). Aucune source lue ne dit au bout de combien de jours un piment en pot sec abîme ses feuilles." },
+        "sources": [
+          { "label": "Université du Maryland, Wilting of vegetable plants", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" },
+          { "label": "University of Illinois Extension, Container gardens: Watering", "url": "https://extension.illinois.edu/container-gardens/watering", "grade": "B" },
+          { "label": "Université du Maryland, Watering indoor plants", "url": "https://www.extension.umd.edu/resource/watering-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-trop-mouille",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est trop d'eau" },
+      "text": { "fr": "Attends que le pot s'allège avant d'arroser. Vide la soucoupe." },
+      "block": {
+        "kind": "doDont",
+        "dont": [
+          { "fr": "Ne remets pas d'eau juste parce que les feuilles pendent." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur) : arroser quand la plante en a besoin, et vider l'eau qui s'accumule dans les soucoupes. Des racines en sol mal drainé manquent d'oxygène, d'où le flétrissement et le jaunissement. « Attends que le pot s'allège » est une lecture des tests du doigt et du poids, pas une phrase de fiche. Si le terreau reste mouillé des jours, lis « Terreau qui reste mouillé ». Aucune source lue ne donne de durée." },
+        "sources": [
+          { "label": "Université du Maryland, Overwatered indoor plants", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "Université du Maryland, Wilting of vegetable plants", "url": "https://extension.umd.edu/resource/wilting-vegetable-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-ca-ne-s-arrange-pas",
+      "icon": "magnifier",
+      "title": { "fr": "Si ça ne s'arrange pas" },
+      "text": { "fr": "Si le plant reste mou ou jaune après quelques jours de bons gestes, sors-le du pot avec un adulte. Si l'eau va bien et que le jaune reste, lis « Corriger une carence »." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur) : les signes d'un excès d'eau sont les mêmes que ceux des pourritures de racines. Sortir le plant avec un adulte seulement s'il reste mou ou jaune est une prudence de la page, et « quelques jours » aussi : aucune source lue ne donne de durée. Des racines sombres et molles sont décrites dans « Racines asphyxiées ». UC IPM : la plupart des signes de carence viennent de conditions défavorables et de racines malades." },
+        "sources": [
+          { "label": "Université du Maryland, Overwatered indoor plants", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "carence-ou-stress-thermique",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Carence ou stress thermique ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si la température peut expliquer un plant qui pâlit, violette ou flétrit." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : le froid peut faire violetter ou flétrir un plant, et des feuilles violettes peuvent venir du froid sans que ce soit sûr (Université du Minnesota, Michigan State, NMSU H-240). Une nuit sous 12 °C ralentit le plant. Sous 10 °C, des fleurs de poivron peuvent devenir stériles (Gao et al. 2022, grade C pour cette phrase). Fleurs : nuit sous 13 à 16 °C trop froide, jour de 32 à 35 °C ou plus et nuit au-dessus de 24 °C trop chaudes (page « Fleurs qui tombent »). Ordre de lecture, pas une probabilité. Renvois vers « Stress dû au froid », « Stress dû à la chaleur », « Tige violette », « Température minimale », « Fleurs qui tombent », « Feuilles jaunes », « Corriger une carence ». Aucun produit, aucun nom de mois." },
+  "body": [],
+  "related": ["stress-du-au-froid", "stress-du-a-la-chaleur", "tige-violette", "temperature-minimale", "fleurs-qui-tombent", "feuilles-jaunes", "corriger-une-carence-verifier-avant-d-agir", "carence-ou-manque-d-eau", "carence-ou-probleme-de-ph"],
+  "tags": ["diagnostic", "carence", "température", "froid", "chaleur", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "thermometer",
+      "title": { "fr": "Chaud, froid ou manque ?" },
+      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Le froid peut faire violetter ou flétrir un plant, et la chaleur peut faire tomber ses fleurs." },
+      "details": {
+        "text": { "fr": "NMSU H-240 et Université du Minnesota : un piment qui a froid pousse lentement, fleurit mal et peut flétrir. Michigan State University : des feuilles violettes peuvent venir du froid, mais ce n'est pas sûr, car certaines variétés sont violettes et d'autres causes existent. Université du Maryland (poor blossom) : des nuits trop fraîches ou trop chaudes et des jours trop chauds peuvent faire tomber les fleurs et les petits fruits. Aucune source lue ne classe ces causes par fréquence." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "search",
+      "title": { "fr": "Ce qui aide à trancher" },
+      "text": { "fr": "Regarde la température des nuits et des jours avant de donner quoi que ce soit." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Nuits sous 12 °C, plant qui pousse très lentement : froid possible" },
+          { "fr": "Feuilles violettes, nuits fraîches : froid possible, mais ce n'est pas sûr" },
+          { "fr": "Fleurs et petits fruits qui tombent, jours très chauds : chaleur possible" },
+          { "fr": "Terreau sec ou trempé, racines molles : l'eau ou les racines d'abord, voir « Carence ou manque d'eau ? »" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Température minimale : sous 12 °C, le piment ralentit, et un plant qui pousse très lentement peut avoir froid. Michigan State University : le violet ne suffit pas à prouver le froid. Un essai sur des poivrons a vu un sol froid freiner la plante, pas seulement l'air froid (page « Température minimale »). Les racines molles et brunes sont traitées dans « Racines brunes » et « Carence ou manque d'eau ? »." },
+        "sources": [
+          { "label": "Royal Horticultural Society, How to grow chilli peppers", "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "reperes",
+      "icon": "thermometer",
+      "title": { "fr": "Des repères de température" },
+      "text": { "fr": "Ces repères disent si la température peut jouer. Aucun ne prouve seul la cause." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Nuit sous 12 °C : le plant ralentit" },
+          { "fr": "Nuit sous 13 à 16 °C : des fleurs peuvent tomber ou ne pas faire de fruit" },
+          { "fr": "Jour de 32 à 35 °C ou plus, nuit au-dessus de 24 °C : trop chaud pour les fleurs" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Température minimale : garder 12 °C la nuit est le repère pour être tranquille, et sous 12 °C le plant ralentit. Sous 10 °C, des fleurs de poivron peuvent devenir stériles (Gao et al. 2022, grade C pour cette phrase d'introduction). Fleurs qui tombent : nuit sous 13 à 16 °C trop froide, jour de 32 à 35 °C ou plus et nuit au-dessus de 24 °C trop chaudes, d'après les pages sur la floraison. Le chiffre change un peu d'un guide à l'autre, et aucune source lue ne le donne pour un piment en pot précisément." },
+        "sources": [
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, texte intégral lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "C" },
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Blossom drop in the garden", "url": "https://burke.ces.ncsu.edu/blossom-drop-in-the-garden/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "C'est un ordre de lecture, du plus simple au plus compliqué. Il ne dit pas quelle cause est la plus probable." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Les nuits. Note la température de nuit près du plant." },
+          { "fr": "Les jours. Le plant a-t-il eu un jour très chaud, ou une grosse chaleur ?" },
+          { "fr": "L'eau et les racines. Le terreau est-il sec ou trempé, les racines brunes et molles ?" },
+          { "fr": "L'engrais, seulement après les trois premiers points." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "L'ordre vient de « Température minimale », « Stress dû au froid » et « Stress dû à la chaleur », puis des pages d'eau et de racines. Un sol froid freine aussi le plant, pas seulement l'air froid, selon un essai sur des poivrons (page « Température minimale »). La page « Tige violette » place l'engrais en dernier, car le froid, l'eau et les racines donnent le même aspect (conseil venu de la tomate, à transposer avec prudence). Ordre de lecture, pas une probabilité." },
+        "sources": [
+          { "label": "Michigan State University Extension, Purpling of leaves (Runkle, plantes de serre)", "url": "https://www.canr.msu.edu/resources/purple-leaves", "grade": "B" },
+          { "label": "NMSU, Guide H-240, Growing chile peppers in gardens", "url": "https://pubs.nmsu.edu/_h/H240/index.html", "grade": "B" },
+          { "label": "Gao et al. 2022, Int. J. Mol. Sci. 23(12) : 6683 (PMC, texte intégral lu)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224482/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-le-froid",
+      "icon": "snowflake",
+      "title": { "fr": "Si c'est le froid" },
+      "text": { "fr": "Mets le plant à l'abri du vent, là où il fait plus chaud." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Si la nuit annoncée descend sous 10 °C, rentre le plant à l'abri." }
+        ],
+        "dont": [
+          { "fr": "Ne mets pas le plant contre un radiateur." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes jeunes) et Université du Minnesota : mettre le plant à l'abri du vent, au chaud. Le seuil de 10 °C vient de « Température minimale », et entre 10 et 12 °C, rentrer le plant reste une prudence pour être tranquille. Pour la nuit dehors, la page « Stress dû au froid » propose un voile de protection le soir. Un chauffage d'appoint se branche par un adulte, loin de tout ce qui brûle : consignes de sécurité de la page « Stress dû au froid », tirées de l'Illinois State Fire Marshal." },
+        "sources": [
+          { "label": "University of Maryland Extension, Stunted young vegetable seedlings", "url": "https://extension.umd.edu/resource/stunted-growth-vegetable-seedlings", "grade": "B" },
+          { "label": "University of Minnesota Extension, Growing peppers", "url": "https://extension.umn.edu/vegetables/growing-peppers", "grade": "B" },
+          { "label": "Office of the Illinois State Fire Marshal, Space heater safety", "url": "https://sfm.illinois.gov/currentfocus/space-heater-safety.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-la-chaleur",
+      "icon": "sun",
+      "title": { "fr": "Si c'est la chaleur" },
+      "text": { "fr": "Mets le plant à l'ombre en fin d'après-midi : une ombre légère aide à passer les grosses chaleurs." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Arrose lentement, pas seulement la surface : un pot sèche vite par grande chaleur." }
+        ],
+        "dont": [
+          { "fr": "Ne laisse pas le tissu d'ombrage contre les feuilles." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Université du Maryland : placer poivrons et tomates où ils reçoivent l'ombre de fin d'après-midi améliore le rendement, et la page « Stress dû à la chaleur » demande la même ombre pour le piment. Penn State : un pot sèche vite par grande chaleur, et arroser à fond aide. Un tissu d'ombrage se garde à distance des feuilles (University of New Hampshire). Quand il fait moins chaud, le plant peut refleurir, mais les fleurs déjà tombées ne reviennent pas." },
+        "sources": [
+          { "label": "University of Maryland Extension, Poor blossom and fruit set in vegetables", "url": "https://extension.umd.edu/resource/poor-blossom-and-fruit-set-vegetables", "grade": "B" },
+          { "label": "Penn State Extension, Watering to beat the summer heat", "url": "https://extension.psu.edu/watering-to-beat-the-summer-heat", "grade": "B" },
+          { "label": "University of New Hampshire Extension, Using row covers in the garden (2020)", "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ni-froid-ni-chaleur",
+      "icon": "check",
+      "title": { "fr": "Ni froid ni chaleur" },
+      "text": { "fr": "Lis « Corriger une carence : vérifier avant d'agir » pour l'eau, les racines et le pH (l'acidité du terreau), puis l'engrais." },
+      "details": {
+        "text": { "fr": "Quand la température ne suffit pas à expliquer le plant, la page « Corriger une carence » donne l'ordre complet : arrosage, racines, pH, puis engrais. Un test de sol ou de feuille confirme un manque (Cornell, Montana). Ne donne pas d'engrais pour un jaune avant ces contrôles : même prudence que dans « Feuilles jaunes »." },
+        "sources": [
+          { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "carence-ou-probleme-racinaire",
+  "domain": "23-diagnostic-lire-la-plante",
+  "title": { "fr": "Carence ou problème racinaire ?" },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": { "fr": "Tu sauras si les racines peuvent expliquer un plant pâle ou qui pousse peu, avant de donner de l'engrais." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : des racines qui manquent d'air ou de place font flétrir le plant et pousser moins, même nourri (Université du Maryland, Penn State, UC IPM, NC State). Racines brunes et molles : pourriture possible. Fermes et claires : saines. Brunes mais fermes : on ne peut pas trancher, constaté sur des arbres. Ordre de lecture, pas une probabilité. Renvois vers « Racines brunes », « Racines asphyxiées », « Reconnaître des racines saines », « Racines à l'étroit », « Corriger une carence », « Feuilles jaunes ». Pas de produit sans avis d'un adulte ou d'une pépinière. Aucune dose, aucun nom de mois." },
+  "body": [],
+  "related": ["racines-brunes", "racines-asphyxiees", "reconnaitre-des-racines-saines", "racines-a-l-etroit", "rempoter-sans-stresser-la-plante", "corriger-une-carence-verifier-avant-d-agir", "feuilles-jaunes", "carence-ou-exces-d-eau", "carence-ou-manque-d-eau", "carence-ou-probleme-de-ph"],
+  "tags": ["diagnostic", "carence", "racines", "rempotage", "plant doctor"],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "pot",
+      "title": { "fr": "Les racines en cause ?" },
+      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Des racines qui manquent d'air ou de place font flétrir le plant, et pousser moins, même nourri." },
+      "details": {
+        "text": { "fr": "Une carence est un manque d'un élément, comme l'azote, dont la plante a besoin. UC IPM (aération du sol) : sans air, les racines n'absorbent plus bien l'eau ni les nutriments, et le plant flétrit. Université du Maryland et Penn State (plantes en pot) : un pot plein de racines fait pousser moins, même nourri. Aucune source lue ne classe ces causes par fréquence chez le piment en pot." },
+        "sources": [
+          { "label": "UC IPM, Aeration deficit", "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" },
+          { "label": "Université du Maryland Extension, Pot-bound indoor plants (2023)", "url": "https://extension.umd.edu/resource/pot-bound-indoor-plants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "regarde-les-racines",
+      "icon": "magnifier",
+      "title": { "fr": "Regarde les racines" },
+      "text": { "fr": "Sors le plant doucement, en soulevant le bloc de racines et de terreau, jamais par la tige. Ne le sors que s'il va mal, ou pour le rempoter." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Fermes, claires, beaucoup de fines racines : racines saines" },
+          { "fr": "Brunes et molles, qui se défont sous le doigt : pourriture possible" },
+          { "fr": "Brunes mais fermes : on ne peut pas trancher, voir « Racines brunes »" },
+          { "fr": "Terreau qui sèche très vite, racines serrées : à l'étroit possible" },
+          { "fr": "Terreau ou racines qui sentent l'œuf pourri : manque d'air possible" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Iowa State University Extension (plantes d'intérieur) : des racines fermes et claires sont saines, et des racines brunes et molles peuvent être pourries. Brunes mais fermes, on ne peut pas trancher : ce constat vient d'arbres, pas du piment. Une odeur d'œuf pourri peut dire un manque d'air, voir « Racines asphyxiées ». Un plant très atteint garde très peu de fines racines, voir « Reconnaître des racines saines »." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" },
+          { "label": "UC IPM, Aeration deficit", "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-causes",
+      "icon": "search",
+      "title": { "fr": "Vérifie dans cet ordre" },
+      "text": { "fr": "C'est un ordre de lecture, du plus simple au plus compliqué. Il ne dit pas quelle cause est la plus probable." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "L'eau. Le terreau reste-t-il mouillé des jours ? Le pot a-t-il un trou au fond ?" },
+          { "fr": "La fermeté. Les racines brunes sont-elles molles, ou fermes avec des bouts blancs ?" },
+          { "fr": "La place. Les racines tournent-elles autour de la motte, et le terreau sèche-t-il très vite ?" }
+        ]
+      },
+      "details": {
+        "text": { "fr": "L'ordre suit la facilité du contrôle, et aucune source lue ne classe ces causes par fréquence : ordre de lecture, pas une probabilité. Les trois contrôles viennent de « Racines brunes » (Iowa State, Université du Wisconsin, NC State) et de « Racines à l'étroit ». La motte est le bloc de racines et de terreau. Les racines brunes et molles peuvent aussi venir d'un manque d'air, voir « Racines asphyxiées »." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "University of Wisconsin Plant Disease Diagnostics Clinic, Root rots (D0095)", "url": "https://pddc.wisc.edu/?p=4532", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-l-eau",
+      "icon": "droplet",
+      "title": { "fr": "Si c'est l'eau" },
+      "text": { "fr": "N'arrose que si le terreau est sec ou le pot léger, et vide la soucoupe. Lis « Carence ou excès d'eau ? » pour trancher." },
+      "details": {
+        "text": { "fr": "Université du Maryland (plantes d'intérieur) : un excès d'eau réduit l'oxygène du sol, abîme les fines racines et empêche la plante de prendre l'eau. Vider la soucoupe est le conseil de la même page. Aucune source lue ne donne de durée pendant laquelle un piment peut rester les pieds dans l'eau, donc aucun chiffre n'est donné ici. Pour le manque d'air, voir « Racines asphyxiées »." },
+        "sources": [
+          { "label": "Université du Maryland, Overwatered indoor plants", "url": "https://extension.umd.edu/resource/overwatered-indoor-plants", "grade": "B" },
+          { "label": "UC IPM, Aeration deficit", "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/aeration.html", "grade": "B" },
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-les-racines-pourrissent",
+      "icon": "shield",
+      "title": { "fr": "Si les racines pourrissent" },
+      "text": { "fr": "Des racines pourries ne reviennent pas. Ne mets aucun produit avant l'avis d'un adulte ou d'une pépinière." },
+      "details": {
+        "text": { "fr": "Iowa State University Extension et Université du Wisconsin : les racines pourries ne reviennent pas, et l'arrosage doit suivre le besoin du plant. La page « Racines brunes » dit de ne pas employer de produit avant l'avis d'un service de conseil agricole ou d'un laboratoire. Le conseil visible est plus simple : montrer les photos à un adulte ou à une pépinière. Aucune dose n'est donnée, et aucune source lue n'en donne pour un terreau de pot." },
+        "sources": [
+          { "label": "Iowa State University Extension, Root rots of houseplants", "url": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html", "grade": "B" },
+          { "label": "University of Wisconsin Plant Disease Diagnostics Clinic, Root rots (D0095)", "url": "https://pddc.wisc.edu/?p=4532", "grade": "B" },
+          { "label": "NC State Extension (Burke County), Identifying root rot", "url": "https://burke.ces.ncsu.edu/identifying-root-rot", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-c-est-l-etroit",
+      "icon": "pot",
+      "title": { "fr": "Si c'est l'étroit" },
+      "text": { "fr": "Un plant à l'étroit se rempote dans un pot un peu plus grand, en desserrant les racines doucement. Lis « Rempoter sans stresser la plante » pour le geste." },
+      "details": {
+        "text": { "fr": "Université du Maryland et NC State (Henderson) : les racines serrées font sécher le terreau très vite, et l'eau passe sans mouiller le centre de la motte. Un essai sur le piment (Zakaria et al. 2020, grade A) a vu des racines très à l'étroit donner moins de fruits. Penn State décrit les étapes du rempotage. Aucun chiffre de taille de pot n'est donné ici." },
+        "sources": [
+          { "label": "Zakaria et al., Effect of root restriction on the growth, photosynthesis rate, and source and sink relationship of chilli grown in soilless culture (2020)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7008264/", "grade": "A" },
+          { "label": "NC State Extension (Henderson County), Root-bound plants", "url": "https://henderson.ces.ncsu.edu/news/root-bound-plants/", "grade": "B" },
+          { "label": "Penn State Extension, Repotting houseplants", "url": "https://extension.psu.edu/repotting-houseplants", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "si-les-racines-vont-bien",
+      "icon": "check",
+      "title": { "fr": "Si les racines vont bien" },
+      "text": { "fr": "Si les racines sont fermes et claires, mesure le pH (l'acidité du terreau), puis regarde l'engrais." },
+      "details": {
+        "text": { "fr": "Corriger une carence : l'ordre de la page est arrosage, racines, pH, puis engrais. Un manque d'élément reste possible quand l'eau, les racines et le pH vont bien, surtout en pot : voir « Feuilles jaunes ». Le pH se mesure dans l'eau qu'on sort du terreau, pas avec une sonde plantée dedans : voir « Mesurer le pH ». Aucune source lue ne donne de plage de pH pour un piment en pot." },
+        "sources": [
+          { "label": "UC IPM, Nutrient deficiencies (plantes de paysage)", "url": "https://ipm.ucanr.edu/home-and-landscape/nutrient-deficiencies/", "grade": "B" },
+          { "label": "Montana State University Extension, Plant nutrient deficiency symptoms", "url": "https://www.montana.edu/extension/lila_extn/lila_summer_21/PlantNutrientDeficiencySymptoms.html", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
