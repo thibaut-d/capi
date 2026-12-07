@@ -281,3 +281,14 @@ Copies de lecture dans `tmp/cu3/`. Toutes ces pages sont de la **inspiration seu
 - Aucune source de rang B pour le sel pimenté (proportion, durée) : la page n'en donne pas.
 - Aucune source de rang B pour le Friggitello ni le Fushimi (seulement vendeurs, Wikipédia) : la page ne dit pas leur force.
 - UC ANR (blog Solano, shishito) : 403 par curl, non citée. FSIS « Molds on food » : 403 (WebFetch, curl, Chrome), non citée.
+
+## Lot « Sauce fermentée » (2026-12-07)
+
+Copies de lecture dans `tmp/cv2/`.
+
+- [UMN Extension, Preserving food at home: Fermentation](https://extension.umn.edu/food-preservation/fermentation) — B · Chrome (`tmp/cv2/umn-ferm1.html`, `.txt`), relue en entier (réf. 2026) : méthode générale pour les légumes, « use a research-based, tested recipe » (NCHFP : cornichons à l'aneth, choucroute), saumure liquide pour « peppers for sauce », pH de 4,6 ou moins et bulles arrêtées, 68-72 °F, 3 à 4 semaines, mais proportions de sel incohérentes entre elles et aucune recette de sauce : la page n'en donne pas.
+- [NCHFP, General Information on Fermenting](https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/general-information-on-fermenting/) — B · fetch (`tmp/cv2/nchfp-ferm-general.txt`) : acidité aussi importante que le goût, ne pas changer les proportions, ne pas réduire le sel, utiliser seulement des recettes testées.
+- [NCHFP, Causes and possible solutions for problems with fermented pickles](https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/causes-and-possible-solutions-for-problems-with-fermented-pickles/) — B · fetch (`tmp/cv2/nchfp-ferm-problems.txt`) : mou ou glissant, saumure trop faible, 70-75 °F, pellicule à retirer.
+- [NCHFP, Fermenting](https://nchfp.uga.edu/how/ferment/) — B · fetch (`tmp/cv2/nchfp-ferment.txt`) : recettes publiées = cornichons à l'aneth, choucroute, kombucha.
+- NCHFP Sauerkraut, Dill Pickles et Suitable Containers relues (`tmp/cv2/nchfp-sauerkraut.txt`, `nchfp-dill.txt`, `nchfp-ferm-containers.txt`) : chou et concombres seulement, pas de sauce de piments.
+- Tentés sans succès : UMN `food-safety-basics/fermentation` et `preserve-your-own-food/fermentation` (403 en direct, la même page lue par Chrome à l'adresse `food-preservation/fermentation`), Ask Extension (réponse tronquée), UC Master Food Preserver (403). Les blogs de fermentation (ChilliChump, Pepper Geek, Chili Pepper Madness, Saveurs Magazine) restent C/D : 2 à 4 % de sel et 3 à 4 semaines ne sont pas repris, et divergent de l'UMN.

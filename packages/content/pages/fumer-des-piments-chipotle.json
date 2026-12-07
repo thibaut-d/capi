@@ -1,0 +1,288 @@
+{
+  "id": "fumer-des-piments-chipotle",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Fumer des piments (chipotle)"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'est un chipotle, pourquoi un adulte seul le fume, et comment finir le séchage."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.20 (◆, niveau 2). Recherche menée à la rédaction : aucune source B lue ne donne durée, chaleur ni bois pour fumer un piment à la maison (NCHFP : curing and smoking = porc seulement, FSIS : fumage de viande à 225-300 °F, non transposable). Les recettes de blogs (Pepper Geek, 180-220 °F pendant 2 à 3 h) sont de rang C/D : non reprises. La page donne donc ce que les B couvrent : définition (CSU : chipotle = jalapeño mûr fumé pour sécher et garder), sécurité du feu (NFPA), du monoxyde de carbone (CDC), puis séchage complet (CSU, piments forts, 140 °F, dur ou cassant, 8-12 h) et moisissure (FSIS). Renvoi à « Déshydrateur », « Reconnaître un piment parfaitement sec », « Huile pimentée ». Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "deshydrateur",
+    "secher-des-piments",
+    "reconnaitre-un-piment-parfaitement-sec",
+    "stocker-les-piments-seches",
+    "faire-de-la-poudre",
+    "huile-pimentee",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "utiliser-des-gants"
+  ],
+  "tags": [
+    "fumage",
+    "chipotle",
+    "sechage",
+    "conservation",
+    "securite"
+  ],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "fire",
+      "title": {
+        "fr": "Qu'est-ce qu'un chipotle ?"
+      },
+      "text": {
+        "fr": "Un chipotle est un jalapeño mûr, fumé pour être séché et gardé. Fumer, c'est chauffer un aliment à côté d'un feu, dans la fumée."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU, Food Source Information : les chipotles sont des jalapeños mûrs fumés pour les sécher et les conserver. USDA FSIS : fumer, c'est cuire un aliment de façon indirecte, en présence d'un feu, dans un fumoir ou un barbecue couvert. Cette dernière fiche parle de viande : la page n'en reprend que la définition. Aucune des fiches de rang B lues ne décrit le fumage d'un piment à la maison."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University, Food Source Information, Jalapeño peppers",
+            "url": "https://www.chhs.colostate.edu/fsi/food-articles/produce/jalapeno-peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "USDA FSIS, Grilling and food safety",
+            "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/grilling-and-food-safety",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, loin du feu"
+      },
+      "text": {
+        "fr": "Le feu, la fumée et le couteau sont l'affaire d'un adulte. Reste à plus d'un mètre du fumoir, et mets des gants pour tout piment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau tiède, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Rince au moins 15 minutes, 20 si possible."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NFPA (sécurité incendie) : une zone d'au moins 3 pieds (1 m) sans enfants ni animaux autour d'un barbecue ou d'un feu. UMN : même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Poison Control : gants et fenêtres ouvertes pour préparer des piments, et rinçage de l'œil à l'eau tiède pendant 15 minutes. American Academy of Ophthalmology : irrigation de 15 à 20 minutes. Le couteau et la fumée à l'adulte sont une prudence reprise de « Cultiver avec un enfant » : aucune source lue ne traite des enfants près d'un fumoir. La NFPA est une association de sécurité incendie, ni universitaire ni gouvernementale : la page la retient en B pour les règles de feu, qu'elle partage avec les services d'incendie."
+        },
+        "sources": [
+          {
+            "label": "NFPA, Grilling safety",
+            "url": "https://www.nfpa.org/education-and-research/home-fire-safety/grilling",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "American Academy of Ophthalmology, Ocular exposure to pepper spray and tear gas",
+            "url": "https://www.aao.org/education/clinical-statement/ocular-exposure-to-pepper-spray-tear-gas-evaluatio",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dehors",
+      "icon": "nose",
+      "title": {
+        "fr": "Dehors, jamais dedans"
+      },
+      "text": {
+        "fr": "On fume dehors, jamais à l'intérieur. Du charbon qui brûle donne un gaz sans couleur ni odeur, qui peut tuer sans prévenir."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Mal de tête, vertiges, nausées ou grande faiblesse près d'un feu : préviens tout de suite un adulte, qui appelle les secours."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CDC : le monoxyde de carbone (CO) est un gaz sans odeur ni couleur qui tue sans prévenir, et les barbecues à charbon en produisent. Il se forme quand on brûle un combustible dans des cuisinières, lanternes, barbecues, cheminées, générateurs. Ne jamais brûler de charbon à l'intérieur : le charbon rouge, gris, noir ou blanc donne du CO. Symptômes : mal de tête, vertiges, faiblesse, maux de ventre, vomissements, douleur à la poitrine, confusion, ressemblant à une grippe. Appeler les secours et prévenir un adulte à ces signes est une prudence de la page. La fiche donne aussi des règles pour les générateurs et les voitures, hors sujet ici. Aucune source lue ne traite d'un fumoir à bois ou électrique : la page applique la règle du charbon aux fumoirs à braises, sans l'étendre aux autres."
+        },
+        "sources": [
+          {
+            "label": "CDC, About carbon monoxide",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "feu",
+      "icon": "flame",
+      "title": {
+        "fr": "Un feu bien surveillé"
+      },
+      "text": {
+        "fr": "Pose le fumoir loin de la maison et des branches. Un adulte reste présent tout le temps, et ne laisse jamais le feu seul."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Allumer avec un produit fait pour le charbon, ou une cheminée d'allumage."
+          },
+          {
+            "fr": "Verser de l'eau sur les braises, puis les vider dans un bac en métal fermé, dehors."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ajouter un liquide sur un feu déjà allumé."
+          },
+          {
+            "fr": "Utiliser de l'essence ou un autre liquide qui prend feu."
+          },
+          {
+            "fr": "Vider les braises dans la poubelle."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NFPA : placer le barbecue bien à l'écart de la maison, des rambardes, des avant-toits et des branches. Un adulte présent en permanence quand un feu ou un barbecue brûle, feu petit, jamais sans surveillance. Pour le charbon : utiliser seulement un liquide d'allumage fait pour lui, ne jamais en ajouter sur des braises ou du bois déjà allumés, jamais d'essence ni d'autre liquide inflammable. À la fin, éteindre à l'eau, vérifier que tout est froid au toucher, puis vider les braises dans un contenant en métal à couvercle bien ajusté, utilisé seulement pour cela, dehors et loin de tout ce qui brûle, jamais directement dans une poubelle. La fiche parle de barbecues : un fumoir de jardin n'y est pas nommé, la page applique les mêmes règles de feu."
+        },
+        "sources": [
+          {
+            "label": "NFPA, Grilling safety",
+            "url": "https://www.nfpa.org/education-and-research/home-fire-safety/grilling",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-recette",
+      "icon": "search",
+      "title": {
+        "fr": "Pas de durée de fumage"
+      },
+      "text": {
+        "fr": "On n'a pas trouvé de durée ni de chaleur éprouvées pour fumer un piment. La page n'en donne donc aucune."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pas de temps de fumée ici."
+          },
+          {
+            "fr": "Pas de chaleur à viser ici."
+          },
+          {
+            "fr": "Ne copie pas la recette d'un blog."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Recherche menée lors de la rédaction de la page : le NCHFP ne traite le fumage que pour le porc (bacon, jambon, saucisse), la fiche FSIS donne 225 à 300 °F pour des viandes et ne dit rien des piments, et aucune fiche universitaire lue ne donne durée, chaleur ni bois pour un piment fumé. Les recettes trouvées sont des blogs (180 à 220 °F pendant 2 à 3 heures chez l'un d'eux) : rang C ou D, elles ne fondent rien ici. Ne pas copier une recette de blog est une prudence de la page. Ce que la page ne dit pas : le temps de fumée, la chaleur, le bois, la nécessité de fumer un piment avant de le sécher."
+        },
+        "sources": [
+          {
+            "label": "USDA FSIS, Grilling and food safety",
+            "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/grilling-and-food-safety",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Curing and smoking",
+            "url": "https://nchfp.uga.edu/how/cure-smoke",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "secher",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Finis par un séchage complet"
+      },
+      "text": {
+        "fr": "Un piment fumé doit finir bien sec, dur ou cassant. Un adulte peut le finir au déshydrateur, à 60 °C."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU (piments forts séchés) : 140 °F (60 °C), 8 à 12 heures au déshydrateur, piments « tough to brittle », conditionnement puis rangement sec. Aucune source lue ne traite d'un piment fumé : la page applique la règle des piments séchés à un piment fumé, par prudence, et ne dit pas combien d'heures il faut après la fumée. La fiche CSU décrit des lanières ou des anneaux, pas un jalapeño entier : voir « Déshydrateur » et « Reconnaître un piment parfaitement sec » pour les gestes et le test de dureté."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moisi",
+      "icon": "shield",
+      "title": {
+        "fr": "Duvet ou odeur : on jette"
+      },
+      "text": {
+        "fr": "Un piment fumé encore souple peut moisir une fois rangé. S'il a du duvet ou une odeur bizarre, jette-le sans le respirer de près."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans l'huile : seulement des piments bien secs."
+          },
+          {
+            "fr": "Voir « Huile pimentée »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : jeter les légumes secs qui ont une odeur anormale ou des moisissures. USDA FSIS : si un aliment est couvert de moisissure, le jeter, sans le sentir de près car cela peut gêner la respiration, puis le mettre dans un sac fermé et une poubelle couverte inaccessible aux enfants et aux animaux. « Huile pimentée » ne met que des piments secs dans l'huile à cause du botulisme : la page ne dit pas qu'un piment fumé est assez sec pour l'huile, elle renvoie à cette page et à son test de dureté."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "USDA FSIS, Molds on food: are they dangerous?",
+            "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/molds-food-are-they-dangerous",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

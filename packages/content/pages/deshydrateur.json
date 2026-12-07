@@ -1,0 +1,311 @@
+{
+  "id": "deshydrateur",
+  "domain": "20-recolte-et-conservation",
+  "title": {
+    "fr": "Déshydrateur"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras régler un déshydrateur et sécher des piments à 60 °C, de 8 à 12 heures."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.20 (niveau 2). Sources B lues : NCHFP (Food Dehydrators : appareil, 140 °F, critères d'achat), CSU Preserve Smart (Drying Peppers-Hot : gants, 6 à 10 mm, 140 °F, 8 à 12 h, retourner toutes les 3 à 4 h, tough to brittle), Penn State (Let's Preserve : pièces qui ne se touchent pas, case hardening, 145 °F puis 135-140 °F, pas de conditionnement). Écarts dits en détail : PSU 145 °F la première heure contre 140 °F fixe chez CSU, et PSU sans conditionnement contre CSU 4 à 10 jours. Cohérent avec « Sécher des piments » (déshydrateur, fruits épais ouverts), « Reconnaître un piment parfaitement sec » (dur ou cassant, conditionnement en bocal) et « Stocker les piments séchés ». Aucune durée pour piment entier ni pour un autre format : non donnée. Pas de photo libre : picto."
+  },
+  "body": [],
+  "related": [
+    "secher-des-piments",
+    "reconnaitre-un-piment-parfaitement-sec",
+    "stocker-les-piments-seches",
+    "faire-de-la-poudre",
+    "manipuler-un-piment-tres-fort",
+    "que-faire-en-cas-de-contact-avec-les-yeux",
+    "utiliser-des-gants"
+  ],
+  "tags": [
+    "sechage",
+    "deshydrateur",
+    "conservation"
+  ],
+  "screens": [
+    {
+      "id": "quoi",
+      "icon": "kitchen",
+      "title": {
+        "fr": "Un petit séchoir électrique"
+      },
+      "text": {
+        "fr": "Un déshydrateur est un petit appareil électrique qui sèche les aliments. Il chauffe doucement, et un ventilateur fait circuler l'air."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un thermostat pour régler la chaleur."
+          },
+          {
+            "fr": "Un ventilateur."
+          },
+          {
+            "fr": "Des plateaux ajourés, faciles à laver."
+          },
+          {
+            "fr": "Un minuteur."
+          },
+          {
+            "fr": "Pas de bois : il peut prendre feu."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NCHFP, Food Dehydrators : petit appareil électrique avec résistance, ventilateur et aérations, conçu pour sécher vite à 140 °F (60 °C). À rechercher : double paroi en métal ou en plastique de qualité, résistances fermées, thermostat fermé de 85 à 160 °F, ventilateur, 4 à 10 plateaux en mailles ouvertes, minuteur (la fin du séchage tombe souvent la nuit, et le minuteur évite que les aliments brûlent). Le bois n'est pas recommandé : risque d'incendie et nettoyage difficile. La fiche cite aussi un label de sécurité américain (UL) et une garantie d'un an : la page ne les reprend pas, car elle ne dit rien du label équivalent en France. Deux types d'appareils : flux d'air horizontal (les saveurs ne se mélangent pas, les plateaux chauffent pareil, les jus ne tombent pas sur la résistance) ou vertical (saveurs mélangées possibles, jus qui peuvent tomber sur la résistance). La page ne choisit pas entre les deux types : aucune fiche lue ne compare les appareils pour des piments."
+        },
+        "sources": [
+          {
+            "label": "NCHFP, Food Dehydrators",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/food-dehydrators/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adulte",
+      "icon": "glove",
+      "title": {
+        "fr": "Un adulte, des gants"
+      },
+      "text": {
+        "fr": "Le couteau est l'affaire d'un adulte. Mets des gants pour tout piment, même doux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un piment très fort : seul un adulte le prépare."
+          },
+          {
+            "fr": "Ne frotte pas ton œil."
+          },
+          {
+            "fr": "Si ça touche l'œil : rince tout de suite à l'eau tiède, et appelle un adulte en même temps."
+          },
+          {
+            "fr": "Rince au moins 15 minutes, 20 si possible."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU, fiche des piments forts séchés : porter des gants alimentaires pour retirer la queue, le cœur, les cloisons et les graines. UMN : même un piment doux peut contenir assez de capsaïcine pour irriter la peau. Poison Control : gants et fenêtres ouvertes pour préparer des piments, et rinçage de l'œil à l'eau tiède pendant 15 minutes. American Academy of Ophthalmology : irrigation de 15 à 20 minutes. Le couteau à l'adulte et « un piment très fort, seul un adulte le prépare » sont une prudence reprise de « Manipuler un piment très fort » et de « Cultiver avec un enfant » : aucune source lue ne traite des enfants."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers in home gardens",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), Capsaicin: when the chili is too hot",
+            "url": "https://www.poison.org/articles/capsaicin-when-the-chili-is-too-hot",
+            "grade": "B"
+          },
+          {
+            "label": "American Academy of Ophthalmology, Ocular exposure to pepper spray and tear gas",
+            "url": "https://www.aao.org/education/clinical-statement/ocular-exposure-to-pepper-spray-tear-gas-evaluatio",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "preparer",
+      "icon": "scissors",
+      "title": {
+        "fr": "Prépare les piments"
+      },
+      "text": {
+        "fr": "Un adulte lave les piments et jette ceux qui sont abîmés ou moisis. Il enlève la queue, le cœur et les graines, puis coupe en lanières ou en anneaux de 6 à 10 mm."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : choisir des piments de bonne qualité, sans signe de pourriture, de moisissure ni de meurtrissure, qui pourraient gagner tous les morceaux séchés. Laver, bien égoutter, retirer queue, cœur, cloisons et graines, couper en lanières ou en anneaux de 1/4 à 3/8 de pouce (environ 6 à 10 mm : conversion de la page). Retirer la peau est facultatif (flamme 6 à 8 minutes ou eau bouillante). Penn State : les piments n'ont pas besoin d'être blanchis. La fiche CSU décrit des piments coupés : aucune fiche lue ne donne de durée ni de réglage pour des piments entiers. « Sécher des piments » propose d'ouvrir les fruits épais, ce qui va dans le même sens."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying Fruits and Vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plateaux",
+      "icon": "pepper",
+      "title": {
+        "fr": "Une seule couche"
+      },
+      "text": {
+        "fr": "Pose les morceaux sur les plateaux, en une seule couche. Ils ne doivent ni se toucher ni se chevaucher."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : disposer les piments en couches simples sur des plateaux qui laissent bien circuler l'air. Penn State : placer les morceaux sur les claies sans qu'ils se touchent ni se chevauchent, dans un déshydrateur préchauffé. Le mot « chevaucher » appuie le geste de la page, la fiche CSU ne le précise pas."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying Fruits and Vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Règle l'appareil à 60 °C"
+      },
+      "text": {
+        "fr": "Règle le déshydrateur à 60 °C, soit 140 °F. Trop chaud, l'extérieur durcit et garde l'eau au centre."
+      },
+      "figure": {
+        "value": "60",
+        "unit": "°C",
+        "label": {
+          "fr": "soit 140 °F"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CSU (piments forts) : sécher à 140 °F (60 °C) au four ou au déshydrateur. NCHFP : les déshydrateurs sont conçus pour sécher vite à 140 °F. Penn State propose autre chose pour les légumes en général : 145 °F (62 °C) si la surface est humide, puis 135 à 140 °F (57 à 60 °C) après une heure, et dit qu'un séchage trop chaud durcit la surface et empêche l'eau du centre de sortir (case hardening). La page garde 140 °F, la valeur commune aux fiches sur les piments et sur les déshydrateurs, sans le palier de 145 °F. Aucune fiche lue ne mesure la chaleur réelle d'un appareil de maison : la page ne dit pas comment la vérifier."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "NCHFP, Food Dehydrators",
+            "url": "https://nchfp.uga.edu/how/dry/drying-general/food-dehydrators/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying Fruits and Vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duree",
+      "icon": "clock",
+      "title": {
+        "fr": "Combien de temps ?"
+      },
+      "text": {
+        "fr": "Compte 8 à 12 heures. Retourne les gros morceaux toutes les 3 à 4 heures, et surveille de près la fin, car ils brûlent vite."
+      },
+      "figure": {
+        "value": "8 à 12",
+        "unit": "heures",
+        "label": {
+          "fr": "au déshydrateur"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : 8 à 12 heures au déshydrateur, jusqu'à deux fois plus au four ordinaire, en retournant les gros morceaux toutes les 3 à 4 heures, et en surveillant de plus près la fin parce que les légumes brûlent facilement. Ces durées valent pour des lanières ou des anneaux de 6 à 10 mm : aucune fiche lue ne donne de durée pour un autre format. Retourner « de gros morceaux » est la formule de CSU. L'humidité de l'air et le nombre de plateaux changent la durée : aucune fiche lue ne les chiffre. C'est pourquoi la fin se juge au toucher, dans l'écran suivant."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fini",
+      "icon": "check",
+      "title": {
+        "fr": "Quand c'est assez sec ?"
+      },
+      "text": {
+        "fr": "Bien sec, un piment est dur ou cassant. S'il est encore souple, remets-le à sécher, avec des gants s'il est très fort."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un piment encore humide peut moisir une fois rangé. Voir « Reconnaître un piment parfaitement sec »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : les piments secs sont « tough to brittle » (coriaces à cassants). Penn State : les légumes secs sont coriaces, cassants ou croquants. La page demande « dur ou cassant » et « encore souple, on sèche plus » : c'est plus strict que « coriace », par prudence contre la moisissure, comme dans « Reconnaître un piment parfaitement sec ». Les gants pour tester un piment très fort sont une prudence de la page, sans source qui la teste."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying Fruits and Vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suite",
+      "icon": "package",
+      "title": {
+        "fr": "Après le séchage"
+      },
+      "text": {
+        "fr": "Laisse les piments refroidir, puis fais-les reposer en bocal avant de les ranger. Les gestes sont dans « Reconnaître un piment parfaitement sec » et « Stocker les piments séchés »."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : après refroidissement, conditionner les piments dans de grands récipients remplis aux deux tiers, couverts sans serrer, 4 à 10 jours, en secouant chaque jour, puis les ranger dans des contenants étanches à l'humidité, au frais, au sec et à l'abri de la lumière, 6 à 12 mois. Penn State dit au contraire que les légumes secs n'ont pas besoin de conditionnement : les deux fiches sont de rang B, la page suit CSU (qui vise les piments forts) par prudence, comme les deux pages liées. Si de la buée se forme dans le récipient, CSU renvoie les piments au séchage."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, Preserve Smart, Drying Peppers-Hot",
+            "url": "https://apps.chhs.colostate.edu/preservesmart/produce/drying/peppers-hot",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Let's Preserve: Drying Fruits and Vegetables",
+            "url": "https://extension.psu.edu/lets-preserve-drying-fruits-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
