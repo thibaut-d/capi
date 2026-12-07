@@ -145,3 +145,18 @@ raisonnable, pas un résultat.
 
 - Amarawardana, Bandara, Kumar, Pettersson, Ninkovic & Glinwood 2007 — Olfactory response of *Myzus persicae* to volatiles from leek and chive: potential for intercropping with sweet pepper — *Acta Agriculturae Scandinavica B* 57(1):87-91, [DOI 10.1080/09064710500487721](https://doi.org/10.1080/09064710500487721) (© Taylor & Francis, pas de résumé accessible) : l'odeur de ciboulette masque celle du poivron pour le puceron vert ; après cinq jours de voisinage, le poivron seul devient répulsif (adsorption des volatils sur les feuilles).
 - Hussein & Samad 1993 — Intercropping chilli with maize or brinjal to suppress populations of *Aphis gossypii* and transmission of chilli viruses — *International Journal of Pest Management* 39:216-222, [DOI 10.1080/09670879309371794](https://doi.org/10.1080/09670879309371794) : plantes-pièges au champ en Malaisie, moins de pucerons et de virus sur piment.
+
+
+## Relecture pour la page écrite (2026-12-07) — ce qui a été rouvert et comment
+
+Page `plantes-compagnes` (7 écrans). Copies de lecture dans `tmp/pc/` (hors git). Corrections par rapport aux notes de ce fichier, après relecture directe :
+
+- **Chalker-Scott (WSU)** : PDF local converti (`tmp/pc/chalker.txt`), lu en entier. Fiche de 2 pages, avis d'experte sans chiffres. L'effet de brouillage des insectes y est présenté comme « la théorie suggère ». Grade B.
+- **Li 2021** (PMC7830198) : texte lu via WebFetch. Serre de Jiaxing (Chine), une saison, romarin à ~30 cm au bord des parcelles, thrips / pucerons / aleurodes réduits (tests de signification, aucun pourcentage), auxiliaires lâchés non touchés, **rendement non mesuré**. Grade A.
+- **Ben Issa 2016** (résumé CrossRef) : 8 plantes sur 12 réduisent la reproduction ou l'installation du puceron vert du pêcher. Les quatre sans effet : inule, thym, sarriette, menthe poivrée. Résumé seul, grade A.
+- **Ben Issa 2017 AFE** (résumé CrossRef) : romarin plus efficace que lavande et basilic, effet fort à 0,5 m, plus faible à 1,5 m, non significatif à 2,5 m (serre). Résumé seul, grade A.
+- **Brito 2021** : PDF local lu (`tmp/pc/brito.txt`). Champ de Marabá (Brésil), *C. frutescens*, une année, basilic et coriandre à 50 cm : punaises et chrysomèles inchangées, **abeilles plus nombreuses**, productivité inchangée (F = 0,41). Grade A.
+- **Conboy 2019** (PMC6396911) : texte lu via WebFetch (100 000 premiers caractères). Tomate, serre du Yorkshire. Œillets d'Inde dès le départ : population d'aleurodes ralentie ; plantés « en urgence » après forte infestation : réductions minimes. **Correction des notes** : basilic, capucine et chou chinois, dans le traitement « haute diversité », ont aussi réduit les aleurodes, sans faire mieux que les œillets seuls. Les notes disaient « n'ont rien ajouté » : à nuancer. Grade A.
+- **IFAS ENY-056 / NG045** : page ouverte avec Chrome (`tmp/pc/ifas.txt`). Plantation d'au moins deux mois avant le légume, au même endroit, espacement de moins de 7 pouces, à refaire chaque saison. « L'association avec d'autres cultures ne semble pas efficace » (un essai en pots fait exception). Certaines sortes nourrissent les nématodes. Grade B.
+- **Kahn 2010** (résumé CrossRef) : plus de douze familles associées au piment, « on ne peut pas faire de recommandations générales ». Grade B.
+- **Non rouverts, donc non cités dans la page** : Tarrant 2024, Hefner 2026, SDSU, Leslie, Pfeiffer (trèfle), Amarawardana 2007, Hussein & Samad 1993, Jardinier paresseux, Hodgson, Ben-Issa 2017 (revue Insects), UC IPM alysse.

@@ -1,0 +1,145 @@
+{
+  "id": "plantes-compagnes",
+  "domain": "15-pleine-terre-et-sol",
+  "title": { "fr": "Plantes compagnes" },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras quelles associations de plantes sont prouvées pour le piment, et lesquelles ne sont que des habitudes." },
+  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre, section « Cultiver en pleine terre ». Message : les listes classiques d'amis et d'ennemis n'ont aucune base scientifique (Chalker-Scott, WSU, fiche de deux pages sans chiffres) mais des effets sont documentés (azote des légumineuses, ombre, diversité qui attire les prédateurs). Sur piment : romarin à 30 cm en serre chinoise (Li 2021, rendement non mesuré) et distance 0,5 / 1,5 / 2,5 m (Ben Issa 2017, serre) ; laboratoire : huit plantes sur douze gênent le puceron vert du pêcher, thym, sarriette, menthe poivrée, inule non (Ben Issa 2016, résumé seul) ; basilic et coriandre au champ au Brésil : seuls les pollinisateurs changent, pas la récolte (Brito 2021) ; œillet d'Inde : aleurodes de la tomate en serre si planté dès le départ (Conboy 2019), nématodes seulement en culture avant le légume (IFAS ENY-056) ; Kahn 2010 : aucune recommandation générale pour le piment. Rien sur le trèfle ici. Renvois : espacement-des-plants, biodiversite-et-auxiliaires-au-jardin." },
+  "body": [],
+  "related": [
+    "biodiversite-et-auxiliaires-au-jardin",
+    "espacement-des-plants",
+    "cultiver-en-pleine-terre",
+    "prevenir-plutot-que-guerir",
+    "pucerons",
+    "puceron",
+    "aleurode",
+    "nematodes-auxiliaires"
+  ],
+  "tags": ["plantes compagnes", "compagnonnage", "romarin", "œillet d'Inde", "pucerons", "association de plantes"],
+  "screens": [
+    {
+      "id": "la-question",
+      "icon": "plant",
+      "title": { "fr": "Un voisin peut-il protéger ?" },
+      "text": { "fr": "Des plantes compagnes sont des plantes mises côte à côte pour qu'elles s'aident. Cette page trie ce qui est prouvé, surtout pour le piment." },
+      "details": {
+        "text": { "fr": "L'expression « plantes compagnes » désigne des choses très différentes, de l'ombre d'une grande plante à des croyances sans test. C'est pourquoi la page trie par type d'effet. Pour le piment, la revue de Kahn (2010) recense des associations avec des plantes de plus de douze familles. Elle écrit qu'on ne peut pas faire de recommandation générale, seulement citer des exemples qui ont réussi." },
+        "sources": [
+          { "label": "Kahn, Intercropping for field production of peppers, HortTechnology 20(3), résumé seul", "url": "https://doi.org/10.21273/HORTTECH.20.3.530", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-est-prouve",
+      "icon": "check",
+      "title": { "fr": "Ce qui est prouvé" },
+      "text": { "fr": "Certaines associations marchent vraiment. Elles agissent par l'azote, l'ombre ou les insectes, pas par une amitié entre plantes." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Les légumineuses, comme le haricot et le pois, apportent de l'azote, un aliment des plantes." },
+          { "fr": "Une plante haute ou large donne de l'ombre au sol et le garde plus humide." },
+          { "fr": "Un mélange de plantes attire et garde des insectes qui mangent les ravageurs." },
+          { "fr": "Un mélange de plantes peut aussi brouiller les insectes qui cherchent leur plante." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Une fiche de Washington State University (Chalker-Scott) décrit ces effets comme documentés par la recherche. Elle cite les trois sœurs des peuples d'Amérique du Nord : le maïs sert de tuteur, le haricot apporte l'azote, la courge couvre le sol. Elle ajoute que les champignons des racines (mycorhizes) peuvent faire passer de l'azote d'une plante à l'autre. Pour le brouillage des insectes, elle écrit que la théorie le suggère, sans le donner comme acquis. La fiche est courte, sans chiffres et sans essai sur le piment." },
+        "sources": [
+          { "label": "Chalker-Scott, The Myth of Companion Plantings, Washington State University", "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-listes",
+      "icon": "label",
+      "title": { "fr": "Les listes d'amis et d'ennemis" },
+      "text": { "fr": "Les listes de bons et de mauvais voisins n'ont aucune base scientifique. Elles amusent, comme un horoscope, mais ne sont pas des règles." },
+      "details": {
+        "text": { "fr": "Chalker-Scott écrit que ces listes viennent de l'idée de plantes qui s'aiment, liée autrefois aux quatre éléments et aux signes du zodiaque. Elle écrit aussi qu'une étude a montré peu ou pas d'effet des compagnes traditionnelles, dont des aromatiques comme la menthe, sur le comportement des insectes. Cette fiche est un avis d'experte, pas une revue chiffrée. Les écrans suivants regardent des essais précis sur le piment." },
+        "sources": [
+          { "label": "Chalker-Scott, The Myth of Companion Plantings, Washington State University", "url": "https://s3.wp.wsu.edu/uploads/sites/403/2015/03/companion-plantings.pdf", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "le-romarin",
+      "icon": "herb",
+      "figure": { "value": "0,5", "unit": "m", "label": { "fr": "du plant : là où le romarin a le mieux marché, en serre" } },
+      "title": { "fr": "Le romarin, tout près" },
+      "text": { "fr": "En serre, en Chine, des poivrons avaient moins de pucerons, de thrips et d'aleurodes avec du romarin à 30 cm. La récolte n'a pas été mesurée." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "À 0,5 m du plant : l'effet est le plus fort." },
+          { "fr": "À 1,5 m : l'effet est plus faible." },
+          { "fr": "À 2,5 m : il n'y a plus d'effet net." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Li et ses collègues (2021) ont planté du romarin au bord de parcelles de poivron doux, à environ 30 cm des plants, dans une serre de Jiaxing (Chine) pendant une seule saison. Thrips, pucerons et aleurodes étaient moins nombreux. Les auxiliaires lâchés n'ont pas été touchés. Les auteurs notent qu'un seul essai ne suffit pas, que le romarin peut concurrencer la culture, et que le plein champ n'a pas été testé. Ben Issa et ses collègues (2017) ont mesuré la distance en serre, sur le puceron vert du pêcher : romarin plus efficace que lavande et basilic, effet fort à 0,5 m, plus faible à 1,5 m, non significatif à 2,5 m. Un poivron est un piment doux, de la même espèce que beaucoup de piments forts." },
+        "sources": [
+          { "label": "Li et al. 2021, Intercropping rosemary with sweet pepper, Insects 12(1):74", "url": "https://doi.org/10.3390/insects12010074", "grade": "A" },
+          { "label": "Ben Issa, Gautier & Gomez 2017, Influence of neighbouring companion plants, Agric. Forest Entomol. 19(2), résumé seul", "url": "https://doi.org/10.1111/afe.12199", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "les-aromatiques",
+      "icon": "herb",
+      "title": { "fr": "Chaque aromatique a son résultat" },
+      "text": { "fr": "Les essais ne se comparent pas facilement : plantes, lieux et bêtes changent. Un résultat de laboratoire n'est pas un résultat au champ." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Laboratoire : romarin, œillets d'Inde, lavande, basilic et ciboulette ont gêné les pucerons du piment." },
+          { "fr": "Laboratoire : thym, sarriette et menthe poivrée n'ont rien changé de net." },
+          { "fr": "Brésil, au champ : basilic et coriandre n'ont pas changé le nombre de punaises ni de scarabées, mais plus d'abeilles sont venues." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Ben Issa et ses collègues (2016) ont testé douze plantes odorantes en pots séparés, sans contact des racines. Huit ont réduit la reproduction ou l'installation des pucerons : romarin, œillet d'Inde, rose d'Inde, géranium, lavande, basilic, ciboulette, souci. Quatre n'ont rien changé de significatif : thym, sarriette, menthe poivrée et inule visqueuse. Brito et ses collègues (2021) ont planté basilic et coriandre à 50 cm de piments frutescens, au Brésil. Les punaises et les petits coléoptères mangeurs de feuilles n'ont pas changé, les abeilles ont augmenté, et la récolte est restée la même. L'essai a duré une année." },
+        "sources": [
+          { "label": "Ben Issa et al. 2016, Which companion plants affect the performance of green peach aphid, Entomol. Exp. Appl. 160(2), résumé seul", "url": "https://doi.org/10.1111/eea.12473", "grade": "A" },
+          { "label": "Brito, Togni & Venzon 2021, Aromatic plants and chili pepper intercropping, Revista Verde 16(4)", "url": "https://doi.org/10.18378/rvads.v16i4.8439", "grade": "A" }
+        ]
+      }
+    },
+    {
+      "id": "l-oeillet-d-inde",
+      "icon": "flower",
+      "title": { "fr": "L'œillet d'Inde : deux usages" },
+      "text": { "fr": "En serre, des œillets d'Inde plantés dès le départ ont ralenti les aleurodes de la tomate. Ajoutés après l'arrivée des aleurodes, ils n'ont presque rien changé." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Contre les nématodes, des vers minuscules des racines, il se plante seul et serré, deux mois avant le légume." },
+          { "fr": "Planté à côté d'un légume, il n'aide en général pas contre eux." },
+          { "fr": "Certaines sortes nourrissent les nématodes et aggravent le problème." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Conboy et ses collègues (2019) ont suivi des tomates dans une serre du Yorkshire pendant deux essais. Dans le premier, les œillets d'Inde présents dès le début ont ralenti la population d'aleurodes. Dans le second, plantés en urgence après une forte infestation, ils ont donné des réductions minimes. Ce sont des tomates, pas des piments. Le composé repéré est le limonène, un parfum des fleurs. Pour les nématodes, la fiche de l'université de Floride (IFAS) demande au moins deux mois de culture pleine, au même endroit, avec des plants espacés de moins de 18 cm, à refaire chaque saison, puis enfouis. Elle écrit que l'association avec d'autres cultures ne semble pas efficace. Un essai en pots est l'exception, et la fiche le relativise." },
+        "sources": [
+          { "label": "Conboy et al. 2019, Companion planting with French marigolds protects tomato plants from glasshouse whiteflies, PLoS ONE 14(3)", "url": "https://doi.org/10.1371/journal.pone.0213071", "grade": "A" },
+          { "label": "Krueger, Dover, McSorley & Wang, Marigolds (Tagetes spp.) for Nematode Management, UF/IFAS ENY-056", "url": "https://edis.ifas.ufl.edu/publication/NG045", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "pour-ton-piment",
+      "icon": "pepper",
+      "title": { "fr": "Pour ton piment, commence simple" },
+      "text": { "fr": "Pour le piment, aucune règle générale de voisinage n'est prouvée. Commence par la place, la lumière et l'air, puis les fleurs pour les insectes utiles." },
+      "details": {
+        "text": { "fr": "Kahn (2010) conclut qu'on ne peut pas faire de recommandation générale pour associer le piment à d'autres cultures. Les résultats dépendent de la culture principale, du calendrier, du climat et de l'économie locale. Les pages « Espacement des plants » et « Biodiversité et auxiliaires au jardin » reprennent ces deux pistes. Les essais cités ici viennent de serres, de laboratoires et de champs lointains, pas d'un piment en pot sur un balcon." },
+        "sources": [
+          { "label": "Kahn, Intercropping for field production of peppers, HortTechnology 20(3), résumé seul", "url": "https://doi.org/10.21273/HORTTECH.20.3.530", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}

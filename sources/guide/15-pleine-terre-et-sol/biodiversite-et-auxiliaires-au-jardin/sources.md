@@ -65,3 +65,15 @@ Fiche complète et tableau des verdicts dans `15-pleine-terre-et-sol/plantes-com
 - [Pas encore un autre article sur le compagnonnage ! (ce que la science en dit)](https://jardinierparesseux.com/pas-encore-un-autre-article-sur-le-compagnonnage-ou-ce-que-la-science-en-dit/) — Audrey Martel, Jardinier paresseux, 2026 · et [Compagnonnage végétal : mythe ou réalité ?](https://jardinierparesseux.com/2016/06/03/compagnonnage-vegetal-mythe-ou-realite/) — Larry Hodgson, 2016 · inspiration seule
   · Ce qu'on y prend ici : la diversité est le seul effet général qui tient ; « compagnonnage logique » (hauteur, ombre, fleurs, aneth et tanaisie pour les prédateurs).
 
+
+## Relecture pour la page écrite (2026-12-07) — ce qui a été rouvert et comment
+
+Page `biodiversite-et-auxiliaires-au-jardin` (7 écrans). Copies de lecture dans `tmp/pc/`.
+
+- **UC IPM, Insectary plants** : WebFetch. Définition, nectar et pollen pour les adultes (sans eux : moins nombreux, moins longtemps, moins de petits), floraisons successives, effet plus fort près des plantes et décroissant avec la distance, « peut ne pas toujours aider », éviter les espèces qui hébergent des ravageurs, pesticides compatibles. **Aucune espèce de fleur n'est nommée** : la page visible ne nomme que le sarrasin. Grade B.
+- **UC IPM, Green lacewings** : WebFetch. Adultes : miellat, nectar, levures. Éviter les insecticides à large spectre persistants. Contrôler les fourmis. Vendues comme adultes, œufs ou larves, parfois lâchées en serre. Grade B.
+- **SARE, Buckwheat** : WebFetch. Floraison dès 3 semaines et jusqu'à 10 semaines, au moins 20 jours de fleurs pour les punaises pirates, couper 7 à 10 jours après le début de la floraison avant les graines dures, sans gel ni sécheresse, peut devenir adventice. Les deux repères (20 jours et 7-10 jours) ne sont pas conciliés par la page. Grade B.
+- **WSU, Vole management** (FS094E) : ouvert avec Chrome (`tmp/pc/wsu-vole.txt`). **Correction des notes** : grillage de ¼ de pouce (6 mm), clôture de 12 pouces enterrée de 6 à 10 pouces (15 à 25 cm), paillis de 1 à 2 pouces au plus (2,5 à 5 cm), prédateurs rarement suffisants. Nord-ouest des États-Unis, piment non cité. Grade B.
+- **RHS, Slugs and snails** : ouvert avec Chrome (`tmp/pc/rhs-slugs.txt`). Les limaces nourrissent oiseaux, grenouilles, hérissons, coléoptères, et peu d'espèces mangent les plantes vivantes. Grade B.
+- Tentés sans succès : UC Master Gardeners, « Sweet Alyssum » (HTTP 403, y compris via Chrome), fiche UC IPM des coccinelles (404).
+- Non rouverts, donc non cités : Schindler 2019, Jardibiodiv, Ask Extension (pucerons), WSU Hortsense (altises), UMaine (noctuelles).

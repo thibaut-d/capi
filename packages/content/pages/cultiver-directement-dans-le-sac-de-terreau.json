@@ -1,0 +1,160 @@
+{
+  "id": "cultiver-directement-dans-le-sac-de-terreau",
+  "domain": "15-pleine-terre-et-sol",
+  "title": { "fr": "Cultiver directement dans le sac de terreau" },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": { "fr": "Tu sauras percer un sac de terreau et l'utiliser comme pot, avec ses limites." },
+  "brief": { "fr": "Page du chapitre Sol vivant et pleine terre, section « Cultiver en pleine terre ». Message : le geste (trous dessous, rectangle découpé dessus avec un rebord) vient d'un magazine (C) et de deux sites de jardinage (D) concordants, aucun essai ; les faits d'appui sont B : drainage obligatoire et terreau pour contenants (Cornell, UMD), au moins 5 gallons pour un piment, contenant foncé qui chauffe le terreau, arrosage à vérifier chaque jour, engrais léger environ toutes les deux semaines (UMD), terreau neuf chaque saison (Cornell). Sécurité : poids du sac, découpe, mains lavées par prudence. Limites : profondeur d'un sac couché non mesurée pour le piment. Renvois : cultiver-en-pot-exterieur, quel-volume-de-pot, le-pot-qui-chauffe-au-soleil, combien-arroser, fertiliser-en-terreau. Aucune image, picto seul." },
+  "body": [],
+  "related": [
+    "cultiver-en-pot-exterieur",
+    "quel-volume-de-pot",
+    "le-pot-qui-chauffe-au-soleil",
+    "combien-arroser",
+    "fertiliser-en-terreau",
+    "cultiver-en-bac-potager",
+    "cultiver-en-pleine-terre",
+    "drainage"
+  ],
+  "tags": ["sac de terreau", "drainage", "contenant", "astuce", "balcon"],
+  "screens": [
+    {
+      "id": "l-idee",
+      "icon": "package",
+      "title": { "fr": "Le sac devient le pot" },
+      "text": { "fr": "Tu poses le sac de terreau à plat, tu le perces dessous, tu ouvres le dessus et tu plantes dedans. On n'a pas de test de cette astuce sur un piment." },
+      "details": {
+        "text": { "fr": "Le geste est décrit par un magazine de jardinage (NewEngland.com, pour des salades) et par deux sites de jardinage (Gardening Know How, Homes & Gardens). Ces trois textes ne donnent aucun essai ni mesure. Ils concordent sur les trous dessous et l'ouverture dessus. Les faits sur le drainage, le volume et la chaleur viennent de fiches d'universités (Cornell, Maryland) qui parlent de contenants en général. Un jardinier cité par Cornell a planté des tomates, puis des courgettes, dans des sacs de 30 quarts, soit environ 28 litres, percés de trous." },
+        "sources": [
+          { "label": "Wigglesworth, How to Grow Greens in a Bag of Potting Soil, NewEngland.com", "url": "https://newengland.com/living/gardening/how-to-grow-greens-in-a-bag-of-potting-soil/", "grade": "C" },
+          { "label": "Ellis, Planting in Soil Bags, Gardening Know How", "url": "https://gardeningknowhow.com/garden-how-to/info/planting-in-soil-bags.htm", "grade": "D" },
+          { "label": "Jordison, Plant crops straight into a compost bag, Homes & Gardens", "url": "https://www.homesandgardens.com/gardens/how-to-use-compost-bags-as-grow-bags", "grade": "D" },
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": { "fr": "Lourd et tranchant : un adulte" },
+      "text": { "fr": "Un sac de terreau est lourd, et plus encore une fois mouillé. Un adulte le porte et le perce avec un cutter ou des ciseaux." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Fais porter le sac par un adulte." },
+          { "fr": "Laisse un adulte percer et découper le plastique." },
+          { "fr": "Lave-toi les mains après avoir touché le terreau." }
+        ],
+        "dont": [
+          { "fr": "Ne perce pas le sac seul, et ne le porte pas seul." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Aucune des sources lues ne parle de sécurité. Le poids, la lame et le lavage des mains sont des prudences de la page. Le magazine NewEngland.com décrit un sac de 40 livres, soit environ 18 kg. Maryland indique qu'un sac de 2 pieds cubes, environ 57 litres, remplit trois seaux de 5 gallons. Mouillé, il pèse plus. Sur un balcon ou un toit, la page « Cultiver en pot à l'extérieur » dit de faire vérifier le poids possible par un adulte." },
+        "sources": [
+          { "label": "Wigglesworth, How to Grow Greens in a Bag of Potting Soil, NewEngland.com", "url": "https://newengland.com/living/gardening/how-to-grow-greens-in-a-bag-of-potting-soil/", "grade": "C" },
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "quel-sac",
+      "icon": "container",
+      "figure": { "value": "19", "unit": "litres", "label": { "fr": "au moins par piment, selon un conseil américain" } },
+      "title": { "fr": "Le bon terreau, le bon volume" },
+      "text": { "fr": "Prends un terreau fait pour les pots et les légumes, pas de la terre de jardin. Lis le volume sur le sac, car un piment demande de la place." },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          { "fr": "Un grand sac d'environ 57 litres remplit trois seaux de 19 litres." },
+          { "fr": "Un jardinier a cultivé des tomates dans des sacs d'environ 28 litres." },
+          { "fr": "Si le terreau contient de l'engrais, vérifie qu'il convient aux légumes." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Maryland écrit que les piments demandent un contenant d'au moins 5 gallons, soit environ 19 litres, un par seau. D'autres guides acceptent moins, voir « Quel volume de pot ? ». Cornell conseille les terreaux faits pour les contenants, qui contiennent en général de la chaux et de l'engrais, et déconseille la terre du jardin, qui peut mal drainer et porter des maladies. Le magazine NewEngland.com demande de vérifier qu'un terreau déjà engraissé est prévu pour les légumes. Aucune source ne dit combien de piments un grand sac peut porter." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" },
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" },
+          { "label": "Wigglesworth, How to Grow Greens in a Bag of Potting Soil, NewEngland.com", "url": "https://newengland.com/living/gardening/how-to-grow-greens-in-a-bag-of-potting-soil/", "grade": "C" }
+        ]
+      }
+    },
+    {
+      "id": "les-etapes",
+      "icon": "pot",
+      "title": { "fr": "Perce d'abord, plante ensuite" },
+      "text": { "fr": "Sans trou, le terreau devient détrempé et les racines meurent. Perce toujours le dessous avant de planter." },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          { "fr": "Un adulte perce une grande face du sac : des trous tous les 10 cm environ." },
+          { "fr": "Pose le sac à plat, trous vers le bas, là où le soleil reste 6 heures au moins." },
+          { "fr": "Un adulte découpe un rectangle sur le dessus et laisse un bord de plastique." },
+          { "fr": "Plante ton piment dans le terreau." },
+          { "fr": "Arrose jusqu'à ce que l'eau sorte par le dessous." }
+        ]
+      },
+      "details": {
+        "text": { "fr": "Cornell et Maryland demandent tous deux des trous ou des fentes pour l'eau en trop, et Cornell écrit que sans eux le sol devient détrempé et sans air. Les 10 cm et le bord de plastique, qui garde le terreau en place à l'arrosage, viennent du magazine NewEngland.com, le bord étant aussi cité par Gardening Know How. Maryland précise que des cailloux au fond n'améliorent pas le drainage. Cornell conseille d'arroser jusqu'à ce que l'eau sorte. Cornell demande 6 à 8 heures de soleil direct pour les plantes à fruits. La page « Cultiver en pot à l'extérieur » donne au moins 6 heures pour le piment. Homes & Gardens (D) propose de surélever le sac sur des briques pour mieux drainer : ce geste n'est pas dans une source de niveau B." },
+        "sources": [
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" },
+          { "label": "Wigglesworth, How to Grow Greens in a Bag of Potting Soil, NewEngland.com", "url": "https://newengland.com/living/gardening/how-to-grow-greens-in-a-bag-of-potting-soil/", "grade": "C" },
+          { "label": "Ellis, Planting in Soil Bags, Gardening Know How", "url": "https://gardeningknowhow.com/garden-how-to/info/planting-in-soil-bags.htm", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "eau-et-chaleur",
+      "icon": "thermometer",
+      "title": { "fr": "Regarde l'eau et la chaleur" },
+      "text": { "fr": "Un contenant foncé peut chauffer le terreau et blesser les racines tendres. En été, regarde-le chaque jour." },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          { "fr": "Touche le terreau chaque jour pour voir s'il a soif." },
+          { "fr": "Arrose au pied du plant, pas sur les feuilles." }
+        ],
+        "dont": []
+      },
+      "details": {
+        "text": { "fr": "Maryland écrit que les couleurs foncées peuvent monter la température du terreau et blesser des racines tendres. Il conseille de vérifier les contenants chaque jour, surtout en été, et d'arroser le terreau à la base de la plante. Cornell écrit qu'il faudra peut-être arroser chaque jour en plein été. Ni l'une ni l'autre ne mesure un sac. Voir « Le pot qui chauffe au soleil » et « Combien arroser ? ». Homes & Gardens (D) conseille d'éviter les coins qui retiennent la chaleur. Un sac peut aussi s'affaisser : appuie-le contre un mur ou d'autres pots." },
+        "sources": [
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" },
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" },
+          { "label": "Jordison, Plant crops straight into a compost bag, Homes & Gardens", "url": "https://www.homesandgardens.com/gardens/how-to-use-compost-bags-as-grow-bags", "grade": "D" }
+        ]
+      }
+    },
+    {
+      "id": "nourrir",
+      "icon": "flask",
+      "title": { "fr": "Le terreau s'épuise" },
+      "text": { "fr": "L'eau emporte les éléments nutritifs hors du sac. Un adulte donne un engrais léger, environ toutes les deux semaines, en suivant l'étiquette." },
+      "details": {
+        "text": { "fr": "Cornell écrit qu'une partie des éléments nutritifs part par les trous de drainage, d'où des apports réguliers d'engrais léger. Le jardinier cité utilise une solution à moitié de force toutes les deux semaines pour des tomates. Maryland dit que des cultures longues comme la tomate et le piment peuvent demander un apport léger toutes les deux semaines. Aucune dose n'est donnée ici : suis l'étiquette du produit. Voir « Fertiliser en terreau »." },
+        "sources": [
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" },
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" }
+        ]
+      }
+    },
+    {
+      "id": "les-limites",
+      "icon": "scales",
+      "title": { "fr": "Les limites du sac" },
+      "text": { "fr": "Un sac couché est peu profond, et on ne sait pas si c'est assez pour un piment. Chaque saison, repars avec du terreau neuf." },
+      "details": {
+        "text": { "fr": "Homes & Gardens (D) écrit qu'un sac couché convient aux plantes à racines peu profondes et qu'un sac debout convient aux racines profondes, sans citer le piment. Maryland demande un contenant adapté à la taille des racines et de la partie aérienne. Cornell conseille de recommencer avec du terreau frais chaque saison. Les trois sources lues parlent de potager. Aucune ne dit si un piment fait mieux ou moins bien dans un sac que dans un pot de même volume." },
+        "sources": [
+          { "label": "Jordison, Plant crops straight into a compost bag, Homes & Gardens", "url": "https://www.homesandgardens.com/gardens/how-to-use-compost-bags-as-grow-bags", "grade": "D" },
+          { "label": "University of Maryland Extension, Growing Vegetables in Containers and Salad Tables", "url": "https://extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables", "grade": "B" },
+          { "label": "Cornell University, No yard? Grow vegetables (and more) in containers", "url": "https://cals.cornell.edu/school-integrative-plant-science/school-sections/horticulture-section/outreach-and-extension/pandemic-vegetable-gardening/pandemic-vegetable-gardening-2021-archive/no-yard-grow-vegetables-and-more-containers", "grade": "B" }
+        ]
+      }
+    }
+  ]
+}
