@@ -2527,15 +2527,19 @@ Photo libre posée : « Sphinx et grosses chenilles » (sphinx du tabac couvert 
 
 ## Pages Comprendre le piment : espèces, origine, diffusion, flexuosum (2026-12-07)
 
-Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de rocoto, fleur d'annuum et fleur de flexuosum, plus trois photos déjà publiées sur les pages d'espèces. Deux cartes seraient utiles. Une carte originale se dessine à la main : aucune carte libre dont le contenu colle n'a été trouvée.
+Photos libres posées (Commons, licence et auteur lus par l'API) : fleur de rocoto et fleur de flexuosum, plus trois photos déjà publiées sur les pages d'espèces. Deux cartes seraient utiles. Une carte originale se dessine à la main : aucune carte libre dont le contenu colle n'a été trouvée.
 
 ### guide/les-especes-cultivees/une-fleur-de-rocoto.webp
 - Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Micah Talkiewicz, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_pubescens_flower_and_bud.JPG)
 - Écran : les-especes-cultivees / la-fleur (comparatif)
 
 ### guide/les-especes-cultivees/une-fleur-d-annuum.webp
-- Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Ranjithsiji, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_annuum_flower_DSC_4532.jpg)
+- Statut : todo
 - Écran : les-especes-cultivees / l-annuum
+- Taille : carré
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Brief : photo libre d'une fleur d'annuum typique, pétales nettement blancs et anthères violettes ou bleues, licence dans l'enum. Aucune trouvée à ce jour : la fleur de Shizhao (CC BY-SA 2.5) convient mais sa licence n'est pas dans l'enum, les fleurs CC0 de Rulowsinsky sont crème.
 
 ### guide/capsicum-flexuosum-le-piment-qui-supporte-le-gel/une-fleur-de-flexuosum.webp
 - Statut : done — 2026-12-07, recadrée en carré, 800 × 800. [Horticulturalist RJ, CC-BY-SA-4.0](https://commons.wikimedia.org/wiki/File:Capsicum_flexuosum_at_flowering.jpg)

@@ -160,7 +160,7 @@ Textes gardés dans `tmp/bo/` (copies de lecture) et `tmp/barboza2022.txt`.
 - The Hot Pepper, fil « pics Capsicum flexuosum » 2023 (copie Wayback, `tmp/bo/thp.txt`) — grade **B** : plants givrés qui repartent plusieurs années, « isn't indestructible ».
 - Forum Hot-Pain.de « Rocotos / Locotos : wieviel Kälte vertragen sie ? » (`tmp/bo/rocoto.txt`) — grade **B** : un rocoto passe une nuit de gel, pas deux ou trois, tepin à −4 °C une nuit.
 - Europe PMC, requête « Capsicum flexuosum » (11 résultats, titres relevés le 2026-12-07) : aucun article sur le gel.
-- Photos Commons, licence et auteur lus par l'API de la page du fichier : *Capsicum pubescens flower and bud.JPG* (Micah Talkiewicz, CC BY-SA 4.0), *Capsicum annuum flower DSC 4532.jpg* (Ranjithsiji, CC BY-SA 4.0), *Capsicum flexuosum at flowering.jpg* (Horticulturalist RJ, CC BY-SA 4.0, photo d'une plante cultivée en serre à partir de graines).
+- Photos Commons, licence et auteur lus par l'API de la page du fichier : *Capsicum pubescens flower and bud.JPG* (Micah Talkiewicz, CC BY-SA 4.0), *Capsicum flexuosum at flowering.jpg* (Horticulturalist RJ, CC BY-SA 4.0, photo d'une plante cultivée en serre à partir de graines).
 
 Tentés sans succès ou non utilisés :
 - Les affirmations de pépinières (−15 °C et plus) et la fiche Pepperfriends « −20 °C en Finlande » ne sont pas rouvertes ici et ne sont pas reprises.
