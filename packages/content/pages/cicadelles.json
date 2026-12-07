@@ -1,0 +1,445 @@
+{
+  "id": "cicadelles",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Cicadelles"
+  },
+  "level": 2,
+  "summary": {
+    "fr": "Tu sauras repérer les cicadelles et leurs petits points pâles, et ce qu'on peut faire sans produit."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Sources B lues : UC IPM (cicadelles du jardin, et fiche du piment sur le virus du « curly top »), NC State (fiche des ravageurs du piment : cicadelle de la pomme de terre), Maryland (brûlure de cicadelle sur aubergine et pomme de terre), Illinois (cicadelles). Américaines, jardins et champs : aucune ne décrit un piment en pot. Aucune source lue ne classe les cicadelles par fréquence sur le piment. Désaccord montré : gravité (UC IPM : sans danger pour la survie au jardin, Maryland : pertes sur des cultures). Gestes non chimiques d'abord, produits dans les détails sans dose, sécurité dite. Photo : cicadelle de la pomme de terre sur fond noir (Commons, CC BY-SA 4.0), pas sur un piment."
+  },
+  "related": [
+    "petites-betes-sous-les-feuilles",
+    "feuilles-tordues",
+    "feuilles-collantes",
+    "virus-tmv-tswv",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil",
+    "tetranyque",
+    "thrips",
+    "punaises",
+    "chrysope",
+    "coccinelle",
+    "tunnel-bas-et-voile",
+    "pollinisation",
+    "savon-noir-et-savons-insecticides",
+    "huile-de-neem",
+    "est-ce-vraiment-un-ravageur",
+    "prevenir-plutot-que-guerir",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "produits-de-culture-et-securite"
+  ],
+  "tags": [
+    "cicadelles",
+    "leafhoppers",
+    "points pâles",
+    "curly top",
+    "feuilles"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "leaf",
+      "title": {
+        "fr": "Des petits points pâles"
+      },
+      "text": {
+        "fr": "Une cicadelle pique la feuille et suce son jus. La feuille se couvre de petits points pâles."
+      },
+      "image": "guide/cicadelles/cicadelle-de-la-pomme-de-terre.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre une cicadelle de la pomme de terre sur fond noir, pas sur un piment."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (jardin) : le dégât le plus visible est un piqueté de petits points décolorés, que causent aussi des punaises des plantes, des tétranyques et des thrips : il faut regarder dessous la feuille pour voir la bête. Quand elles sont nombreuses, des feuilles et des bouts de pousses jaunissent puis brunissent, s'enroulent et meurent, et elles laissent un jus collant (miellat) où pousse une moisissure noire. NC State (piment) : la cicadelle de la pomme de terre prend la sève dessous les feuilles, qui se froissent, s'enroulent et jaunissent. Maryland (aubergine et pomme de terre) : le bord des feuilles jaunit puis s'enroule, ce que les auteurs appellent la brûlure de cicadelle, due à une salive toxique, et le dégât est fait quand on la voit. La photo montre une cicadelle de la pomme de terre (Empoasca fabae), d'après la catégorie Commons du fichier (xpda, CC BY-SA 4.0, grade C), sur fond noir, pas sur un piment. Les sources décrivent des jardins et des champs : aucune ne parle d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Leafhopper damage found on fruit and vegetables",
+            "url": "https://extension.umd.edu/resource/leafhopper-damage-found-fruit-and-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Empoasca fabae P1550789a.jpg (xpda, CC BY-SA 4.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Empoasca_fabae_P1550789a.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-bete",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Un insecte en forme de coin"
+      },
+      "text": {
+        "fr": "Les cicadelles sont de petits insectes qui sautent. Il en existe des centaines d'espèces."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Adulte : en forme de coin, souvent moins de 6 mm, vert, jaune, brun, gris ou tacheté"
+          },
+          {
+            "fr": "Il marche vite de côté ou saute quand on le dérange"
+          },
+          {
+            "fr": "Il vit surtout dessous les feuilles et sur les pousses vertes"
+          },
+          {
+            "fr": "Les jeunes lui ressemblent, sans ailes, et laissent des peaux pâles dessous"
+          },
+          {
+            "fr": "Les pattes arrière portent des rangées de petites épines"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : plus de 380 espèces rien qu'en Californie, des adultes allongés, en forme de coin, souvent de moins de 1/4 pouce (6 mm), avec une ou plusieurs longues rangées de petites épines sur toute la patte arrière, ce qui les distingue d'autres insectes piqueurs. Ils sont vert, jaune, brun, gris ou tachetés, parfois très colorés. Les adultes, les jeunes et leurs peaux pâles se trouvent surtout dessous les feuilles ou sur les pousses vertes. Les jeunes ont la forme de l'adulte et passent par cinq stades. Illinois : l'adulte de la cicadelle de la pomme de terre est vert jaunâtre, de 1/8 pouce (3 mm), saute ou vole facilement, et les jeunes sans ailes marchent de côté. NC State : jusqu'à 3 mm, vert à taches jaunes ou vert foncé. Aucune source lue ne dit quelles espèces vivent sur un piment en France."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Leafhopper",
+            "url": "https://extension.illinois.edu/gardening/leafhopper",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Des points, mais pas cicadelle ?"
+      },
+      "text": {
+        "fr": "Plusieurs bêtes laissent des points pâles sur les feuilles. Regarde dessous la feuille pour trouver laquelle."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fils fins, points qui courent : des tétranyques sont possibles. Voir la fiche « Tétranyque »."
+          },
+          {
+            "fr": "Taches argentées et points noirs : des thrips sont possibles. Voir « Thrips »."
+          },
+          {
+            "fr": "Points pâles et fruits piqués : des punaises sont possibles. Voir « Punaises »."
+          },
+          {
+            "fr": "Jus collant et poussière noire : voir « Feuilles collantes »."
+          },
+          {
+            "fr": "Feuilles qui s'enroulent sans bête visible : voir « Feuilles tordues »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran renvoie aux fiches et pages voisines sans les répéter. UC IPM : des taches ou un blanchiment des feuilles viennent aussi de punaises des plantes, de tétranyques et de thrips, et c'est dessous la feuille qu'on voit l'auteur. Le jus collant et la moisissure noire viennent aussi d'autres bêtes : voir « Feuilles collantes ». Les lignes disent « possible », jamais « c'est ». Aucune source lue ne classe ces causes par fréquence."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gravite",
+      "icon": "scales",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "Quelques cicadelles ne tuent pas un plant. Certaines espèces peuvent pourtant transmettre un virus."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans un jardin, elles gênent la plupart du temps sans tuer le plant"
+          },
+          {
+            "fr": "Beaucoup de cicadelles : feuilles et bouts de pousses jaunes, puis brunes, enroulées"
+          },
+          {
+            "fr": "Elles laissent du jus collant, puis une poussière noire"
+          },
+          {
+            "fr": "Certaines transmettent un virus, le « curly top », cité sur piment en Californie"
+          },
+          {
+            "fr": "Un produit n'empêche en général pas ce virus : la cicadelle le transmet avant de mourir"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM (jardin) : dans la plupart des cas, les cicadelles ne menacent pas la survie du plant et on n'a en général pas besoin de les traiter. Un insecticide n'est en général pas efficace contre les maladies qu'elles transmettent, car elles les transmettent avant de mourir. Le virus du « curly top », propagé par la cicadelle de la betterave, touche haricot, betterave, melon, pomme de terre, piment et tomate, avec des feuilles froissées, rabougries et enroulées, moins de récolte et parfois la mort du plant. UC IPM (piment, Californie) : il apparaît en général sur des plants isolés dans les champs, aucune variété de piment résistante n'existe, la lutte passe par un programme d'État sur les lieux de reproduction de l'insecte, et elle n'est pas recommandée champ par champ. Maryland : sur aubergine et pomme de terre, la cicadelle de la pomme de terre peut réduire le rendement ou la qualité des fruits. Les avis diffèrent donc sur la gravité : peu de conséquences dans un jardin selon UC IPM, des pertes en culture selon Maryland. Aucune source lue ne décrit ce virus sur un piment en France."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Beet curly top",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/curly-top/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Leafhopper damage found on fruit and vegetables",
+            "url": "https://extension.umd.edu/resource/leafhopper-damage-found-fruit-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarder",
+      "icon": "search",
+      "title": {
+        "fr": "Où et quand regarder ?"
+      },
+      "text": {
+        "fr": "Les cicadelles se cachent surtout dessous les feuilles. Un coup d'œil dessus ne suffit pas."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Retourne les feuilles : les cicadelles et leurs peaux pâles sont dessous."
+          },
+          {
+            "fr": "Regarde aussi les pousses vertes du bout."
+          },
+          {
+            "fr": "Approche doucement : une cicadelle saute ou file de côté."
+          },
+          {
+            "fr": "Regarde les mauvaises herbes autour du pot : elles nourrissent des cicadelles."
+          },
+          {
+            "fr": "Regarde une fois par semaine : leur nombre peut monter très vite."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : adultes, jeunes et peaux pâles se trouvent dessous les feuilles et sur les pousses vertes. Maryland (aubergine et pomme de terre, cultures) : la cicadelle de la pomme de terre peut avoir de très rapides hausses de nombre, il faut la chercher chaque semaine dessous 5 à 10 feuilles sur 10 à 20 plants, la plupart des conseils donnent un seuil de 2 à 3 par feuille, mais aucun seuil n'est reconnu pour l'aubergine, et une fois la brûlure visible, le dégât est fait. UC IPM et Illinois : des mauvaises herbes servent d'hôtes. « Une fois par semaine » vient de Maryland pour des champs et « approche doucement » est une prudence de la page : aucune source lue ne donne de fréquence pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Leafhopper damage found on fruit and vegetables",
+            "url": "https://extension.umd.edu/resource/leafhopper-damage-found-fruit-and-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Leafhopper",
+            "url": "https://extension.illinois.edu/gardening/leafhopper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "shield",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "On essaie d'abord les gestes simples. On ne sait pas s'ils suffisent sur un piment en pot."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Enlève les mauvaises herbes autour du pot : certaines nourrissent les cicadelles."
+          },
+          {
+            "fr": "Un voile fin posé avant leur arrivée peut les tenir à distance : voir « Tunnel bas et voile »."
+          },
+          {
+            "fr": "Laisse les alliés : coccinelles, chrysopes et araignées mangent des cicadelles."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne traite pas pour quelques cicadelles : au jardin, on n'a en général pas besoin de traiter."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : retirer les mauvaises herbes et les autres plantes hôtes réduit les cicadelles qui migrent vers les plantes voulues. Elles ont de nombreux ennemis naturels : punaises assassines, chrysopes brunes et vertes, punaises demoiselles, coccinelles, petites punaises pirates, araignées, et des guêpes parasites. Illinois (jardiniers) : couvrir les plants d'un voile contre les cicadelles et maîtriser les mauvaises herbes. Pour les champs, Illinois cite aussi un paillis réfléchissant et Maryland du trèfle rouge entre les rangs : techniques de champ, non reprises. « Avant leur arrivée » est une prudence de la page. Aucune source lue ne dit si un piment en pot a besoin d'insectes pour sa pollinisation : voir « Pollinisation ». « Ne traite pas pour quelques cicadelles » : UC IPM écrit qu'aucun contrôle n'est en général nécessaire dans un jardin. Aucune source lue ne teste ces gestes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "Illinois Extension, Leafhopper",
+            "url": "https://extension.illinois.edu/gardening/leafhopper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Leafhopper damage found on fruit and vegetables",
+            "url": "https://extension.umd.edu/resource/leafhopper-damage-found-fruit-and-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les produits ?"
+      },
+      "text": {
+        "fr": "Un produit peut aider un peu si les jeunes cicadelles sont nombreuses tôt dans la saison. Un adulte décide, avec l'étiquette et la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette."
+          },
+          {
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : si les jeunes cicadelles sont abondantes tôt dans la saison, on peut pulvériser à fond les pousses vertes et le dessous des feuilles avec une huile horticole, un savon insecticide ou de l'huile de neem, pour un certain contrôle. Voir « Savon noir et savons insecticides » et « Huile de neem » pour leurs limites. Maryland (aubergine, pomme de terre, houblon, cultures) : plusieurs familles de produits de champ et, en bio, le spinosad ou les pyréthrines, non repris ici. Aucun nom de produit ni aucune dose n'est repris, et la loi de ton pays fait règle. L'heure est celle de la page « Traiter sans nuire aux pollinisateurs » (OSU : les abeilles domestiques sont en général inactives de une heure après le coucher du soleil jusqu'à deux heures avant le lever, mais un temps inhabituellement chaud les fait butiner plus tôt et plus tard : on attend alors plus longtemps, prudence de la page). Le soir tôt ne suffit pas : c'est la règle commune des pages du guide. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Un adulte traite », « hors de portée », « lave-toi les mains » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Leafhopper damage found on fruit and vegetables",
+            "url": "https://extension.umd.edu/resource/leafhopper-damage-found-fruit-and-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), First aid for poisonings",
+            "url": "https://www.poison.org/first-aid-for-poisonings",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il existe des centaines d'espèces de cicadelles : leur couleur ne dit pas laquelle est là."
+          },
+          {
+            "fr": "Des feuilles froissées et un plant rabougri : un virus est possible. Voir « Virus (TMV, TSWV) »."
+          },
+          {
+            "fr": "Ne jette pas un plant avant d'être sûr : un adulte fait confirmer la cause."
+          },
+          {
+            "fr": "Points pâles sans aucune bête trouvée : voir « Petites bêtes sous les feuilles »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : plus de 380 espèces en Californie, de couleurs variées, certaines très colorées, d'autres de la couleur de leur plante : la couleur ne dit pas laquelle est là. Le curly top donne des feuilles froissées, rabougries et enroulées, signes qui se voient aussi avec d'autres causes : seul un laboratoire confirme un virus (voir « Virus (TMV, TSWV) », qui traite d'autres virus, TMV et TSWV). « Ne jette pas un plant avant d'être sûr » est une prudence de la page, comme dans cette page Virus. Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Pest Notes : Leafhoppers (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : Beet curly top",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/curly-top/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

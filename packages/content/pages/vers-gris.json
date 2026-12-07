@@ -1,0 +1,448 @@
+{
+  "id": "vers-gris",
+  "domain": "24-maladies-ravageurs-lutte",
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "title": {
+    "fr": "Vers gris"
+  },
+  "level": 1,
+  "summary": {
+    "fr": "Tu sauras repérer un ver gris, la chenille qui coupe les jeunes plants la nuit, et protéger la tige."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Sources B lues : Minnesota (vers gris, et fiche de diagnostic du piment « plant coupé à la base »), UC IPM (vers gris, jardin), NC State (fiche des ravageurs du piment). Américaines, jardins et champs : aucune ne décrit un piment en pot. Aucune source lue ne classe les vers gris par fréquence. Cohérence avec « Tige noire ou molle » (tige mâchée près du sol) et « Fruit percé ou piqué » (vers gris qui montent sur le plant). Gestes non chimiques d'abord, produits dans les détails sans dose, sécurité dite. Photo déjà au dépôt : un ver gris seul (Commons, domaine public)."
+  },
+  "related": [
+    "tige-noire-ou-molle",
+    "fruit-perce-ou-pique",
+    "fonte-des-semis",
+    "pourriture-du-collet-phytophthora",
+    "quel-ravageur-reconnaitre-en-un-coup-d-oeil",
+    "chenilles",
+    "est-ce-vraiment-un-ravageur",
+    "prevenir-plutot-que-guerir",
+    "hygiene-du-materiel",
+    "traiter-sans-nuire-aux-pollinisateurs",
+    "produits-de-culture-et-securite"
+  ],
+  "tags": [
+    "vers gris",
+    "cutworm",
+    "chenille",
+    "plantule coupée",
+    "collerette"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Un plant coupé au pied"
+      },
+      "text": {
+        "fr": "Un ver gris coupe la tige d'un jeune plant, juste au-dessus de la terre. Il le fait le soir et la nuit."
+      },
+      "image": "guide/plant-doctor/fruit-perce-ou-pique/ver-gris.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre un ver gris seul, sans plant."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : le ver gris s'enroule autour de la tige et la coupe juste au-dessus du sol, il se nourrit le soir et la nuit et se cache le jour dans les débris ou la terre. Il n'est pas rare de voir des plants coupés sans trouver de larve. UC IPM : les vers gris coupent les tiges des semis au niveau du sol ou juste dessous, des tiges portant des fruits flétrissent et tombent, et de jeunes pousses sont mangées en partie. NC State (piment) : les plus âgés s'enfouissent le jour et coupent les tiges la nuit. La page « Tige noire ou molle » décrit aussi la tige mâchée près du sol. La photo montre un ver gris (Agrotis ipsilon) seul, d'après la description du fichier (USGS, domaine public, grade C). Les sources décrivent des jardins et des champs : aucune ne parle d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Agrotis ipsilon (black cutworm), side (USGS Bee Inventory and Monitoring Lab, domaine public)",
+            "url": "https://commons.wikimedia.org/wiki/File:Agrotis_ipsilon_(black_cutworm),_side_2014-06-04-19.42.51_ZS_PMax_(15752867389).jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-bete",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Une chenille cachée le jour"
+      },
+      "text": {
+        "fr": "On voit rarement le ver gris dans la journée. On reconnaît surtout son dégât."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un ver gris est la chenille d'un papillon de nuit, pas un vrai ver"
+          },
+          {
+            "fr": "Il est lisse, gris, brun, rosé ou noir, parfois tacheté, et mesure jusqu'à 5 cm"
+          },
+          {
+            "fr": "Quand on le dérange, il s'enroule en « C »"
+          },
+          {
+            "fr": "Le jour, il se cache dans la terre ou sous les débris"
+          },
+          {
+            "fr": "Le papillon adulte ne mange pas les plantes"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : « cutworm » désigne la chenille de plusieurs papillons de nuit, lisse et presque sans poils, d'environ 5 cm (2 pouces) adulte, brune, beige, rose, verte, grise ou noire, unie, tachetée ou rayée, enroulée en C quand on la dérange, et les papillons adultes n'abîment pas les plantes. UC IPM : 2,5 à 5 cm, brun terne, active la nuit, à peau lisse et aux marques qui se fondent dans le sol. NC State (piment) : 4 à 5 cm, grises, brunes ou noires, avec trois paires de pattes et cinq paires de fausses pattes. Les espèces diffèrent : certaines restent dans le sol et mangent les racines (Minnesota), la chenille noire peut creuser sous terre (UC IPM), la chenille variée monte sur la plante (Minnesota et UC IPM). La page « Tige noire ou molle » cite deux espèces (Agrotis ipsilon et Peridroma saucia) d'après la fiche de diagnostic du Minnesota."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          },
+          {
+            "label": "NC State Extension, Pests of peppers",
+            "url": "https://content.ces.ncsu.edu/pests-of-pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Coupé, mais pas ver gris ?"
+      },
+      "text": {
+        "fr": "D'autres causes noircissent ou ramollissent une tige. On ne peut pas être sûr à l'œil : compare avec cette liste."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Plantule fine comme un fil et molle, sans mâchure : voir « Fonte des semis »."
+          },
+          {
+            "fr": "Tache foncée au bas d'un plant plus grand, feuilles molles : voir « Pourriture du collet (Phytophthora) »."
+          },
+          {
+            "fr": "Tige noire ou molle, sans partie mâchée : voir « Tige noire ou molle »."
+          },
+          {
+            "fr": "Crottes sur le sol près du plant coupé : un ver gris est possible."
+          },
+          {
+            "fr": "Fruits ou feuilles mangés sur un plant plus grand : voir « Fruit percé ou piqué »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cet écran renvoie aux pages voisines sans les répéter. Minnesota (fonte des semis) : tiges mouillées, molles, grises à brunes, puis minces comme un fil, sans mâchure. UC IPM (pourriture du collet) : la tache commence au ras du sol, d'abord vert foncé et mouillée. Minnesota (fiche « plant coupé à la base ») : la tige mâchée à moins de 2,5 cm du pied vient de vers gris, et les crottes sur le sol sont un signe de leur passage. Les lignes disent « possible », jamais « c'est » : la page « Tige noire ou molle » écrit aussi qu'on ne peut pas être sûr de la cause à l'œil."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, How to prevent seedling damping off",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers: root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirmer",
+      "icon": "search",
+      "title": {
+        "fr": "Comment le confirmer ?"
+      },
+      "text": {
+        "fr": "Le dégât se voit, la bête non. Cherche-la dans la terre, tout près du plant."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Regarde le plant le matin : les dégâts sont frais et se voient mieux."
+          },
+          {
+            "fr": "Cherche une tige coupée net au ras de la terre, ou un plant qui se fane."
+          },
+          {
+            "fr": "Retourne doucement les mottes près de la tige, dans la largeur d'un pied (30 cm)."
+          },
+          {
+            "fr": "Une chenille qui s'enroule en « C » est sans doute un ver gris."
+          },
+          {
+            "fr": "Pas trouvé ? Avec un adulte, regarde le soir à la lampe, quand il mange."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : vérifier le matin, quand le dégât est frais, et en fin d'après-midi ou le soir, quand les vers gris sont actifs. Chercher des plants coupés près du sol ou qui flétrissent (la tige est mâchée sans être coupée), des crottes sur le sol, et pour certaines espèces, comme le ver noir, un trou dans la terre près du plant. Pour confirmer, passer la main sur la terre en retournant les mottes et les abris possibles, dans un pied (30 cm) autour des dégâts : s'ils sont là, ils s'enroulent en C. UC IPM : ramasser à la main de nuit avec une lampe est très efficace. « Avec un adulte » pour la recherche de nuit et l'adaptation du geste à un pot sont des prudences de la page : aucune source lue ne les écrit."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gravite",
+      "icon": "scales",
+      "title": {
+        "fr": "Est-ce grave ?"
+      },
+      "text": {
+        "fr": "Ce sont surtout les jeunes plants qui sont coupés. Leur nombre change beaucoup d'une année à l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un jeune plant à tige fine et tendre est le plus en danger"
+          },
+          {
+            "fr": "Plus tard dans la saison, les vers gris sont rarement un souci"
+          },
+          {
+            "fr": "Certaines espèces montent sur le plant et mangent feuilles, boutons ou fruits"
+          },
+          {
+            "fr": "Il y en a plus ou moins selon l'année et la pluie"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : les semis sont les plus sensibles, les plants neufs ou jeunes courent plus de risque car leur tige est petite et tendre, le dégât est le plus grave tôt dans la saison, et les vers gris restent actifs tout l'été mais sont rarement un problème après le début de saison. Leur nombre varie beaucoup d'une année à l'autre et dépend du temps, surtout de la pluie. Pour les tomates, les piments et le céleri, des vers gris peuvent monter sur la tige et manger feuilles et fruits plus tard dans la saison. UC IPM : des trous peuvent être mâchés dans de jeunes fruits, et des tiges de fruits flétrissent et tombent. Voir aussi « Fruit percé ou piqué ». Aucune source lue ne parle d'un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sans-produit",
+      "icon": "shield",
+      "title": {
+        "fr": "D'abord sans produit"
+      },
+      "text": {
+        "fr": "Ramasser les vers gris et protéger la tige marche le mieux. Ces conseils viennent de jardins, pas de pots."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Avec des gants, retire à la main les vers gris, jette-les dans de l'eau savonneuse, puis lave-toi les mains."
+          },
+          {
+            "fr": "Entoure la tige d'une collerette : un petit tube de carton ou d'aluminium, enfoncé de quelques centimètres dans la terre."
+          },
+          {
+            "fr": "Enlève les mauvaises herbes et les restes de plantes autour du pot."
+          },
+          {
+            "fr": "Sème quelques graines de plus que nécessaire pour remplacer un plant perdu."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne traite pas pour quelques vers gris : les produits sont rarement nécessaires dans un jardin."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : retirer à la main les vers gris et les noyer dans de l'eau savonneuse ou les écraser. Une collerette de papier d'aluminium ou de carton autour d'un plant repiqué, enfoncée de quelques centimètres dans la terre et dépassant de plusieurs centimètres, devrait arrêter la plupart des espèces. Pour les fermes de légumes, la même page écrit que la recherche sur les collerettes est limitée. Retirer les restes de plantes et les mauvaises herbes, qui servent d'abri aux œufs et aux jeunes larves. La page conseille aussi de laisser une bande de terre sèche et nue autour du jardin : non reprise pour un pot. UC IPM : ramasser à la main la nuit à la lampe, protéger les semis avec une collerette de carton, un grillage ou un tissu, planter plus de plants que voulu pour compenser des pertes, planter des plants robustes. « Mets des gants » et « lave-toi les mains » sont des prudences de la page. Les collerettes ne protègent pas des espèces qui montent sur la plante. Aucune source lue ne teste ces gestes sur un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "produits",
+      "icon": "flask",
+      "title": {
+        "fr": "Et les produits ?"
+      },
+      "text": {
+        "fr": "Les produits sont rarement nécessaires au jardin. Un adulte décide, avec l'étiquette et la loi du pays."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Un adulte traite avec des gants, sans respirer le brouillard, en suivant l'étiquette."
+          },
+          {
+            "fr": "Il traite de une heure après le coucher du soleil jusqu'à deux heures avant le lever. Pas sur des fleurs ouvertes."
+          },
+          {
+            "fr": "Dans l'œil : rince à l'eau au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          },
+          {
+            "fr": "Sur la peau : enlève les vêtements touchés, rince à l'eau au moins 15 minutes et lave-toi les mains."
+          },
+          {
+            "fr": "Avalé ou respiré : un adulte appelle le centre antipoison et garde l'emballage. Range le produit hors de portée."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota : les pesticides ne sont en général pas nécessaires dans un jardin, et des produits bio et classiques existent, la plante devant figurer sur l'étiquette. Pour les cultures de légumes, le meilleur moment indiqué est entre minuit et l'aube, avant que les chenilles soient assez grosses pour couper les plants. UC IPM : Bacillus thuringiensis ou spinosad sur de plus grands plants de jardin. Aucun nom de produit ni aucune dose n'est repris, et la loi de ton pays fait règle. Le guide garde l'heure commune, après le coucher du soleil, qui diffère de celle du Minnesota (de minuit à l'aube) : on exclut aussi les fleurs ouvertes. L'heure est celle de la page « Traiter sans nuire aux pollinisateurs » (OSU : les abeilles domestiques sont en général inactives de une heure après le coucher du soleil jusqu'à deux heures avant le lever, mais un temps inhabituellement chaud les fait butiner plus tôt et plus tard : on attend alors plus longtemps, prudence de la page). Le soir tôt ne suffit pas : c'est la règle commune des pages du guide. UC IPM (base des matières actives) : même quand l'étiquette d'un produit grand public ne le dit pas, porter au moins des gants résistant aux produits chimiques, des manches longues et des lunettes. La durée de rinçage de l'œil est la consigne commune du guide : voir « Que faire en cas de contact avec les yeux ? » et « Produits de culture et sécurité ». Poison Control : sur la peau, enlever d'abord les vêtements souillés et rincer à l'eau courante au moins 15 minutes. « Un adulte traite », « hors de portée », « lave-toi les mains » et « sans respirer le brouillard » sont des prudences de la page. Le numéro du centre antipoison dépend du pays : aucun n'est donné ici."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pest Notes : Cutworms (jardin et paysage)",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Pesticide active ingredients database : azadirachtin",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control (États-Unis), First aid for poisonings",
+            "url": "https://www.poison.org/first-aid-for-poisonings",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University Extension, Protecting pollinators while using pesticides (ANR-68)",
+            "url": "https://ohioline.osu.edu/factsheet/anr-68",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aide",
+      "icon": "eye",
+      "title": {
+        "fr": "Quand demander de l'aide ?"
+      },
+      "text": {
+        "fr": "Si tu hésites, un adulte fait identifier la bête. Il s'adresse à un laboratoire, à un service de conseil agricole, ou envoie une photo à un service d'identification."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une tige coupée ou noire sans aucune bête trouvée : voir « Tige noire ou molle »."
+          },
+          {
+            "fr": "Ne jette pas un plant avant d'être sûr : un adulte fait confirmer la cause."
+          },
+          {
+            "fr": "Fruits ou feuilles mangés sur un plant plus grand : voir « Fruit percé ou piqué »."
+          },
+          {
+            "fr": "Plusieurs plants coupés de suite : demande vite un avis à un adulte."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota (fiche « plant coupé à la base ») : une tige mâchée à moins de 2,5 cm du pied vient de vers gris. La fonte des semis et la pourriture du collet donnent des tiges noires ou molles sans mâchure, et la page « Tige noire ou molle » écrit qu'on ne peut pas être sûr de la cause à l'œil. Minnesota : les vers gris noirs, bronzés ou de l'armée peuvent couper de nouveaux plants chaque nuit. « Ne jette pas un plant avant d'être sûr » est une prudence de la page, comme dans « Virus (TMV, TSWV) ». Laboratoire, service de conseil agricole, photo envoyée à un service d'identification : ce sont les trois voies du guide, aucune source lue ne les décrit pour cette bête."
+        },
+        "sources": [
+          {
+            "label": "Université du Minnesota, Pepper: plant cut at base (outil de diagnostic)",
+            "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/pepper/seedlingplantcutatbase.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Cutworms",
+            "url": "https://extension.umn.edu/yard-and-garden-insects/cutworms",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Minnesota, How to prevent seedling damping off",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
