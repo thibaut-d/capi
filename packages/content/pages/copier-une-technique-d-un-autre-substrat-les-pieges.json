@@ -1,0 +1,504 @@
+{
+  "id": "copier-une-technique-d-un-autre-substrat-les-pieges",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Copier une technique d'un autre substrat : les pièges"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras quels gestes d'arrosage, d'engrais, de pH et d'EC ne se copient pas entre substrats."
+  },
+  "brief": {
+    "fr": "D'après nos pages relues seulement : aucune étude lue ne compare ces substrats sur un piment en pot. Quatre pièges (arrosage, engrais, pH, EC), chacun renvoie à sa page ; aucun chiffre d'un substrat n'est présenté comme valable pour un autre. Sécurité des produits et des pompes dite dans l'écran visible. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 4 (2026-12-07)."
+  },
+  "body": [],
+  "related": [
+    "choisir-son-mode-de-culture",
+    "arroser-en-terreau",
+    "arroser-en-coco",
+    "fertiliser-en-terreau",
+    "fertiliser-en-coco",
+    "comprendre-le-ph",
+    "ph-en-hydroponie",
+    "comprendre-l-ec",
+    "ec-en-hydroponie",
+    "mesurer-l-ec",
+    "rincer-la-coco",
+    "qu-est-ce-que-le-living-soil",
+    "nourrir-le-sol-plutot-que-la-plante",
+    "engrais-mineral-ou-organique",
+    "lire-une-etiquette-d-engrais",
+    "securite-electrique-et-eau",
+    "cultiver-en-coco",
+    "du-cannabis-au-piment-meme-tente-autre-plante",
+    "comparer-les-setups-place-cout-temps-bio-rendement"
+  ],
+  "tags": [
+    "substrat",
+    "coco",
+    "hydroponie"
+  ],
+  "screens": [
+    {
+      "id": "un-geste-un-substrat",
+      "icon": "scales",
+      "title": {
+        "fr": "Un geste ne passe pas toujours"
+      },
+      "text": {
+        "fr": "Un substrat est ce dans quoi poussent les racines : terreau, fibre de coco, eau ou sol vivant. Un geste qui marche dans l'un ne marche pas forcément dans l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Quatre pièges : l'arrosage, l'engrais, le pH et l'EC."
+          },
+          {
+            "fr": "Le pH dit si l'eau est acide ou basique."
+          },
+          {
+            "fr": "L'EC dit combien de sels sont dissous dans l'eau."
+          },
+          {
+            "fr": "Chaque piège a sa page : suis les renvois."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cette page reprend ce que disent nos pages relues sur chaque substrat, sans rien ajouter. Aucune étude lue ne compare le terreau, la coco, l'hydroponie et le sol vivant pour un piment en pot. Beaucoup de chiffres viennent de serres, de poivrons doux ou d'autres plantes, et ne se copient pas dans un pot. Oklahoma State et Cornell : définitions du pH (acide ou basique, échelle de 0 à 14) et de l'EC (sels dissous). Un geste vu pour une autre plante, comme dans « Du cannabis au piment », demande la même prudence."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrosage",
+      "icon": "drop",
+      "title": {
+        "fr": "Arroser : chaque substrat diffère"
+      },
+      "text": {
+        "fr": "Chaque substrat boit et sèche à sa façon. Touche le pot ou soupèse-le, au lieu de copier le calendrier d'un autre substrat."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau : très sec, il repousse l'eau et se remouille en le trempant : voir « Arroser en terreau »."
+          },
+          {
+            "fr": "Coco : elle se mouille mieux, mais très sèche elle boit mal d'un coup : voir « Arroser en coco »."
+          },
+          {
+            "fr": "Coco grossière ou mêlée de perlite : elle sèche plus vite."
+          },
+          {
+            "fr": "Eau, en canal à film d'eau : les racines sèchent si l'eau s'arrête."
+          },
+          {
+            "fr": "Sol vivant : une couverture de paillis ou de plantes garde l'eau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Purdue et UMass : la tourbe sèche est hydrophobe, et Ask Extension (grade C) suggère de remouiller un pot en le trempant. Purdue et UF/IFAS : la coco est hydrophile. NCAT (grade C) : elle sèche toutefois plus vite que la tourbe, et l'arrosage doit être adapté. Fonteno et collègues 2013 (grade A, résumé) : une coco à 30 % d'humidité capte moins de la moitié de son maximum d'eau au premier arrosage, sur de petites colonnes de laboratoire. Une coco fine garde l'eau, une coco grossière ou mêlée de perlite sèche plus vite (« Cultiver en coco »). Hydroponie : voir « Pourquoi choisir l'hydroponie ? ». Sol vivant : la couverture garde l'eau au jardin (« Qu'est-ce que le living soil ? »). Aucune source lue ne donne un calendrier d'arrosage pour un piment en pot."
+        },
+        "sources": [
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, Effects of Growing Media on Water and Nutrient Management",
+            "url": "https://www.umass.edu/agriculture-food-environment/book/export/html/9862",
+            "grade": "B"
+          },
+          {
+            "label": "Ask Extension, Dry soil (question 886084)",
+            "url": "https://ask.extension.org/kb/faq.php?id=886084",
+            "grade": "C"
+          },
+          {
+            "label": "UF/IFAS, ENH1359/EP623, Common Media Used in Hydroponics (2024)",
+            "url": "https://edis.ifas.ufl.edu/publication/EP623",
+            "grade": "B"
+          },
+          {
+            "label": "NCAT / ATTRA, Potting Mixes for Certified Organic Production",
+            "url": "https://www.ncat.org/publication/potting-mixes-for-certified-organic-production/",
+            "grade": "C"
+          },
+          {
+            "label": "Fonteno, Fields et Jackson 2013, A pragmatic approach to wettability and hydration of horticultural substrates, Acta Hortic. 1013 (résumé)",
+            "url": "https://doi.org/10.17660/actahortic.2013.1013.15",
+            "grade": "A"
+          },
+          {
+            "label": "University of Florida IFAS Extension, Collier County, Hydroponic Production Methods (2025)",
+            "url": "https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, No-till gardening builds healthier soil at home",
+            "url": "https://extension.oregonstate.edu/news/no-till-gardening-builds-healthier-soil-home",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engrais",
+      "icon": "flask",
+      "title": {
+        "fr": "L'engrais : sac, coco, organique"
+      },
+      "text": {
+        "fr": "Beaucoup de terreaux du commerce contiennent un peu d'engrais, mais la coco brute en manque. Nourrie comme un terreau, elle a donné des piments doux plus tardifs et moins nombreux."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Coco : lis l'étiquette, elle dit si l'engrais est prévu pour la coco : voir « Fertiliser en coco »."
+          },
+          {
+            "fr": "Terreau : regarde si le sac contient déjà de l'engrais : voir « Fertiliser en terreau »."
+          },
+          {
+            "fr": "Fais lire l'étiquette et mesurer la dose par un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne copie pas les chiffres d'un essai de serre pour ton pot."
+          },
+          {
+            "fr": "Ne double pas l'engrais dans un terreau déjà chargé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "INC, Purdue et UMass : la plupart des terreaux du commerce contiennent un engrais de départ, qui s'épuise. Noguera et collègues 1997 (grade A, résumé) : la coco brute a peu d'azote, de calcium et de magnésium disponibles et beaucoup de potassium. Altema et collègues 2022 (grade A) : sur des piments doux en pots de 9,5 L, la coco pure nourrie comme des mélanges à la tourbe a fleuri environ deux semaines et demie plus tard et donné des plants plus petits et moins de fruits. Une seule étude, qui ne sépare pas l'effet de la porosité, de l'arrosage et de l'engrais. UNH : un engrais organique peut agir plus tard que prévu dans un terreau sans terre de jardin. UMass : un terreau chargé plus un engrais soluble peut causer un excès de sels chez les jeunes plants. Se faire aider d'un adulte pour la dose est une prudence de la page, reprise de « Fertiliser en terreau » et « Fertiliser en coco »."
+        },
+        "sources": [
+          {
+            "label": "INC, Comment bien choisir son terreau",
+            "url": "https://www.inc-conso.fr/content/comment-bien-choisir-son-terreau",
+            "grade": "C"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Growing Media and Nutrition",
+            "url": "https://nevegetable.org/vegetable-transplant-production/growing-media-and-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Noguera et al. 1997, Physical and chemical properties of coir waste and their relation to plant growth, Acta Hortic. 450 (résumé)",
+            "url": "https://doi.org/10.17660/ActaHortic.1997.450.45",
+            "grade": "A"
+          },
+          {
+            "label": "Altema, Wessel-Beaver et Linares Ramírez 2022, Container production of four sweet chili pepper lines using soilless substrates, J. Agric. Univ. P.R. 106(1)",
+            "url": "https://doi.org/10.46429/jaupr.v106i1.21048",
+            "grade": "A"
+          },
+          {
+            "label": "Oklahoma State University Extension, Soilless Growing Mediums (HLA-6728, 2021)",
+            "url": "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph",
+      "icon": "flask",
+      "title": {
+        "fr": "Le pH change selon le substrat"
+      },
+      "text": {
+        "fr": "Chaque substrat a sa propre plage de pH, et aucune n'est prouvée pour un piment en pot. Voir « Comprendre le pH » et « pH en hydroponie »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau de sac, sans terre de jardin : 5,5 à 6 pour certains experts."
+          },
+          {
+            "fr": "Terreau avec au moins un cinquième de terre de jardin : 6,2 à 6,5."
+          },
+          {
+            "fr": "Au jardin, les avis ne s'accordent pas : 6 à 7 pour certains, 7 à 8,5 pour d'autres."
+          },
+          {
+            "fr": "Dans l'eau, on donne souvent 5,5 à 6, sans essai sur un piment fort : mesure chaque jour."
+          },
+          {
+            "fr": "Coco : aucun chiffre de pH sûr pour un piment en pot."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et Purdue : le pH d'un terreau dépend de ses ingrédients (tourbe acide, calcaire ajouté). « Comprendre le pH » donne 5,5 à 6,0 pour un terreau de sac sans terre de jardin et 6,2 à 6,5 avec au moins un cinquième de terre, d'après des fiches d'extension, et des avis qui divergent au jardin (Minnesota, Maryland, NMSU). Oklahoma State : sans sol pour servir de tampon, le pH est à tenir soi-même, et 5,5 à 6,0 pour les piments en solution sans distinction de variété ni d'âge. Aucune étude lue ne mesure le pH optimal d'un piment fort. Pour la coco, aucune source de grade A à C ne donne de pH. Des fabricants (grade D) donnent des plages d'engrais pour coco entre 5,2 et 6,5 : ce sont des chiffres de vendeur, non repris. Les chiffres d'un substrat ne se lisent donc pas dans un autre."
+        },
+        "sources": [
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Purdue Extension, HO-255-W, Evaluating Container Substrates and Their Components (Owen et Lopez)",
+            "url": "https://www.extension.purdue.edu/extmedia/HO/HO-255-W.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "Université du Maryland, Nutrient deficiency in vegetable plants",
+            "url": "https://extension.umd.edu/resource/nutrient-deficiency-vegetable-plants",
+            "grade": "B"
+          },
+          {
+            "label": "NMSU, Guide H-240, Growing chile peppers in gardens",
+            "url": "https://pubs.nmsu.edu/_h/H240/index.html",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ec",
+      "icon": "science",
+      "title": {
+        "fr": "L'EC : un chiffre, une méthode"
+      },
+      "text": {
+        "fr": "L'EC dit combien de sels sont dissous dans l'eau. Un chiffre pris sur l'eau, sur l'eau qui sort du pot ou sur un extrait de terreau ne se compare pas à un autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sans terre : un repère de 0,8 à 1,8 mS/cm est donné pour un piment."
+          },
+          {
+            "fr": "Coco en serre, poivron doux : des essais testent de 1,2 à 2,3, mais aucun chiffre n'est un chiffre de pot."
+          },
+          {
+            "fr": "Pot de terreau : on ne connaît pas de chiffre sûr pour un piment."
+          },
+          {
+            "fr": "Le « flush », de l'eau claire avant la récolte : sur le piment, on ne sait pas s'il sert."
+          },
+          {
+            "fr": "Voir « Comprendre l'EC », « Mesurer l'EC » et « Rincer la coco »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : 0,8 à 1,8 mS/cm pour les piments en solution, sans substrat de coco. UMass et Cornell : les méthodes de mesure de l'EC ne donnent pas des valeurs comparables entre elles (eau, liquide du pot, mélange de terreau). Rubio et collègues 2011 (grade A, poivron doux, coco, serre) : 1,7 contre 2,3 mS/cm, donnés à des rythmes différents. Pimentel-Pujols et collègues 2026 (grade A, poivron, serre) : de 1,2 à 2,2 selon les stades, et le plus faible a été le moins bon avec la coco seule qui draine vite. Ces solutions sont celles de grandes serres, pas l'EC d'un pot. « Rincer la coco » : sur le piment, on ne sait pas si le flush change le goût ou la récolte, et les affirmations qui l'appuient viennent de vendeurs (grade D), non reprises."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell, Mattson, Testing container media (document de cours)",
+            "url": "https://dlc.cce.cornell.edu/pluginfile.php/342377/mod_page/content/36/Media%20testing.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Rubio et al. 2011, Sweet pepper production in substrate in response to salinity, nutrient solution management and training system, Hort. Bras. 29(3):275-281",
+            "url": "https://doi.org/10.1590/s0102-05362011000300003",
+            "grade": "A"
+          },
+          {
+            "label": "Pimentel-Pujols et al. 2026, Effects of Fertigation Programs and Substrates on Growth, Fruit Quality, and Yield of Bell Pepper (Capsicum annuum) in Greenhouse Conditions, Foods 15(3):505",
+            "url": "https://doi.org/10.3390/foods15030505",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-vivant",
+      "icon": "leaf",
+      "title": {
+        "fr": "Sol vivant : nourrir la terre"
+      },
+      "text": {
+        "fr": "Dans un sol vivant, on nourrit la terre avec du compost, pas le plant avec un engrais. En pot, cela repose surtout sur l'expérience de cultivateurs."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Au jardin, le compost se pose en surface : voir « Nourrir le sol plutôt que la plante »."
+          },
+          {
+            "fr": "Dans un pot, la réserve s'épuise : un essai en serre a dû réapporter de la matière organique à chaque culture."
+          },
+          {
+            "fr": "Pas d'essai connu sur le piment en sol vivant en pot : voir « Qu'est-ce que le living soil ? »."
+          },
+          {
+            "fr": "Aucun chiffre d'EC ou de pH n'est connu pour un sol vivant de piment."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Minnesota Extension : un sol vivant est nourri de matière organique, que ses habitants transforment. Maryland Extension : le compost se pose en surface. Mejia Guerra et collègues 2018 (grade A, résumé) : en pot, un essai en serre a dû réapporter de la matière organique à chaque culture. « Qu'est-ce que le living soil ? » : au jardin, compost, paillis et peu de travail du sol sont bien décrits, en pot c'est surtout l'expérience des cultivateurs, et aucun essai connu ne porte sur le piment. La dernière ligne est une déduction de la page : aucune source lue ne mesure l'EC ou le pH d'un sol vivant de piment."
+        },
+        "sources": [
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Produits et pompes : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte dose les engrais, règle le pH et branche les pompes, loin de l'eau. Voir « Lire une étiquette d'engrais », « pH en hydroponie » et « Sécurité électrique et eau »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais lire l'étiquette et mesurer la dose par un adulte."
+          },
+          {
+            "fr": "Les produits « pH moins » et « pH plus » brûlent la peau : un adulte les manipule, avec gants et lunettes."
+          },
+          {
+            "fr": "Si un produit touche l'œil, rince au moins 15 minutes, 20 si possible, sans frotter, et appelle un adulte."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne dépasse jamais la dose de l'étiquette."
+          },
+          {
+            "fr": "Par prudence, ne mélange jamais deux produits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "« pH en hydroponie » : les produits « pH moins » et « pH plus » sont des acides et des bases qui brûlent la peau et les yeux (fiche de sécurité d'un fabricant de grade D, non reprise comme règle : le geste est une prudence de la page). Poison Control (grade B, page sur les produits de pelouse : son application à un engrais est une prudence de la page) : rincer la peau ou l'œil à l'eau courante 15 à 20 minutes, puis appeler un centre antipoison. Electrical Safety First : l'eau et le courant ne font pas bon ménage, et une pompe branchée sur le secteur demande un différentiel (« Sécurité électrique et eau »). Les gestes de rinçage et de rôle de l'adulte sont ceux des pages liées."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
+            "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "Poison Control, Lawn chemicals",
+            "url": "https://www.poison.org/articles/lawn-chemicals",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "Pour un piment en pot, on ne connaît pas d'essai qui compare ces substrats. Les chiffres des serres et des essais ne se copient pas dans ton pot."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour choisir ton substrat : voir « Choisir son mode de culture »."
+          },
+          {
+            "fr": "Par prudence, change un seul geste à la fois et regarde ton plant."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne compare terreau, coco, hydroponie et sol vivant pour un piment en pot, ni ne donne d'arrosage, d'engrais, de pH ou d'EC valable pour tous. Changer un seul geste à la fois est une prudence de la page, sans source : cela permet de voir ce qui a changé. Les pages « Cultiver en coco » et « Choisir son mode de culture » disent ce qui est établi et ce qui ne l'est pas pour chaque substrat."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "comparer-les-setups-place-cout-temps-bio-rendement",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Comparer les setups : place, coût, temps, bio, rendement"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras comparer fenêtre, étagère, tente, balcon et jardin sur cinq critères, et ce qu'on ne sait pas."
+  },
+  "brief": {
+    "fr": "Complément de quel-setup-pour-moi, pas une répétition : cinq critères (place, coût, temps, bio, rendement), jamais de classement, aucun prix, aucune marque, aucun rendement chiffré sans source. « Bio » est pris au sens d'engrais organiques et de sol nourri de compost. Renvois vers les pages de chaque setup. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 4 (2026-12-07)."
+  },
+  "body": [],
+  "related": [
+    "quel-setup-pour-moi",
+    "cultiver-derriere-une-baie-vitree",
+    "cultiver-sur-une-etagere",
+    "cultiver-en-tente",
+    "cultiver-en-pot-exterieur",
+    "cultiver-en-pleine-terre",
+    "choisir-son-emplacement",
+    "choisir-son-mode-de-culture",
+    "combien-ca-coute-de-cultiver-un-piment",
+    "engrais-mineral-ou-organique",
+    "qu-est-ce-que-le-living-soil",
+    "choisir-son-terreau",
+    "pourquoi-choisir-l-hydroponie",
+    "securite-electrique-et-eau",
+    "les-erreurs-classiques-de-setup"
+  ],
+  "tags": [
+    "setup",
+    "comparaison"
+  ],
+  "screens": [
+    {
+      "id": "cinq-criteres",
+      "icon": "scales",
+      "title": {
+        "fr": "Cinq critères, pas de gagnant"
+      },
+      "text": {
+        "fr": "On ne sait pas quel setup est le meilleur. Compare-les sur cinq critères : la place, le coût, le temps, le bio et le rendement."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Un setup, c'est ton installation : fenêtre, étagère, tente, balcon ou jardin."
+          },
+          {
+            "fr": "Pour la lumière et le choix d'ensemble : voir « Quel setup pour moi ? »."
+          },
+          {
+            "fr": "Pour ce que tu mets dans le pot : voir « Choisir son mode de culture »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune étude lue ne compare ces installations pour un piment, ni leur place, leur coût, leur temps de travail, leur façon de nourrir ou leurs récoltes. Cette page ne classe donc rien : elle reprend, critère par critère, ce que disent les pages de chaque setup, et dit ce qui manque. Elle complète « Quel setup pour moi ? », qui pose les questions de départ."
+        },
+        "sources": []
+      }
+    },
+    {
+      "id": "la-place",
+      "icon": "size",
+      "title": {
+        "fr": "La place"
+      },
+      "text": {
+        "fr": "Chaque setup prend de la place à sa façon : une fenêtre, un niveau d'étagère, une tente, un balcon ou un coin de jardin."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fenêtre : un piment qui reste petit peut vivre près d'une fenêtre ensoleillée."
+          },
+          {
+            "fr": "Étagère : un piment mesure de 20 cm à 60 cm ou plus, compte la place entre deux niveaux."
+          },
+          {
+            "fr": "Tente : des plants serrés gardent l'humidité, choisis une tente assez grande."
+          },
+          {
+            "fr": "Balcon : un grand pot, 19 litres selon un guide américain, et d'autres acceptent moins."
+          },
+          {
+            "fr": "Jardin : compte 38 à 45 cm entre deux plants."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Fenêtre : RHS, les variétés compactes peuvent pousser sur un rebord de fenêtre ensoleillé. Étagère : la RHS dit qu'un plant de piment va de 20 cm à 60 cm ou plus selon la variété, et la page « Cultiver sur une étagère » en tire la place entre deux niveaux. Tente : l'Université du Kentucky dit que des plants serrés, aux feuillages qui se chevauchent, créent des microclimats plus humides, et la page en tire le conseil d'une tente assez grande (aucune source lue ne donne la taille qu'il faut à un piment). Balcon : Maryland donne au moins 5 gallons (environ 19 litres), le chiffre le plus haut des guides lus, et Penn State dit qu'un piment peut bien pousser dans un pot de 14 pouces de large (voir « Cultiver en pot à l'extérieur »). Jardin : la RHS donne 38 à 45 cm entre deux plants selon la variété, Minnesota environ 45 cm et Maryland 30 à 60 cm sur le rang. Aucune source lue ne compare la surface de ces setups entre eux."
+        },
+        "sources": [
+          {
+            "label": "RHS, Chilli pepper, grow your own",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Capsicum annuum Apache (fiche variété)",
+            "url": "https://www.rhs.org.uk/plants/236719/capsicum-annuum-apache/details",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Container vegetable gardening: four keys to success",
+            "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-cout",
+      "icon": "basket",
+      "title": {
+        "fr": "Le coût : du matériel"
+      },
+      "text": {
+        "fr": "Aucun prix n'est donné : ce qui change d'un setup à l'autre, c'est le matériel à réunir. Pour compter, voir « Combien ça coûte de cultiver un piment ? »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Fenêtre : un pot, du terreau, et parfois une lampe si la lumière manque."
+          },
+          {
+            "fr": "Étagère : une lampe par niveau, donc plusieurs lampes et plus d'électricité."
+          },
+          {
+            "fr": "Tente : une lampe, un ventilateur et un thermo-hygromètre sont utiles."
+          },
+          {
+            "fr": "Balcon ou jardin : pas de lampe, mais un grand pot ou un coin de terre à préparer."
+          },
+          {
+            "fr": "On ne connaît pas le coût total d'un setup pour un piment."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne chiffre le coût d'un setup pour un piment, et les prix des vendeurs seraient des chiffres de vendeur (grade D) : la page n'en donne aucun. Fenêtre, étagère, tente, balcon et jardin : les listes viennent des pages de chaque setup (« Cultiver derrière une baie vitrée », « Cultiver sur une étagère », « Cultiver en tente », « Cultiver en pot à l'extérieur », « Cultiver en pleine terre »). Une lampe par niveau est une déduction de la page « Cultiver sur une étagère ». UGA et l'Université du Kentucky disent qu'une bonne circulation d'air aide en espace fermé, mais ne parlent pas d'une tente. Le calcul de l'électricité est dans « Combien ça coûte de cultiver un piment ? »."
+        },
+        "sources": [
+          {
+            "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)",
+            "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-temps",
+      "icon": "clock",
+      "title": {
+        "fr": "Le temps : des tâches"
+      },
+      "text": {
+        "fr": "Aucun temps de travail n'est chiffré pour ces setups, sauf un repère pour le pot dehors. Dehors, regarde le pot chaque jour, et deux fois les jours chauds, secs ou venteux."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Étagère : remonter la lampe à mesure que les plants grandissent."
+          },
+          {
+            "fr": "Tente : lire le thermomètre et faire circuler l'air."
+          },
+          {
+            "fr": "Fenêtre : par prudence, pose un thermomètre près des feuilles, la nuit et en plein jour."
+          },
+          {
+            "fr": "Jardin : sans pluie, arrose à fond une fois par semaine."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pot dehors : Clemson, Penn State et RHS disent que le pot sèche plus vite au soleil et au vent. Jardin : Minnesota, sans un pouce de pluie par semaine, tremper le sol à fond au moins une fois par semaine. Étagère : la lampe se remonte à mesure que les plants grandissent (Minnesota). Tente : UGA et l'Université du Kentucky disent qu'une bonne circulation d'air aide à éviter l'humidité, et UC IPM qu'un piment noue mal au-dessus d'environ 29 °C le jour. Fenêtre : le thermomètre près des feuilles est une prudence de la page. Aucune source lue ne compare le temps de travail de ces setups, ni ne donne de minutes par jour."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Container vegetable gardening",
+            "url": "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Container vegetable gardening: four keys to success",
+            "url": "https://extension.psu.edu/container-vegetable-gardening-four-keys-to-success",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Chilli pepper, grow your own",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Growing peppers",
+            "url": "https://extension.umn.edu/vegetables/growing-peppers",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Georgia Extension, Controlled environment agriculture basics (Bulletin 1595)",
+            "url": "https://fieldreport.caes.uga.edu/publications/B1595/controlled-environment-agriculture-basics/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Kentucky Extension, Managing greenhouse and high tunnel environmental conditions to reduce plant diseases (PPFS-GH-01)",
+            "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/ppfs-gh-01.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-bio",
+      "icon": "leaf",
+      "title": {
+        "fr": "Le bio : nourrir au naturel"
+      },
+      "text": {
+        "fr": "Ici, bio veut dire nourrir avec des engrais organiques, venus de plantes ou d'animaux, ou avec du compost. Cela se fait dans chaque setup."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Dans un pot, un engrais organique peut agir plus tard que prévu : voir « Engrais minéral ou organique ? »."
+          },
+          {
+            "fr": "Au jardin, le sol vivant est bien décrit. En pot, il repose surtout sur l'expérience de cultivateurs."
+          },
+          {
+            "fr": "Un terreau « bio » n'est pas forcément sans tourbe : voir « Choisir son terreau »."
+          },
+          {
+            "fr": "Un engrais fait d'animaux, comme le fumier : un adulte le manipule, et tu te laves les mains après."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Le mot « bio » n'est défini par aucune source lue : la page le prend au sens d'engrais organique (fumier, farine d'os, compost) et de sol nourri de compost, et ne traite pas les règles d'un label bio. UNH, Nebraska et Ohio State : un engrais organique doit être transformé par les microbes, et dans un terreau sans terre de jardin les microbes peuvent mettre du temps à devenir nombreux. Minnesota Extension décrit le sol vivant au jardin. Mejia Guerra et collègues 2018 (grade A, résumé) : en pot, un essai en serre a dû réapporter de la matière organique à chaque culture, et aucun essai connu ne porte sur le piment en sol vivant en pot. RHS : un terreau écologique ou bio peut contenir de la tourbe. Nebraska, Colorado State et Ohio State : un engrais fait d'animaux peut porter des microbes qui rendent malade, d'où le lavage des mains et le rôle de l'adulte. Aucune source lue ne compare les récoltes bio et non bio d'un piment."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using fertilizers and potting soil to grow plants",
+            "url": "https://extension.unh.edu/resource/using-fertilizers-potting-soil-grow-plants",
+            "grade": "B"
+          },
+          {
+            "label": "Nebraska Extension, Natural vs. synthetic fertilizers",
+            "url": "https://lancaster.unl.edu/natural-vs-synthetic-fertilizers",
+            "grade": "B"
+          },
+          {
+            "label": "Ohio State University, Sustainable fertilizers for containerized floriculture crops (HYG-1259)",
+            "url": "https://ohioline.osu.edu/factsheet/HYG-1259",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Living soil, healthy garden",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Mejia Guerra, Salas Sanjuán et López 2018, Food Science & Nutrition 6(8):2066-2078",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261231/",
+            "grade": "A"
+          },
+          {
+            "label": "RHS, Peat-free compost choices",
+            "url": "https://www.rhs.org.uk/soil-composts-mulches/peat-free",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State, Vegetable gardens: soil management and fertilization",
+            "url": "https://extension.colostate.edu/resource/vegetable-gardens-soil-management-and-fertilization/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-rendement",
+      "icon": "fruit",
+      "title": {
+        "fr": "Le rendement : rien de chiffré"
+      },
+      "text": {
+        "fr": "On ne connaît aucune récolte chiffrée qui compare ces setups pour un piment. Aucun setup n'est donc assuré de donner plus de fruits."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Derrière une vitre, des piments font des fruits, mais rien n'est assuré."
+          },
+          {
+            "fr": "Une serre ou une véranda donne souvent de meilleurs résultats qu'une fenêtre."
+          },
+          {
+            "fr": "Sous lampe, on ne connaît ni hauteur, ni distance, ni heures sûres pour un piment adulte."
+          },
+          {
+            "fr": "En tente, rien ne montre qu'elle donne de meilleurs piments."
+          },
+          {
+            "fr": "L'hydroponie annonce souvent de plus grosses récoltes, sans garantie : voir « Pourquoi choisir l'hydroponie ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : sous verre, en serre, sous tunnel ou sous véranda, les piments fructifient mieux, et sur un rebord de fenêtre seules les variétés compactes sont citées. Aucune étude ne suit un piment derrière une fenêtre jusqu'aux fruits (voir « Cultiver derrière une baie vitrée »). Aucune source lue ne donne la hauteur, la distance ni la durée d'éclairage d'un piment adulte sous lampe (voir « Cultiver sur une étagère »), ni ne dit qu'une tente donne de meilleurs piments (voir « Cultiver en tente »). Oklahoma State parle de rendements plus élevés en hydroponie, et UMass écrit qu'ils sont souvent rapportés alors que des rendements équivalents devraient être possibles en culture conventionnelle : la page ne promet aucun gain. La page ne donne aucun rendement chiffré."
+        },
+        "sources": [
+          {
+            "label": "RHS, Chilli pepper, grow your own",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Capsicum annuum Prairie Fire (fiche variété)",
+            "url": "https://www.rhs.org.uk/plants/346584/capsicum-annuum-prairie-fire/details",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Hydroponics (HLA-6442, Dunn, 2025)",
+            "url": "https://extension.okstate.edu/fact-sheets/hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Extension, Hydroponic Systems (Bartok, 2009)",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/hydroponic-systems",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Lampes, pots lourds : un adulte"
+      },
+      "text": {
+        "fr": "Un adulte branche les lampes, vérifie l'étagère ou le balcon, et garde l'eau loin du courant. Voir « Sécurité électrique et eau »."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de brancher tout ce qui est électrique."
+          },
+          {
+            "fr": "Fais vérifier l'étagère ou le balcon avant de poser des pots pleins."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas un appareil branché les mains mouillées."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First (grade C) et Ohioline : l'eau et le courant ne font pas bon ménage. RHS : un balcon ne porte qu'un poids limité. Faire vérifier l'étagère ou le balcon par un adulte est une prudence de la page, comme dans « Cultiver sur une étagère » et « Cultiver en pot à l'extérieur ». Le détail de chaque setup est dans sa page."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Ohioline (Ohio State University Extension), Grounding and GFCI protection",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "RHS, Greening balconies and roof gardens",
+            "url": "https://rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

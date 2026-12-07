@@ -1,0 +1,429 @@
+{
+  "id": "combien-ca-coute-de-cultiver-un-piment",
+  "domain": "01-bases",
+  "title": {
+    "fr": "Combien ça coûte de cultiver un piment ?"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qui coûte, ce qui peut attendre, comment calculer l'électricité d'une lampe et ce qui est gratuit."
+  },
+  "brief": {
+    "fr": "Aucun prix, aucune marque, aucun tarif inventé : le coût se dit en ce qu'on peut calculer soi-même (watts, heures, kWh, prix lu sur sa facture). Le seul tarif écrit est un exemple sans monnaie. Renvois vers le-kit-de-depart, minuterie-et-programmateur, choisir-une-led-horticole. Sources : sources/guide/01-bases/sources.md, section Pages Démarrer, lot 4 (2026-12-07)."
+  },
+  "body": [],
+  "related": [
+    "le-kit-de-depart",
+    "minuterie-et-programmateur",
+    "choisir-une-led-horticole",
+    "duree-d-eclairage",
+    "securite-electrique-et-eau",
+    "quel-setup-pour-moi",
+    "comparer-les-setups-place-cout-temps-bio-rendement",
+    "hygiene-du-materiel",
+    "reutiliser-le-terreau",
+    "conserver-ses-graines",
+    "choisir-les-fruits-porte-graines",
+    "choisir-son-pot",
+    "tuteurage",
+    "quand-commencer-l-engrais",
+    "cultiver-en-tente",
+    "thermo-hygrometre",
+    "ph-metre-choisir",
+    "ec-metre-choisir"
+  ],
+  "tags": [
+    "cout",
+    "electricite",
+    "materiel"
+  ],
+  "screens": [
+    {
+      "id": "pas-de-prix",
+      "icon": "scales",
+      "title": {
+        "fr": "Pourquoi aucun prix ici ?"
+      },
+      "text": {
+        "fr": "Les prix changent avec le temps, le magasin et le pays. Cette page te dit donc ce qui coûte, et comment le calculer toi-même."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne chiffre le coût d'un piment cultivé à la maison, ni celui d'un kit de départ. Les listes de matériel de semis lues parlent d'objets peu coûteux sans donner de prix. Cette page ne donne donc ni prix, ni budget type, ni tarif d'électricité réel : elle suit « Le kit de départ ». Les prix des vendeurs seraient des chiffres de vendeur (grade D) et ne fonderaient aucun conseil."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-coute",
+      "icon": "basket",
+      "title": {
+        "fr": "Ce qui coûte pour semer"
+      },
+      "text": {
+        "fr": "Pour semer, il faut des graines, des godets (de petits pots percés au fond), du terreau de semis et une lampe. Plus tard peuvent venir un pot plus grand, un tuteur et de l'engrais."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Lis le prix de chaque objet dans ton magasin : il change d'un endroit à l'autre."
+          },
+          {
+            "fr": "Un pot plus grand : voir « Choisir son pot »."
+          },
+          {
+            "fr": "Un tuteur, un bâton planté près de la tige : voir « Tuteurage »."
+          },
+          {
+            "fr": "Un engrais, mais pas tout de suite : voir « Quand commencer l'engrais ? »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State University (liste du matériel de semis de légumes) : des graines, des contenants qui laissent l'eau s'écouler, un mélange de semis sans terre de jardin, une lumière d'appoint et de l'eau. Université du Minnesota : mêmes éléments de base. Aucune source lue ne donne un kit pour un piment : cette liste est le choix de la page, comme dans « Le kit de départ ». Le pot plus grand, le tuteur et l'engrais viennent de cette même page et de leurs pages propres, qui portent leurs sources. Aucun prix n'est donné."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "peut-attendre",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Ce qui peut attendre"
+      },
+      "text": {
+        "fr": "Pour un premier semis, une tente de culture, un thermo-hygromètre, un ventilateur et des appareils de mesure peuvent attendre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Une tente de culture est une petite pièce en toile : voir « Cultiver en tente »."
+          },
+          {
+            "fr": "Un thermo-hygromètre mesure la chaleur et l'humidité de l'air : voir « Thermo-hygromètre »."
+          },
+          {
+            "fr": "Un ventilateur est facultatif : voir « Un ventilateur pour renforcer les tiges »."
+          },
+          {
+            "fr": "Un pH-mètre mesure l'acidité de l'eau, un EC-mètre ses sels : voir « pH-mètre : choisir » et « EC-mètre : choisir »."
+          },
+          {
+            "fr": "Une minuterie est pratique, pas indispensable : voir « Minuterie et programmateur »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State University : le ventilateur est facultatif, comme la source de chaleur, et une minuterie peu coûteuse est un confort. Les listes de matériel de semis lues (Utah State, Minnesota, Maryland) ne citent ni tente, ni hygromètre, ni appareil de mesure du pH ou de l'engrais. Ranger ces objets parmi ceux qui peuvent attendre est un jugement de la page, fondé sur cette absence, et non une affirmation d'une source. Pour une culture qui grandit, les pages liées disent à quoi ils servent."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Starting vegetable seeds indoors",
+            "url": "https://extension.umd.edu/resource/started-seed-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcul",
+      "icon": "timer",
+      "title": {
+        "fr": "L'électricité d'une lampe, calculée"
+      },
+      "text": {
+        "fr": "Les watts disent combien d'électricité la lampe consomme. Multiplie les watts par les heures d'allumage, puis divise par 1000 : tu obtiens des kWh."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Les watts (W) sont écrits sur l'étiquette de la lampe."
+          },
+          {
+            "fr": "Un kWh, ou kilowattheure, est l'unité que compte ta facture d'électricité."
+          },
+          {
+            "fr": "Exemple de calcul : 20 watts pendant 14 heures font 280, soit 0,28 kWh par jour."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia (kilowatt-hour) : un kilowattheure est un kilowatt tenu pendant une heure, soit 1 000 watts pendant une heure, et c'est l'unité courante de facturation de l'électricité aux particuliers. Un watt vaut un joule par seconde. ESFI : un appareil porte sur son étiquette sa puissance en watts. Oklahoma State : les watts sont la puissance électrique reçue, pas la lumière donnée. Le calcul (watts fois heures, divisé par 1000) est de l'arithmétique de la page. Les 20 watts et les 14 heures sont des chiffres d'exemple pour calculer : ni une lampe conseillée, ni une puissance nécessaire pour un piment. Quatorze heures reste dans les 12 à 16 heures que « Durée d'éclairage » donne pour des plantules."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Kilowatt-hour",
+            "url": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+            "grade": "C"
+          },
+          {
+            "label": "Electrical Safety Foundation International, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          },
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ton-tarif",
+      "icon": "calendar",
+      "title": {
+        "fr": "Ton coût, avec ton tarif"
+      },
+      "text": {
+        "fr": "Le prix d'un kWh se lit sur ta facture d'électricité. Multiplie-le par tes kWh : c'est le coût de la lampe."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Exemple avec un tarif inventé de 10 unités le kWh, pas un vrai prix."
+          },
+          {
+            "fr": "Un jour : 0,28 kWh × 10 = 2,8 unités."
+          },
+          {
+            "fr": "Trente jours : 8,4 kWh × 10 = 84 unités."
+          },
+          {
+            "fr": "Remplace le 10 par ton tarif : ton résultat sera le tien."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wikipédia : le kilowattheure est l'unité qui sert à facturer l'électricité, donc le prix du kWh figure sur la facture de chaque foyer. Aucun tarif réel n'est cité ici : les tarifs changent selon le pays, le contrat et la période. Le tarif de 10 unités est inventé pour montrer le calcul, sans monnaie. Calculs : 0,28 × 10 = 2,8 et 0,28 × 30 = 8,4 puis 8,4 × 10 = 84. Une lampe allumée moins d'heures consomme moins : le nombre d'heures utile dépend de l'âge du plant (voir « Durée d'éclairage »)."
+        },
+        "sources": [
+          {
+            "label": "Wikipédia (en), Kilowatt-hour",
+            "url": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "watts-et-lumiere",
+      "icon": "sun",
+      "title": {
+        "fr": "Watts et lumière : pas pareil"
+      },
+      "text": {
+        "fr": "Peu de watts coûte peu d'électricité, mais ne dit pas combien de lumière arrive aux plantes. Deux lampes aux mêmes watts peuvent éclairer différemment."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pour des plantules, une simple réglette peut suffire : voir « Le kit de départ »."
+          },
+          {
+            "fr": "Les heures d'allumage : voir « Durée d'éclairage »."
+          },
+          {
+            "fr": "Une minuterie allume et éteint aux mêmes heures : voir « Minuterie et programmateur »."
+          },
+          {
+            "fr": "Lire les watts et les autres nombres d'une lampe : voir « Choisir une LED horticole »."
+          },
+          {
+            "fr": "Pour un piment adulte, aucune puissance ni durée sûre n'est connue : demande conseil à une jardinerie."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State et Kusuma et collègues 2020 (voir « Choisir une LED horticole ») : les watts mesurent l'électricité reçue, et deux lampes de mêmes watts ne rendent pas pareil. Utah State University : de simples réglettes fluorescentes ou LED peu coûteuses suffisent pour des plantules. Université du Minnesota : 12 à 16 heures de lumière par jour pour des semis. Aucune source lue ne donne la puissance, la durée ni la distance pour un piment adulte sous lampe : la page le dit et renvoie à un avis de jardinerie, en précisant que c'est pour un piment."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, LED grow lights for plant production (HLA-6450, 2017)",
+            "url": "https://extension.okstate.edu/fact-sheets/led-grow-lights-for-plant-production",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Minnesota Extension, Starting seeds indoors (2026)",
+            "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-gratuit",
+      "icon": "gift",
+      "title": {
+        "fr": "Ce qui ne coûte rien"
+      },
+      "text": {
+        "fr": "Quelques gestes évitent d'acheter. Chacun a sa condition, à lire avant."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Des graines gardées, seulement d'une variété qu'on peut ressemer, pas d'un F1 : voir « Choisir les fruits porte-graines »."
+          },
+          {
+            "fr": "Un pot déjà utilisé : brosse-le, puis un adulte le désinfecte, voir « Hygiène du matériel »."
+          },
+          {
+            "fr": "Le terreau d'un plant sain peut resservir, mais pour un piment on ne sait pas s'il convient : voir « Réutiliser le terreau »."
+          },
+          {
+            "fr": "Après une maladie, ne réutilise pas le terreau."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Graines : NMSU, UC Davis et Oregon State disent que les graines d'un hybride F1 ne redonnent en général pas la même plante, et que des graines bien séchées se gardent (voir « Conserver ses graines »). Pots : Utah State parle d'un contenant brossé et désinfecté, et les pages d'hygiène (OSU Fairfield, UF/IFAS) donnent les gestes, réservés à un adulte pour le désinfectant. Terreau : OSU Extension et LSU AgCenter disent qu'un terreau qui a porté un plant sain peut resservir, pas après une maladie, et aucune source lue ne dit si c'est le cas du piment. La page ne dit pas que ces gestes sont gratuits en toutes circonstances : ils évitent un achat, rien de plus."
+        },
+        "sources": [
+          {
+            "label": "NMSU, Guide H-262, Vegetable seed saving for home gardeners and small-scale farmers",
+            "url": "https://pubs.nmsu.edu/_h/H262.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UC Davis Asian Seed Institute, Saving Pepper Seeds",
+            "url": "https://asi.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/pepperproject-savepepperseeds_0.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension, Collecting and storing seeds from your garden",
+            "url": "https://extension.oregonstate.edu/gardening/techniques/collecting-storing-seeds-your-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Starting vegetable seeds indoors II: Materials (2025)",
+            "url": "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-materials.php",
+            "grade": "B"
+          },
+          {
+            "label": "OSU Extension (Fairfield County Master Gardeners), How to properly clean your tools and pots",
+            "url": "https://u.osu.edu/fairfieldmg/?p=395",
+            "grade": "B"
+          },
+          {
+            "label": "UF/IFAS Gardening Solutions, Disinfecting your garden tools",
+            "url": "https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/disinfecting-tools",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Gardeners can reuse, recycle last year's potting soil",
+            "url": "https://extension.okstate.edu/articles/2023/reusing_potting_soil",
+            "grade": "B"
+          },
+          {
+            "label": "LSU AgCenter, Can you reuse your potting soil?",
+            "url": "https://www.lsuagcenter.com/articles/page1671725785873",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "securite",
+      "icon": "shield",
+      "title": {
+        "fr": "Une lampe branchée, avec un adulte"
+      },
+      "text": {
+        "fr": "Un adulte branche la lampe et la minuterie, loin de l'eau : voir « Sécurité électrique et eau ». Un câble ou une prise qui chauffe ou qui est abîmé : préviens un adulte."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Demande à un adulte de brancher tout ce qui est électrique."
+          },
+          {
+            "fr": "Garde prises et câbles loin de l'eau."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne touche pas un appareil branché les mains mouillées."
+          },
+          {
+            "fr": "N'utilise plus un câble ou une prise qui chauffe ou qui est abîmé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Electrical Safety First (grade C) et Ohioline : l'eau et le courant ne font pas bon ménage. ESFI (grade C) : ne jamais utiliser un cordon qui paraît chaud ou abîmé. Le rôle de l'adulte est une prudence de la page, reprise de « Sécurité électrique et eau », qui explique aussi le différentiel (une prise qui coupe le courant en cas de fuite). Les calculs de cette page ne remplacent pas la lecture de l'étiquette de la lampe ni de la minuterie : un adulte compare leurs watts, comme dans « Minuterie et programmateur »."
+        },
+        "sources": [
+          {
+            "label": "Electrical Safety First, Staying safe in the garden",
+            "url": "https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/garden-safety",
+            "grade": "C"
+          },
+          {
+            "label": "Ohioline (Ohio State University Extension), Grounding and GFCI protection",
+            "url": "https://ohioline.osu.edu/factsheet/aex-79021",
+            "grade": "B"
+          },
+          {
+            "label": "Electrical Safety Foundation International, Extension cord safety tips",
+            "url": "https://www.esfi.org/extension-cord-safety/",
+            "grade": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

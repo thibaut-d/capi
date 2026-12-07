@@ -252,3 +252,23 @@ Pages de renvoi : aucune nouvelle URL n'a été ouverte pour ce lot. Chaque fait
 - Aucun prix : aucune source lue ne chiffre le coût d'un setup pour un piment.
 - Les prudences sans source (adulte qui branche, qui perce, qui coupe, qui vérifie le poids ou la stabilité) sont dites « par prudence » dans les détails.
 - « Plusieurs modes de culture à la fois » et « je ne sais pas » : décisions de conception du 2026-12-01 (`docs/content/guide-plan.md` § 1 bis), pas des faits sourcés.
+
+## Pages Démarrer, lot 4 (2026-12-07)
+
+Pages : « Combien ça coûte de cultiver un piment ? » (`combien-ca-coute-de-cultiver-un-piment`), « Comparer les setups : place, coût, temps, bio, rendement » (`comparer-les-setups-place-cout-temps-bio-rendement`), « Copier une technique d'un autre substrat : les pièges » (`copier-une-technique-d-un-autre-substrat-les-pieges`).
+
+- [Kilowatt-hour (Wikipédia, en)](https://en.wikipedia.org/wiki/Kilowatt-hour) — encyclopédie en ligne, anglais · Niveau C · Lecture : curl, texte complet (copie `tmp/st3/wiki-kwh.txt`, hors git)
+  · Ce qu'on y prend : un kilowattheure est un kilowatt tenu pendant une heure, soit 3,6 mégajoules, et c'est l'unité courante de facturation de l'électricité aux particuliers. Un watt vaut un joule par seconde. Sert seulement à définir le kWh et à faire le calcul watts × heures ÷ 1000.
+
+Pages de renvoi : aucune autre URL n'a été ouverte pour ce lot. Chaque fait et chaque chiffre est repris tel quel d'une page publiée et relue (Le kit de départ, Minuterie et programmateur, Choisir une LED horticole, Durée d'éclairage, Sécurité électrique et eau, Conserver ses graines, Choisir les fruits porte-graines, Réutiliser le terreau, Hygiène du matériel, les cinq pages de setup, Choisir son emplacement, Choisir son mode de culture, Engrais minéral ou organique, Qu'est-ce que le living soil, Nourrir le sol plutôt que la plante, Choisir son terreau, Arroser en terreau, Arroser en coco, Fertiliser en terreau, Fertiliser en coco, Cultiver en coco, Rincer la coco, Comprendre le pH, pH en hydroponie, Comprendre l'EC, EC en hydroponie). Les URL citées dans les « En savoir plus » sont celles de ces pages, lues pour elles, avec le même grade. Les sources D et E de ces pages (vendeurs de tentes, fabricants d'engrais ou de produits de pH, forums, blogs) ne fondent aucun conseil visible.
+
+### Tentés sans succès
+- Page « Estimating appliance and home electronic energy use » du ministère américain de l'Énergie (`energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use`) : « page not found » en curl et dans Chrome piloté (2026-12-07). Non citée.
+- Page « Units and calculators explained » de l'EIA : lue, mais elle ne donne pas la formule watts × heures. Non citée.
+
+### Ce que ces pages ne disent pas
+- Aucun prix, aucun budget type, aucun tarif d'électricité réel : aucune source lue ne chiffre le coût d'un piment à la maison ni d'un setup. Le seul tarif écrit (« 10 unités le kWh ») est un exemple inventé, sans monnaie, dit comme tel. Les 20 watts et les 14 heures du calcul sont des chiffres d'exemple, ni une lampe conseillée ni une puissance nécessaire.
+- Aucun classement de setup, aucun rendement chiffré, aucun temps de travail chiffré (sauf le repère de contrôle du pot dehors, repris de Cultiver en pot à l'extérieur).
+- « Bio » n'est défini par aucune source lue : la page le prend au sens d'engrais organique et de sol nourri de compost, et ne traite pas les règles d'un label.
+- Aucune étude lue ne compare terreau, coco, hydroponie et sol vivant pour un piment en pot : la page copie seulement ce que disent les pages relues de chaque substrat.
+- Les prudences sans source (adulte qui branche, qui dose, qui vérifie l'étagère ou le balcon, changer un seul geste à la fois) sont dites « par prudence » dans les détails.
