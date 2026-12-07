@@ -1,0 +1,257 @@
+{
+  "id": "serre-non-chauffee",
+  "domain": "16-environnements",
+  "title": {
+    "fr": "Serre non chauffée"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'une serre sans chauffage gagne le jour, gagne peu la nuit, et ce qui aide."
+  },
+  "brief": {
+    "fr": "Serre non chauffée (plan 2.16). Mesures lues le 2026-12-07 dans tmp/sc/ : Nevada (une année de mesures dans des tunnels non chauffés, nuit presque pareille que dehors, moins de 1 °C à 16 cm), Cornell et Penn State (tunnel sans chauffage : nuit claire, air à la température de dehors ou plus bas, jusqu'à 6 °F plus bas, petit tunnel intérieur : 10 °F de plus), Utah State (jardin et tunnel : quelques degrés, fermer le soir). Tous B, tunnels plastique de production, jamais une serre en verre ni un piment en pot : dit. Désaccord montré : fermer ou aérer le soir (renvoi Aérer une serre). Sécurité : chauffage d'appoint aligné sur Stress dû au froid. Non lus : Purdue (page refusée), Michigan State (page bloquée), NRCS (403 plus tôt). Pas d'image : pictos."
+  },
+  "body": [],
+  "related": [
+    "cultiver-sous-serre",
+    "aerer-une-serre",
+    "tunnel-bas-et-voile",
+    "prolonger-la-saison",
+    "chassis-froid",
+    "proteger-du-froid",
+    "temperature-minimale",
+    "stress-du-au-froid",
+    "securite-electrique-et-eau",
+    "premieres-gelees",
+    "temperature-ideale-du-piment"
+  ],
+  "tags": [
+    "serre",
+    "non chauffée",
+    "nuit",
+    "tunnel"
+  ],
+  "screens": [
+    {
+      "id": "le-jour",
+      "icon": "sun",
+      "title": {
+        "fr": "Le jour, elle chauffe"
+      },
+      "text": {
+        "fr": "Au soleil, une serre sans chauffage devient bien plus chaude que dehors. Le jour, elle gagne donc beaucoup de chaleur."
+      },
+      "figure": {
+        "value": "32 contre 18",
+        "unit": "°C",
+        "label": {
+          "fr": "un jour de soleil, dedans contre dehors, dans un tunnel en plastique"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et Penn State : dans des tunnels plastique, l'air a dépassé 90 °F (environ 32 °C) un jour de soleil où il faisait 65 °F (environ 18 °C) dehors. Nevada : sur une année, les maximums étaient plus hauts dedans que dehors au printemps, en automne et en hiver, quand les tunnels n'étaient pas ouverts. Utah State : même bien aérés, 10 à 15 °F de plus le jour. C'est ce gain de jour qui allonge la saison. Voir « Aérer une serre » pour le revers : la surchauffe."
+        },
+        "sources": [
+          {
+            "label": "Cornell et Penn State (Wien, Reid, Rasmussen, Orzolek), Use of low tunnels to improve plant growth in high tunnels",
+            "url": "https://flowerbulbs.cornell.edu/files/2020/12/2008low_tunnel_temp.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-nuit",
+      "icon": "snowflake",
+      "title": {
+        "fr": "La nuit, presque comme dehors"
+      },
+      "text": {
+        "fr": "Une serre sans chauffage garde mal la chaleur la nuit. Par nuit claire et froide, l'air y retombe à la température de dehors, parfois plus bas."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et Penn State : les nouveaux utilisateurs de tunnels s'attendent à garder la chaleur du jour et sont surpris que, par nuit froide et claire, l'air du tunnel descende à la température extérieure ou plus bas. Un tunnel à film ordinaire est resté à un moment environ 6 °F (environ 3 °C) sous l'air extérieur. Nevada : les températures minimales étaient proches dehors et dedans à tous les moments de l'année, et parfois plus froides dedans. Utah State : de quelques degrés plus chaud seulement. Ces essais viennent de tunnels de production en plastique."
+        },
+        "sources": [
+          {
+            "label": "Cornell et Penn State (Wien, Reid, Rasmussen, Orzolek), Use of low tunnels to improve plant growth in high tunnels",
+            "url": "https://flowerbulbs.cornell.edu/files/2020/12/2008low_tunnel_temp.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pourquoi",
+      "icon": "search",
+      "title": {
+        "fr": "Pourquoi ?"
+      },
+      "text": {
+        "fr": "Le plastique laisse passer la chaleur comme la lumière. Le jour, le soleil en apporte beaucoup, la nuit plus rien ne la remplace."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et Penn State : le film plastique est transparent à la lumière et aussi aux rayons de chaleur invisibles, qui repartent vite la nuit, quand le soleil ne les remplace plus. Nevada ajoute que l'air bouge peu dans un abri fermé, et que l'air froid se range en couches. Aucune source lue ne mesure une serre en verre : la page ne dit rien d'elle."
+        },
+        "sources": [
+          {
+            "label": "Cornell et Penn State (Wien, Reid, Rasmussen, Orzolek), Use of low tunnels to improve plant growth in high tunnels",
+            "url": "https://flowerbulbs.cornell.edu/files/2020/12/2008low_tunnel_temp.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "petit-gain",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un petit gain près du sol"
+      },
+      "text": {
+        "fr": "Dans un essai, à 16 cm du sol, la nuit était en moyenne moins de 1 °C plus chaude dedans. À 1 m, presque pareil que dehors."
+      },
+      "figure": {
+        "value": "< 1",
+        "unit": "°C",
+        "label": {
+          "fr": "de plus la nuit à 16 cm du sol, en moyenne, dans des tunnels du Nevada"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Nevada (désert de haute altitude, une année de mesures dans des tunnels non chauffés avec laitue, carotte, radis, poivron et tomate) : à 16 cm du sol, les minimums étaient presque toujours plus hauts dedans, d'en moyenne moins de 1 °C, et à 1 m ils étaient très proches de ceux de dehors. La revue citée par Nevada trouve que beaucoup d'études voient des gains modestes, et qu'une minorité importante voit des températures semblables ou plus froides. Ce n'est pas une mesure sur un piment en pot ni sur une serre d'amateur."
+        },
+        "sources": [
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qui-aide",
+      "icon": "shield",
+      "title": {
+        "fr": "Ce qui aide vraiment"
+      },
+      "text": {
+        "fr": "Un voile ou un petit tunnel posé sur le plant, dans la serre, aide plus que la serre seule. Dans un essai, environ 5 °C de plus."
+      },
+      "details": {
+        "text": {
+          "fr": "Cornell et Penn State : sous un tunnel bas à l'intérieur, avec les couvertures les plus épaisses, l'air autour des plants est resté environ 10 °F (environ 5 à 6 °C) plus chaud que dehors, alors que sans lui, il est descendu jusqu'au gel, la même nuit d'essai. Nevada et Utah State disent la même idée : voile ou petit tunnel dans la serre pour les nuits froides. Les gains sont mesurés autour du gel, pas à 10 °C. Retire le voile le matin : voir « Tunnel bas et voile » et « Protéger du froid »."
+        },
+        "sources": [
+          {
+            "label": "Cornell et Penn State (Wien, Reid, Rasmussen, Orzolek), Use of low tunnels to improve plant growth in high tunnels",
+            "url": "https://flowerbulbs.cornell.edu/files/2020/12/2008low_tunnel_temp.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
+            "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-soir",
+      "icon": "clock",
+      "title": {
+        "fr": "Ferme le soir"
+      },
+      "text": {
+        "fr": "Les jours de soleil, aère. Le soir, si la nuit annoncée passe sous 12 °C, ferme portes et aérations, les fenêtres qui s'ouvrent."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : pour garder la chaleur de la nuit, les portes sont fermées en fin d'après-midi, dans des tunnels de production. Les avis diffèrent sur fermer ou aérer le soir, entre garder la chaleur et sécher l'air (« Aérer une serre ») : la page garde fermer, plus prudent, et le seuil de 12 °C est celui de « Température minimale »."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension (Black, Drost), Temperature management in high tunnels (2010)",
+            "url": "https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-reperes",
+      "icon": "check",
+      "title": {
+        "fr": "Compte sur tes repères"
+      },
+      "text": {
+        "fr": "Une serre sans chauffage ne garantit pas la nuit. Si la nuit annoncée passe sous 10 °C, rentre le plant : voir « Température minimale »."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un chauffage dans une serre : demande à un adulte, il peut mettre le feu. Règles de « Stress dû au froid » : prise du mur sans rallonge, un mètre de tout ce qui brûle, éteint la nuit. Pas de flamme, et un pot plein est lourd : demande de l'aide."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères du guide restent 10 °C pour rentrer et 12 °C pour être tranquille. Utah State parle de chauffages au propane dans un tunnel de production : la page ne les conseille pas, par prudence, comme « Stress dû au froid », qui donne les règles d'un chauffage d'appoint et dit que le plus sûr est de rentrer le plant. Aucune mesure lue ne porte sur un piment en pot dans une serre d'amateur : la serre ne remplace pas ces repères."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          },
+          {
+            "label": "University of Nevada, Reno (Heckler, McAfee, Kratsch), Climate modification using high tunnels in western Nevada (2020)",
+            "url": "https://naes.agnt.unr.edu/PMS/Pubs/2020-3956.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "proteger-du-froid",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Protéger du froid"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras protéger un plant dehors des nuits fraîches, sans gel : rentrer, mur, voile, anneaux d'eau."
+  },
+  "brief": {
+    "fr": "Protéger du froid (plan 2.7). Nuits fraîches, entre 0 et 12 °C environ, pas le gel : les gels sont dans Premières gelées, le voile dans Tunnel bas et voile, le chauffage dans Stress dû au froid. Sources lues le 2026-12-07 dans tmp/sc/ et tmp/sr/ : Utah State (jardin amateur : bâtiments plus chauds, creux froids, anneaux d'eau), RHS piment (mur au sud), Maryland, New Hampshire, New Mexico State (voile 2 à 10 °F contre le gel), RHS cloches (bouteilles, retirer le jour). Tous B. Désaccord montré : un voile flottant sur un piment (Maryland) ou jamais (New Mexico State), la page garde le plus prudent. Aucun gain mesuré pour une nuit à 10 °C : dit. Pas d'image : pictos. Mesure du mur : aucune sur un piment."
+  },
+  "body": [],
+  "related": [
+    "temperature-minimale",
+    "stress-du-au-froid",
+    "premieres-gelees",
+    "tunnel-bas-et-voile",
+    "prolonger-la-saison",
+    "quand-sortir-les-plants",
+    "endurcir-un-plant",
+    "chassis-froid",
+    "serre-non-chauffee",
+    "saison-courte",
+    "cultiver-en-pot-exterieur",
+    "securite-electrique-et-eau"
+  ],
+  "tags": [
+    "froid",
+    "nuit fraîche",
+    "voile",
+    "mur",
+    "protection"
+  ],
+  "screens": [
+    {
+      "id": "nuit-fraiche",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Fraîche, pas gelée"
+      },
+      "text": {
+        "fr": "Cette page parle des nuits fraîches, de 0 °C à 12 °C environ, sans gel. Pour le gel, lis « Premières gelées »."
+      },
+      "details": {
+        "text": {
+          "fr": "Les repères de nuit sont ceux du guide : 12 °C pour être tranquille, 10 °C pour sortir un plant (« Température minimale », « Quand sortir les plants ? »). RHS : un piment supporte à peu près 12 °C la nuit et pousse mieux au-dessus de 15 °C. Les gestes de cette page donnent de petites aides pour des nuits fraîches : ils ne protègent pas d'un vrai gel."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rentre-le",
+      "icon": "pot",
+      "title": {
+        "fr": "Rentre le pot"
+      },
+      "text": {
+        "fr": "Si la nuit annoncée passe sous 10 °C, rentre le pot à l'abri. Les autres gestes aident un peu, ils ne remplacent pas cela."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Un pot plein de terre est lourd : demande de l'aide à un adulte pour le porter. Un chauffage d'appoint demande aussi un adulte : voir « Stress dû au froid »."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Rentrer le pot est le geste de « Température minimale » et de « Stress dû au froid », qui donnent aussi les règles du chauffage d'appoint (adulte, prise du mur, un mètre de tout ce qui brûle, éteint la nuit). Aucune source lue ne mesure le gain d'un mur, d'un voile ou d'un anneau d'eau pour une nuit proche de 10 °C : ceux qui sont chiffrés l'ont été autour de 0 °C. C'est pourquoi la page fait de rentrer le geste principal, par prudence."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-mur",
+      "icon": "window",
+      "title": {
+        "fr": "Un mur garde la chaleur"
+      },
+      "text": {
+        "fr": "Près d'un mur de maison, il fait souvent quelques degrés de plus. Pose le pot contre un mur au soleil, et pas dans un creux."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State (jardin amateur) : près des bâtiments, il fait souvent quelques degrés de plus, côtés sud et ouest, grâce à la chaleur reflétée et gardée et à l'abri du vent. L'exemple montré concerne des arbustes. L'air froid, plus lourd, se rassemble dans les creux, les bas de pente et les coins fermés, qui sont presque toujours plus froids. RHS : le piment dehors se place dans le coin le plus chaud et le plus ensoleillé, près d'un mur au sud. Aucune mesure sur un pot de piment contre un mur."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-voile",
+      "icon": "shield",
+      "title": {
+        "fr": "Couvre le soir"
+      },
+      "text": {
+        "fr": "Le soir, pose un voile, un tissu léger, sur des barres courbées au-dessus du plant. Il gagne peu : environ 1 à 4 °C, mesuré contre le gel."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Monte le voile sur des arceaux, au-dessus du plant."
+          },
+          {
+            "fr": "Retire-le le matin."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas un plastique toucher les feuilles."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : 2 °F (environ 1 °C) pour un voile léger, 4 à 6 °F pour un moyen, jusqu'à 8 °F (environ 4 °C) pour un lourd, contre le gel. New Hampshire : 2 °F pour un voile léger, 6 à 10 °F (environ 3 à 6 °C) pour un lourd, utilisé quand la température passe sous 30 °F, et à retirer le jour. New Mexico State : 2 à 7 °F, et jamais de voile flottant sur une culture à tige unique comme le piment, car la tige peut casser par vent, alors que Maryland en photographie sur des piments : la page garde le plus prudent. Le plastique ne doit pas toucher les feuilles (New Hampshire). Pour une nuit à 10 °C, aucun chiffre lu. Voir « Tunnel bas et voile »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, Row cover vegetable production techniques (H-251)",
+            "url": "https://pubs.nmsu.edu/_h/H251/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anneaux-d-eau",
+      "icon": "droplet",
+      "title": {
+        "fr": "Des anneaux d'eau"
+      },
+      "text": {
+        "fr": "Des anneaux de plastique remplis d'eau gardent la chaleur du jour et la rendent la nuit. Un plant qui dépasse en haut reste exposé."
+      },
+      "details": {
+        "text": {
+          "fr": "Utah State : les cloches à parois d'eau chauffent le jour et rendent la chaleur la nuit, et servent pour des plantes de saison chaude comme la tomate et le piment. Quand la plante dépasse du haut, elle subit le froid et doit être protégée. Ces anneaux sont faits pour des plants en terre : aucun texte lu ne les utilise sur un piment en pot, et le texte lu ne chiffre pas le gain. Les petites cloches faites de bouteilles coupées sont notées par la RHS pour des semis, à condition de bien les aérer."
+        },
+        "sources": [
+          {
+            "label": "Utah State University Extension, Extending the garden season",
+            "url": "https://extension.usu.edu/yardandgarden/research/extending-the-garden-season.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Coldframes and mini-greenhouses",
+            "url": "https://www.rhs.org.uk/garden-features/coldframes-and-mini-greenhouses",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contre-un-gel",
+      "icon": "ice",
+      "title": {
+        "fr": "Si un gel est annoncé"
+      },
+      "text": {
+        "fr": "Contre un gel, un voile ou un mur donnent quelques degrés seulement. Par prudence, rentre le pot : lis « Premières gelées »."
+      },
+      "details": {
+        "text": {
+          "fr": "Les gains des voiles lus sont de 1 à 6 °C et mesurés pour des cultures de légumes, jamais pour un piment (Maryland, New Hampshire, New Mexico State). « Premières gelées » dit de couvrir pour une nuit de gel léger, de cueillir si le plant ne peut être protégé, et de rentrer les pots. La page choisit rentrer, plus sûr."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Row covers",
+            "url": "https://extension.umd.edu/resource/row-covers/",
+            "grade": "B"
+          },
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "New Mexico State University, Row cover vegetable production techniques (H-251)",
+            "url": "https://pubs.nmsu.edu/_h/H251/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-matin",
+      "icon": "sun",
+      "title": {
+        "fr": "Le matin, enlève tout"
+      },
+      "text": {
+        "fr": "Le matin, retire voile, plastique et cloche, le couvercle posé sur un plant. Au soleil, ils peuvent trop chauffer et garder l'air humide."
+      },
+      "details": {
+        "text": {
+          "fr": "New Hampshire : retirer voile, plastiques et bâches le jour. Cornell et Penn State : sous un petit tunnel, la température monte très haut le jour sous toutes les couvertures sauf les plus légères, et l'humidité encourage les maladies, donc on retire le tunnel le matin et on le remet tard dans la journée. Voir « Tunnel bas et voile » et « Aérer une serre »."
+        },
+        "sources": [
+          {
+            "label": "University of New Hampshire Extension, Using row covers in the garden (2020)",
+            "url": "https://extension.unh.edu/blog/2020/10/using-row-covers-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Cornell et Penn State (Wien, Reid, Rasmussen, Orzolek), Use of low tunnels to improve plant growth in high tunnels",
+            "url": "https://flowerbulbs.cornell.edu/files/2020/12/2008low_tunnel_temp.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

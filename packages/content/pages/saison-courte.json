@@ -1,0 +1,297 @@
+{
+  "id": "saison-courte",
+  "domain": "07-temperature-humidite-et-climat",
+  "title": {
+    "fr": "Saison courte"
+  },
+  "level": 1,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras gagner du temps quand l'été est court : semer tôt, choisir précoce, ne pas sortir trop tôt."
+  },
+  "brief": {
+    "fr": "Saison courte (plan 2.7). Sources lues le 2026-12-07 dans tmp/sc/ : Wisconsin A3687 (semis 6 à 8 semaines, plant de 4 à 6 pouces sans bouton), New England Vegetable Management Guide (8 semaines, 55 à 60 jours puis environ 20 jours de couleur), RHS piment (démarrage tôt, 12 °C la nuit dehors, premiers fruits à cueillir verts), INRAE (sol humide long à réchauffer), RHS cloches et Utah State (3 à 4 semaines gagnées). Blogs de cultivateurs nordiques (Frosty Garden, Fatalii) gradés D : jamais seuls pour une règle. Aucune mesure sur un piment en pot en été court : dit dans l'écran final. Pas de page de zone climatique publiée : pas de renvoi. Pas d'image : pictos. Note de l'axe : docs/content/short-season-notes.md (carte de lecture, non citée). Non lus : West Virginia (403)."
+  },
+  "body": [],
+  "related": [
+    "planifier-sa-saison",
+    "quand-semer",
+    "quand-sortir-les-plants",
+    "maturation",
+    "temperature-minimale",
+    "prolonger-la-saison",
+    "chassis-froid",
+    "tunnel-bas-et-voile",
+    "serre-non-chauffee",
+    "proteger-du-froid",
+    "premieres-gelees",
+    "que-faire-des-fruits-verts-en-fin-de-saison",
+    "cultiver-sous-led"
+  ],
+  "tags": [
+    "saison courte",
+    "précoce",
+    "été frais",
+    "semis"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "hourglass",
+      "title": {
+        "fr": "Une saison courte, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Une saison courte laisse peu de semaines chaudes sans gel. Un piment a besoin d'une longue saison, alors il faut gagner du temps à chaque étape."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : les piments demandent une longue saison de croissance, et un départ tôt donne une récolte plus précoce et plus longue. New England Vegetable Management Guide : on sème 8 semaines avant la plantation au jardin, puis un piment cultivé pour être cueilli vert met 55 à 60 jours après la plantation avant de donner des fruits, soit environ 16 semaines depuis le semis (calcul de la page). Ces durées viennent de guides d'extension pour la production de légumes, pas d'un piment en pot. Le plan du guide parle de trois à quatre mois sans gel (« Planifier sa saison »). Les autres pages de ce guide disent comment lire les durées : « Maturation »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "New England Vegetable Management Guide, Pepper (UMass Amherst et autres extensions)",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seme-tot",
+      "icon": "calendar",
+      "title": {
+        "fr": "Sème tôt"
+      },
+      "text": {
+        "fr": "Sème environ 8 semaines avant la sortie du plant, à l'intérieur. Un départ tôt donne une récolte plus tôt et plus longue."
+      },
+      "details": {
+        "text": {
+          "fr": "New England Vegetable Management Guide : semer 8 semaines avant la plantation. Université du Wisconsin : 6 à 8 semaines, avec des plants de 4 à 6 pouces (environ 10 à 15 cm) sans boutons à fleurs, guide de production qui préfère un plant de cette taille sans fleurs. RHS : un début tôt donne une récolte plus tôt et plus longue. La page « Planifier sa saison » garde 8 à 10 semaines, avec 12 pour les variétés lentes. Deux blogs de cultivateurs du nord (Frosty Garden en Alaska, Fatalii en Finlande, grade D) disent « mieux vaut trop tôt que trop tard » et 7 à 8 semaines avant la dernière gelée, jusqu'à 9 à 12 si la place le permet : ce sont des avis, pas des mesures, et un plant plus grand demande un plus grand pot. Pour la lumière, voir « Cultiver sous LED »."
+        },
+        "sources": [
+          {
+            "label": "New England Vegetable Management Guide, Pepper (UMass Amherst et autres extensions)",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin-Madison Extension, Growing tomatoes, peppers, and eggplants in Wisconsin (A3687)",
+            "url": "https://hort.extension.wisc.edu/files/2014/11/A3687.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (blog de jardinier, Alaska)",
+            "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
+            "grade": "D"
+          },
+          {
+            "label": "Fatalii, Growing chile peppers (site de cultivateur, Finlande)",
+            "url": "https://fatalii.net/growing_chile_peppers/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "variete-precoce",
+      "icon": "pepper",
+      "title": {
+        "fr": "Choisis une variété précoce"
+      },
+      "text": {
+        "fr": "Regarde sur le sachet les jours jusqu'à la maturité : moins il y en a, plus la variété est précoce. Un fruit vert vient avant le fruit coloré."
+      },
+      "figure": {
+        "value": "55 à 60",
+        "unit": "jours",
+        "label": {
+          "fr": "après la plantation pour un fruit vert, puis environ 20 de plus pour la couleur"
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "New England Vegetable Management Guide : les variétés cultivées pour le fruit vert donnent après 55 à 60 jours depuis la plantation, et le fruit coloré demande environ 20 jours de plus. Un sachet compte les jours depuis la plantation ou depuis le semis : voir « Maturation ». Frosty Garden (blog, grade D) cherche des variétés de 50 à 75 jours en Alaska et note que ce nombre vaut pour un fruit vert, pas pour un fruit rouge. Les jours annoncés par les vendeurs de graines sont des chiffres de vendeur (grade D) : la page n'en tire aucune règle ni aucun nom de variété."
+        },
+        "sources": [
+          {
+            "label": "New England Vegetable Management Guide, Pepper (UMass Amherst et autres extensions)",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (blog de jardinier, Alaska)",
+            "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sol-froid",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Un sol froid freine"
+      },
+      "text": {
+        "fr": "Un sol très mouillé reste froid plus longtemps au sortir de l'hiver. Attends que le sol se réchauffe avant de planter en pleine terre."
+      },
+      "details": {
+        "text": {
+          "fr": "INRAE (Les Mots de l'agronomie) : l'eau a une chaleur massique de 4 200 J par kg et par kelvin, contre 800 pour un sol sec, donc un sol est d'autant plus long à se réchauffer qu'il est humide, ce que l'expression « terres froides » désigne. Le seuil de sol de « Quand sortir les plants ? » (16 °C à 10-15 cm) vient de cette page et de ses propres sources. En pot, aucun seuil de terre n'est connu : on regarde les nuits. Aucune source lue ne mesure un piment en sol froid et mouillé de plein champ."
+        },
+        "sources": [
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuits-douces",
+      "icon": "snowflake",
+      "title": {
+        "fr": "Ne sors pas trop tôt"
+      },
+      "text": {
+        "fr": "Gagner du temps ne veut pas dire sortir le plant trop tôt. Attends des nuits à 10 °C ou plus, et 12 °C pour être tranquille."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : dehors une fois que la nuit reste d'au moins 12 °C, après 2 à 3 semaines d'endurcissement. Université du Wisconsin : rentrer les plants si la température risque de passer sous 40 à 45 °F (environ 4 à 7 °C), car la nouaison peut ensuite être limitée par le froid. Le guide garde 10 °C pour sortir et 12 °C pour être tranquille (« Température minimale », « Quand sortir les plants ? »), plus prudent que 4 à 7 °C. Frosty Garden (blog, grade D) attend des nuits sûres au-dessus de 50 °F (10 °C) et dit qu'un plant sorti par des températures dans les 30 et 40 °F (environ 0 à 9 °C) peut rester freiné toute sa vie, un avis non mesuré."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin-Madison Extension, Growing tomatoes, peppers, and eggplants in Wisconsin (A3687)",
+            "url": "https://hort.extension.wisc.edu/files/2014/11/A3687.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (blog de jardinier, Alaska)",
+            "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-abri",
+      "icon": "cube",
+      "title": {
+        "fr": "Un abri gagne des semaines"
+      },
+      "text": {
+        "fr": "Un abri peut gagner des semaines au début et à la fin de la saison. Pour un piment en pot, la mesure manque."
+      },
+      "details": {
+        "text": {
+          "fr": "RHS (cloches) : 3 à 4 semaines gagnées à chaque bout de saison pour la plupart des cultures de jardin. Utah State : sous un tunnel haut, tomate et piment se plantent 3 à 4 semaines avant le plein champ, et 5 à 6 semaines avec un tunnel bas à l'intérieur. Ce sont des essais de production, sous des abris que le jardinier amateur n'a pas. Voir « Prolonger la saison », « Tunnel bas et voile », « Châssis froid », « Serre non chauffée » et « Protéger du froid »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, Cloches: how to use them",
+            "url": "https://www.rhs.org.uk/prevention-protection/cloches",
+            "grade": "B"
+          },
+          {
+            "label": "Utah State University Extension, High tunnels",
+            "url": "https://extension.usu.edu/vegetableguide/production/high-tunnels.php",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fin-de-saison",
+      "icon": "fruit",
+      "title": {
+        "fr": "Cueille tôt, et avant le gel"
+      },
+      "text": {
+        "fr": "Cueille les premiers fruits verts : un fruit qui mûrit tôt freine les nouvelles fleurs. Avant un gel, cueille tout, même vert."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Début de saison : cueille vert pour de nouvelles fleurs"
+          },
+          {
+            "fr": "Fin de saison : le reste peut mûrir"
+          },
+          {
+            "fr": "Gel annoncé : cueille tout"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "RHS : laisser mûrir un fruit tôt dans la saison freine la production de nouvelles fleurs et réduit nettement la récolte. En fin de saison, les derniers fruits peuvent mûrir sur la plante, et on peut rentrer le plant pour aider les fruits restants. Avant un gel, la page suit « Premières gelées » : cueillir, même vert. Un fruit vert cueilli ne rougit pas toujours : « Fruits qui ne mûrissent pas », « Que faire des fruits verts en fin de saison »."
+        },
+        "sources": [
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-qu-on-ne-sait-pas",
+      "icon": "search",
+      "title": {
+        "fr": "Ce qu'on ne sait pas"
+      },
+      "text": {
+        "fr": "On ne sait pas de combien chaque geste avance un piment en pot. Les chiffres viennent de guides pour des légumes, américains ou britanniques."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune source lue ne mesure, sur un piment en pot en été court, l'avance donnée par un semis tôt, une variété précoce ou un abri. Les durées viennent de guides de production d'extension (Wisconsin, Nouvelle-Angleterre), du guide britannique de la RHS et d'observations de cultivateurs du nord (grade D). Les repères de nuit du guide restent 10 °C pour sortir et 12 °C pour être tranquille."
+        },
+        "sources": [
+          {
+            "label": "New England Vegetable Management Guide, Pepper (UMass Amherst et autres extensions)",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Wisconsin-Madison Extension, Growing tomatoes, peppers, and eggplants in Wisconsin (A3687)",
+            "url": "https://hort.extension.wisc.edu/files/2014/11/A3687.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, How to grow chilli peppers",
+            "url": "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own",
+            "grade": "B"
+          },
+          {
+            "label": "Frosty Garden, Growing peppers in cold climates and the subarctic (blog de jardinier, Alaska)",
+            "url": "https://frostygarden.com/topics/growing-peppers-cold-climates-sub-arctic/",
+            "grade": "D"
+          }
+        ]
+      }
+    }
+  ]
+}
