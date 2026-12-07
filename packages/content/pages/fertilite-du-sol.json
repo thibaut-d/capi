@@ -1,0 +1,344 @@
+{
+  "id": "fertilite-du-sol",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Fertilité du sol"
+  },
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras ce qu'un test de sol en laboratoire mesure, et ce que tu peux déjà voir toi-même."
+  },
+  "brief": {
+    "fr": "Niveau 2, sol de jardin. Sources B lues dans tmp/so2 : UMD (test en laboratoire, azote non mesuré, plomb, fréquence), Clemson et OSU (prélèvement, kits), Penn State (fréquence), OSU matière organique (signes visibles), UMD engrais verts, Iowa State rotation. La fertilité n'est définie en une phrase par aucune fiche : la définition est celle de la page. Aucune fiche ne parle du piment. Doses : pages Amender un sol et Corriger une carence."
+  },
+  "body": [],
+  "related": [
+    "amender-un-sol",
+    "corriger-une-carence-verifier-avant-d-agir",
+    "comprendre-le-ph",
+    "compost",
+    "connaitre-son-sol-le-test-du-bocal",
+    "connaitre-son-sol-le-test-du-boudin",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "cultiver-en-pleine-terre",
+    "nourrir-le-sol-plutot-que-la-plante"
+  ],
+  "tags": [
+    "sol",
+    "fertilité",
+    "analyse de sol",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "c-est-quoi",
+      "icon": "leaf",
+      "title": {
+        "fr": "Un sol fertile, c'est quoi ?"
+      },
+      "text": {
+        "fr": "Un sol fertile nourrit bien la plante. Cela dépend de plusieurs choses à la fois, pas d'un seul élément."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Éléments nutritifs : ce que les racines prennent dans l'eau du sol."
+          },
+          {
+            "fr": "Matière organique : des restes de plantes décomposés, qui nourrissent peu à peu."
+          },
+          {
+            "fr": "pH : l'acidité du sol, qui change la façon dont les éléments se dissolvent."
+          },
+          {
+            "fr": "Structure : des petits blocs de terre qui retiennent l'eau et laissent passer l'air."
+          },
+          {
+            "fr": "Vie du sol : les microbes aident à garder une bonne structure."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune fiche lue ne définit la fertilité en une phrase : cette liste est la synthèse de la page. Maryland : un test de sol donne le pH, les niveaux d'éléments nutritifs et la matière organique, et le pH joue sur la disponibilité des éléments pour les racines. OSU : la matière organique fournit un filet lent et régulier d'éléments, et le pH agit sur les éléments du sol. Clemson : la texture joue sur la quantité d'eau et d'air que le sol retient. Maryland, engrais verts : ils nourrissent les microbes du sol, qui construisent une bonne structure et maintiennent le drainage. Aucune de ces fiches ne parle du piment."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, How do I test my garden soil ? (EM 9685)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Cover crops for gardens",
+            "url": "https://extension.umd.edu/resource/cover-crops-gardens",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-test",
+      "icon": "flask",
+      "title": {
+        "fr": "Que mesure un laboratoire ?"
+      },
+      "text": {
+        "fr": "Un test de base donne le pH et quelques éléments : phosphore, potassium, calcium et magnésium. Souvent, il donne aussi la matière organique."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "L'azote n'est en général pas mesuré : il change de forme sans cesse dans le sol."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : le test de base comprend le plus souvent le pH, le phosphore, le potassium, le calcium et le magnésium, parfois d'autres éléments, la matière organique et la capacité d'échange. L'azote n'est pas mesuré, car il passe sans cesse d'une forme que la plante ne prend pas à une forme qu'elle prend, selon la température, la pluie, la texture et l'activité biologique. Le conseil d'azote repose sur le besoin de la plante cultivée, pas sur le sol. Clemson va dans le même sens : tester l'azote n'est pas recommandé, car sa teneur varie avec la pluie et l'arrosage. Un guide commercial du Massachusetts mentionne pourtant un test de nitrate avant l'apport d'azote en cours de culture, donc des tests d'azote existent. Clemson : le rapport donne aussi des conseils de chaux et d'engrais pour les plantes choisies. Maryland juge les laboratoires plus complets et plus justes que les kits de jardin, et OSU déconseille les kits pour connaître les niveaux en détail. Utah State, cité par « Sol calcaire », écrit que les kits de jardinerie estiment assez bien le pH. Un test de base coûte 11 à 30 dollars américains en 2023 chez Maryland, et OSU conseille de demander un exemple de rapport avant d'acheter. Aucune fiche ne parle du piment."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil testing",
+            "url": "https://hgic.clemson.edu/factsheet/soil-testing/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, How do I test my garden soil ? (EM 9685)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prelever",
+      "icon": "search",
+      "title": {
+        "fr": "Prends un bon échantillon"
+      },
+      "text": {
+        "fr": "Un bon échantillon représente la zone où tes plants vont pousser. Suis toujours les consignes du laboratoire."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Prends une dizaine de petites tranches de terre, à 15-20 cm de profondeur."
+          },
+          {
+            "fr": "Utilise une pelle ou une truelle propre."
+          },
+          {
+            "fr": "Mélange les tranches dans un seau propre et retire cailloux et racines."
+          },
+          {
+            "fr": "Envoie une terre sèche : elle ne doit pas laisser couler d'eau quand on la presse."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : 10 à 12 petites tranches prises au hasard dans chaque zone, sur 6 à 8 pouces, soit 15 à 20 cm, pour un massif de jardin. On les mélange dans un seau propre, sans cailloux ni débris, et les laboratoires demandent le plus souvent une tasse de terre par échantillon. Clemson parle de 8 à 10 prélèvements. OSU donne la même profondeur de 6 à 8 pouces et conseille de retirer racines, herbe et paillis. Maryland et Clemson demandent un échantillon séparé pour chaque zone traitée différemment, comme un potager et une pelouse. Clemson : des outils propres, car des résidus de pesticide ou d'engrais faussent les résultats, et un moment au moins deux mois avant de planter. Maryland : ne pas expédier de terre mouillée."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil testing",
+            "url": "https://hgic.clemson.edu/factsheet/soil-testing/",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, How do I test my garden soil ? (EM 9685)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plomb",
+      "icon": "shield",
+      "title": {
+        "fr": "Pense au plomb"
+      },
+      "text": {
+        "fr": "Un potager devrait aussi être testé pour le plomb, un métal toxique. Un adulte choisit un laboratoire qui le fait et lit le rapport avec toi."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : les potagers, où qu'ils soient, devraient être testés pour le plomb. Certains laboratoires testent aussi l'arsenic, le cadmium et le chrome, que l'on trouve parfois sur d'anciens sites industriels, et en général pas les pesticides ni les microbes dangereux pour l'humain. Cette recommandation vient d'une seule fiche lue. Qu'un adulte choisisse le laboratoire et lise le rapport est une prudence de la page. Maryland propose aussi d'envoyer le rapport à son service de questions pour le faire expliquer."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-rapport",
+      "icon": "calendar",
+      "figure": {
+        "value": "3",
+        "unit": "ans",
+        "label": {
+          "fr": "environ, entre deux tests d'un potager"
+        }
+      },
+      "title": {
+        "fr": "Lis et refais le test"
+      },
+      "text": {
+        "fr": "Refais le test environ tous les 3 ans. Reste dans le même laboratoire : méthodes et unités changent d'un laboratoire à l'autre."
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : un test tous les 3 ans pour les pelouses et les potagers, plus souvent pour un site à problèmes, et toujours le même laboratoire, car les extractions chimiques, les unités et les bases d'expression des résultats diffèrent. Penn State : les sols sableux tous les 2 à 3 ans, les sols argileux tous les 3 à 4 ans, et un test en plus si des problèmes apparaissent pendant la culture. OSU : si le rapport reste obscur, demander d'abord au laboratoire, puis à un bénévole du réseau des jardiniers de son comté. Aucune fiche ne donne un rythme propre au piment."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          },
+          {
+            "label": "Penn State Extension, Soil testing",
+            "url": "https://extension.psu.edu/soil-testing",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, How do I test my garden soil ? (EM 9685)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "eye",
+      "title": {
+        "fr": "Ce que tu peux voir"
+      },
+      "text": {
+        "fr": "Sans laboratoire, la terre donne déjà des signes. Ils disent que la terre a probablement besoin de matière organique."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Elle se fend en séchant ou s'égoutte très lentement."
+          },
+          {
+            "fr": "Elle est dure à travailler, mouillée comme sèche."
+          },
+          {
+            "fr": "Des arbustes flétrissent malgré l'arrosage."
+          },
+          {
+            "fr": "Des feuilles pâles ne prouvent pas un manque : voir « Corriger une carence »."
+          },
+          {
+            "fr": "Pour la texture, fais le test du bocal ou du boudin."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "OSU : si le sol sèche et se fend en été, draine lentement, est dur à bêcher mouillé comme sec, ou si des arbustes comme les rhododendrons flétrissent malgré l'irrigation, il a probablement besoin d'un amendement, et la matière organique est le meilleur moyen d'améliorer presque tous les sols. Ces signes ne disent pas quels éléments manquent : pour cela, OSU renvoie au test de sol. Pour les feuilles pâles, voir « Corriger une carence : vérifier avant d'agir », qui range l'eau, les racines et le pH avant l'engrais. Aucune fiche lue ne décrit un sol fertile pour le piment à l'œil."
+        },
+        "sources": [
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, How do I test my garden soil ? (EM 9685)",
+            "url": "https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entretiens",
+      "icon": "recycle",
+      "title": {
+        "fr": "Entretiens ton sol"
+      },
+      "text": {
+        "fr": "Du compost, des engrais verts et un changement de place des cultures entretiennent la fertilité. Un engrais vert est une plante semée pour être enfouie."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Compost mûr : un peu chaque année, voir « Amender un sol »."
+          },
+          {
+            "fr": "Engrais verts : ils nourrissent la vie du sol et ajoutent de la matière organique."
+          },
+          {
+            "fr": "Rotation : pas de piment, tomate ou pomme de terre au même endroit pendant 3 à 4 ans."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Maryland : les engrais verts retiennent des éléments qui seraient lessivés, nourrissent les microbes, ajoutent de la matière organique quand on les enfouit, et les légumineuses apportent de l'azote tiré de l'air. Iowa State : ne pas replanter une même famille botanique au même endroit pendant 3 à 4 ans, et 5 ans ou plus si possible. Le piment, la tomate, l'aubergine et la pomme de terre sont de la famille des solanacées. Les cucurbitacées utilisent beaucoup d'azote et les légumineuses en apportent, d'où l'effet sur la fertilité. Dans un petit jardin, la rotation est difficile, mais Iowa State conseille de la faire au mieux. OSU : la matière organique fournit un filet lent d'éléments, à compléter par des engrais selon un test de sol. Les doses de compost sont dans « Amender un sol »."
+        },
+        "sources": [
+          {
+            "label": "University of Maryland Extension, Cover crops for gardens",
+            "url": "https://extension.umd.edu/resource/cover-crops-gardens",
+            "grade": "B"
+          },
+          {
+            "label": "Iowa State University Extension, Crop rotation in the vegetable garden",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden",
+            "grade": "B"
+          },
+          {
+            "label": "Oregon State University Extension, Add organic matter to improve garden soils",
+            "url": "https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

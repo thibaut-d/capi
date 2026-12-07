@@ -90,3 +90,19 @@ encore : pourquoi un sol humide est froid, le paillis organique posé trop tôt,
   · Ce qu'on y prend : chauffer la seule zone racinaire à **20-25 °C** rétablit un piment sous air froid (serre non chauffée) ; racines à 15 °C = moins de racines et de masse sèche, à 35 °C = dégâts — les bornes 15 / 20-25 / 35 °C pour le schéma de la page.
 - [Growing peppers](https://extension.umn.edu/vegetables/growing-peppers) — UMN Extension (Schuh & Tong 2022), lue via Wayback Machine, inspiration seule
   · Ce qu'on y prend : nuits > 10 °C pour sortir, < 15,5 °C pour affaiblir ; planter plus serré quand il fait < 15,5 °C ; fruit mûri sous ciel frais et couvert moins savoureux.
+
+
+## Relues pour la page écrite (2026-12-07)
+
+Lecture : HTML récupéré par `fetch` de Node et dépouillé de ses balises, copies dans `tmp/so2/`. Les quatre études sont lues par leur résumé OpenAlex (`oa-abstracts.txt`), textes entiers non lus.
+
+- [Check soil temperature](https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature) — Wisconsin, B, relue : thermomètre dédié, trois jours de suite, 2 pouces pour les graines, 4 à 6 pour les plants. Le tableau est pour la germination, pas pour la plantation.
+- [Pepper](https://nevegetable.org/crops/pepper) — UMass, B, relue : sol au moins 60 °F, centrer les plants dans les trous du plastique noir.
+- [Growing peppers in a home garden](https://extension.umd.edu/resource/growing-peppers-home-garden) — Maryland, B, relue : 65 °F, plants qui « restent assis ». [Peppers](https://homegarden.cahnr.uconn.edu/factsheets/peppers/) — UConn, B, relue : 65 °F, paillis une fois le sol à 70 °F, voiles à retirer à la formation des boutons.
+- [Growing Peppers, soil and cool temperatures](https://ucanr.edu/sites/default/files/2020-03/321486.pdf) — UC ANR, B, PDF du dossier relu : 55 °F **la nuit** avec cloches et plastique, 65 °F la nuit.
+- [Colored mulches](https://ipm.cahnr.uconn.edu/the-use-of-different-colored-mulches-for-yield-and-earliness/) — Lamont (Penn State), B, relue : noir +5 °F à 2 pouces, +3 °F à 4 pouces, transparent +8 à 14 °F et +6 à 9 °F, de jour, plein champ, désherbage à prévoir.
+- [When is black plastic mulch too hot](https://sites.udel.edu/weeklycropupdate/?p=22290) — Delaware, B, relue : 140 °F à la surface par air à 90 °F, brûlure de la tige des piments plantés tard, essai d'ombrage 97 % contre 64 %.
+- [Organic mulching materials](https://eorganic.org/node/4871) — eOrganic, B, relue : paille claire posée trop tôt retarde le réchauffement.
+- [Warming soil](https://www.rhs.org.uk/propagation/pre-warm-soil) — RHS, B, relue : cloches ou voile 4 à 6 semaines, faible effet sur sol gorgé, légumes de saison chaude hors piment.
+- Études A (résumés) : Gosselin et Trudel 1986, Aidoo et coll. 2019, Odhiambo et coll. 2018, Pessarakli et coll. 2023. Les trois premières mesurent la racine seule, hors sol de jardin.
+- Les chiffres « seuil 12-13 °C » et « 10 cm le matin » du readme ne sont pas repris : le premier n'a pas de source B, le second vient de blogs.

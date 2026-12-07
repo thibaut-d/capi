@@ -1,0 +1,272 @@
+{
+  "id": "connaitre-son-sol-le-test-du-boudin",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Connaître son sol : le test du boudin"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras sentir à la main si ta terre est sableuse, argileuse ou entre les deux."
+  },
+  "brief": {
+    "fr": "Niveau 1, sol de jardin. Source B lue dans tmp/so2 : CSU GardenNotes 214 (toucher, boule, ruban, seuils 2,5 et 5 cm avec la condition rugueux ou doux), RHS (échantillon à 15 cm). Le geste français du boudin roulé entre les paumes vient de Gerbeaud (D) et n'est dit que dans les détails. Le résumé du plan (moins de 2,5 cm = sable) oubliait la condition rugueux ou doux de CSU. Aucune fiche ne parle du piment."
+  },
+  "body": [],
+  "related": [
+    "connaitre-son-sol-le-test-du-bocal",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "sol-argileux",
+    "sol-sableux",
+    "amender-un-sol",
+    "fertilite-du-sol",
+    "cultiver-en-pleine-terre"
+  ],
+  "tags": [
+    "sol",
+    "texture",
+    "test",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "texture",
+      "title": {
+        "fr": "Un test avec les mains"
+      },
+      "text": {
+        "fr": "Ce test se fait avec les mains et un peu d'eau. Il dit si ta terre est sableuse, moyenne ou argileuse."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sable : des grains gros, rugueux sous les doigts."
+          },
+          {
+            "fr": "Limon : des grains moyens, doux comme de la farine."
+          },
+          {
+            "fr": "Argile : des grains minuscules, qui collent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU décrit trois gestes à la main : frotter la terre mouillée, presser une boule et faire un ruban. Le sable est rugueux, le limon lisse ou farineux et l'argile collante. En français, « boudin » désigne plutôt une poignée de terre humide roulée entre les paumes (Gerbeaud, grade D, qui lit sableux, limoneux ou argileux selon que le boudin se forme ou casse). Cette page suit le geste de CSU, plus proche du ruban, et aucune source ne compare les deux gestes. Les fiches lues ne parlent pas du piment."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Gerbeaud, Test du boudin",
+            "url": "https://www.gerbeaud.com/reponses-experts/test-du-boudin-texture-du-sol,259.html",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prends-et-humidifie",
+      "icon": "drop",
+      "title": {
+        "fr": "Prends la terre, humidifie"
+      },
+      "text": {
+        "fr": "Prends une poignée de terre à environ 15 cm sous la surface. Ajoute l'eau goutte à goutte et malaxe, jusqu'à une pâte lisse comme de la pâte à modeler."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Refais le test à plusieurs endroits du jardin."
+          },
+          {
+            "fr": "Lave-toi les mains quand tu as fini."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : ajouter l'eau goutte à goutte et pétrir la terre en une consistance lisse, comme du mastic humide. RHS : prélever les échantillons à environ 15 cm sous la surface, et pour des élèves aller en chercher en plusieurs endroits du jardin. Se laver les mains est une prudence de la page. RHS note que l'argile colle aux doigts plus que le sable."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Soil texture test",
+            "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/soil-texture-test",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-boule",
+      "icon": "shape",
+      "title": {
+        "fr": "Serre la boule"
+      },
+      "text": {
+        "fr": "Serre la terre en boule, puis presse-la doucement. Une terre qui ne tient pas en boule est un sol sableux."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Elle se casse sous une légère pression : sol sableux."
+          },
+          {
+            "fr": "Elle tient mais change facilement de forme : sol moyen."
+          },
+          {
+            "fr": "Elle résiste quand on la presse : sol argileux."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU, test de la boule : les textures grossières, sable ou sable limoneux, se cassent sous une légère pression. Les textures moyennes, sol sablo-limoneux ou limon, tiennent ensemble mais changent facilement de forme. Les textures fines, argile ou argile limoneuse, résistent à la cassure. Dans l'arbre de décision de CSU, une terre qui ne reste pas en boule est un sable."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-ruban",
+      "icon": "ruler",
+      "title": {
+        "fr": "Fais un ruban"
+      },
+      "text": {
+        "fr": "Aplatis la boule entre ton pouce et le bord de ton index, en poussant vers le haut. Laisse le ruban s'allonger jusqu'à ce qu'il casse."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU, test du ruban : presser une boule humide entre le pouce et les doigts en poussant vers le haut, former un ruban d'épaisseur et de largeur régulières, le laisser avancer sur l'index et se rompre sous son propre poids. Si la terre ne forme aucun ruban, c'est un sable limoneux dans l'arbre de CSU."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rugueux-doux-collant",
+      "icon": "texture",
+      "title": {
+        "fr": "Rugueux, doux ou collant ?"
+      },
+      "text": {
+        "fr": "Frotte une pincée de terre mouillée entre ton pouce et ton index. Le sable est rugueux, le limon doux, l'argile collante."
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : le sable est rugueux, le limon lisse et l'argile collante. Dans son arbre de décision, une pincée très rugueuse donne une classe sablo-limoneuse ou sablo-argileuse, une pincée à égalité rugueuse et lisse une classe franche, et une pincée très lisse une classe limoneuse. Cette observation sert à lire le ruban sur l'écran suivant."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-lecture",
+      "icon": "ruler",
+      "figure": {
+        "value": "2,5 et 5",
+        "unit": "cm",
+        "label": {
+          "fr": "les deux longueurs de ruban qui comptent"
+        }
+      },
+      "title": {
+        "fr": "Mesure et lis le ruban"
+      },
+      "text": {
+        "fr": "Mesure le ruban quand il casse. Plus il est long, plus ta terre contient d'argile."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Moins de 2,5 cm : sableux si c'est rugueux, riche en limon si c'est doux."
+          },
+          {
+            "fr": "De 2,5 à 5 cm : moyen si c'est rugueux, argileux si c'est doux."
+          },
+          {
+            "fr": "Plus de 5 cm : argileux."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : un ruban de moins d'un pouce, soit 2,5 cm, indique une texture grossière si la terre est rugueuse, et une texture moyenne riche en limon si elle ne l'est pas. De 1 à 2 pouces, soit 2,5 à 5 cm, c'est une texture moyenne si elle est rugueuse et fine si elle ne l'est pas. Au-delà de 2 pouces, soit 5 cm, c'est une texture fine, argileuse. Pour affiner, CSU distingue ensuite sable limoneux, terre franche, argile limoneuse et autres classes selon la longueur et le toucher."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Les limites du test"
+      },
+      "text": {
+        "fr": "Le résultat est une estimation à la main. Une terre avec 20 % d'argile seulement se comporte déjà comme une argile."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Il faut 45 % à plus de 60 % de sable moyen ou gros pour qu'une terre se comporte en sable."
+          },
+          {
+            "fr": "Pour des pourcentages, fais le test du bocal."
+          },
+          {
+            "fr": "Le test ne dit rien du pH ni des éléments nutritifs : voir « Fertilité du sol »."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "CSU : un sol avec 20 % seulement de particules d'argile se comporte comme un sol argileux collant, et un sol à 20 % d'argile et 80 % de sable se comporte en argile. Il faut 45 % à plus de 60 % de sable moyen à gros pour qu'il se comporte en sable. Aucune des fiches lues ne mesure la précision du geste ni ne le compare à une analyse. Aucune ne parle du piment. Le test du bocal donne des pourcentages, voir « Connaître son sol : le test du bocal »."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

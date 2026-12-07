@@ -1,0 +1,380 @@
+{
+  "id": "temperature-du-sol",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Température du sol"
+  },
+  "level": 2,
+  "scope": "piment",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras mesurer la chaleur du sol, la réchauffer sans brûler ton plant et choisir quand planter."
+  },
+  "brief": {
+    "fr": "Niveau 2, pleine terre. Sources B lues dans tmp/so2 : Wisconsin (mesure à 4-6 pouces, trois jours de suite), UMass, UMD et UConn (seuils), UC ANR (13 °C la nuit avec cloche et plastique), Lamont (plastiques, chiffres de plein champ), Delaware (plastique noir à plus de 60 °C), eOrganic et UConn (paillis), RHS (cloches). Quatre résumés A (Gosselin 1986, Aidoo 2019, Odhiambo 2018, Pessarakli 2023), textes non lus, essais hors sol. Cohérent avec Dehors ou dedans et Quand sortir les plants. Aucune source ne mesure la terre d'un pot."
+  },
+  "body": [],
+  "related": [
+    "quand-planter",
+    "quand-sortir-les-plants",
+    "saison-courte",
+    "sol-argileux",
+    "pourquoi-pailler",
+    "cultiver-en-pleine-terre",
+    "temperature-ideale-du-piment"
+  ],
+  "tags": [
+    "sol",
+    "température",
+    "plantation",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "l-air-et-le-sol",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Le sol n'est pas l'air"
+      },
+      "text": {
+        "fr": "Le sol change de température bien plus lentement que l'air. Un jour doux ne réchauffe pas la terre d'un coup."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une terre nue et sombre chauffe vite au soleil."
+          },
+          {
+            "fr": "Une terre couverte de foin clair chauffe moins vite."
+          },
+          {
+            "fr": "Une planche surélevée, un bac de terre haut de 10 cm ou plus, est plus chaude en surface."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : l'air peut changer vite avec une tempête ou une belle journée, alors que la température du sol varie beaucoup plus lentement à cause de sa masse et de son humidité. Un sol nu et sombre ou couvert de plastique noir chauffe plus vite qu'un sol bien couvert de foin clair, un plastique transparent le réchauffe par effet de serre, et un bac surélevé de 4 à 8 pouces, soit 10 à 20 cm, ou plus, est plus chaud dans les premiers centimètres. INRAE, cité par « Sol argileux » : l'eau demande environ cinq fois plus de chaleur qu'un sol sec, donc une terre mouillée se réchauffe plus lentement. Aucune de ces fiches ne parle du piment en pot."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, When is the right time to plant vegetable seeds ? Check soil temperature",
+            "url": "https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature",
+            "grade": "B"
+          },
+          {
+            "label": "INRAE, Les Mots de l'agronomie, Excès d'eau : conséquences",
+            "url": "https://mots-agronomie.inrae.fr/index.php?title=Exc%C3%A8s_d%27eau_%3A_cons%C3%A9quences",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mesure",
+      "icon": "thermometer",
+      "figure": {
+        "value": "10-15",
+        "unit": "cm",
+        "label": {
+          "fr": "de profondeur pour un plant"
+        }
+      },
+      "title": {
+        "fr": "Mesure à la bonne profondeur"
+      },
+      "text": {
+        "fr": "Mesure à la profondeur de la motte, le bloc de terre et de racines du plant : 10 à 15 cm. Pour un semis, on mesure plus haut, à 5 cm."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Prends un thermomètre de sol, réservé à cet usage."
+          },
+          {
+            "fr": "Enfonce la sonde à 10-15 cm, là où ira la motte."
+          },
+          {
+            "fr": "Relève la température à la même heure, trois jours de suite."
+          },
+          {
+            "fr": "Par prudence, plante quand le plus bas des trois relevés atteint le repère."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Wisconsin : un thermomètre de sol utilisé seulement pour cela, des relevés à la même heure trois jours de suite, sonde à 2 pouces, soit 5 cm, pour des graines et à 4 à 6 pouces, soit 10 à 15 cm, pour des plants à repiquer. La fiche écrit « matins » puis « milieu de journée, entre 10 h et 12 h », sans trancher, d'où « à la même heure ». « Le plus bas des trois relevés » est une prudence de la page. Les fiches du Massachusetts, du Maryland et du Connecticut ne donnent pas la profondeur. Aucune fiche lue ne mesure la température du terreau d'un pot."
+        },
+        "sources": [
+          {
+            "label": "University of Wisconsin Extension, When is the right time to plant vegetable seeds ? Check soil temperature",
+            "url": "https://hort.extension.wisc.edu/articles/when-is-the-right-time-to-plant-vegetable-seeds-check-soil-temperature",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-reperes",
+      "icon": "thermometer",
+      "figure": {
+        "value": "16 à 18",
+        "unit": "°C",
+        "label": {
+          "fr": "dans le sol, à 10-15 cm"
+        }
+      },
+      "title": {
+        "fr": "Quel chiffre viser ?"
+      },
+      "text": {
+        "fr": "Pour planter un piment, les conseils vont de 16 à 18 °C dans le sol. Sous 18 °C, des plants « restent assis » sans pousser."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "15,5 °C : le minimum donné pour planter au champ."
+          },
+          {
+            "fr": "18 °C : en dessous, des plants ne poussent pas."
+          },
+          {
+            "fr": "13 °C la nuit : minimum avec une cloche et un plastique sur le sol."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Massachusetts : planter quand le sol atteint au moins 60 °F, soit 15,5 °C. Maryland : planter avant 65 °F, soit 18 °C, fait que les plants « restent assis ». Connecticut : attendre 65 °F pour repiquer. Ces fiches vont de 15,5 à 18 °C, d'où le repère de 16 °C de « Dehors ou dedans ? » et de « Quand sortir les plants ». UC ANR : le sol minimal pour repiquer est 55 °F, soit 13 °C, la nuit, avec des cloches et un plastique au sol, et l'optimal 65 °F, soit 18 °C, la nuit. Aucune de ces fiches ne dit à quelle profondeur est le chiffre, sauf Wisconsin pour la mesure."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Growing peppers in a home garden",
+            "url": "https://extension.umd.edu/resource/growing-peppers-home-garden",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "UC ANR Master Gardener, Growing peppers, soil and cool temperatures (2020)",
+            "url": "https://ucanr.edu/sites/default/files/2020-03/321486.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "les-racines",
+      "icon": "science",
+      "figure": {
+        "value": "24 à 30",
+        "unit": "°C",
+        "label": {
+          "fr": "aux racines, croissance maximale d'un poivron en test"
+        }
+      },
+      "title": {
+        "fr": "Ce que les racines préfèrent"
+      },
+      "text": {
+        "fr": "Dans des tests, un poivron a poussé au mieux avec des racines entre 24 et 30 °C. À 14 °C, des poivrons faisaient moins de photosynthèse, c'est-à-dire moins de sucre avec la lumière."
+      },
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "Ces tests se faisaient en conditions contrôlées, pas dans un sol de jardin."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "Gosselin et Trudel 1986 : un poivron Bell Boy de 10 semaines, racines à 12, 18, 24, 30 ou 36 °C pendant 8 semaines. Le poids sec des pousses et la surface des feuilles sont maximaux à 24 et 30 °C, le poids des fruits à 30 °C, et la précocité est retardée aux températures élevées. La photosynthèse est la plus forte à 36 °C. Aidoo et coll. 2019 : des poivrons greffés dont les racines sont à 14 °C constants, contre 27 °C, perdent en photosynthèse et en transpiration, plus fortement avec un porte-greffe sensible qu'avec un porte-greffe tolérant, donc la réponse dépend du pied. Odhiambo et coll. 2018 : un piment Capsicum frutescens sous air froid en serre non chauffée pousse mieux avec les racines chauffées à 20 ou 25 °C, alors que son photosystème, la partie des feuilles qui capte la lumière, souffre à 45 °C comme sans chauffage. Pessarakli et coll. 2023 : des plantules de poivron cultivées sans sol, racines à 15, 25 ou 35 °C, sont plus sensibles à 35 °C. Ces quatre travaux, de grade A, sont connus par leur résumé seulement, sur des cultivars et des méthodes différents. Ils ne donnent aucun seuil de plantation."
+        },
+        "sources": [
+          {
+            "label": "Gosselin et Trudel 1986, Root-zone temperature effects on pepper, J. Amer. Soc. Hort. Sci.",
+            "url": "https://doi.org/10.21273/jashs.111.2.220",
+            "grade": "A"
+          },
+          {
+            "label": "Aidoo et coll. 2019, Physiology and metabolism of grafted bell pepper in response to low root-zone temperature, Functional Plant Biology",
+            "url": "https://doi.org/10.1071/FP18206",
+            "grade": "A"
+          },
+          {
+            "label": "Odhiambo et coll. 2018, Effects of root-zone temperature on greenhouse pepper under cold stress, Russian Agricultural Sciences",
+            "url": "https://doi.org/10.3103/S1068367418050130",
+            "grade": "A"
+          },
+          {
+            "label": "Pessarakli et coll. 2023, Root zone temperature at low nitrogen level on sweet pepper, J. Plant Nutrition",
+            "url": "https://doi.org/10.1080/01904167.2023.2220725",
+            "grade": "A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rechauffer",
+      "icon": "sun",
+      "title": {
+        "fr": "Réchauffer le sol"
+      },
+      "text": {
+        "fr": "De jour, à 10 cm, un plastique noir réchauffe le sol d'environ 2 °C. Un plastique transparent le réchauffe de 3 à 5 °C."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Colle bien le plastique contre la terre, sans poche d'air."
+          },
+          {
+            "fr": "Pose une cloche ou un voile 4 à 6 semaines avant de planter."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne compte pas sur un plastique transparent contre les herbes : elles poussent dessous."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Lamont (Penn State), chiffres de plein champ pour des légumes cultivés en grand : de jour, un plastique noir réchauffe le sol de 5 °F à 2 pouces et de 3 °F à 4 pouces, soit environ 2,8 °C et 1,7 °C. Un plastique transparent le réchauffe de 8 à 14 °F à 2 pouces et de 6 à 9 °F à 4 pouces, soit 3,3 à 5 °C, mais il demande un herbicide, un fumigant ou une solarisation pour les herbes. Un air entre le plastique et la terre réduit le réchauffement. RHS : des cloches ou un voile posés quatre à six semaines avant de semer ou planter réchauffent le sol, et sur argile gorgée d'eau l'effet peut rester faible. La RHS cite des légumes de saison chaude comme les courgettes, pas le piment. UC ANR : cloches, par exemple des bidons de lait, et plastique au sol. UConn : retirer les voiles quand les boutons se forment, car dessous les fleurs peuvent tomber de chaleur."
+        },
+        "sources": [
+          {
+            "label": "Lamont (Penn State), The use of different colored mulches for yield and earliness, hébergé par UConn IPM",
+            "url": "https://ipm.cahnr.uconn.edu/the-use-of-different-colored-mulches-for-yield-and-earliness/",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Warming soil for sowing and planting",
+            "url": "https://www.rhs.org.uk/propagation/pre-warm-soil",
+            "grade": "B"
+          },
+          {
+            "label": "UC ANR Master Gardener, Growing peppers, soil and cool temperatures (2020)",
+            "url": "https://ucanr.edu/sites/default/files/2020-03/321486.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plastique-noir",
+      "icon": "heat",
+      "figure": {
+        "value": "60",
+        "unit": "°C",
+        "label": {
+          "fr": "à la surface d'un plastique noir, par air chaud et ciel clair"
+        }
+      },
+      "title": {
+        "fr": "Attention au plastique noir"
+      },
+      "text": {
+        "fr": "Quand l'air atteint 32 °C par ciel clair, un plastique noir peut brûler la tige d'un jeune plant. Les piments plantés tard au printemps sont les plus exposés."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Fais un trou large : le plastique ne doit pas toucher la tige."
+          },
+          {
+            "fr": "Préfère un plant déjà gros, à tige épaisse."
+          },
+          {
+            "fr": "Pour planter tard, essaie un plastique blanc, plus frais de 5 à 11 °C."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Delaware : avec un air à 90 °F, soit 32 °C, ou plus et un ciel dégagé, la surface d'un plastique noir dépasse 140 °F, soit 60 °C, ce qui tue les cellules de la tige. Les piments plantés tard au printemps sont très sensibles à cette brûlure de la tige. Les plants plus gros, à tige épaisse, souffrent moins. Les pistes de la fiche : un trou plus large pour que le plastique ne touche pas la tige, un voile d'ombrage noir à 30 % (97 % de plants vivants après 49 jours contre 64 % sans voile, dans un essai de 2022), et un plastique blanc, 10 à 20 °F, soit 6 à 11 °C, plus frais que le noir. Massachusetts conseille aussi de centrer les plants dans les trous du plastique noir pour ne pas brûler les tiges. Ces chiffres viennent d'essais de producteurs. Aucun ne porte sur un jardin amateur."
+        },
+        "sources": [
+          {
+            "label": "University of Delaware Cooperative Extension, When is black plastic mulch too hot for vegetables ?",
+            "url": "https://sites.udel.edu/weeklycropupdate/?p=22290",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, New England Vegetable Management Guide, Pepper",
+            "url": "https://nevegetable.org/crops/pepper",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paillis",
+      "icon": "leaf",
+      "figure": {
+        "value": "21",
+        "unit": "°C",
+        "label": {
+          "fr": "dans le sol, avant de poser un paillis"
+        }
+      },
+      "title": {
+        "fr": "Pailler au bon moment"
+      },
+      "text": {
+        "fr": "Un paillis de paille ou de foin posé trop tôt retarde le réchauffement du sol. Attends que la terre soit chaude, puis pose-le."
+      },
+      "details": {
+        "text": {
+          "fr": "UConn : poser le paillis une fois le sol réchauffé à 70 °F, soit 21 °C, pour limiter les herbes, les maladies du sol et le manque d'eau. eOrganic : poser un paillis organique quand les plantes sont bien installées et que la chaleur et l'humidité du sol sont optimales, car une paille claire posée trop tôt a fortement retardé le réchauffement du sol et la croissance d'une tomate. Le foin ou la paille peuvent aussi garder le sol trop frais ou trop humide. Le chiffre de 21 °C vient d'une seule fiche, et eOrganic ne donne aucun seuil. Voir « Pourquoi pailler ? »."
+        },
+        "sources": [
+          {
+            "label": "UConn Home and Garden Education Center, Peppers",
+            "url": "https://homegarden.cahnr.uconn.edu/factsheets/peppers/",
+            "grade": "B"
+          },
+          {
+            "label": "eOrganic, Organic mulching materials for weed management",
+            "url": "https://eorganic.org/node/4871",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-pot",
+      "icon": "pot",
+      "title": {
+        "fr": "Et en pot ?"
+      },
+      "text": {
+        "fr": "Pour la terre d'un pot, on ne connaît pas de seuil. Prends les nuits comme repère : voir « Quand sortir les plants »."
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune fiche lue ne mesure la température du terreau d'un pot dehors. Les seuils de plantation, la mesure à 10-15 cm, les plastiques et les paillis décrits ici sont ceux d'un sol de jardin. Les essais sur les racines se font en conditions contrôlées. Pour gagner du temps quand la saison est courte, voir « Saison courte »."
+        },
+        "sources": []
+      }
+    }
+  ]
+}

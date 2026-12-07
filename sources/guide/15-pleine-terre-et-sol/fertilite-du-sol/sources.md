@@ -19,3 +19,18 @@
   · Ce qu'on y prend : dénitrification — 4-5 % de l'azote nitrique perdu par jour de saturation ; seuil PSNT de 30 ppm de nitrate pour poivron et tomate au-delà duquel on n'apporte rien.
 - [Andosols et Vitrosols](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers16-02/010066353.pdf) — Quantin, *Référentiel pédologique 1995*, inspiration seule
   · Ce qu'on y prend : la fertilité chimique d'un sol riche en matière organique peut être bloquée (phosphore fixé > 85 %, azote peu minéralisé au froid) — un sol noir n'est pas forcément un sol nourrissant.
+
+
+## Relues pour la page écrite (2026-12-07)
+
+Lecture : HTML récupéré par `fetch` de Node et dépouillé de ses balises, copies dans `tmp/so2/`. Le « Cover crops » et la rotation de la section plus haut sont enfin relus.
+
+- [Soil Testing and Soil Testing Labs](https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs) — Maryland, B, relue en entier (`umd-soiltest.txt`) : contenu du test de base, azote non mesuré, plomb, prélèvement, tous les 3 ans, même laboratoire.
+- [Soil Testing](https://hgic.clemson.edu/factsheet/soil-testing/) — Clemson, B, relue (`clemson-soiltest.txt`). Plusieurs longues lignes n'ont pas été relues une à une, seules les consignes de prélèvement et de rapport sont reprises.
+- [How do I test my garden soil? EM 9685](https://extension.oregonstate.edu/catalog/em-9685-how-do-i-test-my-garden-soil) — OSU, B, relue (`osu-em9685.txt`) : kits peu fiables pour le détail, 6 à 8 pouces, exemple de rapport, aide du comté.
+- [Soil Testing](https://extension.psu.edu/soil-testing) — Penn State, B, relue (`psu-soiltest.txt`) : sableux tous les 2 à 3 ans, argileux tous les 3 à 4 ans.
+- [Add organic matter to improve garden soils](https://extension.oregonstate.edu/news/add-organic-matter-improve-garden-soils) — OSU, B, relue (`tmp/so/osu-om.txt`) : signes visibles d'un sol qui a besoin de matière organique.
+- [Cover Crops for Gardens](https://extension.umd.edu/resource/cover-crops-gardens) — Maryland, B, relue (`umd-cover.txt`) ; [Crop Rotation in the Vegetable Garden](https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden) — Iowa State, B, relue (`isu-rotation.txt`).
+- [UMass Amherst, Pepper](https://nevegetable.org/crops/pepper) — B : mentionne le test de nitrate avant apport d'azote, qui nuance « l'azote n'est pas mesuré ».
+- Aucune fiche ne définit la fertilité en une phrase : la liste de la page est une synthèse.
+- Tentée sans succès : University of Minnesota, soil testing for lawns and gardens (403 aux robots).

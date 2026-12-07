@@ -1,0 +1,342 @@
+{
+  "id": "connaitre-son-sol-le-test-du-bocal",
+  "domain": "15-pleine-terre-et-sol",
+  "title": {
+    "fr": "Connaître son sol : le test du bocal"
+  },
+  "level": 1,
+  "scope": "universel",
+  "status": "published",
+  "summary": {
+    "fr": "Tu sauras séparer ta terre dans un bocal et lire ses couches de sable, de limon et d'argile."
+  },
+  "brief": {
+    "fr": "Niveau 1, sol de jardin. Sources B lues dans tmp/so2 : Clemson HGIC 1656 (protocole 1 minute, 2 heures, 48 heures), CSU GardenNotes 214 (variante avec produit vaisselle, 1 à 3 jours, parfois des semaines), RHS (échantillon à 15 cm), UMD (analyse de texture en laboratoire). Aucune fiche ne parle du piment ni ne mesure la précision du test."
+  },
+  "body": [],
+  "related": [
+    "connaitre-son-sol-le-test-du-boudin",
+    "connaitre-son-sol-le-test-du-trou-d-eau",
+    "sol-argileux",
+    "sol-sableux",
+    "amender-un-sol",
+    "fertilite-du-sol",
+    "cultiver-en-pleine-terre"
+  ],
+  "tags": [
+    "sol",
+    "texture",
+    "test",
+    "pleine terre"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-c-est",
+      "icon": "texture",
+      "title": {
+        "fr": "Ce que le bocal montre"
+      },
+      "text": {
+        "fr": "La texture d'une terre, c'est la part de sable, de limon et d'argile qu'elle contient. Dans un bocal d'eau, ces grains se déposent l'un après l'autre."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Sable : des grains gros, rugueux sous les doigts."
+          },
+          {
+            "fr": "Limon : des grains moyens, doux comme de la farine."
+          },
+          {
+            "fr": "Argile : des grains minuscules, qui collent."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : le sol est fait de particules, de matière organique, d'eau, d'air et d'êtres vivants. Ses trois particules principales sont le sable, le limon et l'argile, et leurs proportions font la texture, qui joue sur la quantité d'eau et d'air que le sol retient. CSU : l'argile mesure moins de 0,002 mm, le limon de 0,002 à 0,05 mm et le sable de 0,05 à 2 mm. Le sable est rugueux, le limon lisse ou farineux et l'argile collante. Aucune de ces fiches ne parle du piment."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-materiel",
+      "icon": "flask",
+      "title": {
+        "fr": "Prépare le matériel"
+      },
+      "text": {
+        "fr": "Il te faut un bocal transparent à bords droits, un feutre, une règle, une montre et une passoire. Un adulte choisit le bocal, car le verre peut casser."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Prends de la terre à environ 15 cm sous la surface."
+          },
+          {
+            "fr": "Lave-toi les mains quand tu as fini."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'ajoute pas de produit vaisselle ni d'autre produit sans un adulte."
+          },
+          {
+            "fr": "Ne secoue pas un bocal fêlé."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : un bocal transparent à bords droits, un marqueur indélébile, une règle, une montre ou un chronomètre et un tamis ou une vieille passoire. Aucune des deux fiches ne dit si le bocal doit être en verre ou en plastique. Le choix de l'adulte, les mains lavées et le bocal fêlé sont des prudences de la page. RHS : prélever les échantillons à environ 15 cm sous la surface. CSU ajoute à son protocole une cuillère à café de détergent pour lave-vaisselle en poudre non moussant. Cette page ne le reprend pas, et par prudence un produit ménager se manipule avec un adulte."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "Royal Horticultural Society, Soil texture test",
+            "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/soil-texture-test",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remplis-et-secoue",
+      "icon": "container",
+      "title": {
+        "fr": "Remplis et secoue"
+      },
+      "text": {
+        "fr": "Le bocal se remplit au tiers de terre, le reste d'eau. Après une bonne secousse, tout doit former une bouillie régulière."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Passe la terre dans la passoire pour retirer cailloux et racines."
+          },
+          {
+            "fr": "Remplis le bocal au tiers avec cette terre."
+          },
+          {
+            "fr": "Ajoute de l'eau propre en laissant de la place en haut."
+          },
+          {
+            "fr": "Ferme bien et secoue fort, jusqu'à obtenir une bouillie régulière."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : tamiser la terre pour retirer débris, cailloux et grosses matières organiques, remplir le bocal au tiers de terre, finir avec de l'eau propre en laissant de la place, fermer et secouer vigoureusement jusqu'à une bouillie uniforme. La fiche ne donne pas de durée de secousse. CSU n'est pas d'accord sur les quantités : un quart de terre, de l'eau jusqu'aux trois quarts, une secousse forte de 10 à 15 minutes pour casser les agrégats, c'est-à-dire les petits blocs de terre, et une terre d'abord séchée sur du papier journal puis écrasée. Aucune des deux ne compare les résultats obtenus par l'une et l'autre méthode."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "attends",
+      "icon": "timer",
+      "figure": {
+        "value": "48",
+        "unit": "heures",
+        "label": {
+          "fr": "pour que l'argile se dépose"
+        }
+      },
+      "title": {
+        "fr": "Attends, sans bouger le bocal"
+      },
+      "text": {
+        "fr": "Pose le bocal sur une surface plate. Marque d'un trait, à l'extérieur du bocal, chaque couche quand elle est déposée."
+      },
+      "block": {
+        "kind": "stepFlow",
+        "items": [
+          {
+            "fr": "Après 1 minute : marque la couche de sable, tout au fond."
+          },
+          {
+            "fr": "Après 2 heures : marque la couche de limon, au-dessus."
+          },
+          {
+            "fr": "Après 48 heures : marque la couche d'argile, tout en haut."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : une minute pour le sable, deux heures pour le limon, 48 heures pour l'argile, sur une surface plane. CSU : une minute, deux heures, puis on marque l'argile quand l'eau est claire, ce qui prend le plus souvent 1 à 3 jours et parfois des semaines. Le bocal ne doit pas être dérangé pendant ce temps. Les fiches ne disent pas comment lire une eau qui reste trouble après plusieurs jours."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calcule",
+      "icon": "ruler",
+      "figure": {
+        "value": "25",
+        "unit": "%",
+        "label": {
+          "fr": "pour une couche de 2 cm dans un total de 8 cm"
+        }
+      },
+      "title": {
+        "fr": "Mesure et calcule"
+      },
+      "text": {
+        "fr": "Mesure chaque couche, puis la hauteur totale. Divise chaque couche par le total et multiplie par 100 pour avoir son pourcentage."
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : mesurer la hauteur de chaque couche et la hauteur totale des trois, puis calculer chaque pourcentage comme la hauteur de la couche divisée par la hauteur totale, fois 100. CSU donne le même calcul. L'exemple de 2 cm sur 8 cm est un calcul de la page."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-nom",
+      "icon": "search",
+      "title": {
+        "fr": "Donne un nom à ta terre"
+      },
+      "text": {
+        "fr": "Un triangle des textures donne le nom de ta terre à partir des trois pourcentages. Un mélange équilibré s'appelle une terre franche, ou loam."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Beaucoup de sable : voir « Sol sableux »."
+          },
+          {
+            "fr": "Beaucoup d'argile : voir « Sol argileux »."
+          },
+          {
+            "fr": "On ne connaît pas la texture idéale pour un piment."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Clemson : on reporte les trois pourcentages sur le triangle des textures, à l'endroit où les trois lignes se croisent. La texture idéale est un mélange de sable, de limon et d'argile, dit loam, mais la plupart des sols ne sont pas équilibrés. CSU renvoie au triangle de l'USDA et à son calculateur de texture. « Terre franche » est notre traduction de loam. Aucune des fiches ne dit quelle texture convient au piment."
+        },
+        "sources": [
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          },
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "limites",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Les limites du test"
+      },
+      "text": {
+        "fr": "Le test donne une estimation, pas une mesure exacte. On ne sait pas de combien il se trompe."
+      },
+      "block": {
+        "kind": "keyPoints",
+        "items": [
+          {
+            "fr": "Une argile peut mettre plus de deux jours à se déposer."
+          },
+          {
+            "fr": "Les conseils varient sur la quantité de terre et le temps d'attente."
+          },
+          {
+            "fr": "Avec 20 % d'argile, une terre se comporte déjà comme une argile."
+          },
+          {
+            "fr": "Un laboratoire peut mesurer la texture, souvent contre un supplément."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Aucune des fiches lues ne mesure la précision du bocal ni ne compare le bocal à une analyse de laboratoire. CSU : une terre avec seulement 20 % d'argile se comporte comme une argile collante, et il faut 45 % à plus de 60 % de sable moyen à gros pour qu'elle se comporte comme un sable. Une terre à 20 % d'argile et 80 % de sable se comporte donc en argile. Maryland (UMD) : certains laboratoires proposent une analyse de texture en supplément. Clemson écrit que ses conseils valent pour la Caroline du Sud."
+        },
+        "sources": [
+          {
+            "label": "Colorado State University Extension, GardenNotes 214, Estimating soil texture",
+            "url": "https://cmg.extension.colostate.edu/Gardennotes/214.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Soil testing and soil testing labs",
+            "url": "https://extension.umd.edu/resource/soil-testing-and-soil-testing-labs",
+            "grade": "B"
+          },
+          {
+            "label": "Clemson HGIC, Soil texture analysis, the jar test (HGIC 1656)",
+            "url": "https://hgic.clemson.edu/factsheet/soil-texture-analysis-the-jar-test/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}
