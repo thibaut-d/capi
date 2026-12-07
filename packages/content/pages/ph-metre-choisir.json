@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce qu'il faut regarder dans un pH-mètre, comment le régler et l'entretenir, et quand il peut attendre."
   },
   "brief": {
-    "fr": "pH-mètre, objet seulement, sans marque ni prix. Cohérent avec Mesurer le pH (les gestes de mesure et de réglage y sont, cette page les renvoie), Comprendre le pH, pH en hydroponie, Le kit de départ (les appareils de pH et d'EC y sont dans « ce qui peut attendre »). Appuis B : UMass (stylos exacts s'ils sont réglés, tout appareil doit pouvoir se régler, réglage à chaque séance au début, sonde jamais plantée dans le terreau, fournitures de cuisine suffisantes), OSU hydroponie (mesurer chaque jour, rincer et ranger la sonde dans un liquide), Cornell. Bluelab (D) ne fonde aucune règle visible : réglage mensuel, liquide de conservation et bout qui ne doit pas sécher restent dans les détails comme règles de ce fabricant. « Peut attendre » pour un piment en pot de terreau est un choix de la page. Aucune source lue ne compare des modèles. Sources : sources/guide/25-materiel-et-equipement/ph-metre-choisir/sources.md et sources.md du domaine, section Pages du second lot Matériel (2026-12-07)."
+    "fr": "pH-mètre, objet seulement, sans marque ni prix. Cohérent avec Mesurer le pH (qui renvoie à cette page pour le détail du réglage et de l'entretien), Comprendre le pH, pH en hydroponie, Le kit de départ (les appareils de pH et d'EC y sont dans « ce qui peut attendre »). Appuis B : UMass (stylos exacts s'ils sont réglés, gestes de réglage, tout appareil doit pouvoir se régler, réglage à chaque série au début, sonde jamais plantée dans le terreau, fournitures de cuisine suffisantes), OSU hydroponie (mesurer chaque jour, rincer et ranger la sonde dans un liquide), Cornell. Un fabricant de sondes (D) ne fonde aucune règle visible : réglage mensuel, ordre 7 puis 4, liquide de conservation et bout qui ne doit pas sécher restent dans les détails. « Peut attendre » pour un piment en pot de terreau est un choix de la page, dit visiblement. Aucune source lue ne compare des modèles. Sources : sources/guide/25-materiel-et-equipement/sources.md, section Pages du second lot Matériel (2026-12-07)."
   },
   "body": [],
   "related": [
@@ -22,7 +22,8 @@
     "ec-metre-choisir",
     "le-kit-de-depart",
     "produits-de-culture-et-securite",
-    "solution-nutritive"
+    "solution-nutritive",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "pH-mètre",
@@ -39,7 +40,7 @@
         "fr": "À quoi sert un pH-mètre ?"
       },
       "text": {
-        "fr": "Un pH-mètre donne le pH de l'eau sous forme de chiffre. Pour un premier piment en pot, il peut attendre."
+        "fr": "Un pH-mètre donne le pH de l'eau, qui dit si elle est acide, sous forme de chiffre. Pour un premier piment en pot, ce guide pense qu'il peut attendre."
       },
       "block": {
         "kind": "infoRow",
@@ -92,10 +93,10 @@
             "fr": "Stylo : on le plonge dans l'eau et il affiche un chiffre"
           },
           {
-            "fr": "Appareil plus grand : même principe, même réglage"
+            "fr": "Appareil plus grand : même principe, et il faut le régler aussi"
           },
           {
-            "fr": "Bandelettes et gouttes : on lit des couleurs (voir « Mesurer le pH »)"
+            "fr": "Bandelettes (des papiers qu'on trempe) et gouttes (un liquide qui colore l'eau) : on lit des couleurs"
           },
           {
             "fr": "Un stylo pH et EC existe : il demande les deux sortes de liquides de réglage"
@@ -104,7 +105,7 @@
       },
       "details": {
         "text": {
-          "fr": "UMass : les stylos de pH et d'EC sont courants, un stylo double existe, et les appareils plus chers fonctionnent sur les mêmes principes et donnent les mêmes lectures s'ils sont bien réglés. Oklahoma State parle d'un appareil combiné pour l'EC et le pH. Le besoin des deux liquides de réglage pour un stylo double est déduit de ces deux fiches. Aucun comparatif de modèles ni de marques n'a été lu : la page n'en recommande aucun."
+          "fr": "UMass : les stylos de pH et d'EC sont courants, un stylo double existe, et les appareils plus chers fonctionnent sur les mêmes principes et donnent les mêmes lectures s'ils sont bien réglés, mais les procédures de réglage diffèrent un peu selon la marque. Oklahoma State parle d'un appareil combiné pour l'EC et le pH. Le besoin des deux liquides de réglage pour un stylo double est déduit de ces deux fiches. Bandelettes et gouttes : voir « Mesurer le pH ». Aucune fiche lue ne donne la précision d'un stylo : elle est dans la notice. Aucun comparatif de modèles ni de marques n'a été lu : la page n'en recommande aucun."
         },
         "sources": [
           {
@@ -127,7 +128,7 @@
         "fr": "Que regarder avant de choisir ?"
       },
       "text": {
-        "fr": "Un bon appareil se règle avec des liquides de référence. Sans réglage possible, il donne probablement de mauvais chiffres."
+        "fr": "Un bon appareil se règle avec des liquides de référence, les tampons. Sans réglage possible, il donne probablement de mauvais chiffres."
       },
       "block": {
         "kind": "doDont",
@@ -136,18 +137,18 @@
             "fr": "Choisis un appareil qu'on peut régler (calibrer), avec une notice."
           },
           {
-            "fr": "Prévois les liquides de réglage : pH 7, ou pH 4 et pH 7."
+            "fr": "Prévois les tampons : pH 7, ou pH 4 et pH 7."
           }
         ],
         "dont": [
           {
-            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les professionnels ne le conseillent pas."
+            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les experts de serre ne le conseillent pas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass : tous les stylos et appareils doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Pour un pH-mètre, le réglage se fait avec le tampon à pH 7, ou en deux points avec les tampons à pH 4 et 7. Certains appareils bon marché prétendent qu'on peut planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol et ne le recommande pas. Oklahoma State : les tampons se vendent en pH 4, 7 ou 10. Un fabricant de sondes (Bluelab, grade D) règle ses stylos en deux points, avec pH 10 si les chiffres attendus sont au-dessus de 7. Cette précision décrit ses appareils et ne fonde aucune règle ici."
+          "fr": "UMass : tous les stylos et appareils doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Pour un pH-mètre, le réglage se fait avec le tampon à pH 7, ou en deux points avec les tampons à pH 4 et 7. Certains appareils bon marché prétendent qu'on peut planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol et que ce n'est pas recommandé aux cultivateurs professionnels. Oklahoma State : les tampons se vendent en pH 4, 7 ou 10. Un fabricant de sondes (grade D) règle ses stylos en deux points, avec pH 10 si les chiffres attendus sont au-dessus de 7. Cette précision décrit ses appareils et ne fonde aucune règle ici."
         },
         "sources": [
           {
@@ -169,39 +170,86 @@
       }
     },
     {
-      "id": "regler",
+      "id": "regler-gestes",
       "icon": "droplet",
       "title": {
-        "fr": "Comment le régler ?"
+        "fr": "Les gestes du réglage"
       },
       "text": {
-        "fr": "Tu plonges le bout de l'appareil dans un liquide de pH connu et tu ajustes le chiffre. Les gestes exacts sont dans la notice."
+        "fr": "Règle l'appareil avec un liquide dont le pH est connu. Les gestes changent d'un appareil à l'autre : lis ta notice."
       },
       "block": {
-        "kind": "doDont",
-        "do": [
+        "kind": "stepFlow",
+        "items": [
           {
-            "fr": "Règle-le au début de chaque séance, tant que tu ne vois pas de combien il se décale."
+            "fr": "Verse un peu de liquide de réglage dans un petit gobelet."
           },
           {
-            "fr": "Si un chiffre te surprend, règle l'appareil de nouveau avant de conclure."
+            "fr": "Plonge le bout de l'appareil et attends que le chiffre ne bouge plus."
           },
           {
-            "fr": "Jette un liquide de réglage après l'avoir utilisé."
+            "fr": "Ajuste le chiffre à celui du flacon : un bouton sur certains stylos, une petite vis sur d'autres."
           },
           {
-            "fr": "Par prudence, range les flacons fermés, hors de portée des enfants."
-          }
-        ],
-        "dont": [
+            "fr": "Rince le bout à l'eau du robinet. Pour un réglage en deux points, refais avec le second liquide, dans l'ordre de ta notice."
+          },
           {
-            "fr": "Par prudence, ne goûte jamais ces liquides."
+            "fr": "Jette le liquide utilisé."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass : le calibrage est indispensable, les lectures dérivent avec le temps même sur les meilleurs appareils, et il faut calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Les solutions utilisées sont jetées. Un fabricant de sondes (Bluelab, grade D) conseille pour ses appareils un réglage une fois par mois, plus souvent en usage intensif, et aussi avant la première utilisation, après un nettoyage, après un changement de piles ou si le chiffre n'est pas celui qu'on attendait. D'où la phrase « lis la notice » : le rythme dépend de l'appareil. Ranger les flacons loin des enfants et ne pas les goûter sont des prudences de la page, aucune fiche lue ne les écrit. Les étapes du réglage sont dans « Mesurer le pH »."
+          "fr": "UMass : le stylo est posé dans un petit gobelet de tampon, on attend une lecture stable, puis on ajuste si besoin la valeur affichée à celle du tampon, avec un bouton sur certains stylos et une petite vis sur d'autres. On rince le tampon avant de mesurer et les solutions utilisées sont jetées. Pour deux points, UMass cite les tampons pH 4 et pH 7 sans fixer d'ordre. Un fabricant de sondes (grade D) règle d'abord à pH 7, puis à pH 4 ou pH 10 : d'où « dans l'ordre de ta notice ». « Mesurer le pH » renvoie à cette page pour le détail du réglage."
+        },
+        "sources": [
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
+            "grade": "B"
+          },
+          {
+            "label": "Bluelab, How to calibrate your Bluelab pH Pen or Probe (fabricant de sondes)",
+            "url": "https://support.bluelab.com/calibrate-bluelab-ph-pen",
+            "grade": "D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regler",
+      "icon": "droplet",
+      "title": {
+        "fr": "Quand le régler ?"
+      },
+      "text": {
+        "fr": "Le chiffre d'un pH-mètre s'écarte peu à peu, donc il faut le régler souvent. Les gestes sont sur l'écran précédent."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Règle-le au début de chaque série de mesures, tant que tu ne sais pas de combien il s'écarte."
+          },
+          {
+            "fr": "Par prudence, si un chiffre te surprend, règle l'appareil de nouveau avant de conclure."
+          },
+          {
+            "fr": "Si du liquide touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Pour l'œil, rince 15 à 20 minutes."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Par prudence, ne goûte jamais ces liquides : un adulte les range fermés, hors de portée des plus petits."
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UMass : le calibrage est indispensable, les lectures dérivent (s'écartent) avec le temps même sur les meilleurs appareils, et il faut calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Un fabricant de sondes (grade D) conseille pour ses appareils un réglage une fois par mois, plus souvent en usage intensif, et aussi avant la première utilisation, après un nettoyage, après un changement de piles ou si le chiffre n'est pas celui qu'on attendait : le même cas se trouve chez lui, et la page le dit « par prudence ». Le rythme dépend de l'appareil : lis la notice. Les stylos fonctionnent à piles : un adulte les change, une pile bouton avalée est dangereuse, autre prudence de la page. Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
         },
         "sources": [
           {
@@ -229,7 +277,7 @@
         "fr": "Comment l'entretenir ?"
       },
       "text": {
-        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice."
+        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice, et si elle est sale, un adulte la nettoie."
       },
       "block": {
         "kind": "doDont",
@@ -238,21 +286,24 @@
             "fr": "Rince la sonde à l'eau du robinet après chaque mesure."
           },
           {
-            "fr": "Range-la comme le dit la notice, avec son capuchon ou dans son liquide."
+            "fr": "Range-la dans son liquide ou avec son capuchon, comme le dit la notice : le bout ne doit pas sécher."
           },
           {
-            "fr": "Si elle est sale, un adulte la nettoie comme le dit la notice."
+            "fr": "Si du liquide touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Pour l'œil, rince 15 à 20 minutes."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
           }
         ],
         "dont": [
           {
-            "fr": "Par prudence, ne goûte pas le liquide de conservation et garde-le hors de portée des enfants."
+            "fr": "Par prudence, ne goûte pas le liquide de conservation : un adulte le range hors de portée des plus petits."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage ou de conservation. Un fabricant de sondes (Bluelab, grade D) précise pour ses appareils : ne pas laisser sécher le bout de la sonde pH, sinon les chiffres peuvent être faux (il faut alors la réhydrater 24 heures dans une solution de chlorure de potassium puis la régler de nouveau), ne pas toucher le bulbe de verre avec les doigts, éviter les huiles et les matières en suspension qui encrassent le verre, renouveler le liquide de conservation environ chaque semaine. Pour la sonde d'EC, il décrit un nettoyage du bout avec quelques gouttes de nettoyant de cuisine, puis un rinçage. Ces gestes sont ceux d'un fabricant : la notice de ton appareil prime. Ne pas goûter le liquide de conservation est une prudence de la page."
+          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage. Le bout qui ne sèche pas : OSU range la sonde dans un liquide, et un fabricant de sondes (grade D) précise que le verre sec fausse les chiffres (il faut alors la réhydrater 24 heures dans une solution de chlorure de potassium, liquide de conservation, puis la régler de nouveau). Ce fabricant demande aussi de ne pas toucher le bulbe de verre avec les doigts, d'éviter les huiles et les matières en suspension qui encrassent le verre, et de renouveler le liquide de conservation environ chaque semaine. Ces gestes sont ceux d'un fabricant : la notice de ton appareil prime. Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
         },
         "sources": [
           {
@@ -272,10 +323,10 @@
       "id": "le-minimum",
       "icon": "check",
       "title": {
-        "fr": "Qu'est-ce qui suffit pour débuter ?"
+        "fr": "Quoi pour commencer à mesurer ?"
       },
       "text": {
-        "fr": "Un stylo qu'on peut régler, des liquides de réglage et de l'eau distillée suffisent. Du matériel de cuisine remplace celui du laboratoire."
+        "fr": "Un stylo qu'on peut régler, des tampons et de l'eau distillée suffisent. Du matériel de cuisine remplace celui du laboratoire."
       },
       "block": {
         "kind": "infoRow",
@@ -284,13 +335,13 @@
             "fr": "Un stylo de pH qu'on peut régler"
           },
           {
-            "fr": "Des liquides de réglage : pH 7, ou pH 4 et pH 7"
+            "fr": "Des liquides de réglage, appelés tampons : pH 7, ou pH 4 et pH 7"
           },
           {
             "fr": "De l'eau distillée, de l'eau pure vendue en bidon, pour mesurer un terreau"
           },
           {
-            "fr": "Des gobelets et des filtres à café : pas besoin de verrerie de laboratoire"
+            "fr": "Des gobelets et des filtres à café : pas besoin de matériel de laboratoire"
           },
           {
             "fr": "Peut attendre : un appareil cher, un stylo qui mesure aussi l'EC"

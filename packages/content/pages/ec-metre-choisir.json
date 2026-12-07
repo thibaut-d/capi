@@ -11,7 +11,7 @@
     "fr": "Tu sauras ce que mesure un EC-mètre, comment le choisir, le régler et l'entretenir, et quand il peut attendre."
   },
   "brief": {
-    "fr": "EC-mètre (conductimètre), objet seulement, sans marque ni prix. Cohérent avec Mesurer l'EC (méthodes non comparables, noter la température), Comprendre l'EC (unités, ppm à échelles variables, aucun chiffre sûr pour un piment en pot de terreau), EC en hydroponie, pH-mètre : choisir, Le kit de départ. Appuis B : Cornell (le conductimètre mesure le passage du courant), UMass (réglage obligatoire, liquide étalon, sonde jamais plantée dans le terreau, solutions d'engrais mesurées directement), OSU hydroponie (liquide étalon souvent vers 1,41 mS/cm, mesure quotidienne sans terre, rinçage et rangement). Bluelab (D) ne décrit que ses produits (échelles ppm 500 et 700, nettoyage de la sonde) et ne fonde aucune règle visible. Le choix d'un appareil qui affiche des mS/cm est une prudence de la page. « Peut attendre » en pot de terreau est un choix de la page. Sources : sources/guide/25-materiel-et-equipement/ec-metre-choisir/sources.md et sources.md du domaine."
+    "fr": "EC-mètre (conductimètre), objet seulement, sans marque ni prix. Cohérent avec Mesurer l'EC (méthodes non comparables, noter la température), Comprendre l'EC (unités mS/cm, dS/m, mmhos/cm, µS/cm, ppm à échelles variables, aucun chiffre sûr pour un piment en pot de terreau), EC en hydroponie, pH-mètre : choisir, Le kit de départ. Appuis B : Cornell (le conductimètre mesure le passage du courant), UMass (réglage obligatoire, liquide étalon, sonde jamais plantée dans le terreau, solutions d'engrais mesurées directement), OSU hydroponie (liquide étalon souvent vers 1,41 mS/cm, mesure quotidienne sans terre, bouton de réglage, rinçage et rangement dans un liquide de nettoyage). Un fabricant de sondes (D) ne décrit que ses produits (échelles ppm, nettoyage de la sonde) et ne fonde aucune règle visible. Le choix d'un appareil lisible en mS/cm ou µS/cm est une prudence de la page. « Peut attendre » en pot de terreau est un choix de la page, dit visiblement. Sources : sources/guide/25-materiel-et-equipement/ec-metre-choisir/sources.md et sources.md du domaine."
   },
   "body": [],
   "related": [
@@ -22,7 +22,8 @@
     "le-kit-de-depart",
     "solution-nutritive",
     "accumulation-de-sels",
-    "produits-de-culture-et-securite"
+    "produits-de-culture-et-securite",
+    "que-faire-en-cas-de-contact-avec-les-yeux"
   ],
   "tags": [
     "EC-mètre",
@@ -39,7 +40,7 @@
         "fr": "À quoi sert un EC-mètre ?"
       },
       "text": {
-        "fr": "Un EC-mètre, ou conductimètre, mesure la quantité de sels dissous dans l'eau, engrais compris. Pour un piment en pot de terreau, il peut attendre."
+        "fr": "Un EC-mètre, ou conductimètre, mesure l'EC, la quantité de sels mélangés à l'eau, engrais compris. Pour un piment en pot de terreau, ce guide pense qu'il peut attendre."
       },
       "block": {
         "kind": "infoRow",
@@ -88,33 +89,38 @@
         "fr": "Quelle unité sur l'écran ?"
       },
       "text": {
-        "fr": "Regarde l'unité affichée : l'EC en mS/cm ou dS/m, ou un ppm. Le ppm dépend de l'échelle de l'appareil."
+        "fr": "Regarde l'unité affichée : mS/cm, µS/cm ou ppm. Le ppm dépend de l'échelle de l'appareil."
       },
       "block": {
         "kind": "infoRow",
         "items": [
           {
-            "fr": "mS/cm et dS/m : le même nombre, c'est l'EC"
+            "fr": "mS/cm (millisiemens par centimètre), dS/m et mmhos/cm : le même nombre, c'est l'EC"
+          },
+          {
+            "fr": "µS/cm : 1 000 µS/cm font 1 mS/cm"
           },
           {
             "fr": "ppm : un calcul fait à partir de l'EC, avec des échelles qui changent d'un appareil à l'autre"
           },
           {
-            "fr": "Pour comparer avec ce guide : un appareil qui affiche l'EC en mS/cm"
-          },
-          {
-            "fr": "Toutes les unités : voir « Comprendre l'EC »"
+            "fr": "Pour comparer avec ce guide : mS/cm, ou µS/cm que tu divises par 1 000"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "« Comprendre l'EC » détaille les unités. Oklahoma State parle de la conductivité en mS/cm, parfois en µS/cm. Un fabricant de sondes (Bluelab, grade D) décrit des appareils qui affichent l'EC, les mS/cm, un « CF », ou des ppm sur deux échelles (500 et 700) : il montre que deux appareils peuvent donner deux ppm pour la même eau, mais ne fonde aucune règle. Choisir un affichage en mS/cm est une prudence de la page, pour comparer avec les chiffres des fiches d'extension, qui sont en mS/cm ou dS/m."
+          "fr": "« Comprendre l'EC » détaille les unités. Oklahoma State parle de la conductivité en mS/cm, parfois en µS/cm. UMass écrit mmhos/cm. Un fabricant de sondes (grade D) décrit des appareils qui affichent l'EC, les mS/cm, un « CF », ou des ppm sur plusieurs échelles (500, 540 et 700) : il montre que deux appareils peuvent donner deux ppm pour la même eau, mais ne fonde aucune règle. Choisir un appareil lisible en mS/cm ou en µS/cm est une prudence de la page, pour comparer avec les chiffres des fiches d'extension."
         },
         "sources": [
           {
             "label": "Oklahoma State University Extension, Electrical conductivity and pH guide for hydroponics (HLA-6722)",
             "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html",
+            "grade": "B"
+          },
+          {
+            "label": "UMass Amherst, How to use pH and EC pens to monitor greenhouse crop nutrition",
+            "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition",
             "grade": "B"
           },
           {
@@ -132,7 +138,7 @@
         "fr": "Que regarder avant de choisir ?"
       },
       "text": {
-        "fr": "Comme un pH-mètre, il doit se régler avec un liquide étalon, un liquide dont l'EC est connue. Sans réglage possible, ses chiffres risquent d'être faux."
+        "fr": "Comme un pH-mètre, il doit se régler avec un liquide de réglage dont l'EC est connue, appelé liquide étalon. Sans réglage possible, ses chiffres risquent d'être faux."
       },
       "block": {
         "kind": "doDont",
@@ -144,18 +150,18 @@
             "fr": "Prévois le liquide étalon qui va avec."
           },
           {
-            "fr": "Vérifie l'unité affichée : de préférence des mS/cm."
+            "fr": "Vérifie l'unité affichée : mS/cm ou µS/cm."
           }
         ],
         "dont": [
           {
-            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les professionnels ne le conseillent pas."
+            "fr": "Ne compte pas sur un appareil qu'on plante dans le terreau : les experts de serre ne le conseillent pas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass : tous les stylos et appareils, d'EC comme de pH, doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Le stylo d'EC se règle avec une solution étalon d'EC connue. Oklahoma State : un liquide étalon a une EC précise, le plus souvent 1,41 mS/cm. Planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol."
+          "fr": "UMass : tous les stylos et appareils, d'EC comme de pH, doivent être calibrés, et un appareil sans moyen de calibrage ne donne probablement pas de bons résultats. Le stylo d'EC se règle avec une solution étalon d'EC connue. Oklahoma State : un liquide étalon a une EC précise, le plus souvent 1,41 mS/cm. Planter la sonde dans le terreau : UMass dit que cela n'a aucune base en analyse de sol et que ce n'est pas recommandé aux cultivateurs professionnels."
         },
         "sources": [
           {
@@ -178,33 +184,33 @@
         "fr": "Comment le régler ?"
       },
       "text": {
-        "fr": "Tu plonges le bout de l'appareil dans le liquide étalon, tu attends que le chiffre se stabilise, puis tu ajustes. Lis la notice pour le geste exact."
+        "fr": "Tu plonges le bout de l'appareil dans le liquide étalon et tu attends que le chiffre se stabilise. Puis tu ajustes avec le bouton de l'appareil, ou comme le dit la notice."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Règle-le au début de chaque séance, tant que tu ne vois pas de combien il se décale."
+            "fr": "Règle-le au début de chaque série de mesures, tant que tu ne sais pas de combien il s'écarte."
           },
           {
-            "fr": "Jette le liquide étalon après l'avoir utilisé."
+            "fr": "Jette le liquide étalon après l'avoir utilisé, sans le réutiliser."
           },
           {
-            "fr": "Par prudence, range le flacon fermé, hors de portée des enfants."
+            "fr": "Si du liquide touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Pour l'œil, rince 15 à 20 minutes."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
           }
         ],
         "dont": [
           {
-            "fr": "Ne réutilise pas un liquide étalon déjà servi."
-          },
-          {
-            "fr": "Par prudence, ne goûte jamais ce liquide."
+            "fr": "Par prudence, ne goûte jamais ce liquide : un adulte le range fermé, hors de portée des plus petits."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass : le liquide étalon d'EC s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Les lectures dérivent avec le temps : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : sur son appareil, on règle l'EC lue sur celle du liquide en tournant un bouton. Un fabricant de sondes (Bluelab, grade D) conseille pour ses stylos un réglage une fois par mois. Ranger le flacon loin des enfants et ne pas le goûter sont des prudences de la page. Note la méthode et la température comme dans « Mesurer l'EC »."
+          "fr": "UMass : le liquide étalon d'EC s'emploie comme les tampons de pH, le stylo posé dans un petit gobelet jusqu'à une lecture stable, avec un ajustement si besoin, et les solutions utilisées sont jetées. Les lectures dérivent avec le temps : calibrer au début de chaque séance tant qu'on ne connaît pas la dérive. Oklahoma State : sur son appareil, on règle l'EC lue sur celle du liquide en tournant un bouton. Un fabricant de sondes (grade D) conseille pour ses stylos un réglage une fois par mois. Les stylos fonctionnent à piles : un adulte les change, une pile bouton avalée est dangereuse, prudence de la page. Note la méthode et la température comme dans « Mesurer l'EC ». Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
         },
         "sources": [
           {
@@ -232,7 +238,7 @@
         "fr": "Comment l'entretenir ?"
       },
       "text": {
-        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice."
+        "fr": "Rince la sonde, le bout qui touche l'eau, après chaque mesure. Range-la ensuite comme le dit la notice, et si elle est sale, un adulte la nettoie."
       },
       "block": {
         "kind": "doDont",
@@ -241,21 +247,24 @@
             "fr": "Rince la sonde à l'eau du robinet après chaque mesure."
           },
           {
-            "fr": "Range-la comme le dit la notice, avec son capuchon ou dans son liquide."
+            "fr": "Range-la comme le dit la notice."
           },
           {
-            "fr": "Si elle est sale, un adulte la nettoie comme le dit la notice."
+            "fr": "Si du liquide touche la peau ou les yeux, rince tout de suite à l'eau, et appelle un adulte en même temps. Pour l'œil, rince 15 à 20 minutes."
+          },
+          {
+            "fr": "Si tu en avales, préviens tout de suite un adulte : il appelle le centre antipoison."
           }
         ],
         "dont": [
           {
-            "fr": "Par prudence, ne goûte pas le liquide de conservation et garde-le hors de portée des enfants."
+            "fr": "Par prudence, ne goûte pas le liquide de nettoyage : un adulte le range hors de portée des plus petits."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage. Un fabricant de sondes (Bluelab, grade D) explique que des dépôts de saleté, d'huile et de sels s'accumulent sur ses capteurs et faussent les chiffres : il nettoie le bout avec quelques gouttes de nettoyant de cuisine puis rince jusqu'à ce que l'eau forme un film sans perles. C'est le geste de ce fabricant, la notice de ton appareil prime, et le nettoyage par un adulte est une prudence de la page."
+          "fr": "Oklahoma State (hydroponie) : rincer la sonde à l'eau du robinet puis la ranger dans un liquide de nettoyage. Un fabricant de sondes (grade D) explique que des dépôts de saleté, d'huile et de sels s'accumulent sur ses capteurs et faussent les chiffres : il nettoie le bout avec quelques gouttes de nettoyant liquide à récurer pour la cuisine, frotté avec un chiffon, puis rince jusqu'à ce que l'eau forme un film sans perles. C'est le geste de ce fabricant, la notice de ton appareil prime, et le nettoyage par un adulte est une prudence de la page. Les consignes de rinçage et de centre antipoison sont celles de « Produits de culture et sécurité » et de « Que faire en cas de contact avec les yeux ? ». Prudence de la page : aucune fiche lue sur les appareils ne la dit."
         },
         "sources": [
           {
@@ -290,16 +299,16 @@
             "fr": "Terreau : ne plante pas la sonde dedans (voir « Mesurer l'EC »)"
           },
           {
-            "fr": "Compare seulement des mesures prises de la même façon"
+            "fr": "Compare seulement des mesures prises de la même façon, et note la température"
           },
           {
-            "fr": "Pour un piment en pot de terreau, personne ne donne de chiffre sûr"
+            "fr": "Pour un piment en pot de terreau, on ne connaît pas de chiffre sûr"
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UMass : l'EC d'une solution d'engrais se mesure directement avec le stylo, tandis qu'un terreau se teste en extrayant le liquide avec de l'eau distillée. Cornell : les appareils ne mesurent qu'une solution dans l'eau et ne s'insèrent pas dans le terreau. « Mesurer l'EC » dit qu'une mesure dans le bac, une eau de drainage et un extrait de terreau ne répondent pas à la même question, et « Comprendre l'EC » qu'on ne connaît pas de chiffre sûr pour un piment en pot."
+          "fr": "UMass : l'EC d'une solution d'engrais se mesure directement avec le stylo, tandis qu'un terreau se teste en extrayant le liquide avec de l'eau distillée. Cornell : les appareils ne mesurent qu'une solution dans l'eau et ne s'insèrent pas dans le terreau. « Mesurer l'EC » dit qu'une mesure dans le bac, une eau de drainage et un extrait de terreau ne répondent pas à la même question, qu'il faut noter la méthode et la température, et « Comprendre l'EC » qu'on ne connaît pas de chiffre sûr pour un piment en pot."
         },
         "sources": [
           {
@@ -319,10 +328,10 @@
       "id": "le-minimum",
       "icon": "check",
       "title": {
-        "fr": "Qu'est-ce qui suffit pour débuter ?"
+        "fr": "Quoi pour commencer à mesurer ?"
       },
       "text": {
-        "fr": "Un EC-mètre qu'on peut régler et un liquide étalon suffisent. Pour un pot de terreau, tu peux attendre."
+        "fr": "Un EC-mètre qu'on peut régler et un liquide étalon suffisent. Pour un pot de terreau, ce guide dit que tu peux attendre."
       },
       "block": {
         "kind": "infoRow",
@@ -331,10 +340,10 @@
             "fr": "Un EC-mètre qu'on peut régler, avec sa notice"
           },
           {
-            "fr": "Un liquide étalon, souvent vers 1,41 mS/cm : le chiffre exact est dans la notice"
+            "fr": "Un liquide étalon, souvent vers 1,41 mS/cm (environ 1 410 µS/cm) : le chiffre exact est dans la notice"
           },
           {
-            "fr": "De l'eau distillée, de l'eau pure vendue en bidon, pour un extrait de terreau"
+            "fr": "De l'eau distillée, de l'eau pure vendue en bidon, pour l'extrait de terreau : le liquide tiré du terreau mélangé d'eau"
           },
           {
             "fr": "Peut attendre : un appareil qui mesure aussi le pH, ou un appareil cher"
