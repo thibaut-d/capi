@@ -39,11 +39,11 @@
     {
       "id": "trop-chaud",
       "icon": "heat",
-      "figure": { "value": "27,5", "unit": "°C", "label": { "fr": "de terre en moyenne : au-dessus, moins de fruits chez des poivrons, au champ" } },
+      "figure": { "value": "27,5", "unit": "°C", "label": { "fr": "de terre en moyenne sur la saison : au-dessus, moins de fruits chez des poivrons, au champ" } },
       "title": { "fr": "Trop chaud, moins de fruits" },
-      "text": { "fr": "Au champ, des poivrons (des piments doux) ont donné moins de fruits quand la terre dépassait 27,5 °C en moyenne. Pour un pot : voir « Le pot qui chauffe au soleil »." },
+      "text": { "fr": "Au champ, des poivrons (des piments doux) ont donné moins de fruits quand la terre dépassait 27,5 °C en moyenne sur la saison. Pour un pot : voir « Le pot qui chauffe au soleil »." },
       "details": {
-        "text": { "fr": "Díaz-Pérez 2010 (résumé et début du texte lus, Géorgie, États-Unis, une saison d'automne et une de printemps, huit couleurs de films) : la récolte baisse quand la température moyenne de la saison à la zone racinaire dépasse 27,5 °C, et l'auteur calcule une plage idéale de 25 à 27,5 °C ou moins. À l'automne, la récolte était la plus faible sous le film noir, ce que l'auteur attribue probablement à la chaleur des racines. Au printemps, la récolte la plus faible était sous des films blancs et argentés : l'effet n'est donc pas simple. L'essai porte sur le poivron (Capsicum annuum, piment doux) en terre, sous film, pas sur un piment en pot. Dodd et al. 2000 (résumé PubMed lu), piments sans terre : des racines à 20 °C ont donné plus de feuilles que des racines à la température ambiante de 25 à 40 °C. Cet essai est détaillé dans « Le pot qui chauffe au soleil »." },
+        "text": { "fr": "Díaz-Pérez 2010 (résumé et début du texte lus, Géorgie, États-Unis, une saison d'automne et une de printemps, huit couleurs de films) : la récolte baisse quand la température moyenne de la saison à la zone racinaire dépasse 27,5 °C, et l'auteur calcule une plage idéale de 25 à 27,5 °C ou moins. À l'automne, la récolte était la plus faible sous le film noir, ce que l'auteur attribue probablement à la chaleur des racines. Au printemps, la récolte la plus faible était sous des films blancs et argentés : l'effet n'est donc pas simple. Les films de paillage en plastique chauffaient la terre, surtout les noirs, ce que le visible ne dit pas. L'essai porte sur le poivron (Capsicum annuum, piment doux) en terre, sous film, pas sur un piment en pot. Dodd et al. 2000 (résumé PubMed lu), piments sans terre : des racines à 20 °C ont donné plus de feuilles que des racines à la température ambiante de 25 à 40 °C. Cet essai est détaillé dans « Le pot qui chauffe au soleil »." },
         "sources": [
           { "label": "Díaz-Pérez 2010, HortScience 45(8), Bell pepper grown on plastic film mulches (résumé et début du texte lus)", "url": "https://journals.ashs.org/hortsci/view/journals/hortsci/45/8/article-p1196.xml", "grade": "A" },
           { "label": "Dodd et al. 2000, supra-optimal root-zone temperatures in Capsicum annuum (résumé PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/10938830/", "grade": "A" }
@@ -54,9 +54,9 @@
       "id": "trop-froid",
       "icon": "snowflake",
       "title": { "fr": "Trop froid, la plante ralentit" },
-      "text": { "fr": "En laboratoire, des racines de poivron au froid ont freiné les échanges de gaz des feuilles, l'air qui y entre et sort. Une variété a moins souffert que l'autre." },
+      "text": { "fr": "Avec des racines au froid, des poivrons ont freiné les échanges de gaz de leurs feuilles, c'est-à-dire l'air qui y entre et sort. Une variété a moins souffert." },
       "details": {
-        "text": { "fr": "Aidoo et al. 2017 (résumé Europe PMC lu, texte entier non lu) : deux hybrides de poivron (Capsicum annuum) exposés à trois niveaux de température de zone racinaire. Une température basse a freiné les échanges gazeux, plus chez l'hybride sensible au froid (Canon) que chez l'hybride sélectionné pour tolérer le stress (S103), dont la hauteur, la masse des pousses et la masse des racines étaient moins touchées. Le résumé cite 17 °C et 7 °C et ne donne pas les trois niveaux. La tolérance dépend donc de la variété. Un seul essai en conditions contrôlées, sur le poivron. Pour le froid de l'air et la nuit : « Température minimale »." },
+        "text": { "fr": "Aidoo et al. 2017 (résumé Europe PMC lu, texte entier non lu) : deux hybrides de poivron (Capsicum annuum) exposés à trois niveaux de température de zone racinaire. Une température basse a freiné les échanges gazeux, plus chez l'hybride sensible au froid (Canon) que chez l'hybride sélectionné pour tolérer le stress (S103), dont la hauteur, la masse des pousses et la masse des racines étaient moins touchées. Le résumé cite 17 °C et 7 °C et ne donne pas les trois niveaux. La tolérance dépend donc de la variété. Le résumé ne dit pas où l'essai a eu lieu et le texte entier n'est pas lu. Un seul essai, sur le poivron. Pour le froid de l'air et la nuit : « Température minimale »." },
         "sources": [
           { "label": "Aidoo et al. 2017, Physiologia Plantarum 161, low root-zone temperature in bell pepper (résumé Europe PMC)", "url": "https://pubmed.ncbi.nlm.nih.gov/28444904/", "grade": "A" }
         ]
@@ -66,20 +66,22 @@
       "id": "des-reperes",
       "icon": "ruler",
       "title": { "fr": "Des repères, pas un seuil" },
-      "text": { "fr": "Les mesures donnent des repères entre 20 et 27,5 °C, selon la plante et la méthode. Aucun n'a été fait sur un piment en pot." },
+      "text": { "fr": "Chaque chiffre vaut pour sa plante et sa méthode : on n'en tire pas un seuil. Aucun n'a été mesuré sur un piment en pot." },
       "block": {
         "kind": "infoRow",
         "items": [
-          { "fr": "Piment, sans terre : 20 °C a mieux donné que 25 à 40 °C." },
+          { "fr": "Piment, racines dans l'air : 20 °C a mieux donné que 25 à 40 °C." },
+          { "fr": "Piment, dans l'eau : croissance estimée la meilleure entre 24 et 26 °C." },
           { "fr": "Poivron, au champ : moins de fruits au-dessus de 27,5 °C de moyenne." },
           { "fr": "Salade, dans l'eau : le mieux à 25 °C, moins bien à 15 et à 35 °C." }
         ]
       },
       "details": {
-        "text": { "fr": "Dodd 2000 comparait 20 °C constants à une température ambiante fluctuante de 25 à 40 °C : 20 °C est le traitement frais, pas un optimum prouvé. Díaz-Pérez 2010 : plage de 25 à 27,5 °C ou moins pour le rendement du poivron, calculée sur ses données. Étude sur la laitue rouge en eau, en usine à plantes (PMC10667003, trois traitements à 15, 25 ou 35 °C pendant 13 jours) : poids sec des pousses et des racines le plus grand à 25 °C, et à 15 °C plus grand qu'à 35 °C. C'est une salade, pas un piment, donnée comme contraste. Les trois plages ne se recoupent pas parce que les plantes, les durées et les méthodes diffèrent. Aucune plage idéale pour la zone racinaire d'un piment en pot n'a été lue." },
+        "text": { "fr": "Dodd 2000 comparait 20 °C constants à une température ambiante fluctuante de 25 à 40 °C : 20 °C est le traitement frais, pas un optimum prouvé. Díaz-Pérez 2010 : plage de 25 à 27,5 °C ou moins pour le rendement du poivron, calculée sur ses données. Étude sur la laitue rouge en eau, en usine à plantes (PMC10667003, trois traitements à 15, 25 ou 35 °C pendant 13 jours) : poids sec des pousses et des racines le plus grand à 25 °C, et à 15 °C plus grand qu'à 35 °C. C'est une salade, pas un piment, donnée comme contraste. Aji, Hatou et Morimoto 2020 (résumé lu, Agriculture 10:234) : piment fort en eau, 15 plants, modèle de croissance par réseau de neurones, meilleure croissance estimée entre 24 et 26 °C, voir « Température de la solution ». Le 20 °C de Dodd (racines dans l'air) et ces 24 à 26 °C (eau) ne s'opposent pas : les méthodes diffèrent. Les chiffres ne se recoupent pas parce que les plantes, les durées et les méthodes diffèrent. Aucune plage idéale pour la zone racinaire d'un piment en pot n'a été lue." },
         "sources": [
           { "label": "Dodd et al. 2000 (résumé PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/10938830/", "grade": "A" },
           { "label": "Díaz-Pérez 2010, HortScience 45(8)", "url": "https://journals.ashs.org/hortsci/view/journals/hortsci/45/8/article-p1196.xml", "grade": "A" },
+          { "label": "Aji, Hatou et Morimoto 2020, Modeling the dynamic response of plant growth to root zone temperature in hydroponic chili pepper (Agriculture 10:234)", "url": "https://doi.org/10.3390/agriculture10060234", "grade": "B" },
           { "label": "Controlling root zone temperature in hydroponic red leaf lettuce (PMC, CC BY, résumé et début lus)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667003/", "grade": "A" }
         ]
       }
@@ -98,7 +100,7 @@
       "id": "ce-qu-on-ne-sait-pas",
       "icon": "magnifier",
       "title": { "fr": "Ce qu'on ne sait pas" },
-      "text": { "fr": "On ne connaît pas la température de terre idéale ou dangereuse pour un piment en pot. Les repères viennent d'une culture sans terre, d'un champ de poivrons et d'une salade." },
+      "text": { "fr": "On ne connaît pas la température de terre idéale ou dangereuse pour un piment en pot. Les chiffres viennent de piments sans terre ou dans l'eau, d'un champ de poivrons et d'une salade." },
       "details": {
         "text": { "fr": "Aucune des sources lues ne mesure la zone racinaire d'un piment en pot, ni ne donne de durée à partir de laquelle le chaud ou le froid blesse. Les seuils du bulletin du Kentucky viennent de plantes de pépinière : voir « Le pot qui chauffe au soleil ». L'idée répandue que des racines sous 15 °C bloquent la plante, même par temps chaud, n'a pas été trouvée dans une source lue sur le piment : la salade à 15 °C poussait moins bien qu'à 25 °C mais mieux qu'à 35 °C." },
         "sources": [

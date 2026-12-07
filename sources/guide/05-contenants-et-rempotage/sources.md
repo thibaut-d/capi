@@ -169,3 +169,9 @@ Pages écrites : `pots-textiles-ou-plastique`, `terre-cuite-plastique-bois-quel-
 
 - UMD Extension, Types of containers for growing vegetables : « Access denied » par curl et Chrome, non lue, non citée.
 - UF/IFAS (pages `hort.ifas.ufl.edu/woody/` sur les racines qui tournent) : redirigées vers un serveur qui répond 404, non lues, non citées. ISHS Acta Horticulturae 1140 (comparaison de quatre pots à élagage) : 404, non citée. HortScience 41(3) p. 780 : 403. Aucune étude lue sur un piment ou une tomate en pot de tissu ou à élagage à l'air.
+
+### Corrections après relecture (2026-12-07)
+
+- La page « Air-Pot et pots à racines aériennes » est renommée `pots-a-racines-aeriennes` (« Pots à racines aériennes »). La marque n'apparaît qu'en détails, comme exemple de produit (D), rien de visible ne repose sur le fabricant.
+- Clemson HGIC (container vegetable gardening) : relue le 2026-12-07 (curl et Chrome, texte complet, copie `tmp/pt/clemson.txt`). Lu : bois résistant à la pourriture (séquoia, cèdre, cyprès), conteneur léger renversé par un grand vent, pots poreux arrosés plus souvent, chariot à roulettes pour les balcons.
+- [Aji, Hatou et Morimoto 2020, Agriculture 10:234](https://doi.org/10.3390/agriculture10060234) — étude (B), curl, résumé et texte (copie `tmp/pt/aji.txt`) : piment fort en eau, 15 plants, meilleure croissance estimée entre 24 et 26 °C. Citée dans « Température de la zone racinaire ».

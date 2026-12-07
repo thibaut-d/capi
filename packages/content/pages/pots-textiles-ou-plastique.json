@@ -11,14 +11,15 @@
   "related": [
     "choisir-son-pot",
     "terre-cuite-plastique-bois-quel-contenant",
-    "air-pot-et-pots-a-racines-aeriennes",
+    "pots-a-racines-aeriennes",
     "le-pot-qui-chauffe-au-soleil",
     "combien-arroser",
     "le-test-du-poids-du-pot",
     "quel-volume-de-pot",
     "racines-a-l-etroit",
     "cultiver-en-pot-exterieur",
-    "drainage-et-eau-stagnante"
+    "drainage-et-eau-stagnante",
+    "hiverner-un-piment"
   ],
   "tags": ["pot", "tissu", "textile", "arrosage", "racines", "contenant"],
   "screens": [
@@ -26,9 +27,9 @@
       "id": "c-est-quoi",
       "icon": "container",
       "title": { "fr": "Qu'est-ce qu'un pot en tissu ?" },
-      "text": { "fr": "Un pot en tissu est un sac en toile épaisse, qui laisse passer l'air et l'eau. Un pot en plastique plein ne laisse rien passer par les côtés." },
+      "text": { "fr": "Un pot en tissu est un sac en toile épaisse, qui laisse passer l'air et la vapeur d'eau. Les côtés d'un pot en plastique ne laissent rien passer." },
       "details": {
-        "text": { "fr": "Le tissu de ces pots est en général du plastique tissé ou feutré, du polypropylène ou du polyester, percé de minuscules pores. Million et Yeager décrivent des conteneurs en tissu non tissé, Garden Myths du polypropylène proche d'une toile de paillage. Les trois mots pot textile, pot en tissu et sac de culture désignent la même chose ici. Les pots à parois percées de trous, qui ne sont pas en tissu, ont leur propre page : « Air-Pot et pots à racines aériennes »." },
+        "text": { "fr": "Le tissu de ces pots est en général du plastique tissé ou feutré, du polypropylène ou du polyester, percé de minuscules pores. Million et Yeager décrivent des conteneurs en tissu non tissé, Garden Myths du polypropylène proche d'une toile de paillage. Les trois mots pot textile, pot en tissu et sac de culture désignent la même chose ici. Les pots à parois percées de trous, qui ne sont pas en tissu, ont leur propre page : « Pots à racines aériennes »." },
         "sources": [
           { "label": "Million et Yeager 2022, HortScience 57(7), fabric vs plastic containers (résumé et introduction lus)", "url": "https://journals.ashs.org/hortsci/view/journals/hortsci/57/7/article-p743.xml", "grade": "A" },
           { "label": "Garden Myths, Fabric pots vs plastic pots (blog d'un jardinier de formation scientifique)", "url": "https://www.gardenmyths.com/fabric-pots-plastic-pots/", "grade": "C" }
@@ -40,7 +41,7 @@
       "icon": "droplet",
       "figure": { "value": "66", "unit": "%", "label": { "fr": "d'eau d'arrosage en plus pour un arbuste en pot de tissu, en pépinière" } },
       "title": { "fr": "Le tissu sèche plus vite" },
-      "text": { "fr": "L'eau part en vapeur (elle s'évapore) aussi par les côtés du tissu. Pour un arbuste en pépinière, il a fallu 66 % d'eau d'arrosage en plus qu'en pot plastique." },
+      "text": { "fr": "L'eau part en vapeur (elle s'évapore) aussi par les côtés du tissu. Pour un arbuste de pépinière (élevé pour être vendu), il a fallu 66 % d'eau en plus qu'en pot plastique." },
       "details": {
         "text": { "fr": "Million et Yeager 2022 (résumé et introduction lus, texte entier non lu) : houx nains dans des pots de 36 cm de large (18 litres de substrat), deux essais de 31 semaines, arrosage réglé pour qu'un quart de l'eau ressorte par le fond. Le tissu a demandé 66 % d'eau d'arrosage en plus et a fait ressortir 31 % d'eau en plus. Les auteurs concluent que le tissu demande nettement plus d'eau pour compenser l'évaporation par les côtés. Thèse de O'Connor (Colorado State, 2014, résumé lu) : en quatre semaines de serre, des pots plastique noirs ont perdu moitié moins d'eau que des pots en tissu, surtout pendant les 11 premiers jours. Pour des arbres bien installés, la thèse suggère que le besoin en eau peut devenir proche de celui du plastique ou plus faible, quand la perte d'eau vient autant de la plante que du pot. Nambuthiri et al. 2015 (résumé lu) : les contenants poreux ont augmenté la consommation d'eau et pourraient demander plus d'arrosages ou plus d'eau, surtout là où il fait chaud et sec. Aucune mesure sur un piment, ni sur une plante annuelle." },
         "sources": [
@@ -53,9 +54,9 @@
     {
       "id": "plus-frais",
       "icon": "thermometer",
-      "figure": { "value": "6", "unit": "°C", "label": { "fr": "de moins, côté ensoleillé, pour la terre d'un pot en tissu, en pépinière" } },
+      "figure": { "value": "6", "unit": "°C", "label": { "fr": "de moins au plus chaud du jour, côté soleil, pour la terre d'un pot en tissu, en pépinière" } },
       "title": { "fr": "Il chauffe moins, mais pas partout" },
-      "text": { "fr": "Chez des arbustes en pépinière, la terre près du côté ensoleillé était 6 °C plus fraîche en tissu qu'en plastique noir. Un jardinier qui a mesuré au centre de grands pots noirs n'a vu qu'un petit écart." },
+      "text": { "fr": "Chez des arbustes de pépinière, au plus chaud du jour, la terre côté soleil était 6 °C plus fraîche en tissu qu'en plastique noir. Au centre de très grands pots noirs, un autre essai a vu un petit écart." },
       "block": {
         "kind": "infoRow",
         "items": [
@@ -65,7 +66,7 @@
         ]
       },
       "details": {
-        "text": { "fr": "Million et Yeager 2022 : température maximale quotidienne mesurée à 3 cm de la paroi sud-ouest, en moyenne 6 °C plus basse dans le tissu que dans le plastique noir classique. Ils citent aussi des écarts de 19 °C (55 contre 36 °C) et de 14 °C (42 contre 28 °C) sur une journée d'été, et expliquent le froid par l'évaporation à travers la paroi. Nambuthiri et al. 2015, quatre sites aux États-Unis : en moyenne environ 6 °C de plus dans le plastique (environ 36 °C) que dans le tissu, le bois pressé ou la fibre de coco. La thèse O'Connor trouve les maximums et les variations les plus grands dans le plastique noir. Garden Myths (grade C, trois pots de chaque sorte, mesure à 5 cm sous la surface, au centre, sans statistique) : la différence entre tissu noir et plastique noir de 75 litres était minime, la température de l'air comptait bien plus. Les deux résultats ne se contredisent qu'en apparence : l'un mesure près de la paroi au soleil, l'autre au centre. Aucune mesure sur un piment. Voir aussi « Le pot qui chauffe au soleil » pour la couleur et la fibre." },
+        "text": { "fr": "Million et Yeager 2022 : température maximale quotidienne mesurée à 3 cm de la paroi sud-ouest, en moyenne 6 °C plus basse dans le tissu que dans le plastique noir classique. Ils citent aussi des écarts de 19 °C (55 contre 36 °C) et de 14 °C (42 contre 28 °C) sur une journée d'été, et expliquent le froid par l'évaporation à travers la paroi. Nambuthiri et al. 2015, quatre sites aux États-Unis : en moyenne environ 6 °C de plus dans le plastique (environ 36 °C) que dans le tissu, le bois pressé ou la fibre de coco. La thèse O'Connor trouve les maximums et les variations les plus grands dans le plastique noir. Garden Myths (grade C, trois pots de chaque sorte, mesure à 5 cm sous la surface, au centre, sans statistique) : la différence entre tissu noir et plastique noir de 75 litres était minime, la température de l'air comptait bien plus. Notre lecture : la position de la mesure (paroi contre centre) ou la taille du pot (18 litres contre 75 litres) peuvent expliquer l'écart, on ne le sait pas. Dans l'essai de Nambuthiri, la position de la sonde n'a pas été lue. Aucune mesure sur un piment. Voir aussi « Le pot qui chauffe au soleil » pour la couleur et la fibre." },
         "sources": [
           { "label": "Million et Yeager 2022, HortScience 57(7)", "url": "https://journals.ashs.org/hortsci/view/journals/hortsci/57/7/article-p743.xml", "grade": "A" },
           { "label": "Nambuthiri et al. 2015, HortTechnology 25(1) (résumé lu)", "url": "https://digitalcommons.usu.edu/psc_facpub/845", "grade": "A" },
@@ -78,9 +79,9 @@
       "id": "les-racines",
       "icon": "plant",
       "title": { "fr": "Des racines qui tournent moins" },
-      "text": { "fr": "Chez des arbres en pépinière, il y avait moins de racines qui tournent autour du pot en tissu. Pour une plante annuelle comme le piment, on n'a pas de comparaison." },
+      "text": { "fr": "Chez des arbres en pépinière, moins de racines tournaient autour du pot en tissu. Pour un piment, qui reste souvent une saison dans son pot, on n'a pas de comparaison." },
       "details": {
-        "text": { "fr": "La revue de littérature de la thèse O'Connor (lue en entier) rapporte moins de racines qui tournent ou étranglent dans les pots en tissu que dans les autres pots à paroi lisse, et précise que l'effet dépend du temps passé dans le pot : plus il est long, plus les racines se déforment. Garden Myths explique le mécanisme : près du tissu sec, la racine s'arrête et de nouvelles racines partent plus à l'intérieur. Il observe que les racines qui tournent comptent surtout pour les arbres et arbustes, dont les racines épaississent, et note peu d'enroulement après une saison dans de grands pots plastique (haricots, puis plantes sauvages, observation sans mesure). Il calcule aussi que le bord sec, de 2,5 à 5 cm, retire 30 à 56 % du volume utile d'un pot de 19 litres : c'est un calcul de l'auteur, pas une mesure. Aucune étude lue ne compare des plantes annuelles dans les deux sortes de pots, ni des piments." },
+        "text": { "fr": "La revue de littérature de la thèse O'Connor (lue en entier) rapporte moins de racines qui tournent ou étranglent dans les pots en tissu que dans les autres pots à paroi lisse, et précise que l'effet dépend du temps passé dans le pot : plus il est long, plus les racines se déforment. Garden Myths explique le mécanisme : près du tissu sec, la racine s'arrête et de nouvelles racines partent plus à l'intérieur. Il raisonne sur les plantes annuelles : les racines qui tournent comptent surtout pour les arbres et arbustes, dont les racines épaississent. Le piment est une plante vivace souvent cultivée comme annuelle (voir « Hiverner un piment »). Il note peu d'enroulement après une saison dans de grands pots plastique (haricots, puis plantes sauvages, observation sans mesure). Il calcule aussi que le bord sec, de 2,5 à 5 cm, retire 30 à 56 % du volume utile d'un pot de 19 litres : c'est un calcul de l'auteur, pas une mesure. Aucune étude lue ne compare des plantes annuelles dans les deux sortes de pots, ni des piments." },
         "sources": [
           { "label": "O'Connor 2014, thèse Colorado State (revue de littérature lue)", "url": "https://dspace.library.colostate.edu/bitstream/handle/10217/83798/OConnor_colostate_0053A_12572.pdf", "grade": "B" },
           { "label": "Garden Myths, Fabric pots vs plastic pots", "url": "https://www.gardenmyths.com/fabric-pots-plastic-pots/", "grade": "C" }
@@ -91,12 +92,12 @@
       "id": "choisir",
       "icon": "check",
       "title": { "fr": "Tissu ou plastique : selon toi" },
-      "text": { "fr": "Le tissu demande plus d'attention à l'arrosage, le plastique moins. On ne sait pas lequel donne plus de piments." },
+      "text": { "fr": "Le tissu demande plus d'attention à l'arrosage, le plastique moins, mais un plastique noir chauffe plus. On ne sait pas lequel donne plus de piments." },
       "block": {
         "kind": "doDont",
         "do": [
           { "fr": "Tissu : choisis-le si tu peux toucher la terre souvent, surtout par temps chaud." },
-          { "fr": "Plastique : choisis-le si tu arroses rarement ou si tu t'absentes." },
+          { "fr": "Plastique : choisis-le si tu arroses rarement ou si tu t'absentes, de préférence clair : voir « Le pot qui chauffe au soleil »." },
           { "fr": "Touche la terre avant d'arroser, comme dans « Combien arroser ? »." },
           { "fr": "Fais porter un grand pot plein par un adulte." }
         ],

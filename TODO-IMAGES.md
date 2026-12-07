@@ -2445,9 +2445,9 @@ Aucune photo libre vérifiée pour ces écrans : picto en attendant.
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, lumière naturelle douce. Trois pots vides de même taille alignés sur une table en pierre : un pot en terre cuite non vernie, un pot en plastique noir et un pot en bois de cèdre clair. Grande zone calme pour le texte. Aucun texte, aucune marque, aucune main.
 
-### guide/air-pot-et-pots-a-racines-aeriennes/paroi-trouee.webp
+### guide/pots-a-racines-aeriennes/paroi-trouee.webp
 - Statut : todo
-- Écran : air-pot-et-pots-a-racines-aeriennes / écran le-principe
+- Écran : pots-a-racines-aeriennes / écran le-principe
 - Taille : 1200 × 900, paysage 4:3
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)

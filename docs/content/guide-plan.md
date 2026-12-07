@@ -268,7 +268,7 @@ deviennent aussi une porte d'entrée, à côté des parcours.
 - Pots textiles ou plastique ? · 2 · ★
 - Pots textiles : quand oui, quand non ◇ · 1 · ★
 - Terre cuite, plastique, bois : quel contenant ? · 2 · ★
-- Air-Pot et pots à racines aériennes ◇ · 2 · ★
+- Pots à racines aériennes ◇ · 2 · ★
 - Bac auto-irrigant (SIP, EarthBox) ◇ · 2 · ★
 - Quand rempoter ? ✎ · 1 · ★
 - Rempoter sans stresser la plante ✎ · 1 · ★
