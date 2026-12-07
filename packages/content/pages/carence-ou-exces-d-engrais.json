@@ -6,7 +6,7 @@
   "scope": "piment",
   "status": "published",
   "summary": { "fr": "Tu sauras reconnaître un manque ou un excès d'engrais, et ce qu'on fait avant de donner ou de rincer." },
-  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : un excès d'engrais laisse des sels qui s'accumulent et abîment les racines (Université du Maryland, Colorado State, Cornell). Trop d'azote donne beaucoup de feuilles et moins de fruits, aussi pour le piment (NMSU H-240). Les signes d'excès sont possibles, aucun ne prouve seul l'excès. Un manque d'azote se voit d'abord sur les vieilles feuilles du bas (Cornell). Rinçage par le haut, arrêt de l'engrais, mesure de l'EC par un adulte. Engrais par un adulte, à la dose de l'étiquette, rinçage des yeux identique aux autres pages. Ordre de lecture, pas une probabilité. Aucune dose, aucun nom de mois." },
+  "brief": { "fr": "Page de niveau 2 de Plant Doctor (question). Message central : un excès d'engrais laisse des sels qui s'accumulent et abîment les racines (Université du Maryland, Colorado State, Cornell). Trop d'azote donne beaucoup de feuilles et moins de fruits, aussi pour le piment (NMSU H-240). Les signes d'excès sont possibles, aucun ne prouve seul l'excès. Un manque d'azote se voit d'abord sur les vieilles feuilles du bas (Cornell). Mesure de l'EC par un adulte avant de rincer, puis rinçage par le haut, arrêt de l'engrais. Engrais par un adulte, à la dose de l'étiquette, rinçage des yeux identique aux autres pages. Ordre de lecture, pas une probabilité. Aucune dose, aucun nom de mois." },
   "body": [],
   "related": ["exces-d-engrais", "accumulation-de-sels", "bords-des-feuilles-bruns", "mesurer-l-ec", "feuilles-jaunes", "corriger-une-carence-verifier-avant-d-agir", "lire-une-etiquette-d-engrais", "carence-ou-probleme-de-ph", "carence-ou-exces-d-eau"],
   "tags": ["diagnostic", "carence", "excès d'engrais", "sels", "engrais", "plant doctor"],
@@ -15,7 +15,7 @@
       "id": "ce-que-tu-vois",
       "icon": "flask",
       "title": { "fr": "Trop ou pas assez d'engrais ?" },
-      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Un excès d'engrais laisse des sels, de petits grains dissous qui restent dans le terreau." },
+      "text": { "fr": "Une carence est un manque d'un élément dont la plante a besoin. Un excès d'engrais laisse des sels, de petits grains dissous dans le terreau : lis les signes à l'écran suivant." },
       "details": {
         "text": { "fr": "Université du Maryland (plantes d'intérieur) : un excès d'engrais laisse des sels, de petits grains dissous qui restent dans le terreau. Plus d'engrais ne veut pas dire plus de plante : dans les guides de jardin, trop d'azote donne beaucoup de feuilles et moins de fruits, aussi pour le piment (NMSU H-240, Colorado State). Une carence est le manque d'un élément, comme l'azote, un élément de l'engrais." },
         "sources": [
@@ -29,19 +29,19 @@
       "id": "ou-ca-se-voit",
       "icon": "eye",
       "title": { "fr": "Quel signe penche où ?" },
-      "text": { "fr": "Aucun signe seul ne prouve un excès. Les signes suivants aident à trouver de quel côté regarder." },
+      "text": { "fr": "Aucun signe seul ne prouve un excès. Les bords bruns ont aussi d'autres causes : lis « Bords des feuilles bruns »." },
       "block": {
         "kind": "infoRow",
         "items": [
           { "fr": "Croûte blanche sur le terreau, bords bruns sur les vieilles feuilles : sels possibles" },
-          { "fr": "Feuilles du bas jaunes : manque d'azote (un élément de l'engrais) possible" },
-          { "fr": "Beaucoup de feuilles et peu de fruits : trop d'azote possible" },
-          { "fr": "Plante molle, flétrie malgré un terreau mouillé : excès possible" },
+          { "fr": "Feuilles du bas jaunes, eau et racines bonnes : manque d'azote (un élément de l'engrais) possible, voir « Feuilles jaunes »" },
+          { "fr": "Beaucoup de feuilles et peu de fruits : trop d'azote possible, vu au jardin" },
+          { "fr": "Plante molle, flétrie malgré un terreau mouillé : trop d'engrais possible, mais trop d'eau aussi, voir « Carence ou excès d'eau ? »" },
           { "fr": "Bouts des racines abîmés : excès possible, voir « Racines brunes »" }
         ]
       },
       "details": {
-        "text": { "fr": "Colorado State University (PlantTalk 1338) : une croûte blanche sur le terreau vient des sels qui restent après l'arrosage. Bord brun sur les vieilles feuilles, parfois enroulées, et croûte blanche : sels possibles. Cornell : l'azote est un élément mobile, dont le manque se voit d'abord sur les vieilles feuilles du bas, qui jaunissent. Les quatre signes d'excès sont des possibilités : aucune source lue ne les chiffre chez un piment en pot." },
+        "text": { "fr": "Colorado State University (PlantTalk 1338) : une croûte blanche sur le terreau vient des sels qui restent après l'arrosage. Bord brun sur les vieilles feuilles, parfois enroulées, et croûte blanche : sels possibles. Cornell : l'azote est un élément mobile, dont le manque se voit d'abord sur les vieilles feuilles du bas, qui jaunissent. Les quatre signes d'excès sont des possibilités : aucune source lue ne les chiffre chez un piment en pot. Les bords bruns viennent aussi d'un manque ou excès d'eau, d'un air trop sec, de vent, de chaleur, de soleil ou de racines abîmées (« Excès d'engrais »). Le jaune du bas et la plante molle sur terreau mouillé viennent aussi d'un excès ou d'un manque d'eau (« Feuilles jaunes », « Racines asphyxiées »)." },
         "sources": [
           { "label": "Colorado State University, PlantTalk 1338, Whitish crust on potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1338-whitish-crust-potting-mixes/", "grade": "B" },
           { "label": "Cornell, Soil Health, How to diagnose plant nutrient deficiencies using leaf symptoms", "url": "https://blogs.cornell.edu/soilnow/ph/how-to-diagnose-plant-nutrient-deficiencies-using-leaf-symptoms", "grade": "B" },
@@ -79,10 +79,11 @@
       "title": { "fr": "Si c'est un excès" },
       "text": { "fr": "Arrête l'engrais le temps de rincer et de vérifier. Quand tu en redonneras, commence plus faible que l'étiquette." },
       "details": {
-        "text": { "fr": "Université du Maryland (dépôts de sels) : arrêter l'engrais le temps de rincer et de vérifier, puis recommencer plus faible que l'étiquette et faire mesurer l'EC. Le sel s'accumule quand la plante en prend moins qu'il n'en reste dans le pot : voir « Accumulation de sels ». Aucune source lue ne donne de dose pour un terreau de pot." },
+        "text": { "fr": "Université du Maryland (dépôts de sels) : arrêter l'engrais en cas d'excès de sels. Recommencer plus faible que l'étiquette est une prudence de la page : une réponse d'extension dit seulement que réduire la dose ou la fréquence peut aider. Le sel s'accumule quand la plante en prend moins qu'il n'en reste dans le pot : voir « Accumulation de sels ». Aucune source lue ne donne de dose pour un terreau de pot." },
         "sources": [
           { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" },
           { "label": "Université du Maryland, Fertilizer toxicity or high soluble salts in indoor plants", "url": "https://extension.umd.edu/resource/fertilizer-toxicity-or-high-soluble-salts-indoor-plants", "grade": "B" },
+          { "label": "Ask Extension (réponse de l'Université du Maryland), Yellowing on leaves of pepper seedlings", "url": "https://ask.extension.org/kb/faq.php?id=924427", "grade": "C" },
           { "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/", "grade": "B" }
         ]
       }
@@ -91,7 +92,7 @@
       "id": "rincer-par-le-haut",
       "icon": "droplet",
       "title": { "fr": "Rince par le haut" },
-      "text": { "fr": "Verse de l'eau claire sur le dessus du terreau, et laisse-la sortir par le fond. Recommence plusieurs fois." },
+      "text": { "fr": "Si l'excès est probable, fais d'abord mesurer l'EC par un adulte. Verse ensuite de l'eau claire sur le dessus du terreau, puis refais mesurer l'EC." },
       "block": {
         "kind": "doDont",
         "do": [
@@ -100,11 +101,12 @@
         ],
         "dont": [
           { "fr": "Ne rince pas un pot sans trous." },
-          { "fr": "Ne laisse pas le pot tremper dans l'eau." }
+          { "fr": "Ne laisse pas le pot tremper dans l'eau." },
+          { "fr": "Ne rince pas un terreau trempé depuis des jours : lis « Carence ou excès d'eau ? »." }
         ]
       },
       "details": {
-        "text": { "fr": "Université du Maryland (dépôts de sels) : rincer par le haut et recommencer plusieurs fois, car les guides ne donnent pas tous la même quantité d'eau. Colorado State (PlantTalk 1339) : rincer avec un bon drainage, puis laisser égoutter. Un terreau très chargé se remplace dans un petit pot, avec un adulte, par prudence : les racines peuvent souffrir. Faire mesurer l'EC avant et après est une prudence de la page « Excès d'engrais »." },
+        "text": { "fr": "Université du Maryland (dépôts de sels) : rincer par le haut et recommencer plusieurs fois, car les guides ne donnent pas tous la même quantité d'eau. Colorado State (PlantTalk 1339) : rincer avec un bon drainage, puis laisser égoutter. Un terreau très chargé se remplace dans un petit pot, avec un adulte, par prudence : les racines peuvent souffrir. Faire mesurer l'EC avant et après est une prudence de la page « Excès d'engrais ». Ne pas rincer un terreau trempé depuis des jours est une prudence de la page, sans source lue." },
         "sources": [
           { "label": "Université du Maryland, Mineral and fertilizer salt deposits on indoor plants", "url": "https://extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants", "grade": "B" },
           { "label": "Colorado State University, PlantTalk 1339, Leaching salts from potting mixes", "url": "https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/", "grade": "B" }
@@ -115,7 +117,7 @@
       "id": "si-c-est-un-manque",
       "icon": "check",
       "title": { "fr": "Si c'est un manque" },
-      "text": { "fr": "Si l'eau, les racines et le pH (l'acidité du terreau) vont bien, un manque est possible, surtout en pot. Regarde où le jaune apparaît : lis « Feuilles jaunes »." },
+      "text": { "fr": "Si l'eau, les racines, les sels et le pH (l'acidité du terreau) vont bien, un manque est possible, surtout en pot. Regarde où le jaune apparaît : lis « Feuilles jaunes »." },
       "block": {
         "kind": "doDont",
         "do": [
