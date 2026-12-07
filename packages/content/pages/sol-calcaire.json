@@ -16,6 +16,9 @@
   "body": [],
   "related": [
     "fer",
+    "soufre",
+    "calcium",
+    "corriger-une-carence-verifier-avant-d-agir",
     "comprendre-le-ph",
     "mesurer-le-ph",
     "feuilles-jaunes",
@@ -47,7 +50,7 @@
         "fr": "Un sol calcaire, c'est quoi ?"
       },
       "text": {
-        "fr": "Un sol calcaire contient beaucoup de calcaire, une roche. Cela fait monter son pH : il devient basique."
+        "fr": "Un sol calcaire contient beaucoup de calcaire, une roche. Son pH, qui mesure l'acidité, monte : le sol devient basique, le contraire d'acide."
       },
       "details": {
         "text": {
@@ -74,11 +77,11 @@
         "fr": "Le fer est là, mais bloqué"
       },
       "text": {
-        "fr": "Dans un sol calcaire, le fer existe mais se dissout mal. Les jeunes feuilles jaunissent alors entre les nervures."
+        "fr": "Dans un sol calcaire, le fer existe mais se dissout mal. Chez les plantes sensibles, les jeunes feuilles jaunissent entre les nervures."
       },
       "details": {
         "text": {
-          "fr": "University of Arizona : dans ces sols il y a en général beaucoup de fer, mais pas assez de fer soluble pour les plantes sensibles. Le manque se voit sur les feuilles les plus jeunes, jaune pâle ou blanches entre les nervures. Utah State : le fer est un problème très courant en sol à pH élevé. UC IPM : le manque est aussi courant quand le sol est froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. University of Arizona : un excès d'arrosage peut déclencher ou aggraver le manque, et la sensibilité varie beaucoup d'une plante à l'autre. Ces fiches parlent d'arbres, de plantes d'ornement et de plantes de jardin, aucune ne teste le piment. Voir « Fer » et « Feuilles jaunes »."
+          "fr": "University of Arizona : dans ces sols il y a en général beaucoup de fer, mais pas assez de fer soluble pour les plantes sensibles. Le manque se voit sur les feuilles les plus jeunes, jaune pâle ou blanches entre les nervures. Utah State : le fer est un problème très courant en sol à pH élevé. UC IPM : le manque est aussi courant quand le sol est froid, riche en calcium, mal drainé ou gorgé d'eau, ou quand les racines sont abîmées. University of Arizona : un excès d'arrosage peut déclencher ou aggraver le manque, et la sensibilité varie beaucoup d'une plante à l'autre. Ces fiches parlent d'arbres, de plantes d'ornement et de plantes de jardin, aucune ne teste ni ne classe le piment. Voir « Fer » et « Feuilles jaunes »."
         },
         "sources": [
           {
@@ -106,7 +109,7 @@
         "fr": "Quel pH pour le piment ?"
       },
       "text": {
-        "fr": "Les repères de pH diffèrent selon les régions et les cultures. On ne sait pas comment un piment réagit dans un sol calcaire."
+        "fr": "Les avis ne s'accordent pas sur le pH du piment au jardin. On ne sait pas comment un piment réagit dans un sol calcaire."
       },
       "block": {
         "kind": "infoRow",
@@ -119,12 +122,15 @@
           },
           {
             "fr": "Floride, légumes : pH 5,8 à 6,3."
+          },
+          {
+            "fr": "Pennsylvanie, la plupart des plantes : pH 6,2 à 6,8."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "NMSU (piment chile, Nouveau-Mexique) : un sol bien drainé de pH 7,0 à 8,5. Mississippi State : le pH idéal des légumes est de 6,0 à 6,5, et les légumes poussent mal au-dessus de 7,5. UF/IFAS : la plupart des légumes poussent mieux entre 5,8 et 6,3. Les trois fiches se contredisent donc pour des plantes voisines, et aucune ne compare un piment dans un sol calcaire et dans un autre. Utah State vit bien avec un sol légèrement alcalin, de 7,0 à 8,0, plus facile et moins cher que de baisser le pH. « Comprendre le pH » décrit le même désaccord."
+          "fr": "NMSU (piment chile, Nouveau-Mexique) : un sol bien drainé de pH 7,0 à 8,5. Mississippi State : le pH idéal des légumes est de 6,0 à 6,5, et les légumes poussent mal au-dessus de 7,5. UF/IFAS : la plupart des légumes poussent mieux entre 5,8 et 6,3. Penn State : la plupart des plantes se plaisent entre 6,2 et 6,8. Utah State : vivre avec un sol légèrement alcalin, de 7,0 à 8,0, est plus facile et moins cher que de baisser le pH. Son tableau range le piment parmi les plantes de jardin, mais la copie lue a perdu la mise en page et la colonne de pH n'est pas sûre. Minnesota (6,5 à 7 pour le piment, repris dans « Cultiver en pleine terre ») n'a pas pu être rouvert pour ce lot. Seul NMSU parle du piment dans un sol riche en calcaire. Aucune fiche n'explique l'écart par la région ou la culture. « Comprendre le pH » décrit le même désaccord."
         },
         "sources": [
           {
@@ -143,6 +149,11 @@
             "grade": "B"
           },
           {
+            "label": "Penn State Extension, Understanding soil pH",
+            "url": "https://extension.psu.edu/understanding-soil-ph",
+            "grade": "B"
+          },
+          {
             "label": "Utah State University Extension, Solutions to soil problems II : high pH",
             "url": "https://extension.usu.edu/yardandgarden/research/solutions-to-soil-problems-ii-high-ph",
             "grade": "B"
@@ -157,13 +168,13 @@
         "fr": "Mesure avant d'agir"
       },
       "text": {
-        "fr": "Un test de sol donne le pH et le calcaire. Sans lui, on ne sait pas si le jaunissement vient du fer."
+        "fr": "Un test de sol donne le pH et le calcaire. Il aide, mais un jaune entre les nervures peut avoir d'autres causes."
       },
       "block": {
         "kind": "stepFlow",
         "items": [
           {
-            "fr": "Mesure le pH : voir « Mesurer le pH »."
+            "fr": "Fais un test de sol, au laboratoire ou avec un kit de jardinerie : il donne le pH."
           },
           {
             "fr": "Regarde si les jeunes feuilles jaunissent entre les nervures."
@@ -175,7 +186,7 @@
       },
       "details": {
         "text": {
-          "fr": "University of Arizona : un test de sol donne le pH et le taux de carbonate de calcium, et des analyses peuvent indiquer le fer disponible. Utah State : un laboratoire mesure le pH pour quelques dollars, et les kits vendus en jardinerie estiment le pH assez bien. UC IPM : on pose le diagnostic d'après les symptômes et les pratiques, car l'analyse des tissus peut être peu fiable. Un sol froid ou trempé, ou des racines abîmées, imitent aussi le manque de fer. Voir « Mesurer le pH »."
+          "fr": "University of Arizona : un test de sol donne le pH et le taux de carbonate de calcium, et des analyses peuvent indiquer le fer disponible. Utah State : un laboratoire mesure le pH pour quelques dollars, et les kits vendus en jardinerie estiment le pH assez bien. UC IPM : on pose le diagnostic d'après les symptômes et les pratiques, car l'analyse des tissus peut être peu fiable. Un sol froid ou trempé, ou des racines abîmées, imitent aussi le manque de fer, et le zinc donne des symptômes proches (University of Arizona). Un test de sol ne tranche donc pas seul la cause : voir « Corriger une carence : vérifier avant d'agir ». « Mesurer le pH » décrit l'eau d'un terreau de pot, pas un sol de jardin."
         },
         "sources": [
           {
@@ -203,7 +214,7 @@
         "fr": "Pas de chaux ici"
       },
       "text": {
-        "fr": "La chaux fait monter le pH. On n'en met que si un test montre que le sol est acide."
+        "fr": "La chaux est une poudre de roche qui fait monter le pH. On n'en met que si un test montre que le sol est acide."
       },
       "block": {
         "kind": "doDont",
@@ -246,7 +257,7 @@
         "fr": "Ce qui aide, doucement"
       },
       "text": {
-        "fr": "Du compost mûr en paillis aide peu à peu. Un sol trop arrosé ou froid bloque encore plus le fer."
+        "fr": "Du compost mûr, sombre et sans odeur forte, posé en paillis aide peu à peu. Un sol trop arrosé ou froid bloque encore plus le fer."
       },
       "block": {
         "kind": "doDont",
@@ -258,18 +269,21 @@
             "fr": "Arrose sans noyer le sol."
           },
           {
-            "fr": "Demande à un adulte avant tout soufre ou fer en poudre."
+            "fr": "Un adulte seul manipule le soufre ou le fer en poudre, avec gants, lunettes et masque."
+          },
+          {
+            "fr": "Si la poudre touche les yeux ou la peau, rince à l'eau et préviens un adulte."
           }
         ],
         "dont": [
           {
-            "fr": "Ne mets pas de fer ordinaire sur ce sol : le plant ne le prend pas."
+            "fr": "Ne mets pas de sulfate de fer ordinaire dans ce sol : le plant ne le prend pas."
           }
         ]
       },
       "details": {
         "text": {
-          "fr": "UC IPM : du matériau organique bien composté posé en paillis corrige très lentement le manque de fer, à mesure qu'il se décompose et acidifie le sol, et on évite l'excès d'eau en espaçant les arrosages. Utah State : les sols riches en matière organique ont en moyenne un pH plus bas. University of Arizona : un fer « chélaté » (protégé par une molécule) peut dépanner, mais seul le fer chélaté convient et le fer ordinaire, comme le sulfate de fer, n'est pas absorbé. Le soufre acidifie lentement, il agit mal en sol très calcaire (University of Arizona, UC IPM) et les doses diffèrent d'une fiche à l'autre (Utah State : 6 à 10 livres par 1 000 pieds carrés par an, Californie : 1 à 4 livres par 100 pieds carrés avant plantation). La page ne retient aucune dose. Utah State rappelle de baisser le pH seulement s'il dépasse 8,0."
+          "fr": "UC IPM : du matériau organique bien composté posé en paillis corrige très lentement le manque de fer, à mesure qu'il se décompose et acidifie le sol, et on évite l'excès d'eau en espaçant les arrosages. Utah State : les sols riches en matière organique ont en moyenne un pH plus bas. University of Arizona : un fer « chélaté » (protégé par une molécule) est le seul qui convienne au sol, le fer ordinaire comme le sulfate de fer n'étant pas absorbé. Le fer chélaté peut aussi se pulvériser sur les feuilles en apport de secours (UC IPM), voir « Fer ». Le soufre acidifie lentement et agit mal en sol très calcaire (University of Arizona, UC IPM). La page « Soufre » parle d'un terreau de pot, où il baisse fort le pH. Les trois fiches qui donnent une dose de soufre (Utah State, UC IPM, University of Arizona) l'expriment en unités et à des moments différents, et deux d'entre elles préviennent qu'un excès acidifie trop. Un test de sol et un conseiller local donnent la dose, la page n'en retient aucune. Utah State rappelle de baisser le pH seulement s'il dépasse 8,0. Les gestes de sécurité reprennent « Soufre » et « Fer », ce sont une prudence de la page."
         },
         "sources": [
           {

@@ -22,6 +22,7 @@
     "amender-un-sol",
     "sol-sableux",
     "compost",
+    "calcium",
     "pourquoi-pailler",
     "cultiver-en-bac-potager",
     "saison-courte",
@@ -109,7 +110,7 @@
         "fr": "L'eau y stagne"
       },
       "text": {
-        "fr": "Après la pluie, l'eau peut rester longtemps dans une argile et chasser l'air. Le piment supporte mal d'avoir les racines dans l'eau."
+        "fr": "Après la pluie, l'eau peut rester longtemps dans une argile et chasser l'air. Des piments plongés dans l'eau, en bac, ont vite souffert."
       },
       "block": {
         "kind": "doDont",
@@ -129,7 +130,7 @@
       },
       "details": {
         "text": {
-          "fr": "INRAE : les racines respirent et exigent environ 10 % d'oxygène dans l'air du sol, teneur le plus souvent non atteinte quand l'eau sature le sol. Un sol saturé perd aussi de l'azote par dénitrification. Ou et coll. 2011 (grade A) : six piments (Capsicum annuum, baccatum, chinense, frutescens, pubescens et un baccatum sauvage) ont été immergés, parties aériennes comprises, 1 à 3 jours de suite, dans des bacs d'un mètre de diamètre, en pleine floraison. Tous ont perdu pigments, photosynthèse et ouverture des stomates, fermés après 3 jours, ce qui montre une faible résistance. C. pubescens a le mieux résisté et C. chinense le moins bien. C'est une immersion totale en bac, pas une argile qui s'engorge, et aucun test lu ne suit un piment dans une argile de jardin. « N'arrose pas un sol déjà gorgé d'eau » est une prudence de la page. Voir aussi « Drainage et eau stagnante »."
+          "fr": "INRAE : les racines respirent et exigent environ 10 % d'oxygène dans l'air du sol, teneur le plus souvent non atteinte quand l'eau sature le sol. Un sol saturé perd aussi de l'azote par dénitrification. Ou et coll. 2011 (grade A) : six piments (Capsicum annuum, baccatum, chinense, frutescens, pubescens et un baccatum sauvage) ont été immergés, parties aériennes submergées, 1 à 3 jours de suite, dans des bacs d'un mètre de diamètre, en pleine floraison. Tous ont perdu pigments, photosynthèse et ouverture des stomates, fermés après 3 jours, ce qui montre une faible résistance. C. pubescens a le mieux résisté parmi les cinq espèces cultivées et C. chinense le moins bien, le baccatum sauvage faisant mieux que toutes. Il y avait trois plants par espèce, un seul cultivar par espèce et un seul bac. C'est un plant plongé dans l'eau en bac, pas des racines dans une argile qui s'engorge, et aucun test lu ne suit un piment dans une argile de jardin. Gong et coll., cités par « Drainage et eau stagnante », ont noyé des piments en pot 5 à 10 jours (grade A). « N'arrose pas un sol déjà gorgé d'eau » est une prudence de la page. Voir aussi « Drainage et eau stagnante »."
         },
         "sources": [
           {
@@ -140,6 +141,11 @@
           {
             "label": "Ou et coll., Responses of pepper to waterlogging stress, Photosynthetica (2011)",
             "url": "https://doi.org/10.1007/s11099-011-0043-x",
+            "grade": "A"
+          },
+          {
+            "label": "Gong et al., Antioxidant activation and waterlogging stress in hot pepper, BMC Plant Biology (2022)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434832/",
             "grade": "A"
           }
         ]
@@ -152,13 +158,13 @@
         "fr": "Ne la travaille pas mouillée"
       },
       "text": {
-        "fr": "Une argile bêchée trop mouillée se tasse et durcit. Attends qu'elle soit moins mouillée, et fais-la bêcher par un adulte."
+        "fr": "Une argile travaillée trop mouillée se tasse. Un adulte juge si elle est assez sèche, puis la travaille à la fourche ou à la bêche."
       },
       "block": {
         "kind": "doDont",
         "do": [
           {
-            "fr": "Attends que la terre soit moins mouillée avant de la travailler."
+            "fr": "Demande à un adulte si la terre est assez sèche pour être travaillée."
           },
           {
             "fr": "Demande à un adulte pour la bêche ou la fourche."
@@ -166,7 +172,7 @@
         ],
         "dont": [
           {
-            "fr": "Ne marche pas sur la planche : fais des allées."
+            "fr": "Ne marche pas sur la terre où poussent les plants : garde des allées."
           },
           {
             "fr": "Ne tasse pas la terre en la piétinant."
@@ -175,7 +181,7 @@
       },
       "details": {
         "text": {
-          "fr": "INRAE : une intervention mécanique au-delà d'un certain seuil d'humidité détruit les mottes et refait des ensembles plus compacts, ce qu'on appelle le « gâchage », par analogie avec le plâtre travaillé par le plâtrier. Le texte ne donne pas de seuil simple pour un jardin. RHS : éviter de travailler un sol très mouillé ou gelé. Chalker-Scott : les sols structurés sont détruits facilement par le tassement. Clemson cite le travail du sol et l'aération comme moyens sûrs de réduire le tassement, sans parler du moment. Les fiches ne se contredisent donc pas franchement. Les allées reprennent « Cultiver en pleine terre ». L'aide d'un adulte pour la bêche et la fourche est une prudence de la page."
+          "fr": "INRAE : une intervention mécanique au-delà d'un certain seuil d'humidité détruit les mottes et refait des ensembles plus compacts, ce qu'on appelle le « gâchage », par analogie avec le plâtre travaillé par le plâtrier. Le texte ne donne pas de seuil simple pour un jardin. RHS : éviter de travailler un sol très mouillé ou gelé. Chalker-Scott : les sols structurés sont détruits facilement par le tassement. Clemson cite le travail du sol et l'aération comme moyens sûrs de réduire le tassement, sans parler du moment. Les fiches ne se contredisent donc pas franchement. Les allées reprennent « Cultiver en pleine terre ». L'aide d'un adulte pour la bêche et la fourche, et son jugement sur l'humidité de la terre, sont une prudence de la page."
         },
         "sources": [
           {
@@ -217,7 +223,7 @@
             "fr": "Du compost mûr, un peu chaque année."
           },
           {
-            "fr": "Un paillis végétal sur la terre."
+            "fr": "Un paillis végétal, une couche de paille ou de feuilles posée sur la terre."
           },
           {
             "fr": "Des allées pour ne pas tasser."
@@ -254,7 +260,7 @@
         "fr": "Une planche surélevée"
       },
       "text": {
-        "fr": "Une planche surélevée se remplit d'une terre qui draine bien, utile si le sol est lourd. Elle sèche aussi plus vite : voir « Cultiver en bac potager »."
+        "fr": "Une planche surélevée se remplit d'une terre qui draine bien, utile si ton sol est argileux et reste mouillé. Elle sèche aussi plus vite : voir « Cultiver en bac potager »."
       },
       "details": {
         "text": {
@@ -283,11 +289,11 @@
         "fr": "Le sable ne règle rien seul"
       },
       "text": {
-        "fr": "Mêler un peu de sable à une argile peut la rendre plus dure, comme du béton. Il en faudrait près de la moitié du volume."
+        "fr": "Mêler du sable à une argile peut la rendre plus dense et plus difficile à travailler, comme du béton. Il en faudrait près de la moitié du volume, ce qui coûte beaucoup trop cher."
       },
       "details": {
         "text": {
-          "fr": "Chalker-Scott : les pores d'une argile sont tous petits et ceux d'un sable tous grands. En mêlant les deux, les petites particules d'argile comblent les grands pores du sable, d'où un sol plus dense, avec moins de pores que chacun des deux. Il faut près de 50 % de sable en volume pour que le sol prenne les caractères d'un sable, ce qui est hors de prix sur un terrain réel. Clemson : du sable seul mêlé à l'argile donne un mélange semblable à du béton, plus dur à travailler que l'argile seule. OSU : le sable seul ne retient ni eau ni éléments nutritifs et peut tasser davantage un sol argileux, il faut l'associer à un amendement organique si on l'utilise. Désaccord apparent : la RHS mélange 2 parts de sable gros pour 7 de terre et 3 de matière organique, et Clemson prévoit une part de sable dans un mélange de bac si on corrige une argile. Ce sont des mélanges de remplissage avec beaucoup de compost, pas du sable ajouté seul à une argile en place. Aucun test sur piment."
+          "fr": "Chalker-Scott : les pores d'une argile sont tous petits et ceux d'un sable tous grands. En mêlant les deux, les petites particules d'argile comblent les grands pores du sable, d'où un sol plus dense, avec moins de pores que chacun des deux. Il faut près de 50 % de sable en volume pour que le sol prenne les caractères d'un sable, ce qui est hors de prix sur un terrain réel. Clemson : du sable seul mêlé à l'argile donne un mélange semblable à du béton, plus dur à travailler que l'argile seule. OSU : le sable seul ne retient ni eau ni éléments nutritifs et peut tasser davantage un sol argileux, il faut l'associer à un amendement organique si on l'utilise. Désaccord apparent : la RHS mélange 2 parts de sable gros pour 7 de terre et 3 de matière organique, et Clemson prévoit une part de sable dans un mélange de bac si on corrige une argile. Ce sont des mélanges de remplissage avec beaucoup de compost, pas du sable ajouté seul à une argile en place (Minnesota, cité par « Cultiver en bac potager », donne la même nuance, sa page n'a pas été rouverte ici). Maryland : le sable n'a d'intérêt que pour des plantes grasses, avec au moins 50 % du volume, et ajouter chaque année de la matière organique, pas du sable, est la clé pour améliorer une argile. Aucun test sur piment."
         },
         "sources": [
           {
@@ -309,6 +315,11 @@
             "label": "RHS, Raised beds",
             "url": "https://www.rhs.org.uk/garden-features/raised-beds",
             "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
+            "grade": "B"
           }
         ]
       }
@@ -320,7 +331,7 @@
         "fr": "Le gypse : pas de miracle"
       },
       "text": {
-        "fr": "Le gypse est une poudre de calcium. Pour un jardin, il aide rarement, et ses effets ne durent que quelques mois."
+        "fr": "Le gypse est une poudre de calcium et de soufre. Il aide certaines argiles lourdes et les sols salés, mais dans la plupart des jardins il ne change rien."
       },
       "block": {
         "kind": "doDont",
@@ -340,7 +351,7 @@
       },
       "details": {
         "text": {
-          "fr": "Chalker-Scott : le gypse change vraiment la structure des argiles lourdes de grandes cultures, surtout très altérées, et soigne les sols sodiques, salés, en remplaçant le sodium par du calcium. Sur les autres sols, il n'a aucun effet sur la fertilité, la structure ou le pH. Il peut même augmenter le lessivage du fer et du manganèse, d'où des carences, ou provoquer une carence en magnésium sur sol acide. Ses effets durent souvent quelques mois. Exceptions citées : régions arides et côtières à sels élevés, et sud-est des États-Unis aux argiles lourdes. Avant toute poudre, faire analyser le sol. Clemson : les effets structurants sont souvent de courte durée et à répéter chaque année. Il recommande aussi un peu de gypse pour compenser les sels d'un fumier composté, c'est un autre usage. University of Arizona : le gypse n'acidifie pas le sol. Gants et masque sont une prudence de la page, aucune fiche lue ne traite de la poussière de gypse."
+          "fr": "Chalker-Scott : le gypse change vraiment la structure des argiles lourdes, surtout les très altérées ou cultivées de façon intensive, et soigne les sols sodiques, salés, en remplaçant le sodium par du calcium. Sur les autres sols, il n'a aucun effet sur la fertilité, la structure ou le pH. Il peut même augmenter le lessivage du fer et du manganèse, d'où des carences, ou provoquer une carence en magnésium sur sol acide. Ses effets durent souvent quelques mois. Maryland n'est pas d'accord pour ses argiles : malgré l'étiquette « casse-argile » des sacs, le gypse n'améliore pas leur structure. Maryland le conseille aussi pour apporter vite du calcium contre la pourriture apicale, un autre usage (voir « Calcium »). Exceptions citées : régions arides et côtières à sels élevés, et sud-est des États-Unis aux argiles lourdes. Avant toute poudre, faire analyser le sol. Clemson : les effets structurants sont souvent de courte durée et à répéter chaque année. Il recommande aussi un peu de gypse pour compenser les sels d'un fumier composté, c'est un autre usage. University of Arizona : le gypse n'acidifie pas le sol. Gants et masque sont une prudence de la page, aucune fiche lue ne traite de la poussière de gypse."
         },
         "sources": [
           {
@@ -356,6 +367,11 @@
           {
             "label": "University of Arizona, AZ1415, Recognizing and treating iron deficiency in the home yard",
             "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1415.pdf",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Organic matter and soil amendments",
+            "url": "https://extension.umd.edu/resource/organic-matter-and-soil-amendments",
             "grade": "B"
           }
         ]
