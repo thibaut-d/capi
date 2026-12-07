@@ -1,0 +1,293 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "anthracnose-des-fruits",
+  "title": {
+    "fr": "Anthracnose des fruits"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître l'anthracnose, une pourriture à taches creuses, et protéger tes fruits de la pluie."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Anthracnose du piment, genre Colletotrichum (plusieurs espèces). Sources : NC State Extension (B, piment), University of Maryland Extension (B, légumes dont le piment). Aucune source lue ne parle d'un piment en pot. Gestes non chimiques d'abord, produits seulement dans les détails, sans dose, adulte, étiquette, loi du pays. Photo : piment fort décrit sur Commons comme atteint d'anthracnose (CC BY-SA 4.0), déjà très abîmé : dit dans la page."
+  },
+  "related": [
+    "proteger-de-la-pluie",
+    "fruit-noir-au-bout",
+    "coup-de-soleil-sur-les-fruits",
+    "fruits-fendus",
+    "botrytis",
+    "maladies-bacteriennes",
+    "reconnaitre-une-maladie",
+    "hygiene-du-materiel",
+    "prevenir-plutot-que-guerir"
+  ],
+  "tags": [
+    "anthracnose",
+    "Colletotrichum",
+    "fruits",
+    "taches creuses",
+    "pluie",
+    "champignon"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": {
+        "fr": "Des taches creuses sur le fruit"
+      },
+      "text": {
+        "fr": "Une tache ronde et creuse apparaît sur le fruit, puis grandit. C'est l'anthracnose, causée par un champignon."
+      },
+      "image": "guide/anthracnose-des-fruits/fruit-abime.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre un piment fort, décrit comme atteint d'anthracnose, déjà très abîmé."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les lésions du fruit sont le signe le plus courant. Elles sont d'abord petites, enfoncées et rondes, puis bien plus grandes, et le fruit entier finit par pourrir. Maryland : taches molles et creuses, noires, parfois couvertes de spores couleur saumon quand il est humide. La photo vient de Wikimedia Commons (DannykhorskhiLXII, CC BY-SA 4.0, Cameroun). Sa description dit « anthracnose : dégât sur un piment fort bio » et elle est rangée sous Colletotrichum capsici. Le fruit est très avancé, les petites taches du début ne se voient plus, et la page ne peut pas confirmer la cause par la seule image. Plusieurs espèces de Colletotrichum causent la maladie."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Anthracnose disease of vegetables",
+            "url": "https://extension.umd.edu/resource/anthracnose-vegetables",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Pepper Disease in Tropical Bonakanda (DannykhorskhiLXII, CC BY-SA 4.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Pepper_Disease_in_Tropical_Bonakanda.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-la-tache",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde la tache"
+      },
+      "text": {
+        "fr": "Cherche une tache ronde, creuse, avec des cercles et un amas rose ou orange. Un adulte peut faire tester le plant par un laboratoire d'analyse des plantes ou un service de conseil agricole."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Petite tache ronde et creuse, qui devient plus grande"
+          },
+          {
+            "fr": "Au centre, un amas rose à orange de spores, de minuscules graines de champignon, et la surface paraît mouillée"
+          },
+          {
+            "fr": "Des cercles autour de la tache, un centre beige, orange, brun ou noir"
+          },
+          {
+            "fr": "Le fruit entier finit par pourrir"
+          },
+          {
+            "fr": "Un fruit vert peut sembler sain et montrer la tache seulement en mûrissant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les amas de spores couleur saumon à rose sont décrits comme le signe caractéristique. Ils rendent la surface humide et gélatineuse, avec des cercles concentriques autour de la lésion et un centre beige, orange, brun ou noir. Une infection peut rester cachée sur un fruit vert et n'apparaître qu'à maturité. Les fruits mûrs ou trop mûrs sont plus sensibles, mais le plant peut être atteint à tout stade. Aucune source lue ne dit où un particulier peut faire tester un plant : un adulte cherche près de chez lui un laboratoire d'analyse des plantes ou le service de conseil agricole de son pays."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Anthracnose disease of vegetables",
+            "url": "https://extension.umd.edu/resource/anthracnose-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Ce n'est pas toujours ça"
+      },
+      "text": {
+        "fr": "Un fruit abîmé n'a pas toujours l'anthracnose. Compare avec les autres pages avant de conclure."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Zone claire et molle du côté du soleil : voir « Coup de soleil sur les fruits »"
+          },
+          {
+            "fr": "Tache brune au bout opposé à la tige : voir « Fruit noir au bout »"
+          },
+          {
+            "fr": "Duvet gris sur le fruit : voir « Botrytis »"
+          },
+          {
+            "fr": "Petites bosses brunes et rugueuses, comme des verrues : voir « Maladies bactériennes »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Les deux sources lues sur l'anthracnose ne donnent pas de critère pour la séparer à l'œil du coup de soleil, du fruit noir au bout ou du botrytis : les renvois viennent des pages voisines. UC IPM (fiche sur la tache bactérienne) décrit les taches de fruit de cette maladie comme rondes, brunes, surélevées, craquelées et rugueuses, comme des verrues, ce qui s'oppose aux taches creuses de l'anthracnose décrites par NC State. La forme (creuse ou en relief) aide donc, sans trancher."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : bacterial spot",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-pluie",
+      "icon": "drop",
+      "title": {
+        "fr": "La pluie et les éclaboussures"
+      },
+      "text": {
+        "fr": "La pluie fait rebondir les spores du sol et des débris jusqu'aux fruits. Une longue pluie chaude lui convient."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le champignon aime environ 27 °C (80 °F) et beaucoup de pluie. Les gouttes de pluie portent les spores depuis le sol, les débris et les fruits infectés jusqu'aux plants voisins, et les fortes pluies font monter les infections et les pertes. Maryland : il passe l'hiver dans les graines, le sol et les restes de plants, et forme des taches couvertes de spores par temps humide. Ces descriptions viennent de cultures au champ. Rien n'est mesuré pour un piment en pot. Voir « Protéger de la pluie »."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Anthracnose disease of vegetables",
+            "url": "https://extension.umd.edu/resource/anthracnose-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graines-et-sol",
+      "icon": "plant",
+      "title": {
+        "fr": "Dans la graine et le sol"
+      },
+      "text": {
+        "fr": "Le champignon peut vivre dans la graine, dans le sol et dans les restes de plants. Un fruit peut être atteint sans rien montrer au début."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : le champignon survit dans ou sur les graines, et dans le sol sous forme de microsclérotes, de petites masses durcies qui tiennent dans les conditions dures. Maryland : il passe l'hiver dans les graines, le sol et les restes de plants. NC State décrit aussi une infection latente, qui n'apparaît qu'à maturité. Aucune source lue ne dit combien de temps il survit dans un terreau de pot."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Anthracnose disease of vegetables",
+            "url": "https://extension.umd.edu/resource/anthracnose-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "protege-les-fruits",
+      "icon": "glove",
+      "title": {
+        "fr": "Protège les fruits"
+      },
+      "text": {
+        "fr": "Retire vite un fruit atteint et jette-le dans un sac fermé, pas au compost. Garde feuilles et fruits au sec."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Arrose au pied, sans mouiller feuilles et fruits"
+          },
+          {
+            "fr": "Retire vite un fruit atteint, puis sac fermé, poubelle, et lave-toi les mains"
+          },
+          {
+            "fr": "Mets le pot à l'abri d'une longue pluie : voir « Protéger de la pluie »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne laisse pas un fruit atteint ou tombé sur le terreau"
+          },
+          {
+            "fr": "Par prudence, ne garde pas les graines d'un fruit atteint"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : éviter l'arrosage par le haut, désherber, enlever tout de suite les fruits atteints, mettre une barrière entre le sol et les plants (plastique noir), bien drainer, détruire les débris après la récolte. Maryland : cueillir souvent, retirer vite les fruits atteints, éviter le contact entre le sol et le fruit, éviter l'arrosage par le haut par temps humide et couvert. Les débris infectés ne peuvent être compostés qu'à plus de 49 °C (120 °F) de façon soutenue, sinon ils vont en sac à la poubelle : un tas de jardin ordinaire n'y arrive pas, d'où la consigne du sac. Ces conseils viennent du champ. L'abri de pluie pour un pot, le lavage des mains et « ne garde pas les graines » sont des prudences de la page : NC State conseille des graines sans le champignon, pas de ne pas garder celles d'un fruit atteint."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "University of Maryland Extension, Anthracnose disease of vegetables",
+            "url": "https://extension.umd.edu/resource/anthracnose-vegetables",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-produit",
+      "icon": "flask",
+      "title": {
+        "fr": "Si ça revient"
+      },
+      "text": {
+        "fr": "Ne pulvérise rien toi-même. Un adulte demande conseil, lit l'étiquette et suit la loi du pays."
+      },
+      "details": {
+        "text": {
+          "fr": "NC State : les fongicides sont plus efficaces quand ils sont appliqués avant que la maladie apparaisse, et la lutte demande plusieurs mesures ensemble (graines saines, rotation de 2 à 3 ans, désherbage, drainage). Aucun produit ni aucune dose n'est repris ici : les produits autorisés changent selon le pays, et un adulte lit l'étiquette et la réglementation. Aucune source lue ne dit si un produit guérit un fruit déjà atteint."
+        },
+        "sources": [
+          {
+            "label": "NC State Extension (Union County), Anthracnose of pepper",
+            "url": "https://union.ces.ncsu.edu/news/anthracnose-of-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

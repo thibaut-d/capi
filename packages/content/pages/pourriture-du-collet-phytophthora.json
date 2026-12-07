@@ -1,0 +1,319 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "pourriture-du-collet-phytophthora",
+  "title": {
+    "fr": "Pourriture du collet (Phytophthora)"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître la pourriture du collet, comprendre le rôle de l'eau stagnante et protéger tes prochains plants."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Phytophthora capsici. Sources : UC IPM piment (B), Oklahoma State (B), Rutgers (B, champ). Aucune source lue ne porte sur un piment en pot. Désaccord montré : température la plus favorable 24 à 33 °C (UC IPM) contre 24 à 29 °C (Oklahoma State). Résistance : variétés de poivron doux partielles (Oklahoma State, Rutgers) et renvoi à la page Greffer pour CM-334, dont les essais sont lus là-bas. Produits seulement dans les détails, sans dose ni nom de marque, adulte, étiquette, loi du pays. Pas de photo libre trouvée : picto et entrée dans TODO-IMAGES.md."
+  },
+  "related": [
+    "racines-asphyxiees",
+    "racines-brunes",
+    "tige-noire-ou-molle",
+    "fonte-des-semis",
+    "drainage-et-eau-stagnante",
+    "proteger-de-la-pluie",
+    "greffer-un-piment-pourquoi-et-quand",
+    "porte-greffe",
+    "taches-sur-les-feuilles",
+    "feuilles-molles-qui-tombent",
+    "reconnaitre-une-maladie",
+    "hygiene-du-materiel",
+    "prevenir-plutot-que-guerir"
+  ],
+  "tags": [
+    "phytophthora",
+    "Phytophthora capsici",
+    "collet",
+    "racines",
+    "flétrissement",
+    "eau stagnante"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "plant",
+      "title": {
+        "fr": "Le plant flétrit vite"
+      },
+      "text": {
+        "fr": "Un plant qui allait bien flétrit vite, puis meurt. La cause peut être Phytophthora, un microbe du sol qui aime l'eau."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : la pourriture des racines et du collet est surtout due à Phytophthora capsici. Elle fait flétrir vite puis mourir les piments, à tout stade de croissance. Oklahoma State décrit P. capsici comme un oomycète, un organisme proche d'un champignon et apparenté aux algues, qui prospère dans l'eau. Les deux fiches viennent de cultures commerciales, pas de piments en pot. Aucune source lue ne dit combien de jours un plant de pot met à mourir."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-le-collet",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Regarde le bas de la tige"
+      },
+      "text": {
+        "fr": "Regarde le collet, le bas de la tige au ras du terreau. Pour voir les racines, sors le plant avec douceur : voir « Racines brunes »."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Tache sombre et mouillée au collet, puis brune et sèche"
+          },
+          {
+            "fr": "La tache peut faire le tour de la tige : le haut du plant flétrit"
+          },
+          {
+            "fr": "Racines brun foncé et mouillées, avec très peu de fines racines"
+          },
+          {
+            "fr": "Parfois une tache brune sur les feuilles"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les tiges sont infectées le plus souvent au niveau du sol. La lésion est d'abord vert foncé et mouillée, puis elle sèche et devient brune. Elle peut encercler la tige et faire flétrir tout le plant au-dessus. Pivot et racines latérales sont brun très foncé et mouillés, il reste très peu de racines latérales, et c'est la différence la plus nette avec un plant sain. Parfois une brûlure brune des feuilles. Oklahoma State : lésion sombre et mouillée, puis brun clair, molle, qui peut monter de plusieurs pouces. UC IPM écrit qu'un examen attentif des racines et des tiges est nécessaire pour confirmer la cause, et signale que la verticilliose donne des feuilles semblables mais ne fait ni brunir ni pourrir la surface des racines."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-sur",
+      "icon": "search",
+      "title": {
+        "fr": "Est-ce vraiment ça ?"
+      },
+      "text": {
+        "fr": "Plusieurs causes font flétrir un plant, et l'œil ne les sépare pas toujours. Un adulte peut faire tester le plant dans un laboratoire d'analyse des plantes ou un service de conseil agricole."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Terreau trempé, racines pas encore molles : voir « Racines asphyxiées »"
+          },
+          {
+            "fr": "Toute jeune plantule, tige fine au ras du terreau : voir « Fonte des semis »"
+          },
+          {
+            "fr": "Tige noire ou molle, sans autre signe : voir « Tige noire ou molle »"
+          },
+          {
+            "fr": "Racines brunes sans tache au collet : voir « Racines brunes »"
+          },
+          {
+            "fr": "Plant mou, terreau sec : voir « Feuilles molles qui tombent »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : un examen attentif des racines et des tiges est nécessaire pour confirmer la cause. Oklahoma State : l'identification se fait par examen au microscope ou par des méthodes moléculaires. Les symptômes de cette maladie, d'une asphyxie des racines par l'eau et d'autres pourritures se recouvrent, et aucune source lue ne donne de règle simple pour les séparer à l'œil sur un piment en pot. Aucune source lue ne dit où un particulier peut faire tester un plant : un adulte cherche près de chez lui un laboratoire d'analyse des plantes ou le service de conseil agricole de son pays."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l-eau-qui-reste",
+      "icon": "drop",
+      "title": {
+        "fr": "L'eau qui reste"
+      },
+      "text": {
+        "fr": "Elle profite d'une eau qui stagne et de la chaleur. Quelques heures de sol saturé ont suffi dans des cultures de champ."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : la présence d'eau est obligatoire. Une saturation du sol de 5 à 6 heures peut suffire à infecter, et des variétés sensibles peuvent être gravement atteintes en 5 jours. La température la plus favorable est de 24 à 33 °C (75 à 92 °F), et les symptômes suivent souvent une période chaude et humide. La maladie est grave dans les sols argileux qui drainent mal et les sols très tassés. Plus l'arrosage est fréquent et long, plus la maladie progresse. Oklahoma State : un sol saturé avec de l'eau stagnante et 24 à 29 °C (75 à 85 °F), des symptômes d'abord dans les creux du champ où l'eau reste, et un risque très accru après de fortes pluies ou des inondations. Les plages de température diffèrent un peu : la page ne choisit pas. Ces chiffres viennent de champs et de serres, pas d'un pot. Voir « Drainage et eau stagnante » et « Racines asphyxiées »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-de-soin",
+      "icon": "shield",
+      "title": {
+        "fr": "Peut-on sauver le plant ?"
+      },
+      "text": {
+        "fr": "On ne connaît pas de soin simple pour un plant atteint. Une infection tardive peut seulement l'affaiblir, sans le tuer."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Isole le plant atteint, touche-le en dernier, puis lave-toi les mains"
+          },
+          {
+            "fr": "Si le plant meurt : sac fermé, poubelle, pas de compost"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne remets pas ce terreau dans un autre pot"
+          },
+          {
+            "fr": "Ne mets aucun produit sans l'avis d'un adulte"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : la maladie est difficile à maîtriser et aucune stratégie seule n'est très efficace. UC IPM : les infections tardives peuvent réduire la vigueur et le rendement sans tuer le plant, et des fruits exposés par le feuillage qui flétrit peuvent brûler au soleil. Les fongicides sont préventifs et se mettent avant les signes. Oklahoma State : les spores durables (oospores) restent dans le sol et les débris pendant des années, jusqu'à 10 ans, et dans un champ atteint la rotation n'est plus très efficace. Ne pas réutiliser le terreau, isoler le plant et se laver les mains sont des prudences de la page, déduites de cette survie : aucune source lue ne parle de terreau de pot. Le sac fermé, puis la poubelle, est la consigne commune des pages Maladies."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pour-les-prochains",
+      "icon": "plant",
+      "title": {
+        "fr": "Pour les prochains plants"
+      },
+      "text": {
+        "fr": "Évite l'eau qui stagne, avec des trous au fond du pot et un terreau qui draine. Choisis des plants sains."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Pot à trous, soucoupe vidée après l'arrosage : voir « Drainage et eau stagnante »"
+          },
+          {
+            "fr": "Terreau neuf, qui draine, pas tassé"
+          },
+          {
+            "fr": "Au jardin, plante sur une butte, sur un sol qui draine"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "N'arrose pas un terreau encore mouillé"
+          },
+          {
+            "fr": "N'achète pas un plant flétri ou au collet foncé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : plants propres, bon travail du sol, bonne gestion de l'eau et rotation de 2 ans sans plantes sensibles sont décrits comme essentiels. Les planches surélevées réduisent le tassement, et des fongicides sont parfois mis à titre préventif dans les champs à antécédents. La graine ne porte pas la maladie, mais des plants contaminés ou le sol peuvent l'apporter. Oklahoma State et Rutgers : drainer, surélever les rangs, éviter les creux où l'eau reste, éviter les eaux de surface contaminées, ne pas apporter de terre ni de plants d'origine inconnue, et une rotation d'au moins 3 ans avec des plantes non sensibles. Ces conseils viennent du champ. Les trous au fond du pot, la soucoupe vidée et le terreau neuf sont leur transposition prudente au pot, non testée."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          },
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, Early-season Phytophthora blight control in pepper",
+            "url": "https://plant-pest-advisory.rutgers.edu/early-season-control-of-the-crown-rot-phase-of-phytophthora-blight-in-pepper/",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "des-racines-qui-resistent",
+      "icon": "dna",
+      "title": {
+        "fr": "Des racines qui résistent"
+      },
+      "text": {
+        "fr": "Certaines variétés résistent un peu mieux, mais aucune ne protège à coup sûr. Les racines d'une variété ancienne du Mexique, CM-334, résistent bien : voir « Greffer un piment : pourquoi et quand »."
+      },
+      "details": {
+        "text": {
+          "fr": "Oklahoma State : quelques variétés de poivron doux résistent, mais la résistance est partielle ou intermédiaire, soit environ 50 à 80 % de maladie en moins au mieux. Certaines résistent bien à l'infection de la tige mais moins à la brûlure des feuilles ou à la pourriture du fruit. Rutgers cite plusieurs poivrons doux tolérants pour les champs à risque. UC IPM : des variétés commerciales ont une résistance acceptable, mais en général les piments sont très sensibles. Les essais sur le porte-greffe CM-334 sont détaillés et sourcés dans la page « Greffer un piment : pourquoi et quand », avec leurs limites (serre, manzano, aucun essai sur un piment fort en pot). Cette page n'en tire que le renvoi. Un porte-greffe est un plant dont on garde les racines pour y poser une autre variété. Aucun produit ni aucune dose n'est repris ici : les produits autorisés changent selon le pays et se mettent avant les signes, avec un adulte qui lit l'étiquette et la réglementation."
+        },
+        "sources": [
+          {
+            "label": "Oklahoma State University Extension, Phytophthora blight of cucurbits and peppers (EPP-7677)",
+            "url": "https://extension.okstate.edu/fact-sheets/phytophthora-blight-of-cucurbits-and-peppers.html",
+            "grade": "B"
+          },
+          {
+            "label": "Rutgers NJAES, Early-season Phytophthora blight control in pepper",
+            "url": "https://plant-pest-advisory.rutgers.edu/early-season-control-of-the-crown-rot-phase-of-phytophthora-blight-in-pepper/",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Peppers : root and crown rots and damping-off diseases",
+            "url": "https://ipm.ucanr.edu/agriculture/peppers/root-and-crown-rots-and-damping-off-diseases/",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

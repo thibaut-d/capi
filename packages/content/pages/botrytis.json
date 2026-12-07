@@ -1,0 +1,305 @@
+{
+  "domain": "24-maladies-ravageurs-lutte",
+  "level": 2,
+  "scope": "universel",
+  "status": "published",
+  "body": [],
+  "id": "botrytis",
+  "title": {
+    "fr": "Botrytis"
+  },
+  "summary": {
+    "fr": "Tu sauras reconnaître la moisissure grise du botrytis et limiter l'humidité qui l'aide."
+  },
+  "brief": {
+    "fr": "Page du plan § 2.24. Botrytis cinerea. Sources : Pacific Northwest Pest Management Handbooks, fiche poivron (B, champ et serre de l'Oregon), UC IPM fiche de jardin et paysage (B, pas écrite pour le piment). Aucune source lue ne donne de seuil d'humidité pour un piment en pot. Gestes non chimiques d'abord. Produits seulement dans les détails, sans dose et sans nom de marque, adulte, étiquette, loi du pays. Photo : poivron rouge, Commons, CC BY-SA 3.0."
+  },
+  "related": [
+    "humidite-de-l-air",
+    "proteger-de-la-pluie",
+    "aerer-une-serre",
+    "oidium",
+    "anthracnose-des-fruits",
+    "coup-de-soleil-sur-les-fruits",
+    "reconnaitre-une-maladie",
+    "hygiene-du-materiel",
+    "prevenir-plutot-que-guerir"
+  ],
+  "tags": [
+    "botrytis",
+    "Botrytis cinerea",
+    "pourriture grise",
+    "champignon",
+    "humidité",
+    "fleurs",
+    "fruits"
+  ],
+  "screens": [
+    {
+      "id": "ce-que-tu-vois",
+      "icon": "fruit",
+      "title": {
+        "fr": "Une moisissure grise"
+      },
+      "text": {
+        "fr": "Une moisissure grise et duveteuse peut couvrir un fruit, une fleur ou une tige. C'est le botrytis, un champignon."
+      },
+      "image": "guide/botrytis/moisissure-grise-sur-fruit.webp",
+      "block": {
+        "kind": "callout",
+        "text": {
+          "fr": "La photo montre un fruit de poivron rouge, vu de très près, couvert de botrytis."
+        }
+      },
+      "details": {
+        "text": {
+          "fr": "La photo vient de Wikimedia Commons (Rasbak, CC BY-SA 3.0). Sa description dit « Botrytis cinerea sur Capsicum annuum (poivron) ». Elle montre un fruit rouge de poivron en gros plan, pas un piment fort. La fiche de l'Oregon décrit aussi un poivron avec un duvet gris poudreux sur les épaules du fruit. Le botrytis est un champignon opportuniste : il envahit facilement un tissu faible, abîmé ou qui vieillit. Il est surtout cité comme un souci de semis en serre, et aussi au champ quand l'air est humide."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "Wikimedia Commons, Botryotinia fuckeliana on Capsicum annuum (Rasbak, CC BY-SA 3.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Botryotinia_fuckeliana_on_Capsicum_annuum,_grauwe_schimmel_op_paprika.jpg",
+            "grade": "C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regarde-ou",
+      "icon": "magnifier",
+      "title": {
+        "fr": "Où ça commence"
+      },
+      "text": {
+        "fr": "Il commence souvent sur une fleur fanée ou une partie abîmée. Cherche d'abord une tache sombre et mouillée."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Pétale, fruit abîmé ou vieille feuille : tache sombre, molle et mouillée"
+          },
+          {
+            "fr": "Puis la zone devient beige ou brune, puis grise et poudreuse"
+          },
+          {
+            "fr": "Fruit vert ou mûr : pourriture molle, brune à grise, qui peut gagner tout le fruit"
+          },
+          {
+            "fr": "Un fruit atteint peut tomber, et une tige atteinte peut faire mourir le plant"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest Handbooks : les signes apparaissent d'abord sur les pétales, les fruits blessés ou les feuilles qui vieillissent. La lésion est sombre, mouillée et visqueuse, puis beige à brun clair, puis gris-brun et poudreuse quand les spores se forment. Les fruits verts ou mûrs pourrissent de façon molle, brune à grise, et la pourriture peut gagner tout le fruit. Des fruits peuvent avorter et un plant peut mourir d'une infection de la tige. UC IPM (fiche de jardin, pas du piment) : les parties vertes en pleine croissance sont rarement atteintes directement. Le champignon passe de pétales ou de tissus morts aux tissus sains qui les touchent. Ces deux fiches ne viennent pas de piments en pot."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis blight, or gray mold (Home and Landscape)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pas-un-autre",
+      "icon": "search",
+      "title": {
+        "fr": "Est-ce bien du botrytis ?"
+      },
+      "text": {
+        "fr": "Du blanc n'est pas toujours du botrytis, qui est gris. Si tu hésites, un adulte peut chercher un laboratoire d'analyse des plantes ou un service de conseil agricole."
+      },
+      "block": {
+        "kind": "infoRow",
+        "items": [
+          {
+            "fr": "Poudre blanche sous la feuille : voir « Oïdium »"
+          },
+          {
+            "fr": "Tache creuse avec un amas rose ou orange sur un fruit : voir « Anthracnose des fruits »"
+          },
+          {
+            "fr": "Zone claire et molle du côté du soleil : voir « Coup de soleil sur les fruits »"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "La fiche de l'Oregon cite aussi une moisissure blanche, due à un autre champignon (Sclerotinia), trouvée sur des poivrons qui portaient déjà du botrytis. Elle renvoie à une fiche séparée « moisissure blanche ». Elle signale que le botrytis démarre souvent sur des fruits atteints de coup de soleil. Aucune source lue ne donne de règle simple pour séparer à l'œil le botrytis des autres pourritures d'un fruit. Aucune source lue ne dit où un particulier peut faire tester un plant : un adulte cherche près de chez lui un laboratoire d'analyse des plantes ou le service de conseil agricole de son pays."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quand",
+      "icon": "thermometer",
+      "title": {
+        "fr": "Quand il s'installe"
+      },
+      "text": {
+        "fr": "Il s'installe quand feuilles et fleurs restent mouillées, ou que l'air reste très humide. Rien n'est mesuré pour un piment en pot."
+      },
+      "details": {
+        "text": {
+          "fr": "Pacific Northwest Handbooks : le froid, l'humidité élevée, l'eau libre sur la plante, des plants serrés et un arrosage qui garde les plants mouillés longtemps l'aident. Le champignon pousse de 10 à 27 °C (50 à 80 °F) avec un optimum à 20 °C (68 °F). Les spores se forment toute la saison. La fiche note que c'est plus souvent un problème de semis en serre, et au champ quand l'air est humide. UC IPM (fiche de jardin) : les spores ne germent qu'après 6 heures de mouillure continue ou plus de 90 % d'humidité pendant 6 heures, surtout entre 21 et 25 °C (70 à 77 °F), avec une activité sur une plage plus large. Les deux sources ne donnent pas le même mot pour la température (« frais » d'un côté, « modérée » de l'autre) mais des plages qui se recouvrent. Elles ne parlent ni de piment en pot ni de balcon. Voir « Humidité de l'air » et « Protéger de la pluie »."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis blight, or gray mold (Home and Landscape)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "laisse-passer-l-air",
+      "icon": "leaf",
+      "title": {
+        "fr": "Laisse passer l'air"
+      },
+      "text": {
+        "fr": "Espace les plants et laisse l'air circuler entre les feuilles. Arrose le matin, au pied, pour que le plant sèche avant la nuit."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Espace les plants et laisse l'air passer"
+          },
+          {
+            "fr": "Arrose le matin, au pied, sans mouiller les feuilles"
+          },
+          {
+            "fr": "Dans une serre, aère : voir « Aérer une serre »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne ferme pas un abri ou une serre tout autour : voir « Protéger de la pluie »"
+          },
+          {
+            "fr": "Pas trop d'engrais : trop d'azote, un élément des engrais, est déconseillé"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : éviter de mouiller le feuillage (goutte-à-goutte ou micro-arroseur), améliorer la circulation de l'air, espacer les plants, tailler pour enlever des branches. Pacific Northwest Handbooks : arroser le matin pour que les plants ne restent pas mouillés plus de 12 heures, limiter l'arrosage pendant et après la floraison, éviter l'excès d'azote, et en serre baisser l'humidité forte par la ventilation ou le chauffage. Ces conseils viennent de cultures en champ et en serre. Pour un pot, l'arrosage du matin et l'espacement sont une lecture prudente de la page. La consigne de limiter l'eau après la floraison n'est pas reprise : elle suppose un arrosage lourd avant,."
+        },
+        "sources": [
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          },
+          {
+            "label": "UC IPM, Botrytis blight, or gray mold (Home and Landscape)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "retire",
+      "icon": "glove",
+      "title": {
+        "fr": "Retire ce qui est atteint"
+      },
+      "text": {
+        "fr": "Retire doucement fleurs fanées et parties atteintes. Mets-les dans un sac fermé, puis à la poubelle, pas au compost."
+      },
+      "block": {
+        "kind": "doDont",
+        "do": [
+          {
+            "fr": "Retire doucement les fleurs fanées, les feuilles tombées et les parties molles"
+          },
+          {
+            "fr": "Lave-toi les mains ensuite"
+          },
+          {
+            "fr": "Nettoie les outils avec un adulte : voir « Hygiène du matériel »"
+          }
+        ],
+        "dont": [
+          {
+            "fr": "Ne secoue pas un plant couvert de moisissure"
+          },
+          {
+            "fr": "Par prudence, ne mange pas un fruit moisi"
+          }
+        ]
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : enlever et jeter les vieilles fleurs, les tissus qui déclinent, les débris, les feuilles tombées et les mauvaises herbes, car les spores sont produites en très grand nombre sur les débris et les fleurs qui vieillissent et se propagent par l'air. Pacific Northwest Handbooks : les spores abondent sur les fleurs qui vieillissent et les débris. Aucune source lue ne dit si retirer les parties atteintes suffit à arrêter la maladie sur un piment en pot. « Doucement », « ne secoue pas », le lavage des mains et « ne mange pas un fruit moisi » sont des prudences de la page, non des consignes lues. Pas de compost : un tas de jardin ordinaire ne chauffe pas assez, comme le dit la page « Anthracnose des fruits »."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Botrytis blight, or gray mold (Home and Landscape)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "un-produit",
+      "icon": "flask",
+      "title": {
+        "fr": "Si ça continue"
+      },
+      "text": {
+        "fr": "Ne pulvérise rien toi-même. Un adulte demande conseil, lit l'étiquette et suit la loi du pays."
+      },
+      "details": {
+        "text": {
+          "fr": "UC IPM : les fongicides ne sont que préventifs, et dans un paysage ils sont en général peu efficaces quand les conditions favorisent la maladie. Beaucoup de populations du champignon résistent à certains fongicides. Pacific Northwest Handbooks : plusieurs familles de fongicides sont homologuées pour le poivron en Oregon, avec la consigne de ne pas les enchaîner plus de deux fois de suite et d'alterner les modes d'action. Plusieurs produits d'origine biologique sont listés avec une efficacité inconnue dans la région. Aucun produit ni aucune dose n'est repris ici : les produits autorisés changent selon le pays, et un adulte lit l'étiquette et la réglementation."
+        },
+        "sources": [
+          {
+            "label": "UC IPM, Botrytis blight, or gray mold (Home and Landscape)",
+            "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISEASES/botrytis.html",
+            "grade": "B"
+          },
+          {
+            "label": "Pacific Northwest Pest Management Handbooks, Pepper (Capsicum spp.) : gray mold",
+            "url": "https://pnwhandbooks.org/plantdisease/host-disease/pepper-capsicum-spp-gray-mold",
+            "grade": "B"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -2464,3 +2464,15 @@ Photo libre posée : « Oïdium » (vrai piment, Commons, CC BY 3.0). Aucune pho
 - Style : photoréaliste (style commun de la charte § 2)
 - Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
 - Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Un plateau de godets de semis de piment : au premier plan une plantule de 4 cm couchée sur le terreau, la tige amincie, brune et translucide au ras du sol, et des plantules voisines droites et saines. Terreau fin, grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
+
+## Pages Maladies — lot 2 — 2026-12-07
+
+Photos libres posées : « Botrytis » (poivron rouge, Commons, CC BY-SA 3.0), « Anthracnose des fruits » (piment fort décrit comme atteint, CC BY-SA 4.0), « Maladies bactériennes » (feuille de piment décrite comme atteinte, CC0). Aucune photo libre trouvée pour la pourriture du collet du piment (Commons : seulement des scans de livres anciens) : picto en attendant.
+
+### guide/pourriture-du-collet-phytophthora/collet-pourri.webp
+- Statut : todo
+- Écran : pourriture-du-collet-phytophthora / écran ce-que-tu-vois
+- Taille : 1200 × 900, paysage 4:3
+- Style : photoréaliste (style commun de la charte § 2)
+- Référence : docs/design/reference/charte-2026-11/ (pour l'ambiance, jamais pour le contenu)
+- Prompt : Photographie éditoriale réaliste, objectif macro, lumière naturelle douce. Le bas de la tige d'un plant de piment, au ras du terreau : le collet est foncé, mouillé et affaissé, et au-dessus les feuilles pendent, molles. Un plant voisin sain en arrière-plan flou. Grande zone calme pour le texte. Aucun texte, aucun chiffre, aucune lettre, aucune marque, aucune main.
